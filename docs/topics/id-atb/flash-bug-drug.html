@@ -422,7 +422,7 @@ setMode("flash");
   var h=function(s){var x=0x811c9dc5;for(var i=0;i<s.length;i++){x^=s.charCodeAt(i);x=Math.imul(x,0x01000193)>>>0;}return x;};
   var lmOf=function(r){var v=r.headers.get("last-modified");return v?(Date.parse(v)||0):0;};
   var get=function(){return fetch(url+"?st="+Date.now(),{cache:"no-store"}).then(function(r){
-    if(!r.ok)throw 0;return r.text().then(function(t){return {h:h(t),lm:lmOf(r)};});});};
+    if(!r.ok)throw 0;return r.text().then(function(t){return {h:h(t),t:t};});});};
   function bar(){old=true;if(document.getElementById("stbar"))return;var b=document.createElement("div");b.id="stbar";b.setAttribute("role","alert");
     b.innerHTML='เว็บมีเวอร์ชันใหม่ — <button type="button">แตะเพื่อโหลดใหม่</button>';
     /* 9 Dec 2026: plain reload() could come back from the browser's HTTP cache (old page → box again); use a one-off ?_r= address */
@@ -430,19 +430,20 @@ setMode("flash");
   try{var u0=new URL(location.href);if(u0.searchParams.has("_r")){u0.searchParams.delete("_r");history.replaceState(history.state,"",u0.href);}}catch(e){}
   function check(force){
     if(old||busy||base===null)return;if(!force&&Date.now()-last<60000)return;last=Date.now();busy=true;
-    get().then(function(n){if(n.h!==base||(n.lm&&baseLM&&n.lm>baseLM))bar();}).catch(function(){}).then(function(){busy=false;});}
-  /* first copy = the version this tab is running; if the server copy is already newer than what the browser loaded (page came from an old cache) → bar now */
-  get().then(function(n){base=n.h;baseLM=n.lm;var mine=Date.parse(document.lastModified)||0;
-    if(n.lm&&mine&&n.lm-mine>60000)bar();}).catch(function(){});
+    get().then(function(n){if(n.h!==base)bar();}).catch(function(){}).then(function(){busy=false;});}
+  /* 10 Dec 2026: no more Last-Modified times (GitHub Pages copies of one deploy can differ → the box kept coming back after reloading);
+     decide by content only: the first server copy is compared with the scripts this tab is running, later copies with the first */
+  var mine=null;
+  var scr=function(d){var a=[],x=d.getElementsByTagName("script");for(var i=0;i<x.length;i++){var v=x[i].getAttribute("src");
+    if(v){a.push("src:"+v);continue;}v=(x[i].text||"").replace(/\r\n?/g,"\n").trim();if(v)a.push(v);}return a;};
+  var differs=function(t){try{if(!mine){mine={};var m=scr(document);for(var i=0;i<m.length;i++)mine[m[i]]=1;}
+    var a=scr(new DOMParser().parseFromString(t,"text/html"));for(var j=0;j<a.length;j++)if(!mine[a[j]])return true;}catch(e){}return false;};
+  get().then(function(n){base=n.h;if(differs(n.t))bar();}).catch(function(){});
   document.addEventListener("visibilitychange",function(){if(document.visibilityState==="visible")check(0);});
   addEventListener("focus",function(){check(0);});
   addEventListener("pageshow",function(e){if(e.persisted)check(1);});
-  /* 16 Nov 2026: while the page stays open on screen, also look every minute — a light HEAD request (headers only, no page download):
-     a newer Last-Modified = the site was redeployed → bar right away, not only after leaving and coming back */
-  var tick=0;
-  setInterval(function(){if(old||base===null||document.visibilityState!=="visible")return;
-    if(++tick%15===0){check(1);return;}
-    fetch(url+"?st="+Date.now(),{method:"HEAD",cache:"no-store"}).then(function(r){var lm=lmOf(r);if(r.ok&&lm&&baseLM&&lm>baseLM)bar();}).catch(function(){});},60000);
+  /* while the page stays open on screen, look every minute */
+  setInterval(function(){if(!old&&base!==null&&document.visibilityState==="visible")check(1);},60000);
 })();
 </script>
 </body></html>

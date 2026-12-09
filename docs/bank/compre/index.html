@@ -1398,7 +1398,7 @@ body{background-image:radial-gradient(rgba(122,92,62,.045) 1px,transparent 1.2px
 <script>
 const IMGS={};const WARDS={};
 const CONFIG={"title": "คลังข้อสอบเก่า Compre · โพยหมอ", "brand": "AC Compre", "sub": "คลังข้อสอบเก่า", "storageKey": "poy-bank-compre-v1", "setLabel": "ปี", "roLabel": "สถาบัน", "chipStrip": "", "files": {}, "siteUrl": "https://bankypp.github.io/doc-script/bank/compre/", "siteName": "คลังข้อสอบเก่า Compre", "firebase": {"apiKey": "AIzaSyDIzd81Qw7shAOj3uiGU1T8tm90HXtF4yg", "authDomain": "ac-mdcu.firebaseapp.com", "projectId": "ac-mdcu", "storageBucket": "ac-mdcu.firebasestorage.app", "messagingSenderId": "537236830552", "appId": "1:537236830552:web:40d77940f7adf0fecd8d2d", "measurementId": "G-BYB1HZMHK6"}, "fbPath": ["poymor", "{uid}", "bank", "compre"], "sharedPrefix": "poy_compre_", "homeBrand": "AC {short} MDCU79 by BankyPP", "quizBrand": "AC {short} {type}", "artifactUrl": "", "subjects": [{"id": "compre", "name": "Comprehensive (Compre)", "wards": ["c1", "c2", "c3"]}], "gate": {"on": true, "salt": "06faf800614125fd", "h": "ed660d4b3559b47d9f0a826217ba1f983dcece43cd22b7e6a5f4413fdfc5d26b", "r": 0}, "inst": {"id": "compre", "name": "Compre", "th": "Compre", "en": "Comprehensive examination", "enShort": "Compre", "stu": "นิสิต/นักศึกษาแพทย์"}, "poy": {"exams": {"c1": "#/nl/x/c1", "c2": "#/nl/x/c2", "c3": "#/nl/x/c3"}, "others": {"inst": "nl", "before": true, "wards": [{"id": "nl1", "name": "NL part 1", "short": "NL part 1", "sub": "NL", "noExam": ["MEQ"]}, {"id": "nl2", "name": "NL part 2", "short": "NL part 2", "sub": "NL", "noExam": ["MEQ"]}]}}, "wards": [{"id": "c1", "name": "Compre 1", "short": "Compre 1", "sub": "MDCU", "brand": "AC Compre 1 MCQ", "dir": "data_c1", "scope": "Comprehensive 1 (จุฬาฯ เท่านั้น — ศิริราชไม่มี) ใช้ blueprint NL1 เก่า", "dates": [{"part": "MCQ", "at": "2026-03-16"}], "meqTopics": [], "osceTopics": [], "noExam": ["MEQ"]}, {"id": "c2", "name": "Compre 2", "short": "Compre 2", "sub": "", "brand": "AC Compre 2 MCQ", "dir": "data_c2", "scope": "Comprehensive 2 — ยังไม่มีประกาศ", "dates": [], "meqTopics": [], "osceTopics": [], "noExam": ["MEQ"]}, {"id": "c3", "name": "Compre 3", "short": "Compre 3", "sub": "", "brand": "AC Compre 3 MCQ", "dir": "data_c3", "scope": "Comprehensive 3 — ยังไม่มีประกาศ", "dates": [], "meqTopics": [], "osceTopics": [], "noExam": ["MEQ"]}]};
-const BUILD="09/12/2026 22:13";
+const BUILD="10/12/2026 00:33";
 WARDS["c1"]={QB:[],HY:null};
 WARDS["c1"].MQ=[];
 WARDS["c1"].OS=[];
@@ -3993,14 +3993,25 @@ const ST_RUN=(()=>{try{return ST_HASH([...document.scripts].map(s=>s.getAttribut
 /* 16 Nov 2026: ANY part of the site updated (pictures, data, anything) → bar too: every GitHub Pages deploy gives every file a new Last-Modified,
    so a server copy of index.html newer than the one this tab loaded (document.lastModified) means a deploy happened since */
 const ST_LM=(()=>{try{return Date.parse(document.lastModified)||0;}catch(e){return 0;}})();
-let stLast=0,stBusy=null,stIsOld=false,stLmNew=false;
+/* 10 Dec 2026: the box kept coming back after reloading, on every site. The old test "server Last-Modified newer than
+   document.lastModified" is not reliable on GitHub Pages (copies of one deploy can carry different Last-Modified times, and a
+   page can come from a cache) → judge by CONTENT only: an inline script (or script/stylesheet file) in the server copy that
+   this tab is not running = a new version. Nothing else (times, headers) decides any more. */
+function stScr(d){var a=[],s=d.getElementsByTagName("script"),i,x;for(i=0;i<s.length;i++){x=s[i].getAttribute("src");
+  if(x){a.push("src:"+x);continue;}x=(s[i].text||"").replace(/\r\n?/g,"\n").trim();if(x)a.push(x);}
+  s=d.querySelectorAll('link[rel~="stylesheet"][href]');for(i=0;i<s.length;i++)a.push("css:"+s[i].getAttribute("href"));return a;}
+var stMine=null;
+function stPageDiff(t){try{if(!t||typeof DOMParser==="undefined")return false;
+  if(!stMine){stMine={};var m=stScr(document);for(var i=0;i<m.length;i++)stMine[m[i]]=1;}
+  var a=stScr(new DOMParser().parseFromString(t,"text/html"));if(!a.length)return false;
+  for(var j=0;j<a.length;j++)if(!stMine[a[j]])return true;return false;}catch(e){return false;}}
+let stLast=0,stBusy=null,stIsOld=false;
 function stCheck(force){
   if(IN_FRAME||!/^https?:$/.test(location.protocol))return Promise.resolve(false);
   if(stIsOld)return Promise.resolve(true);
   if(stBusy)return stBusy;if(!force&&now()-stLast<60000)return Promise.resolve(false);stLast=now();
-  return stBusy=fetch("index.html?st="+now(),{cache:"no-store"}).then(r=>{if(!r.ok)return "";const lm=Date.parse(r.headers.get("last-modified")||"")||0;
-      if(lm&&ST_LM&&lm-ST_LM>60000)stLmNew=true;return r.text();}).then(t=>{const L=ST_HASH(t);
-    stIsOld=stLmNew||!!(L.core_site&&Object.keys(L).some(k=>L[k]!==ST_RUN[k]));return stIsOld;})
+  return stBusy=fetch("index.html?st="+now(),{cache:"no-store"}).then(r=>r.ok?r.text():"").then(t=>{const L=ST_HASH(t);
+    stIsOld=stPageDiff(t)||!!(L.core_site&&Object.keys(L).some(k=>L[k]!==ST_RUN[k]));return stIsOld;})
     .catch(()=>false).finally(()=>{stBusy=null;});}
 const stSafe=()=>["wards","home","load","gate","signin"].includes(view);   /* no question/answer sheet open */
 function stBar(){if($("stbar"))return;const b=document.createElement("div");b.id="stbar";b.setAttribute("role","alert");

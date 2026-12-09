@@ -29,14 +29,25 @@ const ST_RUN=(()=>{try{return ST_HASH([...document.scripts].map(s=>s.getAttribut
 /* 16 Nov 2026: ANY part of the site updated (pictures, data, anything) → bar too: every GitHub Pages deploy gives every file a new Last-Modified,
    so a server copy of index.html newer than the one this tab loaded (document.lastModified) means a deploy happened since */
 const ST_LM=(()=>{try{return Date.parse(document.lastModified)||0;}catch(e){return 0;}})();
-let stLast=0,stBusy=null,stIsOld=false,stLmNew=false;
+/* 10 Dec 2026: the box kept coming back after reloading, on every site. The old test "server Last-Modified newer than
+   document.lastModified" is not reliable on GitHub Pages (copies of one deploy can carry different Last-Modified times, and a
+   page can come from a cache) → judge by CONTENT only: an inline script (or script/stylesheet file) in the server copy that
+   this tab is not running = a new version. Nothing else (times, headers) decides any more. */
+function stScr(d){var a=[],s=d.getElementsByTagName("script"),i,x;for(i=0;i<s.length;i++){x=s[i].getAttribute("src");
+  if(x){a.push("src:"+x);continue;}x=(s[i].text||"").replace(/\r\n?/g,"\n").trim();if(x)a.push(x);}
+  s=d.querySelectorAll('link[rel~="stylesheet"][href]');for(i=0;i<s.length;i++)a.push("css:"+s[i].getAttribute("href"));return a;}
+var stMine=null;
+function stPageDiff(t){try{if(!t||typeof DOMParser==="undefined")return false;
+  if(!stMine){stMine={};var m=stScr(document);for(var i=0;i<m.length;i++)stMine[m[i]]=1;}
+  var a=stScr(new DOMParser().parseFromString(t,"text/html"));if(!a.length)return false;
+  for(var j=0;j<a.length;j++)if(!stMine[a[j]])return true;return false;}catch(e){return false;}}
+let stLast=0,stBusy=null,stIsOld=false;
 function stCheck(force){
   if(IN_FRAME||!ST_RUN.core_site||!/^https?:$/.test(location.protocol))return Promise.resolve(false);
   if(stIsOld)return Promise.resolve(true);
   if(stBusy)return stBusy;if(!force&&now()-stLast<60000)return Promise.resolve(false);stLast=now();
-  return stBusy=fetch("index.html?st="+now(),{cache:"no-store"}).then(r=>{if(!r.ok)return "";const lm=Date.parse(r.headers.get("last-modified")||"")||0;
-      if(lm&&ST_LM&&lm-ST_LM>60000)stLmNew=true;return r.text();}).then(t=>{const L=ST_HASH(t);
-    stIsOld=stLmNew||!!(L.core_site&&Object.keys(L).some(k=>L[k]!==ST_RUN[k]));return stIsOld;})
+  return stBusy=fetch("index.html?st="+now(),{cache:"no-store"}).then(r=>r.ok?r.text():"").then(t=>{const L=ST_HASH(t);
+    stIsOld=stPageDiff(t)||!!(L.core_site&&Object.keys(L).some(k=>L[k]!==ST_RUN[k]));return stIsOld;})
     .catch(()=>false).finally(()=>{stBusy=null;});}
 const stSafe=()=>["wards","home","load","gate","signin"].includes(view);   /* no question/answer sheet open */
 function stBar(){if($("stbar"))return;const b=document.createElement("div");b.id="stbar";b.setAttribute("role","alert");
