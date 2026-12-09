@@ -25,7 +25,10 @@ self.addEventListener("fetch",e=>{
   if(r.mode==="navigate"||rest===""||rest==="index.html"){
     const key=new URL("index.html",self.registration.scope).href;
     e.respondWith(caches.open(CN).then(async c=>{
-      const net=fetch(r).then(res=>{if(res.ok)e.waitUntil(c.put(key,res.clone()));return res;});
+      /* 9 Dec 2026: ask the server every time (cache:"no-cache" = revalidate) — fetch(r) alone could take a copy up to 10 min old from the
+         browser's HTTP cache, so a reload after a deploy loaded the old page and the yellow bar came straight back */
+      const net=fetch(u.href,{cache:"no-cache",credentials:"same-origin"}).then(res=>res.redirected?fetch(r):res).catch(()=>fetch(r))
+        .then(res=>{if(res.ok)e.waitUntil(c.put(key,res.clone()));return res;});
       try{return await net;}catch(err){const hit=await c.match(key);if(hit)return hit;throw err;}}));
   }
 });

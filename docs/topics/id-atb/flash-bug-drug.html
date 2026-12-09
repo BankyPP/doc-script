@@ -425,7 +425,9 @@ setMode("flash");
     if(!r.ok)throw 0;return r.text().then(function(t){return {h:h(t),lm:lmOf(r)};});});};
   function bar(){old=true;if(document.getElementById("stbar"))return;var b=document.createElement("div");b.id="stbar";b.setAttribute("role","alert");
     b.innerHTML='เว็บมีเวอร์ชันใหม่ — <button type="button">แตะเพื่อโหลดใหม่</button>';
-    b.querySelector("button").onclick=function(){location.reload();};document.body.appendChild(b);}
+    /* 9 Dec 2026: plain reload() could come back from the browser's HTTP cache (old page → box again); use a one-off ?_r= address */
+    b.querySelector("button").onclick=function(){try{var u=new URL(location.href);u.searchParams.set("_r",Date.now().toString(36));location.replace(u.href);}catch(e){location.reload();}};document.body.appendChild(b);}
+  try{var u0=new URL(location.href);if(u0.searchParams.has("_r")){u0.searchParams.delete("_r");history.replaceState(history.state,"",u0.href);}}catch(e){}
   function check(force){
     if(old||busy||base===null)return;if(!force&&Date.now()-last<60000)return;last=Date.now();busy=true;
     get().then(function(n){if(n.h!==base||(n.lm&&baseLM&&n.lm>baseLM))bar();}).catch(function(){}).then(function(){busy=false;});}

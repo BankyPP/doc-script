@@ -41,8 +41,13 @@ function stCheck(force){
 const stSafe=()=>["wards","home","load","gate","signin"].includes(view);   /* no question/answer sheet open */
 function stBar(){if($("stbar"))return;const b=document.createElement("div");b.id="stbar";b.setAttribute("role","alert");
   b.innerHTML=`เว็บมีเวอร์ชันใหม่ (บางรูปอาจไม่ขึ้น) — <button type="button">แตะเพื่อโหลดใหม่</button>`;
-  b.querySelector("button").onclick=()=>{try{qSnap(1);}catch(e){}location.reload();};document.body.appendChild(b);}
-function stAct(old,fromBg){if(!old)return;if(fromBg&&stSafe()){location.reload();return;}stBar();}
+  b.querySelector("button").onclick=stReload;document.body.appendChild(b);}
+/* 9 Dec 2026 (bar came back again and again after tapping it): a plain reload() can be answered from the browser's HTTP cache
+   (GitHub Pages lets index.html be kept up to 10 min) → the same old page loads and the next check shows the bar again.
+   Reload through a one-off ?_r= address instead (never in any cache), then drop it from the address bar once the page is up. */
+function stReload(){try{qSnap(1);}catch(e){}try{const u=new URL(location.href);u.searchParams.set("_r",Date.now().toString(36));location.replace(u.href);}catch(e){location.reload();}}
+try{const u=new URL(location.href);if(u.searchParams.has("_r")){u.searchParams.delete("_r");history.replaceState(history.state,"",u.href);}}catch(e){}
+function stAct(old,fromBg){if(!old)return;if(fromBg&&stSafe()){stReload();return;}stBar();}
 window.acImgErr=acImgErr;   /* the app runs inside a function wrapper — inline onerror="" needs it on window */
 function acImgErr(el){try{if(el&&el.classList){el.classList.add("imgerr");if(el.tagName==="IMG")el.removeAttribute("onerror");}}catch(e){}stCheck(1).then(o=>stAct(o,false));}
 document.addEventListener("visibilitychange",()=>{if(document.visibilityState==="visible")stCheck(0).then(o=>stAct(o,true));});
