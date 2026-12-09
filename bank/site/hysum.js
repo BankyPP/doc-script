@@ -34,6 +34,18 @@ function hsRef(type,o){const ss=hsStatus(type,o),q=o.q,lab=type==="MCQ"?"ข้�
   return `<button class="ref s-${ss}" type="button" data-hsu="${esc(q.uid)}" data-hsp="${o.s?o.s._p:""}" title="${esc(hsRot(q))} — ${HS_STN[ss]}"><span class="si">${HS_ICON[ss]}</span>${lab}<small>${esc(hsShortRot(q))}</small></button>`;}
 function hsOpenRef(type,u,pi){if(type==="MCQ")return openQ(u);
   const P=P_();P.type=type;mqVset({r:"service",set:"all",style:"all",status:"all",tg:Object.assign({},mqS().v.tg,{on:false})});mqOpen(u,pi===""||pi==null?undefined:+pi,"service");}
+/* ▶ ทำโจทย์เซตนี้ (ผู้ใช้สั่ง 10 ธ.ค. 2026, ทวทว): ปุ่มในแต่ละเรื่อง (หัวข้อย่อย) — เอาเฉพาะข้อที่โชว์ในเรื่องนั้นมาทำต่อกันเป็นเซต
+   MCQ = session "hy" (เหมือน round อื่น มีหน้าสรุปผล ทำข้อที่ผิดซ้ำได้) · MEQ / OSCE = รายการ v.hyl ใน meq.js (rk "hyset") ทำทีละเคส/สถานี ถัดไป-ก่อนหน้าวนในเซต
+   ปุ่มที่สอง = เฉพาะข้อที่ยังไม่ทำ หรือยังไม่แม่น (ขึ้นเมื่อมีข้อที่ทำถูก/ได้เต็มแล้วอย่างน้อย 1 ข้อ) */
+let HS_SETS={};
+function hsSetUids(type,subs,only){const out=[];subs.forEach(o=>{if(only&&hsStatus(type,o)==="ok")return;if(!out.includes(o.q.uid))out.push(o.q.uid);});return out;}
+function hsSetBtns(type,id,title,subs){HS_SETS[id]={title,subs};const W=type==="OSCE"?"สถานี":type==="MCQ"?"ข้อ":"เคส",nA=hsSetUids(type,subs).length,nT=hsSetUids(type,subs,1).length;
+  if(!nA)return "";
+  return `<div class="hsset"><button class="tool hsgo" type="button" data-hsset="${esc(id)}">▶ ทำโจทย์เซตนี้ <span class="n">${nA} ${W}</span></button>${nT&&nT<nA?`<button class="chip" type="button" data-hsset="${esc(id)}" data-hsonly="1">เฉพาะที่ยังไม่ทำ / ไม่แม่น · ${nT}</button>`:""}</div>`;}
+function hsStartSet(type,id,only){const S=HS_SETS[id];if(!S)return;const L=hsSetUids(type,S.subs,only);if(!L.length){toast("ไม่มีข้อที่เข้าเงื่อนไข");return;}
+  const t="High-yield · "+String(S.title).replace(/<[^>]+>/g,"")+(only?" (ยังไม่ทำ / ไม่แม่น)":"");
+  if(type==="MCQ")return startSess("hy",t,L,{hyType:type});
+  const P=P_();P.type=type;mqVset({r:"hyset",hyl:L,hyt:t});mqOpen(L[0],undefined,"hyset");}
 /* how many Service-round items are not yet in any summary section (shown on the Phase 2 button) */
 function hsPendingN(type){const W=W_();if(!W)return 0;const its=hsItems(type);if(!its.length)return 0;const S=(W.SUMM||{})[type]||[],m=new Set();
   S.forEach(t=>t.groups.forEach(g=>g.sections.forEach(x=>(x.members||[]).forEach(k=>m.add(k)))));return its.filter(o=>!m.has(o.key)).length;}
@@ -126,7 +138,7 @@ function rHySum(type){
     if(top.some(t2=>{if(t2.t===o.t)return false;const B=t2.x.members||[];const n=B.filter(m=>A.has(m)).length;return n/(A.size+B.length-n)>0.6;}))return;top.push(o);});
   const nQ=new Set(its.map(o=>o.q.uid)).size,nR=new Set(its.map(o=>o.rot)).size,nSec=all.length;
   const TN=type+(STY?" · "+(sty==="sa"?"Short answer":"Case"):"");
-  HS_LZ={};
+  HS_LZ={};HS_SETS={};
   let h=`<div class="mqv hysum"><div class="whead"><h1 class="h2">สรุป High-yield · ${TN}</h1><a href="#/${esc(ward)}">กลับหน้าวอร์ด</a></div>`;
   if(!its.length){h+=`<div class="empty">ยังไม่มีข้อสอบ ${type} ในวอร์ดนี้ — สรุปจะขึ้นเองเมื่อเพิ่มข้อสอบเก่าเข้า Service round</div></div>`;$("main").innerHTML=h;return;}
   h+=`<div class="sum-head"><div class="tl-h">สรุปแนวข้อสอบ ${TN} จากคลังทั้งหมด</div><p class="hint">รวบรวมทุกเรื่องที่เคยออกใน ${nQ} ${caseW}${type==="MCQ"?"":` ${its.length} ข้อย่อย`} จาก ${nR} rotation (เฉพาะข้อสอบเก่าใน Service round) แยกตาม ${TOP.length} หัวข้อ → กลุ่ม → เรื่อง${nSec?` (${nSec} เรื่อง)`:""} · rotation = ชุดข้อสอบ (รุ่น + rotation) ที่เรื่องนั้นเคยออก · สถานะข้อเป็นของ Phase ${ph()} · แตะเลขข้อเพื่อไปทำข้อนั้น</p>
@@ -154,7 +166,7 @@ function rHySum(type){
         if(x.ddx&&x.ddx.length)h+=`<div class="sb-h">DDx / โรคที่ต้องแยก</div><ul>${x.ddx.map(a=>`<li>${a}</li>`).join("")}</ul>`;
         if(x.pearls&&x.pearls.length)h+=`<div class="sb-h warn">ระวัง / กับดัก</div><ul class="pearl">${x.pearls.map(a=>`<li>${a}</li>`).join("")}</ul>`;
         if(x.auto)h+=`<p class="hint" style="margin:6px 0 0">ข้อเหล่านี้เข้าคลังแล้ว แต่ Claude ยังไม่ได้ใส่ในสรุป — ขอให้ Claude อัปเดตสรุป High-yield ได้</p>`;
-        h+=`<div class="sb-h">ข้อที่เคยออก (แตะเพื่อไปทำ) ${hsProgTxt(hsProg(type,z.subs))}</div><div class="refs">${z.subs.map(o=>hsRef(type,o)).join("")}</div>`;
+        h+=`<div class="sb-h">ข้อที่เคยออก (แตะเพื่อไปทำ) ${hsProgTxt(hsProg(type,z.subs))}</div>${hsSetBtns(type,t.tag+"::"+x.id,x.title,z.subs)}<div class="refs">${z.subs.map(o=>hsRef(type,o)).join("")}</div>`;
         h+=`</div>`;h=hS+hsLz(OPEN[k],h)+`</details>`;});
       h+=`</div>`;});
     h=hT+hsLz(OPEN["t:"+t.tag],h)+`</details>`;});
@@ -168,6 +180,7 @@ function rHySum(type){
       const el=document.getElementById("hs-"+j);if(!el)return;let p=el.parentElement;
       while(p&&p!==document.body){if(p.tagName==="DETAILS"){p.open=true;hsFill(p);if(p.dataset.k)OPEN[p.dataset.k]=true;}p=p.parentElement;}el.open=true;hsFill(el);OPEN[el.dataset.k]=true;keep();el.scrollIntoView({block:"start"});scrollBy(0,-110);});
     root.querySelectorAll("[data-hsu]").forEach(b=>b.onclick=()=>hsOpenRef(type,b.dataset.hsu,b.dataset.hsp));
+    root.querySelectorAll("[data-hsset]").forEach(b=>b.onclick=()=>{keep();hsStartSet(type,b.dataset.hsset,!!b.dataset.hsonly);});
     if(root.querySelector("#stOpenAll")||root.querySelector("[data-str]"))hsStatsBind(type,OPEN,keep);};
   hsBindIn(document.querySelector(".hysum"));
   $("hsOpenAll").onclick=()=>{let ds;do{ds=[...document.querySelectorAll(".hysum details[data-k]")].filter(d=>!d.open);ds.forEach(d=>{d.open=true;hsFill(d);OPEN[d.dataset.k]=true;});}while(ds.length);keep();};
