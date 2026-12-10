@@ -335,6 +335,7 @@ function route(){
 }
 function validSess(){const P=P_(),s=P.sess;if(!s)return false;s.list=(s.list||[]).filter(u=>qAny(u)||(!sharedT&&fbOn()&&/^(ADM|LAI|SPC)\|/.test(u)));if(!s.list.length){P.sess=null;return false;}if(s.cur>=s.list.length)s.cur=s.list.length-1;if(s.cur<0)s.cur=0;return true;}
 function show(v){
+  if((view==="hy"||view==="mqhy")&&typeof hsSaveY==="function")hsSaveY();   /* High-yield: จำตำแหน่งเลื่อนหน้าก่อนออก (site/hysum.js) */
   mqTStop();view=v;if(v==="adm")AM="adm";else if(v==="spc")AM="spc";else if(v==="admq")AM=String(st.admSel||"").startsWith("spc|")?"spc":"adm";
   const quiz=["svc","sess","adm","spc","exam","lrev","admq"].includes(v);
   if(!quiz)visLeave();if(v!=="mq"&&typeof mqVisLeave==="function")mqVisLeave();   /* one visit of a question ends when the quiz pages are left (user 16 Nov 2026) */
@@ -349,7 +350,8 @@ function show(v){
   if(!quiz){$("prog").style.width="0";}
   paintAcct();
   ({wards:rWards,signin:rSignin,grades:rGrades,home:rHome,service:rService,grand:rGrand,svc:rQuiz,sess:rQuiz,result:rResult,hy:rHY,kw:rKW,unit:rUnit,quality:rQuality,qedit:rQEdit,adm:rAdm,spc:rAdm,advisor:rAdvisor,report:rReport,legend:rLegend,exam:rExam,lres:rLRes,lrev:rQuiz,admq:rQuiz,lcase:rLCase,staff:rStaff,launch:rLaunch,lhist:rLHist,teach:rTeach,mhist:rMHist,dates:rDates,mqr:mqRList,mq:mqView,mqhy:mqHY,mqin:mqIn,io:rIO,tch:rTch,taker:rTaker,case:rCase,osl:osSetup,osx:osRunView,osr:osResView,osh:osHistView,osq:osQuality,osspc:osSpcView})[v]();
-  if(!quiz)window.scrollTo(0,0);
+  if(!quiz&&typeof HS_RET!=="undefined"&&!["mq","result","hy","mqhy"].includes(v))HS_RET=null;
+  if(!quiz){if((v==="hy"||v==="mqhy")&&typeof hsRestoreY==="function"&&hsRestoreY())return;window.scrollTo(0,0);}
 }
 /* the AI-case engine serves two rounds: Admission ("adm") and Specialty ("spc", site/spc.js) — AM says which; bank kind = AM */
 let AM="adm";
@@ -1057,6 +1059,7 @@ function rQuiz0(){
   else if(view==="admq"){const L_=bankItems(AM,ward),i=L_.findIndex(x=>x.key===st.admSel);h+=`<div class="sessbar">${AMN()} · คลังของฉัน ข้อ ${i+1}/${L_.length} · สร้างเมื่อ ${fmtD(bank[st.admSel].c)}</div>`;}
   else if(isAdv()){const s=P.sess;h+=`<div class="sessbar">${esc(s.title)} · ข้อ ${s.cur+1}/${s.list.length} · อ่านเฉลย · ประวัติ${s.hp==="p"?` Phase ${s.ph}`:"ทั้ง 2 Phase"}</div>`;}
   else if(isSess()){const s=P.sess;h+=`<div class="sessbar">${esc(s.title)}${s.kind==="morning"&&s.day&&!String(s.title).includes("·")?" · ชุดวัน "+esc(dayTH(s.day)):""} · ข้อ ${s.cur+1}/${s.list.length} · Phase ${s.ph}</div>`;}
+  if((view==="svc"||(view==="sess"&&P.sess&&P.sess.kind==="hy"))&&typeof hsRetTo==="function"&&hsRetTo("MCQ"))h+=`<a class="hsret" href="#/${esc(ward)}/hy">← กลับหน้าสรุป High-yield</a>`;   /* เปิดจากหน้าสรุป High-yield → กลับไปที่เดิม */
   const lab=q.lai?["โจทย์","Legendary"]:q.spc?["เคส","Specialty"]:q.adm?["เคส","Admission"]:q.unit?["Lecture","Unit"]:[CFG.setLabel||"ปี",CFG.roLabel||"Rotation"];
   h+=`<div class="qhead"><div class="qnum">${view==="lrev"?legIdx()+1:q.adm?"A":q.id}.</div><div class="fields"><span class="field"><b>${lab[0]}</b>${esc(q.set)}</span><span class="field"><b>${lab[1]}</b>${esc(q.ro)}</span>${view==="lrev"?legPreFields(legPaper(),q.uid):seenFields(q,curRK())}</div>${q.adm?"":`<button class="flag" id="flagBtn" aria-pressed="${flagged(P,q.uid)}" title="ทำเครื่องหมายข้อที่ยังไม่มั่นใจ">⚑ ไม่มั่นใจ</button>`}</div>`;
   h+=tagRow(q);

@@ -1292,6 +1292,8 @@ details.ospic .row2{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margi
 .hysum .hsset{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin:6px 0 2px}
 .hysum .hsset .hsgo{border-color:var(--form);font-weight:600;padding:6px 12px}
 .hysum .hsset .hsgo .n{float:none;margin-left:8px;font-weight:600}
+/* เปิดโจทย์จากหน้าสรุป High-yield → ลิงก์กลับ (10 Dec 2026) */
+.hsret{display:inline-block;margin:2px 0 8px;font-size:13px;font-weight:600;color:var(--form);text-decoration:none}
 </style>
 <style>
 /* โพยหมอ theme for the old-exam engine (NL & Compre banks) — only colours/fonts change; every feature stays the engine's own.
@@ -1403,7 +1405,7 @@ body{background-image:radial-gradient(rgba(122,92,62,.045) 1px,transparent 1.2px
 const IMGS={};const WARDS={};
 Object.assign(IMGS,{"knl2neo_02": "img/knl2neo_02.jpg", "knl2neo_03a": "img/knl2neo_03a.jpg", "knl2neo_03c": "img/knl2neo_03c.jpg", "knl2neo_03d": "img/knl2neo_03d.jpg", "knl2neo_04a": "img/knl2neo_04a.jpg", "knl2neo_04b": "img/knl2neo_04b.jpg", "knl2neo_04c": "img/knl2neo_04c.jpg", "knl2neo_04d": "img/knl2neo_04d.jpg", "knl2neo_05a": "img/knl2neo_05a.jpg", "knl2neo_05b": "img/knl2neo_05b.jpg", "knl2neo_05c": "img/knl2neo_05c.jpg", "knl2neo_05d": "img/knl2neo_05d.jpg", "knl2neo_06a": "img/knl2neo_06a.jpg", "knl2neo_06b": "img/knl2neo_06b.jpg", "knl2neo_06c": "img/knl2neo_06c.jpg", "knl2neo_06d": "img/knl2neo_06d.jpg", "knl2neo_07a": "img/knl2neo_07a.jpg", "knl2neo_07b": "img/knl2neo_07b.jpg", "knl2neo_07c": "img/knl2neo_07c.jpg", "knl2neo_11c": "img/knl2neo_11c.jpg", "knl2neo_11d": "img/knl2neo_11d.jpg", "knl2neo_13a": "img/knl2neo_13a.jpg", "knl2neo_13b": "img/knl2neo_13b.jpg", "knl2neo_13d": "img/knl2neo_13d.jpg", "knl2neo_14a": "img/knl2neo_14a.jpg", "knl2neo_14b": "img/knl2neo_14b.jpg", "knl2neo_14c": "img/knl2neo_14c.jpg", "knl2neo_14d": "img/knl2neo_14d.jpg", "knl2neo_15a": "img/knl2neo_15a.jpg", "knl2neo_15b": "img/knl2neo_15b.jpg", "knl2neo_15d": "img/knl2neo_15d.jpg", "knl2neo_16a": "img/knl2neo_16a.jpg", "knl2neo_16b": "img/knl2neo_16b.jpg", "knl2neo_16c": "img/knl2neo_16c.jpg", "knl2neo_16d": "img/knl2neo_16d.jpg", "knl2neo_17": "img/knl2neo_17.jpg", "nl2neo_p01": "img/nl2neo_p01.jpg", "nl2neo_p02": "img/nl2neo_p02.jpg", "nl2neo_p03": "img/nl2neo_p03.jpg", "nl2neo_p04": "img/nl2neo_p04.jpg", "nl2neo_p05": "img/nl2neo_p05.jpg", "nl2neo_p06": "img/nl2neo_p06.jpg", "nl2neo_p07": "img/nl2neo_p07.jpg", "nl2neo_p08": "img/nl2neo_p08.jpg", "nl2neo_p09": "img/nl2neo_p09.jpg", "nl2neo_p10": "img/nl2neo_p10.jpg", "nl2neo_p11": "img/nl2neo_p11.jpg", "nl2neo_p12": "img/nl2neo_p12.jpg", "nl2neo_p13": "img/nl2neo_p13.jpg", "nl2neo_p14": "img/nl2neo_p14.jpg", "nl2neo_p15": "img/nl2neo_p15.jpg", "nl2neo_p16": "img/nl2neo_p16.jpg", "nl2neo_p17": "img/nl2neo_p17.jpg"});
 const CONFIG={"title": "คลังข้อสอบเก่า NL · โพยหมอ", "brand": "Past NL", "sub": "คลังข้อสอบเก่า", "storageKey": "poy-bank-nl-v1", "setLabel": "ชุด", "roLabel": "ที่มา", "chipStrip": "", "files": {"NL2NEO": "L42_Neonatology"}, "siteUrl": "https://bankypp.github.io/doc-script/bank/nl/", "siteName": "คลังข้อสอบเก่า NL", "firebase": {"apiKey": "AIzaSyDIzd81Qw7shAOj3uiGU1T8tm90HXtF4yg", "authDomain": "ac-mdcu.firebaseapp.com", "projectId": "ac-mdcu", "storageBucket": "ac-mdcu.firebasestorage.app", "messagingSenderId": "537236830552", "appId": "1:537236830552:web:40d77940f7adf0fecd8d2d", "measurementId": "G-BYB1HZMHK6"}, "fbPath": ["poymor", "{uid}", "bank", "nl"], "sharedPrefix": "poy_nl_", "homeBrand": "Past {short} by BankyPP", "quizBrand": "Past {short} {type}", "artifactUrl": "", "subjects": [{"id": "nl", "name": "National License (NL)", "wards": ["nl1", "nl2"]}], "gate": {"on": true, "salt": "06faf800614125fd", "h": "ed660d4b3559b47d9f0a826217ba1f983dcece43cd22b7e6a5f4413fdfc5d26b", "r": 0}, "_roundNamesSaved": "ชื่อ round แบบ SI ที่ NL เคยใช้ — ปิดใช้ 13 พ.ย. 2026 (ผู้ใช้สั่ง: ทุกวอร์ดทุกเว็บใช้ชื่อ round original) · เก็บไว้เผื่อกลับมาใช้: เปลี่ยนชื่อ key กลับเป็น roundNames", "roundNamesSaved": {"Grand round": "Random", "Service round": "Year by year", "Legendary round": "Real Experience", "Ward staff round": "Redo", "Teaching round": "Guidance", "Advisor round": "Revise", "Unit round": "Lecture quiz", "Quality round": "Timed", "Admission round": "Anything", "Specialty round": "Quiz by topics", "Round I/O": "Summary"}, "inst": {"id": "nl", "name": "NL", "th": "NL", "en": "National License Examination", "enShort": "NLE", "stu": "นิสิต/นักศึกษาแพทย์"}, "poy": {"exams": {"nl1": "#/nl/x/nl1", "nl2": "#/nl/x/nl2"}, "others": {"inst": "compre", "before": false, "wards": [{"id": "c1", "name": "Compre 1", "short": "Compre 1", "sub": "MDCU", "noExam": ["MEQ"]}, {"id": "c2", "name": "Compre 2", "short": "Compre 2", "sub": "", "noExam": ["MEQ"]}, {"id": "c3", "name": "Compre 3", "short": "Compre 3", "sub": "", "noExam": ["MEQ"]}]}}, "wards": [{"id": "nl1", "name": "NL part 1", "short": "NL part 1", "sub": "NL", "brand": "Past NL part 1 MCQ", "dir": "data_nl1", "scope": "National License Examination Part I (NLE Part I) — ใช้ blueprint ใหม่ (มีผล 1 ม.ค. 2570): ความรู้วิทยาศาสตร์การแพทย์ + clinical ถึงปี 5 = NL1 เก่า + NL2 เก่า", "dates": [], "meqTopics": [], "osceTopics": [], "noExam": ["MEQ"], "lectures": [{"title": "L42_Neonatology — ติวสอบ NL2 (จุฬาฯ)", "topic": "2.3.16 Perinatal period"}]}, {"id": "nl2", "name": "NL part 2", "short": "NL part 2", "sub": "NL", "brand": "Past NL part 2 MCQ", "dir": "data_nl2", "scope": "National License Examination Part II (NLE Part II) = NL3 เก่า (clinical ถึงปี 6)", "dates": [], "meqTopics": [], "osceTopics": [], "noExam": ["MEQ"]}]};
-const BUILD="10/12/2026 00:36";
+const BUILD="10/12/2026 09:18";
 WARDS["nl1"]={QB:[],HY:null};
 (function(QB){
 (function(){
@@ -5152,7 +5154,7 @@ function mqView(){const c=mqCur();if(!c){go(ward);return;}const {q}=c;mqVisTouch
   rsVisit(P_(),v,["mq"+mqKind(),"pg:mqnext"+mqKind()]);
   const part=q.parts[pi],pDone=mqPDone(q,pi),SUBS=tm?mqTsubs(q,pi):part.subs,TP=tm?mqTParts(q):null,ans=mqAnswering(),gl=mqGL(q,pi);
   const Q=v.r==="grand"?v.gl.map(u=>mqL().find(x=>x.uid===u)).filter(Boolean):mqList(),k=Q.indexOf(q);
-  let h=`<div class="mqv"><div class="mtbar"><a class="back" href="#/${esc(ward)}${v.r==="grand"||v.r==="morning"?"":v.r==="mhday"?"/mhist":v.r==="spc"?"/osspc":v.r==="hyset"?"/mqhy":"/mqr"}">← ${v.r==="grand"||v.r==="morning"?"หน้าวอร์ด":v.r==="mhday"?"ประวัติรายวัน":v.r==="spc"?"Specialty round":v.r==="hyset"?"สรุป High-yield":"รายการข้อ"}</a><span class="tsel">${esc(MQ_RN(v.r))}${(()=>{const d=v.r==="morning"?(typeof q.mday==="string"&&/^\d{4}-/.test(q.mday)?q.mday:v.mday||mDay()):v.r==="mhday"?v.mhday:"";return d?" · ชุดวัน "+esc(dayTH(d)):"";})()}${tm?" · หัวข้อ: "+esc(v.tags.map(mqTN).join(", ")):""}</span><span class="tcnt">${k>=0?`${k+1}/${Q.length}`:""}</span></div>`;
+  let h=`<div class="mqv"><div class="mtbar"><a class="back" href="#/${esc(ward)}${v.r==="grand"||v.r==="morning"?"":v.r==="mhday"?"/mhist":v.r==="spc"?"/osspc":v.r==="hyset"||(typeof hsRetTo==="function"&&hsRetTo(P_().type))?"/mqhy":"/mqr"}">← ${v.r==="grand"||v.r==="morning"?"หน้าวอร์ด":v.r==="mhday"?"ประวัติรายวัน":v.r==="spc"?"Specialty round":v.r==="hyset"||(typeof hsRetTo==="function"&&hsRetTo(P_().type))?"สรุป High-yield":"รายการข้อ"}</a><span class="tsel">${esc(MQ_RN(v.r))}${(()=>{const d=v.r==="morning"?(typeof q.mday==="string"&&/^\d{4}-/.test(q.mday)?q.mday:v.mday||mDay()):v.r==="mhday"?v.mhday:"";return d?" · ชุดวัน "+esc(dayTH(d)):"";})()}${tm?" · หัวข้อ: "+esc(v.tags.map(mqTN).join(", ")):""}</span><span class="tcnt">${k>=0?`${k+1}/${Q.length}`:""}</span></div>`;
   const qN=mqNum(q);h+=`<div class="qhead"><div class="qnum${qN.length>4?" long":""}"><small>${q.mday?"เคสประจำวัน":"ข้อ"}</small>${esc(qN)}</div><div class="fields">${q.mday?"":`<span class="field"><b>${esc(CFG.setLabel||"ชุด")}</b>${esc(q.set)}</span>`}${q.ro?`<span class="field"><b>${esc(CFG.roLabel||"Ro")}</b>${esc(q.ro)}</span>`:""}<span class="field case-tag"><b>${mqKN()}</b>${mqIsOS()?`${esc(mqTN(q.topic||"")||"")} · ${q.proc?"หัตถการ (มีอาจารย์)":q.ex?"มีอาจารย์":"ไม่มีอาจารย์"} · ${q.subs.length} ข้อย่อย`:q.sa?"short answer":`case · ${q.subs.length} Part`}</span></div>`;
   h+=`<div class="qtools">${(!mqCaseDone(q)||ans)&&!mqIsOS()?`<span class="timer" id="mqTimer"></span>`:""}${ans&&!mqIsOS()?`<button class="tbtn${mqPaused()?" on":""}" id="mqPause" type="button">${mqPaused()?"▶ เดินต่อ":"⏸ หยุดเวลา"}</button><button class="tbtn" id="mqTRes" type="button">↺ เริ่มจับเวลาใหม่</button>`:""}<button class="starbtn" id="mqStar" aria-pressed="${mqStar(q)}" title="ติดดาวไว้ทบทวน">${mqStar(q)?"★":"☆"}</button></div></div>`;
   if(tm){if(TP.length>1)h+=`<div class="psteps">${TP.map(j=>{const d=mqTDone(q,j);return `<button class="pstep ${d?"done":"open"}${j===pi?" on":""}" data-mpart="${j}">${d?"✓ ":""}${mqGL(q,j)}</button>`;}).join("")}</div>`;}
@@ -6273,18 +6275,26 @@ function hsProg(type,its){let d=0,w=0;its.forEach(o=>{const t=hsStatus(type,o);i
 const hsProgTxt=p=>`<span class="sprog${p.n&&p.d===p.n&&!p.w?" full":""}">ทำแล้ว ${p.d}/${p.n}${p.w?` · <b class="sw">ไม่แม่น ${p.w}</b>`:""}</span>`;
 function hsRef(type,o){const ss=hsStatus(type,o),q=o.q,lab=type==="MCQ"?"ข้อ "+q.id:esc(mqNum(q))+"."+(o.s._i+1);
   return `<button class="ref s-${ss}" type="button" data-hsu="${esc(q.uid)}" data-hsp="${o.s?o.s._p:""}" title="${esc(hsRot(q))} — ${HS_STN[ss]}"><span class="si">${HS_ICON[ss]}</span>${lab}<small>${esc(hsShortRot(q))}</small></button>`;}
-function hsOpenRef(type,u,pi){if(type==="MCQ")return openQ(u);
+function hsOpenRef(type,u,pi){HS_RET={w:ward,t:type};if(type==="MCQ")return openQ(u);
   const P=P_();P.type=type;mqVset({r:"service",set:"all",style:"all",status:"all",tg:Object.assign({},mqS().v.tg,{on:false})});mqOpen(u,pi===""||pi==null?undefined:+pi,"service");}
 /* ▶ ทำโจทย์เซตนี้ (ผู้ใช้สั่ง 10 ธ.ค. 2026, ทวทว): ปุ่มในแต่ละเรื่อง (หัวข้อย่อย) — เอาเฉพาะข้อที่โชว์ในเรื่องนั้นมาทำต่อกันเป็นเซต
    MCQ = session "hy" (เหมือน round อื่น มีหน้าสรุปผล ทำข้อที่ผิดซ้ำได้) · MEQ / OSCE = รายการ v.hyl ใน meq.js (rk "hyset") ทำทีละเคส/สถานี ถัดไป-ก่อนหน้าวนในเซต
    ปุ่มที่สอง = เฉพาะข้อที่ยังไม่ทำ หรือยังไม่แม่น (ขึ้นเมื่อมีข้อที่ทำถูก/ได้เต็มแล้วอย่างน้อย 1 ข้อ) */
 let HS_SETS={};
+/* กลับจากโจทย์แล้วอยู่ที่เดิม (ผู้ใช้สั่ง 10 ธ.ค. 2026, ทวทว): จำตำแหน่งเลื่อนหน้าของหน้าสรุปไว้ทุกครั้งที่ออกจากหน้า (P.hyY ต่อชนิดข้อสอบ)
+   แล้วพอกลับมา (ปุ่ม ←, ปุ่มกลับของเบราว์เซอร์/ปัดกลับ, หรือเปิดหน้าใหม่) เลื่อนไปที่เดิมแทนการเด้งขึ้นบนสุด
+   HS_RET = เปิดโจทย์จากหน้าสรุป → หน้าโจทย์มีทางกลับมาหน้าสรุปโดยตรง (MCQ: ลิงก์บนหัวข้อ · MEQ/OSCE: ปุ่ม ←) */
+let HS_CUR="MCQ",HS_RET=null;
+function hsSaveY(){const P=P_();if(!P)return;P.hyY=P.hyY||{};P.hyY[HS_CUR]=Math.round(window.scrollY||0);save();}
+function hsRestoreY(){const P=P_(),y=P&&(P.hyY||{})[HS_CUR];if(y==null)return false;window.scrollTo(0,y);requestAnimationFrame(()=>window.scrollTo(0,y));return true;}
+function hsRetTo(type){return HS_RET&&HS_RET.w===ward&&HS_RET.t===type;}
 function hsSetUids(type,subs,only){const out=[];subs.forEach(o=>{if(only&&hsStatus(type,o)==="ok")return;if(!out.includes(o.q.uid))out.push(o.q.uid);});return out;}
 function hsSetBtns(type,id,title,subs){HS_SETS[id]={title,subs};const W=type==="OSCE"?"สถานี":type==="MCQ"?"ข้อ":"เคส",nA=hsSetUids(type,subs).length,nT=hsSetUids(type,subs,1).length;
   if(!nA)return "";
   return `<div class="hsset"><button class="tool hsgo" type="button" data-hsset="${esc(id)}">▶ ทำโจทย์เซตนี้ <span class="n">${nA} ${W}</span></button>${nT&&nT<nA?`<button class="chip" type="button" data-hsset="${esc(id)}" data-hsonly="1">เฉพาะที่ยังไม่ทำ / ไม่แม่น · ${nT}</button>`:""}</div>`;}
 function hsStartSet(type,id,only){const S=HS_SETS[id];if(!S)return;const L=hsSetUids(type,S.subs,only);if(!L.length){toast("ไม่มีข้อที่เข้าเงื่อนไข");return;}
   const t="High-yield · "+String(S.title).replace(/<[^>]+>/g,"")+(only?" (ยังไม่ทำ / ไม่แม่น)":"");
+  HS_RET={w:ward,t:type};
   if(type==="MCQ")return startSess("hy",t,L,{hyType:type});
   const P=P_();P.type=type;mqVset({r:"hyset",hyl:L,hyt:t});mqOpen(L[0],undefined,"hyset");}
 /* how many Service-round items are not yet in any summary section (shown on the Phase 2 button) */
@@ -6347,7 +6357,7 @@ function hsStatsBind(type,OPEN,keep){const SO=OPEN._st;if(!SO)return;const re=()
     $("stCloseAll").onclick=()=>{SO.r={};re();};
     $("stRoAll").onclick=()=>{document.querySelectorAll("th [data-sty]").forEach(b=>{SO.y[b.dataset.sty]=true;});re();};
     $("stRoNone").onclick=()=>{SO.y={};re();};}}
-function rHySum(type){
+function rHySum(type){HS_CUR=type;HS_RET=null;
   const W=W_(),P=P_();
   /* วอร์ดที่ MEQ สอบรวมกับ OSCE (config ward.hyGo={MEQ:"OSCE"}, ผู้ใช้สั่ง 21 พ.ย. 2026 Subspe Sx): สรุป MEQ = ป้ายให้ไปดูสรุป OSCE */
   const GO=type==="MEQ"&&W.cfg&&W.cfg.hyGo&&W.cfg.hyGo.MEQ;
@@ -7633,6 +7643,7 @@ function route(){
 }
 function validSess(){const P=P_(),s=P.sess;if(!s)return false;s.list=(s.list||[]).filter(u=>qAny(u)||(!sharedT&&fbOn()&&/^(ADM|LAI|SPC)\|/.test(u)));if(!s.list.length){P.sess=null;return false;}if(s.cur>=s.list.length)s.cur=s.list.length-1;if(s.cur<0)s.cur=0;return true;}
 function show(v){
+  if((view==="hy"||view==="mqhy")&&typeof hsSaveY==="function")hsSaveY();   /* High-yield: จำตำแหน่งเลื่อนหน้าก่อนออก (site/hysum.js) */
   mqTStop();view=v;if(v==="adm")AM="adm";else if(v==="spc")AM="spc";else if(v==="admq")AM=String(st.admSel||"").startsWith("spc|")?"spc":"adm";
   const quiz=["svc","sess","adm","spc","exam","lrev","admq"].includes(v);
   if(!quiz)visLeave();if(v!=="mq"&&typeof mqVisLeave==="function")mqVisLeave();   /* one visit of a question ends when the quiz pages are left (user 16 Nov 2026) */
@@ -7647,7 +7658,8 @@ function show(v){
   if(!quiz){$("prog").style.width="0";}
   paintAcct();
   ({wards:rWards,signin:rSignin,grades:rGrades,home:rHome,service:rService,grand:rGrand,svc:rQuiz,sess:rQuiz,result:rResult,hy:rHY,kw:rKW,unit:rUnit,quality:rQuality,qedit:rQEdit,adm:rAdm,spc:rAdm,advisor:rAdvisor,report:rReport,legend:rLegend,exam:rExam,lres:rLRes,lrev:rQuiz,admq:rQuiz,lcase:rLCase,staff:rStaff,launch:rLaunch,lhist:rLHist,teach:rTeach,mhist:rMHist,dates:rDates,mqr:mqRList,mq:mqView,mqhy:mqHY,mqin:mqIn,io:rIO,tch:rTch,taker:rTaker,case:rCase,osl:osSetup,osx:osRunView,osr:osResView,osh:osHistView,osq:osQuality,osspc:osSpcView})[v]();
-  if(!quiz)window.scrollTo(0,0);
+  if(!quiz&&typeof HS_RET!=="undefined"&&!["mq","result","hy","mqhy"].includes(v))HS_RET=null;
+  if(!quiz){if((v==="hy"||v==="mqhy")&&typeof hsRestoreY==="function"&&hsRestoreY())return;window.scrollTo(0,0);}
 }
 /* the AI-case engine serves two rounds: Admission ("adm") and Specialty ("spc", site/spc.js) — AM says which; bank kind = AM */
 let AM="adm";
@@ -8355,6 +8367,7 @@ function rQuiz0(){
   else if(view==="admq"){const L_=bankItems(AM,ward),i=L_.findIndex(x=>x.key===st.admSel);h+=`<div class="sessbar">${AMN()} · คลังของฉัน ข้อ ${i+1}/${L_.length} · สร้างเมื่อ ${fmtD(bank[st.admSel].c)}</div>`;}
   else if(isAdv()){const s=P.sess;h+=`<div class="sessbar">${esc(s.title)} · ข้อ ${s.cur+1}/${s.list.length} · อ่านเฉลย · ประวัติ${s.hp==="p"?` Phase ${s.ph}`:"ทั้ง 2 Phase"}</div>`;}
   else if(isSess()){const s=P.sess;h+=`<div class="sessbar">${esc(s.title)}${s.kind==="morning"&&s.day&&!String(s.title).includes("·")?" · ชุดวัน "+esc(dayTH(s.day)):""} · ข้อ ${s.cur+1}/${s.list.length} · Phase ${s.ph}</div>`;}
+  if((view==="svc"||(view==="sess"&&P.sess&&P.sess.kind==="hy"))&&typeof hsRetTo==="function"&&hsRetTo("MCQ"))h+=`<a class="hsret" href="#/${esc(ward)}/hy">← กลับหน้าสรุป High-yield</a>`;   /* เปิดจากหน้าสรุป High-yield → กลับไปที่เดิม */
   const lab=q.lai?["โจทย์","Legendary"]:q.spc?["เคส","Specialty"]:q.adm?["เคส","Admission"]:q.unit?["Lecture","Unit"]:[CFG.setLabel||"ปี",CFG.roLabel||"Rotation"];
   h+=`<div class="qhead"><div class="qnum">${view==="lrev"?legIdx()+1:q.adm?"A":q.id}.</div><div class="fields"><span class="field"><b>${lab[0]}</b>${esc(q.set)}</span><span class="field"><b>${lab[1]}</b>${esc(q.ro)}</span>${view==="lrev"?legPreFields(legPaper(),q.uid):seenFields(q,curRK())}</div>${q.adm?"":`<button class="flag" id="flagBtn" aria-pressed="${flagged(P,q.uid)}" title="ทำเครื่องหมายข้อที่ยังไม่มั่นใจ">⚑ ไม่มั่นใจ</button>`}</div>`;
   h+=tagRow(q);

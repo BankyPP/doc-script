@@ -32,18 +32,26 @@ function hsProg(type,its){let d=0,w=0;its.forEach(o=>{const t=hsStatus(type,o);i
 const hsProgTxt=p=>`<span class="sprog${p.n&&p.d===p.n&&!p.w?" full":""}">ทำแล้ว ${p.d}/${p.n}${p.w?` · <b class="sw">ไม่แม่น ${p.w}</b>`:""}</span>`;
 function hsRef(type,o){const ss=hsStatus(type,o),q=o.q,lab=type==="MCQ"?"ข้อ "+q.id:esc(mqNum(q))+"."+(o.s._i+1);
   return `<button class="ref s-${ss}" type="button" data-hsu="${esc(q.uid)}" data-hsp="${o.s?o.s._p:""}" title="${esc(hsRot(q))} — ${HS_STN[ss]}"><span class="si">${HS_ICON[ss]}</span>${lab}<small>${esc(hsShortRot(q))}</small></button>`;}
-function hsOpenRef(type,u,pi){if(type==="MCQ")return openQ(u);
+function hsOpenRef(type,u,pi){HS_RET={w:ward,t:type};if(type==="MCQ")return openQ(u);
   const P=P_();P.type=type;mqVset({r:"service",set:"all",style:"all",status:"all",tg:Object.assign({},mqS().v.tg,{on:false})});mqOpen(u,pi===""||pi==null?undefined:+pi,"service");}
 /* ▶ ทำโจทย์เซตนี้ (ผู้ใช้สั่ง 10 ธ.ค. 2026, ทวทว): ปุ่มในแต่ละเรื่อง (หัวข้อย่อย) — เอาเฉพาะข้อที่โชว์ในเรื่องนั้นมาทำต่อกันเป็นเซต
    MCQ = session "hy" (เหมือน round อื่น มีหน้าสรุปผล ทำข้อที่ผิดซ้ำได้) · MEQ / OSCE = รายการ v.hyl ใน meq.js (rk "hyset") ทำทีละเคส/สถานี ถัดไป-ก่อนหน้าวนในเซต
    ปุ่มที่สอง = เฉพาะข้อที่ยังไม่ทำ หรือยังไม่แม่น (ขึ้นเมื่อมีข้อที่ทำถูก/ได้เต็มแล้วอย่างน้อย 1 ข้อ) */
 let HS_SETS={};
+/* กลับจากโจทย์แล้วอยู่ที่เดิม (ผู้ใช้สั่ง 10 ธ.ค. 2026, ทวทว): จำตำแหน่งเลื่อนหน้าของหน้าสรุปไว้ทุกครั้งที่ออกจากหน้า (P.hyY ต่อชนิดข้อสอบ)
+   แล้วพอกลับมา (ปุ่ม ←, ปุ่มกลับของเบราว์เซอร์/ปัดกลับ, หรือเปิดหน้าใหม่) เลื่อนไปที่เดิมแทนการเด้งขึ้นบนสุด
+   HS_RET = เปิดโจทย์จากหน้าสรุป → หน้าโจทย์มีทางกลับมาหน้าสรุปโดยตรง (MCQ: ลิงก์บนหัวข้อ · MEQ/OSCE: ปุ่ม ←) */
+let HS_CUR="MCQ",HS_RET=null;
+function hsSaveY(){const P=P_();if(!P)return;P.hyY=P.hyY||{};P.hyY[HS_CUR]=Math.round(window.scrollY||0);save();}
+function hsRestoreY(){const P=P_(),y=P&&(P.hyY||{})[HS_CUR];if(y==null)return false;window.scrollTo(0,y);requestAnimationFrame(()=>window.scrollTo(0,y));return true;}
+function hsRetTo(type){return HS_RET&&HS_RET.w===ward&&HS_RET.t===type;}
 function hsSetUids(type,subs,only){const out=[];subs.forEach(o=>{if(only&&hsStatus(type,o)==="ok")return;if(!out.includes(o.q.uid))out.push(o.q.uid);});return out;}
 function hsSetBtns(type,id,title,subs){HS_SETS[id]={title,subs};const W=type==="OSCE"?"สถานี":type==="MCQ"?"ข้อ":"เคส",nA=hsSetUids(type,subs).length,nT=hsSetUids(type,subs,1).length;
   if(!nA)return "";
   return `<div class="hsset"><button class="tool hsgo" type="button" data-hsset="${esc(id)}">▶ ทำโจทย์เซตนี้ <span class="n">${nA} ${W}</span></button>${nT&&nT<nA?`<button class="chip" type="button" data-hsset="${esc(id)}" data-hsonly="1">เฉพาะที่ยังไม่ทำ / ไม่แม่น · ${nT}</button>`:""}</div>`;}
 function hsStartSet(type,id,only){const S=HS_SETS[id];if(!S)return;const L=hsSetUids(type,S.subs,only);if(!L.length){toast("ไม่มีข้อที่เข้าเงื่อนไข");return;}
   const t="High-yield · "+String(S.title).replace(/<[^>]+>/g,"")+(only?" (ยังไม่ทำ / ไม่แม่น)":"");
+  HS_RET={w:ward,t:type};
   if(type==="MCQ")return startSess("hy",t,L,{hyType:type});
   const P=P_();P.type=type;mqVset({r:"hyset",hyl:L,hyt:t});mqOpen(L[0],undefined,"hyset");}
 /* how many Service-round items are not yet in any summary section (shown on the Phase 2 button) */
@@ -106,7 +114,7 @@ function hsStatsBind(type,OPEN,keep){const SO=OPEN._st;if(!SO)return;const re=()
     $("stCloseAll").onclick=()=>{SO.r={};re();};
     $("stRoAll").onclick=()=>{document.querySelectorAll("th [data-sty]").forEach(b=>{SO.y[b.dataset.sty]=true;});re();};
     $("stRoNone").onclick=()=>{SO.y={};re();};}}
-function rHySum(type){
+function rHySum(type){HS_CUR=type;HS_RET=null;
   const W=W_(),P=P_();
   /* วอร์ดที่ MEQ สอบรวมกับ OSCE (config ward.hyGo={MEQ:"OSCE"}, ผู้ใช้สั่ง 21 พ.ย. 2026 Subspe Sx): สรุป MEQ = ป้ายให้ไปดูสรุป OSCE */
   const GO=type==="MEQ"&&W.cfg&&W.cfg.hyGo&&W.cfg.hyGo.MEQ;
