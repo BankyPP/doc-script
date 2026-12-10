@@ -429,10 +429,11 @@ function mqView(){const c=mqCur();if(!c){go(ward);return;}const {q}=c;mqVisTouch
       if(mqReo(r,i))h+=`<div class="actions sact"><button class="btn primary" type="button" data-mssub="${i}">ส่งคำตอบ & ดูเฉลย${sn?" "+sn:""}</button><span class="hint">กำลังทำข้อนี้ใหม่</span></div>`;}
     else h+=mqDoneSub(q,pi,s,r,t);
     h+=`</div>`;});
-  if(!pDone)h+=`<div class="actions"><button class="btn primary" id="mqSubmit" type="button">ส่งคำตอบ & ดูเฉลย${q.sa?"":" "+esc(gl)}</button><span class="hint">พิมพ์หรือไม่พิมพ์ก็ได้ · Ctrl/⌘+Enter${!tm&&pi<NP-1?` · ส่งแล้วจึงเปิด ${esc(mqGL(q,pi+1))}`:""}</span></div>`;
+  if(!pDone)h+=`<div class="actions"><button class="btn primary" id="mqSubmit" type="button">ส่งคำตอบ & ดูเฉลย${q.sa?"":" "+esc(gl)}</button><span class="hint">พิมพ์หรือไม่พิมพ์ก็ได้ · ${mqIsOS()?"Enter = ส่งทั้งหมด (Shift+Enter ขึ้นบรรทัดใหม่)":"Ctrl/⌘+Enter"}${!tm&&pi<NP-1?` · ส่งแล้วจึงเปิด ${esc(mqGL(q,pi+1))}`:""}</span></div>`;
   else{const sc=mqScoreOf(SUBS,r);h+=`<div class="pverdict">`;
     if(sc.all){const p=Math.round(sc.got/sc.tot*100);h+=`<span class="pscore" style="color:${mqPct(p)}">${q.sa?"ได้":esc(gl)+":"} ${+sc.got.toFixed(1)}/${sc.tot} คะแนน</span>`;}else h+=`<span class="hint">ให้คะแนนตัวเองแล้ว ${sc.graded}/${sc.n} Part</span>`;
     const RI=mqReoIds(q,pi);if(RI.length>1)h+=`<button class="btn primary" id="mqSubReo" type="button">ส่งคำตอบข้อที่ทำใหม่ทั้งหมด (${RI.length})</button>`;
+    if(mqIsOS()&&!RI.length)h+=`<span class="hint oskeys">⌨ ← → เปลี่ยนสถานี</span>`;
     h+=`<button class="link predo" id="mqRedoPart" type="button">↺ ทำ${q.sa?"ข้อนี้":" "+esc(gl)} ใหม่</button>`;
     const typed=SUBS.filter(x=>!mqReo(r,x._i)&&((r.t&&r.t[x._i])||"").trim());if(typed.length&&mqAiAvail()){const kk=q.uid+"#"+pi;h+=MQAI.busy[kk]?`<span class="hint">⏳ AI กำลังอ่านคำตอบ…</span>`:`<button class="link ailink" id="mqAi" type="button">🤖 ${typed.every(x=>r.ai&&r.ai[x._i])?"ให้ AI ประเมินใหม่":"ให้ AI ประเมินคำตอบ"}</button>`;}
     if(mqClOK()&&typed.length)h+=`<button class="link ailink" id="mqToCl" type="button">🤖 ให้ Claude ตรวจ (เปิดใน Claude ↗)</button>`;
@@ -541,7 +542,22 @@ function mqBindView(q,pi){const r=()=>mqRec(q)||{};
     x.gm=x.gm||{};x.g=x.g||{};if(!x.gm[i]){const sc=mqPtsScore(s,x.c[i]);x.g[i]=mqCritMiss(s,x.c[i]).length?0:sc.got>=sc.tot?2:sc.got>0?1:0;}mqSave(q);mqRe();});
   document.querySelectorAll(".mgbtn").forEach(el=>el.onclick=()=>{const x=mqEns(q),i=+el.dataset.ms,v=+el.dataset.mg;x.g=x.g||{};x.gm=x.gm||{};
     if(x.g[i]===v&&x.gm[i]){delete x.g[i];delete x.gm[i];const k=x.kg&&x.kg[i];if(k&&!(x.ai&&x.ai[i]))x.g[i]=k.grade;else if(x.ai&&x.ai[i]&&x.ai[i].grade!=null)x.g[i]=x.ai[i].grade;}else{x.g[i]=v;x.gm[i]=1;}mqSave(q);mqRe();});}
-document.addEventListener("keydown",e=>{try{if(view!=="mq")return;if(e.key==="Enter"&&(e.ctrlKey||e.metaKey)){const b=$("mqSubmit")||$("mqSubReo")||document.querySelector("[data-mssub]");if(b){e.preventDefault();b.click();}}}catch(x){}});
+/* คีย์บอร์ดหน้าข้อ MEQ / OSCE — Ctrl/⌘+Enter = ส่งคำตอบ (ทุกชนิด)
+   OSCE เพิ่ม (ผู้ใช้สั่ง 10 ธ.ค. 2026, ทวทว): Enter เฉย ๆ = ส่งคำตอบทั้งหมดที่มีของสถานีนั้นไปเลย (Shift+Enter = ขึ้นบรรทัดใหม่)
+   ← / → = สถานีก่อนหน้า / ถัดไป เหมือนปุ่มล่างและเหมือน MCQ — ใช้ได้เฉพาะเมื่อสถานีนั้นส่งแล้ว (หรือกดส่งเปล่า = ข้าม) และเห็นเฉลยแล้ว ไม่มีข้อที่กำลังทำใหม่ค้าง
+   และไม่ทำงานตอนพิมพ์อยู่ในช่องข้อความ/โน้ต หรือมีหน้าต่างเปิดทับ */
+function osKeyNavOK(){const c=mqCur();if(!c)return false;return mqPDone(c.q,c.pi)&&!mqReoIds(c.q,c.pi).length;}
+document.addEventListener("keydown",e=>{try{if(view!=="mq")return;
+  const sub=()=>{const b=$("mqSubmit")||$("mqSubReo")||document.querySelector("[data-mssub]");if(b){e.preventDefault();b.click();}};
+  if(e.key==="Enter"&&(e.ctrlKey||e.metaKey)){sub();return;}
+  if(!mqIsOS()||e.altKey||e.ctrlKey||e.metaKey||e.isComposing)return;
+  const tg=e.target||{},tn=tg.tagName,ed=tn==="INPUT"||tn==="TEXTAREA"||tn==="SELECT"||tg.isContentEditable;
+  const dl=document.querySelector(".mqdlg:not([hidden])"),askNo=dl&&dl.querySelector("#mqNo");
+  if(askNo&&(e.key==="Escape"||e.key==="ArrowRight"||e.key==="ArrowLeft")){askNo.click();if(e.key==="Escape")return;}   /* หน้าต่าง "ส่งให้ Claude ตรวจไหม?" หลังส่ง: Esc / ← → = ไม่ส่ง (แล้ว ← → ไปสถานีต่อ) */
+  else if(($("overlay")&&$("overlay").classList.contains("open"))||dl)return;
+  if(e.key==="Enter"&&!e.shiftKey){if(tn==="BUTTON"||tn==="A"||tn==="SUMMARY"||(ed&&!(tn==="TEXTAREA"&&tg.classList.contains("ans"))))return;sub();return;}
+  if((e.key==="ArrowRight"||e.key==="ArrowLeft")&&!e.shiftKey&&!ed&&osKeyNavOK()){const b=$(e.key==="ArrowRight"?"next":"prev");if(b&&!b.disabled&&!$("nav").hidden){e.preventDefault();b.click();}}
+}catch(x){}});
 /* ---- Phase 2: high-yield toggles from MEQ old exams only ---- */
 function mqHY(){rHySum(mqKN());}   /* site/hysum.js */
 /* ---- ส่งคำตอบ MEQ จากเว็บไปให้ Claude ตรวจ แล้วส่งผลกลับเว็บ ----
