@@ -46,7 +46,7 @@
 },
 {
 "n": 52,
-"stem": "A 3-year-old child weighing 15 kg is in cardiac arrest with asystole. High-quality CPR is in progress and intraosseous access has been established. The available epinephrine is a 0.1 mg/mL (1:10,000) prefilled syringe. What is the correct epinephrine dose?",
+"stem": "A 3-year-old child weighing 15 kg is in cardiac arrest with asystole. High-quality CPR is in progress and intraosseous access has been established. The available epinephrine is a 0.1 mg/mL (1:10,000) prefilled syringe. What volume of this epinephrine solution should be given?",
 "opts": [
 "0.15 mL",
 "15 mL",
@@ -56,29 +56,29 @@
 ],
 "ans": 3,
 "interp": "เด็ก 15 kg หัวใจหยุดเต้นแบบ asystole มีเส้น IO และ epinephrine ความเข้มข้น 0.1 mg/mL → ถาม<b>ปริมาตร</b>ที่ต้องดูด ต้องคำนวณขนาดและแปลงหน่วยให้ถูก",
-"why": "ขนาด epinephrine ใน pediatric cardiac arrest (PALS) คือ <b>0.01 mg/kg IV/IO</b> (สูงสุด 1 mg) ซ้ำทุก 3–5 นาที · เด็ก 15 kg → <b>0.01 × 15 = 0.15 mg</b> · ความเข้มข้น <b>0.1 mg/mL</b> → ปริมาตร = 0.15 mg ÷ 0.1 mg/mL = <b>1.5 mL</b> (หรือจำง่าย ๆ ว่า 0.1 mL/kg ของ 0.1 mg/mL) · ใน non-shockable rhythm ให้ epinephrine <b>เร็วที่สุด</b> เพราะการให้เร็วสัมพันธ์กับการรอดชีวิตที่ดีขึ้น · ทาง IO ใช้ขนาดเดียวกับ IV · ทางท่อช่วยหายใจ (ถ้าไม่มี IV/IO) ใช้ 0.1 mg/kg ของ 1 mg/mL (AHA/AAP 2025 PALS)",
+"why": "ขนาด epinephrine ใน pediatric cardiac arrest (PALS) คือ <b>0.01 mg/kg IV/IO</b> (สูงสุด 1 mg) ซ้ำทุก 3–5 นาที · เด็ก 15 kg → <b>0.01 × 15 = 0.15 mg</b> · ความเข้มข้น <b>0.1 mg/mL</b> → ปริมาตร = 0.15 mg ÷ 0.1 mg/mL = <b>1.5 mL</b> (หรือจำง่าย ๆ ว่า 0.1 mL/kg ของ 0.1 mg/mL) · ใน non-shockable rhythm ให้ epinephrine <b>เร็วที่สุด</b> เพราะการให้เร็วสัมพันธ์กับการรอดชีวิตที่ดีขึ้น · ทาง IO ใช้ขนาดเดียวกับ IV · ทางท่อช่วยหายใจ (ถ้าไม่มี IV/IO) ใช้ 0.1 mg/kg ของ 1 mg/mL (ขนาดตาม PALS 2020 · ฉบับ 2025 ระบุเพียงว่า IV/IO ดีกว่าทางท่อ)",
 "wrong": {
-"A": "0.15 mL ของ 0.1 mg/mL = 0.015 mg เท่ากับ 0.001 mg/kg — น้อยไป 10 เท่า (สับสนระหว่าง mg กับ mL) · จะถูกถ้าผู้ป่วยอีกรายเป็นเด็ก 15 kg หัวใจหยุดเต้นแต่ยาที่มีเป็น 1 mg/mL (1:1,000) — 0.15 mg = 0.15 mL",
-"B": "15 mL = 1.5 mg มากเกิน 10 เท่าและเกินขนาดสูงสุด 1 mg ต่อครั้ง · ไม่มีสถานการณ์ใดที่ใช้ 15 mL ของ 0.1 mg/mL ใน pediatric arrest เพราะเกินขนาดสูงสุดต่อครั้ง (1 mg = 10 mL ของ 0.1 mg/mL)",
+"A": "0.15 mL ของ 0.1 mg/mL = 0.015 mg เท่ากับ 0.001 mg/kg — น้อยไป 10 เท่า (สับสนระหว่าง mg กับ mL) · จะถูกถ้าผู้ป่วยอีกรายเป็นทารกอดีตคลอดก่อนกำหนด อายุ 2 เดือน น้ำหนัก 1.5 kg หัวใจหยุดเต้นในหอผู้ป่วย ใช้ epinephrine 0.1 mg/mL — 0.01 mg/kg = 0.015 mg = 0.15 mL",
+"B": "15 mL = 1.5 mg มากเกิน 10 เท่าและเกินขนาดสูงสุด 1 mg ต่อครั้ง · ไม่มีสถานการณ์ใดใน cardiac arrest ที่ให้ 15 mL ของ 0.1 mg/mL เพราะทาง IV/IO สูงสุด 1 mg (= 10 mL) ส่วนทางท่อช่วยหายใจที่ขนาดรวมสูงกว่า (0.1 mg/kg) ใช้ความเข้มข้น 1 mg/mL (15 kg = 1.5 mL) ไม่ใช่ 15 mL ของ 0.1 mg/mL",
 "C": "1.0 mL = 0.1 mg = 0.0067 mg/kg ต่ำกว่าขนาดที่ควรได้ (คิดจาก 10 kg) · จะถูกถ้าผู้ป่วยอีกรายเป็นเด็กน้ำหนัก 10 kg หัวใจหยุดเต้น ใช้ epinephrine 0.1 mg/mL — 0.1 mg = 1.0 mL",
-"E": "0.015 mL = 0.0015 mg น้อยกว่าขนาดที่ควรได้ 100 เท่า · ไม่มีสถานการณ์ใดใน pediatric arrest ที่ใช้ 0.015 mL ของ 0.1 mg/mL เพราะแม้ทารก 1.5 kg ก็ต้องได้ 0.015 mg = 0.15 mL"
+"E": "0.015 mL = 0.0015 mg น้อยกว่าขนาดที่ควรได้ 100 เท่า · ไม่มีสถานการณ์ใดใน pediatric arrest ที่ใช้ 0.015 mL ของ 0.1 mg/mL เพราะเท่ากับ 0.01 mg/kg ในน้ำหนักเพียง 150 g ซึ่งไม่มีผู้ป่วยรายใดเล็กขนาดนั้น (ทารกที่เล็กที่สุดราว 0.4–0.5 kg ก็ได้ ≥ 0.04–0.05 mL)"
 },
 "trap": "<b>สับสน mg กับ mL</b> และความเข้มข้นสองแบบ (1 mg/mL vs 0.1 mg/mL) — คำนวณ mg ก่อน (0.01 mg/kg) แล้วหารด้วยความเข้มข้น · ใน arrest ใช้ 0.1 mg/mL ทาง IV/IO",
 "summary": [
 "Pediatric arrest: epinephrine 0.01 mg/kg IV/IO (= 0.1 mL/kg ของ 0.1 mg/mL) สูงสุด 1 mg ทุก 3–5 นาที",
-"ทางท่อช่วยหายใจ: 0.1 mg/kg (= 0.1 mL/kg ของ 1 mg/mL)",
+"ทางท่อช่วยหายใจ (เมื่อไม่มี IV/IO): 0.1 mg/kg (= 0.1 mL/kg ของ 1 mg/mL) ตาม PALS 2020 · ฉบับ 2025 เน้น IV/IO ดีกว่า",
 "Non-shockable: epinephrine เร็วที่สุด · shockable: หลังช็อกครั้งที่ 2",
 "ช็อกไฟฟ้าเด็ก: 2 J/kg → 4 J/kg → ≥ 4 J/kg (สูงสุด 10 J/kg หรือขนาดผู้ใหญ่)",
 "Amiodarone 5 mg/kg หรือ lidocaine 1 mg/kg สำหรับ VF/pVT ที่ดื้อ",
 "สาเหตุ arrest ในเด็กส่วนใหญ่มาจากการหายใจล้มเหลว → ช่วยหายใจที่มีคุณภาพสำคัญ · ใช้ length-based tape ประมาณน้ำหนัก"
 ],
-"opinion": "เห็นด้วยกับคำตอบ D ความมั่นใจสูง — ขนาด 0.01 mg/kg ไม่เปลี่ยนในแนวทาง PALS ปี 2025 · ข้อนี้ตั้งใจทดสอบการแปลงหน่วยซึ่งเป็นความผิดพลาดที่พบบ่อยและอันตราย · ถ้าความเข้มข้นที่มีเป็น 1 mg/mL คำตอบจะเป็น 0.15 mL",
+"opinion": "เห็นด้วยกับคำตอบ D ความมั่นใจสูง — ขนาด 0.01 mg/kg ไม่เปลี่ยนในแนวทาง PALS ปี 2025 · ข้อนี้ตั้งใจทดสอบการแปลงหน่วยซึ่งเป็นความผิดพลาดที่พบบ่อยและอันตราย · ถ้าผู้ป่วยเป็นทารก 1.5 kg คำตอบจะเป็น 0.15 mL",
 "mnemonic": "<b>'เด็ก arrest: 0.1 mL/kg ของ 1:10,000 — 15 kg = 1.5 mL'</b>",
 "guide": "Part 8: Pediatric Advanced Life Support — 2025 American Heart Association and American Academy of Pediatrics Guidelines for Cardiopulmonary Resuscitation and Emergency Cardiovascular Care (Circulation 2025;152(suppl 2))",
 "variants": [
-"เด็ก 20 kg VF ช็อกครั้งแรก → 2 J/kg = 40 J ครั้งที่สอง 4 J/kg = 80 J",
+"เด็ก 20 kg VF หลังช็อกครั้งที่ 2 ยังเป็น VF → epinephrine 0.2 mg (2 mL ของ 0.1 mg/mL) แล้ว CPR 2 นาทีก่อนช็อกครั้งต่อไป",
 "เด็ก 12 kg arrest ยังเปิดเส้นไม่ได้ → ใส่ IO ที่ proximal tibia ภายในไม่กี่นาที",
-"เด็ก 18 kg VF ดื้อต่อช็อก 3 ครั้ง → amiodarone 5 mg/kg = 90 mg IV/IO"
+"ทารก 8 kg HR 50/นาที perfusion แย่ทั้งที่ช่วยหายใจด้วย O₂ ดีแล้ว → เริ่ม CPR + epinephrine 0.01 mg/kg"
 ],
 "src": "Unit 2.2 Emergency · Pediatric cardiac arrest · Treatment (คำนวณยา) · ปี 4–5 (Ped / ER) · โจทย์หลอก (หน่วย mg/mL)",
 "tags": [
@@ -149,7 +149,7 @@
 "A": "O₂ ความเข้มข้นสูงในผู้ป่วย CO₂ คั่งเรื้อรังทำให้ CO₂ สูงขึ้นอีก (V/Q mismatch แย่ลง Haldane effect และการกระตุ้นการหายใจลดลง) จน pH ตกและซึม · จะถูกถ้าผู้ป่วยอีกรายไม่มีโรคปอดเรื้อรัง ถูกพิษ carbon monoxide หรือมีภาวะช็อกที่ต้องการ O₂ สูง — non-rebreather 15 L/min",
 "B": "การใส่ท่อทันทีจำเป็นเมื่อมีข้อห้าม NIV หรือ NIV ล้มเหลว · จะถูกถ้าผู้ป่วยอีกรายเป็น COPD exacerbation ที่ซึมมาก GCS 8 อาเจียน ป้องกันทางเดินหายใจไม่ได้ หรือหยุดหายใจเป็นพัก ๆ",
 "D": "Aminophylline เพิ่มผลขยายหลอดลมได้น้อยแต่ผลข้างเคียงมาก ไม่แนะนำใน COPD exacerbation และไม่ใช่การช่วยหายใจ · ไม่มีสถานการณ์ใดที่ GOLD แนะนำ methylxanthine IV ในการรักษา COPD exacerbation เพราะไม่เพิ่มประโยชน์แต่เพิ่มผลข้างเคียง",
-"E": "ไม่มีสถานการณ์ใดที่ควรสังเกตอาการ 6 ชม.ในผู้ป่วย acidosis จาก CO₂ คั่งที่หายใจเหนื่อยใช้กล้ามเนื้อช่วยหายใจ เพราะเสี่ยงล้าจนหยุดหายใจ — ต้องเริ่ม NIV และตรวจ ABG ซ้ำใน 1–2 ชม."
+"E": "การรอ 6 ชม.ในผู้ป่วย acidosis จาก CO₂ คั่งที่ใช้กล้ามเนื้อช่วยหายใจเสี่ยงล้าจนหยุดหายใจ — ต้องเริ่ม NIV และตรวจ ABG ซ้ำใน 1–2 ชม. · จะถูกถ้าผู้ป่วยอีกรายเป็น COPD exacerbation ที่ไม่หอบมาก ไม่ใช้กล้ามเนื้อช่วยหายใจ pH 7.40 PaCO₂ 48 SpO₂ 90% บน O₂ แบบควบคุม อาการดีขึ้นหลังได้ยา — ให้ O₂ แบบควบคุมต่อ เฝ้าสังเกตและตรวจซ้ำ"
 },
 "trap": "เห็น SpO₂ 90% แล้วเพิ่ม O₂ เต็มที่ — ปัญหาคือ <b>CO₂ คั่ง (ระบายอากาศไม่พอ)</b> ต้องช่วยหายใจด้วย NIV และคุม O₂ ที่ 88–92%",
 "summary": [
@@ -166,7 +166,7 @@
 "variants": [
 "COPD ได้ O₂ 6 L/min แล้วซึมลง PaCO₂ จาก 55 เป็น 85 → ลด O₂ ให้ SpO₂ 88–92% และเริ่ม NIV",
 "COPD ได้ NIV 2 ชม. pH จาก 7.27 เป็น 7.22 ซึมลง → ใส่ท่อช่วยหายใจ",
-"COPD exacerbation pH 7.38 PaCO₂ 50 SpO₂ 86% → O₂ แบบควบคุม ยังไม่ต้อง NIV"
+"COPD ได้ NIV 1 ชม. pH จาก 7.29 เป็น 7.34 หายใจช้าลง → ให้ NIV ต่อและค่อย ๆ หย่าตามอาการ"
 ],
 "src": "Unit 2.2 Emergency · COPD exacerbation with hypercapnic failure · Treatment · ปี 4–5 (Med) + สรีรวิทยาการหายใจ/acid–base ปี 2",
 "tags": [
@@ -237,7 +237,7 @@
 "wrong": {
 "A": "ไม่มีสถานการณ์ใดที่แนะนำ nifedipine อมใต้ลิ้นในภาวะความดันสูงเฉียบพลัน เพราะความดันลดเร็วและมากจนคุมไม่ได้ ทำให้สมองหรือหัวใจขาดเลือด และการตั้งเป้าให้ปกติใน 30 นาทีก็เร็วเกิน",
 "C": "ยากินแล้วนัดสัปดาห์หน้าใช้กับ<b>ความดันสูงมากที่ไม่มีอวัยวะเสียหายเฉียบพลัน</b> (hypertensive urgency/severe asymptomatic HTN) · จะถูกถ้าผู้ป่วยอีกรายมีความดัน 190/110 ไม่มีอาการ ตรวจตาปกติ ไตปกติ ECG ปกติ — เริ่ม/ปรับยากินและนัดติดตามใกล้ชิด",
-"D": "Furosemide ไม่ใช่ยาลดความดันหลักในภาวะนี้ และผู้ป่วยมักขาดน้ำจาก pressure natriuresis · จะถูกถ้าผู้ป่วยอีกรายมีความดันสูงร่วมกับน้ำท่วมปอดจากน้ำเกิน ขาบวมมาก — furosemide ร่วมกับยาขยายหลอดเลือด",
+"D": "Furosemide ไม่ใช่ยาลดความดันหลักในภาวะนี้ และผู้ป่วยมักขาดน้ำจาก pressure natriuresis · จะถูกถ้าผู้ป่วยอีกรายเป็นเด็ก post-streptococcal GN หลังเจ็บคอ 2 สัปดาห์ ปัสสาวะสีโคล่า บวม ความดัน 150/100 จากน้ำเกิน ไม่มี encephalopathy — loop diuretic (furosemide) เป็นยาลดความดันหลักตัวเดียว",
 "E": "การลด SBP &lt; 120 ภายใน 20 นาทีใช้เฉพาะ <b>aortic dissection</b> · จะถูกถ้าผู้ป่วยอีกรายมีความดันสูงร่วมกับเจ็บอกฉีกร้าวหลัง ความดันสองแขนต่างกัน CTA ยืนยัน aortic dissection"
 },
 "trap": "เห็นความดันสูงมากแล้วอยากลดให้ปกติทันที — ยกเว้น dissection/eclampsia/pheo ให้ลด MAP <b>ไม่เกิน 25% ในชั่วโมงแรก</b> ด้วยยาฉีดที่ปรับได้ เพราะ autoregulation เลื่อนไปแล้ว",
@@ -253,7 +253,7 @@
 "mnemonic": "<b>'Hypertensive emergency: ลด 25% ชั่วโมงแรก · ยกเว้น Dissection / Eclampsia / Pheo ลดเร็ว'</b>",
 "guide": "McEvoy JW, et al. 2024 ESC Guidelines for the management of elevated blood pressure and hypertension (Eur Heart J 2024;45:3912–4018); 2025 AHA/ACC Guideline for the Prevention, Detection, Evaluation and Management of High Blood Pressure in Adults (2025)",
 "variants": [
-"ความดัน 200/120 ไม่มีอาการ ตรวจอวัยวะปกติ → hypertensive urgency ปรับยากิน นัดติดตาม 1–2 วัน",
+"ตั้งครรภ์ 34 สัปดาห์ BP 168/112 ซ้ำใน 15 นาที → labetalol IV / hydralazine IV / nifedipine กิน ภายใน 30–60 นาที + MgSO₄",
 "ผู้ป่วยเสพยาบ้า ความดัน 210/120 เจ็บอก กระสับกระส่าย → benzodiazepine ก่อน หลีกเลี่ยง β-blocker เดี่ยว",
 "ความดันสูงเป็นพัก ๆ ปวดศีรษะ ใจสั่น เหงื่อออก → สงสัย pheochromocytoma ให้ α-blocker ก่อน β-blocker"
 ],
@@ -357,7 +357,7 @@
 },
 {
 "n": 59,
-"stem": "A 52-year-old rice farmer from northeastern Thailand with poorly controlled diabetes presents with 5 days of high fever and cough. He is now hypotensive (BP 84/50 mmHg after 30 mL/kg crystalloid), with SpO2 88% on room air. Chest radiograph shows a right upper-lobe consolidation, and ultrasound shows multiple small hypoechoic lesions in the liver and spleen. Blood cultures are pending. Which empirical antibiotic regimen is most appropriate?",
+"stem": "A 52-year-old rice farmer from northeastern Thailand with poorly controlled diabetes presents with 5 days of high fever and cough. He is now hypotensive (BP 84/50 mmHg after 30 mL/kg crystalloid), with SpO2 88% on room air. Chest radiograph shows a right upper-lobe consolidation, and ultrasound shows multiple small hypoechoic lesions in the liver and spleen. Blood cultures are pending. Which antibiotic regimen is most appropriate?",
 "opts": [
 "Oral amoxicillin–clavulanate",
 "IV ceftriaxone plus azithromycin",
@@ -367,7 +367,7 @@
 ],
 "ans": 2,
 "interp": "ชาวนาอีสาน เบาหวานคุมไม่ดี ไข้สูง ปอดอักเสบกลีบขวาบน ช็อก และฝีเล็ก ๆ หลายตำแหน่งในตับ/ม้าม → สงสัย <b>melioidosis (Burkholderia pseudomallei) รุนแรง</b> → ถามยาปฏิชีวนะเริ่มต้น",
-"why": "<b>Melioidosis</b> พบมากในภาคอีสานของไทย ติดเชื้อจากดิน/น้ำ (ชาวนา ฤดูฝน) ปัจจัยเสี่ยงสำคัญคือ<b>เบาหวาน</b> ไตเรื้อรัง สุรา thalassemia · อาการหลากหลาย: ปอดอักเสบ (มักกลีบบน) sepsis ฝีในตับ/ม้าม/ต่อมลูกหมาก กระดูก · เชื้อ<b>ดื้อยาโดยธรรมชาติ</b>ต่อ penicillin, cephalosporin รุ่น 1–2, aminoglycoside และ ceftriaxone ได้ผลไม่ดี · ระยะเข้มข้นให้ <b>ceftazidime</b> หรือ <b>meropenem</b> (เลือก meropenem ในรายวิกฤต/ช็อก) IV อย่างน้อย <b>10–14 วัน</b> (นานขึ้นถ้ามีฝีลึก) แล้วต่อด้วย<b>ระยะกำจัดเชื้อ co-trimoxazole 3–6 เดือน</b>เพื่อป้องกันกลับเป็นซ้ำ · ระบายฝีขนาดใหญ่ · ส่ง culture (เลือด เสมหะ ปัสสาวะ หนอง) แจ้งห้องปฏิบัติการว่าสงสัย melioidosis (Darwin guideline 2020)",
+"why": "<b>Melioidosis</b> พบมากในภาคอีสานของไทย ติดเชื้อจากดิน/น้ำ (ชาวนา ฤดูฝน) ปัจจัยเสี่ยงสำคัญคือ<b>เบาหวาน</b> ไตเรื้อรัง สุรา thalassemia · อาการหลากหลาย: ปอดอักเสบ (มักกลีบบน) sepsis ฝีในตับ/ม้าม/ต่อมลูกหมาก กระดูก · เชื้อ<b>ดื้อยาโดยธรรมชาติ</b>ต่อ penicillin, cephalosporin รุ่น 1–2, aminoglycoside และ ceftriaxone ได้ผลไม่ดี · ระยะเข้มข้นให้ <b>ceftazidime</b> หรือ <b>meropenem</b> (เลือก meropenem ในรายวิกฤต/ช็อก) IV อย่างน้อย <b>2 สัปดาห์</b> (ปอดอักเสบที่เข้า ICU หรือฝีในอวัยวะลึก 4 สัปดาห์ · กระดูก 6 · สมอง 8) แล้วต่อด้วย<b>ระยะกำจัดเชื้อ co-trimoxazole 3–6 เดือน</b>เพื่อป้องกันกลับเป็นซ้ำ · ระบายฝีขนาดใหญ่ · ส่ง culture (เลือด เสมหะ ปัสสาวะ หนอง) แจ้งห้องปฏิบัติการว่าสงสัย melioidosis (Darwin guideline 2020)",
 "wrong": {
 "A": "ยากินไม่พอใน sepsis รุนแรง และไม่ใช่ยาหลักของระยะเข้มข้น · จะถูกถ้าผู้ป่วยอีกรายเป็น melioidosis ที่หาย ได้ meropenem ครบระยะเข้มข้นแล้ว แต่แพ้ sulfa — amoxicillin–clavulanate เป็นทางเลือกในระยะกำจัดเชื้อ",
 "B": "Ceftriaxone + azithromycin ครอบคลุม community-acquired pneumonia ทั่วไป แต่ <b>ceftriaxone ได้ผลไม่ดีต่อ B. pseudomallei</b> ผู้ป่วยเสี่ยงตายถ้าเลือกผิด · จะถูกถ้าผู้ป่วยอีกรายอยู่ในเมือง ไม่มีปัจจัยเสี่ยง melioidosis ปอดอักเสบรุนแรงต้องนอน รพ. ไม่มีฝีในอวัยวะ",
@@ -378,8 +378,8 @@
 "summary": [
 "Melioidosis: B. pseudomallei · ดิน/น้ำ · อีสานของไทย ฤดูฝน · เสี่ยง: เบาหวาน ไตเรื้อรัง สุรา thalassemia",
 "อาการ: ปอดอักเสบ (มักกลีบบน) · sepsis · ฝีตับ/ม้าม/ต่อมลูกหมาก/parotid (เด็ก) · กระดูกข้อ",
-"ดื้อโดยธรรมชาติ: penicillin, cephalosporin รุ่นแรก, aminoglycoside · ceftriaxone ไม่ได้ผลดี",
-"ระยะเข้มข้น: ceftazidime หรือ meropenem IV ≥ 10–14 วัน (นานขึ้นถ้ามีฝีลึก/กระดูก)",
+"ดื้อโดยธรรมชาติ: penicillin, cephalosporin รุ่น 1–2, aminoglycoside · ceftriaxone ไม่ได้ผลดี",
+"ระยะเข้มข้น: ceftazidime หรือ meropenem IV ≥ 2 สัปดาห์ (4 สัปดาห์ถ้าเข้า ICU/ฝีลึก · กระดูก 6 · สมอง 8)",
 "ระยะกำจัดเชื้อ: co-trimoxazole 3–6 เดือน (ทางเลือก amoxicillin–clavulanate) ป้องกันกลับเป็นซ้ำ",
 "ส่ง culture ทุกแหล่งและแจ้งห้องปฏิบัติการ · ระบายฝีใหญ่ · คุมน้ำตาล"
 ],
@@ -412,7 +412,7 @@
 ],
 "ans": 4,
 "interp": "เบาหวาน แผลถลอกจากอวนจับปลา (สัมผัสน้ำ) 2 วัน <b>ปวดมากเกินกว่าที่เห็น</b> บวมลามเร็ว ผิวคล้ำ ตุ่มเลือด ชา ร่วมกับช็อก ไตวาย Na ต่ำ → ถามวินิจฉัย",
-"why": "<b>Necrotizing fasciitis</b> คือการติดเชื้อที่ลามไปตามชั้น fascia เร็วมาก ทำให้หลอดเลือดอุดตันและเนื้อเยื่อตาย · สัญญาณสำคัญ: <b>ปวดรุนแรงเกินกว่าลักษณะผิวหนัง</b> (ระยะแรกผิวอาจดูเหมือน cellulitis) · ลามเร็วเป็นชั่วโมง · <b>ตุ่มน้ำเลือด ผิวคล้ำ/เทาม่วง ผิวชา</b> (เส้นประสาทผิวถูกทำลาย) · crepitus (ไม่จำเป็นต้องมี) · อาการ sepsis/ช็อก ไตวาย Na ต่ำ · บริบทไทย: แผลสัมผัสน้ำเค็ม/น้ำกร่อย/อาหารทะเลในผู้ป่วยเบาหวาน/โรคตับ → <b>Vibrio vulnificus</b> ซึ่งลุกลามเร็วมาก · LRINEC ช่วยได้แต่ไม่ควรใช้ตัดโรคออก · การรักษาคือ<b>ผ่าตัด debride ด่วน</b> (ไม่รอภาพรังสี) ร่วมกับยาปฏิชีวนะครอบคลุมกว้าง (เช่น carbapenem/piperacillin–tazobactam + vancomycin + clindamycin ยับยั้ง toxin; สงสัย Vibrio เพิ่ม doxycycline + ceftazidime) และ resuscitation (WSES/SIS 2022, IDSA)",
+"why": "<b>Necrotizing fasciitis</b> คือการติดเชื้อที่ลามไปตามชั้น fascia เร็วมาก ทำให้หลอดเลือดอุดตันและเนื้อเยื่อตาย · สัญญาณสำคัญ: <b>ปวดรุนแรงเกินกว่าลักษณะผิวหนัง</b> (ระยะแรกผิวอาจดูเหมือน cellulitis) · ลามเร็วเป็นชั่วโมง · <b>ตุ่มน้ำเลือด ผิวคล้ำ/เทาม่วง ผิวชา</b> (เส้นประสาทผิวถูกทำลาย) · crepitus (ไม่จำเป็นต้องมี) · อาการ sepsis/ช็อก ไตวาย Na ต่ำ · บริบทไทย: แผลสัมผัสน้ำเค็ม/น้ำกร่อย/อาหารทะเลในผู้ป่วยเบาหวาน/โรคตับ → <b>Vibrio vulnificus</b> ซึ่งลุกลามเร็วมาก · LRINEC ช่วยได้แต่ไม่ควรใช้ตัดโรคออก · การรักษาคือ<b>ผ่าตัด debride ด่วน</b> (ไม่รอภาพรังสี) ร่วมกับยาปฏิชีวนะครอบคลุมกว้าง (เช่น carbapenem/piperacillin–tazobactam + vancomycin + clindamycin ยับยั้ง toxin; สงสัย Vibrio ต้องมี doxycycline ร่วมกับ cephalosporin รุ่น 3 (ceftazidime/ceftriaxone) หรือเพิ่ม doxycycline ถ้าได้ carbapenem อยู่แล้ว) และ resuscitation (WSES 2022 (WSES/GAIS/WSIS/SIS-E/AAST), IDSA)",
 "wrong": {
 "A": "Cellulitis มีผิวแดงร้อนบวมขอบไม่ชัด ปวดสัมพันธ์กับลักษณะผิว ไม่มีตุ่มเลือด ผิวชา หรือช็อกรุนแรงที่ลามเป็นชั่วโมง · จะถูกถ้าผู้ป่วยอีกรายมีขาแดงร้อนกดเจ็บ ขอบไม่ชัด ไข้ต่ำ ๆ สัญญาณชีพปกติ ไม่มีตุ่มเลือดหรือผิวชา",
 "B": "DVT ทำให้ขาบวมปวดตึง แต่ไม่มีไข้สูง ช็อก ตุ่มเลือด หรือผิวชา · จะถูกถ้าผู้ป่วยอีกรายหลังผ่าตัดเปลี่ยนข้อเข่า 5 วัน น่องซ้ายบวมกดเจ็บ ไม่มีไข้ ผิวปกติ compression ultrasound พบลิ่มเลือด",
@@ -428,7 +428,7 @@
 "ยา: broad-spectrum (carbapenem/pip-tazo) + MRSA (vancomycin) + clindamycin (ยับยั้ง toxin) · Vibrio: doxycycline + ceftazidime",
 "Finger test: ผ่าตัดเปิดพบ fascia ซีด เลือดไม่ออก น้ำขุ่นเหมือนน้ำล้างจาน ไม่มีหนอง"
 ],
-"opinion": "เห็นด้วยกับคำตอบ E ความมั่นใจสูง — ลักษณะทางคลินิกครบและมีบริบท Vibrio ในไทย · แนวทาง WSES/SIS 2022 และ IDSA เน้นวินิจฉัยทางคลินิกและผ่าตัดด่วน · ถ้าสถานการณ์เปลี่ยนเป็นผิวแดงร้อน สัญญาณชีพปกติ ไม่มีตุ่มเลือด คำตอบจะเป็น cellulitis",
+"opinion": "เห็นด้วยกับคำตอบ E ความมั่นใจสูง — ลักษณะทางคลินิกครบและมีบริบท Vibrio ในไทย · แนวทาง WSES 2022 (WSES/GAIS/WSIS/SIS-E/AAST) และ IDSA เน้นวินิจฉัยทางคลินิกและผ่าตัดด่วน · ถ้าสถานการณ์เปลี่ยนเป็นผิวแดงร้อน สัญญาณชีพปกติ ไม่มีตุ่มเลือด คำตอบจะเป็น cellulitis",
 "mnemonic": "<b>'ปวดเกินที่เห็น + ตุ่มเลือด + ผิวชา + ช็อก = Nec fasc → มีดเดี๋ยวนี้'</b>",
 "guide": "Sartelli M, et al. WSES/GAIS/WSIS/SIS-E/AAST global clinical pathways for patients with skin and soft tissue infections (World J Emerg Surg 2022;17:3); Stevens DL, et al. Practice guidelines for the diagnosis and management of skin and soft tissue infections: 2014 update by the IDSA (Clin Infect Dis 2014;59:e10–e52)",
 "variants": [
