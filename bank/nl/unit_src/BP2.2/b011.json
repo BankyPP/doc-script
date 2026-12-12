@@ -136,11 +136,11 @@
   "n": 104,
   "stem": "A 72-year-old man taking warfarin for atrial fibrillation develops sudden headache and left-sided weakness. GCS is 14, blood pressure 186/104 mmHg. Non-contrast CT shows a 20-mL right putaminal intracerebral hemorrhage without intraventricular extension. INR is 3.2. Intravenous vitamin K 10 mg has been given and blood pressure lowering has begun. Which additional treatment is most appropriate to reverse anticoagulation?",
   "opts": [
-   "Fresh frozen plasma 15 mL/kg",
+   "Fresh frozen plasma 15 mL/kg IV",
    "Protamine sulfate",
    "Idarucizumab",
    "Andexanet alfa",
-   "4-factor prothrombin complex"
+   "4F prothrombin complex concentrate"
   ],
   "ans": 4,
   "interp": "ICH ขณะกิน warfarin INR 3.2 ได้ vitamin K IV และเริ่มลดความดันแล้ว → ยาที่ใช้ reverse เพิ่ม",
@@ -149,13 +149,13 @@
    "A": "FFP แก้ INR ช้า ต้องใช้ปริมาณมาก เสี่ยงน้ำเกิน PCC ดีกว่า · จะถูกถ้าผู้ป่วยอีกรายเป็น ICH จาก warfarin ในโรงพยาบาลที่ไม่มี PCC — fresh frozen plasma 15 mL/kg ร่วม vitamin K",
    "B": "Protamine จับ heparin ไม่ได้แก้ฤทธิ์ warfarin · จะถูกถ้าผู้ป่วยอีกรายเกิด ICH ระหว่างได้ unfractionated heparin drip — protamine sulfate",
    "C": "Idarucizumab เป็น antibody ต่อ dabigatran เฉพาะ · จะถูกถ้าผู้ป่วยอีกรายเกิด ICH ขณะกิน dabigatran — idarucizumab 5 g IV",
-   "D": "Andexanet alfa เป็นตัวรับล่อที่จับ factor Xa inhibitor ไม่ได้แก้ warfarin · จะถูกถ้าผู้ป่วยอีกรายเกิด ICH ขณะกิน apixaban หรือ rivaroxaban — andexanet alfa"
+   "D": "Andexanet alfa เป็นตัวรับล่อที่จับ factor Xa inhibitor ไม่ได้แก้ warfarin · จะถูกถ้าผู้ป่วยอีกรายเกิด ICH ขณะกิน apixaban หรือ rivaroxaban ในสถานพยาบาลที่มียา — andexanet alfa (ถ้าไม่มี ใช้ 4F-PCC แทน)"
   },
   "trap": "ตอบ FFP ตามตำราเก่า — ปัจจุบัน <b>4F-PCC + vitamin K IV</b> เร็วกว่าและน้ำน้อยกว่า · และอย่าลืมจับคู่ยา–ยาแก้: dabigatran → idarucizumab · Xa inhibitor → andexanet",
   "summary": [
    "ICH + ยาต้านการแข็งตัว → reverse ให้เร็วที่สุด",
    "Warfarin INR ≥ 2 → 4F-PCC + vitamin K IV · ไม่มี PCC → FFP",
-   "Dabigatran → idarucizumab · apixaban/rivaroxaban → andexanet alfa หรือ 4F-PCC",
+   "Dabigatran → idarucizumab · apixaban/rivaroxaban → andexanet alfa หรือ 4F-PCC (andexanet ถูกถอนจากตลาดสหรัฐฯ ธ.ค. 2025 — ไม่มีให้ใช้ 4F-PCC)",
    "Heparin/LMWH → protamine",
    "ความดัน SBP 150–220 → เป้าราว 140 (130–150) อย่างนุ่มนวล ไม่ต่ำกว่า 130",
    "ประเมินซ้ำด้วย CT ดูก้อนขยาย · ปรึกษาประสาทศัลย์เมื่อมี hydrocephalus/ก้อนใหญ่ใน cerebellum"
@@ -165,7 +165,7 @@
   "guide": "Greenberg SM, et al. 2022 Guideline for the Management of Patients With Spontaneous Intracerebral Hemorrhage: AHA/ASA (Stroke 2022;53:e282–e361)",
   "variants": [
    "ICH ใน cerebellum ขนาด 4 cm GCS ลดลง มี hydrocephalus → ผ่าตัด suboccipital decompression",
-   "กิน warfarin INR 8 ไม่มีเลือดออก → หยุดยาชั่วคราว ให้ vitamin K ทางปาก",
+   "กิน warfarin INR 12 ไม่มีเลือดออก → หยุดยาชั่วคราว ให้ vitamin K ทางปาก (INR 4.5–10 ไม่มีเลือดออก → หยุดยาอย่างเดียว)",
    "เลือดออกทางเดินอาหารรุนแรงขณะกิน rivaroxaban → หยุดยา ให้ andexanet alfa หรือ 4F-PCC"
   ],
   "src": "Unit 2.2 Emergency · Anticoagulant-associated ICH · Treatment · ปี 4–5 (Med / Neuro) + เภสัชวิทยา ปี 2",
@@ -180,7 +180,7 @@
  },
  {
   "n": 105,
-  "stem": "A 34-year-old woman ingested a large number of aspirin tablets 6 hours ago. She has tinnitus, vomiting, and rapid deep breathing. Arterial blood gas on room air: pH 7.45, PaCO₂ 22 mmHg, HCO₃⁻ 14 mmol/L. Serum sodium is 140 mmol/L and chloride 104 mmol/L. Which interpretation of the acid–base status is correct?",
+  "stem": "A 34-year-old woman ingested a large number of aspirin tablets 6 hours ago. She has tinnitus, vomiting, and rapid deep breathing. Arterial blood gas on room air: pH 7.43, PaCO₂ 22 mmHg, HCO₃⁻ 14 mmol/L. Serum sodium is 140 mmol/L and chloride 104 mmol/L. Which interpretation of the acid–base status is correct?",
   "opts": [
    "Metabolic alkalosis with respiratory compensation",
    "Respiratory alkalosis with metabolic compensation",
@@ -189,12 +189,12 @@
    "Normal anion gap acidosis plus respiratory alkalosis"
   ],
   "ans": 3,
-  "interp": "กิน aspirin เกินขนาด หูอื้อ อาเจียน หายใจเร็วลึก · ABG pH 7.45 PaCO₂ 22 HCO₃⁻ 14 · AG = 140 − (104 + 14) = 22 → แปลผลกรด-ด่าง",
-  "why": "แปลผลทีละขั้น: (1) pH 7.45 ปกติค่อนด่าง แต่ทั้ง PaCO₂ และ HCO₃⁻ ต่ำมาก → <b>มีความผิดปกติผสม</b> (2) AG = Na − (Cl + HCO₃⁻) = 140 − 118 = <b>22 (สูง)</b> → มี high AG metabolic acidosis (3) Winter's formula: PaCO₂ คาด = 1.5 × 14 + 8 = 29 ± 2 (27–31) แต่วัดได้ 22 ต่ำกว่า → <b>มี respiratory alkalosis ร่วม</b> (4) ΔAG/ΔHCO₃⁻ = (22 − 12)/(24 − 14) = 1 → ไม่มี metabolic disorder อื่นแฝง · <b>Salicylate</b> กระตุ้นศูนย์หายใจโดยตรง (respiratory alkalosis เกิดก่อน) และรบกวน oxidative phosphorylation → lactate/ketone + salicylate เอง (high AG acidosis) (ชีวเคมี/สรีรวิทยาปี 2) · รักษา: activated charcoal, <b>NaHCO₃ ให้ปัสสาวะเป็นด่าง</b> (pH 7.5–8.0) แก้ K ต่ำ, ระวังการใส่ท่อ (ต้องคง hyperventilation), <b>hemodialysis</b> เมื่อซึม/ชัก/ไตวาย/ปอดบวมน้ำ/ระดับสูงมาก (EXTRIP)",
+  "interp": "กิน aspirin เกินขนาด หูอื้อ อาเจียน หายใจเร็วลึก · ABG pH 7.43 PaCO₂ 22 HCO₃⁻ 14 · AG = 140 − (104 + 14) = 22 → แปลผลกรด-ด่าง",
+  "why": "แปลผลทีละขั้น: (1) pH 7.43 ปกติ แต่ทั้ง PaCO₂ และ HCO₃⁻ ต่ำมาก → <b>มีความผิดปกติผสม</b> (2) AG = Na − (Cl + HCO₃⁻) = 140 − 118 = <b>22 (สูง)</b> → มี high AG metabolic acidosis (3) Winter's formula: PaCO₂ คาด = 1.5 × 14 + 8 = 29 ± 2 (27–31) แต่วัดได้ 22 ต่ำกว่า → <b>มี respiratory alkalosis ร่วม</b> (4) ΔAG/ΔHCO₃⁻ = (22 − 12)/(24 − 14) = 1 → ไม่มี metabolic disorder อื่นแฝง · <b>Salicylate</b> กระตุ้นศูนย์หายใจโดยตรง (respiratory alkalosis เกิดก่อน) และรบกวน oxidative phosphorylation → lactate/ketone + salicylate เอง (high AG acidosis) (ชีวเคมี/สรีรวิทยาปี 2) · รักษา: activated charcoal, <b>NaHCO₃ ให้ปัสสาวะเป็นด่าง</b> (pH 7.5–8.0) แก้ K ต่ำ, ระวังการใส่ท่อ (ต้องคง hyperventilation), <b>hemodialysis</b> เมื่อซึม/ชัก/ไตวาย/ปอดบวมน้ำ/ระดับสูงมาก (EXTRIP)",
   "wrong": {
    "A": "Metabolic alkalosis ต้องมี HCO₃⁻ สูง แต่ HCO₃⁻ 14 ต่ำ · จะถูกถ้าผู้ป่วยอีกรายอาเจียนต่อเนื่องจาก gastric outlet obstruction ABG pH 7.50 PaCO₂ 48 HCO₃⁻ 36",
-   "B": "Respiratory alkalosis ที่มีเพียงการชดเชยทาง metabolic จะมี AG ปกติ และ HCO₃⁻ ลดไม่มากเท่านี้ (เรื้อรังคาดราว 17) · จะถูกถ้าผู้ป่วยอีกรายเป็นหญิงตั้งครรภ์ ABG pH 7.44 PaCO₂ 30 HCO₃⁻ 20 AG ปกติ",
-   "C": "ถ้าชดเชยพอดี PaCO₂ ควรอยู่ 27–31 แต่วัดได้ 22 จึงมี respiratory alkalosis ร่วม · จะถูกถ้าผู้ป่วยอีกรายเป็น DKA ABG pH 7.20 PaCO₂ 25 HCO₃⁻ 11 AG 24 (Winter คาด 22.5 ± 2)",
+   "B": "ถ้าเป็น respiratory alkalosis เฉียบพลัน (ราว 6 ชม.) อย่างเดียว HCO₃⁻ ควรลดเพียงราว 2 ต่อ PaCO₂ ที่ลด 10 → คาด ≈ 20 แต่วัดได้ 14 และ AG 22 สูง จึงมี metabolic acidosis ร่วม · จะถูกถ้าผู้ป่วยอีกรายเป็นหญิงตั้งครรภ์ ABG pH 7.44 PaCO₂ 30 HCO₃⁻ 20 AG ปกติ",
+   "C": "ถ้าชดเชยพอดี PaCO₂ ควรอยู่ 27–31 แต่วัดได้ 22 จึงมี respiratory alkalosis ร่วม · จะถูกถ้าผู้ป่วยอีกรายเป็น DKA ABG pH 7.27 PaCO₂ 25 HCO₃⁻ 11 AG 24 (Winter คาด 24.5 ± 2 = 22.5–26.5)",
    "E": "AG 22 สูง ไม่ใช่ปกติ · จะถูกถ้าผู้ป่วยอีกรายเป็นท้องเสียรุนแรงร่วมไข้หายใจเร็ว ABG pH 7.38 PaCO₂ 24 HCO₃⁻ 14 Na 140 Cl 114 (AG 12) — Winter คาด 27–31 จึงมี respiratory alkalosis ร่วม"
   },
   "trap": "เห็น pH ปกติแล้วคิดว่าไม่มีอะไร — <b>pH ปกติ + PaCO₂ และ HCO₃⁻ ผิดปกติมาก = mixed disorder</b> · คำนวณ AG และ Winter ทุกครั้ง",
@@ -346,7 +346,7 @@
   "variants": [
    "หญิง 75 ปี ปวดขมับ เจ็บเวลาเคี้ยว ตามัวข้างเดียวทันที ESR 95 → arteritic CRAO/AION จาก GCA ให้ steroid ทันที",
    "ตามืดข้างเดียวเหมือนม่านลงมาไม่กี่นาทีแล้วหาย (amaurosis fugax) → TIA ของตา ทำ carotid imaging ด่วน",
-   "ตามัวข้างเดียวไม่ปวด fundus จอซีดแต่มีบริเวณรอบ disc ปกติ (cilioretinal artery sparing) → CRAO ที่การมองเห็นตรงกลางเหลือ"
+   "ตามัวข้างเดียวไม่ปวด จอซีดทั้งหมดยกเว้นบริเวณระหว่าง disc กับ macula (cilioretinal artery เลี้ยง papillomacular bundle) → CRAO ที่การมองเห็นตรงกลางยังเหลือ"
   ],
   "src": "Unit 2.2 Emergency · Central retinal artery occlusion · Diagnosis · ปี 4–5 (Eye / Neuro)",
   "tags": [
@@ -404,7 +404,7 @@
  },
  {
   "n": 110,
-  "stem": "A 60-year-old man with alcohol-related cirrhosis is brought in by his wife because of 2 days of confusion and day–night reversal. He has been constipated for 4 days. He is disoriented to time, with asterixis. There is no melena, and the hemoglobin is stable. Diagnostic paracentesis shows 80 neutrophils/mm³; chest radiograph and urinalysis are normal. Capillary glucose is 118 mg/dL, sodium 134 mmol/L, and creatinine at baseline. Non-contrast CT of the brain is normal. What is the most appropriate treatment?",
+  "stem": "A 60-year-old man with alcohol-related cirrhosis is brought in by his wife because of 2 days of confusion and day–night reversal. He has been constipated for 4 days. He is disoriented to time, with asterixis. There is no melena, and the hemoglobin is stable. Diagnostic paracentesis shows 80 neutrophils/mm³; chest radiograph and urinalysis are normal. Capillary glucose is 118 mg/dL, sodium 134 mmol/L, and creatinine at baseline. Non-contrast CT of the brain is normal. What is the most appropriate management?",
   "opts": [
    "Restrict dietary protein to 0.5 g/kg/day",
    "Oral neomycin",
@@ -414,20 +414,20 @@
   ],
   "ans": 3,
   "interp": "ตับแข็ง สับสน กลางวันกลางคืนสลับ asterixis (HE grade 2) มีท้องผูกเป็นตัวกระตุ้น ไม่มีเลือดออก ไม่มีติดเชื้อ (PMN 80, CXR/UA ปกติ) น้ำตาล/เกลือแร่/CT สมองปกติ → การรักษา",
-  "why": "Hepatic encephalopathy (HE) เกิดจากตับกำจัด<b>แอมโมเนีย</b>และสารพิษจากลำไส้ไม่ได้ (และ portosystemic shunt) → astrocyte บวม ระบบสารสื่อประสาทผิดปกติ (ชีวเคมี/สรีรวิทยาปี 2) · การดูแล 4 ด้าน: (1) <b>หาและแก้ตัวกระตุ้น</b> — ติดเชื้อ/SBP, เลือดออกทางเดินอาหาร, <b>ท้องผูก</b>, ขาดน้ำ/ยาขับปัสสาวะเกิน, ไตวาย, K ต่ำ/Na ต่ำ, ยานอนหลับ/opioid (2) แยกสาเหตุอื่นของซึม (น้ำตาลต่ำ, สมองบาดเจ็บ, ยา) (3) <b>Lactulose</b> — ย่อยในลำไส้ใหญ่เป็นกรด → NH₃ เปลี่ยนเป็น NH₄⁺ ที่ดูดซึมไม่ได้ + ระบาย · ปรับให้ <b>ถ่ายนุ่ม 2–3 ครั้ง/วัน</b> (4) ป้องกันซ้ำด้วย lactulose · เพิ่ม <b>rifaximin</b> เมื่อเป็นซ้ำ (หรือร่วมในภาวะเฉียบพลันตาม ACG 2026) · โปรตีน 1.2–1.5 g/kg/วัน ไม่จำกัด · grade 3–4 → ICU ป้องกันสำลัก · (ACG 2026: <b>lactulose เป็นยาแรกของ overt HE</b> และไม่ใช้ระดับ ammonia ปรับการรักษา)",
+  "why": "Hepatic encephalopathy (HE) เกิดจากตับกำจัด<b>แอมโมเนีย</b>และสารพิษจากลำไส้ไม่ได้ (และ portosystemic shunt) → astrocyte บวม ระบบสารสื่อประสาทผิดปกติ (ชีวเคมี/สรีรวิทยาปี 2) · การดูแล 4 ด้าน: (1) <b>หาและแก้ตัวกระตุ้น</b> — ติดเชื้อ/SBP, เลือดออกทางเดินอาหาร, <b>ท้องผูก</b>, ขาดน้ำ/ยาขับปัสสาวะเกิน, ไตวาย, K ต่ำ/Na ต่ำ, ยานอนหลับ/opioid (2) แยกสาเหตุอื่นของซึม (น้ำตาลต่ำ, ยา, ถอนสุรา; CT สมองเมื่อมี focal deficit/บาดเจ็บ) (3) <b>Lactulose</b> — ย่อยในลำไส้ใหญ่เป็นกรด → NH₃ เปลี่ยนเป็น NH₄⁺ ที่ดูดซึมไม่ได้ + ระบาย · ปรับให้ <b>ถ่ายนุ่ม 2–3 ครั้ง/วัน</b> (4) ป้องกันซ้ำด้วย lactulose · เพิ่ม <b>rifaximin</b> เมื่อเป็นซ้ำ (หรือร่วมในภาวะเฉียบพลันตาม ACG 2026) · โปรตีน 1.2–1.5 g/kg/วัน ไม่จำกัด · grade 3–4 → ICU ป้องกันสำลัก · (ACG 2026: <b>lactulose เป็นยาแรกของ overt HE</b> และไม่ใช้ระดับ ammonia ปรับการรักษา)",
   "wrong": {
    "A": "การจำกัดโปรตีนทำให้กล้ามเนื้อลีบ (sarcopenia) ซึ่งเพิ่ม HE · ไม่มีสถานการณ์ใดในผู้ป่วยตับแข็งที่แนะนำจำกัดโปรตีนเหลือ 0.5 g/kg/วัน เพราะกล้ามเนื้อช่วยกำจัดแอมโมเนียและการขาดโปรตีนทำให้พยากรณ์แย่ (แนะนำ 1.2–1.5 g/kg/วัน)",
    "B": "Neomycin มีพิษต่อไตและหู ไม่แนะนำเป็นยาแรกแล้ว · จะถูกถ้าผู้ป่วยอีกรายเป็น HE ที่ไม่ตอบสนองต่อ lactulose และ rifaximin ไม่มีจำหน่าย ไตทำงานปกติ — oral neomycin ระยะสั้นเป็นทางเลือกรอง",
-   "C": "ไม่มีหลักฐานการติดเชื้อ (PMN 80, CXR/UA ปกติ) และไม่มีเลือดออก · จะถูกถ้าผู้ป่วยอีกรายเป็นตับแข็งที่มี HE ร่วม UGIB — IV ceftriaxone ป้องกันการติดเชื้อร่วมกับรักษาเลือดออก",
+   "C": "ไม่มีหลักฐานการติดเชื้อ (PMN 80, CXR/UA ปกติ) · จะถูกถ้าผู้ป่วยอีกรายเป็นตับแข็งที่มีไข้ ปวดท้อง สับสน และ ascitic PMN 520/mm³ (SBP) — IV ceftriaxone (ร่วม albumin)",
    "E": "ระดับ ammonia ไม่สัมพันธ์กับความรุนแรงพอที่จะใช้ปรับยา · ไม่มีสถานการณ์ใดใน overt HE จากตับแข็งที่แนะนำตรวจ ammonia ซ้ำเพื่อปรับการรักษา เพราะการปรับยาใช้อาการและจำนวนครั้งการถ่าย (ACG 2026)"
   },
   "trap": "จำกัดโปรตีนตามตำราเก่า หรือไล่ดูค่า ammonia — ปัจจุบัน <b>ให้โปรตีนพอ</b> และ<b>ปรับ lactulose ตามจำนวนครั้งการถ่าย</b> · อย่าลืมหาตัวกระตุ้น",
   "summary": [
    "HE: สับสน กลางวันกลางคืนสลับ asterixis ในผู้ป่วยตับแข็ง",
    "หาตัวกระตุ้น: ติดเชื้อ/SBP, GI bleeding, ท้องผูก, ขาดน้ำ/ยาขับปัสสาวะ, ไตวาย, เกลือแร่, ยานอนหลับ/opioid",
-   "แยกสาเหตุอื่น: น้ำตาลต่ำ, เลือดออกในสมอง, ยา, ถอนสุรา",
-   "Lactulose ยาแรก ปรับให้ถ่ายนุ่ม 2–3 ครั้ง/วัน",
-   "Rifaximin เพิ่มเมื่อเป็นซ้ำ",
+   "แยกสาเหตุอื่น: น้ำตาลต่ำ, ยา, ถอนสุรา · CT สมองเมื่อมี focal deficit ประวัติบาดเจ็บ หรือไม่ตอบสนองการรักษา",
+   "Lactulose ยาแรก ปรับให้ถ่ายนุ่ม 2–3 ครั้ง/วัน · ผู้ป่วยในใช้ PEG ปริมาณสูงแทนได้",
+   "Rifaximin เสริม lactulose ได้ตั้งแต่ episode เฉียบพลัน (ACG 2026) และใช้ป้องกันการเป็นซ้ำ",
    "โปรตีน 1.2–1.5 g/kg/วัน ไม่จำกัด · grade 3–4 → ICU ป้องกันสำลัก",
    "ไม่ใช้ระดับ ammonia ติดตามหรือปรับการรักษา"
   ],
