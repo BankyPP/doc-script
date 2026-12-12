@@ -1,0 +1,445 @@
+[
+{
+"n": 31,
+"stem": "A 67-year-old man has had palpitations for 2 hours and now has chest pain and confusion. Blood pressure is 72/40 mmHg. The ECG shows an irregularly irregular narrow-complex tachycardia at 170/min with no discernible P waves. What is the most appropriate immediate treatment?",
+"opts": [
+"IV amiodarone 150 mg over 10 minutes",
+"IV adenosine 6 mg rapid push",
+"Synchronized electrical cardioversion",
+"IV diltiazem 0.25 mg/kg",
+"Unsynchronized defibrillation at 200 J"
+],
+"ans": 2,
+"interp": "AF with rapid ventricular response ร่วมกับ<b>ความดันต่ำ เจ็บอก สับสน</b> = tachyarrhythmia ที่<b>ไม่คงที่</b> → ถามการรักษาทันที",
+"why": "เมื่อหัวใจเต้นเร็วผิดจังหวะทำให้<b>ไม่คงที่</b> (ความดันต่ำ สับสน เจ็บอกจากขาดเลือด หัวใจล้มเหลวเฉียบพลัน ช็อก) การรักษาคือ <b>synchronized cardioversion ทันที</b> ไม่ว่าจะเป็นจังหวะใด เพราะยาออกฤทธิ์ช้าและหลายตัวลดความดันซ้ำ · ต้องเป็นแบบ <b>synchronized</b> (ปล่อยไฟตรง R wave) เพื่อไม่ให้ไฟตกช่วง T wave ซึ่งกระตุ้น VF ได้ · ให้ยาระงับความรู้สึก/ยาแก้ปวดถ้าไม่ทำให้ล่าช้า · AF ใช้พลังงานเริ่มค่อนข้างสูง (biphasic ราว 120–200 J ตามเครื่อง) ส่วน SVT แบบสม่ำเสมอหรือ flutter เริ่มต่ำกว่า · AHA 2025 ALS ยังใช้หลักนี้ และ ESC 2024 AF ให้ cardioversion ฉุกเฉินใน AF ที่ hemodynamic ไม่คงที่",
+"wrong": {
+"A": "Amiodarone ใช้ใน tachyarrhythmia ที่<b>คงที่</b> ออกฤทธิ์ช้าและลดความดันได้ · จะถูกถ้าผู้ป่วยอีกรายมี monomorphic VT อัตรา 150 ความดัน 120/80 รู้สึกตัวดี ไม่เจ็บอก — amiodarone 150 mg IV ใน 10 นาที",
+"B": "Adenosine ใช้กับ narrow-complex tachycardia ที่<b>สม่ำเสมอ</b> (SVT) ในผู้ป่วยที่คงที่ ใน AF ไม่ทำให้หาย แค่ชะลอชั่วคราว · จะถูกถ้าผู้ป่วยอีกรายมี regular narrow-complex tachycardia 190/นาที ความดันปกติ ลองกระตุ้น vagal แล้วไม่หาย",
+"D": "Diltiazem ควบคุมอัตราใน AF ที่<b>คงที่</b>และหัวใจบีบตัวดี แต่ขยายหลอดเลือดและกดการบีบตัว จะทำให้ความดันต่ำลงอีก · จะถูกถ้าผู้ป่วยอีกรายมี AF อัตรา 140 ความดัน 130/80 ไม่มีอาการหัวใจล้มเหลว EF ปกติ — diltiazem IV ควบคุมอัตรา",
+"E": "การช็อกแบบ unsynchronized ใช้กับ <b>pulseless VT/VF</b> หรือ polymorphic VT ที่ไม่คงที่ซึ่งเครื่อง sync ไม่ได้ · ถ้าใช้ใน AF ที่ยังมีชีพจรเสี่ยงไฟตก T wave จนเกิด VF · จะถูกถ้าผู้ป่วยอีกรายหมดสติไม่มีชีพจร จอเป็น VF"
+},
+"trap": "เห็น AF แล้วนึกถึงยาควบคุมอัตรา — เมื่อ<b>ไม่คงที่</b> ทุกจังหวะที่มีชีพจรใช้ synchronized cardioversion · และอย่าลืมกด sync (unsync = ใช้กับไม่มีชีพจร)",
+"summary": [
+"Tachycardia + ไม่คงที่ (ความดันต่ำ สับสน เจ็บอกขาดเลือด หัวใจล้มเหลวเฉียบพลัน ช็อก) → <b>synchronized cardioversion</b> ทันที",
+"อาการไม่คงที่ต้องเกิดจากอัตราเร็ว — HR มัก ≥ 150 ถ้าต่ำกว่าให้หาสาเหตุอื่น (sepsis, เสียเลือด)",
+"Unsynchronized: pulseless VT/VF, polymorphic VT ที่ไม่คงที่",
+"คงที่ + narrow regular: vagal → adenosine 6 → 12 mg · narrow irregular (AF): rate control (β-blocker, diltiazem; HFrEF ใช้ digoxin/amiodarone)",
+"คงที่ + wide regular: monomorphic VT → amiodarone/procainamide หรือ elective cardioversion",
+"AF ≥ 48 ชม./ไม่ทราบเวลาที่คงที่ → anticoagulation ก่อน cardioversion หรือ TEE ตัดลิ่มเลือด · ไม่คงที่ทำทันทีแล้วให้ anticoagulant"
+],
+"opinion": "เห็นด้วยกับคำตอบ C ความมั่นใจสูง — หลักเดียวกันใน AHA 2025 ALS และ ESC 2024 AF · พลังงานเริ่มต้นแตกต่างตามเครื่องและแนวทาง แต่ข้อนี้ไม่ได้วัดตัวเลข · ถ้าสถานการณ์เปลี่ยนเป็นความดันปกติไม่มีอาการ คำตอบจะเป็นยาควบคุมอัตรา",
+"mnemonic": "<b>'เร็ว + ไม่คงที่ + มีชีพจร = Sync แล้วช็อก · ไม่มีชีพจร = Unsync'</b>",
+"guide": "Part 9: Adult Advanced Life Support — 2025 American Heart Association Guidelines for CPR and ECC (Circulation 2025;152(suppl 2)); Van Gelder IC, et al. 2024 ESC Guidelines for the management of atrial fibrillation (Eur Heart J 2024;45:3314–3414)",
+"variants": [
+"Polymorphic VT ความดันต่ำ เครื่องจับ R wave ไม่ได้ → unsynchronized defibrillation",
+"Torsades de pointes ที่ยังมีชีพจรในผู้ป่วย QT ยาว → magnesium sulfate 2 g IV",
+"AF ที่มี pre-excitation (WPW) QRS กว้างไม่สม่ำเสมอ คงที่ → procainamide หรือ cardioversion ห้าม AV nodal blocker"
+],
+"src": "Unit 2.2 Emergency · Unstable tachyarrhythmia (AF with RVR) · Treatment · ปี 4–5 (Med / ER)",
+"tags": [
+"2.2 Emergency",
+"2.3.9 Circulatory",
+"2 Organ-system disorders",
+"2.3 Diseases by system"
+]
+},
+{
+"n": 32,
+"stem": "A 24-year-old woman has had palpitations for 40 minutes. She is alert with blood pressure 118/76 mmHg and no chest pain or dyspnea. The ECG shows a regular narrow-complex tachycardia at 190/min without visible P waves; a previous ECG showed no pre-excitation. She has no history of asthma. What is the most appropriate initial treatment?",
+"opts": [
+"Modified Valsalva maneuver",
+"IV adenosine 12 mg as the first dose",
+"Synchronized cardioversion",
+"IV verapamil 5 mg",
+"Bilateral carotid sinus massage"
+],
+"ans": 0,
+"interp": "Regular narrow-complex tachycardia 190/นาที ผู้ป่วย<b>คงที่</b> ไม่มี pre-excitation = SVT (น่าจะ AVNRT) → ถามการรักษาแรก",
+"why": "SVT ที่คงที่ส่วนใหญ่เป็น re-entry ที่ใช้ AV node เป็นส่วนหนึ่งของวงจร การเพิ่ม vagal tone ชะลอการนำไฟฟ้าผ่าน AV node จึงตัดวงจรได้ · ขั้นแรกคือ <b>vagal maneuver</b> ซึ่งปลอดภัยและไม่ต้องใช้ยา โดย <b>modified Valsalva</b> (เบ่งแรง 15 วินาทีในท่ากึ่งนั่ง แล้วนอนราบยกขาขึ้นทันที 15 วินาที) ได้ผลมากกว่า Valsalva แบบเดิมราวสองเท่า (การศึกษา REVERT) · ไม่หาย → <b>adenosine 6 mg IV push เร็ว</b> ตามด้วย NSS 20 mL ทาง antecubital แล้ว 12 mg ถ้าไม่หาย · ยังไม่หายหรือห้ามใช้ adenosine → verapamil/diltiazem หรือ β-blocker · ไม่คงที่ → synchronized cardioversion (AHA 2025, ESC 2019 SVT)",
+"wrong": {
+"B": "Adenosine เป็นขั้นที่สองหลัง vagal และขนาดแรกคือ 6 mg (12 mg เป็นขนาดที่สอง) · จะถูกถ้าผู้ป่วยอีกรายได้ adenosine 6 mg IV push เร็วแล้วยังไม่หาย ความดันปกติ — ให้ adenosine 12 mg",
+"C": "Cardioversion ใช้กับ SVT ที่<b>ไม่คงที่</b> หรือดื้อต่อยา ผู้ป่วยคงที่ไม่จำเป็นต้องระงับความรู้สึกและช็อกไฟฟ้า · จะถูกถ้าผู้ป่วยอีกรายมี SVT 210/นาที ความดัน 70/40 สับสน",
+"D": "Verapamil ใช้เมื่อ vagal และ adenosine ไม่ได้ผลหรือห้ามใช้ adenosine และต้องแน่ใจว่าไม่ใช่ VT/pre-excitation · จะถูกถ้าผู้ป่วยอีกรายเป็น SVT ที่คงที่ร่วมกับหอบหืดรุนแรงที่ไม่ควรให้ adenosine และหัวใจบีบตัวปกติ",
+"E": "ไม่มีสถานการณ์ใดที่นวด carotid sinus <b>สองข้างพร้อมกัน</b> เพราะลดเลือดไปสมองทั้งสองฝั่งเสี่ยง stroke — carotid massage ทำทีละข้างหลังฟังไม่พบ bruit และเลี่ยงในผู้สูงอายุ/มีโรคหลอดเลือดแดงคอ"
+},
+"trap": "ข้ามไปให้ยาทันที หรือให้ adenosine ขนาด 12 mg เป็นครั้งแรก — ผู้ป่วยคงที่เริ่มที่ <b>vagal (modified Valsalva)</b> แล้วจึง adenosine 6 → 12 mg",
+"summary": [
+"SVT คงที่: vagal maneuver (modified Valsalva) → adenosine 6 mg push เร็ว + flush → 12 mg → verapamil/diltiazem/β-blocker → cardioversion",
+"Modified Valsalva: เบ่ง 15 วินาที (ราว 40 mmHg) ท่ากึ่งนั่ง → นอนราบยกขา 45° 15 วินาที",
+"Adenosine: ครึ่งชีวิตไม่กี่วินาที ต้องให้เร็วผ่านเส้นใหญ่ใกล้หัวใจ · ผลข้างเคียงชั่วคราว: หน้าแดง แน่นอก รู้สึกหัวใจหยุด",
+"ข้อควรระวัง adenosine: หอบหืดรุนแรง · หัวใจปลูกถ่าย (ลดขนาด) · pre-excited AF (ห้ามใช้)",
+"ไม่คงที่ → synchronized cardioversion",
+"SVT ซ้ำบ่อย → catheter ablation เป็นการรักษาให้หายขาด"
+],
+"opinion": "เห็นด้วยกับคำตอบ A ความมั่นใจสูง — ทั้ง AHA และ ESC ให้ vagal เป็นขั้นแรกในผู้ป่วยคงที่ · ถ้าสถานการณ์เปลี่ยนเป็นทำ vagal แล้วไม่หาย คำตอบจะเป็น adenosine 6 mg",
+"mnemonic": "<b>'SVT คงที่: เบ่งก่อน ยกขา (Valsalva) → Adenosine 6 → 12'</b>",
+"guide": "Part 9: Adult Advanced Life Support — 2025 American Heart Association Guidelines for CPR and ECC (Circulation 2025;152(suppl 2)); Brugada J, et al. 2019 ESC Guidelines for the management of patients with supraventricular tachycardia (Eur Heart J 2020;41:655–720)",
+"variants": [
+"ได้ adenosine แล้ว ECG ช่วงชะลอเห็น flutter waves แบบฟันเลื่อย → atrial flutter (adenosine เผยจังหวะ ไม่ได้รักษา)",
+"เด็กทารก SVT คงที่ → ประคบน้ำเย็นที่หน้า (diving reflex) แล้วจึง adenosine",
+"ผู้ป่วยกิน dipyridamole มี SVT → ลดขนาด adenosine (ยาเพิ่มฤทธิ์)"
+],
+"src": "Unit 2.2 Emergency · Stable SVT · Treatment · ปี 4–5 (Med / ER) + สรีรวิทยาการนำไฟฟ้าหัวใจปี 2",
+"tags": [
+"2.2 Emergency",
+"2.3.9 Circulatory",
+"2 Organ-system disorders",
+"2.3 Diseases by system"
+]
+},
+{
+"n": 33,
+"stem": "A 72-year-old man has had two episodes of dizziness and one syncope today. Pulse is 38/min and regular; blood pressure is 96/60 mmHg. The rhythm strip shows regular P waves at 84/min and regular wide QRS complexes at 38/min, with PR intervals that vary randomly and no consistent relationship between P waves and QRS complexes. Which rhythm is most likely?",
+"opts": [
+"Second-degree AV block, Mobitz type I",
+"Second-degree AV block, Mobitz type II",
+"Sinus bradycardia",
+"Third-degree (complete) AV block",
+"Junctional rhythm"
+],
+"ans": 3,
+"interp": "หัวใจช้า 38 มีอาการ (เวียน วูบ) P สม่ำเสมอ 84 QRS กว้างสม่ำเสมอ 38 <b>ไม่สัมพันธ์กัน</b> (PR สุ่ม) → ถามวินิจฉัยจังหวะ",
+"why": "<b>Third-degree (complete) AV block</b>: ไม่มีสัญญาณจาก atrium ผ่านลงไป ventricle เลย atrium และ ventricle จึงเต้นตามจังหวะของตัวเองอย่างอิสระ = <b>AV dissociation</b> · ECG: P สม่ำเสมอ (atrial rate เร็วกว่า) QRS สม่ำเสมอแต่ช้า และ <b>PR เปลี่ยนแบบสุ่ม</b> · escape rhythm บอกตำแหน่ง block: QRS แคบ 40–60 = junctional escape (block ที่ AV node มักจาก inferior MI ยา) · <b>QRS กว้าง 20–40 = ventricular escape</b> (block ใต้ His) ไม่เสถียร เสี่ยงหยุดเต้น · การรักษาตาม AHA 2025: มีอาการไม่คงที่ → atropine 1 mg (มักไม่ได้ผลใน block ใต้ AV node) → <b>transcutaneous pacing</b> และ/หรือ dopamine/epinephrine infusion · แนวทางแนะนำให้พิจารณา pacing หรือ β-agonist ทันทีใน Mobitz II/complete block · ต่อไป transvenous pacing แล้ว permanent pacemaker · หาสาเหตุที่แก้ได้ (ยา, K สูง, MI)",
+"wrong": {
+"A": "Mobitz I (Wenckebach) มี <b>PR ยาวขึ้นทีละน้อยแล้ว P หนึ่งตัวไม่ตามด้วย QRS</b> เป็นรอบ ๆ มักเป็นที่ AV node พยากรณ์ดี · จะถูกถ้าผู้ป่วยอีกรายเป็นนักกีฬาหนุ่มที่ ECG ขณะนอนหลับมี PR ยาวขึ้นเรื่อย ๆ แล้ว QRS หายไปหนึ่งตัวเป็นรอบ ไม่มีอาการ",
+"B": "Mobitz II มี <b>PR คงที่</b> แล้วมี P ที่ไม่ตามด้วย QRS ทันทีโดยไม่มี PR ยาวขึ้นก่อน มักเป็นใต้ His เสี่ยงกลายเป็น complete block · จะถูกถ้าผู้ป่วยอีกรายมี PR คงที่ 0.18 วินาทีทุกตัว แต่บางครั้ง P ไม่ตามด้วย QRS และ QRS กว้าง",
+"C": "Sinus bradycardia มี P นำหน้า QRS ทุกตัวด้วย PR คงที่ อัตรา atrium เท่ากับ ventricle · จะถูกถ้าผู้ป่วยอีกรายกิน β-blocker ขนาดสูง HR 46 P นำหน้า QRS ทุกตัว PR คงที่",
+"E": "Junctional rhythm ไม่มี P ที่ชัดหรือมี P หัวกลับชิด QRS QRS แคบ อัตรา 40–60 · จะถูกถ้าผู้ป่วยอีกรายได้ digoxin เกินขนาด มีจังหวะ QRS แคบสม่ำเสมอ 55/นาที ไม่เห็น P นำหน้า"
+},
+"trap": "เห็น P มากกว่า QRS แล้วตอบ Mobitz II — ดู <b>PR</b>: คงที่แต่บางตัวหาย = Mobitz II · PR สุ่มไม่สัมพันธ์ QRS สม่ำเสมอแยกกัน = complete block",
+"summary": [
+"1° block: PR &gt; 0.20 วินาที ทุก P ลงไปได้",
+"Mobitz I: PR ยาวขึ้นจน QRS หาย (AV node, มักไม่อันตราย) · Mobitz II: PR คงที่แต่ QRS หายทันที (ใต้ His, เสี่ยง)",
+"3° block: AV dissociation · QRS แคบ (junctional escape) vs กว้าง (ventricular escape, อันตราย)",
+"รักษาเมื่อไม่คงที่ (AHA 2025): atropine 1 mg ทุก 3–5 นาที สูงสุด 3 mg → transcutaneous pacing และ/หรือ dopamine 5–20 µg/kg/min หรือ epinephrine 2–10 µg/min → transvenous pacing",
+"Mobitz II/3° block พิจารณา pacing หรือ β-agonist ทันที (atropine มักไม่ได้ผล) · หัวใจปลูกถ่ายไม่ตอบสนองต่อ atropine",
+"หาสาเหตุที่แก้ได้: inferior MI, ยา (β-blocker, CCB, digoxin), hyperkalemia → ถ้าไม่มี → permanent pacemaker"
+],
+"opinion": "เห็นด้วยกับคำตอบ D ความมั่นใจสูง — ครบเกณฑ์ AV dissociation และ ventricular escape ที่ QRS กว้าง · การรักษาตาม AHA 2025 bradycardia algorithm ยังคงโครงเดิมแต่ระบุชัดให้พิจารณา pacing เร็วใน complete block · ถ้าสถานการณ์เปลี่ยนเป็น PR คงที่แล้วมี QRS หายเป็นระยะ คำตอบจะเป็น Mobitz II",
+"mnemonic": "<b>'P กับ QRS ต่างคนต่างเดิน = Complete block — QRS กว้างช้า ต้อง Pace'</b>",
+"guide": "Part 9: Adult Advanced Life Support — 2025 American Heart Association Guidelines for CPR and ECC (Adult Bradycardia With a Pulse) (Circulation 2025;152(suppl 2)); Kusumoto FM, et al. 2018 ACC/AHA/HRS Guideline on the Evaluation and Management of Patients With Bradycardia and Cardiac Conduction Delay (Circulation 2019;140:e382–e482)",
+"variants": [
+"Inferior STEMI มี complete heart block QRS แคบ HR 48 ความดันปกติ → มักเป็นชั่วคราวที่ AV node รักษา reperfusion และเฝ้าระวัง",
+"Complete heart block ความดัน 70/40 atropine ไม่ได้ผล → transcutaneous pacing (ให้ยาแก้ปวด/ระงับความรู้สึก)",
+"ผู้ป่วยฟอกไตขาดนัด HR 36 QRS กว้าง K 7.8 → calcium IV + รักษา hyperkalemia ก่อนคิดเรื่อง pacemaker"
+],
+"src": "Unit 2.2 Emergency · Bradyarrhythmia (complete heart block) · Diagnosis · ปี 4–5 (Med) + สรีรวิทยาการนำไฟฟ้าปี 2",
+"tags": [
+"2.2 Emergency",
+"2.3.9 Circulatory",
+"2 Organ-system disorders",
+"2.3 Diseases by system"
+]
+},
+{
+"n": 34,
+"stem": "A 68-year-old woman with long-standing hypertension develops sudden severe dyspnea over 30 minutes. She is sitting upright, sweating, and coughing pink frothy sputum. Blood pressure is 224/122 mmHg, pulse 118/min, respiratory rate 34/min and SpO2 84% on room air. There are crackles over both lung fields up to the mid-zones, minimal ankle edema, and her weight is unchanged from last week. What is the most appropriate initial management?",
+"opts": [
+"IV furosemide 120 mg as the sole initial therapy",
+"Non-invasive ventilation plus high-dose IV nitroglycerin",
+"IV morphine 5 mg to relieve anxiety and dyspnea",
+"IV metoprolol 5 mg to control the heart rate",
+"IV normal saline bolus 500 mL"
+],
+"ans": 1,
+"interp": "เหนื่อยหอบเฉียบพลันใน 30 นาที เสมหะเป็นฟองสีชมพู crackles ถึงกลางปอด <b>ความดัน 224/122</b> น้ำหนักไม่เพิ่ม = <b>hypertensive acute pulmonary edema (SCAPE)</b> → ถามการรักษาเริ่มต้น",
+"why": "กลไกหลักของ SCAPE ไม่ใช่น้ำเกินทั้งร่างกาย แต่เป็น<b>การกระจายน้ำ (redistribution)</b>: afterload สูงขึ้นทันทีและหลอดเลือดดำหดตัว ดันเลือดจากหลอดเลือดดำส่วนปลายเข้าปอด ความดันในหัวใจห้องซ้ายพุ่ง → น้ำท่วมปอดเร็ว · รักษาที่กลไก: <b>nitroglycerin IV ขนาดสูง</b> (เริ่มสูงแล้ว titrate ตามความดัน) ลดทั้ง preload และ afterload · <b>non-invasive ventilation</b> (CPAP/BiPAP) ลดงานหายใจ ดันน้ำกลับและลด afterload ของ LV ลดการใส่ท่อช่วยหายใจ · diuretic ช่วยได้แต่ไม่ใช่หลักเพราะผู้ป่วยไม่ได้น้ำเกินมาก · ESC 2021 HF และ 2023 focused update แนะนำยาขยายหลอดเลือดในผู้ป่วย acute HF ที่ SBP สูง และ NIV เมื่อหายใจลำบาก/SpO₂ ต่ำ",
+"wrong": {
+"A": "Furosemide ขนาดสูงอย่างเดียวลดน้ำช้ากว่าและผู้ป่วย SCAPE มักไม่ได้มีน้ำเกินทั้งร่างกาย จึงเสี่ยงขาดน้ำและไตเสื่อมหลังความดันลง · จะถูกถ้าผู้ป่วยอีกรายเป็นหัวใจล้มเหลวเรื้อรัง ขาบวมมาก น้ำหนักขึ้น 5 kg ใน 1 สัปดาห์ ความดัน 128/78 เหนื่อยค่อยเป็น — IV loop diuretic เป็นการรักษาหลัก",
+"C": "Morphine ไม่แนะนำเป็นกิจวัตรใน acute HF เพราะกดการหายใจ คลื่นไส้ และสัมพันธ์กับการใส่ท่อช่วยหายใจ/เสียชีวิตเพิ่ม · จะถูกถ้าผู้ป่วยอีกรายเป็นมะเร็งระยะสุดท้ายที่เลือกการดูแลแบบประคับประคอง เหนื่อยหอบทรมาน — opioid ขนาดต่ำบรรเทาอาการเหนื่อย",
+"D": "β-blocker IV ในภาวะหัวใจล้มเหลวเฉียบพลันลดการบีบตัวและทำให้แย่ลง หัวใจเต้นเร็วในที่นี้เป็นการชดเชย · จะถูกถ้าผู้ป่วยอีกรายมี AF อัตรา 140 ความดัน 140/85 ไม่มีอาการหัวใจล้มเหลว EF ปกติ — metoprolol IV ควบคุมอัตรา",
+"E": "สารน้ำเพิ่ม preload ทำให้น้ำท่วมปอดแย่ลง · จะถูกถ้าผู้ป่วยอีกรายมี inferior STEMI ร่วม RV infarction ความดัน 82/50 JVP สูงแต่ปอดใส — NSS bolus อย่างระวัง"
+},
+"trap": "เห็นน้ำท่วมปอดแล้วให้ furosemide ขนาดสูงอย่างเดียว — SCAPE เกิดจาก afterload/การกระจายน้ำ ต้องรีบให้ <b>nitrate ขนาดสูง + NIV</b>",
+"summary": [
+"Acute HF แยกตาม perfusion (warm/cold) และ congestion (wet/dry) · SCAPE = warm-wet ความดันสูง เริ่มเร็ว",
+"SCAPE: NIV (CPAP/BiPAP) + nitroglycerin IV ขนาดสูง titrate ± loop diuretic ขนาดพอเหมาะ",
+"ห้าม nitrate: SBP &lt; 90–110 · ใช้ PDE5 inhibitor ใน 48 ชม. · aortic stenosis รุนแรง/RV infarction (ระวัง)",
+"Acute HF ที่น้ำเกิน: IV loop diuretic (≥ ขนาดที่กินอยู่) · ติดตามปัสสาวะ/Na ในปัสสาวะ",
+"Cold-wet (cardiogenic shock): inotrope/vasopressor ± mechanical support",
+"หาตัวกระตุ้น (CHAMPIT): ACS · hypertension · arrhythmia · mechanical (valve) · PE · infection · tamponade"
+],
+"opinion": "เห็นด้วยกับคำตอบ B ความมั่นใจสูง — ตรงกับ ESC HF 2021/2023 และหลักฐานเรื่อง nitrate ขนาดสูงใน SCAPE · ขนาด nitroglycerin ที่ใช้ต่างกันตามสถาบัน (bolus ขนาดสูงหรือ infusion เริ่มสูง) แต่หลักการเดียวกัน · ถ้าสถานการณ์เปลี่ยนเป็นขาบวมมาก น้ำหนักขึ้น ความดันปกติ คำตอบจะเป็น loop diuretic",
+"mnemonic": "<b>'น้ำท่วมปอด + ความดันพุ่ง = Nitrate ทุ่ม + NIV (ลดแรงต้าน ไม่ใช่รีดน้ำ)'</b>",
+"guide": "McDonagh TA, et al. 2021 ESC Guidelines for the diagnosis and treatment of acute and chronic heart failure (Eur Heart J 2021;42:3599–3726) และ 2023 Focused Update (Eur Heart J 2023;44:3627–3639)",
+"variants": [
+"SCAPE ได้ NIV และ nitroglycerin แล้วซึมลง PaCO₂ สูงขึ้น → ใส่ท่อช่วยหายใจ",
+"Acute HF ความดัน 80/50 มือเท้าเย็น ปัสสาวะน้อย ปอดมี crackles → cardiogenic shock ให้ inotrope/vasopressor ไม่ใช่ nitrate",
+"Acute pulmonary edema ร่วมกับ ST ยกที่ V1–V4 → primary PCI เป็นการรักษาหลักร่วมกับรักษาน้ำท่วมปอด"
+],
+"src": "Unit 2.2 Emergency · Acute pulmonary edema (SCAPE) · Treatment · ปี 4–5 (Med / ER) + สรีรวิทยา preload/afterload ปี 2",
+"tags": [
+"2.2 Emergency",
+"2.3.9 Circulatory",
+"2 Organ-system disorders",
+"2.3 Diseases by system"
+]
+},
+{
+"n": 35,
+"stem": "A 30-year-old man is brought in 90 minutes after a motorcycle crash. He has an unstable pelvic fracture with a pelvic binder applied. After 1 L of crystalloid, his blood pressure is 80/50 mmHg and pulse 136/min. The massive transfusion protocol has been activated, and FAST is negative. He has no head injury. In addition to blood products, which drug should be given now?",
+"opts": [
+"Norepinephrine infusion titrated to a mean arterial pressure of 65 mmHg",
+"Another 2 L of crystalloid",
+"Fresh frozen plasma only after the INR is available",
+"Vitamin K 10 mg IV",
+"Tranexamic acid 1 g IV over 10 minutes"
+],
+"ans": 4,
+"interp": "บาดเจ็บกระดูกเชิงกรานไม่มั่นคง ช็อกจากเสียเลือด (hemorrhagic shock) มา <b>90 นาที</b>หลังเกิดเหตุ เปิด MTP แล้ว → ถามยาที่ต้องให้เพิ่ม",
+"why": "การบาดเจ็บรุนแรงกระตุ้นการสลายลิ่มเลือดมากเกิน (hyperfibrinolysis) เป็นส่วนหนึ่งของ <b>trauma-induced coagulopathy</b> · <b>Tranexamic acid</b> ยับยั้ง plasminogen ไม่ให้สลาย fibrin ช่วยลดการเสียชีวิตจากเลือดออกเมื่อให้<b>ภายใน 3 ชั่วโมงหลังบาดเจ็บ</b> (ยิ่งเร็วยิ่งดี) และหลัง 3 ชั่วโมงอาจเป็นผลเสีย (CRASH-2) · ขนาด <b>1 g IV ใน 10 นาที แล้ว 1 g ใน 8 ชั่วโมง</b> · ร่วมกับ <b>damage control resuscitation</b>: จำกัด crystalloid · ให้เลือดตามสัดส่วน (PRC:FFP:platelet ราว 1:1:1) หรือ whole blood · permissive hypotension (SBP ราว 80–90 mmHg เมื่อไม่มีบาดเจ็บสมอง) · ห้ามเลือดที่ต้นเหตุเร็ว (pelvic binder, angioembolization, preperitoneal packing) · แก้ hypothermia, acidosis, hypocalcemia · European trauma guideline ฉบับที่ 6 (2023) และ ATLS 11th ed. (2025) เน้น TXA เร็วภายใน 3 ชม. และการควบคุมเลือดออกก่อน",
+"wrong": {
+"A": "Vasopressor ใน hemorrhagic shock ไม่แก้ปัญหาปริมาตรเลือดที่หายไป และอาจทำให้อวัยวะขาดเลือดเพิ่ม — หลักคือห้ามเลือดและให้เลือด · จะถูกถ้าผู้ป่วยอีกรายเป็น septic shock จากปอดอักเสบ ได้สารน้ำครบแล้วยัง MAP 58 — norepinephrine ตั้งเป้า MAP 65",
+"B": "Crystalloid ปริมาณมากเจือจาง clotting factor ทำให้ coagulopathy acidosis และ hypothermia แย่ลง ใน hemorrhagic shock ให้ไม่เกินราว 1 L แล้วเปลี่ยนเป็นเลือด · จะถูกถ้าผู้ป่วยอีกรายเป็นอหิวาตกโรคขาดน้ำรุนแรงยังถ่ายเป็นน้ำต่อเนื่อง ความดันต่ำ — ให้ crystalloid ปริมาณมากต่อเนื่อง",
+"C": "การรอ INR ทำให้ FFP ล่าช้า — ใน MTP ให้ FFP ตามสัดส่วนตั้งแต่แรกโดยไม่รอผล · จะถูกถ้าผู้ป่วยอีกรายกิน warfarin มีเลือดออกปานกลางที่คงที่ ในโรงพยาบาลที่ไม่มี prothrombin complex concentrate — เจาะ INR แล้วให้ FFP ตามขนาดที่คำนวณร่วมกับ vitamin K",
+"D": "Vitamin K แก้การขาด factor ที่พึ่ง vitamin K (เช่น จาก warfarin) และออกฤทธิ์ช้าเป็นชั่วโมง ไม่ช่วย coagulopathy จากการบาดเจ็บ · จะถูกถ้าผู้ป่วยอีกรายกิน warfarin มีเลือดออกในสมอง INR 4.8 — vitamin K 10 mg IV ร่วมกับ prothrombin complex concentrate"
+},
+"trap": "เห็นความดันต่ำแล้วให้น้ำเกลือมากหรือ vasopressor — trauma ที่เสียเลือดต้อง <b>หยุดเลือด + ให้เลือดตามสัดส่วน + TXA ภายใน 3 ชม.</b> (เลย 3 ชม.ไม่ให้)",
+"summary": [
+"Hemorrhagic shock จาก trauma: หยุดเลือดที่ต้นเหตุเร็ว (tourniquet, pelvic binder, ผ่าตัด/angioembolization)",
+"Damage control resuscitation: จำกัด crystalloid · MTP เลือด:FFP:platelet ~1:1:1 · permissive hypotension SBP 80–90 (ไม่ใช้เมื่อมี TBI)",
+"<b>TXA</b> 1 g IV ใน 10 นาที + 1 g ใน 8 ชม. ภายใน 3 ชม.หลังบาดเจ็บ",
+"Lethal diamond: hypothermia · acidosis · coagulopathy · hypocalcemia → อุ่นร่างกาย ให้ calcium ระหว่างให้เลือด",
+"Class of hemorrhage: ชีพจรเร็วขึ้นก่อนความดันตก · ความดันตกมักเสียเลือด &gt; 30%",
+"Pelvic fracture ไม่มั่นคง + ช็อก + FAST ลบ → angioembolization หรือ preperitoneal packing · FAST บวก → laparotomy"
+],
+"opinion": "เห็นด้วยกับคำตอบ E ความมั่นใจสูง — CRASH-2 และ European trauma guideline 2023 สนับสนุน TXA ภายใน 3 ชม. · ATLS 11th ed. ใช้ลำดับ xABCDE ที่เน้นห้ามเลือดก่อน ซึ่งไม่ขัดกับคำตอบ · ถ้าสถานการณ์เปลี่ยนเป็นมาถึงหลังบาดเจ็บ 5 ชม. คำตอบจะไม่ใช่ TXA",
+"mnemonic": "<b>'เลือดออกจาก trauma: TXA ภายใน 3 ชั่วโมง — 1 กรัม 10 นาที + 1 กรัม 8 ชั่วโมง'</b>",
+"guide": "Rossaint R, et al. The European guideline on management of major bleeding and coagulopathy following trauma: sixth edition (Crit Care 2023;27:80); American College of Surgeons. Advanced Trauma Life Support (ATLS) Student Course Manual, 11th ed. (2025); CRASH-2 collaborators (Lancet 2010;376:23–32)",
+"variants": [
+"บาดเจ็บศีรษะ GCS 10 ไม่มีเลือดออกนอกกะโหลกมาก มาภายใน 3 ชม. → TXA ได้ (CRASH-3) โดยเฉพาะ TBI ไม่รุนแรงถึงปานกลาง",
+"หลังให้เลือดหลายหน่วย ชาปาก กล้ามเนื้อกระตุก QT ยาว → hypocalcemia จาก citrate ให้ calcium IV",
+"แผลถูกยิงที่ต้นขา เลือดพุ่งกดไม่อยู่ → tourniquet เหนือแผลทันที (x ใน xABCDE)"
+],
+"src": "Unit 2.2 Emergency · Hemorrhagic shock (trauma) · Treatment · ปี 4–5 (Sx / ER) + สรีรวิทยาการแข็งตัวของเลือดปี 2",
+"tags": [
+"2.2 Emergency",
+"2.3.18 Injury & poisoning",
+"2.3.3 Blood & immune",
+"2 Organ-system disorders",
+"2.3 Diseases by system"
+]
+},
+{
+"n": 36,
+"stem": "A 22-year-old university student has had fever, severe headache and vomiting for 12 hours. He is drowsy (GCS 13) with neck stiffness and a few petechiae on the legs. Blood pressure is 104/62 mmHg and pulse 118/min. CT of the brain cannot be performed for another 2 hours. What is the most appropriate next step?",
+"opts": [
+"Blood cultures, then immediate IV ceftriaxone and dexamethasone",
+"Lumbar puncture first, then antibiotics guided by the Gram stain",
+"Obtain a CT scan of the brain first, then decide on antibiotics",
+"Give oral amoxicillin and observe",
+"Wait for the blood culture results before choosing an antibiotic"
+],
+"ans": 0,
+"interp": "ไข้ ปวดศีรษะรุนแรง คอแข็ง ซึม + จุดเลือดออก = <b>สงสัย bacterial meningitis (อาจเป็น meningococcal)</b> และทำ CT ได้ช้า → ถามขั้นต่อไป",
+"why": "Bacterial meningitis มีอัตราตายและพิการสูงขึ้นทุกชั่วโมงที่ยาช้า จึงต้อง<b>ให้ยาปฏิชีวนะทันที</b>หลังเจาะ hemoculture โดย<b>ไม่รอ CT หรือ LP</b> · เคสนี้<b>มีข้อบ่งชี้ทำ CT ก่อน LP</b> (ซึม GCS &lt; 14) และมีจุดเลือดออก LP จึงต้องรอ — ห้ามให้การรอนี้ทำให้ยาช้า · ยาเริ่มต้นในผู้ใหญ่: <b>ceftriaxone 2 g IV</b> (± vancomycin เมื่อสงสัยเชื้อ pneumococcus ดื้อยา · + ampicillin เมื่ออายุ &gt; 50–60 ปีหรือภูมิต่ำ เพื่อครอบคลุม Listeria) · <b>dexamethasone 10 mg IV ก่อนหรือพร้อมยาปฏิชีวนะเข็มแรก</b> ทุก 6 ชม. 4 วัน ลดการเสียชีวิตและหูหนวกใน pneumococcal meningitis · มีจุดเลือดออก = สงสัย meningococcal: แยกผู้ป่วยแบบ droplet และให้ยาป้องกันผู้สัมผัสใกล้ชิด (ciprofloxacin ครั้งเดียว หรือ rifampicin/ceftriaxone) · NICE NG240 (2024) ให้เริ่มยาทันทีโดยไม่ชะลอเพื่อรอการตรวจ",
+"wrong": {
+"B": "การทำ LP ก่อนให้ยาในผู้ป่วยที่ซึมและมีจุดเลือดออกเสี่ยงสมองเคลื่อน (herniation) และทำให้ยาล่าช้า · จะถูกถ้าผู้ป่วยอีกรายมีไข้ ปวดศีรษะ คอแข็ง รู้สึกตัวดี GCS 15 ไม่มีอาการทางระบบประสาทเฉพาะที่ ไม่ชัก ภูมิคุ้มกันปกติ และเจาะ LP ได้ทันทีโดยไม่ทำให้ยาช้า — เจาะ hemoculture ทำ LP แล้วให้ยาทันที",
+"C": "การรอ CT ก่อนให้ยาทำให้ยาช้ากว่าที่ควร · จะถูกถ้าผู้ป่วยอีกรายมีปวดศีรษะทันทีรุนแรงที่สุดในชีวิตขณะออกแรง ไม่มีไข้ คอแข็ง — CT สมองก่อนเพื่อหา subarachnoid hemorrhage",
+"D": "ยากินไม่ถึงระดับในน้ำไขสันหลังพอสำหรับ bacterial meningitis และผู้ป่วยอาเจียน ซึม · จะถูกถ้าผู้ป่วยอีกรายเป็นคออักเสบจาก group A Streptococcus ไข้ เจ็บคอ ต่อมทอนซิลมีหนอง ไม่ไอ — amoxicillin กิน 10 วัน",
+"E": "ไม่มีสถานการณ์ใดที่ควรรอผล hemoculture ก่อนให้ยาใน bacterial meningitis ที่สงสัย เพราะผลใช้เวลา 1–3 วัน ขณะที่การให้ยาช้าเพิ่มการตายและพิการ — เริ่ม empirical แล้วปรับตามผลเพาะเชื้อ"
+},
+"trap": "ทำตามลำดับ 'CT → LP → ยา' ตามตำรา จนยาช้าไปหลายชั่วโมง — ลำดับที่ถูก: <b>hemoculture → dexamethasone + ยาปฏิชีวนะทันที → CT/LP ทีหลัง</b>",
+"summary": [
+"สงสัย bacterial meningitis: hemoculture → <b>ยาปฏิชีวนะ + dexamethasone ทันที</b> ไม่รอ CT/LP",
+"CT ก่อน LP เมื่อ: ซึม (GCS &lt; 14) · focal deficit · ชักใหม่ · papilledema · ภูมิคุ้มกันต่ำ · ประวัติโรคสมอง",
+"ยาผู้ใหญ่: ceftriaxone 2 g IV ทุก 12 ชม. ± vancomycin · + ampicillin ถ้าอายุมาก/ภูมิต่ำ/ตั้งครรภ์ (Listeria)",
+"Dexamethasone 10 mg IV ทุก 6 ชม. 4 วัน เริ่มก่อน/พร้อมยาเข็มแรก (ประโยชน์ชัดใน pneumococcus)",
+"CSF แบคทีเรีย: เซลล์สูง (neutrophil เด่น) โปรตีนสูง glucose ต่ำ (CSF/serum &lt; 0.4)",
+"Meningococcal: droplet isolation · ยาป้องกันผู้สัมผัสใกล้ชิด · รายงานโรค"
+],
+"opinion": "เห็นด้วยกับคำตอบ A ความมั่นใจสูง — NICE NG240 (2024) และ ESCMID ตรงกันเรื่องไม่ชะลอยา · การใช้ dexamethasone เมื่อสงสัย meningococcal septicemia เด่นนั้นแนวทางต่างกันเล็กน้อย แต่ในภาพ meningitis ที่ยังไม่ทราบเชื้อให้ได้ · ถ้าสถานการณ์เปลี่ยนเป็นรู้สึกตัวดีและเจาะ LP ได้ทันที คำตอบคือเจาะ LP แล้วให้ยาโดยไม่ช้า",
+"mnemonic": "<b>'Meningitis: Culture → Dex + Ceftriaxone ทันที — CT/LP ตามทีหลัง'</b>",
+"guide": "NICE guideline NG240. Meningitis (bacterial) and meningococcal disease: recognition, diagnosis and management (2024); van de Beek D, et al. ESCMID guideline: diagnosis and treatment of acute bacterial meningitis (Clin Microbiol Infect 2016;22 Suppl 3:S37–S62)",
+"variants": [
+"ผู้ป่วยอายุ 70 ปี meningitis → ceftriaxone + vancomycin + ampicillin (ครอบคลุม Listeria)",
+"CSF: เซลล์ 300 lymphocyte เด่น glucose ต่ำ โปรตีนสูงมาก เป็นมาหลายสัปดาห์ → นึกถึง TB meningitis",
+"เพื่อนร่วมห้องพักของผู้ป่วย meningococcal meningitis → ciprofloxacin กินครั้งเดียว"
+],
+"src": "Unit 2.2 Emergency · Bacterial meningitis · Treatment · ปี 4–5 (Med / Ped) + จุลชีววิทยาปี 2",
+"tags": [
+"2.2 Emergency",
+"2.3.1 Infectious & parasitic",
+"2.3.6 Nervous system",
+"2 Organ-system disorders",
+"2.3 Diseases by system"
+]
+},
+{
+"n": 37,
+"stem": "A 75-year-old woman has fever, jaundice and right upper quadrant pain for 2 days and is now confused. Blood pressure is 82/50 mmHg despite 2 L of crystalloid, and norepinephrine has been started. Total bilirubin is 6.2 mg/dL and WBC 21,000/µL. Ultrasound shows a dilated common bile duct (12 mm) with a distal stone. IV antibiotics have been given. What is the most appropriate next step in management?",
+"opts": [
+"Elective laparoscopic cholecystectomy next week",
+"Continue antibiotics alone for 72 hours and reassess",
+"Emergency open common bile duct exploration",
+"Urgent ERCP with biliary drainage",
+"Percutaneous cholecystostomy"
+],
+"ans": 3,
+"interp": "ไข้ ตัวเหลือง ปวดชายโครงขวา (Charcot) + สับสน + ช็อกต้องใช้ vasopressor (Reynolds pentad) ท่อน้ำดีขยายมีนิ่ว = <b>acute cholangitis grade III (severe)</b> → ถามขั้นต่อไป",
+"why": "Cholangitis เกิดจาก<b>ท่อน้ำดีอุดตัน + ติดเชื้อ</b> ความดันในท่อสูงทำให้เชื้อและสารพิษไหลย้อนเข้ากระแสเลือด → sepsis · การรักษาที่แก้ต้นเหตุคือ<b>ระบายน้ำดี (biliary drainage)</b> · Tokyo Guidelines 2018: <b>grade III</b> (มีอวัยวะล้มเหลวข้อใดข้อหนึ่ง: ความดันต้องใช้ vasopressor · สติเปลี่ยน · PaO₂/FiO₂ &lt; 300 · Cr &gt; 2 mg/dL/ปัสสาวะน้อย · INR &gt; 1.5 · platelet &lt; 100,000) → ประคับประคองอวัยวะ + ยาปฏิชีวนะ + <b>ระบายน้ำดีด่วน</b>ทันทีที่ทำได้หลังเริ่ม resuscitation · วิธีหลักคือ <b>ERCP</b> (ใส่ stent/nasobiliary drain ในรายหนักไม่จำเป็นต้องเอานิ่วออกในครั้งแรก) ถ้าทำไม่ได้ใช้ PTBD หรือ EUS-guided drainage · grade II ระบายเร็ว (early) · grade I ให้ยาปฏิชีวนะก่อน ระบายถ้าไม่ตอบสนองใน 24 ชม.",
+"wrong": {
+"A": "การผ่าตัดถุงน้ำดีไม่ระบายท่อน้ำดีที่อุดตันอยู่ และทำหลังผ่านพ้นภาวะเฉียบพลัน · จะถูกถ้าผู้ป่วยอีกรายหาย cholangitis แล้วหลัง ERCP เอานิ่วออก ยังมีนิ่วในถุงน้ำดี — ผ่าตัดส่องกล้องเอาถุงน้ำดีออก (ในการนอนครั้งเดียวกันหรือไม่นานหลังจากนั้น)",
+"B": "ยาปฏิชีวนะอย่างเดียวไม่พอเมื่อมีอวัยวะล้มเหลว เพราะท่อยังอุดตันอยู่ · จะถูกถ้าผู้ป่วยอีกรายเป็น cholangitis grade I (ไข้ ตัวเหลือง ไม่มีอวัยวะล้มเหลว ไม่เข้าเกณฑ์ grade II) — ให้ยาปฏิชีวนะก่อนและพิจารณาระบายถ้าไม่ดีขึ้นใน 24 ชม.",
+"C": "การผ่าตัดเปิดสำรวจท่อน้ำดีในผู้ป่วยช็อกมีอัตราตายสูงกว่าการระบายทางกล้องหรือผ่านผิวหนังมาก · จะถูกถ้าผู้ป่วยอีกรายเป็น cholangitis รุนแรงที่ทำ ERCP ไม่สำเร็จและไม่มีทีม PTBD หรือ EUS-guided drainage",
+"E": "Cholecystostomy ระบายถุงน้ำดี ไม่ได้ระบายท่อน้ำดีส่วนปลายที่ถูกนิ่วอุด · จะถูกถ้าผู้ป่วยอีกรายเป็น acute cholecystitis รุนแรงที่เสี่ยงผ่าตัดสูงมาก (ช็อก โรคร่วมหลายอย่าง) ไม่มีท่อน้ำดีอุดตัน"
+},
+"trap": "คิดว่าให้ยาปฏิชีวนะแล้วรอดูได้ หรือเลือกผ่าตัดถุงน้ำดี — cholangitis รุนแรงต้อง<b>ระบายท่อน้ำดีด่วน</b> (ERCP) เพราะต้นเหตุคือท่ออุดตัน",
+"summary": [
+"TG18 วินิจฉัย: A อักเสบทั่วร่าง (ไข้/หนาวสั่น, lab อักเสบ) + B cholestasis (ตัวเหลือง, LFT ผิดปกติ) + C ภาพท่อน้ำดีขยาย/สาเหตุ",
+"Grade III: อวัยวะล้มเหลว (vasopressor, สติเปลี่ยน, PaO₂/FiO₂ &lt; 300, Cr &gt; 2, INR &gt; 1.5, plt &lt; 100k) → ระบายด่วน",
+"Grade II: WBC &gt; 12,000 หรือ &lt; 4,000 · ไข้ ≥ 39 · อายุ ≥ 75 · bilirubin ≥ 5 · albumin ต่ำ (≥ 2 ข้อ) → ระบายเร็ว",
+"Grade I: ยาปฏิชีวนะ ระบายถ้าไม่ตอบสนองใน 24 ชม.",
+"วิธีระบาย: ERCP เป็นหลัก → PTBD/EUS-guided ถ้าทำไม่ได้ · รายหนักใส่ stent ก่อนค่อยเอานิ่วออกทีหลัง",
+"หลังหาย: cholecystectomy ป้องกันกลับเป็นซ้ำ"
+],
+"opinion": "เห็นด้วยกับคำตอบ D ความมั่นใจสูง — Tokyo Guidelines 2018 ยังเป็นฉบับล่าสุดและให้ระบายด่วนใน grade III · คำว่า 'urgent' หมายถึงทันทีที่ผู้ป่วยพร้อมทำหัตถการภายใต้การ resuscitation ไม่ต้องรอให้ความดันปกติสมบูรณ์ · ถ้าสถานการณ์เปลี่ยนเป็น grade I คำตอบจะเป็นยาปฏิชีวนะก่อน",
+"mnemonic": "<b>'Charcot + ช็อก + สับสน (Reynolds) = ระบายท่อเดี๋ยวนี้ (ERCP)'</b>",
+"guide": "Kiriyama S, et al. Tokyo Guidelines 2018: diagnostic criteria and severity grading of acute cholangitis (J Hepatobiliary Pancreat Sci 2018;25:17–30); Miura F, et al. Tokyo Guidelines 2018: initial management of acute biliary infection and flowchart for acute cholangitis (J Hepatobiliary Pancreat Sci 2018;25:31–40)",
+"variants": [
+"ไข้ ตัวเหลือง ปวดท้อง อายุ 78 ปี WBC 15,000 ไม่มีอวัยวะล้มเหลว → cholangitis grade II ระบายน้ำดีเร็ว",
+"Cholangitis ที่ ERCP ไม่สำเร็จเพราะ duodenum ผิดรูปหลังผ่าตัด → percutaneous transhepatic biliary drainage",
+"ไข้ ตัวเหลือง CBD ขยาย ไม่เห็นนิ่ว น้ำหนักลด ตับอ่อนส่วนหัวมีก้อน → malignant obstruction ระบายด้วย stent"
+],
+"src": "Unit 2.2 Emergency · Acute cholangitis (severe) · Treatment · ปี 4–5 (Sx / Med)",
+"tags": [
+"2.2 Emergency",
+"2.3.11 Digestive",
+"2.3.1 Infectious & parasitic",
+"2 Organ-system disorders",
+"2.3 Diseases by system"
+]
+},
+{
+"n": 38,
+"stem": "A 34-year-old woman with Graves' disease stopped methimazole 2 months ago. She now has pneumonia and presents with fever of 39.8°C, agitation, vomiting and diarrhea. Pulse is 156/min in atrial fibrillation; blood pressure 132/70 mmHg. Free T4 is markedly elevated and TSH is suppressed. Which treatment sequence is most appropriate?",
+"opts": [
+"Lugol's iodine first, then PTU 1 hour later, plus propranolol",
+"Radioactive iodine ablation today",
+"Propranolol and PTU, then iodine ≥ 1 hour later, plus hydrocortisone",
+"Aspirin for fever plus propranolol",
+"Emergency total thyroidectomy today"
+],
+"ans": 2,
+"interp": "Graves ขาดยา + ติดเชื้อเป็นตัวกระตุ้น ไข้สูง สับสน อาการทางเดินอาหาร AF เร็ว = <b>thyroid storm</b> → ถามลำดับการรักษา",
+"why": "Thyroid storm ต้องรักษาหลายจุดพร้อมกัน แต่<b>ลำดับของ thionamide กับ iodine สำคัญ</b>: (1) <b>β-blocker</b> (propranolol) คุมอาการ adrenergic และ propranolol ขนาดสูงลดการเปลี่ยน T4 → T3 · (2) <b>thionamide</b> หยุดการสร้างฮอร์โมนใหม่ — PTU ยับยั้งการเปลี่ยน T4 → T3 ส่วนปลายด้วย จึงนิยมในภาวะวิกฤต (methimazole ใช้ได้) · (3) <b>iodine (Lugol/SSKI) ≥ 1 ชั่วโมงหลัง thionamide</b> หยุดการหลั่งฮอร์โมนที่เก็บไว้ ถ้าให้ iodine ก่อน ต่อมจะใช้ iodine เป็นวัตถุดิบสร้างฮอร์โมนเพิ่ม · (4) <b>glucocorticoid</b> (hydrocortisone) ลดการเปลี่ยน T4 → T3 และรักษา relative adrenal insufficiency · ร่วมกับลดไข้ด้วย paracetamol + ทำให้เย็น สารน้ำ รักษาตัวกระตุ้น (ปอดอักเสบ) ดูแลใน ICU · ATA 2016 และ JTA/JES 2016 ใช้ลำดับนี้",
+"wrong": {
+"A": "ไม่มีสถานการณ์ใดที่ให้ iodine ก่อน thionamide ใน thyrotoxicosis เพราะ iodine จะกลายเป็นวัตถุดิบสร้างฮอร์โมนไทรอยด์เพิ่ม (Jod-Basedow) ทำให้ภาวะเป็นพิษแย่ลง — iodine ต้องให้หลังจากยับยั้งการสร้างด้วย thionamide แล้วอย่างน้อย 1 ชั่วโมง",
+"B": "Radioactive iodine ออกฤทธิ์ช้าเป็นสัปดาห์ถึงเดือน อาจทำให้ฮอร์โมนรั่วออกมาเพิ่มช่วงแรก และหลังได้ iodine ปริมาณมากต่อมจะไม่จับรังสี · จะถูกถ้าผู้ป่วยอีกรายเป็น Graves ที่คุมได้ด้วย methimazole แล้ว ไม่ตั้งครรภ์ ไม่มีโรคตาจาก Graves รุนแรง และต้องการการรักษาให้หายขาด",
+"D": "Aspirin แย่ง T4 ออกจาก thyroxine-binding globulin ทำให้ free hormone เพิ่ม จึงไม่ใช้ลดไข้ใน thyroid storm — ใช้ paracetamol · จะถูกถ้าผู้ป่วยอีกรายเป็น NSTEMI กำลังได้ β-blocker — ให้ aspirin ร่วมกับ β-blocker เป็นส่วนหนึ่งของการรักษา ACS",
+"E": "การผ่าตัดขณะยังเป็นพิษรุนแรงเสี่ยง storm รุนแรงขึ้นและเสียชีวิต · จะถูกถ้าผู้ป่วยอีกรายเป็น Graves ที่เกิด agranulocytosis จากยาต้านไทรอยด์และไม่เหมาะกับรังสี — เตรียมด้วย β-blocker, iodine และ steroid จนอาการคงที่แล้วจึงผ่าตัดต่อมไทรอยด์ออก"
+},
+"trap": "จำได้ว่า iodine ช่วยลดฮอร์โมนแล้วให้ก่อน — ต้อง <b>thionamide ก่อน แล้ว iodine ≥ 1 ชม. ตามหลัง</b> และห้ามใช้ aspirin ลดไข้",
+"summary": [
+"Thyroid storm: ไข้สูง หัวใจเต้นเร็ว/AF/หัวใจล้มเหลว สับสน/ชัก คลื่นไส้อาเจียนท้องเสีย/ตัวเหลือง · ใช้ Burch-Wartofsky ≥ 45 ช่วยตัดสิน",
+"ตัวกระตุ้น: ติดเชื้อ ขาดยา ผ่าตัด คลอด iodine contrast ได้ RAI",
+"1) β-blocker (propranolol) 2) thionamide (PTU นิยมในวิกฤต) 3) iodine ≥ 1 ชม.หลัง thionamide 4) hydrocortisone",
+"ประคับประคอง: paracetamol + cooling (ห้าม aspirin) · สารน้ำ · รักษาตัวกระตุ้น · ICU",
+"ดื้อการรักษา/ห้ามใช้ยา: plasmapheresis หรือ thyroidectomy หลังเตรียมพร้อม",
+"PTU เสี่ยงตับวาย ใช้ระยะสั้นแล้วเปลี่ยนเป็น methimazole (ยกเว้นไตรมาสแรกของการตั้งครรภ์)"
+],
+"opinion": "เห็นด้วยกับคำตอบ C ความมั่นใจสูง — ลำดับตรงกับ ATA 2016 และแนวทางญี่ปุ่น 2016 · แนวทางญี่ปุ่นยอมรับ methimazole ขนาดสูงแทน PTU ได้ ซึ่งในช้อยเขียนไว้แล้ว · ถ้าสถานการณ์เปลี่ยนเป็นผู้ป่วยหัวใจล้มเหลวรุนแรง ควรใช้ β-blocker ด้วยความระวัง (เช่น esmolol ที่ปรับได้)",
+"mnemonic": "<b>'Storm: Block (β) → Block synthesis (PTU) → แล้วค่อย Block release (Iodine) → Steroid'</b>",
+"guide": "Ross DS, et al. 2016 American Thyroid Association Guidelines for Diagnosis and Management of Hyperthyroidism and Other Causes of Thyrotoxicosis (Thyroid 2016;26:1343–1421); Satoh T, et al. Guidelines for the management of thyroid storm from the Japan Thyroid Association and Japan Endocrine Society (Endocr J 2016;63:1025–1064)",
+"variants": [
+"Thyroid storm ร่วมกับหัวใจล้มเหลวรุนแรง → esmolol infusion แทน propranolol ขนาดสูง",
+"หญิงตั้งครรภ์ไตรมาสแรกเป็น Graves hyperthyroidism → PTU (methimazole เสี่ยงทารกพิการในไตรมาสแรก)",
+"ผู้ป่วยกิน methimazole มีไข้ เจ็บคอ → เจาะ CBC ทันที สงสัย agranulocytosis หยุดยา"
+],
+"src": "Unit 2.2 Emergency · Thyroid storm · Treatment · ปี 4–5 (Med) + สรีรวิทยา/เภสัชไทรอยด์ปี 2",
+"tags": [
+"2.2 Emergency",
+"2.3.4 Endocrine, nutrition & metabolic",
+"2 Organ-system disorders",
+"2.3 Diseases by system"
+]
+},
+{
+"n": 39,
+"stem": "A previously healthy 9-month-old boy has had episodes of inconsolable crying for 8 hours, during which he draws his legs up to his abdomen; between episodes he is lethargic. He has vomited three times and has just passed a stool mixed with blood and mucus. A sausage-shaped mass is palpable in the right upper quadrant. Temperature is 37.4°C. What is the most likely diagnosis?",
+"opts": [
+"Acute infectious gastroenteritis",
+"Intussusception",
+"Bleeding Meckel diverticulum",
+"Malrotation with midgut volvulus",
+"Infantile colic"
+],
+"ans": 1,
+"interp": "ทารก 9 เดือน ร้องเป็นพัก ๆ งอขา ระหว่างพักซึม อาเจียน <b>อุจจาระปนเลือดและมูก</b> คลำก้อนรูปไส้กรอกที่ชายโครงขวา → ถามวินิจฉัย",
+"why": "<b>Intussusception</b> คือลำไส้ส่วนต้นมุดเข้าไปในส่วนปลาย มักเป็น <b>ileocolic</b> พบบ่อยอายุ <b>6–36 เดือน</b> ส่วนใหญ่ไม่มีจุดนำ (สัมพันธ์กับต่อมน้ำเหลือง Peyer patch โตหลังติดเชื้อไวรัส) · ลำไส้ที่มุดถูกบีบรัดเป็นพัก ๆ → <b>ปวดท้องเป็นพัก</b> (ร้องงอขา) ระหว่างพักอาจ<b>ซึม</b> · เส้นเลือดดำถูกอุด ผนังลำไส้บวม มีเลือดและมูกออก → <b>currant jelly stool</b> (อาการช้า) · คลำได้<b>ก้อนรูปไส้กรอก</b> ด้านขวาบนและด้านขวาล่างว่าง (Dance sign) · ยืนยันด้วย <b>ultrasound (target/doughnut sign)</b> · รักษา: ถ้าไม่มีลำไส้ทะลุ/peritonitis/ช็อก ใช้ <b>air หรือ hydrostatic enema reduction</b> ภายใต้ภาพนำ · ไม่สำเร็จหรือมีข้อห้าม → ผ่าตัด (Nelson 22nd ed.)",
+"wrong": {
+"A": "Gastroenteritis มีถ่ายเหลวบ่อย ไข้ อาเจียน แต่ไม่มีปวดเป็นพักร้องงอขาแบบบีบรัด ไม่มีก้อนในท้อง · จะถูกถ้าทารกอีกรายมีไข้ ถ่ายเหลวเป็นน้ำ 8 ครั้ง อาเจียน ท้องนุ่มไม่มีก้อน และพี่ที่โรงเรียนอนุบาลป่วยเหมือนกัน",
+"C": "Meckel diverticulum ที่มีเยื่อบุกระเพาะทำให้เลือดออก<b>มาก ไม่เจ็บ</b> สีแดงคล้ำ พบบ่อยอายุราว 2 ปี · จะถูกถ้าเด็กอีกรายอายุ 2 ปี ถ่ายเป็นเลือดแดงคล้ำปริมาณมาก ไม่ปวดท้อง ซีด — technetium-99m pertechnetate scan",
+"D": "Malrotation with volvulus เด่นที่<b>อาเจียนน้ำดี (สีเขียว)</b> มักในทารกแรกเกิด ท้องอืดตามมา เป็นภาวะผ่าตัดด่วน · จะถูกถ้าทารกอีกรายอายุ 5 วัน อาเจียนสีเขียวทันที ท้องเริ่มอืด upper GI series เห็นลำไส้เล็กส่วนต้นบิดเป็นเกลียว (corkscrew)",
+"E": "Infantile colic คือร้องนานในทารกที่แข็งแรง มักอายุ &lt; 3–4 เดือน ร้องช่วงเย็น ตรวจร่างกายปกติ ไม่มีอาเจียน เลือดในอุจจาระ หรือซึม · จะถูกถ้าทารกอีกรายอายุ 6 สัปดาห์ ร้องกวนวันละ 3–4 ชั่วโมงช่วงเย็นเกือบทุกวัน กินดี น้ำหนักขึ้นดี ตรวจร่างกายปกติ"
+},
+"trap": "รอให้มีอุจจาระสีลูกเกดก่อนจึงนึกถึง — อาการนี้มาช้า · ทารกที่<b>ร้องเป็นพัก + ซึมระหว่างพัก + อาเจียน</b> ต้องคิดถึง intussusception และทำ ultrasound",
+"summary": [
+"Intussusception: อายุ 6–36 เดือน ileocolic ส่วนใหญ่ idiopathic · อายุมากกว่าคิดถึงจุดนำ (Meckel, polyp, lymphoma, HSP)",
+"สามอาการคลาสสิก (พบครบไม่บ่อย): ปวดเป็นพัก · ก้อนรูปไส้กรอก · currant jelly stool · ซึมระหว่างพักเป็นเบาะแสสำคัญ",
+"Ultrasound: target/doughnut sign (ไวและจำเพาะสูง)",
+"รักษา: แก้น้ำ/เกลือแร่ → air/hydrostatic enema reduction · ห้ามใช้เมื่อ peritonitis/ทะลุ/ช็อก",
+"Enema ไม่สำเร็จหรือข้อห้าม → ผ่าตัด · กลับเป็นซ้ำได้ราว 10%",
+"แยก: volvulus (อาเจียนน้ำดี) · Meckel (เลือดออกมากไม่เจ็บ) · gastroenteritis (ถ่ายเหลวไข้)"
+],
+"opinion": "เห็นด้วยกับคำตอบ B ความมั่นใจสูง — ครบทั้งปวดเป็นพัก ซึม อาเจียน อุจจาระมีเลือดมูก และก้อนรูปไส้กรอกในช่วงอายุที่พบบ่อย · ถ้าสถานการณ์เปลี่ยนเป็นอาเจียนสีเขียวในทารกแรกเกิด คำตอบจะเป็น malrotation with volvulus",
+"mnemonic": "<b>'ร้องเป็นพัก งอขา ซึมระหว่างพัก ก้อนไส้กรอก = ลำไส้กลืนกัน → US target sign → สวนลม'</b>",
+"guide": "Kliegman RM, St Geme JW, et al. Nelson Textbook of Pediatrics, 22nd ed. (2024) — Intussusception",
+"variants": [
+"Intussusception มีไข้สูง ท้องแข็งเกร็งทั้งท้อง ความดันต่ำ → ห้าม enema ผ่าตัด",
+"สวนลมแก้ intussusception สำเร็จ 2 วันต่อมาร้องแบบเดิม → กลับเป็นซ้ำ ทำ enema ซ้ำได้",
+"เด็กอายุ 6 ปีมี intussusception ร่วมกับผื่นจ้ำเลือดที่ขาและปวดข้อ → Henoch–Schönlein purpura (IgA vasculitis)"
+],
+"src": "Unit 2.2 Emergency · Intussusception · Diagnosis · ปี 4–5 (Ped / Sx)",
+"tags": [
+"2.2 Emergency",
+"2.3.11 Digestive",
+"2 Organ-system disorders",
+"2.3 Diseases by system"
+]
+},
+{
+"n": 40,
+"stem": "A 45-year-old man with heavy alcohol use has had severe constant epigastric pain radiating to the back for 10 hours, with repeated vomiting. He is tender in the epigastrium without peritonism. Blood pressure is 126/80 mmHg and pulse 104/min. Which test best confirms the most likely diagnosis?",
+"opts": [
+"Plain abdominal radiograph",
+"Contrast-enhanced CT of the abdomen immediately",
+"Serum calcium",
+"ERCP",
+"Serum lipase"
+],
+"ans": 4,
+"interp": "ดื่มสุราหนัก ปวดลิ้นปี่ร้าวไปหลังต่อเนื่อง อาเจียน = สงสัย <b>acute pancreatitis</b> → ถามการตรวจยืนยัน",
+"why": "Revised Atlanta classification วินิจฉัย acute pancreatitis เมื่อมี <b>2 ใน 3</b>: (1) ปวดท้องเข้าได้ (ปวดลิ้นปี่เฉียบพลัน ต่อเนื่อง ร้าวไปหลัง) (2) <b>lipase (หรือ amylase) ≥ 3 เท่าของค่าปกติสูงสุด</b> (3) ภาพรังสีเข้าได้ · ผู้ป่วยมีข้อ 1 แล้ว จึงต้องการแค่ <b>serum lipase</b> ≥ 3× ULN · lipase ดีกว่า amylase เพราะจำเพาะกว่าและสูงอยู่นานกว่า (amylase ลดลงเร็วและอาจปกติใน pancreatitis จากสุราหรือ triglyceride สูง) · <b>ไม่ต้อง CT</b> ถ้าวินิจฉัยได้จากอาการ + enzyme · CT ฉีดสีใช้เมื่อวินิจฉัยไม่ชัด หรือไม่ดีขึ้นหลัง 48–72 ชม.เพื่อหา necrosis · ACG 2024: ให้สารน้ำ <b>แบบพอดี (moderate) ด้วย lactated Ringer's</b> ไม่ให้มากเกิน (WATERFALL) และเริ่มกินอาหารทางปากเร็วเมื่อทนได้",
+"wrong": {
+"A": "ภาพรังสีช่องท้องธรรมดาไม่ยืนยัน pancreatitis (อาจเห็น sentinel loop) · จะถูกถ้าผู้ป่วยอีกรายเคยผ่าตัดช่องท้อง ปวดบิดเป็นพัก ท้องอืด อาเจียน ไม่ผายลม — plain film ช่วยยืนยันลำไส้อุดตัน (air-fluid level)",
+"B": "CT ฉีดสีทันทีไม่จำเป็นเมื่อวินิจฉัยได้จากอาการและ enzyme และในชั่วโมงแรก ๆ ประเมิน necrosis ได้ไม่เต็มที่ · จะถูกถ้าผู้ป่วยอีกรายปวดท้องรุนแรงไม่ชัดว่าเป็นอะไร enzyme สูงไม่ถึง 3 เท่า และต้องแยก perforation หรือ mesenteric ischemia",
+"C": "Calcium ใช้หาสาเหตุ (hypercalcemia ทำให้เกิด pancreatitis) และบอกความรุนแรง (Ca ต่ำ) แต่ไม่ยืนยันการวินิจฉัย · จะถูกถ้าผู้ป่วยอีกรายมีนิ่วไตซ้ำ ท้องผูก ปวดกระดูก สับสน — serum calcium (ร่วมกับ PTH) ยืนยันภาวะ hypercalcemia จาก hyperparathyroidism",
+"D": "ERCP เป็นหัตถการรักษา ไม่ใช่การวินิจฉัย และเป็นสาเหตุของ pancreatitis เอง · จะถูกถ้าผู้ป่วยอีกรายเป็น gallstone pancreatitis ร่วมกับ cholangitis (ไข้ ตัวเหลือง ท่อน้ำดีอุดตัน) — ERCP ภายใน 24 ชม."
+},
+"trap": "ส่ง CT ทุกรายเพื่อยืนยัน — Atlanta ใช้ 2 ใน 3 ข้อ ถ้ามีอาการ + <b>lipase ≥ 3×</b> ก็วินิจฉัยได้ ไม่ต้อง CT ในช่วงแรก",
+"summary": [
+"Revised Atlanta: 2 ใน 3 — ปวดเข้าได้ · lipase/amylase ≥ 3× ULN · ภาพรังสีเข้าได้",
+"Lipase ดีกว่า amylase (จำเพาะกว่า สูงนานกว่า)",
+"สาเหตุหลัก: นิ่วน้ำดี และสุรา · อื่น ๆ: triglyceride &gt; 1,000 mg/dL, hypercalcemia, ยา, หลัง ERCP, บาดเจ็บ",
+"ความรุนแรง: mild (ไม่มีอวัยวะล้มเหลว) · moderately severe (อวัยวะล้มเหลว &lt; 48 ชม. หรือภาวะแทรกซ้อนเฉพาะที่) · severe (อวัยวะล้มเหลว &gt; 48 ชม.)",
+"รักษา (ACG 2024): lactated Ringer's แบบพอดี ปรับตามการตอบสนอง · แก้ปวด · กินทางปากเร็ว · ไม่ให้ยาปฏิชีวนะป้องกัน",
+"Gallstone pancreatitis ไม่รุนแรง → cholecystectomy ในการนอนโรงพยาบาลครั้งเดียวกัน · ERCP ด่วนเมื่อมี cholangitis"
+],
+"opinion": "เห็นด้วยกับคำตอบ E ความมั่นใจสูง — ตาม Revised Atlanta และ ACG 2024 · ข้อนี้ไม่ใส่ระดับ lipase ในโจทย์เพื่อถามการตรวจที่ใช้ยืนยัน · ถ้าสถานการณ์เปลี่ยนเป็นอาการไม่ชัดและ enzyme ไม่ถึง 3 เท่า คำตอบจะเป็น CT ฉีดสี",
+"mnemonic": "<b>'Pancreatitis: 2 ใน 3 — ปวดร้าวหลัง + Lipase 3 เท่า ก็พอ ไม่ต้อง CT'</b>",
+"guide": "Tenner S, et al. American College of Gastroenterology Guidelines: Management of Acute Pancreatitis (Am J Gastroenterol 2024;119:419–437); Banks PA, et al. Classification of acute pancreatitis—2012: revision of the Atlanta classification and definitions by international consensus (Gut 2013;62:102–111)",
+"variants": [
+"Acute pancreatitis วันที่ 5 ไข้สูง แย่ลง CT พบ necrosis มีฟองอากาศ → infected necrosis ให้ carbapenem และพิจารณาระบายแบบ step-up",
+"Acute pancreatitis triglyceride 2,400 mg/dL → hypertriglyceridemia-induced ให้ insulin infusion ± plasmapheresis",
+"Gallstone pancreatitis ไม่รุนแรงหายดี → cholecystectomy ก่อนกลับบ้านในการนอนครั้งเดียวกัน"
+],
+"src": "Unit 2.2 Emergency · Acute pancreatitis · Laboratory · ปี 4–5 (Med / Sx)",
+"tags": [
+"2.2 Emergency",
+"2.3.11 Digestive",
+"2 Organ-system disorders",
+"2.3 Diseases by system"
+]
+}
+]
