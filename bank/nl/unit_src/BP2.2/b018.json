@@ -1,448 +1,448 @@
 [
-{
- "n": 171,
- "stem": "A 38-year-old woman is brought to the emergency department by her husband because of 4 days of fever and headache followed over the past day by confusion, odd behavior, and complaints of a burning smell that no one else notices. This morning she had a seizure that began in the right side of her face and then became generalized. Temperature is 38.9 °C, blood pressure 128/76 mmHg, and pulse 104/min. She is drowsy and disoriented with word-finding difficulty; there is no neck stiffness, rash, or papilledema. Capillary glucose is normal. MRI of the brain shows T2/FLAIR hyperintensity with restricted diffusion in the left medial temporal lobe and insula. Cerebrospinal fluid shows an opening pressure of 22 cm H₂O, white cells 120/µL (90% lymphocytes), red cells 180/µL, protein 85 mg/dL, and glucose 62 mg/dL (serum 105 mg/dL); Gram stain is negative. What is the most likely diagnosis?",
- "opts": [
-  "Bacterial meningitis",
-  "Herpes simplex virus encephalitis",
-  "Anti-NMDA receptor encephalitis",
-  "Tuberculous meningitis",
-  "Cerebral venous sinus thrombosis"
- ],
- "ans": 1,
- "interp": "ไข้ + <b>พฤติกรรมเปลี่ยน สับสน ได้กลิ่นไหม้ (olfactory hallucination) พูดหาคำไม่ได้ ชักเฉพาะที่</b> = encephalitis ของ temporal lobe · MRI รอยโรค<b>medial temporal + insula ข้างเดียว</b> · CSF lymphocyte สูง <b>มีเม็ดเลือดแดง</b> โปรตีนสูง น้ำตาลปกติ → <b>HSV encephalitis</b>",
- "why": "HSV-1 เป็นสาเหตุที่พบบ่อยที่สุดของ encephalitis แบบประปรายที่ถึงตาย · ไวรัสที่แฝงใน trigeminal ganglion หรือเข้าทาง olfactory pathway ลามไปที่ <b>limbic system (medial temporal, orbitofrontal, insula)</b> ทำให้เนื้อสมองอักเสบแบบ<b>เนื้อตายมีเลือดออก</b> (พยาธิวิทยา ปี 2–3) · จึงมีอาการเด่น: ไข้ พฤติกรรมเปลี่ยน aphasia เมื่อเป็นซีกเด่น ประสาทหลอนกลิ่นจาก uncus และชักจาก temporal lobe · CSF: lymphocytic pleocytosis โปรตีนสูง น้ำตาลปกติ และอาจมี<b>เม็ดเลือดแดง</b>จากเนื้อตายมีเลือดออก · MRI (T2/FLAIR/DWI) ไวที่สุด · EEG อาจเห็น periodic discharges ที่ temporal · ยืนยันด้วย <b>CSF HSV PCR</b> (อาจลบลวงใน 72 ชม.แรก → ตรวจซ้ำ) · <b>เริ่ม acyclovir IV 10 mg/kg ทุก 8 ชม. ทันทีที่สงสัย ไม่รอผล PCR</b> ให้ 14–21 วัน · ไม่รักษาเสียชีวิตราว 70% · (UK ABN/BIA 2012: <b>ผู้ป่วยสงสัย viral encephalitis ควรได้ acyclovir IV ภายใน 6 ชม. หลังมาถึงโรงพยาบาล โดยไม่ต้องรอผลตรวจน้ำไขสันหลัง</b>)",
- "wrong": {
-  "A": "bacterial meningitis ทำให้ CSF มี<b>neutrophil เด่น น้ำตาลต่ำ</b> (ต่ำกว่า 40% ของเลือด) โปรตีนสูงมาก มักพบเชื้อจาก Gram stain และมีคอแข็ง · ไม่ได้ทำให้รอยโรคเนื้อสมอง temporal ข้างเดียว · จะถูกถ้าผู้ป่วยอีกรายมีไข้ ปวดหัว คอแข็ง CSF เม็ดเลือดขาว 2,400/µL (neutrophil 90%) น้ำตาล 20 mg/dL (เลือด 110) โปรตีน 250 mg/dL Gram stain พบ diplococci — bacterial meningitis",
-  "C": "anti-NMDA receptor encephalitis พบในหญิงอายุน้อย เริ่มด้วยอาการทางจิต ตามด้วยการเคลื่อนไหวผิดปกติแถวปากและหน้า ระบบประสาทอัตโนมัติแปรปรวน MRI มักปกติ และสัมพันธ์กับ ovarian teratoma — ไม่มีไข้สูงและรอยโรค temporal มีเลือดออกแบบในโจทย์ (แต่เกิดตามหลัง HSV encephalitis ได้ภายในไม่กี่สัปดาห์) · จะถูกถ้าผู้ป่วยอีกรายเป็นหญิงอายุ 22 ปี มีอาการทางจิตเฉียบพลัน ต่อมามีปากขยับเองซ้ำ ๆ ความดันและชีพจรแกว่ง MRI ปกติ พบ ovarian teratoma และ NMDA receptor antibody ในน้ำไขสันหลัง — anti-NMDA receptor encephalitis",
-  "D": "TB meningitis เป็นแบบกึ่งเฉียบพลันหลายสัปดาห์ เป็นที่ฐานสมอง มีเส้นประสาทสมองพิการ hydrocephalus CSF lymphocyte สูงแต่<b>น้ำตาลต่ำ</b>และโปรตีนสูงมาก · ในโจทย์เป็น 4 วัน น้ำตาลปกติ รอยโรคที่ temporal · จะถูกถ้าผู้ป่วยอีกรายมีไข้ ปวดหัว 3 สัปดาห์ น้ำหนักลด ตาเหล่จาก CN VI palsy CSF lymphocyte 200/µL น้ำตาล 25 mg/dL (เลือด 100) โปรตีน 220 mg/dL MRI เห็น enhancement ที่ฐานสมองและ hydrocephalus — tuberculous meningitis",
-  "E": "CVST ทำให้ปวดหัวมากขึ้นเรื่อย ๆ ชัก อ่อนแรงเฉพาะที่ papilledema มักมีปัจจัยเสี่ยง (หลังคลอด ยาคุม ขาดน้ำ) และไม่มีไข้ CSF มักปกติหรือแค่ความดันสูง · จะถูกถ้าผู้ป่วยอีกรายเป็นหญิงหลังคลอด 2 สัปดาห์ ปวดหัวมากขึ้นทุกวัน มี papilledema และชักเฉพาะที่ ไม่มีไข้ MR venography ไม่เห็นการไหลเวียนใน superior sagittal sinus — cerebral venous sinus thrombosis"
+ {
+  "n": 171,
+  "stem": "A 38-year-old woman is brought to the emergency department by her husband because of 4 days of fever and headache followed over the past day by confusion, odd behavior, and complaints of a burning smell that no one else notices. This morning she had a seizure that began in the right side of her face and then became generalized. Temperature is 38.9 °C, blood pressure 128/76 mmHg, and pulse 104/min. She is drowsy and disoriented with word-finding difficulty; there is no neck stiffness, rash, or papilledema. Capillary glucose is normal. MRI of the brain shows T2/FLAIR hyperintensity with restricted diffusion in the left medial temporal lobe and insula. Cerebrospinal fluid shows an opening pressure of 22 cm H₂O, white cells 120/µL (90% lymphocytes), red cells 180/µL, protein 85 mg/dL, and glucose 62 mg/dL (serum 105 mg/dL); Gram stain is negative. What is the most likely diagnosis?",
+  "opts": [
+   "Bacterial meningitis",
+   "Herpes simplex virus encephalitis",
+   "Anti-NMDA receptor encephalitis",
+   "Tuberculous meningitis",
+   "Cerebral venous sinus thrombosis"
+  ],
+  "ans": 1,
+  "interp": "ไข้ + <b>พฤติกรรมเปลี่ยน สับสน ได้กลิ่นไหม้ (olfactory hallucination) พูดหาคำไม่ได้ ชักเฉพาะที่</b> = encephalitis ของ temporal lobe · MRI รอยโรค<b>medial temporal + insula ข้างเดียว</b> · CSF lymphocyte สูง <b>มีเม็ดเลือดแดง</b> โปรตีนสูง น้ำตาลปกติ → <b>HSV encephalitis</b>",
+  "why": "HSV-1 เป็นสาเหตุที่พบบ่อยที่สุดของ encephalitis แบบประปรายที่ถึงตาย · ไวรัสที่แฝงใน trigeminal ganglion หรือเข้าทาง olfactory pathway ลามไปที่ <b>limbic system (medial temporal, orbitofrontal, insula)</b> ทำให้เนื้อสมองอักเสบแบบ<b>เนื้อตายมีเลือดออก</b> (พยาธิวิทยา ปี 2–3) · จึงมีอาการเด่น: ไข้ พฤติกรรมเปลี่ยน aphasia เมื่อเป็นซีกเด่น ประสาทหลอนกลิ่นจาก uncus และชักจาก temporal lobe · CSF: lymphocytic pleocytosis โปรตีนสูง น้ำตาลปกติ และอาจมี<b>เม็ดเลือดแดง</b>จากเนื้อตายมีเลือดออก · MRI (T2/FLAIR/DWI) ไวที่สุด · EEG อาจเห็น periodic discharges ที่ temporal · ยืนยันด้วย <b>CSF HSV PCR</b> (อาจลบลวงใน 72 ชม.แรก → ตรวจซ้ำ) · <b>เริ่ม acyclovir IV 10 mg/kg ทุก 8 ชม. ทันทีที่สงสัย ไม่รอผล PCR</b> ให้ 14–21 วัน · ไม่รักษาเสียชีวิตราว 70% · (UK ABN/BIA 2012: <b>ผู้ป่วยสงสัย viral encephalitis ควรได้ acyclovir IV ภายใน 6 ชม. หลังมาถึงโรงพยาบาล โดยไม่ต้องรอผลตรวจน้ำไขสันหลัง</b>)",
+  "wrong": {
+   "A": "bacterial meningitis ทำให้ CSF มี<b>neutrophil เด่น น้ำตาลต่ำ</b> (ต่ำกว่า 40% ของเลือด) โปรตีนสูงมาก มักพบเชื้อจาก Gram stain และมีคอแข็ง · ไม่ได้ทำให้รอยโรคเนื้อสมอง temporal ข้างเดียว · จะถูกถ้าผู้ป่วยอีกรายมีไข้ ปวดหัว คอแข็ง CSF เม็ดเลือดขาว 2,400/µL (neutrophil 90%) น้ำตาล 20 mg/dL (เลือด 110) โปรตีน 250 mg/dL Gram stain พบ diplococci — bacterial meningitis",
+   "C": "anti-NMDA receptor encephalitis พบในหญิงอายุน้อย เริ่มด้วยอาการทางจิต ตามด้วยการเคลื่อนไหวผิดปกติแถวปากและหน้า ระบบประสาทอัตโนมัติแปรปรวน MRI มักปกติ และสัมพันธ์กับ ovarian teratoma — ไม่มีไข้สูงและรอยโรค temporal มีเลือดออกแบบในโจทย์ (แต่เกิดตามหลัง HSV encephalitis ได้ภายในไม่กี่สัปดาห์) · จะถูกถ้าผู้ป่วยอีกรายเป็นหญิงอายุ 22 ปี มีอาการทางจิตเฉียบพลัน ต่อมามีปากขยับเองซ้ำ ๆ ความดันและชีพจรแกว่ง MRI ปกติ พบ ovarian teratoma และ NMDA receptor antibody ในน้ำไขสันหลัง — anti-NMDA receptor encephalitis",
+   "D": "TB meningitis เป็นแบบกึ่งเฉียบพลันหลายสัปดาห์ เป็นที่ฐานสมอง มีเส้นประสาทสมองพิการ hydrocephalus CSF lymphocyte สูงแต่<b>น้ำตาลต่ำ</b>และโปรตีนสูงมาก · ในโจทย์เป็น 4 วัน น้ำตาลปกติ รอยโรคที่ temporal · จะถูกถ้าผู้ป่วยอีกรายมีไข้ ปวดหัว 3 สัปดาห์ น้ำหนักลด ตาเหล่จาก CN VI palsy CSF lymphocyte 200/µL น้ำตาล 25 mg/dL (เลือด 100) โปรตีน 220 mg/dL MRI เห็น enhancement ที่ฐานสมองและ hydrocephalus — tuberculous meningitis",
+   "E": "CVST ทำให้ปวดหัวมากขึ้นเรื่อย ๆ ชัก อ่อนแรงเฉพาะที่ papilledema มักมีปัจจัยเสี่ยง (หลังคลอด ยาคุม ขาดน้ำ) และไม่มีไข้ CSF มักปกติหรือแค่ความดันสูง · จะถูกถ้าผู้ป่วยอีกรายเป็นหญิงหลังคลอด 2 สัปดาห์ ปวดหัวมากขึ้นทุกวัน มี papilledema และชักเฉพาะที่ ไม่มีไข้ MR venography ไม่เห็นการไหลเวียนใน superior sagittal sinus — cerebral venous sinus thrombosis"
+  },
+  "trap": "เห็นไข้ + ปวดหัว + CSF ผิดปกติแล้วตอบ 'meningitis' — <b>พฤติกรรมเปลี่ยน ได้กลิ่นแปลก aphasia ชัก + รอยโรค temporal + CSF lymphocyte มีเม็ดเลือดแดง น้ำตาลปกติ = HSV encephalitis</b> ให้ acyclovir ทันทีไม่รอ PCR",
+  "summary": [
+   "HSV-1 = สาเหตุที่พบบ่อยที่สุดของ encephalitis แบบประปรายที่ถึงตาย",
+   "อาการ: ไข้ + พฤติกรรม/บุคลิกเปลี่ยน aphasia ประสาทหลอนกลิ่น ชักเฉพาะที่",
+   "MRI: T2/FLAIR/DWI ที่ medial temporal, orbitofrontal, insula (มักข้างเดียวหรือไม่สมมาตร)",
+   "CSF: lymphocyte สูง โปรตีนสูง น้ำตาลปกติ ± เม็ดเลือดแดง · HSV PCR ลบลวงได้ใน 72 ชม.แรก → ตรวจซ้ำ",
+   "acyclovir IV 10 mg/kg ทุก 8 ชม. ทันทีที่สงสัย (ภายใน 6 ชม.) 14–21 วัน · ระวังไตจากยา ให้สารน้ำพอ",
+   "หลังหายอาจเกิด anti-NMDA receptor encephalitis ตามมาภายในไม่กี่สัปดาห์"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ B ความมั่นใจสูง — อาการ ภาพ MRI และ CSF เข้ากับ HSV encephalitis ครบ · ถ้า CSF น้ำตาลต่ำ neutrophil เด่น และคอแข็ง จะเปลี่ยนเป็น bacterial meningitis",
+  "mnemonic": "<b>'Temporal + Taste/smell hallucination + Talks funny = Think HSV → acyclovir Tonight'</b>",
+  "guide": "Solomon T, et al. Management of suspected viral encephalitis in adults — Association of British Neurologists and British Infection Association National Guidelines (J Infect 2012;64:347–373); Tunkel AR, et al. The management of encephalitis: clinical practice guidelines by the Infectious Diseases Society of America (Clin Infect Dis 2008;47:303–327)",
+  "variants": [
+   "HSV encephalitis ที่รักษาด้วย acyclovir ครบแล้ว 4 สัปดาห์ต่อมามีพฤติกรรมเปลี่ยนและการเคลื่อนไหวผิดปกติใหม่ HSV PCR ลบ → autoimmune (anti-NMDA receptor) encephalitis: immunotherapy",
+   "ผู้ป่วยได้ acyclovir IV ขนาดสูงแล้ว creatinine ขึ้นจาก 0.8 เป็น 2.1 → crystal nephropathy: ให้สารน้ำมากขึ้นและปรับขนาดยาตามไต",
+   "ทารกอายุ 2 สัปดาห์ ไข้ ชัก ซึม มีตุ่มน้ำที่ผิว → neonatal HSV (มัก HSV-2): acyclovir IV 20 mg/kg ทุก 8 ชม."
+  ],
+  "src": "Unit 2.2 Emergency · Encephalitis (HSV) · Diagnosis · ปี 4–5 (Med / Neuro / ID) + พยาธิวิทยา ปี 2–3",
+  "tags": [
+   "2.2 Emergency",
+   "2.3.6 Nervous system",
+   "2.3.1 Infectious & parasitic",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
  },
- "trap": "เห็นไข้ + ปวดหัว + CSF ผิดปกติแล้วตอบ 'meningitis' — <b>พฤติกรรมเปลี่ยน ได้กลิ่นแปลก aphasia ชัก + รอยโรค temporal + CSF lymphocyte มีเม็ดเลือดแดง น้ำตาลปกติ = HSV encephalitis</b> ให้ acyclovir ทันทีไม่รอ PCR",
- "summary": [
-  "HSV-1 = สาเหตุที่พบบ่อยที่สุดของ encephalitis แบบประปรายที่ถึงตาย",
-  "อาการ: ไข้ + พฤติกรรม/บุคลิกเปลี่ยน aphasia ประสาทหลอนกลิ่น ชักเฉพาะที่",
-  "MRI: T2/FLAIR/DWI ที่ medial temporal, orbitofrontal, insula (มักข้างเดียวหรือไม่สมมาตร)",
-  "CSF: lymphocyte สูง โปรตีนสูง น้ำตาลปกติ ± เม็ดเลือดแดง · HSV PCR ลบลวงได้ใน 72 ชม.แรก → ตรวจซ้ำ",
-  "acyclovir IV 10 mg/kg ทุก 8 ชม. ทันทีที่สงสัย (ภายใน 6 ชม.) 14–21 วัน · ระวังไตจากยา ให้สารน้ำพอ",
-  "หลังหายอาจเกิด anti-NMDA receptor encephalitis ตามมาภายในไม่กี่สัปดาห์"
- ],
- "opinion": "เห็นด้วยกับคำตอบ B ความมั่นใจสูง — อาการ ภาพ MRI และ CSF เข้ากับ HSV encephalitis ครบ · ถ้า CSF น้ำตาลต่ำ neutrophil เด่น และคอแข็ง จะเปลี่ยนเป็น bacterial meningitis",
- "mnemonic": "<b>'Temporal + Taste/smell hallucination + Talks funny = Think HSV → acyclovir Tonight'</b>",
- "guide": "Solomon T, et al. Management of suspected viral encephalitis in adults — Association of British Neurologists and British Infection Association National Guidelines (J Infect 2012;64:347–373); Tunkel AR, et al. The management of encephalitis: clinical practice guidelines by the Infectious Diseases Society of America (Clin Infect Dis 2008;47:303–327)",
- "variants": [
-  "HSV encephalitis ที่รักษาด้วย acyclovir ครบแล้ว 4 สัปดาห์ต่อมามีพฤติกรรมเปลี่ยนและการเคลื่อนไหวผิดปกติใหม่ HSV PCR ลบ → autoimmune (anti-NMDA receptor) encephalitis: immunotherapy",
-  "ผู้ป่วยได้ acyclovir IV ขนาดสูงแล้ว creatinine ขึ้นจาก 0.8 เป็น 2.1 → crystal nephropathy: ให้สารน้ำมากขึ้นและปรับขนาดยาตามไต",
-  "ทารกอายุ 2 สัปดาห์ ไข้ ชัก ซึม มีตุ่มน้ำที่ผิว → neonatal HSV (มัก HSV-2): acyclovir IV 20 mg/kg ทุก 8 ชม."
- ],
- "src": "Unit 2.2 Emergency · Encephalitis (HSV) · Diagnosis · ปี 4–5 (Med / Neuro / ID) + พยาธิวิทยา ปี 2–3",
- "tags": [
-  "2.2 Emergency",
-  "2.3.6 Nervous system",
-  "2.3.1 Infectious & parasitic",
-  "2 Organ-system disorders",
-  "2.3 Diseases by system"
- ]
-},
-{
- "n": 172,
- "stem": "A 48-year-old man who completed treatment for pulmonary tuberculosis 5 years ago presents after coughing up about 300 mL of bright red blood over the past 6 hours. He is alert and still coughing small amounts of blood. Blood pressure is 124/78 mmHg, pulse 98/min, respiratory rate 22/min, and SpO₂ 95% on 2 L/min of oxygen. Hemoglobin is 11.8 g/dL, platelet count 260,000/µL, and INR 1.0. Chest radiograph shows fibrocavitary changes in the right upper lobe. He has been positioned with the right side down, two large-bore intravenous lines are in place, and anesthesia and interventional radiology teams are available. What is the most appropriate next investigation?",
- "opts": [
-  "Sputum smear and nucleic acid amplification test for tuberculosis",
-  "Rigid bronchoscopy in the operating room",
-  "Ventilation–perfusion lung scan",
-  "CT angiography of the chest",
-  "Transthoracic echocardiography"
- ],
- "ans": 3,
- "interp": "ไอเป็นเลือดปริมาณมาก (≈ 300 mL ใน 6 ชม.) จากแผลเป็นวัณโรคเก่าปอดบนขวา · <b>ยังคงที่</b> (รู้สึกตัว ความดันปกติ SpO₂ 95%) จัดท่าข้างที่เลือดออกลงล่างแล้ว → ตรวจต่อไปคือ <b>CT angiography</b> เพื่อหาตำแหน่งและแผนที่หลอดเลือดก่อน bronchial artery embolization",
- "why": "ไอเป็นเลือดปริมาณมากตายจาก<b>การสำลักเลือดอุดทางเดินหายใจ</b> มากกว่าเสียเลือด เพราะ anatomical dead space มีเพียงราว 150 mL (สรีรวิทยา ปี 1) · เลือดราว 90% มาจาก<b>bronchial artery</b> ซึ่งมีความดันระดับ systemic (เช่น แผลเป็นวัณโรค bronchiectasis โพรงที่มี aspergilloma) · ลำดับ: ทางเดินหายใจก่อน — ถ้าไม่คงที่ ใส่ท่อช่วยหายใจขนาดใหญ่ ข้างที่เลือดออกลงล่าง แล้ว bronchoscopy · <b>ถ้าคงที่</b> → <b>CT angiography ของทรวงอก</b> บอกข้างและรอยโรค และทำแผนที่ bronchial กับ non-bronchial systemic artery ก่อนทำ <b>bronchial artery embolization (BAE)</b> ซึ่งเป็นการรักษาหลักที่หยุดเลือดได้ทันทีในส่วนใหญ่ ผ่าตัดเก็บไว้เมื่อ BAE ไม่ได้ผล · ส่วนการหาเชื้อวัณโรคซ้ำทำตามมา · (ACR Appropriateness Criteria 2020: <b>ไอเป็นเลือดปริมาณมากให้ถ่ายภาพรังสีทรวงอกและ CT/CTA ทรวงอกแบบฉีดสารทึบรังสี และแนะนำ BAE ในผู้ป่วยส่วนใหญ่</b>)",
- "wrong": {
-  "A": "การหาเชื้อวัณโรคจำเป็นเพื่อดูว่ากลับเป็นซ้ำหรือไม่ แต่ไม่ได้บอกตำแหน่งเลือดออกหรือช่วยวางแผนหยุดเลือด จึงทำคู่กันภายหลัง · จะถูกถ้าผู้ป่วยอีกรายไอมีเลือดปนเสมหะเล็กน้อย 2 สัปดาห์ ร่วมกับไข้ต่ำ ๆ เหงื่อออกกลางคืน น้ำหนักลด สัญญาณชีพปกติ และภาพรังสีมีโพรงใหม่ที่ปอดบนขวาโดยไม่เคยรักษาวัณโรค — ต้องหาเชื้อวัณโรค",
-  "B": "rigid bronchoscopy ใช้เมื่อ<b>ไม่คงที่</b> ทางเดินหายใจถูกคุกคาม เพราะดูดเลือดได้ดี ช่วยหายใจได้ และใส่อุปกรณ์หยุดเลือดหรือแยกปอดได้ · ในโจทย์ยังคงที่ CTA บอกตำแหน่งได้ดีกว่าโดยไม่ต้องดมยา · จะถูกถ้าผู้ป่วยอีกรายไอเลือดต่อเนื่องจน SpO₂ ลดเหลือ 82% แม้ได้ O₂ และความดันลดลง — ต้องคุมทางเดินหายใจและส่อง rigid bronchoscopy ในห้องผ่าตัด",
-  "C": "V/Q scan ใช้วินิจฉัย PE เมื่อทำ CTPA ไม่ได้ (เช่น ไตวายหรือแพ้สารทึบรังสี) ไม่ได้ใช้หาแหล่งเลือดออกในปอด · จะถูกถ้าผู้ป่วยอีกรายสงสัย PE หลังผ่าตัด (ไอมีเลือดเล็กน้อย เจ็บอกแปลบ หอบ) แต่ eGFR 20 mL/min/1.73 m² และภาพรังสีทรวงอกปกติ — V/Q scan",
-  "E": "echo ใช้เมื่อสงสัยเลือดออกจากความดันในหลอดเลือดดำปอดสูง เช่น mitral stenosis หรือหัวใจล้มเหลว · ในโจทย์มีรอยโรคปอดชัดเจน · จะถูกถ้าผู้ป่วยอีกรายเป็นหญิงอายุ 32 ปี เคยเป็นไข้รูมาติก ไอเป็นเลือด หอบเวลานอนราบ ฟังได้ diastolic rumble ที่ apex — echocardiography"
+ {
+  "n": 172,
+  "stem": "A 48-year-old man who completed treatment for pulmonary tuberculosis 5 years ago presents after coughing up about 300 mL of bright red blood over the past 6 hours. He is alert and still coughing small amounts of blood. Blood pressure is 124/78 mmHg, pulse 98/min, respiratory rate 22/min, and SpO₂ 95% on 2 L/min of oxygen. Hemoglobin is 11.8 g/dL, platelet count 260,000/µL, and INR 1.0. Chest radiograph shows fibrocavitary changes in the right upper lobe. He has been positioned with the right side down, two large-bore intravenous lines are in place, and anesthesia and interventional radiology teams are available. What is the most appropriate next investigation?",
+  "opts": [
+   "Sputum smear and nucleic acid amplification test for tuberculosis",
+   "Rigid bronchoscopy in the operating room",
+   "Ventilation–perfusion lung scan",
+   "CT angiography of the chest",
+   "Transthoracic echocardiography"
+  ],
+  "ans": 3,
+  "interp": "ไอเป็นเลือดปริมาณมาก (≈ 300 mL ใน 6 ชม.) จากแผลเป็นวัณโรคเก่าปอดบนขวา · <b>ยังคงที่</b> (รู้สึกตัว ความดันปกติ SpO₂ 95%) จัดท่าข้างที่เลือดออกลงล่างแล้ว → ตรวจต่อไปคือ <b>CT angiography</b> เพื่อหาตำแหน่งและแผนที่หลอดเลือดก่อน bronchial artery embolization",
+  "why": "ไอเป็นเลือดปริมาณมากตายจาก<b>การสำลักเลือดอุดทางเดินหายใจ</b> มากกว่าเสียเลือด เพราะ anatomical dead space มีเพียงราว 150 mL (สรีรวิทยา ปี 1) · เลือดราว 90% มาจาก<b>bronchial artery</b> ซึ่งมีความดันระดับ systemic (เช่น แผลเป็นวัณโรค bronchiectasis โพรงที่มี aspergilloma) · ลำดับ: ทางเดินหายใจก่อน — ถ้าไม่คงที่ ใส่ท่อช่วยหายใจขนาดใหญ่ ข้างที่เลือดออกลงล่าง แล้ว bronchoscopy · <b>ถ้าคงที่</b> → <b>CT angiography ของทรวงอก</b> บอกข้างและรอยโรค และทำแผนที่ bronchial กับ non-bronchial systemic artery ก่อนทำ <b>bronchial artery embolization (BAE)</b> ซึ่งเป็นการรักษาหลักที่หยุดเลือดได้ทันทีในส่วนใหญ่ ผ่าตัดเก็บไว้เมื่อ BAE ไม่ได้ผล · ส่วนการหาเชื้อวัณโรคซ้ำทำตามมา · (ACR Appropriateness Criteria 2020: <b>ไอเป็นเลือดปริมาณมากให้ถ่ายภาพรังสีทรวงอกและ CT/CTA ทรวงอกแบบฉีดสารทึบรังสี และแนะนำ BAE ในผู้ป่วยส่วนใหญ่</b>)",
+  "wrong": {
+   "A": "การหาเชื้อวัณโรคจำเป็นเพื่อดูว่ากลับเป็นซ้ำหรือไม่ แต่ไม่ได้บอกตำแหน่งเลือดออกหรือช่วยวางแผนหยุดเลือด จึงทำคู่กันภายหลัง · จะถูกถ้าผู้ป่วยอีกรายไอมีเลือดปนเสมหะเล็กน้อย 2 สัปดาห์ ร่วมกับไข้ต่ำ ๆ เหงื่อออกกลางคืน น้ำหนักลด สัญญาณชีพปกติ และภาพรังสีมีโพรงใหม่ที่ปอดบนขวาโดยไม่เคยรักษาวัณโรค — ต้องหาเชื้อวัณโรค",
+   "B": "rigid bronchoscopy ใช้เมื่อ<b>ไม่คงที่</b> ทางเดินหายใจถูกคุกคาม เพราะดูดเลือดได้ดี ช่วยหายใจได้ และใส่อุปกรณ์หยุดเลือดหรือแยกปอดได้ · ในโจทย์ยังคงที่ CTA บอกตำแหน่งได้ดีกว่าโดยไม่ต้องดมยา · จะถูกถ้าผู้ป่วยอีกรายไอเลือดต่อเนื่องจน SpO₂ ลดเหลือ 82% แม้ได้ O₂ และความดันลดลง — ต้องคุมทางเดินหายใจและส่อง rigid bronchoscopy ในห้องผ่าตัด",
+   "C": "V/Q scan ใช้วินิจฉัย PE เมื่อทำ CTPA ไม่ได้ (เช่น ไตวายหรือแพ้สารทึบรังสี) ไม่ได้ใช้หาแหล่งเลือดออกในปอด · จะถูกถ้าผู้ป่วยอีกรายสงสัย PE หลังผ่าตัด (ไอมีเลือดเล็กน้อย เจ็บอกแปลบ หอบ) แต่ eGFR 20 mL/min/1.73 m² และภาพรังสีทรวงอกปกติ — V/Q scan",
+   "E": "echo ใช้เมื่อสงสัยเลือดออกจากความดันในหลอดเลือดดำปอดสูง เช่น mitral stenosis หรือหัวใจล้มเหลว · ในโจทย์มีรอยโรคปอดชัดเจน · จะถูกถ้าผู้ป่วยอีกรายเป็นหญิงอายุ 32 ปี เคยเป็นไข้รูมาติก ไอเป็นเลือด หอบเวลานอนราบ ฟังได้ diastolic rumble ที่ apex — echocardiography"
+  },
+  "trap": "เห็นประวัติวัณโรคแล้วรีบส่งเสมหะ หรือคิดว่าไอเป็นเลือดมากต้องส่องกล้องทุกราย — <b>ผู้ป่วยคงที่ → CTA ก่อน</b> เพื่อหาตำแหน่งและวางแผน BAE · ส่อง rigid bronchoscopy เมื่อไม่คงที่",
+  "summary": [
+   "ไอเป็นเลือดปริมาณมาก: ตายจากสำลักเลือด (dead space ≈ 150 mL) มากกว่าเสียเลือด",
+   "แหล่งเลือดส่วนใหญ่ = bronchial artery (ความดัน systemic): แผลเป็นวัณโรค bronchiectasis aspergilloma",
+   "ขั้นแรก: ทางเดินหายใจ + จัดข้างที่เลือดออกลงล่าง + เส้นใหญ่ + แก้การแข็งตัวของเลือด",
+   "ไม่คงที่ → ใส่ท่อช่วยหายใจขนาดใหญ่ ± ใส่ท่อเข้าปอดข้างดี → bronchoscopy",
+   "คงที่ → CT angiography ทรวงอก → bronchial artery embolization",
+   "ผ่าตัดเมื่อ BAE ล้มเหลวหรือรอยโรคเฉพาะที่ที่เหมาะ"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ D ความมั่นใจสูง — ผู้ป่วยคงที่และทีมพร้อม CTA เป็นแผนที่ที่ดีที่สุดก่อน BAE ตาม ACR 2020 · ถ้า SpO₂ ตกหรือความดันลด จะเปลี่ยนเป็นคุมทางเดินหายใจและส่องกล้อง (B)",
+  "mnemonic": "<b>'Hemoptysis: Airway → Affected side down → Angio-CT → Arterial embolization'</b>",
+  "guide": "Expert Panel on Thoracic Imaging: Olsen KM, et al. ACR Appropriateness Criteria® Hemoptysis (J Am Coll Radiol 2020;17:S148–S159); Davidson K, Shojaee S. Managing massive hemoptysis (Chest 2020;157:77–88)",
+  "variants": [
+   "ไอเป็นเลือดหลังรักษาวัณโรค พบก้อนกลมในโพรงที่ขยับตามท่า (air crescent) → aspergilloma: BAE หยุดเลือด แล้วพิจารณาผ่าตัด",
+   "ไอเป็นเลือดมากและใส่ท่อช่วยหายใจแล้ว เลือดยังท่วมทั้งสองปอด → ดันท่อเข้าหลอดลมข้างดีเพื่อปกป้องปอดข้างนั้น",
+   "ไอเป็นเลือดปริมาณน้อยในผู้สูบบุหรี่ ภาพรังสีทรวงอกปกติ → CT ทรวงอกหามะเร็ง ± bronchoscopy"
+  ],
+  "src": "Unit 2.2 Emergency · Massive hemoptysis · Laboratory/Imaging · ปี 4–5 (Med / Pulmo) + สรีรวิทยาการหายใจ ปี 1",
+  "tags": [
+   "2.2 Emergency",
+   "2.3.10 Respiratory",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
  },
- "trap": "เห็นประวัติวัณโรคแล้วรีบส่งเสมหะ หรือคิดว่าไอเป็นเลือดมากต้องส่องกล้องทุกราย — <b>ผู้ป่วยคงที่ → CTA ก่อน</b> เพื่อหาตำแหน่งและวางแผน BAE · ส่อง rigid bronchoscopy เมื่อไม่คงที่",
- "summary": [
-  "ไอเป็นเลือดปริมาณมาก: ตายจากสำลักเลือด (dead space ≈ 150 mL) มากกว่าเสียเลือด",
-  "แหล่งเลือดส่วนใหญ่ = bronchial artery (ความดัน systemic): แผลเป็นวัณโรค bronchiectasis aspergilloma",
-  "ขั้นแรก: ทางเดินหายใจ + จัดข้างที่เลือดออกลงล่าง + เส้นใหญ่ + แก้การแข็งตัวของเลือด",
-  "ไม่คงที่ → ใส่ท่อช่วยหายใจขนาดใหญ่ ± ใส่ท่อเข้าปอดข้างดี → bronchoscopy",
-  "คงที่ → CT angiography ทรวงอก → bronchial artery embolization",
-  "ผ่าตัดเมื่อ BAE ล้มเหลวหรือรอยโรคเฉพาะที่ที่เหมาะ"
- ],
- "opinion": "เห็นด้วยกับคำตอบ D ความมั่นใจสูง — ผู้ป่วยคงที่และทีมพร้อม CTA เป็นแผนที่ที่ดีที่สุดก่อน BAE ตาม ACR 2020 · ถ้า SpO₂ ตกหรือความดันลด จะเปลี่ยนเป็นคุมทางเดินหายใจและส่องกล้อง (B)",
- "mnemonic": "<b>'Hemoptysis: Airway → Affected side down → Angio-CT → Arterial embolization'</b>",
- "guide": "Expert Panel on Thoracic Imaging: Olsen KM, et al. ACR Appropriateness Criteria® Hemoptysis (J Am Coll Radiol 2020;17:S148–S159); Davidson K, Shojaee S. Managing massive hemoptysis (Chest 2020;157:77–88)",
- "variants": [
-  "ไอเป็นเลือดหลังรักษาวัณโรค พบก้อนกลมในโพรงที่ขยับตามท่า (air crescent) → aspergilloma: BAE หยุดเลือด แล้วพิจารณาผ่าตัด",
-  "ไอเป็นเลือดมากและใส่ท่อช่วยหายใจแล้ว เลือดยังท่วมทั้งสองปอด → ดันท่อเข้าหลอดลมข้างดีเพื่อปกป้องปอดข้างนั้น",
-  "ไอเป็นเลือดปริมาณน้อยในผู้สูบบุหรี่ ภาพรังสีทรวงอกปกติ → CT ทรวงอกหามะเร็ง ± bronchoscopy"
- ],
- "src": "Unit 2.2 Emergency · Massive hemoptysis · Laboratory/Imaging · ปี 4–5 (Med / Pulmo) + สรีรวิทยาการหายใจ ปี 1",
- "tags": [
-  "2.2 Emergency",
-  "2.3.10 Respiratory",
-  "2 Organ-system disorders",
-  "2.3 Diseases by system"
- ]
-},
-{
- "n": 173,
- "stem": "A 61-year-old man presents with 50 minutes of severe retrosternal pressure radiating to the left arm, with sweating and nausea. Blood pressure is 118/72 mmHg, pulse 88/min, and SpO₂ 96% on room air. The lungs are clear. The 12-lead ECG shows sinus rhythm with a PR interval of 160 ms, QRS duration of 90 ms, and a normal axis. There is 2-mm horizontal ST depression in V1–V3 with tall, broad R waves and upright T waves; the R/S ratio in V2 is greater than 1. No other leads show ST elevation. Leads V7–V9 show 1-mm ST elevation. Bedside echocardiography shows hypokinesia of the inferolateral wall with no pericardial effusion. What is the most likely diagnosis?",
- "opts": [
-  "Non-ST-elevation myocardial infarction",
-  "Right bundle branch block",
-  "Right ventricular hypertrophy",
-  "Wolff–Parkinson–White pattern",
-  "Posterior ST-elevation myocardial infarction"
- ],
- "ans": 4,
- "interp": "เจ็บอกแบบ ACS · V1–V3 มี <b>ST กดแนวราบ + R สูงกว้าง + T ตั้ง</b> (ภาพสะท้อนของ STEMI ด้านหลัง) · ยืนยันด้วย <b>V7–V9 ST ยก 1 mm</b> และผนังด้าน inferolateral ขยับน้อย → <b>posterior STEMI</b> (มัก LCx) = ต้อง reperfusion ทันที",
- "why": "12 lead มาตรฐานไม่มี lead ที่หันหน้าเข้าหาผนังด้านหลังของ LV โดยตรง V1–V3 จึงเห็น<b>ภาพกลับด้าน</b>: ST ยกกลายเป็น ST กด · Q wave กลายเป็น R สูงกว้าง · T กลับหัวกลายเป็น T ตั้ง (หลักเวกเตอร์ไฟฟ้าหัวใจ ปี 1) · เกณฑ์: ST กด ≥ 0.5 mm ใน V1–V3 (เด่นสุดที่ V1–V3) ร่วมกับ R/S > 1 ใน V2 → ติด <b>V7–V9</b> แล้วพบ ST ยก ≥ 0.5 mm (ชายอายุน้อยกว่า 40 ปีใช้ ≥ 1 mm) = posterior STEMI · มักเกิดจาก <b>left circumflex</b> หรือแขนง posterolateral ของ RCA · posterior MI แบบเดี่ยวมักถูกมองเป็น NSTEMI จนพลาด reperfusion · ESC 2023 จัด isolated posterior MI เป็น <b>เทียบเท่า STEMI</b> → primary PCI (หรือ fibrinolysis ถ้า PCI ไม่ทันเวลา) · (ESC 2023: <b>ST กดแยกเดี่ยว ≥ 0.5 mm ใน V1–V3 และ ST ยก ≥ 0.5 mm ใน V7–V9 บ่งชี้ posterior MI ต้องใช้กลยุทธ์ reperfusion ทันทีเหมือน STEMI</b>)",
- "wrong": {
-  "A": "NSTEMI มี ST กดหรือ T กลับหัวจากกล้ามเนื้อชั้นในขาดเลือด ร่วมกับ troponin ขึ้น แต่ไม่มี ST ยกใน lead ใดเลยรวมถึง V7–V9 · ในโจทย์ V7–V9 ยก 1 mm และ V1–V3 มี R สูงกับ T ตั้งแบบภาพสะท้อน · จะถูกถ้าผู้ป่วยอีกรายเจ็บอก ECG มี ST กดแนวราบ 1 mm ใน V4–V6, I และ aVL ไม่มี R สูงใน V1–V2 ติด V7–V9 แล้วไม่ยก และ hs-troponin สูงขึ้นชัดใน 1 ชม. — non-ST-elevation myocardial infarction",
-  "B": "RBBB มี QRS กว้าง ≥ 120 ms รูป rSR′ ใน V1 และ S กว้างใน I, V6 ทำให้ V1 ดู R สูงได้ ST-T เปลี่ยนแบบทุติยภูมิ · ในโจทย์ QRS 90 ms · จะถูกถ้าผู้ป่วยอีกรายไม่มีอาการ ECG ตรวจสุขภาพพบ QRS 140 ms รูป rsR′ ใน V1 และ S กว้างใน I และ V6 — right bundle branch block",
-  "C": "RVH ทำให้ R สูงใน V1 ได้ แต่ร่วมกับ right axis deviation, P pulmonale และ ST-T strain ใน V1–V3 เป็นแบบเรื้อรังจากความดันปอดสูง · ในโจทย์ axis ปกติและอาการเฉียบพลันพร้อม V7–V9 ยก · จะถูกถ้าผู้ป่วยอีกรายเป็น COPD รุนแรง ขาบวม ECG axis +120° R/S > 1 ใน V1 P pulmonale และ echo พบ RV หนา ความดันปอดสูง — right ventricular hypertrophy",
-  "D": "WPW มี PR สั้นน้อยกว่า 120 ms, delta wave และ QRS กว้าง · ทางลัดด้านซ้ายทำให้ R สูงใน V1 ได้ · ในโจทย์ PR 160 ms QRS 90 ms · จะถูกถ้าผู้ป่วยอีกรายใจสั่นเป็นพัก ๆ ECG ขณะไม่มีอาการพบ PR 100 ms มี delta wave QRS 120 ms และ R สูงใน V1 — Wolff–Parkinson–White pattern"
+ {
+  "n": 173,
+  "stem": "A 61-year-old man presents with 50 minutes of severe retrosternal pressure radiating to the left arm, with sweating and nausea. Blood pressure is 118/72 mmHg, pulse 88/min, and SpO₂ 96% on room air. The lungs are clear. The 12-lead ECG shows sinus rhythm with a PR interval of 160 ms, QRS duration of 90 ms, and a normal axis. There is 2-mm horizontal ST depression in V1–V3 with tall, broad R waves and upright T waves; the R/S ratio in V2 is greater than 1. No other leads show ST elevation. Leads V7–V9 show 1-mm ST elevation. Bedside echocardiography shows hypokinesia of the inferolateral wall with no pericardial effusion. What is the most likely diagnosis?",
+  "opts": [
+   "Non-ST-elevation myocardial infarction",
+   "Right bundle branch block",
+   "Right ventricular hypertrophy",
+   "Wolff–Parkinson–White pattern",
+   "Posterior ST-elevation myocardial infarction"
+  ],
+  "ans": 4,
+  "interp": "เจ็บอกแบบ ACS · V1–V3 มี <b>ST กดแนวราบ + R สูงกว้าง + T ตั้ง</b> (ภาพสะท้อนของ STEMI ด้านหลัง) · ยืนยันด้วย <b>V7–V9 ST ยก 1 mm</b> และผนังด้าน inferolateral ขยับน้อย → <b>posterior STEMI</b> (มัก LCx) = ต้อง reperfusion ทันที",
+  "why": "12 lead มาตรฐานไม่มี lead ที่หันหน้าเข้าหาผนังด้านหลังของ LV โดยตรง V1–V3 จึงเห็น<b>ภาพกลับด้าน</b>: ST ยกกลายเป็น ST กด · Q wave กลายเป็น R สูงกว้าง · T กลับหัวกลายเป็น T ตั้ง (หลักเวกเตอร์ไฟฟ้าหัวใจ ปี 1) · เกณฑ์: ST กด ≥ 0.5 mm ใน V1–V3 (เด่นสุดที่ V1–V3) ร่วมกับ R/S > 1 ใน V2 → ติด <b>V7–V9</b> แล้วพบ ST ยก ≥ 0.5 mm (ชายอายุน้อยกว่า 40 ปีใช้ ≥ 1 mm) = posterior STEMI · มักเกิดจาก <b>left circumflex</b> หรือแขนง posterolateral ของ RCA · posterior MI แบบเดี่ยวมักถูกมองเป็น NSTEMI จนพลาด reperfusion · ESC 2023 จัด isolated posterior MI เป็น <b>เทียบเท่า STEMI</b> → primary PCI (หรือ fibrinolysis ถ้า PCI ไม่ทันเวลา) · (ESC 2023: <b>ST กดแยกเดี่ยว ≥ 0.5 mm ใน V1–V3 และ ST ยก ≥ 0.5 mm ใน V7–V9 บ่งชี้ posterior MI ต้องใช้กลยุทธ์ reperfusion ทันทีเหมือน STEMI</b>)",
+  "wrong": {
+   "A": "NSTEMI มี ST กดหรือ T กลับหัวจากกล้ามเนื้อชั้นในขาดเลือด ร่วมกับ troponin ขึ้น แต่ไม่มี ST ยกใน lead ใดเลยรวมถึง V7–V9 · ในโจทย์ V7–V9 ยก 1 mm และ V1–V3 มี R สูงกับ T ตั้งแบบภาพสะท้อน · จะถูกถ้าผู้ป่วยอีกรายเจ็บอก ECG มี ST กดแนวราบ 1 mm ใน V4–V6, I และ aVL ไม่มี R สูงใน V1–V2 ติด V7–V9 แล้วไม่ยก และ hs-troponin สูงขึ้นชัดใน 1 ชม. — non-ST-elevation myocardial infarction",
+   "B": "RBBB มี QRS กว้าง ≥ 120 ms รูป rSR′ ใน V1 และ S กว้างใน I, V6 ทำให้ V1 ดู R สูงได้ ST-T เปลี่ยนแบบทุติยภูมิ · ในโจทย์ QRS 90 ms · จะถูกถ้าผู้ป่วยอีกรายไม่มีอาการ ECG ตรวจสุขภาพพบ QRS 140 ms รูป rsR′ ใน V1 และ S กว้างใน I และ V6 — right bundle branch block",
+   "C": "RVH ทำให้ R สูงใน V1 ได้ แต่ร่วมกับ right axis deviation, P pulmonale และ ST-T strain ใน V1–V3 เป็นแบบเรื้อรังจากความดันปอดสูง · ในโจทย์ axis ปกติและอาการเฉียบพลันพร้อม V7–V9 ยก · จะถูกถ้าผู้ป่วยอีกรายเป็น COPD รุนแรง ขาบวม ECG axis +120° R/S > 1 ใน V1 P pulmonale และ echo พบ RV หนา ความดันปอดสูง — right ventricular hypertrophy",
+   "D": "WPW มี PR สั้นน้อยกว่า 120 ms, delta wave และ QRS กว้าง · ทางลัดด้านซ้ายทำให้ R สูงใน V1 ได้ · ในโจทย์ PR 160 ms QRS 90 ms · จะถูกถ้าผู้ป่วยอีกรายใจสั่นเป็นพัก ๆ ECG ขณะไม่มีอาการพบ PR 100 ms มี delta wave QRS 120 ms และ R สูงใน V1 — Wolff–Parkinson–White pattern"
+  },
+  "trap": "ST กดใน V1–V3 ชวนจัดเป็น NSTEMI แล้วรอสวนภายใน 24 ชม. — <b>ST กด + R สูง + T ตั้งใน V1–V3 = ภาพสะท้อนของ STEMI ด้านหลัง</b> ติด V7–V9 ยืนยัน แล้ว reperfusion ทันที",
+  "summary": [
+   "Posterior MI: V1–V3 เห็นภาพกลับด้าน — ST กดแนวราบ · R สูงกว้าง (R/S > 1 ที่ V2) · T ตั้ง",
+   "ยืนยันด้วย V7–V9: ST ยก ≥ 0.5 mm (ชาย &lt; 40 ปี ≥ 1 mm)",
+   "หลอดเลือด: left circumflex หรือ posterolateral branch ของ RCA · มักมาพร้อม inferior/lateral MI",
+   "isolated posterior MI = เทียบเท่า STEMI → primary PCI ทันที",
+   "แยก R สูงใน V1 จาก RBBB (QRS กว้าง) RVH (right axis) WPW (PR สั้น delta wave)",
+   "เจ็บอก + ST กดเด่นที่ V1–V3 → ติด V7–V9 เสมอ"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ E ความมั่นใจสูง — ภาพ V1–V3 ร่วมกับ V7–V9 ยกและผนังขยับผิดปกติยืนยัน posterior STEMI · ถ้า V7–V9 ไม่ยก จะเปลี่ยนเป็น NSTE-ACS ที่ประเมินความเสี่ยงต่อ",
+  "mnemonic": "<b>'Flip V1–V3: Depression = Elevation ด้านหลัง → แปะ V7–V9 แล้วเปิดเส้น'</b>",
+  "guide": "Byrne RA, et al. 2023 ESC Guidelines for the management of acute coronary syndromes (Eur Heart J 2023;44:3720–3826); Thygesen K, et al. Fourth Universal Definition of Myocardial Infarction (Circulation 2018;138:e618–e651)",
+  "variants": [
+   "inferior STEMI ที่ความดันต่ำหลังได้ nitrate → ติด V4R พบ ST ยก = RV infarction: ให้สารน้ำ งด nitrate",
+   "เจ็บอก ECG มี ST กดหลาย lead ร่วมกับ ST ยกใน aVR → สงสัย left main หรือ 3 เส้น: สวนหัวใจด่วน",
+   "inferolateral STEMI ร่วมกับ ST กด V1–V3 → มี posterior extension ขนาดกล้ามเนื้อเสียหายใหญ่กว่าที่เห็น"
+  ],
+  "src": "Unit 2.2 Emergency · ACS (posterior STEMI) · Diagnosis · ปี 4–5 (Med / Cardio) + สรีรวิทยาไฟฟ้าหัวใจ ปี 1",
+  "tags": [
+   "2.2 Emergency",
+   "2.3.9 Circulatory",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
  },
- "trap": "ST กดใน V1–V3 ชวนจัดเป็น NSTEMI แล้วรอสวนภายใน 24 ชม. — <b>ST กด + R สูง + T ตั้งใน V1–V3 = ภาพสะท้อนของ STEMI ด้านหลัง</b> ติด V7–V9 ยืนยัน แล้ว reperfusion ทันที",
- "summary": [
-  "Posterior MI: V1–V3 เห็นภาพกลับด้าน — ST กดแนวราบ · R สูงกว้าง (R/S > 1 ที่ V2) · T ตั้ง",
-  "ยืนยันด้วย V7–V9: ST ยก ≥ 0.5 mm (ชาย &lt; 40 ปี ≥ 1 mm)",
-  "หลอดเลือด: left circumflex หรือ posterolateral branch ของ RCA · มักมาพร้อม inferior/lateral MI",
-  "isolated posterior MI = เทียบเท่า STEMI → primary PCI ทันที",
-  "แยก R สูงใน V1 จาก RBBB (QRS กว้าง) RVH (right axis) WPW (PR สั้น delta wave)",
-  "เจ็บอก + ST กดเด่นที่ V1–V3 → ติด V7–V9 เสมอ"
- ],
- "opinion": "เห็นด้วยกับคำตอบ E ความมั่นใจสูง — ภาพ V1–V3 ร่วมกับ V7–V9 ยกและผนังขยับผิดปกติยืนยัน posterior STEMI · ถ้า V7–V9 ไม่ยก จะเปลี่ยนเป็น NSTE-ACS ที่ประเมินความเสี่ยงต่อ",
- "mnemonic": "<b>'Flip V1–V3: Depression = Elevation ด้านหลัง → แปะ V7–V9 แล้วเปิดเส้น'</b>",
- "guide": "Byrne RA, et al. 2023 ESC Guidelines for the management of acute coronary syndromes (Eur Heart J 2023;44:3720–3826); Thygesen K, et al. Fourth Universal Definition of Myocardial Infarction (Circulation 2018;138:e618–e651)",
- "variants": [
-  "inferior STEMI ที่ความดันต่ำหลังได้ nitrate → ติด V4R พบ ST ยก = RV infarction: ให้สารน้ำ งด nitrate",
-  "เจ็บอก ECG มี ST กดหลาย lead ร่วมกับ ST ยกใน aVR → สงสัย left main หรือ 3 เส้น: สวนหัวใจด่วน",
-  "inferolateral STEMI ร่วมกับ ST กด V1–V3 → มี posterior extension ขนาดกล้ามเนื้อเสียหายใหญ่กว่าที่เห็น"
- ],
- "src": "Unit 2.2 Emergency · ACS (posterior STEMI) · Diagnosis · ปี 4–5 (Med / Cardio) + สรีรวิทยาไฟฟ้าหัวใจ ปี 1",
- "tags": [
-  "2.2 Emergency",
-  "2.3.9 Circulatory",
-  "2 Organ-system disorders",
-  "2.3 Diseases by system"
- ]
-},
-{
- "n": 174,
- "stem": "A 30-year-old man with an unstable pelvic fracture and a splenic laceration after a motorcycle crash is undergoing angioembolization while receiving a massive transfusion. He received tranexamic acid within the first hour. So far he has been given 6 units of packed red cells, 6 units of fresh frozen plasma, and 1 adult dose of platelets, and he is still bleeding from puncture sites and the wound. Temperature is 36.4 °C. Laboratory results: hemoglobin 8.2 g/dL, platelet count 92,000/µL, INR 1.4, fibrinogen 1.1 g/L, ionized calcium 1.15 mmol/L, and pH 7.32. Viscoelastic testing is not available. Which is the most appropriate next step to correct his coagulopathy?",
- "opts": [
-  "Give cryoprecipitate",
-  "Give a platelet transfusion",
-  "Give prothrombin complex concentrate",
-  "Give protamine sulfate",
-  "Give recombinant factor VIIa"
- ],
- "ans": 0,
- "interp": "เลือดออกมากจากบาดเจ็บ ได้ blood products ตามอัตราส่วนและ TXA แล้ว ยังซึมจากแผล · ผลเลือดเด่นคือ <b>fibrinogen 1.1 g/L (ต่ำกว่า 1.5)</b> ส่วนเกล็ดเลือด > 50,000 Ca ปกติ ร่างกายไม่เย็น → <b>ให้ fibrinogen ด้วย cryoprecipitate</b>",
- "why": "ในเลือดออกมาก <b>fibrinogen เป็นปัจจัยแรกที่ลดถึงระดับวิกฤต</b> จากการเจือจาง ถูกใช้ไป การสลาย (hyperfibrinolysis) และภาวะเลือดเป็นกรด/ตัวเย็นที่ลดการสร้าง — fibrinogen คือสารตั้งต้นของไฟบรินในขั้นสุดท้ายของการแข็งตัว (ชีวเคมี/สรีรวิทยา ปี 1–2) · FFP มี fibrinogen เพียงราว 2 g/L จึงเพิ่มระดับได้น้อยและทำให้สารน้ำเกิน · European guideline 6th 2023: ให้ <b>fibrinogen concentrate หรือ cryoprecipitate</b> เมื่อเลือดออกมากร่วมกับ fibrinogen ≤ 1.5 g/L หรือ viscoelastic บ่งว่าขาด fibrinogen · ขนาดเริ่มราว 3–4 g (cryoprecipitate ราว 15–20 ถุงจากผู้บริจาคเดี่ยว) · cryo ยังมี factor VIII, vWF และ factor XIII · ร่วมกับคุม Ca²⁺ อุณหภูมิ และ pH · (CRYOSTAT-2 2023: ให้ cryo ล่วงหน้าทุกรายแบบไม่ดูระดับไม่ลดการตาย → ให้ตามระดับหรือ viscoelastic) · (European 2023: <b>แนะนำ fibrinogen concentrate หรือ cryoprecipitate เมื่อเลือดออกมากร่วมกับ fibrinogen ในเลือด ≤ 1.5 g/L</b>)",
- "wrong": {
-  "B": "ให้เกล็ดเลือดเพื่อคงไว้มากกว่า 50,000/µL (มากกว่า 100,000 ถ้ามีบาดเจ็บสมองหรือยังเลือดออกต่อเนื่องมาก) · ในโจทย์ 92,000 ส่วนที่ขาดคือ fibrinogen · จะถูกถ้าผู้ป่วยอีกรายเลือดออกต่อเนื่องจากบาดเจ็บ เกล็ดเลือด 38,000/µL และ fibrinogen 2.1 g/L — ให้เกล็ดเลือด",
-  "C": "PCC ใช้ย้อนฤทธิ์ warfarin (ร่วมกับ vitamin K) หรือเมื่อ viscoelastic บ่งว่าขาด coagulation factor หลังแก้ fibrinogen แล้ว · ในโจทย์ INR 1.4 ไม่ได้ใช้ยาต้านการแข็งตัว และยังไม่ได้แก้ fibrinogen · จะถูกถ้าผู้ป่วยอีกรายกิน warfarin มี INR 3.8 และเลือดออกจากบาดเจ็บช่องท้อง — ให้ PCC ร่วมกับ vitamin K IV",
-  "D": "protamine ใช้ย้อนฤทธิ์ unfractionated heparin (ย้อน LMWH ได้บางส่วน) · ในโจทย์ไม่ได้รับ heparin · จะถูกถ้าผู้ป่วยอีกรายเลือดออกต่อเนื่องหลังผ่าตัดหลอดเลือดที่ได้ unfractionated heparin ระหว่างผ่าตัด และ aPTT ยาวมาก — ให้ protamine sulfate",
-  "E": "European 2023 ไม่แนะนำ rFVIIa เป็นยาแรกในบาดเจ็บ ใช้เพียงพิจารณาเมื่อเลือดยังออกมากแม้แก้ทุกอย่างแล้ว เพราะเพิ่มลิ่มเลือดอุดตันโดยไม่ลดการตาย · ข้อบ่งชี้ที่ชัดคือ bypassing agent · จะถูกถ้าผู้ป่วยอีกรายเป็น hemophilia A ที่มี inhibitor ต่อ factor VIII ระดับสูง และมีเลือดออกในข้อรุนแรง — ให้ recombinant factor VIIa"
+ {
+  "n": 174,
+  "stem": "A 30-year-old man with an unstable pelvic fracture and a splenic laceration after a motorcycle crash is undergoing angioembolization while receiving a massive transfusion. He received tranexamic acid within the first hour. So far he has been given 6 units of packed red cells, 6 units of fresh frozen plasma, and 1 adult dose of platelets, and he is still bleeding from puncture sites and the wound. Temperature is 36.4 °C. Laboratory results: hemoglobin 8.2 g/dL, platelet count 92,000/µL, INR 1.4, fibrinogen 1.1 g/L, ionized calcium 1.15 mmol/L, and pH 7.32. Viscoelastic testing is not available. Which is the most appropriate next step to correct his coagulopathy?",
+  "opts": [
+   "Give cryoprecipitate",
+   "Give a platelet transfusion",
+   "Give prothrombin complex concentrate",
+   "Give protamine sulfate",
+   "Give recombinant factor VIIa"
+  ],
+  "ans": 0,
+  "interp": "เลือดออกมากจากบาดเจ็บ ได้ blood products ตามอัตราส่วนและ TXA แล้ว ยังซึมจากแผล · ผลเลือดเด่นคือ <b>fibrinogen 1.1 g/L (ต่ำกว่า 1.5)</b> ส่วนเกล็ดเลือด > 50,000 Ca ปกติ ร่างกายไม่เย็น → <b>ให้ fibrinogen ด้วย cryoprecipitate</b>",
+  "why": "ในเลือดออกมาก <b>fibrinogen เป็นปัจจัยแรกที่ลดถึงระดับวิกฤต</b> จากการเจือจาง ถูกใช้ไป การสลาย (hyperfibrinolysis) และภาวะเลือดเป็นกรด/ตัวเย็นที่ลดการสร้าง — fibrinogen คือสารตั้งต้นของไฟบรินในขั้นสุดท้ายของการแข็งตัว (ชีวเคมี/สรีรวิทยา ปี 1–2) · FFP มี fibrinogen เพียงราว 2 g/L จึงเพิ่มระดับได้น้อยและทำให้สารน้ำเกิน · European guideline 6th 2023: ให้ <b>fibrinogen concentrate หรือ cryoprecipitate</b> เมื่อเลือดออกมากร่วมกับ fibrinogen ≤ 1.5 g/L หรือ viscoelastic บ่งว่าขาด fibrinogen · ขนาดเริ่มราว 3–4 g (cryoprecipitate ราว 15–20 ถุงจากผู้บริจาคเดี่ยว) · cryo ยังมี factor VIII, vWF และ factor XIII · ร่วมกับคุม Ca²⁺ อุณหภูมิ และ pH · (CRYOSTAT-2 2023: ให้ cryo ล่วงหน้าทุกรายแบบไม่ดูระดับไม่ลดการตาย → ให้ตามระดับหรือ viscoelastic)",
+  "wrong": {
+   "B": "ให้เกล็ดเลือดเพื่อคงไว้มากกว่า 50,000/µL ในผู้ที่ยังเลือดออก (มากกว่า 100,000 ถ้ามีบาดเจ็บสมอง) · ในโจทย์ 92,000 และไม่มีบาดเจ็บสมอง ส่วนที่ขาดคือ fibrinogen · จะถูกถ้าผู้ป่วยอีกรายเลือดออกต่อเนื่องจากบาดเจ็บ เกล็ดเลือด 38,000/µL และ fibrinogen 2.1 g/L — ให้เกล็ดเลือด",
+   "C": "PCC ใช้ย้อนฤทธิ์ warfarin (ร่วมกับ vitamin K) หรือเมื่อ viscoelastic บ่งว่าขาด coagulation factor หลังแก้ fibrinogen แล้ว · ในโจทย์ INR 1.4 ไม่ได้ใช้ยาต้านการแข็งตัว และยังไม่ได้แก้ fibrinogen · จะถูกถ้าผู้ป่วยอีกรายกิน warfarin มี INR 3.8 และเลือดออกจากบาดเจ็บช่องท้อง — ให้ PCC ร่วมกับ vitamin K IV",
+   "D": "protamine ใช้ย้อนฤทธิ์ unfractionated heparin (ย้อน LMWH ได้บางส่วน) · ในโจทย์ไม่ได้รับ heparin · จะถูกถ้าผู้ป่วยอีกรายเลือดออกต่อเนื่องหลังผ่าตัดหลอดเลือดที่ได้ unfractionated heparin ระหว่างผ่าตัด และ aPTT ยาวมาก — ให้ protamine sulfate",
+   "E": "European 2023 ไม่แนะนำ rFVIIa เป็นยาแรกในบาดเจ็บ ใช้เพียงพิจารณาเมื่อเลือดยังออกมากแม้แก้ทุกอย่างแล้ว เพราะเพิ่มลิ่มเลือดอุดตันโดยไม่ลดการตาย · ข้อบ่งชี้ที่ชัดคือ bypassing agent · จะถูกถ้าผู้ป่วยอีกรายเป็น hemophilia A ที่มี inhibitor ต่อ factor VIII ระดับสูง และมีเลือดออกในข้อรุนแรง — ให้ recombinant factor VIIa"
+  },
+  "trap": "ให้ FFP ไปแล้วจึงคิดว่า fibrinogen พอ หรือเห็นเลือดซึมแล้วให้เกล็ดเลือด/rFVIIa — <b>fibrinogen ต่ำกว่า 1.5 g/L = ให้ cryoprecipitate หรือ fibrinogen concentrate</b> (FFP เพิ่ม fibrinogen ได้น้อย)",
+  "summary": [
+   "เลือดออกมาก: fibrinogen ลดถึงระดับวิกฤตก่อนปัจจัยอื่น",
+   "fibrinogen ≤ 1.5 g/L (หรือ viscoelastic บ่งชี้) → cryoprecipitate หรือ fibrinogen concentrate 3–4 g",
+   "FFP มี fibrinogen ต่ำ เพิ่มระดับได้น้อย",
+   "เป้าอื่น: เกล็ดเลือด > 50,000 ขณะยังเลือดออก (> 100,000 ถ้า TBI) · iCa ปกติ · อุณหภูมิปกติ · แก้ acidosis",
+   "TXA 1 g ใน 10 นาที + 1 g ใน 8 ชม. ภายใน 3 ชม. หลังบาดเจ็บ",
+   "rFVIIa ไม่ใช่ยาแรก · PCC สำหรับ warfarin หรือขาด factor ตาม viscoelastic"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ A ความมั่นใจสูง — ตรงกับ European guideline 6th ed. และเป็นทางเลือกที่มีในโรงพยาบาลไทยส่วนใหญ่ (fibrinogen concentrate อาจไม่มี) · ถ้าเกล็ดเลือดต่ำกว่า 50,000 ร่วมด้วย จะต้องให้เกล็ดเลือดคู่กัน",
+  "mnemonic": "<b>'Fibrinogen Falls First → ต่ำกว่า 1.5 ให้ Cryo'</b>",
+  "guide": "Rossaint R, et al. The European guideline on management of major bleeding and coagulopathy following trauma: sixth edition (Crit Care 2023;27:80); Davenport R, et al. Early and empirical high-dose cryoprecipitate for hemorrhage after traumatic injury — CRYOSTAT-2 (JAMA 2023;330:1882–1891); ATLS Advanced Trauma Life Support, 11th ed. (2025)",
+  "variants": [
+   "บาดเจ็บเลือดออกมาก ได้ PRC 4 ยูนิตแล้วมีมือชา QT ยาว iCa 0.85 → CaCl₂ IV",
+   "บาดเจ็บรุนแรง อุณหภูมิ 34 °C เลือดยังซึม → อุ่นร่างกายและสารน้ำ/เลือดทุกชนิด เพราะตัวเย็นทำให้ปัจจัยการแข็งตัวทำงานลด",
+   "บาดเจ็บมาถึงหลังเกิดเหตุ 4 ชม. → ไม่เริ่ม TXA (เกิน 3 ชม. ไม่ได้ประโยชน์และอาจเพิ่มการตาย)"
+  ],
+  "src": "Unit 2.2 Emergency · Massive transfusion (hypofibrinogenemia) · Treatment · ปี 4–5 (Sx / Trauma / Hemato) + สรีรวิทยาการแข็งตัวของเลือด ปี 1–2",
+  "tags": [
+   "2.2 Emergency",
+   "2.3.18 Injury & poisoning",
+   "2.3.3 Blood & immune",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
  },
- "trap": "ให้ FFP ไปแล้วจึงคิดว่า fibrinogen พอ หรือเห็นเลือดซึมแล้วให้เกล็ดเลือด/rFVIIa — <b>fibrinogen ต่ำกว่า 1.5 g/L = ให้ cryoprecipitate หรือ fibrinogen concentrate</b> (FFP เพิ่ม fibrinogen ได้น้อย)",
- "summary": [
-  "เลือดออกมาก: fibrinogen ลดถึงระดับวิกฤตก่อนปัจจัยอื่น",
-  "fibrinogen ≤ 1.5 g/L (หรือ viscoelastic บ่งชี้) → cryoprecipitate หรือ fibrinogen concentrate 3–4 g",
-  "FFP มี fibrinogen ต่ำ เพิ่มระดับได้น้อย",
-  "เป้าอื่น: เกล็ดเลือด > 50,000 (> 100,000 ถ้า TBI) · iCa ปกติ · อุณหภูมิปกติ · แก้ acidosis",
-  "TXA 1 g ใน 10 นาที + 1 g ใน 8 ชม. ภายใน 3 ชม. หลังบาดเจ็บ",
-  "rFVIIa ไม่ใช่ยาแรก · PCC สำหรับ warfarin หรือขาด factor ตาม viscoelastic"
- ],
- "opinion": "เห็นด้วยกับคำตอบ A ความมั่นใจสูง — ตรงกับ European guideline 6th ed. และเป็นทางเลือกที่มีในโรงพยาบาลไทยส่วนใหญ่ (fibrinogen concentrate อาจไม่มี) · ถ้าเกล็ดเลือดต่ำกว่า 50,000 ร่วมด้วย จะต้องให้เกล็ดเลือดคู่กัน",
- "mnemonic": "<b>'Fibrinogen Falls First → ต่ำกว่า 1.5 ให้ Cryo'</b>",
- "guide": "Rossaint R, et al. The European guideline on management of major bleeding and coagulopathy following trauma: sixth edition (Crit Care 2023;27:80); Davenport R, et al. Early and empirical high-dose cryoprecipitate for hemorrhage after traumatic injury — CRYOSTAT-2 (JAMA 2023;330:1882–1891); ATLS Advanced Trauma Life Support, 11th ed. (2025)",
- "variants": [
-  "บาดเจ็บเลือดออกมาก ได้ PRC 4 ยูนิตแล้วมีมือชา QT ยาว iCa 0.85 → CaCl₂ IV",
-  "บาดเจ็บรุนแรง อุณหภูมิ 34 °C เลือดยังซึม → อุ่นร่างกายและสารน้ำ/เลือดทุกชนิด เพราะตัวเย็นทำให้ปัจจัยการแข็งตัวทำงานลด",
-  "บาดเจ็บมาถึงหลังเกิดเหตุ 4 ชม. → ไม่เริ่ม TXA (เกิน 3 ชม. ไม่ได้ประโยชน์และอาจเพิ่มการตาย)"
- ],
- "src": "Unit 2.2 Emergency · Massive transfusion (hypofibrinogenemia) · Treatment · ปี 4–5 (Sx / Trauma / Hemato) + สรีรวิทยาการแข็งตัวของเลือด ปี 1–2",
- "tags": [
-  "2.2 Emergency",
-  "2.3.18 Injury & poisoning",
-  "2.3.3 Blood & immune",
-  "2 Organ-system disorders",
-  "2.3 Diseases by system"
- ]
-},
-{
- "n": 175,
- "stem": "A 32-year-old man comes to the emergency department after passing one black, tarry stool this morning. He has taken ibuprofen 400 mg three times daily for 5 days for back pain. He has had no hematemesis, syncope, or dizziness, and he has no history of liver disease or heart failure. Blood pressure is 128/78 mmHg and pulse 82/min. Examination is normal apart from black stool on rectal examination. Hemoglobin is 14.2 g/dL and blood urea nitrogen 14 mg/dL. He lives nearby with his family and can return at any time. The ibuprofen is stopped and an oral proton pump inhibitor is started. What is the most appropriate next step?",
- "opts": [
-  "Arrange endoscopy within 12 hours",
-  "Start a high-dose intravenous PPI infusion",
-  "Discharge with outpatient endoscopy",
-  "Start an intravenous octreotide infusion",
-  "Transfuse packed red cells"
- ],
- "ans": 2,
- "interp": "ถ่ายดำหลังกิน NSAID (สงสัย peptic ulcer) · สัญญาณชีพปกติ Hb 14.2 BUN 14 (urea ≈ 5.0 mmol/L) ไม่มีหน้ามืด โรคตับ หรือหัวใจล้มเหลว → <b>Glasgow-Blatchford score = 1</b> (melena 1 คะแนน) = ความเสี่ยงต่ำมาก → <b>กลับบ้านและนัดส่องกล้องแบบผู้ป่วยนอก</b>",
- "why": "GBS ใช้ประเมินก่อนส่องกล้องว่าใครต้องการการรักษาในโรงพยาบาล (ให้เลือด ส่องกล้องหยุดเลือด ผ่าตัด): คิดจาก urea, Hb (ตามเพศ), SBP, ชีพจร ≥ 100, melena, syncope, โรคตับ และหัวใจล้มเหลว · <b>GBS 0–1 = ความเสี่ยงต่ำมาก</b> โอกาสต้องการ intervention หรือเสียชีวิตต่ำมาก · ESGE 2021 (strong): GBS ≤ 1 ดูแลแบบผู้ป่วยนอกและนัดส่องกล้องได้อย่างปลอดภัย · ACG 2021 (conditional): ผู้ป่วย GBS 0–1 กลับบ้านพร้อมนัดติดตาม · ร่วมกับหยุด NSAID ให้ PPI กิน ตรวจ H. pylori และแนะนำให้กลับทันทีถ้าอาเจียนเป็นเลือด หน้ามืด หรือถ่ายดำซ้ำ · กลไก: NSAID ยับยั้ง COX-1 → prostaglandin ลด → เมือกและ bicarbonate ลด เลือดไปเลี้ยงเยื่อบุลด (เภสัชวิทยา ปี 2) · (ESGE 2021: <b>ผู้ป่วยที่ GBS ≤ 1 มีความเสี่ยงต่ำมาก ดูแลแบบผู้ป่วยนอกพร้อมนัดส่องกล้องได้อย่างปลอดภัย</b>)",
- "wrong": {
-  "A": "ESGE ไม่แนะนำส่องกล้องด่วนภายใน 12 ชม. เป็นประจำ (ไม่ดีกว่าภายใน 24 ชม.) ยกเว้นผู้ที่มีลักษณะเสี่ยงสูงมาก เช่น ความดันต่ำหรือชีพจรเร็วต่อเนื่องแม้ให้สารน้ำแล้ว · จะถูกถ้าผู้ป่วยอีกรายอาเจียนเป็นเลือดสด ความดัน 86/50 ชีพจร 128 แม้ได้สารน้ำและเลือดแล้ว GBS 14 — ส่องกล้องภายใน 12 ชม.",
-  "B": "PPI ขนาดสูงทางหลอดเลือดดำต่อเนื่อง 72 ชม. ใช้<b>หลัง</b>ส่องกล้องหยุดเลือดในแผลที่มีลักษณะเสี่ยงสูง (เลือดพุ่ง ซึม หรือมี visible vessel) · ในโจทย์ความเสี่ยงต่ำมากและได้ PPI กินแล้ว · จะถูกถ้าผู้ป่วยอีกรายส่องกล้องพบแผลที่มี visible vessel และได้หยุดเลือดด้วยการจี้และหนีบแล้ว — ให้ PPI ขนาดสูงทางหลอดเลือดดำต่อ 72 ชม.",
-  "D": "octreotide (vasoactive) ใช้ในเลือดออกจาก<b>เส้นเลือดขอดหลอดอาหาร</b>ในผู้ป่วยตับแข็ง (ร่วมกับ ceftriaxone และส่องกล้องภายใน 12 ชม.) · ในโจทย์ไม่มีโรคตับ · จะถูกถ้าผู้ป่วยอีกรายเป็นตับแข็งจากสุรา มีท้องมาน อาเจียนเป็นเลือดสดจำนวนมาก — เริ่ม vasoactive drug ทันที",
-  "E": "ให้เลือดแบบ restrictive เมื่อ Hb ต่ำกว่า 7 g/dL (ราว 8 ในผู้มีโรคหัวใจ) · ในโจทย์ Hb 14.2 · จะถูกถ้าผู้ป่วยอีกรายถ่ายดำ 3 วัน Hb 6.4 g/dL ไม่มีโรคหัวใจ สัญญาณชีพคงที่ — ให้ packed red cells"
+ {
+  "n": 175,
+  "stem": "A 32-year-old man comes to the emergency department after passing one black, tarry stool this morning. He has taken ibuprofen 400 mg three times daily for 5 days for back pain. He has had no hematemesis, syncope, or dizziness, and he has no history of liver disease or heart failure. Blood pressure is 128/78 mmHg and pulse 82/min. Examination is normal apart from black stool on rectal examination. Hemoglobin is 14.2 g/dL and blood urea nitrogen 14 mg/dL. He lives nearby with his family and can return at any time. The ibuprofen is stopped and an oral proton pump inhibitor is started. What is the most appropriate next step?",
+  "opts": [
+   "Arrange endoscopy within 12 hours",
+   "Start a high-dose intravenous PPI infusion",
+   "Discharge with outpatient endoscopy",
+   "Start an intravenous octreotide infusion",
+   "Transfuse packed red cells"
+  ],
+  "ans": 2,
+  "interp": "ถ่ายดำหลังกิน NSAID (สงสัย peptic ulcer) · สัญญาณชีพปกติ Hb 14.2 BUN 14 (urea ≈ 5.0 mmol/L) ไม่มีหน้ามืด โรคตับ หรือหัวใจล้มเหลว → <b>Glasgow-Blatchford score = 1</b> (melena 1 คะแนน) = ความเสี่ยงต่ำมาก → <b>กลับบ้านและนัดส่องกล้องแบบผู้ป่วยนอก</b>",
+  "why": "GBS ใช้ประเมินก่อนส่องกล้องว่าใครต้องการการรักษาในโรงพยาบาล (ให้เลือด ส่องกล้องหยุดเลือด ผ่าตัด): คิดจาก urea, Hb (ตามเพศ), SBP, ชีพจร ≥ 100, melena, syncope, โรคตับ และหัวใจล้มเหลว · <b>GBS 0–1 = ความเสี่ยงต่ำมาก</b> โอกาสต้องการ intervention หรือเสียชีวิตต่ำมาก · ESGE 2021 (strong): GBS ≤ 1 ดูแลแบบผู้ป่วยนอกและนัดส่องกล้องได้อย่างปลอดภัย · ACG 2021 (conditional): ผู้ป่วย GBS 0–1 กลับบ้านพร้อมนัดติดตาม · ร่วมกับหยุด NSAID ให้ PPI กิน ตรวจ H. pylori และแนะนำให้กลับทันทีถ้าอาเจียนเป็นเลือด หน้ามืด หรือถ่ายดำซ้ำ · กลไก: NSAID ยับยั้ง COX-1 → prostaglandin ลด → เมือกและ bicarbonate ลด เลือดไปเลี้ยงเยื่อบุลด (เภสัชวิทยา ปี 2) · (ESGE 2021: <b>ผู้ป่วยที่ GBS ≤ 1 มีความเสี่ยงต่ำมาก ดูแลแบบผู้ป่วยนอกพร้อมนัดส่องกล้องได้อย่างปลอดภัย</b>)",
+  "wrong": {
+   "A": "ESGE ไม่แนะนำส่องกล้องด่วนภายใน 12 ชม. เป็นประจำ (ไม่ดีกว่าภายใน 24 ชม.) ยกเว้นผู้ที่มีลักษณะเสี่ยงสูงมาก เช่น ความดันต่ำหรือชีพจรเร็วต่อเนื่องแม้ให้สารน้ำแล้ว · จะถูกถ้าผู้ป่วยอีกรายอาเจียนเป็นเลือดสด ความดัน 86/50 ชีพจร 128 แม้ได้สารน้ำและเลือดแล้ว GBS 14 — ส่องกล้องภายใน 12 ชม.",
+   "B": "PPI ขนาดสูงทางหลอดเลือดดำต่อเนื่อง 72 ชม. ใช้<b>หลัง</b>ส่องกล้องหยุดเลือดในแผลที่มีลักษณะเสี่ยงสูง (เลือดพุ่ง ซึม หรือมี visible vessel) · ในโจทย์ความเสี่ยงต่ำมากและได้ PPI กินแล้ว · จะถูกถ้าผู้ป่วยอีกรายส่องกล้องพบแผลที่มี visible vessel และได้หยุดเลือดด้วยการจี้และหนีบแล้ว — ให้ PPI ขนาดสูงทางหลอดเลือดดำต่อ 72 ชม.",
+   "D": "octreotide (vasoactive) ใช้ในเลือดออกจาก<b>เส้นเลือดขอดหลอดอาหาร</b>ในผู้ป่วยตับแข็ง (ร่วมกับ ceftriaxone และส่องกล้องภายใน 12 ชม.) · ในโจทย์ไม่มีโรคตับ · จะถูกถ้าผู้ป่วยอีกรายเป็นตับแข็งจากสุรา มีท้องมาน อาเจียนเป็นเลือดสดจำนวนมาก — เริ่ม vasoactive drug ทันที",
+   "E": "ให้เลือดแบบ restrictive เมื่อ Hb ต่ำกว่า 7 g/dL (ราว 8 ในผู้มีโรคหัวใจ) · ในโจทย์ Hb 14.2 · จะถูกถ้าผู้ป่วยอีกรายถ่ายดำ 3 วัน Hb 6.4 g/dL ไม่มีโรคหัวใจ สัญญาณชีพคงที่ — ให้ packed red cells"
+  },
+  "trap": "เห็นถ่ายดำแล้ว admit และส่องกล้องด่วนทุกราย — <b>คำนวณ GBS ก่อน: 0–1 = ความเสี่ยงต่ำมาก กลับบ้านพร้อมนัดส่องกล้องได้</b> (melena อย่างเดียวได้ 1 คะแนน)",
+  "summary": [
+   "GBS ประเมินก่อนส่องกล้อง: urea, Hb, SBP, ชีพจร ≥ 100, melena, syncope, โรคตับ, หัวใจล้มเหลว",
+   "GBS 0–1 → ผู้ป่วยนอก + นัดส่องกล้อง (ESGE strong, ACG conditional)",
+   "รับไว้ → ส่องกล้องภายใน 24 ชม. หลัง resuscitate · ภายใน 12 ชม. เฉพาะที่ยังไม่คงที่",
+   "ให้เลือดเมื่อ Hb &lt; 7 (≈ 8 ถ้ามีโรคหัวใจ)",
+   "หลังหยุดเลือดแผลเสี่ยงสูง → PPI ขนาดสูง 72 ชม.",
+   "หยุด NSAID · PPI · ตรวจและกำจัด H. pylori"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ C ความมั่นใจสูง — GBS = 1 ตรงกับเกณฑ์ผู้ป่วยนอกของ ESGE/ACG 2021 และมีครอบครัวกับการเดินทางพร้อม · ถ้ามี syncope (2 คะแนน) ชีพจร ≥ 100 หรือ Hb ต่ำลง GBS จะเกิน 1 และต้องรับไว้ส่องกล้องภายใน 24 ชม.",
+  "mnemonic": "<b>'Blatchford 0–1 = Bye (กลับบ้าน) แล้วนัดส่องกล้อง'</b>",
+  "guide": "Gralnek IM, et al. Endoscopic diagnosis and management of nonvariceal upper gastrointestinal hemorrhage: ESGE Guideline — Update 2021 (Endoscopy 2021;53:300–332); Laine L, et al. ACG Clinical Guideline: Upper Gastrointestinal and Ulcer Bleeding (Am J Gastroenterol 2021;116:899–917)",
+  "variants": [
+   "UGIB ในผู้ที่กิน aspirin ขนาดต่ำเพื่อป้องกันโรคหัวใจซ้ำ → ไม่หยุด aspirin (ESGE 2021) หรือเริ่มกลับเร็วหลังหยุดเลือด",
+   "ส่องกล้องพบแผลก้นสะอาด (Forrest III) → กลับบ้านได้เร็วพร้อม PPI กิน",
+   "ก่อนส่องกล้องใน UGIB ที่เลือดมาก → erythromycin IV 30–120 นาทีก่อนส่องเพื่อให้กระเพาะว่าง"
+  ],
+  "src": "Unit 2.2 Emergency · Upper GI bleeding (risk stratification) · Treatment · ปี 4–5 (Med / GI) + เภสัชวิทยา ปี 2",
+  "tags": [
+   "2.2 Emergency",
+   "2.3.11 Digestive",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
  },
- "trap": "เห็นถ่ายดำแล้ว admit และส่องกล้องด่วนทุกราย — <b>คำนวณ GBS ก่อน: 0–1 = ความเสี่ยงต่ำมาก กลับบ้านพร้อมนัดส่องกล้องได้</b> (melena อย่างเดียวได้ 1 คะแนน)",
- "summary": [
-  "GBS ประเมินก่อนส่องกล้อง: urea, Hb, SBP, ชีพจร ≥ 100, melena, syncope, โรคตับ, หัวใจล้มเหลว",
-  "GBS 0–1 → ผู้ป่วยนอก + นัดส่องกล้อง (ESGE strong, ACG conditional)",
-  "รับไว้ → ส่องกล้องภายใน 24 ชม. หลัง resuscitate · ภายใน 12 ชม. เฉพาะที่ยังไม่คงที่",
-  "ให้เลือดเมื่อ Hb &lt; 7 (≈ 8 ถ้ามีโรคหัวใจ)",
-  "หลังหยุดเลือดแผลเสี่ยงสูง → PPI ขนาดสูง 72 ชม.",
-  "หยุด NSAID · PPI · ตรวจและกำจัด H. pylori"
- ],
- "opinion": "เห็นด้วยกับคำตอบ C ความมั่นใจสูง — GBS = 1 ตรงกับเกณฑ์ผู้ป่วยนอกของ ESGE/ACG 2021 และมีครอบครัวกับการเดินทางพร้อม · ถ้ามี syncope (2 คะแนน) ชีพจร ≥ 100 หรือ Hb ต่ำลง GBS จะเกิน 1 และต้องรับไว้ส่องกล้องภายใน 24 ชม.",
- "mnemonic": "<b>'Blatchford 0–1 = Bye (กลับบ้าน) แล้วนัดส่องกล้อง'</b>",
- "guide": "Gralnek IM, et al. Endoscopic diagnosis and management of nonvariceal upper gastrointestinal hemorrhage: ESGE Guideline — Update 2021 (Endoscopy 2021;53:300–332); Laine L, et al. ACG Clinical Guideline: Upper Gastrointestinal and Ulcer Bleeding (Am J Gastroenterol 2021;116:899–917)",
- "variants": [
-  "UGIB ในผู้ที่กิน aspirin ขนาดต่ำเพื่อป้องกันโรคหัวใจซ้ำ → ไม่หยุด aspirin (ESGE 2021) หรือเริ่มกลับเร็วหลังหยุดเลือด",
-  "ส่องกล้องพบแผลก้นสะอาด (Forrest III) → กลับบ้านได้เร็วพร้อม PPI กิน",
-  "ก่อนส่องกล้องใน UGIB ที่เลือดมาก → erythromycin IV 30–120 นาทีก่อนส่องเพื่อให้กระเพาะว่าง"
- ],
- "src": "Unit 2.2 Emergency · Upper GI bleeding (risk stratification) · Treatment · ปี 4–5 (Med / GI) + เภสัชวิทยา ปี 2",
- "tags": [
-  "2.2 Emergency",
-  "2.3.11 Digestive",
-  "2 Organ-system disorders",
-  "2.3 Diseases by system"
- ]
-},
-{
- "n": 176,
- "stem": "A 24-year-old woman with dengue (NS1 positive on day 2) was admitted on day 4 of fever. On day 5 she developed compensated shock with a hematocrit of 50% (baseline 38%) and was treated with intravenous crystalloid at 10 mL/kg/h, then reduced stepwise over 8 hours as she improved. Two hours later she becomes restless and her abdomen is more distended. Blood pressure is 96/80 mmHg, pulse 132/min, extremities are cold, capillary refill time is 4 seconds, and urine output is 10 mL/h. Repeat hematocrit is 34%. There is no external bleeding, and the lungs are clear without edema. Platelet count is 15,000/µL. What is the most appropriate next step?",
- "opts": [
-  "Give oral fluids and observe",
-  "Transfuse packed red cells",
-  "Transfuse platelet concentrate",
-  "Give intravenous furosemide",
-  "Give a 20 mL/kg crystalloid bolus"
- ],
- "ans": 1,
- "interp": "ไข้เลือดออกระยะวิกฤต ได้สารน้ำแล้วดีขึ้น แต่กลับมามี<b>ช็อกซ้ำ</b> (PP แคบ 16 ชีพจรเร็ว มือเท้าเย็น ปัสสาวะน้อย) พร้อม <b>Hct ลดจาก 50 เหลือ 34</b> ท้องอืดมากขึ้น = <b>เลือดออกภายในที่มองไม่เห็น</b> → <b>ให้เลือด</b>",
- "why": "ช่วงวิกฤตของไข้เลือดออก Hct บอกสภาวะของเหลวในหลอดเลือด: <b>Hct สูงขึ้น</b> = พลาสมารั่ว ต้องเพิ่มสารน้ำ · <b>Hct ลดลงพร้อมสัญญาณชีพแย่</b> = <b>เลือดออก</b> (มักในทางเดินอาหารหรือช่องท้อง) · <b>Hct ลดลงแต่สัญญาณชีพดี</b> PP กว้าง = เลือดเจือจางจากระยะดูดกลับ · ในโจทย์ Hct ลดลง 16 จุดร่วมกับช็อก จึงเป็นเลือดออกที่ซ่อนอยู่ ต้อง<b>ให้เลือดทันที</b>: PRC 5–10 mL/kg หรือ whole blood 10–20 mL/kg แล้วประเมิน Hct และสัญญาณชีพซ้ำ · ผู้หญิงที่กำลังมีประจำเดือน แผลในกระเพาะ หรือได้ NSAID เสี่ยงเลือดออกมากขึ้น · ไม่ให้เกล็ดเลือดป้องกันตามตัวเลข · (CDC Dengue Pocket Guide 2024 ตามแนวทาง WHO: <b>ถ้า Hct ลดลงพร้อมสัญญาณชีพไม่คงที่ หรือมีเลือดออกชัดเจน ให้เลือดทันที</b>)",
- "wrong": {
-  "A": "สารน้ำทางปากและสังเกตอาการใช้กับไข้เลือดออกที่ไม่มี warning signs ดื่มได้ ปัสสาวะออกดี · ในโจทย์ช็อก · จะถูกถ้าผู้ป่วยอีกรายไข้วันที่ 3 ไม่มี warning signs ดื่มน้ำได้ ปัสสาวะออกดี ชีพจรและความดันปกติ Hct ไม่เพิ่ม — ให้ดื่มน้ำเกลือแร่และนัดติดตามทุกวัน",
-  "C": "ไม่ให้เกล็ดเลือดเพื่อป้องกันเลือดออกตามตัวเลข เพราะไม่ลดเลือดออกรุนแรงแต่เพิ่มสารน้ำเกิน · ในโจทย์ปัญหาคือเลือดออกที่ทำให้ช็อก ต้องแก้ด้วยเม็ดเลือดแดง · จะถูกถ้าผู้ป่วยอีกรายอยู่ระยะฟื้นตัว ความดันและ Hct คงที่ เกล็ดเลือด 9,000/µL แต่ต้องผ่าตัดไส้ติ่งอักเสบด่วน — ให้เกล็ดเลือดก่อนผ่าตัด",
-  "D": "furosemide ใช้เมื่อ<b>สารน้ำเกินในระยะดูดกลับ</b> ซึ่ง Hct ลดลงแต่สัญญาณชีพดี PP กว้าง ปัสสาวะออกมาก · ในโจทย์ช็อกและปอดใส การให้ยาขับปัสสาวะทำให้ช็อกแย่ลง · จะถูกถ้าผู้ป่วยอีกรายไข้ลงแล้ว 2 วัน ชีพจร 72 ความดัน 124/70 ปัสสาวะออกดี Hct ลดจาก 46 เหลือ 36 แต่หายใจเร็ว ฟังปอดได้ crackles หนังตาบวม — หยุดสารน้ำและให้ furosemide",
-  "E": "crystalloid 20 mL/kg ใน 15–30 นาทีใช้กับ<b>ช็อกจากพลาสมารั่ว</b>ที่ Hct สูง เช่น ความดันวัดไม่ได้ตั้งแต่มาถึง · ในโจทย์ Hct ลดลงจากเลือดออก การให้สารน้ำอย่างเดียวยิ่งเจือจางเลือดและเพิ่มน้ำเกิน · จะถูกถ้าผู้ป่วยอีกรายมาถึงด้วยความดันวัดไม่ได้ ชีพจรเบา ยังไม่ได้สารน้ำเลย Hct 52% — ให้ crystalloid 20 mL/kg เร็ว"
+ {
+  "n": 176,
+  "stem": "A 24-year-old woman with dengue (NS1 positive on day 2) was admitted on day 4 of fever. On day 5 she developed compensated shock with a hematocrit of 50% (baseline 38%) and was treated with intravenous crystalloid at 10 mL/kg/h, then reduced stepwise over 8 hours as she improved. Two hours later she becomes restless and her abdomen is more distended. Blood pressure is 96/80 mmHg, pulse 132/min, extremities are cold, capillary refill time is 4 seconds, and urine output is 10 mL/h. Repeat hematocrit is 34%. There is no external bleeding, and the lungs are clear without edema. Platelet count is 15,000/µL. What is the most appropriate next step?",
+  "opts": [
+   "Give oral fluids and observe",
+   "Transfuse packed red cells",
+   "Transfuse platelet concentrate",
+   "Give intravenous furosemide",
+   "Give a 20 mL/kg crystalloid bolus"
+  ],
+  "ans": 1,
+  "interp": "ไข้เลือดออกระยะวิกฤต ได้สารน้ำแล้วดีขึ้น แต่กลับมามี<b>ช็อกซ้ำ</b> (PP แคบ 16 ชีพจรเร็ว มือเท้าเย็น ปัสสาวะน้อย) พร้อม <b>Hct ลดจาก 50 เหลือ 34</b> ท้องอืดมากขึ้น = <b>เลือดออกภายในที่มองไม่เห็น</b> → <b>ให้เลือด</b>",
+  "why": "ช่วงวิกฤตของไข้เลือดออก Hct บอกสภาวะของเหลวในหลอดเลือด: <b>Hct สูงขึ้น</b> = พลาสมารั่ว ต้องเพิ่มสารน้ำ · <b>Hct ลดลงพร้อมสัญญาณชีพแย่</b> = <b>เลือดออก</b> (มักในทางเดินอาหารหรือช่องท้อง) · <b>Hct ลดลงแต่สัญญาณชีพดี</b> PP กว้าง = เลือดเจือจางจากระยะดูดกลับ · ในโจทย์ Hct ลดลง 16 จุดร่วมกับช็อก จึงเป็นเลือดออกที่ซ่อนอยู่ ต้อง<b>ให้เลือดทันที</b>: PRC 5–10 mL/kg หรือ whole blood 10–20 mL/kg แล้วประเมิน Hct และสัญญาณชีพซ้ำ · ผู้หญิงที่กำลังมีประจำเดือน แผลในกระเพาะ หรือได้ NSAID เสี่ยงเลือดออกมากขึ้น · ไม่ให้เกล็ดเลือดป้องกันตามตัวเลข · (CDC Dengue Pocket Guide 2024 ตามแนวทาง WHO: <b>ถ้า Hct ลดลงพร้อมสัญญาณชีพไม่คงที่ หรือมีเลือดออกชัดเจน ให้เลือดทันที</b>)",
+  "wrong": {
+   "A": "สารน้ำทางปากและสังเกตอาการใช้กับไข้เลือดออกที่ไม่มี warning signs ดื่มได้ ปัสสาวะออกดี · ในโจทย์ช็อก · จะถูกถ้าผู้ป่วยอีกรายไข้วันที่ 3 ไม่มี warning signs ดื่มน้ำได้ ปัสสาวะออกดี ชีพจรและความดันปกติ Hct ไม่เพิ่ม — ให้ดื่มน้ำเกลือแร่และนัดติดตามทุกวัน",
+   "C": "ไม่ให้เกล็ดเลือดเพื่อป้องกันเลือดออกตามตัวเลข เพราะไม่ลดเลือดออกรุนแรงแต่เพิ่มสารน้ำเกิน · ในโจทย์ปัญหาคือเลือดออกที่ทำให้ช็อก ต้องแก้ด้วยเม็ดเลือดแดง · จะถูกถ้าผู้ป่วยอีกรายอยู่ระยะฟื้นตัว ความดันและ Hct คงที่ เกล็ดเลือด 9,000/µL แต่ต้องผ่าตัดไส้ติ่งอักเสบด่วน — ให้เกล็ดเลือดก่อนผ่าตัด",
+   "D": "furosemide ใช้เมื่อ<b>สารน้ำเกินในระยะดูดกลับ</b> ซึ่ง Hct ลดลงแต่สัญญาณชีพดี PP กว้าง ปัสสาวะออกมาก · ในโจทย์ช็อกและปอดใส การให้ยาขับปัสสาวะทำให้ช็อกแย่ลง · จะถูกถ้าผู้ป่วยอีกรายไข้ลงแล้ว 2 วัน ชีพจร 72 ความดัน 124/70 ปัสสาวะออกดี Hct ลดจาก 46 เหลือ 36 แต่หายใจเร็ว ฟังปอดได้ crackles หนังตาบวม — หยุดสารน้ำและให้ furosemide",
+   "E": "crystalloid 20 mL/kg ใน 15–30 นาทีใช้กับ<b>ช็อกจากพลาสมารั่ว</b>ที่ Hct สูง เช่น ความดันวัดไม่ได้ตั้งแต่มาถึง · ในโจทย์ Hct ลดลงจากเลือดออก การให้สารน้ำอย่างเดียวยิ่งเจือจางเลือดและเพิ่มน้ำเกิน · จะถูกถ้าผู้ป่วยอีกรายมาถึงด้วยความดันวัดไม่ได้ ชีพจรเบา ยังไม่ได้สารน้ำเลย Hct 52% — ให้ crystalloid 20 mL/kg เร็ว"
+  },
+  "trap": "ช็อกซ้ำชวนให้สารน้ำเพิ่ม หรือเห็นเกล็ดเลือด 15,000 แล้วให้เกล็ดเลือด — <b>Hct ลดลง + สัญญาณชีพแย่ = เลือดออก → ให้เลือด</b> (เกล็ดเลือดไม่แก้ช็อก)",
+  "summary": [
+   "ระยะวิกฤต (ราววันที่ 3–7 ช่วงไข้ลง) พลาสมารั่ว 24–48 ชม.",
+   "Hct ↑ + ช็อก = พลาสมารั่ว → crystalloid ตามแผน",
+   "Hct ↓ + สัญญาณชีพแย่ = เลือดออก → PRC 5–10 mL/kg หรือ whole blood 10–20 mL/kg",
+   "Hct ↓ + สัญญาณชีพดี PP กว้าง = ระยะดูดกลับ → ลด/หยุดสารน้ำ ± furosemide",
+   "ไม่ให้เกล็ดเลือดป้องกันตามตัวเลข · ไม่ให้ steroid ประจำ",
+   "เลี่ยง NSAID/aspirin และหัตถการรุกล้ำ"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ B ความมั่นใจสูง — เป็นรูปแบบคลาสสิกของเลือดออกซ่อนเร้นในไข้เลือดออกตามแนวทาง WHO และกระทรวงสาธารณสุข · ถ้า Hct ยังสูงขึ้นพร้อมช็อก คำตอบจะเปลี่ยนเป็นสารน้ำ",
+  "mnemonic": "<b>'Hct ขึ้น = Fluid · Hct ลง + Shock = Blood · Hct ลง + Stable = Stop fluid'</b>",
+  "guide": "WHO guidelines for clinical management of arboviral diseases: dengue, chikungunya, Zika and yellow fever (WHO 2025); WHO SEARO. Comprehensive Guidelines for Prevention and Control of Dengue and Dengue Haemorrhagic Fever, revised and expanded ed. (2011); CDC. Dengue Case Management Pocket Guide (2024)",
+  "variants": [
+   "ไข้เลือดออกช็อกที่ได้ crystalloid 2–3 bolus แล้ว Hct ยังสูงและยังช็อก → เปลี่ยนเป็น colloid",
+   "ไข้เลือดออกช็อกนาน มีน้ำตาลต่ำ Ca ต่ำ และเลือดเป็นกรด → แก้ ABCS (Acidosis, Bleeding, Calcium, Sugar)",
+   "ไข้เลือดออกในหญิงตั้งครรภ์ไตรมาสสาม → รับไว้ในโรงพยาบาลแม้ไม่มี warning signs (กลุ่มเสี่ยง)"
+  ],
+  "src": "Unit 2.2 Emergency · Dengue (occult bleeding in critical phase) · Treatment · ปี 4–5 (Med / Ped / ID)",
+  "tags": [
+   "2.2 Emergency",
+   "2.3.1 Infectious & parasitic",
+   "2.3.3 Blood & immune",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
  },
- "trap": "ช็อกซ้ำชวนให้สารน้ำเพิ่ม หรือเห็นเกล็ดเลือด 15,000 แล้วให้เกล็ดเลือด — <b>Hct ลดลง + สัญญาณชีพแย่ = เลือดออก → ให้เลือด</b> (เกล็ดเลือดไม่แก้ช็อก)",
- "summary": [
-  "ระยะวิกฤต (ราววันที่ 3–7 ช่วงไข้ลง) พลาสมารั่ว 24–48 ชม.",
-  "Hct ↑ + ช็อก = พลาสมารั่ว → crystalloid ตามแผน",
-  "Hct ↓ + สัญญาณชีพแย่ = เลือดออก → PRC 5–10 mL/kg หรือ whole blood 10–20 mL/kg",
-  "Hct ↓ + สัญญาณชีพดี PP กว้าง = ระยะดูดกลับ → ลด/หยุดสารน้ำ ± furosemide",
-  "ไม่ให้เกล็ดเลือดป้องกันตามตัวเลข · ไม่ให้ steroid ประจำ",
-  "เลี่ยง NSAID/aspirin และหัตถการรุกล้ำ"
- ],
- "opinion": "เห็นด้วยกับคำตอบ B ความมั่นใจสูง — เป็นรูปแบบคลาสสิกของเลือดออกซ่อนเร้นในไข้เลือดออกตามแนวทาง WHO และกระทรวงสาธารณสุข · ถ้า Hct ยังสูงขึ้นพร้อมช็อก คำตอบจะเปลี่ยนเป็นสารน้ำ",
- "mnemonic": "<b>'Hct ขึ้น = Fluid · Hct ลง + Shock = Blood · Hct ลง + Stable = Stop fluid'</b>",
- "guide": "WHO guidelines for clinical management of arboviral diseases: dengue, chikungunya, Zika and yellow fever (WHO 2025); WHO SEARO. Comprehensive Guidelines for Prevention and Control of Dengue and Dengue Haemorrhagic Fever, revised and expanded ed. (2011); CDC. Dengue Case Management Pocket Guide (2024)",
- "variants": [
-  "ไข้เลือดออกช็อกที่ได้ crystalloid 2–3 bolus แล้ว Hct ยังสูงและยังช็อก → เปลี่ยนเป็น colloid",
-  "ไข้เลือดออกช็อกนาน มีน้ำตาลต่ำ Ca ต่ำ และเลือดเป็นกรด → แก้ ABCS (Acidosis, Bleeding, Calcium, Sugar)",
-  "ไข้เลือดออกในหญิงตั้งครรภ์ไตรมาสสาม → รับไว้ในโรงพยาบาลแม้ไม่มี warning signs (กลุ่มเสี่ยง)"
- ],
- "src": "Unit 2.2 Emergency · Dengue (occult bleeding in critical phase) · Treatment · ปี 4–5 (Med / Ped / ID)",
- "tags": [
-  "2.2 Emergency",
-  "2.3.1 Infectious & parasitic",
-  "2.3.3 Blood & immune",
-  "2 Organ-system disorders",
-  "2.3 Diseases by system"
- ]
-},
-{
- "n": 177,
- "stem": "A 28-year-old fruit farmer is bitten on the back of the right hand by a bright green snake with a triangular head and a reddish tail, which he killed and brought with him. He arrives 1 hour after the bite. The hand is swollen and painful up to the wrist, with two fang marks and no blisters; the fingers are warm with normal capillary refill, and passive finger movement is not painful. There is no bleeding from the gums or the wound, and urine is normal in color. Venous clotting time is 12 minutes, the 20-minute whole blood clotting test shows clotting, platelet count is 240,000/µL, and INR is 1.0. All tests are repeated 2 hours later and remain normal, and the swelling has not spread. He received a tetanus booster 3 years ago and lives 10 minutes from the hospital. What is the most appropriate management?",
- "opts": [
-  "Give green pit viper antivenom",
-  "Start oral amoxicillin–clavulanate",
-  "Perform fasciotomy of the hand",
-  "Apply a tourniquet above the bite",
-  "Discharge with daily clotting tests"
- ],
- "ans": 4,
- "interp": "งูเขียวหางไหม้ (green pit viper — พิษต่อเลือด) กัดมือ · บวมเฉพาะที่ถึงข้อมือ ไม่มี compartment syndrome · <b>VCT 20WBCT เกล็ดเลือด INR ปกติทั้งตอนมาถึงและซ้ำอีก 2 ชม.</b> ไม่มีเลือดออก → ยังไม่มีข้อบ่งชี้ให้เซรุ่ม → <b>กลับบ้านและนัดเจาะเลือดซ้ำทุกวันจนครบ 72 ชม.</b>",
- "why": "พิษงูเขียวหางไหม้มีเอนไซม์คล้าย thrombin ที่ตัด fibrinogen จนเลือดไม่แข็ง (venom-induced consumption coagulopathy) และทำให้เกล็ดเลือดต่ำได้ แต่<b>อาการทางระบบอาจเริ่มช้าหลายชั่วโมง</b> และเลือดออกรุนแรงพบน้อย · ข้อบ่งชี้ให้เซรุ่ม (เกณฑ์ที่ใช้ในไทย): <b>เลือดออกตามระบบ · VCT หรือ 20WBCT นานกว่า 20 นาที · INR > 1.2 · เกล็ดเลือด &lt; 50,000/µL</b> — <b>บวมเฉพาะที่อย่างเดียวไม่ใช่ข้อบ่งชี้</b> · แนวทางกระทรวงสาธารณสุข: เจาะเลือดทันทีเมื่อมาถึง ถ้าปกติให้ซ้ำอีก 2 ชม. (เผื่อเจาะเร็วเกิน) ถ้ายังปกติ <b>ให้กลับบ้านได้และนัดตรวจที่ 24, 48 และ 72 ชม.</b> พร้อมสอนอาการที่ต้องกลับทันที (เลือดออกตามไรฟัน ปัสสาวะเป็นเลือด จ้ำเลือด บวมลามเร็ว) · การศึกษาติดตามผู้ป่วย 320 รายพบว่าการนัดแบบผู้ป่วยนอกนี้ปลอดภัย · ดูแลแผลและยกมือสูง ไม่ให้ยาปฏิชีวนะป้องกันประจำ วัคซีนบาดทะยักครบอยู่แล้ว · (แนวทาง MoPH: <b>ผลเลือดปกติทั้ง 2 ครั้ง ให้กลับบ้านและนัดตรวจซ้ำที่ 24, 48 และ 72 ชม.</b>)",
- "wrong": {
-  "A": "เซรุ่มให้เมื่อมีพิษต่อระบบเลือดตามเกณฑ์ ไม่ใช่เพราะบวม · เซรุ่มจากม้าเสี่ยงแพ้ได้ และไม่ได้ช่วยลดบวมเฉพาะที่ชัดเจน · จะถูกถ้าผู้ป่วยอีกรายถูกงูเขียวหางไหม้กัด 8 ชม. แล้ว VCT 28 นาที 20WBCT ไม่แข็งตัว เกล็ดเลือด 110,000/µL — ให้เซรุ่มต้านพิษงูเขียวหางไหม้",
-  "B": "ไม่ให้ยาปฏิชีวนะป้องกันประจำหลังงูกัด เพราะแผลติดเชื้อพบน้อย ใช้เมื่อมีหลักฐานติดเชื้อ · จะถูกถ้าผู้ป่วยอีกรายกลับมาวันที่ 4 หลังงูกัด แผลมีหนอง แดงร้อนลามขึ้นแขน และมีไข้ — แผลติดเชื้อ ให้ amoxicillin–clavulanate (หรือยาที่ครอบคลุมตามผลเพาะเชื้อ)",
-  "C": "การบวมจากงูกัดส่วนใหญ่อยู่ใต้ผิวหนัง ไม่ใช่ใน compartment จึงไม่ผ่าตัดตัดพังผืดจากการบวมอย่างเดียว ทำเมื่อวัดความดันใน compartment สูงจริงหลังแก้การแข็งตัวของเลือดแล้ว · ในโจทย์นิ้วอุ่น ขยับนิ้วไม่เจ็บ · จะถูกถ้าผู้ป่วยอีกรายได้เซรุ่มจนการแข็งตัวของเลือดปกติแล้ว แต่ปวดมากขึ้นเรื่อย ๆ เวลาขยับนิ้ว นิ้วชา และวัดความดันใน compartment ของมือได้สูงเกินเกณฑ์ — ทำ fasciotomy",
-  "D": "ไม่มีสถานการณ์ใดที่ควรรัด tourniquet เหนือแผลงูกัด เพราะทำให้แขนขาขาดเลือด เนื้อตายจากพิษเฉพาะที่มากขึ้น และเมื่อคลายจะปล่อยพิษเข้ากระแสเลือดทันที — การปฐมพยาบาลที่ถูกคือดามให้อยู่นิ่งและรีบมาโรงพยาบาล"
+ {
+  "n": 177,
+  "stem": "A 28-year-old fruit farmer is bitten on the back of the right hand by a bright green snake with a triangular head and a reddish tail, which he killed and brought with him. He arrives 1 hour after the bite. The hand is swollen and painful up to the wrist, with two fang marks and no blisters; the fingers are warm with normal capillary refill, and passive finger movement is not painful. There is no bleeding from the gums or the wound, and urine is normal in color. Venous clotting time is 12 minutes, the 20-minute whole blood clotting test shows clotting, platelet count is 240,000/µL, and INR is 1.0. All tests are repeated 2 hours later and remain normal, and the swelling has not spread. He received a tetanus booster 3 years ago and lives 10 minutes from the hospital. What is the most appropriate management?",
+  "opts": [
+   "Give green pit viper antivenom",
+   "Start oral amoxicillin–clavulanate",
+   "Perform fasciotomy of the hand",
+   "Apply a tourniquet above the bite",
+   "Discharge with daily clotting tests"
+  ],
+  "ans": 4,
+  "interp": "งูเขียวหางไหม้ (green pit viper — พิษต่อเลือด) กัดมือ · บวมเฉพาะที่ถึงข้อมือ ไม่มี compartment syndrome · <b>VCT 20WBCT เกล็ดเลือด INR ปกติทั้งตอนมาถึงและซ้ำอีก 2 ชม.</b> ไม่มีเลือดออก → ยังไม่มีข้อบ่งชี้ให้เซรุ่ม → <b>กลับบ้านและนัดเจาะเลือดซ้ำทุกวันจนครบ 72 ชม.</b>",
+  "why": "พิษงูเขียวหางไหม้มีเอนไซม์คล้าย thrombin ที่ตัด fibrinogen จนเลือดไม่แข็ง (venom-induced consumption coagulopathy) และทำให้เกล็ดเลือดต่ำได้ แต่<b>อาการทางระบบอาจเริ่มช้าหลายชั่วโมง</b> และเลือดออกรุนแรงพบน้อย · ข้อบ่งชี้ให้เซรุ่ม (เกณฑ์ที่ใช้ในไทย): <b>เลือดออกตามระบบ · VCT หรือ 20WBCT นานกว่า 20 นาที · INR > 1.2 · เกล็ดเลือด &lt; 50,000/µL</b> — <b>บวมเฉพาะที่อย่างเดียวไม่ใช่ข้อบ่งชี้</b> · แนวทางกระทรวงสาธารณสุข: เจาะเลือดทันทีเมื่อมาถึง ถ้าปกติให้ซ้ำอีก 2 ชม. (เผื่อเจาะเร็วเกิน) ถ้ายังปกติ <b>ให้กลับบ้านได้และนัดตรวจที่ 24, 48 และ 72 ชม.</b> พร้อมสอนอาการที่ต้องกลับทันที (เลือดออกตามไรฟัน ปัสสาวะเป็นเลือด จ้ำเลือด บวมลามเร็ว) · การศึกษาติดตามผู้ป่วย 320 รายพบว่าการนัดแบบผู้ป่วยนอกนี้ปลอดภัย · ดูแลแผลและยกมือสูง ไม่ให้ยาปฏิชีวนะป้องกันประจำ วัคซีนบาดทะยักครบอยู่แล้ว · (แนวทาง MoPH: <b>ผลเลือดปกติทั้ง 2 ครั้ง ให้กลับบ้านและนัดตรวจซ้ำที่ 24, 48 และ 72 ชม.</b>)",
+  "wrong": {
+   "A": "เซรุ่มให้เมื่อมีพิษต่อระบบเลือดตามเกณฑ์ ไม่ใช่เพราะบวม · เซรุ่มจากม้าเสี่ยงแพ้ได้ และไม่ได้ช่วยลดบวมเฉพาะที่ชัดเจน · จะถูกถ้าผู้ป่วยอีกรายถูกงูเขียวหางไหม้กัด 8 ชม. แล้ว VCT 28 นาที 20WBCT ไม่แข็งตัว เกล็ดเลือด 110,000/µL — ให้เซรุ่มต้านพิษงูเขียวหางไหม้",
+   "B": "ไม่ให้ยาปฏิชีวนะป้องกันประจำหลังงูกัด เพราะแผลติดเชื้อพบน้อย ใช้เมื่อมีหลักฐานติดเชื้อ · จะถูกถ้าผู้ป่วยอีกรายกลับมาวันที่ 4 หลังงูกัด แผลมีหนอง แดงร้อนลามขึ้นแขน และมีไข้ — แผลติดเชื้อ ให้ amoxicillin–clavulanate (หรือยาที่ครอบคลุมตามผลเพาะเชื้อ)",
+   "C": "การบวมจากงูกัดส่วนใหญ่อยู่ใต้ผิวหนัง ไม่ใช่ใน compartment จึงไม่ผ่าตัดตัดพังผืดจากการบวมอย่างเดียว ทำเมื่อวัดความดันใน compartment สูงจริงหลังแก้การแข็งตัวของเลือดแล้ว · ในโจทย์นิ้วอุ่น ขยับนิ้วไม่เจ็บ · จะถูกถ้าผู้ป่วยอีกรายได้เซรุ่มจนการแข็งตัวของเลือดปกติแล้ว แต่ปวดมากขึ้นเรื่อย ๆ เวลาขยับนิ้ว นิ้วชา และวัดความดันใน compartment ของมือได้สูงเกินเกณฑ์ — ทำ fasciotomy",
+   "D": "ไม่มีสถานการณ์ใดที่ควรรัด tourniquet เหนือแผลงูกัด เพราะทำให้แขนขาขาดเลือด เนื้อตายจากพิษเฉพาะที่มากขึ้น และเมื่อคลายจะปล่อยพิษเข้ากระแสเลือดทันที — การปฐมพยาบาลที่ถูกคือดามให้อยู่นิ่งและรีบมาโรงพยาบาล"
+  },
+  "trap": "มือบวมมากชวนให้เซรุ่มหรือยาปฏิชีวนะ — <b>บวมเฉพาะที่ไม่ใช่ข้อบ่งชี้เซรุ่ม</b> ดูที่ผลเลือด: ปกติ 2 ครั้ง → กลับบ้านและนัดเจาะเลือดทุกวันจนครบ 72 ชม.",
+  "summary": [
+   "งูพิษต่อเลือดในไทย: แมวเซา กะปะ เขียวหางไหม้ (พบบ่อยที่สุด อาการมักน้อยกว่า)",
+   "ข้อบ่งชี้เซรุ่ม: เลือดออกตามระบบ · VCT/20WBCT > 20 นาที · INR > 1.2 · เกล็ดเลือด &lt; 50,000",
+   "บวมเฉพาะที่อย่างเดียวไม่ใช่ข้อบ่งชี้",
+   "ผลเลือดปกติตอนมาและซ้ำ 2 ชม. → กลับบ้าน นัดตรวจที่ 24, 48, 72 ชม.",
+   "เซรุ่มงูเขียวหางไหม้ 3–5 ขวดหยดใน 30–60 นาที ซ้ำได้ทุก ≥ 6 ชม. ถ้ายังผิดปกติ",
+   "ไม่รัด tourniquet · ไม่ให้ยาปฏิชีวนะป้องกัน · ตรวจภูมิบาดทะยัก"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ E ความมั่นใจปานกลาง-สูง — ตรงกับแนวทางกระทรวงสาธารณสุขและข้อมูลความปลอดภัยของการติดตามแบบผู้ป่วยนอก · ถ้าบวมลามเร็วมาก มีตุ่มน้ำ บ้านไกล หรือกลับมาตรวจไม่ได้ ควรรับไว้สังเกตอาการแทน",
+  "mnemonic": "<b>'เขียวหางไหม้: บวมไม่ใช่ Bottle (เซรุ่ม) — ดู 20 (นาที), 1.2 (INR), 50 (พันเกล็ด) แล้วนัด 24-48-72'</b>",
+  "guide": "กระทรวงสาธารณสุข/สถานเสาวภา สภากาชาดไทย. แนวทางเวชปฏิบัติการดูแลผู้ป่วยถูกงูพิษกัด; Thumtecho S, et al. Hematotoxic manifestations and management of green pit viper bites in Thailand (Ther Clin Risk Manag 2020;16:695–704); Follow-up after green pit viper bites treated according to the practice guideline of the Ministry of Public Health of Thailand (Clin Toxicol 2020;58:893–899)",
+  "variants": [
+   "งูเขียวหางไหม้กัด เลือดปกติวันแรก แต่นัด 24 ชม. VCT 25 นาที → ให้เซรุ่ม (อาการทางระบบอาจเริ่มช้า)",
+   "หลังให้เซรุ่มม้า 15 นาที มีผื่นลมพิษ หอบ ความดันต่ำ → หยุดเซรุ่ม ให้ adrenaline IM แล้วค่อยพิจารณาให้ต่อ",
+   "ได้เซรุ่มแล้ว 7–10 วันต่อมามีไข้ ผื่น ปวดข้อ → serum sickness: ยาแก้แพ้ ± steroid"
+  ],
+  "src": "Unit 2.2 Emergency · Snakebite (green pit viper, normal coagulation) · Treatment · ปี 4–5 (Med / Tox / ER) · บริบทไทย",
+  "tags": [
+   "2.2 Emergency",
+   "2.3.18 Injury & poisoning",
+   "2.3.19 External causes",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
  },
- "trap": "มือบวมมากชวนให้เซรุ่มหรือยาปฏิชีวนะ — <b>บวมเฉพาะที่ไม่ใช่ข้อบ่งชี้เซรุ่ม</b> ดูที่ผลเลือด: ปกติ 2 ครั้ง → กลับบ้านและนัดเจาะเลือดทุกวันจนครบ 72 ชม.",
- "summary": [
-  "งูพิษต่อเลือดในไทย: แมวเซา กะปะ เขียวหางไหม้ (พบบ่อยที่สุด อาการมักน้อยกว่า)",
-  "ข้อบ่งชี้เซรุ่ม: เลือดออกตามระบบ · VCT/20WBCT > 20 นาที · INR > 1.2 · เกล็ดเลือด &lt; 50,000",
-  "บวมเฉพาะที่อย่างเดียวไม่ใช่ข้อบ่งชี้",
-  "ผลเลือดปกติตอนมาและซ้ำ 2 ชม. → กลับบ้าน นัดตรวจที่ 24, 48, 72 ชม.",
-  "เซรุ่มงูเขียวหางไหม้ 3–5 ขวดหยดใน 30–60 นาที ซ้ำได้ทุก ≥ 6 ชม. ถ้ายังผิดปกติ",
-  "ไม่รัด tourniquet · ไม่ให้ยาปฏิชีวนะป้องกัน · ตรวจภูมิบาดทะยัก"
- ],
- "opinion": "เห็นด้วยกับคำตอบ E ความมั่นใจปานกลาง-สูง — ตรงกับแนวทางกระทรวงสาธารณสุขและข้อมูลความปลอดภัยของการติดตามแบบผู้ป่วยนอก · ถ้าบวมลามเร็วมาก มีตุ่มน้ำ บ้านไกล หรือกลับมาตรวจไม่ได้ ควรรับไว้สังเกตอาการแทน",
- "mnemonic": "<b>'เขียวหางไหม้: บวมไม่ใช่ Bottle (เซรุ่ม) — ดู 20 (นาที), 1.2 (INR), 50 (พันเกล็ด) แล้วนัด 24-48-72'</b>",
- "guide": "กระทรวงสาธารณสุข/สถานเสาวภา สภากาชาดไทย. แนวทางเวชปฏิบัติการดูแลผู้ป่วยถูกงูพิษกัด; Thumtecho S, et al. Hematotoxic manifestations and management of green pit viper bites in Thailand (Ther Clin Risk Manag 2020;16:695–704); Follow-up after green pit viper bites treated according to the practice guideline of the Ministry of Public Health of Thailand (Clin Toxicol 2020;58:893–899)",
- "variants": [
-  "งูเขียวหางไหม้กัด เลือดปกติวันแรก แต่นัด 24 ชม. VCT 25 นาที → ให้เซรุ่ม (อาการทางระบบอาจเริ่มช้า)",
-  "หลังให้เซรุ่มม้า 15 นาที มีผื่นลมพิษ หอบ ความดันต่ำ → หยุดเซรุ่ม ให้ adrenaline IM แล้วค่อยพิจารณาให้ต่อ",
-  "ได้เซรุ่มแล้ว 7–10 วันต่อมามีไข้ ผื่น ปวดข้อ → serum sickness: ยาแก้แพ้ ± steroid"
- ],
- "src": "Unit 2.2 Emergency · Snakebite (green pit viper, normal coagulation) · Treatment · ปี 4–5 (Med / Tox / ER) · บริบทไทย",
- "tags": [
-  "2.2 Emergency",
-  "2.3.18 Injury & poisoning",
-  "2.3.19 External causes",
-  "2 Organ-system disorders",
-  "2.3 Diseases by system"
- ]
-},
-{
- "n": 178,
- "stem": "A 74-year-old woman with type 2 diabetes and chronic kidney disease (eGFR 28 mL/min/1.73 m²) is found confused at home. She takes glibenclamide 5 mg twice daily. Capillary glucose is 32 mg/dL. After 50 mL of 50% dextrose intravenously she wakes up, eats a meal, and is started on a 10% dextrose infusion at 100 mL/h. Over the next 8 hours she has three more episodes of glucose below 60 mg/dL with sweating and confusion, each requiring another dextrose bolus despite eating. Blood pressure is 148/82 mmHg, serum sodium 138 mmol/L, and potassium 4.4 mmol/L. What is the most appropriate next step?",
- "opts": [
-  "Give octreotide subcutaneously",
-  "Give intramuscular glucagon",
-  "Start intravenous hydrocortisone",
-  "Give oral diazoxide",
-  "Start hemodialysis"
- ],
- "ans": 0,
- "interp": "ผู้สูงอายุไตเสื่อมใช้ <b>glibenclamide (sulfonylurea ออกฤทธิ์ยาว ขับทางไต)</b> → น้ำตาลต่ำซ้ำหลายครั้งแม้ได้ dextrose และกินอาหาร = sulfonylurea-induced hypoglycemia แบบดื้อ → <b>ให้ octreotide</b> ยับยั้งการหลั่ง insulin",
- "why": "sulfonylurea จับ SUR1 แล้ว<b>ปิด K-ATP channel</b> ที่ β cell → เยื่อหุ้มเซลล์ depolarize → Ca²⁺ เข้าเซลล์ → <b>หลั่ง insulin โดยไม่ขึ้นกับระดับน้ำตาล</b> (สรีรวิทยา/เภสัชวิทยา ปี 1–2) · การให้ dextrose ทำให้น้ำตาลสูงขึ้นแล้วกระตุ้นการหลั่ง insulin เพิ่ม → น้ำตาลต่ำซ้ำ (rebound) · <b>octreotide</b> (somatostatin analogue) จับ SSTR2 บน β cell ปิด Ca²⁺ channel จึง<b>ยับยั้งการหลั่ง insulin</b> · ขนาดผู้ใหญ่ 50–100 µg SC ทุก 6–8 ชม. (หรือหยดทางหลอดเลือดดำ) ร่วมกับ dextrose ตามจำเป็น · glibenclamide ออกฤทธิ์ยาวและมีเมแทบอไลต์ที่ยังออกฤทธิ์ขับทางไต ในไตเสื่อมจึงน้ำตาลต่ำได้นานหลายวัน · เฝ้าระวังอย่างน้อย 12–24 ชม. หลังหยุด dextrose/octreotide ครั้งสุดท้าย และเปลี่ยนยาเบาหวาน · (Glatstein 2012: <b>octreotide ลดความต้องการ dextrose และป้องกันน้ำตาลต่ำซ้ำได้ดีกว่า dextrose อย่างเดียวในพิษ sulfonylurea</b>)",
- "wrong": {
-  "B": "glucagon สลาย glycogen ที่ตับ ใช้เมื่อน้ำตาลต่ำรุนแรงแต่<b>ไม่มีเส้นเลือด</b> · ในพิษ sulfonylurea ฤทธิ์สั้นและกระตุ้นการหลั่ง insulin เพิ่ม จึงไม่ป้องกันการเกิดซ้ำ · จะถูกถ้าผู้ป่วยอีกรายเป็นเบาหวานชนิดที่ 1 ฉีด insulin แล้วหมดสติที่บ้าน น้ำตาล 35 mg/dL ญาติให้กินไม่ได้และยังไม่มีเส้นเลือด — glucagon IM",
-  "C": "hydrocortisone ใช้เมื่อน้ำตาลต่ำจาก<b>ต่อมหมวกไตไม่ทำงาน</b> ซึ่งมีความดันต่ำ Na ต่ำ K สูง อ่อนเพลีย · ในโจทย์ความดันสูง เกลือแร่ปกติ และมีเหตุชัดจากยา · จะถูกถ้าผู้ป่วยอีกรายเป็น Addison disease มาด้วยอาเจียน ความดัน 80/50 Na 124 K 6.0 และน้ำตาล 45 mg/dL — hydrocortisone IV",
-  "D": "diazoxide เปิด K-ATP channel ลดการหลั่ง insulin ใช้กินระยะยาวใน<b>insulinoma</b> ที่รอผ่าตัดหรือผ่าตัดไม่ได้ ไม่ใช่ทางเลือกแรกของพิษ sulfonylurea เพราะออกฤทธิ์ช้ากว่า ทำให้ความดันต่ำ และ octreotide ได้ผลดีกว่า · จะถูกถ้าผู้ป่วยอีกรายมีน้ำตาลต่ำตอนอดอาหารซ้ำ ๆ insulin และ C-peptide สูงขณะน้ำตาลต่ำ ไม่พบยา sulfonylurea ในเลือด CT พบก้อนที่ตับอ่อนและรอผ่าตัด — diazoxide",
-  "E": "glibenclamide จับโปรตีนในเลือดสูง จึงล้างออกด้วยการฟอกเลือดไม่ได้ผล · การฟอกเลือดใช้กับพิษที่ล้างได้ เช่น metformin ที่ทำให้กรดแลคติกรุนแรง · จะถูกถ้าผู้ป่วยอีกรายกิน metformin เกินขนาด pH 6.90 lactate 18 mmol/L และความดันเริ่มต่ำ — hemodialysis"
+ {
+  "n": 178,
+  "stem": "A 74-year-old woman with type 2 diabetes and chronic kidney disease (eGFR 28 mL/min/1.73 m²) is found confused at home. She takes glibenclamide 5 mg twice daily. Capillary glucose is 32 mg/dL. After 50 mL of 50% dextrose intravenously she wakes up, eats a meal, and is started on a 10% dextrose infusion at 100 mL/h. Over the next 8 hours she has three more episodes of glucose below 60 mg/dL with sweating and confusion, each requiring another dextrose bolus despite eating. Blood pressure is 148/82 mmHg, serum sodium 138 mmol/L, and potassium 4.4 mmol/L. What is the most appropriate next step?",
+  "opts": [
+   "Give octreotide subcutaneously",
+   "Give intramuscular glucagon",
+   "Start intravenous hydrocortisone",
+   "Give oral diazoxide",
+   "Start hemodialysis"
+  ],
+  "ans": 0,
+  "interp": "ผู้สูงอายุไตเสื่อมใช้ <b>glibenclamide (sulfonylurea ออกฤทธิ์ยาว ขับทางไต)</b> → น้ำตาลต่ำซ้ำหลายครั้งแม้ได้ dextrose และกินอาหาร = sulfonylurea-induced hypoglycemia แบบดื้อ → <b>ให้ octreotide</b> ยับยั้งการหลั่ง insulin",
+  "why": "sulfonylurea จับ SUR1 แล้ว<b>ปิด K-ATP channel</b> ที่ β cell → เยื่อหุ้มเซลล์ depolarize → Ca²⁺ เข้าเซลล์ → <b>หลั่ง insulin โดยไม่ขึ้นกับระดับน้ำตาล</b> (สรีรวิทยา/เภสัชวิทยา ปี 1–2) · การให้ dextrose ทำให้น้ำตาลสูงขึ้นแล้วกระตุ้นการหลั่ง insulin เพิ่ม → น้ำตาลต่ำซ้ำ (rebound) · <b>octreotide</b> (somatostatin analogue) จับ SSTR2/SSTR5 บน β cell ปิด Ca²⁺ channel จึง<b>ยับยั้งการหลั่ง insulin</b> · ขนาดผู้ใหญ่ 50–100 µg SC ทุก 6–8 ชม. (หรือหยดทางหลอดเลือดดำ) ร่วมกับ dextrose ตามจำเป็น · glibenclamide ออกฤทธิ์ยาวและมีเมแทบอไลต์ที่ยังออกฤทธิ์ขับทางไต ในไตเสื่อมจึงน้ำตาลต่ำได้นานหลายวัน · เฝ้าระวังอย่างน้อย 12–24 ชม. หลังหยุด dextrose/octreotide ครั้งสุดท้าย และเปลี่ยนยาเบาหวาน · (Glatstein 2012: <b>octreotide ลดความต้องการ dextrose และป้องกันน้ำตาลต่ำซ้ำได้ดีกว่า dextrose อย่างเดียวในพิษ sulfonylurea</b>)",
+  "wrong": {
+   "B": "glucagon สลาย glycogen ที่ตับ ใช้เมื่อน้ำตาลต่ำรุนแรงแต่<b>ไม่มีเส้นเลือด</b> · ในพิษ sulfonylurea ฤทธิ์สั้นและกระตุ้นการหลั่ง insulin เพิ่ม จึงไม่ป้องกันการเกิดซ้ำ · จะถูกถ้าผู้ป่วยอีกรายเป็นเบาหวานชนิดที่ 1 ฉีด insulin แล้วหมดสติที่บ้าน น้ำตาล 35 mg/dL ญาติให้กินไม่ได้และยังไม่มีเส้นเลือด — glucagon IM",
+   "C": "hydrocortisone ใช้เมื่อน้ำตาลต่ำจาก<b>ต่อมหมวกไตไม่ทำงาน</b> ซึ่งมีความดันต่ำ Na ต่ำ K สูง อ่อนเพลีย · ในโจทย์ความดันสูง เกลือแร่ปกติ และมีเหตุชัดจากยา · จะถูกถ้าผู้ป่วยอีกรายเป็น Addison disease มาด้วยอาเจียน ความดัน 80/50 Na 124 K 6.0 และน้ำตาล 45 mg/dL — hydrocortisone IV",
+   "D": "diazoxide เปิด K-ATP channel ลดการหลั่ง insulin ใช้กินระยะยาวใน<b>insulinoma</b> ที่รอผ่าตัดหรือผ่าตัดไม่ได้ ไม่ใช่ทางเลือกแรกของพิษ sulfonylurea เพราะออกฤทธิ์ช้ากว่า ทำให้ความดันต่ำ และ octreotide ได้ผลดีกว่า · จะถูกถ้าผู้ป่วยอีกรายมีน้ำตาลต่ำตอนอดอาหารซ้ำ ๆ insulin และ C-peptide สูงขณะน้ำตาลต่ำ ไม่พบยา sulfonylurea ในเลือด CT พบก้อนที่ตับอ่อนและรอผ่าตัด — diazoxide",
+   "E": "glibenclamide จับโปรตีนในเลือดสูง จึงล้างออกด้วยการฟอกเลือดไม่ได้ผล · การฟอกเลือดใช้กับพิษที่ล้างได้ เช่น metformin ที่ทำให้กรดแลคติกรุนแรง · จะถูกถ้าผู้ป่วยอีกรายกิน metformin เกินขนาด pH 6.90 lactate 18 mmol/L และความดันเริ่มต่ำ — hemodialysis"
+  },
+  "trap": "น้ำตาลต่ำซ้ำชวนเพิ่มความเข้มข้น dextrose หรือให้ glucagon — <b>sulfonylurea: dextrose ยิ่งกระตุ้น insulin → ต้องให้ octreotide</b> ยับยั้งการหลั่ง",
+  "summary": [
+   "sulfonylurea ปิด K-ATP channel → หลั่ง insulin โดยไม่ขึ้นกับน้ำตาล",
+   "dextrose แก้ทันที แต่กระตุ้น insulin เพิ่ม → น้ำตาลต่ำซ้ำ",
+   "octreotide 50–100 µg SC ทุก 6–8 ชม. (หรือหยด IV) ยับยั้งการหลั่ง insulin",
+   "glibenclamide ออกฤทธิ์ยาว ขับทางไต → เลี่ยงในผู้สูงอายุและไตเสื่อม",
+   "เฝ้าระวัง 12–24 ชม. หลังหยุด dextrose/octreotide ครั้งสุดท้าย",
+   "ฟอกเลือดไม่ช่วย (จับโปรตีนสูง)"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ A ความมั่นใจสูง — octreotide เป็นยาต้านพิษหลักของ sulfonylurea ตามข้อมูลทาง toxicology และ ADA แนะนำเลือกยาที่น้ำตาลต่ำน้อยในผู้สูงอายุ · ถ้าน้ำตาลต่ำจากการฉีด insulin เกิน octreotide ไม่ช่วยเพราะไม่ได้มาจากการหลั่งของ β cell",
+  "mnemonic": "<b>'SUlfonylurea = Sugar Up แล้ว Down ซ้ำ → Octreotide Off-switch'</b>",
+  "guide": "Glatstein M, et al. Octreotide for the treatment of sulfonylurea poisoning (Clin Toxicol 2012;50:795–804); Klein-Schwartz W, et al. Treatment of sulfonylurea and insulin overdose (Br J Clin Pharmacol 2016;81:496–504); American Diabetes Association. Standards of Care in Diabetes — 2026, Section 6: Glycemic Goals and Hypoglycemia (Diabetes Care 2026;49 Suppl 1)",
+  "variants": [
+   "เด็กเล็กกินยาเบาหวาน sulfonylurea ของปู่ไป 1 เม็ด ยังไม่มีอาการ → รับไว้เฝ้าน้ำตาลอย่างน้อย 24 ชม. (ยาเม็ดเดียวทำให้น้ำตาลต่ำได้)",
+   "ผู้ป่วยกิน insulin secretagogue กลุ่ม meglitinide เกิน น้ำตาลต่ำซ้ำ → octreotide ใช้ได้เช่นกัน",
+   "น้ำตาลต่ำจาก sulfonylurea และกลืนได้ดี → หลังแก้แล้วให้อาหารที่มีคาร์โบไฮเดรตเชิงซ้อนร่วมกับเฝ้าน้ำตาล"
+  ],
+  "src": "Unit 2.2 Emergency · Hypoglycemia (sulfonylurea toxicity) · Treatment · ปี 4–5 (Med / Endo / Tox) + เภสัชวิทยา ปี 1–2",
+  "tags": [
+   "2.2 Emergency",
+   "2.3.4 Endocrine, nutrition & metabolic",
+   "2.3.18 Injury & poisoning",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
  },
- "trap": "น้ำตาลต่ำซ้ำชวนเพิ่มความเข้มข้น dextrose หรือให้ glucagon — <b>sulfonylurea: dextrose ยิ่งกระตุ้น insulin → ต้องให้ octreotide</b> ยับยั้งการหลั่ง",
- "summary": [
-  "sulfonylurea ปิด K-ATP channel → หลั่ง insulin โดยไม่ขึ้นกับน้ำตาล",
-  "dextrose แก้ทันที แต่กระตุ้น insulin เพิ่ม → น้ำตาลต่ำซ้ำ",
-  "octreotide 50–100 µg SC ทุก 6–8 ชม. (หรือหยด IV) ยับยั้งการหลั่ง insulin",
-  "glibenclamide ออกฤทธิ์ยาว ขับทางไต → เลี่ยงในผู้สูงอายุและไตเสื่อม",
-  "เฝ้าระวัง 12–24 ชม. หลังหยุด dextrose/octreotide ครั้งสุดท้าย",
-  "ฟอกเลือดไม่ช่วย (จับโปรตีนสูง)"
- ],
- "opinion": "เห็นด้วยกับคำตอบ A ความมั่นใจสูง — octreotide เป็นยาต้านพิษหลักของ sulfonylurea ตามข้อมูลทาง toxicology และ ADA แนะนำเลือกยาที่น้ำตาลต่ำน้อยในผู้สูงอายุ · ถ้าน้ำตาลต่ำจากการฉีด insulin เกิน octreotide ไม่ช่วยเพราะไม่ได้มาจากการหลั่งของ β cell",
- "mnemonic": "<b>'SUlfonylurea = Sugar Up แล้ว Down ซ้ำ → Octreotide Off-switch'</b>",
- "guide": "Glatstein M, et al. Octreotide for the treatment of sulfonylurea poisoning (Clin Toxicol 2012;50:795–804); Klein-Schwartz W, et al. Treatment of sulfonylurea and insulin overdose (Br J Clin Pharmacol 2016;81:496–504); American Diabetes Association. Standards of Care in Diabetes — 2026, Section 6: Glycemic Goals and Hypoglycemia (Diabetes Care 2026;49 Suppl 1)",
- "variants": [
-  "เด็กเล็กกินยาเบาหวาน sulfonylurea ของปู่ไป 1 เม็ด ยังไม่มีอาการ → รับไว้เฝ้าน้ำตาลอย่างน้อย 24 ชม. (ยาเม็ดเดียวทำให้น้ำตาลต่ำได้)",
-  "ผู้ป่วยกิน insulin secretagogue กลุ่ม meglitinide เกิน น้ำตาลต่ำซ้ำ → octreotide ใช้ได้เช่นกัน",
-  "น้ำตาลต่ำจาก sulfonylurea และกลืนได้ดี → หลังแก้แล้วให้อาหารที่มีคาร์โบไฮเดรตเชิงซ้อนร่วมกับเฝ้าน้ำตาล"
- ],
- "src": "Unit 2.2 Emergency · Hypoglycemia (sulfonylurea toxicity) · Treatment · ปี 4–5 (Med / Endo / Tox) + เภสัชวิทยา ปี 1–2",
- "tags": [
-  "2.2 Emergency",
-  "2.3.4 Endocrine, nutrition & metabolic",
-  "2.3.18 Injury & poisoning",
-  "2 Organ-system disorders",
-  "2.3 Diseases by system"
- ]
-},
-{
- "n": 179,
- "stem": "A 29-year-old woman, para 2, has just had a spontaneous vaginal delivery of a 3,400-g infant. While controlled cord traction is applied before signs of placental separation, she suddenly develops severe lower abdominal pain and heavy vaginal bleeding of about 800 mL. Blood pressure is 76/40 mmHg and pulse 58/min. The uterine fundus cannot be palpated abdominally, and there is a cup-shaped depression in its place. Vaginal examination shows a firm, dark red mass in the upper vagina with the placenta still attached to it. Help has been called, two large-bore lines are in place, and fluid resuscitation has started. What is the most appropriate next step?",
- "opts": [
-  "Remove the placenta before repositioning",
-  "Start an oxytocin infusion",
-  "Perform an emergency laparotomy",
-  "Immediate manual replacement of the uterus",
-  "Give intramuscular carboprost"
- ],
- "ans": 3,
- "interp": "ระหว่างดึงสายสะดือก่อนรกลอก → ปวดท้องรุนแรง เลือดออกมาก <b>ช็อกร่วมกับชีพจรช้า (vagal)</b> คลำยอดมดลูกไม่ได้ (เป็นแอ่ง) และ<b>มีก้อนแดงคล้ำในช่องคลอดที่รกยังติดอยู่</b> = <b>acute uterine inversion</b> → <b>ดันมดลูกกลับทันที</b> ไม่ลอกรกก่อน",
- "why": "uterine inversion พบราว 1 ใน 2,000–3,700 การคลอด สาเหตุสำคัญคือ<b>ดึงสายสะดือแรงก่อนรกลอก</b> (โดยเฉพาะรกเกาะยอดมดลูก) กดยอดมดลูก มดลูกปวกเปียก หรือรกเกาะแน่น · <b>ช็อกรุนแรงเกินปริมาณเลือดที่เห็น</b> เพราะเลือดออกร่วมกับ<b>vagal reflex</b> จากการดึงรั้งเยื่อบุช่องท้องและ ovarian ligament → ชีพจรช้า (สรีรวิทยา ปี 1) · ยิ่งช้า ปากมดลูกยิ่งหดรัดเป็นวงจนดันกลับยาก จึงต้อง<b>ดันกลับทันที</b> (Johnson maneuver: ดันยอดมดลูกผ่านปากมดลูกขึ้นไปทางสะดือ ส่วนที่ออกมาหลังสุดดันเข้าก่อน) พร้อม resuscitation · <b>ไม่ลอกรกก่อน</b>เพราะเลือดจะออกมากขึ้น · หยุดยาบีบมดลูกจนกว่าจะดันกลับได้ · ถ้าดันไม่เข้า ให้ยาคลายมดลูก (terbutaline, nitroglycerin, MgSO₄) หรือดมยาสลบ → hydrostatic method → ผ่าตัด (Huntington/Haultain) · ดันกลับได้แล้วค้างมือไว้ ให้ oxytocin จึงค่อยเอารกออกในห้องผ่าตัด ให้ยาปฏิชีวนะ เตรียมรับมือ PPH จากมดลูกปวกเปียก · (OAA QRH 2024: <b>ถ้ารกยังติดอยู่ห้ามลอกออก ให้พยายามดันมดลูกกลับด้วยมือทันที</b>)",
- "wrong": {
-  "A": "ไม่มีสถานการณ์ใดที่ควรลอกรกออกก่อนดันมดลูกที่ปลิ้นกลับ เพราะผิวรกที่ลอกจะเลือดออกมากขึ้นทันทีในมดลูกที่บีบตัวไม่ได้ ทำให้ช็อกรุนแรงขึ้น — รกค่อยเอาออกหลังดันกลับและให้ยาบีบมดลูกแล้ว",
-  "B": "oxytocin ทำให้มดลูกและปากมดลูกหดรัด ถ้าให้<b>ก่อน</b>ดันกลับจะยิ่งรัดส่วนที่ปลิ้นไว้ จึงให้หลังดันกลับสำเร็จ · จะถูกถ้าผู้ป่วยอีกรายคลอดรกครบแล้ว คลำมดลูกนุ่มอยู่ระดับสะดือ เลือดออกมากจากช่องคลอด ไม่มีก้อนในช่องคลอด — uterine atony ให้ oxytocin (ร่วมกับนวดมดลูกตาม bundle)",
-  "C": "ผ่าตัดเปิดหน้าท้อง (Huntington/Haultain) ใช้เมื่อ<b>ดันกลับด้วยมือไม่สำเร็จ</b>แม้ให้ยาคลายมดลูกหรือดมยาสลบแล้ว · ในโจทย์ยังไม่ได้ลอง · จะถูกถ้าผู้ป่วยอีกรายมี uterine inversion ที่ดันด้วยมือในห้องผ่าตัดไม่สำเร็จแม้ให้ nitroglycerin และดมยาสลบแล้ว และ hydrostatic method ก็ไม่ได้ผล — ผ่าตัดเปิดหน้าท้องดึงมดลูกกลับ",
-  "E": "carboprost (PGF2α) เป็นยาบีบมดลูกขั้นต่อไปใน atony ที่ดื้อ oxytocin ห้ามในโรคหืด · ถ้าให้ก่อนดันกลับจะรัดส่วนที่ปลิ้นไว้แน่นขึ้น · จะถูกถ้าผู้ป่วยอีกรายคลอดรกครบแล้วมดลูกปวกเปียก เลือดยังออกแม้ได้ oxytocin และนวดมดลูก ไม่เป็นโรคหืด — carboprost IM"
+ {
+  "n": 179,
+  "stem": "A 29-year-old woman, para 2, has just had a spontaneous vaginal delivery of a 3,400-g infant. While controlled cord traction is applied before signs of placental separation, she suddenly develops severe lower abdominal pain and heavy vaginal bleeding of about 800 mL. Blood pressure is 76/40 mmHg and pulse 58/min. The uterine fundus cannot be palpated abdominally, and there is a cup-shaped depression in its place. Vaginal examination shows a firm, dark red mass in the upper vagina with the placenta still attached to it. Help has been called, two large-bore lines are in place, and fluid resuscitation has started. What is the most appropriate next step?",
+  "opts": [
+   "Remove the placenta before repositioning",
+   "Start an oxytocin infusion",
+   "Perform an emergency laparotomy",
+   "Immediate manual replacement of the uterus",
+   "Give intramuscular carboprost"
+  ],
+  "ans": 3,
+  "interp": "ระหว่างดึงสายสะดือก่อนรกลอก → ปวดท้องรุนแรง เลือดออกมาก <b>ช็อกร่วมกับชีพจรช้า (vagal)</b> คลำยอดมดลูกไม่ได้ (เป็นแอ่ง) และ<b>มีก้อนแดงคล้ำในช่องคลอดที่รกยังติดอยู่</b> = <b>acute uterine inversion</b> → <b>ดันมดลูกกลับทันที</b> ไม่ลอกรกก่อน",
+  "why": "uterine inversion พบราว 1 ใน 2,000–3,700 การคลอด สาเหตุสำคัญคือ<b>ดึงสายสะดือแรงก่อนรกลอก</b> (โดยเฉพาะรกเกาะยอดมดลูก) กดยอดมดลูก มดลูกปวกเปียก หรือรกเกาะแน่น · <b>ช็อกรุนแรงเกินปริมาณเลือดที่เห็น</b> เพราะเลือดออกร่วมกับ<b>vagal reflex</b> จากการดึงรั้งเยื่อบุช่องท้องและ ovarian ligament → ชีพจรช้า (สรีรวิทยา ปี 1) · ยิ่งช้า ปากมดลูกยิ่งหดรัดเป็นวงจนดันกลับยาก จึงต้อง<b>ดันกลับทันที</b> (Johnson maneuver: ดันยอดมดลูกผ่านปากมดลูกขึ้นไปทางสะดือ ส่วนที่ออกมาหลังสุดดันเข้าก่อน) พร้อม resuscitation · <b>ไม่ลอกรกก่อน</b>เพราะเลือดจะออกมากขึ้น · หยุดยาบีบมดลูกจนกว่าจะดันกลับได้ · ถ้าดันไม่เข้า ให้ยาคลายมดลูก (terbutaline, nitroglycerin, MgSO₄) หรือดมยาสลบ → hydrostatic method → ผ่าตัด (Huntington/Haultain) · ดันกลับได้แล้วค้างมือไว้ ให้ oxytocin จึงค่อยเอารกออกในห้องผ่าตัด ให้ยาปฏิชีวนะ เตรียมรับมือ PPH จากมดลูกปวกเปียก · (OAA QRH 2024: <b>ถ้ารกยังติดอยู่ห้ามลอกออก ให้พยายามดันมดลูกกลับด้วยมือทันที</b>)",
+  "wrong": {
+   "A": "ไม่มีสถานการณ์ใดที่ควรลอกรกออกก่อนดันมดลูกที่ปลิ้นกลับ เพราะผิวรกที่ลอกจะเลือดออกมากขึ้นทันทีในมดลูกที่บีบตัวไม่ได้ ทำให้ช็อกรุนแรงขึ้น — รกค่อยเอาออกหลังดันกลับและให้ยาบีบมดลูกแล้ว",
+   "B": "oxytocin ทำให้มดลูกและปากมดลูกหดรัด ถ้าให้<b>ก่อน</b>ดันกลับจะยิ่งรัดส่วนที่ปลิ้นไว้ จึงให้หลังดันกลับสำเร็จ · จะถูกถ้าผู้ป่วยอีกรายคลอดรกครบแล้ว คลำมดลูกนุ่มอยู่ระดับสะดือ เลือดออกมากจากช่องคลอด ไม่มีก้อนในช่องคลอด — uterine atony ให้ oxytocin (ร่วมกับนวดมดลูกตาม bundle)",
+   "C": "ผ่าตัดเปิดหน้าท้อง (Huntington/Haultain) ใช้เมื่อ<b>ดันกลับด้วยมือไม่สำเร็จ</b>แม้ให้ยาคลายมดลูกหรือดมยาสลบแล้ว · ในโจทย์ยังไม่ได้ลอง · จะถูกถ้าผู้ป่วยอีกรายมี uterine inversion ที่ดันด้วยมือในห้องผ่าตัดไม่สำเร็จแม้ให้ nitroglycerin และดมยาสลบแล้ว และ hydrostatic method ก็ไม่ได้ผล — ผ่าตัดเปิดหน้าท้องดึงมดลูกกลับ",
+   "E": "carboprost (PGF2α) เป็นยาบีบมดลูกขั้นต่อไปใน atony ที่ดื้อ oxytocin ห้ามในโรคหืด · ถ้าให้ก่อนดันกลับจะรัดส่วนที่ปลิ้นไว้แน่นขึ้น · จะถูกถ้าผู้ป่วยอีกรายคลอดรกครบแล้วมดลูกปวกเปียก เลือดยังออกแม้ได้ oxytocin และนวดมดลูก ไม่เป็นโรคหืด — carboprost IM"
+  },
+  "trap": "เห็นเลือดออกหลังคลอดแล้วให้ยาบีบมดลูกทันที หรือลอกรกก่อน — <b>คลำยอดมดลูกไม่ได้ + ก้อนในช่องคลอด + ช็อกชีพจรช้า = uterine inversion</b>: ดันกลับทันทีทั้งรก หยุดยาบีบมดลูกจนดันเข้า",
+  "summary": [
+   "uterine inversion: ดึงสายสะดือก่อนรกลอก/กดยอดมดลูก/มดลูกปวกเปียก/รกเกาะแน่น",
+   "อาการ: ปวดรุนแรง เลือดออก ช็อกเกินสัดส่วนกับชีพจรช้า (vagal) · คลำยอดมดลูกไม่ได้ ก้อนในช่องคลอด",
+   "ดันกลับด้วยมือทันที (Johnson) พร้อม resuscitation · ไม่ลอกรกก่อน · หยุดยาบีบมดลูก",
+   "ดันไม่เข้า → ยาคลายมดลูก (terbutaline, nitroglycerin, MgSO₄)/ดมยาสลบ → hydrostatic → laparotomy",
+   "ดันได้แล้ว: ค้างมือ + oxytocin → เอารกออก → ยาปฏิชีวนะ → เตรียม PPH",
+   "ชีพจรช้าจาก vagal → atropine ได้"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ D ความมั่นใจสูง — ทุกแนวทาง (OAA 2024, ตำรา Williams, MSF) ให้ดันกลับทันทีและไม่ลอกรกก่อน · ถ้าดันไม่สำเร็จแม้ให้ยาคลายมดลูกและดมยาสลบ จะเปลี่ยนเป็นผ่าตัด",
+  "mnemonic": "<b>'Inversion: Don't pull, PUSH back — Placenta stays, Pitocin later'</b>",
+  "guide": "Obstetric Anaesthetists' Association. Obstetric Quick Reference Handbook 3-5: Uterine Inversion (OAA 2024); Cunningham FG, et al. Williams Obstetrics, 26th ed. (2022) — Postpartum hemorrhage: uterine inversion; Escobar MF, et al. FIGO recommendations on the management of postpartum hemorrhage 2022 (Int J Gynaecol Obstet 2022;157 Suppl 1:3–50)",
+  "variants": [
+   "ดันมดลูกกลับไม่เข้าเพราะปากมดลูกรัดเป็นวง → nitroglycerin IV หรือ terbutaline คลายมดลูก แล้วดันซ้ำ",
+   "ดันมดลูกกลับสำเร็จแล้วมดลูกนุ่ม เลือดออกต่อ → oxytocin + นวดมดลูก ค้างมือในโพรงจนบีบตัว",
+   "หลังคลอดเลือดออกช้า ๆ วันที่ 10 มีไข้ มดลูกนุ่มกดเจ็บ → เศษรกค้าง/เยื่อบุมดลูกอักเสบ: ยาปฏิชีวนะ ± ขูดมดลูก"
+  ],
+  "src": "Unit 2.2 Emergency · Postpartum hemorrhage (acute uterine inversion) · Treatment · ปี 4–5 (OB) + สรีรวิทยา ปี 1",
+  "tags": [
+   "2.2 Emergency",
+   "2.3.15 Pregnancy, childbirth & puerperium",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
  },
- "trap": "เห็นเลือดออกหลังคลอดแล้วให้ยาบีบมดลูกทันที หรือลอกรกก่อน — <b>คลำยอดมดลูกไม่ได้ + ก้อนในช่องคลอด + ช็อกชีพจรช้า = uterine inversion</b>: ดันกลับทันทีทั้งรก หยุดยาบีบมดลูกจนดันเข้า",
- "summary": [
-  "uterine inversion: ดึงสายสะดือก่อนรกลอก/กดยอดมดลูก/มดลูกปวกเปียก/รกเกาะแน่น",
-  "อาการ: ปวดรุนแรง เลือดออก ช็อกเกินสัดส่วนกับชีพจรช้า (vagal) · คลำยอดมดลูกไม่ได้ ก้อนในช่องคลอด",
-  "ดันกลับด้วยมือทันที (Johnson) พร้อม resuscitation · ไม่ลอกรกก่อน · หยุดยาบีบมดลูก",
-  "ดันไม่เข้า → ยาคลายมดลูก (terbutaline, nitroglycerin, MgSO₄)/ดมยาสลบ → hydrostatic → laparotomy",
-  "ดันได้แล้ว: ค้างมือ + oxytocin → เอารกออก → ยาปฏิชีวนะ → เตรียม PPH",
-  "ชีพจรช้าจาก vagal → atropine ได้"
- ],
- "opinion": "เห็นด้วยกับคำตอบ D ความมั่นใจสูง — ทุกแนวทาง (OAA 2024, ตำรา Williams, MSF) ให้ดันกลับทันทีและไม่ลอกรกก่อน · ถ้าดันไม่สำเร็จแม้ให้ยาคลายมดลูกและดมยาสลบ จะเปลี่ยนเป็นผ่าตัด",
- "mnemonic": "<b>'Inversion: Don't pull, PUSH back — Placenta stays, Pitocin later'</b>",
- "guide": "Obstetric Anaesthetists' Association. Obstetric Quick Reference Handbook 3-5: Uterine Inversion (OAA 2024); Cunningham FG, et al. Williams Obstetrics, 26th ed. (2022) — Postpartum hemorrhage: uterine inversion; Escobar MF, et al. FIGO recommendations on the management of postpartum hemorrhage 2022 (Int J Gynaecol Obstet 2022;157 Suppl 1:3–50)",
- "variants": [
-  "ดันมดลูกกลับไม่เข้าเพราะปากมดลูกรัดเป็นวง → nitroglycerin IV หรือ terbutaline คลายมดลูก แล้วดันซ้ำ",
-  "ดันมดลูกกลับสำเร็จแล้วมดลูกนุ่ม เลือดออกต่อ → oxytocin + นวดมดลูก ค้างมือในโพรงจนบีบตัว",
-  "หลังคลอดเลือดออกช้า ๆ วันที่ 10 มีไข้ มดลูกนุ่มกดเจ็บ → เศษรกค้าง/เยื่อบุมดลูกอักเสบ: ยาปฏิชีวนะ ± ขูดมดลูก"
- ],
- "src": "Unit 2.2 Emergency · Postpartum hemorrhage (acute uterine inversion) · Treatment · ปี 4–5 (OB) + สรีรวิทยา ปี 1",
- "tags": [
-  "2.2 Emergency",
-  "2.3.15 Pregnancy, childbirth & puerperium",
-  "2 Organ-system disorders",
-  "2.3 Diseases by system"
- ]
-},
-{
- "n": 180,
- "stem": "A 66-year-old woman develops sudden dyspnea and pleuritic chest pain 10 days after a total knee replacement. Blood pressure is 128/76 mmHg and has remained stable for 2 hours without syncope, pulse 108/min, respiratory rate 24/min, and SpO₂ 93% on 2 L/min of oxygen. CT pulmonary angiography shows emboli in both main pulmonary arteries with a right-to-left ventricular diameter ratio of 1.3. High-sensitivity troponin T is 62 ng/L, and NT-proBNP is 1,800 pg/mL. Serum lactate is 1.4 mmol/L, urine output is adequate, and serum creatinine is normal. Hemoglobin is 11.6 g/dL, and there is no active bleeding. What is the most appropriate initial management?",
- "opts": [
-  "Discharge on oral apixaban",
-  "Insert an inferior vena cava filter",
-  "Admit and start low-molecular-weight heparin",
-  "Give full-dose systemic alteplase",
-  "Perform catheter-based mechanical thrombectomy"
- ],
- "ans": 2,
- "interp": "PE หลังผ่าตัดเข่า · <b>ความดันปกติคงที่ ไม่มีภาวะ perfusion แย่</b> (lactate ปกติ ปัสสาวะดี) แต่มี <b>RV โต + troponin และ NT-proBNP สูง</b> = AHA/ACC 2026 <b>category C</b> → <b>รับไว้ในโรงพยาบาลและเริ่ม LMWH</b> เฝ้าระวังการทรุด",
- "why": "ลิ่มเลือดอุดหลอดเลือดแดงปอดเพิ่ม afterload ของ RV อย่างเฉียบพลัน → RV โต ผนังกั้นหัวใจเบี่ยงไปซ้าย LV เติมเลือดน้อยลง และ RV ขาดเลือด (troponin ขึ้น) (สรีรวิทยา ปี 1–2) · AHA/ACC 2026 แบ่ง PE เป็น <b>category A–E</b>: C = ความดันปกติแต่คะแนนความรุนแรงสูง มี RV ผิดปกติหรือ biomarker สูง · D = ใกล้ล้มเหลว (ความดันต่ำชั่วคราว หรือความดันปกติแต่ lactate > 2 ปัสสาวะน้อย) · E = หัวใจและปอดล้มเหลว (ความดันต่ำต่อเนื่อง ช็อก หัวใจหยุดเต้น) · การจัดการ category C: <b>รับไว้ในโรงพยาบาล เริ่ม anticoagulant โดยเลือก LMWH มากกว่า UFH</b> ปรึกษาทีม PE และเฝ้าระวังการทรุด · การรักษาขั้นสูง (ยาละลายลิ่มเลือดทั้งตัว สายสวน) สงวนไว้สำหรับ D/E · PEITHO (NEJM 2014): tenecteplase ในกลุ่มนี้ลดการทรุดแต่<b>เพิ่มเลือดออกรุนแรงและ stroke โดยไม่ลดการตาย</b> · ไม่ใช้ขนาดลิ่มเลือดตัดสินการรักษา · (AHA/ACC 2026: <b>ผู้ป่วย category C ขึ้นไปควรรับไว้ในโรงพยาบาลและเริ่มยาต้านการแข็งตัวโดยเลือก LMWH มากกว่า UFH</b>)",
- "wrong": {
-  "A": "การกลับบ้านด้วย DOAC เหมาะกับ <b>category B</b> คือมีอาการแต่คะแนนความรุนแรงต่ำ (เช่น sPESI 0) RV และ biomarker ปกติ · ในโจทย์ RV โตและ troponin สูง · จะถูกถ้าผู้ป่วยอีกรายเป็น PE เล็กใน segmental artery อายุ 45 ปี ชีพจร 88 SpO₂ 97% sPESI 0 RV ปกติ troponin ปกติ และมีคนดูแลที่บ้าน — ให้ apixaban แล้วกลับบ้าน",
-  "B": "IVC filter ใช้เมื่อ<b>ใช้ยาต้านการแข็งตัวไม่ได้</b>ใน PE หรือ DVT ส่วนต้นเฉียบพลัน · ในโจทย์ไม่มีข้อห้าม · จะถูกถ้าผู้ป่วยอีกรายเป็น PE ร่วมกับ DVT ต้นขา แต่มีเลือดออกในสมองเมื่อ 5 วันก่อน — ใส่ IVC filter",
-  "D": "ยาละลายลิ่มเลือดทั้งตัวขนาดเต็มใช้ใน <b>category E</b> (ความดันต่ำต่อเนื่องหรือช็อก) ที่ไม่มีข้อห้าม · ในโจทย์ความดันปกติ และเพิ่งผ่าตัดใหญ่ 10 วัน (เพิ่มความเสี่ยงเลือดออก) · จะถูกถ้าผู้ป่วยอีกรายเป็น PE ที่ความดัน 78/50 นานกว่า 15 นาทีแม้ให้สารน้ำและ norepinephrine ไม่มีผ่าตัดหรือเลือดออกเมื่อเร็ว ๆ นี้ — alteplase ขนาดเต็ม",
-  "E": "การดึงลิ่มเลือดผ่านสายสวนพิจารณาใน <b>category D/E</b> โดยเฉพาะเมื่อห้ามใช้ยาละลายลิ่มเลือดทั้งตัว · ในโจทย์ยังไม่ทรุด · จะถูกถ้าผู้ป่วยอีกรายเป็น PE ที่ความดันปกติแต่ lactate 3.6 ปัสสาวะออกน้อย (category D) และเพิ่งผ่าตัดสมองเมื่อ 2 สัปดาห์ก่อนซึ่งห้ามใช้ยาละลายลิ่มเลือด — catheter-based mechanical thrombectomy"
- },
- "trap": "RV โต + troponin สูง ชวนให้ยาละลายลิ่มเลือด (แบบ 'submassive') — <b>ความดันปกติ perfusion ดี = category C → LMWH + admit + เฝ้าระวัง</b> ให้การรักษาขั้นสูงเมื่อทรุดเป็น D/E",
- "summary": [
-  "AHA/ACC 2026: PE category A–E แทน low/intermediate/high risk เดิม",
-  "A ไม่มีอาการ · B อาการน้อย คะแนนต่ำ → DOAC กลับบ้านได้",
-  "C ความดันปกติ + คะแนนสูง/RV ผิดปกติ/biomarker สูง → admit + LMWH (มากกว่า UFH) + ทีม PE",
-  "D ใกล้ล้มเหลว (ความดันต่ำชั่วคราว lactate > 2 ปัสสาวะน้อย) → พิจารณา lysis/สายสวน",
-  "E ความดันต่ำต่อเนื่อง/ช็อก/arrest → systemic lysis ± ECMO",
-  "PEITHO: lysis ในกลุ่ม C เพิ่มเลือดออกและ stroke ไม่ลดการตาย · ไม่ใช้ขนาดลิ่มเลือดตัดสิน"
- ],
- "opinion": "เห็นด้วยกับคำตอบ C ความมั่นใจสูง — ตรงกับ category C ของ AHA/ACC 2026 และหลักฐาน PEITHO · ถ้า lactate สูงขึ้น ปัสสาวะลด หรือความดันตกชั่วคราว จะกลายเป็น D และพิจารณาการรักษาขั้นสูง",
- "mnemonic": "<b>'PE A-B-C-D-E: C = Careful (admit + LMWH) · D = Decompensating · E = Emergency lysis'</b>",
- "guide": "Creager MA, Barnes GD, Giri J, et al. 2026 AHA/ACC/ACCP/ACEP/CHEST/SCAI/SHM/SIR/SVM/SVN Guideline for the Evaluation and Management of Acute Pulmonary Embolism in Adults (Circulation 2026;153:e977–e1051; J Am Coll Cardiol 2026;87:1626–1710); Meyer G, et al. Fibrinolysis for patients with intermediate-risk pulmonary embolism — PEITHO (N Engl J Med 2014;370:1402–1411)",
- "variants": [
-  "PE category C ที่ได้ LMWH แล้ว 6 ชม. ต่อมาความดันตก 85/55 และ lactate 3.2 → กลายเป็น D/E: พิจารณา systemic lysis หรือการรักษาผ่านสายสวน",
-  "PE ในผู้ป่วยมะเร็งที่กำลังรับยาเคมีบำบัด → anticoagulant ระยะยาว (LMWH หรือ DOAC ที่เหมาะ) อย่างน้อย 6 เดือนหรือจนมะเร็งสงบ",
-  "PE ในหญิงตั้งครรภ์ → LMWH (ห้าม warfarin และ DOAC)"
- ],
- "src": "Unit 2.2 Emergency · Pulmonary embolism (AHA/ACC category C) · Treatment · ปี 4–5 (Med / Cardio-Pulmo) + สรีรวิทยา ปี 1–2",
- "tags": [
-  "2.2 Emergency",
-  "2.3.9 Circulatory",
-  "2.3.10 Respiratory",
-  "2 Organ-system disorders",
-  "2.3 Diseases by system"
- ]
-}
+ {
+  "n": 180,
+  "stem": "A 66-year-old woman develops sudden dyspnea and pleuritic chest pain 10 days after a total knee replacement. Blood pressure is 128/76 mmHg and has remained stable for 2 hours without syncope, pulse 116/min, respiratory rate 24/min, and SpO₂ 88% on room air and 93% on 2 L/min of oxygen. CT pulmonary angiography shows emboli in both main pulmonary arteries with a right-to-left ventricular diameter ratio of 1.3. High-sensitivity troponin T is 62 ng/L, and NT-proBNP is 1,800 pg/mL. Serum lactate is 1.4 mmol/L, urine output is adequate, and serum creatinine is normal. Hemoglobin is 11.6 g/dL, and there is no active bleeding. What is the most appropriate initial management?",
+  "opts": [
+   "Discharge on oral apixaban",
+   "Insert an inferior vena cava filter",
+   "Admit and start low-molecular-weight heparin",
+   "Give full-dose systemic alteplase",
+   "Perform catheter-based mechanical thrombectomy"
+  ],
+  "ans": 2,
+  "interp": "PE หลังผ่าตัดเข่า · <b>ความดันปกติคงที่ ไม่มีภาวะ perfusion แย่</b> (lactate ปกติ ปัสสาวะดี) · คะแนนความรุนแรงสูง (ชีพจร ≥ 110 และ SpO₂ ห้องอากาศต่ำกว่า 90% → sPESI 2, Bova 5) ร่วมกับ <b>RV โต + troponin และ NT-proBNP สูง</b> และต้องใช้ O₂ = AHA/ACC 2026 <b>category C3 + R</b> → <b>รับไว้ในโรงพยาบาลและเริ่ม LMWH</b> เฝ้าระวังการทรุด",
+  "why": "ลิ่มเลือดอุดหลอดเลือดแดงปอดเพิ่ม afterload ของ RV อย่างเฉียบพลัน → RV โต ผนังกั้นหัวใจเบี่ยงไปซ้าย LV เติมเลือดน้อยลง และ RV ขาดเลือด (troponin ขึ้น) (สรีรวิทยา ปี 1–2) · AHA/ACC 2026 แบ่ง PE เป็น <b>category A–E</b>: B = มีอาการแต่คะแนนความรุนแรงต่ำ (PESI ≤ 85 / sPESI 0 / Bova ≤ 4) · C = คะแนนความรุนแรงสูง แบ่งเป็น C1 (RV และ biomarker ปกติ) C2 (RV หรือ biomarker ผิดปกติอย่างใดอย่างหนึ่ง) <b>C3 (RV ผิดปกติ และ biomarker ผิดปกติ)</b> + R modifier เมื่อ SpO₂ ต่ำกว่า 90% RR ≥ 30 หรือต้องใช้ O₂ · D = ใกล้ล้มเหลว (D1 ความดันต่ำชั่วคราว, D2 ความดันปกติแต่ perfusion แย่ เช่น lactate สูง ปัสสาวะน้อย) · E = หัวใจและปอดล้มเหลว (E1 ความดันต่ำต่อเนื่อง/ช็อก, E2 ช็อกดื้อหรือหัวใจหยุดเต้น) · การจัดการ category C: <b>รับไว้ในโรงพยาบาล เริ่ม anticoagulant โดยเลือก LMWH มากกว่า UFH (Class 1)</b> ปรึกษาทีม PE และเฝ้าระวังการทรุด · ยาละลายลิ่มเลือดทั้งตัวเป็น <b>Class 3: Harm ใน A–C2</b> · ใน <b>C3 และ D การรักษาขั้นสูง (systemic lysis, CDT, mechanical thrombectomy) ประโยชน์ไม่ชัด (2b)</b> จึงใช้ LMWH + เฝ้าระวังเป็นหลัก และใช้การรักษาขั้นสูงเมื่อทรุด · ใน E ทั้งสามวิธีเป็น 2a · PEITHO (NEJM 2014): tenecteplase ในกลุ่มนี้ลดการทรุดแต่<b>เพิ่มเลือดออกรุนแรงและ stroke โดยไม่ลดการตาย</b> · ไม่ใช้ขนาดลิ่มเลือดตัดสินการรักษา · (AHA/ACC 2026: <b>ผู้ป่วย category C ขึ้นไปควรรับไว้ในโรงพยาบาล และเลือก LMWH มากกว่า UFH เมื่อเริ่มยาต้านการแข็งตัวทางหลอดเลือด</b>)",
+  "wrong": {
+   "A": "การกลับบ้านด้วย DOAC เหมาะกับ <b>category B</b> คือมีอาการแต่คะแนนความรุนแรงต่ำ (sPESI 0 / PESI ≤ 85 / Bova ≤ 4) · ในโจทย์ชีพจร ≥ 110 SpO₂ ห้องอากาศต่ำกว่า 90% RV โตและ troponin สูง · จะถูกถ้าผู้ป่วยอีกรายเป็น PE เล็กใน segmental artery อายุ 45 ปี ชีพจร 88 SpO₂ 97% sPESI 0 RV ปกติ troponin ปกติ และมีคนดูแลที่บ้าน — ให้ apixaban แล้วกลับบ้าน",
+   "B": "IVC filter ใช้เมื่อ<b>ใช้ยาต้านการแข็งตัวไม่ได้</b>ใน PE หรือ DVT ส่วนต้นเฉียบพลัน · ในโจทย์ไม่มีข้อห้าม · จะถูกถ้าผู้ป่วยอีกรายเป็น PE ร่วมกับ DVT ต้นขา แต่มีเลือดออกในสมองเมื่อ 5 วันก่อน — ใส่ IVC filter",
+   "D": "ยาละลายลิ่มเลือดทั้งตัวเป็น Class 3: Harm ใน A–C2 และประโยชน์ไม่ชัด (2b) ใน C3/D จึงไม่ใช่การรักษาเริ่มต้นในโจทย์ (ความดันปกติ และเพิ่งผ่าตัดใหญ่ 10 วันซึ่งเพิ่มความเสี่ยงเลือดออก) · ใช้ใน <b>category E</b> · จะถูกถ้าผู้ป่วยอีกรายเป็น PE ที่ความดัน 78/50 นานกว่า 15 นาทีแม้ให้ norepinephrine ไม่มีผ่าตัดหรือเลือดออกเมื่อเร็ว ๆ นี้ และอยู่ในโรงพยาบาลที่ไม่มีทีมรักษาผ่านสายสวน — alteplase ขนาดเต็ม",
+   "E": "การดึงลิ่มเลือดผ่านสายสวนพิจารณาได้ (2b) ใน C3/D และ 2a ใน E ไม่ใช่การรักษาเริ่มต้นของผู้ป่วยที่ยังไม่ทรุด และมีบทบาทชัดเมื่อห้ามใช้ยาละลายลิ่มเลือด · จะถูกถ้าผู้ป่วยอีกรายเป็น PE ที่ความดันตกต่อเนื่องแม้ให้ norepinephrine (category E) แต่เพิ่งผ่าตัดสมองเมื่อ 2 สัปดาห์ก่อนซึ่งห้ามใช้ยาละลายลิ่มเลือด และมีทีมสายสวนพร้อม — catheter-based mechanical thrombectomy"
+  },
+  "trap": "RV โต + troponin สูง ชวนให้ยาละลายลิ่มเลือด (แบบ 'submassive' เดิม) — <b>ความดันปกติ perfusion ดี = category C3 → LMWH + admit + เฝ้าระวัง</b> (การรักษาขั้นสูงประโยชน์ไม่ชัด 2b) ใช้เมื่อทรุด",
+  "summary": [
+   "AHA/ACC 2026: PE category A–E แทน low/intermediate/high risk เดิม · ไม่ใช้ขนาดลิ่มเลือดตัดสิน",
+   "A ไม่มีอาการ · B มีอาการ คะแนนต่ำ (sPESI 0/PESI ≤ 85/Bova ≤ 4) → DOAC กลับบ้านได้",
+   "C คะแนนสูง: C1 RV+biomarker ปกติ · C2 ผิดปกติอย่างหนึ่ง · C3 ผิดปกติทั้งสอง · + R ถ้า SpO₂ &lt; 90%/RR ≥ 30/ต้องใช้ O₂",
+   "C ขึ้นไป → admit + LMWH (มากกว่า UFH) + ทีม PE · systemic lysis = Harm ใน A–C2",
+   "C3/D: lysis, CDT, thrombectomy ประโยชน์ไม่ชัด (2b) · D1 ความดันต่ำชั่วคราว · D2 perfusion แย่",
+   "E ความดันต่ำต่อเนื่อง/ช็อก/arrest → systemic lysis หรือ CDT/MT (2a) ± VA-ECMO"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ C ความมั่นใจสูง — ตรงกับ category C3 + R ของ AHA/ACC 2026 (LMWH มากกว่า UFH เป็น Class 1) และหลักฐาน PEITHO · ถ้าความดันตกชั่วคราวหรือ perfusion แย่ลง จะกลายเป็น D และพิจารณาการรักษาขั้นสูง",
+  "mnemonic": "<b>'PE A-B-C-D-E: C = Careful (admit + LMWH) · D = Decompensating · E = Emergency lysis'</b>",
+  "guide": "Creager MA, Barnes GD, Giri J, et al. 2026 AHA/ACC/ACCP/ACEP/CHEST/SCAI/SHM/SIR/SVM/SVN Guideline for the Evaluation and Management of Acute Pulmonary Embolism in Adults (Circulation 2026;153:e977–e1051; J Am Coll Cardiol 2026;87:1626–1710); Meyer G, et al. Fibrinolysis for patients with intermediate-risk pulmonary embolism — PEITHO (N Engl J Med 2014;370:1402–1411)",
+  "variants": [
+   "PE category C3 ที่ได้ LMWH แล้ว 6 ชม. ต่อมาความดันตก 85/55 นานกว่า 15 นาที → category E: systemic lysis หรือการรักษาผ่านสายสวน (เปลี่ยนเป็น UFH)",
+   "PE ในผู้ป่วยมะเร็งที่กำลังรับยาเคมีบำบัด → anticoagulant ระยะยาว (LMWH หรือ DOAC ที่เหมาะ) อย่างน้อย 6 เดือนหรือจนมะเร็งสงบ",
+   "PE ในหญิงตั้งครรภ์ → LMWH (ห้าม warfarin และ DOAC)"
+  ],
+  "src": "Unit 2.2 Emergency · Pulmonary embolism (AHA/ACC category C) · Treatment · ปี 4–5 (Med / Cardio-Pulmo) + สรีรวิทยา ปี 1–2",
+  "tags": [
+   "2.2 Emergency",
+   "2.3.9 Circulatory",
+   "2.3.10 Respiratory",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ }
 ]
