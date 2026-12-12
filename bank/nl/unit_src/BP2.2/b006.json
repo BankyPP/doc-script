@@ -1,0 +1,448 @@
+[
+{
+"n": 51,
+"stem": "A 45-year-old man suddenly clutches his throat while eating grilled pork at a restaurant. He cannot speak or cough, makes no sound, and is becoming cyanotic, but he is still conscious and standing. What is the most appropriate immediate action?",
+"opts": [
+"Encourage him to keep coughing and observe",
+"Give cycles of 5 back blows followed by 5 abdominal thrusts",
+"Perform a blind finger sweep of the mouth",
+"Lay him down and start chest compressions immediately",
+"Give him water to drink to wash the food down"
+],
+"ans": 1,
+"interp": "สำลักอาหารขณะกิน พูดไม่ได้ ไอไม่มีเสียง เขียว แต่ยังรู้สึกตัว = <b>severe foreign-body airway obstruction</b> ในผู้ใหญ่ที่รู้สึกตัว → ถามการช่วยเหลือทันที",
+"why": "การอุดกั้นแบบ<b>รุนแรง</b> (ไอไม่มีเสียง พูดไม่ได้ หายใจไม่ได้ เขียว) อากาศผ่านไม่ได้ ไอเองไม่พอขับสิ่งแปลกปลอม → ต้องช่วยทันที · <b>AHA 2025</b> เพิ่มคำแนะนำสำหรับผู้ใหญ่ที่รู้สึกตัวให้ทำ<b>เป็นรอบ: ตบหลัง 5 ครั้ง (ระหว่างสะบัก ให้ผู้ป่วยโน้มตัวไปข้างหน้า) ตามด้วยกระแทกท้อง 5 ครั้ง (abdominal thrusts/Heimlich)</b> ซ้ำจนสิ่งแปลกปลอมหลุดหรือหมดสติ · ตบหลังสร้างแรงสั่นและแรงดันให้วัตถุเคลื่อน กระแทกท้องเพิ่มความดันในทรวงอกดันลมออก · ถ้า<b>หมดสติ</b> → วางนอน เรียกความช่วยเหลือ เริ่ม CPR (การกดหน้าอกช่วยดันวัตถุด้วย) และดูในปากก่อนช่วยหายใจ หยิบออกเฉพาะเมื่อเห็นวัตถุ · หญิงตั้งครรภ์/อ้วนมากใช้ chest thrusts แทน abdominal thrusts",
+"wrong": {
+"A": "การกระตุ้นให้ไอเหมาะกับการอุดกั้น<b>ไม่รุนแรง</b>ที่ยังไอแรงได้ พูดได้ · จะถูกถ้าผู้ป่วยอีกรายสำลักอาหารแต่ยังไอเสียงดัง พูดได้ หายใจได้ — กระตุ้นให้ไอต่อและเฝ้าดูใกล้ชิด ไม่ต้องตบหลังหรือกระแทกท้อง",
+"C": "ไม่มีสถานการณ์ใดที่แนะนำการกวาดนิ้วในปากโดยไม่เห็นวัตถุ (blind finger sweep) เพราะอาจดันวัตถุลึกลงไปอีกหรือทำให้บาดเจ็บ — หยิบออกได้เฉพาะเมื่อมองเห็นวัตถุชัดเจน",
+"D": "ผู้ป่วยยังรู้สึกตัวและหัวใจยังเต้น การกดหน้าอกทันทีเริ่มเมื่อหมดสติแล้ว · จะถูกถ้าผู้ป่วยอีกรายที่สำลักอาหารหมดสติล้มลง — วางนอน เรียกความช่วยเหลือ เริ่ม CPR และดูในปากก่อนช่วยหายใจทุกครั้ง",
+"E": "ไม่มีสถานการณ์ใดที่ให้ดื่มน้ำในการอุดกั้นทางเดินหายใจรุนแรง เพราะกลืนไม่ได้และน้ำจะสำลักเข้าทางเดินหายใจเพิ่ม"
+},
+"trap": "จำคำแนะนำเดิมว่าผู้ใหญ่ให้กระแทกท้องอย่างเดียว — AHA 2025 ให้ <b>ตบหลัง 5 สลับกระแทกท้อง 5</b> ในผู้ใหญ่และเด็กที่รู้สึกตัว (ทารกใช้ตบหลัง 5 สลับ chest thrust 5)",
+"summary": [
+"อุดกั้นไม่รุนแรง (ไอแรง พูดได้) → กระตุ้นให้ไอ เฝ้าดู",
+"อุดกั้นรุนแรงในผู้ใหญ่/เด็กที่รู้สึกตัว (AHA 2025): ตบหลัง 5 สลับกระแทกท้อง 5 ซ้ำจนหลุดหรือหมดสติ",
+"ทารก &lt; 1 ปี: ตบหลัง 5 สลับ chest thrust 5 · ห้ามกระแทกท้อง",
+"หญิงตั้งครรภ์/อ้วนมาก: chest thrusts แทน abdominal thrusts",
+"หมดสติ: เรียกความช่วยเหลือ เริ่ม CPR · เปิดปากดูก่อนช่วยหายใจ หยิบเฉพาะที่เห็น · ห้าม blind finger sweep",
+"หลังกระแทกท้องสำเร็จ ควรตรวจหาการบาดเจ็บของอวัยวะในท้อง"
+],
+"opinion": "เห็นด้วยกับคำตอบ B ความมั่นใจสูง — เป็นคำแนะนำใหม่ของ AHA 2025 สำหรับผู้ใหญ่ที่รู้สึกตัว (ก่อนหน้านี้ AHA ไม่มีคำแนะนำเฉพาะผู้ใหญ่) และตรงกับแนวทางยุโรปที่ใช้ตบหลังสลับกระแทกท้องมานาน · ถ้าสถานการณ์เปลี่ยนเป็นหมดสติแล้ว คำตอบจะเป็น CPR",
+"mnemonic": "<b>'สำลักพูดไม่ได้ = ตบ 5 กระแทก 5 วนไป · หมดสติ = CPR ดูปากก่อนเป่า'</b>",
+"guide": "Part 7: Adult Basic Life Support — 2025 American Heart Association Guidelines for Cardiopulmonary Resuscitation and Emergency Cardiovascular Care (Circulation 2025;152(suppl 2))",
+"variants": [
+"ทารก 8 เดือนสำลักลูกองุ่น ร้องไม่มีเสียง เขียว → ตบหลัง 5 สลับ chest thrust 5",
+"หญิงตั้งครรภ์ 32 สัปดาห์สำลักอาหาร พูดไม่ได้ → ตบหลังสลับ chest thrust (ไม่กระแทกท้อง)",
+"หลังทำ Heimlich สำเร็จ ผู้ป่วยปวดท้องลิ้นปี่มาก → ตรวจหาการบาดเจ็บอวัยวะในช่องท้อง"
+],
+"src": "Unit 2.2 Emergency · Foreign-body airway obstruction (adult) · Treatment · ปี 4–5 (ER) · โจทย์หลอก (คำแนะนำเปลี่ยนใน AHA 2025)",
+"tags": [
+"2.2 Emergency",
+"2.3.10 Respiratory",
+"2.3.18 Injury & poisoning",
+"2 Organ-system disorders",
+"2.3 Diseases by system"
+]
+},
+{
+"n": 52,
+"stem": "A 3-year-old child weighing 15 kg is in cardiac arrest with asystole. High-quality CPR is in progress and intraosseous access has been established. The available epinephrine is a 0.1 mg/mL (1:10,000) prefilled syringe. What is the correct epinephrine dose?",
+"opts": [
+"0.15 mL",
+"15 mL",
+"1.0 mL",
+"1.5 mL",
+"0.015 mL"
+],
+"ans": 3,
+"interp": "เด็ก 15 kg หัวใจหยุดเต้นแบบ asystole มีเส้น IO และ epinephrine ความเข้มข้น 0.1 mg/mL → ถาม<b>ปริมาตร</b>ที่ต้องดูด ต้องคำนวณขนาดและแปลงหน่วยให้ถูก",
+"why": "ขนาด epinephrine ใน pediatric cardiac arrest (PALS) คือ <b>0.01 mg/kg IV/IO</b> (สูงสุด 1 mg) ซ้ำทุก 3–5 นาที · เด็ก 15 kg → <b>0.01 × 15 = 0.15 mg</b> · ความเข้มข้น <b>0.1 mg/mL</b> → ปริมาตร = 0.15 mg ÷ 0.1 mg/mL = <b>1.5 mL</b> (หรือจำง่าย ๆ ว่า 0.1 mL/kg ของ 0.1 mg/mL) · ใน non-shockable rhythm ให้ epinephrine <b>เร็วที่สุด</b> เพราะการให้เร็วสัมพันธ์กับการรอดชีวิตที่ดีขึ้น · ทาง IO ใช้ขนาดเดียวกับ IV · ทางท่อช่วยหายใจ (ถ้าไม่มี IV/IO) ใช้ 0.1 mg/kg ของ 1 mg/mL (AHA/AAP 2025 PALS)",
+"wrong": {
+"A": "0.15 mL ของ 0.1 mg/mL = 0.015 mg เท่ากับ 0.001 mg/kg — น้อยไป 10 เท่า (สับสนระหว่าง mg กับ mL) · จะถูกถ้าผู้ป่วยอีกรายเป็นเด็ก 15 kg หัวใจหยุดเต้นแต่ยาที่มีเป็น 1 mg/mL (1:1,000) — 0.15 mg = 0.15 mL",
+"B": "15 mL = 1.5 mg มากเกิน 10 เท่าและเกินขนาดสูงสุด 1 mg ต่อครั้ง · ไม่มีสถานการณ์ใดที่ใช้ 15 mL ของ 0.1 mg/mL ใน pediatric arrest เพราะเกินขนาดสูงสุดต่อครั้ง (1 mg = 10 mL ของ 0.1 mg/mL)",
+"C": "1.0 mL = 0.1 mg = 0.0067 mg/kg ต่ำกว่าขนาดที่ควรได้ (คิดจาก 10 kg) · จะถูกถ้าผู้ป่วยอีกรายเป็นเด็กน้ำหนัก 10 kg หัวใจหยุดเต้น ใช้ epinephrine 0.1 mg/mL — 0.1 mg = 1.0 mL",
+"E": "0.015 mL = 0.0015 mg น้อยกว่าขนาดที่ควรได้ 100 เท่า · ไม่มีสถานการณ์ใดใน pediatric arrest ที่ใช้ 0.015 mL ของ 0.1 mg/mL เพราะแม้ทารก 1.5 kg ก็ต้องได้ 0.015 mg = 0.15 mL"
+},
+"trap": "<b>สับสน mg กับ mL</b> และความเข้มข้นสองแบบ (1 mg/mL vs 0.1 mg/mL) — คำนวณ mg ก่อน (0.01 mg/kg) แล้วหารด้วยความเข้มข้น · ใน arrest ใช้ 0.1 mg/mL ทาง IV/IO",
+"summary": [
+"Pediatric arrest: epinephrine 0.01 mg/kg IV/IO (= 0.1 mL/kg ของ 0.1 mg/mL) สูงสุด 1 mg ทุก 3–5 นาที",
+"ทางท่อช่วยหายใจ: 0.1 mg/kg (= 0.1 mL/kg ของ 1 mg/mL)",
+"Non-shockable: epinephrine เร็วที่สุด · shockable: หลังช็อกครั้งที่ 2",
+"ช็อกไฟฟ้าเด็ก: 2 J/kg → 4 J/kg → ≥ 4 J/kg (สูงสุด 10 J/kg หรือขนาดผู้ใหญ่)",
+"Amiodarone 5 mg/kg หรือ lidocaine 1 mg/kg สำหรับ VF/pVT ที่ดื้อ",
+"สาเหตุ arrest ในเด็กส่วนใหญ่มาจากการหายใจล้มเหลว → ช่วยหายใจที่มีคุณภาพสำคัญ · ใช้ length-based tape ประมาณน้ำหนัก"
+],
+"opinion": "เห็นด้วยกับคำตอบ D ความมั่นใจสูง — ขนาด 0.01 mg/kg ไม่เปลี่ยนในแนวทาง PALS ปี 2025 · ข้อนี้ตั้งใจทดสอบการแปลงหน่วยซึ่งเป็นความผิดพลาดที่พบบ่อยและอันตราย · ถ้าความเข้มข้นที่มีเป็น 1 mg/mL คำตอบจะเป็น 0.15 mL",
+"mnemonic": "<b>'เด็ก arrest: 0.1 mL/kg ของ 1:10,000 — 15 kg = 1.5 mL'</b>",
+"guide": "Part 8: Pediatric Advanced Life Support — 2025 American Heart Association and American Academy of Pediatrics Guidelines for Cardiopulmonary Resuscitation and Emergency Cardiovascular Care (Circulation 2025;152(suppl 2))",
+"variants": [
+"เด็ก 20 kg VF ช็อกครั้งแรก → 2 J/kg = 40 J ครั้งที่สอง 4 J/kg = 80 J",
+"เด็ก 12 kg arrest ยังเปิดเส้นไม่ได้ → ใส่ IO ที่ proximal tibia ภายในไม่กี่นาที",
+"เด็ก 18 kg VF ดื้อต่อช็อก 3 ครั้ง → amiodarone 5 mg/kg = 90 mg IV/IO"
+],
+"src": "Unit 2.2 Emergency · Pediatric cardiac arrest · Treatment (คำนวณยา) · ปี 4–5 (Ped / ER) · โจทย์หลอก (หน่วย mg/mL)",
+"tags": [
+"2.2 Emergency",
+"2.3.9 Circulatory",
+"2 Organ-system disorders",
+"2.3 Diseases by system"
+]
+},
+{
+"n": 53,
+"stem": "A 59-year-old man has return of spontaneous circulation after 18 minutes of resuscitation for out-of-hospital ventricular fibrillation. One hour later he is intubated, does not follow commands, and has blood pressure 112/70 mmHg on low-dose norepinephrine and SpO2 97%. Core temperature is 36.2°C. Which management of his temperature is most appropriate?",
+"opts": [
+"Active temperature control with strict fever prevention",
+"Active rewarming to 38°C to improve coagulation",
+"No temperature monitoring is needed because he is already normothermic",
+"Cooling to 28–30°C for 72 hours with sedation",
+"Antipyretics only if the temperature exceeds 40°C"
+],
+"ans": 0,
+"interp": "หลัง ROSC ยังไม่ทำตามสั่ง (comatose) ความดันคงที่ อุณหภูมิ 36.2°C → ถามการจัดการอุณหภูมิหลังหัวใจหยุดเต้น",
+"why": "สมองหลังขาดเลือดและได้เลือดกลับมาเกิดความเสียหายต่อเนื่อง (reperfusion injury) ซึ่ง<b>ไข้ทำให้แย่ลง</b> · ผู้ป่วยที่ <b>ไม่ทำตามสั่งหลัง ROSC</b> ทุกราย (ไม่ว่าจังหวะใดหรือ arrest ที่ไหน) ควรได้ <b>deliberate temperature control</b> · การศึกษา TTM2 ไม่พบว่าการลดอุณหภูมิถึง 33°C ดีกว่าการคุมอุณหภูมิปกติพร้อมป้องกันไข้ แนวทางปัจจุบันจึงให้<b>เลือกเป้าในช่วง 32–37.5°C</b> และ<b>ป้องกันไข้อย่างจริงจัง</b> (≤ 37.5°C) ด้วยอุปกรณ์ผิวกายหรือในหลอดเลือด เฝ้าวัดอุณหภูมิแกนกลางต่อเนื่อง · ผู้ป่วยที่อุณหภูมิต่ำเล็กน้อยไม่ต้องรีบอุ่นให้ปกติ · ERC/ESICM 2025 ให้ป้องกันไข้ ≤ 37.5°C อย่างน้อย 72 ชม.ในผู้ที่ยังไม่ตื่น · ร่วมกับ bundle หลัง ROSC: SpO₂ 92–98%, PaCO₂ ปกติ, MAP ≥ 65, ตรวจ 12-lead ECG/coronary angiography เมื่อสงสัย STEMI, คุมน้ำตาล และประเมินพยากรณ์โรคหลัง 72 ชม. (AHA 2025 post–cardiac arrest care)",
+"wrong": {
+"B": "การทำให้อุณหภูมิสูงถึง 38°C เป็นไข้ซึ่งสัมพันธ์กับผลทางสมองที่แย่ลง · จะถูกถ้าผู้ป่วยอีกรายเป็น accidental hypothermia อุณหภูมิ 30°C หลังตกน้ำเย็น ยังมีชีพจร — อุ่นร่างกายแบบ active (แต่เป้าคืออุณหภูมิปกติ ไม่ใช่ 38°C)",
+"C": "แม้อุณหภูมิตอนนี้ปกติ ผู้ป่วยหลัง ROSC มักเกิดไข้ในวันแรก ๆ จึงต้องเฝ้าวัดอุณหภูมิแกนกลางต่อเนื่องและป้องกันไข้ · จะถูกถ้าผู้ป่วยอีกรายหลัง ROSC ตื่นดี ทำตามสั่งได้ทันที — ไม่จำเป็นต้องทำ deliberate temperature control (แค่ดูแลทั่วไป)",
+"D": "ไม่มีสถานการณ์ใดที่แนะนำลดอุณหภูมิถึง 28–30°C หลัง cardiac arrest เพราะต่ำกว่าช่วง 32°C ที่ศึกษา เสี่ยงหัวใจเต้นผิดจังหวะ เลือดออก และติดเชื้อ — ช่วงที่ยอมรับคือ 32–37.5°C",
+"E": "ไม่มีสถานการณ์ใดที่รอให้ไข้ถึง 40°C ในผู้ป่วยหลัง ROSC ที่ยังไม่ตื่นก่อนรักษา เพราะไข้ระดับต่ำกว่านั้นก็ทำให้สมองเสียหายเพิ่ม และยาลดไข้อย่างเดียวคุมอุณหภูมิได้ไม่พอ — ต้องใช้อุปกรณ์คุมอุณหภูมิ"
+},
+"trap": "คิดว่าอุณหภูมิปกติแล้วไม่ต้องทำอะไร หรือคิดว่าต้องลดถึง 33°C ทุกราย — แนวทางปัจจุบันเน้น <b>คุมอุณหภูมิอย่างตั้งใจ (32–37.5°C) และป้องกันไข้</b> ในผู้ที่ยังไม่ตื่น",
+"summary": [
+"ผู้ป่วยหลัง ROSC ที่ไม่ทำตามสั่ง → deliberate temperature control (เป้า 32–37.5°C) + ป้องกันไข้อย่างจริงจัง",
+"TTM2: 33°C ไม่ดีกว่าการคุมอุณหภูมิปกติพร้อมป้องกันไข้ · ERC/ESICM 2025 ป้องกันไข้ ≤ 37.5°C อย่างน้อย 72 ชม.",
+"อุณหภูมิต่ำเล็กน้อยหลัง ROSC ไม่ต้องรีบอุ่น · วัดอุณหภูมิแกนกลางต่อเนื่อง",
+"Bundle หลัง ROSC: SpO₂ 92–98% · PaCO₂ ปกติ · MAP ≥ 65 · หลีกเลี่ยง hypotension/hypoxia",
+"12-lead ECG ทันที · STEMI → coronary angiography ด่วน · หาสาเหตุ (Hs &amp; Ts)",
+"ประเมินพยากรณ์ทางสมองแบบหลายวิธี ไม่เร็วกว่า 72 ชม.หลังคุมอุณหภูมิ/หยุดยาระงับประสาท"
+],
+"opinion": "เห็นด้วยกับคำตอบ A ความมั่นใจสูง — ตรงกับทิศทางของ AHA 2025 post–cardiac arrest care และ ERC/ESICM 2025 ที่เน้นป้องกันไข้ · ระยะเวลาที่แนะนำต่างกันเล็กน้อยระหว่างองค์กร จึงไม่ใส่ตัวเลขระยะเวลาในช้อย · ถ้าสถานการณ์เปลี่ยนเป็นผู้ป่วยตื่นทำตามสั่งได้ คำตอบจะไม่ต้องทำ deliberate temperature control",
+"mnemonic": "<b>'ROSC แล้วไม่ตื่น → คุมอุณหภูมิ ห้ามไข้ (≤ 37.5°C) — ไม่ต้องเย็นจัด'</b>",
+"guide": "Part 11: Post–Cardiac Arrest Care — 2025 American Heart Association Guidelines for CPR and ECC (Circulation 2025;152(suppl 2)); Nolan JP, et al. European Resuscitation Council and European Society of Intensive Care Medicine Guidelines 2025: Post-resuscitation care (Resuscitation 2025;215 Suppl 1:110809)",
+"variants": [
+"หลัง ROSC ECG มี ST ยกที่ V2–V5 → coronary angiography ด่วนแม้ยังไม่ตื่น",
+"หลัง ROSC วันที่ 2 อุณหภูมิ 38.4°C ผู้ป่วยยังไม่ตื่น → เพิ่มการทำให้เย็นด้วยอุปกรณ์ หาแหล่งติดเชื้อ",
+"หลัง ROSC 24 ชม. แพทย์อยากประเมินพยากรณ์ทางสมอง → รออย่างน้อย 72 ชม.และใช้หลายวิธีร่วมกัน"
+],
+"src": "Unit 2.2 Emergency · Post–cardiac arrest care · Treatment · ปี 4–5 (Med / ICU)",
+"tags": [
+"2.2 Emergency",
+"2.3.9 Circulatory",
+"2 Organ-system disorders",
+"2.3 Diseases by system"
+]
+},
+{
+"n": 54,
+"stem": "A 70-year-old man with severe COPD presents with 3 days of increased dyspnea and purulent sputum. He is alert but tired, with respiratory rate 30/min and use of accessory muscles. On 2 L/min of oxygen via nasal cannula, SpO2 is 90%. Arterial blood gas: pH 7.29, PaCO2 68 mmHg, PaO2 62 mmHg, HCO3 32 mEq/L. He has received nebulized bronchodilators, prednisolone and antibiotics. What is the most appropriate next step in respiratory support?",
+"opts": [
+"Increase oxygen to a non-rebreather mask at 15 L/min",
+"Immediate endotracheal intubation",
+"Non-invasive positive-pressure ventilation (BiPAP)",
+"High-dose IV aminophylline",
+"Observe and repeat the blood gas in 6 hours"
+],
+"ans": 2,
+"interp": "COPD exacerbation ร่วมกับ <b>acute-on-chronic hypercapnic respiratory acidosis</b> (pH 7.29 PaCO₂ 68 HCO₃ 32) ยังรู้สึกตัว → ถามการช่วยหายใจขั้นต่อไป",
+"why": "pH &lt; 7.35 ร่วมกับ PaCO₂ สูงแปลว่าการระบายอากาศ<b>ไม่พอ</b>เฉียบพลัน (HCO₃ 32 แสดงว่ามี CO₂ คั่งเรื้อรังและไตชดเชยไว้ก่อน) · <b>NIV (BiPAP)</b> ช่วยแรงหายใจเข้า (IPAP) เพิ่ม tidal volume ขับ CO₂ และ EPAP ช่วยต้าน intrinsic PEEP ลดงานหายใจ → ลดการใส่ท่อช่วยหายใจ ลดการตาย และลดวันนอน · GOLD (รายงานฉบับล่าสุด) ให้ NIV เป็นวิธีแรกใน acute hypercapnic respiratory failure จาก COPD (pH ≤ 7.35 และ PaCO₂ ≥ 45 mmHg) ในผู้ที่ยังรู้สึกตัวและป้องกันทางเดินหายใจได้ · ให้ O₂ แบบควบคุม<b>เป้า SpO₂ 88–92%</b> · ประเมิน ABG ซ้ำใน 1–2 ชม. ไม่ดีขึ้น/ซึมลง → ใส่ท่อช่วยหายใจ",
+"wrong": {
+"A": "O₂ ความเข้มข้นสูงในผู้ป่วย CO₂ คั่งเรื้อรังทำให้ CO₂ สูงขึ้นอีก (V/Q mismatch แย่ลง Haldane effect และการกระตุ้นการหายใจลดลง) จน pH ตกและซึม · จะถูกถ้าผู้ป่วยอีกรายไม่มีโรคปอดเรื้อรัง ถูกพิษ carbon monoxide หรือมีภาวะช็อกที่ต้องการ O₂ สูง — non-rebreather 15 L/min",
+"B": "การใส่ท่อทันทีจำเป็นเมื่อมีข้อห้าม NIV หรือ NIV ล้มเหลว · จะถูกถ้าผู้ป่วยอีกรายเป็น COPD exacerbation ที่ซึมมาก GCS 8 อาเจียน ป้องกันทางเดินหายใจไม่ได้ หรือหยุดหายใจเป็นพัก ๆ",
+"D": "Aminophylline เพิ่มผลขยายหลอดลมได้น้อยแต่ผลข้างเคียงมาก ไม่แนะนำใน COPD exacerbation และไม่ใช่การช่วยหายใจ · ไม่มีสถานการณ์ใดที่ GOLD แนะนำ methylxanthine IV ในการรักษา COPD exacerbation เพราะไม่เพิ่มประโยชน์แต่เพิ่มผลข้างเคียง",
+"E": "ไม่มีสถานการณ์ใดที่ควรสังเกตอาการ 6 ชม.ในผู้ป่วย acidosis จาก CO₂ คั่งที่หายใจเหนื่อยใช้กล้ามเนื้อช่วยหายใจ เพราะเสี่ยงล้าจนหยุดหายใจ — ต้องเริ่ม NIV และตรวจ ABG ซ้ำใน 1–2 ชม."
+},
+"trap": "เห็น SpO₂ 90% แล้วเพิ่ม O₂ เต็มที่ — ปัญหาคือ <b>CO₂ คั่ง (ระบายอากาศไม่พอ)</b> ต้องช่วยหายใจด้วย NIV และคุม O₂ ที่ 88–92%",
+"summary": [
+"COPD exacerbation: SABA ± SAMA · systemic steroid 5 วัน · ยาปฏิชีวนะเมื่อเสมหะเป็นหนอง/ต้องช่วยหายใจ",
+"O₂ แบบควบคุม เป้า SpO₂ 88–92% (เช่น Venturi mask)",
+"NIV: pH ≤ 7.35 + PaCO₂ ≥ 45 · หรือหอบเหนื่อยรุนแรงล้า/ใช้กล้ามเนื้อช่วยหายใจ · ยังรู้สึกตัว ป้องกันทางเดินหายใจได้",
+"ข้อห้าม NIV: หยุดหายใจ ซึมมาก อาเจียน/เสมหะมากจัดการไม่ได้ ช็อก บาดเจ็บใบหน้า เพิ่งผ่าตัดทางเดินอาหารส่วนบน",
+"ใส่ท่อเมื่อ NIV ไม่ได้ผล/ทนไม่ได้ หรือมีข้อห้าม",
+"ABG ซ้ำ 1–2 ชม.หลังเริ่ม NIV เพื่อดูการตอบสนอง"
+],
+"opinion": "เห็นด้วยกับคำตอบ C ความมั่นใจสูง — เป็นคำแนะนำที่คงอยู่ใน GOLD ทุกฉบับปีหลัง ๆ และ ERS/ATS · ถ้าสถานการณ์เปลี่ยนเป็นซึมมาก ป้องกันทางเดินหายใจไม่ได้ คำตอบจะเป็นใส่ท่อช่วยหายใจ",
+"mnemonic": "<b>'COPD: pH ต่ำ CO₂ สูง → BiPAP · O₂ แค่ 88–92'</b>",
+"guide": "Global Initiative for Chronic Obstructive Lung Disease (GOLD). Global Strategy for Prevention, Diagnosis and Management of COPD, 2026 report — Management of exacerbations; Rochwerg B, et al. Official ERS/ATS clinical practice guidelines: noninvasive ventilation for acute respiratory failure (Eur Respir J 2017;50:1602426)",
+"variants": [
+"COPD ได้ O₂ 6 L/min แล้วซึมลง PaCO₂ จาก 55 เป็น 85 → ลด O₂ ให้ SpO₂ 88–92% และเริ่ม NIV",
+"COPD ได้ NIV 2 ชม. pH จาก 7.27 เป็น 7.22 ซึมลง → ใส่ท่อช่วยหายใจ",
+"COPD exacerbation pH 7.38 PaCO₂ 50 SpO₂ 86% → O₂ แบบควบคุม ยังไม่ต้อง NIV"
+],
+"src": "Unit 2.2 Emergency · COPD exacerbation with hypercapnic failure · Treatment · ปี 4–5 (Med) + สรีรวิทยาการหายใจ/acid–base ปี 2",
+"tags": [
+"2.2 Emergency",
+"2.3.10 Respiratory",
+"2 Organ-system disorders",
+"2.3 Diseases by system"
+]
+},
+{
+"n": 55,
+"stem": "An 18-month-old girl has had cold symptoms for 2 days and woke tonight with a barking cough, hoarse voice and stridor. In the emergency department she has stridor at rest with moderate suprasternal retractions but is alert and not cyanotic. Temperature 38.0°C, SpO2 95% on room air. What is the most appropriate treatment?",
+"opts": [
+"Broad-spectrum IV antibiotics",
+"Immediate endotracheal intubation",
+"Nebulized salbutamol",
+"Lateral neck radiograph before any treatment",
+"Oral dexamethasone plus nebulized epinephrine"
+],
+"ans": 4,
+"interp": "เด็ก 18 เดือน หวัดนำ ไอเสียงก้อง เสียงแหบ <b>stridor ขณะพักและหน้าอกบุ๋ม</b> ยังรู้สึกตัวดี = <b>croup ระดับปานกลาง</b> → ถามการรักษา",
+"why": "Croup (laryngotracheobronchitis) ส่วนใหญ่จาก parainfluenza ทำให้กล่องเสียงใต้สายเสียง (subglottis) บวม ซึ่งเป็นส่วนที่แคบที่สุดในเด็ก → stridor ไอก้อง · <b>dexamethasone</b> (0.15–0.6 mg/kg ครั้งเดียว กินได้) ลดการบวม ใช้กับ croup<b>ทุกระดับ</b> ลดการกลับมาและการนอนโรงพยาบาล · <b>nebulized epinephrine</b> (racemic หรือ L-epinephrine 1:1,000) หดหลอดเลือดลดบวมเร็วใน 10–30 นาที ใช้เมื่อมี <b>stridor ขณะพัก/อาการปานกลางถึงรุนแรง</b> ฤทธิ์อยู่ราว 2 ชม. จึงต้องสังเกตอาการ<b>อย่างน้อย 2–4 ชม.</b>หลังพ่นก่อนให้กลับ · ให้เด็กอยู่กับผู้ปกครอง ลดการรบกวน (Nelson 22nd ed.)",
+"wrong": {
+"A": "Croup เกิดจากไวรัส ยาปฏิชีวนะไม่ช่วย · จะถูกถ้าเด็กอีกรายเป็น croup มาหลายวันแล้วไข้สูงขึ้นทันที ดูป่วยหนัก มีเสมหะหนองในหลอดลม และพ่น epinephrine ไม่ดีขึ้น (bacterial tracheitis) — ยาปฏิชีวนะ IV ครอบคลุม S. aureus ร่วมกับดูแลทางเดินหายใจ",
+"B": "Croup ส่วนใหญ่ตอบสนองต่อ steroid และ epinephrine ใส่ท่อเฉพาะรายที่ทางเดินหายใจล้มเหลว · จะถูกถ้าเด็กอีกรายเป็น croup ที่ซึมลง เขียว stridor เบาลงเพราะลมผ่านน้อย และไม่ตอบสนองต่อการพ่น epinephrine ซ้ำ",
+"C": "Salbutamol ขยายหลอดลมส่วนล่าง ไม่ลดการบวมที่ subglottis · จะถูกถ้าเด็กอีกรายเป็นหอบหืด มี wheeze ทั้งสองปอด หายใจออกยาว ไม่มี stridor",
+"D": "Croup วินิจฉัยทางคลินิก ไม่ต้องถ่ายภาพก่อนรักษา และการพาไปถ่ายภาพทำให้ล่าช้าและเด็กร้องจนอาการแย่ลง · จะถูกถ้าเด็กอีกรายมี stridor ที่ไม่เข้ากับ croup ทั่วไป (สงสัยสิ่งแปลกปลอมหรือ retropharyngeal abscess) และอาการคงที่พอจะถ่ายภาพได้"
+},
+"trap": "คิดว่า croup ไม่รุนแรงให้แค่ steroid — <b>stridor ขณะพัก</b> = ระดับปานกลางขึ้นไป ต้องเพิ่ม <b>nebulized epinephrine</b> และสังเกตอาการหลังพ่น",
+"summary": [
+"Croup: 6 เดือน–3 ปี · parainfluenza · หวัดนำ → ไอก้อง เสียงแหบ stridor มักแย่ตอนกลางคืน",
+"Dexamethasone 0.15–0.6 mg/kg ครั้งเดียว (กิน/IM) ให้ทุกระดับ",
+"Stridor ขณะพัก/หน้าอกบุ๋ม → nebulized epinephrine + สังเกตอาการ 2–4 ชม.",
+"รุนแรง (ซึม เขียว ลมผ่านน้อย) → O₂ epinephrine ซ้ำ ICU เตรียมใส่ท่อขนาดเล็กกว่าปกติ",
+"ภาพรังสี steeple sign ไม่จำเป็นในรายทั่วไป",
+"แยก: epiglottitis (น้ำลายไหล ไม่ไอก้อง) · bacterial tracheitis (ไข้สูง เสมหะหนอง) · สิ่งแปลกปลอม (สำลักทันที)"
+],
+"opinion": "เห็นด้วยกับคำตอบ E ความมั่นใจสูง — เป็นมาตรฐานจากหลักฐาน Cochrane และตำรากุมารเวชศาสตร์ · ถ้าสถานการณ์เปลี่ยนเป็นมีแค่ไอก้องไม่มี stridor ขณะพัก คำตอบจะเป็น dexamethasone อย่างเดียวแล้วกลับบ้าน",
+"mnemonic": "<b>'Croup: Dexa ทุกคน · stridor ขณะพัก + Epi พ่น แล้วเฝ้า 2–4 ชม.'</b>",
+"guide": "Kliegman RM, St Geme JW, et al. Nelson Textbook of Pediatrics, 22nd ed. (2024) — Acute inflammatory upper airway obstruction; Gates A, et al. Glucocorticoids for croup in children (Cochrane Database Syst Rev 2018;8:CD001955)",
+"variants": [
+"Croup เล็กน้อย ไอก้อง ไม่มี stridor ขณะพัก → dexamethasone กินครั้งเดียวแล้วกลับบ้าน",
+"หลังพ่น epinephrine ดีขึ้น 1 ชม. → สังเกตอาการต่อเพราะฤทธิ์หมดแล้วอาจกลับมาบวม",
+"เด็ก 4 เดือนเป็น croup ซ้ำหลายครั้งตั้งแต่เกิด → สงสัย subglottic stenosis/hemangioma ส่องกล้องประเมิน"
+],
+"src": "Unit 2.2 Emergency · Croup · Treatment · ปี 4–5 (Ped)",
+"tags": [
+"2.2 Emergency",
+"2.3.10 Respiratory",
+"2.3.1 Infectious & parasitic",
+"2 Organ-system disorders",
+"2.3 Diseases by system"
+]
+},
+{
+"n": 56,
+"stem": "A 48-year-old man who stopped his antihypertensive drugs 2 months ago presents with severe headache, vomiting and confusion that developed over 12 hours. Blood pressure is 236/138 mmHg. Fundoscopy shows bilateral papilledema with flame hemorrhages. There is no focal deficit, and CT of the brain shows no hemorrhage or infarct. Creatinine is 1.8 mg/dL. What is the most appropriate blood pressure management?",
+"opts": [
+"Sublingual nifedipine to normalize blood pressure within 30 minutes",
+"IV labetalol or nicardipine, lowering MAP by ≤ 25% in the first hour",
+"Oral amlodipine and follow-up in the clinic next week",
+"IV furosemide as the sole antihypertensive drug",
+"Lower the systolic pressure to below 120 mmHg within 20 minutes"
+],
+"ans": 1,
+"interp": "ความดัน 236/138 ร่วมกับปวดศีรษะ อาเจียน สับสน papilledema ไตเสื่อม และ CT ไม่มีเลือดออก/ขาดเลือด = <b>hypertensive emergency (hypertensive encephalopathy)</b> → ถามวิธีลดความดัน",
+"why": "<b>Hypertensive emergency</b> = ความดันสูงมากร่วมกับ<b>อวัยวะเป้าหมายเสียหายเฉียบพลัน</b> (สมอง ตา ไต หัวใจ หลอดเลือด) · ผู้ป่วยความดันสูงเรื้อรังมี autoregulation ของสมองเลื่อนไปทางความดันสูง การลดเร็วเกินจะทำให้สมอง/ไต/หัวใจ<b>ขาดเลือด</b> · หลักทั่วไป: ใช้<b>ยาฉีดที่ปรับได้</b> (labetalol, nicardipine, clevidipine) ใน ICU ลด MAP <b>ไม่เกินราว 25% ในชั่วโมงแรก</b> แล้วค่อยลดเป็นราว 160/100–110 ใน 2–6 ชม.ถัดไป และสู่ปกติใน 24–48 ชม. · ข้อยกเว้นที่ลดเร็วกว่า: <b>aortic dissection</b> (SBP &lt; 120 ภายใน 20 นาที) · severe preeclampsia/eclampsia · pheochromocytoma crisis (ESC 2024 hypertension, AHA/ACC 2025 high BP)",
+"wrong": {
+"A": "ไม่มีสถานการณ์ใดที่แนะนำ nifedipine อมใต้ลิ้นในภาวะความดันสูงเฉียบพลัน เพราะความดันลดเร็วและมากจนคุมไม่ได้ ทำให้สมองหรือหัวใจขาดเลือด และการตั้งเป้าให้ปกติใน 30 นาทีก็เร็วเกิน",
+"C": "ยากินแล้วนัดสัปดาห์หน้าใช้กับ<b>ความดันสูงมากที่ไม่มีอวัยวะเสียหายเฉียบพลัน</b> (hypertensive urgency/severe asymptomatic HTN) · จะถูกถ้าผู้ป่วยอีกรายมีความดัน 190/110 ไม่มีอาการ ตรวจตาปกติ ไตปกติ ECG ปกติ — เริ่ม/ปรับยากินและนัดติดตามใกล้ชิด",
+"D": "Furosemide ไม่ใช่ยาลดความดันหลักในภาวะนี้ และผู้ป่วยมักขาดน้ำจาก pressure natriuresis · จะถูกถ้าผู้ป่วยอีกรายมีความดันสูงร่วมกับน้ำท่วมปอดจากน้ำเกิน ขาบวมมาก — furosemide ร่วมกับยาขยายหลอดเลือด",
+"E": "การลด SBP &lt; 120 ภายใน 20 นาทีใช้เฉพาะ <b>aortic dissection</b> · จะถูกถ้าผู้ป่วยอีกรายมีความดันสูงร่วมกับเจ็บอกฉีกร้าวหลัง ความดันสองแขนต่างกัน CTA ยืนยัน aortic dissection"
+},
+"trap": "เห็นความดันสูงมากแล้วอยากลดให้ปกติทันที — ยกเว้น dissection/eclampsia/pheo ให้ลด MAP <b>ไม่เกิน 25% ในชั่วโมงแรก</b> ด้วยยาฉีดที่ปรับได้ เพราะ autoregulation เลื่อนไปแล้ว",
+"summary": [
+"Hypertensive emergency = BP สูงมาก + อวัยวะเป้าหมายเสียหายเฉียบพลัน (encephalopathy, stroke, ACS, acute HF/pulmonary edema, dissection, AKI, retinopathy grade 3–4, eclampsia)",
+"ไม่มีอวัยวะเสียหาย = ความดันสูงมาก/urgency → ยากิน ค่อย ๆ ลดใน 24–48 ชม.",
+"ทั่วไป: IV labetalol/nicardipine/clevidipine · MAP ↓ ≤ 25% ใน 1 ชม. → 160/100–110 ใน 2–6 ชม. → ปกติใน 24–48 ชม.",
+"Dissection: SBP &lt; 120 + HR &lt; 60 ภายใน 20 นาที (β-blocker ก่อน)",
+"Ischemic stroke: ลดเฉพาะ &gt; 220/120 หรือก่อน thrombolysis (&lt; 185/110) · pulmonary edema: nitroglycerin + NIV",
+"ห้าม nifedipine อมใต้ลิ้น · หาสาเหตุ: ขาดยา ไต renal artery stenosis pheochromocytoma ยาเสพติด (cocaine/amphetamine)"
+],
+"opinion": "เห็นด้วยกับคำตอบ B ความมั่นใจสูง — เป้าการลดความดันใน hypertensive encephalopathy เหมือนกันใน ESC 2024 และแนวทาง AHA/ACC ฉบับ 2025 · ถ้าสถานการณ์เปลี่ยนเป็น aortic dissection คำตอบจะเป็นลด SBP &lt; 120 ภายใน 20 นาที",
+"mnemonic": "<b>'Hypertensive emergency: ลด 25% ชั่วโมงแรก · ยกเว้น Dissection / Eclampsia / Pheo ลดเร็ว'</b>",
+"guide": "McEvoy JW, et al. 2024 ESC Guidelines for the management of elevated blood pressure and hypertension (Eur Heart J 2024;45:3912–4018); 2025 AHA/ACC Guideline for the Prevention, Detection, Evaluation and Management of High Blood Pressure in Adults (2025)",
+"variants": [
+"ความดัน 200/120 ไม่มีอาการ ตรวจอวัยวะปกติ → hypertensive urgency ปรับยากิน นัดติดตาม 1–2 วัน",
+"ผู้ป่วยเสพยาบ้า ความดัน 210/120 เจ็บอก กระสับกระส่าย → benzodiazepine ก่อน หลีกเลี่ยง β-blocker เดี่ยว",
+"ความดันสูงเป็นพัก ๆ ปวดศีรษะ ใจสั่น เหงื่อออก → สงสัย pheochromocytoma ให้ α-blocker ก่อน β-blocker"
+],
+"src": "Unit 2.2 Emergency · Hypertensive emergency (encephalopathy) · Treatment · ปี 4–5 (Med) + สรีรวิทยา autoregulation ปี 2",
+"tags": [
+"2.2 Emergency",
+"2.3.9 Circulatory",
+"2.3.6 Nervous system",
+"2 Organ-system disorders",
+"2.3 Diseases by system"
+]
+},
+{
+"n": 57,
+"stem": "A 62-year-old man who takes ibuprofen daily for knee osteoarthritis develops sudden severe epigastric pain that became generalized over 3 hours. His abdomen is rigid with rebound tenderness and absent bowel sounds. Pulse 112/min, blood pressure 118/70 mmHg. Which initial investigation is most useful to confirm the suspected diagnosis?",
+"opts": [
+"Serum amylase",
+"Upper GI endoscopy",
+"Barium swallow",
+"Erect chest radiograph",
+"Abdominal ultrasound for gallstones"
+],
+"ans": 3,
+"interp": "ใช้ NSAID ประจำ ปวดลิ้นปี่ทันทีรุนแรงแล้วลามทั้งท้อง ท้องแข็งเกร็ง (peritonitis) = สงสัย <b>perforated peptic ulcer</b> → ถามการตรวจเบื้องต้นที่ยืนยัน",
+"why": "เมื่อแผลในกระเพาะ/ลำไส้เล็กส่วนต้นทะลุ อากาศหลุดเข้าช่องท้อง → <b>free air (pneumoperitoneum)</b> ลอยขึ้นใต้กระบังลมในท่ายืน · <b>erect chest X-ray</b> (นั่ง/ยืนอย่างน้อย 10 นาที) เห็นอากาศใต้กระบังลมได้ราว 75–85% ทำได้เร็วข้างเตียง · ถ้าภาพไม่ชัดแต่ยังสงสัย → <b>CT abdomen</b> ไวที่สุด เห็นอากาศปริมาณน้อยและตำแหน่งรูทะลุ · การรักษา: resuscitation · NPO, NG tube · IV PPI · ยาปฏิชีวนะ · <b>ผ่าตัดปิดรู</b> (omental/Graham patch) แบบเปิดหรือส่องกล้อง · ตรวจและกำจัด H. pylori หลังผ่าตัด หยุด NSAID (WSES 2020 perforated peptic ulcer)",
+"wrong": {
+"A": "Amylase อาจสูงเล็กน้อยใน perforation ได้ ไม่ช่วยยืนยันการทะลุ · จะถูกถ้าผู้ป่วยอีกรายดื่มสุราปวดลิ้นปี่ร้าวหลัง ท้องไม่แข็งเกร็ง — enzyme ตับอ่อน (lipase ดีกว่า amylase) ยืนยัน acute pancreatitis",
+"B": "การส่องกล้องในผู้ป่วยที่สงสัยทะลุเป่าลมเข้าไปทำให้รูกว้างและ pneumoperitoneum มากขึ้น จึงเลี่ยงในระยะเฉียบพลัน · จะถูกถ้าผู้ป่วยอีกรายใช้ NSAID แล้วอาเจียนเป็นเลือด ถ่ายดำ ท้องนุ่ม — ส่องกล้องหาและหยุดเลือดภายใน 24 ชม.",
+"C": "Barium ถ้ารั่วเข้าช่องท้องทำให้เกิด barium peritonitis ที่รุนแรง จึงห้ามในสงสัยทะลุ (ถ้าจำเป็นใช้สารทึบละลายน้ำ) · จะถูกถ้าผู้ป่วยอีกรายกลืนลำบากต่อของแข็งค่อย ๆ มากขึ้นหลายเดือน ไม่มีภาวะเฉียบพลัน — ประเมินด้วย barium swallow (หรือส่องกล้อง)",
+"E": "Ultrasound ถุงน้ำดีใช้กับ biliary colic/cholecystitis (ปวดชายโครงขวา Murphy sign) ไม่ใช่ท้องแข็งทั้งท้องหลังปวดลิ้นปี่ทันที · จะถูกถ้าผู้ป่วยอีกรายปวดชายโครงขวาหลังกินอาหารมัน ไข้ต่ำ ๆ Murphy sign บวก"
+},
+"trap": "เลือกส่องกล้องเพราะคิดถึงแผลในกระเพาะ — สงสัย<b>ทะลุ</b>ต้องหา free air ด้วย <b>erect CXR</b> (หรือ CT) และห้ามส่องกล้อง/ห้าม barium",
+"summary": [
+"Perforated PU: NSAID, H. pylori, สูบบุหรี่, steroid · ปวดลิ้นปี่ทันทีรุนแรง → ท้องแข็งเหมือนกระดาน",
+"Erect CXR: อากาศใต้กระบังลม (ไว ~75–85%) · ไม่ชัดแต่สงสัย → CT abdomen",
+"ห้าม: ส่องกล้องในระยะเฉียบพลัน · barium",
+"รักษา: resuscitation · NPO/NG · IV PPI · ยาปฏิชีวนะ · ผ่าตัดปิดรู (omental patch) แบบเปิด/ส่องกล้อง",
+"Non-operative (Taylor) เฉพาะรายเลือกสรร: อาการคงที่ ไม่มี peritonitis ทั่วท้อง contrast ไม่รั่ว",
+"หลังผ่าตัด: ตรวจ/กำจัด H. pylori · หยุด NSAID · PPI ต่อ"
+],
+"opinion": "เห็นด้วยกับคำตอบ D ความมั่นใจสูง — WSES 2020 ระบุว่า CT ไวกว่า แต่ erect CXR เป็นการตรวจแรกที่ทำได้เร็ว · ถ้าตัวเลือกมี CT abdomen ด้วย บางแนวทางจะเลือก CT เป็นการตรวจหลัก ข้อนี้จึงไม่ใส่ CT ในช้อย · ถ้าสถานการณ์เปลี่ยนเป็นอาเจียนเป็นเลือดท้องนุ่ม คำตอบจะเป็นส่องกล้อง",
+"mnemonic": "<b>'ท้องแข็งเป็นกระดานหลัง NSAID → ลมใต้กระบังลม (Erect CXR) → ผ่าปะ'</b>",
+"guide": "Tarasconi A, et al. Perforated and bleeding peptic ulcer: WSES guidelines (World J Emerg Surg 2020;15:3)",
+"variants": [
+"Erect CXR ปกติแต่ยังสงสัยทะลุ → CT abdomen",
+"Perforated PU รักษาด้วยผ่าตัดแล้ว → ตรวจ H. pylori และให้ยากำจัดถ้าผล positive",
+"ผู้สูงอายุกิน steroid ปวดท้องไม่มาก ท้องแข็งไม่ชัด CXR มี free air → perforation ที่อาการแสดงน้อยจาก steroid"
+],
+"src": "Unit 2.2 Emergency · Perforated peptic ulcer · Laboratory & imaging · ปี 4–5 (Sx)",
+"tags": [
+"2.2 Emergency",
+"2.3.11 Digestive",
+"2 Organ-system disorders",
+"2.3 Diseases by system"
+]
+},
+{
+"n": 58,
+"stem": "A 74-year-old woman with atrial fibrillation who is not taking anticoagulation develops sudden, severe periumbilical pain 4 hours ago, followed by vomiting and one loose stool. She is writhing in pain, but the abdomen is soft with only mild tenderness. Pulse is 112/min and irregular. WBC 18,000/µL and serum lactate 4.2 mmol/L. What is the most likely diagnosis?",
+"opts": [
+"Acute mesenteric ischemia",
+"Acute pancreatitis",
+"Acute gastroenteritis",
+"Biliary colic",
+"Renal colic"
+],
+"ans": 0,
+"interp": "AF ไม่ได้ยาต้านการแข็งตัว ปวดท้องรอบสะดือทันทีรุนแรง<b>เกินสัดส่วนกับการตรวจท้อง</b> (ท้องนุ่ม กดเจ็บเล็กน้อย) อาเจียน ถ่าย lactate สูง → ถามวินิจฉัย",
+"why": "<b>Acute mesenteric ischemia</b> จาก <b>embolus</b> (ส่วนใหญ่จากหัวใจ AF) อุดหลอดเลือด <b>superior mesenteric artery</b> → ลำไส้ขาดเลือดทันที · ลักษณะสำคัญ: <b>ปวดรุนแรงเกินสัดส่วนกับการตรวจร่างกาย</b> ในช่วงแรก (ลำไส้ยังไม่ตายทะลุถึงเยื่อบุช่องท้อง) อาจอาเจียน ถ่ายเพราะลำไส้บีบตัวรุนแรง (gut emptying) · ต่อมาเมื่อลำไส้ตาย → peritonitis ช็อก · lactate/WBC สูงช่วยแต่ไม่ไวหรือจำเพาะพอ · ยืนยันด้วย <b>CT angiography ทันที</b> (อย่ารอเพราะไตเสื่อม) · รักษา: resuscitation · heparin · ยาปฏิชีวนะ · revascularization (embolectomy/endovascular) และผ่าตัดเอาลำไส้ที่ตายออก (WSES 2022)",
+"wrong": {
+"B": "Pancreatitis ปวดลิ้นปี่ร้าวหลังต่อเนื่อง lipase สูง มักมีสุรา/นิ่ว · จะถูกถ้าผู้ป่วยอีกรายดื่มสุราหนัก ปวดลิ้นปี่ร้าวหลัง กดเจ็บลิ้นปี่ lipase 5 เท่า",
+"C": "Gastroenteritis ปวดบิดร่วมถ่ายเหลวหลายครั้ง มักมีไข้ ประวัติอาหาร ปวดไม่รุนแรงเกินการตรวจ lactate มักไม่สูงถ้าไม่ขาดน้ำรุนแรง · จะถูกถ้าผู้ป่วยอีกรายกินอาหารทะเลแล้วถ่ายเหลว 8 ครั้ง ปวดบิดเล็กน้อย มีไข้ต่ำ ท้องนุ่ม",
+"D": "Biliary colic ปวดชายโครงขวา/ลิ้นปี่หลังอาหารมัน ปวดคงที่ราวชั่วโมง ไม่มี lactate สูง · จะถูกถ้าผู้ป่วยอีกรายหญิงอ้วนปวดชายโครงขวาหลังกินอาหารมัน 2 ชม. แล้วหายเอง ultrasound พบนิ่วในถุงน้ำดี",
+"E": "Renal colic ปวดบิดที่สีข้างร้าวลงขาหนีบ บิดตัวไปมา ปัสสาวะมีเลือด · จะถูกถ้าผู้ป่วยอีกรายชายอายุ 35 ปีปวดสีข้างซ้ายร้าวลงขาหนีบ ปัสสาวะมีเม็ดเลือดแดง CT ไม่ฉีดสีพบนิ่วในท่อไต"
+},
+"trap": "ตรวจท้องนุ่มเลยคิดว่าไม่รุนแรง — ใน mesenteric ischemia <b>ท้องนุ่มแต่ปวดมาก</b> คือสัญญาณเตือน (pain out of proportion) โดยเฉพาะใน AF/ผู้สูงอายุ",
+"summary": [
+"ชนิด: arterial embolism (AF, ทันที) · arterial thrombosis (atherosclerosis, มี intestinal angina นำ) · venous thrombosis (hypercoagulable) · NOMI (ช็อก/vasopressor)",
+"อาการ: ปวดรุนแรงเกินการตรวจ · อาเจียน/ถ่าย · ต่อมา peritonitis ช็อก",
+"Lab: lactate, WBC สูง (ไม่ไว/จำเพาะ) · D-dimer ปกติช่วยลดโอกาส",
+"ยืนยัน: CT angiography ทันที (biphasic) — อย่ารอเรื่องไต",
+"รักษา: resuscitation · heparin · ยาปฏิชีวนะ · revascularization (open/endovascular) · ตัดลำไส้ที่ตาย · second-look",
+"ป้องกัน: anticoagulation ใน AF ตาม CHA₂DS₂-VA"
+],
+"opinion": "เห็นด้วยกับคำตอบ A ความมั่นใจสูง — ภาพคลาสสิกของ SMA embolism · WSES 2022 เน้นให้ส่ง CTA ทันทีเมื่อสงสัยแม้ creatinine สูง · ถ้าสถานการณ์เปลี่ยนเป็นปวดลิ้นปี่ร้าวหลัง lipase สูง คำตอบจะเป็น pancreatitis",
+"mnemonic": "<b>'AF + ปวดท้องมากแต่ท้องนุ่ม = ลำไส้ขาดเลือด (SMA) → CTA ทันที'</b>",
+"guide": "Bala M, et al. Acute mesenteric ischemia: updated guidelines of the World Society of Emergency Surgery (World J Emerg Surg 2022;17:54)",
+"variants": [
+"ผู้ป่วย septic shock ได้ norepinephrine ขนาดสูง ปวดท้อง lactate สูงขึ้น CTA ไม่พบหลอดเลือดอุดตัน → non-occlusive mesenteric ischemia",
+"ปวดท้องหลังกินอาหารทุกมื้อ น้ำหนักลด กลัวกินอาหาร → chronic mesenteric ischemia (intestinal angina)",
+"หญิงกินยาคุมกำเนิดปวดท้องค่อย ๆ มากขึ้นหลายวัน CT พบ superior mesenteric vein thrombosis → anticoagulation"
+],
+"src": "Unit 2.2 Emergency · Acute mesenteric ischemia · Diagnosis · ปี 4–5 (Sx / Med)",
+"tags": [
+"2.2 Emergency",
+"2.3.11 Digestive",
+"2.3.9 Circulatory",
+"2 Organ-system disorders",
+"2.3 Diseases by system"
+]
+},
+{
+"n": 59,
+"stem": "A 52-year-old rice farmer from northeastern Thailand with poorly controlled diabetes presents with 5 days of high fever and cough. He is now hypotensive (BP 84/50 mmHg after 30 mL/kg crystalloid), with SpO2 88% on room air. Chest radiograph shows a right upper-lobe consolidation, and ultrasound shows multiple small hypoechoic lesions in the liver and spleen. Blood cultures are pending. Which empirical antibiotic regimen is most appropriate?",
+"opts": [
+"Oral amoxicillin–clavulanate",
+"IV ceftriaxone plus azithromycin",
+"IV meropenem (or ceftazidime)",
+"IV vancomycin alone",
+"Oral co-trimoxazole alone"
+],
+"ans": 2,
+"interp": "ชาวนาอีสาน เบาหวานคุมไม่ดี ไข้สูง ปอดอักเสบกลีบขวาบน ช็อก และฝีเล็ก ๆ หลายตำแหน่งในตับ/ม้าม → สงสัย <b>melioidosis (Burkholderia pseudomallei) รุนแรง</b> → ถามยาปฏิชีวนะเริ่มต้น",
+"why": "<b>Melioidosis</b> พบมากในภาคอีสานของไทย ติดเชื้อจากดิน/น้ำ (ชาวนา ฤดูฝน) ปัจจัยเสี่ยงสำคัญคือ<b>เบาหวาน</b> ไตเรื้อรัง สุรา thalassemia · อาการหลากหลาย: ปอดอักเสบ (มักกลีบบน) sepsis ฝีในตับ/ม้าม/ต่อมลูกหมาก กระดูก · เชื้อ<b>ดื้อยาโดยธรรมชาติ</b>ต่อ penicillin, cephalosporin รุ่น 1–2, aminoglycoside และ ceftriaxone ได้ผลไม่ดี · ระยะเข้มข้นให้ <b>ceftazidime</b> หรือ <b>meropenem</b> (เลือก meropenem ในรายวิกฤต/ช็อก) IV อย่างน้อย <b>10–14 วัน</b> (นานขึ้นถ้ามีฝีลึก) แล้วต่อด้วย<b>ระยะกำจัดเชื้อ co-trimoxazole 3–6 เดือน</b>เพื่อป้องกันกลับเป็นซ้ำ · ระบายฝีขนาดใหญ่ · ส่ง culture (เลือด เสมหะ ปัสสาวะ หนอง) แจ้งห้องปฏิบัติการว่าสงสัย melioidosis (Darwin guideline 2020)",
+"wrong": {
+"A": "ยากินไม่พอใน sepsis รุนแรง และไม่ใช่ยาหลักของระยะเข้มข้น · จะถูกถ้าผู้ป่วยอีกรายเป็น melioidosis ที่หาย ได้ meropenem ครบระยะเข้มข้นแล้ว แต่แพ้ sulfa — amoxicillin–clavulanate เป็นทางเลือกในระยะกำจัดเชื้อ",
+"B": "Ceftriaxone + azithromycin ครอบคลุม community-acquired pneumonia ทั่วไป แต่ <b>ceftriaxone ได้ผลไม่ดีต่อ B. pseudomallei</b> ผู้ป่วยเสี่ยงตายถ้าเลือกผิด · จะถูกถ้าผู้ป่วยอีกรายอยู่ในเมือง ไม่มีปัจจัยเสี่ยง melioidosis ปอดอักเสบรุนแรงต้องนอน รพ. ไม่มีฝีในอวัยวะ",
+"D": "Vancomycin ครอบคลุมแค่แกรมบวก (MRSA) ไม่ครอบคลุม B. pseudomallei ซึ่งเป็นแกรมลบ · จะถูกถ้าผู้ป่วยอีกรายใช้สารเสพติดฉีด ไข้ มี murmur ใหม่ เพาะเชื้อขึ้น MRSA — vancomycin รักษา endocarditis",
+"E": "Co-trimoxazole ใช้ใน<b>ระยะกำจัดเชื้อ</b>หลังระยะเข้มข้น ไม่ใช่ยาเดี่ยวในระยะเฉียบพลันที่ช็อก · จะถูกถ้าผู้ป่วยอีกรายเป็น melioidosis ได้ ceftazidime ครบ 2 สัปดาห์ อาการดีขึ้นแล้ว — co-trimoxazole กิน 3–6 เดือน"
+},
+"trap": "ให้ ceftriaxone แบบปอดอักเสบทั่วไป — ในอีสาน + เบาหวาน + ฝีในตับ/ม้าม ต้องคิดถึง melioidosis ซึ่ง<b>ต้องใช้ ceftazidime/meropenem</b>",
+"summary": [
+"Melioidosis: B. pseudomallei · ดิน/น้ำ · อีสานของไทย ฤดูฝน · เสี่ยง: เบาหวาน ไตเรื้อรัง สุรา thalassemia",
+"อาการ: ปอดอักเสบ (มักกลีบบน) · sepsis · ฝีตับ/ม้าม/ต่อมลูกหมาก/parotid (เด็ก) · กระดูกข้อ",
+"ดื้อโดยธรรมชาติ: penicillin, cephalosporin รุ่นแรก, aminoglycoside · ceftriaxone ไม่ได้ผลดี",
+"ระยะเข้มข้น: ceftazidime หรือ meropenem IV ≥ 10–14 วัน (นานขึ้นถ้ามีฝีลึก/กระดูก)",
+"ระยะกำจัดเชื้อ: co-trimoxazole 3–6 เดือน (ทางเลือก amoxicillin–clavulanate) ป้องกันกลับเป็นซ้ำ",
+"ส่ง culture ทุกแหล่งและแจ้งห้องปฏิบัติการ · ระบายฝีใหญ่ · คุมน้ำตาล"
+],
+"opinion": "เห็นด้วยกับคำตอบ C ความมั่นใจสูง — ในรายช็อกหลายแนวทางเลือก meropenem มากกว่า ceftazidime · ข้อนี้ใส่ทั้งสองในช้อยเดียวจึงไม่ขัดกัน · ถ้าสถานการณ์เปลี่ยนเป็นผู้ป่วยในเมืองไม่มีปัจจัยเสี่ยงและไม่มีฝีในอวัยวะ คำตอบจะเป็นยา CAP มาตรฐาน",
+"mnemonic": "<b>'ชาวนาอีสาน + เบาหวาน + ฝีตับม้าม = Melioid → Ceftaz/Mero แล้วต่อ Bactrim 3–6 เดือน'</b>",
+"guide": "Sullivan RP, et al. 2020 review and revision of the 2015 Darwin melioidosis treatment guideline; paradigm drift not shift (PLoS Negl Trop Dis 2020;14:e0008659); Wiersinga WJ, et al. Melioidosis (Nat Rev Dis Primers 2018;4:17107)",
+"variants": [
+"ชายสูงอายุเบาหวานจากอีสาน ไข้ ปัสสาวะลำบาก CT ฝีในต่อมลูกหมาก → melioidosis ระบายฝี + ceftazidime/meropenem",
+"เด็กจากอีสาน ไข้ ต่อมน้ำลาย parotid บวมแดงเป็นหนอง → นึกถึง melioidosis",
+"Melioidosis หายแล้วหยุด co-trimoxazole หลัง 2 สัปดาห์ แล้วกลับเป็นซ้ำ → ต้องให้ระยะกำจัดเชื้อครบ 3–6 เดือน"
+],
+"src": "Unit 2.2 Emergency · Melioidosis with septic shock · Treatment · ปี 4–5 (Med) · บริบทไทย (อีสาน)",
+"tags": [
+"2.2 Emergency",
+"2.3.1 Infectious & parasitic",
+"2.3.10 Respiratory",
+"2 Organ-system disorders",
+"2.3 Diseases by system"
+]
+},
+{
+"n": 60,
+"stem": "A 58-year-old man with diabetes scraped his left shin on a fishing net 2 days ago. He now has severe leg pain that seems far worse than the appearance of the skin, rapidly spreading swelling and dusky skin with a few hemorrhagic bullae, and areas of skin that are numb to touch. Crepitus is not felt. Temperature 39.0°C, pulse 124/min, BP 92/54 mmHg. Creatinine 2.1 mg/dL and sodium 128 mEq/L. What is the most likely diagnosis?",
+"opts": [
+"Cellulitis",
+"Deep vein thrombosis",
+"Erysipelas",
+"Gout flare",
+"Necrotizing fasciitis"
+],
+"ans": 4,
+"interp": "เบาหวาน แผลถลอกจากอวนจับปลา (สัมผัสน้ำ) 2 วัน <b>ปวดมากเกินกว่าที่เห็น</b> บวมลามเร็ว ผิวคล้ำ ตุ่มเลือด ชา ร่วมกับช็อก ไตวาย Na ต่ำ → ถามวินิจฉัย",
+"why": "<b>Necrotizing fasciitis</b> คือการติดเชื้อที่ลามไปตามชั้น fascia เร็วมาก ทำให้หลอดเลือดอุดตันและเนื้อเยื่อตาย · สัญญาณสำคัญ: <b>ปวดรุนแรงเกินกว่าลักษณะผิวหนัง</b> (ระยะแรกผิวอาจดูเหมือน cellulitis) · ลามเร็วเป็นชั่วโมง · <b>ตุ่มน้ำเลือด ผิวคล้ำ/เทาม่วง ผิวชา</b> (เส้นประสาทผิวถูกทำลาย) · crepitus (ไม่จำเป็นต้องมี) · อาการ sepsis/ช็อก ไตวาย Na ต่ำ · บริบทไทย: แผลสัมผัสน้ำเค็ม/น้ำกร่อย/อาหารทะเลในผู้ป่วยเบาหวาน/โรคตับ → <b>Vibrio vulnificus</b> ซึ่งลุกลามเร็วมาก · LRINEC ช่วยได้แต่ไม่ควรใช้ตัดโรคออก · การรักษาคือ<b>ผ่าตัด debride ด่วน</b> (ไม่รอภาพรังสี) ร่วมกับยาปฏิชีวนะครอบคลุมกว้าง (เช่น carbapenem/piperacillin–tazobactam + vancomycin + clindamycin ยับยั้ง toxin; สงสัย Vibrio เพิ่ม doxycycline + ceftazidime) และ resuscitation (WSES/SIS 2022, IDSA)",
+"wrong": {
+"A": "Cellulitis มีผิวแดงร้อนบวมขอบไม่ชัด ปวดสัมพันธ์กับลักษณะผิว ไม่มีตุ่มเลือด ผิวชา หรือช็อกรุนแรงที่ลามเป็นชั่วโมง · จะถูกถ้าผู้ป่วยอีกรายมีขาแดงร้อนกดเจ็บ ขอบไม่ชัด ไข้ต่ำ ๆ สัญญาณชีพปกติ ไม่มีตุ่มเลือดหรือผิวชา",
+"B": "DVT ทำให้ขาบวมปวดตึง แต่ไม่มีไข้สูง ช็อก ตุ่มเลือด หรือผิวชา · จะถูกถ้าผู้ป่วยอีกรายหลังผ่าตัดเปลี่ยนข้อเข่า 5 วัน น่องซ้ายบวมกดเจ็บ ไม่มีไข้ ผิวปกติ compression ultrasound พบลิ่มเลือด",
+"C": "Erysipelas เป็นการติดเชื้อชั้นผิวตื้น ขอบนูนชัดแดงสด มักที่ใบหน้าหรือขา ไข้ได้ แต่ไม่ลามลึกจนผิวตาย/ช็อก · จะถูกถ้าผู้ป่วยอีกรายมีผื่นแดงสดขอบนูนชัดที่แก้ม ไข้ สัญญาณชีพปกติ",
+"D": "Gout flare ปวดบวมแดงร้อนที่ข้อ (มักนิ้วโป้งเท้า ข้อเท้า) ไม่ทำให้ผิวคล้ำ ตุ่มเลือด หรือช็อก · จะถูกถ้าผู้ป่วยอีกรายดื่มเบียร์แล้วตื่นมานิ้วโป้งเท้าบวมแดงร้อนปวดมาก แตะผ้าห่มก็ปวด"
+},
+"trap": "ผิวดูไม่แดงมากจึงคิดว่าเป็นแค่ cellulitis — <b>ปวดเกินสัดส่วน + ลามเร็ว + ตุ่มเลือด/ผิวชา + sepsis</b> = necrotizing fasciitis ต้องผ่าตัดด่วน ไม่รอ CT",
+"summary": [
+"Necrotizing soft tissue infection: type I polymicrobial (เบาหวาน, perineum = Fournier) · type II group A Strep (± S. aureus) · Vibrio (น้ำเค็ม/อาหารทะเล + โรคตับ/เบาหวาน) · Clostridium (gas gangrene)",
+"สัญญาณ: ปวดเกินสัดส่วน · ลามเร็ว · ตุ่มเลือด ผิวคล้ำ ผิวชา · crepitus · sepsis",
+"LRINEC (CRP, WBC, Hb, Na, Cr, glucose) ช่วยแต่ห้ามใช้ตัดโรค",
+"<b>ผ่าตัด debride ด่วน</b> ซ้ำทุก 24–48 ชม.จนไม่มีเนื้อตาย · ภาพรังสีไม่ควรทำให้ช้า",
+"ยา: broad-spectrum (carbapenem/pip-tazo) + MRSA (vancomycin) + clindamycin (ยับยั้ง toxin) · Vibrio: doxycycline + ceftazidime",
+"Finger test: ผ่าตัดเปิดพบ fascia ซีด เลือดไม่ออก น้ำขุ่นเหมือนน้ำล้างจาน ไม่มีหนอง"
+],
+"opinion": "เห็นด้วยกับคำตอบ E ความมั่นใจสูง — ลักษณะทางคลินิกครบและมีบริบท Vibrio ในไทย · แนวทาง WSES/SIS 2022 และ IDSA เน้นวินิจฉัยทางคลินิกและผ่าตัดด่วน · ถ้าสถานการณ์เปลี่ยนเป็นผิวแดงร้อน สัญญาณชีพปกติ ไม่มีตุ่มเลือด คำตอบจะเป็น cellulitis",
+"mnemonic": "<b>'ปวดเกินที่เห็น + ตุ่มเลือด + ผิวชา + ช็อก = Nec fasc → มีดเดี๋ยวนี้'</b>",
+"guide": "Sartelli M, et al. WSES/GAIS/WSIS/SIS-E/AAST global clinical pathways for patients with skin and soft tissue infections (World J Emerg Surg 2022;17:3); Stevens DL, et al. Practice guidelines for the diagnosis and management of skin and soft tissue infections: 2014 update by the IDSA (Clin Infect Dis 2014;59:e10–e52)",
+"variants": [
+"ผู้ป่วยตับแข็งกินหอยนางรมดิบ ไข้ ช็อก ขามีตุ่มเลือด → Vibrio vulnificus ให้ doxycycline + ceftazidime และผ่าตัด",
+"ชายเบาหวานปวดบวมถุงอัณฑะและฝีเย็บลามเร็ว ผิวคล้ำ → Fournier gangrene ผ่าตัดด่วน",
+"หลังผ่าตัด debride ครั้งแรก 24 ชม. ยังมีขอบผิวคล้ำลามเพิ่ม → ผ่าตัดซ้ำ (second look)"
+],
+"src": "Unit 2.2 Emergency · Necrotizing fasciitis · Diagnosis · ปี 4–5 (Sx / Med) · บริบทไทย (Vibrio)",
+"tags": [
+"2.2 Emergency",
+"2.3.12 Skin & subcutaneous",
+"2.3.1 Infectious & parasitic",
+"2 Organ-system disorders",
+"2.3 Diseases by system"
+]
+}
+]
