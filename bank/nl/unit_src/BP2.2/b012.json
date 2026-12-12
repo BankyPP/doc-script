@@ -1,0 +1,449 @@
+[
+{
+ "n": 111,
+ "stem": "A 66-year-old man presents 3 hours after the onset of chest pain. ECG shows ST elevation in leads V1–V5. Blood pressure is 78/50 mmHg despite a 500-mL crystalloid bolus, and pulse is 112/min. His extremities are cool and clammy, there are bibasilar crackles, urine output was 15 mL in the past hour, and lactate is 5.1 mmol/L. Bedside echocardiography shows severe anterior hypokinesis with an LVEF of 25%, without pericardial effusion, ventricular septal defect, or severe mitral regurgitation. Aspirin and heparin have been given, and norepinephrine is started. The hospital has a cardiac catheterization laboratory available now. What is the most appropriate next step?",
+ "opts": [
+  "IV fibrinolytic therapy",
+  "Emergency PCI of the infarct-related artery",
+  "Intra-aortic balloon pump insertion",
+  "Immediate PCI of all significant lesions",
+  "Additional IV crystalloid bolus"
+ ],
+ "ans": 1,
+ "interp": "Anterior STEMI 3 ชม. + ความดันต่ำแม้ให้สารน้ำ ปลายมือเท้าเย็น ปัสสาวะน้อย lactate 5.1 ปอดมี crackles echo LVEF 25% ไม่มี mechanical complication = <b>AMI-related cardiogenic shock</b> ใน รพ.ที่ทำ PCI ได้ทันที → ขั้นต่อไป",
+ "why": "Cardiogenic shock = SBP &lt; 90 mmHg นานกว่า 30 นาที (หรือต้องใช้ vasopressor) ร่วมกับ hypoperfusion (ปลายมือเท้าเย็น ซึม ปัสสาวะ &lt; 30 mL/ชม. lactate > 2) จาก LV pump failure · การรักษาที่ลดอัตราตายชัดที่สุดคือ<b>เปิดหลอดเลือดโดยเร็ว</b> (SHOCK trial: อัตรารอดระยะยาวดีขึ้น) และทำแม้เวลาจากเริ่มเจ็บนานแล้ว · <b>ทำ PCI เฉพาะ culprit lesion ในครั้งแรก</b> — CULPRIT-SHOCK พบว่าการทำทุกเส้นพร้อมกันเพิ่มการตายหรือต้องฟอกไตที่ 30 วัน · ประคองระหว่างนั้น: <b>norepinephrine เป็น vasopressor แรก</b> เพิ่ม dobutamine ถ้า perfusion ยังไม่ดี, ใส่ท่อเมื่อหายใจล้มเหลว, หลีกเลี่ยงสารน้ำเกินเมื่อปอดมีน้ำ · mechanical support: microaxial flow pump (Impella CP) พิจารณาในผู้ป่วย STEMI ช็อกที่คัดเลือกแล้ว (DanGer Shock) ส่วน <b>IABP และ VA-ECMO แบบ routine ไม่ลดอัตราตาย</b> (IABP-SHOCK II, ECLS-SHOCK) · สรีรวิทยา: LV ล้มเหลว → cardiac output ลด → SVR เพิ่มชดเชย → afterload และความต้องการ O₂ ของกล้ามเนื้อหัวใจเพิ่ม กลายเป็นวงจรเลวร้าย (ปี 2) · (ACC/AHA 2025 ACS และ ESC 2023 ACS: AMI ร่วม cardiogenic shock → <b>emergency revascularization ของ culprit artery</b> ไม่ทำ PCI เส้นอื่นแบบ routine ในครั้งเดียวกัน)",
+ "wrong": {
+  "A": "Fibrinolysis ได้ผลน้อยในภาวะช็อก (perfusion pressure ต่ำ) และในโจทย์มี cath lab พร้อม · จะถูกถ้าผู้ป่วยอีกรายเป็น STEMI ไม่มีช็อก เจ็บ 2 ชม. อยู่ รพ.ที่ไม่มี PCI คาดว่าจะส่งต่อถึง PCI นานกว่า 120 นาทีหลังวินิจฉัย และไม่มีข้อห้าม — IV fibrinolytic therapy",
+  "C": "IABP ไม่ลดอัตราตายใน AMI-CS (IABP-SHOCK II) ACC/AHA 2025 จัดการใช้แบบ routine เป็น Class 3 · จะถูกถ้าผู้ป่วยอีกรายเป็น acute MI วันที่ 4 มี holosystolic murmur ใหม่ที่ left sternal border echo พบ ventricular septal rupture ความดันต่ำระหว่างเตรียมผ่าตัดฉุกเฉิน — intra-aortic balloon pump insertion เป็น bridge to surgery (ESC 2023 ให้พิจารณาได้)",
+  "D": "PCI ทุกเส้นพร้อมกันในภาวะช็อกเพิ่มการตายหรือฟอกไตที่ 30 วัน (CULPRIT-SHOCK) · จะถูกถ้าผู้ป่วยอีกรายเป็น STEMI ความดันปกติ ไม่มีช็อก สวนหัวใจพบ LAD อุดตันและ RCA ตีบ 90% — immediate PCI of all significant lesions (complete revascularization ทำในครั้งเดียวได้ ตาม MULTISTARS AMI)",
+  "E": "Crackles ทั้งสองข้างบอกว่ามีน้ำท่วมปอดจาก LV ล้มเหลว ให้สารน้ำเพิ่มทำให้หายใจล้มเหลว · จะถูกถ้าผู้ป่วยอีกรายเป็นอหิวาตกโรค ท้องเสียต่อเนื่อง ความดัน 84/50 ปอดใส IVC แฟบ หัวใจบีบตัวดี — additional IV crystalloid bolus"
+ },
+ "trap": "เห็นช็อกแล้วรีบใส่ IABP หรือคิดว่า ‘ทำครบทุกเส้นในครั้งเดียวดีกว่า’ — <b>AMI-CS = PCI เฉพาะ culprit ทันที</b> · IABP แบบ routine ไม่ช่วย และเมื่อปอดมี crackles ห้ามให้สารน้ำต่อ",
+ "summary": [
+  "Cardiogenic shock: SBP &lt; 90 นาน > 30 นาทีหรือต้องใช้ vasopressor + hypoperfusion (lactate > 2, ปัสสาวะ &lt; 30 mL/ชม.)",
+  "AMI-CS → emergency revascularization ไม่ว่าเริ่มเจ็บมานานเท่าใด",
+  "PCI เฉพาะ culprit lesion ในครั้งแรก (CULPRIT-SHOCK)",
+  "Norepinephrine เป็น vasopressor แรก ± dobutamine",
+  "IABP/VA-ECMO แบบ routine ไม่ลดอัตราตาย · microaxial flow pump พิจารณาใน STEMI-CS ที่คัดเลือกแล้ว",
+  "ทำ echo หา mechanical complication (VSR, papillary muscle rupture, free wall rupture) ทุกราย"
+ ],
+ "opinion": "เห็นด้วยกับคำตอบ B ความมั่นใจสูง — ตาม ACC/AHA 2025 ACS และ ESC 2023 ACS · ถ้าสถานการณ์เปลี่ยนเป็น รพ.ไม่มี cath lab และส่งต่อไม่ได้ในเวลาอันควร คำตอบจะเป็น fibrinolysis ระหว่างเตรียมส่งต่อ",
+ "mnemonic": "<b>'Shock + STEMI = Cath now · Culprit only · NE first'</b>",
+ "guide": "Rao SV, et al. 2025 ACC/AHA/ACEP/NAEMSP/SCAI Guideline for the Management of Patients With Acute Coronary Syndromes (Circulation 2025; J Am Coll Cardiol 2025); Byrne RA, et al. 2023 ESC Guidelines for the management of acute coronary syndromes (Eur Heart J 2023;44:3720–3826); Thiele H, et al. PCI strategies in patients with acute myocardial infarction and cardiogenic shock — CULPRIT-SHOCK (N Engl J Med 2017;377:2419–2432)",
+ "variants": [
+  "STEMI ช็อกใน รพ.ที่ไม่มี cath lab → ส่งต่อ รพ.ที่ทำ PCI ได้ทันที (พิจารณา fibrinolysis เมื่อส่งต่อไม่ได้ในเวลาอันควร)",
+  "หลัง inferior MI 5 วัน หอบเหนื่อยเฉียบพลัน น้ำท่วมปอด murmur ใหม่ที่ apex → papillary muscle rupture → echo + ผ่าตัดฉุกเฉิน",
+  "หลัง MI ช็อกทันที JVP สูง echo พบ pericardial effusion กด RV → free wall rupture → ผ่าตัดฉุกเฉิน"
+ ],
+ "src": "Unit 2.2 Emergency · AMI-related cardiogenic shock · Treatment · ปี 4–5 (Med / Cardio) + สรีรวิทยา ปี 2",
+ "tags": [
+  "2.2 Emergency",
+  "2.3.9 Circulatory",
+  "2 Organ-system disorders",
+  "2.3 Diseases by system"
+ ]
+},
+{
+ "n": 112,
+ "stem": "A 24-year-old man is brought to the emergency department after a motorcycle crash. He was intubated in the field. Blood pressure is 138/84 mmHg, pulse 70/min, SpO₂ 99%, and PaCO₂ 38 mmHg. Serum sodium is 140 mmol/L. Over the next 20 minutes, his GCS score falls from 8T to 5T, the right pupil becomes 6 mm and nonreactive, and he develops left-sided extensor posturing. Head CT shows diffuse cerebral swelling with effaced basal cisterns and a 3-mm midline shift, without an extra-axial hematoma. The head of the bed is elevated to 30°. While the neurosurgeon is on the way, what is the most appropriate immediate treatment?",
+ "opts": [
+  "IV dexamethasone 10 mg",
+  "Hyperventilation to PaCO₂ 25 mmHg",
+  "Induced hypothermia to 33 °C",
+  "IV mannitol 1 g/kg",
+  "IV nicardipine infusion"
+ ],
+ "ans": 3,
+ "interp": "อุบัติเหตุจักรยานยนต์ ใส่ท่อแล้ว GCS ลดจาก 8T เป็น 5T + รูม่านตาขวาขยายไม่ตอบสนองแสง + extensor posturing ซีกซ้าย = <b>transtentorial (uncal) herniation</b> · CT สมองบวมทั่วไป basal cistern ถูกกด ไม่มีก้อนเลือดนอกเนื้อสมอง · ความดัน ออกซิเจน PaCO₂ และ Na ปกติ → การรักษาทันทีระหว่างรอประสาทศัลยแพทย์",
+ "why": "ICP สูงจาก TBI ลด CPP (CPP = MAP − ICP) → สมองขาดเลือดซ้ำ (secondary brain injury) · Monro–Kellie doctrine: กะโหลกปิด ปริมาตรเนื้อสมอง + เลือด + CSF รวมกันคงที่ เมื่อสมองบวมเกินกลไกชดเชย ICP พุ่งขึ้นและสมองเคลื่อนผ่าน tentorium กด CN III และ cerebral peduncle (สรีรวิทยา/กายวิภาค ปี 1–2) · เมื่อมีอาการ herniation ให้<b>ลด ICP ทันทีด้วย hyperosmolar therapy</b>: <b>mannitol 0.25–1 g/kg IV</b> (ห้ามเมื่อความดันต่ำ เพราะขับปัสสาวะ) หรือ hypertonic saline (เลือกตามความดันและ Na) ร่วมกับหัวสูง 30° ศีรษะตรง ไม่รัดคอ และ sedation · hyperventilation ใช้ได้<b>ชั่วคราว</b>เป้า PaCO₂ ราว 30–35 เป็น bridge เท่านั้น · เป้าการดูแล: SBP ≥ 100 (อายุ 50–69) หรือ ≥ 110 (อายุ 15–49 หรือ > 70), PaO₂ > 60, CPP 60–70, ICP &lt; 22 mmHg · ต่อด้วยใส่ ICP monitor หรือ decompressive craniectomy ตามข้อบ่งชี้ · (BTF ฉบับ 4: hyperosmolar therapy ลด ICP ได้ · <b>ห้ามใช้ corticosteroid ใน TBI</b> และไม่แนะนำ prophylactic hypothermia หรือ hyperventilation ระยะยาวจน PaCO₂ ≤ 25)",
+ "wrong": {
+  "A": "Steroid เพิ่มอัตราตายใน TBI (CRASH trial) BTF ห้ามใช้ · จะถูกถ้าผู้ป่วยอีกรายเป็นมะเร็งปอดแพร่กระจายไปสมอง ปวดศีรษะ อาเจียน CT พบก้อนพร้อมสมองบวมรอบก้อน (vasogenic edema) — IV dexamethasone 10 mg",
+  "B": "PaCO₂ 25 ทำให้หลอดเลือดสมองหดจนสมองขาดเลือด การ hyperventilate เมื่อมี herniation ใช้ชั่วคราวเป้า PaCO₂ ราว 30–35 เท่านั้น · ไม่มีสถานการณ์ใดของการบาดเจ็บที่ศีรษะที่การ hyperventilate จน PaCO₂ 25 เป็นการรักษาที่เหมาะที่สุด เพราะ BTF ไม่แนะนำ PaCO₂ ≤ 25 และสมองที่บาดเจ็บไวต่อการขาดเลือดอยู่แล้ว",
+  "C": "Hypothermia ลด ICP ได้แต่ไม่ลดอัตราตาย Eurotherm3235 พบผลลัพธ์แย่ลง และ BTF ไม่แนะนำ prophylactic hypothermia · ไม่มีสถานการณ์ใดของ TBI ที่การลดอุณหภูมิกายถึง 33 °C เป็นการรักษาทันทีที่เหมาะที่สุดเมื่อมี herniation เพราะออกฤทธิ์ช้าและไม่ช่วยผลลัพธ์ทางระบบประสาท",
+  "E": "ลดความดันใน TBI ทำให้ CPP ลดและสมองขาดเลือด (เป้า SBP ≥ 100–110) · จะถูกถ้าผู้ป่วยอีกรายเป็นเลือดออกในเนื้อสมองเอง (spontaneous ICH) SBP 200 mmHg GCS 14 ไม่มีอาการ herniation — IV nicardipine infusion ลด SBP สู่เป้าราว 140 (AHA/ASA 2022)"
+ },
+ "trap": "ผู้ป่วยใส่ท่ออยู่แล้วจึงคิดว่า ‘hyperventilate แรง ๆ’ — <b>herniation → hyperosmolar therapy ก่อน</b> hyperventilation แค่ชั่วคราว (PaCO₂ 30–35) · และ <b>steroid ห้ามใน TBI</b> แม้ใช้ได้ใน brain tumor",
+ "summary": [
+  "Herniation: GCS ลด + รูม่านตาขยายข้างเดียว + posturing/อ่อนแรงฝั่งตรงข้าม",
+  "รักษาทันที: mannitol 0.25–1 g/kg หรือ hypertonic saline + หัวสูง 30° ศีรษะตรง",
+  "Mannitol ห้ามเมื่อความดันต่ำ · hypertonic saline เหมาะเมื่อความดันต่ำหรือ Na ต่ำ",
+  "เป้า: SBP ≥ 100–110, PaO₂ > 60, PaCO₂ 35–45, ICP &lt; 22, CPP 60–70",
+  "Hyperventilation เป็น bridge ชั่วคราว · ห้าม steroid · ไม่ทำ prophylactic hypothermia",
+  "CPP = MAP − ICP"
+ ],
+ "opinion": "เห็นด้วยกับคำตอบ D ความมั่นใจสูง — ตาม BTF ฉบับ 4 และ ATLS ฉบับ 11 · ถ้าสถานการณ์เปลี่ยนเป็นความดันต่ำร่วมด้วย คำตอบจะเป็น hypertonic saline พร้อมแก้ภาวะช็อกแทน mannitol",
+ "mnemonic": "<b>'Blown pupil → Mannitol/3% + หัวสูง 30° · Steroid = ไม่ · PaCO₂ 30–35 ชั่วคราว'</b>",
+ "guide": "Carney N, et al. Guidelines for the Management of Severe Traumatic Brain Injury, 4th Edition (Brain Trauma Foundation; Neurosurgery 2017;80:6–15); Hawryluk GWJ, et al. A management algorithm for patients with intracranial pressure monitoring: the Seattle International Severe Traumatic Brain Injury Consensus Conference (SIBICC) (Intensive Care Med 2019;45:1783–1794); American College of Surgeons. Advanced Trauma Life Support (ATLS), 11th ed. (2025) — Head Trauma",
+ "variants": [
+  "TBI GCS 6 + epidural hematoma หนา 2 ซม. midline shift 8 มม. → craniotomy ฉุกเฉิน",
+  "TBI ICP สูงดื้อต่อ osmotherapy sedation และระบาย CSF → decompressive craniectomy (RESCUE-ICP: ลดอัตราตาย แต่รอดแบบพิการมากขึ้น)",
+  "TBI มีความดันสูง ชีพจรช้า หายใจผิดปกติ (Cushing reflex) = ICP สูงวิกฤต ห้ามลดความดัน ต้องลด ICP"
+ ],
+ "src": "Unit 2.2 Emergency · TBI with transtentorial herniation · Treatment · ปี 4–5 (Sx / Neurosurgery) + สรีรวิทยา ปี 1–2",
+ "tags": [
+  "2.2 Emergency",
+  "2.3.18 Injury & poisoning",
+  "2.3.6 Nervous system",
+  "2 Organ-system disorders",
+  "2.3 Diseases by system"
+ ]
+},
+{
+ "n": 113,
+ "stem": "A 45-year-old woman is brought in after being pinned between a reversing truck and a wall. Her airway is patent and breath sounds are equal bilaterally. Blood pressure is 82/50 mmHg and pulse is 128/min. Two large-bore IV lines are placed, and transfusion of blood products has begun. Chest radiograph is normal. FAST shows no free fluid in the abdomen or pericardium. Pelvic radiograph shows a 5-cm widening of the pubic symphysis and widening of the right sacroiliac joint. Blood is present at the urethral meatus. What is the most appropriate next step?",
+ "opts": [
+  "Pelvic binder application",
+  "Foley catheter insertion",
+  "Exploratory laparotomy",
+  "CT of the abdomen and pelvis",
+  "Repeat pelvic compression examination"
+ ],
+ "ans": 0,
+ "interp": "ถูกรถทับกับกำแพง (AP compression) ช็อก (BP 82/50 HR 128) CXR ปกติ FAST ลบ → แหล่งเลือดออกที่เหลือคือ <b>pelvis/retroperitoneum</b> · X-ray: symphysis กว้าง 5 ซม. + SI joint ขวากว้าง = <b>open-book (APC) pelvic fracture ไม่มั่นคง</b> · มีเลือดที่ urethral meatus",
+ "why": "แหล่งเลือดออกที่ทำให้ช็อกในการบาดเจ็บมี 5 ที่: ทรวงอก ช่องท้อง <b>pelvis/retroperitoneum</b> กระดูกยาว และภายนอก · pelvic fracture แบบ APC (open-book) ทำให้ปริมาตร pelvis เพิ่ม เลือดออกส่วนใหญ่ (ราว 85%) มาจาก<b>เส้นเลือดดำ presacral/venous plexus และผิวกระดูก</b> (กายวิภาค ปี 1) · ขั้นแรกคือ<b>ลดปริมาตร pelvis ด้วย pelvic binder (หรือผ้าปูรัด) วางที่ระดับ greater trochanter</b> เพื่อ tamponade · ร่วมกับ hemostatic resuscitation (เลือดสัดส่วน 1:1:1, TXA ภายใน 3 ชม.) · ยังช็อกหลังใส่ binder → <b>preperitoneal pelvic packing และ/หรือ angioembolization</b> (± REBOA ถ้ามี) แล้ว external fixation · ถ้า FAST บวกร่วมด้วย → laparotomy ก่อน · เลือดที่ urethral meatus = สงสัย urethral injury → <b>ห้ามใส่สายสวนปัสสาวะก่อนทำ retrograde urethrogram</b> · (ATLS ฉบับ 11: pelvic fracture ร่วมช็อก → <b>ใส่ pelvic binder ลดปริมาตร pelvis ทันที</b> และตรวจกด pelvis เบา ๆ ไม่เกินครั้งเดียว)",
+ "wrong": {
+  "B": "เลือดที่ urethral meatus = สงสัยท่อปัสสาวะฉีกขาด การใส่สายสวนอาจทำให้ฉีกขาดสมบูรณ์ และไม่ช่วยหยุดเลือด · จะถูกถ้าผู้ป่วยอีกรายบาดเจ็บช่องท้อง สัญญาณชีพคงที่ ไม่มี pelvic fracture ไม่มีเลือดที่ meatus ไม่มี perineal hematoma ต้องการวัดปริมาณปัสสาวะ — Foley catheter insertion",
+  "C": "FAST ลบ แหล่งเลือดออกอยู่ใน retroperitoneum ของ pelvis ซึ่ง laparotomy ห้ามเลือดไม่ได้และเปิด tamponade · จะถูกถ้าผู้ป่วยอีกรายช็อก FAST พบ free fluid ใน Morison's pouch และ pelvis ไม่หัก — exploratory laparotomy",
+  "D": "ห้ามส่งผู้ป่วยที่ช็อกไม่ตอบสนองเข้า CT · จะถูกถ้าผู้ป่วยอีกรายมี pelvic fracture แต่สัญญาณชีพคงที่หลังได้สารน้ำ — CT of the abdomen and pelvis with contrast หา contrast blush เพื่อวางแผน angioembolization",
+  "E": "การกดหรือขยับ pelvis ซ้ำทำให้ลิ่มเลือดหลุดและเลือดออกเพิ่ม · ไม่มีสถานการณ์ใดที่การตรวจกด pelvis ซ้ำเป็นขั้นต่อไปที่เหมาะสม เพราะ ATLS ให้ตรวจเบา ๆ ครั้งเดียว และเมื่อ X-ray เห็นกระดูกหักแล้วไม่ต้องตรวจซ้ำ"
+ },
+ "trap": "เห็นเลือดที่ meatus แล้วหันไปสนใจท่อปัสสาวะ หรือ FAST ลบแล้วส่ง CT — <b>ช็อก + pelvic fracture ไม่มั่นคง = binder ก่อน</b> · ห้ามส่งผู้ป่วยช็อกเข้า CT",
+ "summary": [
+  "ช็อกในการบาดเจ็บ: หาเลือดออก 5 ที่ — ทรวงอก ช่องท้อง pelvis กระดูกยาว ภายนอก",
+  "Pelvic fracture ไม่มั่นคง + ช็อก → pelvic binder ที่ระดับ greater trochanter",
+  "FAST บวก + ช็อก → laparotomy · FAST ลบ + pelvic fracture + ยังช็อก → pelvic packing/angioembolization",
+  "สัญญาณชีพคงที่ → CT with contrast หา contrast blush",
+  "เลือดที่ urethral meatus → retrograde urethrogram ก่อนใส่ Foley",
+  "ตรวจกด pelvis เบา ๆ ครั้งเดียว"
+ ],
+ "opinion": "เห็นด้วยกับคำตอบ A ความมั่นใจสูง — ตาม ATLS ฉบับ 11 และ WSES pelvic trauma guideline · ถ้าสถานการณ์เปลี่ยนเป็นยังช็อกแม้ใส่ binder และให้เลือดแล้ว คำตอบจะเป็น preperitoneal pelvic packing หรือ angioembolization",
+ "mnemonic": "<b>'Open book → Close the book (binder ที่ trochanter) · เลือดที่ meatus → RUG ก่อน Foley'</b>",
+ "guide": "American College of Surgeons Committee on Trauma. Advanced Trauma Life Support (ATLS), 11th ed. (2025) — Abdominal and Pelvic Trauma; Coccolini F, et al. Pelvic trauma: WSES classification and guidelines (World J Emerg Surg 2017;12:5)",
+ "variants": [
+  "หญิงสูงอายุล้ม lateral compression pelvic fracture สัญญาณชีพคงที่ → CT แล้วรักษาตามชนิด ระวังรัด binder แน่นเกินในการหักแบบ lateral compression",
+  "ชายถูกรถชน มี perineal/scrotal hematoma + เลือดที่ meatus → retrograde urethrogram พบ posterior urethral injury → suprapubic cystostomy",
+  "Pelvic fracture ร่วมแผลฉีกที่ช่องคลอดหรือ rectum = open pelvic fracture → ยาปฏิชีวนะ + พิจารณา diverting colostomy"
+ ],
+ "src": "Unit 2.2 Emergency · Unstable pelvic fracture with shock · Treatment · ปี 4–5 (Sx / Trauma, Ortho) + กายวิภาค ปี 1",
+ "tags": [
+  "2.2 Emergency",
+  "2.3.18 Injury & poisoning",
+  "2.3.13 Musculoskeletal & connective tissue",
+  "2 Organ-system disorders",
+  "2.3 Diseases by system"
+ ]
+},
+{
+ "n": 114,
+ "stem": "A 38-year-old man was rescued from a house fire after being trapped in a closed room for 15 minutes. He has partial-thickness burns to the face, neck, and anterior chest (about 14% TBSA). He has singed nasal hairs, carbonaceous sputum, a hoarse voice, and inspiratory stridor that is becoming louder. He is alert and oriented. Blood pressure is 128/80 mmHg, respiratory rate 26/min, and SpO₂ 97% on a non-rebreather mask. Carboxyhemoglobin level is 12%, and lactate is 2.0 mmol/L. What is the most appropriate next step?",
+ "opts": [
+  "Nebulized epinephrine",
+  "Hyperbaric oxygen therapy",
+  "IV hydroxocobalamin",
+  "IV corticosteroids",
+  "Early endotracheal intubation"
+ ],
+ "ans": 4,
+ "interp": "ติดในห้องปิดขณะไฟไหม้ ไหม้หน้า คอ อก ขนจมูกไหม้ เสมหะมีเขม่า <b>เสียงแหบ + stridor ที่ดังขึ้น</b> = thermal injury ของทางเดินหายใจส่วนบนที่กำลังบวมปิด · ยังรู้สึกตัวดี SpO₂ 97% COHb 12% lactate ปกติ",
+ "why": "ความร้อนทำลายทางเดินหายใจส่วนบน (เหนือ vocal cord) → <b>บวมเพิ่มขึ้นเรื่อย ๆ ใน 24–48 ชม.</b> โดยเฉพาะเมื่อเริ่มให้สารน้ำกู้ชีพ · stridor/เสียงแหบ = ทางเดินหายใจแคบแล้ว ถ้ารอจนบวมเต็มที่ การใส่ท่อจะยากหรือทำไม่ได้ · ข้อบ่งชี้ใส่ท่อเร็ว: <b>stridor, เสียงแหบที่แย่ลง, หายใจลำบาก/ใช้กล้ามเนื้อช่วยหายใจ</b>, ไหม้ลึกรอบหน้าและคอ, GCS ≤ 8, ไหม้กว้างมาก หรือต้องส่งต่อไกลโดยทางเดินหายใจไม่ปลอดภัย · ใส่โดยผู้ชำนาญ ใช้<b>ท่อขนาดใหญ่ (ผู้ใหญ่ ≥ 7.5–8.0)</b> เพื่อทำ bronchoscopy และดูดเสมหะได้ · ให้ O₂ 100% ทุกรายที่สงสัย CO (ครึ่งชีวิต COHb ลดจากราว 4–5 ชม. เหลือราว 1–1.5 ชม.) · <b>SpO₂ อ่านค่าปกติหลอกในพิษ CO</b> เพราะ pulse oximeter แยก COHb ไม่ได้ (สรีรวิทยา ปี 2) · (ATLS ฉบับ 11: สงสัย airway burn ที่มีอาการทางเดินหายใจอุดกั้น → <b>ใส่ท่อช่วยหายใจแต่เนิ่น</b> ก่อนบวมจนใส่ไม่ได้)",
+ "wrong": {
+  "A": "Nebulized epinephrine ลดบวมได้ชั่วคราว ไม่หยุดการบวมจากความร้อนที่จะเพิ่มขึ้นอีกหลายชั่วโมง · จะถูกถ้าผู้ป่วยอีกรายเป็นเด็ก 2 ขวบ croup ไอเสียงก้อง มี stridor ขณะพักและหน้าอกบุ๋ม — nebulized epinephrine",
+  "B": "COHb 12% รู้สึกตัวดี ไม่ใช่ข้อบ่งชี้ HBO และการส่งเข้าห้อง HBO ทั้งที่ทางเดินหายใจไม่ปลอดภัยอันตรายมาก · จะถูกถ้าผู้ป่วยอีกรายได้พิษ CO จากเครื่องปั่นไฟในห้องปิด หมดสติไปชั่วคราว COHb 30% ทางเดินหายใจปลอดภัย — hyperbaric oxygen therapy",
+  "C": "รู้สึกตัวดี ความดันปกติ lactate ไม่สูง ไม่สงสัยพิษ cyanide · จะถูกถ้าผู้ป่วยอีกรายสูดควันไฟในห้องปิด ซึมลง ความดันต่ำ lactate 12 mmol/L — IV hydroxocobalamin",
+  "D": "Corticosteroid ไม่ลดการบวมจาก inhalation injury และเพิ่มการติดเชื้อในผู้ป่วยไฟไหม้ · จะถูกถ้าผู้ป่วยอีกรายกิน prednisolone ประจำแล้วหยุดเอง มีไข้ อาเจียน ความดันต่ำไม่ตอบสนองต่อสารน้ำ Na ต่ำ K สูง — IV corticosteroids (hydrocortisone)"
+ },
+ "trap": "เห็น SpO₂ 97% รู้สึกตัวดี แล้วคิดว่า ‘ยังไม่ต้องใส่ท่อ’ — <b>stridor/เสียงแหบในผู้ป่วยไฟไหม้ = ใส่ท่อเลย</b> ทางเดินหายใจจะบวมขึ้นอีกหลายชั่วโมง · และ SpO₂ ปกติหลอกได้ในพิษ CO",
+ "summary": [
+  "สงสัย inhalation injury: ห้องปิด ไหม้หน้า ขนจมูกไหม้ เขม่าในปากหรือเสมหะ เสียงแหบ",
+  "Stridor/เสียงแหบที่แย่ลง/หายใจลำบาก → ใส่ท่อช่วยหายใจแต่เนิ่น ใช้ท่อขนาดใหญ่",
+  "ทางเดินหายใจบวมมากขึ้นใน 24–48 ชม. โดยเฉพาะหลังให้สารน้ำ",
+  "O₂ 100% ทุกรายที่สงสัย CO · SpO₂ ปกติหลอก ต้องวัด COHb",
+  "ซึม ความดันต่ำ lactate สูงมากหลังสูดควัน → สงสัย cyanide → hydroxocobalamin",
+  "Steroid ไม่มีประโยชน์ใน inhalation injury"
+ ],
+ "opinion": "เห็นด้วยกับคำตอบ E ความมั่นใจสูง — ตาม ATLS ฉบับ 11 และ ISBI burn guideline · ถ้าสถานการณ์เปลี่ยนเป็นมีเพียงขนจมูกไหม้ ไม่มีเสียงแหบหรือ stridor หายใจปกติ คำตอบจะเป็นให้ O₂ ส่องกล้องประเมินทางเดินหายใจ และเฝ้าดูใกล้ชิด",
+ "mnemonic": "<b>'Hoarse + Stridor + Soot = Tube (ท่อใหญ่) ทันที'</b>",
+ "guide": "American College of Surgeons Committee on Trauma. Advanced Trauma Life Support (ATLS), 11th ed. (2025) — Thermal Injuries; ISBI Practice Guidelines Committee. ISBI Practice Guidelines for Burn Care, Part 2 (Burns 2018;44:1617–1706)",
+ "variants": [
+  "ไหม้ลึกรอบทรวงอก (circumferential full-thickness) หายใจได้น้อย peak airway pressure สูง → escharotomy ทรวงอก",
+  "หน้าไหม้ ขนจมูกไหม้ ยังไม่มีอาการทางเดินหายใจ แต่ต้องส่งต่อทางไกล 4 ชม. → พิจารณาใส่ท่อก่อนส่งต่อ",
+  "สารเคมีหกใส่ผิวหนัง → ถอดเสื้อผ้าที่เปื้อน ล้างด้วยน้ำปริมาณมากเป็นเวลานานก่อนทำอย่างอื่น"
+ ],
+ "src": "Unit 2.2 Emergency · Burn with upper airway inhalation injury · Treatment · ปี 4–5 (Sx / Trauma & Burn) + สรีรวิทยา ปี 2",
+ "tags": [
+  "2.2 Emergency",
+  "2.3.18 Injury & poisoning",
+  "2.3.10 Respiratory",
+  "2.3.19 External causes",
+  "2 Organ-system disorders",
+  "2.3 Diseases by system"
+ ]
+},
+{
+ "n": 115,
+ "stem": "A 29-year-old man with schizophrenia was given intramuscular haloperidol repeatedly over the past 3 days for severe agitation. He now has a temperature of 40.1 °C, blood pressure fluctuating between 150/100 and 110/70 mmHg, pulse 124/min, respiratory rate 26/min, profuse sweating, and confusion. Examination shows generalized lead-pipe rigidity. Deep tendon reflexes are normal, there is no clonus, and pupils are normal in size. Creatine kinase is 18,500 U/L. He has taken no other medications or substances. What is the most likely diagnosis?",
+ "opts": [
+  "Serotonin syndrome",
+  "Malignant hyperthermia",
+  "Neuroleptic malignant syndrome",
+  "Anticholinergic toxicity",
+  "Thyroid storm"
+ ],
+ "ans": 2,
+ "interp": "ผู้ป่วยจิตเภทได้ haloperidol ฉีดซ้ำใน 3 วัน → <b>ไข้สูง + กล้ามเนื้อแข็งแบบ lead-pipe + สับสน + ระบบประสาทอัตโนมัติแปรปรวน</b> (ความดันขึ้นลง เหงื่อออกมาก ชีพจรและหายใจเร็ว) CK 18,500 · reflex ปกติ ไม่มี clonus ม่านตาปกติ ไม่ได้ยาอื่น",
+ "why": "<b>Neuroleptic malignant syndrome (NMS)</b> เกิดจากการปิดกั้น dopamine D2 — ที่ hypothalamus ทำให้ควบคุมอุณหภูมิไม่ได้ ที่ nigrostriatal pathway ทำให้กล้ามเนื้อแข็ง (เภสัชวิทยา/สรีรวิทยา ปี 2) · ปัจจัยเสี่ยง: antipsychotic ฤทธิ์แรง (haloperidol) ขนาดสูง ทางฉีด เพิ่มขนาดเร็ว ขาดน้ำ และการหยุดยา dopamine agonist (เช่น levodopa) กะทันหัน · เกณฑ์ international consensus (Gurrera 2011): ได้ยาต้าน dopamine ภายใน 72 ชม., <b>ไข้ > 38 °C</b>, <b>rigidity</b>, ระดับความรู้สึกตัวเปลี่ยน, <b>CK ≥ 4 เท่าของค่าปกติ</b>, ความดันแปรปรวน/เหงื่อออก, หัวใจเต้นเร็วร่วมหายใจเร็ว และตัดสาเหตุอื่น · มักเกิดใน 2 สัปดาห์แรก อาการค่อย ๆ เป็นใน 1–3 วัน · แยกจาก serotonin syndrome ด้วย <b>reflex ปกติหรือลดลง ไม่มี clonus</b> และเกิดช้ากว่า · รักษา: <b>หยุด antipsychotic</b>, ลดอุณหภูมิ, สารน้ำ (ป้องกันไตวายจาก rhabdomyolysis), benzodiazepine, รายรุนแรงให้ bromocriptine หรือ dantrolene · (แกนการวินิจฉัย NMS ตาม expert consensus และ DSM-5-TR: <b>ได้ยาต้าน dopamine + ไข้สูง + กล้ามเนื้อแข็งรุนแรง + CK สูง</b>)",
+ "wrong": {
+  "A": "Serotonin syndrome เกิดเร็ว (ชั่วโมง) มี clonus/hyperreflexia ม่านตาขยาย ท้องเสีย จากยาเพิ่ม serotonin ไม่ใช่ haloperidol · จะถูกถ้าผู้ป่วยอีกรายกิน fluoxetine แล้วได้ tramadol เพิ่ม ภายใน 12 ชม.มี clonus ที่ข้อเท้า reflex ไว ม่านตาขยาย ท้องเสีย",
+  "B": "Malignant hyperthermia เกิดระหว่างหรือหลังได้ยาดมสลบชนิด volatile หรือ succinylcholine ไม่ใช่ antipsychotic · จะถูกถ้าผู้ป่วยอีกรายกำลังผ่าตัดภายใต้ sevoflurane หลังได้ succinylcholine มี EtCO₂ สูงขึ้นเร็ว กล้ามเนื้อกรามแข็ง ไข้ขึ้นเร็ว",
+  "D": "Anticholinergic toxicity ผิวแห้ง (ไม่มีเหงื่อ) ม่านตาขยาย ปัสสาวะคั่ง ลำไส้ไม่เคลื่อน และไม่มี rigidity · จะถูกถ้าผู้ป่วยอีกรายกิน diphenhydramine เกินขนาด ผิวแห้งแดงร้อน ม่านตาขยาย ปัสสาวะไม่ออก เพ้อ เก็บของในอากาศ",
+  "E": "Thyroid storm ไม่มี lead-pipe rigidity และไม่มีประวัติยาต้าน dopamine · จะถูกถ้าผู้ป่วยอีกรายเป็น Graves' disease หยุดยาต้านไทรอยด์ ติดเชื้อ ไข้ 40 °C AF อัตรา 150 สับสน หัวใจล้มเหลว Burch–Wartofsky ≥ 45"
+ },
+ "trap": "เห็นไข้ + ยาจิตเวช แล้วตอบ serotonin syndrome — <b>NMS: ยาต้าน D2 · เกิดช้า (วัน) · lead-pipe · reflex ปกติ/ลดลง</b> ส่วน serotonin syndrome: ยาเพิ่ม serotonin · เกิดเร็ว (ชั่วโมง) · clonus/hyperreflexia",
+ "summary": [
+  "NMS = ยาต้าน dopamine + ไข้สูง + lead-pipe rigidity + สับสน + autonomic instability + CK สูง",
+  "เกิดภายในวัน–2 สัปดาห์หลังเริ่ม/เพิ่มยา โดยเฉพาะ haloperidol ฉีด",
+  "Serotonin syndrome: เกิดใน 24 ชม. clonus hyperreflexia ม่านตาขยาย ท้องเสีย",
+  "Anticholinergic: ผิวแห้งแดง ม่านตาขยาย ปัสสาวะคั่ง ไม่มี rigidity",
+  "Malignant hyperthermia: ระหว่างดมยา volatile/succinylcholine EtCO₂ สูง",
+  "รักษา NMS: หยุดยา ลดไข้ สารน้ำ benzodiazepine ± bromocriptine/dantrolene"
+ ],
+ "opinion": "เห็นด้วยกับคำตอบ C ความมั่นใจสูง — ครบเกณฑ์ international expert consensus ของ NMS · ถ้าสถานการณ์เปลี่ยนเป็นได้ haloperidol ร่วมกับ SSRI และมี clonus ชัด reflex ไว คำตอบจะเอนไปทาง serotonin syndrome",
+ "mnemonic": "<b>'NMS = FEVER: Fever · Encephalopathy · Vitals unstable · Elevated CK · Rigidity'</b>",
+ "guide": "Gurrera RJ, et al. An international consensus study of neuroleptic malignant syndrome diagnostic criteria using the Delphi method (J Clin Psychiatry 2011;72:1222–1228); American Psychiatric Association. Diagnostic and Statistical Manual of Mental Disorders, 5th ed., Text Revision (DSM-5-TR, 2022) — Medication-Induced Movement Disorders",
+ "variants": [
+  "ผู้ป่วย Parkinson หยุด levodopa กะทันหันก่อนผ่าตัด → ไข้ กล้ามเนื้อแข็ง CK สูง = parkinsonism–hyperpyrexia syndrome → ให้ยาเดิมกลับ",
+  "NMS รุนแรง ไข้ 41 °C แข็งมาก CK สูงขึ้นเรื่อย ๆ → ICU + dantrolene ± bromocriptine",
+  "หลังหาย NMS ต้องเริ่ม antipsychotic ใหม่ → รออย่างน้อย 2 สัปดาห์ ใช้ยาฤทธิ์อ่อนขนาดต่ำ ค่อย ๆ เพิ่ม"
+ ],
+ "src": "Unit 2.2 Emergency · Neuroleptic malignant syndrome · Diagnosis · ปี 4–5 (Psych / Med) + เภสัชวิทยา ปี 2",
+ "tags": [
+  "2.2 Emergency",
+  "2.3.5 Mental & behavioral",
+  "2.3.18 Injury & poisoning",
+  "2 Organ-system disorders",
+  "2.3 Diseases by system"
+ ]
+},
+{
+ "n": 116,
+ "stem": "A 52-year-old woman with bipolar disorder has taken lithium carbonate 900 mg/day for 6 years. She developed vomiting and diarrhea 4 days ago but continued her medication. She is now confused, with coarse tremor and myoclonic jerks, and she had one generalized tonic–clonic seizure in the emergency department. Blood pressure is 104/66 mmHg and pulse 98/min. Serum lithium is 3.2 mmol/L (therapeutic range 0.6–1.2 mmol/L), and creatinine is 2.4 mg/dL (baseline 0.9 mg/dL). An infusion of normal saline has been started. What is the most appropriate next step in management?",
+ "opts": [
+  "Hemodialysis",
+  "Multiple-dose activated charcoal",
+  "Whole-bowel irrigation",
+  "Forced diuresis with furosemide",
+  "IV sodium bicarbonate"
+ ],
+ "ans": 0,
+ "interp": "ใช้ lithium ประจำ อาเจียนท้องเสีย 4 วันแต่ยังกินยา → ขาดน้ำและ <b>AKI</b> (Cr 0.9 → 2.4) เกิด<b>พิษ lithium แบบเรื้อรัง</b>: สับสน มือสั่นหยาบ myoclonus และ<b>ชัก</b> · ระดับ 3.2 mmol/L (ต่ำกว่า 4.0) · เริ่ม NSS แล้ว",
+ "why": "Lithium เป็นไอออนเล็ก ไม่จับโปรตีน กระจายในน้ำทั้งร่างกาย <b>ขับทางไตเกือบทั้งหมด</b> และถูกดูดกลับที่ proximal tubule คู่กับ Na → ขาดน้ำ/Na ต่ำ, AKI, NSAIDs, ACEI/ARB และ thiazide ทำให้ระดับสูง (สรีรวิทยาไต/เภสัชวิทยา ปี 2) · <b>พิษเรื้อรัง</b>มีอาการทางสมองรุนแรงได้แม้ระดับไม่สูงมาก เพราะยาสะสมในเนื้อสมองแล้ว ระดับในเลือดจึงสะท้อนความรุนแรงได้ไม่ดี · รักษา: NSS แก้ขาดน้ำ, หยุด lithium และยาที่เพิ่มระดับ, <b>activated charcoal ไม่ดูดซับ lithium</b>, whole-bowel irrigation ใช้เฉพาะการกินยาชนิดออกฤทธิ์นานแบบเฉียบพลัน · <b>hemodialysis ขจัด lithium ได้ดีมาก</b> (โมเลกุลเล็ก ไม่จับโปรตีน) ทำจนอาการดีขึ้นหรือระดับ &lt; 1.0 แล้วเจาะซ้ำเพราะ rebound · หน่วย mmol/L = mEq/L สำหรับ lithium · (EXTRIP 2015: แนะนำ extracorporeal treatment เมื่อ<b>ไตทำงานบกพร่องร่วมกับระดับ > 4.0 mEq/L หรือเมื่อมีซึมลง ชัก หรือหัวใจเต้นผิดจังหวะรุนแรง ไม่ว่าระดับเท่าใด</b> · พิจารณาเมื่อระดับ > 5.0, สับสนมาก หรือคาดว่าลดถึง &lt; 1.0 ใช้เวลาเกิน 36 ชม.)",
+ "wrong": {
+  "B": "Lithium เป็นไอออน ไม่ถูกดูดซับด้วย activated charcoal · จะถูกถ้าผู้ป่วยอีกรายกิน carbamazepine เกินขนาด ซึมลงแต่ทางเดินหายใจปลอดภัย ระดับยายังสูงขึ้นเรื่อย ๆ — multiple-dose activated charcoal",
+  "C": "WBI ใช้ในการกิน lithium ชนิดออกฤทธิ์นานแบบเฉียบพลันที่ยังไม่มีอาการรุนแรง ไม่ใช่พิษเรื้อรังที่ชักแล้ว · จะถูกถ้าผู้ป่วยอีกรายเพิ่งกิน lithium ชนิดออกฤทธิ์นาน 60 เม็ดเมื่อ 2 ชม. ยังรู้สึกตัวดี ไม่อาเจียน ทางเดินหายใจปลอดภัย ไตปกติ — whole-bowel irrigation",
+  "D": "Furosemide ทำให้ขาดน้ำและเสีย Na ไตจึงดูดกลับ lithium มากขึ้น · ไม่มีสถานการณ์ใดของพิษ lithium ที่ forced diuresis ด้วย furosemide เป็นการรักษาที่เหมาะสม เพราะไม่เพิ่มการขับยาอย่างมีนัยและเสี่ยงไตวายมากขึ้น",
+  "E": "NaHCO₃ ไม่เพิ่มการขับ lithium และอาจทำให้ K ต่ำ/Na เกิน · จะถูกถ้าผู้ป่วยอีกรายกิน amitriptyline เกินขนาด ซึม ความดันต่ำ ECG QRS กว้าง 140 ms — IV sodium bicarbonate"
+ },
+ "trap": "เห็นระดับ 3.2 (&lt; 4.0) แล้วคิดว่ายังไม่ต้องล้างไต — <b>ชัก/ซึม = ล้างไตไม่ว่าระดับเท่าใด</b> · พิษเรื้อรังระดับในเลือดต่ำกว่าความรุนแรงจริง",
+ "summary": [
+  "Lithium ขับทางไต: ขาดน้ำ AKI NSAIDs ACEI/ARB thiazide → ระดับสูง",
+  "พิษเรื้อรัง: อาการสมอง (สับสน มือสั่นหยาบ myoclonus ชัก) รุนแรงได้แม้ระดับไม่สูง",
+  "ล้างไตเมื่อ: ชัก/ซึม/arrhythmia รุนแรง (ไม่ว่าระดับ) หรือไตบกพร่อง + ระดับ > 4.0",
+  "พิจารณาล้างไต: ระดับ > 5.0, สับสนมาก, คาดว่าลดถึง &lt; 1.0 นานกว่า 36 ชม.",
+  "Activated charcoal ไม่ดูดซับ lithium · WBI เฉพาะยาออกฤทธิ์นานกินเฉียบพลัน",
+  "ล้างไตจนระดับ &lt; 1.0 และเจาะซ้ำหา rebound"
+ ],
+ "opinion": "เห็นด้วยกับคำตอบ A ความมั่นใจสูง — ตาม EXTRIP 2015 (ชักเป็นข้อบ่งชี้ระดับ recommended) · ถ้าสถานการณ์เปลี่ยนเป็นมีแค่มือสั่นเล็กน้อย รู้สึกตัวดี ไตปกติ ระดับ 2.0 คำตอบจะเป็นให้สารน้ำ หยุดยา และติดตามระดับ",
+ "mnemonic": "<b>'Lithium: Charcoal ไม่จับ · ชัก/ซึม = Dialysis ไม่ต้องรอดูระดับ'</b>",
+ "guide": "Decker BS, et al. Extracorporeal treatment for lithium poisoning: systematic review and recommendations from the EXTRIP Workgroup (Clin J Am Soc Nephrol 2015;10:875–887)",
+ "variants": [
+  "ผู้ใช้ lithium ประจำได้ ibuprofen หรือ hydrochlorothiazide เพิ่ม แล้วมือสั่นหยาบ เดินเซ → ระดับ lithium สูงจากยาตีกัน",
+  "ผู้ใช้ lithium ระยะยาว ปัสสาวะมาก กระหายน้ำ Na สูง urine osmolality ต่ำ ไม่ตอบสนองต่อ desmopressin → nephrogenic DI",
+  "เจาะระดับ lithium ที่ 12 ชม.หลังยามื้อสุดท้าย และห้ามใช้หลอด lithium heparin (ค่าสูงหลอก)"
+ ],
+ "src": "Unit 2.2 Emergency · Chronic lithium toxicity · Treatment · ปี 4–5 (Med / Tox, Psych) + เภสัช/สรีรวิทยาไต ปี 2",
+ "tags": [
+  "2.2 Emergency",
+  "2.3.18 Injury & poisoning",
+  "2.3.14 Genitourinary",
+  "2 Organ-system disorders",
+  "2.3 Diseases by system"
+ ]
+},
+{
+ "n": 117,
+ "stem": "A 58-year-old man ingested about 30 tablets of sustained-release verapamil 240 mg 5 hours ago. Blood pressure is 72/40 mmHg and pulse is 42/min with a junctional rhythm. Capillary glucose is 268 mg/dL; he has no history of diabetes. He has received 2 L of crystalloid, three doses of 10% calcium gluconate 30 mL IV, atropine 1 mg twice, and a norepinephrine infusion at 0.3 µg/kg/min, with minimal improvement. Bedside echocardiography shows severely reduced left ventricular contractility. What is the most appropriate next therapy?",
+ "opts": [
+  "IV glucagon",
+  "IV lipid emulsion",
+  "Hemodialysis",
+  "Transvenous cardiac pacing",
+  "High-dose insulin therapy"
+ ],
+ "ans": 4,
+ "interp": "กิน verapamil SR ปริมาณมาก (7.2 g) → <b>ความดันต่ำ ชีพจรช้า (junctional) น้ำตาลสูงทั้งที่ไม่เป็นเบาหวาน</b> = พิษ non-dihydropyridine CCB · ได้สารน้ำ calcium atropine และ norepinephrine แล้วยังช็อก · echo: <b>LV บีบตัวลดลงมาก</b> (myocardial dysfunction)",
+ "why": "CCB ปิด L-type Ca channel ที่กล้ามเนื้อหัวใจ (บีบตัวลด) SA/AV node (ช้า/block) หลอดเลือด (ขยาย) และ <b>β-cell ของตับอ่อน → หลั่ง insulin ลด ร่วมกับดื้อ insulin → น้ำตาลสูง</b> ซึ่งระดับน้ำตาลสัมพันธ์กับความรุนแรง (เภสัช/สรีรวิทยา ปี 2) · ขณะช็อก กล้ามเนื้อหัวใจพึ่งกลูโคสเป็นพลังงานหลักแต่นำเข้าเซลล์ไม่ได้ → <b>high-dose insulin (HDI)</b> ช่วยนำกลูโคสเข้าเซลล์และเพิ่มการบีบตัว: regular insulin 1 U/kg IV bolus แล้ว 1 U/kg/h ปรับเพิ่มได้ถึง 10 U/kg/h ร่วมกับ dextrose คุมน้ำตาลราว 100–250 mg/dL ตรวจน้ำตาลทุก 15–30 นาทีช่วงแรก และเฝ้าระวัง K ต่ำ · ออกฤทธิ์ใน 15–60 นาที จึงควรเริ่มเร็ว · ลำดับการรักษา: first-line = <b>calcium IV, HDI (โดยเฉพาะเมื่อมี myocardial dysfunction), norepinephrine/epinephrine</b> · ดื้อต่อ first-line → เพิ่มขนาด HDI, lipid emulsion, pacing (เมื่อไม่มี myocardial dysfunction), VA-ECMO · (Expert consensus พิษ CCB 2017: <b>มี myocardial dysfunction → ให้ high-dose insulin เป็นการรักษาหลัก</b> ร่วมกับ first-line อื่น)",
+ "wrong": {
+  "A": "Glucagon มีหลักฐานน้อย ฤทธิ์สั้น อาเจียนมาก และ consensus ไม่ได้จัดเป็น first-line ของพิษ CCB · ไม่มีสถานการณ์ใดของพิษ CCB ที่ช็อกซึ่ง IV glucagon เป็นการรักษาลำดับถัดไปที่เหมาะที่สุดเมื่อยังไม่ได้ high-dose insulin เพราะ HDI มีหลักฐานดีกว่าและเป็น first-line",
+  "B": "Lipid emulsion เป็น rescue therapy เมื่อดื้อต่อ first-line รวมถึง HDI แล้ว · จะถูกถ้าผู้ป่วยอีกรายเป็นพิษยาชาเฉพาะที่ (bupivacaine) ชักและเกิด ventricular arrhythmia ทันทีหลังฉีดยาชา — IV lipid emulsion 20%",
+  "C": "Verapamil จับโปรตีนสูงและ Vd กว้าง ล้างไตไม่ช่วย · จะถูกถ้าผู้ป่วยอีกรายเป็นพิษ salicylate ซึมลง ชัก ปอดบวมน้ำ ระดับยาสูงมาก — hemodialysis (EXTRIP)",
+  "D": "ปัญหาหลักในโจทย์คือหัวใจบีบตัวลด การ pace เพิ่มอัตราเต้นไม่แก้การบีบตัว และในพิษ CCB มัก capture ไม่ได้ · จะถูกถ้าผู้ป่วยอีกรายเป็น complete heart block จากความเสื่อมของระบบนำไฟฟ้า มีอาการหน้ามืด ไม่ตอบสนองต่อ atropine และ epinephrine infusion — transvenous cardiac pacing"
+ },
+ "trap": "น้ำตาล 268 ทำให้ลังเลไม่กล้าให้ insulin หรือคิดถึง glucagon (ยาต้านพิษ β-blocker) — <b>น้ำตาลสูงในพิษ CCB คือสัญญาณความรุนแรง</b> และ HDI คือการรักษาหลักเมื่อหัวใจบีบตัวลด",
+ "summary": [
+  "พิษ CCB: ความดันต่ำ ชีพจรช้า/AV block น้ำตาลสูง (β-blocker มักน้ำตาลปกติหรือต่ำ)",
+  "First-line: calcium IV, high-dose insulin, norepinephrine/epinephrine",
+  "HDI: insulin 1 U/kg bolus → 1 U/kg/h (สูงสุด 10) + dextrose ตรวจน้ำตาลและ K บ่อย",
+  "ดื้อต่อ first-line: lipid emulsion, pacing (ไม่มี myocardial dysfunction), VA-ECMO",
+  "Verapamil/diltiazem ชนิดออกฤทธิ์นาน: อาการช้าได้ถึง 24 ชม. → เฝ้าระวังนาน พิจารณา WBI",
+  "CCB จับโปรตีนสูง Vd กว้าง → ล้างไตไม่ช่วย"
+ ],
+ "opinion": "เห็นด้วยกับคำตอบ E ความมั่นใจสูง — ตาม expert consensus พิษ CCB (Crit Care Med 2017) · ถ้าสถานการณ์เปลี่ยนเป็นได้ HDI ขนาดสูง calcium และยาเพิ่มความดันครบแล้วยังช็อก คำตอบจะเป็น lipid emulsion หรือ VA-ECMO",
+ "mnemonic": "<b>'CCB: Calcium → Insulin (HIGH) → Pressors · น้ำตาลสูง = พิษหนัก'</b>",
+ "guide": "St-Onge M, et al. Experts consensus recommendations for the management of calcium channel blocker poisoning in adults (Crit Care Med 2017;45:e306–e315); Nelson LS, et al. Goldfrank's Toxicologic Emergencies, 11th ed. (2019) — Calcium Channel Blockers",
+ "variants": [
+  "กิน amlodipine เกินขนาด ความดันต่ำ ชีพจรเร็ว (reflex tachycardia) หลอดเลือดขยาย → สารน้ำ + calcium + norepinephrine",
+  "กิน propranolol เกินขนาด ชีพจรช้า ชัก QRS กว้าง น้ำตาลต่ำ → NaHCO₃ แก้ QRS กว้าง + HDI + vasopressor",
+  "ระหว่างให้ HDI พบ K ต่ำและน้ำตาลเริ่มลด → ให้ K เสริมและเพิ่ม dextrose โดยไม่หยุด insulin"
+ ],
+ "src": "Unit 2.2 Emergency · Calcium channel blocker poisoning · Treatment · ปี 4–5 (Med / Tox) + เภสัชวิทยา ปี 2 · โจทย์หลอก (น้ำตาลสูง)",
+ "tags": [
+  "2.2 Emergency",
+  "2.3.18 Injury & poisoning",
+  "2.3.9 Circulatory",
+  "2 Organ-system disorders",
+  "2.3 Diseases by system"
+ ]
+},
+{
+ "n": 118,
+ "stem": "A 34-year-old previously healthy woman presents with fatigue, headache, and two brief episodes of word-finding difficulty over 2 days. She has no history of cancer, transplantation, recent diarrhea, or heparin exposure. Temperature is 37.6 °C and blood pressure 132/82 mmHg. There are scattered petechiae. Hemoglobin is 7.8 g/dL, reticulocytes 9%, platelets 14,000/µL, LDH 1,450 U/L, indirect bilirubin 3.1 mg/dL, and haptoglobin is undetectable. Creatinine is 1.1 mg/dL. The peripheral smear shows numerous schistocytes. PT, aPTT, and fibrinogen are normal. Which laboratory result would best confirm the most likely diagnosis?",
+ "opts": [
+  "Positive direct antiglobulin test",
+  "ADAMTS13 activity below 10%",
+  "Positive stool Shiga toxin assay",
+  "Positive anti-PF4/heparin antibody",
+  "Low fibrinogen with high D-dimer"
+ ],
+ "ans": 1,
+ "interp": "หญิงวัยทำงาน <b>ซีดจากเม็ดเลือดแดงแตก (retic สูง LDH สูง haptoglobin ไม่พบ indirect bilirubin สูง) + schistocytes = MAHA</b> + <b>เกล็ดเลือด 14,000</b> + อาการทางสมองเป็นพัก ๆ ไข้ต่ำ ๆ · <b>PT/aPTT/fibrinogen ปกติ</b> Cr ปกติ ไม่มีมะเร็ง ปลูกถ่าย ท้องเสีย หรือ heparin → ผลตรวจที่ยืนยันโรค",
+ "why": "MAHA + เกล็ดเลือดต่ำ = <b>thrombotic microangiopathy (TMA)</b> · coagulation ปกติ (ไม่ใช่ DIC) ไตดีพอควร และมีอาการทางสมอง → นึกถึง <b>TTP</b> · กลไก: autoantibody ต่อ <b>ADAMTS13</b> (เอนไซม์ตัด von Willebrand factor) → ultra-large vWF multimers จับเกล็ดเลือดเป็นลิ่มเลือดเล็กทั่วร่างกาย เม็ดเลือดแดงถูกเฉือนเป็น schistocyte (พยาธิ/ชีวเคมี ปี 2–3) · pentad (ไข้ ซีด เกล็ดเลือดต่ำ อาการทางสมอง ไตผิดปกติ) ครบเพียงส่วนน้อย ห้ามรอให้ครบ · <b>ยืนยันด้วย ADAMTS13 activity &lt; 10%</b> (มี inhibitor/anti-ADAMTS13 antibody = immune TTP) · ระหว่างรอผลใช้ PLASMIC score (ในโจทย์ได้อย่างน้อย 6 แม้ไม่นับ MCV = ความน่าจะเป็นสูง) แล้ว<b>เริ่มรักษาทันที</b>: therapeutic plasma exchange + corticosteroid ± caplacizumab + rituximab · <b>หลีกเลี่ยงการให้เกล็ดเลือด</b> ยกเว้นเลือดออกรุนแรง · (ISTH 2020 TTP guidelines และ 2025 focused update: วินิจฉัย iTTP เมื่อ<b>ADAMTS13 activity &lt; 10 IU/dL (&lt; 10%)</b> ร่วมกับลักษณะทางคลินิก · คำแนะนำการรักษา iTTP คงเดิม)",
+ "wrong": {
+  "A": "DAT บวกบ่งชี้ autoimmune hemolytic anemia ซึ่งพบ spherocytes ไม่ใช่ schistocytes · จะถูกถ้าผู้ป่วยอีกรายเป็น SLE ซีด เหลือง retic สูง smear พบ spherocytes ไม่มี schistocytes เกล็ดเลือดปกติ — positive direct antiglobulin test",
+  "C": "STEC-HUS มีท้องเสียเป็นเลือดนำ ไตวายเด่น พบบ่อยในเด็ก ในโจทย์ไม่มีท้องเสียและ Cr ปกติ · จะถูกถ้าผู้ป่วยอีกรายเป็นเด็ก 4 ขวบ ท้องเสียเป็นเลือด 5 วันก่อน ตามด้วยซีด เกล็ดเลือดต่ำ schistocytes Cr สูง ปัสสาวะออกน้อย — positive stool Shiga toxin assay",
+  "D": "HIT ต้องได้ heparin 5–10 วัน เกล็ดเลือดลดปานกลาง มีลิ่มเลือด และไม่มี MAHA · จะถูกถ้าผู้ป่วยอีกรายได้ heparin หลังผ่าตัด 7 วัน เกล็ดเลือดลดจาก 250,000 เหลือ 90,000 และเกิด DVT (4Ts สูง) — positive anti-PF4/heparin antibody",
+  "E": "ในโจทย์ fibrinogen และ PT/aPTT ปกติ จึงไม่ใช่ DIC · จะถูกถ้าผู้ป่วยอีกรายเป็น septic shock เลือดซึมตามรอยเข็ม PT/aPTT ยาว เกล็ดเลือดต่ำ — low fibrinogen with high D-dimer"
+ },
+ "trap": "เห็นซีดจากเม็ดเลือดแดงแตกแล้วนึกถึง DAT/Coombs ก่อน — <b>schistocytes = เม็ดเลือดแดงถูกเฉือนในหลอดเลือด (MAHA)</b> ไม่ใช่ autoimmune · และ <b>coag ปกติ แยก TTP ออกจาก DIC</b>",
+ "summary": [
+  "TMA = MAHA (schistocytes, LDH สูง, haptoglobin ต่ำ) + เกล็ดเลือดต่ำ",
+  "TTP: ADAMTS13 &lt; 10% · coag ปกติ · อาการสมองเด่น · Cr มักไม่สูงมาก",
+  "STEC-HUS: ท้องเสียเป็นเลือดนำ ไตวายเด่น พบในเด็ก",
+  "DIC: PT/aPTT ยาว fibrinogen ต่ำ D-dimer สูง มีโรคนำ",
+  "PLASMIC score ≥ 6 = เสี่ยงสูง → เริ่ม plasma exchange ทันทีไม่รอผล ADAMTS13",
+  "รักษา iTTP: plasma exchange + steroid ± caplacizumab + rituximab · หลีกเลี่ยงให้เกล็ดเลือด"
+ ],
+ "opinion": "เห็นด้วยกับคำตอบ B ความมั่นใจสูง — ตาม ISTH TTP guidelines 2020 และ 2025 focused update · ถ้าสถานการณ์เปลี่ยนเป็น PT/aPTT ยาว fibrinogen ต่ำ ร่วมกับ sepsis คำตอบจะเป็นผลที่สนับสนุน DIC",
+ "mnemonic": "<b>'Schisto + Plt ต่ำ + coag ปกติ = TTP → ADAMTS13 &lt; 10% · อย่าให้ Plt'</b>",
+ "guide": "Zheng XL, et al. ISTH guidelines for the diagnosis of thrombotic thrombocytopenic purpura (J Thromb Haemost 2020;18:2486–2495); Zheng XL, et al. ISTH guidelines for treatment of thrombotic thrombocytopenic purpura (J Thromb Haemost 2020;18:2496–2502); Zheng XL, et al. 2025 focused update of the 2020 ISTH guidelines for management of thrombotic thrombocytopenic purpura (J Thromb Haemost 2025;23:3711–3732)",
+ "variants": [
+  "หญิงตั้งครรภ์ไตรมาส 3 ความดันสูง ปวดใต้ชายโครงขวา hemolysis เอนไซม์ตับสูง เกล็ดเลือดต่ำ → HELLP syndrome → ยุติการตั้งครรภ์",
+  "ได้ quinine แล้วเกิด TMA และไตวายเฉียบพลัน → drug-induced TMA หยุดยาที่สงสัย",
+  "TMA ไตวายเด่น ไม่มีท้องเสีย ADAMTS13 > 10% → atypical HUS (complement) → anti-C5 (eculizumab/ravulizumab)"
+ ],
+ "src": "Unit 2.2 Emergency · Thrombotic thrombocytopenic purpura · Laboratory · ปี 4–5 (Med / Hemato) + พยาธิวิทยา ปี 2–3 · โจทย์หลอก (DAT, DIC)",
+ "tags": [
+  "2.2 Emergency",
+  "2.3.3 Blood & immune",
+  "2 Organ-system disorders",
+  "2.3 Diseases by system"
+ ]
+},
+{
+ "n": 119,
+ "stem": "A 31-year-old woman, G2P1, at 39 weeks' gestation is undergoing a trial of labor after one previous low transverse cesarean delivery. Labor has been augmented with oxytocin. At 8 cm cervical dilation, she suddenly develops severe, constant abdominal pain, and her contractions stop. The fetal heart rate tracing shows a prolonged deceleration to 70/min. On vaginal examination, the fetal head, previously at station 0, is now at station −3. Blood pressure is 92/58 mmHg and pulse 122/min. There is a small amount of vaginal bleeding. What is the most likely diagnosis?",
+ "opts": [
+  "Placental abruption",
+  "Placenta previa",
+  "Amniotic fluid embolism",
+  "Uterine rupture",
+  "Vasa previa"
+ ],
+ "ans": 3,
+ "interp": "มีแผลผ่าตัดคลอด 1 ครั้ง กำลัง TOLAC และได้ oxytocin เร่งคลอด → <b>ปวดท้องรุนแรงคงที่ทันที + มดลูกหยุดหดตัว + FHR ช้าค้าง (prolonged deceleration) + ส่วนนำถอยขึ้นจาก station 0 เป็น −3</b> + มารดาความดันต่ำชีพจรเร็ว เลือดออกทางช่องคลอดเล็กน้อย",
+ "why": "<b>Uterine rupture</b> ระหว่าง trial of labor after cesarean (TOLAC) เกิดราว 0.5–0.9% ในแผล low transverse · ปัจจัยเสี่ยง: <b>ชักนำหรือเร่งคลอดด้วย oxytocin/prostaglandin</b> (misoprostol ห้ามในผู้มีแผลผ่าตัดคลอด), แผล classical/T-shaped, ผ่าตัดคลอดหลายครั้ง, ระยะห่างการคลอดสั้น · อาการ: <b>FHR ผิดปกติเป็นอาการแรกและพบบ่อยที่สุด</b> (prolonged deceleration/bradycardia), ปวดท้องรุนแรงทันที, มดลูกหยุดหดตัว, <b>ส่วนนำถอยขึ้น (loss of station)</b>, คลำส่วนของทารกได้ทางหน้าท้อง, เลือดออกทางช่องคลอด (มักน้อยเพราะเลือดออกในช่องท้อง), ช็อกในมารดา, ปัสสาวะเป็นเลือด · ทารกหลุดออกจากโพรงมดลูกบางส่วนหรือทั้งหมด รกลอก การแลกเปลี่ยนก๊าซจึงล้มเหลว (สรีรวิทยา ปี 2) · รักษา: กู้ชีพมารดา + <b>ผ่าตัดเปิดหน้าท้องคลอดทารกทันที</b> แล้วซ่อมมดลูกหรือตัดมดลูก · (ACOG Practice Bulletin 205: TOLAC ควรทำในสถานที่ที่<b>ผ่าตัดคลอดฉุกเฉินได้ทันที</b> และไม่ใช้ misoprostol ในผู้มีแผลผ่าตัดคลอด)",
+ "wrong": {
+  "A": "Abruption ปวดท้องร่วมมดลูกแข็งและหดตัวถี่ ส่วนนำไม่ถอยขึ้น · จะถูกถ้าผู้ป่วยอีกรายเป็น preeclampsia มีเลือดออกทางช่องคลอดร่วมปวดท้อง มดลูกแข็งตลอด หดรัดตัวถี่ ไม่มีแผลผ่าตัดมดลูก",
+  "B": "Previa เลือดออกสดไม่เจ็บ มดลูกนุ่ม และมักวินิจฉัยได้จาก ultrasound ก่อนเจ็บครรภ์ · จะถูกถ้าผู้ป่วยอีกรายตั้งครรภ์ 32 สัปดาห์ เลือดสดออกทางช่องคลอดไม่เจ็บ มดลูกนุ่ม ส่วนนำลอยสูง ultrasound พบรกคลุมปากมดลูก",
+  "C": "AFE เด่นที่หายใจล้มเหลว hypoxia ช็อก และ DIC เฉียบพลัน ไม่ทำให้ส่วนนำถอยขึ้น · จะถูกถ้าผู้ป่วยอีกรายขณะเบ่งคลอดเกิดหอบเหนื่อยทันที SpO₂ ตก ความดันต่ำ ชัก หมดสติ ตามด้วยเลือดออกไม่หยุดจาก DIC",
+  "E": "Vasa previa เลือดที่ออกเป็นของทารก มารดาไม่ปวดและสัญญาณชีพคงที่ · จะถูกถ้าผู้ป่วยอีกรายมีเลือดออกทันทีที่ถุงน้ำคร่ำแตก ตามด้วย FHR ช้าลงหรือเป็น sinusoidal มารดาไม่ปวดท้อง สัญญาณชีพปกติ"
+ },
+ "trap": "เห็นเลือดออกทางช่องคลอดร่วมปวดท้องแล้วตอบ abruption — <b>loss of station + มดลูกหยุดหดตัว + เคยผ่าตัดคลอด = uterine rupture</b> · abruption มดลูกแข็งหดถี่ ส่วนนำไม่ถอย",
+ "summary": [
+  "Uterine rupture: FHR ผิดปกติ (อาการแรก) + ปวดท้องทันที + loss of station + มดลูกหยุดหดตัว + ช็อก",
+  "ปัจจัยเสี่ยง: แผลผ่าตัดมดลูก (โดยเฉพาะ classical), oxytocin/prostaglandin, ผ่าตัดคลอดหลายครั้ง",
+  "Misoprostol ห้ามใช้ชักนำคลอดในผู้มีแผลผ่าตัดคลอด",
+  "Abruption: ปวดท้อง มดลูกแข็ง หดถี่ · Previa: เลือดออกไม่เจ็บ มดลูกนุ่ม",
+  "Vasa previa: เลือดออกเมื่อถุงน้ำแตก + FHR ผิดปกติ มารดาคงที่",
+  "รักษา rupture: กู้ชีพ + laparotomy คลอดทันที ซ่อมหรือตัดมดลูก"
+ ],
+ "opinion": "เห็นด้วยกับคำตอบ D ความมั่นใจสูง — อาการครบตาม ACOG PB 205 และ RCOG GTG 45 · ถ้าสถานการณ์เปลี่ยนเป็นมดลูกแข็งตลอด หดถี่ ส่วนนำไม่ถอย ร่วมกับความดันสูง คำตอบจะเป็น placental abruption",
+ "mnemonic": "<b>'Rupture = หัวหาย (loss of station) + มดลูกเงียบ + FHR ดิ่ง'</b>",
+ "guide": "American College of Obstetricians and Gynecologists. ACOG Practice Bulletin No. 205: Vaginal Birth After Cesarean Delivery (Obstet Gynecol 2019;133:e110–e127); Royal College of Obstetricians and Gynaecologists. Birth After Previous Caesarean Birth, Green-top Guideline No. 45 (2015)",
+ "variants": [
+  "เคยผ่าตัดคลอดแผล classical ตั้งครรภ์ใหม่ → ผ่าตัดคลอดตามกำหนดราว 36–37 สัปดาห์ ห้าม TOLAC",
+  "มดลูกแตกในผู้ไม่มีแผลผ่าตัด: ครรภ์หลายครั้ง + oxytocin ขนาดสูง + การคลอดติดขัด (เห็น Bandl's ring)",
+  "TOLAC แล้ว FHR ช้าค้างทันทีร่วมปวดท้อง → ผ่าตัดคลอดฉุกเฉิน ไม่ต้องรอยืนยันด้วย ultrasound"
+ ],
+ "src": "Unit 2.2 Emergency · Uterine rupture during TOLAC · Diagnosis · ปี 4–5 (OB-GYN)",
+ "tags": [
+  "2.2 Emergency",
+  "2.3.15 Pregnancy, childbirth & puerperium",
+  "2 Organ-system disorders",
+  "2.3 Diseases by system"
+ ]
+},
+{
+ "n": 120,
+ "stem": "A 62-year-old man with hypertension presents with bleeding from the right nostril that started 20 minutes ago. He takes amlodipine and no anticoagulant or antiplatelet drugs. He is anxious, alert, and spitting out blood. Blood pressure is 172/96 mmHg and pulse 96/min. He has no chest pain, headache, or neurologic symptoms. No treatment has been given yet. What is the most appropriate initial management?",
+ "opts": [
+  "Head tilted back with an ice pack",
+  "Posterior nasal packing",
+  "Compression of the nasal alae",
+  "IV labetalol to reduce blood pressure",
+  "Silver nitrate cautery"
+ ],
+ "ans": 2,
+ "interp": "เลือดกำเดาไหลข้างเดียว 20 นาที ไม่ได้ยาต้านการแข็งตัวของเลือด สัญญาณชีพคงที่ ความดันสูง (กังวล) ไม่มีอาการของอวัยวะเป้าหมาย และยังไม่ได้รักษาอะไร → การจัดการแรก",
+ "why": "เลือดกำเดาราว 90% มาจากด้านหน้า คือ <b>Kiesselbach's plexus (Little's area)</b> ที่ anterior septum ซึ่งรวมแขนงของ anterior ethmoidal, sphenopalatine, greater palatine และ superior labial artery (กายวิภาค ปี 1) · ขั้นแรก: <b>นั่งโน้มตัวไปข้างหน้า กดปีกจมูกส่วนนิ่ม (1/3 ล่าง) ให้แน่นต่อเนื่องอย่างน้อย 5 นาที (นิยม 10–15 นาที)</b> ไม่ปล่อยมือดูระหว่างนั้น ± vasoconstrictor (oxymetazoline) ทาเฉพาะที่ · ยังไม่หยุด → ส่องดูหาจุดเลือดออก: เห็นจุด → cautery เฉพาะจุดหลังพ่นยาชา · เลือดออกมากจนหาจุดไม่ได้ → <b>anterior nasal packing</b> · ยังไม่หยุดหรือมาจากด้านหลัง → posterior packing/balloon แล้วพิจารณา endoscopic sphenopalatine artery ligation หรือ embolization · ความดันสูงมักเกิดจากความกังวลและความเจ็บ ให้ติดตามความดัน ส่วนการลดความดันเฉียบพลันพิจารณาเป็นราย ๆ · ผู้ใช้ยาต้านการแข็งตัว: เริ่มการรักษาขั้นแรกก่อนหยุดยาหรือ reverse ถ้าเลือดออกไม่คุกคามชีวิต · (AAO-HNS 2020: เลือดกำเดาที่ต้องจัดการทันที → <b>กดส่วนล่าง 1/3 ของจมูกให้แน่นต่อเนื่องอย่างน้อย 5 นาที</b>)",
+ "wrong": {
+  "A": "การเงยหน้าทำให้เลือดไหลลงคอ กลืนหรือสำลัก อาเจียน และประเมินปริมาณเลือดไม่ได้ ส่วนการประคบเย็นช่วยได้น้อย · ไม่มีสถานการณ์ใดของเลือดกำเดาที่ท่าเงยหน้าไปด้านหลัง (แม้ร่วมกับประคบเย็น) เป็นการจัดการที่เหมาะสม เพราะต้องนั่งโน้มตัวไปข้างหน้าเพื่อให้เลือดไหลออกทางหน้าและป้องกันสำลัก",
+  "B": "Posterior packing เจ็บมาก เสี่ยงทางเดินหายใจอุดกั้นและ hypoxia ต้องรับไว้ในโรงพยาบาล ใช้เมื่อวิธีด้านหน้าไม่ได้ผล · จะถูกถ้าผู้ป่วยอีกรายมีเลือดไหลลงคอด้านหลังต่อเนื่องแม้กดจมูกและใส่ anterior packing ทั้งสองข้างแล้ว และยังผูกหลอดเลือดหรือ embolization ไม่ได้ทันที — posterior nasal packing",
+  "D": "AAO-HNS ไม่ได้แนะนำให้ลดความดันฉุกเฉินเป็นประจำ เพราะยังไม่มีหลักฐานว่าช่วยหยุดเลือด และความดันมักลดเองเมื่อหายกังวล · จะถูกถ้าผู้ป่วยอีกรายเจ็บอกฉีกร้าวทะลุหลัง ความดัน 200/110 ชีพจรแขนสองข้างต่างกัน CT พบ aortic dissection type B — IV labetalol to reduce blood pressure (และชีพจร)",
+  "E": "Cautery ต้องเห็นจุดเลือดออกชัดและเลือดออกไม่มากจนบดบัง และยังไม่ได้ลองกดจมูก · จะถูกถ้าผู้ป่วยอีกรายมีเลือดกำเดาไหลซ้ำหลายครั้ง ขณะตรวจหยุดแล้ว ส่องพบหลอดเลือดโป่งชัดที่ Little's area — silver nitrate cautery เฉพาะจุดหลังพ่นยาชา"
+ },
+ "trap": "เห็นความดัน 172/96 แล้วรีบลดความดัน — <b>เลือดกำเดาเริ่มที่การกดจมูกให้ถูกวิธี</b> (ปีกจมูกส่วนนิ่ม โน้มตัวไปข้างหน้า ≥ 5 นาที) ความดันสูงมักเกิดจากความกังวล",
+ "summary": [
+  "Anterior epistaxis (~90%) มาจาก Kiesselbach's plexus ที่ anterior septum",
+  "ขั้นแรก: นั่งโน้มตัวไปข้างหน้า กดปีกจมูกส่วนนิ่มต่อเนื่อง ≥ 5 นาที (นิยม 10–15)",
+  "ไม่หยุด → vasoconstrictor ทาเฉพาะที่ ส่องหาจุดเลือดออก",
+  "เห็นจุด → cautery เฉพาะจุด · หาจุดไม่ได้ → anterior packing",
+  "ไม่หยุดแม้ packing หรือมาจากด้านหลัง → posterior packing/balloon → SPA ligation หรือ embolization",
+  "ใช้ยาต้านการแข็งตัว: ทำการรักษาขั้นแรกก่อนหยุด/reverse ยา ถ้าไม่คุกคามชีวิต"
+ ],
+ "opinion": "เห็นด้วยกับคำตอบ C ความมั่นใจสูง — ตาม AAO-HNS Clinical Practice Guideline: Nosebleed 2020 · ถ้าสถานการณ์เปลี่ยนเป็นกดจมูกถูกวิธีแล้วยังไหลมากจนหาจุดไม่ได้ คำตอบจะเป็น anterior nasal packing",
+ "mnemonic": "<b>'เลือดกำเดา: โน้มหน้า–บีบปีกจมูก–นับ 10 นาที · ห้ามเงยหน้า'</b>",
+ "guide": "Tunkel DE, et al. Clinical Practice Guideline: Nosebleed (Epistaxis) (American Academy of Otolaryngology–Head and Neck Surgery Foundation; Otolaryngol Head Neck Surg 2020;162(1 Suppl):S1–S38)",
+ "variants": [
+  "วัยรุ่นชายเลือดกำเดาข้างเดียวเป็น ๆ หาย ๆ คัดจมูกข้างเดียว → juvenile nasopharyngeal angiofibroma → ห้าม biopsy ส่ง CT/MRI",
+  "เลือดกำเดาซ้ำทั้งสองข้าง + telangiectasia ที่ริมฝีปากและลิ้น + ประวัติครอบครัว → hereditary hemorrhagic telangiectasia",
+  "ใส่ anterior packing ไว้ → อธิบายชนิดของ packing และนัดเอาออก พร้อมอาการที่ต้องกลับมาก่อนนัด"
+ ],
+ "src": "Unit 2.2 Emergency · Anterior epistaxis · Treatment · ปี 4–5 (ENT) + กายวิภาค ปี 1",
+ "tags": [
+  "2.2 Emergency",
+  "2.3.10 Respiratory",
+  "2 Organ-system disorders",
+  "2.3 Diseases by system"
+ ]
+}
+]
