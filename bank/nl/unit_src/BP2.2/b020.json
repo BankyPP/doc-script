@@ -1,445 +1,445 @@
 [
-{
- "n": 191,
- "stem": "A 24-year-old man is brought to the emergency department 40 minutes after a motorcycle collision in which he was not wearing a helmet. There is no external hemorrhage. He has bilateral periorbital ecchymoses and clear fluid draining from the right nostril. He does not open his eyes to pain, makes incomprehensible sounds, and withdraws his arm from a painful stimulus. Respirations are snoring; after suction, respiratory rate is 16/min and SpO₂ is 98% on a non-rebreather mask. Blood pressure is 146/88 mmHg and pulse 92/min. Pupils are 3 mm, equal, and reactive. A cervical collar is in place. Which of the following is the most appropriate airway management?",
- "opts": [
-  "Insert a nasopharyngeal airway and observe",
-  "Perform rapid sequence orotracheal intubation",
-  "Start noninvasive positive-pressure ventilation",
-  "Perform surgical cricothyroidotomy",
-  "Proceed to CT head before any airway intervention"
- ],
- "ans": 1,
- "interp": "บาดเจ็บศีรษะรุนแรง: E1 V2 M4 = <b>GCS 7</b> · มีอาการ<b>ฐานกะโหลกแตก</b> (raccoon eyes + น้ำใสไหลจากจมูก = CSF rhinorrhea) · SpO₂ ดีขณะใช้ mask (หลอกว่าทางเดินหายใจไม่มีปัญหา) → ต้องได้ <b>definitive airway: RSI ใส่ท่อทางปาก</b> พร้อม manual in-line stabilization",
- "why": "GCS ≤ 8 = สมองบาดเจ็บรุนแรง ปฏิกิริยาปกป้องทางเดินหายใจ (ไอ กลืน) เสียไป เสี่ยงสำลักและทางเดินหายใจอุดกั้นซ้ำ แม้ขณะนี้ SpO₂ ดี · การเกิด hypoxia หรือความดันต่ำแม้ครั้งเดียวทำให้ <b>secondary brain injury</b> และอัตราตายเพิ่มขึ้นชัดเจน (สรีรวิทยา ปี 2: สมองที่บาดเจ็บเสีย autoregulation → CPP = MAP − ICP ขึ้นกับความดันโลหิตโดยตรง) · วิธี: preoxygenate → <b>RSI ทางปาก</b> · เปิดด้านหน้าของ collar ชั่วคราวและให้ผู้ช่วย<b>ประคองศีรษะแนวตรง (manual in-line stabilization)</b> · เลือกยานำสลบที่ไม่ลดความดันมาก · ยืนยันตำแหน่งท่อด้วย waveform capnography · หลังใส่ท่อคุม PaCO₂ 35–45 mmHg ไม่ hyperventilate เป็นประจำ · <b>หลีกเลี่ยงอุปกรณ์ทุกชนิดที่ใส่ผ่านจมูก</b>เมื่อสงสัยฐานกะโหลกแตก (อาจทะลุเข้ากะโหลก) · จากนั้นจึงส่ง CT สมองและกระดูกคอ · (ATLS 11th ed. 2025: <b>ผู้บาดเจ็บศีรษะที่ GCS ≤ 8 ควรได้ definitive airway คือท่อที่มี cuff อยู่ในหลอดลม</b>)",
- "wrong": {
-  "A": "nasopharyngeal airway <b>ห้ามใช้เมื่อสงสัยฐานกะโหลกแตก</b> (raccoon eyes, CSF rhinorrhea) และไม่ใช่ definitive airway จึงไม่ป้องกันการสำลักใน GCS 7 · จะถูกถ้าผู้ป่วยอีกรายบาดเจ็บศีรษะ GCS 13 ซึม กรนเพราะลิ้นตก ยังไอและกลืนได้ ไม่มีร่องรอยฐานกะโหลกหรือใบหน้าแตก SpO₂ ดีขึ้นทันทีหลังจัดท่า — ใส่ nasopharyngeal airway แล้วเฝ้าดูอาการ",
-  "C": "NIV ห้ามใช้ในผู้ป่วยที่ระดับความรู้สึกตัวลดลงและปกป้องทางเดินหายใจไม่ได้ (เสี่ยงสำลัก) และแรงดันผ่านหน้ากากอาจดันอากาศเข้ากะโหลกผ่านรอยแตกฐานกะโหลก (pneumocephalus) · จะถูกถ้าผู้ป่วยอีกรายเป็น COPD กำเริบ รู้สึกตัวดี ไอขับเสมหะได้ pH 7.28 PaCO₂ 62 mmHg หลังได้ยาขยายหลอดลมแล้ว — เริ่ม NIV",
-  "D": "cricothyroidotomy เป็นทางเลือกสุดท้ายเมื่อใส่ท่อไม่ได้และช่วยหายใจไม่ได้ (CICO) — ในโจทย์ยังช่วยหายใจได้และไม่มีอุปสรรคต่อการใส่ท่อทางปาก · จะถูกถ้าผู้ป่วยอีกรายใบหน้าแตกยับ เลือดและเศษฟันอุดช่องปาก ใส่ท่อทางปากไม่สำเร็จ ใช้ bag-mask และ supraglottic airway ไม่ได้ SpO₂ ลดลงเรื่อย ๆ — ทำ surgical cricothyroidotomy",
-  "E": "การส่ง CT ก่อนจัดการทางเดินหายใจใน GCS 7 เสี่ยงสำลักและ hypoxia ระหว่างเคลื่อนย้ายและนอนในเครื่อง — airway มาก่อนการตรวจภาพเสมอ · จะถูกถ้าผู้ป่วยอีกรายบาดเจ็บศีรษะ GCS 14 (E4V4M6) พูดได้ กลืนน้ำลายได้ หายใจปกติ SpO₂ 98% ห้องอากาศ — ส่ง CT สมองได้เลยโดยไม่ต้องทำหัตถการทางเดินหายใจ"
+ {
+  "n": 191,
+  "stem": "A 24-year-old man is brought to the emergency department 40 minutes after a motorcycle collision in which he was not wearing a helmet. There is no external hemorrhage. He has bilateral periorbital ecchymoses and clear fluid draining from the right nostril. He does not open his eyes to pain, makes incomprehensible sounds, and withdraws his arm from a painful stimulus. Respirations are snoring; after suction, respiratory rate is 16/min and SpO₂ is 98% on a non-rebreather mask. Blood pressure is 146/88 mmHg and pulse 92/min. Pupils are 3 mm, equal, and reactive. A cervical collar is in place. Which of the following is the most appropriate airway management?",
+  "opts": [
+   "Insert a nasopharyngeal airway and observe",
+   "Perform rapid sequence orotracheal intubation",
+   "Start noninvasive positive-pressure ventilation",
+   "Perform surgical cricothyroidotomy",
+   "Proceed to CT head before any airway intervention"
+  ],
+  "ans": 1,
+  "interp": "บาดเจ็บศีรษะรุนแรง: E1 V2 M4 = <b>GCS 7</b> · มีอาการ<b>ฐานกะโหลกแตก</b> (raccoon eyes + น้ำใสไหลจากจมูก = CSF rhinorrhea) · SpO₂ ดีขณะใช้ mask (หลอกว่าทางเดินหายใจไม่มีปัญหา) → ต้องได้ <b>definitive airway: RSI ใส่ท่อทางปาก</b> พร้อม manual in-line stabilization",
+  "why": "GCS ≤ 8 = สมองบาดเจ็บรุนแรง ปฏิกิริยาปกป้องทางเดินหายใจ (ไอ กลืน) เสียไป เสี่ยงสำลักและทางเดินหายใจอุดกั้นซ้ำ แม้ขณะนี้ SpO₂ ดี · การเกิด hypoxia หรือความดันต่ำแม้ครั้งเดียวทำให้ <b>secondary brain injury</b> และอัตราตายเพิ่มขึ้นชัดเจน (สรีรวิทยา ปี 2: สมองที่บาดเจ็บเสีย autoregulation → CPP = MAP − ICP ขึ้นกับความดันโลหิตโดยตรง) · วิธี: preoxygenate → <b>RSI ทางปาก</b> · เปิดด้านหน้าของ collar ชั่วคราวและให้ผู้ช่วย<b>ประคองศีรษะแนวตรง (manual in-line stabilization)</b> · เลือกยานำสลบที่ไม่ลดความดันมาก · ยืนยันตำแหน่งท่อด้วย waveform capnography · หลังใส่ท่อคุม PaCO₂ 35–45 mmHg ไม่ hyperventilate เป็นประจำ · <b>หลีกเลี่ยงอุปกรณ์ทุกชนิดที่ใส่ผ่านจมูก</b>เมื่อสงสัยฐานกะโหลกแตก (อาจทะลุเข้ากะโหลก) · จากนั้นจึงส่ง CT สมองและกระดูกคอ · (ATLS 11th ed. 2025: <b>ผู้บาดเจ็บศีรษะที่ GCS ≤ 8 ควรได้ definitive airway คือท่อที่มี cuff อยู่ในหลอดลม</b>)",
+  "wrong": {
+   "A": "nasopharyngeal airway <b>ห้ามใช้เมื่อสงสัยฐานกะโหลกแตก</b> (raccoon eyes, CSF rhinorrhea) และไม่ใช่ definitive airway จึงไม่ป้องกันการสำลักใน GCS 7 · จะถูกถ้าผู้ป่วยอีกรายบาดเจ็บศีรษะ GCS 13 ซึม กรนเพราะลิ้นตก ยังไอและกลืนได้ ไม่มีร่องรอยฐานกะโหลกหรือใบหน้าแตก SpO₂ ดีขึ้นทันทีหลังจัดท่า — ใส่ nasopharyngeal airway แล้วเฝ้าดูอาการ",
+   "C": "NIV ห้ามใช้ในผู้ป่วยที่ระดับความรู้สึกตัวลดลงและปกป้องทางเดินหายใจไม่ได้ (เสี่ยงสำลัก) และแรงดันผ่านหน้ากากอาจดันอากาศเข้ากะโหลกผ่านรอยแตกฐานกะโหลก (pneumocephalus) · จะถูกถ้าผู้ป่วยอีกรายเป็น COPD กำเริบ รู้สึกตัวดี ไอขับเสมหะได้ pH 7.28 PaCO₂ 62 mmHg หลังได้ยาขยายหลอดลมแล้ว — เริ่ม NIV",
+   "D": "cricothyroidotomy เป็นทางเลือกสุดท้ายเมื่อใส่ท่อไม่ได้และช่วยหายใจไม่ได้ (CICO) — ในโจทย์ยังช่วยหายใจได้และไม่มีอุปสรรคต่อการใส่ท่อทางปาก · จะถูกถ้าผู้ป่วยอีกรายใบหน้าแตกยับ เลือดและเศษฟันอุดช่องปาก ใส่ท่อทางปากไม่สำเร็จ ใช้ bag-mask และ supraglottic airway ไม่ได้ SpO₂ ลดลงเรื่อย ๆ — ทำ surgical cricothyroidotomy",
+   "E": "การส่ง CT ก่อนจัดการทางเดินหายใจใน GCS 7 เสี่ยงสำลักและ hypoxia ระหว่างเคลื่อนย้ายและนอนในเครื่อง — airway มาก่อนการตรวจภาพเสมอ · จะถูกถ้าผู้ป่วยอีกรายบาดเจ็บศีรษะ GCS 14 (E4V4M6) พูดได้ กลืนน้ำลายได้ หายใจปกติ SpO₂ 98% ห้องอากาศ — ส่ง CT สมองได้เลยโดยไม่ต้องทำหัตถการทางเดินหายใจ"
+  },
+  "trap": "SpO₂ 98% ขณะใช้ mask ทำให้คิดว่าทางเดินหายใจปลอดภัย — ข้อบ่งชี้ใส่ท่อใน TBI คือ<b>ระดับความรู้สึกตัว (GCS ≤ 8)</b> ไม่ใช่ค่าออกซิเจน · และ<b>ฐานกะโหลกแตก = ห้ามอุปกรณ์ผ่านจมูก</b>",
+  "summary": [
+   "TBI GCS ≤ 8 → definitive airway (ท่อมี cuff ในหลอดลม) แม้ SpO₂ ปกติ",
+   "วิธี: RSI ทางปาก + manual in-line stabilization (เปิดด้านหน้า collar ชั่วคราว) + ยืนยันด้วย capnography",
+   "ฐานกะโหลกแตก (raccoon eyes, Battle sign, CSF rhinorrhea/otorrhea, hemotympanum) → ห้าม nasopharyngeal airway และใส่ท่อทางจมูก",
+   "ป้องกัน secondary brain injury: SpO₂ ≥ 90% · SBP ≥ 110 mmHg ในอายุ 15–49 หรือ > 70 ปี (≥ 100 ในอายุ 50–69) · PaCO₂ 35–45",
+   "ไม่ hyperventilate เป็นประจำ — ใช้ชั่วคราวเฉพาะมีสัญญาณสมองเคลื่อนขณะรอผ่าตัด",
+   "ลำดับ xABCDE: จัดการ airway ก่อนส่ง CT เสมอ"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ B ความมั่นใจสูง — GCS 7 เป็นข้อบ่งชี้ definitive airway ตาม ATLS ชัดเจน · แม้มีงานวิจัยย้อนหลังตั้งคำถามกับการใช้เกณฑ์ GCS ≤ 8 แบบตายตัว แต่ guideline และข้อสอบปัจจุบันยังใช้เกณฑ์นี้ · ถ้าใส่ท่อทางปากไม่สำเร็จและช่วยหายใจไม่ได้ จะเปลี่ยนเป็น cricothyroidotomy",
+  "mnemonic": "<b>'GCS 8 → intubate'</b> · ฐานกะโหลกแตก = <b>'Nothing up the Nose'</b>",
+  "guide": "American College of Surgeons Committee on Trauma. Advanced Trauma Life Support (ATLS) Student Course Manual, 11th ed. (2025) — Airway and Head Trauma chapters; Carney N, et al. Guidelines for the Management of Severe Traumatic Brain Injury, 4th ed. — Brain Trauma Foundation (Neurosurgery 2017;80:6–15)",
+  "variants": [
+   "เด็ก 4 ขวบตกจากชั้นสอง GCS 7 → ใส่ท่อทางปากเช่นกัน ใช้ท่อชนิดมี cuff เลือกขนาดตามเทปวัดความยาวตัว",
+   "ผู้บาดเจ็บ GCS 7 ร่วมกับช็อกจากเลือดออกในช่องท้อง → ใส่ท่อด้วยยานำสลบที่กระทบความดันน้อยและให้เลือดไปพร้อมกัน — ความดันต่ำทำลายสมองซ้ำเท่ากับ hypoxia",
+   "ผู้บาดเจ็บใบหน้าและฐานกะโหลกแตกที่ใส่ท่อแล้วต้องการสายระบายกระเพาะ → ใส่ orogastric tube ทางปาก ไม่ใส่ทางจมูก"
+  ],
+  "src": "Unit 2.2 Emergency · Severe TBI airway (GCS ≤ 8) · Treatment · ปี 4–5 (Sx / EM / Neuro) + สรีรวิทยา ปี 2",
+  "tags": [
+   "2.2 Emergency",
+   "2.3.18 Injury & poisoning",
+   "2.3.6 Nervous system",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
  },
- "trap": "SpO₂ 98% ขณะใช้ mask ทำให้คิดว่าทางเดินหายใจปลอดภัย — ข้อบ่งชี้ใส่ท่อใน TBI คือ<b>ระดับความรู้สึกตัว (GCS ≤ 8)</b> ไม่ใช่ค่าออกซิเจน · และ<b>ฐานกะโหลกแตก = ห้ามอุปกรณ์ผ่านจมูก</b>",
- "summary": [
-  "TBI GCS ≤ 8 → definitive airway (ท่อมี cuff ในหลอดลม) แม้ SpO₂ ปกติ",
-  "วิธี: RSI ทางปาก + manual in-line stabilization (เปิดด้านหน้า collar ชั่วคราว) + ยืนยันด้วย capnography",
-  "ฐานกะโหลกแตก (raccoon eyes, Battle sign, CSF rhinorrhea/otorrhea, hemotympanum) → ห้าม nasopharyngeal airway และใส่ท่อทางจมูก",
-  "ป้องกัน secondary brain injury: SpO₂ ≥ 90% · SBP ≥ 110 mmHg ในอายุ 15–49 หรือ > 70 ปี (≥ 100 ในอายุ 50–69) · PaCO₂ 35–45",
-  "ไม่ hyperventilate เป็นประจำ — ใช้ชั่วคราวเฉพาะมีสัญญาณสมองเคลื่อนขณะรอผ่าตัด",
-  "ลำดับ xABCDE: จัดการ airway ก่อนส่ง CT เสมอ"
- ],
- "opinion": "เห็นด้วยกับคำตอบ B ความมั่นใจสูง — GCS 7 เป็นข้อบ่งชี้ definitive airway ตาม ATLS ชัดเจน · แม้มีงานวิจัยย้อนหลังตั้งคำถามกับการใช้เกณฑ์ GCS ≤ 8 แบบตายตัว แต่ guideline และข้อสอบปัจจุบันยังใช้เกณฑ์นี้ · ถ้าใส่ท่อทางปากไม่สำเร็จและช่วยหายใจไม่ได้ จะเปลี่ยนเป็น cricothyroidotomy",
- "mnemonic": "<b>'GCS 8 → intubate'</b> · ฐานกะโหลกแตก = <b>'Nothing up the Nose'</b>",
- "guide": "American College of Surgeons Committee on Trauma. Advanced Trauma Life Support (ATLS) Student Course Manual, 11th ed. (2025) — Airway and Head Trauma chapters; Carney N, et al. Guidelines for the Management of Severe Traumatic Brain Injury, 4th ed. — Brain Trauma Foundation (Neurosurgery 2017;80:6–15)",
- "variants": [
-  "เด็ก 4 ขวบตกจากชั้นสอง GCS 7 → ใส่ท่อทางปากเช่นกัน ใช้ท่อชนิดมี cuff เลือกขนาดตามเทปวัดความยาวตัว",
-  "ผู้บาดเจ็บ GCS 7 ร่วมกับช็อกจากเลือดออกในช่องท้อง → ใส่ท่อด้วยยานำสลบที่กระทบความดันน้อยและให้เลือดไปพร้อมกัน — ความดันต่ำทำลายสมองซ้ำเท่ากับ hypoxia",
-  "ผู้บาดเจ็บใบหน้าและฐานกะโหลกแตกที่ใส่ท่อแล้วต้องการสายระบายกระเพาะ → ใส่ orogastric tube ทางปาก ไม่ใส่ทางจมูก"
- ],
- "src": "Unit 2.2 Emergency · Severe TBI airway (GCS ≤ 8) · Treatment · ปี 4–5 (Sx / EM / Neuro) + สรีรวิทยา ปี 2",
- "tags": [
-  "2.2 Emergency",
-  "2.3.18 Injury & poisoning",
-  "2.3.6 Nervous system",
-  "2 Organ-system disorders",
-  "2.3 Diseases by system"
- ]
-},
-{
- "n": 192,
- "stem": "A 35-year-old man who works in a car-wash shop splashed an aluminum-wheel cleaning solution onto his left hand 2 hours ago while not wearing gloves. He rinsed the hand under running water for 20 minutes at work. He now has severe, throbbing pain in the index and middle fingers that is out of proportion to the physical findings. Examination shows mild erythema of the two fingertips without blisters; capillary refill is normal. Vital signs are normal. Serum calcium is 9.0 mg/dL, and an ECG is normal. Which of the following is the most appropriate next step in management?",
- "opts": [
-  "Neutralize the area with sodium bicarbonate solution",
-  "Apply silver sulfadiazine cream and a dressing",
-  "Continue water irrigation for another 60 minutes",
-  "Apply calcium gluconate gel to the fingers",
-  "Arrange early surgical excision of the burn"
- ],
- "ans": 3,
- "interp": "น้ำยาล้างล้อแม็กมักมี <b>hydrofluoric acid (HF)</b> · <b>ปวดรุนแรงเกินสิ่งที่เห็น</b> (ผิวแดงเล็กน้อย ไม่มีถุงน้ำ) ที่ปลายนิ้ว · ล้างน้ำครบแล้ว → ขั้นถัดไปคือ <b>ทา calcium gluconate gel</b>",
- "why": "HF เป็นกรดอ่อน แตกตัวน้อย จึงซึมผ่านผิวได้ลึก แล้วปล่อย <b>fluoride ion</b> ที่จับ Ca²⁺ และ Mg²⁺ ในเนื้อเยื่อ (เกิด CaF₂) → ปลายประสาทถูกกระตุ้น ปวดลึกรุนแรงและล่าช้า เนื้อเยื่อตายลึกถึงกระดูก (เคมี/สรีรวิทยา ปี 1–2) · ระยะแรกผิวอาจดูเกือบปกติ → <b>ความปวดคือตัวชี้วัดการรักษา</b> · ขั้นตอน: ถอดเสื้อผ้า ล้างน้ำปริมาณมาก 15–30 นาที (ทำแล้ว) → <b>ทา calcium gluconate gel 2.5% นวดซ้ำจนหายปวด</b> (แผลที่นิ้วใส่เจลในถุงมือแล้วสวม) · ทาแล้วยังปวดเกิน 30–60 นาที → ฉีด calcium gluconate 5% ใต้ผิวหนังรอบแผล หรือให้ทางหลอดเลือดแดงเมื่อเป็นหลายนิ้ว · <b>ห้ามฉีด calcium chloride เฉพาะที่</b> (ระคายเนื้อเยื่อ) และไม่ฉีดยาชาเฉพาะที่เพราะบังความปวดที่ใช้ติดตาม · แผลกว้าง (> 160 cm²) ความเข้มข้นสูง กินหรือสูดดม → พิษทั่วร่างกาย (hypocalcemia, hypomagnesemia, hyperkalemia → VF) ต้องติดตาม Ca Mg K และ ECG และให้ calcium ทางหลอดเลือดดำ · (คู่มือรักษาการสัมผัส HF ของผู้ผลิต (Honeywell): <b>ล้างน้ำแล้วทา calcium gluconate 2.5% gel ถ้ายังปวดจึงฉีด calcium gluconate 2.5–5%</b>)",
- "wrong": {
-  "A": "การทำให้เป็นกลางด้วยด่างเกิดปฏิกิริยาคายความร้อน (exothermic) เพิ่มการบาดเจ็บ และไม่จับ fluoride ion ที่ซึมลึกไปแล้ว · ไม่มีสถานการณ์ใดที่ sodium bicarbonate ทาหรือราดเป็นการรักษาแผลไหม้จากกรดบนผิวหนังที่เหมาะสม เพราะการล้างด้วยน้ำปริมาณมากได้ผลดีกว่าโดยไม่เพิ่มความร้อนและไม่เสียเวลาหาสารทำให้เป็นกลาง",
-  "B": "silver sulfadiazine เป็นยาทาป้องกันติดเชื้อแผลไหม้ ไม่จับ fluoride จึงไม่หยุดการทำลายเนื้อเยื่อและความปวด · จะถูกถ้าผู้ป่วยอีกรายถูกน้ำร้อนลวกที่แขน partial-thickness 4% TBSA มีถุงน้ำ ล้างแผลแล้ว ไม่มีสารเคมีเกี่ยวข้อง — ทา silver sulfadiazine และปิดแผล",
-  "C": "HF ล้างน้ำ 15–30 นาทีเพียงพอ จากนั้นต้องใช้ calcium จับ fluoride — ล้างต่ออีกไม่ช่วยและทำให้การรักษาจริงล่าช้า · จะถูกถ้าผู้ป่วยอีกรายถูก<b>โซดาไฟ (sodium hydroxide)</b> กระเด็นใส่แขน ล้างมา 20 นาทีแล้วผิวยังลื่น pH ผิวยังเป็นด่าง — ล้างน้ำต่ออีกจน pH ผิวกลับปกติ (ด่างทำ liquefactive necrosis ซึมลึกต่อเนื่อง)",
-  "E": "แผลยังเป็นเพียงผิวแดง ไม่มีเนื้อตาย ต้องให้ calcium ก่อน · การตัดเนื้อตายทำในแผลลึกเต็มความหนาหลังผู้ป่วยคงที่ · จะถูกถ้าผู้ป่วยอีกรายมีแผลไหม้ลึกเต็มความหนา (full-thickness) 15% TBSA ที่ต้นขา กู้ชีพครบ 72 ชม. สัญญาณชีพคงที่ — นัดผ่าตัด early excision และปลูกผิวหนัง"
+ {
+  "n": 192,
+  "stem": "A 35-year-old man who works in a car-wash shop splashed an aluminum-wheel cleaning solution onto his left hand 2 hours ago while not wearing gloves. He rinsed the hand under running water for 20 minutes at work. He now has severe, throbbing pain in the index and middle fingers that is out of proportion to the physical findings. Examination shows mild erythema of the two fingertips without blisters; capillary refill is normal. Vital signs are normal. Serum calcium is 9.0 mg/dL, and an ECG is normal. Which of the following is the most appropriate next step in management?",
+  "opts": [
+   "Neutralize the area with sodium bicarbonate solution",
+   "Apply silver sulfadiazine cream and a dressing",
+   "Continue water irrigation for another 60 minutes",
+   "Apply calcium gluconate gel to the fingers",
+   "Arrange early surgical excision of the burn"
+  ],
+  "ans": 3,
+  "interp": "น้ำยาล้างล้อแม็กมักมี <b>hydrofluoric acid (HF)</b> · <b>ปวดรุนแรงเกินสิ่งที่เห็น</b> (ผิวแดงเล็กน้อย ไม่มีถุงน้ำ) ที่ปลายนิ้ว · ล้างน้ำครบแล้ว → ขั้นถัดไปคือ <b>ทา calcium gluconate gel</b>",
+  "why": "HF เป็นกรดอ่อน แตกตัวน้อย จึงซึมผ่านผิวได้ลึก แล้วปล่อย <b>fluoride ion</b> ที่จับ Ca²⁺ และ Mg²⁺ ในเนื้อเยื่อ (เกิด CaF₂) → ปลายประสาทถูกกระตุ้น ปวดลึกรุนแรงและล่าช้า เนื้อเยื่อตายลึกถึงกระดูก (เคมี/สรีรวิทยา ปี 1–2) · ระยะแรกผิวอาจดูเกือบปกติ → <b>ความปวดคือตัวชี้วัดการรักษา</b> · ขั้นตอน: ถอดเสื้อผ้า ล้างน้ำปริมาณมาก 15–30 นาที (ทำแล้ว) → <b>ทา calcium gluconate gel 2.5% นวดซ้ำจนหายปวด</b> (แผลที่นิ้วใส่เจลในถุงมือแล้วสวม) · ทาแล้วยังปวดเกิน 30–60 นาที → ฉีด calcium gluconate 2.5–5% ใต้ผิวหนังรอบแผล หรือให้ทางหลอดเลือดแดงเมื่อเป็นหลายนิ้ว · <b>ห้ามฉีด calcium chloride เฉพาะที่</b> (ระคายเนื้อเยื่อ) และไม่ฉีดยาชาเฉพาะที่เพราะบังความปวดที่ใช้ติดตาม · แผลกว้าง (> 160 cm²) ความเข้มข้นสูง กินหรือสูดดม → พิษทั่วร่างกาย (hypocalcemia, hypomagnesemia, hyperkalemia → VF) ต้องติดตาม Ca Mg K และ ECG และให้ calcium ทางหลอดเลือดดำ · (คู่มือรักษาการสัมผัส HF ของผู้ผลิต (Honeywell): <b>ล้างน้ำแล้วทา calcium gluconate 2.5% gel ถ้ายังปวดจึงฉีด calcium gluconate 2.5–5%</b>)",
+  "wrong": {
+   "A": "การทำให้เป็นกลางด้วยด่างเกิดปฏิกิริยาคายความร้อน (exothermic) เพิ่มการบาดเจ็บ และไม่จับ fluoride ion ที่ซึมลึกไปแล้ว · ไม่มีสถานการณ์ใดที่ sodium bicarbonate ทาหรือราดเป็นการรักษาแผลไหม้จากกรดบนผิวหนังที่เหมาะสม เพราะการล้างด้วยน้ำปริมาณมากได้ผลดีกว่าโดยไม่เพิ่มความร้อนและไม่เสียเวลาหาสารทำให้เป็นกลาง",
+   "B": "silver sulfadiazine เป็นยาทาป้องกันติดเชื้อแผลไหม้ ไม่จับ fluoride จึงไม่หยุดการทำลายเนื้อเยื่อและความปวด · จะถูกถ้าผู้ป่วยอีกรายถูกน้ำร้อนลวกที่แขน partial-thickness 4% TBSA มีถุงน้ำ ล้างแผลแล้ว ไม่มีสารเคมีเกี่ยวข้อง — ทา silver sulfadiazine และปิดแผล",
+   "C": "HF ล้างน้ำ 15–30 นาทีเพียงพอ จากนั้นต้องใช้ calcium จับ fluoride — ล้างต่ออีกไม่ช่วยและทำให้การรักษาจริงล่าช้า · จะถูกถ้าผู้ป่วยอีกรายถูก<b>โซดาไฟ (sodium hydroxide)</b> กระเด็นใส่แขน ล้างมา 20 นาทีแล้วผิวยังลื่น pH ผิวยังเป็นด่าง — ล้างน้ำต่ออีกจน pH ผิวกลับปกติ (ด่างทำ liquefactive necrosis ซึมลึกต่อเนื่อง)",
+   "E": "แผลยังเป็นเพียงผิวแดง ไม่มีเนื้อตาย ต้องให้ calcium ก่อน · การตัดเนื้อตายทำในแผลลึกเต็มความหนาหลังผู้ป่วยคงที่ · จะถูกถ้าผู้ป่วยอีกรายมีแผลไหม้ลึกเต็มความหนา (full-thickness) 15% TBSA ที่ต้นขา กู้ชีพครบ 72 ชม. สัญญาณชีพคงที่ — นัดผ่าตัด early excision และปลูกผิวหนัง"
+  },
+  "trap": "ผิวดูแดงเล็กน้อยจึงให้ยาทาแผลไหม้ธรรมดากลับบ้าน — <b>HF: ปวดมากเกินสิ่งที่เห็น = fluoride ซึมลึก</b> ต้องให้ calcium · และอย่าฉีดยาชาเพราะความปวดคือ endpoint",
+  "summary": [
+   "แหล่ง HF: น้ำยาล้างล้อแม็ก น้ำยาล้างสนิม น้ำยากัดกระจก อุตสาหกรรมอิเล็กทรอนิกส์",
+   "กลไก: fluoride ion จับ Ca²⁺/Mg²⁺ → ปวดลึก รุนแรง ล่าช้า เนื้อตายถึงกระดูก แผลภายนอกดูน้อย",
+   "ขั้นตอน: ล้างน้ำมาก ๆ → calcium gluconate 2.5% gel นวดจนหายปวด",
+   "ปวดไม่ลด → calcium gluconate ฉีดใต้ผิวหนังรอบแผล หรือทางหลอดเลือดแดง (หลายนิ้ว)",
+   "ห้าม: สารทำให้เป็นกลาง · calcium chloride ฉีดเฉพาะที่ · ยาชาเฉพาะที่",
+   "แผลกว้าง (> 160 cm²)/เข้มข้นสูง/กิน/สูดดม → hypoCa hypoMg hyperK → VF: ติดตาม Ca Mg K ECG ให้ Ca IV"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ D ความมั่นใจสูง — ประวัติน้ำยาล้างล้อแม็ก + ปวดเกินสิ่งที่เห็นเข้ากับ HF ชัด และล้างน้ำครบแล้ว ขั้นถัดไปคือ calcium gluconate gel · ถ้าทาเจลแล้ว 30–60 นาทียังปวดมาก จะเปลี่ยนเป็นฉีด calcium gluconate",
+  "mnemonic": "<b>'HF = Hurts Far more than it looks → Feed it Calcium'</b>",
+  "guide": "Honeywell. Recommended Medical Treatment for Hydrofluoric Acid Exposure (manufacturer medical guide); Medscape — Hydrofluoric Acid Burns: Treatment & Management; Goldfrank's Toxicologic Emergencies — Hydrofluoric Acid and Fluorides",
+  "variants": [
+   "น้ำยาที่มี HF กระเด็นเข้าตา → ล้างตาด้วยน้ำเกลือปริมาณมากทันทีแล้วส่งจักษุแพทย์ ไม่ทาเจลในตา",
+   "ได้ calcium จนหายปวดแล้ว 4 ชม. ต่อมาปวดกลับมาอีก → แสดงว่ายังมี fluoride เหลือ ให้ calcium ซ้ำ (ไม่ใช่ให้ opioid อย่างเดียว)",
+   "ฟีนอล (phenol) ถูกผิวหนัง → เช็ดด้วย polyethylene glycol (PEG 300/400) หรือล้างน้ำปริมาณมาก"
+  ],
+  "src": "Unit 2.2 Emergency · Hydrofluoric acid chemical burn · Treatment · ปี 4–5 (Sx / EM / Tox) + เคมี/สรีรวิทยา ปี 1–2",
+  "tags": [
+   "2.2 Emergency",
+   "2.3.18 Injury & poisoning",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
  },
- "trap": "ผิวดูแดงเล็กน้อยจึงให้ยาทาแผลไหม้ธรรมดากลับบ้าน — <b>HF: ปวดมากเกินสิ่งที่เห็น = fluoride ซึมลึก</b> ต้องให้ calcium · และอย่าฉีดยาชาเพราะความปวดคือ endpoint",
- "summary": [
-  "แหล่ง HF: น้ำยาล้างล้อแม็ก น้ำยาล้างสนิม น้ำยากัดกระจก อุตสาหกรรมอิเล็กทรอนิกส์",
-  "กลไก: fluoride ion จับ Ca²⁺/Mg²⁺ → ปวดลึก รุนแรง ล่าช้า เนื้อตายถึงกระดูก แผลภายนอกดูน้อย",
-  "ขั้นตอน: ล้างน้ำมาก ๆ → calcium gluconate 2.5% gel นวดจนหายปวด",
-  "ปวดไม่ลด → calcium gluconate ฉีดใต้ผิวหนังรอบแผล หรือทางหลอดเลือดแดง (หลายนิ้ว)",
-  "ห้าม: สารทำให้เป็นกลาง · calcium chloride ฉีดเฉพาะที่ · ยาชาเฉพาะที่",
-  "แผลกว้าง (> 160 cm²)/เข้มข้นสูง/กิน/สูดดม → hypoCa hypoMg hyperK → VF: ติดตาม Ca Mg K ECG ให้ Ca IV"
- ],
- "opinion": "เห็นด้วยกับคำตอบ D ความมั่นใจสูง — ประวัติน้ำยาล้างล้อแม็ก + ปวดเกินสิ่งที่เห็นเข้ากับ HF ชัด และล้างน้ำครบแล้ว ขั้นถัดไปคือ calcium gluconate gel · ถ้าทาเจลแล้ว 30–60 นาทียังปวดมาก จะเปลี่ยนเป็นฉีด calcium gluconate",
- "mnemonic": "<b>'HF = Hurts Far more than it looks → Feed it Calcium'</b>",
- "guide": "Honeywell. Recommended Medical Treatment for Hydrofluoric Acid Exposure (manufacturer medical guide); Medscape — Hydrofluoric Acid Burns: Treatment & Management; Goldfrank's Toxicologic Emergencies — Hydrofluoric Acid and Fluorides",
- "variants": [
-  "น้ำยาที่มี HF กระเด็นเข้าตา → ล้างตาด้วยน้ำเกลือปริมาณมากทันทีแล้วส่งจักษุแพทย์ ไม่ทาเจลในตา",
-  "ได้ calcium จนหายปวดแล้ว 4 ชม. ต่อมาปวดกลับมาอีก → แสดงว่ายังมี fluoride เหลือ ให้ calcium ซ้ำ (ไม่ใช่ให้ opioid อย่างเดียว)",
-  "ฟีนอล (phenol) ถูกผิวหนัง → เช็ดด้วย polyethylene glycol (PEG 300/400) หรือล้างน้ำปริมาณมาก"
- ],
- "src": "Unit 2.2 Emergency · Hydrofluoric acid chemical burn · Treatment · ปี 4–5 (Sx / EM / Tox) + เคมี/สรีรวิทยา ปี 1–2",
- "tags": [
-  "2.2 Emergency",
-  "2.3.18 Injury & poisoning",
-  "2 Organ-system disorders",
-  "2.3 Diseases by system"
- ]
-},
-{
- "n": 193,
- "stem": "A 22-year-old woman (weight 55 kg) is brought to the emergency department 9 hours after intentionally ingesting thirty 500-mg paracetamol tablets. She has nausea but no other symptoms. Serum paracetamol concentration is 110 mg/L, and ALT is 32 U/L. Intravenous acetylcysteine is started. Twenty-five minutes into the infusion, she develops flushing, pruritic urticaria over the trunk, and swelling of the lips. There is no stridor or wheeze. Blood pressure is 116/74 mmHg, pulse 102/min, and SpO₂ 98% on room air. Which of the following is the most appropriate next step?",
- "opts": [
-  "Hold the infusion, give an antihistamine, then resume it",
-  "Discontinue acetylcysteine and plan discharge",
-  "Continue the infusion at the same rate without treatment",
-  "Give intravenous fomepizole as the antidote",
-  "Give activated charcoal and continue the infusion"
- ],
- "ans": 0,
- "interp": "ได้ IV NAC แล้วเกิด<b>ลมพิษ + ปากบวม</b>ช่วงขนาดเริ่มต้น ไม่มี stridor/wheeze/ความดันต่ำ = <b>non-allergic anaphylactoid reaction</b> · ยังมีข้อบ่งชี้ NAC ชัด (ระดับยาเหนือเส้นรักษา) → <b>หยุดชั่วคราว + antihistamine แล้วให้ต่อ</b>",
- "why": "ปฏิกิริยาต่อ NAC ทางหลอดเลือดดำ<b>ไม่ใช่ IgE-mediated</b> แต่เกิดจากการหลั่ง histamine โดยตรงตามความเข้มข้นของยา จึงพบมากช่วง loading dose ที่ให้เร็ว (เภสัช ปี 3) · ปัจจัยเสี่ยง: หอบหืด ภูมิแพ้ ประวัติเกิดปฏิกิริยาต่อ NAC และ<b>ระดับ paracetamol ต่ำ</b> (paracetamol ยับยั้งการหลั่ง histamine) · จัดการตามความรุนแรง: หน้าแดงอย่างเดียว → ให้ต่อ · ลมพิษ → antihistamine · <b>angioedema/wheeze/ความดันต่ำ → หยุดชั่วคราว</b> ให้ antihistamine (± salbutamol พ่น · adrenaline ถ้าหลอดลมตีบรุนแรงหรือช็อก) · อาการหายแล้ว<b>เริ่มใหม่</b> (บางแนวทางให้อัตราครึ่งหนึ่งจนจบถุงนั้น) · <b>ประวัติเกิดปฏิกิริยาไม่ใช่ข้อห้ามให้ NAC</b> เพราะประโยชน์ป้องกันตับวายสูงกว่ามาก · ตรวจตัวเลขในโจทย์: กินยา 15 g ≈ 273 mg/kg มาที่ 9 ชม. ระดับ 110 mg/L อยู่เหนือทั้งเส้น 150 (≈ 63 mg/L ที่ 9 ชม.) และเส้น 100 (≈ 42 mg/L) จึงต้องได้ NAC ครบ · สูตร 2 ถุง (200 mg/kg ใน 4 ชม. → 100 mg/kg ใน 16 ชม.) และ SNAP (100 mg/kg ใน 2 ชม. → 200 mg/kg ใน 10 ชม.) เกิดปฏิกิริยาน้อยกว่าสูตร 3 ถุงเดิม · (Ontario Poison Centre และ NHS Scotland RHCG: <b>angioedema wheeze หรือความดันต่ำ → หยุด NAC รักษาอาการ แล้วเริ่มใหม่เมื่ออาการหาย</b>)",
- "wrong": {
-  "B": "การหยุด NAC ในผู้ที่ระดับยาเหนือเส้นรักษาทำให้เสี่ยงตับวาย — ปฏิกิริยา anaphylactoid ไม่ใช่ข้อห้าม · จะถูกถ้าผู้ป่วยอีกรายกินยาครั้งเดียวรู้เวลาแน่นอน มาที่ 7 ชม. เริ่ม NAC ไปก่อนเพราะผลระดับยาจะออกหลัง 8 ชม. แล้วผลระดับยาที่ 7 ชม. อยู่ใต้เส้นรักษา ALT ปกติ ไม่มีอาการ และประเมินจิตเวชแล้วปลอดภัย — หยุด NAC และวางแผนจำหน่าย",
-  "C": "การให้ต่ออัตราเดิมโดยไม่รักษาเหมาะกับ<b>หน้าแดงอย่างเดียว</b> — ในโจทย์มีลมพิษและปากบวม (angioedema) ต้องหยุดชั่วคราวและให้ antihistamine · จะถูกถ้าผู้ป่วยอีกรายได้ NAC แล้วมีเพียงหน้าแดงร้อนวูบวาบ ไม่มีลมพิษ ไม่บวม ไม่หอบ ความดันปกติ — ให้ NAC ต่ออัตราเดิมโดยไม่ต้องรักษา",
-  "D": "fomepizole ยับยั้ง alcohol dehydrogenase ใช้ในพิษ methanol/ethylene glycol ไม่ใช่ antidote หลักของ paracetamol และไม่แทน NAC · จะถูกถ้าผู้ป่วยอีกรายดื่มสุราเถื่อนแล้ว 1 วันต่อมาตามัว หายใจหอบ HCO₃⁻ 8 AG 28 osmolal gap 30 — ให้ fomepizole ทางหลอดเลือดดำ",
-  "E": "activated charcoal ได้ประโยชน์เมื่อให้เร็วหลังกินยา (ราว 1–2 ชม.) — ในโจทย์ผ่านมา 9 ชม. ยาดูดซึมหมดแล้ว และไม่แก้ปฏิกิริยาที่เกิดอยู่ · จะถูกถ้าผู้ป่วยอีกรายกิน paracetamol 40 g มาถึงภายใน 1 ชม. รู้สึกตัวดี ทางเดินหายใจปลอดภัย และเริ่ม NAC แล้วเพราะขนาดสูงมาก — ให้ activated charcoal และให้ NAC ต่อ"
+ {
+  "n": 193,
+  "stem": "A 22-year-old woman (weight 55 kg) is brought to the emergency department 9 hours after intentionally ingesting thirty 500-mg paracetamol tablets. She has nausea but no other symptoms. Serum paracetamol concentration is 110 mg/L, and ALT is 32 U/L. Intravenous acetylcysteine is started. Twenty-five minutes into the infusion, she develops flushing, pruritic urticaria over the trunk, and swelling of the lips. There is no stridor or wheeze. Blood pressure is 116/74 mmHg, pulse 102/min, and SpO₂ 98% on room air. Which of the following is the most appropriate next step?",
+  "opts": [
+   "Hold the infusion, give an antihistamine, then resume it",
+   "Discontinue acetylcysteine and plan discharge",
+   "Continue the infusion at the same rate without treatment",
+   "Give intravenous fomepizole as the antidote",
+   "Give activated charcoal and continue the infusion"
+  ],
+  "ans": 0,
+  "interp": "ได้ IV NAC แล้วเกิด<b>ลมพิษ + ปากบวม</b>ช่วงขนาดเริ่มต้น ไม่มี stridor/wheeze/ความดันต่ำ = <b>non-allergic anaphylactoid reaction</b> · ยังมีข้อบ่งชี้ NAC ชัด (ระดับยาเหนือเส้นรักษา) → <b>หยุดชั่วคราว + antihistamine แล้วให้ต่อ</b>",
+  "why": "ปฏิกิริยาต่อ NAC ทางหลอดเลือดดำ<b>ไม่ใช่ IgE-mediated</b> แต่เกิดจากการหลั่ง histamine โดยตรงตามความเข้มข้นของยา จึงพบมากช่วง loading dose ที่ให้เร็ว (เภสัช ปี 3) · ปัจจัยเสี่ยง: หอบหืด ภูมิแพ้ ประวัติเกิดปฏิกิริยาต่อ NAC และ<b>ระดับ paracetamol ต่ำ</b> (paracetamol ยับยั้งการหลั่ง histamine) · จัดการตามความรุนแรง: หน้าแดงอย่างเดียว → ให้ต่อ · ลมพิษ → antihistamine · <b>angioedema/wheeze/ความดันต่ำ → หยุดชั่วคราว</b> ให้ antihistamine (± salbutamol พ่น · adrenaline ถ้าหลอดลมตีบรุนแรงหรือช็อก) · อาการหายแล้ว<b>เริ่มใหม่</b> (บางแนวทางให้อัตราครึ่งหนึ่งจนจบถุงนั้น) · <b>ประวัติเกิดปฏิกิริยาไม่ใช่ข้อห้ามให้ NAC</b> เพราะประโยชน์ป้องกันตับวายสูงกว่ามาก · ตรวจตัวเลขในโจทย์: กินยา 15 g ≈ 273 mg/kg มาที่ 9 ชม. ระดับ 110 mg/L อยู่เหนือทั้งเส้น 150 (≈ 63 mg/L ที่ 9 ชม.) และเส้น 100 (≈ 42 mg/L) จึงต้องได้ NAC ครบ · สูตร 2 ถุง (200 mg/kg ใน 4 ชม. → 100 mg/kg ใน 16 ชม.) และ SNAP (100 mg/kg ใน 2 ชม. → 200 mg/kg ใน 10 ชม.) เกิดปฏิกิริยาน้อยกว่าสูตร 3 ถุงเดิม · (Ontario Poison Centre และ NHS Scotland RHCG: <b>angioedema wheeze หรือความดันต่ำ → หยุด NAC รักษาอาการ แล้วเริ่มใหม่เมื่ออาการหาย</b>)",
+  "wrong": {
+   "B": "การหยุด NAC ในผู้ที่ระดับยาเหนือเส้นรักษาทำให้เสี่ยงตับวาย — ปฏิกิริยา anaphylactoid ไม่ใช่ข้อห้าม · จะถูกถ้าผู้ป่วยอีกรายกินยาครั้งเดียวรู้เวลาแน่นอน มาที่ 7 ชม. เริ่ม NAC ไปก่อนเพราะผลระดับยาจะออกหลัง 8 ชม. แล้วผลระดับยาที่ 7 ชม. อยู่ใต้เส้นรักษา ALT ปกติ ไม่มีอาการ และประเมินจิตเวชแล้วปลอดภัย — หยุด NAC และวางแผนจำหน่าย",
+   "C": "การให้ต่ออัตราเดิมโดยไม่รักษาเหมาะกับ<b>หน้าแดงอย่างเดียว</b> — ในโจทย์มีลมพิษและปากบวม (angioedema) ต้องหยุดชั่วคราวและให้ antihistamine · จะถูกถ้าผู้ป่วยอีกรายได้ NAC แล้วมีเพียงหน้าแดงร้อนวูบวาบ ไม่มีลมพิษ ไม่บวม ไม่หอบ ความดันปกติ — ให้ NAC ต่ออัตราเดิมโดยไม่ต้องรักษา",
+   "D": "fomepizole ยับยั้ง alcohol dehydrogenase ใช้ในพิษ methanol/ethylene glycol ไม่ใช่ antidote หลักของ paracetamol และไม่แทน NAC · จะถูกถ้าผู้ป่วยอีกรายดื่มสุราเถื่อนแล้ว 1 วันต่อมาตามัว หายใจหอบ HCO₃⁻ 8 AG 28 osmolal gap 30 — ให้ fomepizole ทางหลอดเลือดดำ",
+   "E": "activated charcoal ได้ประโยชน์เมื่อให้เร็วหลังกินยา (ราว 1–2 ชม.) — ในโจทย์ผ่านมา 9 ชม. ยาดูดซึมหมดแล้ว และไม่แก้ปฏิกิริยาที่เกิดอยู่ · จะถูกถ้าผู้ป่วยอีกรายกิน paracetamol 40 g มาถึงภายใน 1 ชม. รู้สึกตัวดี ทางเดินหายใจปลอดภัย และเริ่ม NAC แล้วเพราะขนาดสูงมาก — ให้ activated charcoal และให้ NAC ต่อ"
+  },
+  "trap": "ปากบวม + ลมพิษ ชวนให้คิดว่า 'แพ้ยา' แล้วหยุด NAC ถาวร — <b>ปฏิกิริยาต่อ NAC เป็น anaphylactoid (ไม่ใช่ IgE): หยุดชั่วคราว รักษาอาการ แล้วให้ต่อ</b> เพราะตับวายอันตรายกว่า",
+  "summary": [
+   "ปฏิกิริยาต่อ IV NAC = non-allergic anaphylactoid (histamine) พบมากช่วง loading dose",
+   "เสี่ยง: หอบหืด/ภูมิแพ้ · เคยเกิดปฏิกิริยา · ระดับ paracetamol ต่ำ · ให้ยาเร็ว",
+   "หน้าแดงอย่างเดียว → ให้ต่อ · ลมพิษ → antihistamine · angioedema/wheeze/ความดันต่ำ → หยุดชั่วคราว รักษา แล้วเริ่มใหม่",
+   "ประวัติปฏิกิริยาเดิมไม่ใช่ข้อห้าม (ให้ antihistamine ล่วงหน้าได้)",
+   "มาหลัง 8 ชม. และกินขนาดเป็นพิษ → เริ่ม NAC ทันทีไม่ต้องรอผลระดับยา",
+   "สูตร 2 ถุง/SNAP เกิดปฏิกิริยาน้อยกว่าสูตร 3 ถุงเดิม"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ A ความมั่นใจสูง — ปฏิกิริยาระดับปานกลาง (angioedema โดยไม่มีหลอดลมตีบหรือความดันต่ำ) ในผู้ที่ต้องได้ NAC แน่นอน · ถ้ามี stridor หรือความดันต่ำร่วม จะเพิ่ม IM adrenaline แต่ยังให้ NAC ต่อหลังอาการหาย",
+  "mnemonic": "<b>'Flush → Flow on · Hives → Histamine blocker · Swell/Wheeze → Wait, treat, restart'</b>",
+  "guide": "Ontario Poison Centre. Management of Non-Allergic ('Anaphylactoid') Reactions to Acetylcysteine; NHS Scotland RHCG Paracetamol Overdose Guidance — Acetylcysteine Adverse Effects; Chiew AL, et al. Updated guidelines for the management of paracetamol poisoning in Australia and New Zealand (Med J Aust 2020;212:175–183); Bateman DN, et al. SNAP trial (Lancet 2014;383:697–704)",
+  "variants": [
+   "กินยา 20 g แบ่งกินหลายครั้งใน 8 ชม. (staggered ingestion) → ใช้ nomogram ไม่ได้ เริ่ม NAC ทันทีโดยไม่รอผล แล้วใช้ผลตรวจ (ไม่พบ paracetamol และ ALT ปกติ) ตัดสินว่าจะหยุด NAC ได้เมื่อใด",
+   "ได้ NAC ครบ 20 ชม. แล้ว ALT 1,200 U/L INR 2.1 ยังตรวจพบ paracetamol → ให้ NAC ต่อด้วยขนาดเท่าถุงสุดท้ายจน ALT ลดลง INR &lt; 2 และตรวจไม่พบยา",
+   "กิน paracetamol ร่วมกับยาที่ทำให้ลำไส้เคลื่อนไหวช้า (opioid/anticholinergic) ระดับที่ 4 ชม. ใต้เส้นเล็กน้อย → เจาะระดับซ้ำอีก 4 ชม. เพราะการดูดซึมอาจล่าช้า"
+  ],
+  "src": "Unit 2.2 Emergency · Paracetamol: acetylcysteine anaphylactoid reaction · Treatment · ปี 4–5 (Med / Tox) + เภสัช ปี 3",
+  "tags": [
+   "2.2 Emergency",
+   "2.3.18 Injury & poisoning",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
  },
- "trap": "ปากบวม + ลมพิษ ชวนให้คิดว่า 'แพ้ยา' แล้วหยุด NAC ถาวร — <b>ปฏิกิริยาต่อ NAC เป็น anaphylactoid (ไม่ใช่ IgE): หยุดชั่วคราว รักษาอาการ แล้วให้ต่อ</b> เพราะตับวายอันตรายกว่า",
- "summary": [
-  "ปฏิกิริยาต่อ IV NAC = non-allergic anaphylactoid (histamine) พบมากช่วง loading dose",
-  "เสี่ยง: หอบหืด/ภูมิแพ้ · เคยเกิดปฏิกิริยา · ระดับ paracetamol ต่ำ · ให้ยาเร็ว",
-  "หน้าแดงอย่างเดียว → ให้ต่อ · ลมพิษ → antihistamine · angioedema/wheeze/ความดันต่ำ → หยุดชั่วคราว รักษา แล้วเริ่มใหม่",
-  "ประวัติปฏิกิริยาเดิมไม่ใช่ข้อห้าม (ให้ antihistamine ล่วงหน้าได้)",
-  "มาหลัง 8 ชม. และกินขนาดเป็นพิษ → เริ่ม NAC ทันทีไม่ต้องรอผลระดับยา",
-  "สูตร 2 ถุง/SNAP เกิดปฏิกิริยาน้อยกว่าสูตร 3 ถุงเดิม"
- ],
- "opinion": "เห็นด้วยกับคำตอบ A ความมั่นใจสูง — ปฏิกิริยาระดับปานกลาง (angioedema โดยไม่มีหลอดลมตีบหรือความดันต่ำ) ในผู้ที่ต้องได้ NAC แน่นอน · ถ้ามี stridor หรือความดันต่ำร่วม จะเพิ่ม IM adrenaline แต่ยังให้ NAC ต่อหลังอาการหาย",
- "mnemonic": "<b>'Flush → Flow on · Hives → Histamine blocker · Swell/Wheeze → Wait, treat, restart'</b>",
- "guide": "Ontario Poison Centre. Management of Non-Allergic ('Anaphylactoid') Reactions to Acetylcysteine; NHS Scotland RHCG Paracetamol Overdose Guidance — Acetylcysteine Adverse Effects; Chiew AL, et al. Updated guidelines for the management of paracetamol poisoning in Australia and New Zealand (Med J Aust 2020;212:175–183); Bateman DN, et al. SNAP trial (Lancet 2014;383:697–704)",
- "variants": [
-  "กินยา 20 g แบ่งกินหลายครั้งใน 8 ชม. (staggered ingestion) → ใช้ nomogram ไม่ได้ ให้ NAC ทันทีถ้าตรวจพบ paracetamol หรือ ALT สูง",
-  "ได้ NAC ครบ 20 ชม. แล้ว ALT 1,200 U/L INR 2.1 ยังตรวจพบ paracetamol → ให้ NAC ต่อด้วยขนาดเท่าถุงสุดท้ายจน ALT ลดลง INR &lt; 2 และตรวจไม่พบยา",
-  "กิน paracetamol ร่วมกับยาที่ทำให้ลำไส้เคลื่อนไหวช้า (opioid/anticholinergic) ระดับที่ 4 ชม. ใต้เส้นเล็กน้อย → เจาะระดับซ้ำอีก 4 ชม. เพราะการดูดซึมอาจล่าช้า"
- ],
- "src": "Unit 2.2 Emergency · Paracetamol: acetylcysteine anaphylactoid reaction · Treatment · ปี 4–5 (Med / Tox) + เภสัช ปี 3",
- "tags": [
-  "2.2 Emergency",
-  "2.3.18 Injury & poisoning",
-  "2 Organ-system disorders",
-  "2.3 Diseases by system"
- ]
-},
-{
- "n": 194,
- "stem": "An 8-month-old boy is carried into the emergency department triage area by his mother. One minute ago, while being fed small pieces of grape, he suddenly began to gag. He now has a weak, silent cough and cannot cry, and his lips are turning blue. His eyes are open and he is moving his arms. No object is visible in his mouth. Which of the following is the most appropriate immediate action?",
- "opts": [
-  "Alternate 5 back blows with 5 abdominal thrusts",
-  "Perform a blind finger sweep of the mouth",
-  "Begin chest compressions at 100–120/min",
-  "Encourage coughing and observe closely",
-  "Alternate 5 back blows with 5 chest thrusts"
- ],
- "ans": 4,
- "interp": "ทารก 8 เดือนสำลักอาหาร · ไอเบาไม่มีเสียง ร้องไม่ได้ ปากเขียว = <b>severe FBAO</b> · ยังรู้สึกตัว (ลืมตา ขยับแขน) → <b>ตบหลัง 5 ครั้งสลับกดหน้าอก 5 ครั้ง</b> ซ้ำจนหลุดหรือหมดสติ",
- "why": "ทารกอายุต่ำกว่า 1 ปีห้ามกดท้อง (abdominal thrust) เพราะตับและม้ามอยู่ต่ำพ้นชายโครง ผนังท้องบาง เสี่ยงอวัยวะภายในบาดเจ็บ (กายวิภาค ปี 1) · วิธี: วางทารกคว่ำบนท่อนแขน ศีรษะต่ำกว่าลำตัว ประคองขากรรไกร ตบหลังระหว่างสะบัก 5 ครั้งด้วยสันมือ → พลิกหงาย ศีรษะต่ำ <b>กดหน้าอก 5 ครั้ง</b>ตำแหน่งเดียวกับการนวดหัวใจ (AHA 2025 แนะนำ<b>สันมือข้างเดียว</b>) · ทำซ้ำจนสิ่งแปลกปลอมหลุดหรือทารก<b>ไม่ตอบสนอง → เริ่ม CPR ทันที</b> (เริ่มด้วยกดหน้าอก ดูในปากก่อนเป่า หยิบออกเฉพาะเมื่อมองเห็น) · ให้อีกคนตามทีมช่วยชีวิต · ERC ใช้ลำดับเดียวกันในทารก · (AHA/AAP 2025: <b>ทารกที่สำลักรุนแรงให้ตบหลัง 5 ครั้งสลับกดหน้าอก 5 ครั้ง และไม่แนะนำ abdominal thrust ในทารก</b>)",
- "wrong": {
-  "A": "abdominal thrust ห้ามในทารก · จะถูกถ้าผู้ป่วยอีกรายเป็นเด็ก 3 ขวบสำลักลูกอม ไอไม่มีเสียง พูดไม่ได้ ยังรู้สึกตัว — ตบหลัง 5 ครั้งสลับ abdominal thrust 5 ครั้ง (AHA 2025 สำหรับเด็กและผู้ใหญ่ที่รู้สึกตัว)",
-  "B": "การกวาดนิ้วในปากโดยมองไม่เห็นอาจดันสิ่งแปลกปลอมลึกลงและทำให้คอหอยบาดเจ็บ · ไม่มีสถานการณ์ใดที่การกวาดนิ้วแบบมองไม่เห็นเป็นการช่วยที่เหมาะสม เพราะให้หยิบออกเฉพาะเมื่อมองเห็นสิ่งแปลกปลอมในปากเท่านั้น",
-  "C": "ทารกยังรู้สึกตัว — การกดหน้าอกแบบ CPR เริ่มเมื่อไม่ตอบสนอง · จะถูกถ้าผู้ป่วยอีกรายเป็นทารกสำลักอาหาร ตบหลังและกดหน้าอกแล้วตัวอ่อนปวกเปียก ไม่ตอบสนอง ไม่หายใจ — เริ่มกดหน้าอก 100–120 ครั้ง/นาที (CPR)",
-  "D": "การกระตุ้นไอเหมาะกับการสำลัก<b>เล็กน้อย</b> (ไอแรงมีเสียง ร้องได้) — ในโจทย์ไอไม่มีเสียง ร้องไม่ได้ ปากเขียว = รุนแรง · จะถูกถ้าผู้ป่วยอีกรายเป็นทารกสำลักนมแล้วไอแรง ร้องเสียงดัง สีผิวปกติ — กระตุ้นให้ไอและเฝ้าดูใกล้ชิด ไม่ตบหลังขณะไอได้ดี"
+ {
+  "n": 194,
+  "stem": "An 8-month-old boy is carried into the emergency department triage area by his mother. One minute ago, while being fed small pieces of grape, he suddenly began to gag. He now has a weak, silent cough and cannot cry, and his lips are turning blue. His eyes are open and he is moving his arms. No object is visible in his mouth. Which of the following is the most appropriate immediate action?",
+  "opts": [
+   "Alternate 5 back blows with 5 abdominal thrusts",
+   "Perform a blind finger sweep of the mouth",
+   "Begin chest compressions at 100–120/min",
+   "Encourage coughing and observe closely",
+   "Alternate 5 back blows with 5 chest thrusts"
+  ],
+  "ans": 4,
+  "interp": "ทารก 8 เดือนสำลักอาหาร · ไอเบาไม่มีเสียง ร้องไม่ได้ ปากเขียว = <b>severe FBAO</b> · ยังรู้สึกตัว (ลืมตา ขยับแขน) → <b>ตบหลัง 5 ครั้งสลับกดหน้าอก 5 ครั้ง</b> ซ้ำจนหลุดหรือหมดสติ",
+  "why": "ทารกอายุต่ำกว่า 1 ปีห้ามกดท้อง (abdominal thrust) เพราะตับและม้ามอยู่ต่ำพ้นชายโครง ผนังท้องบาง เสี่ยงอวัยวะภายในบาดเจ็บ (กายวิภาค ปี 1) · วิธี: วางทารกคว่ำบนท่อนแขน ศีรษะต่ำกว่าลำตัว ประคองขากรรไกร ตบหลังระหว่างสะบัก 5 ครั้งด้วยสันมือ → พลิกหงาย ศีรษะต่ำ <b>กดหน้าอก 5 ครั้ง</b>ตำแหน่งเดียวกับการนวดหัวใจ (AHA 2025 แนะนำ<b>สันมือข้างเดียว</b>) · ทำซ้ำจนสิ่งแปลกปลอมหลุดหรือทารก<b>ไม่ตอบสนอง → เริ่ม CPR ทันที</b> (เริ่มด้วยกดหน้าอก ดูในปากก่อนเป่า หยิบออกเฉพาะเมื่อมองเห็น) · ให้อีกคนตามทีมช่วยชีวิต · ERC ใช้ลำดับเดียวกันในทารก · (AHA/AAP 2025: <b>ทารกที่สำลักรุนแรงให้ตบหลัง 5 ครั้งสลับกดหน้าอก 5 ครั้ง และไม่แนะนำ abdominal thrust ในทารก</b>)",
+  "wrong": {
+   "A": "abdominal thrust ห้ามในทารก · จะถูกถ้าผู้ป่วยอีกรายเป็นเด็ก 3 ขวบสำลักลูกอม ไอไม่มีเสียง พูดไม่ได้ ยังรู้สึกตัว — ตบหลัง 5 ครั้งสลับ abdominal thrust 5 ครั้ง (AHA 2025 สำหรับเด็กและผู้ใหญ่ที่รู้สึกตัว)",
+   "B": "การกวาดนิ้วในปากโดยมองไม่เห็นอาจดันสิ่งแปลกปลอมลึกลงและทำให้คอหอยบาดเจ็บ · ไม่มีสถานการณ์ใดที่การกวาดนิ้วแบบมองไม่เห็นเป็นการช่วยที่เหมาะสม เพราะให้หยิบออกเฉพาะเมื่อมองเห็นสิ่งแปลกปลอมในปากเท่านั้น",
+   "C": "ทารกยังรู้สึกตัว — การกดหน้าอกแบบ CPR เริ่มเมื่อไม่ตอบสนอง · จะถูกถ้าผู้ป่วยอีกรายเป็นทารกสำลักอาหาร ตบหลังและกดหน้าอกแล้วตัวอ่อนปวกเปียก ไม่ตอบสนอง ไม่หายใจ — เริ่มกดหน้าอก 100–120 ครั้ง/นาที (CPR)",
+   "D": "การกระตุ้นไอเหมาะกับการสำลัก<b>เล็กน้อย</b> (ไอแรงมีเสียง ร้องได้) — ในโจทย์ไอไม่มีเสียง ร้องไม่ได้ ปากเขียว = รุนแรง · จะถูกถ้าผู้ป่วยอีกรายเป็นทารกสำลักนมแล้วไอแรง ร้องเสียงดัง สีผิวปกติ — กระตุ้นให้ไอและเฝ้าดูใกล้ชิด ไม่ตบหลังขณะไอได้ดี"
+  },
+  "trap": "นึกถึงการกดท้อง (Heimlich) แบบเด็กโต/ผู้ใหญ่ — <b>ทารก &lt; 1 ปีใช้ chest thrust ไม่ใช่ abdominal thrust</b> · AHA 2025 เปลี่ยน chest thrust ในทารกเป็นสันมือข้างเดียว",
+  "summary": [
+   "แยกความรุนแรง: เล็กน้อย = ไอแรง ร้อง/พูดได้ → กระตุ้นไอ · รุนแรง = ไอไม่มีเสียง ร้องไม่ได้ เขียว หายใจไม่ได้",
+   "ทารก &lt; 1 ปี รุนแรงแต่รู้สึกตัว: ตบหลัง 5 สลับกดหน้าอก 5 (สันมือข้างเดียว) ศีรษะต่ำ",
+   "เด็ก ≥ 1 ปีและผู้ใหญ่ (AHA 2025): ตบหลัง 5 สลับ abdominal thrust 5",
+   "ไม่ตอบสนอง → CPR เริ่มกดหน้าอก ดูในปากก่อนเป่า",
+   "ห้ามกวาดนิ้วแบบมองไม่เห็น — หยิบเฉพาะที่มองเห็น",
+   "ห้าม abdominal thrust ในทารก (ตับ/ม้ามบาดเจ็บ)"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ E ความมั่นใจสูง — ทารกสำลักรุนแรงที่ยังรู้สึกตัว ตรงกับ algorithm ของ AHA/AAP 2025 · ถ้าทำแล้วทารกไม่ตอบสนอง จะเปลี่ยนเป็น CPR",
+  "mnemonic": "<b>'Baby: Back 5 – Chest 5' · 'Big kid: Back 5 – Belly 5'</b>",
+  "guide": "2025 American Heart Association and American Academy of Pediatrics Guidelines for Cardiopulmonary Resuscitation and Emergency Cardiovascular Care — Pediatric Basic Life Support and Infant Foreign Body Airway Obstruction Algorithm (Circulation/Pediatrics 2025); European Resuscitation Council Guidelines — Paediatric Life Support",
+  "variants": [
+   "หญิงตั้งครรภ์ไตรมาสสามหรือผู้ใหญ่อ้วนมากสำลักอาหาร ไอไม่มีเสียง → ใช้ chest thrust แทน abdominal thrust",
+   "เด็ก 2 ขวบไอและหายใจมีเสียงวี้ดข้างเดียวหลังสำลักถั่ว 3 วันก่อน → สงสัยสิ่งแปลกปลอมในหลอดลม ส่ง rigid bronchoscopy",
+   "ทารกสำลักแล้วสิ่งแปลกปลอมหลุดออก ร้องได้ดีแล้ว → ยังต้องให้แพทย์ตรวจ เพราะอาจเหลือชิ้นส่วนหรือบาดเจ็บจากการกดหน้าอก"
+  ],
+  "src": "Unit 2.2 Emergency · Infant choking (severe FBAO) · Treatment · ปี 4–5 (Ped / EM) + กายวิภาค ปี 1",
+  "tags": [
+   "2.2 Emergency",
+   "2.3.18 Injury & poisoning",
+   "2.3.10 Respiratory",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
  },
- "trap": "นึกถึงการกดท้อง (Heimlich) แบบเด็กโต/ผู้ใหญ่ — <b>ทารก &lt; 1 ปีใช้ chest thrust ไม่ใช่ abdominal thrust</b> · AHA 2025 เปลี่ยน chest thrust ในทารกเป็นสันมือข้างเดียว",
- "summary": [
-  "แยกความรุนแรง: เล็กน้อย = ไอแรง ร้อง/พูดได้ → กระตุ้นไอ · รุนแรง = ไอไม่มีเสียง ร้องไม่ได้ เขียว หายใจไม่ได้",
-  "ทารก &lt; 1 ปี รุนแรงแต่รู้สึกตัว: ตบหลัง 5 สลับกดหน้าอก 5 (สันมือข้างเดียว) ศีรษะต่ำ",
-  "เด็ก ≥ 1 ปีและผู้ใหญ่ (AHA 2025): ตบหลัง 5 สลับ abdominal thrust 5",
-  "ไม่ตอบสนอง → CPR เริ่มกดหน้าอก ดูในปากก่อนเป่า",
-  "ห้ามกวาดนิ้วแบบมองไม่เห็น — หยิบเฉพาะที่มองเห็น",
-  "ห้าม abdominal thrust ในทารก (ตับ/ม้ามบาดเจ็บ)"
- ],
- "opinion": "เห็นด้วยกับคำตอบ E ความมั่นใจสูง — ทารกสำลักรุนแรงที่ยังรู้สึกตัว ตรงกับ algorithm ของ AHA/AAP 2025 · ถ้าทำแล้วทารกไม่ตอบสนอง จะเปลี่ยนเป็น CPR",
- "mnemonic": "<b>'Baby: Back 5 – Chest 5' · 'Big kid: Back 5 – Belly 5'</b>",
- "guide": "2025 American Heart Association and American Academy of Pediatrics Guidelines for Cardiopulmonary Resuscitation and Emergency Cardiovascular Care — Pediatric Basic Life Support and Infant Foreign Body Airway Obstruction Algorithm (Circulation/Pediatrics 2025); European Resuscitation Council Guidelines — Paediatric Life Support",
- "variants": [
-  "หญิงตั้งครรภ์ไตรมาสสามหรือผู้ใหญ่อ้วนมากสำลักอาหาร ไอไม่มีเสียง → ใช้ chest thrust แทน abdominal thrust",
-  "เด็ก 2 ขวบไอและหายใจมีเสียงวี้ดข้างเดียวหลังสำลักถั่ว 3 วันก่อน → สงสัยสิ่งแปลกปลอมในหลอดลม ส่ง rigid bronchoscopy",
-  "ทารกสำลักแล้วสิ่งแปลกปลอมหลุดออก ร้องได้ดีแล้ว → ยังต้องให้แพทย์ตรวจ เพราะอาจเหลือชิ้นส่วนหรือบาดเจ็บจากการกดหน้าอก"
- ],
- "src": "Unit 2.2 Emergency · Infant choking (severe FBAO) · Treatment · ปี 4–5 (Ped / EM) + กายวิภาค ปี 1",
- "tags": [
-  "2.2 Emergency",
-  "2.3.18 Injury & poisoning",
-  "2.3.10 Respiratory",
-  "2 Organ-system disorders",
-  "2.3 Diseases by system"
- ]
-},
-{
- "n": 195,
- "stem": "A 46-year-old man (weight 70 kg) presents with 8 hours of severe epigastric pain radiating to the back and repeated vomiting after a weekend of heavy drinking. He has no history of heart or kidney disease. Temperature is 37.6°C, blood pressure 118/74 mmHg, pulse 114/min, and respiratory rate 20/min; his mucous membranes are dry. Serum lipase is 1,850 U/L (normal, up to 60 U/L), hematocrit 49%, BUN 30 mg/dL, creatinine 1.1 mg/dL, and SpO₂ 97% on room air. Which of the following is the most appropriate initial intravenous fluid regimen?",
- "opts": [
-  "Normal saline 20 mL/kg bolus, then 3 mL/kg/h",
-  "Lactated Ringer 1.5 mL/kg/h without a bolus",
-  "Lactated Ringer 10 mL/kg bolus, then 1.5 mL/kg/h",
-  "5% dextrose in water at 3 mL/kg/h",
-  "Stop intravenous fluids and give furosemide"
- ],
- "ans": 2,
- "interp": "acute pancreatitis (ปวดลิ้นปี่ร้าวหลัง + lipase > 3 เท่า) ร่วมกับ<b>ภาวะขาดน้ำ</b> (ชีพจร 114 เยื่อบุแห้ง Hct 49% BUN 30) ไม่มีอวัยวะล้มเหลว ไม่มีโรคหัวใจ → <b>moderate goal-directed: LR 10 mL/kg bolus แล้ว 1.5 mL/kg/h</b>",
- "why": "การอักเสบของตับอ่อนทำให้สารน้ำรั่วออกนอกหลอดเลือด (third spacing) ร่วมกับการอาเจียน → ขาดน้ำ การไหลเวียนตับอ่อนลดลงเสี่ยง necrosis จึงต้องให้สารน้ำตั้งแต่แรก (สรีรวิทยา ปี 2) · แต่ <b>WATERFALL trial (NEJM 2022)</b> พบว่าสูตร aggressive (LR 20 mL/kg + 3 mL/kg/h) <b>ไม่ลด</b>ความรุนแรงของโรค และเกิด<b>สารน้ำเกิน</b>มากกว่าสูตร moderate จนหยุดการศึกษาก่อนกำหนด · สูตร moderate: ขาดน้ำ → LR 10 mL/kg ใน 2 ชม. แล้ว 1.5 mL/kg/h · ไม่ขาดน้ำ → 1.5 mL/kg/h ไม่ต้อง bolus · ประเมินซ้ำที่ราว 3, 12, 24, 48 ชม. (ชีพจร ความดัน ปัสสาวะ ≥ 0.5 mL/kg/h BUN Hct) แล้วปรับเพิ่มหรือลด · LR ดีกว่า NS ในหลายการศึกษา (SIRS น้อยกว่า ไม่เกิด hyperchloremic acidosis) · ร่วมกับยาแก้ปวด (ใช้ opioid ได้) และเริ่มอาหารทางปากเร็วเมื่อทนได้ ไม่ให้ยาปฏิชีวนะป้องกัน · (ACG 2024: <b>แนะนำสารน้ำแบบ moderately aggressive 1.5 mL/kg/h และให้ bolus 10 mL/kg เมื่อมีภาวะขาดน้ำ</b>)",
- "wrong": {
-  "A": "NS ปริมาณมากเสี่ยง hyperchloremic metabolic acidosis และสูตร 20 mL/kg + 3 mL/kg/h คือสูตร aggressive ของ WATERFALL ที่เพิ่มสารน้ำเกินโดยไม่ลดความรุนแรง · ไม่มีสถานการณ์ใดที่สูตรนี้ดีกว่าสูตร moderate สำหรับ acute pancreatitis ที่ความดันปกติ เพราะ WATERFALL แสดงว่าได้อันตรายจากสารน้ำเกินเพิ่มขึ้นโดยไม่มีประโยชน์ และ LR ให้ผลดีกว่า NS",
-  "B": "การไม่ให้ bolus เหมาะกับผู้ป่วย<b>ไม่ขาดน้ำ</b> — ในโจทย์ชีพจร 114 Hct 49% BUN 30 เยื่อบุแห้ง = ขาดน้ำ ต้อง bolus 10 mL/kg ก่อน · จะถูกถ้าผู้ป่วยอีกรายเป็น acute pancreatitis ชีพจร 84 ความดัน 128/80 เยื่อบุชุ่ม Hct 41% BUN 12 ปัสสาวะออกดี — LR 1.5 mL/kg/h โดยไม่ต้อง bolus",
-  "D": "D5W เป็นสารน้ำ hypotonic เมื่อกลูโคสถูกใช้จะเหลือน้ำอิสระที่กระจายเข้าเซลล์ อยู่ในหลอดเลือดเพียงราว 1/12 จึงไม่แก้การขาดน้ำในหลอดเลือด · จะถูกถ้าผู้ป่วยอีกรายเป็น central diabetes insipidus Na 156 mEq/L ความดันและชีพจรปกติ ไม่มีภาวะขาดน้ำนอกเซลล์ ดื่มน้ำเองไม่ได้ — ให้ D5W ทางหลอดเลือดเพื่อทดแทนน้ำอิสระ",
-  "E": "การหยุดสารน้ำและให้ furosemide ใช้เมื่อมีสารน้ำเกิน — ในโจทย์ขาดน้ำ · จะถูกถ้าผู้ป่วยอีกรายเป็น acute pancreatitis ได้สารน้ำไป 8 L ใน 24 ชม. แล้วหอบ SpO₂ 88% ฟังปอดมี crackles ทั้งสองข้าง ภาพรังสีทรวงอกเป็นน้ำท่วมปอด ความดันปกติ — หยุดสารน้ำและให้ furosemide"
+ {
+  "n": 195,
+  "stem": "A 46-year-old man (weight 70 kg) presents with 8 hours of severe epigastric pain radiating to the back and repeated vomiting after a weekend of heavy drinking. He has no history of heart or kidney disease. Temperature is 37.6°C, blood pressure 118/74 mmHg, pulse 114/min, and respiratory rate 20/min; his mucous membranes are dry. Serum lipase is 1,850 U/L (normal, up to 60 U/L), hematocrit 49%, BUN 30 mg/dL, creatinine 1.1 mg/dL, and SpO₂ 97% on room air. Which of the following is the most appropriate initial intravenous fluid regimen?",
+  "opts": [
+   "Normal saline 20 mL/kg bolus, then 3 mL/kg/h",
+   "Lactated Ringer 1.5 mL/kg/h without a bolus",
+   "Lactated Ringer 10 mL/kg bolus, then 1.5 mL/kg/h",
+   "5% dextrose in water at 3 mL/kg/h",
+   "Stop intravenous fluids and give furosemide"
+  ],
+  "ans": 2,
+  "interp": "acute pancreatitis (ปวดลิ้นปี่ร้าวหลัง + lipase > 3 เท่า) ร่วมกับ<b>ภาวะขาดน้ำ</b> (ชีพจร 114 เยื่อบุแห้ง Hct 49% BUN 30) ไม่มีอวัยวะล้มเหลว ไม่มีโรคหัวใจ → <b>moderate goal-directed: LR 10 mL/kg bolus แล้ว 1.5 mL/kg/h</b>",
+  "why": "การอักเสบของตับอ่อนทำให้สารน้ำรั่วออกนอกหลอดเลือด (third spacing) ร่วมกับการอาเจียน → ขาดน้ำ การไหลเวียนตับอ่อนลดลงเสี่ยง necrosis จึงต้องให้สารน้ำตั้งแต่แรก (สรีรวิทยา ปี 2) · แต่ <b>WATERFALL trial (NEJM 2022)</b> พบว่าสูตร aggressive (LR 20 mL/kg + 3 mL/kg/h) <b>ไม่ลด</b>ความรุนแรงของโรค และเกิด<b>สารน้ำเกิน</b>มากกว่าสูตร moderate จนหยุดการศึกษาก่อนกำหนด · สูตร moderate: ขาดน้ำ → LR 10 mL/kg ใน 2 ชม. แล้ว 1.5 mL/kg/h · ไม่ขาดน้ำ → 1.5 mL/kg/h ไม่ต้อง bolus · ประเมินซ้ำที่ราว 3, 12, 24, 48 ชม. (ชีพจร ความดัน ปัสสาวะ ≥ 0.5 mL/kg/h BUN Hct) แล้วปรับเพิ่มหรือลด · LR ดีกว่า NS ในหลายการศึกษา (SIRS น้อยกว่า ไม่เกิด hyperchloremic acidosis) · ร่วมกับยาแก้ปวด (ใช้ opioid ได้) และเริ่มอาหารทางปากเร็วเมื่อทนได้ ไม่ให้ยาปฏิชีวนะป้องกัน · (ACG 2024: <b>แนะนำสารน้ำแบบ moderately aggressive 1.5 mL/kg/h และให้ bolus 10 mL/kg เมื่อมีภาวะขาดน้ำ</b>)",
+  "wrong": {
+   "A": "NS ปริมาณมากเสี่ยง hyperchloremic metabolic acidosis และสูตร 20 mL/kg + 3 mL/kg/h คือสูตร aggressive ของ WATERFALL ที่เพิ่มสารน้ำเกินโดยไม่ลดความรุนแรงของ pancreatitis · จะถูกถ้าผู้ป่วยอีกรายเป็นมะเร็งปอด Ca 15.2 mg/dL ซึม ปัสสาวะออกน้อย ขาดน้ำชัด ไม่มีโรคหัวใจหรือไตเรื้อรัง — 0.9% saline bolus 20 mL/kg แล้วราว 3 mL/kg/h (200–300 mL/h) ปรับให้ปัสสาวะออก 100–150 mL/h ก่อนให้ bisphosphonate",
+   "B": "การไม่ให้ bolus เหมาะกับผู้ป่วย<b>ไม่ขาดน้ำ</b> — ในโจทย์ชีพจร 114 Hct 49% BUN 30 เยื่อบุแห้ง = ขาดน้ำ ต้อง bolus 10 mL/kg ก่อน · จะถูกถ้าผู้ป่วยอีกรายเป็น acute pancreatitis ชีพจร 84 ความดัน 128/80 เยื่อบุชุ่ม Hct 41% BUN 12 ปัสสาวะออกดี — LR 1.5 mL/kg/h โดยไม่ต้อง bolus",
+   "D": "D5W เป็นสารน้ำ hypotonic เมื่อกลูโคสถูกใช้จะเหลือน้ำอิสระที่กระจายเข้าเซลล์ อยู่ในหลอดเลือดเพียงราว 1/12 จึงไม่แก้การขาดน้ำในหลอดเลือด · จะถูกถ้าผู้ป่วยอีกรายเป็น central diabetes insipidus หลังผ่าตัดต่อมใต้สมอง Na 156 mEq/L ปัสสาวะเจือจางออกต่อเนื่องราว 250 mL/ชม. ความดันและชีพจรปกติ ไม่มีภาวะขาดน้ำนอกเซลล์ ดื่มน้ำเองไม่ได้ — ให้ D5W ทางหลอดเลือดดำทดแทนน้ำอิสระที่เสียต่อเนื่อง (อัตราสูงเพราะปัสสาวะออกมาก ร่วมกับ desmopressin)",
+   "E": "การหยุดสารน้ำและให้ furosemide ใช้เมื่อมีสารน้ำเกิน — ในโจทย์ขาดน้ำ · จะถูกถ้าผู้ป่วยอีกรายเป็น acute pancreatitis ได้สารน้ำไป 8 L ใน 24 ชม. แล้วหอบ SpO₂ 88% ฟังปอดมี crackles ทั้งสองข้าง ภาพรังสีทรวงอกเป็นน้ำท่วมปอด ความดันปกติ — หยุดสารน้ำและให้ furosemide"
+  },
+  "trap": "สอนกันมานานว่า 'ให้สารน้ำมาก ๆ 250–500 mL/h' ใน pancreatitis — <b>หลัง WATERFALL 2022 และ ACG 2024 เปลี่ยนเป็น moderate goal-directed</b> · ตัวเลขที่ต้องจำ: bolus 10 mL/kg (เมื่อขาดน้ำ) + 1.5 mL/kg/h",
+  "summary": [
+   "วินิจฉัย AP ≥ 2 ใน 3: ปวดลิ้นปี่ร้าวหลัง · lipase/amylase > 3 เท่า · ภาพ CT/US เข้ากัน",
+   "สารน้ำ (ACG 2024/WATERFALL): ขาดน้ำ → LR 10 mL/kg แล้ว 1.5 mL/kg/h · ไม่ขาดน้ำ → 1.5 mL/kg/h",
+   "ประเมินซ้ำ 3–12–24–48 ชม.: ชีพจร ความดัน ปัสสาวะ BUN Hct · ระวังสารน้ำเกิน",
+   "LR ดีกว่า NS (SIRS น้อยกว่า ไม่เกิด hyperchloremic acidosis)",
+   "สูตร aggressive (20 mL/kg + 3 mL/kg/h) เพิ่มสารน้ำเกินโดยไม่ลดความรุนแรง",
+   "ร่วม: ยาแก้ปวด · อาหารทางปากเร็วเมื่อทนได้ · ไม่ให้ยาปฏิชีวนะป้องกัน"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ C ความมั่นใจสูง — AP ที่ขาดน้ำโดยไม่มีช็อกหรืออวัยวะล้มเหลวตรงกับกลุ่มที่ WATERFALL ศึกษา · ถ้าไม่ขาดน้ำ จะเปลี่ยนเป็น B · ถ้ามีช็อกหรืออวัยวะล้มเหลว ต้องรักษาใน ICU และปรับสารน้ำตามการตอบสนองเป็นรายชั่วโมง",
+  "mnemonic": "<b>'Ten then One-and-a-half (Lactated Ringer)' — 10 mL/kg แล้ว 1.5 mL/kg/h</b>",
+  "guide": "Tenner S, Vege SS, Sheth SG, et al. American College of Gastroenterology Guidelines: Management of Acute Pancreatitis (Am J Gastroenterol 2024;119:419–437); de-Madaria E, et al. Aggressive or Moderate Fluid Resuscitation in Acute Pancreatitis — WATERFALL trial (N Engl J Med 2022;387:989–1000)",
+  "variants": [
+   "AP ร่วมกับ cholangitis (ไข้ ดีซ่าน ตับอักเสบแบบอุดกั้น) → ERCP ภายใน 24 ชม.",
+   "AP จากนิ่วถุงน้ำดีความรุนแรงน้อย หายแล้ว → ผ่าตัด cholecystectomy ในการนอนโรงพยาบาลครั้งเดียวกัน",
+   "AP ไม่มีนิ่วและไม่ดื่มสุรา ไตรกลีเซอไรด์ 1,500 mg/dL → hypertriglyceridemia เป็นสาเหตุ (มักเมื่อ TG > 1,000 mg/dL)"
+  ],
+  "src": "Unit 2.2 Emergency · Acute pancreatitis fluid resuscitation · Treatment · ปี 4–5 (Med / Sx / GI) + สรีรวิทยา ปี 2",
+  "tags": [
+   "2.2 Emergency",
+   "2.3.11 Digestive",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
  },
- "trap": "สอนกันมานานว่า 'ให้สารน้ำมาก ๆ 250–500 mL/h' ใน pancreatitis — <b>หลัง WATERFALL 2022 และ ACG 2024 เปลี่ยนเป็น moderate goal-directed</b> · ตัวเลขที่ต้องจำ: bolus 10 mL/kg (เมื่อขาดน้ำ) + 1.5 mL/kg/h",
- "summary": [
-  "วินิจฉัย AP ≥ 2 ใน 3: ปวดลิ้นปี่ร้าวหลัง · lipase/amylase > 3 เท่า · ภาพ CT/US เข้ากัน",
-  "สารน้ำ (ACG 2024/WATERFALL): ขาดน้ำ → LR 10 mL/kg แล้ว 1.5 mL/kg/h · ไม่ขาดน้ำ → 1.5 mL/kg/h",
-  "ประเมินซ้ำ 3–12–24–48 ชม.: ชีพจร ความดัน ปัสสาวะ BUN Hct · ระวังสารน้ำเกิน",
-  "LR ดีกว่า NS (SIRS น้อยกว่า ไม่เกิด hyperchloremic acidosis)",
-  "สูตร aggressive (20 mL/kg + 3 mL/kg/h) เพิ่มสารน้ำเกินโดยไม่ลดความรุนแรง",
-  "ร่วม: ยาแก้ปวด · อาหารทางปากเร็วเมื่อทนได้ · ไม่ให้ยาปฏิชีวนะป้องกัน"
- ],
- "opinion": "เห็นด้วยกับคำตอบ C ความมั่นใจสูง — AP ที่ขาดน้ำโดยไม่มีช็อกหรืออวัยวะล้มเหลวตรงกับกลุ่มที่ WATERFALL ศึกษา · ถ้าไม่ขาดน้ำ จะเปลี่ยนเป็น B · ถ้ามีช็อกหรืออวัยวะล้มเหลว ต้องรักษาใน ICU และปรับสารน้ำตามการตอบสนองเป็นรายชั่วโมง",
- "mnemonic": "<b>'Ten then One-and-a-half (Lactated Ringer)' — 10 mL/kg แล้ว 1.5 mL/kg/h</b>",
- "guide": "Tenner S, Vege SS, Sheth SG, et al. American College of Gastroenterology Guidelines: Management of Acute Pancreatitis (Am J Gastroenterol 2024;119:419–437); de-Madaria E, et al. Aggressive or Moderate Fluid Resuscitation in Acute Pancreatitis — WATERFALL trial (N Engl J Med 2022;387:989–1000)",
- "variants": [
-  "AP ร่วมกับ cholangitis (ไข้ ดีซ่าน ตับอักเสบแบบอุดกั้น) → ERCP ภายใน 24 ชม.",
-  "AP จากนิ่วถุงน้ำดีความรุนแรงน้อย หายแล้ว → ผ่าตัด cholecystectomy ในการนอนโรงพยาบาลครั้งเดียวกัน",
-  "AP ไม่มีนิ่วและไม่ดื่มสุรา ไตรกลีเซอไรด์ 1,500 mg/dL → hypertriglyceridemia เป็นสาเหตุ (มักเมื่อ TG > 1,000 mg/dL)"
- ],
- "src": "Unit 2.2 Emergency · Acute pancreatitis fluid resuscitation · Treatment · ปี 4–5 (Med / Sx / GI) + สรีรวิทยา ปี 2",
- "tags": [
-  "2.2 Emergency",
-  "2.3.11 Digestive",
-  "2 Organ-system disorders",
-  "2.3 Diseases by system"
- ]
-},
-{
- "n": 196,
- "stem": "A 76-year-old woman is found unresponsive in bed by her daughter at 7 AM; she was last seen normal at 10 PM the previous night. She has type 2 diabetes and chronic kidney disease, but her daughter does not know her current medications. Blood pressure is 164/90 mmHg, pulse 96/min, respiratory rate 16/min, temperature 36.2°C, and SpO₂ 97% on room air. Her skin is cool and damp. She opens her eyes to pain, makes incomprehensible sounds, and localizes pain with the left arm; the right arm and leg do not move, and the right plantar response is extensor. Which of the following should be performed first?",
- "opts": [
-  "Fingerstick capillary blood glucose",
-  "Noncontrast CT scan of the head",
-  "CT angiography of the head and neck",
-  "Arterial blood gas analysis",
-  "Electroencephalography"
- ],
- "ans": 0,
- "interp": "หมดสติ GCS 9 (E2V2M5) + อัมพาตครึ่งซีกขวา ดูเหมือน stroke · แต่เป็นเบาหวาน + <b>ไตเสื่อม</b> (ยาลดน้ำตาลค้าง) + ผิวเย็นชื้นเหงื่อ → <b>hypoglycemia เลียนแบบ stroke ได้</b> · สิ่งแรก: <b>เจาะน้ำตาลปลายนิ้ว</b>",
- "why": "สมองใช้กลูโคสเป็นพลังงานหลักและเก็บสำรองได้น้อยมาก น้ำตาลต่ำจึงทำให้สับสน ชัก หมดสติ และ<b>อาการทางระบบประสาทเฉพาะที่</b> (hemiparesis, aphasia) ได้ (สรีรวิทยา ปี 2) — หายทันทีเมื่อได้กลูโคส แต่ถ้าปล่อยนานเกิดสมองเสียหายถาวร · ไตเสื่อมทำให้ sulfonylurea/insulin ถูกขับช้า น้ำตาลต่ำนานและซ้ำ · ผู้สูงอายุหรือใช้ β-blocker อาการเตือน adrenergic อาจไม่ชัด · การตรวจน้ำตาลข้างเตียงเร็ว ทำได้ทันที และผลเปลี่ยนการรักษา → ทำก่อนส่ง CT ในผู้ป่วยที่ซึม/หมดสติ/ชัก/สงสัย stroke ทุกราย · น้ำตาล &lt; 70 mg/dL ร่วมกับอาการทางสมอง → 50% glucose 25–50 mL ทางหลอดเลือดดำ (หรือ 10% glucose) แล้วเจาะซ้ำใน 15 นาที · อาการเฉพาะที่หายหลังน้ำตาลปกติ = hypoglycemia · ยังมีอาการ stroke หลังแก้น้ำตาลแล้ว → CT ต่อและพิจารณาการรักษาเปิดหลอดเลือด (ในโจทย์ last known well 9 ชม. ต้องใช้ภาพขั้นสูงถ้าจะให้ยาละลายลิ่มเลือด) · (AHA/ASA 2026: <b>ผู้ป่วยสงสัย ischemic stroke ต้องตรวจระดับน้ำตาลก่อนเริ่ม IVT เพื่อแก้ภาวะน้ำตาลต่ำหรือสูงรุนแรงที่เลียนแบบ stroke</b>)",
- "wrong": {
-  "B": "CT สมองสำคัญ แต่ต้องตรวจน้ำตาลก่อน — ใช้เวลาไม่กี่วินาที และถ้าน้ำตาลต่ำ การรักษาคือกลูโคสไม่ใช่การตรวจภาพ · จะถูกถ้าผู้ป่วยอีกรายมีอาการเหมือนกันและเจาะน้ำตาลปลายนิ้วแล้วได้ 138 mg/dL — ส่ง CT สมองแบบไม่ฉีดสีทันที",
-  "C": "CTA ใช้หาหลอดเลือดใหญ่อุดตัน (LVO) เพื่อ thrombectomy หลังตัดเลือดออกในสมองและแก้น้ำตาลแล้ว · จะถูกถ้าผู้ป่วยอีกรายน้ำตาลปกติ CT แบบไม่ฉีดสีไม่มีเลือดออก NIHSS 18 อาการเริ่ม 2 ชม. — ทำ CTA ศีรษะและคอเพื่อหา LVO",
-  "D": "ABG ช่วยหาภาวะคาร์บอนไดออกไซด์คั่งหรือกรด-ด่างผิดปกติ แต่ไม่เร็วและไม่เปลี่ยนการรักษาทันทีเท่าน้ำตาล และในโจทย์หายใจปกติ SpO₂ ดี · จะถูกถ้าผู้ป่วยอีกรายเป็น COPD ได้ออกซิเจนอัตราสูงที่บ้าน ซึมลงจนปลุกยาก ไม่มีอ่อนแรงเฉพาะที่ น้ำตาลปลายนิ้วปกติ — ตรวจ ABG หา hypercapnia",
-  "E": "EEG ใช้หา nonconvulsive status epilepticus ไม่ใช่การตรวจแรก · จะถูกถ้าผู้ป่วยอีกรายชักเกร็งกระตุกทั้งตัวจนหยุดด้วย benzodiazepine แล้วยังไม่ฟื้นนานเกิน 30–60 นาที น้ำตาล เกลือแร่ และ CT ปกติ — ตรวจ EEG หา nonconvulsive status"
+ {
+  "n": 196,
+  "stem": "A 76-year-old woman is found unresponsive in bed by her daughter at 7 AM; she was last seen normal at 10 PM the previous night. She has type 2 diabetes and chronic kidney disease, but her daughter does not know her current medications. Blood pressure is 164/90 mmHg, pulse 96/min, respiratory rate 16/min, temperature 36.2°C, and SpO₂ 97% on room air. Her skin is cool and damp. She opens her eyes to pain, makes incomprehensible sounds, and localizes pain with the left arm; the right arm and leg do not move, and the right plantar response is extensor. Which of the following should be performed first?",
+  "opts": [
+   "Fingerstick capillary blood glucose",
+   "Noncontrast CT scan of the head",
+   "CT angiography of the head and neck",
+   "Arterial blood gas analysis",
+   "Electroencephalography"
+  ],
+  "ans": 0,
+  "interp": "หมดสติ GCS 9 (E2V2M5) + อัมพาตครึ่งซีกขวา ดูเหมือน stroke · แต่เป็นเบาหวาน + <b>ไตเสื่อม</b> (ยาลดน้ำตาลค้าง) + ผิวเย็นชื้นเหงื่อ → <b>hypoglycemia เลียนแบบ stroke ได้</b> · สิ่งแรก: <b>เจาะน้ำตาลปลายนิ้ว</b>",
+  "why": "สมองใช้กลูโคสเป็นพลังงานหลักและเก็บสำรองได้น้อยมาก น้ำตาลต่ำจึงทำให้สับสน ชัก หมดสติ และ<b>อาการทางระบบประสาทเฉพาะที่</b> (hemiparesis, aphasia) ได้ (สรีรวิทยา ปี 2) — หายทันทีเมื่อได้กลูโคส แต่ถ้าปล่อยนานเกิดสมองเสียหายถาวร · ไตเสื่อมทำให้ sulfonylurea/insulin ถูกขับช้า น้ำตาลต่ำนานและซ้ำ · ผู้สูงอายุหรือใช้ β-blocker อาการเตือน adrenergic อาจไม่ชัด · การตรวจน้ำตาลข้างเตียงเร็ว ทำได้ทันที และผลเปลี่ยนการรักษา → ทำก่อนส่ง CT ในผู้ป่วยที่ซึม/หมดสติ/ชัก/สงสัย stroke ทุกราย · น้ำตาล &lt; 70 mg/dL ร่วมกับอาการทางสมอง → 50% glucose 25–50 mL ทางหลอดเลือดดำ (หรือ 10% glucose) แล้วเจาะซ้ำใน 15 นาที · อาการเฉพาะที่หายหลังน้ำตาลปกติ = hypoglycemia · ยังมีอาการ stroke หลังแก้น้ำตาลแล้ว → CT ต่อและพิจารณาการรักษาเปิดหลอดเลือด (ในโจทย์ last known well 9 ชม. ต้องใช้ภาพขั้นสูงถ้าจะให้ยาละลายลิ่มเลือด) · (AHA/ASA 2026: <b>ผู้ป่วยสงสัย ischemic stroke ต้องตรวจระดับน้ำตาลก่อนเริ่ม IVT เพื่อแก้ภาวะน้ำตาลต่ำหรือสูงรุนแรงที่เลียนแบบ stroke</b>)",
+  "wrong": {
+   "B": "CT สมองสำคัญ แต่ต้องตรวจน้ำตาลก่อน — ใช้เวลาไม่กี่วินาที และถ้าน้ำตาลต่ำ การรักษาคือกลูโคสไม่ใช่การตรวจภาพ · จะถูกถ้าผู้ป่วยอีกรายมีอาการเหมือนกันและเจาะน้ำตาลปลายนิ้วแล้วได้ 138 mg/dL — ส่ง CT สมองแบบไม่ฉีดสีทันที",
+   "C": "CTA ใช้หาหลอดเลือดใหญ่อุดตัน (LVO) เพื่อ thrombectomy หลังตัดเลือดออกในสมองและแก้น้ำตาลแล้ว · จะถูกถ้าผู้ป่วยอีกรายน้ำตาลปกติ CT แบบไม่ฉีดสีไม่มีเลือดออก NIHSS 18 อาการเริ่ม 2 ชม. — ทำ CTA ศีรษะและคอเพื่อหา LVO",
+   "D": "ABG ช่วยหาภาวะคาร์บอนไดออกไซด์คั่งหรือกรด-ด่างผิดปกติ แต่ไม่เร็วและไม่เปลี่ยนการรักษาทันทีเท่าน้ำตาล และในโจทย์หายใจปกติ SpO₂ ดี · จะถูกถ้าผู้ป่วยอีกรายเป็น COPD ได้ออกซิเจนอัตราสูงที่บ้าน ซึมลงจนปลุกยาก ไม่มีอ่อนแรงเฉพาะที่ น้ำตาลปลายนิ้วปกติ — ตรวจ ABG หา hypercapnia",
+   "E": "EEG ใช้หา nonconvulsive status epilepticus ไม่ใช่การตรวจแรก · จะถูกถ้าผู้ป่วยอีกรายชักเกร็งกระตุกทั้งตัวจนหยุดด้วย benzodiazepine แล้วยังไม่ฟื้นนานเกิน 30–60 นาที น้ำตาล เกลือแร่ และ CT ปกติ — ตรวจ EEG หา nonconvulsive status"
+  },
+  "trap": "อัมพาตครึ่งซีก + หมดสติ ชวนให้ส่ง CT stroke ทันที — <b>hypoglycemia ทำให้อาการเฉพาะที่ได้</b> · ตรวจน้ำตาลก่อนการตรวจภาพเสมอ",
+  "summary": [
+   "ซึม/หมดสติ/ชัก/สงสัย stroke → เจาะน้ำตาลปลายนิ้วเป็นอย่างแรก",
+   "hypoglycemia เลียนแบบ stroke ได้ (hemiparesis, aphasia) และหายเมื่อแก้น้ำตาล",
+   "เสี่ยง: ไตเสื่อม + sulfonylurea/insulin · ผู้สูงอายุ · กินน้อย · ดื่มสุรา",
+   "รักษา: 50% หรือ 10% glucose ทางหลอดเลือดดำ · ไม่มีเส้น → glucagon · เจาะซ้ำใน 15 นาที",
+   "AHA/ASA 2026: ตรวจน้ำตาลก่อนให้ IVT · แก้แล้วยังมีอาการ disabling stroke → ให้ IVT ได้",
+   "ลำดับหลังน้ำตาลปกติ: CT แบบไม่ฉีดสี → CTA เมื่อสงสัย LVO"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ A ความมั่นใจสูง — เป็นการตรวจที่เร็วที่สุดและเปลี่ยนการรักษาทันที และเบาหวานร่วมกับไตเสื่อมกับผิวเย็นชื้นทำให้ hypoglycemia เป็นไปได้สูง · ถ้าน้ำตาลปกติ คำตอบจะเปลี่ยนเป็น CT สมองแบบไม่ฉีดสี",
+  "mnemonic": "<b>'Don't Ever Forget Glucose' (DEFG)</b> — ก่อน CT ทุกครั้ง",
+  "guide": "Prabhakaran S, et al. 2026 Guideline for the Early Management of Patients With Acute Ischemic Stroke: A Guideline From the American Heart Association/American Stroke Association (Stroke 2026) — section 4.6.1 Thrombolysis Decision-Making; American Diabetes Association. Standards of Care in Diabetes—2026, Section 6 (Diabetes Care 2026;49 Suppl 1)",
+  "variants": [
+   "หมดสติ น้ำตาล 40 mg/dL ได้ 50% glucose แล้วฟื้นดี แต่กิน glipizide และไตเสื่อม → รับไว้ ให้ dextrose หยดและเจาะน้ำตาลถี่เพราะเสี่ยงต่ำซ้ำ",
+   "ผู้ติดสุราหมดสติ น้ำตาลต่ำ → ให้ glucose ทันทีร่วมกับ thiamine (ไม่เลื่อน glucose เพื่อรอ thiamine)",
+   "หมดสติสงสัยกินยาเกินขนาด → ตรวจพื้นฐานคือน้ำตาลปลายนิ้ว ECG และระดับ paracetamol/salicylate"
+  ],
+  "src": "Unit 2.2 Emergency · Coma approach: hypoglycemia mimicking stroke · Lab/Investigation · ปี 4–5 (Med / Neuro / EM) + สรีรวิทยา ปี 2",
+  "tags": [
+   "2.2 Emergency",
+   "2.3.6 Nervous system",
+   "2.3.4 Endocrine, nutrition & metabolic",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
  },
- "trap": "อัมพาตครึ่งซีก + หมดสติ ชวนให้ส่ง CT stroke ทันที — <b>hypoglycemia ทำให้อาการเฉพาะที่ได้</b> · ตรวจน้ำตาลก่อนการตรวจภาพเสมอ",
- "summary": [
-  "ซึม/หมดสติ/ชัก/สงสัย stroke → เจาะน้ำตาลปลายนิ้วเป็นอย่างแรก",
-  "hypoglycemia เลียนแบบ stroke ได้ (hemiparesis, aphasia) และหายเมื่อแก้น้ำตาล",
-  "เสี่ยง: ไตเสื่อม + sulfonylurea/insulin · ผู้สูงอายุ · กินน้อย · ดื่มสุรา",
-  "รักษา: 50% หรือ 10% glucose ทางหลอดเลือดดำ · ไม่มีเส้น → glucagon · เจาะซ้ำใน 15 นาที",
-  "AHA/ASA 2026: ตรวจน้ำตาลก่อนให้ IVT · แก้แล้วยังมีอาการ disabling stroke → ให้ IVT ได้",
-  "ลำดับหลังน้ำตาลปกติ: CT แบบไม่ฉีดสี → CTA เมื่อสงสัย LVO"
- ],
- "opinion": "เห็นด้วยกับคำตอบ A ความมั่นใจสูง — เป็นการตรวจที่เร็วที่สุดและเปลี่ยนการรักษาทันที และเบาหวานร่วมกับไตเสื่อมกับผิวเย็นชื้นทำให้ hypoglycemia เป็นไปได้สูง · ถ้าน้ำตาลปกติ คำตอบจะเปลี่ยนเป็น CT สมองแบบไม่ฉีดสี",
- "mnemonic": "<b>'Don't Ever Forget Glucose' (DEFG)</b> — ก่อน CT ทุกครั้ง",
- "guide": "Prabhakaran S, et al. 2026 Guideline for the Early Management of Patients With Acute Ischemic Stroke: A Guideline From the American Heart Association/American Stroke Association (Stroke 2026) — section 4.6.1 Thrombolysis Decision-Making; American Diabetes Association. Standards of Care in Diabetes—2026, Section 6 (Diabetes Care 2026;49 Suppl 1)",
- "variants": [
-  "หมดสติ น้ำตาล 40 mg/dL ได้ 50% glucose แล้วฟื้นดี แต่กิน glipizide และไตเสื่อม → รับไว้ ให้ dextrose หยดและเจาะน้ำตาลถี่เพราะเสี่ยงต่ำซ้ำ",
-  "ผู้ติดสุราหมดสติ น้ำตาลต่ำ → ให้ glucose ทันทีร่วมกับ thiamine (ไม่เลื่อน glucose เพื่อรอ thiamine)",
-  "หมดสติสงสัยกินยาเกินขนาด → ตรวจพื้นฐานคือน้ำตาลปลายนิ้ว ECG และระดับ paracetamol/salicylate"
- ],
- "src": "Unit 2.2 Emergency · Coma approach: hypoglycemia mimicking stroke · Lab/Investigation · ปี 4–5 (Med / Neuro / EM) + สรีรวิทยา ปี 2",
- "tags": [
-  "2.2 Emergency",
-  "2.3.6 Nervous system",
-  "2.3.4 Endocrine, nutrition & metabolic",
-  "2 Organ-system disorders",
-  "2.3 Diseases by system"
- ]
-},
-{
- "n": 197,
- "stem": "A 68-year-old man with hypertension who takes daily aspirin presents with 1 hour of heavy bleeding from both nostrils and blood running down his throat. Blood pressure is 172/96 mmHg and pulse 104/min. After clots are suctioned, anterior rhinoscopy shows no anterior bleeding source. Bilateral anterior nasal packs soaked with a topical vasoconstrictor are inserted, but blood continues to flow steadily down the posterior pharynx. Hemoglobin is 11.6 g/dL, platelet count 230,000/μL, and INR 1.0. Which of the following is the most appropriate next step?",
- "opts": [
-  "Cauterize both sides of the septum with silver nitrate",
-  "Discharge with topical oxymetazoline and follow-up",
-  "Order CT angiography of the head and neck",
-  "Insert a posterior nasal pack or balloon",
-  "Start oral tranexamic acid and discharge home"
- ],
- "ans": 3,
- "interp": "เลือดกำเดาไหลมากทั้งสองข้าง ไหลลงคอ ไม่เห็นจุดเลือดออกด้านหน้า และ<b>ยังไหลลงคอหลังใส่ anterior pack ทั้งสองข้าง</b> = <b>posterior epistaxis</b> → ใส่ posterior pack/balloon",
- "why": "เลือดกำเดาด้านหลังมาจากแขนงของ <b>sphenopalatine artery</b> ซึ่งใหญ่กว่า Kiesselbach plexus ด้านหน้า (กายวิภาค ปี 1) พบในผู้สูงอายุ ความดันสูง หลอดเลือดแข็ง ใช้ยาต้านเกล็ดเลือด/ต้านการแข็งตัว · เลือดออกเร็ว การกดปีกจมูกไม่ได้ผล · ลำดับ: ประเมินทางเดินหายใจ ป้องกันสำลัก เปิดเส้น ตรวจ CBC/การแข็งตัวของเลือด → กดจมูกและยาหดหลอดเลือด → anterior packing → <b>ยังไหลลงคอ = ใส่ posterior pack</b> (สาย Foley หรือ double-balloon device) ร่วมกับ anterior pack · ผู้ที่ใส่ posterior pack ต้อง<b>รับไว้เฝ้าระวัง</b> (ทางเดินหายใจ hypoxia หัวใจเต้นช้าจาก nasopulmonary reflex เนื้อเยื่อถูกกดทับตาย) · ยังไม่หยุด → ส่องกล้องจี้/ผูก sphenopalatine artery หรือ embolization · ผู้ใช้ยาต้านเกล็ดเลือด: ห้ามเลือดเฉพาะที่ก่อน ไม่หยุดยาหรือให้เกล็ดเลือดถ้าเลือดออกไม่คุกคามชีวิต · ความดันสูงขณะเลือดออกมักเกิดจากความเครียดและความปวด การห้ามเลือดเฉพาะที่มาก่อน · (AAO-HNS 2020: <b>เลือดออกต่อเนื่องหรือซ้ำแม้ใส่ packing หรือจี้แล้ว ควรประเมินเพื่อผูกหลอดเลือดแดงผ่านกล้องหรือ embolization</b>)",
- "wrong": {
-  "A": "การจี้ผนังกั้นจมูกพร้อมกันทั้งสองข้างเสี่ยง<b>ผนังกั้นจมูกทะลุ</b> และการจี้ใช้ได้เฉพาะจุดเลือดออกที่มองเห็นด้านหน้า (ในโจทย์ไม่พบจุดด้านหน้า) · ไม่มีสถานการณ์ใดที่ควรจี้ผนังกั้นจมูกทั้งสองข้างพร้อมกัน เพราะกระดูกอ่อนผนังกั้นจมูกได้เลือดจากเยื่อบุทั้งสองด้าน จี้พร้อมกันทำให้ขาดเลือดและทะลุ — ให้จี้เฉพาะจุดที่เลือดออกจริงทีละข้าง",
-  "B": "เลือดยังไหลอยู่ ห้ามจำหน่าย · จะถูกถ้าผู้ป่วยอีกรายเลือดกำเดาไหลจาก Little area ข้างเดียว หยุดหลังกดจมูก 10 นาทีร่วมกับพ่นยาหดหลอดเลือด สัญญาณชีพปกติ ไม่ใช้ยาต้านการแข็งตัวของเลือด — จำหน่ายพร้อมยาพ่น oxymetazoline ระยะสั้นและนัดติดตาม",
-  "C": "CTA ไม่ใช่การห้ามเลือด และในโจทย์ไม่มีประวัติบาดเจ็บ · จะถูกถ้าผู้ป่วยอีกรายเคยกะโหลกฐานแตกจากอุบัติเหตุ 3 สัปดาห์ก่อน แล้วมีเลือดกำเดาไหลมากเป็นพัก ๆ ขณะนี้หยุดแล้ว ร่วมกับตาข้างเดียวมัว (สงสัย pseudoaneurysm ของ internal carotid artery) — ทำ CTA ศีรษะและคอ",
-  "E": "TXA ชนิดกินไม่หยุดเลือดที่ไหลมากอยู่ และห้ามจำหน่ายผู้ที่เลือดยังออก · จะถูกถ้าผู้ป่วยอีกรายเป็น hereditary hemorrhagic telangiectasia มีเลือดกำเดาไหลซ้ำบ่อยจนซีดแม้ใช้ยาทาให้เยื่อบุจมูกชุ่มชื้น ครั้งนี้หยุดเองแล้ว สัญญาณชีพปกติ — เริ่ม TXA ชนิดกินและจำหน่ายนัดติดตาม (HHT guideline 2020)"
+ {
+  "n": 197,
+  "stem": "A 68-year-old man with hypertension who takes daily aspirin presents with 1 hour of heavy bleeding from both nostrils and blood running down his throat. Blood pressure is 172/96 mmHg and pulse 104/min. After clots are suctioned, anterior rhinoscopy shows no anterior bleeding source. Bilateral anterior nasal packs soaked with a topical vasoconstrictor are inserted, but blood continues to flow steadily down the posterior pharynx. Hemoglobin is 11.6 g/dL, platelet count 230,000/μL, and INR 1.0. Which of the following is the most appropriate next step?",
+  "opts": [
+   "Cauterize both sides of the septum with silver nitrate",
+   "Discharge with topical oxymetazoline and follow-up",
+   "Order CT angiography of the head and neck",
+   "Insert a posterior nasal pack or balloon",
+   "Start oral tranexamic acid and discharge home"
+  ],
+  "ans": 3,
+  "interp": "เลือดกำเดาไหลมากทั้งสองข้าง ไหลลงคอ ไม่เห็นจุดเลือดออกด้านหน้า และ<b>ยังไหลลงคอหลังใส่ anterior pack ทั้งสองข้าง</b> = <b>posterior epistaxis</b> → ใส่ posterior pack/balloon",
+  "why": "เลือดกำเดาด้านหลังมาจากแขนงของ <b>sphenopalatine artery</b> ซึ่งใหญ่กว่า Kiesselbach plexus ด้านหน้า (กายวิภาค ปี 1) พบในผู้สูงอายุ ความดันสูง หลอดเลือดแข็ง ใช้ยาต้านเกล็ดเลือด/ต้านการแข็งตัว · เลือดออกเร็ว การกดปีกจมูกไม่ได้ผล · ลำดับ: ประเมินทางเดินหายใจ ป้องกันสำลัก เปิดเส้น ตรวจ CBC/การแข็งตัวของเลือด → กดจมูกและยาหดหลอดเลือด → anterior packing → <b>ยังไหลลงคอ = ใส่ posterior pack</b> (สาย Foley หรือ double-balloon device) ร่วมกับ anterior pack · ผู้ที่ใส่ posterior pack ต้อง<b>รับไว้เฝ้าระวัง</b> (ทางเดินหายใจ hypoxia หัวใจเต้นช้าจาก nasopulmonary reflex เนื้อเยื่อถูกกดทับตาย) · ยังไม่หยุด → ส่องกล้องจี้/ผูก sphenopalatine artery หรือ embolization · ผู้ใช้ยาต้านเกล็ดเลือด: ห้ามเลือดเฉพาะที่ก่อน ไม่หยุดยาหรือให้เกล็ดเลือดถ้าเลือดออกไม่คุกคามชีวิต · ความดันสูงขณะเลือดออกมักเกิดจากความเครียดและความปวด การห้ามเลือดเฉพาะที่มาก่อน · (AAO-HNS 2020: <b>เลือดออกต่อเนื่องหรือซ้ำแม้ใส่ packing หรือจี้แล้ว ควรประเมินเพื่อผูกหลอดเลือดแดงผ่านกล้องหรือ embolization</b>)",
+  "wrong": {
+   "A": "การจี้ใช้ได้เฉพาะจุดเลือดออกที่มองเห็นด้านหน้า — ในโจทย์ไม่พบจุดด้านหน้า เลือดมาจากด้านหลัง จี้ไม่ถึง และการจี้ผนังกั้นจมูกตำแหน่งตรงกันทั้งสองด้านเสี่ยง<b>ผนังกั้นจมูกทะลุ</b> · จะถูกถ้าผู้ป่วยอีกรายเลือดกำเดาไหลซ้ำจากหลอดเลือดที่มองเห็นชัดที่ Little area ทั้งสองข้างคนละตำแหน่ง (ไม่ตรงกัน) ขณะนี้ซึมเล็กน้อยหลังกดจมูกแล้ว พ่นยาชาเฉพาะที่ได้ — จี้ด้วย silver nitrate ทั้งสองข้างเฉพาะจุดที่เลือดออก",
+   "B": "เลือดยังไหลอยู่ ห้ามจำหน่าย · จะถูกถ้าผู้ป่วยอีกรายเลือดกำเดาไหลจาก Little area ข้างเดียว หยุดหลังกดจมูก 10 นาทีร่วมกับพ่นยาหดหลอดเลือด สัญญาณชีพปกติ ไม่ใช้ยาต้านการแข็งตัวของเลือด — จำหน่ายพร้อมยาพ่น oxymetazoline ระยะสั้นและนัดติดตาม",
+   "C": "CTA ไม่ใช่การห้ามเลือด และในโจทย์ไม่มีประวัติบาดเจ็บ · จะถูกถ้าผู้ป่วยอีกรายเคยกะโหลกฐานแตกจากอุบัติเหตุ 3 สัปดาห์ก่อน แล้วมีเลือดกำเดาไหลมากเป็นพัก ๆ ขณะนี้หยุดแล้ว ร่วมกับตาข้างเดียวมัว (สงสัย pseudoaneurysm ของ internal carotid artery) — ทำ CTA ศีรษะและคอ",
+   "E": "TXA ชนิดกินไม่หยุดเลือดที่ไหลมากอยู่ และห้ามจำหน่ายผู้ที่เลือดยังออก · จะถูกถ้าผู้ป่วยอีกรายเป็น hereditary hemorrhagic telangiectasia มีเลือดกำเดาไหลซ้ำบ่อยจนซีดแม้ใช้ยาทาให้เยื่อบุจมูกชุ่มชื้น ครั้งนี้หยุดเองแล้ว สัญญาณชีพปกติ — เริ่ม TXA ชนิดกินและจำหน่ายนัดติดตาม (HHT guideline 2020)"
+  },
+  "trap": "ความดัน 172/96 ชวนให้รีบลดความดัน — ต้อง<b>ห้ามเลือดเฉพาะที่ก่อน</b> · และ<b>เลือดไหลลงคอหลังใส่ anterior pack = posterior bleed</b>",
+  "summary": [
+   "Anterior (~90%): Kiesselbach plexus/Little area — กดปีกจมูก ≥ 5 นาที เอนตัวไปข้างหน้า",
+   "Posterior: sphenopalatine artery — ผู้สูงอายุ ความดันสูง ยาต้านเกล็ดเลือด ไหลลงคอ ทั้งสองข้าง",
+   "ลำดับ: กดและยาหดหลอดเลือด → anterior pack → posterior pack/balloon → ผูกหลอดเลือดผ่านกล้องหรือ embolization",
+   "ใส่ posterior pack → รับไว้เฝ้าระวังทางเดินหายใจ hypoxia หัวใจเต้นช้า",
+   "จี้เฉพาะจุดที่มองเห็น · ไม่จี้ตำแหน่งตรงกันทั้งสองด้านพร้อมกัน (เสี่ยงผนังกั้นจมูกทะลุ)",
+   "ยาต้านเกล็ดเลือด/ต้านการแข็งตัว: ห้ามเลือดเฉพาะที่ก่อน ไม่หยุดยาหรือแก้ฤทธิ์ยาถ้าไม่คุกคามชีวิต"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ D ความมั่นใจปานกลางถึงสูง — ในห้องฉุกเฉินที่ยังไม่มีแพทย์หูคอจมูก การใส่ posterior pack คือขั้นถัดไป · ถ้ามีแพทย์หูคอจมูกพร้อม การส่องกล้องจี้หรือผูก sphenopalatine artery ก็เหมาะ (ไม่มีในช้อย)",
+  "mnemonic": "<b>'Front = Fingers press · Back = Balloon & Bed (admit)'</b>",
+  "guide": "Tunkel DE, Anne S, Payne SC, et al. Clinical Practice Guideline: Nosebleed (Epistaxis) — AAO-HNS Foundation (Otolaryngol Head Neck Surg 2020;162(1 Suppl):S1–S38); Faughnan ME, et al. Second International Guidelines for the Diagnosis and Management of Hereditary Hemorrhagic Telangiectasia (Ann Intern Med 2020;173:989–1001)",
+  "variants": [
+   "วัยรุ่นชาย 15 ปี เลือดกำเดาไหลข้างเดียวซ้ำร่วมกับคัดจมูกข้างเดียว → สงสัย juvenile nasopharyngeal angiofibroma: ส่องกล้องและ CT/MRI ห้ามตัดชิ้นเนื้อที่ห้องตรวจ",
+   "ใส่ anterior pack ชนิดไม่ละลายแล้วเลือดหยุด → อธิบายการดูแล pack อาการที่ต้องกลับมา และนัดวันเอา pack ออก",
+   "เด็ก 7 ขวบเลือดกำเดาไหลซ้ำจาก Little area ชอบแคะจมูก → ยาทาให้เยื่อบุชุ่มชื้นและเลี่ยงการแคะ ไม่ต้องตรวจภาพ"
+  ],
+  "src": "Unit 2.2 Emergency · Posterior epistaxis · Treatment · ปี 4–5 (ENT / EM) + กายวิภาค ปี 1",
+  "tags": [
+   "2.2 Emergency",
+   "2.3.10 Respiratory",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
  },
- "trap": "ความดัน 172/96 ชวนให้รีบลดความดัน — ต้อง<b>ห้ามเลือดเฉพาะที่ก่อน</b> · และ<b>เลือดไหลลงคอหลังใส่ anterior pack = posterior bleed</b>",
- "summary": [
-  "Anterior (~90%): Kiesselbach plexus/Little area — กดปีกจมูก ≥ 5 นาที เอนตัวไปข้างหน้า",
-  "Posterior: sphenopalatine artery — ผู้สูงอายุ ความดันสูง ยาต้านเกล็ดเลือด ไหลลงคอ ทั้งสองข้าง",
-  "ลำดับ: กดและยาหดหลอดเลือด → anterior pack → posterior pack/balloon → ผูกหลอดเลือดผ่านกล้องหรือ embolization",
-  "ใส่ posterior pack → รับไว้เฝ้าระวังทางเดินหายใจ hypoxia หัวใจเต้นช้า",
-  "จี้เฉพาะจุดที่มองเห็นทีละข้าง — ห้ามจี้ผนังกั้นจมูกสองข้างพร้อมกัน",
-  "ยาต้านเกล็ดเลือด/ต้านการแข็งตัว: ห้ามเลือดเฉพาะที่ก่อน ไม่หยุดยาหรือแก้ฤทธิ์ยาถ้าไม่คุกคามชีวิต"
- ],
- "opinion": "เห็นด้วยกับคำตอบ D ความมั่นใจปานกลางถึงสูง — ในห้องฉุกเฉินที่ยังไม่มีแพทย์หูคอจมูก การใส่ posterior pack คือขั้นถัดไป · ถ้ามีแพทย์หูคอจมูกพร้อม การส่องกล้องจี้หรือผูก sphenopalatine artery ก็เหมาะ (ไม่มีในช้อย)",
- "mnemonic": "<b>'Front = Fingers press · Back = Balloon & Bed (admit)'</b>",
- "guide": "Tunkel DE, Anne S, Payne SC, et al. Clinical Practice Guideline: Nosebleed (Epistaxis) — AAO-HNS Foundation (Otolaryngol Head Neck Surg 2020;162(1 Suppl):S1–S38); Faughnan ME, et al. Second International Guidelines for the Diagnosis and Management of Hereditary Hemorrhagic Telangiectasia (Ann Intern Med 2020;173:989–1001)",
- "variants": [
-  "วัยรุ่นชาย 15 ปี เลือดกำเดาไหลข้างเดียวซ้ำร่วมกับคัดจมูกข้างเดียว → สงสัย juvenile nasopharyngeal angiofibroma: ส่องกล้องและ CT/MRI ห้ามตัดชิ้นเนื้อที่ห้องตรวจ",
-  "ใส่ anterior pack ชนิดไม่ละลายแล้วเลือดหยุด → อธิบายการดูแล pack อาการที่ต้องกลับมา และนัดวันเอา pack ออก",
-  "เด็ก 7 ขวบเลือดกำเดาไหลซ้ำจาก Little area ชอบแคะจมูก → ยาทาให้เยื่อบุชุ่มชื้นและเลี่ยงการแคะ ไม่ต้องตรวจภาพ"
- ],
- "src": "Unit 2.2 Emergency · Posterior epistaxis · Treatment · ปี 4–5 (ENT / EM) + กายวิภาค ปี 1",
- "tags": [
-  "2.2 Emergency",
-  "2.3.10 Respiratory",
-  "2 Organ-system disorders",
-  "2.3 Diseases by system"
- ]
-},
-{
- "n": 198,
- "stem": "A 19-year-old man has had a sore throat for 5 days that has become much worse on the left side despite oral antibiotics. He now has difficulty swallowing his saliva and a muffled voice, and he can open his mouth only about 2 cm. Temperature is 38.9°C. The left soft palate is bulging, the left tonsil is pushed medially, and the uvula is deviated to the right. There is a tender left upper cervical lymph node. The floor of the mouth is soft, he can extend his neck fully, and there is no stridor. What is the most likely diagnosis?",
- "opts": [
-  "Infectious mononucleosis",
-  "Retropharyngeal abscess",
-  "Acute epiglottitis",
-  "Ludwig angina",
-  "Peritonsillar abscess"
- ],
- "ans": 4,
- "interp": "เจ็บคอข้างเดียวรุนแรงขึ้น + <b>trismus</b> + เสียงอู้อี้ (hot potato voice) + กลืนน้ำลายไม่ได้ + <b>เพดานอ่อนโป่ง ลิ้นไก่เอียงไปฝั่งตรงข้าม</b> → <b>peritonsillar abscess (quinsy)</b>",
- "why": "หนองเกิดระหว่างแคปซูลของ tonsil กับกล้ามเนื้อ superior constrictor มักตามหลัง tonsillitis เชื้อผสม Streptococcus pyogenes และ anaerobe · การอักเสบลามถึงกล้ามเนื้อ medial pterygoid → <b>trismus</b> (กายวิภาค ปี 1) · พบบ่อยในวัยรุ่นและผู้ใหญ่ตอนต้น เป็น deep neck infection ที่พบบ่อยที่สุด · วินิจฉัยทางคลินิก: เพดานอ่อนข้างเดียวโป่ง tonsil ถูกดันเข้ากลางและลงล่าง ลิ้นไก่เอียงไปฝั่งตรงข้าม · ไม่แน่ใจว่าเป็นหนองหรือ cellulitis → เจาะดูดหนอง หรือ US/CT คอฉีดสีเมื่อสงสัยลามลึก · รักษา: <b>ระบายหนอง</b> (needle aspiration หรือ incision and drainage) ร่วมกับยาปฏิชีวนะที่ครอบคลุม streptococcus และ anaerobe (เช่น amoxicillin-clavulanate หรือ penicillin + metronidazole; แพ้ penicillin ใช้ clindamycin) ยาแก้ปวด สารน้ำ · ภาวะแทรกซ้อน: ทางเดินหายใจอุดกั้น ลามสู่ parapharyngeal space เลือดออกจาก carotid · (Merck Manual Professional 2026 และ AFP 2008: <b>peritonsillar abscess ต้องระบายหนองร่วมกับให้ยาปฏิชีวนะ</b>)",
- "wrong": {
-  "A": "infectious mononucleosis (EBV) ทำ tonsil โตทั้งสองข้าง มีแผ่นขาว ต่อมน้ำเหลืองคอด้านหลังโต ม้ามโต อ่อนเพลีย — ไม่ทำให้เพดานอ่อนโป่งข้างเดียวหรือลิ้นไก่เอียง · จะถูกถ้าผู้ป่วยอีกรายอายุ 18 ปี ไข้ เจ็บคอ 1 สัปดาห์ tonsil โตสองข้างมีหนองขาว ลิ้นไก่อยู่กลาง ต่อมน้ำเหลืองคอด้านหลังโตสองข้าง ม้ามโต atypical lymphocyte 20% heterophile antibody บวก — infectious mononucleosis",
-  "B": "retropharyngeal abscess พบบ่อยในเด็กเล็กอายุต่ำกว่า 5 ปี มีไข้ คอแข็ง<b>เงยคอไม่ได้</b> ผนังคอหอยด้านหลังโป่ง ไม่มีลิ้นไก่เอียง · จะถูกถ้าผู้ป่วยอีกรายเป็นเด็ก 3 ขวบ ไข้สูง น้ำลายไหล ไม่ยอมเงยคอ ผนังคอหอยด้านหลังโป่ง ภาพรังสีคอด้านข้างเห็นเนื้อเยื่อหน้ากระดูกคอหนาตัว — retropharyngeal abscess",
-  "C": "epiglottitis: เจ็บคอและกลืนเจ็บมาก น้ำลายไหล เสียงอู้อี้ อาจมี stridor แต่<b>ตรวจคอหอยปกติ ไม่มี trismus</b> · จะถูกถ้าผู้ป่วยอีกรายเป็นผู้ใหญ่ 45 ปี เจ็บคอมาก กลืนเจ็บ 1 วัน น้ำลายไหล หายใจมีเสียง ตรวจคอหอยปกติ กดบริเวณกล่องเสียงเจ็บ ภาพรังสีคอด้านข้างเห็น thumb sign — acute epiglottitis",
-  "D": "Ludwig angina เป็น cellulitis ของพื้นช่องปากทั้งสองข้าง (submandibular, sublingual) มักมาจากฟันกรามล่าง พื้นปากแข็งยกตัว ลิ้นถูกดันขึ้น — ในโจทย์พื้นปากนุ่ม · จะถูกถ้าผู้ป่วยอีกรายมีฟันกรามล่างผุ ใต้คางบวมแข็งสองข้าง พื้นปากยกตัว ลิ้นถูกดันขึ้น น้ำลายไหล — Ludwig angina"
+ {
+  "n": 198,
+  "stem": "A 19-year-old man has had a sore throat for 5 days that has become much worse on the left side despite oral antibiotics. He now has difficulty swallowing his saliva and a muffled voice, and he can open his mouth only about 2 cm. Temperature is 38.9°C. The left soft palate is bulging, the left tonsil is pushed medially, and the uvula is deviated to the right. There is a tender left upper cervical lymph node. The floor of the mouth is soft, he can extend his neck fully, and there is no stridor. What is the most likely diagnosis?",
+  "opts": [
+   "Infectious mononucleosis",
+   "Retropharyngeal abscess",
+   "Acute epiglottitis",
+   "Ludwig angina",
+   "Peritonsillar abscess"
+  ],
+  "ans": 4,
+  "interp": "เจ็บคอข้างเดียวรุนแรงขึ้น + <b>trismus</b> + เสียงอู้อี้ (hot potato voice) + กลืนน้ำลายไม่ได้ + <b>เพดานอ่อนโป่ง ลิ้นไก่เอียงไปฝั่งตรงข้าม</b> → <b>peritonsillar abscess (quinsy)</b>",
+  "why": "หนองเกิดระหว่างแคปซูลของ tonsil กับกล้ามเนื้อ superior constrictor มักตามหลัง tonsillitis เชื้อผสม Streptococcus pyogenes และ anaerobe · การอักเสบลามถึงกล้ามเนื้อ medial pterygoid → <b>trismus</b> (กายวิภาค ปี 1) · พบบ่อยในวัยรุ่นและผู้ใหญ่ตอนต้น เป็น deep neck infection ที่พบบ่อยที่สุด · วินิจฉัยทางคลินิก: เพดานอ่อนข้างเดียวโป่ง tonsil ถูกดันเข้ากลางและลงล่าง ลิ้นไก่เอียงไปฝั่งตรงข้าม · ไม่แน่ใจว่าเป็นหนองหรือ cellulitis → เจาะดูดหนอง หรือ US/CT คอฉีดสีเมื่อสงสัยลามลึก · รักษา: <b>ระบายหนอง</b> (needle aspiration หรือ incision and drainage) ร่วมกับยาปฏิชีวนะที่ครอบคลุม streptococcus และ anaerobe (เช่น amoxicillin-clavulanate หรือ penicillin + metronidazole; แพ้ penicillin ใช้ clindamycin) ยาแก้ปวด สารน้ำ · ภาวะแทรกซ้อน: ทางเดินหายใจอุดกั้น ลามสู่ parapharyngeal space เลือดออกจาก carotid · (Merck Manual Professional 2026 และ AFP 2008: <b>peritonsillar abscess ต้องระบายหนองร่วมกับให้ยาปฏิชีวนะ</b>)",
+  "wrong": {
+   "A": "infectious mononucleosis (EBV) ทำ tonsil โตทั้งสองข้าง มีแผ่นขาว ต่อมน้ำเหลืองคอด้านหลังโต ม้ามโต อ่อนเพลีย — ไม่ทำให้เพดานอ่อนโป่งข้างเดียวหรือลิ้นไก่เอียง · จะถูกถ้าผู้ป่วยอีกรายอายุ 18 ปี ไข้ เจ็บคอ 1 สัปดาห์ tonsil โตสองข้างมีหนองขาว ลิ้นไก่อยู่กลาง ต่อมน้ำเหลืองคอด้านหลังโตสองข้าง ม้ามโต atypical lymphocyte 20% heterophile antibody บวก — infectious mononucleosis",
+   "B": "retropharyngeal abscess พบบ่อยในเด็กเล็กอายุต่ำกว่า 5 ปี มีไข้ คอแข็ง<b>เงยคอไม่ได้</b> ผนังคอหอยด้านหลังโป่ง ไม่มีลิ้นไก่เอียง · จะถูกถ้าผู้ป่วยอีกรายเป็นเด็ก 3 ขวบ ไข้สูง น้ำลายไหล ไม่ยอมเงยคอ ผนังคอหอยด้านหลังโป่ง ภาพรังสีคอด้านข้างเห็นเนื้อเยื่อหน้ากระดูกคอหนาตัว — retropharyngeal abscess",
+   "C": "epiglottitis: เจ็บคอและกลืนเจ็บมาก น้ำลายไหล เสียงอู้อี้ อาจมี stridor แต่<b>ตรวจคอหอยปกติ ไม่มี trismus</b> · จะถูกถ้าผู้ป่วยอีกรายเป็นผู้ใหญ่ 45 ปี เจ็บคอมาก กลืนเจ็บ 1 วัน น้ำลายไหล หายใจมีเสียง ตรวจคอหอยปกติ กดบริเวณกล่องเสียงเจ็บ ภาพรังสีคอด้านข้างเห็น thumb sign — acute epiglottitis",
+   "D": "Ludwig angina เป็น cellulitis ของพื้นช่องปากทั้งสองข้าง (submandibular, sublingual) มักมาจากฟันกรามล่าง พื้นปากแข็งยกตัว ลิ้นถูกดันขึ้น — ในโจทย์พื้นปากนุ่ม · จะถูกถ้าผู้ป่วยอีกรายมีฟันกรามล่างผุ ใต้คางบวมแข็งสองข้าง พื้นปากยกตัว ลิ้นถูกดันขึ้น น้ำลายไหล — Ludwig angina"
+  },
+  "trap": "ได้ยาปฏิชีวนะแล้วไม่ดีขึ้นจึงคิดว่าเป็นไวรัสหรือ mononucleosis — <b>ข้างเดียว + trismus + ลิ้นไก่เอียง = หนอง</b> ต้องระบาย ยาอย่างเดียวไม่พอ",
+  "summary": [
+   "PTA: deep neck infection ที่พบบ่อยที่สุด วัยรุ่น/ผู้ใหญ่ตอนต้น ตามหลัง tonsillitis",
+   "อาการ: เจ็บคอข้างเดียว กลืนลำบาก/น้ำลายไหล hot potato voice trismus ปวดร้าวหู",
+   "ตรวจ: เพดานอ่อนโป่งข้างเดียว tonsil ถูกดันเข้ากลาง ลิ้นไก่เอียงไปฝั่งตรงข้าม",
+   "ไม่แน่ใจ abscess กับ cellulitis → needle aspiration หรือ US/CT",
+   "รักษา: ระบายหนอง (aspiration หรือ incision and drainage) + ยาครอบคลุม streptococcus และ anaerobe",
+   "แยก: retropharyngeal (เด็ก เงยคอไม่ได้) · epiglottitis (คอหอยปกติ stridor) · Ludwig (พื้นปากแข็งสองข้าง) · EBV (สองข้าง ม้ามโต)"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ E ความมั่นใจสูง — ลักษณะตรวจร่างกายครบแบบฉบับ (trismus เพดานอ่อนโป่งข้างเดียว ลิ้นไก่เอียง) · ถ้าลิ้นไก่อยู่กลางและเพดานอ่อนไม่โป่งชัด จะเป็น peritonsillar cellulitis ที่ให้ยาปฏิชีวนะก่อนได้",
+  "mnemonic": "<b>'Quinsy 3T: Trismus · Tonsil pushed medially · Tilted uvula'</b>",
+  "guide": "Galioto NJ. Peritonsillar Abscess (Am Fam Physician 2008;77:199–202); Merck Manual Professional Version — Peritonsillar Abscess and Cellulitis (updated 2026)",
+  "variants": [
+   "PTA เจาะดูดได้หนอง อาการดีขึ้น → ยาปฏิชีวนะชนิดกินต่อและนัดติดตาม · เป็นซ้ำหรือมี tonsillitis ซ้ำบ่อย → พิจารณา tonsillectomy ภายหลัง",
+   "หลังระบาย PTA 2 วัน คอด้านข้างบวม ปวดเมื่อหันคอ ไข้สูงขึ้น → สงสัยลามสู่ parapharyngeal space: CT คอฉีดสี",
+   "เด็ก 12 ปี PTA อ้าปากได้น้อยมากจนเจาะในปากขณะตื่นไม่ได้ → ระบายหนองภายใต้การดมยาสลบ"
+  ],
+  "src": "Unit 2.2 Emergency · Peritonsillar abscess · Diagnosis · ปี 4–5 (ENT / EM) + กายวิภาค ปี 1",
+  "tags": [
+   "2.2 Emergency",
+   "2.3.10 Respiratory",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
  },
- "trap": "ได้ยาปฏิชีวนะแล้วไม่ดีขึ้นจึงคิดว่าเป็นไวรัสหรือ mononucleosis — <b>ข้างเดียว + trismus + ลิ้นไก่เอียง = หนอง</b> ต้องระบาย ยาอย่างเดียวไม่พอ",
- "summary": [
-  "PTA: deep neck infection ที่พบบ่อยที่สุด วัยรุ่น/ผู้ใหญ่ตอนต้น ตามหลัง tonsillitis",
-  "อาการ: เจ็บคอข้างเดียว กลืนลำบาก/น้ำลายไหล hot potato voice trismus ปวดร้าวหู",
-  "ตรวจ: เพดานอ่อนโป่งข้างเดียว tonsil ถูกดันเข้ากลาง ลิ้นไก่เอียงไปฝั่งตรงข้าม",
-  "ไม่แน่ใจ abscess กับ cellulitis → needle aspiration หรือ US/CT",
-  "รักษา: ระบายหนอง (aspiration หรือ incision and drainage) + ยาครอบคลุม streptococcus และ anaerobe",
-  "แยก: retropharyngeal (เด็ก เงยคอไม่ได้) · epiglottitis (คอหอยปกติ stridor) · Ludwig (พื้นปากแข็งสองข้าง) · EBV (สองข้าง ม้ามโต)"
- ],
- "opinion": "เห็นด้วยกับคำตอบ E ความมั่นใจสูง — ลักษณะตรวจร่างกายครบแบบฉบับ (trismus เพดานอ่อนโป่งข้างเดียว ลิ้นไก่เอียง) · ถ้าลิ้นไก่อยู่กลางและเพดานอ่อนไม่โป่งชัด จะเป็น peritonsillar cellulitis ที่ให้ยาปฏิชีวนะก่อนได้",
- "mnemonic": "<b>'Quinsy 3T: Trismus · Tonsil pushed medially · Tilted uvula'</b>",
- "guide": "Galioto NJ. Peritonsillar Abscess (Am Fam Physician 2008;77:199–202); Merck Manual Professional Version — Peritonsillar Abscess and Cellulitis (updated 2026)",
- "variants": [
-  "PTA เจาะดูดได้หนอง อาการดีขึ้น → ยาปฏิชีวนะชนิดกินต่อและนัดติดตาม · เป็นซ้ำหรือมี tonsillitis ซ้ำบ่อย → พิจารณา tonsillectomy ภายหลัง",
-  "หลังระบาย PTA 2 วัน คอด้านข้างบวม ปวดเมื่อหันคอ ไข้สูงขึ้น → สงสัยลามสู่ parapharyngeal space: CT คอฉีดสี",
-  "เด็ก 12 ปี PTA อ้าปากได้น้อยมากจนเจาะในปากขณะตื่นไม่ได้ → ระบายหนองภายใต้การดมยาสลบ"
- ],
- "src": "Unit 2.2 Emergency · Peritonsillar abscess · Diagnosis · ปี 4–5 (ENT / EM) + กายวิภาค ปี 1",
- "tags": [
-  "2.2 Emergency",
-  "2.3.10 Respiratory",
-  "2 Organ-system disorders",
-  "2.3 Diseases by system"
- ]
-},
-{
- "n": 199,
- "stem": "A 5-year-old boy is brought to the emergency department because of 2 days of dark brown urine, pallor, and yellow eyes. One week ago his mother began storing his clothes with mothballs. He has no fever and no diarrhea. A complete blood count 6 months ago was normal (hemoglobin 12.4 g/dL, MCV 81 fL). Pulse is 132/min. There is scleral icterus; the spleen is not palpable. Laboratory studies show hemoglobin 6.1 g/dL, MCV 88 fL, reticulocytes 9%, platelet count 310,000/μL, indirect bilirubin 4.2 mg/dL, LDH 1,450 U/L, and creatinine 0.4 mg/dL. The direct antiglobulin test is negative. A peripheral smear shows bite cells and blister cells. Urine dipstick is 3+ for blood with 0–1 RBC/HPF. What is the most likely diagnosis?",
- "opts": [
-  "Hemoglobin H disease",
-  "Hereditary spherocytosis",
-  "G6PD deficiency",
-  "Warm autoimmune hemolytic anemia",
-  "Hemolytic uremic syndrome"
- ],
- "ans": 2,
- "interp": "เด็กชายซีด เหลือง ปัสสาวะสีโคล่าเฉียบพลัน<b>หลังสัมผัสลูกเหม็น (naphthalene)</b> · CBC เดิมปกติ (ไม่ใช่โรคเรื้อรัง) · เม็ดเลือดแดงแตกในหลอดเลือด (hemoglobinuria: blood 3+ แต่ RBC 0–1) · DAT ลบ · <b>bite/blister cells</b> → <b>G6PD deficiency กับ acute hemolysis</b>",
- "why": "G6PD เป็นเอนไซม์แรกของ pentose phosphate pathway สร้าง <b>NADPH</b> เพื่อคง glutathione ในรูป reduced ปกป้องเม็ดเลือดแดงจาก oxidant (ชีวเคมี ปี 1) · ขาดเอนไซม์ → oxidant (naphthalene, primaquine, dapsone, sulfonamide, rasburicase, methylene blue, การติดเชื้อ, ถั่วปากอ้า) ทำให้ Hb เสียสภาพตกตะกอนเป็น <b>Heinz bodies</b> → ม้ามเก็บส่วนที่ตกตะกอนออกเกิด <b>bite cells</b> และเม็ดเลือดแตกในหลอดเลือด (hemoglobinuria) · ยีนอยู่บน <b>X chromosome</b> → ชายเป็นมาก พบบ่อยในไทยและเอเชียตะวันออกเฉียงใต้ · ปกติไม่มีอาการจนสัมผัส oxidant (เม็ดเลือดแตกภายใน 1–3 วัน) · ตรวจระดับ G6PD <b>ระหว่าง hemolysis อาจปกติลวง</b> (เซลล์แก่ที่ขาดเอนไซม์แตกไปแล้ว เหลือ reticulocyte ที่มีเอนไซม์สูง) → ตรวจซ้ำหลัง 2–3 เดือน · รักษา: เอาสารออกจากบ้าน สารน้ำให้ปัสสาวะออกดีป้องกันไตบาดเจ็บจาก hemoglobinuria ให้เลือดเมื่อซีดรุนแรงหรือมีอาการ ติดตาม Hb · naphthalene ทำให้ methemoglobinemia ได้ — <b>methylene blue ได้ผลน้อยและกระตุ้น hemolysis ในผู้ขาด G6PD</b> · สอนครอบครัวหลีกเลี่ยงยาและสาร oxidant · (Merck Manual 2024: <b>วินิจฉัยด้วย G6PD assay แต่ผลอาจลบลวงขณะ hemolysis เฉียบพลันเพราะ reticulocyte มีเอนไซม์มาก</b>)",
- "wrong": {
-  "A": "Hb H disease (α-thalassemia ขาด 3 ยีน) มีโลหิตจาง<b>เรื้อรังตั้งแต่เด็ก</b> MCV ต่ำ ม้ามโต และเกิด hemolytic crisis เมื่อมีไข้หรือติดเชื้อ · ในโจทย์ CBC เดิมปกติ MCV 81 ไม่มีม้ามโต · จะถูกถ้าผู้ป่วยอีกรายเป็นเด็กไทย 6 ปี ซีดเรื้อรัง Hb เดิม 9 g/dL MCV 60 fL ม้ามโต 3 cm ครั้งนี้ไข้สูงแล้วซีดลงเร็ว ย้อม brilliant cresyl blue เห็น inclusion ลักษณะลูกกอล์ฟ — Hb H disease",
-  "B": "hereditary spherocytosis: โลหิตจางเรื้อรัง <b>spherocytes</b> MCHC สูง ม้ามโต ประวัติครอบครัว (autosomal dominant) นิ่วถุงน้ำดี · เม็ดเลือดแตกนอกหลอดเลือด (ในม้าม) ไม่มี hemoglobinuria · จะถูกถ้าผู้ป่วยอีกรายมีดีซ่านเป็น ๆ หาย ๆ ม้ามโต พ่อเคยตัดม้าม smear มี spherocytes MCHC 37 g/dL DAT ลบ — hereditary spherocytosis",
-  "D": "warm AIHA: DAT <b>บวก</b> (IgG ± C3) smear มี spherocytes · ในโจทย์ DAT ลบ · จะถูกถ้าผู้ป่วยอีกรายเป็นหญิง 30 ปี เป็น SLE ซีดเหลือง smear มี spherocytes DAT บวกต่อ IgG — warm autoimmune hemolytic anemia",
-  "E": "HUS: microangiopathic hemolytic anemia (<b>schistocytes</b>) + <b>เกล็ดเลือดต่ำ</b> + <b>ไตวาย</b> มักตามหลังท้องเสียเป็นเลือด (STEC) · ในโจทย์เกล็ดเลือดและครีอะตินีนปกติ ไม่มีท้องเสีย · จะถูกถ้าผู้ป่วยอีกรายเป็นเด็ก 3 ปี ท้องเสียเป็นเลือด 5 วันก่อน ตอนนี้ปัสสาวะออกน้อย Hb 7 g/dL เกล็ดเลือด 40,000/μL มี schistocytes creatinine 2.1 mg/dL DAT ลบ — hemolytic uremic syndrome"
+ {
+  "n": 199,
+  "stem": "A 5-year-old boy is brought to the emergency department because of 2 days of dark brown urine, pallor, and yellow eyes. One week ago his mother began storing his clothes with mothballs. He has no fever and no diarrhea. A complete blood count 6 months ago was normal (hemoglobin 12.4 g/dL, MCV 81 fL). Pulse is 132/min. There is scleral icterus; the spleen is not palpable. Laboratory studies show hemoglobin 6.1 g/dL, MCV 88 fL, reticulocytes 9%, platelet count 310,000/μL, indirect bilirubin 4.2 mg/dL, LDH 1,450 U/L, and creatinine 0.4 mg/dL. The direct antiglobulin test is negative. A peripheral smear shows bite cells and blister cells. Urine dipstick is 3+ for blood with 0–1 RBC/HPF. What is the most likely diagnosis?",
+  "opts": [
+   "Hemoglobin H disease",
+   "Hereditary spherocytosis",
+   "G6PD deficiency",
+   "Warm autoimmune hemolytic anemia",
+   "Hemolytic uremic syndrome"
+  ],
+  "ans": 2,
+  "interp": "เด็กชายซีด เหลือง ปัสสาวะสีโคล่าเฉียบพลัน<b>หลังสัมผัสลูกเหม็น (naphthalene)</b> · CBC เดิมปกติ (ไม่ใช่โรคเรื้อรัง) · เม็ดเลือดแดงแตกในหลอดเลือด (hemoglobinuria: blood 3+ แต่ RBC 0–1) · DAT ลบ · <b>bite/blister cells</b> → <b>G6PD deficiency กับ acute hemolysis</b>",
+  "why": "G6PD เป็นเอนไซม์แรกของ pentose phosphate pathway สร้าง <b>NADPH</b> เพื่อคง glutathione ในรูป reduced ปกป้องเม็ดเลือดแดงจาก oxidant (ชีวเคมี ปี 1) · ขาดเอนไซม์ → oxidant (naphthalene, primaquine, dapsone, sulfonamide, rasburicase, methylene blue, การติดเชื้อ, ถั่วปากอ้า) ทำให้ Hb เสียสภาพตกตะกอนเป็น <b>Heinz bodies</b> → ม้ามเก็บส่วนที่ตกตะกอนออกเกิด <b>bite cells</b> และเม็ดเลือดแตกในหลอดเลือด (hemoglobinuria) · ยีนอยู่บน <b>X chromosome</b> → ชายเป็นมาก พบบ่อยในไทยและเอเชียตะวันออกเฉียงใต้ · ปกติไม่มีอาการจนสัมผัส oxidant (เม็ดเลือดแตกภายใน 1–3 วัน) · ตรวจระดับ G6PD <b>ระหว่าง hemolysis อาจปกติลวง</b> (เซลล์แก่ที่ขาดเอนไซม์แตกไปแล้ว เหลือ reticulocyte ที่มีเอนไซม์สูง) → ตรวจซ้ำหลัง 2–3 เดือน · รักษา: เอาสารออกจากบ้าน สารน้ำให้ปัสสาวะออกดีป้องกันไตบาดเจ็บจาก hemoglobinuria ให้เลือดเมื่อซีดรุนแรงหรือมีอาการ ติดตาม Hb · naphthalene ทำให้ methemoglobinemia ได้ — <b>methylene blue ได้ผลน้อยและกระตุ้น hemolysis ในผู้ขาด G6PD</b> · สอนครอบครัวหลีกเลี่ยงยาและสาร oxidant · (Merck Manual 2024: <b>วินิจฉัยด้วย G6PD assay แต่ผลอาจลบลวงขณะ hemolysis เฉียบพลันเพราะ reticulocyte มีเอนไซม์มาก</b>)",
+  "wrong": {
+   "A": "Hb H disease (α-thalassemia ขาด 3 ยีน) มีโลหิตจาง<b>เรื้อรังตั้งแต่เด็ก</b> MCV ต่ำ ม้ามโต และเกิด hemolytic crisis เมื่อมีไข้หรือติดเชื้อ · ในโจทย์ CBC เดิมปกติ MCV 81 ไม่มีม้ามโต · จะถูกถ้าผู้ป่วยอีกรายเป็นเด็กไทย 6 ปี ซีดเรื้อรัง Hb เดิม 9 g/dL MCV 60 fL ม้ามโต 3 cm ครั้งนี้ไข้สูงแล้วซีดลงเร็ว ย้อม brilliant cresyl blue เห็น inclusion ลักษณะลูกกอล์ฟ — Hb H disease",
+   "B": "hereditary spherocytosis: โลหิตจางเรื้อรัง <b>spherocytes</b> MCHC สูง ม้ามโต ประวัติครอบครัว (autosomal dominant) นิ่วถุงน้ำดี · เม็ดเลือดแตกนอกหลอดเลือด (ในม้าม) ไม่มี hemoglobinuria · จะถูกถ้าผู้ป่วยอีกรายมีดีซ่านเป็น ๆ หาย ๆ ม้ามโต พ่อเคยตัดม้าม smear มี spherocytes MCHC 37 g/dL DAT ลบ — hereditary spherocytosis",
+   "D": "warm AIHA: DAT <b>บวก</b> (IgG ± C3) smear มี spherocytes · ในโจทย์ DAT ลบ · จะถูกถ้าผู้ป่วยอีกรายเป็นหญิง 30 ปี เป็น SLE ซีดเหลือง smear มี spherocytes DAT บวกต่อ IgG — warm autoimmune hemolytic anemia",
+   "E": "HUS: microangiopathic hemolytic anemia (<b>schistocytes</b>) + <b>เกล็ดเลือดต่ำ</b> + <b>ไตวาย</b> มักตามหลังท้องเสียเป็นเลือด (STEC) · ในโจทย์เกล็ดเลือดและครีอะตินีนปกติ ไม่มีท้องเสีย · จะถูกถ้าผู้ป่วยอีกรายเป็นเด็ก 3 ปี ท้องเสียเป็นเลือด 5 วันก่อน ตอนนี้ปัสสาวะออกน้อย Hb 7 g/dL เกล็ดเลือด 40,000/μL มี schistocytes creatinine 2.1 mg/dL DAT ลบ — hemolytic uremic syndrome"
+  },
+  "trap": "ตรวจ G6PD ตอนนี้แล้วได้ 'ปกติ' จึงตัดทิ้ง — <b>ระหว่าง hemolysis เฉียบพลัน ระดับ G6PD อาจปกติลวง</b> · และอย่าใช้ methylene blue รักษา methemoglobinemia ในเด็กที่ขาด G6PD",
+  "summary": [
+   "G6PD → NADPH → glutathione ปกป้องเม็ดเลือดแดง · ยีนบน X (ชายเป็นมาก) พบบ่อยในไทย",
+   "ตัวกระตุ้น: ติดเชื้อ · naphthalene (ลูกเหม็น) · primaquine/tafenoquine · dapsone · sulfonamide · rasburicase · methylene blue · ถั่วปากอ้า",
+   "ภาพ: ซีดเหลืองเฉียบพลัน ปัสสาวะสีโคล่า (hemoglobinuria) 1–3 วันหลังสัมผัส",
+   "Lab: DAT ลบ · bite/blister cells · Heinz bodies (supravital stain) · LDH สูง haptoglobin ต่ำ",
+   "G6PD assay ขณะ hemolysis อาจปกติลวง → ตรวจซ้ำ 2–3 เดือน",
+   "รักษา: เลิกสัมผัสสาร · สารน้ำ · ให้เลือดเมื่อซีดรุนแรง · เลี่ยง methylene blue"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ C ความมั่นใจสูง — ชายเด็ก + ลูกเหม็น + hemolysis ในหลอดเลือด + DAT ลบ + bite/blister cells + CBC เดิมปกติ ครบภาพ · ถ้า CBC เดิมเป็น microcytic และม้ามโต จะเปลี่ยนเป็น Hb H disease",
+  "mnemonic": "<b>'Bite & Blister after Mothballs = G6PD' · X-linked → boys</b>",
+  "guide": "Luzzatto L, Ally M, Notaro R. Glucose-6-phosphate dehydrogenase deficiency (Blood 2020;136:1225–1240); Merck Manual Professional Version — Glucose-6-Phosphate Dehydrogenase (G6PD) Deficiency (revised 2024)",
+  "variants": [
+   "ชายไทยติดเชื้อ P. vivax จะให้ primaquine เพื่อ radical cure → ตรวจ G6PD ก่อน · ถ้าพร่องใช้ 0.75 mg/kg สัปดาห์ละครั้ง 8 สัปดาห์ภายใต้การติดตาม (WHO)",
+   "ทารกแรกเกิดชายตัวเหลืองวันที่ 2 bilirubin ขึ้นเร็ว ตรวจพบพร่อง G6PD → ถือเป็นปัจจัยเสี่ยง neurotoxicity ใช้เกณฑ์ส่องไฟที่ต่ำลง (AAP 2022)",
+   "ผู้ป่วยพร่อง G6PD เป็นมะเร็งเม็ดเลือดขาวกำลังเริ่มเคมีบำบัด เสี่ยง tumor lysis → ห้าม rasburicase ใช้ allopurinol แทน"
+  ],
+  "src": "Unit 2.2 Emergency · G6PD deficiency acute hemolysis · Diagnosis · ปี 4–5 (Ped / Med / Heme) + ชีวเคมี/พันธุศาสตร์ ปี 1–2",
+  "tags": [
+   "2.2 Emergency",
+   "2.3.3 Blood & immune",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
  },
- "trap": "ตรวจ G6PD ตอนนี้แล้วได้ 'ปกติ' จึงตัดทิ้ง — <b>ระหว่าง hemolysis เฉียบพลัน ระดับ G6PD อาจปกติลวง</b> · และอย่าใช้ methylene blue รักษา methemoglobinemia ในเด็กที่ขาด G6PD",
- "summary": [
-  "G6PD → NADPH → glutathione ปกป้องเม็ดเลือดแดง · ยีนบน X (ชายเป็นมาก) พบบ่อยในไทย",
-  "ตัวกระตุ้น: ติดเชื้อ · naphthalene (ลูกเหม็น) · primaquine/tafenoquine · dapsone · sulfonamide · rasburicase · methylene blue · ถั่วปากอ้า",
-  "ภาพ: ซีดเหลืองเฉียบพลัน ปัสสาวะสีโคล่า (hemoglobinuria) 1–3 วันหลังสัมผัส",
-  "Lab: DAT ลบ · bite/blister cells · Heinz bodies (supravital stain) · LDH สูง haptoglobin ต่ำ",
-  "G6PD assay ขณะ hemolysis อาจปกติลวง → ตรวจซ้ำ 2–3 เดือน",
-  "รักษา: เลิกสัมผัสสาร · สารน้ำ · ให้เลือดเมื่อซีดรุนแรง · เลี่ยง methylene blue"
- ],
- "opinion": "เห็นด้วยกับคำตอบ C ความมั่นใจสูง — ชายเด็ก + ลูกเหม็น + hemolysis ในหลอดเลือด + DAT ลบ + bite/blister cells + CBC เดิมปกติ ครบภาพ · ถ้า CBC เดิมเป็น microcytic และม้ามโต จะเปลี่ยนเป็น Hb H disease",
- "mnemonic": "<b>'Bite & Blister after Mothballs = G6PD' · X-linked → boys</b>",
- "guide": "Luzzatto L, Ally M, Notaro R. Glucose-6-phosphate dehydrogenase deficiency (Blood 2020;136:1225–1240); Merck Manual Professional Version — Glucose-6-Phosphate Dehydrogenase (G6PD) Deficiency (revised 2024)",
- "variants": [
-  "ชายไทยติดเชื้อ P. vivax จะให้ primaquine เพื่อ radical cure → ตรวจ G6PD ก่อน · ถ้าพร่องใช้ 0.75 mg/kg สัปดาห์ละครั้ง 8 สัปดาห์ภายใต้การติดตาม (WHO)",
-  "ทารกแรกเกิดชายตัวเหลืองวันที่ 2 bilirubin ขึ้นเร็ว ตรวจพบพร่อง G6PD → ถือเป็นปัจจัยเสี่ยง neurotoxicity ใช้เกณฑ์ส่องไฟที่ต่ำลง (AAP 2022)",
-  "ผู้ป่วยพร่อง G6PD เป็นมะเร็งเม็ดเลือดขาวกำลังเริ่มเคมีบำบัด เสี่ยง tumor lysis → ห้าม rasburicase ใช้ allopurinol แทน"
- ],
- "src": "Unit 2.2 Emergency · G6PD deficiency acute hemolysis · Diagnosis · ปี 4–5 (Ped / Med / Heme) + ชีวเคมี/พันธุศาสตร์ ปี 1–2",
- "tags": [
-  "2.2 Emergency",
-  "2.3.3 Blood & immune",
-  "2 Organ-system disorders",
-  "2.3 Diseases by system"
- ]
-},
-{
- "n": 200,
- "stem": "A 27-year-old woman is stung while swimming off a beach in southern Thailand during the rainy season. She runs out of the water screaming in pain. Several tentacles remain stuck to her legs, which show red, ladder-like whip marks. She is alert and talking; blood pressure is 128/80 mmHg, pulse 110/min, and respiratory rate 22/min. Which of the following is the most appropriate immediate first-aid measure?",
- "opts": [
-  "Rinse with fresh water and rub off the tentacles",
-  "Pour vinegar over the stings",
-  "Apply a tourniquet above the sting sites",
-  "Immerse the affected limb in hot water at about 45 °C",
-  "Begin cardiopulmonary resuscitation at once"
- ],
- "ans": 1,
- "interp": "ทะเลภาคใต้ช่วงฤดูฝน + ปวดแสบรุนแรง + <b>รอยแดงเป็นเส้นลายขั้นบันได</b> + หนวดติดผิว → <b>แมงกะพรุนกล่อง (box jellyfish)</b> · ยังรู้สึกตัว ชีพจรมี → <b>ราดน้ำส้มสายชู</b>",
- "why": "หนวดแมงกะพรุนมี <b>nematocyst</b> จำนวนมากที่ยังไม่ยิง การสัมผัส แรงกด น้ำจืด หรือการถู กระตุ้นให้ยิงพิษเพิ่ม (ชีววิทยา ปี 1) · <b>กรดอะซิติก 4–6% (น้ำส้มสายชูทั่วไป)</b> ทำให้ nematocyst ที่ยังไม่ยิงหยุดทำงาน แต่ไม่ทำลายพิษที่เข้าไปแล้ว จึงอาจไม่ลดปวดทันที · ขั้นตอน: พาขึ้นจากน้ำ (เสี่ยงจมน้ำ) ให้อยู่นิ่ง โทร 1669 · ถ้าไม่ตอบสนอง/ไม่หายใจ → CPR ก่อน · <b>ราดน้ำส้มสายชูต่อเนื่องอย่างน้อย 30 วินาที</b> → ค่อย ๆ คีบหนวดออกด้วยคีมหรือมือที่สวมถุงมือ · ประคบเย็นและให้ยาแก้ปวด · พิษแมงกะพรุนกล่องหลายหนวดทำให้หัวใจเต้นผิดจังหวะ ความดันต่ำ และหัวใจหยุดเต้นได้ภายในไม่กี่นาที ส่วนชนิดหนวดเดี่ยวทำให้ <b>Irukandji syndrome</b> (ปวดหลัง ท้อง อก เหงื่อท่วม ความดันสูง หัวใจเต้นเร็ว) ใน 20–30 นาที → ส่งโรงพยาบาลเฝ้าระวังและตรวจ ECG · ไทยมีรายงานผู้เสียชีวิตที่เกาะสมุยและเกาะพะงัน · (กรมควบคุมโรค ต.ค. 2568: <b>ราดน้ำส้มสายชูบนแผลต่อเนื่องอย่างน้อย 30 วินาที ห้ามใช้น้ำจืดหรือถูบริเวณที่ถูกพิษ</b>)",
- "wrong": {
-  "A": "น้ำจืดเปลี่ยนแรงดันออสโมติกและการถูเป็นแรงกด ทั้งสองอย่างกระตุ้น nematocyst ที่ค้างอยู่ให้ยิงพิษเพิ่ม · ไม่มีสถานการณ์ใดที่การล้างด้วยน้ำจืดร่วมกับถูหนวดออกเป็นการปฐมพยาบาลแมงกะพรุนที่เหมาะสม เพราะทำให้ได้รับพิษมากขึ้น — ถ้าไม่มีน้ำส้มสายชูให้ใช้น้ำทะเลราดและคีบหนวดออกโดยไม่ถู",
-  "C": "ทูร์นิเคต์ไม่ลดการดูดซึมพิษแมงกะพรุนอย่างมีประโยชน์และทำให้ขาดเลือด · ไม่มีสถานการณ์ใดที่ควรรัดทูร์นิเคต์เหนือรอยถูกพิษสัตว์ (แมงกะพรุน งู) เพราะเสี่ยงแขนขาขาดเลือดและเนื้อตายโดยไม่ลดพิษ — ทูร์นิเคต์ใช้เฉพาะเลือดออกรุนแรงจากแขนขาที่กดห้ามไม่ได้",
-  "D": "น้ำร้อนใช้ลดปวดจากพิษสัตว์ทะเลที่พิษไม่ทนความร้อน แต่ไม่ใช่ขั้นแรกของแมงกะพรุนกล่องที่หนวดยังติดผิว (ต้องหยุด nematocyst ด้วยน้ำส้มสายชูก่อน) · จะถูกถ้าผู้ป่วยอีกรายถูกเงี่ยงปลากระเบนแทงที่ข้อเท้า ปวดมาก ไม่มีเลือดออกรุนแรง สัญญาณชีพปกติ — แช่เท้าข้างนั้นในน้ำร้อนราว 45 °C เท่าที่ทนได้ แล้วล้างแผลหาเศษเงี่ยง",
-  "E": "ผู้ป่วยรู้สึกตัว พูดได้ มีชีพจร — ไม่ต้อง CPR · จะถูกถ้าผู้ป่วยอีกรายถูกแมงกะพรุนกล่องแล้วล้มลงบนชายหาด ไม่ตอบสนอง ไม่หายใจ ไม่มีชีพจร — เริ่ม CPR ทันที (ให้อีกคนราดน้ำส้มสายชู)"
- },
- "trap": "ใช้น้ำดื่มที่หาได้ง่ายล้าง หรือถูหนวดออก — <b>น้ำจืดและการถูกระตุ้น nematocyst</b> · น้ำส้มสายชูไม่ได้ลดปวดเสมอ แต่หยุดพิษส่วนที่ยังไม่ยิง",
- "summary": [
-  "ไทย: แมงกะพรุนกล่องพบในทะเลภาคใต้ทั้งอ่าวไทยและอันดามัน มากช่วงฤดูฝน",
-  "ขั้นตอน: ขึ้นจากน้ำ → โทร 1669 → ไม่ตอบสนอง/ไม่หายใจ = CPR → ราดน้ำส้มสายชู ≥ 30 วินาที → คีบหนวดออก",
-  "ห้าม: น้ำจืด แอลกอฮอล์ ปัสสาวะ ถูหรือขัดด้วยทราย",
-  "น้ำส้มสายชูหยุด nematocyst ที่ยังไม่ยิง ไม่ทำลายพิษที่เข้าไปแล้ว",
-  "หลังปฐมพยาบาล: ประคบเย็น ยาแก้ปวด ECG เฝ้าระวังหัวใจเต้นผิดจังหวะและ Irukandji syndrome"
- ],
- "opinion": "เห็นด้วยกับคำตอบ B ความมั่นใจสูง — ผู้ป่วยรู้สึกตัวและหนวดยังติดผิว ขั้นแรกคือหยุด nematocyst ด้วยน้ำส้มสายชู ตรงกับคำแนะนำกรมควบคุมโรค · ถ้าผู้ป่วยหมดสติและไม่มีชีพจร จะเปลี่ยนเป็น CPR ก่อน",
- "mnemonic": "<b>'Vinegar, not Water' · Out → 1669 → CPR? → Vinegar 30 s → Pick off</b>",
- "guide": "กรมควบคุมโรค กระทรวงสาธารณสุข. คำแนะนำการปฐมพยาบาลผู้ถูกแมงกะพรุนพิษ (ต.ค. 2568); Chaiyakul T. Jellyfish Envenomation in Thailand: Field and Prehospital Management (Royal Thai Navy Medical Journal); ANZCOR Guideline 9.4.5 — Envenomation: Jellyfish Stings",
- "variants": [
-  "นักดำน้ำถูกหนวดแมงกะพรุนเข้าตา → ล้างตาด้วยน้ำเกลือหรือน้ำสะอาด ไม่ใช้น้ำส้มสายชูในตา แล้วส่งจักษุแพทย์",
-  "ถูกหนามเม่นทะเลตำฝ่าเท้า → แช่น้ำอุ่นลดปวด เอาหนามที่ตื้นออก หนามใกล้ข้อหรือฝังลึก → ถ่ายภาพรังสีและพิจารณาผ่าตัดเอาออก",
-  "ถูกพิษปลาหิน (stonefish) ที่เท้า ปวดรุนแรง → แช่น้ำร้อนเท่าที่ทนได้ ให้ยาแก้ปวดหรือยาชาเฉพาะที่ และเฝ้าระวังอาการทั่วร่างกาย"
- ],
- "src": "Unit 2.2 Emergency · Box jellyfish sting · Treatment · ปี 4–5 (EM / Tox / Community) + ชีววิทยา ปี 1",
- "tags": [
-  "2.2 Emergency",
-  "2.3.19 External causes",
-  "2.3.18 Injury & poisoning",
-  "2 Organ-system disorders",
-  "2.3 Diseases by system"
- ]
-}
+ {
+  "n": 200,
+  "stem": "A 27-year-old woman is stung while swimming off a beach in southern Thailand during the rainy season. She runs out of the water screaming in pain. Several tentacles remain stuck to her legs, which show red, ladder-like whip marks. She is alert and talking; blood pressure is 128/80 mmHg, pulse 110/min, and respiratory rate 22/min. Which of the following is the most appropriate immediate first-aid measure?",
+  "opts": [
+   "Rinse with fresh water and rub off the tentacles",
+   "Pour vinegar over the stings",
+   "Apply a tourniquet above the sting sites",
+   "Immerse the affected limb in hot water at about 45 °C",
+   "Begin cardiopulmonary resuscitation at once"
+  ],
+  "ans": 1,
+  "interp": "ทะเลภาคใต้ช่วงฤดูฝน + ปวดแสบรุนแรง + <b>รอยแดงเป็นเส้นลายขั้นบันได</b> + หนวดติดผิว → <b>แมงกะพรุนกล่อง (box jellyfish)</b> · ยังรู้สึกตัว ชีพจรมี → <b>ราดน้ำส้มสายชู</b>",
+  "why": "หนวดแมงกะพรุนมี <b>nematocyst</b> จำนวนมากที่ยังไม่ยิง การสัมผัส แรงกด น้ำจืด หรือการถู กระตุ้นให้ยิงพิษเพิ่ม (ชีววิทยา ปี 1) · <b>กรดอะซิติก 4–6% (น้ำส้มสายชูทั่วไป)</b> ทำให้ nematocyst ที่ยังไม่ยิงหยุดทำงาน แต่ไม่ทำลายพิษที่เข้าไปแล้ว จึงอาจไม่ลดปวดทันที · ขั้นตอน: พาขึ้นจากน้ำ (เสี่ยงจมน้ำ) ให้อยู่นิ่ง โทร 1669 · ถ้าไม่ตอบสนอง/ไม่หายใจ → CPR ก่อน · <b>ราดน้ำส้มสายชูต่อเนื่องอย่างน้อย 30 วินาที</b> → ค่อย ๆ คีบหนวดออกด้วยคีมหรือมือที่สวมถุงมือ · ประคบเย็นและให้ยาแก้ปวด · พิษแมงกะพรุนกล่องหลายหนวดทำให้หัวใจเต้นผิดจังหวะ ความดันต่ำ และหัวใจหยุดเต้นได้ภายในไม่กี่นาที ส่วนชนิดหนวดเดี่ยวทำให้ <b>Irukandji syndrome</b> (ปวดหลัง ท้อง อก เหงื่อท่วม ความดันสูง หัวใจเต้นเร็ว) ใน 20–30 นาที → ส่งโรงพยาบาลเฝ้าระวังและตรวจ ECG · ไทยมีรายงานผู้เสียชีวิตที่เกาะสมุยและเกาะพะงัน · (กรมควบคุมโรค ต.ค. 2568: <b>ราดน้ำส้มสายชูบนแผลต่อเนื่องอย่างน้อย 30 วินาที ห้ามใช้น้ำจืดหรือถูบริเวณที่ถูกพิษ</b>)",
+  "wrong": {
+   "A": "น้ำจืดเปลี่ยนแรงดันออสโมติกและการถูเป็นแรงกด ทั้งสองอย่างกระตุ้น nematocyst ที่ค้างอยู่ให้ยิงพิษเพิ่ม · ไม่มีสถานการณ์ใดที่การล้างด้วยน้ำจืดร่วมกับถูหนวดออกเป็นการปฐมพยาบาลแมงกะพรุนที่เหมาะสม เพราะทำให้ได้รับพิษมากขึ้น — ถ้าไม่มีน้ำส้มสายชูให้ใช้น้ำทะเลราดและคีบหนวดออกโดยไม่ถู",
+   "C": "ทูร์นิเคต์ไม่ลดการดูดซึมพิษแมงกะพรุนอย่างมีประโยชน์และทำให้ขาดเลือด · ไม่มีสถานการณ์ใดที่ควรรัดทูร์นิเคต์เหนือรอยถูกพิษสัตว์ (แมงกะพรุน งู) เพราะเสี่ยงแขนขาขาดเลือดและเนื้อตายโดยไม่ลดพิษ — ทูร์นิเคต์ใช้เฉพาะเลือดออกรุนแรงจากแขนขาที่กดห้ามไม่ได้",
+   "D": "น้ำร้อนใช้ลดปวดจากพิษสัตว์ทะเลที่พิษไม่ทนความร้อน แต่ไม่ใช่ขั้นแรกของแมงกะพรุนกล่องที่หนวดยังติดผิว (ต้องหยุด nematocyst ด้วยน้ำส้มสายชูก่อน) · จะถูกถ้าผู้ป่วยอีกรายถูกเงี่ยงปลากระเบนแทงที่ข้อเท้า ปวดมาก ไม่มีเลือดออกรุนแรง สัญญาณชีพปกติ — แช่เท้าข้างนั้นในน้ำร้อนราว 45 °C เท่าที่ทนได้ แล้วล้างแผลหาเศษเงี่ยง",
+   "E": "ผู้ป่วยรู้สึกตัว พูดได้ มีชีพจร — ไม่ต้อง CPR · จะถูกถ้าผู้ป่วยอีกรายถูกแมงกะพรุนกล่องแล้วล้มลงบนชายหาด ไม่ตอบสนอง ไม่หายใจ ไม่มีชีพจร — เริ่ม CPR ทันที (ให้อีกคนราดน้ำส้มสายชู)"
+  },
+  "trap": "ใช้น้ำดื่มที่หาได้ง่ายล้าง หรือถูหนวดออก — <b>น้ำจืดและการถูกระตุ้น nematocyst</b> · น้ำส้มสายชูไม่ได้ลดปวดเสมอ แต่หยุดพิษส่วนที่ยังไม่ยิง",
+  "summary": [
+   "ไทย: แมงกะพรุนกล่องพบในทะเลภาคใต้ทั้งอ่าวไทยและอันดามัน มากช่วงฤดูฝน",
+   "ขั้นตอน: ขึ้นจากน้ำ → โทร 1669 → ไม่ตอบสนอง/ไม่หายใจ = CPR → ราดน้ำส้มสายชู ≥ 30 วินาที → คีบหนวดออก",
+   "ห้าม: น้ำจืด แอลกอฮอล์ ปัสสาวะ ถูหรือขัดด้วยทราย",
+   "น้ำส้มสายชูหยุด nematocyst ที่ยังไม่ยิง ไม่ทำลายพิษที่เข้าไปแล้ว",
+   "หลังปฐมพยาบาล: ประคบเย็น ยาแก้ปวด ECG เฝ้าระวังหัวใจเต้นผิดจังหวะและ Irukandji syndrome"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ B ความมั่นใจสูง — ผู้ป่วยรู้สึกตัวและหนวดยังติดผิว ขั้นแรกคือหยุด nematocyst ด้วยน้ำส้มสายชู ตรงกับคำแนะนำกรมควบคุมโรค · ถ้าผู้ป่วยหมดสติและไม่มีชีพจร จะเปลี่ยนเป็น CPR ก่อน",
+  "mnemonic": "<b>'Vinegar, not Water' · Out → 1669 → CPR? → Vinegar 30 s → Pick off</b>",
+  "guide": "กรมควบคุมโรค กระทรวงสาธารณสุข. คำแนะนำการปฐมพยาบาลผู้ถูกแมงกะพรุนพิษ (ต.ค. 2568); Chaiyakul T. Jellyfish Envenomation in Thailand: Field and Prehospital Management (Royal Thai Navy Medical Journal); ANZCOR Guideline 9.4.5 — Envenomation: Jellyfish Stings",
+  "variants": [
+   "นักดำน้ำถูกหนวดแมงกะพรุนเข้าตา → ล้างตาด้วยน้ำเกลือหรือน้ำสะอาด ไม่ใช้น้ำส้มสายชูในตา แล้วส่งจักษุแพทย์",
+   "ถูกหนามเม่นทะเลตำฝ่าเท้า → แช่น้ำอุ่นลดปวด เอาหนามที่ตื้นออก หนามใกล้ข้อหรือฝังลึก → ถ่ายภาพรังสีและพิจารณาผ่าตัดเอาออก",
+   "ถูกพิษปลาหิน (stonefish) ที่เท้า ปวดรุนแรง → แช่น้ำร้อนเท่าที่ทนได้ ให้ยาแก้ปวดหรือยาชาเฉพาะที่ และเฝ้าระวังอาการทั่วร่างกาย"
+  ],
+  "src": "Unit 2.2 Emergency · Box jellyfish sting · Treatment · ปี 4–5 (EM / Tox / Community) + ชีววิทยา ปี 1",
+  "tags": [
+   "2.2 Emergency",
+   "2.3.19 External causes",
+   "2.3.18 Injury & poisoning",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ }
 ]

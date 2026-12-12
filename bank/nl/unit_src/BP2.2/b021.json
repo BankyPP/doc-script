@@ -1,0 +1,447 @@
+[
+ {
+  "n": 201,
+  "stem": "A 30-year-old electrical lineman (weight 75 kg) is brought to the emergency department after contact with a 22,000-volt power line. He was briefly unconscious at the scene. He has a charred entry wound on the right palm and an exit wound on the left heel; total cutaneous burns are about 4% of body surface area. His right forearm is firm but compartment pressures are not elevated. Blood pressure is 128/76 mmHg and pulse 112/min. ECG shows sinus tachycardia. His urine is dark cola-colored; dipstick is 3+ for blood with 0–2 RBC/HPF. Serum creatine kinase is 48,000 U/L, potassium 5.1 mEq/L, and creatinine 1.3 mg/dL. Which of the following is the most appropriate next step in management?",
+  "opts": [
+   "Give fluids by burn formula, aiming for urine 0.5 mL/kg/h",
+   "Discharge home because the ECG shows no arrhythmia",
+   "Give crystalloid to keep urine output about 1–1.5 mL/kg/h",
+   "Give intravenous mannitol 1 g/kg",
+   "Start hemodialysis immediately"
+  ],
+  "ans": 2,
+  "interp": "ไฟฟ้า<b>แรงสูง</b> (> 1,000 V) ผ่านลำตัว (มือขวา → ส้นเท้าซ้าย) แผลผิวหนังแค่ 4% แต่ <b>ปัสสาวะสีโคล่า dipstick blood 3+ ไม่มีเม็ดเลือดแดง = myoglobinuria</b> CK 48,000 → <b>rhabdomyolysis</b> → ให้ crystalloid ปรับให้ปัสสาวะออกมากกว่าแผลไหม้ทั่วไป (ราว 1–1.5 mL/kg/h)",
+  "why": "กระแสไฟฟ้าแรงสูงวิ่งผ่านเนื้อเยื่อที่ต้านทานต่ำ (เส้นประสาท หลอดเลือด กล้ามเนื้อ) และสร้างความร้อนรอบกระดูกที่ต้านทานสูง → <b>กล้ามเนื้อตายลึกโดยผิวหนังดูน้อย</b> (ฟิสิกส์/สรีรวิทยา ปี 1–2) จึงคำนวณสารน้ำจาก %TBSA ไม่ได้ (สูตรแผลไหม้ประเมินต่ำเกินไป) · myoglobin ตกตะกอนในท่อไต อุดตันและเป็นพิษต่อท่อไต → AKI · การรักษาหลัก: <b>crystalloid ปริมาณมาก ปรับตามปัสสาวะ ราว 1–1.5 mL/kg/h (ผู้ใหญ่ราว 75–100 mL/h) จนปัสสาวะใส</b> · ติดตาม CK K Ca creatinine และ ECG ต่อเนื่อง (ไฟฟ้าแรงสูง/หมดสติ/ECG ผิดปกติ → monitor อย่างน้อย 24 ชม.) · เฝ้าระวัง compartment syndrome (fasciotomy เมื่อความดันสูงหรืออาการชัด) และหากระดูกหัก/บาดเจ็บจากการตก (ประเมินแบบผู้บาดเจ็บหลายระบบ) · bicarbonate/mannitol ไม่มีหลักฐานว่าดีกว่าสารน้ำอย่างเดียว · (American Burn Association ABLS และ ATLS 11th ed.: <b>บาดเจ็บไฟฟ้าแรงสูงที่มีปัสสาวะสีเข้ม ให้สารน้ำเพื่อให้ปัสสาวะออกมากกว่าเป้าแผลไหม้ปกติจนปัสสาวะใส</b>)",
+  "wrong": {
+   "A": "สูตรแผลไหม้ (2–4 mL/kg/%TBSA) คำนวณจากผิวหนังที่ไหม้ ซึ่งประเมินการบาดเจ็บจากไฟฟ้าแรงสูงต่ำเกินไป และเป้า 0.5 mL/kg/h ไม่พอขับ myoglobin · จะถูกถ้าผู้ป่วยอีกรายเป็นผู้ใหญ่ถูกไฟลวกจากเปลวไฟ 30% TBSA ไม่มีปัสสาวะสีเข้ม CK ปกติ — ให้สารน้ำตามสูตรแผลไหม้ ปรับให้ปัสสาวะราว 0.5 mL/kg/h",
+   "B": "ไฟฟ้าแรงสูง เคยหมดสติ และมี myoglobinuria ต้องรับไว้รักษาแม้ ECG ไม่มีหัวใจเต้นผิดจังหวะ · จะถูกถ้าผู้ป่วยอีกรายถูกไฟบ้าน 220 V ที่มือ ไม่หมดสติ ไม่มีแผลลึก ไม่ได้ตั้งครรภ์ ECG ปกติ ปัสสาวะปกติ — จำหน่ายกลับบ้านได้",
+   "D": "mannitol ไม่มีหลักฐานว่าป้องกันไตวายจาก rhabdomyolysis ดีกว่าสารน้ำ และอาจทำให้ขาดน้ำ/ไตแย่ลง · จะถูกถ้าผู้ป่วยอีกรายบาดเจ็บศีรษะ GCS 6 รูม่านตาซ้ายขยายไม่ตอบสนองแสง ความดันปกติ ระหว่างรอผ่าตัด — ให้ mannitol 1 g/kg ทางหลอดเลือดดำ",
+   "E": "ยังไม่มีข้อบ่งชี้ฟอกเลือดเร่งด่วน (K 5.1 ไม่มีน้ำเกินหรือกรดรุนแรง ยังปัสสาวะออก) · จะถูกถ้าผู้ป่วยอีกรายเป็น rhabdomyolysis ไม่มีปัสสาวะแม้ได้สารน้ำเพียงพอ K 7.4 mEq/L ECG มี wide QRS ไม่ตอบสนองต่อ calcium insulin–glucose และมีน้ำท่วมปอด — ฟอกเลือดทันที"
+  },
+  "trap": "แผลผิวหนังแค่ 4% จึงให้สารน้ำน้อยตามสูตรแผลไหม้ หรือ ECG ปกติจึงจำหน่าย — <b>ไฟฟ้าแรงสูง = ภูเขาน้ำแข็ง</b> กล้ามเนื้อตายลึก ใช้ปัสสาวะเป็นตัวกำหนดสารน้ำ",
+  "summary": [
+   "แรงสูง > 1,000 V: กล้ามเนื้อตายลึก rhabdomyolysis compartment syndrome หัวใจเต้นผิดจังหวะ กระดูกหักจากการตก",
+   "myoglobinuria: ปัสสาวะสีโคล่า dipstick blood บวกแต่ไม่มีเม็ดเลือดแดง CK สูงมาก",
+   "สารน้ำ: crystalloid ปรับให้ปัสสาวะ ~1–1.5 mL/kg/h (ผู้ใหญ่ ~75–100 mL/h) จนใส · สูตร %TBSA ใช้ไม่ได้",
+   "ติดตาม K Ca creatinine CK ECG · ระวัง hyperkalemia",
+   "ตรวจ compartment ซ้ำ → fasciotomy เมื่อมีข้อบ่งชี้",
+   "รับไว้ monitor: แรงสูง หมดสติ ECG ผิดปกติ แผลลึก ตั้งครรภ์ myoglobinuria"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ C ความมั่นใจสูง — myoglobinuria จากไฟฟ้าแรงสูงต้องการสารน้ำมากกว่าแผลไหม้ทั่วไป และติดตามด้วยปัสสาวะ · ตัวเลขเป้าต่างกันเล็กน้อยตามแหล่ง (≥ 1 mL/kg/h หรือ 75–100 mL/h) แต่หลักการเดียวกัน · ถ้ามี K สูงที่ดื้อยาหรือไม่มีปัสสาวะ จะเปลี่ยนเป็นฟอกเลือด",
+  "mnemonic": "<b>'Electrical burn = Iceberg' — tip on skin, muscle dead below → 'Flush the brown urine clear'</b>",
+  "guide": "American Burn Association. Advanced Burn Life Support (ABLS) Provider Manual — Electrical Injury; American College of Surgeons. ATLS Student Course Manual, 11th ed. (2025) — Thermal Injuries; Culnan DM, et al. Volume resuscitation in patients with high-voltage electrical injuries",
+  "variants": [
+   "ถูกฟ้าผ่าแล้วหัวใจหยุดเต้นพร้อมคนอื่นหลายคน → ช่วยคนที่ดูเหมือนตายก่อน (reverse triage) เพราะโอกาสฟื้นสูง",
+   "หญิงตั้งครรภ์ 28 สัปดาห์ถูกไฟบ้านดูดผ่านลำตัว ไม่มีอาการ → ติดตามการเต้นของหัวใจทารกและการหดรัดตัวของมดลูก",
+   "ไฟฟ้าแรงสูงที่แขน ปวดมากขึ้นเรื่อย ๆ ขยับนิ้วแล้วปวด แขนตึงแข็ง → fasciotomy (ไม่ต้องรอชีพจรหาย)"
+  ],
+  "src": "Unit 2.2 Emergency · High-voltage electrical injury with myoglobinuria · Treatment · ปี 4–5 (Sx / EM / Burn) + ฟิสิกส์/สรีรวิทยา ปี 1–2",
+  "tags": [
+   "2.2 Emergency",
+   "2.3.18 Injury & poisoning",
+   "2.3.19 External causes",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 202,
+  "stem": "A 45-year-old man is admitted for open reduction of a tibial fracture. He drinks about 1 bottle of rice whisky daily; his last drink was 36 hours ago. He now has tremor, sweating, nausea, and anxiety. He is oriented and has no hallucinations or seizures. Blood pressure is 156/94 mmHg, pulse 112/min, and temperature 37.6°C. His Clinical Institute Withdrawal Assessment for Alcohol, revised (CIWA-Ar) score is 18. Thiamine has been given. Which of the following is the most appropriate pharmacologic management?",
+  "opts": [
+   "Give haloperidol as monotherapy",
+   "Give clonidine alone for the vital signs",
+   "Observe without drugs and repeat CIWA-Ar later",
+   "Give an intravenous ethanol infusion",
+   "Give diazepam dosed by the CIWA-Ar score"
+  ],
+  "ans": 4,
+  "interp": "หยุดดื่ม 36 ชม. มีสั่น เหงื่อ คลื่นไส้ วิตกกังวล ชีพจรเร็ว ความดันสูง ยังรู้ตัวดี ไม่ประสาทหลอน <b>CIWA-Ar 18 (ปานกลาง)</b> → <b>benzodiazepine แบบ symptom-triggered ตามคะแนน CIWA-Ar</b>",
+  "why": "แอลกอฮอล์เรื้อรังเพิ่มการทำงานของ GABA-A และกด NMDA ร่างกายปรับตัวโดยลด GABA-A receptor และเพิ่ม NMDA receptor → เมื่อหยุดดื่มเกิดภาวะ<b>ประสาทถูกกระตุ้นเกิน</b> (เภสัช/สรีรวิทยา ปี 2–3) · เวลา: สั่น วิตก 6–24 ชม. · ชัก 12–48 ชม. · ประสาทหลอน 12–48 ชม. · <b>alcohol withdrawal delirium (DT) 48–96 ชม.</b> · benzodiazepine ออกฤทธิ์ที่ GABA-A ทดแทนฤทธิ์แอลกอฮอล์ <b>ลดชักและ DT</b> จึงเป็นยาหลัก · <b>symptom-triggered</b> (ให้ยาเมื่อ CIWA-Ar ถึงเกณฑ์ ประเมินซ้ำทุก 1–2 ชม.) ใช้ยารวมน้อยกว่าและนอนโรงพยาบาลสั้นกว่าแบบ fixed dose · ยาออกฤทธิ์ยาว (diazepam, chlordiazepoxide) ช่วยให้ลดลงเองนุ่มนวล · ตับวายรุนแรง/ผู้สูงอายุมาก → lorazepam (ไม่มี active metabolite) · ร่วมกับ thiamine ก่อนให้ glucose สารน้ำ แก้ K Mg · (ASAM 2020: <b>benzodiazepine เป็นยาอันดับแรก และแนะนำการให้ยาตามอาการด้วย CIWA-Ar มากกว่าการให้ขนาดตายตัวเมื่อเฝ้าติดตามได้ใกล้ชิด</b>)",
+  "wrong": {
+   "A": "antipsychotic ลด seizure threshold และไม่ป้องกันชัก/DT จึงห้ามใช้เดี่ยวในภาวะถอนสุรา (ใช้เสริมได้เมื่อประสาทหลอนไม่ตอบสนองต่อ benzodiazepine) · จะถูกถ้าผู้ป่วยอีกรายเป็นผู้สูงอายุหลังผ่าตัดสะโพกเกิด hyperactive delirium จากการติดเชื้อ ไม่ดื่มสุรา ไม่ใช้ยานอนหลับ ดึงสายน้ำเกลือจนเป็นอันตรายแม้ใช้วิธีไม่ใช้ยาแล้ว — haloperidol ขนาดต่ำเดี่ยว",
+   "B": "clonidine ลดชีพจรและความดันได้แต่<b>ไม่ป้องกันชักและ DT</b> และบดบังอาการที่ใช้ติดตาม · จะถูกถ้าผู้ป่วยอีกรายมีอาการถอนเฮโรอีน (ขนลุก น้ำมูกไหล ปวดท้อง ท้องเสีย รูม่านตาขยาย) และไม่มี methadone หรือ buprenorphine — ให้ clonidine คุมอาการ autonomic",
+   "C": "CIWA-Ar 18 เป็นระดับปานกลาง ต้องให้ยา การรอโดยไม่ให้ยาเสี่ยงชักและ DT · จะถูกถ้าผู้ป่วยอีกรายหยุดดื่ม 10 ชม. มือสั่นเล็กน้อย CIWA-Ar 6 ไม่เคยชักหรือ DT ไม่มีโรคร่วมรุนแรง — ไม่ให้ยา เฝ้าดูและประเมิน CIWA-Ar ซ้ำ",
+   "D": "ethanol ทางหลอดเลือดดำควบคุมระดับยาก ไม่มีหลักฐานว่าดีกว่า benzodiazepine ในภาวะถอนสุรา · จะถูกถ้าผู้ป่วยอีกรายดื่มสุราเถื่อนที่มี methanol ตามัว HCO₃⁻ 10 osmolal gap สูง และโรงพยาบาลไม่มี fomepizole — ให้ ethanol ทางหลอดเลือดดำเพื่อยับยั้ง alcohol dehydrogenase"
+  },
+  "trap": "ชีพจรเร็ว ความดันสูง จึงให้ clonidine/β-blocker หรือกังวลเรื่องกดการหายใจจึงไม่ให้ยา — <b>benzodiazepine คือยาเดียวที่ลดชักและ DT</b>",
+  "summary": [
+   "กลไก: GABA-A ลด NMDA เพิ่ม → หยุดดื่ม = ประสาทถูกกระตุ้นเกิน",
+   "เวลา: สั่น 6–24 ชม. · ชัก/ประสาทหลอน 12–48 ชม. · DT 48–96 ชม.",
+   "ยาหลัก: benzodiazepine (diazepam/chlordiazepoxide; ตับแย่/ผู้สูงอายุ → lorazepam)",
+   "symptom-triggered ตาม CIWA-Ar ดีกว่า fixed dose เมื่อติดตามได้ · CIWA-Ar ≥ 19 = รุนแรง",
+   "ยาเสริม: phenobarbital (ผู้มีประสบการณ์) · antipsychotic/clonidine ใช้เสริมเท่านั้น",
+   "thiamine ก่อน glucose · แก้ K Mg · สารน้ำ"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ E ความมั่นใจสูง — CIWA-Ar ระดับปานกลางในผู้ป่วยที่เฝ้าติดตามได้ ตรงกับข้อแนะนำ ASAM · ถ้ามีประวัติชักหรือ DT จากการถอนสุรา จะให้ยาล่วงหน้า (front-loading) ขนาดสูงแทนการรอคะแนน",
+  "mnemonic": "<b>'Benzos Beat Booze withdrawal' · '6–12 shakes, 12–48 fits/hallucinations, 48–96 DTs'</b>",
+  "guide": "The ASAM Clinical Practice Guideline on Alcohol Withdrawal Management (J Addict Med 2020;14 Suppl 1:1–72)",
+  "variants": [
+   "หยุดดื่ม 24 ชม. ชักเกร็งกระตุกทั้งตัว 1 ครั้งแล้วหยุดเอง → ให้ benzodiazepine ทางหลอดเลือดดำ ไม่ต้องให้ phenytoin (ไม่ป้องกันชักจากการถอนสุรา)",
+   "หยุดดื่ม 3 วัน สับสน ประสาทหลอน ไข้ 38.4 °C ชีพจร 140 → alcohol withdrawal delirium: benzodiazepine ขนาดสูงซ้ำ ๆ ใน ICU และหาการติดเชื้อ/บาดเจ็บศีรษะร่วม",
+   "ได้ diazepam รวมขนาดสูงมากแล้วอาการยังไม่คุม → ดื้อ benzodiazepine: เพิ่ม phenobarbital หรือ propofol พร้อมเตรียมใส่ท่อ"
+  ],
+  "src": "Unit 2.2 Emergency · Alcohol withdrawal (CIWA-Ar) · Treatment · ปี 4–5 (Med / Psych / EM) + เภสัช ปี 2–3",
+  "tags": [
+   "2.2 Emergency",
+   "2.3.5 Mental & behavioral",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 203,
+  "stem": "A 26-year-old woman, 9 days after a vaginal delivery that required manual removal of the placenta, presents with heavy vaginal bleeding with clots for 6 hours, fever, and lower abdominal pain. Temperature is 38.6°C, blood pressure 112/70 mmHg, and pulse 108/min. The uterus is tender and larger than expected for the postpartum day, and the lochia is foul-smelling. The cervical os admits one finger. Hemoglobin is 9.8 g/dL and white blood cell count 17,800/μL. Pelvic ultrasound shows a thin endometrial stripe without retained tissue or abnormal vascularity. She is breastfeeding. Which of the following is the most appropriate management?",
+  "opts": [
+   "Intravenous clindamycin plus gentamicin",
+   "Oral doxycycline for 7 days",
+   "Immediate hysterectomy",
+   "Uterine artery embolization",
+   "Oral iron and recheck hemoglobin in 2 weeks"
+  ],
+  "ans": 0,
+  "interp": "<b>secondary PPH</b> (เลือดออกผิดปกติหลัง 24 ชม.–6/12 สัปดาห์) วันที่ 9 หลังล้วงรก + ไข้ มดลูกกดเจ็บ ใหญ่ น้ำคาวปลาเหม็น → <b>postpartum endometritis</b> · US ไม่มีเศษรก → <b>ยาปฏิชีวนะทางหลอดเลือดดำ (clindamycin + gentamicin)</b>",
+  "why": "secondary PPH พบราว 1% ของการคลอด สาเหตุหลัก: <b>เศษรกค้าง (RPOC) และเยื่อบุโพรงมดลูกอักเสบ</b> (ทั้งสองทำให้มดลูกเข้าอู่ช้า — subinvolution) ที่พบน้อย: subinvolution ของบริเวณรกเกาะ AV malformation/pseudoaneurysm ความผิดปกติการแข็งตัวของเลือด choriocarcinoma · ปัจจัยเสี่ยง endometritis: ผ่าท้องคลอด ล้วงรก ถุงน้ำแตกนาน ตรวจภายในบ่อย · เชื้อเป็นแบบผสม (aerobe + anaerobe จากช่องคลอด) → <b>clindamycin + gentamicin ทางหลอดเลือดดำ</b>เป็นสูตรมาตรฐาน (หรือ ampicillin + gentamicin + metronidazole) ให้จนไม่มีไข้ 24–48 ชม. แล้วไม่ต้องกินยาต่อ · ร่วมกับยาหดรัดมดลูกเมื่อเลือดออกมาก ประเมินภาวะช็อก ให้เลือดตามจำเป็น · ถ้า US พบ RPOC → ให้ยาปฏิชีวนะก่อนแล้วดูดเศษรกออกโดยผู้ชำนาญ (มดลูกหลังคลอดทะลุง่าย) · ไม่ตอบสนองใน 48–72 ชม. → หาฝี septic pelvic thrombophlebitis หรือเชื้อดื้อยา · ให้นมลูกต่อได้ · (BMJ Clinical Update 2017: <b>secondary PPH ส่ง US เพื่อแยก RPOC และให้ยาปฏิชีวนะครอบคลุมกว้างเมื่อเกิดจาก endometritis</b>)",
+  "wrong": {
+   "B": "doxycycline ชนิดกินไม่ครอบคลุม anaerobe และ gram-negative ที่ก่อ endometritis หลังคลอด และผู้ป่วยมีไข้ เลือดออก ชีพจรเร็ว ต้องให้ยาทางหลอดเลือดดำ · จะถูกถ้าผู้ป่วยอีกรายไม่ได้ตั้งครรภ์ ตกขาวมูกปนหนองจากปากมดลูก ไม่มีไข้ ไม่ปวดท้องน้อย ตรวจ NAAT พบ Chlamydia trachomatis — doxycycline ชนิดกิน 7 วัน",
+   "C": "ผู้ป่วยความดันคงที่ ยังไม่ได้รักษาด้วยยาปฏิชีวนะ การตัดมดลูกในหญิงอายุ 26 ปีเป็นทางเลือกสุดท้าย · จะถูกถ้าผู้ป่วยอีกรายเป็น secondary PPH เลือดออกมากต่อเนื่องจนช็อกแม้ได้ยาหดรัดมดลูก balloon tamponade และให้เลือดแล้ว ไม่มีการทำ embolization ได้ — ผ่าตัดมดลูกทันที",
+   "D": "embolization ใช้กับเลือดออกจากความผิดปกติของหลอดเลือดในมดลูก — ในโจทย์ Doppler ไม่พบ vascularity ผิดปกติ และสาเหตุคือการติดเชื้อ · จะถูกถ้าผู้ป่วยอีกรายเลือดออกซ้ำเป็นพัก ๆ หลังคลอด 4 สัปดาห์ ไม่มีไข้ ความดันคงที่ Doppler พบ pseudoaneurysm ของหลอดเลือดแดงในผนังมดลูก — uterine artery embolization",
+   "E": "ไข้ มดลูกกดเจ็บ น้ำคาวปลาเหม็น และเลือดออกมาก คือการติดเชื้อที่ต้องรักษาทันที ธาตุเหล็กอย่างเดียวไม่พอ · จะถูกถ้าผู้ป่วยอีกรายหลังคลอด 2 สัปดาห์ ไม่มีเลือดออกผิดปกติ ไม่มีไข้ อ่อนเพลียเล็กน้อย Hb 9.8 g/dL — ให้ธาตุเหล็กชนิดกินและตรวจ Hb ซ้ำ"
+  },
+  "trap": "เลือดออกหลังคลอดจึงคิดแต่ยาหดรัดมดลูกหรือขูดมดลูกทันที — <b>secondary PPH + ไข้ + มดลูกกดเจ็บ = endometritis → ยาปฏิชีวนะ IV ก่อน</b> · ขูดมดลูกเฉพาะเมื่อมีเศษรก และทำหลังเริ่มยา",
+  "summary": [
+   "secondary PPH: เลือดออกผิดปกติหลัง 24 ชม. ถึง 6–12 สัปดาห์หลังคลอด (ส่วนใหญ่ใน 2 สัปดาห์แรก)",
+   "สาเหตุหลัก: RPOC และ endometritis · อื่น: subinvolution, AVM/pseudoaneurysm, coagulopathy, GTN",
+   "ตรวจ: สัญญาณชีพ CBC เพาะเชื้อ US (แยก RPOC; ผลบวกลวงจากลิ่มเลือดได้)",
+   "endometritis: clindamycin + gentamicin IV จนไข้ลง 24–48 ชม. ไม่ต้องกินต่อ",
+   "RPOC: ยาปฏิชีวนะก่อน แล้วดูดออกโดยผู้ชำนาญ (มดลูกทะลุง่าย)",
+   "เลือดออกมาก: ยาหดรัดมดลูก ให้เลือด · ไม่หยุด → balloon/embolization/ผ่าตัด"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ A ความมั่นใจสูง — ไข้ มดลูกกดเจ็บ น้ำคาวปลาเหม็นหลังล้วงรก และ US ไม่มีเศษรก ชี้ endometritis ชัด · ถ้า US พบเศษรก จะให้ยาปฏิชีวนะร่วมกับวางแผนดูดเศษรกออก",
+  "mnemonic": "<b>'Late bleed + Fever = Clinda + Genta' · 2 สาเหตุหลัก: 'Tissue & Infection'</b>",
+  "guide": "Evensen A, Anderson JM, Fontaine P. Postpartum Hemorrhage: Prevention and Treatment (Am Fam Physician 2017;95:442–449); Diagnosis and management of postpartum haemorrhage — BMJ Clinical Update (BMJ 2017;358:j3875); Mackeen AD, et al. Antibiotic regimens for postpartum endometritis (Cochrane Database Syst Rev 2015)",
+  "variants": [
+   "หลังคลอด 3 วัน ไข้สูง มดลูกกดเจ็บ ได้ clindamycin + gentamicin 72 ชม. ไข้ไม่ลง CT ไม่พบฝี → สงสัย septic pelvic thrombophlebitis",
+   "หลังคลอด 5 สัปดาห์ เลือดออกไม่หยุด β-hCG สูงขึ้น → สงสัย gestational trophoblastic neoplasia (choriocarcinoma)",
+   "หลังผ่าท้องคลอด 7 วัน ไข้ แผลผ่าตัดแดงบวมมีหนองไหล มดลูกไม่กดเจ็บ → wound infection: เปิดระบายแผล ± ยาปฏิชีวนะ"
+  ],
+  "src": "Unit 2.2 Emergency · Secondary PPH (postpartum endometritis) · Treatment · ปี 4–5 (OB-GYN)",
+  "tags": [
+   "2.2 Emergency",
+   "2.3.15 Pregnancy, childbirth & puerperium",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 204,
+  "stem": "A 62-year-old man with poorly controlled hypertension develops sudden left-sided weakness and slurred speech while watching television. He arrives 90 minutes after onset. Blood pressure is 196/108 mmHg and pulse 84/min. He is drowsy but follows commands; Glasgow Coma Scale score is 14. Noncontrast CT of the head shows an 18-mL right putaminal hemorrhage without intraventricular extension or midline shift. He takes no antithrombotic drugs, and coagulation studies and platelet count are normal. Which of the following is the most appropriate blood pressure management?",
+  "opts": [
+   "Rapidly lower systolic BP to below 120 mmHg",
+   "Withhold antihypertensives unless SBP exceeds 220",
+   "Give alteplase after lowering BP below 185/110",
+   "Lower systolic BP to about 140 mmHg by IV infusion",
+   "Start prophylactic antiseizure medication instead"
+  ],
+  "ans": 3,
+  "interp": "spontaneous ICH (putamen — hypertensive) ขนาดเล็ก–ปานกลาง GCS 14 มาเร็ว 90 นาที SBP 196 (อยู่ในช่วง 150–220) → <b>ลด SBP เป้า ~140 mmHg (คงไว้ 130–150) อย่างนุ่มนวลด้วยยาหยด</b> เริ่มภายใน 2 ชม. ถึงเป้าใน 1 ชม.",
+  "why": "ก้อนเลือดในสมองขยายตัว (hematoma expansion) ส่วนใหญ่ใน 6 ชม.แรก และสัมพันธ์กับผลลัพธ์แย่ ความดันสูงเพิ่มความเสี่ยงขยายตัว (พยาธิสรีรวิทยา ปี 2–3) · INTERACT2/ATACH-2 → ลด SBP เป็น ~140 ปลอดภัย แต่การลดต่ำเกิน (&lt; 130) ไม่ได้ประโยชน์และอาจลดเลือดไปเลี้ยงไตและสมอง · ยา: <b>nicardipine หรือ labetalol หยด</b> (ปรับได้ละเอียด ลดความแกว่งของความดัน) · ร่วมกับ: ตรวจ CTA ถ้าสงสัยสาเหตุหลอดเลือด/spot sign · คุมน้ำตาล อุณหภูมิ · ไม่ให้ยากันชักป้องกัน · ป้องกัน DVT ด้วยเครื่องบีบขาตั้งแต่วันแรก · ICH ใน cerebellum > 15 mL หรือกดก้านสมอง/hydrocephalus → ผ่าตัด · (AHA/ASA 2022: <b>ICH ความรุนแรงน้อยถึงปานกลางที่ SBP 150–220 การลดเป็นเป้า 140 และคงไว้ 130–150 ปลอดภัย และการลดต่ำกว่า 130 อาจเป็นอันตราย</b>)",
+  "wrong": {
+   "A": "การลด SBP ต่ำกว่า 120 อย่างรวดเร็วใน ICH ทำให้เลือดไปเลี้ยงสมองและไตลดลง (ATACH-2 กลุ่มลดมากเกิดไตบาดเจ็บมากขึ้นโดยไม่ได้ประโยชน์) · จะถูกถ้าผู้ป่วยอีกรายเป็น acute aortic dissection เจ็บอกร้าวทะลุหลัง ความดันแขนสองข้างต่างกัน CTA พบ intimal flap — ลด SBP ต่ำกว่า 120 อย่างรวดเร็ว (ให้ β-blocker ก่อน)",
+   "B": "permissive hypertension ใช้ใน ischemic stroke ที่ไม่ได้ยาละลายลิ่มเลือด — ใน ICH ความดันสูงเพิ่มการขยายตัวของก้อนเลือด · จะถูกถ้าผู้ป่วยอีกรายเป็น acute ischemic stroke มาหลัง 30 ชม. ไม่เข้าเกณฑ์ IVT/EVT ความดัน 196/108 ไม่มีภาวะอื่นที่ต้องลดความดัน — ไม่ลดความดันเว้นแต่เกิน 220/120",
+   "C": "alteplase ห้ามเด็ดขาดในเลือดออกในสมอง (ทำให้เลือดออกมากขึ้น) · จะถูกถ้าผู้ป่วยอีกรายเป็น acute ischemic stroke อาการ disabling เริ่ม 2 ชม. CT ไม่มีเลือดออก ความดัน 196/108 ไม่มีข้อห้ามอื่น — ลดความดันให้ต่ำกว่า 185/110 แล้วให้ alteplase",
+   "E": "ยากันชักป้องกันไม่ได้ประโยชน์ใน ICH ที่ไม่ชัก และไม่ได้แก้ปัญหาความดันที่เป็นคำถาม · ไม่มีสถานการณ์ใดที่ยากันชักแบบป้องกันเป็นการจัดการความดันที่เหมาะสมใน spontaneous ICH เพราะยากันชักไม่ลดความดัน และ AHA/ASA 2022 ระบุว่าการให้ยากันชักป้องกันในผู้ป่วยที่ไม่ชักไม่มีประโยชน์"
+  },
+  "trap": "จำเป้าเก่า 'ลด SBP ต่ำกว่า 140' หรือ 'ยิ่งต่ำยิ่งดี' — <b>AHA/ASA 2022: เป้า ~140 คงไว้ 130–150 และต่ำกว่า 130 อาจเป็นอันตราย</b> · ICH กับ ischemic stroke เป้าความดันต่างกัน",
+  "summary": [
+   "ICH: ก้อนเลือดขยายตัวมากใน 6 ชม.แรก → คุมความดันเร็ว",
+   "ICH น้อย–ปานกลาง SBP 150–220: เป้า ~140 (130–150) · ห้ามต่ำกว่า 130",
+   "เริ่มภายใน 2 ชม. ถึงเป้าใน 1 ชม. · ใช้ยาหยด (nicardipine/labetalol) ให้ความดันนิ่ง",
+   "กินยาต้านการแข็งตัว → แก้ฤทธิ์ทันที (warfarin: 4F-PCC + vit K)",
+   "ไม่ให้ยากันชักป้องกัน · ป้องกัน DVT ด้วยเครื่องบีบขา",
+   "cerebellar ICH > 15 mL / กดก้านสมอง / hydrocephalus → ผ่าตัด"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ D ความมั่นใจสูง — ตรงกับ AHA/ASA 2022 สำหรับ ICH ขนาดน้อยถึงปานกลางที่มาเร็ว · ถ้า SBP เกิน 220 หรือ ICH ขนาดใหญ่ต้องผ่าตัด หลักฐานน้อยกว่าและต้องตัดสินรายบุคคล",
+  "mnemonic": "<b>'ICH: 140, not below 130' · 'Bleed = Bring it down · Clot = Careful (185/220)'</b>",
+  "guide": "Greenberg SM, Ziai WC, Cordonnier C, et al. 2022 Guideline for the Management of Patients With Spontaneous Intracerebral Hemorrhage: AHA/ASA (Stroke 2022;53:e282–e361)",
+  "variants": [
+   "ICH ในผู้ป่วยกิน warfarin INR 3.2 → 4F-PCC + vitamin K ทางหลอดเลือดดำทันที (ไม่รอ FFP)",
+   "ICH ใน cerebellum 20 mL ซึมลง ventricle ที่ 4 ถูกกด hydrocephalus → ผ่าตัด suboccipital decompression",
+   "ICH ในผู้ป่วยอายุ 35 ปี ไม่มีความดันสูง ก้อนเลือดอยู่ใต้เปลือกสมอง → CTA หาสาเหตุหลอดเลือด (AVM, aneurysm) หรือ cerebral venous thrombosis"
+  ],
+  "src": "Unit 2.2 Emergency · Spontaneous ICH blood pressure target · Treatment · ปี 4–5 (Med / Neuro) + พยาธิสรีรวิทยา ปี 2–3",
+  "tags": [
+   "2.2 Emergency",
+   "2.3.9 Circulatory",
+   "2.3.6 Nervous system",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 205,
+  "stem": "A 58-year-old woman with alcohol use disorder and poor oral intake has been taking hydrochlorothiazide. She presents with confusion and vomiting; serum sodium is 112 mEq/L and potassium 2.9 mEq/L. She receives 100 mL of 3% saline, followed by 0.9% saline and potassium chloride. Her confusion resolves. Twelve hours later, serum sodium is 124 mEq/L, and urine output has increased to 400 mL/h with urine osmolality 90 mOsm/kg. Which of the following is the most appropriate next step?",
+  "opts": [
+   "Continue 0.9% saline and recheck sodium in 12 hours",
+   "Give D5W and intravenous desmopressin",
+   "Give another 150-mL bolus of 3% saline",
+   "Start oral tolvaptan 15 mg daily",
+   "Restrict fluids to 800 mL/day only"
+  ],
+  "ans": 1,
+  "interp": "hyponatremia เรื้อรัง (thiazide + สุรา + กินน้อย + K ต่ำ = <b>เสี่ยง ODS สูง</b>) · Na ขึ้น 112 → 124 = <b>12 mEq/L ใน 12 ชม.</b> เกินเพดาน (8 ใน 24 ชม. สำหรับกลุ่มเสี่ยงสูง) · ปัสสาวะออกมากและเจือจาง (water diuresis) → <b>ลด Na กลับ: D5W + desmopressin</b>",
+  "why": "hyponatremia ที่นานเกิน 48 ชม. สมองปรับตัวโดยขับ osmolyte ออกจากเซลล์ ถ้าแก้ Na เร็วเกิน เซลล์สมองหดตัวเกิด <b>osmotic demyelination syndrome (ODS)</b> (พูดไม่ชัด กลืนลำบาก อัมพาตทั้งตัว locked-in) 2–6 วันต่อมา (สรีรวิทยา ปี 2) · กลุ่มเสี่ยงสูง: <b>Na ≤ 105 สุรา ขาดอาหาร hypokalemia โรคตับ</b> → เป้า 4–6 เพดาน 8 mEq/L/24 ชม. · ในโจทย์เมื่อหยุด thiazide และได้สารน้ำ ADH ถูกกดลง เกิด water diuresis (ปัสสาวะออกมาก osm ต่ำ) ทำให้ Na ขึ้นเร็ว และการให้ K ก็เพิ่ม Na · การจัดการ: <b>หยุดสารน้ำเกลือ</b> ให้ <b>D5W (ราว 3 mL/kg/h)</b> และ <b>desmopressin 1–2 μg IV</b> เพื่อหยุดการขับน้ำ ลด Na ให้กลับมาอยู่ใต้เพดาน (ราว 120 mEq/L) เจาะ Na ทุก 1–2 ชม. · ป้องกัน: เมื่อแก้ hyponatremia ในกลุ่มเสี่ยงอาจให้ desmopressin ล่วงหน้า (clamp) · (European guideline 2014 และ US expert panel 2013: <b>ถ้า Na ขึ้นเกินเพดาน ให้ลดกลับด้วยน้ำปราศจากอิเล็กโทรไลต์ร่วมกับ desmopressin</b>)",
+  "wrong": {
+   "A": "การให้ NS ต่อทำให้ Na ขึ้นเร็วยิ่งขึ้นขณะที่เกินเพดานไปแล้ว · จะถูกถ้าผู้ป่วยอีกรายขาดน้ำจากอาเจียน Na 126 ไม่มีอาการทางสมอง ไม่มีปัจจัยเสี่ยง ODS ได้ NS แล้ว Na ขึ้นเป็น 129 ใน 12 ชม. ปัสสาวะออกปกติ — ให้ NS ต่อและเจาะ Na ซ้ำ",
+   "C": "อาการทางสมองหายแล้วและ Na ขึ้นเกินเพดาน การให้ 3% saline เพิ่มเสี่ยง ODS · จะถูกถ้าผู้ป่วยอีกรายมี Na 116 mEq/L ชักเกร็งกระตุกและซึม (อาการรุนแรง) — ให้ 3% saline 150 mL ใน 20 นาทีและซ้ำได้จนอาการดีขึ้น",
+   "D": "tolvaptan ทำให้ขับน้ำมากขึ้น (aquaresis) Na ยิ่งขึ้นเร็ว ห้ามใช้ขณะแก้เกินเพดาน และระวังในโรคตับ/สุรา · จะถูกถ้าผู้ป่วยอีกรายเป็น SIADH เรื้อรังจากมะเร็งปอด Na 125 ไม่มีอาการรุนแรง จำกัดน้ำแล้วไม่ได้ผล ไม่มีโรคตับหรือปัจจัยเสี่ยง ODS — เริ่ม tolvaptan ในโรงพยาบาล",
+   "E": "การจำกัดน้ำไม่ลด Na ที่ขึ้นเกินเพดานแล้ว และไม่หยุด water diuresis ที่กำลังเกิด · จะถูกถ้าผู้ป่วยอีกรายเป็น SIADH เรื้อรังไม่มีอาการ Na 128 urine osm 450 mOsm/kg — จำกัดน้ำราว 800 mL/วัน"
+  },
+  "trap": "Na ยังต่ำ (124) จึงคิดว่าต้องให้เกลือต่อ — <b>ดูที่อัตราการเพิ่ม ไม่ใช่ค่าสุดท้าย</b> · ปัสสาวะออกมากและเจือจาง = Na จะขึ้นต่ออีกมาก ต้องหยุดด้วย desmopressin",
+  "summary": [
+   "hyponatremia เรื้อรัง (> 48 ชม./ไม่ทราบเวลา): แก้เร็วเกิน → ODS 2–6 วันต่อมา",
+   "เสี่ยง ODS สูง: Na ≤ 105 · สุรา · ขาดอาหาร · K ต่ำ · โรคตับ → เพดาน 8 mEq/L/24 ชม.",
+   "ทั่วไป: เป้า 4–8 เพดาน 10 mEq/L/24 ชม. (และ 18 ใน 48 ชม.)",
+   "สัญญาณเตือนแก้เร็ว: ปัสสาวะออกมากและเจือจางหลังแก้สาเหตุ (thiazide, ขาดน้ำ, ยา)",
+   "เกินเพดาน: หยุดเกลือ → D5W + desmopressin → เจาะ Na ทุก 1–2 ชม.",
+   "การให้ K ก็เพิ่ม Na — นับรวมในการคำนวณ"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ B ความมั่นใจสูง — Na ขึ้นเกินเพดานในผู้ป่วยกลุ่มเสี่ยง ODS สูงร่วมกับ water diuresis เป็นข้อบ่งชี้ relowering ชัด · ถ้ายังไม่เกินเพดานแต่ปัสสาวะเริ่มเจือจาง อาจให้ desmopressin ป้องกันได้เช่นกัน",
+  "mnemonic": "<b>'From low to pons, go slow' · 'Over the limit → Water + DDAVP'</b>",
+  "guide": "Spasovski G, Vanholder R, Allolio B, et al. Clinical practice guideline on diagnosis and treatment of hyponatraemia (Eur J Endocrinol 2014;170:G1–G47); Verbalis JG, et al. Diagnosis, evaluation, and treatment of hyponatremia: expert panel recommendations (Am J Med 2013;126:S1–S42)",
+  "variants": [
+   "นักวิ่งมาราธอนดื่มน้ำมาก Na 121 ชัก (acute &lt; 48 ชม.) → 3% saline bolus ได้ ความเสี่ยง ODS ต่ำกว่าแบบเรื้อรัง",
+   "ผู้ป่วยหลังแก้ Na เร็วเกิน 4 วันต่อมาพูดไม่ชัด กลืนลำบาก แขนขาอ่อนแรงทั้งสองข้าง → ODS: MRI สมอง (central pons)",
+   "Na 118 ร่วมกับ glucose 900 mg/dL → คำนวณ Na แก้ตามน้ำตาล (เพิ่ม ~1.6–2.4 ต่อทุก 100 mg/dL) ก่อนตัดสินว่าเป็น hyponatremia จริง"
+  ],
+  "src": "Unit 2.2 Emergency · Hyponatremia overcorrection · Treatment · ปี 4–5 (Med / Nephro) + สรีรวิทยา ปี 2",
+  "tags": [
+   "2.2 Emergency",
+   "2.3.4 Endocrine, nutrition & metabolic",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 206,
+  "stem": "An 18-month-old boy (weight 10 kg) is brought to a district hospital with 2 days of watery diarrhea, about 8 stools per day, and occasional vomiting. He is restless and irritable, his eyes are sunken, and he drinks eagerly when offered a cup. Skin pinch on the abdomen goes back slowly (about 1 second). He has no blood in the stool. Temperature is 37.8°C, pulse 132/min, and capillary refill 2 seconds. Which of the following is the most appropriate management?",
+  "opts": [
+   "Give IV Ringer lactate 100 mL/kg over 6 hours",
+   "Give oral rehydration solution 75 mL/kg over 4 hours",
+   "Give ORS after each loose stool and feed at home",
+   "Keep nil by mouth and start IV maintenance fluids",
+   "Give loperamide to stop the diarrhea"
+  ],
+  "ans": 1,
+  "interp": "ท้องร่วงเฉียบพลันในเด็ก 18 เดือน: กระสับกระส่าย ตาโหล ดื่มน้ำกระหาย หนังเด้งกลับช้า = <b>some dehydration (ขาดน้ำปานกลาง) ตาม WHO</b> → <b>Plan B: ORS 75 mL/kg ใน 4 ชม.</b> (750 mL)",
+  "why": "ท้องร่วงจากไวรัส (rotavirus/norovirus) หรือแบคทีเรีย ทำให้เสียน้ำและ Na K HCO₃⁻ · ORS ใช้กลไก <b>SGLT1 ดูดซึม Na คู่กับกลูโคส</b>ที่ยังทำงานแม้ลำไส้อักเสบ น้ำจึงตามเข้ามา (สรีรวิทยา ปี 1–2) · WHO แบ่งความรุนแรง: <b>รุนแรง</b> (ซึม/หมดสติ ตาโหล ดื่มไม่ได้/ดื่มได้น้อย หนังเด้งกลับช้ามาก > 2 วินาที) → Plan C IV · <b>ปานกลาง</b> (กระสับกระส่าย ตาโหล กระหายน้ำ หนังเด้งช้า) → Plan B · <b>ไม่ขาดน้ำ</b> → Plan A · Plan B: ORS ชนิด low-osmolarity <b>75 mL/kg ใน 4 ชม.</b> ป้อนทีละน้อยด้วยช้อน/แก้ว อาเจียนให้รอ 10 นาทีแล้วป้อนช้าลง ประเมินซ้ำที่ 4 ชม. · ให้นมแม่/อาหารต่อ · <b>zinc 10 mg/วัน (&lt; 6 เดือน) หรือ 20 mg/วัน (≥ 6 เดือน) 10–14 วัน</b> · ไม่ให้ยาหยุดถ่ายหรือยาปฏิชีวนะประจำ (ให้เมื่อถ่ายเป็นเลือดหรือสงสัยอหิวาต์) · ondansetron ครั้งเดียวช่วยลดอาเจียนให้กิน ORS ได้ · (WHO/UNICEF Treatment of Diarrhoea: <b>ขาดน้ำปานกลางให้ ORS 75 mL/kg ภายใน 4 ชม. แล้วประเมินซ้ำ</b>)",
+  "wrong": {
+   "A": "IV 100 mL/kg คือ Plan C สำหรับขาดน้ำรุนแรง ในโจทย์ยังดื่มได้ดี ไม่ซึม · จะถูกถ้าผู้ป่วยอีกรายเป็นทารก 8 เดือน ท้องร่วง ซึม ดูดนมไม่ได้ ตาโหลมาก หนังเด้งกลับช้ามาก — Ringer lactate 100 mL/kg ใน 6 ชม. (30 mL/kg ใน 1 ชม. แล้ว 70 mL/kg ใน 5 ชม.)",
+   "C": "Plan A ใช้กับเด็กที่ไม่ขาดน้ำ ในโจทย์ขาดน้ำปานกลาง ต้องให้ ORS ทดแทนในโรงพยาบาลก่อน · จะถูกถ้าผู้ป่วยอีกรายเป็นเด็ก 18 เดือน ท้องร่วง 1 วัน รู้สึกตัวดี เล่นได้ ตาไม่โหล ดื่มปกติ หนังเด้งกลับทันที — ให้ ORS หลังถ่ายแต่ละครั้งและกินอาหารต่อที่บ้าน",
+   "D": "การงดน้ำงดอาหารในท้องร่วงเฉียบพลันทำให้ขาดน้ำและขาดอาหารมากขึ้น · จะถูกถ้าผู้ป่วยอีกรายเป็นเด็ก 2 ปี ปวดท้องเป็นพัก อาเจียนสีเขียว ท้องอืด ภาพรังสีมี air-fluid levels (ลำไส้อุดตัน) — งดน้ำงดอาหาร ใส่สาย NG และให้สารน้ำทางหลอดเลือดดำ",
+   "E": "loperamide ห้ามในเด็กเล็ก (กดการเคลื่อนไหวลำไส้ ซึม ลำไส้อืดจนเสียชีวิตได้) และไม่ลดการขาดน้ำ · จะถูกถ้าผู้ป่วยอีกรายเป็นผู้ใหญ่ท้องเสียเฉียบพลัน ไม่มีไข้ ไม่มีมูกเลือด ไม่ขาดน้ำ ต้องเดินทาง — loperamide ระยะสั้น"
+  },
+  "trap": "อาเจียนจึงให้ IV ทันที หรือสั่งยาหยุดถ่าย — <b>อาเจียนไม่ใช่ข้อห้าม ORS</b> ป้อนทีละน้อยได้ · ประเมินความรุนแรงด้วยอาการ (ซึม ดื่ม ตา หนัง) เลือก Plan A/B/C",
+  "summary": [
+   "รุนแรง: ซึม/ดื่มไม่ได้ ตาโหล หนังเด้งกลับช้ามาก → Plan C (IV RL 100 mL/kg)",
+   "ปานกลาง: กระสับกระส่าย กระหายน้ำ ตาโหล หนังเด้งช้า → Plan B (ORS 75 mL/kg ใน 4 ชม.)",
+   "ไม่ขาดน้ำ → Plan A: ORS หลังถ่ายแต่ละครั้ง + กินอาหารต่อ",
+   "zinc 10–14 วัน (10 mg &lt; 6 เดือน, 20 mg ≥ 6 เดือน) · ให้นม/อาหารต่อ",
+   "ห้ามยาหยุดถ่ายในเด็ก · ยาปฏิชีวนะเฉพาะถ่ายเป็นเลือด/อหิวาต์",
+   "กลไก ORS: SGLT1 ดูดซึม Na + glucose แล้วน้ำตาม"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ B ความมั่นใจสูง — อาการเข้ากลุ่มขาดน้ำปานกลางของ WHO ครบ และยังดื่มได้ดี · ถ้าซึมหรือดื่มไม่ได้ จะเปลี่ยนเป็น Plan C ทางหลอดเลือดดำ",
+  "mnemonic": "<b>'ABC = A home, B 75 in 4, C IV 100' · 'ORS + Zinc, no Stoppers'</b>",
+  "guide": "WHO/UNICEF. The Treatment of Diarrhoea: A Manual for Physicians and Other Senior Health Workers (WHO 2005) และ WHO Pocket Book of Hospital Care for Children (2nd ed., 2013); Guarino A, et al. ESPGHAN/ESPID Evidence-based Guidelines for the Management of Acute Gastroenteritis in Children in Europe (J Pediatr Gastroenterol Nutr 2014)",
+  "variants": [
+   "เด็กท้องร่วงถ่ายเป็นเลือดมูก ไข้สูง → shigellosis: ให้ยาปฏิชีวนะ (เช่น azithromycin/ceftriaxone ตามความไวเชื้อในพื้นที่) ร่วมกับ ORS",
+   "ท้องร่วงเป็นน้ำซาวข้าวปริมาณมากในพื้นที่ระบาด ขาดน้ำรุนแรง → อหิวาต์: IV RL ร่วมกับ azithromycin/doxycycline ตามอายุ",
+   "เด็กท้องร่วง 16 วัน → persistent diarrhea: ประเมินภาวะโภชนาการ หาการติดเชื้อร่วม ปรับอาหาร ให้ zinc"
+  ],
+  "src": "Unit 2.2 Emergency · Pediatric dehydration (WHO Plan B) · Treatment · ปี 4–5 (Ped) + สรีรวิทยา ปี 1–2",
+  "tags": [
+   "2.2 Emergency",
+   "2.3.1 Infectious & parasitic",
+   "2.3.4 Endocrine, nutrition & metabolic",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 207,
+  "stem": "A 30-year-old woman develops generalized urticaria, wheezing, and hypotension (blood pressure 78/40 mmHg) 15 minutes after eating a dessert containing peanuts. She receives intramuscular epinephrine twice, 1 L of normal saline, and nebulized salbutamol. One hour after the second dose, she feels well; blood pressure is 118/72 mmHg, there is no wheeze, and the urticaria has faded. She has mild asthma. Which of the following is the most appropriate next step?",
+  "opts": [
+   "Admit for extended observation with monitoring",
+   "Discharge now with an oral antihistamine only",
+   "Give oral prednisolone to prevent a biphasic reaction and discharge",
+   "Start an intravenous epinephrine infusion now",
+   "Perform skin-prick testing to peanut before discharge"
+  ],
+  "ans": 0,
+  "interp": "anaphylaxis <b>รุนแรง</b> (ความดันต่ำ + หลอดลมตีบ) ต้องใช้ <b>adrenaline 2 ครั้ง</b> และมีหอบหืด = <b>เสี่ยง biphasic reaction สูง</b> → แม้อาการหายแล้ว ต้อง<b>เฝ้าสังเกตอาการนานขึ้น</b> (รับไว้)",
+  "why": "biphasic anaphylaxis = อาการกลับมาหลังหายสนิทอย่างน้อย 1 ชม. โดยไม่ได้สัมผัสสารซ้ำ พบราว 5% ส่วนใหญ่ภายใน 12 ชม. (บางรายถึง 72 ชม.) · ปัจจัยเสี่ยงหลัก: <b>อาการแรกรุนแรง (ความดันต่ำ หายใจล้มเหลว) และต้องใช้ adrenaline มากกว่า 1 ครั้ง</b> รวมถึงให้ adrenaline ช้า · หอบหืดเป็นปัจจัยเสี่ยงอาการรุนแรง/เสียชีวิต · ความเสี่ยงต่ำ (อาการหายเร็วหลัง adrenaline 1 ครั้ง) → สังเกต ~1–2 ชม. ได้ · ความเสี่ยงสูง → <b>สังเกตนานขึ้น อย่างน้อย 6 ชม. หรือรับไว้ค้างคืน</b> ในที่ที่รักษา anaphylaxis ได้ · ก่อนจำหน่าย: adrenaline autoinjector 2 อัน สอนวิธีใช้ แผนปฏิบัติ ส่งพบแพทย์ภูมิแพ้ ตรวจหาสาเหตุภายหลัง (4–6 สัปดาห์) · steroid/antihistamine ไม่ป้องกัน biphasic อย่างมีหลักฐาน · (AAAAI/ACAAI anaphylaxis practice parameter 2020/2023: <b>ผู้ป่วยอาการรุนแรงหรือได้ adrenaline มากกว่า 1 ครั้ง ควรได้รับการสังเกตอาการนานขึ้น</b>)",
+  "wrong": {
+   "B": "anaphylaxis รุนแรงที่ใช้ adrenaline 2 ครั้งเสี่ยง biphasic สูง จำหน่ายทันทีไม่ปลอดภัย และ antihistamine ไม่รักษา anaphylaxis · จะถูกถ้าผู้ป่วยอีกรายมีผื่นลมพิษอย่างเดียวหลังกินกุ้ง ไม่มีอาการทางเดินหายใจ หัวใจ หรือทางเดินอาหาร สัญญาณชีพปกติ — antihistamine ชนิดกินแล้วจำหน่าย",
+   "C": "glucocorticoid ไม่มีหลักฐานว่าป้องกัน biphasic reaction และไม่แทนการเฝ้าสังเกตอาการ · ไม่มีสถานการณ์ใดที่ steroid ชนิดกินทำให้จำหน่ายผู้ป่วย anaphylaxis ความเสี่ยงสูงได้เร็วขึ้นอย่างปลอดภัย เพราะ steroid ออกฤทธิ์ช้าและไม่ลดการเกิด biphasic reaction",
+   "D": "ไม่มีอาการเหลือ ความดันปกติแล้ว ไม่ต้องให้ adrenaline หยด · จะถูกถ้าผู้ป่วยอีกรายเป็น anaphylaxis ได้ IM adrenaline 2 ครั้งและสารน้ำแล้วยังความดัน 70/40 หอบ — เริ่ม adrenaline หยดทางหลอดเลือดดำ (refractory anaphylaxis)",
+   "E": "การทดสอบภูมิแพ้ทันทีหลัง anaphylaxis ได้ผลลบลวง (mast cell ปล่อยสารหมดชั่วคราว) และไม่เปลี่ยนการดูแลเฉียบพลัน · ไม่มีสถานการณ์ใดที่ควรทำ skin-prick test ก่อนจำหน่ายในวันที่เกิด anaphylaxis เพราะผลเชื่อถือไม่ได้ ควรตรวจหลัง 4–6 สัปดาห์โดยแพทย์ภูมิแพ้"
+  },
+  "trap": "อาการหายหมดแล้วจึงจำหน่าย — <b>ต้องใช้ adrenaline 2 ครั้ง + ความดันต่ำ = เสี่ยง biphasic สูง → สังเกตนานขึ้น</b> · และ steroid ไม่ป้องกัน biphasic",
+  "summary": [
+   "biphasic: อาการกลับมาหลังหาย ≥ 1 ชม. ~5% ส่วนใหญ่ใน 12 ชม.",
+   "เสี่ยงสูง: อาการแรกรุนแรง (ความดันต่ำ/หายใจล้มเหลว) · adrenaline > 1 ครั้ง · ให้ adrenaline ช้า",
+   "เสี่ยงต่ำ → สังเกต ~1–2 ชม. · เสี่ยงสูง → สังเกตนานขึ้น (≥ 6 ชม./ค้างคืน)",
+   "จำหน่าย: autoinjector 2 อัน + สอน + แผนปฏิบัติ + ส่งแพทย์ภูมิแพ้",
+   "steroid/antihistamine ไม่ป้องกัน biphasic — adrenaline IM คือยาหลักทั้งครั้งแรกและครั้งหลัง",
+   "ทดสอบหาสาเหตุหลัง 4–6 สัปดาห์"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ A ความมั่นใจสูง — ผู้ป่วยมีปัจจัยเสี่ยง biphasic หลักครบ (รุนแรง + adrenaline 2 ครั้ง) และมีหอบหืด · ระยะเวลาที่แนะนำต่างกันตามแนวทาง (≥ 6 ชม. ถึงค้างคืน) แต่ทุกแนวทางให้สังเกตนานขึ้น",
+  "mnemonic": "<b>'Two Epi or Low BP → Stay & See'</b>",
+  "guide": "Golden DBK, Wang J, Waserman S, et al. Anaphylaxis: A 2023 practice parameter update (Ann Allergy Asthma Immunol 2024;132:124–176); Shaker MS, et al. Anaphylaxis — a 2020 practice parameter update (J Allergy Clin Immunol 2020;145:1082–1123); Resuscitation Council UK. Emergency treatment of anaphylaxis (2021)",
+  "variants": [
+   "anaphylaxis ในผู้ป่วยกิน β-blocker ไม่ตอบสนองต่อ adrenaline → glucagon ทางหลอดเลือดดำ",
+   "เด็กแพ้ถั่วลิสง ได้ adrenaline 1 ครั้งอาการหายใน 15 นาที → สังเกตอาการช่วงสั้น จ่าย autoinjector 2 อันพร้อมสอนก่อนกลับ",
+   "anaphylaxis ระหว่างดมยาสลบ → ส่ง serum tryptase ภายใน 1–2 ชม. หลังเริ่มอาการ และซ้ำหลังหาย ≥ 24 ชม. เพื่อยืนยัน"
+  ],
+  "src": "Unit 2.2 Emergency · Anaphylaxis: biphasic risk and observation · Treatment · ปี 4–5 (Med / EM / Allergy)",
+  "tags": [
+   "2.2 Emergency",
+   "2.3.18 Injury & poisoning",
+   "2.3.3 Blood & immune",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 208,
+  "stem": "A 3-year-old girl was diagnosed with acute otitis media of the right ear 7 days ago and has not taken her prescribed medicine regularly. She now has fever of 39.2°C, irritability, and swelling behind the right ear. Examination shows erythema, tenderness, and fluctuance over the right postauricular area, with the right auricle displaced downward and outward. The right tympanic membrane is red and bulging. There is no facial weakness, and the neck is supple. What is the most likely diagnosis?",
+  "opts": [
+   "Acute otitis externa",
+   "Postauricular lymphadenitis",
+   "Cholesteatoma",
+   "Mumps parotitis",
+   "Acute mastoiditis"
+  ],
+  "ans": 4,
+  "interp": "ตามหลังหูชั้นกลางอักเสบ (AOM) ที่รักษาไม่ครบ · ไข้สูง + <b>หลังหูบวมแดงกดเจ็บมีฝีคลำได้นิ่ม (fluctuance)</b> + <b>ใบหูถูกดันลงล่างและออกด้านนอก</b> + แก้วหูโป่งแดง → <b>acute mastoiditis</b> (มี subperiosteal abscess)",
+  "why": "mastoid air cells ต่อเนื่องกับหูชั้นกลางผ่าน aditus ad antrum (กายวิภาค ปี 1) การอักเสบของหูชั้นกลางจึงลามเข้า mastoid ทุกครั้งในระดับเยื่อบุ แต่เมื่อหนองสะสม กระดูกผนังกั้นถูกทำลาย (coalescent mastoiditis) และทะลุออกใต้เยื่อหุ้มกระดูก → <b>subperiosteal abscess</b> หลังหู ดันใบหูไปด้านหน้า–ล่าง–ออก · พบบ่อยในเด็กเล็ก เชื้อ S. pneumoniae, S. pyogenes, H. influenzae · การตรวจ: CT temporal bone/สมองฉีดสี เมื่อสงสัยภาวะแทรกซ้อน (ฝี หลอดเลือดดำ sigmoid sinus อุดตัน ฝีในสมอง เยื่อหุ้มสมองอักเสบ) · รักษา: <b>ยาปฏิชีวนะทางหลอดเลือดดำ</b> (เช่น ceftriaxone ± clindamycin) + <b>ระบายหนองในหูชั้นกลาง</b> (myringotomy ± ใส่ท่อ) ± เจาะ/ระบายฝีหลังหู หรือ mastoidectomy เมื่อมีฝีหรือไม่ดีขึ้น · ภาวะแทรกซ้อนอื่น: อัมพาตใบหน้า labyrinthitis Bezold abscess (ลามลงกล้ามเนื้อ sternocleidomastoid) · (ตำรา Nelson Textbook of Pediatrics และ Merck Manual: <b>ใบหูถูกดันออก + หลังหูบวมแดงกดเจ็บหลัง AOM = acute mastoiditis ต้องรักษาด้วยยาทางหลอดเลือดดำและระบายหนอง</b>)",
+  "wrong": {
+   "A": "otitis externa: ปวดเมื่อดึงใบหูหรือกด tragus ช่องหูบวมแดงมีหนอง แก้วหูปกติ (ถ้ามองเห็น) ไม่ดันใบหูออกและไม่มีฝีหลังหู · จะถูกถ้าผู้ป่วยอีกรายเป็นเด็ก 10 ขวบว่ายน้ำทุกวัน ปวดหูเมื่อดึงใบหู ช่องหูบวมแดงมีน้ำหนองเหลว แก้วหูปกติ ไม่มีไข้สูง — acute otitis externa",
+   "B": "ต่อมน้ำเหลืองหลังหูอักเสบเกิดจากการติดเชื้อที่หนังศีรษะ (เหา แผล ผื่น) คลำเป็นก้อนกลมเคลื่อนได้ อยู่เหนือกระดูก ไม่ดันใบหู และแก้วหูปกติ · จะถูกถ้าผู้ป่วยอีกรายเป็นเด็ก 5 ขวบมีเหาและแผลเกาที่หนังศีรษะ ก้อนกลม 1.5 cm หลังหู กดเจ็บ เคลื่อนได้ ใบหูอยู่ตำแหน่งปกติ แก้วหูปกติ — postauricular lymphadenitis",
+   "C": "cholesteatoma เป็นภาวะเรื้อรัง มีหนองไหลจากหูกลิ่นเหม็นเรื้อรัง ไม่ปวด การได้ยินลด เห็นขุยขาว (keratin) ที่ retraction pocket ของแก้วหู · จะถูกถ้าผู้ป่วยอีกรายเป็นเด็ก 12 ปี หูน้ำหนวกกลิ่นเหม็นเรื้อรังข้างเดียว ไม่ปวด หูอื้อ ตรวจพบ retraction pocket มีขุยขาวที่ส่วนบนของแก้วหู — cholesteatoma",
+   "D": "คางทูม: ต่อม parotid บวมหน้าหูลามถึงมุมขากรรไกร (บดบังมุมขากรรไกร) ดันติ่งหูขึ้นบน รูเปิด Stensen แดง แก้วหูปกติ · จะถูกถ้าผู้ป่วยอีกรายเป็นเด็ก 6 ขวบไม่ได้รับวัคซีน MMR ไข้ บวมหน้าหูทั้งสองข้างจนมุมขากรรไกรคลำไม่ได้ ติ่งหูถูกดันขึ้น รูเปิด Stensen แดง — mumps parotitis"
+  },
+  "trap": "เห็นแก้วหูโป่งแดงจึงวินิจฉัยแค่ AOM แล้วให้ยากิน — <b>ใบหูถูกดันออก + หลังหูบวมแดงกดเจ็บ = mastoiditis</b> ต้องรับไว้ให้ยาทางหลอดเลือดดำ",
+  "summary": [
+   "acute mastoiditis: ภาวะแทรกซ้อนของ AOM พบบ่อยในเด็กเล็ก",
+   "อาการ: ไข้ หลังหูบวมแดงกดเจ็บ ± ฝี ใบหูถูกดันลงล่างและออกนอก แก้วหูผิดปกติ",
+   "CT ฉีดสี: สงสัยฝี/ภาวะแทรกซ้อนในกะโหลก (sigmoid sinus thrombosis ฝีในสมอง)",
+   "รักษา: ยาปฏิชีวนะ IV + myringotomy ± ระบายฝี/mastoidectomy",
+   "ภาวะแทรกซ้อน: อัมพาตใบหน้า labyrinthitis Bezold abscess เยื่อหุ้มสมองอักเสบ",
+   "แยก: otitis externa (แก้วหูปกติ) · lymphadenitis (ก้อนเคลื่อนได้) · mumps (หน้าหู ดันติ่งหูขึ้น)"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ E ความมั่นใจสูง — ลักษณะคลาสสิกครบ (ใบหูถูกดันออก ฝีหลังหู ตามหลัง AOM) · ถ้ามีปวดศีรษะ ซึม หรืออาการทางระบบประสาท จะสงสัยภาวะแทรกซ้อนในกะโหลกและส่ง CT/MRI ทันที",
+  "mnemonic": "<b>'Ear sticks Out after Otitis = Mastoiditis' · Mumps pushes the lobe Up</b>",
+  "guide": "Kliegman RM, St Geme JW, et al. Nelson Textbook of Pediatrics, 22nd ed. (2024) — Acute Otitis Media and Complications; Merck Manual Professional Version — Mastoiditis",
+  "variants": [
+   "เด็ก mastoiditis ปวดศีรษะมาก อาเจียน papilledema → สงสัย sigmoid sinus thrombosis/ฝีในสมอง: MRI/MRV",
+   "เด็ก AOM มีใบหน้าครึ่งซีกอ่อนแรงทั้งหน้าผาก → อัมพาตเส้นประสาทที่ 7 จาก AOM: myringotomy + ยาปฏิชีวนะ",
+   "ผู้สูงอายุเบาหวานปวดหูมาก มีเนื้อเยื่อแกรนูลที่พื้นช่องหู → malignant (necrotizing) otitis externa จาก Pseudomonas"
+  ],
+  "src": "Unit 2.2 Emergency · Acute mastoiditis · Diagnosis · ปี 4–5 (Ped / ENT) + กายวิภาค ปี 1",
+  "tags": [
+   "2.2 Emergency",
+   "2.3.8 Ear & mastoid",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 209,
+  "stem": "A 22-year-old woman is brought to the emergency department with 1 day of high fever, vomiting, watery diarrhea, and diffuse muscle aches. She is on day 4 of her menstrual period and has been using high-absorbency tampons. Temperature is 39.6°C, blood pressure 82/48 mmHg, and pulse 128/min. She has diffuse, blanching, sunburn-like erythema over the trunk and extremities, conjunctival injection, and a red oropharynx; there are no petechiae, blisters, or skin sloughing. A tampon is found in the vagina. Laboratory studies show platelet count 86,000/μL, hematocrit 38%, creatinine 2.0 mg/dL, and creatine kinase 2,400 U/L. A tourniquet test is negative. What is the most likely diagnosis?",
+  "opts": [
+   "Meningococcemia",
+   "Dengue shock syndrome",
+   "Stevens–Johnson syndrome",
+   "Toxic shock syndrome",
+   "Scarlet fever"
+  ],
+  "ans": 3,
+  "interp": "ใช้ผ้าอนามัยแบบสอดชนิดซึมซับสูงช่วงมีประจำเดือน + <b>ไข้ ≥ 38.9 °C + ผื่นแดงทั่วตัวแบบ sunburn (diffuse macular erythroderma) + ความดันต่ำ</b> + หลายระบบ (อาเจียนท้องเสีย CK สูง เยื่อบุแดง เกล็ดเลือดต่ำ ไตบาดเจ็บ) → <b>staphylococcal toxic shock syndrome (menstrual)</b>",
+  "why": "S. aureus ที่สร้าง <b>TSST-1</b> เพิ่มจำนวนในผ้าอนามัยแบบสอด สารพิษเป็น <b>superantigen</b> จับ MHC class II กับ T-cell receptor นอกตำแหน่งจับแอนติเจน กระตุ้น T cell จำนวนมหาศาล (ถึง ~20%) → cytokine storm → ช็อก หลายอวัยวะล้มเหลว (ภูมิคุ้มกันวิทยา ปี 2) · เกณฑ์ CDC: ไข้ ≥ 38.9 °C · erythroderma · ความดันต่ำ · ≥ 3 ระบบ (GI กล้ามเนื้อ เยื่อบุ ไต ตับ เลือด สมอง) · ผิวลอกที่ฝ่ามือฝ่าเท้า 1–2 สัปดาห์ต่อมา · เพาะเชื้อเลือดมักลบ (โรคเกิดจากสารพิษ) · รักษา: <b>เอาผ้าอนามัย/สิ่งแปลกปลอมออก</b> ระบายแหล่งติดเชื้อ สารน้ำปริมาณมาก vasopressor · ยาปฏิชีวนะ: ยาต้าน staphylococcus (cloxacillin/cefazolin หรือ vancomycin ถ้าสงสัย MRSA) <b>ร่วมกับ clindamycin</b> เพื่อยับยั้งการสร้างสารพิษ · IVIG ในรายรุนแรงไม่ตอบสนอง · streptococcal TSS ต่างที่มักมีแผล/เนื้อเยื่ออ่อนติดเชื้อรุนแรงและเพาะเชื้อเลือดบวก · (CDC TSS case definition 2011: <b>ไข้ ≥ 38.9 °C ผื่น erythroderma ผิวลอก ความดันต่ำ และอวัยวะเกี่ยวข้อง ≥ 3 ระบบ</b>)",
+  "wrong": {
+   "A": "meningococcemia ให้ผื่น<b>จุดเลือดออก/purpura ที่กดไม่จาง</b> ลามเร็ว ± คอแข็ง ไม่ใช่ erythroderma ที่กดจาง · จะถูกถ้าผู้ป่วยอีกรายเป็นนักศึกษาหอพัก ไข้สูง ปวดขา มือเท้าเย็น มีจุดเลือดออกและ purpura ที่กดไม่จางลามเร็วทั่วตัว ความดันต่ำ — meningococcemia",
+   "B": "dengue shock เกิดช่วงไข้ลง (วันที่ 4–6) มี<b>ความเข้มข้นเลือดสูงขึ้น</b> (Hct สูง) tourniquet test มักบวก ผื่นแดงแบบ convalescent rash มาภายหลัง · ในโจทย์ยังไข้สูง Hct 38% tourniquet ลบ และใช้ผ้าอนามัยแบบสอด · จะถูกถ้าผู้ป่วยอีกรายมีไข้สูง 4 วันแล้วไข้ลง ปวดท้อง มือเท้าเย็น Hct ขึ้นจาก 38 เป็น 50% เกล็ดเลือด 25,000 pulse pressure 15 mmHg — dengue shock syndrome",
+   "C": "SJS: แผลเยื่อบุ (ปาก ตา อวัยวะเพศ) เป็นแผลถลอก ผิวหนังเป็น target lesion/ตุ่มน้ำ ผิวหลุดลอก Nikolsky บวก มักหลังเริ่มยา 1–3 สัปดาห์ · จะถูกถ้าผู้ป่วยอีกรายเริ่ม carbamazepine 2 สัปดาห์ก่อน ไข้ แผลถลอกในปากและเยื่อบุตา ผื่น target ไม่ครบวงมีตุ่มน้ำและผิวหลุดลอกน้อยกว่า 10% ของพื้นที่ผิว — Stevens–Johnson syndrome",
+   "E": "scarlet fever: ผื่นสากแบบกระดาษทราย ลิ้นสตรอว์เบอร์รี เส้น Pastia มักในเด็ก 5–15 ปีที่คอติดเชื้อ group A Streptococcus และ<b>ไม่ช็อก</b> · จะถูกถ้าผู้ป่วยอีกรายเป็นเด็ก 7 ขวบ เจ็บคอ ไข้ ผื่นแดงสากแบบกระดาษทรายเริ่มที่คอและรักแร้ ลิ้นแดงตุ่มนูน rapid strep test บวก ความดันปกติ — scarlet fever"
+  },
+  "trap": "เมืองไทยมีไข้ + ช็อก + เกล็ดเลือดต่ำ จึงคิด dengue ทันที — ดู<b>ผื่น erythroderma + ผ้าอนามัยแบบสอด + Hct ไม่สูง + ไข้ยังสูงขณะช็อก</b> = TSS · อย่าลืมเอาผ้าอนามัยออก",
+  "summary": [
+   "TSS: superantigen (TSST-1 จาก S. aureus) → cytokine storm",
+   "เกณฑ์ CDC: ไข้ ≥ 38.9 °C · erythroderma · ความดันต่ำ · ≥ 3 ระบบ · ผิวลอก 1–2 สัปดาห์",
+   "สาเหตุ: ผ้าอนามัยแบบสอด แผลผ่าตัด ผ้าก๊อซอุดจมูก แผลไฟไหม้ หลังคลอด",
+   "รักษา: เอาแหล่งพิษออก + สารน้ำ/vasopressor + ยาต้าน staph + clindamycin (หยุดสร้างสารพิษ)",
+   "เพาะเชื้อเลือดมักลบใน staph TSS · บวกบ่อยใน streptococcal TSS",
+   "แยก: meningococcemia (purpura) · dengue (Hct สูง ช็อกตอนไข้ลง) · SJS (แผลเยื่อบุ ผิวหลุด) · scarlet (ไม่ช็อก)"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ D ความมั่นใจสูง — ครบเกณฑ์ทางคลินิกของ TSS ยกเว้นผิวลอกที่จะเกิดภายหลัง และมีปัจจัยเสี่ยงชัด · ถ้ามีแผลเนื้อเยื่ออ่อนอักเสบรุนแรงและเพาะเชื้อเลือดได้ group A Streptococcus จะเปลี่ยนเป็น streptococcal TSS",
+  "mnemonic": "<b>'TSS = Tampon + Sunburn rash + Shock' · Clindamycin 'Cuts toxin'</b>",
+  "guide": "CDC National Notifiable Diseases Surveillance System. Toxic Shock Syndrome (Other Than Streptococcal) 2011 Case Definition; Harrison's Principles of Internal Medicine, 22nd ed. (2025) — Staphylococcal Infections",
+  "variants": [
+   "หลังผ่าตัดจมูกอุดผ้าก๊อซ 2 วัน ไข้สูง ผื่นแดงทั่วตัว ความดันต่ำ → nonmenstrual TSS: เอาผ้าก๊อซออก + ยาต้าน staph + clindamycin",
+   "ผู้ป่วยเนื้อเน่า (necrotizing fasciitis) จาก group A Streptococcus ช็อก ไตวาย → streptococcal TSS: ผ่าตัดตัดเนื้อตาย + penicillin + clindamycin ± IVIG",
+   "หาย TSS แล้ว 10 วัน ผิวฝ่ามือฝ่าเท้าลอกเป็นแผ่น → เป็นลักษณะที่คาดได้ของ TSS ไม่ต้องรักษาเพิ่ม · แนะนำไม่ใช้ผ้าอนามัยแบบสอดซ้ำ"
+  ],
+  "src": "Unit 2.2 Emergency · Toxic shock syndrome · Diagnosis · ปี 4–5 (Med / ID / OB-GYN) + ภูมิคุ้มกันวิทยา ปี 2",
+  "tags": [
+   "2.2 Emergency",
+   "2.3.1 Infectious & parasitic",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 210,
+  "stem": "A 28-year-old woman presents with 1 week of progressive generalized weakness and is now unable to climb stairs. She denies vomiting, but her history regarding diarrhea and medication use is unclear. Blood pressure is 108/68 mmHg and pulse 96/min. Laboratory studies show sodium 138 mEq/L, potassium 2.4 mEq/L, chloride 116 mEq/L, bicarbonate 14 mEq/L, glucose 92 mg/dL, and creatinine 0.8 mg/dL. Arterial blood gas shows pH 7.31 and PaCO₂ 29 mmHg. ECG shows prominent U waves. Which of the following tests is most useful to determine the cause of her acid–base disorder?",
+  "opts": [
+   "Serum osmolal gap",
+   "Serum lactate",
+   "Urine anion gap",
+   "Serum β-hydroxybutyrate",
+   "Urine chloride"
+  ],
+  "ans": 2,
+  "interp": "metabolic acidosis (pH 7.31 HCO₃⁻ 14) · <b>AG = 138 − (116 + 14) = 8 → normal anion gap (hyperchloremic)</b> · Winter: 1.5 × 14 + 8 = 29 → ชดเชยเหมาะสม · K ต่ำมาก · สาเหตุยังไม่ชัด (ท้องเสีย/ยาระบาย vs distal RTA) → <b>urine anion gap</b>",
+  "why": "NAGMA เกิดจาก<b>เสีย HCO₃⁻</b> (ท้องเสีย ยาระบาย proximal RTA) หรือ<b>ไตขับกรดไม่ได้</b> (distal RTA, ไตวาย) · ไตขับกรดส่วนใหญ่เป็น <b>NH₄⁺</b> ซึ่งวัดตรงไม่ได้ จึงประมาณด้วย <b>urine anion gap = (U-Na + U-K) − U-Cl</b> (NH₄⁺ ออกมาพร้อม Cl⁻) (สรีรวิทยาไต ปี 2) · ท้องเสีย/ยาระบาย: ไตปกติขับ NH₄⁺ (NH₄Cl) มาก → UAG <b>ติดลบ</b> · distal (type 1) RTA: ขับ NH₄⁺ ไม่ได้ → UAG <b>บวก</b> (มัก urine pH > 5.5 K ต่ำ นิ่วไต/nephrocalcinosis พบใน Sjögren) · ข้อจำกัด: UAG ใช้ไม่ได้เมื่อมี anion อื่นในปัสสาวะ (ketone, hippurate จาก toluene) หรือ Na ปัสสาวะต่ำมาก (&lt; 20) → ใช้ urine osmolal gap แทน · ตรวจตัวเลข: pH = 6.1 + log[14/(0.03 × 29)] = 6.1 + log 16.1 ≈ 7.31 สอดคล้อง · รักษาเฉียบพลัน: <b>ให้ K ก่อนหรือพร้อม bicarbonate</b> (ให้ด่างก่อนจะดัน K เข้าเซลล์ ต่ำลงจนหยุดหายใจ/หัวใจเต้นผิดจังหวะ) · (Harrison's 22nd ed. 2025 — Acidosis and Alkalosis: <b>urine anion gap ช่วยแยก NAGMA จากทางเดินอาหารกับ distal RTA โดยประเมินการขับ NH₄⁺</b>)",
+  "wrong": {
+   "A": "osmolal gap ใช้หาแอลกอฮอล์พิษ (methanol/ethylene glycol) ซึ่งให้ <b>high</b> AG acidosis — ในโจทย์ AG ปกติ · จะถูกถ้าผู้ป่วยอีกรายดื่มสุราเถื่อนแล้วตามัว HCO₃⁻ 8 AG 28 lactate และ ketone ไม่สูง — ตรวจ serum osmolal gap",
+   "B": "lactic acidosis เป็น high AG acidosis จากเนื้อเยื่อขาดออกซิเจน ในโจทย์ AG ปกติและไม่ช็อก · จะถูกถ้าผู้ป่วยอีกรายเป็น septic shock ความดัน 78/40 ต้องใช้ norepinephrine HCO₃⁻ 12 AG 24 — ตรวจ serum lactate",
+   "D": "β-hydroxybutyrate ใช้วินิจฉัย ketoacidosis (DKA/AKA/starvation) ซึ่งเป็น high AG — ในโจทย์ AG ปกติ น้ำตาลปกติ · จะถูกถ้าผู้ป่วยอีกรายเป็นเบาหวานใช้ SGLT2 inhibitor อาเจียน หายใจหอบ HCO₃⁻ 10 AG 22 น้ำตาล 180 mg/dL — ตรวจ β-hydroxybutyrate",
+   "E": "urine chloride ใช้แยกสาเหตุของ <b>metabolic alkalosis</b> (Cl ต่ำในอาเจียน/ดูดสาย NG, Cl สูงในยาขับปัสสาวะ/Bartter/aldosterone สูง) ไม่ใช่ metabolic acidosis · จะถูกถ้าผู้ป่วยอีกรายเป็นหญิงสาว K 2.6 HCO₃⁻ 36 pH 7.50 ความดันปกติ ปฏิเสธการอาเจียนและการใช้ยา — ตรวจ urine chloride (ต่ำ = อาเจียนแอบแฝง, สูง = ยาขับปัสสาวะหรือ Bartter/Gitelman)"
+  },
+  "trap": "ไม่คำนวณ AG แล้วส่งตรวจหา lactate/ketone/toxic alcohol แบบ high AG — <b>AG 8 = normal AG</b> → คำถามคือ GI หรือไต → <b>UAG (ลบ = GI, บวก = RTA)</b>",
+  "summary": [
+   "ขั้นแรกของ metabolic acidosis: คำนวณ AG = Na − (Cl + HCO₃⁻) · ปกติ ~8–12",
+   "NAGMA: GI loss (ท้องเสีย ยาระบาย fistula) · RTA · ไตวายระยะแรก · ให้ NS มาก",
+   "UAG = (U-Na + U-K) − U-Cl · ติดลบ = GI (ขับ NH₄⁺ ได้) · บวก = distal RTA",
+   "UAG ใช้ไม่ได้เมื่อมี ketone/hippurate ในปัสสาวะหรือ U-Na ต่ำ → ใช้ urine osmolal gap",
+   "distal RTA: urine pH > 5.5 K ต่ำ นิ่ว/nephrocalcinosis (Sjögren, amphotericin B, toluene)",
+   "K ต่ำมาก + acidosis: ให้ K ก่อนหรือพร้อม bicarbonate"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ C ความมั่นใจสูง — NAGMA ที่ประวัติไม่ชัดเป็นข้อบ่งชี้คลาสสิกของ urine anion gap · ถ้าผลคือ AG สูง คำตอบจะเปลี่ยนเป็น lactate/ketone/osmolal gap ตามบริบท",
+  "mnemonic": "<b>'NeGUTive UAG = GUT loss' (negative = bowel) · positive = renal</b>",
+  "guide": "Harrison's Principles of Internal Medicine, 22nd ed. (2025) — Acidosis and Alkalosis; Kraut JA, Madias NE. Differential diagnosis of nongap metabolic acidosis: value of a systematic approach (Clin J Am Soc Nephrol 2012;7:671–679)",
+  "variants": [
+   "ผู้ป่วย DKA ช่วงรักษาได้ NS ปริมาณมาก AG ปิดแล้วแต่ HCO₃⁻ ยัง 16 Cl สูง → hyperchloremic NAGMA จาก NS ไม่ใช่ DKA ยังไม่หาย",
+   "ผู้ป่วยดมกาว (toluene) อ่อนแรง K ต่ำ NAGMA แต่ UAG บวกปลอม → ใช้ urine osmolal gap ประเมิน NH₄⁺",
+   "ผู้ป่วยผ่าตัดต่อท่อไตเข้ากับ sigmoid colon (ureterosigmoidostomy) มี NAGMA K ต่ำ → ลำไส้แลก Cl⁻ กับ HCO₃⁻ จากปัสสาวะ"
+  ],
+  "src": "Unit 2.2 Emergency · Normal anion gap metabolic acidosis · Lab/Investigation · ปี 4–5 (Med / Nephro) + สรีรวิทยาไต ปี 2",
+  "tags": [
+   "2.2 Emergency",
+   "2.3.4 Endocrine, nutrition & metabolic",
+   "2.3.14 Genitourinary",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ }
+]
