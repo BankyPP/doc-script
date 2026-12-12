@@ -23,3 +23,10 @@
 - build แล้วเปิดดูจริงทั้งสอง Part ทุก tab (Service / Grand / Unit / High-yield / MEQ / OSCE) → push (`git -c push.negotiate=true push origin HEAD:main`)
 - แจ้งวันเวลา last update ของทุกเว็บที่เปลี่ยน (ac-mdcu และ doc-script) · ถ้าเว็บไฟล์เดียวใหญ่เกินจนต้องแยกไฟล์ ให้บอกก่อน
 - เสร็จแล้วอัปเดตสถานะใน `bank/nl/unit_src/PLAN.md` และบอกว่างานในแชทครบหรือยัง
+
+## ✅ สถานะ — ทำแล้ว 12 ธ.ค. 2026 (21:04 + 21:25)
+- ผู้ใช้สั่งเพิ่ม 12 ธ.ค. 21:22–21:23: **ห้ามแตะ ac-mdcu เด็ดขาด — แก้เฉพาะ NL เท่านั้น** (ข้อ "แก้ engine ที่ ac-mdcu ก่อน" ด้านบนยกเลิก) · commit ที่เผลอ push ไป ac-mdcu (d944918e) revert แล้ว (daefda98) ไฟล์กลับเหมือนเดิมทุกไฟล์
+- การ์ด NL ใบเดียว: หน้า "ข้อสอบ" ของโพยหมอ (docs/data/config.js group 'nl') + หน้า #/nl/x/nl มีปุ่มสลับ Part (?p=2) · ลิงก์เก่า #/nl/x/nl1, nl2 ใช้ได้
+- คลัง NL: config `groups` → การ์ด NL ใบเดียวในหน้าเลือกวอร์ด · ปุ่มสลับ Part 1/Part 2 แทน Phase · วอร์ดกลุ่มไม่มี phase (เครื่องมือทบทวน High-yield/Keyword/ข้อผิด… ขึ้นตลอด) · วอร์ด nl1/nl2 คงเดิม (id = uid progress)
+- `steps` ของ nl1 = NL1, NL2 (ข้อสอบเก่าใส่ `step:"NL1"|"NL2"` ทุกข้อ · set = ปี เช่น "2026", ro = เดือน เช่น "Apr") → Service round มี filter ทั้งหมด/NL1/NL2 บนสุด (ทั้งหมด = แยก NL1/NL2 ใต้แต่ละปี) + เลือกหัวข้อ (Tag) และปุ่มเริ่มทั้งบนและล่าง (link กัน) · Grand round เลือก NL1/NL2/รวมทั้งหมด
+- **โค้ดอยู่ที่ doc-script เท่านั้น:** `bank/nl_engine_patch.json` (แก้ app.js ของ engine ตอน build เฉพาะคลัง NL — bank/build.py) · sync engine ครั้งหน้าถ้า build หยุดที่ "engine changed (nl_engine_patch.json)" ให้ทำ patch ใหม่ให้เข้ากับ engine ใหม่ ห้ามไปแก้ ac-mdcu

@@ -4,10 +4,11 @@
    ไม่มีไฟล์เฉลยแยก: คีย์ = ตัวเลือกที่ผู้จดวง/ไฮไลต์ในไฟล์ (page2 = หน้าเดียวกับโจทย์) · ปีที่ออกไม่ระบุในไฟล์ · ที่มา จุฬาฯ (โลโก้ Chula ทุกสไลด์)
    เฉลยเขียนตามมาตรฐานเว็บข้อสอบเก่า (ac-mdcu kit/PROMPT.md ข้อ 3–4): interp · why · wrong ครบ 4 · trap · summary · notes (ลายมือ+สไลด์ที่เกี่ยว) · kimg · mnemonic · opinion · variants
    แท็ก = blueprint NLE Part I ใหม่ (tags.js) · ห้ามแก้ set/ro/file/page/orig/stem 48 ตัวแรก (เป็น uid ของความคืบหน้าผู้ใช้) */
+/* step = การสอบเดิมของข้อ (NL1 / NL2) — ตัวกรอง Service round / Grand round (12 ธ.ค. 2026) · ไม่ใช่ส่วนของ uid */
 const LT="ABCDE";
 const KS=" (ผู้จดวง/ไฮไลต์ไว้ในไฟล์ติว)";
 const NK="ไม่มีเฉลยชัดในไฟล์ (เฉลยโดย Claude)";
-const A=(o)=>{const q=Object.assign({set:"NL2 เก่า",ro:"ติวจุฬาฯ Neonatology",file:"NL2NEO",inst:"MDCU",opinion:""},o);
+const A=(o)=>{const q=Object.assign({set:"NL2 เก่า",ro:"ติวจุฬาฯ Neonatology",file:"NL2NEO",inst:"MDCU",step:"NL2",opinion:""},o);
   if(q.page2==null)q.page2=q.page;
   if(Array.isArray(q.wrong)){const w={};let j=0;for(let i=0;i<5;i++){if(i!==q.ans)w[LT[i]]=q.wrong[j++];}q.wrong=w;}
   return q;};

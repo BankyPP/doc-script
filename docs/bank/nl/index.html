@@ -1296,6 +1296,11 @@ details.ospic .row2{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margi
 .hsret{display:inline-block;margin:2px 0 8px;font-size:13px;font-weight:600;color:var(--form);text-decoration:none}
 </style>
 <style>
+.seg.partseg{margin:12px 0 4px}
+.yr .ystep{font-family:var(--num);font-weight:700;font-size:13px;color:var(--muted);margin:8px 0 2px;letter-spacing:.02em}
+.chips.svstep{margin:0 0 12px}
+</style>
+<style>
 /* โพยหมอ theme for the old-exam engine (NL & Compre banks) — only colours/fonts change; every feature stays the engine's own.
    Headings: Kanit · Body: Sarabun · palette = โพยหมอ field journal (moss / sienna on paper) */
 :root{
@@ -1345,13 +1350,6 @@ body{background-image:radial-gradient(rgba(122,92,62,.045) 1px,transparent 1.2px
 .poy-xcard small{display:block;color:var(--muted);font-size:14px;line-height:1.4;margin-top:2px}
 .poy-xcard .arr{margin-left:auto;font-family:var(--num);font-size:20px;color:var(--form)}
 
-/* NL Part 1 / Part 2 switch on top of each Part's home (one NL — user, 12 Dec 2026) */
-.poy-parts{display:flex;align-items:center;gap:6px;flex-wrap:wrap;margin:2px 0 12px}
-.poy-parts .pp-l{font-family:var(--num);font-weight:600;font-size:15px;color:var(--muted);margin-right:4px}
-.poy-parts a{display:inline-flex;align-items:center;min-height:38px;padding:0 16px;border:1.5px solid var(--rule);border-radius:999px;text-decoration:none;
-  color:var(--ink);font-family:var(--num);font-weight:500;font-size:15px;background:var(--sheet)}
-.poy-parts a:hover{border-color:var(--form);color:var(--form)}
-.poy-parts a.on{background:var(--ink);border-color:var(--ink);color:var(--sheet)}
 </style>
 <meta name="theme-color" content="#F3EFE5">
 </head>
@@ -1412,8 +1410,8 @@ body{background-image:radial-gradient(rgba(122,92,62,.045) 1px,transparent 1.2px
 <script>
 const IMGS={};const WARDS={};
 Object.assign(IMGS,{"knl2neo_02": "img/knl2neo_02.jpg", "knl2neo_03a": "img/knl2neo_03a.jpg", "knl2neo_03c": "img/knl2neo_03c.jpg", "knl2neo_03d": "img/knl2neo_03d.jpg", "knl2neo_04a": "img/knl2neo_04a.jpg", "knl2neo_04b": "img/knl2neo_04b.jpg", "knl2neo_04c": "img/knl2neo_04c.jpg", "knl2neo_04d": "img/knl2neo_04d.jpg", "knl2neo_05a": "img/knl2neo_05a.jpg", "knl2neo_05b": "img/knl2neo_05b.jpg", "knl2neo_05c": "img/knl2neo_05c.jpg", "knl2neo_05d": "img/knl2neo_05d.jpg", "knl2neo_06a": "img/knl2neo_06a.jpg", "knl2neo_06b": "img/knl2neo_06b.jpg", "knl2neo_06c": "img/knl2neo_06c.jpg", "knl2neo_06d": "img/knl2neo_06d.jpg", "knl2neo_07a": "img/knl2neo_07a.jpg", "knl2neo_07b": "img/knl2neo_07b.jpg", "knl2neo_07c": "img/knl2neo_07c.jpg", "knl2neo_11c": "img/knl2neo_11c.jpg", "knl2neo_11d": "img/knl2neo_11d.jpg", "knl2neo_13a": "img/knl2neo_13a.jpg", "knl2neo_13b": "img/knl2neo_13b.jpg", "knl2neo_13d": "img/knl2neo_13d.jpg", "knl2neo_14a": "img/knl2neo_14a.jpg", "knl2neo_14b": "img/knl2neo_14b.jpg", "knl2neo_14c": "img/knl2neo_14c.jpg", "knl2neo_14d": "img/knl2neo_14d.jpg", "knl2neo_15a": "img/knl2neo_15a.jpg", "knl2neo_15b": "img/knl2neo_15b.jpg", "knl2neo_15d": "img/knl2neo_15d.jpg", "knl2neo_16a": "img/knl2neo_16a.jpg", "knl2neo_16b": "img/knl2neo_16b.jpg", "knl2neo_16c": "img/knl2neo_16c.jpg", "knl2neo_16d": "img/knl2neo_16d.jpg", "knl2neo_17": "img/knl2neo_17.jpg", "nl2neo_p01": "img/nl2neo_p01.jpg", "nl2neo_p02": "img/nl2neo_p02.jpg", "nl2neo_p03": "img/nl2neo_p03.jpg", "nl2neo_p04": "img/nl2neo_p04.jpg", "nl2neo_p05": "img/nl2neo_p05.jpg", "nl2neo_p06": "img/nl2neo_p06.jpg", "nl2neo_p07": "img/nl2neo_p07.jpg", "nl2neo_p08": "img/nl2neo_p08.jpg", "nl2neo_p09": "img/nl2neo_p09.jpg", "nl2neo_p10": "img/nl2neo_p10.jpg", "nl2neo_p11": "img/nl2neo_p11.jpg", "nl2neo_p12": "img/nl2neo_p12.jpg", "nl2neo_p13": "img/nl2neo_p13.jpg", "nl2neo_p14": "img/nl2neo_p14.jpg", "nl2neo_p15": "img/nl2neo_p15.jpg", "nl2neo_p16": "img/nl2neo_p16.jpg", "nl2neo_p17": "img/nl2neo_p17.jpg"});
-const CONFIG={"title": "คลังข้อสอบเก่า NL · โพยหมอ", "brand": "Past NL", "sub": "คลังข้อสอบเก่า", "storageKey": "poy-bank-nl-v1", "setLabel": "ชุด", "roLabel": "ที่มา", "chipStrip": "", "files": {"NL2NEO": "L42_Neonatology"}, "siteUrl": "https://bankypp.github.io/doc-script/bank/nl/", "siteName": "คลังข้อสอบเก่า NL", "firebase": {"apiKey": "AIzaSyDIzd81Qw7shAOj3uiGU1T8tm90HXtF4yg", "authDomain": "ac-mdcu.firebaseapp.com", "projectId": "ac-mdcu", "storageBucket": "ac-mdcu.firebasestorage.app", "messagingSenderId": "537236830552", "appId": "1:537236830552:web:40d77940f7adf0fecd8d2d", "measurementId": "G-BYB1HZMHK6"}, "fbPath": ["poymor", "{uid}", "bank", "nl"], "sharedPrefix": "poy_nl_", "homeBrand": "Past {short} by BankyPP", "quizBrand": "Past {short} {type}", "artifactUrl": "", "subjects": [{"id": "nl", "name": "National License (NL)", "wards": ["nl1", "nl2"]}], "gate": {"on": true, "salt": "06faf800614125fd", "h": "ed660d4b3559b47d9f0a826217ba1f983dcece43cd22b7e6a5f4413fdfc5d26b", "r": 0}, "_roundNamesSaved": "ชื่อ round แบบ SI ที่ NL เคยใช้ — ปิดใช้ 13 พ.ย. 2026 (ผู้ใช้สั่ง: ทุกวอร์ดทุกเว็บใช้ชื่อ round original) · เก็บไว้เผื่อกลับมาใช้: เปลี่ยนชื่อ key กลับเป็น roundNames", "roundNamesSaved": {"Grand round": "Random", "Service round": "Year by year", "Legendary round": "Real Experience", "Ward staff round": "Redo", "Teaching round": "Guidance", "Advisor round": "Revise", "Unit round": "Lecture quiz", "Quality round": "Timed", "Admission round": "Anything", "Specialty round": "Quiz by topics", "Round I/O": "Summary"}, "inst": {"id": "nl", "name": "NL", "th": "NL", "en": "National License Examination", "enShort": "NLE", "stu": "นิสิต/นักศึกษาแพทย์"}, "poy": {"exams": {"nl1": "#/nl/x/nl", "nl2": "#/nl/x/nl?p=2"}, "others": {"inst": "compre", "before": false, "wards": [{"id": "c1", "name": "Compre 1", "short": "Compre 1", "sub": "MDCU", "noExam": ["MEQ"]}, {"id": "c2", "name": "Compre 2", "short": "Compre 2", "sub": "", "noExam": ["MEQ"]}, {"id": "c3", "name": "Compre 3", "short": "Compre 3", "sub": "", "noExam": ["MEQ"]}]}, "_merge": "NL Part 1 + Part 2 แสดงเป็นวอร์ด NL เดียว (ผู้ใช้สั่ง 12 ธ.ค. 2026): หน้าเลือกวอร์ดเหลือการ์ด NL ใบเดียว · หน้า home ของแต่ละ Part มีปุ่มสลับ Part ด้านบน · ข้อสอบ/หัวข้อ/progress แยกตาม Part (id nl1/nl2 คงเดิม = uid ความคืบหน้า) — bank/poy.js", "merge": {"name": "NL", "short": "NL", "sub": "Part 1 · Part 2", "wards": ["nl1", "nl2"], "parts": ["Part 1", "Part 2"]}}, "wards": [{"id": "nl1", "name": "NL Part 1", "short": "NL Part 1", "sub": "NL", "brand": "Past NL Part 1 MCQ", "dir": "data_nl1", "scope": "National License Examination Part I (NLE Part I) — ใช้ blueprint ใหม่ (มีผล 1 ม.ค. 2570): ความรู้วิทยาศาสตร์การแพทย์ + clinical ถึงปี 5 = NL1 เก่า + NL2 เก่า", "dates": [], "meqTopics": [], "osceTopics": [], "noExam": ["MEQ", "OSCE"], "lectures": [{"title": "L42_Neonatology — ติวสอบ NL2 (จุฬาฯ)", "topic": "2.3.16 Perinatal period"}]}, {"id": "nl2", "name": "NL Part 2", "short": "NL Part 2", "sub": "NL", "brand": "Past NL Part 2 MCQ", "dir": "data_nl2", "scope": "National License Examination Part II (NLE Part II) = NL3 เก่า (clinical ถึงปี 6)", "dates": [], "meqTopics": [], "osceTopics": [], "noExam": ["MEQ"]}]};
-const BUILD="12/12/2026 21:04";
+const CONFIG={"title": "คลังข้อสอบเก่า NL · โพยหมอ", "brand": "Past NL", "sub": "คลังข้อสอบเก่า", "storageKey": "poy-bank-nl-v1", "setLabel": "ชุด", "roLabel": "ที่มา", "chipStrip": "", "files": {"NL2NEO": "L42_Neonatology"}, "siteUrl": "https://bankypp.github.io/doc-script/bank/nl/", "siteName": "คลังข้อสอบเก่า NL", "firebase": {"apiKey": "AIzaSyDIzd81Qw7shAOj3uiGU1T8tm90HXtF4yg", "authDomain": "ac-mdcu.firebaseapp.com", "projectId": "ac-mdcu", "storageBucket": "ac-mdcu.firebasestorage.app", "messagingSenderId": "537236830552", "appId": "1:537236830552:web:40d77940f7adf0fecd8d2d", "measurementId": "G-BYB1HZMHK6"}, "fbPath": ["poymor", "{uid}", "bank", "nl"], "sharedPrefix": "poy_nl_", "homeBrand": "Past {short} by BankyPP", "quizBrand": "Past {short} {type}", "artifactUrl": "", "subjects": [{"id": "nl", "name": "National License (NL)", "wards": ["nl1", "nl2"]}], "gate": {"on": true, "salt": "06faf800614125fd", "h": "ed660d4b3559b47d9f0a826217ba1f983dcece43cd22b7e6a5f4413fdfc5d26b", "r": 0}, "_roundNamesSaved": "ชื่อ round แบบ SI ที่ NL เคยใช้ — ปิดใช้ 13 พ.ย. 2026 (ผู้ใช้สั่ง: ทุกวอร์ดทุกเว็บใช้ชื่อ round original) · เก็บไว้เผื่อกลับมาใช้: เปลี่ยนชื่อ key กลับเป็น roundNames", "roundNamesSaved": {"Grand round": "Random", "Service round": "Year by year", "Legendary round": "Real Experience", "Ward staff round": "Redo", "Teaching round": "Guidance", "Advisor round": "Revise", "Unit round": "Lecture quiz", "Quality round": "Timed", "Admission round": "Anything", "Specialty round": "Quiz by topics", "Round I/O": "Summary"}, "inst": {"id": "nl", "name": "NL", "th": "NL", "en": "National License Examination", "enShort": "NLE", "stu": "นิสิต/นักศึกษาแพทย์"}, "poy": {"exams": {"nl1": "#/nl/x/nl", "nl2": "#/nl/x/nl?p=2"}, "others": {"inst": "compre", "before": false, "wards": [{"id": "c1", "name": "Compre 1", "short": "Compre 1", "sub": "MDCU", "noExam": ["MEQ"]}, {"id": "c2", "name": "Compre 2", "short": "Compre 2", "sub": "", "noExam": ["MEQ"]}, {"id": "c3", "name": "Compre 3", "short": "Compre 3", "sub": "", "noExam": ["MEQ"]}]}, "_merge": "NL Part 1 + Part 2 = NL เดียว (ผู้ใช้สั่ง 12 ธ.ค. 2026) — ใช้ config \"groups\" ของ engine (ac-mdcu): การ์ดเดียวในหน้าเลือกวอร์ด + ปุ่มสลับ Part แทน Phase · วอร์ด nl1/nl2 คงเดิม (id = uid ความคืบหน้า)"}, "groups": [{"id": "nl", "name": "NL", "short": "NL", "sub": "Part 1 · Part 2", "wards": ["nl1", "nl2"], "labels": ["Part 1", "Part 2"], "hints": ["NL1 + NL2 เก่า", "NL3 เก่า"]}], "wards": [{"id": "nl1", "name": "NL Part 1", "short": "NL Part 1", "sub": "NL", "brand": "Past NL Part 1 MCQ", "dir": "data_nl1", "scope": "National License Examination Part I (NLE Part I) — ใช้ blueprint ใหม่ (มีผล 1 ม.ค. 2570): ความรู้วิทยาศาสตร์การแพทย์ + clinical ถึงปี 5 = NL1 เก่า + NL2 เก่า", "dates": [], "meqTopics": [], "osceTopics": [], "noExam": ["MEQ", "OSCE"], "lectures": [{"title": "L42_Neonatology — ติวสอบ NL2 (จุฬาฯ)", "topic": "2.3.16 Perinatal period"}], "steps": ["NL1", "NL2"]}, {"id": "nl2", "name": "NL Part 2", "short": "NL Part 2", "sub": "NL", "brand": "Past NL Part 2 MCQ", "dir": "data_nl2", "scope": "National License Examination Part II (NLE Part II) = NL3 เก่า (clinical ถึงปี 6)", "dates": [], "meqTopics": [], "osceTopics": [], "noExam": ["MEQ"]}]};
+const BUILD="12/12/2026 21:23";
 WARDS["nl1"]={QB:[],HY:null};
 (function(QB){
 (function(){
@@ -1422,10 +1420,11 @@ WARDS["nl1"]={QB:[],HY:null};
    ไม่มีไฟล์เฉลยแยก: คีย์ = ตัวเลือกที่ผู้จดวง/ไฮไลต์ในไฟล์ (page2 = หน้าเดียวกับโจทย์) · ปีที่ออกไม่ระบุในไฟล์ · ที่มา จุฬาฯ (โลโก้ Chula ทุกสไลด์)
    เฉลยเขียนตามมาตรฐานเว็บข้อสอบเก่า (ac-mdcu kit/PROMPT.md ข้อ 3–4): interp · why · wrong ครบ 4 · trap · summary · notes (ลายมือ+สไลด์ที่เกี่ยว) · kimg · mnemonic · opinion · variants
    แท็ก = blueprint NLE Part I ใหม่ (tags.js) · ห้ามแก้ set/ro/file/page/orig/stem 48 ตัวแรก (เป็น uid ของความคืบหน้าผู้ใช้) */
+/* step = การสอบเดิมของข้อ (NL1 / NL2) — ตัวกรอง Service round / Grand round (12 ธ.ค. 2026) · ไม่ใช่ส่วนของ uid */
 const LT="ABCDE";
 const KS=" (ผู้จดวง/ไฮไลต์ไว้ในไฟล์ติว)";
 const NK="ไม่มีเฉลยชัดในไฟล์ (เฉลยโดย Claude)";
-const A=(o)=>{const q=Object.assign({set:"NL2 เก่า",ro:"ติวจุฬาฯ Neonatology",file:"NL2NEO",inst:"MDCU",opinion:""},o);
+const A=(o)=>{const q=Object.assign({set:"NL2 เก่า",ro:"ติวจุฬาฯ Neonatology",file:"NL2NEO",inst:"MDCU",step:"NL2",opinion:""},o);
   if(q.page2==null)q.page2=q.page;
   if(Array.isArray(q.wrong)){const w={};let j=0;for(let i=0;i<5;i++){if(i!==q.ans)w[LT[i]]=q.wrong[j++];}q.wrong=w;}
   return q;};
@@ -7948,7 +7947,7 @@ const yrNum=s=>{const i=TOPSET.indexOf(String(s));return i>=0?1e5-i:(parseInt(St
 const YEAR=q=>yrNum(q.set);
 const ROK=r=>{r=String(r||"");let m=/^Ro?([A-Z])(\d*)$/.exec(r);if(m)return [0,m[1].charCodeAt(0),+m[2]||0];m=/^Ro?(\d+)$/.exec(r);if(m)return [1,+m[1],0];return [2,0,0];};
 const cmpRo=(a,b)=>{const x=ROK(a.ro),y=ROK(b.ro);return x[0]-y[0]||x[1]-y[1]||x[2]-y[2];};
-const setKey=q=>q.set+" "+q.ro;
+const setKey=q=>q.set+" "+q.ro+(q.step?" · "+q.step:"");   /* q.step (NL1 / NL2 old exams of the same year-month) keeps their sets apart */
 /* a ward's exam data loads only when that ward is opened (website build: WSRC = {ward:{a:[files],x:[files]}}) — the ward list needs only the shell (~300 KB instead of 40 MB+)
    a = data_<ward>.json: what the ward home needs (questions without explanations, Unit/MEQ/OSCE banks, tags…) → the ward home shows
    x = data_<ward>_x.json: explanations (aligned to the questions by position), Round I/O, textbooks, High-yield summaries, OSCE refs — starts loading right after a;
@@ -8109,7 +8108,16 @@ function saveInk(k){if(ink[k])ink[k].ts=now();try{localStorage.setItem(IKEY,JSON
 let ward=null;               // current ward id
 const W_=()=>WARDS[ward];
 const P_=()=>PWof(st,ward);
-const ph=()=>st.phase===2?2:1;
+/* ward groups (config groups = [{id,name,short,sub,wards:[ids],labels:[…]}] — NL Part 1 + Part 2, user 12 Dec 2026): the wards of a group show as ONE card in the
+   ward picker and each member's home gets a Part switch in place of Phase 1 / 2 — a grouped ward has no phases (answers kept as Phase 1, the review tools
+   High-yield / Keyword / wrong-right-flag-note lists always shown) · questions, topics and progress stay per ward (= per Part) · wards not in a group: unchanged */
+const GROUPS=(CFG.groups||[]).filter(g=>g&&Array.isArray(g.wards)&&g.wards.length);
+const grpOf=wid=>GROUPS.find(g=>g.wards.includes(wid))||null;
+const ph=()=>ward&&grpOf(ward)?1:(st.phase===2?2:1);
+/* old-exam step (q.step, e.g. "NL1" / "NL2" — config ward.steps lists them): Service round filter ทั้งหมด / each step (years split by step under "ทั้งหมด"),
+   Grand round picks one step or all (user 12 Dec 2026) · a ward without steps: unchanged */
+const wSteps=w=>(w&&Array.isArray(w.steps)&&w.steps.length>1)?w.steps:null;
+const stepOk=(q,f)=>!f||f==="all"||q.step===f;
 const rawAtts=(P,p,u)=>P.att[p][u]||[];
 const atts=(P,p,u)=>{const a=P.att[p][u]||[],r=P.reset&&P.reset[p]&&P.reset[p][u];return r&&r[0]?a.filter(x=>x[1]>r[0]):a;};
 const lastA=(P,p,u)=>{const a=atts(P,p,u);return a.length?a[a.length-1]:null;};
@@ -8221,7 +8229,9 @@ $("homeBtn").onclick=()=>{if(view==="home"||!ward)go("");else go(ward);};
 
 /* ---------------- wards ---------------- */
 /* ward list: old-exam (AC) questions per exam type — MCQ = W.QB, MEQ = W.MQ, OSCE = W.OS (none yet); types the ward has no exam for are skipped */
-function acCounts(w){const no=w.noExam||[],c=wLoaded(w.id)?{MCQ:(WARDS[w.id].QB||[]).length,MEQ:mqL(w.id,"MEQ").length,OSCE:(WARDS[w.id].OS||[]).length}:wCnt(w.id);
+function acCounts(w){if(w.grp){const no=w.noExam||[],c={MCQ:0,MEQ:0,OSCE:0};w.grp.wards.forEach(id=>{const m=wLoaded(id)?{MCQ:(WARDS[id].QB||[]).length,MEQ:mqL(id,"MEQ").length,OSCE:(WARDS[id].OS||[]).length}:wCnt(id);["MCQ","MEQ","OSCE"].forEach(k=>{c[k]+=+(m[k]||0);});});
+    return `<span class="acn"><span class="acl">ข้อสอบเก่า AC</span>${["MCQ","MEQ","OSCE"].filter(k=>!no.includes(k)).map(k=>`<span class="act${c[k]?"":" z"}">${k} <b>${c[k]}</b></span>`).join("")}</span>`;}
+  const no=w.noExam||[],c=wLoaded(w.id)?{MCQ:(WARDS[w.id].QB||[]).length,MEQ:mqL(w.id,"MEQ").length,OSCE:(WARDS[w.id].OS||[]).length}:wCnt(w.id);
   const t=["MCQ","MEQ","OSCE"].filter(k=>!no.includes(k));return `<span class="acn"><span class="acl">ข้อสอบเก่า AC</span>${t.map(k=>`<span class="act${c[k]?"":" z"}">${k} <b>${c[k]}</b></span>`).join("")}</span>`;}
 /* opening a ward whose exam data isn't loaded yet: progress bar, then the page asked for */
 function rWardLoad(id,needX){const w=WL.find(x=>x.id===id);ward=null;view="load";
@@ -8231,10 +8241,13 @@ function rWardLoad(id,needX){const w=WL.find(x=>x.id===id);ward=null;view="load"
   const go_=()=>{if(parseHash().w===id)route();};
   const fail=()=>{if(parseHash().w!==id)return;$("main").innerHTML=`<div class="card"><h3>โหลดข้อสอบ ${esc(w.name)} ไม่สำเร็จ</h3><span class="rd">ตรวจอินเทอร์เน็ตแล้วลองใหม่</span><button class="btn primary" id="wlRetry" type="button">ลองใหม่</button></div>`;$("wlRetry").onclick=()=>route();};
   loadWard(id,f=>bar(f*nA/tot)).then(()=>needX?loadWardX(id,f=>bar((nA+f*nX)/tot)):0).then(go_,fail);}
+/* a group's single picker card: first member's id/link · group name · exam dates of every member · counts summed in acCounts */
+function grpCard(g,w0){const ms=g.wards.map(id=>WL.find(x=>x.id===id)).filter(Boolean);return Object.assign({},w0,{name:g.name||w0.name,short:g.short||g.name||w0.short,sub:g.sub||"",grp:g,
+  noExam:["MCQ","MEQ","OSCE"].filter(k=>ms.every(m=>(m.noExam||[]).includes(k))),dates:[].concat(...ms.map((m,i)=>(m.dates||[]).map(d=>Object.assign({},d,{part:((g.labels||[])[i]?g.labels[i]+" ":"")+(d.part||"")}))))});}
 function rWards(){
   let h=`<h1 class="h1">${esc(CFG.siteName||"คลังข้อสอบเก่า")}</h1><p class="sub">เลือกวอร์ดที่กำลังวนอยู่</p>`;
   if(SUBJ.length)h+=`<button class="grline" id="toGrades" type="button">📊 <b>สรุปเกรด</b>${(()=>{const L_=SUBJ.map(S=>{const G=(st.grades||{})[S.id]||{},g=GPARTS.map(([k])=>G[k]||"–");return g.some(x=>x!=="–")?`${esc(S.name)} ${g.map(esc).join("/")}`:"";}).filter(Boolean);return L_.length?`<span>${L_.join(" · ")}</span>`:`<span>ยังไม่ได้ใส่เกรด</span>`;})()}<span class="go">→</span></button>${SUBJ.some(S=>GPARTS.some(([k])=>((st.grades||{})[S.id]||{})[k]))&&!G1?`<p class="hint" style="margin:-8px 0 12px">เรียง Theory / Competency / Performance</p>`:""}`;
-  h+=WL.map(w=>{const n=(WARDS[w.id]||{QB:[]}).QB.length;const nu=totalN(w.id);return `<a class="wcard" href="#/${esc(w.id)}"><span class="wb" style="font-size:${(()=>{const n=Math.max(...String(w.short||w.id).split(" ").map(x=>x.length));return n>5?11:n>4?12.5:14;})()}px">${esc(w.short||w.id)}</span><span><b>${esc(w.name)}</b><span class="rd">${esc(w.sub||"")}</span>${acCounts(w)}${examDates(w).map(x=>{const c=cdOf(x),sc=x.score&&scoreOf(x.score);return `<span class="wcd${c.hot?" hot":""}${c.done?" done":""}">สอบ${x.part?" "+esc(x.part):""}${x.label?" "+esc(x.label):""} · ${cdHTML(x)}${c.hot?` — ควรเริ่ม Phase 2 ของ ${esc(x.part||"ข้อสอบ")}`:""}${sc?` · คะแนน ${esc(sc)}`:""}</span>`;}).join("")}</span>${(()=>{const S=subjOf(w.id),G=S&&(st.grades||{})[S.id]||{},g=GPARTS.map(([k])=>G[k]);return g.some(Boolean)?`<span class="wgr" title="Theory / Competency / Performance">${g.map(x=>x?`<span class="${gCls(x)}">${esc(x)}</span>`:`<span class="hint">–</span>`).join("")}</span>`:"";})()}</a>`;}).join("");
+  h+=WL.filter(w=>{const g=grpOf(w.id);return !g||g.wards[0]===w.id;}).map(w0=>{const g=grpOf(w0.id),w=g?grpCard(g,w0):w0;const n=(WARDS[w.id]||{QB:[]}).QB.length;const nu=totalN(w.id);return `<a class="wcard" href="#/${esc(w.id)}"><span class="wb" style="font-size:${(()=>{const n=Math.max(...String(w.short||w.id).split(" ").map(x=>x.length));return n>5?11:n>4?12.5:14;})()}px">${esc(w.short||w.id)}</span><span><b>${esc(w.name)}</b><span class="rd">${esc(w.sub||"")}</span>${acCounts(w)}${examDates(w).map(x=>{const c=cdOf(x),sc=x.score&&scoreOf(x.score);return `<span class="wcd${c.hot?" hot":""}${c.done?" done":""}">สอบ${x.part?" "+esc(x.part):""}${x.label?" "+esc(x.label):""} · ${cdHTML(x)}${c.hot?` — ควรเริ่ม Phase 2 ของ ${esc(x.part||"ข้อสอบ")}`:""}${sc?` · คะแนน ${esc(sc)}`:""}</span>`;}).join("")}</span>${(()=>{const S=subjOf(w.id),G=S&&(st.grades||{})[S.id]||{},g=GPARTS.map(([k])=>G[k]);return g.some(Boolean)?`<span class="wgr" title="Theory / Competency / Performance">${g.map(x=>x?`<span class="${gCls(x)}">${esc(x)}</span>`:`<span class="hint">–</span>`).join("")}</span>`:"";})()}</a>`;}).join("");
   if((CFG.extArt||[]).length)h+=CFG.extArt.map(w=>`<a class="wcard" href="${esc(w.art)}" target="_blank" rel="noopener"><span class="wb" style="font-size:12px">${esc(w.short||w.id)}</span><span><b>${esc(w.name)} ↗</b><span class="rd">${esc(w.sub||"")} · เปิด artifact ของวอร์ดนี้ (มีรูปและเฉลยครบ)</span></span></a>`).join("");   /* main Claude artifact: wards that have their own artifact */
   {const pend=ld(SPKEY),n=pend?Object.values(pend).reduce((x,a)=>x+a.length,0):0;if(n&&fbOn()&&!(fb&&fb.user))h+=`<div class="card"><h3>🌐 มีโจทย์รอแชร์ให้ทุกคน ${n} ข้อ</h3><span class="rd">เข้าสู่ระบบแล้วระบบจะแชร์ขึ้นคลังรวมให้ทันที</span><button class="btn" data-act="acct" type="button">เข้าสู่ระบบ</button></div>`;}
   h+=acctCard();
@@ -8503,13 +8516,15 @@ function rHome(){
   const W=W_(),P=P_(),p=ph(),w=W.cfg,QB=W.QB;
   const type=P.type||"MCQ",hasQ=type==="MCQ"&&QB.length>0;
   const ED=examDates(w),soon=ED.filter(x=>cdOf(x).hot).sort((a,b)=>a.at-b.at);
-  let h=soon.length&&p===1?`<div class="p2warn"><b>ควรเริ่ม Phase 2 ของ ${soon.map(x=>`${esc(x.part||"ข้อสอบ")} (สอบ ${esc(x.label)} · เหลือ ${esc(cdOf(x).txt)})`).join(" และ ")} ได้แล้ว</b><button class="btn" id="toP2" type="button">ไป Phase 2</button></div>`:"";
+  const G=grpOf(ward);
+  let h=soon.length&&p===1&&!G?`<div class="p2warn"><b>ควรเริ่ม Phase 2 ของ ${soon.map(x=>`${esc(x.part||"ข้อสอบ")} (สอบ ${esc(x.label)} · เหลือ ${esc(cdOf(x).txt)})`).join(" และ ")} ได้แล้ว</b><button class="btn" id="toP2" type="button">ไป Phase 2</button></div>`:"";
   h+=`<div class="whead"><h1 class="h2">${esc(w.name)}</h1><a href="#/">เปลี่ยนวอร์ด</a></div><p class="sub" style="margin:0">${esc(w.sub||"")}</p>`;
   h+=`<div class="exdates">${ED.map(x=>{const c=cdOf(x),sc=x.score&&scoreOf(x.score);return `<span class="exd${c.hot?" hot":""}${c.done?" done":""}"><span class="k">สอบ${x.part?" "+esc(x.part):""}</span>${x.label?`<span class="v">${esc(x.label)}</span>`:""}${cdHTML(x)}${sc?`<span class="v">คะแนน ${esc(sc)}</span>`:""}</span>`;}).join("")}<a class="exedit" href="#/${esc(ward)}/dates">${ED.length?"✎ แก้วันสอบ":"+ ใส่วันสอบ"}</a></div>`;
   h+=tkHomeCard();
+  if(G)h+=`<div class="seg partseg" role="group" aria-label="Part">${G.wards.map((id,i)=>{const m=WL.find(x=>x.id===id)||{};return `<button data-part="${esc(id)}" aria-pressed="${id===ward}"><b>${esc((G.labels||[])[i]||m.short||id)}</b>${esc(((G.hints||[])[i])||"")}</button>`;}).join("")}</div>`;
   h+=`<div class="tabs" role="tablist">${["MCQ","MEQ","OSCE"].map(t=>`<button class="tab" role="tab" aria-selected="${t===type}" data-type="${t}">${t}</button>`).join("")}</div>`;
   const joinEx=((w.hyGo)||{})[type],noEx=(w.noExam||[]).includes(type)||!!joinEx;   /* MEQ ที่สอบรวมกับ OSCE (config hyGo, Subspe Sx) → หน้าเหมือนวอร์ดที่ไม่มีสอบ แต่เขียนว่าสอบรวมกับ OSCE (ผู้ใช้สั่ง 22 พ.ย. 2026) */
-  if(!noEx){h+=`<div class="seg" role="group" aria-label="Phase"><button data-ph="1" aria-pressed="${p===1}"><b>Phase 1</b>ช่วงเรียน</button><button data-ph="2" aria-pressed="${p===2}"><b>Phase 2</b>ช่วงใกล้สอบ</button></div>`;
+  if(!noEx&&!G){h+=`<div class="seg" role="group" aria-label="Phase"><button data-ph="1" aria-pressed="${p===1}"><b>Phase 1</b>ช่วงเรียน</button><button data-ph="2" aria-pressed="${p===2}"><b>Phase 2</b>ช่วงใกล้สอบ</button></div>`;
   h+=`<p class="phase-hint">${p===1?"ทำเพื่อเก็บความรู้ไปใช้บนวอร์ด และดูว่าข้อสอบชอบออกแนวไหน เนื้อหาไหนมีหรือไม่มีในสไลด์":"ทวนข้อสอบเก่ารอบสองก่อนสอบ มีหน้าสรุป high-yield, keyword และทวนเฉพาะข้อที่ยังผิด/ไม่มั่นใจ — ความคืบหน้าแยกจาก Phase 1"}</p>`;}
   if(noEx){
     h+=joinEx?`<div class="empty" style="padding:44px 10px"><b style="font-family:var(--num);font-size:18px;color:var(--ink)">${esc(w.name)} สอบ ${type} รวมกับ ${esc(joinEx)}</b><br><span class="hint">ข้อสอบเก่าพาร์ท ${type} อยู่ในแท็บ ${esc(joinEx)} (พาร์ท Short Answers)</span></div>`:`<div class="empty" style="padding:44px 10px"><b style="font-family:var(--num);font-size:18px;color:var(--ink)">${esc(w.name)} ไม่มีสอบ ${type}</b><br><span class="hint">วอร์ดนี้สอบเฉพาะ ${["MCQ","MEQ","OSCE"].filter(t=>!(w.noExam||[]).includes(t)).join(" / ")}</span></div>`;
@@ -8519,18 +8534,18 @@ function rHome(){
   }else{
     if(!QB.length)h+=`<div class="card"><h3>ยังไม่มีข้อสอบในคลัง</h3><span class="rd" style="margin:0">ส่งไฟล์ข้อสอบเก่า (PDF/รูป/เอกสาร) ให้ Claude แล้วให้เพิ่มเข้าเว็บ ปุ่มด้านล่างจะใช้ได้เมื่อมีข้อสอบ</span></div>`;
     const done=QB.filter(q=>atts(P,p,q.uid).length),right=done.filter(q=>lastA(P,p,q.uid)[0]===q.ans);
-    h+=`<p class="statline">คลังมี <b>${totalN(ward)}</b> ข้อ · ข้อสอบเก่า <b>${QB.length}</b> ข้อ · Phase ${p} ทำแล้ว <b>${done.length}</b> ข้อ · ล่าสุดถูก <b>${done.length?Math.round(right.length/done.length*100)+"%":"–"}</b> · <span style="white-space:nowrap">มี lecture <b>${(w.lectures||[]).length}</b> บท</span></p>`;
+    h+=`<p class="statline">คลังมี <b>${totalN(ward)}</b> ข้อ · ข้อสอบเก่า <b>${QB.length}</b> ข้อ · ${G?esc((G.labels||[])[G.wards.indexOf(ward)]||""):"Phase "+p} ทำแล้ว <b>${done.length}</b> ข้อ · ล่าสุดถูก <b>${done.length?Math.round(right.length/done.length*100)+"%":"–"}</b> · <span style="white-space:nowrap">มี lecture <b>${(w.lectures||[]).length}</b> บท</span></p>`;
     {const R=homeResume(P,p);if(R.length){const [a,b]=R;
       h+=`<div class="rswrap"><button class="resume" id="resume" data-rs="${a.k}"><span>ทำต่อ: <b>${esc(a.title)}</b><span class="rd">${a.d}</span></span><span class="go">→</span></button><button class="rsx" data-rsx="${a.k}" aria-label="ซ่อนกล่องนี้" title="ซ่อน (ขึ้นใหม่เมื่อกลับไปทำรอบนี้อีก)">×</button></div>`;
       if(b)h+=`<div class="rswrap"><button class="linkbtn rs2" data-rs="${b.k}">หรือทำต่อ: <b>${esc(b.title)}</b> · ${b.d} →</button><button class="rsx sm" data-rsx="${b.k}" aria-label="ซ่อน">×</button></div>`;}}
-    if(p===2){const l=p2lists();
+    if(p===2||G){const l=p2lists();
       h+=`<div class="card${p2Fold("MCQ")?" p2fold":""}">${p2Head("MCQ","ทบทวนก่อนสอบ")}<span class="rd">สรุปจากข้อสอบเก่าทุกปี และเลือกทวนเฉพาะกลุ่มข้อ</span><div class="tools">
       <button class="tool" data-go="hy">📘 สรุป High-yield${(n=>n?`<span class="n" title="ข้อใหม่ที่ Claude ยังไม่ได้สรุป">🆕 ${n}</span>`:"")(hsPendingN("MCQ"))}</button><button class="tool" data-go="kw">🔑 Keyword ตอบข้อสอบ</button>
       <button class="tool" data-p2="wrong">✗ ข้อที่ยังผิดอยู่<span class="n">${l.wrong.length}</span></button>
       <button class="tool" data-p2="right">✓ ข้อที่ทำถูกแล้ว<span class="n">${l.right.length}</span></button>
       <button class="tool" data-p2="flag">⚑ ข้อที่ยังไม่มั่นใจ<span class="n">${l.flag.length}</span></button>
       <button class="tool" data-p2="note">📝 ข้อที่มีโน้ต<span class="n">${l.note.length}</span></button>
-      <button class="tool" data-p2="nop1">○ ไม่เคยทำใน Phase 1<span class="n">${l.nop1.length}</span></button></div></div>`;}
+      ${G?"":`<button class="tool" data-p2="nop1">○ ไม่เคยทำใน Phase 1<span class="n">${l.nop1.length}</span></button>`}</div></div>`;}
     const sc=staffList().length;
     const rCount=k=>{const t=k==="service"?`มี <b>${QB.length}</b> ข้อ`:k==="unit"?`มี <b>${unitN(ward)}</b> ข้อ · ${W.UNIT.length} บท`:k==="admission"?`มี <b>${aiN("adm",ward)}</b> เคส`:k==="specialty"?`มี <b>${aiN("spc",ward)}</b> ข้อ · ไฟล์ ${spcUnits().filter(u=>u.kind!=="L").length} เรื่อง`:k==="staff"?`มีข้อให้ทวน <b>${sc}</b> ข้อ`:k==="advisor"?`อ่านเฉลยได้ <b>${advDoneN()}</b> ข้อ`:"";return t?`<span class="rcnt">${t}</span>`:"";};
     const mm=morning(false),ma=mm?mm.list.filter(u=>mm.ans[u]!==undefined).length:0,mr=mm?mm.list.filter(u=>W.byU[u]&&mm.ans[u]!==undefined&&cAns(mm,u)===W.byU[u].ans).length:0,MG=mornGame(),mOn=QB.length+unitN(ward)>0,mfx=mornFx(mDay(),MG,ma);   /* same Morning box look in every ward, old or new (user 31 Oct 2026) — a ward with no questions yet still shows 🔥/🏅 and the red/green state */
@@ -8553,6 +8568,7 @@ function rHome(){
   $("hExp").onclick=exportLink;$("hImp").onclick=importPrompt;$("hFile").onclick=exportFile;$("hFileIn").onclick=importFile;
   document.querySelectorAll("[data-type]").forEach(b=>b.onclick=()=>{P.type=b.dataset.type;save();rHome();});
   document.querySelectorAll("[data-ph]").forEach(b=>b.onclick=()=>{st.phase=+b.dataset.ph;save();rHome();});
+  document.querySelectorAll("[data-part]").forEach(b=>b.onclick=()=>{if(b.dataset.part!==ward)go(b.dataset.part);});
   {const b=$("toP2");if(b)b.onclick=()=>{st.phase=2;save();rHome();};}
   bindGrades();
   document.querySelectorAll("[data-go]").forEach(b=>b.onclick=()=>go(ward+"/"+b.dataset.go));
@@ -8677,27 +8693,36 @@ function tgAllQ(W){if(!W._tgAll){const s=new Set();W.QB.forEach(q=>qTags(q).forE
 
 /* ---------------- service round: choose sets ---------------- */
 function rService(){
-  const W=W_(),P=P_(),p=ph(),QB=W.QB;
-  if(!QB.length){$("main").innerHTML=`<div class="empty">ยังไม่มีข้อสอบในคลัง</div>`;return;}
-  const sel=new Set(P.pick.filter(k=>W.sets.includes(k)));
+  const W=W_(),P=P_(),p=ph(),SP=wSteps(W.cfg),stp=SP&&SP.includes(P.svcStep)?P.svcStep:"all",QB=SP?W.QB.filter(q=>stepOk(q,stp)):W.QB;
+  if(!W.QB.length){$("main").innerHTML=`<div class="empty">ยังไม่มีข้อสอบในคลัง</div>`;return;}
+  const sel=new Set(P.pick.filter(k=>W.sets.includes(k)&&(!SP||QB.some(q=>setKey(q)===k))));
   const years=[...new Set(QB.map(q=>q.set))];
   let h=`<h1 class="h2">Service round</h1><p class="sub">เลือกปีและ rotation ที่อยากทำ เลือกได้หลายชุด ไม่เลือกเลย = ทุกชุด · แตะชื่อปีเพื่อเลือกทุก Ro ในปีนั้น</p>`;
-  h+=years.map(y=>{const ks=W.sets.filter(k=>W.QB.some(q=>q.set===y&&setKey(q)===k));return `<div class="yr"><div class="yh" role="button" tabindex="0" title="แตะเพื่อเลือก/ยกเลิกทุก Ro ในปีนี้">${esc(y)}</div><div class="chips">${ks.map(k=>{const qs=QB.filter(q=>setKey(q)===k),d=qs.filter(q=>lockedAns(P,p,q.uid)!==undefined).length;const full=d===qs.length,pc=Math.round(d/qs.length*100);return `<button class="chip svchip${full?" done":""}" data-k="${esc(k)}" aria-pressed="${sel.has(k)}" style="--pc:${pc}%">${esc(k.slice(y.length).trim()||"ทั้งชุด")}<span class="c">${full?"✓ ครบ ":""}${d}/${qs.length}</span></button>`;}).join("")}</div></div>`;}).join("");
-  h+=`<p class="hint">แถบสีในปุ่ม = สัดส่วนที่ทำแล้วใน Phase ${p} · ✓ ครบ = ทำครบทุกข้อในชุดนั้นแล้ว</p>`;
+  /* ward with old-exam steps (NL1 / NL2 — user 12 Dec 2026): filter on top · under "ทั้งหมด" each year splits by step · Tag picker + start button on top too, linked to the ones below */
+  if(SP)h+=`<div class="chips svstep" role="group" aria-label="กรองตามการสอบ">${["all"].concat(SP).map(k=>`<button class="chip" data-svstep="${esc(k)}" aria-pressed="${k===stp}">${k==="all"?"ทั้งหมด":esc(k)}<span class="c">${W.QB.filter(q=>stepOk(q,k)).length}</span></button>`).join("")}</div>
+    <div id="tgWrapTop"></div><p class="statline" id="spNTop" style="margin-top:10px"></p><div class="row2" style="margin-bottom:14px"><button class="btn ghost" data-spclear="1">ล้างที่เลือก</button><span class="spacer"></span><button class="btn primary" data-spgo="1">เริ่มทำ</button></div>`;
+  const chip=(k,y)=>{const qs=QB.filter(q=>setKey(q)===k),d=qs.filter(q=>lockedAns(P,p,q.uid)!==undefined).length;const full=d===qs.length,pc=Math.round(d/qs.length*100);return `<button class="chip svchip${full?" done":""}" data-k="${esc(k)}" aria-pressed="${sel.has(k)}" style="--pc:${pc}%">${esc((SP?String(qs[0].ro||"").trim():k.slice(y.length).trim())||"ทั้งชุด")}<span class="c">${full?"✓ ครบ ":""}${d}/${qs.length}</span></button>`;};
+  h+=years.map(y=>{const ks=W.sets.filter(k=>QB.some(q=>q.set===y&&setKey(q)===k));
+    const body=SP&&stp==="all"?SP.concat("").map(t=>{const kt=ks.filter(k=>QB.some(q=>setKey(q)===k&&(t?q.step===t:!SP.includes(q.step))));return kt.length?`${t?`<div class="ystep">${esc(t)}</div>`:""}<div class="chips">${kt.map(k=>chip(k,y)).join("")}</div>`:"";}).join(""):`<div class="chips">${ks.map(k=>chip(k,y)).join("")}</div>`;
+    return `<div class="yr"><div class="yh" role="button" tabindex="0" title="แตะเพื่อเลือก/ยกเลิกทุก Ro ในปีนี้">${esc(y)}</div>${body}</div>`;}).join("");
+  h+=`<p class="hint">แถบสีในปุ่ม = สัดส่วนที่ทำแล้ว${grpOf(ward)?"":"ใน Phase "+p} · ✓ ครบ = ทำครบทุกข้อในชุดนั้นแล้ว</p>`;
   h+=`<div id="tgWrap"></div>`;
   h+=`<p class="statline" id="spN" style="margin-top:14px"></p>`;
   h+=`<div class="row2"><button class="btn ghost" id="spClear">ล้างที่เลือก</button><span class="spacer"></span><button class="btn primary" id="spGo">เริ่มทำ</button></div>`;
   $("main").innerHTML=h;
   const allT=tgAllQ(W),tg=tgNorm(P.svc[p].tg,allT),tgPool=()=>QB.filter(q=>!sel.size||sel.has(setKey(q))),
     /* how many questions this start will give — like the Ward staff / Advisor rounds (user 17 Nov 2026, ทวทว) */
-    paintN=()=>{const el=$("spN");if(!el)return;const L=tgPool().filter(q=>!q.notice&&tgPass(qTags(q),tg)),d=L.filter(q=>lockedAns(P,p,q.uid)!==undefined).length;
-      el.innerHTML=L.length?`จะได้ทำ <b>${L.length}</b> ข้อ${sel.size?` จาก ${sel.size} ชุด`:" (ทุกชุด)"}${tgActive(tg)?" ตาม Tag ที่เลือก":""} · ทำแล้ว ${d} · ยังไม่ทำ <b>${L.length-d}</b> ข้อ`:"ไม่มีข้อที่ตรงกับชุดและ Tag ที่เลือก";},
-    paintTg=()=>{paintN();const el=$("tgWrap");if(!el||!allT.length)return;const pool=tgPool(),cnt={};pool.forEach(q=>qTags(q).forEach(t=>{cnt[t]=(cnt[t]||0)+1;}));el.innerHTML=tgPanel(allT,tg,cnt,pool.filter(q=>tgPass(qTags(q),tg)).length);tgWire(el,tg,paintTg);};
+    paintN=()=>{const L=tgPool().filter(q=>!q.notice&&tgPass(qTags(q),tg)),d=L.filter(q=>lockedAns(P,p,q.uid)!==undefined).length;[$("spN"),$("spNTop")].forEach(el=>{if(!el)return;
+      el.innerHTML=L.length?`จะได้ทำ <b>${L.length}</b> ข้อ${sel.size?` จาก ${sel.size} ชุด`:" (ทุกชุด)"}${tgActive(tg)?" ตาม Tag ที่เลือก":""} · ทำแล้ว ${d} · ยังไม่ทำ <b>${L.length-d}</b> ข้อ`:"ไม่มีข้อที่ตรงกับชุดและ Tag ที่เลือก";});},
+    paintTg=()=>{paintN();if(!allT.length)return;const pool=tgPool(),cnt={};pool.forEach(q=>qTags(q).forEach(t=>{cnt[t]=(cnt[t]||0)+1;}));[$("tgWrap"),$("tgWrapTop")].forEach(el=>{if(!el)return;el.innerHTML=tgPanel(allT,tg,cnt,pool.filter(q=>tgPass(qTags(q),tg)).length);tgWire(el,tg,paintTg);});};
   paintTg();
   document.querySelectorAll("[data-k]").forEach(b=>b.onclick=()=>{const k=b.dataset.k;if(sel.has(k))sel.delete(k);else sel.add(k);b.setAttribute("aria-pressed",sel.has(k));paintTg();});
   $("spClear").onclick=()=>{sel.clear();tg.tags.length=0;document.querySelectorAll("[data-k]").forEach(b=>b.setAttribute("aria-pressed","false"));paintTg();};
+  document.querySelectorAll("[data-spclear]").forEach(b=>b.onclick=()=>$("spClear").click());
+  document.querySelectorAll("[data-spgo]").forEach(b=>b.onclick=()=>$("spGo").click());
+  document.querySelectorAll("[data-svstep]").forEach(b=>b.onclick=()=>{P.svcStep=b.dataset.svstep;P.svc[p].tg=tg;save();rService();});
   $("spGo").onclick=()=>{if(!tgPool().some(q=>tgPass(qTags(q),tg))){toast("ไม่มีข้อที่ตรงกับชุดและ Tag ที่เลือก");return;}
-    const order=W.sets;P.pick=[...sel].sort((a,b)=>order.indexOf(a)-order.indexOf(b));const s=P.svc[p];s.set=P.pick.length?P.pick.join("|"):"all";s.tg=tg;
+    const order=W.sets;P.pick=[...sel].sort((a,b)=>order.indexOf(a)-order.indexOf(b));const s=P.svc[p];s.set=P.pick.length?P.pick.join("|"):"all";s.tg=tg;if(SP)s.step=stp;else delete s.step;
     {const nx=svcNextTodo();if(nx)s.cur=nx.uid;else{toast("ทำครบทุกข้อในชุดที่เลือกแล้ว");const c=W.byU[s.cur];if(!c||!inSet(c)){const v=svcVisible();s.cur=(svcStart(v)||svcList()[0]).uid;}}}save();go(ward+"/svc");};
 }
 
@@ -8708,7 +8733,7 @@ const saBtn=sel=>`<button class="chip saall" type="button" data-saall="${esc(sel
 function saItems(sel){return [...document.querySelectorAll(sel)].filter(b=>!b.disabled&&b.getAttribute("aria-disabled")!=="true"&&b.hasAttribute("aria-pressed"));}
 function saPaint(){document.querySelectorAll("[data-saall]").forEach(b=>{const L=saItems(b.dataset.saall),all=L.length>0&&L.every(x=>x.getAttribute("aria-pressed")==="true"),t=all?"ยกเลิกทั้งหมด":"เลือกทั้งหมด";if(b.textContent!==t)b.textContent=t;b.disabled=!L.length;});}
 document.addEventListener("click",e=>{const b=e.target.closest&&e.target.closest("[data-saall]");if(!b)return;e.preventDefault();const sel=b.dataset.saall,L=saItems(sel),on=!(L.length&&L.every(x=>x.getAttribute("aria-pressed")==="true"));
-  L.map(yrChipKey).filter(Boolean).forEach(([a,v])=>{const x=saItems(sel).find(y=>y.getAttribute(a)===v);if(x&&(x.getAttribute("aria-pressed")==="true")!==on)x.click();});
+  [...new Map(L.map(yrChipKey).filter(Boolean).map(k=>[k.join("="),k])).values()].forEach(([a,v])=>{const x=saItems(sel).find(y=>y.getAttribute(a)===v);if(x&&(x.getAttribute("aria-pressed")==="true")!==on)x.click();});
   setTimeout(saPaint,0);toast(on?"เลือกทั้งหมดแล้ว — แตะหัวข้อที่ไม่เอาเพื่อเอาออก":"ยกเลิกทั้งหมดแล้ว");});
 document.addEventListener("click",e=>{if(e.target.closest&&!e.target.closest("[data-saall]"))setTimeout(saPaint,0);});
 {let saT=0;new MutationObserver(()=>{if(saT)return;saT=requestAnimationFrame(()=>{saT=0;saPaint();});}).observe(document.getElementById("main")||document.body,{childList:true,subtree:true});}
@@ -8747,17 +8772,19 @@ const YHD=y=>`<div class="yh" role="button" tabindex="0" title="แตะเพ�
 
 /* ---------------- grand round setup ---------------- */
 function rGrand(){
-  const W=W_(),P=P_(),p=ph(),QB=W.QB;
-  if(!QB.length){$("main").innerHTML=`<div class="empty">ยังไม่มีข้อสอบในคลัง</div>`;return;}
+  const W=W_(),P=P_(),p=ph(),SP=wSteps(W.cfg),gs=SP&&SP.includes(P.grandStep)?P.grandStep:"all",QB=W.QB.filter(q=>!SP||stepOk(q,gs));
+  if(!W.QB.length){$("main").innerHTML=`<div class="empty">ยังไม่มีข้อสอบในคลัง</div>`;return;}
   let n=st.grandN||20,fresh=!!st.grandFresh;
   const opts=[10,20,40,60,0].filter(x=>!x||x<QB.length);
   const h=`<h1 class="h2">Grand round</h1><p class="sub">สุ่มข้อจากทั้งคลัง (${QB.length} ข้อ) ไม่สนว่าปีไหนหรือเรื่องอะไร</p>
+  ${SP?`<div class="yh" style="font-family:var(--num);font-weight:700;margin-bottom:6px">สุ่มจาก</div><div class="chips" style="margin-bottom:14px">${SP.concat("all").map(k=>`<button class="chip" data-gstep="${esc(k)}" aria-pressed="${k===gs}">${k==="all"?"รวมทั้งหมด":esc(k)} <span class="c">${W.QB.filter(q=>stepOk(q,k)).length}</span></button>`).join("")}</div>`:""}
   <div class="yh" style="font-family:var(--num);font-weight:700;margin-bottom:6px">จำนวนข้อ</div>
   <div class="chips" id="gN">${opts.map(x=>`<button class="chip" data-n="${x}" aria-pressed="${x===n||(!opts.includes(n)&&!x)}">${x?x+" ข้อ":"ทั้งหมด"}</button>`).join("")}</div>
-  <label style="display:flex;gap:8px;align-items:center;margin-top:14px;font-size:15px"><input type="checkbox" id="gFresh" ${fresh?"checked":""} style="width:20px;height:20px"> เฉพาะข้อที่ยังไม่เคยทำใน Phase ${p}</label>
+  <label style="display:flex;gap:8px;align-items:center;margin-top:14px;font-size:15px"><input type="checkbox" id="gFresh" ${fresh?"checked":""} style="width:20px;height:20px"> เฉพาะข้อที่ยังไม่เคยทำ${grpOf(ward)?"":"ใน Phase "+p}</label>
   <div class="row2"><span class="spacer"></span><button class="btn primary" id="gGo">เริ่มสุ่ม</button></div>`;
   $("main").innerHTML=h;
   document.querySelectorAll("[data-n]").forEach(b=>b.onclick=()=>{n=+b.dataset.n;document.querySelectorAll("[data-n]").forEach(x=>x.setAttribute("aria-pressed",x===b));});
+  document.querySelectorAll("[data-gstep]").forEach(b=>b.onclick=()=>{P.grandStep=b.dataset.gstep;st.grandN=n;st.grandFresh=$("gFresh").checked;save();rGrand();});
   $("gGo").onclick=()=>{fresh=$("gFresh").checked;st.grandN=n;st.grandFresh=fresh;
     let pool=QB.filter(q=>!fresh||!atts(P,p,q.uid).length);
     if(!pool.length){toast("ทำครบทุกข้อใน Phase นี้แล้ว");return;}
@@ -8772,7 +8799,7 @@ const chOf=q=>String(q.orig).split(".")[0];
 const chSets=()=>selSets().filter(k=>(W_().CHAP||{})[k]);
 const chOk=q=>{const sv=svcS();if(!sv.ch||sv.ch==="all")return true;const k=setKey(q);if(!(W_().CHAP||{})[k]||!selSets().includes(k))return true;return sv.ch.split("|").includes(chOf(q));};
 const tgOk=q=>!!q.notice||tgPass(qTags(q),svcS().tg);
-const inSet=q=>tgOk(q)&&(svcS().set==="all"||selSets().includes(setKey(q))&&chOk(q));
+const inSet=q=>tgOk(q)&&stepOk(q,svcS().step)&&(svcS().set==="all"||selSets().includes(setKey(q))&&chOk(q));
 function svcPass(q){const P=P_(),p=ph(),f=svcS().status,a=lockedAns(P,p,q.uid);
   switch(f){case"todo":return a===undefined;case"wrong":return a!==undefined&&a!==q.ans;case"right":return a!==undefined&&a===q.ans;case"flag":return flagged(P,q.uid);case"note":return noted(q.uid);case"nop1":return !atts(P,1,q.uid).length;default:return true;}}
 const svcList=()=>W_().QB.filter(inSet);
@@ -10761,8 +10788,7 @@ function opinionOf(q){if(!q)return "";if(String(q.opinion||"").trim())return q.o
    2) on each exam home (#/<ward>) a card linking to that exam's page in โพยหมอ (blueprint · analysis · reading plan) — CONFIG.poy.exams
    3) ward picker shows NL and Compre together, NL all → Compre all (user, 7 Nov 2026): the other bank's exams are added as cards
       linking into that bank (CONFIG.poy.others = {inst, before, wards:[{id,ids?,name,short,sub,noExam}]}, counts from ../stats.js · ids = sum of several wards)
-   4) NL Part 1 + Part 2 = one NL (user, 12 Dec 2026): CONFIG.poy.merge = {name,short,sub,wards:[…],parts:[…]} → the ward picker keeps one card
-      (counts summed) and each Part's home gets a Part 1 / Part 2 switch on top · the wards stay separate inside (ids = progress uid) */
+   (NL Part 1 + Part 2 = one NL card + Part switch: engine config "groups", not here — 12 Dec 2026) */
 (function () {
   var P = (typeof CONFIG !== 'undefined' && CONFIG.poy) || {}, X = P.exams || {}, BASE = '../../';
   var bar = document.querySelector('.bar-in');
@@ -10810,39 +10836,7 @@ function opinionOf(q){if(!q)return "";if(String(q.opinion||"").trim())return q.o
     sc.onload = function () { STAT = window.POY_BANKSTAT || null; var b = document.querySelector('.poy-owrap'); if (b) { b.remove(); picker(); } };
     document.head.appendChild(sc);
   }
-  /* NL Part 1 + Part 2 → one NL */
-  var M = P.merge || null;
-  function mergePick() {
-    if (!M || !(M.wards || []).length) return;
-    var h = location.hash || '', main = document.getElementById('main');
-    if (!(h === '' || h === '#' || h === '#/') || !main) return;
-    var cs = M.wards.map(function (id) { return main.querySelector('a.wcard[href="#/' + id + '"]'); }), first = cs[0];
-    if (!first || first.classList.contains('poy-merged')) return;
-    var sum = {};
-    cs.forEach(function (c) { if (c) c.querySelectorAll('.act').forEach(function (a) { var k = (a.firstChild && a.firstChild.nodeValue || '').trim(), b = a.querySelector('b'); if (k) sum[k] = (sum[k] || 0) + (+(b && b.textContent) || 0); }); });
-    cs.slice(1).forEach(function (c) { if (c) c.remove(); });
-    first.classList.add('poy-merged');
-    var wb = first.querySelector('.wb'); if (wb) { wb.textContent = M.short || M.name; wb.style.fontSize = '14px'; }
-    var b = first.querySelector('b'); if (b) b.textContent = M.name;
-    var rd = first.querySelector('.rd'); if (rd) rd.textContent = M.sub || '';
-    var acn = first.querySelector('.acn');
-    if (acn) { acn.querySelectorAll('.act').forEach(function (a) { a.remove(); }); ['MCQ', 'MEQ', 'OSCE'].filter(function (k) { return k in sum; }).forEach(function (k) {
-      var sp = document.createElement('span'); sp.className = 'act' + (sum[k] ? '' : ' z'); sp.innerHTML = k + ' <b>' + sum[k] + '</b>'; acn.appendChild(sp); }); }
-  }
-  function partBar() {
-    if (!M || !(M.wards || []).length) return;
-    var m = (location.hash || '').match(/^#\/([\w-]+)\/?$/), main = document.getElementById('main');
-    if (!m || !main || M.wards.indexOf(m[1]) < 0 || main.querySelector('.poy-parts')) return;
-    var head = main.querySelector('.whead'); if (!head) return;
-    var nav = document.createElement('nav');
-    nav.className = 'poy-parts'; nav.setAttribute('aria-label', 'เลือก Part');
-    nav.innerHTML = '<span class="pp-l">' + esc(M.name) + '</span>' + M.wards.map(function (id, k) {
-      var on = id === m[1];
-      return '<a href="#/' + esc(id) + '"' + (on ? ' class="on" aria-current="page"' : '') + '>' + esc((M.parts || [])[k] || id) + '</a>';
-    }).join('');
-    head.parentNode.insertBefore(nav, head);
-  }
-  function all() { card(); picker(); mergePick(); partBar(); }
+  function all() { card(); picker(); }
   var main = document.getElementById('main');
   if (main) new MutationObserver(all).observe(main, { childList: true });
   window.addEventListener('hashchange', function () { setTimeout(all, 0); });

@@ -24,6 +24,15 @@ JS_PATCH = [('const GKEY=KEY+"-trusted";', 'const GKEY="poy-trusted";'),
             # drop that one condition: the check then uses Last-Modified of index.html (every GitHub Pages deploy re-stamps every file)
             ('if(IN_FRAME||!ST_RUN.core_site||!/^https?:$/.test(location.protocol))', 'if(IN_FRAME||!/^https?:$/.test(location.protocol))')]
 
+# NL engine changes (bank/nl_engine_patch.json = [[old, new], …] on the engine's app.js, made 12 Dec 2026 — config "groups" and ward "steps"):
+#  · groups: NL Part 1 + Part 2 = one card in the ward picker · Part switch in place of Phase 1/2 · no phases in a grouped ward (review tools always shown)
+#  · steps (q.step NL1 / NL2): Service round filter ทั้งหมด / NL1 / NL2 (years split by step under ทั้งหมด) + Tag picker and start button on top too ·
+#    Grand round picks NL1 / NL2 / รวมทั้งหมด · a build stops if a later engine sync moves any of these lines (then redo the patch against the new engine)
+NL_CSS = """.seg.partseg{margin:12px 0 4px}
+.yr .ystep{font-family:var(--num);font-weight:700;font-size:13px;color:var(--muted);margin:8px 0 2px;letter-spacing:.02em}
+.chips.svstep{margin:0 0 12px}
+"""
+
 def build(inst):
     out = os.path.join(PACK, inst) if PACK else os.path.join(REPO, 'docs', 'bank', inst)
     argv = ['build_site.py', '--inst', inst, out] + (['--pack'] if PACK else [])
@@ -39,6 +48,11 @@ def build(inst):
     for a, b in JS_PATCH:
         assert h.count(a) == 1, 'engine changed: ' + a
         h = h.replace(a, b)
+    if inst == 'nl':   # NL only (user 12 Dec 2026: never touch ac-mdcu — NL's own engine changes live here, applied at build time)
+        for a, b in json.load(open(os.path.join(HERE, 'nl_engine_patch.json'), encoding='utf-8')):
+            assert h.count(a) == 1, 'engine changed (nl_engine_patch.json): ' + a[:80]
+            h = h.replace(a, b)
+        h = h.replace('</head>', '<style>\n' + NL_CSS + '</style>\n</head>', 1)
     css = open(os.path.join(HERE, 'poy.css'), encoding='utf-8').read(); js = open(os.path.join(HERE, 'poy.js'), encoding='utf-8').read()
     h = h.replace('</head>', '<style>\n' + css + '</style>\n<meta name="theme-color" content="#F3EFE5">\n</head>', 1)
     i = h.rindex('</body>'); h = h[:i] + '<script>\n' + js + '</script>\n' + h[i:]

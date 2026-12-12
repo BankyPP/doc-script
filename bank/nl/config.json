@@ -106,8 +106,11 @@
     }
    ]
   },
-  "_merge": "NL Part 1 + Part 2 แสดงเป็นวอร์ด NL เดียว (ผู้ใช้สั่ง 12 ธ.ค. 2026): หน้าเลือกวอร์ดเหลือการ์ด NL ใบเดียว · หน้า home ของแต่ละ Part มีปุ่มสลับ Part ด้านบน · ข้อสอบ/หัวข้อ/progress แยกตาม Part (id nl1/nl2 คงเดิม = uid ความคืบหน้า) — bank/poy.js",
-  "merge": {
+  "_merge": "NL Part 1 + Part 2 = NL เดียว (ผู้ใช้สั่ง 12 ธ.ค. 2026) — ใช้ config \"groups\" ของ engine (ac-mdcu): การ์ดเดียวในหน้าเลือกวอร์ด + ปุ่มสลับ Part แทน Phase · วอร์ด nl1/nl2 คงเดิม (id = uid ความคืบหน้า)"
+ },
+ "groups": [
+  {
+   "id": "nl",
    "name": "NL",
    "short": "NL",
    "sub": "Part 1 · Part 2",
@@ -115,12 +118,16 @@
     "nl1",
     "nl2"
    ],
-   "parts": [
+   "labels": [
     "Part 1",
     "Part 2"
+   ],
+   "hints": [
+    "NL1 + NL2 เก่า",
+    "NL3 เก่า"
    ]
   }
- },
+ ],
  "wards": [
   {
    "id": "nl1",
@@ -142,6 +149,10 @@
      "title": "L42_Neonatology — ติวสอบ NL2 (จุฬาฯ)",
      "topic": "2.3.16 Perinatal period"
     }
+   ],
+   "steps": [
+    "NL1",
+    "NL2"
    ]
   },
   {
