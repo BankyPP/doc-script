@@ -1,0 +1,451 @@
+[
+ {
+  "n": 101,
+  "stem": "A 62-year-old man with diabetes presents with crushing chest pain that began 3 hours ago. The pain persists despite three doses of sublingual nitroglycerin and an IV nitroglycerin infusion. Blood pressure is 132/80 mmHg and pulse 92/min; lungs are clear. ECG shows 2-mm horizontal ST depression in leads I, aVL, and V4–V6 without ST elevation in any lead, including posterior leads. High-sensitivity troponin T is 120 ng/L (upper reference limit 14 ng/L). Aspirin and heparin have been given. What is the most appropriate next step?",
+  "opts": [
+   "Immediate coronary angiography",
+   "IV fibrinolytic therapy",
+   "Coronary angiography within 24 hours",
+   "Stress testing before discharge",
+   "CT coronary angiography"
+  ],
+  "ans": 0,
+  "interp": "NSTEMI (ST depression + troponin สูง ไม่มี ST elevation แม้ lead posterior) ที่<b>ยังเจ็บอกต่อเนื่องแม้ได้ยาเต็มที่</b> = very high-risk NSTE-ACS → ขั้นต่อไป",
+  "why": "ACS แบ่งเป็น STEMI และ NSTE-ACS (NSTEMI/unstable angina) · NSTE-ACS จัดความเสี่ยงเพื่อเลือกเวลาสวนหัวใจ: <b>very high risk → immediate invasive (ภายใน 2 ชม.)</b> ได้แก่ hemodynamic instability/cardiogenic shock, <b>เจ็บอกซ้ำหรือดื้อต่อยา</b>, arrhythmia คุกคามชีวิต, mechanical complication, acute HF จาก ACS, ST เปลี่ยนแปลงเป็นพัก ๆ (โดยเฉพาะ ST ยกชั่วคราว) · <b>high risk → early invasive ภายใน 24 ชม.</b>: NSTEMI ยืนยันด้วย hs-cTn, GRACE > 140, ST เปลี่ยนแปลงแบบ dynamic, ST ยกชั่วคราวที่หายแล้ว · ไม่มีลักษณะเสี่ยงสูง → selective invasive · <b>ห้ามให้ fibrinolysis ใน NSTE-ACS</b> (ไม่มีประโยชน์และเพิ่มเลือดออก) · ยาเสริม: aspirin, anticoagulant, P2Y12 (เวลาให้ตาม strategy), high-intensity statin, β-blocker ถ้าไม่มีข้อห้าม · (ESC 2023 ACS: NSTE-ACS ที่มี<b>เจ็บอกดื้อต่อยา → immediate invasive strategy</b>)",
+  "wrong": {
+   "B": "Fibrinolysis ไม่มีประโยชน์ใน NSTE-ACS และเพิ่มเลือดออก · จะถูกถ้าผู้ป่วยอีกรายเป็น STEMI (ST ยก 3 mm V1–V4) เจ็บ 2 ชม. ที่คาดว่าจะทำ primary PCI ได้เกิน 120 นาทีหลังวินิจฉัย และไม่มีข้อห้าม — IV fibrinolytic therapy",
+   "C": "Early invasive ภายใน 24 ชม.สำหรับ high risk ที่ไม่มีอาการต่อเนื่อง แต่ยังเจ็บต่อเนื่องจึงเป็น very high risk · จะถูกถ้าผู้ป่วยอีกรายเป็น NSTEMI ที่ hs-cTn สูงขึ้น หายเจ็บหลังได้ยา สัญญาณชีพคงที่ ไม่มี arrhythmia — coronary angiography within 24 hours",
+   "D": "Stress test ใช้ในผู้ป่วยที่ตัด MI แล้วและความเสี่ยงต่ำ ห้ามทำในขณะยังเจ็บและมี MI · จะถูกถ้าผู้ป่วยอีกรายเจ็บอกหายแล้ว ECG ปกติ hs-cTn 0/1 ชม. ไม่สูง (rule out) ความเสี่ยงต่ำ — stress testing ก่อนกลับบ้านหรือแบบผู้ป่วยนอก",
+   "E": "CTCA ใช้แยกโรคหลอดเลือดหัวใจในผู้ป่วยความเสี่ยงต่ำ–ปานกลางที่ยังวินิจฉัยไม่ชัด ไม่ใช่ NSTEMI ที่ยืนยันแล้ว · จะถูกถ้าผู้ป่วยอีกรายเจ็บอกหายแล้ว ECG ไม่ชัดเจน hs-cTn อยู่ในช่วง observe ไม่ขึ้นลงชัด สงสัย ACS ปานกลาง — CT coronary angiography"
+  },
+  "trap": "เห็น MI แล้วตอบ fibrinolysis — <b>NSTE-ACS ห้าม lysis</b> · และการเจ็บต่อเนื่องแม้ได้ nitrate = <b>very high risk → สวนทันที</b> ไม่ใช่รอ 24 ชม.",
+  "summary": [
+   "STEMI → reperfusion ทันที (primary PCI ภายใน 120 นาที หรือ fibrinolysis)",
+   "NSTE-ACS very high risk (ช็อก, เจ็บดื้อยา, VT/VF, mechanical complication, acute HF, ST เปลี่ยนเป็นพัก ๆ) → immediate invasive &lt; 2 ชม.",
+   "High risk (NSTEMI ยืนยัน, GRACE > 140, dynamic ST, ST ยกชั่วคราว) → early invasive &lt; 24 ชม.",
+   "ไม่มีลักษณะเสี่ยงสูง → selective invasive ตามการทดสอบ",
+   "ห้าม fibrinolysis ใน NSTE-ACS",
+   "ST depression V1–V3 เด่น → ทำ lead posterior V7–V9 หา posterior STEMI"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ A ความมั่นใจสูง — ตาม ESC 2023 ACS และ ACC/AHA 2025 ACS · ถ้าสถานการณ์เปลี่ยนเป็นหายเจ็บหลังได้ยาและคงที่ คำตอบจะเป็นสวนหัวใจภายใน 24 ชม.",
+  "mnemonic": "<b>'NSTE-ACS: ยังเจ็บ/ช็อก/VT/HF = ทันที (2 ชม.) · NSTEMI นิ่ง = 24 ชม. · ห้าม lysis'</b>",
+  "guide": "Byrne RA, et al. 2023 ESC Guidelines for the management of acute coronary syndromes (Eur Heart J 2023;44:3720–3826); Rao SV, et al. 2025 ACC/AHA/ACEP/NAEMSP/SCAI Guideline for the Management of Patients With Acute Coronary Syndromes (Circulation 2025)",
+  "variants": [
+   "NSTEMI ที่เกิด cardiogenic shock → immediate invasive และพิจารณา mechanical support",
+   "เจ็บอก ECG มี ST depression V1–V3 และ R สูงใน V2 → ทำ V7–V9 พบ ST ยก = posterior STEMI → primary PCI",
+   "เจ็บอกหายแล้ว ECG มี Wellens pattern (T กลับหัวลึกใน V2–V3) → LAD stenosis วิกฤต ห้าม stress test"
+  ],
+  "src": "Unit 2.2 Emergency · NSTE-ACS (very high risk) · Treatment · ปี 4–5 (Med / Cardio)",
+  "tags": [
+   "2.2 Emergency",
+   "2.3.9 Circulatory",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 102,
+  "stem": "A 58-year-old woman admitted for pneumonia has been receiving clarithromycin and IV ondansetron. She has recurrent brief episodes of palpitations and light-headedness. Telemetry shows runs of polymorphic ventricular tachycardia with QRS complexes twisting around the baseline, each self-terminating within 10–20 seconds. Between episodes she is alert, blood pressure is 112/70 mmHg, and the ECG shows sinus rhythm with a QTc of 580 ms. Serum potassium is 3.1 mmol/L. What is the most appropriate immediate treatment?",
+  "opts": [
+   "Amiodarone 150 mg IV over 10 minutes",
+   "Synchronized cardioversion at 100 J",
+   "Magnesium sulfate 2 g IV",
+   "Procainamide infusion",
+   "Unsynchronized defibrillation"
+  ],
+  "ans": 2,
+  "interp": "ผู้ป่วยได้ยายืด QT (clarithromycin, ondansetron) ร่วม K ต่ำ QTc 580 → polymorphic VT แบบบิดรอบเส้นฐานที่หยุดเอง = torsades de pointes ระหว่างนั้นรู้สึกตัวดี ความดันปกติ → การรักษาทันที",
+  "why": "Torsades de pointes = polymorphic VT ที่เกิดร่วม <b>QT ยาว</b> (จาก early afterdepolarization ในช่วง repolarization ยืด; สรีรวิทยาปี 2) · สาเหตุ: ยา (macrolide, fluoroquinolone, ondansetron, haloperidol, methadone, class IA/III antiarrhythmic), <b>K/Mg/Ca ต่ำ</b>, bradycardia, congenital long QT · รักษา: <b>MgSO₄ 2 g IV</b> (ได้ผลแม้ Mg ปกติ) · หยุดยาที่ยืด QT · <b>แก้ K ให้ราว 4.5–5.0 mmol/L</b> และแก้ Mg · TdP ที่เกิดซ้ำร่วม HR ช้า/pause → overdrive pacing หรือ isoproterenol (เพิ่ม HR ลด QT) · TdP ที่ไม่หยุดเองหรือไม่มีชีพจร → <b>defibrillation (unsynchronized)</b> เพราะ polymorphic ซิงค์ไม่ได้ · <b>หลีกเลี่ยง amiodarone/procainamide/sotalol</b> ที่ยืด QT เพิ่ม",
+  "wrong": {
+   "A": "Amiodarone ยืด QT ทำให้ TdP แย่ลง · จะถูกถ้าผู้ป่วยอีกรายเป็น stable monomorphic VT ที่ QT ช่วง sinus ปกติ ความดันดี — amiodarone 150 mg IV over 10 minutes",
+   "B": "Polymorphic VT ซิงค์กับ QRS ไม่ได้ และระหว่าง episode ผู้ป่วยคงที่ · จะถูกถ้าผู้ป่วยอีกรายเป็น monomorphic VT ที่มีชีพจรแต่ความดันต่ำ สับสน — synchronized cardioversion at 100 J",
+   "D": "Procainamide (class IA) ยืด QT ทำให้ TdP แย่ลง · จะถูกถ้าผู้ป่วยอีกรายเป็น pre-excited AF (WPW) ที่ความดันคงที่ — procainamide infusion",
+   "E": "ยังไม่ต้อง defibrillate เพราะ episode หยุดเองและระหว่างนั้นมีชีพจรดี · จะถูกถ้าผู้ป่วยอีกรายเป็น TdP ที่ไม่หยุดเอง หมดสติ คลำชีพจรไม่ได้ — unsynchronized defibrillation ทันที"
+  },
+  "trap": "เห็น VT แล้วให้ amiodarone ตามความเคยชิน — <b>TdP ห้ามยาที่ยืด QT</b> ให้ <b>Mg</b> หยุดยาต้นเหตุ แก้ K",
+  "summary": [
+   "TdP = polymorphic VT บิดรอบเส้นฐาน ร่วม QT ยาว",
+   "สาเหตุ: ยายืด QT, K/Mg/Ca ต่ำ, HR ช้า, congenital long QT",
+   "MgSO₄ 2 g IV เป็นยาแรก (ได้ผลแม้ Mg ปกติ)",
+   "หยุดยาที่ยืด QT · แก้ K ให้ราว 4.5–5.0 และแก้ Mg",
+   "เกิดซ้ำร่วม pause/HR ช้า → overdrive pacing หรือ isoproterenol",
+   "ไม่มีชีพจร/ไม่หยุดเอง → defibrillation (ไม่ซิงค์) · เลี่ยง amiodarone/procainamide/sotalol"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ C ความมั่นใจสูง — ตาม AHA 2025 ALS และ ESC 2022 ventricular arrhythmias · ถ้าสถานการณ์เปลี่ยนเป็นหมดสติไม่มีชีพจร คำตอบจะเป็น defibrillation",
+  "mnemonic": "<b>'Torsades: Mg ก่อน · K ขึ้น · ยายืด QT ออก · Amio ห้าม'</b>",
+  "guide": "Adult Advanced Life Support — 2025 American Heart Association Guidelines for CPR and ECC (Circulation 2025;152(suppl 2)); Zeppenfeld K, et al. 2022 ESC Guidelines for the management of patients with ventricular arrhythmias and the prevention of sudden cardiac death (Eur Heart J 2022;43:3997–4126)",
+  "variants": [
+   "ผู้ป่วยกิน methadone ขนาดสูงหมดสติ ECG QTc 620 → ตรวจ ECG ก่อนเพิ่มขนาด และหลีกเลี่ยงยายืด QT ร่วม",
+   "TdP ที่เกิดซ้ำหลังจังหวะหัวใจหยุดยาว (pause-dependent) แม้ได้ Mg → temporary overdrive pacing",
+   "เด็กหมดสติขณะว่ายน้ำ ECG QTc ยาว ญาติเสียชีวิตเฉียบพลัน → congenital long QT (LQT1) รักษาด้วย β-blocker"
+  ],
+  "src": "Unit 2.2 Emergency · Torsades de pointes · Treatment · ปี 4–5 (Med / Cardio) + สรีรวิทยา/เภสัชวิทยา ปี 2",
+  "tags": [
+   "2.2 Emergency",
+   "2.3.9 Circulatory",
+   "2.3.18 Injury & poisoning",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 103,
+  "stem": "A 22-year-old man presents with sudden palpitations for 40 minutes. Blood pressure is 118/74 mmHg, and he is alert. The ECG shows an irregularly irregular tachycardia at about 230/min with wide QRS complexes that vary in width and shape from beat to beat; occasional beats are narrow. There are no P waves. An ECG from a pre-employment check last year showed a short PR interval and a slurred upstroke of the QRS complex. What is the most likely diagnosis?",
+  "opts": [
+   "Monomorphic ventricular tachycardia",
+   "Pre-excited atrial fibrillation",
+   "Atrial fibrillation with bundle branch block",
+   "Torsades de pointes",
+   "Atrial flutter with 2:1 conduction"
+  ],
+  "ans": 1,
+  "interp": "ชายหนุ่ม ECG เดิมมี PR สั้น + delta wave (WPW) ตอนนี้ tachycardia ไม่สม่ำเสมอ 230/นาที QRS กว้างที่เปลี่ยนรูปทุกจังหวะ มีจังหวะแคบปน ไม่มี P → Dx",
+  "why": "WPW มี accessory pathway (bundle of Kent) นำไฟฟ้าจาก atrium สู่ ventricle โดยไม่ผ่าน AV node → <b>PR สั้น + delta wave + QRS กว้าง</b> · เมื่อเกิด AF กระแสลงผ่าน accessory pathway ซึ่งไม่มีการหน่วงแบบ AV node → <b>HR เร็วมาก (> 200–250) ไม่สม่ำเสมอ QRS กว้างที่รูปร่างเปลี่ยนไปเรื่อย ๆ</b> (ระดับ fusion ต่างกัน) มีจังหวะแคบปนได้ → เสี่ยงกลายเป็น <b>VF</b> · <b>ห้ามยากด AV node</b> (adenosine, verapamil/diltiazem, β-blocker, digoxin, amiodarone IV) เพราะดันกระแสลง pathway มากขึ้น · ความดันต่ำ → synchronized cardioversion · คงที่ → <b>IV procainamide หรือ ibutilide</b> (หรือ cardioversion แบบนัด) · ระยะยาว → <b>catheter ablation</b> ของ accessory pathway (ACC/AHA/ACCP/HRS 2023 AF)",
+  "wrong": {
+   "A": "Monomorphic VT สม่ำเสมอ QRS รูปเดียวกันทุกจังหวะ · จะถูกถ้าผู้ป่วยอีกรายมีประวัติ MI เก่า ECG เป็น regular wide-complex tachycardia 180/นาที QRS รูปเดียวกัน มี AV dissociation และ fusion beat",
+   "C": "AF ร่วม BBB มี QRS กว้างรูปเดียวกันตลอด (ตาม BBB) และอัตรามักไม่เกิน 200 · จะถูกถ้าผู้ป่วยอีกรายเป็นผู้สูงอายุที่มี LBBB เดิม ECG เป็น irregular tachycardia 140/นาที QRS กว้างรูป LBBB เหมือนกันทุกจังหวะ",
+   "D": "TdP เป็น polymorphic VT ที่บิดรอบเส้นฐาน เกิดร่วม QT ยาว ไม่ใช่ PR สั้น/delta wave · จะถูกถ้าผู้ป่วยอีกรายได้ haloperidol ร่วม K ต่ำ QTc 600 แล้วเกิด polymorphic VT ที่แอมพลิจูดค่อย ๆ เปลี่ยนเป็นเกลียว",
+   "E": "Atrial flutter 2:1 สม่ำเสมอราว 150/นาที มี flutter wave · จะถูกถ้าผู้ป่วยอีกรายมี regular narrow-complex tachycardia 150/นาที เห็นคลื่นฟันเลื่อยใน II, III, aVF"
+  },
+  "trap": "Irregular + wide + เร็วมาก (> 200) + รูป QRS เปลี่ยน = <b>pre-excited AF</b> · ถ้าตอบ AF ธรรมดาแล้วให้ <b>adenosine/verapamil/β-blocker/digoxin</b> อาจเกิด VF",
+  "summary": [
+   "WPW: PR สั้น + delta wave + QRS กว้าง (accessory pathway)",
+   "Pre-excited AF: ไม่สม่ำเสมอ เร็วมาก (> 200–250) QRS กว้างรูปเปลี่ยน มีจังหวะแคบปน",
+   "เสี่ยง VF โดยเฉพาะ RR สั้นสุด ≤ 250 ms",
+   "ห้าม: adenosine, verapamil/diltiazem, β-blocker, digoxin, amiodarone IV",
+   "ไม่คงที่ → synchronized cardioversion · คงที่ → IV procainamide/ibutilide",
+   "ระยะยาว: catheter ablation ของ accessory pathway"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ B ความมั่นใจสูง — ลักษณะ ECG คลาสสิก ร่วมประวัติ ECG เดิมเป็น WPW (ACC/AHA/ACCP/HRS 2023) · ถ้าสถานการณ์เปลี่ยนเป็น QRS กว้างรูปเดียวกันตลอดอัตรา 140 คำตอบจะเป็น AF ร่วม BBB",
+  "mnemonic": "<b>'AF + WPW = I-W-F (Irregular · Wide · Fast/รูปเปลี่ยน) → ห้าม ABCD (Adenosine, β-blocker, CCB, Digoxin)'</b>",
+  "guide": "Joglar JA, et al. 2023 ACC/AHA/ACCP/HRS Guideline for the Diagnosis and Management of Atrial Fibrillation (Circulation 2024;149:e1–e156) — WPW and pre-excitation syndromes; Brugada J, et al. 2019 ESC Guidelines for the management of patients with supraventricular tachycardia (Eur Heart J 2020;41:655–720)",
+  "variants": [
+   "WPW เกิด orthodromic AVRT (regular narrow-complex 200/นาที) คงที่ → vagal maneuver หรือ adenosine ได้",
+   "ผู้ป่วย pre-excited AF ที่ได้ verapamil แล้วเกิด VF → defibrillation",
+   "นักกีฬาตรวจ ECG พบ delta wave ไม่มีอาการ → ส่ง electrophysiology study ประเมินความเสี่ยง"
+  ],
+  "src": "Unit 2.2 Emergency · Pre-excited atrial fibrillation (WPW) · Diagnosis · ปี 4–5 (Med / Cardio) + สรีรวิทยา ปี 2",
+  "tags": [
+   "2.2 Emergency",
+   "2.3.9 Circulatory",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 104,
+  "stem": "A 72-year-old man taking warfarin for atrial fibrillation develops sudden headache and left-sided weakness. GCS is 14, blood pressure 186/104 mmHg. Non-contrast CT shows a 20-mL right putaminal intracerebral hemorrhage without intraventricular extension. INR is 3.2. Intravenous vitamin K 10 mg has been given and blood pressure lowering has begun. Which additional treatment is most appropriate to reverse anticoagulation?",
+  "opts": [
+   "Fresh frozen plasma 15 mL/kg",
+   "Protamine sulfate",
+   "Idarucizumab",
+   "Andexanet alfa",
+   "4-factor prothrombin complex"
+  ],
+  "ans": 4,
+  "interp": "ICH ขณะกิน warfarin INR 3.2 ได้ vitamin K IV และเริ่มลดความดันแล้ว → ยาที่ใช้ reverse เพิ่ม",
+  "why": "ICH ขณะได้ยาต้านการแข็งตัวของเลือดมี<b>ก้อนเลือดขยายและตายสูง</b> ต้อง reverse ให้เร็วที่สุด · <b>Warfarin (VKA)</b> ยับยั้ง vitamin K epoxide reductase → factor II, VII, IX, X ลดลง (เภสัชฯ ปี 2) · INR ≥ 2 → <b>4-factor PCC (มี II, VII, IX, X เข้มข้น)</b> ร่วม <b>vitamin K IV</b> — PCC แก้ INR ได้ในไม่กี่นาที ดีกว่า FFP ซึ่งช้าและปริมาณมาก (เสี่ยงน้ำเกิน) · vitamin K ออกฤทธิ์ช้า (ชั่วโมง) แต่ป้องกัน INR ย้อนกลับเมื่อ PCC หมดฤทธิ์ · ยาอื่น: dabigatran → idarucizumab · factor Xa inhibitor → andexanet alfa หรือ 4F-PCC · heparin → protamine · ความดัน: SBP 150–220 → ลดเป้าราว <b>140 mmHg (ช่วง 130–150)</b> อย่างนุ่มนวล ไม่ลดต่ำกว่า 130 · (AHA/ASA 2022 ICH: VKA ที่ INR ≥ 2 → <b>4F-PCC ร่วม IV vitamin K</b>)",
+  "wrong": {
+   "A": "FFP แก้ INR ช้า ต้องใช้ปริมาณมาก เสี่ยงน้ำเกิน PCC ดีกว่า · จะถูกถ้าผู้ป่วยอีกรายเป็น ICH จาก warfarin ในโรงพยาบาลที่ไม่มี PCC — fresh frozen plasma 15 mL/kg ร่วม vitamin K",
+   "B": "Protamine จับ heparin ไม่ได้แก้ฤทธิ์ warfarin · จะถูกถ้าผู้ป่วยอีกรายเกิด ICH ระหว่างได้ unfractionated heparin drip — protamine sulfate",
+   "C": "Idarucizumab เป็น antibody ต่อ dabigatran เฉพาะ · จะถูกถ้าผู้ป่วยอีกรายเกิด ICH ขณะกิน dabigatran — idarucizumab 5 g IV",
+   "D": "Andexanet alfa เป็นตัวรับล่อที่จับ factor Xa inhibitor ไม่ได้แก้ warfarin · จะถูกถ้าผู้ป่วยอีกรายเกิด ICH ขณะกิน apixaban หรือ rivaroxaban — andexanet alfa"
+  },
+  "trap": "ตอบ FFP ตามตำราเก่า — ปัจจุบัน <b>4F-PCC + vitamin K IV</b> เร็วกว่าและน้ำน้อยกว่า · และอย่าลืมจับคู่ยา–ยาแก้: dabigatran → idarucizumab · Xa inhibitor → andexanet",
+  "summary": [
+   "ICH + ยาต้านการแข็งตัว → reverse ให้เร็วที่สุด",
+   "Warfarin INR ≥ 2 → 4F-PCC + vitamin K IV · ไม่มี PCC → FFP",
+   "Dabigatran → idarucizumab · apixaban/rivaroxaban → andexanet alfa หรือ 4F-PCC",
+   "Heparin/LMWH → protamine",
+   "ความดัน SBP 150–220 → เป้าราว 140 (130–150) อย่างนุ่มนวล ไม่ต่ำกว่า 130",
+   "ประเมินซ้ำด้วย CT ดูก้อนขยาย · ปรึกษาประสาทศัลย์เมื่อมี hydrocephalus/ก้อนใหญ่ใน cerebellum"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ E ความมั่นใจสูง — ตาม AHA/ASA 2022 ICH และ Neurocritical Care Society · ถ้าสถานการณ์เปลี่ยนเป็นกิน dabigatran คำตอบจะเป็น idarucizumab",
+  "mnemonic": "<b>'Warfarin → PCC + K · Dabi → Ida · Xa → Andexanet · Heparin → Protamine'</b>",
+  "guide": "Greenberg SM, et al. 2022 Guideline for the Management of Patients With Spontaneous Intracerebral Hemorrhage: AHA/ASA (Stroke 2022;53:e282–e361)",
+  "variants": [
+   "ICH ใน cerebellum ขนาด 4 cm GCS ลดลง มี hydrocephalus → ผ่าตัด suboccipital decompression",
+   "กิน warfarin INR 8 ไม่มีเลือดออก → หยุดยาชั่วคราว ให้ vitamin K ทางปาก",
+   "เลือดออกทางเดินอาหารรุนแรงขณะกิน rivaroxaban → หยุดยา ให้ andexanet alfa หรือ 4F-PCC"
+  ],
+  "src": "Unit 2.2 Emergency · Anticoagulant-associated ICH · Treatment · ปี 4–5 (Med / Neuro) + เภสัชวิทยา ปี 2",
+  "tags": [
+   "2.2 Emergency",
+   "2.3.6 Nervous system",
+   "2.3.9 Circulatory",
+   "2.3.18 Injury & poisoning",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 105,
+  "stem": "A 34-year-old woman ingested a large number of aspirin tablets 6 hours ago. She has tinnitus, vomiting, and rapid deep breathing. Arterial blood gas on room air: pH 7.45, PaCO₂ 22 mmHg, HCO₃⁻ 14 mmol/L. Serum sodium is 140 mmol/L and chloride 104 mmol/L. Which interpretation of the acid–base status is correct?",
+  "opts": [
+   "Metabolic alkalosis with respiratory compensation",
+   "Respiratory alkalosis with metabolic compensation",
+   "High anion gap metabolic acidosis with appropriate compensation",
+   "Respiratory alkalosis plus high anion gap metabolic acidosis",
+   "Normal anion gap acidosis plus respiratory alkalosis"
+  ],
+  "ans": 3,
+  "interp": "กิน aspirin เกินขนาด หูอื้อ อาเจียน หายใจเร็วลึก · ABG pH 7.45 PaCO₂ 22 HCO₃⁻ 14 · AG = 140 − (104 + 14) = 22 → แปลผลกรด-ด่าง",
+  "why": "แปลผลทีละขั้น: (1) pH 7.45 ปกติค่อนด่าง แต่ทั้ง PaCO₂ และ HCO₃⁻ ต่ำมาก → <b>มีความผิดปกติผสม</b> (2) AG = Na − (Cl + HCO₃⁻) = 140 − 118 = <b>22 (สูง)</b> → มี high AG metabolic acidosis (3) Winter's formula: PaCO₂ คาด = 1.5 × 14 + 8 = 29 ± 2 (27–31) แต่วัดได้ 22 ต่ำกว่า → <b>มี respiratory alkalosis ร่วม</b> (4) ΔAG/ΔHCO₃⁻ = (22 − 12)/(24 − 14) = 1 → ไม่มี metabolic disorder อื่นแฝง · <b>Salicylate</b> กระตุ้นศูนย์หายใจโดยตรง (respiratory alkalosis เกิดก่อน) และรบกวน oxidative phosphorylation → lactate/ketone + salicylate เอง (high AG acidosis) (ชีวเคมี/สรีรวิทยาปี 2) · รักษา: activated charcoal, <b>NaHCO₃ ให้ปัสสาวะเป็นด่าง</b> (pH 7.5–8.0) แก้ K ต่ำ, ระวังการใส่ท่อ (ต้องคง hyperventilation), <b>hemodialysis</b> เมื่อซึม/ชัก/ไตวาย/ปอดบวมน้ำ/ระดับสูงมาก (EXTRIP)",
+  "wrong": {
+   "A": "Metabolic alkalosis ต้องมี HCO₃⁻ สูง แต่ HCO₃⁻ 14 ต่ำ · จะถูกถ้าผู้ป่วยอีกรายอาเจียนต่อเนื่องจาก gastric outlet obstruction ABG pH 7.50 PaCO₂ 48 HCO₃⁻ 36",
+   "B": "Respiratory alkalosis ที่มีเพียงการชดเชยทาง metabolic จะมี AG ปกติ และ HCO₃⁻ ลดไม่มากเท่านี้ (เรื้อรังคาดราว 17) · จะถูกถ้าผู้ป่วยอีกรายเป็นหญิงตั้งครรภ์ ABG pH 7.44 PaCO₂ 30 HCO₃⁻ 20 AG ปกติ",
+   "C": "ถ้าชดเชยพอดี PaCO₂ ควรอยู่ 27–31 แต่วัดได้ 22 จึงมี respiratory alkalosis ร่วม · จะถูกถ้าผู้ป่วยอีกรายเป็น DKA ABG pH 7.20 PaCO₂ 25 HCO₃⁻ 11 AG 24 (Winter คาด 22.5 ± 2)",
+   "E": "AG 22 สูง ไม่ใช่ปกติ · จะถูกถ้าผู้ป่วยอีกรายเป็นท้องเสียรุนแรงร่วมไข้หายใจเร็ว ABG pH 7.38 PaCO₂ 24 HCO₃⁻ 14 Na 140 Cl 114 (AG 12) — Winter คาด 27–31 จึงมี respiratory alkalosis ร่วม"
+  },
+  "trap": "เห็น pH ปกติแล้วคิดว่าไม่มีอะไร — <b>pH ปกติ + PaCO₂ และ HCO₃⁻ ผิดปกติมาก = mixed disorder</b> · คำนวณ AG และ Winter ทุกครั้ง",
+  "summary": [
+   "ขั้นตอน: pH → primary disorder → การชดเชยที่คาด → AG → ΔAG/ΔHCO₃⁻",
+   "AG = Na − (Cl + HCO₃⁻) ปกติราว 8–12",
+   "Winter's formula: PaCO₂ คาด = 1.5 × HCO₃⁻ + 8 ± 2",
+   "Salicylate: respiratory alkalosis (เกิดก่อน) + high AG metabolic acidosis",
+   "รักษา salicylate: charcoal, NaHCO₃ ให้ปัสสาวะด่าง, แก้ K ต่ำ, dialysis ในรายรุนแรง",
+   "ใส่ท่อผู้ป่วย salicylate ต้องตั้ง ventilation สูง มิฉะนั้น acidemia แย่ลงเร็ว"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ D ความมั่นใจสูง — ตัวเลขลงตัวตามหลักสรีรวิทยากรด-ด่าง และตรงกับพิษ salicylate (Goldfrank's, EXTRIP) · ถ้าสถานการณ์เปลี่ยนเป็น PaCO₂ 29 คำตอบจะเป็น high AG acidosis ที่ชดเชยพอดี",
+  "mnemonic": "<b>'Aspirin = หายใจเร็วก่อน (Resp alk) + กรดตามมา (High AG) · pH ปกติได้'</b>",
+  "guide": "Nelson LS, et al. Goldfrank's Toxicologic Emergencies, 11th ed. (2019) — Salicylates; Juurlink DN, et al. Extracorporeal treatment for salicylate poisoning: systematic review and recommendations from the EXTRIP Workgroup (Ann Emerg Med 2015;66:165–181)",
+  "variants": [
+   "ผู้ป่วย salicylate ซึมลง ระดับสูงมาก และมีปอดบวมน้ำ → hemodialysis",
+   "ผู้ป่วย COPD เรื้อรัง ABG pH 7.36 PaCO₂ 60 HCO₃⁻ 33 → chronic respiratory acidosis ชดเชยพอดี",
+   "ผู้ป่วย sepsis + อาเจียนมาก ABG pH 7.40 HCO₃⁻ 24 แต่ AG 22 → high AG acidosis ร่วม metabolic alkalosis (ΔAG/ΔHCO₃⁻ > 2)"
+  ],
+  "src": "Unit 2.2 Emergency · Acid–base in salicylate poisoning · Laboratory & imaging · ปี 4–5 (Med / Tox) + สรีรวิทยา ปี 2 · โจทย์หลอก (pH ปกติ)",
+  "tags": [
+   "2.2 Emergency",
+   "2.3.18 Injury & poisoning",
+   "2.3.4 Endocrine, nutrition & metabolic",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 106,
+  "stem": "A 24-year-old man sustained a closed tibial shaft fracture in a motorcycle accident and was placed in a long-leg cast. Six hours later, he has severe pain not relieved by IV morphine, and pain on passive extension of the toes. The cast and padding were split down to skin 30 minutes ago with the leg at heart level, but the symptoms persist. The calf is tense. Dorsalis pedis and posterior tibial pulses are palpable. Diastolic blood pressure is 70 mmHg and anterior compartment pressure is 52 mmHg. What is the most appropriate management?",
+  "opts": [
+   "Elevate the leg well above heart level",
+   "Emergency four-compartment fasciotomy",
+   "Increase opioid dose and reassess in 4 hours",
+   "CT angiography of the leg",
+   "Hyperbaric oxygen therapy"
+  ],
+  "ans": 1,
+  "interp": "กระดูก tibia หักใส่เฝือก → ปวดมากเกินสัดส่วนแม้ได้ morphine ปวดเมื่อเหยียดนิ้วเท้า น่องตึง ตัดเฝือกแล้วไม่ดีขึ้น · ΔP = 70 − 52 = 18 mmHg (&lt; 30) ชีพจรยังคลำได้ → acute compartment syndrome → การรักษา",
+  "why": "Acute compartment syndrome = ความดันในช่องกล้ามเนื้อที่ล้อมด้วย fascia สูงจนเลือดไปเลี้ยงไม่พอ → กล้ามเนื้อและเส้นประสาทขาดเลือด (ตายภายในราว 6 ชม.) · พบบ่อยใน <b>tibial shaft fracture</b>, crush injury, เฝือก/ผ้าพันแน่น, reperfusion · อาการเร็วที่สุดและสำคัญที่สุด: <b>ปวดเกินสัดส่วน</b> และ<b>ปวดเมื่อยืดกล้ามเนื้อในช่องนั้นแบบ passive</b> · ชา/อ่อนแรงมาช้า · <b>ชีพจรยังคลำได้ไม่ตัดโรค</b> (pulselessness มาช้ามาก) · ขั้นแรก: ตัด/ผ่าเฝือกและผ้าพันถึงผิว วางขาระดับหัวใจ (ไม่ยกสูง) · ยืนยัน: วัดความดัน → <b>ΔP = diastolic BP − compartment pressure &lt; 30 mmHg</b> · รักษาจำเพาะ: <b>emergency fasciotomy</b> เปิดทั้ง 4 ช่องของขา (anterior, lateral, superficial และ deep posterior) ทิ้งแผลเปิด · ติดตาม rhabdomyolysis",
+  "wrong": {
+   "A": "การยกขาสูงกว่าหัวใจลดความดันเลือดแดงที่ไปเลี้ยง ทำให้ขาดเลือดมากขึ้น · จะถูกถ้าผู้ป่วยอีกรายเป็นข้อเท้าแพลงบวม ไม่มีอาการปวดเกินสัดส่วน ไม่มี compartment syndrome — ยกขาสูงกว่าหัวใจร่วมพัก ประคบเย็น",
+   "C": "การเพิ่มยาแก้ปวดแล้วรอทำให้กล้ามเนื้อตายถาวร · จะถูกถ้าผู้ป่วยอีกรายเป็นกระดูกหักที่ปวดตามสัดส่วน ไม่ปวดเมื่อยืดนิ้ว ช่องกล้ามเนื้อนุ่ม — ปรับยาแก้ปวดและประเมินซ้ำ",
+   "D": "ชีพจรคลำได้ ปัญหาไม่ใช่หลอดเลือดแดงใหญ่ฉีกขาด · จะถูกถ้าผู้ป่วยอีกรายเป็นข้อเข่าเคลื่อนที่ดึงกลับแล้วชีพจรเท้าลดลง ABI &lt; 0.9 — CT angiography of the leg",
+   "E": "Hyperbaric oxygen ไม่ใช่การรักษาหลักและไม่ลดความดันในช่องกล้ามเนื้อ · จะถูกถ้าผู้ป่วยอีกรายเป็นพิษ CO รุนแรง หมดสติชั่วคราว COHb 30% — hyperbaric oxygen therapy"
+  },
+  "trap": "ชีพจรยังคลำได้จึงคิดว่าไม่ใช่ — <b>ชีพจรปกติไม่ตัด compartment syndrome</b> · และอย่ายกขาสูง วางระดับหัวใจ",
+  "summary": [
+   "สาเหตุบ่อย: tibial fracture, crush injury, เฝือก/ผ้าพันแน่น, reperfusion หลังขาดเลือด",
+   "อาการเร็วที่สุด: ปวดเกินสัดส่วน + ปวดเมื่อยืดกล้ามเนื้อแบบ passive",
+   "ชา อ่อนแรง ชีพจรหาย = อาการช้า ชีพจรปกติไม่ตัดโรค",
+   "ขั้นแรก: ตัดเฝือก/ผ้าพันถึงผิว วางขาระดับหัวใจ",
+   "ΔP (diastolic − compartment) &lt; 30 mmHg → fasciotomy",
+   "Fasciotomy ขาเปิดทั้ง 4 ช่อง · ติดตาม CK/rhabdomyolysis"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ B ความมั่นใจสูง — ตาม BOAST และ AAOS · ถ้าสถานการณ์เปลี่ยนเป็นอาการหายหลังตัดเฝือก คำตอบจะเป็นเฝ้าสังเกตใกล้ชิด",
+  "mnemonic": "<b>'ปวดเกิน + ยืดแล้วปวด → ตัดเฝือก → ΔP &lt; 30 → Fasciotomy (ชีพจรมี ≠ ปลอดภัย)'</b>",
+  "guide": "British Orthopaedic Association. BOAST: Diagnosis and Management of Compartment Syndrome of the Limbs (2016); American Academy of Orthopaedic Surgeons. Management of Acute Compartment Syndrome: Clinical Practice Guideline (2018)",
+  "variants": [
+   "ผู้ป่วยหมดสติจากยาเกินขนาดนอนทับแขนนาน ปลุกได้แล้วแขนบวมตึง CK สูงมาก → compartment syndrome + rhabdomyolysis",
+   "หลังผ่าตัดเปิดหลอดเลือดแดงที่ขาอุดตันนาน 8 ชม. น่องตึงปวดมาก → reperfusion compartment syndrome พิจารณา fasciotomy",
+   "เด็ก supracondylar fracture ปวดแขนมากขึ้น ปวดเมื่อเหยียดนิ้ว → Volkmann ischemia ต้องผ่าตัดด่วน"
+  ],
+  "src": "Unit 2.2 Emergency · Acute compartment syndrome · Treatment · ปี 4–5 (Ortho / Trauma)",
+  "tags": [
+   "2.2 Emergency",
+   "2.3.18 Injury & poisoning",
+   "2.3.13 Musculoskeletal & connective tissue",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 107,
+  "stem": "A 31-year-old G2P1 with gestational diabetes is in the second stage of labor at 39 weeks; estimated fetal weight is 4.2 kg. The fetal head delivers but retracts tightly against the perineum, and the anterior shoulder does not deliver with routine axial traction. Help has been called and the time noted. What is the most appropriate next maneuver?",
+  "opts": [
+   "McRoberts maneuver",
+   "Fundal pressure",
+   "Cephalic replacement (Zavanelli)",
+   "Delivery of the posterior arm",
+   "Strong downward traction on the head"
+  ],
+  "ans": 0,
+  "interp": "ครรภ์ GDM ทารกตัวใหญ่ ศีรษะคลอดแล้วหดกลับชิดฝีเย็บ (turtle sign) ไหล่หน้าไม่คลอดด้วยแรงดึงปกติ → shoulder dystocia → หัตถการแรก",
+  "why": "Shoulder dystocia = ไหล่หน้าติดใต้กระดูกหัวหน่าวหลังศีรษะคลอด ต้องใช้หัตถการเพิ่ม · ปัจจัยเสี่ยง: ทารกตัวใหญ่, <b>เบาหวาน</b>, เคยเป็นมาก่อน, อ้วน, ระยะที่ 2 ยาวนาน, ใช้หัตถการช่วยคลอด (แต่ส่วนใหญ่ทำนายไม่ได้) · ลำดับ: <b>เรียกความช่วยเหลือ บอกเวลา ห้ามดึงแรง ห้ามดันยอดมดลูก</b> → <b>McRoberts</b> (งอสะโพกเข้าหาท้องสุด — ทำให้กระดูกหัวหน่าวหมุนขึ้นและแนวเชิงกรานตรง) ร่วม/ตามด้วย <b>suprapubic pressure</b> จากด้านหลังทารก → ไม่สำเร็จ → <b>internal manoeuvres</b>: คลอดแขนหลัง หรือหมุนไหล่ (Rubin II, Woods screw) หรือท่าคลาน (all-fours) · episiotomy ช่วยให้มือเข้าได้ ไม่ได้แก้ไหล่ติดเอง · สุดท้ายจริง ๆ: Zavanelli, symphysiotomy, cleidotomy · ภาวะแทรกซ้อน: brachial plexus injury (Erb palsy), กระดูกไหปลาร้าหัก, HIE, PPH, ฝีเย็บฉีกรุนแรง (RCOG Green-top No. 42)",
+  "wrong": {
+   "B": "การดันยอดมดลูกทำให้ไหล่ติดแน่นขึ้น เสี่ยงมดลูกแตกและ brachial plexus injury · ไม่มีสถานการณ์ใดใน shoulder dystocia ที่แนะนำ fundal pressure เพราะทำให้ไหล่อัดกับหัวหน่าวมากขึ้นและเพิ่มการบาดเจ็บ",
+   "C": "Zavanelli เป็นทางเลือกสุดท้ายเมื่อทุกหัตถการล้มเหลว · จะถูกถ้าผู้ป่วยอีกรายทำ McRoberts, suprapubic pressure, คลอดแขนหลัง, หมุนไหล่ภายใน และท่าคลานแล้วยังไม่สำเร็จ — cephalic replacement แล้วผ่าตัดคลอด",
+   "D": "การคลอดแขนหลังเป็น internal manoeuvre ที่ทำหลัง McRoberts และ suprapubic pressure ไม่สำเร็จ · จะถูกถ้าผู้ป่วยอีกรายทำ McRoberts ร่วม suprapubic pressure แล้วไหล่ยังไม่คลอด — delivery of the posterior arm",
+   "E": "การดึงศีรษะลงแรงเป็นสาเหตุหลักของ brachial plexus injury · ไม่มีสถานการณ์ใดใน shoulder dystocia ที่แนะนำให้ดึงศีรษะลงแรง เพราะยืด brachial plexus และไม่ช่วยปลดไหล่ (ใช้แรงดึงแนวแกนปกติเท่านั้น)"
+  },
+  "trap": "สัญชาตญาณคือดึงแรงหรือดันท้อง — <b>สองอย่างนี้ห้าม</b> · เริ่มที่ <b>McRoberts + suprapubic pressure</b> (แก้ได้ราวครึ่งหนึ่งหรือมากกว่า)",
+  "summary": [
+   "เรียกความช่วยเหลือ บอกเวลา ห้ามดึงแรง ห้ามดันยอดมดลูก",
+   "McRoberts (งอสะโพกเข้าหาท้อง) → suprapubic pressure จากด้านหลังทารก",
+   "ไม่สำเร็จ → internal manoeuvres: คลอดแขนหลัง, หมุนไหล่ (Rubin II/Woods screw) หรือท่าคลาน",
+   "Episiotomy ช่วยให้มือเข้าได้ ไม่จำเป็นทุกราย",
+   "สุดท้าย: Zavanelli, symphysiotomy",
+   "ภาวะแทรกซ้อน: Erb palsy, กระดูกไหปลาร้า/ต้นแขนหัก, HIE, PPH"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ A ความมั่นใจสูง — ตาม RCOG Green-top Guideline No. 42 และ ACOG · suprapubic pressure ก็ทำร่วมได้ทันที แต่ไม่อยู่ในช้อย · ถ้าสถานการณ์เปลี่ยนเป็น McRoberts และ suprapubic pressure ล้มเหลว คำตอบจะเป็นคลอดแขนหลัง",
+  "mnemonic": "<b>'HELPERR: Help · Evaluate episiotomy · Legs (McRoberts) · Pressure (suprapubic) · Enter (internal) · Remove posterior arm · Roll (all-fours)'</b>",
+  "guide": "Royal College of Obstetricians and Gynaecologists. Shoulder Dystocia (Green-top Guideline No. 42, 2nd ed. 2012); American College of Obstetricians and Gynecologists. Practice Bulletin No. 178: Shoulder Dystocia (2017)",
+  "variants": [
+   "ทารกหลังคลอดจาก shoulder dystocia แขนขวาห้อยหมุนเข้าใน (waiter's tip) → Erb palsy (C5–C6)",
+   "หลังแก้ shoulder dystocia มารดาเลือดออกมาก มดลูกนุ่ม → PPH จาก uterine atony",
+   "มารดาเบาหวานคาดน้ำหนักทารก ≥ 4.5 kg → พิจารณาผ่าตัดคลอดเพื่อลดความเสี่ยง"
+  ],
+  "src": "Unit 2.2 Emergency · Shoulder dystocia · Treatment · ปี 4–5 (OB)",
+  "tags": [
+   "2.2 Emergency",
+   "2.3.15 Pregnancy, childbirth & puerperium",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 108,
+  "stem": "A 68-year-old man with hypertension, diabetes, and atrial fibrillation not on anticoagulation noticed sudden painless loss of vision in his right eye 2 hours ago. Visual acuity is light perception in the right eye and 20/25 in the left. There is a right relative afferent pupillary defect. The eye is white and intraocular pressure is normal. Fundoscopy of the right eye shows a pale, opacified retina with a cherry-red spot at the fovea and segmented blood columns in the arterioles. What is the most likely diagnosis?",
+  "opts": [
+   "Central retinal vein occlusion",
+   "Rhegmatogenous retinal detachment",
+   "Central retinal artery occlusion",
+   "Acute angle-closure glaucoma",
+   "Vitreous hemorrhage"
+  ],
+  "ans": 2,
+  "interp": "ผู้สูงอายุ AF ไม่ได้ยาต้านการแข็งตัว ตามัวข้างเดียวทันทีไม่ปวด VA เหลือรับรู้แสง RAPD ตาไม่แดง จอประสาทตาซีดขาว cherry-red spot เลือดในหลอดเลือดแดงเป็นปล้อง → Dx",
+  "why": "CRAO = central retinal artery อุดตัน (มักจาก emboli จาก carotid หรือหัวใจ เช่น AF) → inner retina ขาดเลือด · อาการ: <b>ตามัวข้างเดียวทันที ไม่ปวด รุนแรง</b> + RAPD · fundus: <b>จอประสาทตาซีดขาวบวม</b> + <b>cherry-red spot</b> (fovea บางไม่มี inner retina เห็น choroid สีแดงผ่าน) + boxcarring · <b>CRAO = acute ischemic stroke</b> (AHA): ส่ง stroke center ทันที ทำ brain imaging (DWI-MRI พบ infarct สมองร่วมได้บ่อย) พิจารณา <b>IV thrombolysis ภายใน 4.5 ชม.</b>ในผู้ป่วยที่เหมาะสม · หาสาเหตุ: carotid imaging, ECG/monitor, echo · อายุ > 50 → ตรวจ ESR/CRP ตัด <b>giant cell arteritis</b> (ถ้าสงสัย → steroid ทันที) · การรักษาแบบเดิม (นวดตา, ลดความดันลูกตา) ไม่มีหลักฐานว่าได้ผล (AHA Scientific Statement 2021)",
+  "wrong": {
+   "A": "CRVO ตามัวไม่ปวดเช่นกัน แต่ fundus มีเลือดออกกระจายทุก quadrant หลอดเลือดดำโป่งคดเคี้ยว (blood and thunder) · จะถูกถ้าผู้ป่วยอีกรายเป็นผู้สูงอายุความดันสูง ตามัวข้างเดียว fundus มี flame hemorrhage ทั่วจอ หลอดเลือดดำโป่ง และ disc บวม",
+   "B": "Retinal detachment มีแสงวาบ เห็นจุดลอย และเงาบังเหมือนม่านลงมา fundus เห็นจอลอกเป็นคลื่น · จะถูกถ้าผู้ป่วยอีกรายสายตาสั้นมาก เห็นแสงวาบและจุดลอยจำนวนมาก แล้วมีม่านดำบังลานสายตาส่วนบน",
+   "D": "Angle-closure ปวดตามาก ตาแดง กระจกตาขุ่น ม่านตาขยายกลาง ความดันตาสูง · จะถูกถ้าผู้ป่วยอีกรายเป็นหญิงสูงอายุสายตายาวปวดตาและศีรษะมาก ตาแดง เห็นรัศมีรอบไฟ คลื่นไส้ IOP 56 mmHg",
+   "E": "Vitreous hemorrhage ทำให้มองไม่เห็นรายละเอียด fundus และ red reflex ลดลง · จะถูกถ้าผู้ป่วยอีกรายเป็นเบาหวานที่มี proliferative diabetic retinopathy ตามัวทันทีเห็นเงาดำลอย red reflex ลดลง มองไม่เห็นจอประสาทตา"
+  },
+  "trap": "คิดว่าเป็นแค่โรคตาแล้วนัดจักษุแพทย์ — <b>CRAO คือ stroke</b> ต้องส่ง stroke pathway ทันที (พิจารณา thrombolysis) และตรวจหา GCA ในผู้สูงอายุ",
+  "summary": [
+   "ตามัวข้างเดียวทันทีไม่ปวด + RAPD + จอซีด + cherry-red spot = CRAO",
+   "CRAO = acute ischemic stroke → stroke center ทันที",
+   "พิจารณา IV thrombolysis ภายใน 4.5 ชม.ในผู้ป่วยที่เหมาะสม",
+   "หาสาเหตุ: carotid, AF/หัวใจ, brain MRI · ป้องกันซ้ำแบบ stroke",
+   "อายุ > 50 → ESR/CRP ตัด giant cell arteritis (สงสัย → steroid ทันที)",
+   "นวดตา/ลดความดันลูกตาไม่มีหลักฐานว่าได้ผล"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ C ความมั่นใจสูง — ภาพคลาสสิกตาม AHA Scientific Statement 2021 และตำราจักษุ · ถ้าสถานการณ์เปลี่ยนเป็นเลือดออกทั่วจอและหลอดเลือดดำโป่ง คำตอบจะเป็น CRVO",
+  "mnemonic": "<b>'CRAO = Cherry-red · Ray ของ stroke (Rush to stroke center) · Rule out GCA'</b>",
+  "guide": "Mac Grory B, et al. Management of Central Retinal Artery Occlusion: A Scientific Statement From the American Heart Association (Stroke 2021;52:e282–e294); Salmon JF. Kanski's Clinical Ophthalmology, 9th ed. (2020) — Retinal vascular disease",
+  "variants": [
+   "หญิง 75 ปี ปวดขมับ เจ็บเวลาเคี้ยว ตามัวข้างเดียวทันที ESR 95 → arteritic CRAO/AION จาก GCA ให้ steroid ทันที",
+   "ตามืดข้างเดียวเหมือนม่านลงมาไม่กี่นาทีแล้วหาย (amaurosis fugax) → TIA ของตา ทำ carotid imaging ด่วน",
+   "ตามัวข้างเดียวไม่ปวด fundus จอซีดแต่มีบริเวณรอบ disc ปกติ (cilioretinal artery sparing) → CRAO ที่การมองเห็นตรงกลางเหลือ"
+  ],
+  "src": "Unit 2.2 Emergency · Central retinal artery occlusion · Diagnosis · ปี 4–5 (Eye / Neuro)",
+  "tags": [
+   "2.2 Emergency",
+   "2.3.7 Eye & adnexa",
+   "2.3.9 Circulatory",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 109,
+  "stem": "A 45-year-old woman is receiving her first unit of packed red cells on the surgical ward after a hysterectomy. Ten minutes into the transfusion she develops fever of 39.0 °C, chills, flank pain, and a burning sensation at the IV site. Blood pressure falls from 120/76 to 84/50 mmHg and her urine turns dark red. There is no urticaria or wheeze. What is the most appropriate first step?",
+  "opts": [
+   "Give IV diphenhydramine and continue",
+   "Give IM epinephrine 0.5 mg",
+   "Give IV furosemide 40 mg",
+   "Transfuse O-negative blood rapidly",
+   "Stop the transfusion immediately"
+  ],
+  "ans": 4,
+  "interp": "ให้เลือดได้ 10 นาที → ไข้สูง หนาวสั่น ปวดเอว ปวดแสบที่เส้น ความดันตก ปัสสาวะสีแดงเข้ม ไม่มีลมพิษ/หอบ → acute hemolytic transfusion reaction → ขั้นแรก",
+  "why": "Acute hemolytic transfusion reaction (AHTR) มักเกิดจาก<b>ให้เลือดผิดหมู่ ABO</b> (ความผิดพลาดในการระบุตัวผู้ป่วย/ถุงเลือด) → anti-A/anti-B (IgM) จับเม็ดเลือดแดงผู้ให้ กระตุ้น complement → <b>intravascular hemolysis</b> (ภูมิคุ้มกันวิทยาปี 2) · อาการภายในนาที: ไข้ หนาวสั่น ปวดเอว/หลัง ปวดแสบที่เส้น ความดันต่ำ <b>hemoglobinuria</b> DIC AKI · ขั้นแรกในปฏิกิริยาการให้เลือดทุกชนิด: <b>หยุดให้เลือดทันที</b> คงเส้นด้วย NSS ใหม่ · ตรวจชื่อผู้ป่วยกับถุงเลือด แจ้งธนาคารเลือด ส่งถุงเลือดและเลือดผู้ป่วยตรวจ (DAT, crossmatch ซ้ำ, hemolysis labs, LDH, bilirubin, haptoglobin, UA) · รักษาประคับประคอง: สารน้ำให้ปัสสาวะ ≥ 1 mL/kg/h, vasopressor, ติดตาม DIC/AKI",
+  "wrong": {
+   "A": "Antihistamine แล้วให้ต่อใช้กับลมพิษเฉพาะที่เท่านั้น ห้ามให้ต่อเมื่อมีไข้ ความดันต่ำ หรือปัสสาวะแดง · จะถูกถ้าผู้ป่วยอีกรายมีผื่นลมพิษเล็กน้อยระหว่างให้เลือด สัญญาณชีพปกติ ไม่มีไข้ — หยุดชั่วคราว ให้ diphenhydramine แล้วให้ต่ออย่างระมัดระวัง",
+   "B": "Epinephrine ใช้ใน anaphylaxis (ลมพิษ หอบ บวม) ซึ่งไม่มี และไม่ใช่ขั้นแรกก่อนหยุดเลือด · จะถูกถ้าผู้ป่วยอีกรายเป็น IgA deficiency เกิดลมพิษทั่วตัว หายใจมีเสียงวี้ด ความดันตกหลังเริ่มให้ plasma และหยุดให้แล้ว — IM epinephrine 0.5 mg",
+   "C": "Furosemide ใช้ใน TACO แต่ในโจทย์ความดันต่ำจากการแตกของเม็ดเลือด · จะถูกถ้าผู้ป่วยอีกรายเป็นผู้สูงอายุ HF ได้เลือด 2 ถุงเร็ว แล้วหอบ ความดันสูง JVP สูง ฟังปอดมี crackles หลังหยุดให้เลือดแล้ว — IV furosemide 40 mg",
+   "D": "การให้เลือดต่อก่อนหาสาเหตุอาจทำให้ปฏิกิริยาแย่ลง · จะถูกถ้าผู้ป่วยอีกรายเป็นผู้บาดเจ็บเลือดออกมากช็อกที่ยังไม่ทราบหมู่เลือด — transfuse O-negative blood rapidly"
+  },
+  "trap": "รีบให้ยาแก้อาการก่อน — ปฏิกิริยาการให้เลือดทุกชนิด<b>ขั้นแรกคือหยุดให้เลือด</b> แล้วตรวจความถูกต้องของถุงเลือดกับผู้ป่วย",
+  "summary": [
+   "ปฏิกิริยาการให้เลือดทุกชนิด: หยุดให้เลือดทันที คงเส้นด้วย NSS ใหม่",
+   "AHTR: ABO ผิด → intravascular hemolysis · ไข้ ปวดเอว ความดันต่ำ hemoglobinuria DIC AKI",
+   "ตรวจชื่อผู้ป่วย–ถุงเลือด ส่งถุงเลือดและเลือดผู้ป่วย (DAT, crossmatch, LDH, bilirubin, haptoglobin, UA)",
+   "สารน้ำให้ปัสสาวะ ≥ 1 mL/kg/h · vasopressor · ติดตาม DIC/AKI",
+   "แยก: FNHTR (ไข้อย่างเดียว) · allergic (ลมพิษ) · anaphylaxis (IgA deficiency) · TACO (ความดันสูง น้ำเกิน) · TRALI (หอบ ความดันต่ำ ไม่มีน้ำเกิน)",
+   "ป้องกัน: ระบุตัวผู้ป่วย 2 ตัวบ่งชี้ ตรวจที่ข้างเตียงก่อนให้"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ E ความมั่นใจสูง — หลักการตามแนวทางเวชศาสตร์การบริการโลหิต (BSH, AABB) · ถ้าสถานการณ์เปลี่ยนเป็นลมพิษเล็กน้อยสัญญาณชีพปกติ คำตอบจะเป็นหยุดชั่วคราวให้ antihistamine แล้วให้ต่อ",
+  "mnemonic": "<b>'ให้เลือดแล้วผิดปกติ → STOP ก่อน → Check (ชื่อ–ถุง) → Send (ถุง + เลือด)'</b>",
+  "guide": "Tinegate H, et al. Guideline on the investigation and management of acute transfusion reactions — British Society for Haematology (Br J Haematol 2012;159:143–153); Kaushansky K, et al. Williams Hematology, 10th ed. (2021) — Transfusion reactions",
+  "variants": [
+   "ระหว่างให้เลือดมีไข้ 38.4 °C อย่างเดียว สัญญาณชีพปกติ → febrile non-hemolytic reaction หยุด ตรวจ แยก hemolysis/ติดเชื้อ",
+   "ภายใน 6 ชม.หลังให้ plasma หอบ hypoxemia ความดันต่ำ CXR ฝ้าทั้งสองข้าง JVP ไม่สูง → TRALI",
+   "5–10 วันหลังให้เลือดมีดีซ่าน Hb ลด DAT บวก → delayed hemolytic transfusion reaction"
+  ],
+  "src": "Unit 2.2 Emergency · Acute hemolytic transfusion reaction · Treatment · ปี 4–5 (Med / Heme / Sx) + ภูมิคุ้มกันวิทยา ปี 2",
+  "tags": [
+   "2.2 Emergency",
+   "2.3.3 Blood & immune",
+   "2.3.19 External causes",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 110,
+  "stem": "A 60-year-old man with alcohol-related cirrhosis is brought in by his wife because of 2 days of confusion and day–night reversal. He has been constipated for 4 days. He is disoriented to time, with asterixis. There is no melena, and the hemoglobin is stable. Diagnostic paracentesis shows 80 neutrophils/mm³; chest radiograph and urinalysis are normal. Capillary glucose is 118 mg/dL, sodium 134 mmol/L, and creatinine at baseline. Non-contrast CT of the brain is normal. What is the most appropriate treatment?",
+  "opts": [
+   "Restrict dietary protein to 0.5 g/kg/day",
+   "Oral neomycin",
+   "IV ceftriaxone",
+   "Lactulose titrated to 2–3 soft stools daily",
+   "Serial ammonia levels to titrate therapy"
+  ],
+  "ans": 3,
+  "interp": "ตับแข็ง สับสน กลางวันกลางคืนสลับ asterixis (HE grade 2) มีท้องผูกเป็นตัวกระตุ้น ไม่มีเลือดออก ไม่มีติดเชื้อ (PMN 80, CXR/UA ปกติ) น้ำตาล/เกลือแร่/CT สมองปกติ → การรักษา",
+  "why": "Hepatic encephalopathy (HE) เกิดจากตับกำจัด<b>แอมโมเนีย</b>และสารพิษจากลำไส้ไม่ได้ (และ portosystemic shunt) → astrocyte บวม ระบบสารสื่อประสาทผิดปกติ (ชีวเคมี/สรีรวิทยาปี 2) · การดูแล 4 ด้าน: (1) <b>หาและแก้ตัวกระตุ้น</b> — ติดเชื้อ/SBP, เลือดออกทางเดินอาหาร, <b>ท้องผูก</b>, ขาดน้ำ/ยาขับปัสสาวะเกิน, ไตวาย, K ต่ำ/Na ต่ำ, ยานอนหลับ/opioid (2) แยกสาเหตุอื่นของซึม (น้ำตาลต่ำ, สมองบาดเจ็บ, ยา) (3) <b>Lactulose</b> — ย่อยในลำไส้ใหญ่เป็นกรด → NH₃ เปลี่ยนเป็น NH₄⁺ ที่ดูดซึมไม่ได้ + ระบาย · ปรับให้ <b>ถ่ายนุ่ม 2–3 ครั้ง/วัน</b> (4) ป้องกันซ้ำด้วย lactulose · เพิ่ม <b>rifaximin</b> เมื่อเป็นซ้ำ (หรือร่วมในภาวะเฉียบพลันตาม ACG 2026) · โปรตีน 1.2–1.5 g/kg/วัน ไม่จำกัด · grade 3–4 → ICU ป้องกันสำลัก · (ACG 2026: <b>lactulose เป็นยาแรกของ overt HE</b> และไม่ใช้ระดับ ammonia ปรับการรักษา)",
+  "wrong": {
+   "A": "การจำกัดโปรตีนทำให้กล้ามเนื้อลีบ (sarcopenia) ซึ่งเพิ่ม HE · ไม่มีสถานการณ์ใดในผู้ป่วยตับแข็งที่แนะนำจำกัดโปรตีนเหลือ 0.5 g/kg/วัน เพราะกล้ามเนื้อช่วยกำจัดแอมโมเนียและการขาดโปรตีนทำให้พยากรณ์แย่ (แนะนำ 1.2–1.5 g/kg/วัน)",
+   "B": "Neomycin มีพิษต่อไตและหู ไม่แนะนำเป็นยาแรกแล้ว · จะถูกถ้าผู้ป่วยอีกรายเป็น HE ที่ไม่ตอบสนองต่อ lactulose และ rifaximin ไม่มีจำหน่าย ไตทำงานปกติ — oral neomycin ระยะสั้นเป็นทางเลือกรอง",
+   "C": "ไม่มีหลักฐานการติดเชื้อ (PMN 80, CXR/UA ปกติ) และไม่มีเลือดออก · จะถูกถ้าผู้ป่วยอีกรายเป็นตับแข็งที่มี HE ร่วม UGIB — IV ceftriaxone ป้องกันการติดเชื้อร่วมกับรักษาเลือดออก",
+   "E": "ระดับ ammonia ไม่สัมพันธ์กับความรุนแรงพอที่จะใช้ปรับยา · ไม่มีสถานการณ์ใดใน overt HE จากตับแข็งที่แนะนำตรวจ ammonia ซ้ำเพื่อปรับการรักษา เพราะการปรับยาใช้อาการและจำนวนครั้งการถ่าย (ACG 2026)"
+  },
+  "trap": "จำกัดโปรตีนตามตำราเก่า หรือไล่ดูค่า ammonia — ปัจจุบัน <b>ให้โปรตีนพอ</b> และ<b>ปรับ lactulose ตามจำนวนครั้งการถ่าย</b> · อย่าลืมหาตัวกระตุ้น",
+  "summary": [
+   "HE: สับสน กลางวันกลางคืนสลับ asterixis ในผู้ป่วยตับแข็ง",
+   "หาตัวกระตุ้น: ติดเชื้อ/SBP, GI bleeding, ท้องผูก, ขาดน้ำ/ยาขับปัสสาวะ, ไตวาย, เกลือแร่, ยานอนหลับ/opioid",
+   "แยกสาเหตุอื่น: น้ำตาลต่ำ, เลือดออกในสมอง, ยา, ถอนสุรา",
+   "Lactulose ยาแรก ปรับให้ถ่ายนุ่ม 2–3 ครั้ง/วัน",
+   "Rifaximin เพิ่มเมื่อเป็นซ้ำ",
+   "โปรตีน 1.2–1.5 g/kg/วัน ไม่จำกัด · grade 3–4 → ICU ป้องกันสำลัก",
+   "ไม่ใช้ระดับ ammonia ติดตามหรือปรับการรักษา"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ D ความมั่นใจสูง — ตาม ACG 2026 และ EASL 2022 · ถ้าสถานการณ์เปลี่ยนเป็นมีถ่ายดำ คำตอบจะต้องเพิ่ม ceftriaxone และรักษาเลือดออก",
+  "mnemonic": "<b>'HE: หาตัวกระตุ้น (ติดเชื้อ เลือด ท้องผูก ยา) + Lactulose ถ่าย 2–3 ครั้ง · Rifaximin ถ้าซ้ำ · โปรตีนไม่ต้องงด'</b>",
+  "guide": "Bajaj JS, et al. ACG Clinical Guideline: Hepatic Encephalopathy (Am J Gastroenterol 2026;121:588–618); European Association for the Study of the Liver. EASL Clinical Practice Guidelines on the management of hepatic encephalopathy (J Hepatol 2022;77:807–824)",
+  "variants": [
+   "ตับแข็งกิน lorazepam นอนไม่หลับแล้วซึม asterixis → HE จากยา หยุดยาร่วมให้ lactulose",
+   "ผู้ป่วย HE เป็นครั้งที่สองใน 6 เดือนแม้กิน lactulose สม่ำเสมอ → เพิ่ม rifaximin",
+   "หลังทำ TIPS แล้วสับสนบ่อย → HE จาก shunt พิจารณาลดขนาด shunt"
+  ],
+  "src": "Unit 2.2 Emergency · Hepatic encephalopathy · Treatment · ปี 4–5 (Med / GI) + ชีวเคมี ปี 2 · โจทย์หลอก (โปรตีน/ammonia)",
+  "tags": [
+   "2.2 Emergency",
+   "2.3.11 Digestive",
+   "2.3.6 Nervous system",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ }
+]

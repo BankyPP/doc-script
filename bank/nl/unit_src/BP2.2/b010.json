@@ -1,396 +1,455 @@
 [
-{
- "n": 91,
- "stem": "A 14-year-old girl is on day 5 of a febrile illness. Her fever subsided this morning, but she now has abdominal pain, restlessness, and cold, clammy extremities. Pulse is 128/min, blood pressure 100/88 mmHg, and capillary refill time 4 seconds. Her hematocrit has risen from 38% at admission to 50%, and the platelet count is 18,000/µL. There is no active bleeding. Dengue NS1 antigen was positive on day 2. What is the most appropriate management now?",
- "opts": [
-  "Transfuse platelet concentrate",
-  "Isotonic crystalloid bolus",
-  "Dextran 40 infusion",
-  "IV dexamethasone",
-  "Fresh frozen plasma 10 mL/kg"
- ],
- "ans": 1,
- "interp": "ไข้วันที่ 5 ไข้ลง (ระยะวิกฤต) ปวดท้อง กระสับกระส่าย มือเท้าเย็น HR เร็ว pulse pressure 12 mmHg CRT 4 วินาที Hct เพิ่มราว 32% (38 → 50) เกล็ดเลือดต่ำ → dengue ที่มี compensated shock → การรักษาตอนนี้",
- "why": "Dengue มี 3 ระยะ: ไข้ → <b>วิกฤต (ช่วงไข้ลง ราว 24–48 ชม.)</b> ที่มี plasma leakage → ฟื้นตัว · shock ระยะแรก (compensated) ความดัน systolic ยังปกติแต่ <b>pulse pressure แคบ ≤ 20 mmHg</b> ร่วม HR เร็ว CRT > 2 วินาที มือเท้าเย็น กระสับกระส่าย · รักษาด้วย <b>isotonic crystalloid bolus</b> (เช่น 5–10 mL/kg ใน 1 ชม.; ความดันต่ำ/วัดไม่ได้ให้เร็วกว่านั้น) แล้วลดอัตราเป็นขั้นตาม Hct สัญญาณชีพ และปัสสาวะ · ได้ crystalloid 2–3 รอบแล้ว Hct ยังสูงและยังช็อก → พิจารณา colloid · ช็อกแต่ Hct ลดลง → สงสัยเลือดออกภายใน ให้เลือด · <b>ไม่ให้ platelet ป้องกัน</b>แม้เกล็ดเลือดต่ำ และไม่ให้ steroid · (WHO 2025: ใช้ <b>crystalloid</b> เป็นสารน้ำหลักในผู้ป่วยที่ช็อก ติดตามด้วย CRT และ lactate)",
- "wrong": {
-  "A": "Platelet ป้องกันไม่ลดเลือดออกใน dengue และเพิ่มสารน้ำเกิน ปัญหาหลักคือ plasma leakage · จะถูกถ้าผู้ป่วยอีกรายเป็นมะเร็งเม็ดเลือดขาวหลังเคมีบำบัด เกล็ดเลือด 6,000/µL ไม่มีไข้เลือดออก — transfuse platelet concentrate ป้องกันเลือดออก (เกณฑ์ราว &lt; 10,000/µL)",
-  "C": "Colloid ไม่ใช่สารน้ำแรก ใช้เมื่อ crystalloid ไม่ได้ผล · จะถูกถ้าผู้ป่วยอีกรายเป็น dengue shock ที่ได้ crystalloid ครบ 2–3 รอบแล้ว Hct ยังสูงขึ้นและยังช็อก — เปลี่ยนเป็น dextran 40 infusion",
-  "D": "Steroid ไม่มีประโยชน์ใน dengue และเพิ่มเลือดออกทางเดินอาหาร · จะถูกถ้าผู้ป่วยอีกรายเป็นเด็ก 2 ขวบ ไข้หวัด 1 วันแล้วไอเสียงก้อง มี inspiratory stridor (croup) — IV/oral dexamethasone",
-  "E": "FFP ใช้เมื่อมี coagulopathy ร่วมเลือดออก แต่ไม่มีเลือดออก · จะถูกถ้าผู้ป่วยอีกรายเป็น severe dengue ที่เลือดออกต่อเนื่องร่วม DIC (INR 2.5 fibrinogen ต่ำ) หลังให้ PRC แล้ว — fresh frozen plasma 10 mL/kg"
+ {
+  "n": 91,
+  "stem": "A 14-year-old girl is on day 5 of a febrile illness. Her fever subsided this morning, but she now has abdominal pain, restlessness, and cold, clammy extremities. Pulse is 128/min, blood pressure 100/88 mmHg, and capillary refill time 4 seconds. Her hematocrit has risen from 38% at admission to 50%, and the platelet count is 18,000/µL. There is no active bleeding. Dengue NS1 antigen was positive on day 2. What is the most appropriate management now?",
+  "opts": [
+   "Transfuse platelet concentrate",
+   "Isotonic crystalloid bolus",
+   "Dextran 40 infusion",
+   "IV dexamethasone",
+   "Fresh frozen plasma 10 mL/kg"
+  ],
+  "ans": 1,
+  "interp": "ไข้วันที่ 5 ไข้ลง (ระยะวิกฤต) ปวดท้อง กระสับกระส่าย มือเท้าเย็น HR เร็ว pulse pressure 12 mmHg CRT 4 วินาที Hct เพิ่มราว 32% (38 → 50) เกล็ดเลือดต่ำ → dengue ที่มี compensated shock → การรักษาตอนนี้",
+  "why": "Dengue มี 3 ระยะ: ไข้ → <b>วิกฤต (ช่วงไข้ลง ราว 24–48 ชม.)</b> ที่มี plasma leakage → ฟื้นตัว · shock ระยะแรก (compensated) ความดัน systolic ยังปกติแต่ <b>pulse pressure แคบ ≤ 20 mmHg</b> ร่วม HR เร็ว CRT > 2 วินาที มือเท้าเย็น กระสับกระส่าย · รักษาด้วย <b>isotonic crystalloid bolus</b> (เช่น 5–10 mL/kg ใน 1 ชม.; ความดันต่ำ/วัดไม่ได้ให้เร็วกว่านั้น) แล้วลดอัตราเป็นขั้นตาม Hct สัญญาณชีพ และปัสสาวะ · ได้ crystalloid 2–3 รอบแล้ว Hct ยังสูงและยังช็อก → พิจารณา colloid · ช็อกแต่ Hct ลดลง → สงสัยเลือดออกภายใน ให้เลือด · <b>ไม่ให้ platelet ป้องกัน</b>แม้เกล็ดเลือดต่ำ และไม่ให้ steroid · (WHO 2025: ใช้ <b>crystalloid</b> เป็นสารน้ำหลักในผู้ป่วยที่ช็อก ติดตามด้วย CRT และ lactate)",
+  "wrong": {
+   "A": "Platelet ป้องกันไม่ลดเลือดออกใน dengue และเพิ่มสารน้ำเกิน ปัญหาหลักคือ plasma leakage · จะถูกถ้าผู้ป่วยอีกรายเป็นมะเร็งเม็ดเลือดขาวหลังเคมีบำบัด เกล็ดเลือด 6,000/µL ไม่มีไข้เลือดออก — transfuse platelet concentrate ป้องกันเลือดออก (เกณฑ์ราว &lt; 10,000/µL)",
+   "C": "Colloid ไม่ใช่สารน้ำแรก ใช้เมื่อ crystalloid ไม่ได้ผล · จะถูกถ้าผู้ป่วยอีกรายเป็น dengue shock ที่ได้ crystalloid ครบ 2–3 รอบแล้ว Hct ยังสูงขึ้นและยังช็อก — เปลี่ยนเป็น dextran 40 infusion",
+   "D": "Steroid ไม่มีประโยชน์ใน dengue และเพิ่มเลือดออกทางเดินอาหาร · จะถูกถ้าผู้ป่วยอีกรายเป็นเด็ก 2 ขวบ ไข้หวัด 1 วันแล้วไอเสียงก้อง มี inspiratory stridor (croup) — IV/oral dexamethasone",
+   "E": "FFP ใช้เมื่อมี coagulopathy ร่วมเลือดออก แต่ไม่มีเลือดออก · จะถูกถ้าผู้ป่วยอีกรายเป็น severe dengue ที่เลือดออกต่อเนื่องร่วม DIC (INR 2.5 fibrinogen ต่ำ) หลังให้ PRC แล้ว — fresh frozen plasma 10 mL/kg"
+  },
+  "trap": "เห็นเกล็ดเลือด 18,000 แล้วรีบให้ platelet — ปัญหาหลักคือ <b>plasma leakage → ช็อก</b> ต้องให้ crystalloid · ความดัน 100/88 ดูปกติ แต่ <b>pulse pressure 12 mmHg = ช็อก</b>",
+  "summary": [
+   "ระยะวิกฤตคือช่วงไข้ลง — plasma leakage, Hct สูง, เกล็ดเลือดต่ำ",
+   "Warning signs: ปวดท้อง อาเจียนมาก กระสับกระส่าย/ซึม เลือดออกเยื่อบุ ตับโต Hct สูงร่วมเกล็ดเลือดลดเร็ว",
+   "Compensated shock: pulse pressure ≤ 20 mmHg, HR เร็ว, CRT > 2 วินาที, มือเท้าเย็น",
+   "Crystalloid bolus แล้วลดอัตราเป็นขั้นตาม Hct/สัญญาณชีพ · ไม่ดีขึ้นหลัง 2–3 รอบ → colloid",
+   "ช็อกแต่ Hct ลดลง → สงสัยเลือดออกภายใน → ให้เลือด",
+   "ห้าม NSAID/aspirin · ไม่ให้ steroid และ platelet ป้องกัน",
+   "ระยะฟื้นตัวน้ำกลับเข้าหลอดเลือด → ลด/หยุดสารน้ำ ระวังน้ำเกิน"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ B ความมั่นใจสูง — ตาม WHO 2025 และ CDC · ถ้าสถานการณ์เปลี่ยนเป็นได้ crystalloid 2–3 รอบแล้ว Hct ยังสูงขึ้น คำตอบจะเป็น colloid",
+  "mnemonic": "<b>'ไข้ลง = ระวัง · PP ≤ 20 = ช็อก · Crystalloid ก่อน · Platelet ไม่ต้อง'</b>",
+  "guide": "World Health Organization. WHO guidelines for clinical management of arboviral diseases: dengue, chikungunya, Zika and yellow fever (2025); Centers for Disease Control and Prevention. Dengue Clinical Case Management pocket guide (2024)",
+  "variants": [
+   "Dengue shock ความดันวัดไม่ได้ (profound shock) → crystalloid bolus เร็วใน 15–30 นาที แล้วประเมินซ้ำ",
+   "หญิงตั้งครรภ์ไตรมาสสามเป็น dengue → แปลผล Hct เทียบ baseline ที่ต่ำกว่าปกติ และระวังตกเลือดช่วงคลอด",
+   "เด็กอ้วนเป็น dengue ที่ต้องให้สารน้ำ → คำนวณสารน้ำตาม ideal body weight"
+  ],
+  "src": "Unit 2.2 Emergency · Dengue with compensated shock · Treatment · ปี 4–5 (Ped / Med) · บริบทไทย · โจทย์หลอก (pulse pressure แคบ)",
+  "tags": [
+   "2.2 Emergency",
+   "2.3.1 Infectious & parasitic",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
  },
- "trap": "เห็นเกล็ดเลือด 18,000 แล้วรีบให้ platelet — ปัญหาหลักคือ <b>plasma leakage → ช็อก</b> ต้องให้ crystalloid · ความดัน 100/88 ดูปกติ แต่ <b>pulse pressure 12 mmHg = ช็อก</b>",
- "summary": [
-  "ระยะวิกฤตคือช่วงไข้ลง — plasma leakage, Hct สูง, เกล็ดเลือดต่ำ",
-  "Warning signs: ปวดท้อง อาเจียนมาก กระสับกระส่าย/ซึม เลือดออกเยื่อบุ ตับโต Hct สูงร่วมเกล็ดเลือดลดเร็ว",
-  "Compensated shock: pulse pressure ≤ 20 mmHg, HR เร็ว, CRT > 2 วินาที, มือเท้าเย็น",
-  "Crystalloid bolus แล้วลดอัตราเป็นขั้นตาม Hct/สัญญาณชีพ · ไม่ดีขึ้นหลัง 2–3 รอบ → colloid",
-  "ช็อกแต่ Hct ลดลง → สงสัยเลือดออกภายใน → ให้เลือด",
-  "ห้าม NSAID/aspirin · ไม่ให้ steroid และ platelet ป้องกัน",
-  "ระยะฟื้นตัวน้ำกลับเข้าหลอดเลือด → ลด/หยุดสารน้ำ ระวังน้ำเกิน"
- ],
- "opinion": "เห็นด้วยกับคำตอบ B ความมั่นใจสูง — ตาม WHO 2025 และ CDC · ถ้าสถานการณ์เปลี่ยนเป็นได้ crystalloid 2–3 รอบแล้ว Hct ยังสูงขึ้น คำตอบจะเป็น colloid",
- "mnemonic": "<b>'ไข้ลง = ระวัง · PP ≤ 20 = ช็อก · Crystalloid ก่อน · Platelet ไม่ต้อง'</b>",
- "guide": "World Health Organization. WHO guidelines for clinical management of arboviral diseases: dengue, chikungunya, Zika and yellow fever (2025); Centers for Disease Control and Prevention. Dengue Clinical Case Management pocket guide (2024)",
- "variants": [
-  "Dengue shock ความดันวัดไม่ได้ (profound shock) → crystalloid bolus เร็วใน 15–30 นาที แล้วประเมินซ้ำ",
-  "หญิงตั้งครรภ์ไตรมาสสามเป็น dengue → แปลผล Hct เทียบ baseline ที่ต่ำกว่าปกติ และระวังตกเลือดช่วงคลอด",
-  "เด็กอ้วนเป็น dengue ที่ต้องให้สารน้ำ → คำนวณสารน้ำตาม ideal body weight"
- ],
- "src": "Unit 2.2 Emergency · Dengue with compensated shock · Treatment · ปี 4–5 (Ped / Med) · บริบทไทย · โจทย์หลอก (pulse pressure แคบ)",
- "tags": ["2.2 Emergency", "2.3.1 Infectious & parasitic", "2 Organ-system disorders", "2.3 Diseases by system"]
-},
-{
- "n": 92,
- "stem": "A 52-year-old rice farmer presents with jaw stiffness and difficulty swallowing for 2 days. Ten days ago he stepped on a rusty nail, and the wound was not cleaned. He has never been vaccinated. He is fully alert. Examination shows trismus, risus sardonicus, board-like abdominal rigidity, and painful generalized spasms triggered by noise and touch. Pupils and eye movements are normal, and there is no ptosis or descending weakness. In addition to wound debridement, IV metronidazole, and benzodiazepines in a quiet ICU room, what is the most appropriate specific therapy?",
- "opts": [
-  "Human tetanus immunoglobulin IM",
-  "Botulinum antitoxin IV",
-  "Neurotoxic snake antivenom IV",
-  "Oral pyridostigmine",
-  "Dantrolene IV"
- ],
- "ans": 0,
- "interp": "ชาวนาไม่เคยได้วัคซีน ตะปูตำ 10 วัน → อ้าปากไม่ได้ ยิ้มแสยะ ท้องแข็ง กระตุกเกร็งเมื่อถูกเสียง/สัมผัส รู้สึกตัวดี ไม่มีหนังตาตก → generalized tetanus → การรักษาจำเพาะ",
- "why": "Tetanospasmin ของ <i>C. tetani</i> เดินทางย้อนตามเส้นประสาทไปยับยั้งการหลั่ง <b>GABA และ glycine</b> จาก inhibitory interneuron → กล้ามเนื้อเกร็งและกระตุก (สรีรวิทยา/จุลชีววิทยาปี 2) · อาการ: trismus, risus sardonicus, opisthotonus, ท้องแข็ง, spasm ที่ถูกกระตุ้นด้วยเสียง/สัมผัส <b>รู้สึกตัวดี</b> · autonomic instability มักเกิดในสัปดาห์ที่ 2 · การรักษา 4 ด้าน: (1) <b>neutralize toxin ที่ยังไม่จับปลายประสาท — human tetanus immunoglobulin (HTIG) IM ให้เร็วที่สุด</b> (ถ้าไม่มีใช้ equine antitoxin) (2) กำจัดแหล่งเชื้อ: debridement + metronidazole (3) คุม spasm: benzodiazepine, MgSO₄, ห้องเงียบ ใส่ท่อ/tracheostomy เมื่อทางเดินหายใจเสี่ยง (4) supportive และคุม autonomic · <b>การป่วยไม่สร้างภูมิ → ให้ tetanus toxoid ครบชุดคนละตำแหน่งกับ HTIG</b> · (CDC: <b>HTIG 500 IU IM ครั้งเดียว</b> ได้ผลเท่าขนาดสูง 3,000–6,000 IU)",
- "wrong": {
-  "B": "Botulinum antitoxin ใช้ใน botulism ซึ่งเป็นอัมพาตปวกเปียกจากบนลงล่าง ไม่ใช่กล้ามเนื้อเกร็ง · จะถูกถ้าผู้ป่วยอีกรายกินหน่อไม้ปี๊บต้มเองแล้วหนังตาตก เห็นภาพซ้อน กลืนลำบาก อ่อนแรงลามจากบนลงล่าง — botulinum antitoxin IV",
-  "C": "เซรุ่มต้านพิษงูระบบประสาทใช้กับงูเห่า/งูจงอาง ซึ่งทำให้อัมพาตปวกเปียก · จะถูกถ้าผู้ป่วยอีกรายถูกงูเห่ากัด 2 ชม.แล้วหนังตาตก กลืนลำบาก พูดไม่ชัด — neurotoxic snake antivenom IV",
-  "D": "Pyridostigmine รักษา myasthenia gravis ไม่มีบทบาทในกล้ามเนื้อเกร็งจาก tetanus · จะถูกถ้าผู้ป่วยอีกรายเป็นหญิงหนังตาตกและเห็นภาพซ้อนที่แย่ลงตอนเย็น anti-AChR antibody บวก ไม่มีหายใจลำบาก — oral pyridostigmine",
-  "E": "Dantrolene ลดการหลั่ง Ca จาก sarcoplasmic reticulum ใช้ใน malignant hyperthermia · จะถูกถ้าผู้ป่วยอีกรายเกิด EtCO₂ สูงเร็ว กล้ามเนื้อแข็ง และไข้สูงระหว่างผ่าตัดหลังได้ sevoflurane และ succinylcholine — dantrolene IV"
+ {
+  "n": 92,
+  "stem": "A 52-year-old rice farmer presents with jaw stiffness and difficulty swallowing for 2 days. Ten days ago he stepped on a rusty nail, and the wound was not cleaned. He has never been vaccinated. He is fully alert. Examination shows trismus, risus sardonicus, board-like abdominal rigidity, and painful generalized spasms triggered by noise and touch. Pupils and eye movements are normal, and there is no ptosis or descending weakness. In addition to wound debridement, IV metronidazole, and benzodiazepines in a quiet ICU room, what is the most appropriate specific therapy?",
+  "opts": [
+   "Human tetanus immunoglobulin IM",
+   "Botulinum antitoxin IV",
+   "Neurotoxic snake antivenom IV",
+   "Oral pyridostigmine",
+   "Dantrolene IV"
+  ],
+  "ans": 0,
+  "interp": "ชาวนาไม่เคยได้วัคซีน ตะปูตำ 10 วัน → อ้าปากไม่ได้ ยิ้มแสยะ ท้องแข็ง กระตุกเกร็งเมื่อถูกเสียง/สัมผัส รู้สึกตัวดี ไม่มีหนังตาตก → generalized tetanus → การรักษาจำเพาะ",
+  "why": "Tetanospasmin ของ <i>C. tetani</i> เดินทางย้อนตามเส้นประสาทไปยับยั้งการหลั่ง <b>GABA และ glycine</b> จาก inhibitory interneuron → กล้ามเนื้อเกร็งและกระตุก (สรีรวิทยา/จุลชีววิทยาปี 2) · อาการ: trismus, risus sardonicus, opisthotonus, ท้องแข็ง, spasm ที่ถูกกระตุ้นด้วยเสียง/สัมผัส <b>รู้สึกตัวดี</b> · autonomic instability มักเกิดในสัปดาห์ที่ 2 · การรักษา 4 ด้าน: (1) <b>neutralize toxin ที่ยังไม่จับปลายประสาท — human tetanus immunoglobulin (HTIG) IM ให้เร็วที่สุด</b> (ถ้าไม่มีใช้ equine antitoxin) (2) กำจัดแหล่งเชื้อ: debridement + metronidazole (3) คุม spasm: benzodiazepine, MgSO₄, ห้องเงียบ ใส่ท่อ/tracheostomy เมื่อทางเดินหายใจเสี่ยง (4) supportive และคุม autonomic · <b>การป่วยไม่สร้างภูมิ → ให้ tetanus toxoid ครบชุดคนละตำแหน่งกับ HTIG</b> · (CDC: <b>HTIG 500 IU IM ครั้งเดียว</b> ได้ผลเท่าขนาดสูง 3,000–6,000 IU)",
+  "wrong": {
+   "B": "Botulinum antitoxin ใช้ใน botulism ซึ่งเป็นอัมพาตปวกเปียกจากบนลงล่าง ไม่ใช่กล้ามเนื้อเกร็ง · จะถูกถ้าผู้ป่วยอีกรายกินหน่อไม้ปี๊บต้มเองแล้วหนังตาตก เห็นภาพซ้อน กลืนลำบาก อ่อนแรงลามจากบนลงล่าง — botulinum antitoxin IV",
+   "C": "เซรุ่มต้านพิษงูระบบประสาทใช้กับงูเห่า/งูจงอาง ซึ่งทำให้อัมพาตปวกเปียก · จะถูกถ้าผู้ป่วยอีกรายถูกงูเห่ากัด 2 ชม.แล้วหนังตาตก กลืนลำบาก พูดไม่ชัด — neurotoxic snake antivenom IV",
+   "D": "Pyridostigmine รักษา myasthenia gravis ไม่มีบทบาทในกล้ามเนื้อเกร็งจาก tetanus · จะถูกถ้าผู้ป่วยอีกรายเป็นหญิงหนังตาตกและเห็นภาพซ้อนที่แย่ลงตอนเย็น anti-AChR antibody บวก ไม่มีหายใจลำบาก — oral pyridostigmine",
+   "E": "Dantrolene ลดการหลั่ง Ca จาก sarcoplasmic reticulum ใช้ใน malignant hyperthermia · จะถูกถ้าผู้ป่วยอีกรายเกิด EtCO₂ สูงเร็ว กล้ามเนื้อแข็ง และไข้สูงระหว่างผ่าตัดหลังได้ sevoflurane และ succinylcholine — dantrolene IV"
+  },
+  "trap": "ให้แค่ toxoid หรือคิดว่าเคยป่วยแล้วมีภูมิ — ต้องให้ <b>HTIG</b> และ<b>toxoid ครบชุด</b> · แยกจาก botulism: tetanus = <b>เกร็ง/กระตุก</b> · botulism = <b>ปวกเปียกจากบนลงล่าง</b>",
+  "summary": [
+   "Tetanospasmin ยับยั้ง GABA/glycine → เกร็งกระตุก โดยรู้สึกตัวดี",
+   "อาการ: trismus, risus sardonicus, opisthotonus, ท้องแข็ง, spasm ถูกกระตุ้นด้วยเสียง/สัมผัส",
+   "HTIG IM ให้เร็วที่สุด (CDC 500 IU) · ไม่มี → equine antitoxin",
+   "Debridement + metronidazole",
+   "คุม spasm: benzodiazepine, MgSO₄, ห้องเงียบ · ใส่ท่อ/tracheostomy เมื่อทางเดินหายใจเสี่ยง",
+   "Autonomic instability (ความดัน/ชีพจรแกว่ง) ช่วงสัปดาห์ที่ 2 → MgSO₄ และเฝ้าระวังใน ICU",
+   "การป่วยไม่สร้างภูมิ → tetanus toxoid ครบชุด (คนละตำแหน่งกับ HTIG)"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ A ความมั่นใจสูง — ตาม CDC และ MSF · RCT ปี 2022 พบว่า antitoxin ทาง intrathecal ปลอดภัยแต่ไม่เพิ่มประโยชน์โดยรวม · ถ้าสถานการณ์เปลี่ยนเป็นหนังตาตกและอ่อนแรงจากบนลงล่างหลังกินหน่อไม้ปี๊บ คำตอบจะเป็น botulinum antitoxin",
+  "mnemonic": "<b>'Tetanus = เกร็ง (GABA/glycine ถูกบล็อก) · Botulism = ปวก (ACh ถูกบล็อก)'</b>",
+  "guide": "Centers for Disease Control and Prevention. Clinical Care of Tetanus (เข้าถึง ธ.ค. 2026); Médecins Sans Frontières. Clinical guidelines — Tetanus (2022); Human versus equine intramuscular antitoxin, with or without human intrathecal antitoxin, for the treatment of adults with tetanus: a randomised controlled trial (2022)",
+  "variants": [
+   "ทารกอายุ 7 วัน ดูดนมไม่ได้ ร้องกวน เกร็งกระตุก แม่ไม่เคยได้วัคซีน ตัดสายสะดือด้วยของไม่สะอาด → neonatal tetanus",
+   "แผลตะปูตำสกปรก ไม่ทราบประวัติวัคซีน ไม่มีอาการ → tetanus toxoid ร่วม HTIG เพื่อป้องกัน",
+   "แผลที่ศีรษะแล้วมีอัมพาตเส้นประสาทสมองที่ 7 ร่วม trismus → cephalic tetanus ระวังลุกลามเป็น generalized"
+  ],
+  "src": "Unit 2.2 Emergency · Generalized tetanus · Treatment · ปี 4–5 (Med / ER) + จุลชีววิทยา/สรีรวิทยา ปี 2 · บริบทไทย",
+  "tags": [
+   "2.2 Emergency",
+   "2.3.1 Infectious & parasitic",
+   "2.3.6 Nervous system",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
  },
- "trap": "ให้แค่ toxoid หรือคิดว่าเคยป่วยแล้วมีภูมิ — ต้องให้ <b>HTIG</b> และ<b>toxoid ครบชุด</b> · แยกจาก botulism: tetanus = <b>เกร็ง/กระตุก</b> · botulism = <b>ปวกเปียกจากบนลงล่าง</b>",
- "summary": [
-  "Tetanospasmin ยับยั้ง GABA/glycine → เกร็งกระตุก โดยรู้สึกตัวดี",
-  "อาการ: trismus, risus sardonicus, opisthotonus, ท้องแข็ง, spasm ถูกกระตุ้นด้วยเสียง/สัมผัส",
-  "HTIG IM ให้เร็วที่สุด (CDC 500 IU) · ไม่มี → equine antitoxin",
-  "Debridement + metronidazole",
-  "คุม spasm: benzodiazepine, MgSO₄, ห้องเงียบ · ใส่ท่อ/tracheostomy เมื่อทางเดินหายใจเสี่ยง",
-  "Autonomic instability (ความดัน/ชีพจรแกว่ง) ช่วงสัปดาห์ที่ 2 → MgSO₄ และเฝ้าระวังใน ICU",
-  "การป่วยไม่สร้างภูมิ → tetanus toxoid ครบชุด (คนละตำแหน่งกับ HTIG)"
- ],
- "opinion": "เห็นด้วยกับคำตอบ A ความมั่นใจสูง — ตาม CDC และ MSF · RCT ปี 2022 พบว่า antitoxin ทาง intrathecal ปลอดภัยแต่ไม่เพิ่มประโยชน์โดยรวม · ถ้าสถานการณ์เปลี่ยนเป็นหนังตาตกและอ่อนแรงจากบนลงล่างหลังกินหน่อไม้ปี๊บ คำตอบจะเป็น botulinum antitoxin",
- "mnemonic": "<b>'Tetanus = เกร็ง (GABA/glycine ถูกบล็อก) · Botulism = ปวก (ACh ถูกบล็อก)'</b>",
- "guide": "Centers for Disease Control and Prevention. Clinical Care of Tetanus (เข้าถึง ธ.ค. 2026); Médecins Sans Frontières. Clinical guidelines — Tetanus (2022); Human versus equine intramuscular antitoxin, with or without human intrathecal antitoxin, for the treatment of adults with tetanus: a randomised controlled trial (2022)",
- "variants": [
-  "ทารกอายุ 7 วัน ดูดนมไม่ได้ ร้องกวน เกร็งกระตุก แม่ไม่เคยได้วัคซีน ตัดสายสะดือด้วยของไม่สะอาด → neonatal tetanus",
-  "แผลตะปูตำสกปรก ไม่ทราบประวัติวัคซีน ไม่มีอาการ → tetanus toxoid ร่วม HTIG เพื่อป้องกัน",
-  "แผลที่ศีรษะแล้วมีอัมพาตเส้นประสาทสมองที่ 7 ร่วม trismus → cephalic tetanus ระวังลุกลามเป็น generalized"
- ],
- "src": "Unit 2.2 Emergency · Generalized tetanus · Treatment · ปี 4–5 (Med / ER) + จุลชีววิทยา/สรีรวิทยา ปี 2 · บริบทไทย",
- "tags": ["2.2 Emergency", "2.3.1 Infectious & parasitic", "2.3.6 Nervous system", "2 Organ-system disorders", "2.3 Diseases by system"]
-},
-{
- "n": 93,
- "stem": "A 9-year-old boy with newly diagnosed Burkitt lymphoma and a large abdominal mass started induction chemotherapy 36 hours ago. He now has decreased urine output, nausea, and palpitations. Laboratory results: potassium 6.7 mmol/L, phosphate 9.2 mg/dL, calcium 6.4 mg/dL, uric acid 13.5 mg/dL, creatinine 1.9 mg/dL (baseline 0.5 mg/dL), and creatine kinase 160 U/L. What is the most likely diagnosis?",
- "opts": [
-  "Rhabdomyolysis",
-  "Hypoparathyroidism",
-  "Tumor lysis syndrome",
-  "Hemolytic uremic syndrome",
-  "Hypercalcemia of malignancy"
- ],
- "ans": 2,
- "interp": "เด็ก Burkitt lymphoma ก้อนใหญ่ เริ่มเคมีบำบัด 36 ชม. → ปัสสาวะน้อย ใจสั่น K สูง phosphate สูง Ca ต่ำ uric acid สูง creatinine เพิ่ม CK ปกติ → Dx",
- "why": "TLS เกิดจากเซลล์มะเร็งแตกจำนวนมาก ปล่อย <b>K, phosphate และ nucleic acid</b> (purine → hypoxanthine → xanthine → uric acid ผ่าน xanthine oxidase; ชีวเคมีปี 2) · phosphate สูงจับ Ca ตกตะกอน → <b>hypocalcemia</b> และ Ca-phosphate กับ uric acid ตกผลึกในท่อไต → AKI · พบมากใน<b>มะเร็งโตเร็ว ก้อนใหญ่ ไวต่อเคมีบำบัด</b> (Burkitt, ALL ที่ WBC สูง, AML) · มักเกิด <b>12–72 ชม.หลังเริ่มรักษา</b> (เกิดเองก่อนรักษาได้) · <b>Cairo-Bishop</b>: laboratory TLS = ≥ 2 ข้อภายใน 3 วันก่อนถึง 7 วันหลังรักษา — uric acid ≥ 8 mg/dL, K ≥ 6 mmol/L, phosphate ≥ 6.5 mg/dL (เด็ก) หรือ ≥ 4.5 (ผู้ใหญ่), Ca ≤ 7 mg/dL · clinical TLS = laboratory TLS + creatinine ≥ 1.5 เท่า ULN, arrhythmia หรือชัก · ป้องกัน/รักษา: สารน้ำมาก, allopurinol หรือ <b>rasburicase</b> (ความเสี่ยงสูง; ห้ามใน G6PD deficiency), แก้ hyperK, ให้ Ca เฉพาะมีอาการ, dialysis ถ้ารุนแรง",
- "wrong": {
-  "A": "Rhabdomyolysis ก็มี K และ phosphate สูง Ca ต่ำ และ AKI ได้ แต่ CK สูงมาก (มักหลายหมื่น) ปัสสาวะสีโคล่า · จะถูกถ้าผู้ป่วยอีกรายถูกตึกถล่มทับขานาน 6 ชม. ปัสสาวะสีน้ำตาลเข้ม CK 48,000 U/L ร่วม K สูงและ AKI",
-  "B": "Hypoparathyroidism มี Ca ต่ำ phosphate สูง แต่ไม่มี K/uric acid สูงหรือ AKI เฉียบพลันหลังเคมี · จะถูกถ้าผู้ป่วยอีกรายเป็นหญิงหลังผ่าตัดต่อมไทรอยด์ทั้งหมด 1 วัน ชารอบปาก Chvostek sign บวก Ca 6.8 mg/dL phosphate สูง PTH ต่ำ",
-  "D": "HUS มี microangiopathic hemolytic anemia + เกล็ดเลือดต่ำ + AKI มักตามหลังท้องเสียเป็นเลือด · จะถูกถ้าผู้ป่วยอีกรายเป็นเด็ก 3 ขวบ ท้องเสียเป็นเลือด 5 วันก่อน แล้วซีด เกล็ดเลือดต่ำ ปัสสาวะออกน้อย เสมียร์เลือดพบ schistocytes",
-  "E": "Ca ในผู้ป่วยต่ำ ไม่ใช่สูง · จะถูกถ้าผู้ป่วยอีกรายเป็นมะเร็งปอดชนิด squamous สับสน ท้องผูก ปัสสาวะมาก Ca 14.2 mg/dL PTH ต่ำ PTHrP สูง"
+ {
+  "n": 93,
+  "stem": "A 9-year-old boy with newly diagnosed Burkitt lymphoma and a large abdominal mass started induction chemotherapy 36 hours ago. He now has decreased urine output, nausea, and palpitations. Laboratory results: potassium 6.7 mmol/L, phosphate 9.2 mg/dL, calcium 6.4 mg/dL, uric acid 13.5 mg/dL, creatinine 1.9 mg/dL (baseline 0.5 mg/dL), and creatine kinase 160 U/L. What is the most likely diagnosis?",
+  "opts": [
+   "Rhabdomyolysis",
+   "Hypoparathyroidism",
+   "Tumor lysis syndrome",
+   "Hemolytic uremic syndrome",
+   "Hypercalcemia of malignancy"
+  ],
+  "ans": 2,
+  "interp": "เด็ก Burkitt lymphoma ก้อนใหญ่ เริ่มเคมีบำบัด 36 ชม. → ปัสสาวะน้อย ใจสั่น K สูง phosphate สูง Ca ต่ำ uric acid สูง creatinine เพิ่ม CK ปกติ → Dx",
+  "why": "TLS เกิดจากเซลล์มะเร็งแตกจำนวนมาก ปล่อย <b>K, phosphate และ nucleic acid</b> (purine → hypoxanthine → xanthine → uric acid ผ่าน xanthine oxidase; ชีวเคมีปี 2) · phosphate สูงจับ Ca ตกตะกอน → <b>hypocalcemia</b> และ Ca-phosphate กับ uric acid ตกผลึกในท่อไต → AKI · พบมากใน<b>มะเร็งโตเร็ว ก้อนใหญ่ ไวต่อเคมีบำบัด</b> (Burkitt, ALL ที่ WBC สูง, AML) · มักเกิด <b>12–72 ชม.หลังเริ่มรักษา</b> (เกิดเองก่อนรักษาได้) · <b>Cairo-Bishop</b>: laboratory TLS = ≥ 2 ข้อภายใน 3 วันก่อนถึง 7 วันหลังรักษา — uric acid ≥ 8 mg/dL, K ≥ 6 mmol/L, phosphate ≥ 6.5 mg/dL (เด็ก) หรือ ≥ 4.5 (ผู้ใหญ่), Ca ≤ 7 mg/dL · clinical TLS = laboratory TLS + creatinine ≥ 1.5 เท่า ULN, arrhythmia หรือชัก · ป้องกัน/รักษา: สารน้ำมาก, allopurinol หรือ <b>rasburicase</b> (ความเสี่ยงสูง; ห้ามใน G6PD deficiency), แก้ hyperK, ให้ Ca เฉพาะมีอาการ, dialysis ถ้ารุนแรง",
+  "wrong": {
+   "A": "Rhabdomyolysis ก็มี K และ phosphate สูง Ca ต่ำ และ AKI ได้ แต่ CK สูงมาก (มักหลายหมื่น) ปัสสาวะสีโคล่า · จะถูกถ้าผู้ป่วยอีกรายถูกตึกถล่มทับขานาน 6 ชม. ปัสสาวะสีน้ำตาลเข้ม CK 48,000 U/L ร่วม K สูงและ AKI",
+   "B": "Hypoparathyroidism มี Ca ต่ำ phosphate สูง แต่ไม่มี K/uric acid สูงหรือ AKI เฉียบพลันหลังเคมี · จะถูกถ้าผู้ป่วยอีกรายเป็นหญิงหลังผ่าตัดต่อมไทรอยด์ทั้งหมด 1 วัน ชารอบปาก Chvostek sign บวก Ca 6.8 mg/dL phosphate สูง PTH ต่ำ",
+   "D": "HUS มี microangiopathic hemolytic anemia + เกล็ดเลือดต่ำ + AKI มักตามหลังท้องเสียเป็นเลือด · จะถูกถ้าผู้ป่วยอีกรายเป็นเด็ก 3 ขวบ ท้องเสียเป็นเลือด 5 วันก่อน แล้วซีด เกล็ดเลือดต่ำ ปัสสาวะออกน้อย เสมียร์เลือดพบ schistocytes",
+   "E": "Ca ในผู้ป่วยต่ำ ไม่ใช่สูง · จะถูกถ้าผู้ป่วยอีกรายเป็นมะเร็งปอดชนิด squamous สับสน ท้องผูก ปัสสาวะมาก Ca 14.2 mg/dL PTH ต่ำ PTHrP สูง"
+  },
+  "trap": "เห็น K/phosphate สูง Ca ต่ำ AKI แล้วตอบ rhabdomyolysis — ต้องดู <b>CK</b> และบริบท <b>มะเร็งโตเร็ว + เริ่มเคมี 12–72 ชม.</b>",
+  "summary": [
+   "เสี่ยงสูง: Burkitt lymphoma, ALL ที่ WBC สูง, มะเร็งก้อนใหญ่ LDH สูง, ไตเสื่อมเดิม",
+   "เกิด 12–72 ชม.หลังเริ่มเคมีบำบัด (เกิดเองก่อนรักษาได้)",
+   "Lab: K ↑ · phosphate ↑ · uric acid ↑ · Ca ↓ (phosphate จับ Ca)",
+   "Cairo-Bishop: laboratory TLS ≥ 2 ข้อ · clinical TLS = laboratory + creatinine ≥ 1.5 × ULN / arrhythmia / ชัก",
+   "ป้องกัน: สารน้ำมาก + allopurinol หรือ rasburicase (เสี่ยงสูง; ห้ามใน G6PD deficiency)",
+   "รักษา: แก้ hyperK, ให้ Ca เฉพาะเมื่อมีอาการ, dialysis ถ้า AKI/เกลือแร่รุนแรง"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ C ความมั่นใจสูง — เข้าเกณฑ์ Cairo-Bishop ทั้ง laboratory และ clinical TLS · ถ้าสถานการณ์เปลี่ยนเป็น CK หลายหมื่นหลังถูกทับ คำตอบจะเป็น rhabdomyolysis",
+  "mnemonic": "<b>'TLS = เซลล์แตก → K ขึ้น · PO₄ ขึ้น · Uric ขึ้น · Ca ลง'</b>",
+  "guide": "Cairo MS, Bishop M. Tumour lysis syndrome: new therapeutic strategies and classification (Br J Haematol 2004;127:3–11); Howard SC, et al. The tumor lysis syndrome (N Engl J Med 2011;364:1844–1854)",
+  "variants": [
+   "ALL ที่ WBC 180,000/µL ก่อนเริ่มเคมีบำบัด → ความเสี่ยงสูง ให้ rasburicase + สารน้ำมาก",
+   "ให้ rasburicase แล้วเกิดเม็ดเลือดแดงแตกและ methemoglobinemia → G6PD deficiency",
+   "เด็ก ALL ที่ได้ allopurinol ร่วม 6-mercaptopurine → ต้องลดขนาด 6-MP เพราะ allopurinol ยับยั้ง xanthine oxidase"
+  ],
+  "src": "Unit 2.2 Emergency · Tumor lysis syndrome · Diagnosis · ปี 4–5 (Ped / Hemato-Onco) + ชีวเคมี ปี 2",
+  "tags": [
+   "2.2 Emergency",
+   "2.3.2 Neoplasm",
+   "2.3.4 Endocrine, nutrition & metabolic",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
  },
- "trap": "เห็น K/phosphate สูง Ca ต่ำ AKI แล้วตอบ rhabdomyolysis — ต้องดู <b>CK</b> และบริบท <b>มะเร็งโตเร็ว + เริ่มเคมี 12–72 ชม.</b>",
- "summary": [
-  "เสี่ยงสูง: Burkitt lymphoma, ALL ที่ WBC สูง, มะเร็งก้อนใหญ่ LDH สูง, ไตเสื่อมเดิม",
-  "เกิด 12–72 ชม.หลังเริ่มเคมีบำบัด (เกิดเองก่อนรักษาได้)",
-  "Lab: K ↑ · phosphate ↑ · uric acid ↑ · Ca ↓ (phosphate จับ Ca)",
-  "Cairo-Bishop: laboratory TLS ≥ 2 ข้อ · clinical TLS = laboratory + creatinine ≥ 1.5 × ULN / arrhythmia / ชัก",
-  "ป้องกัน: สารน้ำมาก + allopurinol หรือ rasburicase (เสี่ยงสูง; ห้ามใน G6PD deficiency)",
-  "รักษา: แก้ hyperK, ให้ Ca เฉพาะเมื่อมีอาการ, dialysis ถ้า AKI/เกลือแร่รุนแรง"
- ],
- "opinion": "เห็นด้วยกับคำตอบ C ความมั่นใจสูง — เข้าเกณฑ์ Cairo-Bishop ทั้ง laboratory และ clinical TLS · ถ้าสถานการณ์เปลี่ยนเป็น CK หลายหมื่นหลังถูกทับ คำตอบจะเป็น rhabdomyolysis",
- "mnemonic": "<b>'TLS = เซลล์แตก → K ขึ้น · PO₄ ขึ้น · Uric ขึ้น · Ca ลง'</b>",
- "guide": "Cairo MS, Bishop M. Tumour lysis syndrome: new therapeutic strategies and classification (Br J Haematol 2004;127:3–11); Howard SC, et al. The tumor lysis syndrome (N Engl J Med 2011;364:1844–1854)",
- "variants": [
-  "ALL ที่ WBC 180,000/µL ก่อนเริ่มเคมีบำบัด → ความเสี่ยงสูง ให้ rasburicase + สารน้ำมาก",
-  "ให้ rasburicase แล้วเกิดเม็ดเลือดแดงแตกและ methemoglobinemia → G6PD deficiency",
-  "เด็ก ALL ที่ได้ allopurinol ร่วม 6-mercaptopurine → ต้องลดขนาด 6-MP เพราะ allopurinol ยับยั้ง xanthine oxidase"
- ],
- "src": "Unit 2.2 Emergency · Tumor lysis syndrome · Diagnosis · ปี 4–5 (Ped / Hemato-Onco) + ชีวเคมี ปี 2",
- "tags": ["2.2 Emergency", "2.3.2 Neoplasm", "2.3.4 Endocrine, nutrition & metabolic", "2 Organ-system disorders", "2.3 Diseases by system"]
-},
-{
- "n": 94,
- "stem": "A 66-year-old woman with breast cancer and COPD received her second cycle of docetaxel–cyclophosphamide 10 days ago. She presents with a temperature of 38.6 °C, chills, and marked fatigue. Blood pressure is 118/72 mmHg, pulse 104/min, respiratory rate 20/min, and SpO₂ 95% on room air. She has no localizing symptoms, no skin lesions, and no central venous catheter. The absolute neutrophil count is 200/µL. Two sets of blood cultures have been drawn. What is the most appropriate next step?",
- "opts": [
-  "Oral amoxicillin–clavulanate plus ciprofloxacin at home",
-  "Await blood culture results before antibiotics",
-  "IV vancomycin plus meropenem",
-  "Granulocyte colony-stimulating factor alone",
-  "IV cefepime within 1 hour"
- ],
- "ans": 4,
- "interp": "หลังเคมีบำบัด 10 วัน ไข้ 38.6 °C ANC 200 = febrile neutropenia · อายุ ≥ 60 มี COPD อาการปานกลาง (MASCC &lt; 21 = ความเสี่ยงสูง) สัญญาณชีพคงที่ ไม่มีจุดติดเชื้อ ไม่มีสายสวน → การรักษาขั้นต่อไป",
- "why": "Febrile neutropenia = ไข้ ≥ 38.3 °C ครั้งเดียว หรือ ≥ 38.0 °C นาน 1 ชม. ร่วม <b>ANC &lt; 500/µL</b> (หรือคาดว่าจะต่ำกว่า 500 ใน 48 ชม.) · เป็นภาวะฉุกเฉิน เชื้อ gram-negative รวม <i>Pseudomonas</i> ทำให้เสียชีวิตเร็ว · เพาะเชื้อแล้ว<b>ให้ยาปฏิชีวนะครอบคลุม Pseudomonas ภายใน 1 ชม.หลัง triage</b> · ประเมินความเสี่ยงด้วย <b>MASCC</b> (≥ 21 = ต่ำ): ในโจทย์ได้ 3 (อาการปานกลาง) + 5 (ไม่ความดันต่ำ) + 0 (COPD) + 4 (solid tumor) + 3 (ไม่ขาดน้ำ) + 3 (ผู้ป่วยนอก) + 0 (อายุ ≥ 60) = 18 → <b>ความเสี่ยงสูง ต้อง admit ให้ยาฉีด</b> · ยาเดี่ยว: <b>cefepime, piperacillin–tazobactam หรือ carbapenem</b> · เพิ่ม vancomycin เฉพาะ hemodynamic instability, สงสัยติดเชื้อสายสวน, ผิวหนัง/เนื้อเยื่ออ่อน, ปอดอักเสบ, MRSA colonization · carbapenem ถ้าเคยมี ESBL · (ASCO/IDSA: <b>ยาเข็มแรกภายใน 1 ชม.หลัง triage</b> · ECIL-10 2025: cefepime หรือ piperacillin–tazobactam เหมาะกับผู้ป่วยส่วนใหญ่)",
- "wrong": {
-  "A": "ยากินที่บ้านใช้กับผู้ป่วยความเสี่ยงต่ำเท่านั้น แต่ MASCC 18 · จะถูกถ้าผู้ป่วยอีกรายเป็น febrile neutropenia อายุ 45 ปี solid tumor ไม่มีโรคร่วม อาการน้อย สัญญาณชีพปกติ (MASCC ≥ 21) อยู่ใกล้โรงพยาบาล — oral amoxicillin–clavulanate plus ciprofloxacin ที่บ้านหลังให้ยาเข็มแรกและสังเกตอาการ",
-  "B": "การรอผลเพาะเชื้อทำให้ gram-negative sepsis ลุกลามและตายเร็ว · ไม่มีสถานการณ์ใดใน febrile neutropenia ที่ควรรอผลเพาะเชื้อก่อนให้ยา เพราะผู้ป่วยไม่มี neutrophil ป้องกันและแนวทางกำหนดให้ยาภายใน 1 ชม.",
-  "C": "Vancomycin ไม่จำเป็นเมื่อไม่มีข้อบ่งชี้ และ meropenem สงวนไว้สำหรับเชื้อดื้อยา · จะถูกถ้าผู้ป่วยอีกรายเป็น febrile neutropenia ร่วมความดันต่ำ (septic shock) และเคยเพาะเชื้อพบ ESBL — IV vancomycin plus meropenem",
-  "D": "G-CSF ไม่ใช่ยาฆ่าเชื้อ ใช้เพียงเสริมในบางราย · จะถูกถ้าผู้ป่วยอีกรายกำลังจะได้เคมีบำบัดสูตรที่มีความเสี่ยง febrile neutropenia &gt; 20% ยังไม่มีไข้ — granulocyte colony-stimulating factor ป้องกัน (primary prophylaxis) หลังเคมีบำบัด"
+ {
+  "n": 94,
+  "stem": "A 66-year-old woman with breast cancer and COPD received her second cycle of docetaxel–cyclophosphamide 10 days ago. She presents with a temperature of 38.6 °C, chills, and marked fatigue. Blood pressure is 118/72 mmHg, pulse 104/min, respiratory rate 20/min, and SpO₂ 95% on room air. She has no localizing symptoms, no skin lesions, and no central venous catheter. The absolute neutrophil count is 200/µL. Two sets of blood cultures have been drawn. What is the most appropriate next step?",
+  "opts": [
+   "Oral amoxicillin–clavulanate plus ciprofloxacin at home",
+   "Await blood culture results before antibiotics",
+   "IV vancomycin plus meropenem",
+   "Granulocyte colony-stimulating factor alone",
+   "IV cefepime"
+  ],
+  "ans": 4,
+  "interp": "หลังเคมีบำบัด 10 วัน ไข้ 38.6 °C ANC 200 = febrile neutropenia · อายุ ≥ 60 มี COPD อาการปานกลาง (MASCC &lt; 21 = ความเสี่ยงสูง) สัญญาณชีพคงที่ ไม่มีจุดติดเชื้อ ไม่มีสายสวน → การรักษาขั้นต่อไป",
+  "why": "Febrile neutropenia = ไข้ ≥ 38.3 °C ครั้งเดียว หรือ ≥ 38.0 °C นาน 1 ชม. ร่วม <b>ANC &lt; 500/µL</b> (หรือคาดว่าจะต่ำกว่า 500 ใน 48 ชม.) · เป็นภาวะฉุกเฉิน เชื้อ gram-negative รวม <i>Pseudomonas</i> ทำให้เสียชีวิตเร็ว · เพาะเชื้อแล้ว<b>ให้ยาปฏิชีวนะครอบคลุม Pseudomonas ภายใน 1 ชม.หลัง triage</b> · ประเมินความเสี่ยงด้วย <b>MASCC</b> (หรือ CISNE ในผู้ป่วย solid tumor ที่อาการคงที่ — มี COPD ก็ไม่เข้า low risk) (≥ 21 = ต่ำ): ในโจทย์ได้ 3 (อาการปานกลาง) + 5 (ไม่ความดันต่ำ) + 0 (COPD) + 4 (solid tumor) + 3 (ไม่ขาดน้ำ) + 3 (ผู้ป่วยนอก) + 0 (อายุ ≥ 60) = 18 → <b>ความเสี่ยงสูง ต้อง admit ให้ยาฉีด</b> · ยาเดี่ยว: <b>cefepime, piperacillin–tazobactam หรือ carbapenem</b> · เพิ่ม vancomycin เฉพาะ hemodynamic instability, สงสัยติดเชื้อสายสวน, ผิวหนัง/เนื้อเยื่ออ่อน, ปอดอักเสบ, MRSA colonization · carbapenem ถ้าเคยมี ESBL · (ASCO/IDSA: <b>ยาเข็มแรกภายใน 1 ชม.หลัง triage</b> · ECIL-10 2025: cefepime หรือ piperacillin–tazobactam เหมาะกับผู้ป่วยส่วนใหญ่)",
+  "wrong": {
+   "A": "ยากินที่บ้านใช้กับผู้ป่วยความเสี่ยงต่ำเท่านั้น แต่ MASCC 18 · จะถูกถ้าผู้ป่วยอีกรายเป็น febrile neutropenia อายุ 45 ปี solid tumor ไม่มีโรคร่วม อาการน้อย สัญญาณชีพปกติ (MASCC ≥ 21) อยู่ใกล้โรงพยาบาล — oral amoxicillin–clavulanate plus ciprofloxacin ที่บ้านหลังให้ยาเข็มแรกและสังเกตอาการ",
+   "B": "การรอผลเพาะเชื้อทำให้ gram-negative sepsis ลุกลามและตายเร็ว · ไม่มีสถานการณ์ใดใน febrile neutropenia ที่ควรรอผลเพาะเชื้อก่อนให้ยา เพราะผู้ป่วยไม่มี neutrophil ป้องกันและแนวทางกำหนดให้ยาภายใน 1 ชม.",
+   "C": "Vancomycin ไม่จำเป็นเมื่อไม่มีข้อบ่งชี้ และ meropenem สงวนไว้สำหรับเชื้อดื้อยา · จะถูกถ้าผู้ป่วยอีกรายเป็น febrile neutropenia ร่วมความดันต่ำ (septic shock) และเคยเพาะเชื้อพบ ESBL — IV vancomycin plus meropenem",
+   "D": "G-CSF ไม่ใช่ยาฆ่าเชื้อ ใช้เพียงเสริมในบางราย · จะถูกถ้าผู้ป่วยอีกรายกำลังจะได้เคมีบำบัดสูตรที่มีความเสี่ยง febrile neutropenia &gt; 20% ยังไม่มีไข้ — granulocyte colony-stimulating factor ป้องกัน (primary prophylaxis) หลังเคมีบำบัด"
+  },
+  "trap": "ดูว่าความดันปกติแล้วคิดว่าให้ยากินกลับบ้านได้ — ต้อง<b>คำนวณ MASCC</b> (อายุ ≥ 60 + COPD + อาการปานกลาง = เสี่ยงสูง) · และไม่ใส่ vancomycin โดยไม่มีข้อบ่งชี้",
+  "summary": [
+   "FN: ไข้ ≥ 38.3 °C (หรือ ≥ 38.0 °C นาน 1 ชม.) + ANC &lt; 500/µL",
+   "เพาะเชื้อ 2 ชุด แล้วให้ยาครอบคลุม Pseudomonas ภายใน 1 ชม.หลัง triage",
+   "ยาเดี่ยว: cefepime / piperacillin–tazobactam / carbapenem (ถ้าเคยมี ESBL)",
+   "เพิ่ม vancomycin: ช็อก, ติดเชื้อสายสวน, ผิวหนัง/เนื้อเยื่ออ่อน, ปอดอักเสบ, MRSA, gram-positive ในเลือด",
+   "MASCC ≥ 21 = เสี่ยงต่ำ → ยากิน amoxicillin–clavulanate + ciprofloxacin ได้ถ้าเงื่อนไขพร้อม",
+   "ไข้ไม่ลงหลัง 4–7 วันของยาที่ครอบคลุม → พิจารณาเชื้อรา (CT ปอด, antifungal)"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ E ความมั่นใจสูง — ตาม ASCO/IDSA และ ECIL-10 · piperacillin–tazobactam ก็ถูกเท่ากันแต่ไม่ได้อยู่ในช้อย · ถ้าสถานการณ์เปลี่ยนเป็นมี septic shock หรือติดเชื้อที่สายสวน คำตอบจะเพิ่ม vancomycin",
+  "mnemonic": "<b>'ไข้ + ANC &lt; 500 = ยาใน 1 ชม. · Pseudo ต้องครอบ · Vanco เมื่อมีเหตุ'</b>",
+  "guide": "Taplitz RA, et al. Outpatient management of fever and neutropenia in adults treated for malignancy: ASCO and IDSA clinical practice guideline update (J Clin Oncol 2018;36:1443–1453); Freifeld AG, et al. Clinical practice guideline for the use of antimicrobial agents in neutropenic patients with cancer: 2010 update by IDSA (Clin Infect Dis 2011;52:e56–e93); 10th European Conference on Infections in Leukaemia (ECIL-10) recommendations (2025)",
+  "variants": [
+   "Febrile neutropenia ร่วมผิวหนังรอบสายสวน central line บวมแดงมีหนอง → antipseudomonal β-lactam + vancomycin",
+   "ได้ cefepime 5 วันแล้วยังไข้ ANC ยังต่ำ CT ปอดพบ halo sign → invasive aspergillosis เริ่ม voriconazole",
+   "Febrile neutropenia ร่วมปวดท้องขวาล่างและท้องเสีย → neutropenic enterocolitis (typhlitis) ให้ยาครอบคลุม anaerobe"
+  ],
+  "src": "Unit 2.2 Emergency · Febrile neutropenia · Treatment · ปี 4–5 (Med / Onco)",
+  "tags": [
+   "2.2 Emergency",
+   "2.3.1 Infectious & parasitic",
+   "2.3.2 Neoplasm",
+   "2.3.3 Blood & immune",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
  },
- "trap": "ดูว่าความดันปกติแล้วคิดว่าให้ยากินกลับบ้านได้ — ต้อง<b>คำนวณ MASCC</b> (อายุ ≥ 60 + COPD + อาการปานกลาง = เสี่ยงสูง) · และไม่ใส่ vancomycin โดยไม่มีข้อบ่งชี้",
- "summary": [
-  "FN: ไข้ ≥ 38.3 °C (หรือ ≥ 38.0 °C นาน 1 ชม.) + ANC &lt; 500/µL",
-  "เพาะเชื้อ 2 ชุด แล้วให้ยาครอบคลุม Pseudomonas ภายใน 1 ชม.หลัง triage",
-  "ยาเดี่ยว: cefepime / piperacillin–tazobactam / carbapenem (ถ้าเคยมี ESBL)",
-  "เพิ่ม vancomycin: ช็อก, ติดเชื้อสายสวน, ผิวหนัง/เนื้อเยื่ออ่อน, ปอดอักเสบ, MRSA, gram-positive ในเลือด",
-  "MASCC ≥ 21 = เสี่ยงต่ำ → ยากิน amoxicillin–clavulanate + ciprofloxacin ได้ถ้าเงื่อนไขพร้อม",
-  "ไข้ไม่ลงหลัง 4–7 วันของยาที่ครอบคลุม → พิจารณาเชื้อรา (CT ปอด, antifungal)"
- ],
- "opinion": "เห็นด้วยกับคำตอบ E ความมั่นใจสูง — ตาม ASCO/IDSA และ ECIL-10 · piperacillin–tazobactam ก็ถูกเท่ากันแต่ไม่ได้อยู่ในช้อย · ถ้าสถานการณ์เปลี่ยนเป็นมี septic shock หรือติดเชื้อที่สายสวน คำตอบจะเพิ่ม vancomycin",
- "mnemonic": "<b>'ไข้ + ANC &lt; 500 = ยาใน 1 ชม. · Pseudo ต้องครอบ · Vanco เมื่อมีเหตุ'</b>",
- "guide": "Taplitz RA, et al. Outpatient management of fever and neutropenia in adults treated for malignancy: ASCO and IDSA clinical practice guideline update (J Clin Oncol 2018;36:1443–1453); Freifeld AG, et al. Clinical practice guideline for the use of antimicrobial agents in neutropenic patients with cancer: 2010 update by IDSA (Clin Infect Dis 2011;52:e56–e93); 10th European Conference on Infections in Leukaemia (ECIL-10) recommendations (2025)",
- "variants": [
-  "Febrile neutropenia ร่วมผิวหนังรอบสายสวน central line บวมแดงมีหนอง → antipseudomonal β-lactam + vancomycin",
-  "ได้ cefepime 5 วันแล้วยังไข้ ANC ยังต่ำ CT ปอดพบ halo sign → invasive aspergillosis เริ่ม voriconazole",
-  "Febrile neutropenia ร่วมปวดท้องขวาล่างและท้องเสีย → neutropenic enterocolitis (typhlitis) ให้ยาครอบคลุม anaerobe"
- ],
- "src": "Unit 2.2 Emergency · Febrile neutropenia · Treatment · ปี 4–5 (Med / Onco)",
- "tags": ["2.2 Emergency", "2.3.1 Infectious & parasitic", "2.3.2 Neoplasm", "2.3.3 Blood & immune", "2 Organ-system disorders", "2.3 Diseases by system"]
-},
-{
- "n": 95,
- "stem": "A 34-year-old woman with generalized myasthenia gravis treated with pyridostigmine has had an upper respiratory infection for 4 days. Over the past day she has developed worsening dysphagia, nasal speech, and shortness of breath when lying flat. She can count only to 12 in a single breath. Pulse is 104/min, respiratory rate 26/min, and SpO₂ 97% on room air. Arterial blood gas shows pH 7.43, PaCO₂ 37 mmHg, and PaO₂ 92 mmHg. Which investigation best guides the timing of ventilatory support?",
- "opts": [
-  "Continuous pulse oximetry",
-  "Serial arterial blood gases",
-  "Chest radiograph",
-  "Serial forced vital capacity",
-  "Edrophonium (Tensilon) test"
- ],
- "ans": 3,
- "interp": "MG มีการติดเชื้อนำ → กลืนลำบาก เสียงขึ้นจมูก หายใจลำบากท่านอน นับเลขได้ 12 ในลมหายใจเดียว SpO₂ และ ABG ยังปกติ → impending myasthenic crisis → การตรวจที่ใช้กำหนดเวลาช่วยหายใจ",
- "why": "Myasthenic crisis = MG ที่กล้ามเนื้อหายใจ/bulbar อ่อนแรงจนต้องใช้เครื่องช่วยหายใจ · ตัวกระตุ้นบ่อยสุดคือ<b>การติดเชื้อ</b> รองลงมาคือผ่าตัด หยุดยา และยาที่ทำให้แย่ลง (aminoglycoside, fluoroquinolone, macrolide, MgSO₄, β-blocker) · <b>SpO₂ และ ABG ผิดปกติช้า</b> — hypoxemia/hypercapnia เกิดเมื่อกล้ามเนื้อล้าจนหายใจล้มเหลวแล้ว · จึงต้อง<b>วัด FVC และ NIF ข้างเตียงซ้ำ ดูแนวโน้ม</b> · กฎ <b>20/30/40</b>: FVC &lt; 20 mL/kg, NIF แย่กว่า −30 cmH₂O, MEP &lt; 40 cmH₂O → พิจารณา BiPAP หรือใส่ท่อแบบมีแผน · single breath count &lt; 15 สัมพันธ์กับ FVC ต่ำ · รักษา: <b>IVIG หรือ plasma exchange</b> + corticosteroid (ระวังอาการแย่ลงช่วงแรก) · หยุด pyridostigmine ชั่วคราวเมื่อใส่ท่อเพื่อลดเสมหะ",
- "wrong": {
-  "A": "SpO₂ ปกติจนกล้ามเนื้อหายใจล้มเหลวแล้วจึงตก จึงเตือนช้าใน neuromuscular failure · จะถูกถ้าผู้ป่วยอีกรายเป็นปอดอักเสบรุนแรงที่หายใจล้มเหลวแบบ hypoxemic — continuous pulse oximetry ใช้ประกอบการตัดสินใจเพิ่มการช่วยหายใจ",
-  "B": "ABG ใน MG ปกติจนช่วงท้าย PaCO₂ สูงเมื่อสายเกินไปแล้ว · จะถูกถ้าผู้ป่วยอีกรายเป็น COPD exacerbation — serial arterial blood gases (pH &lt; 7.35 ร่วม PaCO₂ > 45 mmHg) ใช้ตัดสินใจเริ่ม NIV",
-  "C": "ภาพรังสีบอกพยาธิสภาพปอด ไม่ได้บอกกำลังกล้ามเนื้อหายใจ · ไม่มีสถานการณ์ใดที่ chest radiograph อย่างเดียวใช้กำหนดเวลาเริ่มเครื่องช่วยหายใจ เพราะการตัดสินใจขึ้นกับการแลกเปลี่ยนก๊าซ แรงหายใจ และอาการทางคลินิก",
-  "E": "Edrophonium test เป็นการทดสอบวินิจฉัย MG ที่แทบเลิกใช้ และอาจทำให้เสมหะมาก/หัวใจเต้นช้า · ไม่มีสถานการณ์ใดที่ใช้ edrophonium test กำหนดเวลาช่วยหายใจ เพราะไม่ได้วัดการทำงานของระบบหายใจ"
+ {
+  "n": 95,
+  "stem": "A 34-year-old woman with generalized myasthenia gravis treated with pyridostigmine has had an upper respiratory infection for 4 days. Over the past day she has developed worsening dysphagia, nasal speech, and shortness of breath when lying flat. She can count only to 12 in a single breath. Pulse is 104/min, respiratory rate 26/min, and SpO₂ 97% on room air. Arterial blood gas shows pH 7.43, PaCO₂ 37 mmHg, and PaO₂ 92 mmHg. Which investigation best guides the timing of ventilatory support?",
+  "opts": [
+   "Continuous pulse oximetry",
+   "Serial arterial blood gases",
+   "Chest radiograph",
+   "Serial forced vital capacity",
+   "Edrophonium (Tensilon) test"
+  ],
+  "ans": 3,
+  "interp": "MG มีการติดเชื้อนำ → กลืนลำบาก เสียงขึ้นจมูก หายใจลำบากท่านอน นับเลขได้ 12 ในลมหายใจเดียว SpO₂ และ ABG ยังปกติ → impending myasthenic crisis → การตรวจที่ใช้กำหนดเวลาช่วยหายใจ",
+  "why": "Myasthenic crisis = MG ที่กล้ามเนื้อหายใจ/bulbar อ่อนแรงจนต้องใช้เครื่องช่วยหายใจ · ตัวกระตุ้นบ่อยสุดคือ<b>การติดเชื้อ</b> รองลงมาคือผ่าตัด หยุดยา และยาที่ทำให้แย่ลง (aminoglycoside, fluoroquinolone, macrolide, MgSO₄, β-blocker) · <b>SpO₂ และ ABG ผิดปกติช้า</b> — hypoxemia/hypercapnia เกิดเมื่อกล้ามเนื้อล้าจนหายใจล้มเหลวแล้ว · จึงต้อง<b>วัด FVC และ NIF ข้างเตียงซ้ำ ดูแนวโน้ม</b> · กฎ <b>20/30/40</b>: FVC &lt; 20 mL/kg, NIF แย่กว่า −30 cmH₂O, MEP &lt; 40 cmH₂O → พิจารณา BiPAP หรือใส่ท่อแบบมีแผน · single breath count &lt; 15 สัมพันธ์กับ FVC ต่ำ · รักษา: <b>IVIG หรือ plasma exchange</b> + corticosteroid (ระวังอาการแย่ลงช่วงแรก) · หยุด pyridostigmine ชั่วคราวเมื่อใส่ท่อเพื่อลดเสมหะ",
+  "wrong": {
+   "A": "SpO₂ ปกติจนกล้ามเนื้อหายใจล้มเหลวแล้วจึงตก จึงเตือนช้าใน neuromuscular failure · จะถูกถ้าผู้ป่วยอีกรายเป็นปอดอักเสบรุนแรงที่หายใจล้มเหลวแบบ hypoxemic — continuous pulse oximetry ใช้ประกอบการตัดสินใจเพิ่มการช่วยหายใจ",
+   "B": "ABG ใน MG ปกติจนช่วงท้าย PaCO₂ สูงเมื่อสายเกินไปแล้ว · จะถูกถ้าผู้ป่วยอีกรายเป็น COPD exacerbation — serial arterial blood gases (pH &lt; 7.35 ร่วม PaCO₂ > 45 mmHg) ใช้ตัดสินใจเริ่ม NIV",
+   "C": "ภาพรังสีบอกพยาธิสภาพปอด ไม่ได้บอกกำลังกล้ามเนื้อหายใจ · ไม่มีสถานการณ์ใดที่ chest radiograph อย่างเดียวใช้กำหนดเวลาเริ่มเครื่องช่วยหายใจ เพราะการตัดสินใจขึ้นกับการแลกเปลี่ยนก๊าซ แรงหายใจ และอาการทางคลินิก",
+   "E": "Edrophonium test เป็นการทดสอบวินิจฉัย MG ที่แทบเลิกใช้ และอาจทำให้เสมหะมาก/หัวใจเต้นช้า · ไม่มีสถานการณ์ใดที่ใช้ edrophonium test กำหนดเวลาช่วยหายใจ เพราะไม่ได้วัดการทำงานของระบบหายใจ"
+  },
+  "trap": "เห็น SpO₂ 97% และ ABG ปกติแล้ววางใจ — ใน neuromuscular respiratory failure <b>FVC/NIF ลดก่อน</b> ส่วน SpO₂/PaCO₂ ผิดปกติเมื่อสายเกินไป",
+  "summary": [
+   "Crisis = อ่อนแรงจนต้องใช้เครื่องช่วยหายใจ · ติดเชื้อเป็นตัวกระตุ้นบ่อยสุด",
+   "ยาที่ทำให้แย่ลง: aminoglycoside, fluoroquinolone, macrolide, MgSO₄, β-blocker",
+   "SpO₂/ABG ผิดปกติช้า → วัด FVC และ NIF ซ้ำ ดูแนวโน้ม",
+   "กฎ 20/30/40: FVC &lt; 20 mL/kg · NIF แย่กว่า −30 cmH₂O · MEP &lt; 40 cmH₂O → BiPAP/ใส่ท่อ",
+   "Bulbar weakness (สำลัก เสียงขึ้นจมูก) เสี่ยงสำลักและทางเดินหายใจอุดกั้น",
+   "รักษา: IVIG หรือ plasma exchange + corticosteroid"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ D ความมั่นใจสูง — ตาม international consensus guidance for MG และ MGFA · NIF ก็ใช้ได้เท่ากันแต่ไม่อยู่ในช้อย · ถ้าสถานการณ์เปลี่ยนเป็น COPD exacerbation คำตอบจะเป็น ABG",
+  "mnemonic": "<b>'MG crisis: ดู FVC ไม่ใช่ SpO₂ · 20 / 30 / 40'</b>",
+  "guide": "Narayanaswami P, et al. International consensus guidance for management of myasthenia gravis: 2020 update (Neurology 2021;96:114–122); Myasthenia Gravis Foundation of America. Emergency management of myasthenia gravis: guidance for first responders and emergency care (2024)",
+  "variants": [
+   "ผู้ป่วย MG กิน pyridostigmine เกินขนาด น้ำลายมาก ม่านตาเล็ก ท้องเสีย fasciculation อ่อนแรง → cholinergic crisis หยุดยา",
+   "หญิงสาวเป็น MG CT ช่องอกพบ thymoma → thymectomy",
+   "GBS อ่อนแรงลามจากล่างขึ้นบน → ติดตาม FVC ซ้ำเช่นเดียวกัน"
+  ],
+  "src": "Unit 2.2 Emergency · Myasthenic crisis (respiratory monitoring) · Laboratory & imaging · ปี 4–5 (Med / Neuro) · โจทย์หลอก (SpO₂/ABG ปกติ)",
+  "tags": [
+   "2.2 Emergency",
+   "2.3.6 Nervous system",
+   "2.3.10 Respiratory",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
  },
- "trap": "เห็น SpO₂ 97% และ ABG ปกติแล้ววางใจ — ใน neuromuscular respiratory failure <b>FVC/NIF ลดก่อน</b> ส่วน SpO₂/PaCO₂ ผิดปกติเมื่อสายเกินไป",
- "summary": [
-  "Crisis = อ่อนแรงจนต้องใช้เครื่องช่วยหายใจ · ติดเชื้อเป็นตัวกระตุ้นบ่อยสุด",
-  "ยาที่ทำให้แย่ลง: aminoglycoside, fluoroquinolone, macrolide, MgSO₄, β-blocker",
-  "SpO₂/ABG ผิดปกติช้า → วัด FVC และ NIF ซ้ำ ดูแนวโน้ม",
-  "กฎ 20/30/40: FVC &lt; 20 mL/kg · NIF แย่กว่า −30 cmH₂O · MEP &lt; 40 cmH₂O → BiPAP/ใส่ท่อ",
-  "Bulbar weakness (สำลัก เสียงขึ้นจมูก) เสี่ยงสำลักและทางเดินหายใจอุดกั้น",
-  "รักษา: IVIG หรือ plasma exchange + corticosteroid"
- ],
- "opinion": "เห็นด้วยกับคำตอบ D ความมั่นใจสูง — ตาม international consensus guidance for MG และ MGFA · NIF ก็ใช้ได้เท่ากันแต่ไม่อยู่ในช้อย · ถ้าสถานการณ์เปลี่ยนเป็น COPD exacerbation คำตอบจะเป็น ABG",
- "mnemonic": "<b>'MG crisis: ดู FVC ไม่ใช่ SpO₂ · 20 / 30 / 40'</b>",
- "guide": "Narayanaswami P, et al. International consensus guidance for management of myasthenia gravis: 2020 update (Neurology 2021;96:114–122); Myasthenia Gravis Foundation of America. Emergency management of myasthenia gravis: guidance for first responders and emergency care (2024)",
- "variants": [
-  "ผู้ป่วย MG กิน pyridostigmine เกินขนาด น้ำลายมาก ม่านตาเล็ก ท้องเสีย fasciculation อ่อนแรง → cholinergic crisis หยุดยา",
-  "หญิงสาวเป็น MG CT ช่องอกพบ thymoma → thymectomy",
-  "GBS อ่อนแรงลามจากล่างขึ้นบน → ติดตาม FVC ซ้ำเช่นเดียวกัน"
- ],
- "src": "Unit 2.2 Emergency · Myasthenic crisis (respiratory monitoring) · Laboratory & imaging · ปี 4–5 (Med / Neuro) · โจทย์หลอก (SpO₂/ABG ปกติ)",
- "tags": ["2.2 Emergency", "2.3.6 Nervous system", "2.3.10 Respiratory", "2 Organ-system disorders", "2.3 Diseases by system"]
-},
-{
- "n": 96,
- "stem": "A 56-year-old man with alcohol-related cirrhosis and ascites presents with fever, diffuse abdominal tenderness, and new confusion. Blood pressure is 106/64 mmHg. Diagnostic paracentesis shows an ascitic fluid neutrophil count of 680 cells/mm³. Serum creatinine is 1.6 mg/dL (baseline 0.9 mg/dL) and total bilirubin 4.8 mg/dL. IV cefotaxime has been started. What additional treatment is most appropriate now?",
- "opts": [
-  "IV albumin",
-  "Large-volume paracentesis",
-  "Oral spironolactone",
-  "Terlipressin infusion",
-  "IV hydrocortisone"
- ],
- "ans": 0,
- "interp": "ตับแข็งมีน้ำในท้อง ไข้ ปวดท้อง สับสน ascitic PMN 680 = SBP ร่วม creatinine เพิ่มและ bilirubin สูง ได้ cefotaxime แล้ว → การรักษาเพิ่ม",
- "why": "SBP วินิจฉัยเมื่อ <b>ascitic PMN ≥ 250 cells/mm³</b> เริ่มยาทันทีไม่รอผลเพาะเชื้อ · ควรเจาะท้องวินิจฉัยในผู้ป่วยตับแข็งมีน้ำในท้องที่ admit ทุกราย · รักษา: cephalosporin รุ่นที่ 3 (cefotaxime/ceftriaxone) ปรับตามเชื้อดื้อยาในพื้นที่ + <b>IV albumin 1.5 g/kg ในวันที่ 1 (ภายใน 6 ชม.) และ 1 g/kg ในวันที่ 3</b> — ลดการเกิด hepatorenal syndrome และการเสียชีวิต (Sort, NEJM 1999) ได้ประโยชน์มากสุดเมื่อ creatinine > 1 mg/dL, BUN > 30 mg/dL หรือ bilirubin > 4 mg/dL · หยุดยาขับปัสสาวะและ NSAID ระวัง non-selective β-blocker เมื่อความดันต่ำ/AKI · หายแล้วให้ secondary prophylaxis ระยะยาว · (AASLD 2021: SBP → <b>albumin 1.5 g/kg วันที่ 1 และ 1 g/kg วันที่ 3</b>)",
- "wrong": {
-  "B": "เอาน้ำในท้องออกปริมาณมากขณะมี SBP และ AKI เพิ่มความเสี่ยงไตวาย · จะถูกถ้าผู้ป่วยอีกรายเป็นตับแข็งที่มีน้ำในท้องตึงจนหายใจลำบาก (tense ascites) ไม่มี SBP ไม่มี AKI — large-volume paracentesis ร่วม albumin 6–8 g ต่อน้ำที่เอาออก 1 L",
-  "C": "ยาขับปัสสาวะทำให้ AKI แย่ลง ต้องหยุดช่วงนี้ · จะถูกถ้าผู้ป่วยอีกรายเป็นตับแข็งที่มีน้ำในท้องปานกลาง ไม่ติดเชื้อ creatinine และ Na ปกติ — oral spironolactone ร่วมจำกัดเกลือ",
-  "D": "Terlipressin ใช้รักษา HRS-AKI ที่ไม่ตอบสนองหลังหยุดยาขับปัสสาวะและให้ albumin 2 วัน · จะถูกถ้าผู้ป่วยอีกรายเป็น SBP ที่ได้ยาปฏิชีวนะและ albumin ครบ 2 วันแล้ว creatinine ยังเพิ่มเป็น 2.8 mg/dL ไม่มีช็อกหรือยาพิษต่อไต — terlipressin infusion ร่วม albumin",
-  "E": "Hydrocortisone ใช้ใน septic shock ที่ต้องใช้ vasopressor ขนาดสูง แต่ความดันยังพอ · จะถูกถ้าผู้ป่วยอีกรายเป็นตับแข็งที่มี SBP ร่วม septic shock ต้องใช้ norepinephrine ขนาดสูงต่อเนื่อง — IV hydrocortisone 200 mg/วัน"
+ {
+  "n": 96,
+  "stem": "A 56-year-old man with alcohol-related cirrhosis and ascites presents with fever, diffuse abdominal tenderness, and new confusion. Blood pressure is 106/64 mmHg. Diagnostic paracentesis shows an ascitic fluid neutrophil count of 680 cells/mm³. Serum creatinine is 1.6 mg/dL (baseline 0.9 mg/dL) and total bilirubin 4.8 mg/dL. IV cefotaxime has been started. What additional treatment is most appropriate now?",
+  "opts": [
+   "IV albumin",
+   "Large-volume paracentesis",
+   "Oral spironolactone",
+   "Terlipressin infusion",
+   "IV hydrocortisone"
+  ],
+  "ans": 0,
+  "interp": "ตับแข็งมีน้ำในท้อง ไข้ ปวดท้อง สับสน ascitic PMN 680 = SBP ร่วม creatinine เพิ่มและ bilirubin สูง ได้ cefotaxime แล้ว → การรักษาเพิ่ม",
+  "why": "SBP วินิจฉัยเมื่อ <b>ascitic PMN ≥ 250 cells/mm³</b> เริ่มยาทันทีไม่รอผลเพาะเชื้อ · ควรเจาะท้องวินิจฉัยในผู้ป่วยตับแข็งมีน้ำในท้องที่ admit ทุกราย · รักษา: cephalosporin รุ่นที่ 3 (cefotaxime/ceftriaxone) ปรับตามเชื้อดื้อยาในพื้นที่ + <b>IV albumin 1.5 g/kg ในวันที่ 1 (ภายใน 6 ชม.) และ 1 g/kg ในวันที่ 3</b> — ลดการเกิด hepatorenal syndrome และการเสียชีวิต (Sort, NEJM 1999) ได้ประโยชน์มากสุดเมื่อ creatinine > 1 mg/dL, BUN > 30 mg/dL หรือ bilirubin > 4 mg/dL · หยุดยาขับปัสสาวะและ NSAID ระวัง non-selective β-blocker เมื่อความดันต่ำ/AKI · หายแล้วให้ secondary prophylaxis ระยะยาว · (AASLD 2021: SBP → <b>albumin 1.5 g/kg วันที่ 1 และ 1 g/kg วันที่ 3</b>)",
+  "wrong": {
+   "B": "เอาน้ำในท้องออกปริมาณมากขณะมี SBP และ AKI เพิ่มความเสี่ยงไตวาย · จะถูกถ้าผู้ป่วยอีกรายเป็นตับแข็งที่มีน้ำในท้องตึงจนหายใจลำบาก (tense ascites) ไม่มี SBP ไม่มี AKI — large-volume paracentesis ร่วม albumin 6–8 g ต่อน้ำที่เอาออก 1 L (เมื่อเอาออก > 5 L)",
+   "C": "ยาขับปัสสาวะทำให้ AKI แย่ลง ต้องหยุดช่วงนี้ · จะถูกถ้าผู้ป่วยอีกรายเป็นตับแข็งที่มีน้ำในท้องปานกลาง ไม่ติดเชื้อ creatinine และ Na ปกติ — oral spironolactone ร่วมจำกัดเกลือ",
+   "D": "Terlipressin ใช้รักษา HRS-AKI ที่ไม่ตอบสนองหลังหยุดยาขับปัสสาวะและให้ albumin 2 วัน · จะถูกถ้าผู้ป่วยอีกรายเป็น SBP ที่ได้ยาปฏิชีวนะและ albumin ครบ 2 วันแล้ว creatinine ยังเพิ่มเป็น 2.8 mg/dL ไม่มีช็อกหรือยาพิษต่อไต — terlipressin infusion ร่วม albumin",
+   "E": "Hydrocortisone ใช้ใน septic shock ที่ต้องใช้ vasopressor ขนาดสูง แต่ความดันยังพอ · จะถูกถ้าผู้ป่วยอีกรายเป็นตับแข็งที่มี SBP ร่วม septic shock ต้องใช้ norepinephrine ขนาดสูงต่อเนื่อง — IV hydrocortisone 200 mg/วัน"
+  },
+  "trap": "ให้แค่ยาปฏิชีวนะแล้วคิดว่าพอ — SBP ที่ <b>creatinine > 1 หรือ bilirubin > 4</b> ต้องได้ <b>albumin</b> ด้วยเพราะ HRS เป็นสาเหตุตายสำคัญ · ห้ามเจาะน้ำออกปริมาณมากและห้ามยาขับปัสสาวะช่วงนี้",
+  "summary": [
+   "เจาะท้องวินิจฉัยในผู้ป่วยตับแข็งมีน้ำในท้องที่ admit ทุกราย / มีไข้ ปวดท้อง สับสน ไตแย่ลง",
+   "SBP: ascitic PMN ≥ 250/mm³ → เริ่มยาทันทีไม่รอเพาะเชื้อ",
+   "ยา: cefotaxime/ceftriaxone (ปรับตามเชื้อดื้อยา/ติดเชื้อในโรงพยาบาล)",
+   "Albumin 1.5 g/kg วันที่ 1 และ 1 g/kg วันที่ 3 → ลด HRS และการตาย",
+   "หยุดยาขับปัสสาวะ NSAID · ระวัง NSBB เมื่อความดันต่ำ/AKI",
+   "PMN สูงมาก หลายเชื้อ หรือไม่ดีขึ้น → สงสัย secondary peritonitis (ลำไส้ทะลุ)",
+   "หายแล้ว → secondary prophylaxis ระยะยาว"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ A ความมั่นใจสูง — ตาม AASLD 2021 และ EASL 2018 · ถ้าสถานการณ์เปลี่ยนเป็น creatinine ยังเพิ่มหลังได้ albumin ครบ 2 วัน คำตอบจะเป็น terlipressin ร่วม albumin",
+  "mnemonic": "<b>'SBP: PMN 250 → Cefo + Albumin 1.5 (วันที่ 1) / 1.0 (วันที่ 3)'</b>",
+  "guide": "Biggins SW, et al. Diagnosis, evaluation, and management of ascites, spontaneous bacterial peritonitis and hepatorenal syndrome: 2021 practice guidance by the American Association for the Study of Liver Diseases (Hepatology 2021;74:1014–1048); European Association for the Study of the Liver. EASL Clinical Practice Guidelines for the management of patients with decompensated cirrhosis (J Hepatol 2018;69:406–460)",
+  "variants": [
+   "Ascitic PMN 120/mm³ แต่เพาะเชื้อขึ้น E. coli และไม่มีอาการ (bacterascites) → เจาะซ้ำก่อนตัดสินใจให้ยา",
+   "ตับแข็งมาด้วย UGIB → ceftriaxone ป้องกันการติดเชื้อร่วมรักษาเลือดออก",
+   "Ascitic protein ต่ำร่วมตับวายรุนแรงหรือไตเสื่อม ไม่เคยเป็น SBP → primary prophylaxis"
+  ],
+  "src": "Unit 2.2 Emergency · Spontaneous bacterial peritonitis · Treatment · ปี 4–5 (Med / GI)",
+  "tags": [
+   "2.2 Emergency",
+   "2.3.11 Digestive",
+   "2.3.1 Infectious & parasitic",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
  },
- "trap": "ให้แค่ยาปฏิชีวนะแล้วคิดว่าพอ — SBP ที่ <b>creatinine > 1 หรือ bilirubin > 4</b> ต้องได้ <b>albumin</b> ด้วยเพราะ HRS เป็นสาเหตุตายสำคัญ · ห้ามเจาะน้ำออกปริมาณมากและห้ามยาขับปัสสาวะช่วงนี้",
- "summary": [
-  "เจาะท้องวินิจฉัยในผู้ป่วยตับแข็งมีน้ำในท้องที่ admit ทุกราย / มีไข้ ปวดท้อง สับสน ไตแย่ลง",
-  "SBP: ascitic PMN ≥ 250/mm³ → เริ่มยาทันทีไม่รอเพาะเชื้อ",
-  "ยา: cefotaxime/ceftriaxone (ปรับตามเชื้อดื้อยา/ติดเชื้อในโรงพยาบาล)",
-  "Albumin 1.5 g/kg วันที่ 1 และ 1 g/kg วันที่ 3 → ลด HRS และการตาย",
-  "หยุดยาขับปัสสาวะ NSAID · ระวัง NSBB เมื่อความดันต่ำ/AKI",
-  "PMN สูงมาก หลายเชื้อ หรือไม่ดีขึ้น → สงสัย secondary peritonitis (ลำไส้ทะลุ)",
-  "หายแล้ว → secondary prophylaxis ระยะยาว"
- ],
- "opinion": "เห็นด้วยกับคำตอบ A ความมั่นใจสูง — ตาม AASLD 2021 และ EASL 2018 · ถ้าสถานการณ์เปลี่ยนเป็น creatinine ยังเพิ่มหลังได้ albumin ครบ 2 วัน คำตอบจะเป็น terlipressin ร่วม albumin",
- "mnemonic": "<b>'SBP: PMN 250 → Cefo + Albumin 1.5 (วันที่ 1) / 1.0 (วันที่ 3)'</b>",
- "guide": "Biggins SW, et al. Diagnosis, evaluation, and management of ascites, spontaneous bacterial peritonitis and hepatorenal syndrome: 2021 practice guidance by the American Association for the Study of Liver Diseases (Hepatology 2021;74:1014–1048); European Association for the Study of the Liver. EASL Clinical Practice Guidelines for the management of patients with decompensated cirrhosis (J Hepatol 2018;69:406–460)",
- "variants": [
-  "Ascitic PMN 120/mm³ แต่เพาะเชื้อขึ้น E. coli และไม่มีอาการ (bacterascites) → เจาะซ้ำก่อนตัดสินใจให้ยา",
-  "ตับแข็งมาด้วย UGIB → ceftriaxone ป้องกันการติดเชื้อร่วมรักษาเลือดออก",
-  "Ascitic protein ต่ำร่วมตับวายรุนแรงหรือไตเสื่อม ไม่เคยเป็น SBP → primary prophylaxis"
- ],
- "src": "Unit 2.2 Emergency · Spontaneous bacterial peritonitis · Treatment · ปี 4–5 (Med / GI)",
- "tags": ["2.2 Emergency", "2.3.11 Digestive", "2.3.1 Infectious & parasitic", "2 Organ-system disorders", "2.3 Diseases by system"]
-},
-{
- "n": 97,
- "stem": "A 15-year-old girl presents with sudden severe right lower abdominal pain for 5 hours with repeated vomiting. Her last menstrual period was 2 weeks ago, and a urine pregnancy test is negative. Ultrasound shows an enlarged right ovary (6 cm) with peripheral follicles and markedly reduced Doppler flow. At laparoscopy, the right adnexa is twisted three times around its pedicle. The ovary appears dark blue-black but is intact. The appendix and left ovary are normal. What is the most appropriate surgical management?",
- "opts": [
-  "Right salpingo-oophorectomy",
-  "Detorsion with ovarian preservation",
-  "Detorsion with routine contralateral oophoropexy",
-  "Appendectomy alone",
-  "Close and give IV antibiotics"
- ],
- "ans": 1,
- "interp": "วัยรุ่นปวดท้องน้อยขวาทันทีร่วมอาเจียน รังไข่ขวาโต Doppler ลดลง ส่องกล้องพบรังไข่บิด 3 รอบ สีดำคล้ำแต่ยังไม่เปื่อยยุ่ย → การผ่าตัดที่เหมาะสม",
- "why": "Adnexal torsion เป็นภาวะฉุกเฉินทางนรีเวชที่พบบ่อย · การบิดอุดหลอดเลือดดำและน้ำเหลืองก่อน → รังไข่บวม → สุดท้ายหลอดเลือดแดงถูกอุด · Doppler ยังมีเลือดไหลได้ ไม่ตัดการวินิจฉัย · สงสัย → <b>ส่องกล้องเร็ว</b> เพื่อรักษารังไข่และภาวะเจริญพันธุ์ · <b>สีดำคล้ำไม่ได้บอกว่ารังไข่ตาย</b> — หลังคลายการบิด รังไข่ส่วนใหญ่กลับมาทำงานได้ · ACOG CO 783: <b>คลายการบิดและเก็บรังไข่ไว้</b> ตัดรังไข่เฉพาะเมื่อเนื้อตายเปื่อยยุ่ยจนแตก · ถุงน้ำ functional มักยุบเอง ส่วนเนื้องอก (เช่น teratoma) อาจผ่าตัดเลาะภายหลัง · <b>ไม่แนะนำ oophoropexy เป็นประจำ</b> เพราะการบิดซ้ำพบไม่บ่อยและข้อมูลน้อย (พิจารณาเมื่อบิดซ้ำหรือมีรังไข่ข้างเดียว)",
- "wrong": {
-  "A": "การตัดรังไข่ในวัยรุ่นทั้งที่ยังไม่เปื่อยยุ่ยทำให้เสียภาวะเจริญพันธุ์โดยไม่จำเป็น · จะถูกถ้าผู้ป่วยอีกรายเป็นหญิงวัยหมดประจำเดือนที่รังไข่บิดร่วมก้อนที่สงสัยมะเร็ง — right salpingo-oophorectomy",
-  "C": "ACOG ไม่แนะนำ oophoropexy เป็นประจำ · จะถูกถ้าผู้ป่วยอีกรายเป็นวัยรุ่นที่รังไข่บิดซ้ำเป็นครั้งที่สอง หรือเหลือรังไข่ข้างเดียว — คลายการบิดร่วม oophoropexy",
-  "D": "ไส้ติ่งปกติ และปัญหาคือรังไข่บิด · จะถูกถ้าผู้ป่วยอีกรายส่องกล้องพบไส้ติ่งอักเสบบวมแดง รังไข่ทั้งสองข้างปกติ — appendectomy alone",
-  "E": "รังไข่บิดต้องแก้ด้วยการผ่าตัด ยาปฏิชีวนะไม่ช่วย · จะถูกถ้าผู้ป่วยอีกรายส่องกล้องพบ PID (ท่อนำไข่บวมแดงมีหนองเล็กน้อย) ไม่มีฝีที่ต้องระบาย — ปิดแผลและให้ IV antibiotics"
+ {
+  "n": 97,
+  "stem": "A 15-year-old girl presents with sudden severe right lower abdominal pain for 5 hours with repeated vomiting. Her last menstrual period was 2 weeks ago, and a urine pregnancy test is negative. Ultrasound shows an enlarged right ovary (6 cm) with peripheral follicles and markedly reduced Doppler flow. At laparoscopy, the right adnexa is twisted three times around its pedicle. The ovary appears dark blue-black but is intact. The appendix and left ovary are normal. What is the most appropriate surgical management?",
+  "opts": [
+   "Right salpingo-oophorectomy",
+   "Detorsion with ovarian preservation",
+   "Detorsion with routine contralateral oophoropexy",
+   "Appendectomy alone",
+   "Close and give IV antibiotics"
+  ],
+  "ans": 1,
+  "interp": "วัยรุ่นปวดท้องน้อยขวาทันทีร่วมอาเจียน รังไข่ขวาโต Doppler ลดลง ส่องกล้องพบรังไข่บิด 3 รอบ สีดำคล้ำแต่ยังไม่เปื่อยยุ่ย → การผ่าตัดที่เหมาะสม",
+  "why": "Adnexal torsion เป็นภาวะฉุกเฉินทางนรีเวชที่พบบ่อย · การบิดอุดหลอดเลือดดำและน้ำเหลืองก่อน → รังไข่บวม → สุดท้ายหลอดเลือดแดงถูกอุด · Doppler ยังมีเลือดไหลได้ ไม่ตัดการวินิจฉัย · สงสัย → <b>ส่องกล้องเร็ว</b> เพื่อรักษารังไข่และภาวะเจริญพันธุ์ · <b>สีดำคล้ำไม่ได้บอกว่ารังไข่ตาย</b> — หลังคลายการบิด รังไข่ส่วนใหญ่กลับมาทำงานได้ · ACOG CO 783: <b>คลายการบิดและเก็บรังไข่ไว้</b> ตัดรังไข่เฉพาะเมื่อเนื้อตายเปื่อยยุ่ยจนแตก · ถุงน้ำ functional มักยุบเอง ส่วนเนื้องอก (เช่น teratoma) อาจผ่าตัดเลาะภายหลัง · <b>ไม่แนะนำ oophoropexy เป็นประจำ</b> เพราะการบิดซ้ำพบไม่บ่อยและข้อมูลน้อย (พิจารณาเมื่อบิดซ้ำหรือมีรังไข่ข้างเดียว)",
+  "wrong": {
+   "A": "การตัดรังไข่ในวัยรุ่นทั้งที่ยังไม่เปื่อยยุ่ยทำให้เสียภาวะเจริญพันธุ์โดยไม่จำเป็น · จะถูกถ้าผู้ป่วยอีกรายเป็นหญิงวัยหมดประจำเดือนที่รังไข่บิดร่วมก้อนที่สงสัยมะเร็ง — right salpingo-oophorectomy",
+   "C": "ACOG ไม่แนะนำ oophoropexy เป็นประจำ · จะถูกถ้าผู้ป่วยอีกรายเป็นวัยรุ่นที่รังไข่บิดซ้ำเป็นครั้งที่สอง หรือเหลือรังไข่ข้างเดียว — คลายการบิดร่วม oophoropexy",
+   "D": "ไส้ติ่งปกติ และปัญหาคือรังไข่บิด · จะถูกถ้าผู้ป่วยอีกรายส่องกล้องพบไส้ติ่งอักเสบบวมแดง รังไข่ทั้งสองข้างปกติ — appendectomy alone",
+   "E": "รังไข่บิดต้องแก้ด้วยการผ่าตัด ยาปฏิชีวนะไม่ช่วย · จะถูกถ้าผู้ป่วยอีกรายส่องกล้องพบ PID (ท่อนำไข่บวมแดงมีหนองเล็กน้อย) ไม่มีฝีที่ต้องระบาย — ปิดแผลและให้ IV antibiotics"
+  },
+  "trap": "เห็นรังไข่สีดำแล้วตัดทิ้ง — <b>สีดำไม่ได้แปลว่าตาย</b> ส่วนใหญ่ฟื้นได้หลังคลายการบิด · ตัดเฉพาะเนื้อตายเปื่อยยุ่ย",
+  "summary": [
+   "ปวดท้องน้อยข้างเดียวทันทีร่วมคลื่นไส้อาเจียน + รังไข่โต → นึกถึงรังไข่บิด",
+   "Doppler ยังมีเลือดไหลได้ ไม่ตัดการวินิจฉัย",
+   "สงสัย → ส่องกล้องเร็ว อย่ารอ",
+   "คลายการบิดและเก็บรังไข่ไว้แม้สีดำคล้ำ · ตัดเฉพาะเนื้อตายเปื่อยยุ่ย",
+   "ไม่ทำ oophoropexy เป็นประจำ (พิจารณาเมื่อบิดซ้ำหรือรังไข่ข้างเดียว)",
+   "วัยรุ่นอาจบิดโดยไม่มีก้อนได้ราวครึ่งหนึ่ง"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ B ความมั่นใจสูง — ตาม ACOG Committee Opinion No. 783 · ถ้าสถานการณ์เปลี่ยนเป็นวัยหมดประจำเดือนร่วมก้อนสงสัยมะเร็ง คำตอบจะเป็น salpingo-oophorectomy",
+  "mnemonic": "<b>'รังไข่บิด: ดำก็คลาย · คลายแล้วเก็บ · เปื่อยถึงตัด'</b>",
+  "guide": "American College of Obstetricians and Gynecologists. Adnexal Torsion in Adolescents: ACOG Committee Opinion No. 783 (Obstet Gynecol 2019;134:e56–e63; reaffirmed)",
+  "variants": [
+   "หญิงตั้งครรภ์ไตรมาสแรกที่มี corpus luteum cyst ใหญ่ ปวดท้องข้างเดียวทันที → รังไข่บิด ส่องกล้องได้ขณะตั้งครรภ์",
+   "หญิงที่ได้ยากระตุ้นไข่ (ovarian hyperstimulation) ปวดท้องข้างเดียวทันที → เสี่ยงรังไข่บิด",
+   "เด็กหญิงก่อนวัยเจริญพันธุ์ปวดท้องน้อยทันที รังไข่ไม่มีก้อน → บิดได้แม้รังไข่ปกติ"
+  ],
+  "src": "Unit 2.2 Emergency · Adnexal (ovarian) torsion · Treatment · ปี 4–5 (OB-GYN / Ped Sx) · โจทย์หลอก (รังไข่สีดำยังเก็บได้)",
+  "tags": [
+   "2.2 Emergency",
+   "2.3.14 Genitourinary",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
  },
- "trap": "เห็นรังไข่สีดำแล้วตัดทิ้ง — <b>สีดำไม่ได้แปลว่าตาย</b> ส่วนใหญ่ฟื้นได้หลังคลายการบิด · ตัดเฉพาะเนื้อตายเปื่อยยุ่ย",
- "summary": [
-  "ปวดท้องน้อยข้างเดียวทันทีร่วมคลื่นไส้อาเจียน + รังไข่โต → นึกถึงรังไข่บิด",
-  "Doppler ยังมีเลือดไหลได้ ไม่ตัดการวินิจฉัย",
-  "สงสัย → ส่องกล้องเร็ว อย่ารอ",
-  "คลายการบิดและเก็บรังไข่ไว้แม้สีดำคล้ำ · ตัดเฉพาะเนื้อตายเปื่อยยุ่ย",
-  "ไม่ทำ oophoropexy เป็นประจำ (พิจารณาเมื่อบิดซ้ำหรือรังไข่ข้างเดียว)",
-  "วัยรุ่นอาจบิดโดยไม่มีก้อนได้ราวครึ่งหนึ่ง"
- ],
- "opinion": "เห็นด้วยกับคำตอบ B ความมั่นใจสูง — ตาม ACOG Committee Opinion No. 783 · ถ้าสถานการณ์เปลี่ยนเป็นวัยหมดประจำเดือนร่วมก้อนสงสัยมะเร็ง คำตอบจะเป็น salpingo-oophorectomy",
- "mnemonic": "<b>'รังไข่บิด: ดำก็คลาย · คลายแล้วเก็บ · เปื่อยถึงตัด'</b>",
- "guide": "American College of Obstetricians and Gynecologists. Adnexal Torsion in Adolescents: ACOG Committee Opinion No. 783 (Obstet Gynecol 2019;134:e56–e63; reaffirmed)",
- "variants": [
-  "หญิงตั้งครรภ์ไตรมาสแรกที่มี corpus luteum cyst ใหญ่ ปวดท้องข้างเดียวทันที → รังไข่บิด ส่องกล้องได้ขณะตั้งครรภ์",
-  "หญิงที่ได้ยากระตุ้นไข่ (ovarian hyperstimulation) ปวดท้องข้างเดียวทันที → เสี่ยงรังไข่บิด",
-  "เด็กหญิงก่อนวัยเจริญพันธุ์ปวดท้องน้อยทันที รังไข่ไม่มีก้อน → บิดได้แม้รังไข่ปกติ"
- ],
- "src": "Unit 2.2 Emergency · Adnexal (ovarian) torsion · Treatment · ปี 4–5 (OB-GYN / Ped Sx) · โจทย์หลอก (รังไข่สีดำยังเก็บได้)",
- "tags": ["2.2 Emergency", "2.3.14 Genitourinary", "2 Organ-system disorders", "2.3 Diseases by system"]
-},
-{
- "n": 98,
- "stem": "A 32-year-old man presents with a painful erection that has lasted 7 hours. He used an intracavernosal alprostadil injection last night. The penile shaft is fully rigid and tender, while the glans is soft. Corporal blood aspirate is dark, with pH 7.05, PO₂ 20 mmHg, and PCO₂ 78 mmHg. What is the most appropriate initial management?",
- "opts": [
-  "Immediate insertion of a penile prosthesis",
-  "Selective embolization of the cavernosal artery",
-  "Distal corporoglanular shunt surgery",
-  "Aspiration and intracavernosal phenylephrine",
-  "Observation with ice packs"
- ],
- "ans": 3,
- "interp": "ชายฉีดยา ED เข้าองคชาต → แข็งค้าง 7 ชม. ปวด ลำองคชาตแข็งแต่หัวนิ่ม เลือดจาก corpus สีดำ blood gas เป็นเลือดดำที่ขาดออกซิเจน (pH 7.05, PO₂ 20, PCO₂ 78) → ischemic priapism → การรักษาเริ่มต้น",
- "why": "Priapism = องคชาตแข็งค้าง > 4 ชม.โดยไม่สัมพันธ์กับการกระตุ้นทางเพศ · <b>Ischemic (low-flow)</b> เป็น compartment syndrome ขององคชาต: แข็งเต็มที่ ปวด · blood gas: <b>pH &lt; 7.25, PO₂ &lt; 30 mmHg, PCO₂ > 60 mmHg</b> · สาเหตุ: ยาฉีดรักษา ED, trazodone/antipsychotic (α-blockade), sickle cell disease, leukemia, cocaine · ยิ่งนานยิ่งเสี่ยงพังผืดและ ED ถาวร · AUA/SMSNA: <b>aspiration (± irrigation) ร่วมกับ intracavernosal phenylephrine</b> ราว 100–500 mcg ซ้ำทุก 3–5 นาที ติดตามความดันและชีพจร (α1-agonist ทำให้ cavernous smooth muscle หดตัว; เภสัชฯ ปี 2) → ไม่ได้ผล → distal shunt (± tunneling) → ดื้อต่อการรักษาหรือนานมาก → พิจารณา penile prosthesis · <b>Non-ischemic (high-flow)</b> จากบาดเจ็บ perineum: ไม่ปวด แข็งไม่เต็มที่ blood gas เหมือนเลือดแดง → สังเกตอาการก่อน ± embolization",
- "wrong": {
-  "A": "Prosthesis เป็นทางเลือกเมื่อรักษาทุกขั้นแล้วไม่ได้ผล ไม่ใช่ขั้นแรก · จะถูกถ้าผู้ป่วยอีกรายเป็น ischemic priapism นานกว่า 36 ชม. ที่ล้มเหลวทั้ง phenylephrine และ shunt — พิจารณา immediate insertion of a penile prosthesis",
-  "B": "Embolization ใช้กับ non-ischemic (high-flow) priapism จาก arteriocavernous fistula · จะถูกถ้าผู้ป่วยอีกรายเป็นเด็กชายหลังตกคร่อมราว องคชาตแข็งไม่เต็มที่ ไม่ปวด เลือดที่ดูดเป็นสีแดงสด blood gas คล้ายเลือดแดง และ fistula ไม่หายเองหลังเฝ้าดู — selective embolization of the cavernosal artery",
-  "C": "Shunt ทำหลังจาก aspiration และ phenylephrine ไม่ได้ผล · จะถูกถ้าผู้ป่วยอีกรายเป็น ischemic priapism ที่ทำ aspiration และฉีด phenylephrine ซ้ำหลายครั้งแล้วยังแข็งค้าง — distal corporoglanular shunt surgery",
-  "E": "Ischemic priapism เป็นภาวะขาดเลือด การเฝ้าดูทำให้เนื้อเยื่อเสียหายถาวร · จะถูกถ้าผู้ป่วยอีกรายเป็น non-ischemic priapism หลังบาดเจ็บ perineum ไม่ปวด blood gas เป็นเลือดแดง — observation with ice packs เพราะหายเองได้บ่อย"
+ {
+  "n": 98,
+  "stem": "A 32-year-old man presents with a painful erection that has lasted 7 hours. He used an intracavernosal alprostadil injection last night. The penile shaft is fully rigid and tender, while the glans is soft. Corporal blood aspirate is dark, with pH 7.05, PO₂ 20 mmHg, and PCO₂ 78 mmHg. What is the most appropriate initial management?",
+  "opts": [
+   "Immediate insertion of a penile prosthesis",
+   "Selective embolization of the cavernosal artery",
+   "Distal corporoglanular shunt surgery",
+   "Aspiration and intracavernosal phenylephrine",
+   "Observation with ice packs"
+  ],
+  "ans": 3,
+  "interp": "ชายฉีดยา ED เข้าองคชาต → แข็งค้าง 7 ชม. ปวด ลำองคชาตแข็งแต่หัวนิ่ม เลือดจาก corpus สีดำ blood gas เป็นเลือดดำที่ขาดออกซิเจน (pH 7.05, PO₂ 20, PCO₂ 78) → ischemic priapism → การรักษาเริ่มต้น",
+  "why": "Priapism = องคชาตแข็งค้าง > 4 ชม.โดยไม่สัมพันธ์กับการกระตุ้นทางเพศ · <b>Ischemic (low-flow)</b> เป็น compartment syndrome ขององคชาต: แข็งเต็มที่ ปวด · blood gas: <b>pH &lt; 7.25, PO₂ &lt; 30 mmHg, PCO₂ > 60 mmHg</b> · สาเหตุ: ยาฉีดรักษา ED, trazodone/antipsychotic (α-blockade), sickle cell disease, leukemia, cocaine · ยิ่งนานยิ่งเสี่ยงพังผืดและ ED ถาวร · AUA/SMSNA: <b>aspiration (± irrigation) ร่วมกับ intracavernosal phenylephrine</b> ราว 100–500 mcg ซ้ำทุก 3–5 นาที ติดตามความดันและชีพจร (α1-agonist ทำให้ cavernous smooth muscle หดตัว; เภสัชฯ ปี 2) → ไม่ได้ผล → distal shunt (± tunneling) → ดื้อต่อการรักษาหรือนานมาก → พิจารณา penile prosthesis · <b>Non-ischemic (high-flow)</b> จากบาดเจ็บ perineum: ไม่ปวด แข็งไม่เต็มที่ blood gas เหมือนเลือดแดง → สังเกตอาการก่อน ± embolization",
+  "wrong": {
+   "A": "Prosthesis เป็นทางเลือกเมื่อรักษาทุกขั้นแล้วไม่ได้ผล ไม่ใช่ขั้นแรก · จะถูกถ้าผู้ป่วยอีกรายเป็น ischemic priapism นานกว่า 36 ชม. ที่ล้มเหลวทั้ง phenylephrine และ shunt — พิจารณา immediate insertion of a penile prosthesis",
+   "B": "Embolization ใช้กับ non-ischemic (high-flow) priapism จาก arteriocavernous fistula · จะถูกถ้าผู้ป่วยอีกรายเป็นเด็กชายหลังตกคร่อมราว องคชาตแข็งไม่เต็มที่ ไม่ปวด เลือดที่ดูดเป็นสีแดงสด blood gas คล้ายเลือดแดง และ fistula ไม่หายเองหลังเฝ้าดู — selective embolization of the cavernosal artery",
+   "C": "Shunt ทำหลังจาก aspiration และ phenylephrine ไม่ได้ผล · จะถูกถ้าผู้ป่วยอีกรายเป็น ischemic priapism ที่ทำ aspiration และฉีด phenylephrine ซ้ำหลายครั้งแล้วยังแข็งค้าง — distal corporoglanular shunt surgery",
+   "E": "Ischemic priapism เป็นภาวะขาดเลือด การเฝ้าดูทำให้เนื้อเยื่อเสียหายถาวร · จะถูกถ้าผู้ป่วยอีกรายเป็น non-ischemic priapism หลังบาดเจ็บ perineum ไม่ปวด blood gas เป็นเลือดแดง — observation with ice packs เพราะหายเองได้บ่อย"
+  },
+  "trap": "คิดว่ารอหรือประคบเย็นพอ — ischemic priapism คือ<b>ภาวะขาดเลือด</b> ต้อง aspiration + phenylephrine เร็ว · แยกจาก high-flow ด้วย <b>blood gas และอาการปวด</b>",
+  "summary": [
+   "Priapism = แข็งค้าง > 4 ชม. · แยก ischemic vs non-ischemic ด้วยอาการ blood gas ± Doppler",
+   "Ischemic: แข็งเต็มที่ ปวด · pH &lt; 7.25, PO₂ &lt; 30, PCO₂ > 60",
+   "สาเหตุ: ยาฉีด ED, trazodone/antipsychotic, sickle cell, leukemia, cocaine",
+   "รักษา: aspiration ± irrigation + intracavernosal phenylephrine 100–500 mcg ทุก 3–5 นาที",
+   "ไม่ได้ผล → distal shunt → ดื้อ/นานมาก → penile prosthesis",
+   "Non-ischemic (หลังบาดเจ็บ perineum): ไม่ปวด เลือดแดง → สังเกตอาการ ± embolization"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ D ความมั่นใจสูง — ตาม AUA/SMSNA 2021 และ 2022 · ถ้าสถานการณ์เปลี่ยนเป็นไม่ปวดหลังตกคร่อมและ blood gas เป็นเลือดแดง คำตอบจะเป็นเฝ้าสังเกตอาการ",
+  "mnemonic": "<b>'Priapism ปวด + เลือดดำ = ดูด + Phenylephrine · ไม่ปวด + เลือดแดง = รอ ± embolize'</b>",
+  "guide": "Bivalacqua TJ, et al. Acute ischemic priapism: an AUA/SMSNA guideline (J Urol 2021;206:1114); Bivalacqua TJ, et al. The diagnosis and management of recurrent ischemic priapism, priapism in sickle cell patients, and non-ischemic priapism: an AUA/SMSNA guideline (J Urol 2022;208:43–52)",
+  "variants": [
+   "ชายเป็น sickle cell disease มี priapism 6 ชม. → รักษาแบบเดียวกัน (aspiration + phenylephrine) ไม่รอ exchange transfusion",
+   "ชายกิน trazodone แล้วองคชาตแข็งค้างปวด → ischemic priapism จากยา α-blockade",
+   "ผู้ป่วย CML ที่ WBC สูงมากมี priapism → ischemic priapism จาก hyperleukocytosis"
+  ],
+  "src": "Unit 2.2 Emergency · Ischemic priapism · Treatment · ปี 4–5 (Uro) + เภสัชวิทยา ปี 2",
+  "tags": [
+   "2.2 Emergency",
+   "2.3.14 Genitourinary",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
  },
- "trap": "คิดว่ารอหรือประคบเย็นพอ — ischemic priapism คือ<b>ภาวะขาดเลือด</b> ต้อง aspiration + phenylephrine เร็ว · แยกจาก high-flow ด้วย <b>blood gas และอาการปวด</b>",
- "summary": [
-  "Priapism = แข็งค้าง > 4 ชม. · แยก ischemic vs non-ischemic ด้วยอาการ blood gas ± Doppler",
-  "Ischemic: แข็งเต็มที่ ปวด · pH &lt; 7.25, PO₂ &lt; 30, PCO₂ > 60",
-  "สาเหตุ: ยาฉีด ED, trazodone/antipsychotic, sickle cell, leukemia, cocaine",
-  "รักษา: aspiration ± irrigation + intracavernosal phenylephrine 100–500 mcg ทุก 3–5 นาที",
-  "ไม่ได้ผล → distal shunt → ดื้อ/นานมาก → penile prosthesis",
-  "Non-ischemic (หลังบาดเจ็บ perineum): ไม่ปวด เลือดแดง → สังเกตอาการ ± embolization"
- ],
- "opinion": "เห็นด้วยกับคำตอบ D ความมั่นใจสูง — ตาม AUA/SMSNA 2021 และ 2022 · ถ้าสถานการณ์เปลี่ยนเป็นไม่ปวดหลังตกคร่อมและ blood gas เป็นเลือดแดง คำตอบจะเป็นเฝ้าสังเกตอาการ",
- "mnemonic": "<b>'Priapism ปวด + เลือดดำ = ดูด + Phenylephrine · ไม่ปวด + เลือดแดง = รอ ± embolize'</b>",
- "guide": "Bivalacqua TJ, et al. Acute ischemic priapism: an AUA/SMSNA guideline (J Urol 2021;206:1114); Bivalacqua TJ, et al. The diagnosis and management of recurrent ischemic priapism, priapism in sickle cell patients, and non-ischemic priapism: an AUA/SMSNA guideline (J Urol 2022;208:43–52)",
- "variants": [
-  "ชายเป็น sickle cell disease มี priapism 6 ชม. → รักษาแบบเดียวกัน (aspiration + phenylephrine) ไม่รอ exchange transfusion",
-  "ชายกิน trazodone แล้วองคชาตแข็งค้างปวด → ischemic priapism จากยา α-blockade",
-  "ผู้ป่วย CML ที่ WBC สูงมากมี priapism → ischemic priapism จาก hyperleukocytosis"
- ],
- "src": "Unit 2.2 Emergency · Ischemic priapism · Treatment · ปี 4–5 (Uro) + เภสัชวิทยา ปี 2",
- "tags": ["2.2 Emergency", "2.3.14 Genitourinary", "2 Organ-system disorders", "2.3 Diseases by system"]
-},
-{
- "n": 99,
- "stem": "A 24-year-old woman was admitted after ingesting 40 paracetamol tablets following the end of a relationship. She has completed acetylcysteine treatment and is now medically fit for discharge. On interview, she says she still wants to die, regrets surviving, and plans to jump from the roof of her apartment building. She lives alone. She refuses further treatment and asks to leave now. What is the most appropriate management?",
- "opts": [
-  "Discharge after she signs a refusal-of-treatment form",
-  "Discharge with a no-suicide contract",
-  "Psychiatric admission, involuntary if necessary",
-  "Start fluoxetine and arrange clinic follow-up in 2 weeks",
-  "Discharge with a safety plan and crisis hotline number"
- ],
- "ans": 2,
- "interp": "หลังกินยาเกินขนาดเพื่อฆ่าตัวตาย รักษาทางกายครบแล้ว แต่ยังตั้งใจตาย เสียใจที่รอด มีแผนวิธีรุนแรง อยู่คนเดียว และปฏิเสธการรักษา → การดูแลที่เหมาะสม",
- "why": "หลัง self-harm ทุกรายต้อง<b>ประเมินจิตสังคมและความเสี่ยงฆ่าตัวตายก่อนจำหน่าย</b> ไม่ใช่แค่ร่างกายปลอดภัย · ลักษณะความเสี่ยงสูง: <b>ยังตั้งใจตาย มีแผนและวิธีรุนแรง เสียใจที่รอด</b> สิ้นหวัง อยู่คนเดียว มีโรคซึมเศร้า/สุรา เคยพยายามมาก่อน · ความเสี่ยงสูง → <b>รับไว้รักษาในหอผู้ป่วยจิตเวช</b> เฝ้าระวังใกล้ชิด เอาของอันตรายออก ประเมินและรักษาโรคจิตเวช · ผู้ป่วยปฏิเสธ → <b>พ.ร.บ.สุขภาพจิต พ.ศ. 2551 และที่แก้ไขเพิ่มเติม (ฉบับที่ 2) พ.ศ. 2562 มาตรา 22</b>: บุคคลที่มีความผิดปกติทางจิตและ<b>มีภาวะอันตราย</b> หรือ<b>มีความจำเป็นต้องได้รับการบำบัดรักษา</b> ต้องได้รับการบำบัดรักษา แม้ไม่ยินยอม ตามขั้นตอนตรวจวินิจฉัยและส่งสถานบำบัดรักษา · no-suicide contract ไม่มีหลักฐานว่าป้องกันได้",
- "wrong": {
-  "A": "ผู้ป่วยมีความผิดปกติทางจิตร่วมภาวะอันตรายต่อตนเอง การปฏิเสธจึงไม่ยุติหน้าที่ดูแล · จะถูกถ้าผู้ป่วยอีกรายมี decision-making capacity สมบูรณ์ ไม่มีความผิดปกติทางจิตหรือความเสี่ยงฆ่าตัวตาย และปฏิเสธการนอนสังเกตอาการปวดท้องเล็กน้อย — ให้ลงชื่อปฏิเสธการรักษาแล้วกลับบ้านพร้อมคำแนะนำ",
-  "B": "สัญญาว่าจะไม่ฆ่าตัวตายไม่ได้ลดความเสี่ยงและทำให้ผู้ดูแลวางใจผิด · ไม่มีสถานการณ์ใดที่แนะนำ no-suicide contract เป็นมาตรการความปลอดภัย เพราะไม่มีหลักฐานว่าลดการฆ่าตัวตาย (ใช้ safety plan แทน)",
-  "D": "Antidepressant ใช้เวลาหลายสัปดาห์ และผู้ป่วยความเสี่ยงสูงไม่ควรกลับไปอยู่คนเดียว · จะถูกถ้าผู้ป่วยอีกรายเป็น major depressive disorder ระดับปานกลาง ไม่มีความคิดฆ่าตัวตาย ยังทำงานได้บางส่วน — start fluoxetine and arrange clinic follow-up in 2 weeks",
-  "E": "Safety plan เหมาะกับความเสี่ยงต่ำ · จะถูกถ้าผู้ป่วยอีกรายกินยาเกินขนาดแบบหุนหันหลังทะเลาะ ไม่ตั้งใจตายแล้ว เสียใจที่ทำ ไม่มีแผน อยู่กับครอบครัวที่ดูแลได้และเก็บยา/ของอันตรายแล้ว — กลับบ้านพร้อม safety plan สายด่วนสุขภาพจิต 1323 และนัดติดตามเร็ว"
+ {
+  "n": 99,
+  "stem": "A 24-year-old woman was admitted after ingesting 40 paracetamol tablets following the end of a relationship. Over the past month she has had persistent low mood, insomnia, poor appetite, and loss of interest in activities. She has completed acetylcysteine treatment and is now medically fit for discharge. On interview, she says she still wants to die, regrets surviving, and plans to jump from the roof of her apartment building. She lives alone. She refuses further treatment and asks to leave now. What is the most appropriate management?",
+  "opts": [
+   "Discharge after she signs a refusal-of-treatment form",
+   "Discharge with a no-suicide contract",
+   "Psychiatric admission, involuntary if necessary",
+   "Start fluoxetine and arrange clinic follow-up in 2 weeks",
+   "Discharge with a safety plan and crisis hotline number"
+  ],
+  "ans": 2,
+  "interp": "หลังกินยาเกินขนาดเพื่อฆ่าตัวตาย มีอาการซึมเศร้า 1 เดือน (อารมณ์เศร้า นอนไม่หลับ เบื่ออาหาร หมดความสนใจ) รักษาทางกายครบแล้ว แต่ยังตั้งใจตาย เสียใจที่รอด มีแผนวิธีรุนแรง อยู่คนเดียว และปฏิเสธการรักษา → การดูแลที่เหมาะสม",
+  "why": "หลัง self-harm ทุกรายต้องได้<b>การประเมินจิตสังคมรายบุคคล (psychosocial assessment)</b> ก่อนจำหน่าย ไม่ใช่แค่ร่างกายปลอดภัย · NICE NG225 <b>ไม่ให้ใช้เครื่องมือหรือการแบ่งระดับความเสี่ยง (ต่ำ/กลาง/สูง) ทำนายการฆ่าตัวตายหรือตัดสินว่าใครจำหน่ายได้</b> แต่ให้ดูความต้องการและสถานการณ์ของแต่ละคน: <b>ยังตั้งใจตายหรือไม่ มีแผน/วิธีที่เข้าถึงได้หรือไม่ เสียใจที่รอดหรือไม่</b> มีโรคจิตเวช (ซึมเศร้า) สุรา และมีคนดูแลหรือไม่ · ในโจทย์ยังตั้งใจตาย มีแผนรุนแรง อยู่คนเดียว ร่วมอาการซึมเศร้า → ความปลอดภัยต้องการ<b>การดูแลในหอผู้ป่วยจิตเวช</b> เฝ้าระวังใกล้ชิด เอาของอันตรายออก รักษาโรคซึมเศร้า · ผู้ป่วยปฏิเสธ → <b>พ.ร.บ.สุขภาพจิต พ.ศ. 2551 และที่แก้ไขเพิ่มเติม (ฉบับที่ 2) พ.ศ. 2562 มาตรา 22</b>: บุคคลที่มี<b>ความผิดปกติทางจิต</b> และ<b>มีภาวะอันตราย</b>หรือ<b>มีความจำเป็นต้องได้รับการบำบัดรักษา</b> ต้องได้รับการบำบัดรักษาแม้ไม่ยินยอม ตามขั้นตอนตรวจวินิจฉัยและส่งสถานบำบัดรักษา · no-suicide contract ไม่มีหลักฐานว่าป้องกันได้",
+  "wrong": {
+   "A": "ผู้ป่วยมีความผิดปกติทางจิตร่วมภาวะอันตรายต่อตนเอง การปฏิเสธจึงไม่ยุติหน้าที่ดูแล · จะถูกถ้าผู้ป่วยอีกรายมี decision-making capacity สมบูรณ์ ไม่มีความผิดปกติทางจิตหรือความเสี่ยงฆ่าตัวตาย และปฏิเสธการนอนสังเกตอาการปวดท้องเล็กน้อย — ให้ลงชื่อปฏิเสธการรักษาแล้วกลับบ้านพร้อมคำแนะนำ",
+   "B": "สัญญาว่าจะไม่ฆ่าตัวตายไม่ได้ลดความเสี่ยงและทำให้ผู้ดูแลวางใจผิด · ไม่มีสถานการณ์ใดที่แนะนำ no-suicide contract เป็นมาตรการความปลอดภัย เพราะไม่มีหลักฐานว่าลดการฆ่าตัวตาย (ใช้ safety plan แทน)",
+   "D": "Antidepressant ใช้เวลาหลายสัปดาห์ และการกลับไปอยู่คนเดียวขณะยังมีแผนฆ่าตัวตายไม่ปลอดภัย · จะถูกถ้าผู้ป่วยอีกรายอายุ 40 ปี เป็น major depressive disorder ระดับปานกลาง ไม่มีความคิดฆ่าตัวตาย ยังทำงานได้บางส่วน — start fluoxetine and arrange clinic follow-up in 2 weeks",
+   "E": "Safety plan แล้วกลับบ้านใช้ได้เมื่อการประเมินรายบุคคลพบว่าไม่ตั้งใจตายแล้วและมีคนดูแล แต่ในโจทย์ยังมีแผนและอยู่คนเดียว · จะถูกถ้าผู้ป่วยอีกรายกินยาเกินขนาดแบบหุนหันหลังทะเลาะ ไม่ตั้งใจตายแล้ว เสียใจที่ทำ ไม่มีแผน ไม่มีโรคจิตเวชรุนแรง อยู่กับครอบครัวที่ดูแลได้และเก็บยา/ของอันตรายแล้ว — กลับบ้านพร้อม safety plan สายด่วนสุขภาพจิต 1323 และนัดติดตามเร็ว"
+  },
+  "trap": "“ร่างกายปลอดภัยแล้ว = กลับบ้านได้” — หลัง self-harm ต้อง<b>ประเมินจิตสังคมรายบุคคลก่อนจำหน่ายทุกราย</b> (ไม่ใช้ป้ายระดับความเสี่ยงตัดสิน) · มีโรคทางจิต + ภาวะอันตราย + ปฏิเสธการรักษา → <b>พ.ร.บ.สุขภาพจิต</b>",
+  "summary": [
+   "หลัง self-harm ทุกราย ประเมินจิตสังคมรายบุคคลก่อนจำหน่าย",
+   "NICE NG225: ไม่ใช้เครื่องมือ/ระดับความเสี่ยงทำนายหรือตัดสินการจำหน่าย ให้วางแผนตามความต้องการ",
+   "ประเด็นที่ต้องถาม: ยังตั้งใจตายไหม มีแผน/วิธีที่เข้าถึงได้ไหม เสียใจที่รอดไหม โรคจิตเวช/สุรา มีคนดูแลไหม",
+   "ยังตั้งใจตาย มีแผน ไม่มีคนดูแล → admit จิตเวช เฝ้าใกล้ชิด เอาของอันตรายออก",
+   "มีความผิดปกติทางจิต + ภาวะอันตราย/จำเป็นต้องบำบัด + ปฏิเสธ → รับไว้รักษาโดยไม่สมัครใจตาม พ.ร.บ.สุขภาพจิต มาตรา 22",
+   "กลับบ้านได้ → safety plan, จำกัดการเข้าถึงวิธี, สายด่วน 1323, นัดติดตามเร็ว · no-suicide contract ไม่ได้ผล",
+   "ถามเรื่องฆ่าตัวตายตรง ๆ ไม่เพิ่มความเสี่ยง"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ C ความมั่นใจสูง — ตามหลักการประเมินรายบุคคลของ NICE NG225 และ พ.ร.บ.สุขภาพจิต มาตรา 22 · ถ้าสถานการณ์เปลี่ยนเป็นไม่ตั้งใจตายแล้วและมีครอบครัวดูแล คำตอบจะเป็นกลับบ้านพร้อม safety plan",
+  "mnemonic": "<b>'ยังอยากตาย + มีแผน + อยู่คนเดียว = Admit (ไม่ยอม → พ.ร.บ.สุขภาพจิต)'</b>",
+  "guide": "พระราชบัญญัติสุขภาพจิต พ.ศ. 2551 และที่แก้ไขเพิ่มเติม (ฉบับที่ 2) พ.ศ. 2562 — มาตรา 22; National Institute for Health and Care Excellence. Self-harm: assessment, management and preventing recurrence (NICE guideline NG225, 2022)",
+  "variants": [
+   "ชายสูงอายุเพิ่งเสียภรรยา ดื่มสุรา มีปืนที่บ้าน ซึมเศร้า → ความเสี่ยงสูง ถามเรื่องอาวุธและจำกัดการเข้าถึง",
+   "วัยรุ่นกรีดข้อมือตื้น ๆ เพื่อระบายอารมณ์ ไม่ตั้งใจตาย → ยังต้องประเมินจิตสังคมและติดตามต่อเนื่อง",
+   "ผู้ป่วยจิตเภทหูแว่วสั่งให้ทำร้ายผู้อื่น ปฏิเสธการรักษา → รับไว้รักษาโดยไม่สมัครใจตาม พ.ร.บ.สุขภาพจิต (ภาวะอันตรายต่อผู้อื่น)"
+  ],
+  "src": "Unit 2.2 Emergency · Suicide risk after self-harm · Treatment · ปี 4–5 (Psych) + กฎหมายไทย",
+  "tags": [
+   "2.2 Emergency",
+   "2.3.5 Mental & behavioral",
+   "2.3.19 External causes",
+   "1.8 Medical ethics & law",
+   "1 Normal & general care",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
  },
- "trap": "“ร่างกายปลอดภัยแล้ว = กลับบ้านได้” — หลัง self-harm ต้อง<b>ประเมินความเสี่ยงฆ่าตัวตายก่อนจำหน่ายทุกราย</b> · ผู้ป่วยมีภาวะอันตรายที่ปฏิเสธการรักษา → <b>พ.ร.บ.สุขภาพจิต</b>",
- "summary": [
-  "หลัง self-harm ทุกราย ประเมินจิตสังคมและความเสี่ยงฆ่าตัวตายก่อนจำหน่าย",
-  "ความเสี่ยงสูง: ยังตั้งใจตาย มีแผน/วิธีรุนแรง เสียใจที่รอด สิ้นหวัง อยู่คนเดียว โรคจิตเวช/สุรา เคยพยายามมาก่อน",
-  "ความเสี่ยงสูง → admit จิตเวช เฝ้าใกล้ชิด เอาของอันตรายออก",
-  "ปฏิเสธ + มีภาวะอันตราย/จำเป็นต้องบำบัด → รับไว้รักษาโดยไม่สมัครใจตาม พ.ร.บ.สุขภาพจิต มาตรา 22",
-  "ความเสี่ยงต่ำ → safety plan, จำกัดการเข้าถึงวิธี, สายด่วน 1323, นัดติดตามเร็ว",
-  "No-suicide contract ไม่มีหลักฐานว่าได้ผล",
-  "ถามเรื่องฆ่าตัวตายตรง ๆ ไม่เพิ่มความเสี่ยง"
- ],
- "opinion": "เห็นด้วยกับคำตอบ C ความมั่นใจสูง — ตามหลักเวชปฏิบัติจิตเวช NICE NG225 และ พ.ร.บ.สุขภาพจิต · ถ้าสถานการณ์เปลี่ยนเป็นไม่ตั้งใจตายแล้วและมีครอบครัวดูแล คำตอบจะเป็นกลับบ้านพร้อม safety plan",
- "mnemonic": "<b>'ยังอยากตาย + มีแผน + อยู่คนเดียว = Admit (ไม่ยอม → พ.ร.บ.สุขภาพจิต)'</b>",
- "guide": "พระราชบัญญัติสุขภาพจิต พ.ศ. 2551 และที่แก้ไขเพิ่มเติม (ฉบับที่ 2) พ.ศ. 2562 — มาตรา 22; National Institute for Health and Care Excellence. Self-harm: assessment, management and preventing recurrence (NICE guideline NG225, 2022)",
- "variants": [
-  "ชายสูงอายุเพิ่งเสียภรรยา ดื่มสุรา มีปืนที่บ้าน ซึมเศร้า → ความเสี่ยงสูง ถามเรื่องอาวุธและจำกัดการเข้าถึง",
-  "วัยรุ่นกรีดข้อมือตื้น ๆ เพื่อระบายอารมณ์ ไม่ตั้งใจตาย → ยังต้องประเมินจิตสังคมและติดตามต่อเนื่อง",
-  "ผู้ป่วยจิตเภทหูแว่วสั่งให้ทำร้ายผู้อื่น ปฏิเสธการรักษา → รับไว้รักษาโดยไม่สมัครใจตาม พ.ร.บ.สุขภาพจิต (ภาวะอันตรายต่อผู้อื่น)"
- ],
- "src": "Unit 2.2 Emergency · Suicide risk after self-harm · Treatment · ปี 4–5 (Psych) + กฎหมายไทย",
- "tags": ["2.2 Emergency", "2.3.5 Mental & behavioral", "2.3.19 External causes", "1.8 Medical ethics & law", "1 Normal & general care", "2 Organ-system disorders", "2.3 Diseases by system"]
-},
-{
- "n": 100,
- "stem": "A 48-year-old man had several episodes of forceful vomiting after a night of heavy drinking. Shortly afterward, he developed severe retrosternal and upper abdominal pain radiating to the back, with shortness of breath. Temperature is 38.2 °C, pulse 118/min, and blood pressure 110/70 mmHg. There is crepitus over the base of the neck. Chest radiograph shows pneumomediastinum and a left pleural effusion. The ECG shows sinus tachycardia only. What is the most likely diagnosis?",
- "opts": [
-  "Mallory–Weiss tear",
-  "Acute myocardial infarction",
-  "Acute aortic dissection",
-  "Perforated peptic ulcer",
-  "Spontaneous esophageal rupture"
- ],
- "ans": 4,
- "interp": "ดื่มสุราหนักแล้วอาเจียนแรงหลายครั้ง → เจ็บอกร้าวหลังทันที เหนื่อย ไข้ มีลมใต้ผิวหนังที่คอ CXR มี pneumomediastinum และน้ำในช่องปอดซ้าย ECG ไม่มี ischemia → Dx",
- "why": "Boerhaave syndrome = หลอดอาหาร<b>ทะลุทุกชั้น (transmural)</b> จากความดันในหลอดอาหารสูงทันทีขณะอาเจียนโดยกล้ามเนื้อหูรูดบนไม่คลาย · ตำแหน่งบ่อยคือ<b>ผนังด้านซ้ายหลังของหลอดอาหารส่วนล่างเหนือ GE junction</b> (กล้ามเนื้อบาง) → <b>left pleural effusion</b> · Mackler triad: อาเจียน + เจ็บอก + subcutaneous emphysema · CXR: pneumomediastinum, left effusion, ลมรอบหลอดอาหาร · ยืนยันด้วย <b>CT ช่องอกร่วม oral water-soluble contrast</b> (หรือ esophagogram) · น้ำในช่องปอด: amylase (จากน้ำลาย) สูง pH ต่ำ อาจมีเศษอาหาร · รักษา: NPO, กู้ชีพ, ยาปฏิชีวนะครอบคลุม + antifungal, PPI, ผ่าตัดซ่อม/ระบายเร็ว (ผลดีที่สุดถ้าภายใน 24 ชม.) หรือ stent/endoscopic therapy ในบางราย · ล่าช้า → mediastinitis เสียชีวิตสูง",
- "wrong": {
-  "A": "Mallory–Weiss เป็นการฉีกเฉพาะเยื่อบุ ทำให้อาเจียนเป็นเลือด ไม่มีลมรั่ว · จะถูกถ้าผู้ป่วยอีกรายดื่มสุราหนักแล้วอาเจียนหลายครั้ง ต่อมาอาเจียนเป็นเลือดสด สัญญาณชีพคงที่ ไม่มี subcutaneous emphysema",
-  "B": "ECG ไม่มี ischemia และมีลมในช่องอก · จะถูกถ้าผู้ป่วยอีกรายเจ็บแน่นอกร้าวไปแขนซ้าย เหงื่อออก ECG มี ST elevation ใน V1–V4 และ troponin สูง",
-  "C": "Dissection ไม่ทำให้เกิดลมใต้ผิวหนังหรือ pneumomediastinum · จะถูกถ้าผู้ป่วยอีกรายมีความดันสูง เจ็บอกแบบฉีกทะลุหลังทันที ความดันแขนขวาและซ้ายต่างกัน 30 mmHg และ CXR มี mediastinum กว้าง",
-  "D": "Perforated PU ให้ free air ใต้กระบังลมและท้องแข็ง ไม่ใช่ pneumomediastinum กับ left effusion · จะถูกถ้าผู้ป่วยอีกรายกิน NSAID ปวดท้องบนทันทีแล้วปวดทั่วท้อง ท้องแข็งเป็นดาน CXR ท่ายืนมี free air ใต้กระบังลม"
- },
- "trap": "เจ็บอกหลังอาเจียน + สุรา → ตอบ Mallory–Weiss — <b>มีลม (crepitus, pneumomediastinum) + left effusion + ไข้ = ทะลุทุกชั้น (Boerhaave)</b> ซึ่งอันตรายกว่ามาก",
- "summary": [
-  "Boerhaave = ทะลุทุกชั้นจากการอาเจียนแรง · Mallory–Weiss = ฉีกเฉพาะเยื่อบุ เลือดออก",
-  "ตำแหน่งบ่อย: ผนังซ้ายหลังของหลอดอาหารส่วนล่าง → left pleural effusion",
-  "Mackler triad: อาเจียน + เจ็บอก + subcutaneous emphysema",
-  "CXR: pneumomediastinum, left effusion · ยืนยันด้วย CT ช่องอก + oral water-soluble contrast",
-  "น้ำในช่องปอด: amylase สูง pH ต่ำ อาจมีเศษอาหาร",
-  "รักษา: NPO, ยาปฏิชีวนะครอบคลุม + antifungal, ผ่าตัดซ่อม/ระบายเร็ว"
- ],
- "opinion": "เห็นด้วยกับคำตอบ E ความมั่นใจสูง — ภาพคลาสสิกตาม WSES 2019 และตำราศัลยศาสตร์ · ถ้าสถานการณ์เปลี่ยนเป็นอาเจียนเป็นเลือดโดยไม่มีลมรั่ว คำตอบจะเป็น Mallory–Weiss tear",
- "mnemonic": "<b>'อาเจียน → เจ็บอก + ลมใต้ผิว + น้ำในปอดซ้าย = Boerhaave (ทะลุ) ≠ Mallory–Weiss (เลือด)'</b>",
- "guide": "Chirica M, et al. Esophageal emergencies: WSES guidelines (World J Emerg Surg 2019;14:26); Townsend CM, et al. Sabiston Textbook of Surgery, 21st ed. (2022) — Esophagus",
- "variants": [
-  "หลังส่องกล้องขยายหลอดอาหาร เจ็บอก ไข้ crepitus ที่คอ → iatrogenic esophageal perforation (สาเหตุบ่อยสุด)",
-  "เด็กกลืนน้ำยาล้างท่อ (ด่าง) → ส่องกล้องภายใน 12–24 ชม.ประเมินแผลไหม้ ห้ามทำให้อาเจียน",
-  "ผู้ป่วยหอบหืดเจ็บอกหลังไอแรง มี pneumomediastinum แต่ไม่มีไข้ ไม่มี effusion CT contrast ไม่รั่ว → spontaneous pneumomediastinum รักษาตามอาการ"
- ],
- "src": "Unit 2.2 Emergency · Boerhaave syndrome · Diagnosis · ปี 4–5 (Sx / GI)",
- "tags": ["2.2 Emergency", "2.3.11 Digestive", "2 Organ-system disorders", "2.3 Diseases by system"]
-}
+ {
+  "n": 100,
+  "stem": "A 48-year-old man had several episodes of forceful vomiting after a night of heavy drinking. Shortly afterward, he developed severe retrosternal and upper abdominal pain radiating to the back, with shortness of breath. Temperature is 38.2 °C, pulse 118/min, and blood pressure 110/70 mmHg. There is crepitus over the base of the neck. Chest radiograph shows pneumomediastinum and a left pleural effusion. The ECG shows sinus tachycardia only. What is the most likely diagnosis?",
+  "opts": [
+   "Mallory–Weiss tear",
+   "Acute myocardial infarction",
+   "Acute aortic dissection",
+   "Perforated peptic ulcer",
+   "Spontaneous esophageal rupture"
+  ],
+  "ans": 4,
+  "interp": "ดื่มสุราหนักแล้วอาเจียนแรงหลายครั้ง → เจ็บอกร้าวหลังทันที เหนื่อย ไข้ มีลมใต้ผิวหนังที่คอ CXR มี pneumomediastinum และน้ำในช่องปอดซ้าย ECG ไม่มี ischemia → Dx",
+  "why": "Boerhaave syndrome = หลอดอาหาร<b>ทะลุทุกชั้น (transmural)</b> จากความดันในหลอดอาหารสูงทันทีขณะอาเจียนโดยกล้ามเนื้อหูรูดบนไม่คลาย · ตำแหน่งบ่อยคือ<b>ผนังด้านซ้ายหลังของหลอดอาหารส่วนล่างเหนือ GE junction</b> (กล้ามเนื้อบาง) → <b>left pleural effusion</b> · Mackler triad: อาเจียน + เจ็บอก + subcutaneous emphysema · CXR: pneumomediastinum, left effusion, ลมรอบหลอดอาหาร · ยืนยันด้วย <b>CT ช่องอกร่วม oral water-soluble contrast</b> (หรือ esophagogram) · น้ำในช่องปอด: amylase (จากน้ำลาย) สูง pH ต่ำ อาจมีเศษอาหาร · รักษา: NPO, กู้ชีพ, ยาปฏิชีวนะครอบคลุม + antifungal, PPI, ผ่าตัดซ่อม/ระบายเร็ว (ผลดีที่สุดถ้าภายใน 24 ชม.) หรือ stent/endoscopic therapy ในบางราย · ล่าช้า → mediastinitis เสียชีวิตสูง",
+  "wrong": {
+   "A": "Mallory–Weiss เป็นการฉีกเฉพาะเยื่อบุ ทำให้อาเจียนเป็นเลือด ไม่มีลมรั่ว · จะถูกถ้าผู้ป่วยอีกรายดื่มสุราหนักแล้วอาเจียนหลายครั้ง ต่อมาอาเจียนเป็นเลือดสด สัญญาณชีพคงที่ ไม่มี subcutaneous emphysema",
+   "B": "ECG ไม่มี ischemia และมีลมในช่องอก · จะถูกถ้าผู้ป่วยอีกรายเจ็บแน่นอกร้าวไปแขนซ้าย เหงื่อออก ECG มี ST elevation ใน V1–V4 และ troponin สูง",
+   "C": "Dissection ไม่ทำให้เกิดลมใต้ผิวหนังหรือ pneumomediastinum · จะถูกถ้าผู้ป่วยอีกรายมีความดันสูง เจ็บอกแบบฉีกทะลุหลังทันที ความดันแขนขวาและซ้ายต่างกัน 30 mmHg และ CXR มี mediastinum กว้าง",
+   "D": "Perforated PU ให้ free air ใต้กระบังลมและท้องแข็ง ไม่ใช่ pneumomediastinum กับ left effusion · จะถูกถ้าผู้ป่วยอีกรายกิน NSAID ปวดท้องบนทันทีแล้วปวดทั่วท้อง ท้องแข็งเป็นดาน CXR ท่ายืนมี free air ใต้กระบังลม"
+  },
+  "trap": "เจ็บอกหลังอาเจียน + สุรา → ตอบ Mallory–Weiss — <b>มีลม (crepitus, pneumomediastinum) + left effusion + ไข้ = ทะลุทุกชั้น (Boerhaave)</b> ซึ่งอันตรายกว่ามาก",
+  "summary": [
+   "Boerhaave = ทะลุทุกชั้นจากการอาเจียนแรง · Mallory–Weiss = ฉีกเฉพาะเยื่อบุ เลือดออก",
+   "ตำแหน่งบ่อย: ผนังซ้ายหลังของหลอดอาหารส่วนล่าง → left pleural effusion",
+   "Mackler triad: อาเจียน + เจ็บอก + subcutaneous emphysema",
+   "CXR: pneumomediastinum, left effusion · ยืนยันด้วย CT ช่องอก + oral water-soluble contrast",
+   "น้ำในช่องปอด: amylase สูง pH ต่ำ อาจมีเศษอาหาร",
+   "รักษา: NPO, ยาปฏิชีวนะครอบคลุม + antifungal, ผ่าตัดซ่อม/ระบายเร็ว"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ E ความมั่นใจสูง — ภาพคลาสสิกตาม WSES 2019 และตำราศัลยศาสตร์ · ถ้าสถานการณ์เปลี่ยนเป็นอาเจียนเป็นเลือดโดยไม่มีลมรั่ว คำตอบจะเป็น Mallory–Weiss tear",
+  "mnemonic": "<b>'อาเจียน → เจ็บอก + ลมใต้ผิว + น้ำในปอดซ้าย = Boerhaave (ทะลุ) ≠ Mallory–Weiss (เลือด)'</b>",
+  "guide": "Chirica M, et al. Esophageal emergencies: WSES guidelines (World J Emerg Surg 2019;14:26); Townsend CM, et al. Sabiston Textbook of Surgery, 21st ed. (2022) — Esophagus",
+  "variants": [
+   "หลังส่องกล้องขยายหลอดอาหาร เจ็บอก ไข้ crepitus ที่คอ → iatrogenic esophageal perforation (สาเหตุบ่อยสุด)",
+   "เด็กกลืนน้ำยาล้างท่อ (ด่าง) → ส่องกล้องภายใน 12–24 ชม.ประเมินแผลไหม้ ห้ามทำให้อาเจียน",
+   "ผู้ป่วยหอบหืดเจ็บอกหลังไอแรง มี pneumomediastinum แต่ไม่มีไข้ ไม่มี effusion CT contrast ไม่รั่ว → spontaneous pneumomediastinum รักษาตามอาการ"
+  ],
+  "src": "Unit 2.2 Emergency · Boerhaave syndrome · Diagnosis · ปี 4–5 (Sx / GI)",
+  "tags": [
+   "2.2 Emergency",
+   "2.3.11 Digestive",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ }
 ]
