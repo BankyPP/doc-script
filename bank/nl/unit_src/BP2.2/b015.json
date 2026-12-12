@@ -1,332 +1,447 @@
 [
-{
- "n": 141,
- "stem": "A 62-year-old man with a myocardial infarction 3 years ago presents with palpitations for 2 hours. He is alert and has no chest pain or dyspnea. Blood pressure is 126/78 mmHg, pulse 168/min, and SpO₂ is 97% on room air. Lungs are clear. ECG shows a regular wide-complex tachycardia (QRS 160 ms) with atrioventricular dissociation and occasional fusion beats. Serum potassium and magnesium are normal. What is the most appropriate next step in management?",
- "opts": ["Intravenous verapamil", "Intravenous amiodarone", "Unsynchronized defibrillation", "Intravenous digoxin", "Carotid sinus massage"],
- "ans": 1,
- "interp": "ใจสั่น มีประวัติ MI เก่า · ความดันปกติ รู้สึกตัวดี ไม่เจ็บอก ไม่เหนื่อย = <b>คงที่ (stable)</b> · ECG wide-complex regular + <b>AV dissociation + fusion beats</b> = ลักษณะจำเพาะของ <b>monomorphic VT</b>",
- "why": "Wide-complex tachycardia ให้คิดว่าเป็น <b>VT ไว้ก่อน</b> โดยเฉพาะผู้ที่มีโรคหัวใจขาดเลือดเดิม (แผลเป็นจาก MI เป็นวงจร reentry) · AV dissociation และ fusion/capture beats พบใน VT · ขั้นแรกประเมินว่า<b>ไม่คงที่หรือไม่</b> (ความดันต่ำ สับสน เจ็บอกจากขาดเลือด หัวใจล้มเหลว) ถ้าไม่คงที่ → synchronized cardioversion ทันที · ถ้าคงที่ → ยาต้านหัวใจเต้นผิดจังหวะทางหลอดเลือด <b>amiodarone 150 mg ใน 10 นาที</b> (หรือ procainamide) และเตรียม cardioversion ถ้ายาไม่ได้ผล · ห้ามให้ยาที่ปิด AV node อย่าง verapamil เพราะถ้าเป็น VT จะทำให้ความดันตกจนหัวใจหยุดเต้นได้ · (AHA 2025: <b>WCT ที่คงที่พิจารณาให้ IV amiodarone หรือ procainamide และทำ synchronized cardioversion เมื่อยังไม่หายหลังให้ยา</b>)",
- "wrong": {
-  "A": "verapamil ลดการนำไฟฟ้าผ่าน AV node และกดการบีบตัวของหัวใจ — ใน VT ทำให้ความดันตกและหัวใจหยุดเต้นได้ จึงห้ามใช้ใน wide-complex tachycardia ที่ยังไม่รู้ชนิด · จะถูกถ้าผู้ป่วยอีกรายเป็น narrow-complex regular tachycardia (SVT) ความดันปกติ ทำ vagal maneuver และให้ adenosine แล้วไม่หาย — intravenous verapamil",
-  "C": "การช็อกแบบไม่ synchronize ใช้กับจังหวะที่ไม่มีชีพจรหรือ polymorphic VT · ใน monomorphic VT ที่มีชีพจรและคงที่ การช็อกที่ตกบน T wave อาจกระตุ้นให้เกิด VF · จะถูกถ้าผู้ป่วยอีกรายเป็น polymorphic VT ที่ความดันต่ำ — unsynchronized defibrillation",
-  "D": "digoxin ออกฤทธิ์ช้าและชะลอ AV node เท่านั้น ไม่หยุดวงจรที่อยู่ใน ventricle · จะถูกถ้าผู้ป่วยอีกรายเป็น AF ที่อัตราเต้นเร็วร่วมกับหัวใจล้มเหลว EF ต่ำ ความดันค่อนต่ำ — intravenous digoxin",
-  "E": "carotid sinus massage เพิ่ม vagal tone ซึ่งมีผลต่อ AV node ไม่ช่วยหยุด VT และเสี่ยง stroke ในผู้สูงอายุ · จะถูกถ้าผู้ป่วยอีกรายเป็นหญิงอายุ 25 ปี SVT narrow-complex ที่คงที่ ไม่มี carotid bruit และทำ modified Valsalva ไม่ได้ — carotid sinus massage"
+ {
+  "n": 141,
+  "stem": "A 62-year-old man with a myocardial infarction 3 years ago presents with palpitations for 2 hours. He is alert and has no chest pain or dyspnea. Blood pressure is 126/78 mmHg, pulse 168/min, and SpO₂ is 97% on room air. Lungs are clear. ECG shows a regular wide-complex tachycardia (QRS 160 ms) with atrioventricular dissociation and occasional fusion beats. Serum potassium and magnesium are normal. What is the most appropriate next step in management?",
+  "opts": [
+   "Intravenous verapamil",
+   "Intravenous amiodarone",
+   "Unsynchronized defibrillation",
+   "Intravenous digoxin",
+   "Carotid sinus massage"
+  ],
+  "ans": 1,
+  "interp": "ใจสั่น มีประวัติ MI เก่า · ความดันปกติ รู้สึกตัวดี ไม่เจ็บอก ไม่เหนื่อย = <b>คงที่ (stable)</b> · ECG wide-complex regular + <b>AV dissociation + fusion beats</b> = ลักษณะจำเพาะของ <b>monomorphic VT</b>",
+  "why": "Wide-complex tachycardia ให้คิดว่าเป็น <b>VT ไว้ก่อน</b> โดยเฉพาะผู้ที่มีโรคหัวใจขาดเลือดเดิม (แผลเป็นจาก MI เป็นวงจร reentry) · AV dissociation และ fusion/capture beats พบใน VT · ขั้นแรกประเมินว่า<b>ไม่คงที่หรือไม่</b> (ความดันต่ำ สับสน เจ็บอกจากขาดเลือด หัวใจล้มเหลว) ถ้าไม่คงที่ → synchronized cardioversion ทันที · ถ้าคงที่ → ยาต้านหัวใจเต้นผิดจังหวะทางหลอดเลือด <b>amiodarone 150 mg ใน 10 นาที</b> (หรือ procainamide) และเตรียม cardioversion ถ้ายาไม่ได้ผล · ห้ามให้ยาที่ปิด AV node อย่าง verapamil เพราะถ้าเป็น VT จะทำให้ความดันตกจนหัวใจหยุดเต้นได้ · (AHA 2025: <b>WCT ที่คงที่พิจารณาให้ IV amiodarone หรือ procainamide และทำ synchronized cardioversion เมื่อยังไม่หายหลังให้ยา</b>)",
+  "wrong": {
+   "A": "verapamil ลดการนำไฟฟ้าผ่าน AV node และกดการบีบตัวของหัวใจ — ใน VT ทำให้ความดันตกและหัวใจหยุดเต้นได้ จึงห้ามใช้ใน wide-complex tachycardia ที่ยังไม่รู้ชนิด · จะถูกถ้าผู้ป่วยอีกรายเป็น narrow-complex regular tachycardia (SVT) ความดันปกติ ทำ vagal maneuver และให้ adenosine แล้วไม่หาย — intravenous verapamil",
+   "C": "การช็อกแบบไม่ synchronize ใช้กับจังหวะที่ไม่มีชีพจรหรือ polymorphic VT · ใน monomorphic VT ที่มีชีพจรและคงที่ การช็อกที่ตกบน T wave อาจกระตุ้นให้เกิด VF · จะถูกถ้าผู้ป่วยอีกรายเป็น polymorphic VT ที่ความดันต่ำ — unsynchronized defibrillation",
+   "D": "digoxin ออกฤทธิ์ช้าและชะลอ AV node เท่านั้น ไม่หยุดวงจรที่อยู่ใน ventricle · จะถูกถ้าผู้ป่วยอีกรายเป็น AF ที่อัตราเต้นเร็วร่วมกับหัวใจล้มเหลว EF ต่ำ ความดันค่อนต่ำ — intravenous digoxin",
+   "E": "carotid sinus massage เพิ่ม vagal tone ซึ่งมีผลต่อ AV node ไม่ช่วยหยุด VT และเสี่ยง stroke ในผู้สูงอายุ · จะถูกถ้าผู้ป่วยอีกรายเป็นหญิงอายุ 25 ปี SVT narrow-complex ที่คงที่ ไม่มี carotid bruit และทำ modified Valsalva ไม่ได้ — carotid sinus massage"
+  },
+  "trap": "ความดันดีจึงคิดว่าเป็น ‘SVT with aberrancy’ แล้วให้ verapamil — <b>WCT + โรคหัวใจเดิม = VT จนกว่าจะพิสูจน์ได้ว่าไม่ใช่</b> ห้ามยาที่ปิด AV node",
+  "summary": [
+   "Wide-complex tachycardia → ถือเป็น VT ไว้ก่อน โดยเฉพาะมี MI เก่า",
+   "AV dissociation, fusion/capture beats = VT",
+   "ไม่คงที่ → synchronized cardioversion ทันที",
+   "คงที่ → IV amiodarone 150 mg ใน 10 นาที หรือ procainamide",
+   "ยาไม่ได้ผล → synchronized cardioversion (ให้ยาระงับความรู้สึกก่อน)",
+   "ห้าม verapamil/diltiazem ใน WCT ที่ไม่รู้ชนิด"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ B ความมั่นใจสูง — ตาม AHA 2025 ACLS · procainamide เป็นทางเลือกที่ใช้ได้ (เลี่ยงในผู้ที่ QT ยาวหรือหัวใจล้มเหลว) · ถ้าผู้ป่วยความดันต่ำหรือสับสน คำตอบจะเปลี่ยนเป็น synchronized cardioversion",
+  "mnemonic": "<b>'Wide + Old heart = VT · Stable → Drug · Unstable → Shock'</b>",
+  "guide": "American Heart Association. Part 9: Adult Advanced Life Support: 2025 AHA Guidelines for Cardiopulmonary Resuscitation and Emergency Cardiovascular Care (Circulation 2025;152(16 Suppl 2):S538–S577); Zeppenfeld K, et al. 2022 ESC Guidelines for the management of patients with ventricular arrhythmias and the prevention of sudden cardiac death (Eur Heart J 2022)",
+  "variants": [
+   "ชายอายุ 25 ปี หัวใจปกติ VT รูป RBBB + left axis deviation ตอบสนองต่อ verapamil → idiopathic fascicular VT",
+   "VT ซ้ำหลายครั้งใน 24 ชม. (electrical storm) → amiodarone + β-blocker + sedation และหาภาวะขาดเลือด/เกลือแร่ผิดปกติ",
+   "WCT ที่รูป QRS เหมือน ECG เดิมที่มี bundle branch block ขณะจังหวะปกติ → SVT with aberrancy"
+  ],
+  "src": "Unit 2.2 Emergency · Stable monomorphic VT · Treatment · ปี 4–5 (Med / Cardio) + สรีรวิทยาไฟฟ้าหัวใจ ปี 2",
+  "tags": [
+   "2.2 Emergency",
+   "2.3.9 Circulatory",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
  },
- "trap": "ความดันดีจึงคิดว่าเป็น ‘SVT with aberrancy’ แล้วให้ verapamil — <b>WCT + โรคหัวใจเดิม = VT จนกว่าจะพิสูจน์ได้ว่าไม่ใช่</b> ห้ามยาที่ปิด AV node",
- "summary": [
-  "Wide-complex tachycardia → ถือเป็น VT ไว้ก่อน โดยเฉพาะมี MI เก่า",
-  "AV dissociation, fusion/capture beats = VT",
-  "ไม่คงที่ → synchronized cardioversion ทันที",
-  "คงที่ → IV amiodarone 150 mg ใน 10 นาที หรือ procainamide",
-  "ยาไม่ได้ผล → synchronized cardioversion (ให้ยาระงับความรู้สึกก่อน)",
-  "ห้าม verapamil/diltiazem ใน WCT ที่ไม่รู้ชนิด"
- ],
- "opinion": "เห็นด้วยกับคำตอบ B ความมั่นใจสูง — ตาม AHA 2025 ACLS · procainamide เป็นทางเลือกที่ใช้ได้ (เลี่ยงในผู้ที่ QT ยาวหรือหัวใจล้มเหลว) · ถ้าผู้ป่วยความดันต่ำหรือสับสน คำตอบจะเปลี่ยนเป็น synchronized cardioversion",
- "mnemonic": "<b>'Wide + Old heart = VT · Stable → Drug · Unstable → Shock'</b>",
- "guide": "American Heart Association. Part 9: Adult Advanced Life Support: 2025 AHA Guidelines for Cardiopulmonary Resuscitation and Emergency Cardiovascular Care (Circulation 2025;152(16 Suppl 2):S538–S577); Zeppenfeld K, et al. 2022 ESC Guidelines for the management of patients with ventricular arrhythmias and the prevention of sudden cardiac death (Eur Heart J 2022)",
- "variants": [
-  "ชายอายุ 25 ปี หัวใจปกติ VT รูป RBBB + left axis deviation ตอบสนองต่อ verapamil → idiopathic fascicular VT",
-  "VT ซ้ำหลายครั้งใน 24 ชม. (electrical storm) → amiodarone + β-blocker + sedation และหาภาวะขาดเลือด/เกลือแร่ผิดปกติ",
-  "WCT ที่รูป QRS เหมือน ECG เดิมที่มี bundle branch block ขณะจังหวะปกติ → SVT with aberrancy"
- ],
- "src": "Unit 2.2 Emergency · Stable monomorphic VT · Treatment · ปี 4–5 (Med / Cardio) + สรีรวิทยาไฟฟ้าหัวใจ ปี 2",
- "tags": ["2.2 Emergency", "2.3.9 Circulatory", "2 Organ-system disorders", "2.3 Diseases by system"]
-},
-{
- "n": 142,
- "stem": "A 7-year-old girl with new-onset type 1 diabetes is treated for diabetic ketoacidosis. On arrival, venous pH was 7.05, bicarbonate 4 mmol/L, PCO₂ 15 mmHg, and plasma glucose 620 mg/dL. She received 0.9% saline 10 mL/kg followed by maintenance plus deficit fluids, and insulin 0.1 U/kg/h was started 1 hour later. Five hours after starting treatment, she complains of a severe headache, vomits, and becomes increasingly drowsy. Pulse falls from 132 to 64/min and blood pressure rises from 102/64 to 138/88 mmHg. GCS is 10. Capillary glucose is 285 mg/dL. What is the most appropriate next step?",
- "opts": ["Non-contrast CT scan of the brain", "Intravenous sodium bicarbonate", "Increase insulin to 0.2 U/kg/h", "Intravenous mannitol 0.5–1 g/kg", "0.9% saline bolus 20 mL/kg"],
- "ans": 3,
- "interp": "DKA ครั้งแรก ภาวะเป็นกรดรุนแรง (pH 7.05) PCO₂ ต่ำมาก → 5 ชม. หลังเริ่มรักษา <b>ปวดศีรษะ อาเจียน ซึมลง + ชีพจรช้าลงและความดันสูงขึ้น</b> โดยน้ำตาลไม่ต่ำ → <b>cerebral edema (cerebral injury) จาก DKA</b>",
- "why": "Cerebral edema เป็นสาเหตุตายสำคัญที่สุดของ DKA ในเด็ก มักเกิด 4–12 ชม. หลังเริ่มรักษา · ปัจจัยเสี่ยง: DKA ครั้งแรก อายุน้อย acidosis รุนแรง <b>PCO₂ ต่ำมาก</b> BUN สูง และการให้ bicarbonate · กลไกปัจจุบันเชื่อว่าเกี่ยวกับสมองขาดเลือดแล้วได้เลือดกลับ (hypoperfusion–reperfusion) มากกว่าการให้สารน้ำเร็วอย่างเดียว · เป็น<b>การวินิจฉัยทางคลินิก</b> ต้องรักษาทันทีโดยไม่รอภาพถ่ายรังสี: ยกหัวเตียง ลดอัตราสารน้ำลงราวหนึ่งในสาม และให้ <b>mannitol 0.5–1 g/kg IV ใน 10–15 นาที</b> (หรือ 3% NaCl 2.5–5 mL/kg) ให้ซ้ำได้ถ้าไม่ตอบสนอง · ใส่ท่อช่วยหายใจเมื่อหายใจล้มเหลว แต่เลี่ยง hyperventilation มากเกิน · ทำ CT หลังเริ่มรักษาเพื่อหาสาเหตุอื่น (เลือดออก หลอดเลือดดำในสมองอุดตัน) · (ISPAD 2022: <b>เตรียม mannitol หรือ hypertonic saline ไว้ข้างเตียงในเด็กกลุ่มเสี่ยง และให้ทันทีที่สงสัย cerebral injury</b>)",
- "wrong": {
-  "A": "CT ไม่ควรมาก่อนการรักษาเพราะเสียเวลา และ CT ระยะแรกอาจปกติ · จะถูกถ้าผู้ป่วยอีกรายเป็นเด็ก DKA ที่ได้ mannitol แล้วอาการคงที่ ต้องการหาสาเหตุอื่นของการซึมลง — non-contrast CT scan of the brain",
-  "B": "bicarbonate สัมพันธ์กับ cerebral edema มากขึ้นและทำให้ K ต่ำ ไม่มีข้อบ่งชี้ใน DKA ทั่วไป · จะถูกถ้าผู้ป่วยอีกรายเป็นเด็ก DKA ที่ pH &lt; 6.9 ร่วมกับหัวใจบีบตัวลดลงจนช็อกแม้ได้สารน้ำแล้ว — intravenous sodium bicarbonate",
-  "C": "การเพิ่ม insulin ทำให้น้ำตาลและ osmolality ลดเร็วขึ้น ไม่ลดความดันในสมอง · จะถูกถ้าผู้ป่วยอีกรายเป็นวัยรุ่น DKA ที่ได้สารน้ำพอและ insulin 0.1 U/kg/h มา 4 ชม. แต่ ketone และ anion gap ไม่ลดเลย หลังตรวจแล้วว่าสายและการผสมยาถูกต้องและไม่มีการติดเชื้อซ่อนอยู่ — increase insulin to 0.2 U/kg/h",
-  "E": "เด็กไม่มีภาวะช็อก การเพิ่มสารน้ำไม่ช่วยและอาจทำให้สมองบวมแย่ลง ต้องลดอัตราสารน้ำ · จะถูกถ้าผู้ป่วยอีกรายเป็นเด็ก DKA ที่มาด้วยช็อก ชีพจรเบาเร็ว ปลายมือเย็น ความดันต่ำ — 0.9% saline bolus 20 mL/kg"
+ {
+  "n": 142,
+  "stem": "A 7-year-old girl with new-onset type 1 diabetes is treated for diabetic ketoacidosis. On arrival, venous pH was 7.05, bicarbonate 4 mmol/L, PCO₂ 15 mmHg, and plasma glucose 620 mg/dL. She received 0.9% saline 10 mL/kg followed by maintenance plus deficit fluids, and insulin 0.1 U/kg/h was started 1 hour later. Five hours after starting treatment, she complains of a severe headache, vomits, and becomes increasingly drowsy. Pulse falls from 132 to 64/min and blood pressure rises from 102/64 to 138/88 mmHg. GCS is 10. Capillary glucose is 285 mg/dL. What is the most appropriate next step?",
+  "opts": [
+   "Non-contrast CT scan of the brain",
+   "Intravenous sodium bicarbonate",
+   "Increase insulin to 0.2 U/kg/h",
+   "Intravenous mannitol 0.5–1 g/kg",
+   "0.9% saline bolus 20 mL/kg"
+  ],
+  "ans": 3,
+  "interp": "DKA ครั้งแรก ภาวะเป็นกรดรุนแรง (pH 7.05) PCO₂ ต่ำมาก → 5 ชม. หลังเริ่มรักษา <b>ปวดศีรษะ อาเจียน ซึมลง + ชีพจรช้าลงและความดันสูงขึ้น</b> โดยน้ำตาลไม่ต่ำ → <b>cerebral edema (cerebral injury) จาก DKA</b>",
+  "why": "Cerebral edema เป็นสาเหตุตายสำคัญที่สุดของ DKA ในเด็ก มักเกิด 4–12 ชม. หลังเริ่มรักษา · ปัจจัยเสี่ยง: DKA ครั้งแรก อายุน้อย acidosis รุนแรง <b>PCO₂ ต่ำมาก</b> BUN สูง และการให้ bicarbonate · กลไกปัจจุบันเชื่อว่าเกี่ยวกับสมองขาดเลือดแล้วได้เลือดกลับ (hypoperfusion–reperfusion) มากกว่าการให้สารน้ำเร็วอย่างเดียว · เป็น<b>การวินิจฉัยทางคลินิก</b> ต้องรักษาทันทีโดยไม่รอภาพถ่ายรังสี: ยกหัวเตียง ปรับอัตราสารน้ำให้พอคงความดันปกติโดยเลี่ยงสารน้ำเกิน และให้ <b>mannitol 0.5–1 g/kg IV ใน 10–15 นาที</b> (หรือ 3% NaCl 2.5–5 mL/kg) ให้ซ้ำได้ถ้าไม่ตอบสนอง · ใส่ท่อช่วยหายใจเมื่อหายใจล้มเหลว แต่เลี่ยง hyperventilation มากเกิน · ทำ CT หลังเริ่มรักษาเพื่อหาสาเหตุอื่น (เลือดออก หลอดเลือดดำในสมองอุดตัน) · (ISPAD 2022: <b>เตรียม mannitol หรือ hypertonic saline ไว้ข้างเตียงในเด็กกลุ่มเสี่ยง และให้ทันทีที่สงสัย cerebral injury</b>)",
+  "wrong": {
+   "A": "CT ไม่ควรมาก่อนการรักษาเพราะเสียเวลา และ CT ระยะแรกอาจปกติ · จะถูกถ้าผู้ป่วยอีกรายเป็นเด็ก DKA ที่ได้ mannitol แล้วอาการคงที่ ต้องการหาสาเหตุอื่นของการซึมลง — non-contrast CT scan of the brain",
+   "B": "bicarbonate สัมพันธ์กับ cerebral edema มากขึ้นและทำให้ K ต่ำ ไม่มีข้อบ่งชี้ใน DKA ทั่วไป · จะถูกถ้าผู้ป่วยอีกรายเป็นเด็ก DKA ที่ pH &lt; 6.9 ร่วมกับหัวใจบีบตัวลดลงจนช็อกแม้ได้สารน้ำแล้ว — intravenous sodium bicarbonate",
+   "C": "การเพิ่ม insulin ทำให้น้ำตาลและ osmolality ลดเร็วขึ้น ไม่ลดความดันในสมอง · จะถูกถ้าผู้ป่วยอีกรายเป็นวัยรุ่น DKA ที่ได้สารน้ำพอและ insulin 0.1 U/kg/h มา 4 ชม. แต่ ketone และ anion gap ไม่ลดเลย หลังตรวจแล้วว่าสายและการผสมยาถูกต้องและไม่มีการติดเชื้อซ่อนอยู่ — increase insulin to 0.2 U/kg/h",
+   "E": "เด็กไม่มีภาวะช็อก (ความดันสูงขึ้นด้วย) การ bolus สารน้ำไม่ช่วยและอาจทำให้สมองบวมแย่ลง ควรให้สารน้ำเพียงพอคงความดันปกติโดยเลี่ยงสารน้ำเกิน · จะถูกถ้าผู้ป่วยอีกรายเป็นเด็ก DKA ที่มาด้วยช็อก ชีพจรเบาเร็ว ปลายมือเย็น ความดันต่ำ — 0.9% saline bolus 20 mL/kg"
+  },
+  "trap": "ชีพจรช้าลงระหว่างรักษา DKA ดูเหมือน ‘ดีขึ้นเพราะหายขาดน้ำ’ — แต่<b>ชีพจรช้า + ความดันสูงขึ้น + ปวดหัว/ซึม = cerebral edema</b> ให้ mannitol ก่อน CT",
+  "summary": [
+   "Cerebral edema = สาเหตุตายหลักของ DKA ในเด็ก มัก 4–12 ชม. หลังเริ่มรักษา",
+   "ปัจจัยเสี่ยง: DKA ครั้งแรก อายุน้อย pH ต่ำมาก PCO₂ ต่ำ BUN สูง ได้ bicarbonate",
+   "สัญญาณเตือน: ปวดหัว อาเจียน ซึม ชีพจรช้า ความดันสูง กลั้นปัสสาวะไม่ได้",
+   "วินิจฉัยทางคลินิก รักษาก่อน CT",
+   "Mannitol 0.5–1 g/kg หรือ 3% NaCl 2.5–5 mL/kg ใน 10–15 นาที",
+   "ยกหัวเตียง ปรับสารน้ำพอคงความดันปกติ เลี่ยงสารน้ำเกิน ใส่ท่อเมื่อหายใจล้มเหลว"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ D ความมั่นใจสูง — ตาม ISPAD 2022 · 3% NaCl เป็นทางเลือกที่ยอมรับได้ (ช้อยไม่มี) · ถ้าน้ำตาลปลายนิ้วต่ำ คำตอบจะเปลี่ยนเป็นแก้ hypoglycemia ก่อน",
+  "mnemonic": "<b>'DKA เด็ก + Slow pulse + High BP + Headache → Mannitol ก่อน Machine (CT)'</b>",
+  "guide": "Glaser N, et al. ISPAD Clinical Practice Consensus Guidelines 2022: Diabetic ketoacidosis and hyperglycemic hyperosmolar state (Pediatr Diabetes 2022;23:835–856)",
+  "variants": [
+   "เด็ก DKA ซึมลงหลังรักษา น้ำตาลปลายนิ้ว 45 mg/dL → แก้ hypoglycemia ก่อนคิด cerebral edema",
+   "เด็ก DKA ชักและปวดหัวหลังรักษา 2 วัน ร่วมภาวะขาดน้ำ → CT venography หา cerebral venous sinus thrombosis",
+   "เด็ก DKA ที่ K ต่ำตั้งแต่แรก → เริ่มให้ K ก่อน แล้วจึงเริ่ม insulin"
+  ],
+  "src": "Unit 2.2 Emergency · Cerebral edema in pediatric DKA · Treatment · ปี 4–5 (Ped / Endo) + สรีรวิทยาสมอง ปี 1–2",
+  "tags": [
+   "2.2 Emergency",
+   "2.3.4 Endocrine, nutrition & metabolic",
+   "2.3.6 Nervous system",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
  },
- "trap": "ชีพจรช้าลงระหว่างรักษา DKA ดูเหมือน ‘ดีขึ้นเพราะหายขาดน้ำ’ — แต่<b>ชีพจรช้า + ความดันสูงขึ้น + ปวดหัว/ซึม = cerebral edema</b> ให้ mannitol ก่อน CT",
- "summary": [
-  "Cerebral edema = สาเหตุตายหลักของ DKA ในเด็ก มัก 4–12 ชม. หลังเริ่มรักษา",
-  "ปัจจัยเสี่ยง: DKA ครั้งแรก อายุน้อย pH ต่ำมาก PCO₂ ต่ำ BUN สูง ได้ bicarbonate",
-  "สัญญาณเตือน: ปวดหัว อาเจียน ซึม ชีพจรช้า ความดันสูง กลั้นปัสสาวะไม่ได้",
-  "วินิจฉัยทางคลินิก รักษาก่อน CT",
-  "Mannitol 0.5–1 g/kg หรือ 3% NaCl 2.5–5 mL/kg ใน 10–15 นาที",
-  "ยกหัวเตียง ลดสารน้ำราว 1/3 ใส่ท่อเมื่อหายใจล้มเหลว"
- ],
- "opinion": "เห็นด้วยกับคำตอบ D ความมั่นใจสูง — ตาม ISPAD 2022 · 3% NaCl เป็นทางเลือกที่ยอมรับได้ (ช้อยไม่มี) · ถ้าน้ำตาลปลายนิ้วต่ำ คำตอบจะเปลี่ยนเป็นแก้ hypoglycemia ก่อน",
- "mnemonic": "<b>'DKA เด็ก + Slow pulse + High BP + Headache → Mannitol ก่อน Machine (CT)'</b>",
- "guide": "Glaser N, et al. ISPAD Clinical Practice Consensus Guidelines 2022: Diabetic ketoacidosis and hyperglycemic hyperosmolar state (Pediatr Diabetes 2022;23:835–856)",
- "variants": [
-  "เด็ก DKA ซึมลงหลังรักษา น้ำตาลปลายนิ้ว 45 mg/dL → แก้ hypoglycemia ก่อนคิด cerebral edema",
-  "เด็ก DKA ชักและปวดหัวหลังรักษา 2 วัน ร่วมภาวะขาดน้ำ → CT venography หา cerebral venous sinus thrombosis",
-  "เด็ก DKA ที่ K ต่ำตั้งแต่แรก → เริ่มให้ K ก่อน แล้วจึงเริ่ม insulin"
- ],
- "src": "Unit 2.2 Emergency · Cerebral edema in pediatric DKA · Treatment · ปี 4–5 (Ped / Endo) + สรีรวิทยาสมอง ปี 1–2",
- "tags": ["2.2 Emergency", "2.3.4 Endocrine, nutrition & metabolic", "2.3.6 Nervous system", "2 Organ-system disorders", "2.3 Diseases by system"]
-},
-{
- "n": 143,
- "stem": "A 74-year-old man has passed large amounts of bright red and maroon blood per rectum for 3 hours. He has no abdominal pain and does not take NSAIDs or anticoagulants. On arrival, blood pressure was 84/50 mmHg and pulse 124/min. After 2 L of crystalloid and 2 units of packed red cells, blood pressure is 102/64 mmHg and pulse 108/min, but he continues to pass fresh blood. Hemoglobin is 8.4 g/dL, BUN 16 mg/dL, and creatinine 1.0 mg/dL. Urgent upper endoscopy shows normal mucosa without blood to the third part of the duodenum. What is the most appropriate next investigation?",
- "opts": ["CT angiography of abdomen and pelvis", "Colonoscopy after bowel preparation", "Technetium-labeled RBC scintigraphy", "Video capsule endoscopy", "Double-contrast barium enema"],
- "ans": 0,
- "interp": "Hematochezia ปริมาณมาก ช็อกที่ตอบสนองต่อการกู้ชีพเพียงบางส่วน และ<b>ยังมีเลือดออกต่อเนื่อง</b> · BUN/Cr ต่ำ และส่องกล้องส่วนบนปกติ = ตัด UGIB แล้ว → <b>LGIB ที่มีผลต่อระบบไหลเวียน (hemodynamically significant) ที่ยังออกอยู่</b>",
- "why": "LGIB ในผู้สูงอายุส่วนใหญ่มาจาก diverticular bleeding และ angioectasia · ขั้นแรกกู้ชีพและตัด UGIB เมื่อ hematochezia มาพร้อมช็อก เพราะบางส่วนมาจากทางเดินอาหารส่วนบน (BUN/Cr สูงชวนสงสัย) · ผู้ป่วยที่ยังเลือดออกและความดันไม่คงที่ <b>CTA ทำได้เร็ว ไม่ต้องเตรียมลำไส้</b> บอกตำแหน่งเลือดที่กำลังออก แล้วส่งต่อ <b>transcatheter embolization</b> ได้ทันที · ถ้า CTA ไม่พบจุดเลือดออก ให้ทำ colonoscopy หลังเตรียมลำไส้ · (ACG 2023: <b>แนะนำ CTA เป็นการตรวจแรกในผู้ป่วยที่ hematochezia ยังออกต่อเนื่องและมีผลต่อระบบไหลเวียน</b> ส่วนผู้ป่วยคงที่ทำ colonoscopy ระหว่างนอนโรงพยาบาล การทำภายใน 24 ชม. ไม่ลดการตายหรือการออกซ้ำ)",
- "wrong": {
-  "B": "colonoscopy ต้องเตรียมลำไส้ด้วยน้ำยาหลายลิตรและใช้เวลาหลายชั่วโมง ไม่เหมาะกับผู้ป่วยที่ยังเลือดออกและความดันไม่คงที่ · จะถูกถ้าผู้ป่วยอีกรายมี hematochezia ที่หยุดแล้ว สัญญาณชีพคงที่ ไม่ต้องให้เลือดซ้ำ — colonoscopy after bowel preparation",
-  "C": "scintigraphy ไวต่อเลือดออกช้า แต่บอกตำแหน่งได้ไม่แม่นและใช้เวลานาน · จะถูกถ้าผู้ป่วยอีกรายมีเลือดออกช้าเป็นพัก ๆ สัญญาณชีพคงที่ CTA ไม่พบจุดเลือดออก แต่ยังสงสัยว่ามีเลือดออกต่อและต้องการวิธีที่ไวกว่าเพื่อกำหนดเวลาทำ angiography — technetium-labeled RBC scintigraphy",
-  "D": "capsule ใช้หาเลือดออกจากลำไส้เล็กเมื่อส่องกล้องบนและล่างปกติ ไม่เหมาะกับเลือดออกมากที่ต้องหยุดทันที · จะถูกถ้าผู้ป่วยอีกรายมีโลหิตจางจากเลือดออกซ้ำ ๆ สัญญาณชีพคงที่ ส่องกล้องบนและ colonoscopy ปกติ — video capsule endoscopy",
-  "E": "barium ไม่บอกจุดที่เลือดกำลังออก และค้างในลำไส้จนรบกวน colonoscopy/angiography · ไม่มีสถานการณ์ใดที่ double-contrast barium enema เป็นการตรวจที่เหมาะสมใน LGIB เฉียบพลัน เพราะไม่บอกตำแหน่งเลือดออกและทำให้หัตถการที่หยุดเลือดทำได้ยากขึ้น"
+ {
+  "n": 143,
+  "stem": "A 74-year-old man has passed large amounts of bright red and maroon blood per rectum for 3 hours. He has no abdominal pain and does not take NSAIDs or anticoagulants. On arrival, blood pressure was 84/50 mmHg and pulse 124/min. After 2 L of crystalloid and 2 units of packed red cells, blood pressure is 102/64 mmHg and pulse 108/min, but he continues to pass fresh blood. Hemoglobin is 8.4 g/dL, BUN 16 mg/dL, and creatinine 1.0 mg/dL. Urgent upper endoscopy shows normal mucosa without blood to the third part of the duodenum. What is the most appropriate next investigation?",
+  "opts": [
+   "CT angiography of abdomen and pelvis",
+   "Colonoscopy after bowel preparation",
+   "Technetium-labeled RBC scintigraphy",
+   "Video capsule endoscopy",
+   "Double-contrast barium enema"
+  ],
+  "ans": 0,
+  "interp": "Hematochezia ปริมาณมาก ช็อกที่ตอบสนองต่อการกู้ชีพเพียงบางส่วน และ<b>ยังมีเลือดออกต่อเนื่อง</b> · BUN/Cr ต่ำ และส่องกล้องส่วนบนปกติ = ตัด UGIB แล้ว → <b>LGIB ที่มีผลต่อระบบไหลเวียน (hemodynamically significant) ที่ยังออกอยู่</b>",
+  "why": "LGIB ในผู้สูงอายุส่วนใหญ่มาจาก diverticular bleeding และ angioectasia · ขั้นแรกกู้ชีพและตัด UGIB เมื่อ hematochezia มาพร้อมช็อก เพราะบางส่วนมาจากทางเดินอาหารส่วนบน (BUN/Cr สูงชวนสงสัย) · ผู้ป่วยที่ยังเลือดออกและความดันไม่คงที่ <b>CTA ทำได้เร็ว ไม่ต้องเตรียมลำไส้</b> บอกตำแหน่งเลือดที่กำลังออก แล้วส่งต่อ <b>transcatheter embolization</b> ได้ทันที · ถ้า CTA ไม่พบจุดเลือดออก ให้ทำ colonoscopy หลังเตรียมลำไส้ · (ACG 2023: <b>แนะนำ CTA เป็นการตรวจแรกในผู้ป่วยที่ hematochezia ยังออกต่อเนื่องและมีผลต่อระบบไหลเวียน</b> ส่วนผู้ป่วยคงที่ทำ colonoscopy ระหว่างนอนโรงพยาบาล การทำภายใน 24 ชม. ไม่ลดการตายหรือการออกซ้ำ)",
+  "wrong": {
+   "B": "colonoscopy ต้องเตรียมลำไส้ด้วยน้ำยาหลายลิตรและใช้เวลาหลายชั่วโมง ไม่เหมาะกับผู้ป่วยที่ยังเลือดออกและความดันไม่คงที่ · จะถูกถ้าผู้ป่วยอีกรายมี hematochezia ที่หยุดแล้ว สัญญาณชีพคงที่ ไม่ต้องให้เลือดซ้ำ — colonoscopy after bowel preparation",
+   "C": "scintigraphy ไวต่อเลือดออกช้า แต่บอกตำแหน่งได้ไม่แม่นและใช้เวลานาน · จะถูกถ้าผู้ป่วยอีกรายมีเลือดออกช้าเป็นพัก ๆ สัญญาณชีพคงที่ CTA ไม่พบจุดเลือดออก แต่ยังสงสัยว่ามีเลือดออกต่อและต้องการวิธีที่ไวกว่าเพื่อกำหนดเวลาทำ angiography — technetium-labeled RBC scintigraphy",
+   "D": "capsule ใช้หาเลือดออกจากลำไส้เล็กเมื่อส่องกล้องบนและล่างปกติ ไม่เหมาะกับเลือดออกมากที่ต้องหยุดทันที · จะถูกถ้าผู้ป่วยอีกรายมีโลหิตจางจากเลือดออกซ้ำ ๆ สัญญาณชีพคงที่ ส่องกล้องบนและ colonoscopy ปกติ — video capsule endoscopy",
+   "E": "barium ไม่บอกจุดที่เลือดกำลังออก และค้างในลำไส้จนรบกวน colonoscopy/angiography · ไม่มีสถานการณ์ใดที่ double-contrast barium enema เป็นการตรวจที่เหมาะสมใน LGIB เฉียบพลัน เพราะไม่บอกตำแหน่งเลือดออกและทำให้หัตถการที่หยุดเลือดทำได้ยากขึ้น"
+  },
+  "trap": "ตำราเดิมตอบ ‘urgent colonoscopy ภายใน 24 ชม.’ — ACG 2023 เปลี่ยนเป็น <b>CTA ก่อนในผู้ป่วยที่ยังออกและความดันไม่คงที่</b>",
+  "summary": [
+   "Hematochezia + ช็อก → ตัด UGIB ก่อน (BUN/Cr สูง → ส่องกล้องบน)",
+   "ยังออกและความดันไม่คงที่ → CTA ก่อน (ACG 2023)",
+   "CTA พบจุดเลือดออก → transcatheter embolization",
+   "คงที่/หยุดแล้ว → colonoscopy หลังเตรียมลำไส้ระหว่างนอนโรงพยาบาล",
+   "ผู้ป่วยคงที่ให้เลือดเมื่อ Hb &lt; 7 g/dL (restrictive)",
+   "สาเหตุบ่อยในผู้สูงอายุ: diverticulosis, angioectasia"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ A ความมั่นใจสูง — ตาม ACG 2023 · สถาบันที่ทีมส่องกล้องพร้อมอาจทำ urgent colonoscopy ได้ แต่แนวทางปัจจุบันเลือก CTA ก่อนในผู้ป่วยแบบในโจทย์",
+  "mnemonic": "<b>'Bleeding + Unstable → Scan the vessels (CTA) · Stable → Scope'</b>",
+  "guide": "Sengupta N, et al. Management of Patients With Acute Lower Gastrointestinal Bleeding: An Updated ACG Guideline (Am J Gastroenterol 2023;118:208–231)",
+  "variants": [
+   "ผู้สูงอายุปวดท้องซ้ายล่างแล้วถ่ายเลือดปน หลังภาวะความดันตก → ischemic colitis",
+   "เด็กอายุ 2 ปี ถ่ายเลือดแดงคล้ำปริมาณมาก ไม่เจ็บท้อง → Meckel's diverticulum (Tc-99m pertechnetate scan)",
+   "LGIB ในผู้ใช้ warfarin ที่ INR 2.5 สัญญาณชีพคงที่ → ส่องกล้องได้โดยไม่ต้องให้ยาต้านฤทธิ์"
+  ],
+  "src": "Unit 2.2 Emergency · Acute lower GI bleeding · Laboratory · ปี 4–5 (Med / Sx / GI)",
+  "tags": [
+   "2.2 Emergency",
+   "2.3.11 Digestive",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
  },
- "trap": "ตำราเดิมตอบ ‘urgent colonoscopy ภายใน 24 ชม.’ — ACG 2023 เปลี่ยนเป็น <b>CTA ก่อนในผู้ป่วยที่ยังออกและความดันไม่คงที่</b>",
- "summary": [
-  "Hematochezia + ช็อก → ตัด UGIB ก่อน (BUN/Cr สูง → ส่องกล้องบน)",
-  "ยังออกและความดันไม่คงที่ → CTA ก่อน (ACG 2023)",
-  "CTA พบจุดเลือดออก → transcatheter embolization",
-  "คงที่/หยุดแล้ว → colonoscopy หลังเตรียมลำไส้ระหว่างนอนโรงพยาบาล",
-  "ผู้ป่วยคงที่ให้เลือดเมื่อ Hb &lt; 7 g/dL (restrictive)",
-  "สาเหตุบ่อยในผู้สูงอายุ: diverticulosis, angioectasia"
- ],
- "opinion": "เห็นด้วยกับคำตอบ A ความมั่นใจสูง — ตาม ACG 2023 · สถาบันที่ทีมส่องกล้องพร้อมอาจทำ urgent colonoscopy ได้ แต่แนวทางปัจจุบันเลือก CTA ก่อนในผู้ป่วยแบบในโจทย์",
- "mnemonic": "<b>'Bleeding + Unstable → Scan the vessels (CTA) · Stable → Scope'</b>",
- "guide": "Sengupta N, et al. Management of Patients With Acute Lower Gastrointestinal Bleeding: An Updated ACG Guideline (Am J Gastroenterol 2023;118:208–231)",
- "variants": [
-  "ผู้สูงอายุปวดท้องซ้ายล่างแล้วถ่ายเลือดปน หลังภาวะความดันตก → ischemic colitis",
-  "เด็กอายุ 2 ปี ถ่ายเลือดแดงคล้ำปริมาณมาก ไม่เจ็บท้อง → Meckel's diverticulum (Tc-99m pertechnetate scan)",
-  "LGIB ในผู้ใช้ warfarin ที่ INR 2.5 สัญญาณชีพคงที่ → ส่องกล้องได้โดยไม่ต้องให้ยาต้านฤทธิ์"
- ],
- "src": "Unit 2.2 Emergency · Acute lower GI bleeding · Laboratory · ปี 4–5 (Med / Sx / GI)",
- "tags": ["2.2 Emergency", "2.3.11 Digestive", "2 Organ-system disorders", "2.3 Diseases by system"]
-},
-{
- "n": 144,
- "stem": "A 19-year-old male army recruit living in a crowded barracks developed fever, myalgia, and vomiting 12 hours before arrival. Over the past 3 hours, a non-blanching rash has spread rapidly from his legs to his trunk, and some lesions have become large, irregular dark purple patches. Temperature is 39.8 °C, blood pressure 80/48 mmHg, pulse 136/min, and capillary refill time 5 seconds. He is drowsy but has no neck stiffness. Hematocrit is 41%, WBC 23,600/mm³ (neutrophils 90%), and platelets 58,000/mm³. What is the most likely diagnosis?",
- "opts": ["Dengue shock syndrome", "Severe leptospirosis", "Meningococcemia", "Scrub typhus", "Immune thrombocytopenia"],
- "ans": 2,
- "interp": "ทหารใหม่อยู่ค่ายแออัด ป่วย<b>เพียง 12 ชม.</b> แล้วมี<b>ผื่นจ้ำเลือดกดไม่จาง ลามเร็วเป็นปื้นม่วงดำ (purpura fulminans)</b> + ช็อก · WBC สูง neutrophil เด่น เกล็ดเลือดต่ำ คอไม่แข็ง → <b>meningococcemia</b> (ไม่จำเป็นต้องมี meningitis)",
- "why": "Neisseria meningitidis เป็น gram-negative diplococcus ติดต่อทางละอองฝอย ระบาดในที่แออัด (ค่ายทหาร หอพัก ผู้แสวงบุญ) · endotoxin (lipooligosaccharide) กระตุ้นการอักเสบและ DIC อย่างรุนแรง → petechiae กลายเป็น purpura fulminans และช็อกภายในไม่กี่ชั่วโมง (จุลชีววิทยา ปี 2) · อาจมีเฉพาะ septicemia โดยไม่มีคอแข็ง · แยกจากไข้เลือดออก: ไข้เลือดออกช็อกในระยะไข้ลง (วันที่ 3–7) WBC ต่ำ Hct สูงขึ้น ส่วน meningococcemia ช็อก<b>ภายในวันแรก</b> WBC สูง · ต้องให้ <b>ceftriaxone ทันที ไม่รอเจาะหลังหรือผลเพาะเชื้อ</b> กู้ชีพแบบ septic shock และให้ยาป้องกันแก่ผู้สัมผัสใกล้ชิด (ciprofloxacin, rifampicin หรือ ceftriaxone) · (NICE NG240 2024: <b>ไข้หรือป่วยหนักร่วมกับผื่นจ้ำเลือดกดไม่จาง ให้สงสัย meningococcal disease และให้ยาปฏิชีวนะทางหลอดเลือดโดยเร็วที่สุด</b>)",
- "wrong": {
-  "A": "ไข้เลือดออกช็อกเกิดช่วงไข้ลงวันที่ 3–7 Hct สูงขึ้นและ WBC ต่ำ ผื่นเป็นจุดเลือดเล็ก ๆ ไม่ลามเป็นปื้นใหญ่ภายในไม่กี่ชั่วโมง · จะถูกถ้าผู้ป่วยอีกรายไข้สูงมา 4 วัน ไข้เริ่มลงแล้วปวดท้อง ปลายมือเย็น pulse pressure แคบ Hct 50% เกล็ดเลือด 30,000 WBC 2,800 — dengue shock syndrome",
-  "B": "leptospirosis มักป่วยหลังลุยน้ำ/ทำนา 1–2 สัปดาห์ ปวดน่องมาก ตาแดงแบบไม่มีขี้ตา ดีซ่าน ไตวาย เลือดออกในปอด · purpura ลามเร็วภายใน 12 ชม. ไม่ใช่ลักษณะเด่น · จะถูกถ้าผู้ป่วยอีกรายเป็นชาวนาไข้ 5 วัน ปวดน่องมาก ตาแดงไม่มีขี้ตา ดีซ่าน creatinine 3.8 — severe leptospirosis",
-  "D": "scrub typhus มี eschar ต่อมน้ำเหลืองโต ผื่น maculopapular ไข้หลายวัน ไม่ใช่ purpura fulminans ในวันแรก · จะถูกถ้าผู้ป่วยอีกรายไข้ 7 วันหลังเข้าป่า พบแผลสะเก็ดดำไม่เจ็บที่ขาหนีบ ต่อมน้ำเหลืองโต — scrub typhus",
-  "E": "ITP มีเกล็ดเลือดต่ำมาก จ้ำเลือดโดยไม่มีไข้หรือช็อก WBC ปกติ · จะถูกถ้าผู้ป่วยอีกรายเป็นเด็กหลังเป็นหวัด 2 สัปดาห์ มีจุดเลือดออกตามตัว เลือดกำเดา ไม่มีไข้ สบายดี เกล็ดเลือด 8,000 CBC อื่นปกติ — immune thrombocytopenia"
+ {
+  "n": 144,
+  "stem": "A 19-year-old male army recruit living in a crowded barracks developed fever, myalgia, and vomiting 12 hours before arrival. Over the past 3 hours, a non-blanching rash has spread rapidly from his legs to his trunk, and some lesions have become large, irregular dark purple patches. Temperature is 39.8 °C, blood pressure 80/48 mmHg, pulse 136/min, and capillary refill time 5 seconds. He is drowsy but has no neck stiffness. Hematocrit is 41%, WBC 23,600/mm³ (neutrophils 90%), and platelets 58,000/mm³. What is the most likely diagnosis?",
+  "opts": [
+   "Dengue shock syndrome",
+   "Severe leptospirosis",
+   "Meningococcemia",
+   "Scrub typhus",
+   "Immune thrombocytopenia"
+  ],
+  "ans": 2,
+  "interp": "ทหารใหม่อยู่ค่ายแออัด ป่วย<b>เพียง 12 ชม.</b> แล้วมี<b>ผื่นจ้ำเลือดกดไม่จาง ลามเร็วเป็นปื้นม่วงดำ (purpura fulminans)</b> + ช็อก · WBC สูง neutrophil เด่น เกล็ดเลือดต่ำ คอไม่แข็ง → <b>meningococcemia</b> (ไม่จำเป็นต้องมี meningitis)",
+  "why": "Neisseria meningitidis เป็น gram-negative diplococcus ติดต่อทางละอองฝอย ระบาดในที่แออัด (ค่ายทหาร หอพัก ผู้แสวงบุญ) · endotoxin (lipooligosaccharide) กระตุ้นการอักเสบและ DIC อย่างรุนแรง → petechiae กลายเป็น purpura fulminans และช็อกภายในไม่กี่ชั่วโมง (จุลชีววิทยา ปี 2) · อาจมีเฉพาะ septicemia โดยไม่มีคอแข็ง · แยกจากไข้เลือดออก: ไข้เลือดออกช็อกในระยะไข้ลง (วันที่ 3–7) WBC ต่ำ Hct สูงขึ้น ส่วน meningococcemia ช็อก<b>ภายในวันแรก</b> WBC สูง · ต้องให้ <b>ceftriaxone ทันที ไม่รอเจาะหลังหรือผลเพาะเชื้อ</b> กู้ชีพแบบ septic shock และให้ยาป้องกันแก่ผู้สัมผัสใกล้ชิด (ciprofloxacin, rifampicin หรือ ceftriaxone) · (NICE NG240 2024: <b>ไข้หรือป่วยหนักร่วมกับผื่นจ้ำเลือดกดไม่จาง ให้สงสัย meningococcal disease และให้ยาปฏิชีวนะทางหลอดเลือดโดยเร็วที่สุด</b>)",
+  "wrong": {
+   "A": "ไข้เลือดออกช็อกเกิดช่วงไข้ลงวันที่ 3–7 Hct สูงขึ้นและ WBC ต่ำ ผื่นเป็นจุดเลือดเล็ก ๆ ไม่ลามเป็นปื้นใหญ่ภายในไม่กี่ชั่วโมง · จะถูกถ้าผู้ป่วยอีกรายไข้สูงมา 4 วัน ไข้เริ่มลงแล้วปวดท้อง ปลายมือเย็น pulse pressure แคบ Hct 50% เกล็ดเลือด 30,000 WBC 2,800 — dengue shock syndrome",
+   "B": "leptospirosis มักป่วยหลังลุยน้ำ/ทำนา 1–2 สัปดาห์ ปวดน่องมาก ตาแดงแบบไม่มีขี้ตา ดีซ่าน ไตวาย เลือดออกในปอด · purpura ลามเร็วภายใน 12 ชม. ไม่ใช่ลักษณะเด่น · จะถูกถ้าผู้ป่วยอีกรายเป็นชาวนาไข้ 5 วัน ปวดน่องมาก ตาแดงไม่มีขี้ตา ดีซ่าน creatinine 3.8 — severe leptospirosis",
+   "D": "scrub typhus มี eschar ต่อมน้ำเหลืองโต ผื่น maculopapular ไข้หลายวัน ไม่ใช่ purpura fulminans ในวันแรก · จะถูกถ้าผู้ป่วยอีกรายไข้ 7 วันหลังเข้าป่า พบแผลสะเก็ดดำไม่เจ็บที่ขาหนีบ ต่อมน้ำเหลืองโต — scrub typhus",
+   "E": "ITP มีเกล็ดเลือดต่ำมาก จ้ำเลือดโดยไม่มีไข้หรือช็อก WBC ปกติ · จะถูกถ้าผู้ป่วยอีกรายเป็นเด็กหลังเป็นหวัด 2 สัปดาห์ มีจุดเลือดออกตามตัว เลือดกำเดา ไม่มีไข้ สบายดี เกล็ดเลือด 8,000 CBC อื่นปกติ — immune thrombocytopenia"
+  },
+  "trap": "ไข้ + จุดเลือดออก + เกล็ดเลือดต่ำในไทย ชวนตอบ ‘ไข้เลือดออก’ — แต่<b>ช็อกภายในวันแรก + WBC สูง + purpura ลามเร็ว = meningococcemia</b> ต้องให้ ceftriaxone ทันที",
+  "summary": [
+   "Meningococcemia: ป่วยไม่กี่ชั่วโมงแล้วผื่นจ้ำเลือดกดไม่จางลามเร็ว + ช็อก",
+   "ปัจจัยเสี่ยง: ที่แออัด (ค่ายทหาร หอพัก) ไม่มีม้าม complement บกพร่อง",
+   "อาจไม่มีคอแข็ง (septicemia อย่างเดียว)",
+   "ให้ ceftriaxone ทันที ไม่รอ LP หรือผลเพาะเชื้อ",
+   "ผู้สัมผัสใกล้ชิดให้ยาป้องกัน: ciprofloxacin ครั้งเดียว / rifampicin / ceftriaxone",
+   "แยกไข้เลือดออก: ช็อกช่วงไข้ลง WBC ต่ำ Hct สูงขึ้น"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ C ความมั่นใจสูง — ระยะเวลาป่วยสั้นมาก ร่วมกับ WBC สูงและ purpura fulminans เข้าได้กับ meningococcemia มากที่สุด · ถ้าไข้มาหลายวันแล้วช็อกตอนไข้ลง คำตอบจะเปลี่ยนเป็นไข้เลือดออก",
+  "mnemonic": "<b>'Hours, not days — Purple spreads, Pressure drops → Ceftriaxone now'</b>",
+  "guide": "National Institute for Health and Care Excellence. Meningitis (bacterial) and meningococcal disease: recognition, diagnosis and management (NICE guideline NG240, 2024); World Health Organization. WHO guidelines on meningitis diagnosis, treatment and care (2025)",
+  "variants": [
+   "Meningococcemia ช็อกดื้อ ต่อมหมวกไตเลือดออกทั้งสองข้าง → Waterhouse–Friderichsen syndrome",
+   "ผู้ใช้ยา eculizumab มีไข้สูงเฉียบพลัน → เสี่ยง meningococcal disease สูงมาก (ต้องได้วัคซีนก่อนเริ่มยา)",
+   "ผู้ไม่มีม้ามถูกสุนัขกัด แล้วไข้ + ผื่นจ้ำเลือด ช็อก → Capnocytophaga canimorsus"
+  ],
+  "src": "Unit 2.2 Emergency · Meningococcemia · Diagnosis · ปี 4–5 (Med / ID) + จุลชีววิทยา ปี 2",
+  "tags": [
+   "2.2 Emergency",
+   "2.3.1 Infectious & parasitic",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
  },
- "trap": "ไข้ + จุดเลือดออก + เกล็ดเลือดต่ำในไทย ชวนตอบ ‘ไข้เลือดออก’ — แต่<b>ช็อกภายในวันแรก + WBC สูง + purpura ลามเร็ว = meningococcemia</b> ต้องให้ ceftriaxone ทันที",
- "summary": [
-  "Meningococcemia: ป่วยไม่กี่ชั่วโมงแล้วผื่นจ้ำเลือดกดไม่จางลามเร็ว + ช็อก",
-  "ปัจจัยเสี่ยง: ที่แออัด (ค่ายทหาร หอพัก) ไม่มีม้าม complement บกพร่อง",
-  "อาจไม่มีคอแข็ง (septicemia อย่างเดียว)",
-  "ให้ ceftriaxone ทันที ไม่รอ LP หรือผลเพาะเชื้อ",
-  "ผู้สัมผัสใกล้ชิดให้ยาป้องกัน: ciprofloxacin ครั้งเดียว / rifampicin / ceftriaxone",
-  "แยกไข้เลือดออก: ช็อกช่วงไข้ลง WBC ต่ำ Hct สูงขึ้น"
- ],
- "opinion": "เห็นด้วยกับคำตอบ C ความมั่นใจสูง — ระยะเวลาป่วยสั้นมาก ร่วมกับ WBC สูงและ purpura fulminans เข้าได้กับ meningococcemia มากที่สุด · ถ้าไข้มาหลายวันแล้วช็อกตอนไข้ลง คำตอบจะเปลี่ยนเป็นไข้เลือดออก",
- "mnemonic": "<b>'Hours, not days — Purple spreads, Pressure drops → Ceftriaxone now'</b>",
- "guide": "National Institute for Health and Care Excellence. Meningitis (bacterial) and meningococcal disease: recognition, diagnosis and management (NICE guideline NG240, 2024); World Health Organization. WHO guidelines on meningitis diagnosis, treatment and care (2025)",
- "variants": [
-  "Meningococcemia ช็อกดื้อ ต่อมหมวกไตเลือดออกทั้งสองข้าง → Waterhouse–Friderichsen syndrome",
-  "ผู้ใช้ยา eculizumab มีไข้สูงเฉียบพลัน → เสี่ยง meningococcal disease สูงมาก (ต้องได้วัคซีนก่อนเริ่มยา)",
-  "ผู้ไม่มีม้ามถูกสุนัขกัด แล้วไข้ + ผื่นจ้ำเลือด ช็อก → Capnocytophaga canimorsus"
- ],
- "src": "Unit 2.2 Emergency · Meningococcemia · Diagnosis · ปี 4–5 (Med / ID) + จุลชีววิทยา ปี 2",
- "tags": ["2.2 Emergency", "2.3.1 Infectious & parasitic", "2 Organ-system disorders", "2.3 Diseases by system"]
-},
-{
- "n": 145,
- "stem": "A 28-year-old man is in the operating room after a motorcycle crash with a ruptured spleen. In the past 90 minutes he has received 12 units of packed red cells, 10 units of fresh-frozen plasma, and 2 doses of platelets under a massive transfusion protocol. The spleen has been removed and surgical bleeding is controlled, but blood pressure remains 78/42 mmHg and the ECG shows a prolonged QT interval. Ionized calcium is 0.72 mmol/L (reference 1.12–1.32), potassium 4.4 mmol/L, fibrinogen 2.2 g/L, platelets 112,000/mm³, and core temperature 36.2 °C. What is the most appropriate next step?",
- "opts": ["Cryoprecipitate transfusion", "Intravenous sodium bicarbonate", "Recombinant activated factor VII", "Intravenous magnesium sulfate", "Intravenous calcium chloride"],
- "ans": 4,
- "interp": "ได้เลือดปริมาณมาก (massive transfusion) ควบคุมแหล่งเลือดออกแล้ว แต่<b>ความดันต่ำ + QT ยาว + iCa 0.72 mmol/L</b> · fibrinogen เกล็ดเลือด อุณหภูมิ และ K ปกติ → <b>hypocalcemia จาก citrate ในเลือดที่ให้</b>",
- "why": "ถุงเลือดใช้ <b>citrate</b> เป็นสารกันเลือดแข็ง citrate จับ Ca²⁺ · ปกติตับเผาผลาญ citrate ได้เร็ว แต่เมื่อให้เลือดเร็วมาก ร่วมกับช็อกที่ทำให้เลือดไปตับลดลงหรือตัวเย็น citrate จะสะสม → iCa ต่ำ · Ca²⁺ จำเป็นต่อการบีบตัวของหัวใจ ความตึงตัวของหลอดเลือด และเป็น <b>factor IV</b> ของการแข็งตัวของเลือด (สรีรวิทยา/ชีวเคมี ปี 1–2) → ความดันต่ำ QT ยาว เลือดออกง่าย · iCa ต่ำเป็นส่วนหนึ่งของ ‘lethal diamond’ (hypothermia, acidosis, coagulopathy, hypocalcemia) · รักษาด้วย <b>10% calcium chloride 10 mL (Ca²⁺ ≈ 6.8 mmol)</b> ทาง central line หรือ 10% calcium gluconate 30 mL (Ca²⁺ ≈ 6.6 mmol) ทางหลอดเลือดส่วนปลาย แล้ววัด iCa ซ้ำ · (European guideline on major bleeding in trauma ฉบับ 6 (2023): <b>ติดตาม iCa และคงไว้ในช่วงปกติระหว่าง massive transfusion</b>)",
- "wrong": {
-  "A": "cryoprecipitate ให้เมื่อ fibrinogen ต่ำในผู้ที่เลือดออกมาก ซึ่ง fibrinogen ในโจทย์ปกติ · จะถูกถ้าผู้บาดเจ็บอีกรายได้ massive transfusion แล้วยังมีเลือดซึมทั่วไป fibrinogen 1.0 g/L iCa ปกติ — cryoprecipitate transfusion",
-  "B": "bicarbonate ไม่แก้ภาวะเป็นกรดจาก lactate ซึ่งต้องแก้ด้วยการกู้ชีพ และยังทำให้ iCa ลดลง · จะถูกถ้าผู้ป่วยอีกรายกินยาต้านซึมเศร้ากลุ่ม TCA เกินขนาด QRS กว้าง 140 ms ความดันต่ำ — intravenous sodium bicarbonate",
-  "C": "rFVIIa ไม่ใช่ยาแรก ใช้เมื่อยังเลือดออกจาก coagulopathy ทั้งที่ควบคุมแหล่งเลือดออกและแก้ปัจจัยพื้นฐาน (Ca อุณหภูมิ pH fibrinogen เกล็ดเลือด) ครบแล้ว และเพิ่มความเสี่ยงลิ่มเลือดอุดตัน · จะถูกถ้าผู้ป่วยอีกรายเป็น hemophilia A ที่มี inhibitor ระดับสูง มีเลือดออกในข้ออย่างรุนแรง — recombinant activated factor VII",
-  "D": "Mg ใช้รักษา torsades de pointes หรือ Mg ต่ำ · QT ยาวในโจทย์เกิดจาก Ca ต่ำและยังไม่มี TdP · จะถูกถ้าผู้ป่วยอีกรายมี QT ยาวแล้วเกิด polymorphic VT แบบ torsades de pointes ที่ยังมีชีพจรและคงที่ — intravenous magnesium sulfate"
+ {
+  "n": 145,
+  "stem": "A 28-year-old man is in the operating room after a motorcycle crash with a ruptured spleen. In the past 90 minutes he has received 12 units of packed red cells, 10 units of fresh-frozen plasma, and 2 doses of platelets under a massive transfusion protocol. The spleen has been removed and surgical bleeding is controlled, but blood pressure remains 78/42 mmHg and the ECG shows a prolonged QT interval. Ionized calcium is 0.72 mmol/L (reference 1.12–1.32), potassium 4.4 mmol/L, fibrinogen 2.2 g/L, platelets 112,000/mm³, and core temperature 36.2 °C. What is the most appropriate next step?",
+  "opts": [
+   "Cryoprecipitate transfusion",
+   "Intravenous sodium bicarbonate",
+   "Recombinant activated factor VII",
+   "Intravenous magnesium sulfate",
+   "Intravenous calcium chloride"
+  ],
+  "ans": 4,
+  "interp": "ได้เลือดปริมาณมาก (massive transfusion) ควบคุมแหล่งเลือดออกแล้ว แต่<b>ความดันต่ำ + QT ยาว + iCa 0.72 mmol/L</b> · fibrinogen เกล็ดเลือด อุณหภูมิ และ K ปกติ → <b>hypocalcemia จาก citrate ในเลือดที่ให้</b>",
+  "why": "ถุงเลือดใช้ <b>citrate</b> เป็นสารกันเลือดแข็ง citrate จับ Ca²⁺ · ปกติตับเผาผลาญ citrate ได้เร็ว แต่เมื่อให้เลือดเร็วมาก ร่วมกับช็อกที่ทำให้เลือดไปตับลดลงหรือตัวเย็น citrate จะสะสม → iCa ต่ำ · Ca²⁺ จำเป็นต่อการบีบตัวของหัวใจ ความตึงตัวของหลอดเลือด และเป็น <b>factor IV</b> ของการแข็งตัวของเลือด (สรีรวิทยา/ชีวเคมี ปี 1–2) → ความดันต่ำ QT ยาว เลือดออกง่าย · iCa ต่ำเป็นส่วนหนึ่งของ ‘lethal diamond’ (hypothermia, acidosis, coagulopathy, hypocalcemia) · รักษาด้วย <b>10% calcium chloride 10 mL (Ca²⁺ ≈ 6.8 mmol)</b> ทาง central line หรือ 10% calcium gluconate 30 mL (Ca²⁺ ≈ 6.6 mmol) ทางหลอดเลือดส่วนปลาย แล้ววัด iCa ซ้ำ · (European guideline on major bleeding in trauma ฉบับ 6 (2023): <b>ติดตาม iCa และคงไว้ในช่วงปกติระหว่าง massive transfusion</b>)",
+  "wrong": {
+   "A": "cryoprecipitate ให้เมื่อ fibrinogen ต่ำในผู้ที่เลือดออกมาก ซึ่ง fibrinogen ในโจทย์ปกติ · จะถูกถ้าผู้บาดเจ็บอีกรายได้ massive transfusion แล้วยังมีเลือดซึมทั่วไป fibrinogen 1.0 g/L iCa ปกติ — cryoprecipitate transfusion",
+   "B": "bicarbonate ไม่แก้ภาวะเป็นกรดจาก lactate ซึ่งต้องแก้ด้วยการกู้ชีพ และยังทำให้ iCa ลดลง · จะถูกถ้าผู้ป่วยอีกรายกินยาต้านซึมเศร้ากลุ่ม TCA เกินขนาด QRS กว้าง 140 ms ความดันต่ำ — intravenous sodium bicarbonate",
+   "C": "rFVIIa ไม่ใช่ยาแรก ใช้เมื่อยังเลือดออกจาก coagulopathy ทั้งที่ควบคุมแหล่งเลือดออกและแก้ปัจจัยพื้นฐาน (Ca อุณหภูมิ pH fibrinogen เกล็ดเลือด) ครบแล้ว และเพิ่มความเสี่ยงลิ่มเลือดอุดตัน · จะถูกถ้าผู้ป่วยอีกรายเป็น hemophilia A ที่มี inhibitor ระดับสูง มีเลือดออกในข้ออย่างรุนแรง — recombinant activated factor VII",
+   "D": "Mg ใช้รักษา torsades de pointes หรือ Mg ต่ำ · QT ยาวในโจทย์เกิดจาก Ca ต่ำและยังไม่มี TdP · จะถูกถ้าผู้ป่วยอีกรายมี QT ยาวแล้วเกิด polymorphic VT แบบ torsades de pointes ที่ยังมีชีพจรและคงที่ — intravenous magnesium sulfate"
+  },
+  "trap": "ให้เลือดตามสัดส่วนครบแล้วความดันยังต่ำ มักคิดว่า ‘ยังเสียเลือด/ต้องให้ factor เพิ่ม’ — ลืมว่า<b>citrate ในเลือดทำให้ iCa ต่ำ</b> หัวใจบีบตัวลด หลอดเลือดขยาย เลือดไม่แข็งตัว",
+  "summary": [
+   "Massive transfusion → citrate จับ Ca → iCa ต่ำ",
+   "อาการ: ความดันต่ำ QT ยาว หัวใจบีบตัวลด เลือดออกง่าย (Ca = factor IV)",
+   "Lethal diamond: hypothermia + acidosis + coagulopathy + hypocalcemia",
+   "10% CaCl₂ 10 mL ≈ Ca²⁺ 6.8 mmol ≈ 10% Ca gluconate 30 mL",
+   "ติดตาม iCa ระหว่างให้เลือดและคงไว้ในช่วงปกติ (European 2023)",
+   "Cryoprecipitate/fibrinogen concentrate เมื่อ fibrinogen &lt; 1.5 g/L"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ E ความมั่นใจสูง — ตาม European guideline ฉบับ 6 (2023) · calcium gluconate ทางหลอดเลือดส่วนปลายในขนาด Ca เทียบเท่าก็ถูกต้อง · ถ้า fibrinogen ต่ำแทน คำตอบจะเปลี่ยนเป็น cryoprecipitate/fibrinogen concentrate",
+  "mnemonic": "<b>'Citrate Catches Calcium → Check iCa, Correct with CaCl₂'</b>",
+  "guide": "Rossaint R, et al. The European guideline on management of major bleeding and coagulopathy following trauma: sixth edition (Crit Care 2023;27:80)",
+  "variants": [
+   "ให้เลือดหลายยูนิตเร็ว แล้ว K 6.8 ECG T สูง → hyperkalemia จากเลือดเก็บนาน → Ca + insulin–glucose",
+   "ให้เลือดปริมาณมากแล้วอุณหภูมิกาย 34 °C เลือดซึม → อุ่นเลือดก่อนให้และอุ่นร่างกาย",
+   "หลังให้เลือด 2 ชม. หอบ ปอดบวมน้ำ ความดันสูง → TACO (ให้ยาขับปัสสาวะ) ต่างจาก TRALI ที่ความดันต่ำ"
+  ],
+  "src": "Unit 2.2 Emergency · Citrate-induced hypocalcemia during massive transfusion · Treatment · ปี 4–5 (Sx / Trauma / Anesth) + สรีรวิทยา ปี 1–2",
+  "tags": [
+   "2.2 Emergency",
+   "2.3.18 Injury & poisoning",
+   "2.3.3 Blood & immune",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
  },
- "trap": "ให้เลือดตามสัดส่วนครบแล้วความดันยังต่ำ มักคิดว่า ‘ยังเสียเลือด/ต้องให้ factor เพิ่ม’ — ลืมว่า<b>citrate ในเลือดทำให้ iCa ต่ำ</b> หัวใจบีบตัวลด หลอดเลือดขยาย เลือดไม่แข็งตัว",
- "summary": [
-  "Massive transfusion → citrate จับ Ca → iCa ต่ำ",
-  "อาการ: ความดันต่ำ QT ยาว หัวใจบีบตัวลด เลือดออกง่าย (Ca = factor IV)",
-  "Lethal diamond: hypothermia + acidosis + coagulopathy + hypocalcemia",
-  "10% CaCl₂ 10 mL ≈ Ca²⁺ 6.8 mmol ≈ 10% Ca gluconate 30 mL",
-  "ติดตาม iCa ระหว่างให้เลือดและคงไว้ในช่วงปกติ (European 2023)",
-  "Cryoprecipitate/fibrinogen concentrate เมื่อ fibrinogen &lt; 1.5 g/L"
- ],
- "opinion": "เห็นด้วยกับคำตอบ E ความมั่นใจสูง — ตาม European guideline ฉบับ 6 (2023) · calcium gluconate ทางหลอดเลือดส่วนปลายในขนาด Ca เทียบเท่าก็ถูกต้อง · ถ้า fibrinogen ต่ำแทน คำตอบจะเปลี่ยนเป็น cryoprecipitate/fibrinogen concentrate",
- "mnemonic": "<b>'Citrate Catches Calcium → Check iCa, Correct with CaCl₂'</b>",
- "guide": "Rossaint R, et al. The European guideline on management of major bleeding and coagulopathy following trauma: sixth edition (Crit Care 2023;27:80)",
- "variants": [
-  "ให้เลือดหลายยูนิตเร็ว แล้ว K 6.8 ECG T สูง → hyperkalemia จากเลือดเก็บนาน → Ca + insulin–glucose",
-  "ให้เลือดปริมาณมากแล้วอุณหภูมิกาย 34 °C เลือดซึม → อุ่นเลือดก่อนให้และอุ่นร่างกาย",
-  "หลังให้เลือด 2 ชม. หอบ ปอดบวมน้ำ ความดันสูง → TACO (ให้ยาขับปัสสาวะ) ต่างจาก TRALI ที่ความดันต่ำ"
- ],
- "src": "Unit 2.2 Emergency · Citrate-induced hypocalcemia during massive transfusion · Treatment · ปี 4–5 (Sx / Trauma / Anesth) + สรีรวิทยา ปี 1–2",
- "tags": ["2.2 Emergency", "2.3.18 Injury & poisoning", "2.3.3 Blood & immune", "2 Organ-system disorders", "2.3 Diseases by system"]
-},
-{
- "n": 146,
- "stem": "A 24-year-old man is brought to the emergency department by police after he was found shouting at and fighting strangers on the street. His friends say he used an illicit drug at a party 2 hours earlier. He is extremely agitated, sweating profusely, and says insects are crawling under his skin. Temperature is 39.6 °C, blood pressure 186/104 mmHg, pulse 148/min, and respiratory rate 24/min. Pupils are 7 mm and reactive. The skin is wet and flushed, bowel sounds are active, and there is no clonus or rigidity. Capillary glucose is 112 mg/dL. In addition to cooling, what is the most appropriate initial medication?",
- "opts": ["Intravenous diazepam", "Intravenous propranolol", "Intravenous physostigmine", "Intravenous dantrolene", "Intravenous naloxone"],
- "ans": 0,
- "interp": "ใช้สารเสพติดในงานปาร์ตี้ → <b>กระวนกระวายรุนแรง ประสาทหลอน (แมลงไต่ใต้ผิว) ไข้สูง ความดันสูง ชีพจรเร็ว รูม่านตาขยาย เหงื่อแตก</b> ลำไส้เคลื่อนไหวปกติ ไม่มี clonus → <b>sympathomimetic toxidrome</b> (เช่น แอมเฟตามีน/ยาบ้า โคเคน)",
- "why": "สารกระตุ้นซิมพาเทติกเพิ่ม norepinephrine dopamine และ serotonin ใน synapse (เภสัชวิทยา ปี 2–3) → ตื่นตัวสุดขีด ไข้สูงจากกล้ามเนื้อทำงานมาก หัวใจและหลอดเลือดถูกกระตุ้น · สิ่งที่ทำให้ตายคือ <b>hyperthermia</b> rhabdomyolysis ชัก และหัวใจเต้นผิดจังหวะ · <b>benzodiazepine เป็นยาหลัก</b> (diazepam หรือ midazolam ทางหลอดเลือด ให้ซ้ำจนสงบ) ลด sympathetic outflow จากสมอง ลดความร้อนจากกล้ามเนื้อ ลดความดันและชีพจร และป้องกันชัก · ร่วมกับลดอุณหภูมิอย่างรวดเร็ว (เช่น แช่น้ำเย็น) · การผูกมัดนาน ๆ โดยไม่ให้ยาทำให้กล้ามเนื้อเกร็งต้าน ไข้และ rhabdomyolysis แย่ลง · ความดันยังสูงหลังสงบ → phentolamine หรือ nitrate · (Goldfrank: <b>benzodiazepine เป็นการรักษาอันดับแรกของภาวะกระวนกระวายและพิษจากสารกลุ่ม sympathomimetic</b>)",
- "wrong": {
-  "B": "β-blocker ที่ไม่จำเพาะอาจทำให้ α-receptor ทำงานเด่น ความดันสูงขึ้นและหลอดเลือดหัวใจหดตัว อีกทั้งไม่แก้ภาวะกระวนกระวายและไข้ · จะถูกถ้าผู้ป่วยอีกรายเป็น acute aortic dissection ความดัน 180/100 ชีพจร 110 ต้องลดแรงเฉือนผนังหลอดเลือด — intravenous propranolol",
-  "C": "physostigmine แก้ anticholinergic toxidrome ซึ่งผิวแห้ง ลำไส้ไม่เคลื่อน ปัสสาวะคั่ง ต่างจากในโจทย์ที่เหงื่อแตกและลำไส้ปกติ และอาจทำให้ชักหรือหัวใจเต้นช้าในผู้ที่ไม่ได้มีพิษ anticholinergic · จะถูกถ้าผู้ป่วยอีกรายกินยาแก้แพ้รุ่นแรกเกินขนาด สับสนกระวนกระวาย ผิวแห้งแดงร้อน ลำไส้ไม่เคลื่อน ปัสสาวะคั่ง QRS ปกติ — intravenous physostigmine",
-  "D": "dantrolene ยับยั้งการหลั่ง Ca จาก sarcoplasmic reticulum ใช้ใน malignant hyperthermia ไม่มีหลักฐานว่าช่วยไข้จากสารกระตุ้นและไม่แก้ภาวะกระวนกระวาย · จะถูกถ้าผู้ป่วยอีกรายระหว่างดมยาด้วย sevoflurane และ succinylcholine เกิดกล้ามเนื้อเกร็ง EtCO₂ สูงขึ้นเร็ว ไข้ขึ้น — intravenous dantrolene",
-  "E": "naloxone แก้พิษ opioid ที่ทำให้ซึม หายใจช้า รูม่านตาเล็ก ตรงข้ามกับในโจทย์ · จะถูกถ้าผู้ป่วยอีกรายพบหมดสติข้างเข็มฉีดยา หายใจ 6 ครั้ง/นาที รูม่านตาเล็กเท่ารูเข็ม — intravenous naloxone"
+ {
+  "n": 146,
+  "stem": "A 24-year-old man is brought to the emergency department by police after he was found shouting at and fighting strangers on the street. His friends say he used an illicit drug at a party 2 hours earlier. He is extremely agitated, sweating profusely, and says insects are crawling under his skin. Temperature is 39.6 °C, blood pressure 186/104 mmHg, pulse 148/min, and respiratory rate 24/min. Pupils are 7 mm and reactive. The skin is wet and flushed, bowel sounds are active, and there is no clonus or rigidity. Capillary glucose is 112 mg/dL. In addition to cooling, what is the most appropriate initial medication?",
+  "opts": [
+   "Intravenous diazepam",
+   "Intravenous propranolol",
+   "Intravenous physostigmine",
+   "Intravenous dantrolene",
+   "Intravenous naloxone"
+  ],
+  "ans": 0,
+  "interp": "ใช้สารเสพติดในงานปาร์ตี้ → <b>กระวนกระวายรุนแรง ประสาทหลอน (แมลงไต่ใต้ผิว) ไข้สูง ความดันสูง ชีพจรเร็ว รูม่านตาขยาย เหงื่อแตก</b> ลำไส้เคลื่อนไหวปกติ ไม่มี clonus → <b>sympathomimetic toxidrome</b> (เช่น แอมเฟตามีน/ยาบ้า โคเคน)",
+  "why": "สารกระตุ้นซิมพาเทติกเพิ่ม norepinephrine dopamine และ serotonin ใน synapse (เภสัชวิทยา ปี 2–3) → ตื่นตัวสุดขีด ไข้สูงจากกล้ามเนื้อทำงานมาก หัวใจและหลอดเลือดถูกกระตุ้น · สิ่งที่ทำให้ตายคือ <b>hyperthermia</b> rhabdomyolysis ชัก และหัวใจเต้นผิดจังหวะ · <b>benzodiazepine เป็นยาหลัก</b> (diazepam หรือ midazolam ทางหลอดเลือด ให้ซ้ำจนสงบ) ลด sympathetic outflow จากสมอง ลดความร้อนจากกล้ามเนื้อ ลดความดันและชีพจร และป้องกันชัก · ร่วมกับลดอุณหภูมิอย่างรวดเร็ว (เช่น แช่น้ำเย็น) · การผูกมัดนาน ๆ โดยไม่ให้ยาทำให้กล้ามเนื้อเกร็งต้าน ไข้และ rhabdomyolysis แย่ลง · ความดันยังสูงหลังสงบ → phentolamine หรือ nitrate · (Goldfrank: <b>benzodiazepine เป็นการรักษาอันดับแรกของภาวะกระวนกระวายและพิษจากสารกลุ่ม sympathomimetic</b>)",
+  "wrong": {
+   "B": "β-blocker ที่ไม่จำเพาะอาจทำให้ α-receptor ทำงานเด่น ความดันสูงขึ้นและหลอดเลือดหัวใจหดตัว อีกทั้งไม่แก้ภาวะกระวนกระวายและไข้ · จะถูกถ้าผู้ป่วยอีกรายเป็น acute aortic dissection ความดัน 180/100 ชีพจร 110 ต้องลดแรงเฉือนผนังหลอดเลือด — intravenous propranolol",
+   "C": "physostigmine แก้ anticholinergic toxidrome ซึ่งผิวแห้ง ลำไส้ไม่เคลื่อน ปัสสาวะคั่ง ต่างจากในโจทย์ที่เหงื่อแตกและลำไส้ปกติ และอาจทำให้ชักหรือหัวใจเต้นช้าในผู้ที่ไม่ได้มีพิษ anticholinergic · จะถูกถ้าผู้ป่วยอีกรายกินยาแก้แพ้รุ่นแรกเกินขนาด สับสนกระวนกระวาย ผิวแห้งแดงร้อน ลำไส้ไม่เคลื่อน ปัสสาวะคั่ง QRS ปกติ — intravenous physostigmine",
+   "D": "dantrolene ยับยั้งการหลั่ง Ca จาก sarcoplasmic reticulum ใช้ใน malignant hyperthermia ไม่มีหลักฐานว่าช่วยไข้จากสารกระตุ้นและไม่แก้ภาวะกระวนกระวาย · จะถูกถ้าผู้ป่วยอีกรายระหว่างดมยาด้วย sevoflurane และ succinylcholine เกิดกล้ามเนื้อเกร็ง EtCO₂ สูงขึ้นเร็ว ไข้ขึ้น — intravenous dantrolene",
+   "E": "naloxone แก้พิษ opioid ที่ทำให้ซึม หายใจช้า รูม่านตาเล็ก ตรงข้ามกับในโจทย์ · จะถูกถ้าผู้ป่วยอีกรายพบหมดสติข้างเข็มฉีดยา หายใจ 6 ครั้ง/นาที รูม่านตาเล็กเท่ารูเข็ม — intravenous naloxone"
+  },
+  "trap": "ผู้ป่วยอาละวาดมักถูกผูกมัดอย่างเดียวโดยไม่ดูสัญญาณชีพ — <b>ไข้สูง + ความดันสูง + รูม่านตาขยาย + เหงื่อแตก = sympathomimetic</b> ให้ benzodiazepine และลดไข้เร็ว",
+  "summary": [
+   "Sympathomimetic: กระวนกระวาย ไข้ ความดันสูง ชีพจรเร็ว รูม่านตาขยาย เหงื่อแตก",
+   "แยก anticholinergic: ผิวแห้ง ลำไส้ไม่เคลื่อน ปัสสาวะคั่ง",
+   "แยก serotonin syndrome: clonus, hyperreflexia",
+   "ยาหลัก: benzodiazepine ทางหลอดเลือด ให้ซ้ำจนสงบ",
+   "ไข้สูง → ลดอุณหภูมิเร็ว (แช่น้ำเย็น)",
+   "หาภาวะแทรกซ้อน: rhabdomyolysis ชัก ACS เลือดออกในสมอง"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ A ความมั่นใจสูง — ตาม Goldfrank's Toxicologic Emergencies · midazolam หรือ lorazepam ใช้ได้เช่นกัน · ถ้าตรวจพบผิวแห้งและลำไส้ไม่เคลื่อน คำตอบจะเปลี่ยนไปทาง anticholinergic",
+  "mnemonic": "<b>'Hot, Wet, Wide, Wild → Benzo'</b> (ไข้ เหงื่อแตก รูม่านตาขยาย อาละวาด)",
+  "guide": "Nelson LS, et al. Goldfrank's Toxicologic Emergencies, 11th ed. (McGraw Hill 2019) — Amphetamines; Cocaine; American College of Emergency Physicians. Clinical Policy: Critical Issues in the Evaluation and Management of Adult Out-of-Hospital or Emergency Department Patients Presenting With Severe Agitation (Ann Emerg Med 2024;83(1):e1–e30)",
+  "variants": [
+   "หลังใช้สารกระตุ้น ปวดหัวรุนแรงทันที ความดัน 220/130 → CT สมองหาเลือดออกในสมอง/SAH",
+   "ผู้กลืนห่อโคเคนเพื่อลักลอบขน (body packer) เริ่มมีอาการพิษ → ผ่าตัดเอาห่อออก",
+   "ผู้ใช้แอมเฟตามีนเรื้อรัง หวาดระแวงประสาทหลอนต่อเนื่องหลังหยุดยา สัญญาณชีพปกติ → amphetamine-induced psychotic disorder (ใช้ antipsychotic)"
+  ],
+  "src": "Unit 2.2 Emergency · Sympathomimetic toxicity with severe agitation · Treatment · ปี 4–5 (Med / ER / Psych) + เภสัชวิทยา ปี 2–3",
+  "tags": [
+   "2.2 Emergency",
+   "2.3.18 Injury & poisoning",
+   "2.3.5 Mental & behavioral",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
  },
- "trap": "ผู้ป่วยอาละวาดมักถูกผูกมัดอย่างเดียวโดยไม่ดูสัญญาณชีพ — <b>ไข้สูง + ความดันสูง + รูม่านตาขยาย + เหงื่อแตก = sympathomimetic</b> ให้ benzodiazepine และลดไข้เร็ว",
- "summary": [
-  "Sympathomimetic: กระวนกระวาย ไข้ ความดันสูง ชีพจรเร็ว รูม่านตาขยาย เหงื่อแตก",
-  "แยก anticholinergic: ผิวแห้ง ลำไส้ไม่เคลื่อน ปัสสาวะคั่ง",
-  "แยก serotonin syndrome: clonus, hyperreflexia",
-  "ยาหลัก: benzodiazepine ทางหลอดเลือด ให้ซ้ำจนสงบ",
-  "ไข้สูง → ลดอุณหภูมิเร็ว (แช่น้ำเย็น)",
-  "หาภาวะแทรกซ้อน: rhabdomyolysis ชัก ACS เลือดออกในสมอง"
- ],
- "opinion": "เห็นด้วยกับคำตอบ A ความมั่นใจสูง — ตาม Goldfrank's Toxicologic Emergencies · midazolam หรือ lorazepam ใช้ได้เช่นกัน · ถ้าตรวจพบผิวแห้งและลำไส้ไม่เคลื่อน คำตอบจะเปลี่ยนไปทาง anticholinergic",
- "mnemonic": "<b>'Hot, Wet, Wide, Wild → Benzo'</b> (ไข้ เหงื่อแตก รูม่านตาขยาย อาละวาด)",
- "guide": "Nelson LS, et al. Goldfrank's Toxicologic Emergencies, 11th ed. (McGraw Hill 2019) — Amphetamines; Cocaine; American College of Emergency Physicians. Clinical Policy: Critical Issues in the Evaluation and Management of Adult Out-of-Hospital or Emergency Department Patients Presenting With Severe Agitation (Ann Emerg Med 2024;83(1):e1–e30)",
- "variants": [
-  "หลังใช้สารกระตุ้น ปวดหัวรุนแรงทันที ความดัน 220/130 → CT สมองหาเลือดออกในสมอง/SAH",
-  "ผู้กลืนห่อโคเคนเพื่อลักลอบขน (body packer) เริ่มมีอาการพิษ → ผ่าตัดเอาห่อออก",
-  "ผู้ใช้แอมเฟตามีนเรื้อรัง หวาดระแวงประสาทหลอนต่อเนื่องหลังหยุดยา สัญญาณชีพปกติ → amphetamine-induced psychotic disorder (ใช้ antipsychotic)"
- ],
- "src": "Unit 2.2 Emergency · Sympathomimetic toxicity with severe agitation · Treatment · ปี 4–5 (Med / ER / Psych) + เภสัชวิทยา ปี 2–3",
- "tags": ["2.2 Emergency", "2.3.18 Injury & poisoning", "2.3.5 Mental & behavioral", "2 Organ-system disorders", "2.3 Diseases by system"]
-},
-{
- "n": 147,
- "stem": "A 67-year-old man was admitted 4 days ago with septic shock from pneumonia. Norepinephrine was stopped yesterday, and he is now alert and breathing comfortably on room air with SpO₂ 96%. He has no edema, and there are crackles only at the right lung base. Urine output has been 0.3 mL/kg/h for the past 24 hours. Serum creatinine has risen from a baseline of 1.0 to 5.4 mg/dL. BUN is 88 mg/dL, potassium 5.7 mmol/L, sodium 136 mmol/L, and bicarbonate 16 mmol/L; arterial pH is 7.32 and PaCO₂ 32 mmHg. ECG shows no peaked T waves. There is no pericardial rub or asterixis. What is the most appropriate management now?",
- "opts": ["Start hemodialysis within the next few hours", "High-dose intravenous furosemide infusion", "Supportive care with close monitoring", "Intravenous sodium bicarbonate infusion", "Percutaneous kidney biopsy"],
- "ans": 2,
- "interp": "AKI จาก septic shock (KDIGO stage 3: Cr > 3 เท่าของ baseline และปัสสาวะ &lt; 0.3 mL/kg/h นาน 24 ชม.) · แต่<b>ไม่มีข้อบ่งชี้เร่งด่วน</b>: K 5.7 ECG ปกติ · กรดไม่รุนแรง (pH 7.32 หายใจชดเชยตาม Winter) · ไม่มีน้ำเกิน · ไม่มี uremic pericarditis/encephalopathy",
- "why": "การเริ่ม dialysis ใน AKI ใช้<b>ข้อบ่งชี้ทางคลินิก ไม่ใช่ตัวเลข BUN/creatinine</b> · ข้อบ่งชี้เร่งด่วน (AEIOU): Acidosis รุนแรงที่ดื้อต่อการรักษา · Electrolyte (K สูงดื้อยาหรือมี ECG เปลี่ยน) · Intoxication ที่ dialyze ได้ · Overload น้ำเกินจนปอดบวมน้ำที่ไม่ตอบสนองต่อยาขับปัสสาวะ · Uremia (pericarditis, encephalopathy, เลือดออก) · <b>STARRT-AKI (2020)</b> พบว่าการเริ่มเร็วไม่ลดการตาย แต่ทำให้ยังต้องพึ่ง dialysis ที่ 90 วันมากขึ้น · <b>AKIKI 2 (2021)</b> พบว่าเมื่อ oliguria เกิน 72 ชม. หรือ BUN เกิน 112 mg/dL แล้ว การรอต่อไม่มีประโยชน์และอาจเป็นอันตราย · หลายรายไตฟื้นเองโดยไม่ต้อง dialysis · จึงดูแลประคับประคอง: ปรับสารน้ำให้พอดี หยุดยาที่เป็นพิษต่อไต ปรับขนาดยาตามไต จำกัด K ติดตาม K/HCO₃⁻/ปัสสาวะ/สมดุลน้ำทุกวัน และ<b>เริ่ม dialysis ทันทีที่มีข้อบ่งชี้</b> · (KDIGO 2012: <b>เริ่ม dialysis ฉุกเฉินเมื่อสารน้ำ อิเล็กโทรไลต์ หรือกรด-ด่างเปลี่ยนแปลงจนคุกคามชีวิต และพิจารณาภาพรวมทางคลินิกมากกว่าค่า BUN/creatinine เพียงอย่างเดียว</b>; ฉบับ 2026 ยังอยู่ในขั้นร่าง)",
- "wrong": {
-  "A": "การเริ่ม dialysis เมื่อไม่มีข้อบ่งชี้เร่งด่วนไม่ลดการตาย และเพิ่มการพึ่ง dialysis ภาวะแทรกซ้อนจากสายและความดันตก · จะถูกถ้าผู้ป่วยอีกรายเป็น AKI ที่ K 7.0 ร่วม ECG เปลี่ยน และไม่ตอบสนองต่อ insulin–glucose — start hemodialysis within the next few hours",
-  "B": "ยาขับปัสสาวะไม่ช่วยให้ไตฟื้นหรือลดความจำเป็นต้อง dialysis และในโจทย์ไม่มีน้ำเกิน · จะถูกถ้าผู้ป่วยอีกรายเป็น AKI ที่มีน้ำเกินจนหอบ ปอดมี crackles ทั้งสองข้าง ความดันปกติ ยังมีปัสสาวะออก — high-dose intravenous furosemide infusion",
-  "D": "ภาวะเป็นกรดไม่รุนแรงและชดเชยด้วยการหายใจแล้ว การให้ bicarbonate เพิ่มโซเดียม/สารน้ำและลด iCa · จะถูกถ้าผู้ป่วยอีกรายกิน aspirin เกินขนาด หูอื้อ หายใจเร็ว ระดับ salicylate สูง ยังไม่มีข้อบ่งชี้ dialysis — intravenous sodium bicarbonate infusion (urinary alkalinization)",
-  "E": "biopsy ใช้เมื่อสงสัยโรคของ glomerulus หรือ interstitium ที่ต้องรักษาเฉพาะ · AKI ในโจทย์มีสาเหตุชัดเจน (septic shock → ATN) · จะถูกถ้าผู้ป่วยอีกรายมีไตวายเร็วใน 2 สัปดาห์ ปัสสาวะมี RBC cast และโปรตีน ยังไม่ทราบสาเหตุ สัญญาณชีพคงที่ ไม่มีข้อห้าม — percutaneous kidney biopsy"
+ {
+  "n": 147,
+  "stem": "A 67-year-old man was admitted 4 days ago with septic shock from pneumonia. Norepinephrine was stopped yesterday, and he is now alert and breathing comfortably on room air with SpO₂ 96%. He has no edema, and there are crackles only at the right lung base. Urine output has been 0.3 mL/kg/h for the past 24 hours. Serum creatinine has risen from a baseline of 1.0 to 5.4 mg/dL. BUN is 88 mg/dL, potassium 5.7 mmol/L, sodium 136 mmol/L, and bicarbonate 16 mmol/L; arterial pH is 7.32 and PaCO₂ 32 mmHg. ECG shows no peaked T waves. There is no pericardial rub or asterixis. What is the most appropriate management now?",
+  "opts": [
+   "Start hemodialysis within the next few hours",
+   "High-dose intravenous furosemide infusion",
+   "Supportive care with close monitoring",
+   "Intravenous sodium bicarbonate infusion",
+   "Percutaneous kidney biopsy"
+  ],
+  "ans": 2,
+  "interp": "AKI จาก septic shock (KDIGO stage 3: Cr > 3 เท่าของ baseline และปัสสาวะ &lt; 0.3 mL/kg/h นาน 24 ชม.) · แต่<b>ไม่มีข้อบ่งชี้เร่งด่วน</b>: K 5.7 ECG ปกติ · กรดไม่รุนแรง (pH 7.32 หายใจชดเชยตาม Winter) · ไม่มีน้ำเกิน · ไม่มี uremic pericarditis/encephalopathy",
+  "why": "การเริ่ม dialysis ใน AKI ใช้<b>ข้อบ่งชี้ทางคลินิก ไม่ใช่ตัวเลข BUN/creatinine</b> · ข้อบ่งชี้เร่งด่วน (AEIOU): Acidosis รุนแรงที่ดื้อต่อการรักษา · Electrolyte (K สูงดื้อยาหรือมี ECG เปลี่ยน) · Intoxication ที่ dialyze ได้ · Overload น้ำเกินจนปอดบวมน้ำที่ไม่ตอบสนองต่อยาขับปัสสาวะ · Uremia (pericarditis, encephalopathy, เลือดออก) · <b>STARRT-AKI (2020)</b> พบว่าการเริ่มเร็วไม่ลดการตาย แต่ทำให้ยังต้องพึ่ง dialysis ที่ 90 วันมากขึ้น · <b>AKIKI 2 (2021)</b> พบว่าเมื่อ oliguria เกิน 72 ชม. หรือ BUN เกิน 112 mg/dL แล้ว การรอต่อไม่มีประโยชน์และอาจเป็นอันตราย · หลายรายไตฟื้นเองโดยไม่ต้อง dialysis · จึงดูแลประคับประคอง: ปรับสารน้ำให้พอดี หยุดยาที่เป็นพิษต่อไต ปรับขนาดยาตามไต จำกัด K ติดตาม K/HCO₃⁻/ปัสสาวะ/สมดุลน้ำทุกวัน และ<b>เริ่ม dialysis ทันทีที่มีข้อบ่งชี้</b> · (KDIGO 2012: <b>เริ่ม dialysis ฉุกเฉินเมื่อสารน้ำ อิเล็กโทรไลต์ หรือกรด-ด่างเปลี่ยนแปลงจนคุกคามชีวิต และพิจารณาภาพรวมทางคลินิกมากกว่าค่า BUN/creatinine เพียงอย่างเดียว</b>; ฉบับ 2026 ยังอยู่ในขั้นร่าง)",
+  "wrong": {
+   "A": "การเริ่ม dialysis เมื่อไม่มีข้อบ่งชี้เร่งด่วนไม่ลดการตาย และเพิ่มการพึ่ง dialysis ภาวะแทรกซ้อนจากสายและความดันตก · จะถูกถ้าผู้ป่วยอีกรายเป็น AKI ที่ K 7.0 ร่วม ECG เปลี่ยน และไม่ตอบสนองต่อ insulin–glucose — start hemodialysis within the next few hours",
+   "B": "ยาขับปัสสาวะไม่ช่วยให้ไตฟื้นหรือลดความจำเป็นต้อง dialysis และในโจทย์ไม่มีน้ำเกิน · จะถูกถ้าผู้ป่วยอีกรายเป็น AKI ที่มีน้ำเกินจนหอบ ปอดมี crackles ทั้งสองข้าง ความดันปกติ ยังมีปัสสาวะออก — high-dose intravenous furosemide infusion",
+   "D": "ภาวะเป็นกรดไม่รุนแรงและชดเชยด้วยการหายใจแล้ว การให้ bicarbonate เพิ่มโซเดียม/สารน้ำและลด iCa · จะถูกถ้าผู้ป่วยอีกรายกิน aspirin เกินขนาด หูอื้อ หายใจเร็ว ระดับ salicylate สูง ยังไม่มีข้อบ่งชี้ dialysis — intravenous sodium bicarbonate infusion (urinary alkalinization)",
+   "E": "biopsy ใช้เมื่อสงสัยโรคของ glomerulus หรือ interstitium ที่ต้องรักษาเฉพาะ · AKI ในโจทย์มีสาเหตุชัดเจน (septic shock → ATN) · จะถูกถ้าผู้ป่วยอีกรายมีไตวายเร็วใน 2 สัปดาห์ ปัสสาวะมี RBC cast และโปรตีน ยังไม่ทราบสาเหตุ สัญญาณชีพคงที่ ไม่มีข้อห้าม — percutaneous kidney biopsy"
+  },
+  "trap": "เห็น creatinine 5.4 BUN 88 ปัสสาวะน้อย แล้วรีบส่ง dialysis — <b>ข้อบ่งชี้ dialysis ใน AKI ดูจากภาวะแทรกซ้อน (AEIOU) ไม่ใช่ตัวเลข</b> การเริ่มเร็วไม่ลดการตาย",
+  "summary": [
+   "KDIGO stage 3: Cr ≥ 3 เท่า หรือ ≥ 4.0 mg/dL หรือปัสสาวะ &lt; 0.3 mL/kg/h ≥ 24 ชม.",
+   "Dialysis ฉุกเฉิน: AEIOU ที่ดื้อต่อการรักษา",
+   "ไม่มีข้อบ่งชี้ → ประคับประคองและติดตามใกล้ชิด (STARRT-AKI)",
+   "Oliguria > 72 ชม. หรือ BUN > 112 mg/dL → ไม่ควรรอต่อ (AKIKI 2)",
+   "ยาขับปัสสาวะใช้เฉพาะน้ำเกิน ไม่ช่วยให้ไตฟื้น",
+   "หยุดยาพิษต่อไต ปรับขนาดยาตาม GFR"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ C ความมั่นใจปานกลางถึงสูง — ตาม KDIGO 2012 และ RCT STARRT-AKI/AKIKI 2 · บางสถาบันเริ่ม dialysis เร็วกว่านี้ แต่หลักฐานไม่สนับสนุนการเริ่มโดยไม่มีข้อบ่งชี้ · ถ้า K สูงร่วม ECG เปลี่ยน หรือมีน้ำเกินจนหายใจลำบาก คำตอบจะเปลี่ยนเป็นเริ่ม dialysis",
+  "mnemonic": "<b>'Dialyze the patient, not the number — AEIOU'</b>",
+  "guide": "Kidney Disease: Improving Global Outcomes (KDIGO) Acute Kidney Injury Work Group. KDIGO Clinical Practice Guideline for Acute Kidney Injury (Kidney Int Suppl 2012;2:1–138); STARRT-AKI Investigators. Timing of Initiation of Renal-Replacement Therapy in Acute Kidney Injury (N Engl J Med 2020;383:240–251); Gaudry S, et al. Comparison of two delayed strategies for renal replacement therapy initiation for severe acute kidney injury (AKIKI 2) (Lancet 2021;397:1293–1300)",
+  "variants": [
+   "AKI + K 6.8 ECG T สูง → Ca gluconate + insulin–glucose ระหว่างเตรียม dialysis",
+   "ผู้ป่วยไตวายมี pericardial rub → uremic pericarditis = dialysis ฉุกเฉิน (เลี่ยง heparin ระหว่างฟอก)",
+   "กิน metformin ร่วมกับ AKI แล้ว lactate 15 pH 6.95 → metformin-associated lactic acidosis → hemodialysis"
+  ],
+  "src": "Unit 2.2 Emergency · AKI — timing of dialysis · Treatment · ปี 4–5 (Med / Nephro / ICU)",
+  "tags": [
+   "2.2 Emergency",
+   "2.3.14 Genitourinary",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
  },
- "trap": "เห็น creatinine 5.4 BUN 88 ปัสสาวะน้อย แล้วรีบส่ง dialysis — <b>ข้อบ่งชี้ dialysis ใน AKI ดูจากภาวะแทรกซ้อน (AEIOU) ไม่ใช่ตัวเลข</b> การเริ่มเร็วไม่ลดการตาย",
- "summary": [
-  "KDIGO stage 3: Cr ≥ 3 เท่า หรือ ≥ 4.0 mg/dL หรือปัสสาวะ &lt; 0.3 mL/kg/h ≥ 24 ชม.",
-  "Dialysis ฉุกเฉิน: AEIOU ที่ดื้อต่อการรักษา",
-  "ไม่มีข้อบ่งชี้ → ประคับประคองและติดตามใกล้ชิด (STARRT-AKI)",
-  "Oliguria > 72 ชม. หรือ BUN > 112 mg/dL → ไม่ควรรอต่อ (AKIKI 2)",
-  "ยาขับปัสสาวะใช้เฉพาะน้ำเกิน ไม่ช่วยให้ไตฟื้น",
-  "หยุดยาพิษต่อไต ปรับขนาดยาตาม GFR"
- ],
- "opinion": "เห็นด้วยกับคำตอบ C ความมั่นใจปานกลางถึงสูง — ตาม KDIGO 2012 และ RCT STARRT-AKI/AKIKI 2 · บางสถาบันเริ่ม dialysis เร็วกว่านี้ แต่หลักฐานไม่สนับสนุนการเริ่มโดยไม่มีข้อบ่งชี้ · ถ้า K สูงร่วม ECG เปลี่ยน หรือมีน้ำเกินจนหายใจลำบาก คำตอบจะเปลี่ยนเป็นเริ่ม dialysis",
- "mnemonic": "<b>'Dialyze the patient, not the number — AEIOU'</b>",
- "guide": "Kidney Disease: Improving Global Outcomes (KDIGO) Acute Kidney Injury Work Group. KDIGO Clinical Practice Guideline for Acute Kidney Injury (Kidney Int Suppl 2012;2:1–138); STARRT-AKI Investigators. Timing of Initiation of Renal-Replacement Therapy in Acute Kidney Injury (N Engl J Med 2020;383:240–251); Gaudry S, et al. Comparison of two delayed strategies for renal replacement therapy initiation for severe acute kidney injury (AKIKI 2) (Lancet 2021;397:1293–1300)",
- "variants": [
-  "AKI + K 6.8 ECG T สูง → Ca gluconate + insulin–glucose ระหว่างเตรียม dialysis",
-  "ผู้ป่วยไตวายมี pericardial rub → uremic pericarditis = dialysis ฉุกเฉิน (เลี่ยง heparin ระหว่างฟอก)",
-  "กิน metformin ร่วมกับ AKI แล้ว lactate 15 pH 6.95 → metformin-associated lactic acidosis → hemodialysis"
- ],
- "src": "Unit 2.2 Emergency · AKI — timing of dialysis · Treatment · ปี 4–5 (Med / Nephro / ICU)",
- "tags": ["2.2 Emergency", "2.3.14 Genitourinary", "2 Organ-system disorders", "2.3 Diseases by system"]
-},
-{
- "n": 148,
- "stem": "A 58-year-old man with poorly controlled hypertension suddenly collapses at work and becomes unresponsive within minutes. In the emergency department, GCS is E1V1M2 with extensor posturing. Pupils are 1 mm and react weakly to light. Horizontal eye movements are absent, and both eyes show intermittent rapid downward jerks followed by a slow return to midposition. He has quadriparesis with bilateral extensor plantar responses. Temperature is 39.4 °C, blood pressure 214/118 mmHg, pulse 92/min, and respiratory rate 10/min with an irregular pattern. Capillary glucose is 168 mg/dL. There are no excessive secretions, fasciculations, or needle marks. Two doses of intravenous naloxone produce no response. What is the most likely diagnosis?",
- "opts": ["Opioid toxicity", "Organophosphate poisoning", "Cerebellar hemorrhage", "Putaminal hemorrhage", "Pontine hemorrhage"],
- "ans": 4,
- "interp": "ทรุดหมดสติทันทีในผู้ป่วยความดันสูง · <b>รูม่านตาเล็กมาก (pinpoint) แต่ยังมี light reflex</b> · ไม่มีการกลอกตาแนวนอน + <b>ocular bobbing</b> · quadriparesis + Babinski ทั้งสองข้าง + decerebrate · <b>ไข้สูง</b> หายใจผิดจังหวะ · naloxone ไม่ได้ผล → <b>pontine hemorrhage</b>",
- "why": "Pons มีทางเดินประสาท sympathetic ที่ลงไปควบคุมม่านตา (เสียแล้วรูม่านตาเล็กเพราะ parasympathetic เด่น), PPRF/abducens nucleus (การกลอกตาแนวนอน), corticospinal tract ทั้งสองข้าง (quadriparesis), reticular activating system (โคม่า) และศูนย์ควบคุมการหายใจ · เลือดออกที่ pons มักเกิดจาก<b>ความดันสูงเรื้อรัง</b>ทำให้แขนงเล็กของ basilar artery (paramedian perforators) เสื่อมและแตก (พยาธิ/กายวิภาค ปี 1–3) · อาการเด่น: โคม่าทันที pinpoint pupils ocular bobbing quadriplegia decerebrate และ <b>hyperthermia</b> จากเสียการควบคุมอุณหภูมิ · ยืนยันด้วย <b>non-contrast CT</b> · พยากรณ์โรคแย่ มักไม่ผ่าตัด ดูแลประคับประคอง (ใส่ท่อช่วยหายใจ ควบคุมความดัน) · (AHA/ASA 2022: <b>ICH ที่ SBP 150–220 mmHg การลดลงสู่เป้า 140 mmHg ปลอดภัย และควรเลี่ยงการลดต่ำกว่า 130 mmHg</b>)",
- "wrong": {
-  "A": "opioid ทำให้ซึม หายใจช้า pinpoint pupils ได้ แต่ไม่ทำให้ quadriparesis, Babinski ทั้งสองข้าง, ocular bobbing, ไข้สูง และควรตอบสนองต่อ naloxone · จะถูกถ้าผู้ป่วยอีกรายพบหมดสติพร้อมกระบอกฉีดยา หายใจ 6 ครั้ง/นาที รูม่านตาเล็ก ไม่มีอาการทางระบบประสาทเฉพาะที่ ตื่นขึ้นหลังได้ naloxone — opioid toxicity",
-  "B": "พิษ organophosphate มีรูม่านตาเล็กร่วมกับอาการ muscarinic (น้ำลายและเสมหะมาก หลอดลมตีบ อุจจาระปัสสาวะราด ชีพจรช้า) และ nicotinic (กล้ามเนื้อกระตุก) ซึ่งไม่มีในโจทย์ · จะถูกถ้าผู้ป่วยอีกรายเป็นเกษตรกรหลังพ่นยาฆ่าแมลง น้ำลายไหล เสมหะท่วมปอด กล้ามเนื้อกระตุก รูม่านตาเล็ก ชีพจร 48 — organophosphate poisoning",
-  "C": "cerebellar hemorrhage มักยังรู้สึกตัวในช่วงแรก เวียนศีรษะ อาเจียน เดินเซ ปวดท้ายทอย การกด brainstem และโคม่าตามมาทีหลัง · จะถูกถ้าผู้ป่วยอีกรายความดันสูง ปวดท้ายทอยทันที อาเจียนซ้ำ ๆ ยืนไม่ได้ เดินเซ แต่ยังรู้สึกตัวดีและไม่มีแขนขาอ่อนแรง — cerebellar hemorrhage",
-  "D": "putaminal hemorrhage ซึ่งเป็นตำแหน่ง hypertensive ICH ที่พบบ่อยที่สุด ทำให้อ่อนแรงครึ่งซีกด้านตรงข้าม ตามองไปด้านรอยโรค รูม่านตาปกติ ไม่ใช่ pinpoint + quadriparesis · จะถูกถ้าผู้ป่วยอีกรายความดันสูง อ่อนแรงซีกซ้ายทันที ตามองไปทางขวา พูดไม่ชัด รูม่านตาปกติ — putaminal hemorrhage"
+ {
+  "n": 148,
+  "stem": "A 58-year-old man with poorly controlled hypertension suddenly collapses at work and becomes unresponsive within minutes. In the emergency department, GCS is E1V1M2 with extensor posturing. Pupils are 1 mm and react weakly to light. Horizontal eye movements are absent, and both eyes show intermittent rapid downward jerks followed by a slow return to midposition. He has quadriparesis with bilateral extensor plantar responses. Temperature is 39.4 °C, blood pressure 214/118 mmHg, pulse 92/min, and respiratory rate 10/min with an irregular pattern. Capillary glucose is 168 mg/dL. There are no excessive secretions, fasciculations, or needle marks. Two doses of intravenous naloxone produce no response. What is the most likely diagnosis?",
+  "opts": [
+   "Opioid toxicity",
+   "Organophosphate poisoning",
+   "Cerebellar hemorrhage",
+   "Putaminal hemorrhage",
+   "Pontine hemorrhage"
+  ],
+  "ans": 4,
+  "interp": "ทรุดหมดสติทันทีในผู้ป่วยความดันสูง · <b>รูม่านตาเล็กมาก (pinpoint) แต่ยังมี light reflex</b> · ไม่มีการกลอกตาแนวนอน + <b>ocular bobbing</b> · quadriparesis + Babinski ทั้งสองข้าง + decerebrate · <b>ไข้สูง</b> หายใจผิดจังหวะ · naloxone ไม่ได้ผล → <b>pontine hemorrhage</b>",
+  "why": "Pons มีทางเดินประสาท sympathetic ที่ลงไปควบคุมม่านตา (เสียแล้วรูม่านตาเล็กเพราะ parasympathetic เด่น), PPRF/abducens nucleus (การกลอกตาแนวนอน), corticospinal tract ทั้งสองข้าง (quadriparesis), reticular activating system (โคม่า) และศูนย์ควบคุมการหายใจ · เลือดออกที่ pons มักเกิดจาก<b>ความดันสูงเรื้อรัง</b>ทำให้แขนงเล็กของ basilar artery (paramedian perforators) เสื่อมและแตก (พยาธิ/กายวิภาค ปี 1–3) · อาการเด่น: โคม่าทันที pinpoint pupils ocular bobbing quadriplegia decerebrate และ <b>hyperthermia</b> จากเสียการควบคุมอุณหภูมิ · ยืนยันด้วย <b>non-contrast CT</b> · พยากรณ์โรคแย่ มักไม่ผ่าตัด ดูแลประคับประคอง (ใส่ท่อช่วยหายใจ ควบคุมความดัน) · (AHA/ASA 2022: <b>ICH ที่ SBP 150–220 mmHg การลดลงสู่เป้า 140 mmHg ปลอดภัย และควรเลี่ยงการลดต่ำกว่า 130 mmHg</b>)",
+  "wrong": {
+   "A": "opioid ทำให้ซึม หายใจช้า pinpoint pupils ได้ แต่ไม่ทำให้ quadriparesis, Babinski ทั้งสองข้าง, ocular bobbing, ไข้สูง และควรตอบสนองต่อ naloxone · จะถูกถ้าผู้ป่วยอีกรายพบหมดสติพร้อมกระบอกฉีดยา หายใจ 6 ครั้ง/นาที รูม่านตาเล็ก ไม่มีอาการทางระบบประสาทเฉพาะที่ ตื่นขึ้นหลังได้ naloxone — opioid toxicity",
+   "B": "พิษ organophosphate มีรูม่านตาเล็กร่วมกับอาการ muscarinic (น้ำลายและเสมหะมาก หลอดลมตีบ อุจจาระปัสสาวะราด ชีพจรช้า) และ nicotinic (กล้ามเนื้อกระตุก) ซึ่งไม่มีในโจทย์ · จะถูกถ้าผู้ป่วยอีกรายเป็นเกษตรกรหลังพ่นยาฆ่าแมลง น้ำลายไหล เสมหะท่วมปอด กล้ามเนื้อกระตุก รูม่านตาเล็ก ชีพจร 48 — organophosphate poisoning",
+   "C": "cerebellar hemorrhage มักยังรู้สึกตัวในช่วงแรก เวียนศีรษะ อาเจียน เดินเซ ปวดท้ายทอย การกด brainstem และโคม่าตามมาทีหลัง · จะถูกถ้าผู้ป่วยอีกรายความดันสูง ปวดท้ายทอยทันที อาเจียนซ้ำ ๆ ยืนไม่ได้ เดินเซ แต่ยังรู้สึกตัวดีและไม่มีแขนขาอ่อนแรง — cerebellar hemorrhage",
+   "D": "putaminal hemorrhage ซึ่งเป็นตำแหน่ง hypertensive ICH ที่พบบ่อยที่สุด ทำให้อ่อนแรงครึ่งซีกด้านตรงข้าม ตามองไปด้านรอยโรค รูม่านตาปกติ ไม่ใช่ pinpoint + quadriparesis · จะถูกถ้าผู้ป่วยอีกรายความดันสูง อ่อนแรงซีกซ้ายทันที ตามองไปทางขวา พูดไม่ชัด รูม่านตาปกติ — putaminal hemorrhage"
+  },
+  "trap": "โคม่า + รูม่านตาเล็ก + หายใจช้า ชวนตอบ ‘opioid’ — แต่<b>ทรุดทันที + quadriparesis/Babinski ทั้งสองข้าง + ocular bobbing + ไข้สูง + naloxone ไม่ได้ผล = pontine hemorrhage</b>",
+  "summary": [
+   "Pinpoint pupils + โคม่า: opioid, organophosphate, pontine hemorrhage",
+   "Pontine hemorrhage: โคม่าทันที pinpoint pupils ocular bobbing quadriplegia hyperthermia",
+   "สาเหตุหลัก: ความดันสูงเรื้อรัง (paramedian perforators ของ basilar)",
+   "ยืนยันด้วย non-contrast CT",
+   "Hypertensive ICH: putamen พบบ่อยที่สุด รองลงมา thalamus, pons, cerebellum",
+   "Cerebellar ICH: อาการแย่ลง หรือกด brainstem หรือ hydrocephalus หรือ ≥ 15 mL → ผ่าตัดเอาเลือดออก"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ E ความมั่นใจสูง — กลุ่มอาการทางคลินิกจำเพาะ · ถ้าผู้ป่วยตื่นหลังได้ naloxone และไม่มีอาการทางระบบประสาทเฉพาะที่ คำตอบจะเปลี่ยนเป็น opioid toxicity",
+  "mnemonic": "<b>'Pons = Pinpoint, Paralysis ×4, Pyrexia — Pupils still react'</b>",
+  "guide": "Greenberg SM, et al. 2022 Guideline for the Management of Patients With Spontaneous Intracerebral Hemorrhage: A Guideline From the American Heart Association/American Stroke Association (Stroke 2022;53:e282–e361)",
+  "variants": [
+   "รู้สึกตัวดี ขยับตาได้เฉพาะขึ้น-ลง สื่อสารด้วยการกระพริบตา แขนขาอ่อนแรงหมด → locked-in syndrome (ventral pons)",
+   "เวียนศีรษะ เห็นภาพซ้อน พูดไม่ชัด เป็น ๆ หาย ๆ แล้วซึมลง → basilar artery occlusion → CTA แล้ว EVT",
+   "ผู้สูงอายุมีเลือดออกในสมองตำแหน่ง lobar ซ้ำ ๆ และ microbleeds ที่ผิวสมอง → cerebral amyloid angiopathy"
+  ],
+  "src": "Unit 2.2 Emergency · Coma with pinpoint pupils (pontine hemorrhage) · Diagnosis · ปี 4–5 (Med / Neuro) + ประสาทกายวิภาค ปี 1–2",
+  "tags": [
+   "2.2 Emergency",
+   "2.3.6 Nervous system",
+   "2.3.9 Circulatory",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
  },
- "trap": "โคม่า + รูม่านตาเล็ก + หายใจช้า ชวนตอบ ‘opioid’ — แต่<b>ทรุดทันที + quadriparesis/Babinski ทั้งสองข้าง + ocular bobbing + ไข้สูง + naloxone ไม่ได้ผล = pontine hemorrhage</b>",
- "summary": [
-  "Pinpoint pupils + โคม่า: opioid, organophosphate, pontine hemorrhage",
-  "Pontine hemorrhage: โคม่าทันที pinpoint pupils ocular bobbing quadriplegia hyperthermia",
-  "สาเหตุหลัก: ความดันสูงเรื้อรัง (paramedian perforators ของ basilar)",
-  "ยืนยันด้วย non-contrast CT",
-  "Hypertensive ICH: putamen พบบ่อยที่สุด รองลงมา thalamus, pons, cerebellum",
-  "Cerebellar ICH ≥ 15 mL กด brainstem หรือ hydrocephalus → ผ่าตัดเอาเลือดออก"
- ],
- "opinion": "เห็นด้วยกับคำตอบ E ความมั่นใจสูง — กลุ่มอาการทางคลินิกจำเพาะ · ถ้าผู้ป่วยตื่นหลังได้ naloxone และไม่มีอาการทางระบบประสาทเฉพาะที่ คำตอบจะเปลี่ยนเป็น opioid toxicity",
- "mnemonic": "<b>'Pons = Pinpoint, Paralysis ×4, Pyrexia — Pupils still react'</b>",
- "guide": "Greenberg SM, et al. 2022 Guideline for the Management of Patients With Spontaneous Intracerebral Hemorrhage: A Guideline From the American Heart Association/American Stroke Association (Stroke 2022;53:e282–e361)",
- "variants": [
-  "รู้สึกตัวดี ขยับตาได้เฉพาะขึ้น-ลง สื่อสารด้วยการกระพริบตา แขนขาอ่อนแรงหมด → locked-in syndrome (ventral pons)",
-  "เวียนศีรษะ เห็นภาพซ้อน พูดไม่ชัด เป็น ๆ หาย ๆ แล้วซึมลง → basilar artery occlusion → CTA แล้ว EVT",
-  "ผู้สูงอายุมีเลือดออกในสมองตำแหน่ง lobar ซ้ำ ๆ และ microbleeds ที่ผิวสมอง → cerebral amyloid angiopathy"
- ],
- "src": "Unit 2.2 Emergency · Coma with pinpoint pupils (pontine hemorrhage) · Diagnosis · ปี 4–5 (Med / Neuro) + ประสาทกายวิภาค ปี 1–2",
- "tags": ["2.2 Emergency", "2.3.6 Nervous system", "2.3.9 Circulatory", "2 Organ-system disorders", "2.3 Diseases by system"]
-},
-{
- "n": 149,
- "stem": "A 27-year-old man is pulled from a reservoir by a trained lifeguard after being submerged for about 4 minutes. On the bank he is unresponsive and not breathing normally. There is no history of diving or trauma. A bag-valve-mask device and an automated external defibrillator are being brought from the lifeguard station, about 2 minutes away. What is the most appropriate first action by the lifeguard?",
- "opts": ["5 abdominal thrusts to expel water from the lungs", "30 chest compressions before any rescue breaths", "Cervical collar before starting resuscitation", "5 rescue breaths before chest compressions", "AED rhythm analysis before any CPR"],
- "ans": 3,
- "interp": "จมน้ำนานราว 4 นาที ไม่ตอบสนอง ไม่หายใจปกติ = <b>cardiac arrest จากการขาดออกซิเจน</b> · ผู้ช่วยเหลือผ่านการฝึก · ไม่มีประวัติกระโดดน้ำหรือบาดเจ็บ",
- "why": "การจมน้ำทำให้<b>หยุดหายใจก่อน แล้วหัวใจหยุดตามจากการขาดออกซิเจน</b> (hypoxic arrest) ต่างจาก VF จากโรคหัวใจที่เลือดยังมีออกซิเจนในช่วงแรก (สรีรวิทยาการหายใจ ปี 1) · การช่วยหายใจให้ได้ออกซิเจนจึงเป็นหัวใจของการกู้ชีพ · ผู้ที่ผ่านการฝึกให้<b>เป่าปาก 5 ครั้งก่อน</b> แล้วทำ CPR 30:2 ต่อ ใช้ BVM + ออกซิเจนเมื่อมาถึง · ติด AED เมื่อมาถึง (จังหวะเริ่มต้นมักเป็น asystole/PEA) และเช็ดหน้าอกให้แห้ง · ไม่ต้องพยายามเอาน้ำออกจากปอด และไม่ใส่เฝือกคอเป็นประจำถ้าไม่มีประวัติกระโดดน้ำหรือบาดเจ็บ · (ERC 2025: <b>ผู้ที่นำขึ้นจากน้ำแล้วไม่ตอบสนอง ให้เป่าปาก 5 ครั้งแล้วทำ BLS มาตรฐานต่อ</b>; AHA/AAP 2024: <b>ผู้จมน้ำที่หัวใจหยุดเต้นทุกรายต้องได้ CPR ที่มีทั้งการช่วยหายใจและการกดหน้าอก</b>)",
- "wrong": {
-  "A": "น้ำที่สำลักเข้าปอดมีปริมาณน้อยและถูกดูดซึมเร็ว การกดท้องไม่เอาน้ำออกจากปอด เสียเวลา และเพิ่มการอาเจียนสำลัก · ไม่มีสถานการณ์ใดที่ 5 abdominal thrusts to expel water from the lungs เป็นการกระทำแรกที่ถูกต้อง เพราะน้ำในปอดไม่ใช่สิ่งแปลกปลอมอุดทางเดินหายใจและการกดท้องทำให้การช่วยหายใจล่าช้า",
-  "B": "การกดหน้าอกก่อนเหมาะกับ arrest จากหัวใจที่เลือดยังมีออกซิเจน · จะถูกถ้าผู้ป่วยอีกรายเป็นชายวัยกลางคนทรุดหมดสติทันทีบนบก ไม่หายใจ ผู้ช่วยเหลืออยู่คนเดียวและยังไม่มี AED — 30 chest compressions before any rescue breaths",
-  "C": "การบาดเจ็บกระดูกคอในผู้จมน้ำพบน้อยมากถ้าไม่มีประวัติกระโดดน้ำหรืออุบัติเหตุ และการใส่เฝือกคอไม่ควรทำให้การช่วยหายใจล่าช้า · ไม่มีสถานการณ์ใดที่ cervical collar before starting resuscitation เป็นการกระทำแรกในผู้ที่หมดสติและไม่หายใจ เพราะการช่วยหายใจและกดหน้าอกต้องมาก่อน (ถ้าสงสัยบาดเจ็บคอให้ประคองคอด้วยมือ)",
-  "E": "AED ช่วยเมื่อเป็น VF/pVT ซึ่งพบน้อยในการจมน้ำ และการรอ AED 2 นาทีโดยไม่ช่วยหายใจทำให้ขาดออกซิเจนนานขึ้น · จะถูกถ้าผู้ป่วยอีกรายทรุดหมดสติต่อหน้าในสนามบิน ไม่หายใจ และมี AED วางอยู่ข้างตัวแล้ว — AED rhythm analysis before any CPR"
+ {
+  "n": 149,
+  "stem": "A 27-year-old man is pulled from a reservoir by a trained lifeguard after being submerged for about 4 minutes. On the bank he is unresponsive and not breathing normally. There is no history of diving or trauma. A bag-valve-mask device and an automated external defibrillator are being brought from the lifeguard station, about 2 minutes away. What is the most appropriate first action by the lifeguard?",
+  "opts": [
+   "5 abdominal thrusts to expel water from the lungs",
+   "30 chest compressions before any rescue breaths",
+   "Cervical collar before starting resuscitation",
+   "5 rescue breaths before chest compressions",
+   "AED rhythm analysis before any CPR"
+  ],
+  "ans": 3,
+  "interp": "จมน้ำนานราว 4 นาที ไม่ตอบสนอง ไม่หายใจปกติ = <b>cardiac arrest จากการขาดออกซิเจน</b> · ผู้ช่วยเหลือผ่านการฝึก · ไม่มีประวัติกระโดดน้ำหรือบาดเจ็บ",
+  "why": "การจมน้ำทำให้<b>หยุดหายใจก่อน แล้วหัวใจหยุดตามจากการขาดออกซิเจน</b> (hypoxic arrest) ต่างจาก VF จากโรคหัวใจที่เลือดยังมีออกซิเจนในช่วงแรก (สรีรวิทยาการหายใจ ปี 1) · การช่วยหายใจให้ได้ออกซิเจนจึงเป็นหัวใจของการกู้ชีพ · ผู้ที่ผ่านการฝึกให้<b>เป่าปาก 5 ครั้งก่อน</b> แล้วทำ CPR 30:2 ต่อ ใช้ BVM + ออกซิเจนเมื่อมาถึง · ติด AED เมื่อมาถึง (จังหวะเริ่มต้นมักเป็น asystole/PEA) และเช็ดหน้าอกให้แห้ง · ไม่ต้องพยายามเอาน้ำออกจากปอด และไม่ใส่เฝือกคอเป็นประจำถ้าไม่มีประวัติกระโดดน้ำหรือบาดเจ็บ · (ERC 2025: <b>ผู้ที่นำขึ้นจากน้ำแล้วไม่ตอบสนอง ให้เป่าปาก 5 ครั้งแล้วทำ BLS มาตรฐานต่อ</b>; AHA/AAP 2024: <b>ผู้จมน้ำที่หัวใจหยุดเต้นทุกรายต้องได้ CPR ที่มีทั้งการช่วยหายใจและการกดหน้าอก</b>)",
+  "wrong": {
+   "A": "น้ำที่สำลักเข้าปอดมีปริมาณน้อยและถูกดูดซึมเร็ว การกดท้องไม่เอาน้ำออกจากปอด เสียเวลา และเพิ่มการอาเจียนสำลัก · ไม่มีสถานการณ์ใดที่ 5 abdominal thrusts to expel water from the lungs เป็นการกระทำแรกที่ถูกต้อง เพราะน้ำในปอดไม่ใช่สิ่งแปลกปลอมอุดทางเดินหายใจและการกดท้องทำให้การช่วยหายใจล่าช้า",
+   "B": "การกดหน้าอกก่อนเหมาะกับ arrest จากหัวใจที่เลือดยังมีออกซิเจน · จะถูกถ้าผู้ป่วยอีกรายเป็นชายวัยกลางคนทรุดหมดสติทันทีบนบก ไม่หายใจ ผู้ช่วยเหลืออยู่คนเดียวและยังไม่มี AED — 30 chest compressions before any rescue breaths",
+   "C": "การบาดเจ็บกระดูกคอในผู้จมน้ำพบน้อยมากถ้าไม่มีประวัติกระโดดน้ำหรืออุบัติเหตุ และการใส่เฝือกคอไม่ควรทำให้การช่วยหายใจล่าช้า · ไม่มีสถานการณ์ใดที่ cervical collar before starting resuscitation เป็นการกระทำแรกในผู้ที่หมดสติและไม่หายใจ เพราะการช่วยหายใจและกดหน้าอกต้องมาก่อน (ถ้าสงสัยบาดเจ็บคอให้ประคองคอด้วยมือ)",
+   "E": "AED ช่วยเมื่อเป็น VF/pVT ซึ่งพบน้อยในการจมน้ำ และการรอ AED 2 นาทีโดยไม่ช่วยหายใจทำให้ขาดออกซิเจนนานขึ้น · จะถูกถ้าผู้ป่วยอีกรายทรุดหมดสติต่อหน้าในสนามบิน ไม่หายใจ และมี AED วางอยู่ข้างตัวแล้ว — AED rhythm analysis before any CPR"
+  },
+  "trap": "ใช้ลำดับ ‘กดหน้าอกก่อน’ ของ arrest จากหัวใจกับคนจมน้ำ — <b>จมน้ำ = hypoxic arrest → เริ่มด้วยการเป่าปาก 5 ครั้ง</b> แล้ว CPR",
+  "summary": [
+   "จมน้ำ = หยุดหายใจก่อน หัวใจหยุดตาม (hypoxic arrest)",
+   "ผู้ผ่านการฝึก: เป่าปาก 5 ครั้ง แล้ว CPR 30:2 (เด็ก 15:2 สำหรับบุคลากร)",
+   "ให้ออกซิเจนความเข้มข้นสูงผ่าน BVM เร็วที่สุด",
+   "ไม่ต้องเอาน้ำออกจากปอด (ไม่กดท้อง)",
+   "ไม่ใส่เฝือกคอเป็นประจำ เว้นมีประวัติกระโดดน้ำหรือบาดเจ็บ",
+   "ติด AED เมื่อมาถึง เช็ดหน้าอกให้แห้ง"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ D ความมั่นใจสูง — ตาม ERC 2025 และ AHA/AAP 2024 · ถ้าผู้ช่วยเหลือไม่ได้ผ่านการฝึกหรือไม่ยินดีเป่าปาก การกดหน้าอกอย่างเดียวยังดีกว่าไม่ทำอะไร",
+  "mnemonic": "<b>'Water → Breath first: 5 Breaths, then 30:2'</b>",
+  "guide": "European Resuscitation Council. ERC Guidelines 2025 — Basic Life Support and Cardiac Arrest in Special Circumstances (Drowning) (Resuscitation 2025); American Heart Association/American Academy of Pediatrics. 2024 Focused Update on Special Circumstances: Resuscitation Following Drowning (Circulation 2024)",
+  "variants": [
+   "ผู้จมน้ำฟื้นที่เกิดเหตุ หายใจเองได้ แต่ไอ เหนื่อย SpO₂ 92% → ส่งโรงพยาบาลให้ออกซิเจนและเฝ้าระวังปอดบวมน้ำ",
+   "หลังกู้ชีพจมน้ำสำเร็จ SpO₂ ต่ำ ปอดขาวทั้งสองข้าง → ใส่ท่อช่วยหายใจ ตั้ง PEEP แบบ ARDS",
+   "เด็กเล็กจมอ่างน้ำในบ้าน → ประเมินการละเลยดูแลเด็กและให้คำแนะนำป้องกัน (ไม่ทิ้งเด็กใกล้ภาชนะน้ำ)"
+  ],
+  "src": "Unit 2.2 Emergency · Drowning resuscitation · Treatment · ปี 4–5 (ER / BLS) + สรีรวิทยาการหายใจ ปี 1",
+  "tags": [
+   "2.2 Emergency",
+   "2.3.18 Injury & poisoning",
+   "2.3.19 External causes",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
  },
- "trap": "ใช้ลำดับ ‘กดหน้าอกก่อน’ ของ arrest จากหัวใจกับคนจมน้ำ — <b>จมน้ำ = hypoxic arrest → เริ่มด้วยการเป่าปาก 5 ครั้ง</b> แล้ว CPR",
- "summary": [
-  "จมน้ำ = หยุดหายใจก่อน หัวใจหยุดตาม (hypoxic arrest)",
-  "ผู้ผ่านการฝึก: เป่าปาก 5 ครั้ง แล้ว CPR 30:2 (เด็ก 15:2 สำหรับบุคลากร)",
-  "ให้ออกซิเจนความเข้มข้นสูงผ่าน BVM เร็วที่สุด",
-  "ไม่ต้องเอาน้ำออกจากปอด (ไม่กดท้อง)",
-  "ไม่ใส่เฝือกคอเป็นประจำ เว้นมีประวัติกระโดดน้ำหรือบาดเจ็บ",
-  "ติด AED เมื่อมาถึง เช็ดหน้าอกให้แห้ง"
- ],
- "opinion": "เห็นด้วยกับคำตอบ D ความมั่นใจสูง — ตาม ERC 2025 และ AHA/AAP 2024 · ถ้าผู้ช่วยเหลือไม่ได้ผ่านการฝึกหรือไม่ยินดีเป่าปาก การกดหน้าอกอย่างเดียวยังดีกว่าไม่ทำอะไร",
- "mnemonic": "<b>'Water → Breath first: 5 Breaths, then 30:2'</b>",
- "guide": "European Resuscitation Council. ERC Guidelines 2025 — Basic Life Support and Cardiac Arrest in Special Circumstances (Drowning) (Resuscitation 2025); American Heart Association/American Academy of Pediatrics. 2024 Focused Update on Special Circumstances: Resuscitation Following Drowning (Circulation 2024)",
- "variants": [
-  "ผู้จมน้ำฟื้นที่เกิดเหตุ หายใจเองได้ แต่ไอ เหนื่อย SpO₂ 92% → ส่งโรงพยาบาลให้ออกซิเจนและเฝ้าระวังปอดบวมน้ำ",
-  "หลังกู้ชีพจมน้ำสำเร็จ SpO₂ ต่ำ ปอดขาวทั้งสองข้าง → ใส่ท่อช่วยหายใจ ตั้ง PEEP แบบ ARDS",
-  "เด็กเล็กจมอ่างน้ำในบ้าน → ประเมินการละเลยดูแลเด็กและให้คำแนะนำป้องกัน (ไม่ทิ้งเด็กใกล้ภาชนะน้ำ)"
- ],
- "src": "Unit 2.2 Emergency · Drowning resuscitation · Treatment · ปี 4–5 (ER / BLS) + สรีรวิทยาการหายใจ ปี 1",
- "tags": ["2.2 Emergency", "2.3.18 Injury & poisoning", "2.3.19 External causes", "2 Organ-system disorders", "2.3 Diseases by system"]
-},
-{
- "n": 150,
- "stem": "A 45-year-old woman develops generalized urticaria, wheezing, and hypotension 5 minutes after an intravenous ceftriaxone infusion is started in the emergency department. The infusion is stopped. She receives intramuscular adrenaline 0.5 mg twice, 5 minutes apart, high-flow oxygen, and 2 L of crystalloid. Fifteen minutes later, blood pressure is 72/40 mmHg, pulse 132/min, and she still has diffuse wheezing. She takes no regular medications. What is the most appropriate next step?",
- "opts": ["Intravenous chlorphenamine", "Intravenous adrenaline infusion", "Intravenous hydrocortisone", "Nebulized salbutamol", "Intravenous glucagon"],
- "ans": 1,
- "interp": "anaphylaxis จาก ceftriaxone (ผิวหนัง + หลอดลมตีบ + ความดันต่ำ) · ได้ IM adrenaline <b>ครบ 2 ครั้ง</b>และสารน้ำแล้ว ยังช็อกและหลอดลมตีบ = <b>refractory anaphylaxis</b> · ไม่ได้ใช้ยา β-blocker",
- "why": "Refractory anaphylaxis คืออาการทางหายใจหรือระบบไหลเวียนไม่ดีขึ้นแม้ได้ IM adrenaline ขนาดเหมาะสม 2 ครั้ง · adrenaline ยังเป็นยาหลัก: α₁ หดหลอดเลือด เพิ่มความดัน ลดบวม · β₁ เพิ่มการบีบตัวของหัวใจ · β₂ ขยายหลอดลมและยับยั้งการหลั่งสารจาก mast cell (เภสัชวิทยา ปี 2) · ขั้นต่อไปคือ <b>IV adrenaline infusion ขนาดต่ำ ปรับตามการตอบสนอง</b> โดยผู้มีประสบการณ์ ติด monitor ต่อเนื่อง (ให้ IM ซ้ำทุก 5 นาทีระหว่างเตรียม infusion) ร่วมกับสารน้ำต่อ (ผู้ใหญ่อาจต้อง 3–5 L) · ไม่แนะนำ IV bolus นอกจากในบริบทเฉพาะทาง · ถ้ายังไม่ดีขึ้นจึงเพิ่ม vasopressor ตัวที่สอง และพิจารณา glucagon ในผู้ใช้ β-blocker · antihistamine และ steroid ไม่ใช่ยาช่วยชีวิตในระยะเฉียบพลัน · (RCUK 2021: <b>IV adrenaline infusion เป็นพื้นฐานของการรักษา refractory anaphylaxis และควรขอความช่วยเหลือจากผู้เชี่ยวชาญตั้งแต่แรก</b>)",
- "wrong": {
-  "A": "antihistamine ลดอาการทางผิวหนังเท่านั้น ไม่แก้ความดันต่ำหรือหลอดลมตีบ และไม่ใช่การรักษาฉุกเฉินของ anaphylaxis · จะถูกถ้าผู้ป่วยอีกรายมีลมพิษคันทั่วตัวหลังได้ยา ไม่มีอาการทางหายใจ ระบบไหลเวียน หรือทางเดินอาหาร (ไม่ใช่ anaphylaxis) และอาเจียนจนกินยาไม่ได้ — intravenous chlorphenamine",
-  "C": "steroid ออกฤทธิ์ช้าหลายชั่วโมง อาจให้หลังกู้ชีพในรายที่ดื้อ แต่ไม่ใช่ขั้นต่อไปที่แก้ช็อก · จะถูกถ้าผู้ป่วยอีกรายใช้ prednisolone ขนาดสูงมาหลายเดือนแล้วหยุดเอง มาด้วยช็อกที่ไม่ตอบสนองต่อสารน้ำ โดยไม่มีอาการแพ้ — intravenous hydrocortisone",
-  "D": "salbutamol แก้หลอดลมตีบที่หลงเหลือ แต่ไม่แก้ช็อกซึ่งเป็นภาวะคุกคามชีวิตหลัก · จะถูกถ้าผู้ป่วยอีกรายหายช็อกหลัง IM adrenaline ความดันปกติ แต่ยังมีเสียงวี้ดเล็กน้อย — nebulized salbutamol",
-  "E": "glucagon เพิ่ม cAMP โดยไม่ผ่าน β-receptor ใช้ในผู้ที่ใช้ β-blocker และดื้อต่อ adrenaline · ในโจทย์ไม่ได้ใช้ยาใด · จะถูกถ้าผู้ป่วยอีกรายใช้ propranolol ประจำ ได้ adrenaline infusion แล้วยังช็อก — intravenous glucagon"
- },
- "trap": "ช็อกไม่ดีขึ้นหลัง IM adrenaline หลายคนหันไปให้ antihistamine/steroid ‘เพิ่ม’ — <b>refractory anaphylaxis ยังต้องใช้ adrenaline แต่เปลี่ยนเป็น IV infusion</b>",
- "summary": [
-  "Refractory anaphylaxis = ไม่ดีขึ้นหลัง IM adrenaline ขนาดเหมาะสม 2 ครั้ง",
-  "ขั้นต่อไป: IV adrenaline infusion ขนาดต่ำ ปรับตามการตอบสนอง + สารน้ำต่อ",
-  "ให้ IM ซ้ำทุก 5 นาทีระหว่างเตรียม infusion",
-  "ยังดื้อ → เพิ่ม noradrenaline/vasopressin · ใช้ β-blocker → glucagon",
-  "Antihistamine/steroid ไม่ใช่ยาช่วยชีวิตในระยะเฉียบพลัน",
-  "Tryptase: ครั้งแรกเร็วที่สุดหลังเริ่มกู้ชีพ ครั้งที่สองภายใน 1–2 ชม. (ไม่เกิน 4 ชม.) หลังเริ่มอาการ"
- ],
- "opinion": "เห็นด้วยกับคำตอบ B ความมั่นใจสูง — ตาม RCUK 2021 และการทบทวนแนวทาง refractory anaphylaxis (Pouessel 2024) · ถ้ายังไม่มีผู้ชำนาญเตรียม infusion ให้ IM adrenaline ซ้ำทุก 5 นาทีไปก่อน",
- "mnemonic": "<b>'Two IM fail → Adrenaline goes IV (drip, not push)'</b>",
- "guide": "Resuscitation Council UK. Emergency treatment of anaphylaxis: Guidelines for healthcare providers (2021); Pouessel G, et al. Management of Refractory Anaphylaxis: An Overview of Current Guidelines (Clin Exp Allergy 2024;54(7):470–488)",
- "variants": [
-  "anaphylaxis หายแล้วกลับมาอีกหลายชั่วโมงต่อมาโดยไม่ได้สัมผัสสารเพิ่ม → biphasic reaction (รายรุนแรงสังเกตอาการนานขึ้น)",
-  "หญิงตั้งครรภ์ไตรมาส 3 เกิด anaphylaxis ช็อก → IM adrenaline + ดันมดลูกไปทางซ้าย/นอนตะแคงซ้าย",
-  "ปากและลิ้นบวมโดยไม่มีลมพิษ ในผู้ใช้ ACE inhibitor → bradykinin-mediated angioedema ตอบสนองต่อ adrenaline น้อย (หยุดยา เตรียมทางเดินหายใจ)"
- ],
- "src": "Unit 2.2 Emergency · Refractory anaphylaxis · Treatment · ปี 4–5 (Med / ER) + เภสัชวิทยา ปี 2",
- "tags": ["2.2 Emergency", "2.3.3 Blood & immune", "2 Organ-system disorders", "2.3 Diseases by system"]
-}
+ {
+  "n": 150,
+  "stem": "A 45-year-old woman develops generalized urticaria, wheezing, and hypotension 5 minutes after an intravenous ceftriaxone infusion is started in the emergency department. The infusion is stopped. She receives intramuscular adrenaline 0.5 mg twice, 5 minutes apart, high-flow oxygen, and 2 L of crystalloid. Fifteen minutes later, blood pressure is 72/40 mmHg, pulse 132/min, and she still has diffuse wheezing. She takes no regular medications. What is the most appropriate next step?",
+  "opts": [
+   "Intravenous chlorphenamine",
+   "Intravenous adrenaline infusion",
+   "Intravenous hydrocortisone",
+   "Nebulized salbutamol",
+   "Intravenous glucagon"
+  ],
+  "ans": 1,
+  "interp": "anaphylaxis จาก ceftriaxone (ผิวหนัง + หลอดลมตีบ + ความดันต่ำ) · ได้ IM adrenaline <b>ครบ 2 ครั้ง</b>และสารน้ำแล้ว ยังช็อกและหลอดลมตีบ = <b>refractory anaphylaxis</b> · ไม่ได้ใช้ยา β-blocker",
+  "why": "Refractory anaphylaxis คืออาการทางหายใจหรือระบบไหลเวียนไม่ดีขึ้นแม้ได้ IM adrenaline ขนาดเหมาะสม 2 ครั้ง · adrenaline ยังเป็นยาหลัก: α₁ หดหลอดเลือด เพิ่มความดัน ลดบวม · β₁ เพิ่มการบีบตัวของหัวใจ · β₂ ขยายหลอดลมและยับยั้งการหลั่งสารจาก mast cell (เภสัชวิทยา ปี 2) · ขั้นต่อไปคือ <b>IV adrenaline infusion ขนาดต่ำ ปรับตามการตอบสนอง</b> โดยผู้มีประสบการณ์ ติด monitor ต่อเนื่อง (ให้ IM ซ้ำทุก 5 นาทีระหว่างเตรียม infusion) ร่วมกับสารน้ำต่อ (ผู้ใหญ่อาจต้อง 3–5 L) · ไม่แนะนำ IV bolus นอกจากในบริบทเฉพาะทาง · ถ้ายังไม่ดีขึ้นจึงเพิ่ม vasopressor ตัวที่สอง และพิจารณา glucagon ในผู้ใช้ β-blocker · antihistamine และ steroid ไม่ใช่ยาช่วยชีวิตในระยะเฉียบพลัน · (RCUK 2021: <b>IV adrenaline infusion เป็นพื้นฐานของการรักษา refractory anaphylaxis และควรขอความช่วยเหลือจากผู้เชี่ยวชาญตั้งแต่แรก</b>)",
+  "wrong": {
+   "A": "antihistamine ลดอาการทางผิวหนังเท่านั้น ไม่แก้ความดันต่ำหรือหลอดลมตีบ และไม่ใช่การรักษาฉุกเฉินของ anaphylaxis · จะถูกถ้าผู้ป่วยอีกรายมีลมพิษคันทั่วตัวหลังได้ยา ไม่มีอาการทางหายใจ ระบบไหลเวียน หรือทางเดินอาหาร (ไม่ใช่ anaphylaxis) และกำลังงดน้ำงดอาหารรอผ่าตัดจึงกินยาไม่ได้ — intravenous chlorphenamine",
+   "C": "steroid ออกฤทธิ์ช้าหลายชั่วโมง อาจให้หลังกู้ชีพในรายที่ดื้อ แต่ไม่ใช่ขั้นต่อไปที่แก้ช็อก · จะถูกถ้าผู้ป่วยอีกรายใช้ prednisolone ขนาดสูงมาหลายเดือนแล้วหยุดเอง มาด้วยช็อกที่ไม่ตอบสนองต่อสารน้ำ โดยไม่มีอาการแพ้ — intravenous hydrocortisone",
+   "D": "salbutamol แก้หลอดลมตีบที่หลงเหลือ แต่ไม่แก้ช็อกซึ่งเป็นภาวะคุกคามชีวิตหลัก · จะถูกถ้าผู้ป่วยอีกรายหายช็อกหลัง IM adrenaline ความดันปกติ แต่ยังมีเสียงวี้ดเล็กน้อย — nebulized salbutamol",
+   "E": "glucagon เพิ่ม cAMP โดยไม่ผ่าน β-receptor ใช้ในผู้ที่ใช้ β-blocker และดื้อต่อ adrenaline · ในโจทย์ไม่ได้ใช้ยาใด · จะถูกถ้าผู้ป่วยอีกรายใช้ propranolol ประจำ ได้ adrenaline infusion แล้วยังช็อก — intravenous glucagon"
+  },
+  "trap": "ช็อกไม่ดีขึ้นหลัง IM adrenaline หลายคนหันไปให้ antihistamine/steroid ‘เพิ่ม’ — <b>refractory anaphylaxis ยังต้องใช้ adrenaline แต่เปลี่ยนเป็น IV infusion</b>",
+  "summary": [
+   "Refractory anaphylaxis = ไม่ดีขึ้นหลัง IM adrenaline ขนาดเหมาะสม 2 ครั้ง",
+   "ขั้นต่อไป: IV adrenaline infusion ขนาดต่ำ ปรับตามการตอบสนอง + สารน้ำต่อ",
+   "ให้ IM ซ้ำทุก 5 นาทีระหว่างเตรียม infusion",
+   "ยังดื้อ → เพิ่ม noradrenaline/vasopressin · ใช้ β-blocker → glucagon",
+   "Antihistamine/steroid ไม่ใช่ยาช่วยชีวิตในระยะเฉียบพลัน",
+   "Tryptase: ครั้งแรกเร็วที่สุดหลังเริ่มกู้ชีพ ครั้งที่สองภายใน 1–2 ชม. (ไม่เกิน 4 ชม.) หลังเริ่มอาการ"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ B ความมั่นใจสูง — ตาม RCUK 2021 และการทบทวนแนวทาง refractory anaphylaxis (Pouessel 2024) · ถ้ายังไม่มีผู้ชำนาญเตรียม infusion ให้ IM adrenaline ซ้ำทุก 5 นาทีไปก่อน",
+  "mnemonic": "<b>'Two IM fail → Adrenaline goes IV (drip, not push)'</b>",
+  "guide": "Resuscitation Council UK. Emergency treatment of anaphylaxis: Guidelines for healthcare providers (2021); Pouessel G, et al. Management of Refractory Anaphylaxis: An Overview of Current Guidelines (Clin Exp Allergy 2024;54(7):470–488)",
+  "variants": [
+   "anaphylaxis หายแล้วกลับมาอีกหลายชั่วโมงต่อมาโดยไม่ได้สัมผัสสารเพิ่ม → biphasic reaction (รายรุนแรงสังเกตอาการนานขึ้น)",
+   "หญิงตั้งครรภ์ไตรมาส 3 เกิด anaphylaxis ช็อก → IM adrenaline + ดันมดลูกไปทางซ้าย/นอนตะแคงซ้าย",
+   "ปากและลิ้นบวมโดยไม่มีลมพิษ ในผู้ใช้ ACE inhibitor → bradykinin-mediated angioedema ตอบสนองต่อ adrenaline น้อย (หยุดยา เตรียมทางเดินหายใจ)"
+  ],
+  "src": "Unit 2.2 Emergency · Refractory anaphylaxis · Treatment · ปี 4–5 (Med / ER) + เภสัชวิทยา ปี 2",
+  "tags": [
+   "2.2 Emergency",
+   "2.3.3 Blood & immune",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ }
 ]
