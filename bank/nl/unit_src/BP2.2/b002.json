@@ -1,0 +1,447 @@
+[
+{
+"n": 11,
+"stem": "A 55-year-old man collapses in the emergency department waiting area. He is unresponsive, is not breathing normally and has no palpable pulse. Chest compressions are started, and the monitor-defibrillator shows ventricular fibrillation. One biphasic shock is delivered. What should be done immediately after the shock?",
+"opts": [
+"Check the carotid pulse and the rhythm for 10 seconds",
+"Resume chest compressions immediately for 2 minutes",
+"Give epinephrine 1 mg IV and then reassess the rhythm",
+"Deliver two more shocks in rapid succession",
+"Give amiodarone 300 mg IV before resuming compressions"
+],
+"ans": 1,
+"interp": "หัวใจหยุดเต้นแบบ <b>VF (shockable)</b> ช็อกไฟฟ้าไปแล้ว 1 ครั้ง → ถามสิ่งที่ต้องทำทันทีหลังช็อก ต้องรู้ลำดับของ ACLS และหลักลดช่วงหยุดกดหน้าอก",
+"why": "หลังช็อก หัวใจที่กลับมาเต้นมักยังบีบตัวได้ไม่พอ (myocardial stunning) และจังหวะบนจอช่วงแรกมักเป็น asystole/PEA ชั่วคราว การหยุดดูชีพจรทันทีจึงไม่ได้ประโยชน์ แต่ทำให้เลือดไปเลี้ยงหัวใจและสมองหยุดลง · ACLS จึงให้<b>กลับไปกดหน้าอกทันทีโดยไม่ดูชีพจร</b> ครบ <b>2 นาที</b> แล้วค่อยหยุดดูจังหวะ (ไม่เกิน 10 วินาที) · คุณภาพ CPR: อัตรา 100–120/นาที ลึกอย่างน้อย 5 cm ปล่อยให้อกคืนตัวเต็มที่ เปลี่ยนคนกดทุก 2 นาที · ยาใน VF/pVT: <b>epinephrine 1 mg หลังช็อกครั้งที่ 2</b> แล้วซ้ำทุก 3–5 นาที · <b>amiodarone 300 mg (หรือ lidocaine) หลังช็อกครั้งที่ 3</b> — ทั้งหมดให้<b>ระหว่างกด</b> ไม่หยุดกดเพื่อให้ยา · AHA 2025 Adult ALS ยังเน้น CPR คุณภาพสูงและการหยุดกดให้น้อยที่สุดรอบการช็อก",
+"wrong": {
+"A": "การดูชีพจรและจังหวะทันทีหลังช็อกทำให้หยุดกดหน้าอกโดยเปล่าประโยชน์ เพราะช่วงแรกหลังช็อกแม้จังหวะจะกลับมา ชีพจรมักคลำไม่ได้ · จะถูกถ้าผู้ป่วยอีกรายกดหน้าอกครบรอบ 2 นาทีแล้ว จอแสดงจังหวะ organized rhythm — หยุดดูชีพจรไม่เกิน 10 วินาที",
+"C": "ใน VF epinephrine ให้หลังช็อกครั้งที่ 2 และต้องให้ระหว่างกดหน้าอก ไม่ใช่ทันทีหลังช็อกแรก · จะถูกถ้าผู้ป่วยอีกรายหัวใจหยุดเต้นแบบ asystole (non-shockable) — ให้ epinephrine 1 mg IV เร็วที่สุดระหว่าง CPR แล้วดูจังหวะเมื่อครบ 2 นาที",
+"D": "การช็อกซ้อนสามครั้งโดยไม่กดหน้าอกคั่นเป็นแนวทางเก่าสำหรับ arrest ทั่วไป · จะถูกถ้าผู้ป่วยอีกรายเกิด VF ต่อหน้าแพทย์ขณะติดแผ่นช็อกและ monitor อยู่แล้วในห้องสวนหัวใจหรือหลังผ่าตัดหัวใจ — แนวทาง ERC ให้ช็อกติดกันได้ถึง 3 ครั้งก่อนเริ่มกด",
+"E": "ไม่มีสถานการณ์ใดที่ต้องรอให้ยาก่อนจึงกลับไปกดหน้าอก เพราะยาทุกตัวใน ACLS ให้ระหว่างการกด และ amiodarone ใน VF ให้หลังช็อกครั้งที่ 3 ไม่ใช่หลังช็อกแรก"
+},
+"trap": "อยากรู้ว่าช็อกได้ผลไหมเลยหยุดคลำชีพจร — หลังช็อกต้อง <b>กดต่อทันที 2 นาที</b> และยาทุกตัวให้ระหว่างกด อย่าหยุดกดเพื่อให้ยาหรือดูจอ",
+"summary": [
+"VF/pVT: ช็อก 1 ครั้ง (biphasic 120–200 J ตามเครื่อง) → CPR ทันที 2 นาที → ดูจังหวะ ≤ 10 วินาที → ซ้ำ",
+"Epinephrine 1 mg IV/IO หลังช็อกครั้งที่ 2 แล้วทุก 3–5 นาที · non-shockable ให้เร็วที่สุด",
+"Amiodarone 300 mg หลังช็อกครั้งที่ 3 ครั้งต่อไป 150 mg · หรือ lidocaine 1–1.5 mg/kg แล้ว 0.5–0.75 mg/kg",
+"CPR คุณภาพ: 100–120/นาที ลึก ≥ 5 cm อกคืนตัวเต็ม หยุดน้อยที่สุด เปลี่ยนคนกดทุก 2 นาที · ใช้ ETCO₂ ติดตาม",
+"หาสาเหตุที่แก้ได้ (Hs &amp; Ts): hypoxia, hypovolemia, H⁺, hypo/hyperK, hypothermia, tension pneumothorax, tamponade, toxins, thrombosis (coronary/pulmonary)",
+"VF ดื้อต่อการช็อกหลายครั้ง: พิจารณาเปลี่ยนแนวแผ่นช็อกหรือ double sequential defibrillation (มีคำแนะนำใน AHA 2025)"
+],
+"opinion": "เห็นด้วยกับคำตอบ B ความมั่นใจสูง — เป็นหลักที่ไม่เปลี่ยนใน AHA 2025 และ ERC · ข้อยกเว้นเดียวที่ช็อกติดกันได้คือ VF ที่เห็นต่อหน้าพร้อมแผ่นช็อกติดอยู่แล้วในห้องสวนหัวใจ/หลังผ่าตัดหัวใจ · ถ้าสถานการณ์เปลี่ยนเป็นหลังช็อกครั้งที่สองยังเป็น VF คำตอบจะเป็นกดต่อพร้อมให้ epinephrine",
+"mnemonic": "<b>'ช็อกแล้วกดต่อ ไม่รอคลำ — ยา Epi หลังช็อก 2, Amio หลังช็อก 3'</b>",
+"guide": "Part 9: Adult Advanced Life Support — 2025 American Heart Association Guidelines for Cardiopulmonary Resuscitation and Emergency Cardiovascular Care (Circulation 2025;152(suppl 2))",
+"variants": [
+"VF หลังช็อกครั้งที่ 3 ยังไม่กลับ → amiodarone 300 mg IV ระหว่างกดหน้าอก",
+"PEA ในผู้ป่วยฟอกไตที่ขาดนัด → CPR + epinephrine และให้ calcium + sodium bicarbonate สำหรับ hyperkalemia ที่สงสัย",
+"ระหว่าง CPR ETCO₂ เพิ่มจาก 15 เป็น 42 mmHg ทันที → สงสัย ROSC หยุดดูชีพจรเมื่อครบรอบ"
+],
+"src": "Unit 2.2 Emergency · Cardiac arrest (VF) · Treatment · ปี 4–5 (Med / ER)",
+"tags": [
+"2.2 Emergency",
+"2.3.9 Circulatory",
+"2 Organ-system disorders",
+"2.3 Diseases by system"
+]
+},
+{
+"n": 12,
+"stem": "A term male infant is born by vaginal delivery through clear amniotic fluid. After he is placed under a radiant warmer, dried, stimulated and his airway is positioned, he remains apneic and limp at 30 seconds of life. Heart rate by auscultation is 80/min. What is the most appropriate next step?",
+"opts": [
+"Start chest compressions at a 3:1 compression-to-ventilation ratio",
+"Give epinephrine through an umbilical venous catheter",
+"Intubate and suction the trachea under direct laryngoscopy",
+"Start positive-pressure ventilation with room air at 30–60 inflations/min",
+"Give free-flow oxygen by face mask and continue stimulation"
+],
+"ans": 3,
+"interp": "ทารกครบกำหนดหลัง initial steps ยัง<b>ไม่หายใจ</b> และ <b>HR 80 (&lt; 100)</b> → ถามขั้นต่อไปตาม neonatal resuscitation ต้องรู้ข้อบ่งชี้และวิธีให้ PPV",
+"why": "ปัญหาหลักของทารกที่ต้องกู้ชีพคือ<b>การหายใจล้มเหลว</b> ไม่ใช่หัวใจ — HR ต่ำเป็นผลจากขาดออกซิเจน การช่วยหายใจให้ปอดขยายจึงแก้ได้ตรงจุดและเป็นขั้นที่สำคัญที่สุด · ข้อบ่งชี้ <b>PPV</b> คือ <b>หยุดหายใจ/หายใจเฮือก หรือ HR &lt; 100/นาที</b> หลัง initial steps (อบอุ่น จัดท่า เช็ดตัว กระตุ้น) โดยต้องเริ่ม<b>ภายใน 60 วินาทีแรก</b> · อัตรา <b>30–60 ครั้ง/นาที</b> · ทารก ≥ 35 สัปดาห์เริ่มด้วย <b>FiO₂ 21% (อากาศ)</b> แล้วปรับตาม SpO₂ ที่มือขวา · ตัวบ่งชี้ว่าช่วยหายใจได้ผลดีที่สุดคือ<b>HR เพิ่มขึ้น</b> ถ้าไม่ขึ้นและอกไม่ขยายให้แก้เทคนิค (MR SOPA) · AHA/AAP 2025 Neonatal Resuscitation ยังใช้ลำดับนี้ และกดหน้าอกเฉพาะเมื่อ HR &lt; 60 หลังช่วยหายใจที่ได้ผลอย่างน้อย 30 วินาที",
+"wrong": {
+"A": "การกดหน้าอกทำเมื่อ HR &lt; 60 ทั้งที่ช่วยหายใจที่ทำให้อกขยายได้แล้วอย่างน้อย 30 วินาที (ควรใส่ท่อหรือ laryngeal mask ก่อน) — HR 80 ยังไม่ถึงเกณฑ์และยังไม่ได้ช่วยหายใจเลย · จะถูกถ้าทารกอีกรายได้ PPV ที่อกขยายดีผ่านท่อช่วยหายใจแล้ว 30 วินาที HR ยัง 50/นาที — เริ่มกด 3:1 ร่วมกับเพิ่ม O₂ เป็น 100%",
+"B": "Epinephrine ให้เมื่อ HR ยัง &lt; 60 หลังช่วยหายใจที่ได้ผลร่วมกับกดหน้าอกประสานกันอย่างน้อย 60 วินาที · จะถูกถ้าทารกอีกรายได้ PPV ผ่านท่อช่วยหายใจและกดหน้าอก 3:1 ด้วย O₂ 100% มา 60 วินาทีแล้ว HR ยัง 40 — ให้ epinephrine ทาง umbilical vein",
+"C": "การใส่ท่อดูด meconium ในหลอดลมเป็นกิจวัตรไม่แนะนำแล้ว และน้ำคร่ำในโจทย์ใส · จะถูกถ้าทารกอีกรายคลอดผ่านน้ำคร่ำ meconium เหนียวข้น ไม่ active และระหว่าง PPV ที่แก้เทคนิคแล้วอกยังไม่ขยายเพราะสงสัยมีก้อน meconium อุดทางเดินหายใจ",
+"E": "Free-flow O₂ ใช้กับทารกที่<b>หายใจเองได้</b>แต่ SpO₂ ต่ำกว่าเป้า — ไม่ช่วยทารกที่หยุดหายใจเพราะไม่มีแรงดันพาอากาศเข้าปอด · จะถูกถ้าทารกอีกรายอายุ 5 นาที หายใจเองดี HR 140 แต่ SpO₂ มือขวา 70% ต่ำกว่าเป้าตามนาที"
+},
+"trap": "เห็น HR ต่ำแล้วข้ามไปกดหน้าอกหรือให้ยา — ในทารกแรกเกิด HR ต่ำส่วนใหญ่แก้ด้วย <b>การช่วยหายใจ</b> และเกณฑ์กดหน้าอกคือ &lt; 60 หลังช่วยหายใจที่ได้ผล ไม่ใช่ &lt; 100",
+"summary": [
+"Initial steps: อบอุ่น จัดท่า sniffing (ดูดเฉพาะเมื่อมีเสมหะอุด) เช็ดแห้ง กระตุ้น · ทารกที่ไม่ต้องกู้ชีพชะลอการหนีบสายสะดือ ≥ 60 วินาที",
+"หยุดหายใจ/หายใจเฮือก หรือ HR &lt; 100 → <b>PPV ภายใน 60 วินาที</b> 30–60 ครั้ง/นาที · ≥ 35 wk ใช้ FiO₂ 21% · 32–34 wk เริ่ม 21–30% · &lt; 32 wk เริ่ม 30–100% แล้วปรับตาม SpO₂",
+"HR เพิ่ม = ช่วยหายใจได้ผล · ไม่ขึ้น/อกไม่ขยาย → MR SOPA (Mask, Reposition, Suction, Open mouth, Pressure ↑, Alternative airway)",
+"HR &lt; 60 หลัง PPV ที่ได้ผล ≥ 30 วินาที → กดหน้าอก 3:1 (90 กด + 30 หายใจ/นาที) + O₂ 100% + ใส่ท่อ",
+"HR &lt; 60 หลังกด + ช่วยหายใจ 60 วินาที → epinephrine IV ทาง umbilical vein 0.01–0.03 mg/kg (0.1–0.3 mL/kg ของ 0.1 mg/mL) ตามด้วย NSS · ทางท่อช่วยหายใจ 0.05–0.1 mg/kg",
+"ทารกหายใจเองแต่ลำบาก/SpO₂ ต่ำ → CPAP หรือ free-flow O₂ ตามเป้า SpO₂ ตามนาที"
+],
+"opinion": "เห็นด้วยกับคำตอบ D ความมั่นใจสูง — ตรงกับ AHA/AAP 2025 Neonatal Resuscitation ทั้งข้อบ่งชี้ เวลาเริ่ม อัตรา (ฉบับ 2025 ใช้ 30–60 ครั้ง/นาที) และ FiO₂ เริ่มต้นสำหรับทารกครบกำหนด · ถ้าสถานการณ์เปลี่ยนเป็นทารกได้ PPV ที่ได้ผลแล้ว 30 วินาทีแต่ HR ต่ำกว่า 60 คำตอบจะเปลี่ยนเป็นกดหน้าอก",
+"mnemonic": "<b>'ทารกไม่หายใจ หรือ HR ต่ำกว่า 100 → บีบลมใน 1 นาที — ทารกต้องการลม ไม่ใช่ปั๊ม'</b>",
+"guide": "Part 5: Neonatal Resuscitation — 2025 American Heart Association and American Academy of Pediatrics Guidelines for Cardiopulmonary Resuscitation and Emergency Cardiovascular Care (Circulation 2025;152(suppl 2))",
+"variants": [
+"ทารก 30 สัปดาห์หายใจลำบากหน้าอกบุ๋ม HR 140 หลังคลอด → CPAP เริ่ม FiO₂ ≥ 30% แล้วปรับตาม SpO₂",
+"ทารกได้ PPV แล้ว HR ไม่ขึ้น อกไม่ขยาย → แก้เทคนิคตาม MR SOPA ก่อนตัดสินใจกดหน้าอก",
+"ทารกได้ PPV จน HR 120 แต่ยังหายใจเองไม่สม่ำเสมอ → ช่วยหายใจต่อจนหายใจเองได้ดี ไม่ต้องกดหน้าอก"
+],
+"src": "Unit 2.2 Emergency · Neonatal resuscitation · Treatment · ปี 4–5 (Ped / OB-GYN)",
+"tags": [
+"2.2 Emergency",
+"2.3.16 Perinatal period",
+"2 Organ-system disorders",
+"2.3 Diseases by system"
+]
+},
+{
+"n": 13,
+"stem": "A 52-year-old man with alcohol-related cirrhosis vomits about 500 mL of fresh blood. Blood pressure is 92/58 mmHg and pulse 118/min. Hemoglobin is 8.9 g/dL, platelets 78,000/µL and INR 1.6. Two large-bore IV lines are placed and crystalloid is started. Endoscopy is available within the next few hours. Besides resuscitation, which should be started now, before endoscopy?",
+"opts": [
+"IV terlipressin or octreotide plus IV ceftriaxone",
+"Packed red cell transfusion to a hemoglobin of 10 g/dL",
+"Fresh frozen plasma to correct the INR to below 1.5",
+"Oral propranolol to lower portal pressure",
+"Emergency TIPS before endoscopy"
+],
+"ans": 0,
+"interp": "ผู้ป่วยตับแข็งอาเจียนเป็นเลือดสด ความดันต่ำ = สงสัย <b>acute variceal bleeding</b> → ถามยาที่ต้องเริ่มทันทีก่อนส่องกล้อง ต้องรู้ bundle ของ variceal bleeding",
+"why": "เมื่อ<b>สงสัย</b> variceal bleeding (ตับแข็ง + อาเจียนเลือด) ให้เริ่ม 2 อย่างทันทีโดยไม่รอผลส่องกล้อง: (1) <b>vasoactive drug</b> — terlipressin, somatostatin หรือ octreotide — ลดเลือดไหลเข้าระบบ portal จึงลดความดันใน varices ให้ต่อ 2–5 วัน (สั้นได้ถึง 24 ชม.ถ้าห้ามเลือดทางกล้องได้และเริ่ม NSBB) · (2) <b>antibiotic prophylaxis</b> — ผู้ป่วยตับแข็งที่เลือดออกมีโอกาสติดเชื้อแบคทีเรียสูง (SBP, bacteremia) ซึ่งทำให้เลือดออกซ้ำและตายมากขึ้น ยาที่นิยมคือ <b>ceftriaxone</b> (third-generation cephalosporin) · จากนั้นส่องกล้องรักษา (EVL) <b>ภายใน 12 ชั่วโมง</b>นับจากมาถึงโรงพยาบาล (หลัง resuscitation) และให้ erythromycin 250 mg IV 30–90 นาทีก่อนส่องเพื่อให้กระเพาะว่าง · Baveno VIII (2026) ยังให้ <b>เริ่ม vasoactive ทันทีที่สงสัย · ให้ยาปฏิชีวนะตั้งแต่แรก · ให้เลือดแบบจำกัด เป้า Hb 7–8 g/dL</b>",
+"wrong": {
+"B": "การให้เลือดจนถึง Hb 10 ใน variceal bleeding เพิ่มความดันระบบ portal ทำให้เลือดออกซ้ำและเสียชีวิตมากขึ้น แนวทางจึงใช้แบบจำกัด (Hb เป้า 7–8 g/dL ปรับตามโรคหัวใจ อายุ และเลือดที่ยังออก) · จะถูกถ้าผู้ป่วยอีกรายมีเลือดออกจาก peptic ulcer ร่วมกับ acute coronary syndrome Hb 7.5 g/dL — ให้ PRC ตั้งเป้า Hb ราว 10 g/dL ก่อนส่องกล้อง",
+"C": "INR ในตับแข็งไม่สะท้อนความเสี่ยงเลือดออกจริง (ระบบแข็งตัวสมดุลใหม่ทั้งฝั่งสร้างและสลาย) และ FFP ปริมาณมากเพิ่มปริมาตรเลือดจนความดัน portal สูงขึ้น · จะถูกถ้าผู้ป่วยอีกรายกิน warfarin มีเลือดออกทางเดินอาหารรุนแรง INR 4.5 ในโรงพยาบาลที่ไม่มี prothrombin complex concentrate — ให้ vitamin K IV ร่วมกับ FFP",
+"D": "Non-selective β-blocker ลดความดัน portal ได้ในระยะยาว แต่ในขณะช็อกจะลดความดันและการชดเชยของหัวใจ จึงห้ามเริ่มในภาวะเลือดออกเฉียบพลันที่ความดันต่ำ · จะถูกถ้าผู้ป่วยอีกรายเลือดหยุดหลังรักษา variceal bleeding แล้ว ความดันปกติ — เริ่ม propranolol หรือ carvedilol ร่วมกับ EVL เพื่อป้องกันเลือดออกซ้ำ",
+"E": "TIPS ใช้เป็น rescue เมื่อเลือดยังไม่หยุดทั้งที่ได้ยาและรักษาทางกล้องแล้ว หรือทำแบบ pre-emptive ภายใน 72 ชม. หลังส่องกล้องในกลุ่มเสี่ยงสูง (Child-Pugh C 10–13 หรือ B &gt; 7 ที่ยังเห็นเลือดออกขณะส่อง หรือ HVPG ≥ 20 mmHg) ไม่ใช่ก่อนส่องกล้อง · จะถูกถ้าผู้ป่วยอีกรายยังอาเจียนเลือดต่อเนื่องหลังได้ vasoactive และทำ EVL แล้ว — ทำ rescue TIPS"
+},
+"trap": "เห็น Hb 8.9 และ INR 1.6 แล้วอยากให้เลือดและ FFP เต็มที่ — ในตับแข็ง การให้มากเกินเพิ่มความดัน portal สิ่งที่ลดการตายจริงคือ <b>vasoactive + antibiotic</b> ตั้งแต่แรก",
+"summary": [
+"Variceal bleeding: ABC · IV 2 เส้นใหญ่ · ใส่ท่อช่วยหายใจถ้าซึม/อาเจียนเลือดมาก",
+"เริ่มทันทีที่สงสัย: <b>vasoactive</b> (terlipressin, somatostatin, octreotide) ให้ 2–5 วัน + <b>antibiotic</b> (third-generation cephalosporin เช่น ceftriaxone)",
+"ให้เลือดแบบจำกัด เป้า Hb 7–8 g/dL · ไม่ต้องแก้ INR ด้วย FFP เป็นกิจวัตร",
+"Erythromycin 250 mg IV 30–90 นาทีก่อนส่อง (ถ้าไม่มี QT ยาว) · ส่องกล้องภายใน 12 ชม. นับจากมาถึงโรงพยาบาล (หลัง resuscitation) → EVL",
+"Pre-emptive TIPS ภายใน 72 ชม. (ดีที่สุด &lt; 24 ชม.) ใน Child-Pugh C 10–13 หรือ B &gt; 7 ที่เลือดยังออกขณะส่อง หรือ HVPG ≥ 20 mmHg · rescue TIPS เมื่อหยุดเลือดไม่ได้",
+"หลังหยุดเลือด: NSBB + EVL ป้องกันเลือดออกซ้ำ · lactulose ป้องกัน hepatic encephalopathy"
+],
+"opinion": "เห็นด้วยกับคำตอบ A ความมั่นใจสูง — Baveno VIII (2026) และ APASL 2025 ตรงกันเรื่องเริ่ม vasoactive กับ antibiotic ตั้งแต่สงสัยและก่อนส่องกล้อง · ระยะเวลายาปฏิชีวนะฉบับใหม่ให้ปรับตามความเสี่ยง (Child-Pugh A อาจสั้นหรือไม่ต้องให้) แต่ผู้ป่วยที่ช็อกแบบนี้ควรได้ · ถ้าสถานการณ์เปลี่ยนเป็นเลือดยังออกหลัง EVL คำตอบจะเป็น rescue TIPS",
+"mnemonic": "<b>'ตับแข็งอาเจียนเลือด = VAS + ABx ก่อนกล้อง (Vasoactive, Antibiotic, Scope ≤ 12 ชม.)'</b>",
+"guide": "Baveno VIII Faculty. Baveno VIII – Advancing consensus in portal hypertension (J Hepatol 2026; doi:10.1016/j.jhep.2026.07.030); APASL. Management of acute variceal bleeding: updated APASL guidelines (Hepatol Int 2025;19:1003–1031)",
+"variants": [
+"ผู้ป่วยตับแข็ง Child-Pugh C 11 เลือดหยุดหลัง EVL วันแรก → pre-emptive TIPS ภายใน 72 ชม.",
+"อาเจียนเลือดจาก gastric varices (GOV2/IGV1) → ฉีด cyanoacrylate ทางกล้อง",
+"ผู้ป่วยตับแข็งหลังเลือดออกจาก varices 2 วัน สับสน มีมือสั่นแบบกระพือ → hepatic encephalopathy ให้ lactulose"
+],
+"src": "Unit 2.2 Emergency · Variceal bleeding · Treatment · ปี 4–5 (Med / Sx)",
+"tags": [
+"2.2 Emergency",
+"2.3.11 Digestive",
+"2 Organ-system disorders",
+"2.3 Diseases by system"
+]
+},
+{
+"n": 14,
+"stem": "A 66-year-old woman develops sudden right hemiparesis and aphasia, witnessed at 08:00. She arrives at 09:10 with an NIHSS score of 12. Non-contrast CT of the brain shows no hemorrhage and no extensive early ischemic change. Capillary glucose is 132 mg/dL. Blood pressure is 204/112 mmHg on two readings. She takes no anticoagulants and has no other contraindication to thrombolysis. What is the most appropriate next step?",
+"opts": [
+"Withhold thrombolysis because the blood pressure exceeds 185/110 mmHg",
+"Give alteplase now and treat the blood pressure afterwards",
+"Lower the blood pressure with IV labetalol, then give IV thrombolysis",
+"Give sublingual nifedipine to bring the blood pressure down to 140/90 mmHg",
+"Give aspirin 300 mg and observe the blood pressure without treatment"
+],
+"ans": 2,
+"interp": "Acute ischemic stroke อาการชัด (NIHSS 12) มาภายใน 70 นาที CT ไม่มีเลือดออก เข้าเกณฑ์ thrombolysis ยกเว้น <b>BP 204/112</b> → ถามขั้นต่อไป ต้องรู้ว่า BP สูงเป็นข้อห้ามที่แก้ได้",
+"why": "ผู้ป่วยมาภายใน <b>4.5 ชั่วโมง</b> อาการทำให้พิการ ไม่มีเลือดออก จึงควรได้ <b>IV thrombolysis</b> · เกณฑ์ BP ก่อนให้ยาคือ <b>&lt; 185/110 mmHg</b> (ความดันสูงเพิ่มความเสี่ยงเลือดออกในสมองหลังให้ยา) และต้องคุมให้ <b>&lt; 180/105 mmHg ต่อเนื่อง 24 ชั่วโมง</b>หลังให้ยา · BP สูงเป็น<b>ข้อห้ามที่แก้ไขได้</b> จึงลดด้วยยาฉีดที่ปรับได้ เช่น <b>labetalol IV</b> (หรือ nicardipine infusion) แล้วให้ยาละลายลิ่มเลือดเมื่อ BP ถึงเกณฑ์ · AHA/ASA 2026 ให้ใช้ได้ทั้ง <b>alteplase 0.9 mg/kg</b> (สูงสุด 90 mg: 10% bolus ที่เหลือ drip 60 นาที) หรือ <b>tenecteplase 0.25 mg/kg bolus ครั้งเดียว</b> (สูงสุด 25 mg) ภายใน 4.5 ชั่วโมง และให้ประเมิน thrombectomy ถ้ามี large vessel occlusion",
+"wrong": {
+"A": "BP ที่เกินเกณฑ์ไม่ใช่เหตุให้งดยาทันที เพราะส่วนใหญ่ลดได้ภายในไม่กี่นาที และทุกนาทีที่ช้าเสียเซลล์สมองเพิ่ม · จะถูกถ้าผู้ป่วยอีกรายได้ labetalol IV ซ้ำและ nicardipine infusion แล้ว BP ยังค้างที่ 200/115 mmHg — ไม่ให้ thrombolysis",
+"B": "ไม่มีสถานการณ์ใดที่ให้ยาละลายลิ่มเลือดขณะ BP ≥ 185/110 แล้วค่อยลดทีหลัง เพราะเกณฑ์นี้ต้องถึงก่อนเริ่มยาทุกครั้ง ความดันสูงขณะยาออกฤทธิ์เพิ่มเลือดออกในสมองที่อาจถึงตาย",
+"D": "ไม่มีสถานการณ์ใดที่แนะนำ nifedipine อมใต้ลิ้นในภาวะความดันสูงเฉียบพลัน เพราะลดความดันได้มากและเร็วจนคุมไม่ได้ ทำให้สมองส่วน penumbra ขาดเลือดเพิ่ม · อีกทั้งเป้า 140/90 ต่ำเกินในระยะเฉียบพลันของ ischemic stroke",
+"E": "Aspirin ใช้แทน thrombolysis ไม่ได้ในผู้ป่วยที่เข้าเกณฑ์ และหลังให้ยาละลายลิ่มเลือดต้องเลื่อน antiplatelet ไปจนครบ 24 ชม.และ CT ซ้ำไม่มีเลือดออก ส่วนการไม่รักษา BP ทำให้เสียโอกาสได้ยาละลายลิ่มเลือด · จะถูกถ้าผู้ป่วยอีกรายมาถึงหลังเริ่มอาการ 30 ชั่วโมง ไม่เข้าเกณฑ์ thrombolysis หรือ thrombectomy BP 200/110 — ให้ aspirin และไม่ลด BP เว้นแต่เกิน 220/120"
+},
+"trap": "จำว่า 'BP &gt; 185/110 = ห้ามให้ยาละลายลิ่มเลือด' แล้วตอบงดยา — ความจริงคือ<b>ลด BP ก่อนแล้วให้</b> และอีกด้านคือห้ามลดเร็วด้วย nifedipine อมใต้ลิ้น",
+"summary": [
+"IV thrombolysis ภายใน 4.5 ชม. สำหรับอาการที่ทำให้พิการ · alteplase 0.9 mg/kg (max 90) หรือ tenecteplase 0.25 mg/kg (max 25) bolus — AHA/ASA 2026 ให้ใช้ได้ทั้งสองตัว",
+"BP ก่อนให้ยา &lt; 185/110 · หลังให้ยา &lt; 180/105 นาน 24 ชม. แต่ไม่ลด SBP ต่ำกว่า 140 (ไม่มีประโยชน์หรืออาจเป็นอันตราย) · ยา: labetalol IV, nicardipine, clevidipine",
+"ไม่ได้ให้ยาละลายลิ่มเลือด/ลากลิ่มเลือด: ลด BP เฉพาะเมื่อ &gt; 220/120 (ลดราว 15% ใน 24 ชม.แรก)",
+"ต้องเจาะ glucose ก่อน (น้ำตาลต่ำเลียนแบบ stroke) · ไม่ต้องรอผลแล็บอื่นถ้าไม่สงสัยความผิดปกติ",
+"Large vessel occlusion → mechanical thrombectomy (เกณฑ์ขยายถึง 24 ชม. ตามภาพ perfusion) · aspirin หลัง thrombolysis 24 ชม. เมื่อ CT ซ้ำไม่มีเลือดออก",
+"อาการเล็กน้อยไม่ทำให้พิการไม่ให้ thrombolysis — NIHSS ≤ 5 ที่ไม่ใช่ cardioembolic → aspirin + clopidogrel 21 วัน"
+],
+"opinion": "เห็นด้วยกับคำตอบ C ความมั่นใจสูง — เกณฑ์ BP 185/110 ก่อนให้ยาและ 180/105 หลังให้ยาตรงกันในแนวทางหลักรวม AHA/ASA 2026 · ฉบับ 2026 เพิ่มให้ใช้ tenecteplase ได้เท่าเทียม alteplase · ถ้าสถานการณ์เปลี่ยนเป็นลด BP ไม่ลงทั้งที่ให้ยาฉีดแล้ว คำตอบจะเป็นงด thrombolysis",
+"mnemonic": "<b>'185/110 ก่อนให้ · 180/105 หลังให้ — ความดันสูงลดก่อน ไม่ใช่ทิ้งยา'</b>",
+"guide": "Prabhakaran S, et al. 2026 Guideline for the Early Management of Patients With Acute Ischemic Stroke: A Guideline From the American Heart Association/American Stroke Association (Stroke 2026; doi:10.1161/STR.0000000000000513)",
+"variants": [
+"ได้ alteplase แล้ว 2 ชม. ปวดศีรษะรุนแรง อาเจียน อาการทรุดลง → หยุดยา ทำ CT ด่วน สงสัยเลือดออกในสมอง",
+"หลัง thrombolysis ลิ้นบวมปากบวมข้างเดียวในผู้ป่วยที่กิน ACE inhibitor → orolingual angioedema หยุดยาและให้ antihistamine/steroid",
+"อ่อนแรงครึ่งซีก น้ำตาลปลายนิ้ว 38 mg/dL → ให้ glucose ก่อน อาการอาจหายทั้งหมด"
+],
+"src": "Unit 2.2 Emergency · Acute ischemic stroke · Treatment · ปี 4–5 (Med / ER) · โจทย์หลอก (BP เป็นข้อห้ามที่แก้ได้)",
+"tags": [
+"2.2 Emergency",
+"2.3.6 Nervous system",
+"2.3.9 Circulatory",
+"2 Organ-system disorders",
+"2.3 Diseases by system"
+]
+},
+{
+"n": 15,
+"stem": "A 19-year-old man with type 1 diabetes is found by his roommate confused and then unresponsive at home after he skipped dinner. When the ambulance team arrives, his capillary glucose is 34 mg/dL and he is having brief seizure-like movements. Several attempts at IV access have failed. What is the most appropriate immediate treatment?",
+"opts": [
+"Oral glucose gel 15 g placed in the mouth",
+"Wait for IV access, then give 50% glucose 50 mL",
+"Octreotide 50 µg subcutaneously",
+"Thiamine IM before giving any glucose",
+"Glucagon 1 mg IM (or 3 mg intranasally)"
+],
+"ans": 4,
+"interp": "เบาหวานชนิดที่ 1 น้ำตาล 34 mg/dL หมดสติ ชัก = <b>hypoglycemia ระดับ 3 (รุนแรง)</b> กลืนไม่ได้และไม่มีเส้น → ถามยาที่ให้ได้ทันทีโดยไม่ต้องใช้หลอดเลือดดำ",
+"why": "Hypoglycemia ที่ทำให้สับสน/หมดสติ/ชัก (ระดับ 3) ต้องให้น้ำตาลทันที แต่<b>ห้ามให้ทางปาก</b>เพราะสำลักได้ · ถ้ามีหลอดเลือดดำให้ dextrose IV ถ้า<b>ไม่มีเส้น</b>ให้ <b>glucagon</b>: กระตุ้นตับสลาย glycogen และสร้างกลูโคสใหม่ ทำให้น้ำตาลขึ้นภายใน 10–15 นาที · รูปแบบ: <b>glucagon 1 mg IM/SC</b> (เด็กน้ำหนัก &lt; 25 kg 0.5 mg) · <b>glucagon พ่นจมูก 3 mg</b> · dasiglucagon 0.6 mg SC · หลังรู้สึกตัวให้กินคาร์โบไฮเดรตต่อเพราะฤทธิ์สั้น และอาจคลื่นไส้อาเจียน · ADA Standards of Care 2026 ให้<b>ผู้ที่เสี่ยง hypoglycemia ระดับ 2–3 มี glucagon ติดบ้านและสอนคนใกล้ชิดใช้</b> · ข้อจำกัด: glucagon ได้ผลน้อยเมื่อ glycogen ในตับหมด (ติดสุรา อดอาหารนาน ตับวาย)",
+"wrong": {
+"A": "การใส่เจลน้ำตาลในปากคนหมดสติหรือกำลังชักเสี่ยงสำลักเข้าปอด · จะถูกถ้าผู้ป่วยอีกรายรู้สึกตัวดี กลืนได้ มีใจสั่น เหงื่อออก น้ำตาล 62 mg/dL — กินกลูโคส 15–20 g แล้วตรวจซ้ำใน 15 นาที",
+"B": "ไม่มีสถานการณ์ใดที่ควรรอเปิดเส้นก่อนรักษา hypoglycemia ที่หมดสติ เพราะสมองขาดกลูโคสทุกนาทีเสี่ยงเสียหายถาวร และมี glucagon ที่ให้ได้ทันทีโดยไม่ต้องใช้หลอดเลือดดำ",
+"C": "Octreotide ยับยั้งการหลั่ง insulin จากตับอ่อน ใช้เสริมใน hypoglycemia ที่เกิดซ้ำจาก <b>sulfonylurea</b> (ยากระตุ้นให้หลั่ง insulin) — ไม่ได้ผลในเบาหวานชนิดที่ 1 ที่ไม่มี insulin ของตัวเองและไม่ได้เพิ่มน้ำตาลทันที · จะถูกถ้าผู้ป่วยอีกรายกิน glipizide เกินขนาด น้ำตาลต่ำซ้ำหลายครั้งทั้งที่ได้ dextrose IV — ให้ octreotide",
+"D": "ไม่มีสถานการณ์ใดที่ต้องรอ thiamine ก่อนแก้ hypoglycemia เพราะสมองขาดน้ำตาลอันตรายทันที — ในผู้ติดสุรา/ขาดอาหารให้ thiamine ร่วมกันได้แต่ห้ามทำให้ glucose ล่าช้า (การให้ glucose ครั้งเดียวไม่ทำให้เกิด Wernicke ทันที)"
+},
+"trap": "เห็นว่าหมดสติแล้วรอเปิดเส้นเพื่อให้ 50% glucose — ไม่มีเส้นให้ <b>glucagon IM/พ่นจมูก</b> ทันที · และอย่าใส่น้ำตาลในปากคนที่กลืนไม่ได้",
+"summary": [
+"ระดับ hypoglycemia (ADA): ระดับ 1 &lt; 70 แต่ ≥ 54 mg/dL · ระดับ 2 &lt; 54 mg/dL · ระดับ 3 = มีอาการทางสมองจนต้องให้คนอื่นช่วย",
+"รู้สึกตัว กลืนได้: กลูโคส 15–20 g ทางปาก ตรวจซ้ำ 15 นาที ซ้ำได้ แล้วกินอาหาร",
+"กลืนไม่ได้ มีเส้น: dextrose IV (เช่น 50% 25–50 mL หรือ 10% ทยอยให้) · ไม่มีเส้น: glucagon 1 mg IM/SC · 3 mg พ่นจมูก",
+"Glucagon ได้ผลน้อยเมื่อ glycogen หมด (ติดสุรา อดอาหาร ตับวาย) → ต้อง dextrose IV",
+"Hypoglycemia จาก sulfonylurea เกิดซ้ำได้นาน → admit, dextrose ต่อเนื่อง ± octreotide",
+"หาสาเหตุ: งดมื้ออาหาร ออกกำลังกาย สุรา ไตเสื่อม ปรับยา · ทุกคนที่เสี่ยงควรมี glucagon ติดบ้าน"
+],
+"opinion": "เห็นด้วยกับคำตอบ E ความมั่นใจสูง — ADA Standards of Care 2026 และแนวทางกู้ชีพนอกโรงพยาบาลตรงกัน · ถ้าสถานการณ์เปลี่ยนเป็นผู้ป่วยกลืนได้ คำตอบจะเป็นกลูโคสทางปาก และถ้าเปิดเส้นได้แล้วจะเป็น dextrose IV",
+"mnemonic": "<b>'น้ำตาลต่ำหมดสติ ไม่มีเส้น → Glucagon เข้ากล้าม/เข้าจมูก ห้ามป้อนปาก'</b>",
+"guide": "American Diabetes Association Professional Practice Committee. 6. Glycemic Goals and Hypoglycemia: Standards of Care in Diabetes—2026 (Diabetes Care 2026;49(Suppl 1))",
+"variants": [
+"ผู้ป่วยติดสุราหมดสติ น้ำตาล 30 mg/dL ได้ glucagon แล้วไม่ตื่น → dextrose IV (glycogen หมด) ร่วมกับ thiamine",
+"ผู้สูงอายุไตเสื่อมกิน glibenclamide น้ำตาลต่ำซ้ำหลังได้ dextrose → admit ให้ dextrose infusion ± octreotide",
+"เบาหวานชนิดที่ 1 น้ำตาล 50 mg/dL ตอนเช้าบ่อย ๆ หลังใช้ insulin ก่อนนอน → ปรับ basal insulin ลด"
+],
+"src": "Unit 2.2 Emergency · Hypoglycemia · Treatment · ปี 4–5 (Med / ER) + สรีรวิทยา glucagon ปี 2",
+"tags": [
+"2.2 Emergency",
+"2.3.4 Endocrine, nutrition & metabolic",
+"2 Organ-system disorders",
+"2.3 Diseases by system"
+]
+},
+{
+"n": 16,
+"stem": "A 4-year-old unvaccinated boy develops a fever of 39.8°C over 6 hours. He is sitting upright, leaning forward with his neck extended, drooling, and speaks with a muffled voice. There is soft inspiratory stridor but no barking cough. He looks toxic and anxious. What is the most likely diagnosis?",
+"opts": [
+"Viral croup (laryngotracheobronchitis)",
+"Acute epiglottitis",
+"Bacterial tracheitis",
+"Retropharyngeal abscess",
+"Inhaled foreign body"
+],
+"ans": 1,
+"interp": "เด็กไม่ได้รับวัคซีน ไข้สูงเฉียบพลันไม่กี่ชั่วโมง ดูป่วยหนัก นั่งโน้มตัวไปข้างหน้า น้ำลายไหล เสียงอู้อี้ stridor แต่<b>ไม่มีไอเสียงก้อง</b> → ถามวินิจฉัย ต้องแยกโรคทางเดินหายใจส่วนบนอุดกั้นในเด็ก",
+"why": "<b>Acute epiglottitis</b> คือการอักเสบติดเชื้อแบคทีเรียของ epiglottis และเนื้อเยื่อเหนือกล่องเสียง เชื้อหลักคือ <b>Haemophilus influenzae type b</b> ซึ่งพบน้อยลงมากหลังมีวัคซีน Hib — เด็กที่<b>ไม่ได้รับวัคซีน</b>จึงเสี่ยง · ลักษณะเด่น: <b>เริ่มเร็วเป็นชั่วโมง ไข้สูง ดูป่วยหนัก</b> · <b>4D</b> — drooling, dysphagia, dysphonia (เสียงอู้อี้ \"hot potato\"), distress · นั่ง<b>ท่า tripod/sniffing</b> โน้มตัวไปข้างหน้าเพื่อให้ทางเดินหายใจเปิดที่สุด · <b>ไม่มีไอเสียงก้อง</b> ซึ่งแยกจาก croup · การดูแล: <b>อย่าทำให้เด็กร้องหรือกลัว</b> ไม่ใช้ไม้กดลิ้น ไม่จับนอนราบ ให้อยู่กับผู้ปกครอง แล้วใส่ท่อช่วยหายใจในห้องผ่าตัดโดยผู้ชำนาญที่สุด (วิสัญญี + ENT พร้อมเจาะคอ) จากนั้นให้ ceftriaxone/cefotaxime · ภาพ lateral neck เห็น <b>thumb sign</b> แต่ไม่ควรส่งถ้าทำให้ทางเดินหายใจเสี่ยง (Nelson 22nd ed.)",
+"wrong": {
+"A": "Viral croup พบอายุ 6 เดือน–3 ปี มีอาการหวัดนำ 1–2 วัน ไข้ต่ำ <b>ไอเสียงก้อง (barking)</b> เสียงแหบ ไม่น้ำลายไหล ไม่ดูป่วยหนัก ภาพรังสี steeple sign · จะถูกถ้าเด็กอีกรายอายุ 2 ปี เป็นหวัด 2 วัน ตอนกลางคืนไอเสียงก้อง เสียงแหบ มี stridor เวลาร้อง ไข้ 38°C ยังเล่นได้",
+"C": "Bacterial tracheitis มักต่อจาก croup ที่ทรุดลงทันที ไข้สูง ดูป่วยหนัก แต่<b>ยังมีไอเสียงก้อง</b>และเสมหะหนองข้นในหลอดลม ไม่ตอบสนองต่อ racemic epinephrine เชื้อบ่อยคือ S. aureus · จะถูกถ้าเด็กอีกรายเป็น croup มา 3 วันแล้วไข้สูงขึ้นทันที ดูป่วยหนัก ไอก้องมีเสมหะเป็นหนอง และพ่น epinephrine ไม่ดีขึ้น",
+"D": "Retropharyngeal abscess พบในเด็ก &lt; 5 ปี มักตามหลังหวัด/คออักเสบเป็นวัน มีไข้ น้ำลายไหล เสียงอู้อี้ได้ แต่เด่นที่<b>คอแข็ง ไม่ยอมหันหรือเงยคอ</b> (torticollis) และผนังคอหอยด้านหลังโป่ง ภาพรังสีมี prevertebral soft tissue หนา · จะถูกถ้าเด็กอีกรายอายุ 3 ปี เจ็บคอ 3 วัน แล้วไข้สูง ไม่ยอมขยับคอ คอเอียง และภาพรังสีด้านข้างมีเนื้อเยื่อหน้ากระดูกสันหลังส่วนคอหนา",
+"E": "สิ่งแปลกปลอมในทางเดินหายใจเกิด<b>ทันที</b>หลังสำลักขณะกินหรือเล่น ไม่มีไข้ช่วงแรก มักไอ wheeze ข้างเดียวหรือเสียงหายใจเบาข้างเดียว · จะถูกถ้าเด็กอีกรายอายุ 2 ปีกำลังกินถั่วลิสงแล้วสำลักไอทันที ไม่มีไข้ ฟังปอดได้ wheeze และเสียงเบาเฉพาะข้างขวา"
+},
+"trap": "เห็น stridor ในเด็กแล้วตอบ croup — ตัวแยกคือ <b>ไม่มีไอเสียงก้อง + น้ำลายไหล + ดูป่วยหนัก + เริ่มเป็นชั่วโมง + ไม่ได้วัคซีน Hib</b> = epiglottitis",
+"summary": [
+"Epiglottitis: Hib (เด็กไม่ได้วัคซีน) · ผู้ใหญ่/ได้วัคซีนแล้วเชื้ออื่น เช่น Streptococcus, S. aureus",
+"อาการ: เร็วเป็นชั่วโมง ไข้สูง ดูป่วยหนัก 4D (drooling, dysphagia, dysphonia, distress) ท่า tripod ไม่มีไอก้อง",
+"อย่าทำให้ร้อง: ไม่ใช้ไม้กดลิ้น ไม่จับนอน ไม่เจาะเลือดก่อนเปิดทางเดินหายใจ · ให้ O₂ แบบไม่รบกวน",
+"ใส่ท่อในห้องผ่าตัดโดยผู้ชำนาญ พร้อมเจาะคอ → ceftriaxone/cefotaxime 7–10 วัน",
+"Lateral neck: thumb sign (epiglottitis) · steeple sign บน AP (croup) · prevertebral หนา (retropharyngeal abscess)",
+"ผู้สัมผัสใกล้ชิดในบ้านที่มีเด็กเล็กยังไม่ได้วัคซีนครบ → rifampin ป้องกัน"
+],
+"opinion": "เห็นด้วยกับคำตอบ B ความมั่นใจสูง — ครบลักษณะคลาสสิกและมีปัจจัยเสี่ยงชัดเจน (ไม่ได้วัคซีน) · ถ้าสถานการณ์เปลี่ยนเป็นมีไอเสียงก้องและอาการค่อยเป็นหลังหวัด คำตอบจะเป็น croup หรือ bacterial tracheitis ตามความรุนแรง",
+"mnemonic": "<b>'น้ำลายไหล ไม่ก้อง นั่งโน้ม ไข้สูง = Epiglottitis — อย่าแหย่คอ'</b>",
+"guide": "Kliegman RM, St Geme JW, et al. Nelson Textbook of Pediatrics, 22nd ed. (2024) — Acute inflammatory upper airway obstruction (croup, epiglottitis, laryngitis, and bacterial tracheitis)",
+"variants": [
+"เด็กสงสัย epiglottitis นั่งโน้มตัว น้ำลายไหล → ให้อยู่บนตักแม่ ให้ O₂ แบบไม่รบกวน เรียกวิสัญญีและ ENT ใส่ท่อในห้องผ่าตัด",
+"Croup มี stridor ขณะพัก ซี่โครงบุ๋ม → พ่น racemic epinephrine + dexamethasone แล้วสังเกตอาการ 3–4 ชม.",
+"ผู้ใหญ่เจ็บคอมากกลืนไม่ได้ แต่ตรวจคอหอยปกติ → สงสัย epiglottitis ทำ flexible laryngoscopy"
+],
+"src": "Unit 2.2 Emergency · Upper airway obstruction in children (epiglottitis) · Diagnosis · ปี 4–5 (Ped / ENT)",
+"tags": [
+"2.2 Emergency",
+"2.3.10 Respiratory",
+"2.3.1 Infectious & parasitic",
+"2 Organ-system disorders",
+"2.3 Diseases by system"
+]
+},
+{
+"n": 17,
+"stem": "A 30-year-old primigravida at 36 weeks of gestation with severe preeclampsia had an eclamptic seizure 3 hours ago. She received magnesium sulfate 4 g IV as a loading dose followed by an infusion of 2 g/h. Since the infusion was started, urine output has been 15 mL/h. She is now drowsy, with respiratory rate 9/min, SpO2 93% on room air, and absent patellar reflexes. What is the most appropriate immediate management?",
+"opts": [
+"Increase the magnesium infusion to 3 g/h to prevent another seizure",
+"Give IV diazepam 10 mg",
+"Give IV furosemide and continue the magnesium infusion unchanged",
+"Stop the magnesium infusion and give 10% calcium gluconate IV",
+"Switch to IV phenytoin and stop magnesium permanently"
+],
+"ans": 3,
+"interp": "ได้ MgSO₄ ร่วมกับปัสสาวะออกน้อย แล้วซึม <b>หายใจ 9 ครั้ง/นาที ปฏิกิริยาเข่าหาย</b> = <b>magnesium toxicity</b> → ถามการจัดการทันที",
+"why": "Magnesium ขับออกทาง<b>ไต</b>เกือบทั้งหมด เมื่อปัสสาวะออกน้อย (ไตทำงานลดใน preeclampsia) ระดับจะสะสม · พิษเรียงตามระดับที่สูงขึ้น: <b>ปฏิกิริยาเข่าหาย → หายใจกดลง → หัวใจหยุดเต้น</b> เพราะ Mg ยับยั้งการหลั่ง acetylcholine ที่รอยต่อประสาท-กล้ามเนื้อและแข่งกับ calcium · การเฝ้าระวังทุกชั่วโมง: ปฏิกิริยาเข่าต้องมี · หายใจ ≥ 12 ครั้ง/นาที · ปัสสาวะ ≥ 25–30 mL/ชม. (≥ 100 mL ใน 4 ชม.) · เมื่อเกิดพิษให้<b>หยุด infusion ทันที</b> ให้ <b>10% calcium gluconate 10 mL (1 g) IV ช้า ๆ</b> เป็น antidote ร่วมกับ O₂ และช่วยหายใจถ้าจำเป็น เจาะระดับ Mg แล้วเริ่มใหม่ในขนาดต่ำเมื่อปฏิกิริยากลับมา (ACOG 2020, Williams 26th ed.)",
+"wrong": {
+"A": "การเพิ่มขนาดขณะมีพิษทำให้หายใจหยุดและหัวใจหยุดเต้นได้ · จะถูกถ้าผู้ป่วยอีกรายน้ำหนักมาก ไตปกติ ปฏิกิริยาเข่าปกติ หายใจปกติ แต่ระดับ Mg ในเลือดต่ำกว่าช่วงรักษา — ปรับเพิ่ม infusion ได้",
+"B": "Diazepam กดการหายใจเพิ่มในผู้ป่วยที่หายใจช้าอยู่แล้ว และไม่ใช่ยาแก้พิษ Mg · จะถูกถ้าผู้ป่วยตั้งครรภ์อีกรายเป็น myasthenia gravis แล้วชักจาก eclampsia (ห้ามใช้ Mg) — ให้ benzodiazepine หยุดชัก",
+"C": "Furosemide ไม่ใช่การรักษาปัสสาวะน้อยใน preeclampsia เป็นกิจวัตร และการให้ Mg ต่อเท่าเดิมขณะมีพิษเป็นอันตราย · จะถูกถ้าผู้ป่วยอีกรายเป็น severe preeclampsia มีน้ำท่วมปอด แต่ปฏิกิริยาเข่าปกติ หายใจ 20 ครั้ง/นาที ปัสสาวะ 40 mL/ชม. — ให้ furosemide IV และให้ Mg ต่อเท่าเดิม",
+"E": "Phenytoin ป้องกันชักซ้ำใน eclampsia ได้ด้อยกว่า Mg ชัดเจน และพิษจาก Mg แก้ได้ด้วยการหยุดชั่วคราว ให้ calcium แล้วเริ่มใหม่ขนาดต่ำ ไม่ต้องหยุดถาวร · จะถูกถ้าผู้ป่วย eclampsia อีกรายเป็น myasthenia gravis ที่ไม่เคยรู้มาก่อน ได้ MgSO₄ แล้วอ่อนแรงรุนแรงจนหายใจลำบาก — หยุด Mg ถาวร เปลี่ยนเป็น phenytoin (หรือ levetiracetam)"
+},
+"trap": "กลัวชักซ้ำจนเพิ่ม Mg — สัญญาณ <b>ปฏิกิริยาเข่าหาย + หายใจช้า + ปัสสาวะน้อย</b> คือพิษ ต้องหยุดยาและให้ calcium",
+"summary": [
+"MgSO₄: loading 4–6 g IV ใน 15–20 นาที แล้ว 1–2 g/ชม. ต่อ 24 ชม. หลังคลอดหรือหลังชักครั้งสุดท้าย",
+"เฝ้าระวังทุกชั่วโมง: ปฏิกิริยาเข่า · หายใจ ≥ 12/นาที · ปัสสาวะ ≥ 25–30 mL/ชม.",
+"พิษเรียงลำดับ: ปฏิกิริยาเข่าหาย → หายใจกดลง → หัวใจหยุดเต้น",
+"Antidote: 10% calcium gluconate 10 mL (1 g) IV ช้า ๆ + หยุด Mg + O₂/ช่วยหายใจ + เจาะระดับ Mg",
+"ไตเสื่อม/ปัสสาวะน้อย → ลดขนาด infusion หรือให้ตามระดับ · ชักซ้ำขณะได้ Mg → ให้ bolus เพิ่ม 2–4 g",
+"Eclampsia: Mg ดีกว่า phenytoin และ diazepam ในการป้องกันชักซ้ำ · ควบคุม BP ≥ 160/110 ด้วย labetalol/hydralazine/nifedipine กิน · คลอดเมื่อมารดาคงที่"
+],
+"opinion": "เห็นด้วยกับคำตอบ D ความมั่นใจสูง — เป็นลำดับเดียวกันใน ACOG Practice Bulletin 222 และ Williams 26th ed. · ระดับ Mg ที่ทำให้ปฏิกิริยาหายแต่ละตำราใช้หน่วยต่างกัน (mg/dL, mEq/L, mmol/L) จึงควรจำเป็นลำดับอาการมากกว่าตัวเลข · ถ้าสถานการณ์เปลี่ยนเป็นปฏิกิริยาปกติแต่ชักซ้ำ คำตอบจะเป็นให้ Mg bolus เพิ่ม",
+"mnemonic": "<b>'เข่าหาย หายใจช้า ฉี่น้อย = Mg เกิน → Stop + Calcium'</b>",
+"guide": "American College of Obstetricians and Gynecologists. Gestational Hypertension and Preeclampsia, ACOG Practice Bulletin No. 222 (Obstet Gynecol 2020;135:e237–e260); Cunningham FG, et al. Williams Obstetrics, 26th ed. (2022) — Hypertensive disorders",
+"variants": [
+"ตั้งครรภ์ 34 สัปดาห์ BP 168/112 ปวดศีรษะ ตามัว → MgSO₄ ป้องกันชัก + labetalol IV ลดความดัน",
+"Eclampsia ชักซ้ำขณะได้ Mg 2 g/ชม. ปฏิกิริยาเข่าปกติ → ให้ MgSO₄ bolus เพิ่ม 2 g IV",
+"หลังคลอด 2 วันชักครั้งแรก BP 170/110 → postpartum eclampsia ให้ MgSO₄ เหมือนกัน"
+],
+"src": "Unit 2.2 Emergency · Eclampsia / magnesium toxicity · Treatment · ปี 4–5 (OB-GYN) + เภสัชวิทยาปี 2",
+"tags": [
+"2.2 Emergency",
+"2.3.15 Pregnancy, childbirth & puerperium",
+"2.3.18 Injury & poisoning",
+"2 Organ-system disorders",
+"2.3 Diseases by system"
+]
+},
+{
+"n": 18,
+"stem": "A 70-year-old man slipped and hit his head on a tiled floor 2 hours ago. Bystanders saw him lose consciousness for about 30 seconds, and he cannot remember the fall. Now his GCS is 15, with a small occipital scalp hematoma, no vomiting, no signs of skull fracture and a normal neurological examination. He takes no anticoagulant or antiplatelet drugs. Which investigation is most appropriate?",
+"opts": [
+"Plain skull radiographs",
+"No imaging; discharge home with a head-injury advice sheet",
+"Non-contrast CT scan of the head",
+"MRI of the brain within 1 week",
+"Serum S100B protein to decide whether imaging is needed"
+],
+"ans": 2,
+"interp": "บาดเจ็บศีรษะเล็กน้อย GCS 15 มี<b>หมดสติและจำเหตุการณ์ไม่ได้</b> และ<b>อายุ 70 ปี</b> → ถามการตรวจที่เหมาะสม ต้องรู้เกณฑ์ส่ง CT ใน minor head injury",
+"why": "<b>Canadian CT Head Rule</b> ใช้กับผู้ป่วย GCS 13–15 ที่มีหมดสติ จำเหตุการณ์ไม่ได้ หรือสับสนหลังบาดเจ็บ · <b>High risk (เสี่ยงต้องผ่าตัด)</b>: GCS &lt; 15 ที่ 2 ชม. · สงสัยกะโหลกแตกเปิด/ยุบ · มีอาการแสดงของ basal skull fracture · อาเจียน ≥ 2 ครั้ง · <b>อายุ ≥ 65 ปี</b> · <b>Medium risk (เสี่ยงพบรอยโรคใน CT)</b>: จำเหตุการณ์ก่อนบาดเจ็บไม่ได้ ≥ 30 นาที · กลไกรุนแรง (คนเดินถูกรถชน ตกจากที่สูง &gt; 3 ฟุตหรือ 5 ขั้นบันได) · มีข้อใดข้อหนึ่ง → <b>CT ศีรษะแบบไม่ฉีดสี</b> · ผู้สูงอายุมีเลือดออกใต้เยื่อหุ้มสมองได้แม้อาการน้อย เพราะสมองฝ่อทำให้ bridging veins ตึง · แนวทาง NICE NG232 (2023) ก็ใช้อายุ ≥ 65 ร่วมกับหมดสติ/ความจำหายเป็นข้อบ่งชี้ CT เช่นกัน",
+"wrong": {
+"A": "ภาพรังสีกะโหลกไม่บอกเลือดออกในสมอง และกะโหลกไม่แตกก็มีเลือดออกได้ จึงไม่ใช้ในการประเมินบาดเจ็บศีรษะผู้ใหญ่แล้ว · จะถูกถ้าทารกอีกรายอายุ 4 เดือนสงสัยถูกทำร้าย — ทำ skeletal survey ซึ่งรวมภาพรังสีกะโหลก (ร่วมกับ CT ศีรษะ)",
+"B": "อายุ ≥ 65 ปีเป็นเกณฑ์ high risk ของ Canadian CT Head Rule จึงปล่อยกลับโดยไม่ทำภาพไม่ได้ · จะถูกถ้าผู้ป่วยอีกรายอายุ 30 ปี GCS 15 หมดสติไม่กี่วินาที ไม่อาเจียน ไม่มีอาการกะโหลกแตก จำได้ทุกอย่าง กลไกไม่รุนแรง และไม่ได้กินยาต้านการแข็งตัวของเลือด — ให้กลับบ้านพร้อมใบคำแนะนำ",
+"D": "MRI ไม่ใช่การตรวจแรกในภาวะเฉียบพลัน ใช้เวลานานและไม่สะดวกต่อผู้ป่วยที่ต้องเฝ้าระวัง · จะถูกถ้าผู้ป่วยอีกรายบาดเจ็บศีรษะจากอุบัติเหตุความเร็วสูง GCS ต่ำนานหลายวัน แต่ CT แทบปกติ — ทำ MRI หา diffuse axonal injury",
+"E": "S100B ใช้คัดกรองเพื่อลด CT เฉพาะผู้ป่วยกลุ่มเสี่ยงต่ำตามแนวทางสแกนดิเนเวีย ไม่ใช้กับผู้สูงอายุที่เข้าเกณฑ์ CT อยู่แล้ว · จะถูกถ้าในโรงพยาบาลที่ใช้แนวทาง Scandinavian Neurotrauma Committee ผู้ป่วยอีกรายอายุ 40 ปี GCS 15 หมดสติสั้น ๆ มาภายใน 6 ชม. ไม่มีปัจจัยเสี่ยงอื่น — เจาะ S100B ถ้าต่ำกว่า 0.10 µg/L ไม่ต้อง CT"
+},
+"trap": "GCS 15 ตรวจระบบประสาทปกติแล้วคิดว่าปลอดภัย — ใน minor head injury <b>อายุ ≥ 65 ปี</b>อย่างเดียวก็เป็นข้อบ่งชี้ CT ตาม Canadian CT Head Rule",
+"summary": [
+"Canadian CT Head Rule: ใช้กับ GCS 13–15 ที่มี LOC/amnesia/disorientation · ไม่ใช้กับเด็ก ผู้ได้ยาต้านการแข็งตัว หรือชักหลังบาดเจ็บ",
+"High risk: GCS &lt; 15 ที่ 2 ชม. · สงสัยกะโหลกแตกเปิด/ยุบ · basal skull fracture (Battle sign, raccoon eyes, CSF rhinorrhea/otorrhea, hemotympanum) · อาเจียน ≥ 2 · อายุ ≥ 65",
+"Medium risk: amnesia ก่อนบาดเจ็บ ≥ 30 นาที · กลไกรุนแรง (คนเดินถูกชน กระเด็นออกจากรถ ตก &gt; 3 ฟุต/5 ขั้น)",
+"ผู้ได้ anticoagulant ที่บาดเจ็บศีรษะ → CT แม้ไม่มีอาการ",
+"ไม่เข้าเกณฑ์ → กลับบ้านพร้อมใบคำแนะนำ (ปวดศีรษะมากขึ้น อาเจียน ซึม ชัก อ่อนแรง → กลับมาทันที) และมีผู้ดูแล",
+"Skull X-ray ไม่ใช้ในผู้ใหญ่ · MRI สำหรับ DAI หรืออาการที่ CT อธิบายไม่ได้"
+],
+"opinion": "เห็นด้วยกับคำตอบ C ความมั่นใจสูง — อายุ ≥ 65 เป็นเกณฑ์ high risk ใน Canadian CT Head Rule ฉบับต้นฉบับ และ NICE NG232 ก็ส่ง CT ในกลุ่มนี้ · ถ้าสถานการณ์เปลี่ยนเป็นอายุ 40 ปีไม่มีปัจจัยเสี่ยงอื่น คำตอบจะเป็นไม่ต้องทำ CT",
+"mnemonic": "<b>'หัวกระแทก + หมดสติ + อายุ 65 ขึ้น = CT แม้ GCS 15'</b>",
+"guide": "Stiell IG, et al. The Canadian CT Head Rule for patients with minor head injury (Lancet 2001;357:1391–1396); NICE guideline NG232. Head injury: assessment and early management (2023)",
+"variants": [
+"บาดเจ็บศีรษะ GCS 15 มีเลือดคั่งหลังใบหู (Battle sign) → CT ศีรษะ (สงสัย basal skull fracture)",
+"ผู้ป่วยกิน warfarin ล้มศีรษะกระแทก ไม่หมดสติ GCS 15 → CT ศีรษะ",
+"บาดเจ็บศีรษะ หมดสติแล้วตื่นดี 1 ชม. ต่อมาซึมลง รูม่านตาข้างเดียวโต → epidural hematoma ทำ CT และปรึกษาศัลยแพทย์ประสาทด่วน"
+],
+"src": "Unit 2.2 Emergency · Minor head injury · Laboratory & imaging · ปี 4–5 (Sx / ER) · โจทย์หลอก (อายุอย่างเดียวพอ)",
+"tags": [
+"2.2 Emergency",
+"2.3.18 Injury & poisoning",
+"2.3.6 Nervous system",
+"2 Organ-system disorders",
+"2.3 Diseases by system"
+]
+},
+{
+"n": 19,
+"stem": "A 58-year-old woman with right calf swelling after a 14-hour flight suddenly becomes dyspneic and faint. Blood pressure is 78/50 mmHg and remains low after a 500-mL crystalloid bolus; pulse is 128/min and SpO2 86% on room air. Bedside echocardiography shows a dilated, hypokinetic right ventricle, and CT pulmonary angiography confirms bilateral main pulmonary artery emboli. She has no history of intracranial disease, recent surgery or bleeding. What is the most appropriate treatment?",
+"opts": [
+"Unfractionated heparin followed by systemic thrombolysis with alteplase 100 mg over 2 hours",
+"Subcutaneous enoxaparin alone and admission to the general ward",
+"An inferior vena cava filter alone",
+"Oral rivaroxaban and discharge home with outpatient follow-up",
+"A 30-mL/kg crystalloid infusion before deciding on further treatment"
+],
+"ans": 0,
+"interp": "PE ยืนยันด้วย CTPA ร่วมกับ<b>ความดันต่ำต่อเนื่อง</b>และ RV ล้มเหลว ไม่มีข้อห้ามของยาละลายลิ่มเลือด → ถามการรักษา ต้องรู้การแบ่งความรุนแรงของ PE",
+"why": "PE ที่ทำให้<b>ความดันต่ำต่อเนื่อง (cardiopulmonary failure)</b> คือกลุ่มเสี่ยงตายสูงสุด — ลิ่มเลือดอุดหลอดเลือดแดงปอดจน RV รับแรงดันไม่ไหว RV โป่งดัน septum ไปทาง LV ทำให้ LV รับเลือดน้อยลง cardiac output ตก และ RV เองขาดเลือด (วงจรอุบาทว์) · ต้อง<b>ลดก้อนลิ่มเลือดให้เร็ว</b>: แนวทาง AHA/ACC 2026 จัดเป็น <b>Category E</b> (cardiopulmonary failure) และให้ <b>advanced therapy</b> — <b>systemic thrombolysis</b> เป็นวิธีหลักที่ทำได้เร็วและมีทั่วไป (alteplase 100 mg IV ใน 2 ชม.) ร่วมกับ anticoagulation (<b>UFH</b> เหมาะเพราะหยุดได้เร็วและปรับได้) · ถ้ามีข้อห้ามของยาละลายลิ่มเลือดหรือไม่ได้ผล → catheter-directed therapy หรือ surgical embolectomy · ระหว่างรอ: สารน้ำเพียงเล็กน้อย (≤ 500 mL) ใช้ norepinephrine และ O₂ ระวังการใส่ท่อช่วยหายใจเพราะความดันอาจทรุด",
+"wrong": {
+"B": "Anticoagulation อย่างเดียวหยุดลิ่มเลือดไม่ให้โตแต่ไม่ละลายก้อนที่ทำให้ช็อกอยู่ตอนนี้ · จะถูกถ้าผู้ป่วยอีกรายเป็น PE ความดันปกติ มี RV โตหรือ troponin สูงเล็กน้อย ไม่มีภาวะช็อก — ให้ anticoagulant และรับไว้สังเกตอาการ (ยังไม่ต้องให้ยาละลายลิ่มเลือด)",
+"C": "IVC filter กันลิ่มเลือดก้อนใหม่จากขาไม่ให้ขึ้นมา แต่ไม่ช่วยก้อนที่อุดปอดอยู่แล้ว · จะถูกถ้าผู้ป่วยอีกรายเป็น proximal DVT ร่วมกับ PE ความดันปกติ แต่มีเลือดออกในสมองเมื่อ 3 วันก่อนจึงให้ anticoagulant ไม่ได้",
+"D": "การให้ DOAC แล้วกลับบ้านใช้กับ PE ความเสี่ยงต่ำ · จะถูกถ้าผู้ป่วยอีกรายเป็น PE แขนงเล็ก ความดันปกติ sPESI 0 RV ปกติ troponin ปกติ มีคนดูแลที่บ้าน — rivaroxaban และนัดติดตาม",
+"E": "ใน PE สารน้ำปริมาณมากทำให้ RV โป่งมากขึ้น ดัน septum เบียด LV จน cardiac output ลดลงอีก · จะถูกถ้าผู้ป่วยอีกรายเป็น septic shock จากปอดอักเสบ ปอดไม่มีน้ำเกิน — ให้ crystalloid อย่างน้อย 30 mL/kg ใน 3 ชม.แรกแล้วประเมินเพื่อตัดสินใจเรื่อง vasopressor"
+},
+"trap": "ให้น้ำเต็มที่แบบช็อกทั่วไป หรือคิดว่า heparin อย่างเดียวพอ — PE ที่ความดันต่ำต่อเนื่องต้อง<b>ลดก้อนลิ่มเลือด</b> และ RV ไม่ชอบน้ำมาก",
+"summary": [
+"PE รุนแรงสุด (AHA/ACC 2026 Category E): E1 ความดันต่ำต่อเนื่อง/cardiogenic shock → advanced therapy (systemic lysis, catheter-directed, mechanical thrombectomy, surgical embolectomy) · E2 cardiac arrest/ช็อกดื้อ → systemic lysis · ESC เรียก high risk",
+"Category C (RV dysfunction/biomarker สูง ความดันปกติ) → admit + anticoagulation (LMWH ดีกว่า UFH) · Category D (ความดันปกติแต่ lactate สูง/อวัยวะล้มเหลว = normotensive shock) → พิจารณา advanced therapy",
+"Systemic thrombolysis: alteplase 100 mg ใน 2 ชม. · ข้อห้ามสำคัญ: เลือดออกในสมองเคยเป็น ผ่าตัดใหญ่/บาดเจ็บรุนแรงไม่นาน เลือดออกอยู่",
+"ข้อห้าม/ไม่ได้ผล → catheter-directed therapy หรือ surgical embolectomy",
+"ช็อกจาก PE: สารน้ำเล็กน้อย · norepinephrine · O₂ · ระวังใส่ท่อช่วยหายใจ (ความดันทรุด)",
+"ความเสี่ยงต่ำ (sPESI 0, RV ปกติ) → DOAC กลับบ้านได้ · ห้าม anticoagulant → IVC filter"
+],
+"opinion": "เห็นด้วยกับคำตอบ A ความมั่นใจสูง — แนวทาง AHA/ACC 2026 ให้ advanced therapy รวม systemic thrombolysis ในกลุ่ม cardiopulmonary failure ที่ความดันต่ำต่อเนื่อง และ ESC 2019 ให้ thrombolysis ใน high-risk PE เช่นกัน · ข้อนี้ตั้งใจไม่ให้มีผ่าตัดเมื่อเร็ว ๆ นี้ เพราะถ้ามีจะเปลี่ยนเป็น catheter-directed therapy หรือ surgical embolectomy",
+"mnemonic": "<b>'PE + ความดันตกค้าง = ละลายก้อน (Lyse) — RV ไม่อยากได้น้ำ'</b>",
+"guide": "Creager MA, et al. 2026 AHA/ACC/ACCP/ACEP/CHEST/SCAI/SHM/SIR/SVM/SVN Guideline for the Evaluation and Management of Acute Pulmonary Embolism in Adults (Circulation 2026;153:e977–e1051 · J Am Coll Cardiol 2026;87:1626–1710)",
+"variants": [
+"PE ความดันต่ำต่อเนื่อง แต่ผ่าตัดสมองเมื่อ 2 สัปดาห์ก่อน → catheter-directed therapy หรือ surgical embolectomy แทนยาละลายลิ่มเลือด",
+"PE ความดันปกติ sPESI 0 RV ปกติ → DOAC แล้วกลับบ้านได้",
+"หญิงตั้งครรภ์สงสัย PE ขาบวมข้างเดียว → compression ultrasound ขาก่อน ถ้าพบ DVT ให้ LMWH ได้เลย"
+],
+"src": "Unit 2.2 Emergency · Pulmonary embolism · Treatment · ปี 4–5 (Med / ER)",
+"tags": [
+"2.2 Emergency",
+"2.3.9 Circulatory",
+"2.3.10 Respiratory",
+"2 Organ-system disorders",
+"2.3 Diseases by system"
+]
+},
+{
+"n": 20,
+"stem": "A 14-year-old boy wakes at 05:00 with sudden severe left scrotal pain and has vomited twice. The left testis is swollen, firm, high-riding and has a horizontal lie. The left cremasteric reflex is absent, and elevating the testis does not relieve the pain. He has no dysuria or urethral discharge. Temperature is 37.2°C and urinalysis is normal. What is the most likely diagnosis?",
+"opts": [
+"Acute epididymitis",
+"Torsion of the appendix testis",
+"Incarcerated inguinal hernia",
+"Testicular tumor with intratumoral hemorrhage",
+"Testicular torsion"
+],
+"ans": 4,
+"interp": "วัยรุ่นปวดอัณฑะซ้ายทันทีตอนเช้า อาเจียน อัณฑะบวมแข็ง ยกสูง วางแนวนอน cremasteric reflex หาย → ถามวินิจฉัย ต้องแยก acute scrotum",
+"why": "<b>Testicular torsion</b> พบมากในวัยรุ่น (และทารกแรกเกิด) จาก <b>bell-clapper deformity</b> ที่ tunica vaginalis หุ้มสูงจนอัณฑะหมุนรอบสายได้ เมื่อบิด หลอดเลือดดำถูกอุดก่อนตามด้วยแดง → อัณฑะขาดเลือด · อาการเด่น: <b>ปวดทันทีรุนแรง</b> (มักตอนหลับหรือหลังออกแรง) คลื่นไส้อาเจียน อัณฑะ<b>ยกสูง วางแนวนอน</b> <b>cremasteric reflex หาย</b> · คะแนน <b>TWIST</b>: บวม 2 · แข็ง 2 · cremasteric หาย 1 · คลื่นไส้/อาเจียน 1 · ยกสูง 1 — รายนี้ได้ 7 (≥ 5 ความเสี่ยงสูง) → <b>ผ่าตัดสำรวจทันทีโดยไม่ต้องรอ ultrasound</b> · ภายใน 6 ชม.รักษาอัณฑะไว้ได้เกือบทั้งหมด เกิน 24 ชม.มักเสีย · ระหว่างรอทำ manual detorsion ได้ (หมุนจากด้านในออกด้านนอก แบบเปิดหนังสือ) แต่ยังต้องผ่าตัดยึดอัณฑะ<b>ทั้งสองข้าง</b> (EAU Paediatric Urology 2025)",
+"wrong": {
+"A": "Acute epididymitis มักค่อย ๆ ปวดเป็นวัน พบในคนที่มีเพศสัมพันธ์ (chlamydia/gonorrhea) หรือผู้สูงอายุ (E. coli) มีปัสสาวะแสบ หนองในปัสสาวะ ไข้ กดเจ็บที่ epididymis ด้านหลัง และ cremasteric reflex ยังอยู่ · จะถูกถ้าผู้ป่วยอีกรายอายุ 19 ปี มีเพศสัมพันธ์ ปวดอัณฑะค่อย ๆ มากขึ้น 3 วัน ปัสสาวะแสบ มีหนองไหล กดเจ็บที่ epididymis cremasteric reflex ปกติ",
+"B": "Torsion of the appendix testis พบอายุ 7–12 ปี ปวดเฉพาะจุดที่ขั้วบนของอัณฑะ อาจเห็นจุดสีน้ำเงิน (blue dot sign) ตัวอัณฑะไม่กดเจ็บ cremasteric reflex ปกติ รักษาแบบประคับประคอง · จะถูกถ้าเด็กอีกรายอายุ 9 ปี ปวดอัณฑะค่อนข้างเฉพาะที่ขั้วบน เห็นจุดสีน้ำเงินใต้ผิวถุงอัณฑะ อัณฑะอยู่ตำแหน่งปกติและ cremasteric reflex ปกติ",
+"C": "Incarcerated inguinal hernia มีก้อนที่ขาหนีบลามลงถุงอัณฑะ คลำขอบบนของก้อนไม่ได้ มักมีอาการลำไส้อุดตัน และคลำอัณฑะแยกได้ · จะถูกถ้าทารกอีกรายอายุ 3 เดือน ร้องกวน อาเจียน มีก้อนแข็งกดเจ็บที่ขาหนีบขวาลงถุงอัณฑะดันกลับไม่ได้",
+"D": "มะเร็งอัณฑะส่วนใหญ่เป็นก้อนแข็งไม่เจ็บในชายวัยหนุ่ม มีความรู้สึกหน่วง ๆ การเลือดออกในก้อนจนปวดเฉียบพลันพบน้อย · จะถูกถ้าผู้ป่วยอีกรายอายุ 25 ปี คลำพบก้อนแข็งไม่เจ็บในอัณฑะขวา ultrasound พบก้อน hypoechoic ในเนื้ออัณฑะ และ AFP/β-hCG สูง"
+},
+"trap": "รอ Doppler ultrasound ให้ยืนยันก่อน — เมื่อคลินิกชัด (TWIST ≥ 5) ต้องผ่าตัดทันที และ Doppler ที่ยังเห็นเลือดไม่ได้ตัด torsion ออก (บิดไม่สมบูรณ์หรือบิดคลายเป็นพัก ๆ)",
+"summary": [
+"Acute scrotum ในเด็ก/วัยรุ่น = testicular torsion จนกว่าจะพิสูจน์ได้ว่าไม่ใช่",
+"อาการ: ปวดทันที อาเจียน อัณฑะยกสูง แนวนอน cremasteric reflex หาย · Prehn sign ใช้แยกไม่ได้แน่นอน",
+"TWIST: บวม 2 · แข็ง 2 · cremasteric หาย 1 · คลื่นไส้/อาเจียน 1 · ยกสูง 1 → ≥ 5 ผ่าตัดเลย · 0–2 ความเสี่ยงต่ำ · 3–4 ทำ ultrasound",
+"เวลา: &lt; 6 ชม. รักษาไว้ได้เกือบหมด · &gt; 24 ชม. มักต้องตัดอัณฑะ",
+"ผ่าตัด: detorsion → ดูการกลับมาของเลือด → orchiopexy ทั้งสองข้าง (ข้างตรงข้ามก็มี bell-clapper) · ตายแล้ว → orchiectomy",
+"Manual detorsion (หมุนจากในออกนอก 'เปิดหนังสือ') ทำระหว่างรอได้ แต่ยังต้องผ่าตัด"
+],
+"opinion": "เห็นด้วยกับคำตอบ E ความมั่นใจสูง — ครบลักษณะทางคลินิกและ TWIST 7 · แนวทาง EAU Paediatric Urology ให้ผ่าตัดสำรวจทันทีเมื่อสงสัยมาก โดยไม่ให้การตรวจภาพทำให้ล่าช้า · ถ้าสถานการณ์เปลี่ยนเป็นปวดค่อยเป็นมีไข้ปัสสาวะแสบและ cremasteric reflex ปกติ คำตอบจะเป็น epididymitis",
+"mnemonic": "<b>'ปวดทันที ยกสูง ขวาง Cremaster หาย = Twist — Time is testis (6 ชม.)'</b>",
+"guide": "EAU Guidelines on Paediatric Urology (2025) — Acute scrotum in children; Barbosa JA, et al. Development and initial validation of a scoring system to diagnose testicular torsion in children (J Urol 2013;189:1859–1864)",
+"variants": [
+"ทารกแรกเกิดมีถุงอัณฑะแข็งสีคล้ำตั้งแต่เกิด ไม่เจ็บ → extravaginal (perinatal) torsion ปรึกษาศัลยแพทย์เด็ก",
+"วัยรุ่นปวดอัณฑะเป็นพัก ๆ หายเองหลายครั้ง → intermittent torsion นัดผ่าตัดยึดอัณฑะสองข้าง",
+"ผ่าตัดพบอัณฑะดำ คลายบิดแล้ว 15 นาทีเลือดไม่กลับ → orchiectomy ข้างนั้นและยึดอัณฑะอีกข้าง"
+],
+"src": "Unit 2.2 Emergency · Acute scrotum (testicular torsion) · Diagnosis · ปี 4–5 (Sx / Uro)",
+"tags": [
+"2.2 Emergency",
+"2.3.14 Genitourinary",
+"2 Organ-system disorders",
+"2.3 Diseases by system"
+]
+}
+]

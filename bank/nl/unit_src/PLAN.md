@@ -5,7 +5,7 @@
 - ตาราง/เป้าอยู่ใน `build_bp.py` (TOPICS) · รัน `python3 bank/nl/unit_src/build_bp.py` → `bank/nl/data_nl1/unit_BP<code>.js` แล้ว `python3 bank/build.py`
 - **ลำดับทำ = ตามน้ำหนักข้อสอบ มาก → น้อย** (500 → 140 → 120 → 100 → 80 → 60 → 50 → 40 → 30):
   - 2.2 → 2.3.1 → 2.3.9 → 2.3.10 → 2.3.6 → 2.3.11 → 2.3.14 → 2.3.15 → 2.3.4 → 2.3.3 → 2.3.5 → 2.3.13 → 2.3.18 → 2.3.19 → 1.1 → 1.8 → 2.3.16 → 2.1 → 2.3.2 → 2.3.7 → 2.3.8 → 2.3.12 → 2.3.17 → 1.2 → 1.3 → 1.4 → 1.5 → 1.6 → 1.7
-- PDF ตัวอย่าง: 10 ข้อแรกของ 2.2 ส่งให้ผู้ใช้ตรวจและ**รออนุมัติ** · หลังอนุมัติ ส่ง PDF หลังจบแต่ละหัวข้อแต่ทำต่อเลยไม่ต้องรอ
+- PDF ตัวอย่าง 10 ข้อแรกของ 2.2 — **ผู้ใช้อนุมัติแล้ว 12 ธ.ค. 2026 17:11: "โจทย์และเฉลยดูโอเคละ ขอแบบนี้ตลอดไปทุกข้อนะ"** → ทุกข้อต่อจากนี้ใช้รูปแบบและระดับเดียวกับ 2.2 ข้อ 1–10 · ส่ง PDF หลังจบแต่ละหัวข้อแต่ทำต่อเลยไม่ต้องรอ
 
 ## เนื้อหาและคุณภาพ
 - เนื้อหาที่ปี 4–5 ต้องรู้ก่อนเป็น extern ปี 6 ~90% · ความรู้ปี 1–3 (สรีรวิทยา เภสัช พยาธิ กลไก) ~10% สอดเข้าไปในเคส
@@ -35,3 +35,6 @@
 
 ## บันทึกความคืบหน้า (เรื่องที่ใช้แล้ว — อย่าซ้ำมุมเดิม)
 - 2.2 ข้อ 1–10 (12 ธ.ค. 2026): 1 anaphylaxis IM epi · 2 hyperK ECG → Ca · 3 septic shock NE peripheral · 4 tension PTX site · 5 OP atropine endpoint · 6 SE no IV → IM midazolam · 7 DKA K 3.4 (เกณฑ์ 2024) · 8 RV infarction (Dx) · 9 paracetamol 4-h level (Lab) · 10 dissection + inferior STE (Dx, หลอก)
+- 2.2 ข้อ 11–20: 11 VF หลังช็อก → CPR ทันที · 12 neonatal PPV (AHA/AAP 2025: 30–60/นาที) · 13 variceal bleed vasoactive+ABx (Baveno VIII 2026) · 14 AIS BP > 185/110 → ลดก่อน lysis (AHA/ASA 2026, หลอก) · 15 hypoglycemia ไม่มีเส้น → glucagon (ADA 2026) · 16 epiglottitis (Dx) · 17 Mg toxicity → Ca gluconate · 18 Canadian CT head age ≥ 65 (Lab, หลอก) · 19 PE ความดันต่ำต่อเนื่อง → lysis (AHA/ACC 2026) · 20 testicular torsion TWIST (Dx)
+- 2.2 ข้อ 21–30: 21 งูกะปะ 20WBCT → เซรุ่ม · 22 methanol (EXTRIP) · 23 asthma รุนแรง → MgSO₄ (GINA 2026) · 24 Na 112 ชัก → 3% 150 mL · 25 ruptured ectopic → ผ่าตัด · 26 acute angle closure (Dx) · 27 hs-cTnT 0/1h (Lab) · 28 heat stroke (Dx, WMS 2024) · 29 CO → COHb (Lab) · 30 adrenal crisis → hydrocortisone
+- **บทเรียนจากผู้ตรวจ:** guideline ปี 2025–2026 ออกใหม่หลายฉบับ (SSC 2026, AHA 2025 CPR, AHA/ASA AIS 2026, AHA/ACC PE 2026, Baveno VIII 2026, GINA 2026, UKKA hyperK 2026, ATLS 11 2025, WHO arboviral 2025) → ค้นยืนยันฉบับล่าสุดทุกเรื่องก่อนเขียน · ช้อยที่ถูกห้ามยาว/เจาะจงกว่าช้อยอื่นจนใบ้ · "ไม่มีสถานการณ์ใด" ต้องไม่กว้างจนผิด (เช่น Hb 10 ใน UGIB+ACS, myasthenia ห้าม Mg) · เวลาในโจทย์ต้องลงกัน

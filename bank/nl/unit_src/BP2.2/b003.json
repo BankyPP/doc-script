@@ -1,0 +1,446 @@
+[
+{
+"n": 21,
+"stem": "A 35-year-old rubber-plantation worker in southern Thailand is bitten on the foot by a snake, which he killed and brought with him; it is identified as a Malayan pit viper (Calloselasma rhodostoma). Six hours later he has painful swelling extending to the mid-calf and a hemorrhagic bleb at the bite site. There is no gum or other systemic bleeding, and blood pressure is 128/80 mmHg. The 20-minute whole blood clotting test (20WBCT) shows unclotted blood; the platelet count is 140,000/µL. What is the most appropriate management?",
+"opts": [
+"Observe, and give antivenom only if systemic bleeding develops",
+"Transfuse fresh frozen plasma and cryoprecipitate",
+"Apply a tight arterial tourniquet above the knee",
+"Give Malayan pit viper antivenom intravenously",
+"Give vitamin K 10 mg IV and repeat the clotting test in 6 hours"
+],
+"ans": 3,
+"interp": "งูกะปะกัด (hematotoxic) 6 ชม. บวมมาก มีตุ่มเลือด และ <b>20WBCT ไม่แข็งตัว</b> แม้ยังไม่มีเลือดออกในระบบ → ถามการรักษา ต้องรู้ข้อบ่งชี้ของเซรุ่มแก้พิษงู",
+"why": "พิษงูกะปะมีเอนไซม์คล้าย thrombin ที่ตัด fibrinogen โดยตรง → <b>fibrinogen ถูกใช้จนหมด (defibrination)</b> เลือดจึงไม่แข็งตัว ร่วมกับพิษต่อเนื้อเยื่อทำให้บวม ตุ่มน้ำเลือด เนื้อตาย · ข้อบ่งชี้การให้ <b>เซรุ่มแก้พิษงูกะปะ</b> (สถานเสาวภา สภากาชาดไทย) คือมี<b>ข้อใดข้อหนึ่ง</b>: <b>เลือดออกในระบบ</b> · <b>20WBCT ไม่แข็งตัว หรือ VCT &gt; 20 นาที</b> · <b>เกล็ดเลือด &lt; 50,000/µL</b> · <b>INR &gt; 1.2</b> — รายนี้ 20WBCT ไม่แข็งตัวจึงให้เซรุ่มทันทีโดยไม่ต้องรอเลือดออก · ให้ทางหลอดเลือดดำ เตรียม epinephrine สำหรับปฏิกิริยาแพ้ แล้วทำ 20WBCT ซ้ำทุก 6 ชม. ถ้ายังไม่แข็งตัวให้ซ้ำ · ติดตามอย่างน้อย 24–48 ชม. เพราะความผิดปกติอาจเกิดช้า (การศึกษาของศูนย์พิษรามาธิบดีพบผลผิดปกติเกือบทั้งหมดภายใน 48 ชม.)",
+"wrong": {
+"A": "การรอให้เลือดออกก่อนเสี่ยงเลือดออกในสมอง/ทางเดินอาหาร เพราะ 20WBCT ที่ไม่แข็งตัวเป็นข้อบ่งชี้ให้เซรุ่มอยู่แล้ว · จะถูกถ้าผู้ป่วยอีกรายถูกงูกะปะกัด 3 ชม. มีบวมเฉพาะที่ แต่ 20WBCT แข็งตัวปกติ เกล็ดเลือดและ INR ปกติ ไม่มีเลือดออก — สังเกตอาการและทำ 20WBCT ซ้ำทุก 6 ชม. อย่างน้อย 24–48 ชม.",
+"B": "FFP และ cryoprecipitate เติม fibrinogen/clotting factor ที่พิษยังทำลายต่อเนื่อง จึงหมดไปอีกถ้าไม่ได้เซรุ่มไปทำลายพิษ · จะถูกถ้าผู้ป่วยอีกรายมี DIC จากรกลอกตัวก่อนกำหนด เลือดออกต่อเนื่อง fibrinogen 80 mg/dL — ให้ cryoprecipitate และ FFP ร่วมกับเร่งคลอด",
+"C": "การรัดแน่นจนเลือดแดงหยุดหลังงูกะปะกัดทำให้แขนขาขาดเลือด เนื้อตายเพิ่ม และพิษเฉพาะที่รุนแรงขึ้น · จะถูกถ้าผู้ป่วยอีกรายถูกเครื่องตัดหญ้าตัดขาใต้เข่า เลือดแดงพุ่งกดห้ามไม่อยู่ — รัด tourniquet เหนือแผล",
+"E": "ภาวะเลือดไม่แข็งตัวจากพิษงูไม่ได้เกิดจากขาด vitamin K จึงแก้ด้วย vitamin K ไม่ได้ · จะถูกถ้าผู้ป่วยอีกรายกินยาเบื่อหนูชนิด superwarfarin (brodifacoum) มี INR 6 — ให้ vitamin K และตรวจ INR ซ้ำ (มักต้องให้ต่อเนื่องหลายสัปดาห์)"
+},
+"trap": "รอให้มีเลือดออกก่อนจึงให้เซรุ่ม — ในงูกะปะ <b>ผลแล็บผิดปกติข้อเดียว</b> (20WBCT ไม่แข็งตัว/VCT &gt; 20 นาที/เกล็ดเลือด &lt; 50,000/INR &gt; 1.2) ก็เป็นข้อบ่งชี้แล้ว",
+"summary": [
+"งูพิษไทย: ต่อเลือด (hematotoxic) = กะปะ เขียวหางไหม้ แมวเซา · ต่อประสาท (neurotoxic) = เห่า จงอาง ทับสมิงคลา สามเหลี่ยม",
+"กะปะ: บวม ตุ่มเลือด เนื้อตายเฉพาะที่ + เลือดไม่แข็งตัวจาก defibrination",
+"ข้อบ่งชี้เซรุ่มงูกะปะ (มีข้อใดข้อหนึ่ง): เลือดออกในระบบ · 20WBCT ไม่แข็งตัว/VCT &gt; 20 นาที · platelet &lt; 50,000/µL · INR &gt; 1.2",
+"ให้เซรุ่ม IV เตรียม epinephrine · ทำ 20WBCT ซ้ำทุก 6 ชม. ไม่ดีขึ้นให้ซ้ำ · เฝ้าระวัง 24–48 ชม.",
+"ปฐมพยาบาล: ให้อยู่นิ่ง ดามส่วนที่ถูกกัด ห้ามกรีด ดูด ขันชะเนาะแน่น หรือประคบน้ำแข็ง · ป้องกันบาดทะยัก · ไม่ให้ยาปฏิชีวนะป้องกันเป็นกิจวัตร",
+"ประเมิน compartment syndrome เมื่อบวมมาก — แก้เลือดไม่แข็งตัวก่อนพิจารณาผ่าตัด"
+],
+"opinion": "เห็นด้วยกับคำตอบ D ความมั่นใจสูง — ข้อบ่งชี้ตามสถานเสาวภาและการศึกษาของศูนย์พิษรามาธิบดี (2021) ใช้ผลการแข็งตัวของเลือดที่ผิดปกติเป็นเหตุให้เซรุ่มโดยไม่ต้องรอเลือดออก · ถ้าสถานการณ์เปลี่ยนเป็นผลเลือดปกติทั้งหมด คำตอบจะเป็นสังเกตอาการและตรวจซ้ำ",
+"mnemonic": "<b>'กะปะ: แล็บพังข้อเดียวก็ให้เซรุ่ม — 20 นาทีไม่แข็ง · เกล็ดต่ำกว่า 5 หมื่น · INR เกิน 1.2 · เลือดออก'</b>",
+"guide": "Tangtrongchitr T, et al. Malayan pit viper envenomation and treatment in Thailand (Ther Clin Risk Manag 2021;17:1257–1266) — ข้อบ่งชี้เซรุ่มของสถานเสาวภา สภากาชาดไทย; WHO Regional Office for South-East Asia. Guidelines for the management of snakebites, 2nd ed. (2016)",
+"variants": [
+"ถูกงูเห่ากัด 2 ชม. หนังตาตก กลืนลำบาก หายใจตื้น → เซรุ่มงูเห่า + เตรียมใส่ท่อช่วยหายใจ",
+"ถูกงูเขียวหางไหม้กัด VCT 30 นาที ไม่มีเลือดออก → ให้เซรุ่มงูเขียวหางไหม้",
+"ถูกงูแมวเซากัด ปัสสาวะสีโคล่า เลือดไม่แข็งตัว ปัสสาวะน้อย → เซรุ่มแมวเซา + ระวัง AKI อาจต้องฟอกไต"
+],
+"src": "Unit 2.2 Emergency · Snakebite (Malayan pit viper) · Treatment · ปี 4–5 (Med / ER) · บริบทไทย",
+"tags": [
+"2.2 Emergency",
+"2.3.18 Injury & poisoning",
+"2.3.19 External causes",
+"2 Organ-system disorders",
+"2.3 Diseases by system"
+]
+},
+{
+"n": 22,
+"stem": "Four men are brought to the emergency department after drinking homemade liquor at a party 18 hours ago. A 40-year-old man complains of blurred vision described as 'looking through a snowstorm' and abdominal pain; he is alert. Arterial pH is 7.08, bicarbonate 6 mEq/L and anion gap 28. Measured serum osmolality is 335 mOsm/kg and calculated osmolality is 290 mOsm/kg. Serum ethanol is undetectable. What is the most appropriate management?",
+"opts": [
+"Activated charcoal 50 g orally",
+"Fomepizole (or ethanol) plus hemodialysis",
+"Sodium bicarbonate infusion alone until the pH normalizes",
+"Thiamine and pyridoxine with observation",
+"N-acetylcysteine infusion"
+],
+"ans": 1,
+"interp": "ดื่มสุราเถื่อน ตามัวเหมือนมองผ่านหิมะ + <b>high anion gap metabolic acidosis</b> + <b>osmolal gap 45</b> = <b>methanol poisoning</b> รุนแรง → ถามการรักษา ต้องรู้ทั้งการยับยั้งเอนไซม์และข้อบ่งชี้ฟอกเลือด",
+"why": "Methanol ไม่เป็นพิษเอง แต่ถูก <b>alcohol dehydrogenase (ADH)</b> เปลี่ยนเป็น formaldehyde แล้วเป็น <b>formic acid</b> ซึ่งทำให้ acidosis และทำลายประสาทตาและ basal ganglia · ช่วงแรกเห็น <b>osmolal gap</b> สูง (methanol ยังไม่ถูกเปลี่ยน) ต่อมา anion gap สูงขึ้นแทน · การรักษาสองแกน: (1) <b>ยับยั้ง ADH</b> ด้วย <b>fomepizole</b> หรือ<b>เอทานอล</b> (เป้าระดับในเลือดราว 100–150 mg/dL) เพื่อหยุดการสร้าง formate · (2) <b>hemodialysis</b> เพื่อเอาทั้ง methanol และ formate ออกและแก้ acidosis · EXTRIP แนะนำฟอกเลือดเมื่อพิษรุนแรง: <b>โคม่า ชัก ตามัวใหม่ pH ≤ 7.15</b> acidosis ไม่ดีขึ้น anion gap &gt; 24 หรือระดับ methanol สูง — รายนี้มีทั้งตามัวและ pH 7.08 · เสริมด้วย <b>folic/folinic acid</b> เร่งเปลี่ยน formate เป็น CO₂ และ bicarbonate แก้ acidosis ระหว่างรอฟอกเลือด · ผู้ร่วมดื่มทุกคนต้องเจาะ osmolal/anion gap แม้ยังไม่มีอาการ เพราะอาการมาช้า 12–24 ชม.",
+"wrong": {
+"A": "Activated charcoal จับแอลกอฮอล์ได้น้อยมาก และ methanol ดูดซึมหมดภายในไม่ถึงชั่วโมง การให้หลัง 18 ชม.ไม่มีประโยชน์ · จะถูกถ้าผู้ป่วยอีกรายรู้สึกตัวดีกิน carbamazepine เกินขนาดมาภายใน 1 ชม. ทางเดินหายใจปลอดภัย — ให้ activated charcoal",
+"C": "Bicarbonate แก้ pH ชั่วคราวแต่ไม่หยุดการสร้าง formate และไม่เอาพิษออก ตาจะเสียต่อ · จะถูกถ้าผู้ป่วยอีกรายกิน aspirin เกินขนาด ระดับ salicylate สูงแต่ยังไม่ถึงเกณฑ์ฟอกเลือด — ให้ sodium bicarbonate infusion เพื่อทำให้ปัสสาวะเป็นด่างเร่งการขับยา",
+"D": "ไม่มีสถานการณ์ใดที่ thiamine กับ pyridoxine ร่วมกับสังเกตอาการเป็นการรักษาหลักของพิษแอลกอฮอล์ชนิดใด เพราะสองตัวนี้เป็นเพียง cofactor เสริมใน ethylene glycol ที่ยังต้องยับยั้ง ADH ± ฟอกเลือด — methanol ใช้ folate เป็นตัวเสริม",
+"E": "N-acetylcysteine เป็น antidote ของพาราเซตามอล (เติม glutathione) ไม่มีผลต่อ methanol · จะถูกถ้าผู้ป่วยอีกรายกินพาราเซตามอลครั้งเดียว ระดับยาที่ 4 ชม. อยู่เหนือ treatment line"
+},
+"trap": "ระดับเอทานอลเป็นศูนย์และรู้สึกตัวดีจึงคิดว่าไม่รุนแรง — <b>ตามัว + pH ≤ 7.15</b> เป็นข้อบ่งชี้ฟอกเลือดทันที และ antidote ต้องคู่กับการฟอกเลือด ไม่ใช่ให้ยาอย่างเดียว",
+"summary": [
+"Methanol → (ADH) formaldehyde → formic acid: acidosis + ตามัว/ตาบอด (ประสาทตาบวม) + รอยโรคที่ putamen",
+"ช่วงแรก osmolal gap สูง → ต่อมา anion gap สูง · Osmolality คำนวณ = 2Na + glucose/18 + BUN/2.8 (+ ethanol/3.7) · gap &gt; 10 ผิดปกติ",
+"ยับยั้ง ADH: fomepizole หรือเอทานอล (เป้า 100–150 mg/dL) — เริ่มทันทีที่สงสัย",
+"Hemodialysis (EXTRIP): โคม่า ชัก ตามัวใหม่ pH ≤ 7.15 acidosis ไม่ดีขึ้น AG &gt; 24 หรือ methanol สูง",
+"เสริม: folic/folinic acid (methanol) · thiamine + pyridoxine (ethylene glycol) · bicarbonate แก้ acidosis",
+"สุราเถื่อนในไทยเกิดเป็นกลุ่ม → ตามหาและตรวจผู้ร่วมดื่มทุกคน"
+],
+"opinion": "เห็นด้วยกับคำตอบ B ความมั่นใจสูง — ตรงกับคำแนะนำ EXTRIP และแนวทางพิษวิทยา · ในไทย fomepizole หายาก จึงมักใช้เอทานอลทางหลอดเลือดดำหรือทางสายให้อาหารแทน · ถ้าสถานการณ์เปลี่ยนเป็นมาเร็วไม่มีอาการ pH ปกติแต่มี osmolal gap คำตอบจะเป็นยับยั้ง ADH และเจาะติดตาม (อาจยังไม่ต้องฟอกเลือดทันที ขึ้นกับระดับ methanol)",
+"mnemonic": "<b>'สุราเถื่อน ตาเห็นหิมะ gap คู่สูง → Block (ADH) + Dialyze + Folate'</b>",
+"guide": "Roberts DM, et al. Extracorporeal treatment for methanol poisoning: systematic review and recommendations from the EXTRIP workgroup (Crit Care Med 2015;43:461–472); Barceloux DG, et al. American Academy of Clinical Toxicology practice guidelines on the treatment of methanol poisoning (J Toxicol Clin Toxicol 2002;40:415–446)",
+"variants": [
+"กินน้ำยาหม้อน้ำรถ (ethylene glycol) มี AG acidosis ปัสสาวะมีผลึก calcium oxalate ไตวาย → fomepizole/เอทานอล + ฟอกเลือด + thiamine/pyridoxine",
+"ผู้ร่วมดื่มสุราเถื่อนไม่มีอาการ osmolal gap 30 pH ปกติ → เริ่มยับยั้ง ADH ระหว่างรอระดับ methanol",
+"ผู้ป่วยได้เอทานอลยับยั้ง ADH ซึมลงและน้ำตาลต่ำ → ติดตามระดับเอทานอลและน้ำตาลใกล้ชิด (ผลข้างเคียงของเอทานอล)"
+],
+"src": "Unit 2.2 Emergency · Toxic alcohol (methanol) · Treatment · ปี 4–5 (Med / ER) + ชีวเคมีปี 2 · บริบทไทย (สุราเถื่อน)",
+"tags": [
+"2.2 Emergency",
+"2.3.18 Injury & poisoning",
+"2.3.19 External causes",
+"2 Organ-system disorders",
+"2.3 Diseases by system"
+]
+},
+{
+"n": 23,
+"stem": "A 24-year-old woman with asthma presents with severe dyspnea. She can speak only in single words, is using accessory muscles, and has respiratory rate 32/min, pulse 128/min, SpO2 89% on room air and peak expiratory flow 25% of predicted. Over the first hour she receives controlled oxygen, three doses of nebulized salbutamol with ipratropium, and IV hydrocortisone 200 mg. She remains alert but in severe distress, with peak flow 30% of predicted. What is the most appropriate additional treatment?",
+"opts": [
+"IV magnesium sulfate 2 g over 20 minutes",
+"IV aminophylline loading dose",
+"Nebulized budesonide in place of systemic corticosteroid",
+"Chest physiotherapy",
+"Oral montelukast"
+],
+"ans": 0,
+"interp": "Asthma exacerbation <b>รุนแรง</b> (พูดเป็นคำ PEF 25%) ไม่ดีขึ้นหลังการรักษาชั่วโมงแรกครบ (O₂, SABA + ipratropium, steroid) → ถามยาที่เพิ่มต่อ",
+"why": "เมื่อ exacerbation รุนแรงไม่ตอบสนองต่อการรักษาเบื้องต้น (SABA ซ้ำ + ipratropium + systemic corticosteroid + O₂) ให้เพิ่ม <b>magnesium sulfate IV 2 g ใน 20 นาที</b> (ผู้ใหญ่) · Mg ยับยั้ง calcium เข้าเซลล์กล้ามเนื้อเรียบหลอดลมและลดการหลั่ง acetylcholine ทำให้หลอดลมคลายตัวเพิ่มเติม · หลักฐานจาก meta-analysis พบลดการนอนโรงพยาบาลและเพิ่มสมรรถภาพปอดในกลุ่มที่รุนแรง · GINA ให้พิจารณา IV Mg สำหรับ exacerbation รุนแรงที่ไม่ตอบสนองต่อการรักษาช่วงแรก และ<b>ไม่แนะนำ aminophylline</b> · ระหว่างนี้ให้ SABA ต่อ ปรับ O₂ ตามเป้า (GINA 2026 ปรับเป้า SpO₂ ลงไม่ให้ O₂ เกิน) และเฝ้าระวังสัญญาณใกล้หายใจล้มเหลว: ซึม silent chest PaCO₂ ปกติหรือสูงขึ้น → ICU/ใส่ท่อช่วยหายใจ",
+"wrong": {
+"B": "ไม่มีสถานการณ์ใดที่ GINA แนะนำ aminophylline/theophylline IV ใน acute asthma exacerbation เพราะเพิ่มผลขยายหลอดลมได้น้อยเมื่อได้ SABA ขนาดสูงแล้ว แต่ผลข้างเคียงมาก (คลื่นไส้ ใจสั่น arrhythmia ชัก) และช่วงระดับยาที่ปลอดภัยแคบ",
+"C": "ICS พ่นขนาดสูงช่วยเสริมได้บ้าง แต่ไม่ใช้<b>แทน</b> systemic corticosteroid ใน exacerbation รุนแรง · จะถูกถ้าเด็กอีกรายเป็น croup อาเจียน dexamethasone กินทุกครั้งและไม่มีเส้นเลือด — ให้ budesonide พ่นแทน",
+"D": "กายภาพบำบัดทรวงอกไม่ช่วยในหอบหืดเฉียบพลันและอาจกระตุ้นหลอดลมหดเกร็ง · จะถูกถ้าผู้ป่วยอีกรายเป็น bronchiectasis หรือ cystic fibrosis ที่มีเสมหะเหนียวคั่งมาก — ทำ airway clearance/chest physiotherapy ร่วมกับยา",
+"E": "Montelukast ไม่มีบทบาทในการรักษาภาวะเฉียบพลัน ออกฤทธิ์ช้าและอ่อน · จะถูกถ้าผู้ป่วยหอบหืดอีกรายมีโรคจมูกอักเสบภูมิแพ้ร่วมด้วย อาการคุมได้ไม่ดีขณะใช้ ICS และไม่สามารถเพิ่ม ICS ได้ — เพิ่ม montelukast เป็นทางเลือกเสริม (แจ้งผลข้างเคียงทางจิตประสาท)"
+},
+"trap": "คิดว่าใช้ยาครบแล้วต้องไป aminophylline — แนวทางปัจจุบันไม่แนะนำ ตัวถัดไปคือ <b>MgSO₄ IV</b> และเฝ้าระวังเพื่อใส่ท่อช่วยหายใจ",
+"summary": [
+"ประเมินความรุนแรง: พูดเป็นคำ นั่งโน้มตัว RR &gt; 30 HR &gt; 120 SpO₂ &lt; 90% PEF ≤ 50% = รุนแรง · ซึม silent chest = คุกคามชีวิต",
+"ชั่วโมงแรก: O₂ ปรับตามเป้า · SABA ซ้ำ (± ipratropium ในรายรุนแรง) · systemic corticosteroid (prednisolone 40–50 mg กิน หรือ hydrocortisone IV)",
+"ไม่ตอบสนอง → <b>MgSO₄ IV 2 g ใน 20 นาที</b> · พิจารณา ICU",
+"ไม่แนะนำ: aminophylline · ยาปฏิชีวนะถ้าไม่มีหลักฐานติดเชื้อ · sedative",
+"สัญญาณหายใจล้มเหลว: PaCO₂ ปกติ/สูงขึ้นในคนหอบ ซึม หยุดหายใจ → ใส่ท่อช่วยหายใจ",
+"ก่อนกลับบ้าน: steroid กิน 5–7 วัน · เริ่ม/เพิ่ม ICS-containing controller · ตรวจเทคนิคพ่นยา · นัดติดตาม"
+],
+"opinion": "เห็นด้วยกับคำตอบ A ความมั่นใจสูง — GINA และ meta-analysis สนับสนุน IV MgSO₄ ในกลุ่มรุนแรงที่ไม่ตอบสนอง · เป้า SpO₂ ที่ GINA 2026 ปรับใหม่มีรายละเอียดเฉพาะ จึงไม่ได้ใส่ตัวเลขในโจทย์ · ถ้าสถานการณ์เปลี่ยนเป็นซึมลง PaCO₂ สูงขึ้น คำตอบจะเป็นใส่ท่อช่วยหายใจ",
+"mnemonic": "<b>'หอบรุนแรงไม่ดีขึ้นใน 1 ชั่วโมง → Mg 2 กรัม 20 นาที (ไม่ใช่ Aminophylline)'</b>",
+"guide": "Global Initiative for Asthma (GINA). Global Strategy for Asthma Management and Prevention, 2026 update — Management of worsening asthma and exacerbations",
+"variants": [
+"หอบหืดรุนแรงหลังให้ยาครบ ซึมลง หายใจช้าลง PaCO₂ 52 mmHg → ใส่ท่อช่วยหายใจ (ใกล้หายใจล้มเหลว)",
+"หอบหืดรุนแรงร่วมกับผื่นทั่วตัวปากบวมหลังกินกุ้ง → epinephrine IM ก่อนแล้วจึงให้ยาขยายหลอดลม",
+"หลังรักษาใน ER ดีขึ้น PEF 75% → กลับบ้านพร้อม prednisolone 5–7 วันและเริ่ม ICS-formoterol"
+],
+"src": "Unit 2.2 Emergency · Acute severe asthma · Treatment · ปี 4–5 (Med / Ped / ER) + เภสัชวิทยาปี 2",
+"tags": [
+"2.2 Emergency",
+"2.3.10 Respiratory",
+"2 Organ-system disorders",
+"2.3 Diseases by system"
+]
+},
+{
+"n": 24,
+"stem": "A 72-year-old woman who takes hydrochlorothiazide develops confusion followed by a generalized seizure, which stops after IV lorazepam. Serum sodium is 112 mEq/L (136 mEq/L one week ago), glucose 110 mg/dL and serum osmolality 236 mOsm/kg. She appears euvolemic. What is the most appropriate initial treatment of the hyponatremia?",
+"opts": [
+"Fluid restriction to 800 mL/day only",
+"0.9% saline 1 L over 1 hour",
+"Oral tolvaptan 15 mg",
+"3% saline infusion to raise the sodium to 135 mEq/L within 24 hours",
+"3% saline 150 mL IV over 20 minutes, repeated if needed"
+],
+"ans": 4,
+"interp": "Na 112 ร่วมกับ<b>ชัก</b> = hyponatremia ที่มี<b>อาการรุนแรง</b> (hypotonic, euvolemic, จาก thiazide) → ถามการแก้ Na เริ่มต้น ต้องรู้ทั้งวิธีให้ hypertonic saline และขีดจำกัดการแก้",
+"why": "Na ต่ำทำให้น้ำเข้าเซลล์สมอง → <b>สมองบวม</b> อาการรุนแรง (ชัก โคม่า หายใจผิดปกติ) แปลว่าต้อง<b>ยก Na ขึ้นเร็วเล็กน้อย</b>เพื่อลดสมองบวมทันที: <b>3% saline 150 mL IV ใน 20 นาที</b> ตรวจ Na แล้วให้ซ้ำได้ (รวม 2–3 ครั้ง) จนอาการดีขึ้นหรือ Na เพิ่มราว <b>5 mEq/L</b> ซึ่งมักพอให้อาการทุเลา (ESE/ESICM/ERA-EDTA 2014) · หลังจากนั้น<b>จำกัดการแก้</b> ไม่เกิน <b>10 mEq/L ใน 24 ชม.แรก</b> และไม่เกิน 8 mEq/L ในแต่ละ 24 ชม.ถัดไป (ผู้เสี่ยง ODS เช่น ติดสุรา ขาดอาหาร K ต่ำ โรคตับ ใช้ไม่เกิน 8 ตั้งแต่วันแรก) เพราะสมองปรับตัวโดยขับ osmolyte ออกแล้ว การแก้เร็วเกินทำให้เกิด <b>osmotic demyelination syndrome</b> · หยุด thiazide และเฝ้าระวังปัสสาวะออกมาก (aquaresis) ที่ทำให้ Na พุ่งเกิน",
+"wrong": {
+"A": "การจำกัดน้ำขึ้น Na ได้ช้าหลายวัน ไม่ทันสมองบวมที่ทำให้ชัก · จะถูกถ้าผู้ป่วยอีกรายเป็น SIADH หลังผ่าตัด Na 128 ไม่มีอาการ ภาวะน้ำปกติ — จำกัดน้ำเป็นการรักษาแรก",
+"B": "NSS ไม่ใช่ hypertonic พอจะขึ้น Na ได้เร็วในภาวะชัก และในภาวะที่ไตยังเก็บน้ำ (SIADH) อาจทำให้ Na ลดลงอีก · จะถูกถ้าผู้ป่วยอีกรายท้องเสียหลายวัน ปากแห้ง ความดันตกเวลาลุก Na 126 ไม่มีอาการทางสมองรุนแรง (hypovolemic hyponatremia) — ให้ 0.9% saline",
+"C": "Tolvaptan ขึ้น Na ช้ากว่าและคุมไม่ได้ เสี่ยงแก้เร็วเกิน จึงไม่ใช้ในอาการรุนแรง · จะถูกถ้าผู้ป่วยอีกรายเป็น SIADH เรื้อรังจากมะเร็งปอด Na 124 ไม่มีอาการรุนแรง จำกัดน้ำแล้วไม่ดีขึ้น — บางแนวทาง (สหรัฐฯ) ใช้ tolvaptan โดยเริ่มในโรงพยาบาล",
+"D": "ไม่มีสถานการณ์ใดที่ตั้งเป้ายก Na เป็น 135 ภายใน 24 ชม.ใน hyponatremia ที่ Na 112 เพราะเท่ากับยกขึ้น 23 mEq/L เกินขีดจำกัด 10 mEq/L ต่อวันมาก เสี่ยง osmotic demyelination ถาวร"
+},
+"trap": "คิดว่า 'แก้ช้าป้องกัน ODS' จึงไม่กล้าให้ 3% saline ในคนชัก — อาการรุนแรงต้อง<b>ยกเร็ว 4–6 mEq/L แรก</b> แล้วค่อยคุมไม่ให้เกินขีดในวันนั้น",
+"summary": [
+"ประเมิน: osmolality (hypotonic?) → ภาวะน้ำในร่างกาย → urine osmolality/Na · ภาวะเฉียบพลัน &lt; 48 ชม. หรือเรื้อรัง",
+"อาการรุนแรง (ชัก โคม่า หายใจผิดปกติ): 3% saline 150 mL ใน 20 นาที ซ้ำได้ 2–3 ครั้ง เป้า Na +5 mEq/L",
+"ขีดจำกัด: ≤ 10 mEq/L ใน 24 ชม.แรก ≤ 8 ใน 24 ชม.ถัดไป · เสี่ยง ODS (สุรา ขาดอาหาร K ต่ำ โรคตับ Na ≤ 105) ≤ 8 ตั้งแต่วันแรก",
+"แก้เกินขีด → ให้น้ำ (D5W) ± desmopressin เพื่อลด Na กลับ",
+"Thiazide ทำให้ Na ต่ำโดยเฉพาะหญิงสูงอายุตัวเล็ก → หยุดยา",
+"Euvolemic (SIADH/thiazide) อาการไม่รุนแรง → จำกัดน้ำ ± urea · hypovolemic → NSS · hypervolemic → จำกัดน้ำ/เกลือ + loop diuretic"
+],
+"opinion": "เห็นด้วยกับคำตอบ E ความมั่นใจสูง — เป็นสูตรของแนวทางยุโรป (ESE/ESICM/ERA-EDTA 2014) ส่วนแนวทางสหรัฐฯ ใช้ 100 mL ใน 10 นาที หลักการเดียวกัน · ถ้าสถานการณ์เปลี่ยนเป็น Na 125 ไม่มีอาการรุนแรง คำตอบจะเป็นรักษาตามสาเหตุและจำกัดน้ำ",
+"mnemonic": "<b>'Na ต่ำชัก → 3% 150 ใน 20 นาที ขึ้น 5 พอ วันละไม่เกิน 10'</b>",
+"guide": "Spasovski G, et al. Clinical practice guideline on diagnosis and treatment of hyponatraemia (ESE/ESICM/ERA-EDTA) (Eur J Endocrinol 2014;170:G1–G47); Verbalis JG, et al. Diagnosis, evaluation, and treatment of hyponatremia: expert panel recommendations (Am J Med 2013;126:S1–S42)",
+"variants": [
+"แก้ Na จาก 110 เป็น 124 ใน 18 ชม. (แก้เกิน) → ให้ D5W ± desmopressin ลด Na กลับลงมา",
+"ผู้ติดสุราขาดอาหาร Na 108 ไม่ชัก → แก้ช้า ไม่เกิน 8 mEq/L ใน 24 ชม.แรก",
+"หลังแก้ Na เร็ว 3 วัน พูดไม่ชัด กลืนลำบาก แขนขาอ่อนแรงทั้งสองข้าง → osmotic demyelination syndrome"
+],
+"src": "Unit 2.2 Emergency · Severe symptomatic hyponatremia · Treatment · ปี 4–5 (Med) + สรีรวิทยาไตปี 2",
+"tags": [
+"2.2 Emergency",
+"2.3.4 Endocrine, nutrition & metabolic",
+"2 Organ-system disorders",
+"2.3 Diseases by system"
+]
+},
+{
+"n": 25,
+"stem": "A 26-year-old woman with 7 weeks of amenorrhea presents with sudden lower abdominal pain and dizziness. Blood pressure is 80/50 mmHg and pulse 128/min. The abdomen is distended and tender with shifting dullness. A urine pregnancy test is positive. Bedside ultrasound shows an empty uterus and a large amount of free fluid in the hepatorenal pouch. What is the most appropriate management?",
+"opts": [
+"Intramuscular methotrexate 50 mg/m²",
+"Repeat serum β-hCG in 48 hours",
+"Resuscitate and proceed to immediate surgery",
+"Formal transvaginal ultrasound by a radiologist before deciding",
+"Expectant management with admission"
+],
+"ans": 2,
+"interp": "ขาดประจำเดือน ตั้งครรภ์ ปวดท้องทันที <b>ช็อก</b> มดลูกว่าง น้ำในช่องท้องมากถึง Morison pouch = <b>ruptured ectopic pregnancy</b> → ถามการรักษา",
+"why": "ตั้งครรภ์ + มดลูกว่าง + <b>เลือดในช่องท้องปริมาณมาก</b> (ถึง hepatorenal pouch) + ช็อก = ท่อนำไข่แตก เลือดออกในช่องท้อง ซึ่งยาไม่สามารถหยุดได้ · ต้อง<b>กู้ชีพ (IV 2 เส้นใหญ่ เจาะกลุ่มเลือด เตรียมเลือด) พร้อมกับนำเข้าห้องผ่าตัดทันที</b> · ผ่าตัดส่องกล้องได้ถ้าทีมพร้อมและผู้ป่วยทนได้ ถ้าไม่คงที่มากเปิดหน้าท้อง · ส่วนใหญ่ทำ <b>salpingectomy</b> (salpingostomy พิจารณาเมื่อท่อนำไข่อีกข้างผิดปกติและอยากมีบุตร) · ให้ anti-D ในแม่ Rh negative · ACOG และ NICE ตรงกันว่าผู้ป่วยที่ hemodynamically unstable หรือมีอาการแสดงของ rupture ต้องผ่าตัด ไม่ใช้ยาหรือเฝ้าดู",
+"wrong": {
+"A": "Methotrexate ใช้กับ ectopic ที่<b>ยังไม่แตกและคงที่</b> ไม่เจ็บมาก ไม่มีหัวใจทารก ก้อนเล็ก β-hCG ต่ำ และติดตามได้ ยาออกฤทธิ์ช้าเป็นวัน · จะถูกถ้าผู้ป่วยอีกรายความดันปกติ ปวดเล็กน้อย ก้อนที่ปีกมดลูก 2.5 cm ไม่มีหัวใจทารก β-hCG 1,800 IU/L ไม่มีน้ำในช่องท้อง และมาตรวจติดตามได้",
+"B": "การเจาะ β-hCG ซ้ำใน 48 ชม.ใช้กับ pregnancy of unknown location ที่คงที่ · จะถูกถ้าผู้ป่วยอีกรายตั้งครรภ์ไม่ทราบตำแหน่ง ความดันปกติ ไม่ปวดมาก ultrasound ไม่เห็นถุงทั้งในและนอกมดลูก ไม่มีน้ำในช่องท้อง",
+"D": "การรอ ultrasound เต็มรูปแบบทำให้การผ่าตัดล่าช้าในผู้ป่วยที่เลือดออกจนช็อก — ultrasound ข้างเตียงให้ข้อมูลพอแล้ว · จะถูกถ้าผู้ป่วยอีกรายตั้งครรภ์ ปวดท้องน้อยเล็กน้อย ความดันปกติ — ทำ transvaginal ultrasound เพื่อหาตำแหน่งการตั้งครรภ์ก่อนตัดสินใจ",
+"E": "การเฝ้าดูใช้กับ ectopic ขนาดเล็กที่คงที่และ β-hCG ต่ำและลดลงเอง · จะถูกถ้าผู้ป่วยอีกรายไม่มีอาการ ความดันปกติ ก้อนเล็ก ไม่มีหัวใจทารก β-hCG 800 IU/L และลดลงในการตรวจซ้ำ"
+},
+"trap": "เห็นว่าเป็น ectopic แล้วนึกถึง methotrexate ทันที — <b>ช็อก + เลือดในช่องท้อง</b> คือข้อบ่งชี้ผ่าตัด ไม่ใช่ยา และไม่ควรรอการตรวจเพิ่ม",
+"summary": [
+"สงสัย ectopic: ผู้หญิงวัยเจริญพันธุ์ปวดท้อง/เลือดออกทางช่องคลอด → ตรวจการตั้งครรภ์ทุกคน",
+"ตั้งครรภ์ + มดลูกว่าง + ก้อน/น้ำในอุ้งเชิงกราน → ectopic จนกว่าจะพิสูจน์ได้ว่าไม่ใช่",
+"ไม่คงที่/สงสัยแตก: กู้ชีพ + <b>ผ่าตัดทันที</b> (salpingectomy ส่วนใหญ่)",
+"Methotrexate: คงที่ ไม่แตก ไม่มีหัวใจทารก β-hCG ต่ำ (ACOG ใช้ &lt; 5,000 IU/L เป็นเกณฑ์ที่ได้ผลดี) ติดตามได้ · ข้อห้าม: ให้นมบุตร ตับ/ไต/เลือดผิดปกติ",
+"เฝ้าดู: คงที่ ก้อนเล็ก β-hCG ต่ำและลดลงเอง",
+"Rh negative → anti-D · ปัจจัยเสี่ยง: เคยเป็น ectopic, PID, ผ่าตัดท่อนำไข่, IVF, IUD/ทำหมันแล้วตั้งครรภ์"
+],
+"opinion": "เห็นด้วยกับคำตอบ C ความมั่นใจสูง — ACOG Practice Bulletin 193 และ NICE NG126 ตรงกัน · จะเลือกส่องกล้องหรือเปิดหน้าท้องขึ้นกับความคงที่และความพร้อมของทีม · ถ้าสถานการณ์เปลี่ยนเป็นคงที่ไม่มีน้ำในช่องท้องและ β-hCG ต่ำ คำตอบจะเป็น methotrexate",
+"mnemonic": "<b>'Ectopic + ช็อก = มีด ไม่ใช่ยา (Shock → Surgery)'</b>",
+"guide": "American College of Obstetricians and Gynecologists. Tubal Ectopic Pregnancy, ACOG Practice Bulletin No. 193 (Obstet Gynecol 2018;131:e91–e103); NICE guideline NG126. Ectopic pregnancy and miscarriage: diagnosis and initial management (2019, updated 2023)",
+"variants": [
+"ectopic ไม่แตก ก้อน 2 cm β-hCG 2,500 IU/L หลังให้ methotrexate วันที่ 4 → 7 ระดับลดลง &lt; 15% → ให้ methotrexate ครั้งที่สอง",
+"ผู้หญิงใส่ห่วงอนามัยตั้งครรภ์ → ต้องคิดถึง ectopic ก่อนเสมอ",
+"หลังผ่าตัด ectopic ผู้ป่วย Rh negative → ให้ anti-D immunoglobulin"
+],
+"src": "Unit 2.2 Emergency · Ruptured ectopic pregnancy · Treatment · ปี 4–5 (OB-GYN / ER)",
+"tags": [
+"2.2 Emergency",
+"2.3.15 Pregnancy, childbirth & puerperium",
+"2 Organ-system disorders",
+"2.3 Diseases by system"
+]
+},
+{
+"n": 26,
+"stem": "A 65-year-old Thai woman develops severe right eye pain, headache, blurred vision with colored halos around lights, nausea and vomiting after watching a film in a dark cinema. The right eye is red with circumcorneal injection, the cornea is hazy, the pupil is mid-dilated (5 mm) and poorly reactive, and the globe feels rock-hard on palpation. Visual acuity is counting fingers. What is the most likely diagnosis?",
+"opts": [
+"Acute primary angle-closure glaucoma",
+"Acute anterior uveitis",
+"Bacterial conjunctivitis",
+"Bacterial keratitis",
+"Migraine with aura"
+],
+"ans": 0,
+"interp": "หญิงเอเชียสูงอายุ ปวดตามากหลังอยู่ในที่มืด เห็นวงรุ้ง คลื่นไส้อาเจียน กระจกตาขุ่น <b>รูม่านตาขยายครึ่งหนึ่งไม่ตอบสนอง ลูกตาแข็ง</b> → ถามวินิจฉัย",
+"why": "<b>Acute primary angle-closure</b>: ในตาที่ช่องหน้าม่านตาแคบ (เอเชีย หญิง อายุมาก สายตายาว) เมื่ออยู่ในที่มืด<b>รูม่านตาขยายครึ่งหนึ่ง</b> ม่านตาแนบเลนส์มากที่สุด → <b>pupillary block</b> น้ำ aqueous ค้างหลังม่านตา ดันม่านตาโป่ง (iris bombé) ปิดมุมระบายน้ำ → <b>IOP พุ่งสูงมาก</b> (มัก &gt; 40–50 mmHg) · ความดันสูงทำให้<b>กระจกตาบวม</b> (ขุ่น เห็นวงรุ้งรอบไฟ) ม่านตาขาดเลือดจน<b>รูม่านตาค้างขยายครึ่งหนึ่ง</b> ลูกตาแข็ง และมีอาการทั่วไป (ปวดศีรษะ คลื่นไส้อาเจียน) จนถูกเข้าใจผิดว่าเป็นโรคทางสมองหรือท้อง · รักษาด่วน: ลด IOP ด้วยยาหยอด (β-blocker, α2-agonist, pilocarpine เมื่อความดันเริ่มลด) + acetazolamide IV/กิน ± mannitol แล้วส่งจักษุแพทย์ทำ <b>laser peripheral iridotomy ทั้งสองตา</b> (AAO Primary Angle-Closure Disease PPP)",
+"wrong": {
+"B": "Anterior uveitis มีตาแดงรอบกระจกตา ปวด กลัวแสง แต่<b>รูม่านตาเล็ก/บิดเบี้ยว</b>จาก posterior synechiae มีเซลล์และ keratic precipitates IOP มักปกติหรือต่ำ · จะถูกถ้าผู้ป่วยอีกรายชายอายุ 28 ปีเป็น ankylosing spondylitis ปวดตาข้างเดียว กลัวแสง รูม่านตาเล็กบิดเบี้ยว มี hypopyon เล็กน้อย",
+"C": "Conjunctivitis มีขี้ตา ตาแดงกระจาย (ไม่เด่นรอบกระจกตา) <b>สายตาปกติ</b> ไม่ปวดลึก รูม่านตาปกติ · จะถูกถ้าผู้ป่วยอีกรายมีขี้ตาเหลืองข้นสองตา ตาแดงทั่ว เคืองตา สายตาปกติ รูม่านตาตอบสนองดี",
+"D": "Bacterial keratitis มีแผลหรือ infiltrate ขาวที่กระจกตา ย้อม fluorescein ติด ปวดกลัวแสง มักสัมพันธ์กับคอนแทคเลนส์หรือบาดเจ็บ · จะถูกถ้าผู้ป่วยอีกรายใส่คอนแทคเลนส์นอนค้างคืน ปวดตาแดง มีจุดขาวที่กระจกตา ย้อมสีติดเป็นแผล",
+"E": "Migraine with aura เห็นแสงระยิบระยับหรือเส้นซิกแซกนำก่อนปวดศีรษะ หายภายใน 60 นาที <b>ตรวจตาปกติ</b> · จะถูกถ้าผู้ป่วยอีกรายหญิงอายุ 25 ปีเห็นเส้นซิกแซกค่อย ๆ ขยาย 20 นาทีแล้วปวดศีรษะข้างเดียวตุบ ๆ ตรวจตาปกติ"
+},
+"trap": "มีปวดศีรษะ คลื่นไส้อาเจียนเด่นจนไปคิดถึงโรคสมองหรือไมเกรน — ต้องดูตาเสมอ: <b>รูม่านตาขยายครึ่งหนึ่งไม่ตอบสนอง + กระจกตาขุ่น + ลูกตาแข็ง</b>",
+"summary": [
+"ปัจจัยเสี่ยง: เอเชีย หญิง อายุมาก สายตายาว (ตาสั้นระยะหน้า-หลัง) · กระตุ้น: ที่มืด ยาขยายม่านตา ยา anticholinergic/sympathomimetic",
+"อาการ: ปวดตามาก ตามัว วงรุ้งรอบไฟ ปวดศีรษะ คลื่นไส้อาเจียน",
+"ตรวจ: ciliary injection · กระจกตาบวมขุ่น · ช่องหน้าม่านตาตื้น · รูม่านตาขยายครึ่งหนึ่งไม่ตอบสนอง · IOP สูงมาก",
+"ลด IOP: timolol, brimonidine/apraclonidine, acetazolamide, mannitol · pilocarpine เมื่อ IOP เริ่มลด",
+"รักษาให้หาย: laser peripheral iridotomy ทั้งสองตา (อีกตาเสี่ยงสูง)",
+"ห้ามขยายม่านตาและระวังยาที่ขยายม่านตาในผู้มีมุมแคบ"
+],
+"opinion": "เห็นด้วยกับคำตอบ A ความมั่นใจสูง — ลักษณะครบแบบคลาสสิก · ไม่ใส่ตัวเลข IOP ในโจทย์เพื่อให้วินิจฉัยจากอาการและการตรวจที่ทำได้ข้างเตียง · ถ้าสถานการณ์เปลี่ยนเป็นรูม่านตาเล็กบิดเบี้ยว IOP ปกติ คำตอบจะเป็น anterior uveitis",
+"mnemonic": "<b>'มืด → ม่านตาครึ่งเปิด → มุมปิด → ตาแข็งเห็นรุ้ง'</b>",
+"guide": "American Academy of Ophthalmology. Primary Angle-Closure Disease Preferred Practice Pattern® (2020)",
+"variants": [
+"ผู้ป่วยมุมแคบหยอดยาขยายม่านตาเพื่อตรวจจอตา แล้วปวดตาแดงตามัว → acute angle closure จากยาขยายม่านตา",
+"หลังรักษา acute angle closure ตาขวา → laser peripheral iridotomy ตาซ้ายด้วยเพื่อป้องกัน",
+"ปวดตา ตามัว ไม่มีอาการตาแดง IOP ปกติ รูม่านตาข้างนั้นตอบสนองช้า (RAPD) → optic neuritis"
+],
+"src": "Unit 2.2 Emergency · Acute angle-closure glaucoma · Diagnosis · ปี 4–5 (Eye) + กายวิภาคตาปี 1",
+"tags": [
+"2.2 Emergency",
+"2.3.7 Eye & adnexa",
+"2 Organ-system disorders",
+"2.3 Diseases by system"
+]
+},
+{
+"n": 27,
+"stem": "A 54-year-old man presents to the emergency department 5 hours after the onset of 30 minutes of retrosternal chest pressure, which has now resolved. The ECG shows no ST-segment deviation. High-sensitivity cardiac troponin T (hs-cTnT; 99th-percentile upper reference limit 14 ng/L) is 8 ng/L at presentation. What is the most appropriate next step to rule non-ST-elevation myocardial infarction in or out?",
+"opts": [
+"Discharge now without further troponin testing",
+"Perform an exercise stress test immediately",
+"Perform coronary angiography within 2 hours",
+"Repeat hs-cTnT at 1 hour",
+"Wait 12 hours and measure CK-MB"
+],
+"ans": 3,
+"interp": "เจ็บอกหายแล้ว ECG ไม่มี ST เปลี่ยน hs-cTnT ครั้งแรก 8 ng/L (ต่ำกว่า 99th percentile แต่ไม่ต่ำมาก) → ถามขั้นต่อไปในการตัด/ยืนยัน NSTEMI ต้องรู้ ESC 0/1-h algorithm",
+"why": "Troponin ขึ้นหลังกล้ามเนื้อหัวใจตายเป็นชั่วโมง ค่าครั้งแรกที่ยังไม่เกิน 99th percentile จึง<b>ตัด MI ออกไม่ได้</b> เว้นแต่ต่ำมาก · <b>ESC 0/1-h algorithm</b> (สำหรับ hs-cTnT Elecsys): <b>ตัดออกด้วยค่าครั้งเดียว</b>ได้เมื่อ 0 h <b>&lt; 5 ng/L</b> และเจ็บอกเริ่มมา &gt; 3 ชม. · <b>ตัดออก</b>เมื่อ 0 h &lt; 12 ng/L <b>และ</b>เปลี่ยนใน 1 ชม. &lt; 3 ng/L · <b>ยืนยัน (rule-in)</b> เมื่อ 0 h ≥ 52 ng/L หรือเปลี่ยนใน 1 ชม. ≥ 5 ng/L · นอกนั้น = observe (เจาะซ้ำที่ 3 ชม./echo) · รายนี้ 8 ng/L อยู่ระหว่างกลางจึงต้อง<b>เจาะซ้ำที่ 1 ชม.</b> และดู<b>ค่าที่เปลี่ยนแบบสัมบูรณ์</b> · ตัวเลขตัดเป็นของแต่ละชุดน้ำยา (hs-cTnT vs hs-cTnI ต่างกัน) ต้องใช้ตามชุดตรวจของโรงพยาบาล (ESC 2023 ACS)",
+"wrong": {
+"A": "ค่า 8 ng/L ไม่ต่ำพอจะตัดด้วยค่าครั้งเดียว (ต้อง &lt; 5 ng/L) · จะถูกถ้าผู้ป่วยอีกรายเจ็บอกเริ่มมา 6 ชม. ECG ปกติ hs-cTnT ครั้งแรก 3 ng/L และความเสี่ยงทางคลินิกต่ำ — ตัด NSTEMI ด้วยค่าครั้งเดียวแล้วจำหน่ายพร้อมนัดตรวจต่อ",
+"B": "การทดสอบออกกำลังกายห้ามทำก่อนตัด MI ออก เพราะเสี่ยงหัวใจขาดเลือดรุนแรง · จะถูกถ้าผู้ป่วยอีกรายเจ็บอกซึ่ง 0/1-h algorithm ตัด MI ออกแล้ว ECG ปกติ แต่ยังสงสัยโรคหลอดเลือดหัวใจ — ทำ non-invasive test (stress test หรือ CT coronary angiography) ก่อนจำหน่ายหรือนัดเร็ว",
+"C": "Coronary angiography ภายใน 2 ชม. (immediate invasive) ใช้กับ NSTE-ACS ความเสี่ยงสูงมาก · จะถูกถ้าผู้ป่วยอีกรายเจ็บอกต่อเนื่องไม่หายด้วยยา ความดันต่ำ หัวใจล้มเหลวเฉียบพลัน หรือมี ventricular arrhythmia โดย ECG ไม่มี ST ยก",
+"E": "ไม่มีสถานการณ์ใดที่แนวทางปัจจุบันให้รอ 12 ชม.แล้วตรวจ CK-MB เพื่อวินิจฉัย NSTEMI เพราะ hs-troponin ไวและจำเพาะกว่ามากและใช้ algorithm ที่ตัดสินได้ภายใน 1–3 ชม. การรอ 12 ชม.ทำให้ล่าช้าโดยไม่จำเป็น"
+},
+"trap": "เห็น troponin 'ปกติ' (ต่ำกว่า 14) แล้วให้กลับบ้าน — ค่าเดียวที่ต่ำกว่า 99th percentile ยังตัดไม่ได้ ต้องต่ำมาก (&lt; 5) หรือ<b>ดูการเปลี่ยนแปลงที่ 1 ชม.</b>",
+"summary": [
+"MI = troponin ขึ้นหรือลง (มีค่าเกิน 99th percentile อย่างน้อย 1 ครั้ง) ร่วมกับหลักฐานขาดเลือด",
+"ESC 0/1-h (hs-cTnT): rule-out ค่าเดียว &lt; 5 ng/L (เจ็บ &gt; 3 ชม.) หรือ 0 h &lt; 12 + Δ1h &lt; 3 · rule-in 0 h ≥ 52 หรือ Δ1h ≥ 5 · ที่เหลือ observe",
+"ตัวเลขตัดต่างกันตามชุดน้ำยา (hs-cTnT, hs-cTnI แต่ละยี่ห้อ)",
+"Troponin สูงได้จากสาเหตุอื่น: myocarditis, PE, sepsis, ไตวาย, heart failure — ต้องดูบริบทและการเปลี่ยนแปลง",
+"NSTE-ACS ความเสี่ยงสูงมาก → angiography &lt; 2 ชม. · ความเสี่ยงสูง (NSTEMI ยืนยัน) → ภายใน 24 ชม.",
+"ตัด MI ได้แล้วแต่ยังสงสัย CAD → non-invasive test"
+],
+"opinion": "เห็นด้วยกับคำตอบ D ความมั่นใจสูง — ตรงกับ ESC 2023 ACS ซึ่งแนะนำ 0/1-h algorithm เป็นหลัก (0/2-h เป็นทางเลือก) · ตัวเลขในข้อเป็นของ hs-cTnT Elecsys ถ้าโรงพยาบาลใช้ hs-cTnI ต้องใช้ตัวเลขของชุดนั้น · ถ้าสถานการณ์เปลี่ยนเป็นค่าแรก 3 ng/L และเจ็บมา &gt; 3 ชม. คำตอบจะเป็นตัด MI ด้วยค่าครั้งเดียว",
+"mnemonic": "<b>'hs-TnT: น้อยกว่า 5 ตัดได้เลย · 52 ขึ้นไปใช่เลย · ตรงกลาง → เจาะซ้ำ 1 ชั่วโมงดู Δ'</b>",
+"guide": "Byrne RA, et al. 2023 ESC Guidelines for the management of acute coronary syndromes (Eur Heart J 2023;44:3720–3826); Thygesen K, et al. Fourth Universal Definition of Myocardial Infarction (Circulation 2018;138:e618–e651)",
+"variants": [
+"hs-cTnT ครั้งแรก 70 ng/L เจ็บอกแบบ ischemic → rule-in NSTEMI ทันทีโดยไม่ต้องรอค่าที่ 1 ชม.",
+"hs-cTnT 0 h 10 ng/L ที่ 1 ชม. 18 ng/L → Δ ≥ 5 = rule-in NSTEMI",
+"ผู้ป่วยไตวายเรื้อรัง hs-cTnT คงที่ 40 ng/L ทั้งสองครั้ง ไม่เจ็บอก → troponin สูงเรื้อรัง ไม่ใช่ MI เฉียบพลัน"
+],
+"src": "Unit 2.2 Emergency · Acute coronary syndrome (NSTEMI rule-out) · Laboratory · ปี 4–5 (Med / ER)",
+"tags": [
+"2.2 Emergency",
+"2.3.9 Circulatory",
+"2 Organ-system disorders",
+"2.3 Diseases by system"
+]
+},
+{
+"n": 28,
+"stem": "A 20-year-old army recruit collapses during a 10-km run at noon in April. He is confused and combative and then has a brief seizure. Rectal temperature is 41.6°C, and his skin is hot and still sweating. Blood pressure is 96/50 mmHg and pulse 148/min. He takes no medications or recreational drugs and has not received any anesthetic. What is the most likely diagnosis?",
+"opts": [
+"Heat exhaustion",
+"Exertional heat stroke",
+"Neuroleptic malignant syndrome",
+"Malignant hyperthermia",
+"Thyroid storm"
+],
+"ans": 1,
+"interp": "ออกกำลังกายหนักกลางแดดเดือนเมษายน อุณหภูมิแกนกลาง <b>41.6°C</b> ร่วมกับ<b>สับสน ชัก</b> แม้ยังมีเหงื่อ → ถามวินิจฉัย ต้องรู้นิยาม heat stroke และแยกภาวะไข้สูงอื่น",
+"why": "<b>Heat stroke</b> = อุณหภูมิแกนกลาง <b>&gt; 40°C ร่วมกับความผิดปกติของระบบประสาทส่วนกลาง</b> (สับสน ก้าวร้าว ชัก โคม่า) · ชนิด <b>exertional</b> เกิดในคนหนุ่มที่ออกแรงหนักในที่ร้อน (ทหาร นักกีฬา) สร้างความร้อนเกินกว่าระบายได้ และ<b>ยังมีเหงื่อได้</b> ต่างจาก classic (non-exertional) ที่พบในผู้สูงอายุช่วงคลื่นความร้อนและผิวมักแห้ง · ความร้อนทำให้เซลล์เสียหายและเกิดการอักเสบทั่วร่าง → rhabdomyolysis, AKI, DIC, ตับเสียหาย · รักษา: <b>ทำให้เย็นทันทีก่อนส่งต่อ</b> — <b>แช่ทั้งตัวในน้ำเย็นจัด (ice-water immersion)</b> เป็นวิธีที่ดีที่สุด หยุดเมื่ออุณหภูมิราว 38.5–39°C · WMS 2024 ให้รักษาแบบ heat stroke ทันทีเมื่อสงสัยแม้ยังวัดอุณหภูมิแกนกลางไม่ได้ และ<b>ไม่ใช้ยาลดไข้หรือ dantrolene</b>",
+"wrong": {
+"A": "Heat exhaustion มีอ่อนเพลีย เวียนศีรษะ คลื่นไส้ เหงื่อมาก อุณหภูมิ<b>ต่ำกว่า 40°C</b> และ<b>ความรู้สึกตัวปกติ</b> · จะถูกถ้าผู้ป่วยอีกรายวิ่งกลางแดดแล้วอ่อนเพลีย เวียนศีรษะ ปวดศีรษะ อุณหภูมิ 38.9°C รู้สึกตัวดีตอบถูกทุกคำถาม",
+"C": "NMS เกิดหลังได้ยา antipsychotic (หรือหยุดยา dopaminergic) พัฒนาเป็นวัน มีกล้ามเนื้อแข็งแบบ lead-pipe ไข้ สับสน ความดันแกว่ง CK สูง · จะถูกถ้าผู้ป่วยอีกรายเป็น schizophrenia เพิ่งได้ haloperidol ฉีด 3 วันก่อน แล้วมีไข้ 40°C กล้ามเนื้อแข็งทั้งตัว สับสน CK 12,000 U/L",
+"D": "Malignant hyperthermia เกิดระหว่าง/หลังได้ยาดมสลบชนิดระเหยหรือ succinylcholine มี ETCO₂ สูงขึ้นเร็ว กรามแข็ง กล้ามเนื้อแข็ง ไข้สูง รักษาด้วย dantrolene · จะถูกถ้าผู้ป่วยอีกรายระหว่างผ่าตัดได้ sevoflurane แล้ว ETCO₂ ขึ้นเป็น 70 mmHg หัวใจเต้นเร็ว กรามแข็ง อุณหภูมิขึ้นเร็ว",
+"E": "Thyroid storm มีไข้สูง ใจสั่น AF สับสนได้ แต่มีประวัติ/อาการแสดงของ hyperthyroidism (คอพอก ตาโปน น้ำหนักลด) และมักมีตัวกระตุ้น · จะถูกถ้าผู้ป่วยอีกรายเป็น Graves ขาดยา ติดเชื้อ มีไข้ 40°C AF อัตรา 160 สับสน และมีคอพอก"
+},
+"trap": "เห็นว่ายังมีเหงื่อเลยตัด heat stroke ออก — exertional heat stroke <b>มีเหงื่อได้</b> สิ่งที่ตัดสินคือ<b>อุณหภูมิ &gt; 40°C + สมองผิดปกติ</b>",
+"summary": [
+"Heat stroke: core temp &gt; 40°C + CNS dysfunction · exertional (คนหนุ่ม ออกแรง เหงื่อออกได้) vs classic (ผู้สูงอายุ คลื่นความร้อน ผิวแห้ง)",
+"วัดอุณหภูมิทางทวารหนัก (แกนกลาง) · หู/หน้าผาก/ปากไม่น่าเชื่อถือ",
+"รักษา: <b>cool first, transport second</b> — แช่น้ำเย็นจัดทั้งตัว หยุดที่ ~38.5–39°C · ไม่มีอ่างใช้พ่นน้ำ + พัดลม + ผ้าเย็น",
+"ไม่ใช้ยาลดไข้ (paracetamol/NSAID) และ dantrolene",
+"ภาวะแทรกซ้อน: rhabdomyolysis, AKI, DIC, ตับวาย, hypoglycemia, hyperkalemia → เฝ้าระวังและรักษาต่อ",
+"ป้องกัน: ปรับตัวกับความร้อน ดื่มน้ำตามกระหาย พักในที่ร่ม หลีกเลี่ยงฝึกหนักช่วงร้อนจัด"
+],
+"opinion": "เห็นด้วยกับคำตอบ B ความมั่นใจสูง — ตรงนิยามของ WMS 2024 และไม่มีประวัติยาหรือยาดมสลบที่จะชี้ไปทาง NMS/malignant hyperthermia · ถ้าสถานการณ์เปลี่ยนเป็นรู้สึกตัวปกติและอุณหภูมิ &lt; 40°C คำตอบจะเป็น heat exhaustion",
+"mnemonic": "<b>'ร้อนเกิน 40 + สมองเพี้ยน = Heat stroke → แช่น้ำแข็งก่อน ค่อยส่ง'</b>",
+"guide": "Eifling KP, et al. Wilderness Medical Society Clinical Practice Guidelines for the Prevention and Treatment of Heat Illness: 2024 Update (Wilderness Environ Med 2024;35(1 Suppl):112S–127S)",
+"variants": [
+"หญิงสูงอายุอยู่บ้านไม่มีแอร์ช่วงคลื่นความร้อน ซึม ผิวร้อนแห้ง อุณหภูมิ 41°C → classic heat stroke ทำให้เย็นทันที",
+"หลัง heat stroke 1 วัน ปัสสาวะสีโคล่า CK 80,000 U/L Cr สูงขึ้น → rhabdomyolysis ให้สารน้ำมาก เป้าปัสสาวะสูง",
+"ทหารวิ่งแล้วล้ม อุณหภูมิทางรักแร้ 37.8°C แต่สับสน → วัดอุณหภูมิทางทวารหนัก (รักแร้ไม่สะท้อนแกนกลาง)"
+],
+"src": "Unit 2.2 Emergency · Heat stroke · Diagnosis · ปี 4–5 (Med / ER) + สรีรวิทยาการควบคุมอุณหภูมิปี 2 · บริบทไทย (เดือนเมษายน ทหารเกณฑ์)",
+"tags": [
+"2.2 Emergency",
+"2.3.18 Injury & poisoning",
+"2.3.19 External causes",
+"2 Organ-system disorders",
+"2.3 Diseases by system"
+]
+},
+{
+"n": 29,
+"stem": "A family of three is found drowsy in a closed room where a charcoal stove had been burning overnight. The 35-year-old father has a headache, nausea and confusion. Pulse oximetry shows SpO2 99% on room air, and his lips look pink. Which investigation best confirms the suspected diagnosis?",
+"opts": [
+"Arterial PaO2 measurement",
+"Chest radiograph",
+"CT scan of the brain",
+"Serum lactate",
+"Carboxyhemoglobin level by CO-oximetry"
+],
+"ans": 4,
+"interp": "เผาถ่านในห้องปิด ทั้งครอบครัวซึม ปวดศีรษะ คลื่นไส้ สับสน แต่ <b>SpO₂ 99%</b> → สงสัย <b>carbon monoxide poisoning</b> ถามการตรวจยืนยัน",
+"why": "CO จับ hemoglobin ได้แน่นกว่า O₂ ราว <b>200–250 เท่า</b> เกิด carboxyhemoglobin (COHb) ที่ขนส่ง O₂ ไม่ได้ และทำให้ O₂ ที่เหลือปล่อยให้เนื้อเยื่อยากขึ้น (oxygen dissociation curve เลื่อนซ้าย) ร่วมกับยับยั้ง cytochrome oxidase · <b>pulse oximeter ทั่วไปอ่าน COHb เป็น oxyhemoglobin</b> จึงได้ SpO₂ ปกติลวง และ <b>PaO₂ วัด O₂ ที่ละลายในพลาสมา</b>ซึ่งปกติ · การยืนยันต้องวัด <b>COHb ด้วย CO-oximetry</b> (ใช้เลือดดำได้) · ระดับผิดปกติ: คนไม่สูบบุหรี่ &gt; 3% · คนสูบ &gt; 10% แต่ระดับสัมพันธ์กับอาการไม่ดี · รักษาทันทีที่สงสัยด้วย <b>O₂ 100% ทาง non-rebreather</b> (ลด half-life ของ COHb จากราว 4–6 ชม.เหลือราว 1–1.5 ชม.) และพิจารณา hyperbaric O₂ ในรายรุนแรง (หมดสติ อาการทางระบบประสาท หัวใจขาดเลือด ตั้งครรภ์ COHb สูง)",
+"wrong": {
+"A": "PaO₂ ปกติในพิษ CO เพราะ O₂ ที่ละลายในพลาสมาไม่ได้ลด จึงยืนยันไม่ได้ · จะถูกถ้าผู้ป่วยอีกรายเป็นปอดอักเสบรุนแรงหอบเหนื่อย ภาพรังสีมีฝ้าทั้งสองปอด — วัด PaO₂ คำนวณ PaO₂/FiO₂ เพื่อวินิจฉัยและจัดระดับ ARDS",
+"B": "ภาพรังสีทรวงอกปกติในพิษ CO ส่วนใหญ่ ไม่ช่วยยืนยัน · จะถูกถ้าผู้ป่วยอีกรายมีไข้ ไอมีเสมหะ ฟังปอดได้ crackles ด้านขวาล่าง — ภาพรังสีทรวงอกยืนยันปอดอักเสบ",
+"C": "CT สมองอาจพบรอยโรคที่ globus pallidus ในรายรุนแรงหรือภาวะแทรกซ้อนทางสมองระยะหลัง แต่ไม่ใช่การตรวจยืนยันพิษ CO เฉียบพลัน · จะถูกถ้าผู้ป่วยอีกรายปวดศีรษะรุนแรงทันทีที่สุดในชีวิต คอแข็ง — CT สมองหา subarachnoid hemorrhage",
+"D": "Lactate สูงได้ในพิษ CO แต่ไม่จำเพาะ · จะถูกถ้าผู้ป่วยอีกรายเป็นผู้ประสบไฟไหม้ในอาคาร ช็อก ซึม แต่ COHb เพียง 12% — lactate ≥ 8 mmol/L สนับสนุนพิษ cyanide ร่วมด้วย (ระดับ cyanide ในเลือดรอผลนาน) ให้ hydroxocobalamin"
+},
+"trap": "เห็น SpO₂ 99% และปากสีชมพูแล้ววางใจ — pulse oximeter ทั่วไป<b>แยก COHb ไม่ได้</b> ต้องวัดด้วย CO-oximetry และให้ O₂ 100% ทันทีระหว่างรอ",
+"summary": [
+"แหล่ง CO: เผาถ่าน/เตาในห้องปิด เครื่องยนต์ในที่อับ ไฟไหม้ เครื่องทำน้ำอุ่นแก๊ส",
+"อาการ: ปวดศีรษะ คลื่นไส้ เวียนศีรษะ สับสน ชัก หมดสติ เจ็บอก (หัวใจขาดเลือด) · หลายคนในบ้านป่วยพร้อมกันเป็นเบาะแสสำคัญ",
+"SpO₂ และ PaO₂ ปกติลวง → ยืนยันด้วย COHb (CO-oximetry) ใช้เลือดดำได้",
+"รักษา: O₂ 100% NRB ทันที · half-life COHb: อากาศ ~4–6 ชม. · O₂ 100% ~1–1.5 ชม. · hyperbaric ~20–30 นาที",
+"Hyperbaric O₂ พิจารณา: หมดสติ อาการทางระบบประสาท หัวใจขาดเลือด ตั้งครรภ์ COHb สูงมาก",
+"ติดตาม delayed neurologic sequelae (ความจำ บุคลิก การเคลื่อนไหวผิดปกติ) หลังหลายวันถึงสัปดาห์"
+],
+"opinion": "เห็นด้วยกับคำตอบ E ความมั่นใจสูง — ACEP clinical policy และแนวทางเวชปฏิบัติ CO ตรงกันว่าการยืนยันใช้ COHb จาก CO-oximetry · ระดับ COHb ใช้ยืนยันการสัมผัส แต่ตัดสินความรุนแรงด้วยอาการมากกว่าตัวเลข · ถ้าสถานการณ์เปลี่ยนเป็นไฟไหม้ร่วมกับช็อกและ lactate สูงมาก ต้องคิดถึง cyanide ร่วมด้วย",
+"mnemonic": "<b>'เผาถ่านห้องปิด SpO₂ สวยหลอกตา → เจาะ COHb ให้ O₂ 100%'</b>",
+"guide": "Wolf SJ, et al. ACEP Clinical Policy: Critical issues in the evaluation and management of adult patients presenting to the emergency department with acute carbon monoxide poisoning (Ann Emerg Med 2017;69:98–107); Hampson NB, et al. Practice recommendations in the diagnosis, management, and prevention of carbon monoxide poisoning (Am J Respir Crit Care Med 2012;186:1095–1101)",
+"variants": [
+"หญิงตั้งครรภ์ 30 สัปดาห์พิษ CO COHb 18% → พิจารณา hyperbaric O₂ (ทารกเสี่ยงกว่าแม่)",
+"3 สัปดาห์หลังพิษ CO ที่หายดีแล้ว ความจำแย่ลง เดินช้าแข็ง → delayed neurologic sequelae",
+"ผู้ประสบไฟไหม้ในอาคาร ปากจมูกมีเขม่า เสียงแหบ → สงสัย inhalation injury เตรียมใส่ท่อช่วยหายใจเร็ว"
+],
+"src": "Unit 2.2 Emergency · Carbon monoxide poisoning · Laboratory · ปี 4–5 (Med / ER) + สรีรวิทยาการขนส่ง O₂ ปี 2",
+"tags": [
+"2.2 Emergency",
+"2.3.18 Injury & poisoning",
+"2.3.19 External causes",
+"2 Organ-system disorders",
+"2.3 Diseases by system"
+]
+},
+{
+"n": 30,
+"stem": "A 45-year-old woman who has taken prednisolone 15 mg/day for 2 years for systemic lupus erythematosus stopped it abruptly 5 days ago when she ran out. She now has vomiting, abdominal pain and confusion, with blood pressure 74/40 mmHg despite 2 L of 0.9% saline. Glucose is 58 mg/dL, sodium 128 mEq/L, potassium 4.4 mEq/L and temperature 37.8°C. What is the most appropriate immediate drug treatment?",
+"opts": [
+"Wait for a random serum cortisol and an ACTH stimulation test before giving any steroid",
+"Fludrocortisone 0.1 mg orally",
+"Hydrocortisone 100 mg IV immediately",
+"Dexamethasone 0.5 mg orally once daily",
+"Norepinephrine infusion without a corticosteroid"
+],
+"ans": 2,
+"interp": "ใช้ steroid นาน 2 ปีแล้วหยุดทันที ช็อกไม่ตอบสนองต่อสารน้ำ อาเจียน สับสน น้ำตาลต่ำ Na ต่ำ = <b>adrenal crisis</b> (glucocorticoid-induced adrenal insufficiency) → ถามยาที่ต้องให้ทันที",
+"why": "Steroid ขนาดเกินระดับสรีรวิทยาเป็นเวลานานกด HPA axis → ต่อมหมวกไตฝ่อ เมื่อหยุดทันทีจึงสร้าง cortisol ไม่ได้ · cortisol จำเป็นต่อการตอบสนองของหลอดเลือดต่อ catecholamine การสร้างกลูโคส และการขับน้ำ → ขาดแล้วเกิด<b>ช็อกที่ดื้อต่อสารน้ำและยาเพิ่มความดัน</b> น้ำตาลต่ำ Na ต่ำ · <b>ห้ามรอผลตรวจ</b>: ให้ <b>hydrocortisone 100 mg IV ทันที</b> แล้ว <b>200 mg/24 ชม.</b> (infusion หรือ 50 mg ทุก 6 ชม.) ร่วมกับ NSS และ dextrose (เจาะ cortisol/ACTH ก่อนได้ถ้าไม่ทำให้ช้า) · hydrocortisone ขนาดสูงมีฤทธิ์ mineralocorticoid เพียงพอ จึงยังไม่ต้องให้ fludrocortisone · หาและรักษาตัวกระตุ้น (ติดเชื้อ) แล้วลดขนาดเป็นขนาดทดแทนเมื่อดีขึ้น · ESE/Endocrine Society 2024 (glucocorticoid-induced AI) ใช้ขนาดเดียวกัน",
+"wrong": {
+"A": "การรอผลตรวจในภาวะช็อกทำให้เสียชีวิตได้ — เจาะเลือดเก็บไว้แล้วให้ยาทันที · จะถูกถ้าผู้ป่วยอีกรายอ่อนเพลีย น้ำหนักลด ผิวคล้ำขึ้น Na 132 K 5.3 ความดันปกติ ไม่ได้ใช้ steroid มาก่อน (สงสัย Addison's disease ที่ยังคงที่) — ตรวจ cortisol เช้าและ ACTH stimulation test ก่อนเริ่มยา",
+"B": "Fludrocortisone แทนฤทธิ์ aldosterone ใช้ในการรักษาระยะยาวของ primary adrenal insufficiency ไม่แก้ภาวะขาด cortisol เฉียบพลัน และใน glucocorticoid-induced AI aldosterone ยังปกติ · จะถูกถ้าผู้ป่วยอีกรายเป็น Addison's disease ได้ hydrocortisone ทดแทนแล้ว แต่ยังความดันตกเวลาลุก อยากกินเกลือ และ renin สูง — เพิ่ม fludrocortisone",
+"D": "Dexamethasone 0.5 mg เป็นขนาดต่ำมาก ไม่พอสำหรับภาวะวิกฤต และไม่มีฤทธิ์ mineralocorticoid · จะถูกถ้าผู้ป่วยอีกรายเป็นผู้ใหญ่ congenital adrenal hyperplasia (21-hydroxylase deficiency) ที่ต้องกด ACTH และ androgen — dexamethasone ขนาดต่ำก่อนนอนเป็นทางเลือกหนึ่ง",
+"E": "การให้ vasopressor โดยไม่ให้ steroid มักไม่ได้ผลเพราะหลอดเลือดตอบสนองต่อ catecholamine ไม่ได้เมื่อขาด cortisol · จะถูกถ้าผู้ป่วยอีกรายเป็น septic shock จากปอดอักเสบ ได้สารน้ำครบแล้วยัง MAP 58 และเพิ่งเริ่มต้องใช้ยาเพิ่มความดัน ไม่มีประวัติใช้ steroid — เริ่ม norepinephrine (steroid ค่อยพิจารณาเมื่อต้องใช้ยาเพิ่มความดันต่อเนื่อง)"
+},
+"trap": "เห็น K ปกติแล้วตัด adrenal insufficiency ออก — ใน glucocorticoid-induced (secondary/tertiary) AI <b>aldosterone ยังปกติ</b> K จึงมักไม่สูง (K สูงเป็นภาพของ primary AI)",
+"summary": [
+"Adrenal crisis: ช็อกดื้อต่อสารน้ำ อาเจียน ปวดท้อง สับสน ไข้ต่ำ ๆ · Na ต่ำ น้ำตาลต่ำ · K สูงเฉพาะ primary",
+"ตัวกระตุ้น: หยุด steroid ทันที ติดเชื้อ ผ่าตัด ไม่เพิ่มยาตอนป่วย (sick day rules)",
+"รักษา: <b>hydrocortisone 100 mg IV ทันที</b> → 200 mg/24 ชม. · NSS 1 L ชม.แรก · dextrose · ห้ามรอผลตรวจ",
+"ลดเป็นขนาดทดแทนเมื่อดีขึ้น (hydrocortisone 15–25 mg/วัน แบ่ง 2–3 ครั้ง) · primary AI เพิ่ม fludrocortisone",
+"ผู้ที่ใช้ prednisolone ≥ 5 mg/วันนาน ≥ 4 สัปดาห์ ถือว่าเสี่ยง HPA axis ถูกกด → ห้ามหยุดทันที ต้องค่อย ๆ ลด",
+"สอน sick day rules: เพิ่มขนาด 2 เท่าเมื่อไข้/ป่วย · มี hydrocortisone ฉีดฉุกเฉิน · บัตรประจำตัว"
+],
+"opinion": "เห็นด้วยกับคำตอบ C ความมั่นใจสูง — ตรงกับ Endocrine Society 2016 และ ESE/Endocrine Society 2024 · ขนาด prednisolone ≥ 5 mg/วันนาน ≥ 4 สัปดาห์เป็นเกณฑ์ที่แนวทางปี 2024 ใช้บ่งชี้ความเสี่ยง · ถ้าสถานการณ์เปลี่ยนเป็นผู้ป่วยคงที่ไม่มีช็อก คำตอบอาจเป็นตรวจก่อนเริ่มยา",
+"mnemonic": "<b>'หยุด steroid ทันที + ช็อกไม่ขึ้น → Hydrocortisone 100 ก่อนผลตรวจ'</b>",
+"guide": "Beuschlein F, et al. European Society of Endocrinology and Endocrine Society joint clinical guideline: diagnosis and therapy of glucocorticoid-induced adrenal insufficiency (Eur J Endocrinol 2024;190:G25–G51); Bornstein SR, et al. Diagnosis and treatment of primary adrenal insufficiency: an Endocrine Society clinical practice guideline (J Clin Endocrinol Metab 2016;101:364–389)",
+"variants": [
+"ผู้ป่วยใช้ prednisolone นานต้องผ่าตัดใหญ่ → ให้ hydrocortisone stress dose ช่วงผ่าตัด",
+"Addison's disease มีไข้หวัด อาเจียน → เพิ่มขนาด hydrocortisone และถ้ากินไม่ได้ฉีด hydrocortisone 100 mg IM แล้วมาโรงพยาบาล",
+"หญิงหลังคลอดตกเลือดมาก ไม่มีน้ำนม ประจำเดือนไม่มา อ่อนเพลีย → Sheehan syndrome (secondary AI)"
+],
+"src": "Unit 2.2 Emergency · Adrenal crisis · Treatment · ปี 4–5 (Med / ER) + สรีรวิทยาต่อมหมวกไตปี 2",
+"tags": [
+"2.2 Emergency",
+"2.3.4 Endocrine, nutrition & metabolic",
+"2 Organ-system disorders",
+"2.3 Diseases by system"
+]
+}
+]

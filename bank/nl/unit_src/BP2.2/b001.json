@@ -100,29 +100,29 @@
 ],
 "ans": 3,
 "interp": "Sepsis จากปอดอักเสบ ได้สารน้ำครบ 30 mL/kg แล้วยัง MAP 59 และ lactate สูง = <b>septic shock</b> และเริ่มมีน้ำเกิน (crackles ใหม่ SpO₂ ลด) → ถามขั้นต่อไประหว่างรอ central line",
-"why": "ผู้ป่วยได้สารน้ำครบตามเป้าแรก (30 mL/kg ≈ 2,100 mL) แล้วยัง MAP &lt; 65 ร่วมกับ lactate &gt; 2 mmol/L ตรงกับนิยาม <b>septic shock</b> (Sepsis-3) จึงต้องเริ่ม <b>vasopressor</b> ไม่ใช่เติมน้ำต่อ โดยเฉพาะเมื่อมีสัญญาณ<b>ทนสารน้ำไม่ได้</b> (crackles ใหม่ ออกซิเจนต่ำลง) · ตัวแรกคือ <b>norepinephrine</b> (α1 เด่น หดหลอดเลือด + β1 บ้าง) เพราะเทียบกับ dopamine แล้วเกิด arrhythmia น้อยกว่าและผลลัพธ์ดีกว่า · SSC 2021 แนะนำ<b>เริ่มทาง peripheral ได้เลย</b>แทนการรอ central line (ใช้หลอดเลือดดำใหญ่บริเวณข้อพับหรือเหนือกว่า เฝ้าดูยารั่วออกนอกเส้น แล้วย้ายเข้า central เมื่อพร้อม) และตั้ง<b>เป้า MAP 65 mmHg</b> · ถ้า norepinephrine ขึ้นถึงราว 0.25–0.5 µg/kg/min ยังไม่ถึงเป้า → เพิ่ม <b>vasopressin</b> · ถ้ายังต้องใช้ norepinephrine ≥ 0.25 µg/kg/min นาน ≥ 4 ชม. → เพิ่ม <b>hydrocortisone 200 mg/วัน</b> · การให้สารน้ำต่อจากนี้ให้ดูจาก dynamic measures (passive leg raise, ultrasound) ไม่ใช่ให้เป็นรอบตายตัว",
+"why": "ผู้ป่วยได้สารน้ำครบตามเป้าแรก (30 mL/kg ≈ 2,100 mL) แล้วยัง MAP &lt; 65 ร่วมกับ lactate &gt; 2 mmol/L ตรงกับนิยาม <b>septic shock</b> (Sepsis-3) จึงต้องเริ่ม <b>vasopressor</b> ไม่ใช่เติมน้ำต่อ โดยเฉพาะเมื่อมีสัญญาณ<b>ทนสารน้ำไม่ได้</b> (crackles ใหม่ ออกซิเจนต่ำลง) · ตัวแรกคือ <b>norepinephrine</b> (α1 เด่น หดหลอดเลือด + β1 บ้าง) เพราะเทียบกับ dopamine แล้วเกิด arrhythmia น้อยกว่าและผลลัพธ์ดีกว่า · SSC 2026 แนะนำ<b>เริ่ม vasopressor ทาง peripheral ได้เลย</b>แทนการรอ central line (ใช้หลอดเลือดดำใหญ่บริเวณข้อพับหรือเหนือกว่า เฝ้าดูยารั่วออกนอกเส้น แล้วย้ายเข้า central เมื่อพร้อม) และตั้ง<b>เป้า MAP เริ่มต้น 65 mmHg</b> (ผู้ป่วยอายุ ≥ 65 ปีอย่างรายในโจทย์ ใช้ช่วง 60–65 mmHg ได้) · ถ้าต้องเพิ่มขนาด norepinephrine ขึ้นเรื่อย ๆ → เพิ่ม <b>vasopressin</b> · ยังช็อกต่อเนื่อง → เพิ่ม <b>IV corticosteroid</b> (hydrocortisone 200 mg/วัน) · การให้สารน้ำต่อจากนี้ให้ดูจาก dynamic measures (passive leg raise, ultrasound) capillary refill และ lactate ซ้ำ ไม่ใช่ให้เป็นรอบตายตัว",
 "wrong": {
 "A": "Crystalloid 30 mL/kg เป็นเป้าของช่วง 3 ชั่วโมงแรก ผู้ป่วยได้ครบแล้วและเริ่มน้ำท่วมปอด การให้อีก 30 mL/kg ก่อนเริ่มยาเพิ่มความดันทำให้ออกซิเจนแย่ลงโดยความดันอาจไม่ขึ้น · จะถูกถ้าผู้ป่วยอหิวาตกโรคอีกรายยังถ่ายเป็นน้ำปริมาณมากต่อเนื่อง หลังได้ 30 mL/kg แล้วยังความดันต่ำ ปอดใส และ passive leg raise ตอบสนอง (ยังขาดสารน้ำต่อเนื่อง)",
 "B": "Dopamine ทำให้เกิด tachyarrhythmia มากกว่าและผลลัพธ์แย่กว่า norepinephrine ใน shock แนวทาง SSC จึงไม่ใช้เป็นตัวแรก · จะถูกถ้าผู้ป่วยอีกรายมี symptomatic bradycardia (HR 36 ความดันต่ำ ซึม) ที่ไม่ตอบสนองต่อ atropine — dopamine infusion เป็นทางเลือกระหว่างรอ pacing ตาม ACLS",
-"C": "Hydrocortisone ใน septic shock เป็นยาเสริมเมื่อยังต้องใช้ norepinephrine ขนาดปานกลางขึ้นไปต่อเนื่อง ≥ 4 ชม. ไม่ได้ยกความดันทันทีและไม่ใช้แทน vasopressor · จะถูกถ้าผู้ป่วย Addison's disease อีกรายขาดยา มาด้วยอาเจียน ความดันต่ำ Na ต่ำ K สูง (adrenal crisis) — hydrocortisone IV ร่วมกับสารน้ำคือการรักษาหลัก",
-"E": "ไม่มีสถานการณ์ใดที่แนวทาง SSC 2021 ให้ vasopressin เป็น vasopressor ตัวแรกของ septic shock เพราะการศึกษา VANISH ที่ให้ vasopressin เป็นตัวแรกไม่พบว่าดีกว่า norepinephrine แนวทางจึงให้ norepinephrine เป็นตัวแรก และใช้ vasopressin <b>เสริม</b>เมื่อ norepinephrine ขึ้นถึงราว 0.25–0.5 µg/kg/min"
+"C": "Hydrocortisone ใน septic shock เป็นยาเสริมเมื่อยังต้องใช้ vasopressor ต่อเนื่อง (SSC 2021 ใช้เกณฑ์ norepinephrine ≥ 0.25 µg/kg/min นาน ≥ 4 ชม.) ไม่ได้ยกความดันทันทีและไม่ใช้แทน vasopressor · จะถูกถ้าผู้ป่วย Addison's disease อีกรายขาดยา มาด้วยอาเจียน ความดันต่ำ Na ต่ำ K สูง (adrenal crisis) — hydrocortisone IV ร่วมกับสารน้ำคือการรักษาหลัก",
+"E": "ไม่มีสถานการณ์ใดที่แนวทาง SSC ให้ vasopressin เป็น vasopressor ตัวแรกของ septic shock เพราะการศึกษา VANISH ที่ให้ vasopressin เป็นตัวแรกไม่พบว่าดีกว่า norepinephrine แนวทาง (2021 และ 2026) จึงให้ norepinephrine เป็นตัวแรก และใช้ vasopressin <b>เสริม</b>เมื่อต้องเพิ่มขนาด norepinephrine ขึ้นเรื่อย ๆ (SSC 2021 ระบุราว 0.25–0.5 µg/kg/min)"
 },
-"trap": "รอ central line ก่อนค่อยเริ่มยาเพิ่มความดัน หรือคิดว่าความดันยังต่ำต้องเติมน้ำต่อ — ผู้ป่วยเริ่มน้ำเกินแล้ว และ SSC 2021 ให้เริ่ม norepinephrine ทาง peripheral ได้โดยไม่ต้องรอ",
+"trap": "รอ central line ก่อนค่อยเริ่มยาเพิ่มความดัน หรือคิดว่าความดันยังต่ำต้องเติมน้ำต่อ — ผู้ป่วยเริ่มน้ำเกินแล้ว และ SSC 2026 ให้เริ่ม vasopressor ทาง peripheral ได้โดยไม่ต้องรอ",
 "summary": [
 "Septic shock (Sepsis-3) = ต้องใช้ vasopressor เพื่อให้ MAP ≥ 65 <b>และ</b> lactate &gt; 2 mmol/L แม้ได้สารน้ำเพียงพอ",
-"ชั่วโมงแรก: lactate · hemoculture ก่อนยา · antibiotic ภายใน 1 ชม. ในรายที่น่าจะช็อก · crystalloid (balanced ดีกว่า NSS) 30 mL/kg ภายใน 3 ชม.",
-"Vasopressor ตัวแรก = <b>norepinephrine</b> · เริ่มทาง peripheral ได้ไม่ต้องรอ central line · เป้า MAP 65 mmHg",
-"NE ~0.25–0.5 µg/kg/min ยังไม่ถึงเป้า → เพิ่ม vasopressin · ยังไม่ดี + หัวใจบีบตัวลด → เพิ่ม dobutamine หรือเปลี่ยนเป็น epinephrine",
-"ต้องใช้ NE ≥ 0.25 µg/kg/min นาน ≥ 4 ชม. → hydrocortisone 200 mg/วัน",
-"สารน้ำหลังรอบแรกให้ตาม dynamic measures และหยุดเมื่อมีสัญญาณน้ำเกิน · เจาะ lactate ซ้ำเพื่อติดตาม"
+"ชั่วโมงแรก: lactate · hemoculture ก่อนยา · antimicrobial ทันที (ภายใน 1 ชม.) ใน septic shock และ sepsis ที่น่าจะเป็นจริง · crystalloid อย่างน้อย 30 mL/kg ภายใน 3 ชม. (balanced ดีกว่า NSS ยกเว้นมี TBI)",
+"Vasopressor ตัวแรก = <b>norepinephrine</b> · เริ่มทาง peripheral ได้ไม่ต้องรอ central line",
+"เป้า MAP เริ่มต้น 65 mmHg · อายุ ≥ 65 ปี ใช้ 60–65 mmHg ได้",
+"ต้องเพิ่มขนาด norepinephrine เรื่อย ๆ → เพิ่ม vasopressin · ยังช็อก → IV corticosteroid · หัวใจบีบตัวลด → dobutamine หรือ epinephrine",
+"สารน้ำหลังรอบแรกให้ตาม dynamic measures + capillary refill + lactate ซ้ำ และหยุดเมื่อมีสัญญาณน้ำเกิน"
 ],
-"opinion": "เห็นด้วยกับคำตอบ D ความมั่นใจสูง — ตรงกับ SSC 2021 ทั้งเรื่องยาตัวแรก การเริ่มทาง peripheral และเป้า MAP · หมายเหตุ: การให้ทาง peripheral ควรเป็นระยะสั้นในหลอดเลือดดำใหญ่และเฝ้าดูยารั่ว · ถ้าสถานการณ์เปลี่ยนเป็นผู้ป่วยได้ NE ขนาดสูงแล้วยังไม่ถึงเป้า คำตอบจะเป็นเพิ่ม vasopressin",
+"opinion": "เห็นด้วยกับคำตอบ D ความมั่นใจสูง — ตรงกับ SSC 2026 ทั้งเรื่องยาตัวแรก การเริ่มทาง peripheral และเป้า MAP (ฉบับ 2026 เพิ่มว่าผู้สูงอายุ ≥ 65 ปีใช้ 60–65 mmHg ได้ ซึ่งไม่ขัดกับคำตอบ) · การให้ทาง peripheral ควรเป็นระยะสั้นในหลอดเลือดดำใหญ่และเฝ้าดูยารั่ว · ถ้าสถานการณ์เปลี่ยนเป็นได้ norepinephrine ขนาดสูงขึ้นเรื่อย ๆ แล้วยังไม่ถึงเป้า คำตอบจะเป็นเพิ่ม vasopressin",
 "mnemonic": "<b>'น้ำครบแล้วยังช็อก → NE ทันที ไม่รอเส้นกลาง เป้า 65'</b>",
-"guide": "Evans L, et al. Surviving Sepsis Campaign: International Guidelines for Management of Sepsis and Septic Shock 2021 (Crit Care Med 2021;49:e1063–e1143); Singer M, et al. The Third International Consensus Definitions for Sepsis and Septic Shock (Sepsis-3) (JAMA 2016;315:801–810)",
+"guide": "Prescott HC, Antonelli M, et al. Surviving Sepsis Campaign: International Guidelines for Management of Sepsis and Septic Shock 2026 (Crit Care Med 2026; Intensive Care Med 2026); Singer M, et al. The Third International Consensus Definitions for Sepsis and Septic Shock (Sepsis-3) (JAMA 2016;315:801–810)",
 "variants": [
-"Septic shock ได้ norepinephrine 0.4 µg/kg/min แล้ว MAP ยัง 58 → เพิ่ม vasopressin",
-"Septic shock ยังต้องใช้ norepinephrine ≥ 0.25 µg/kg/min มา 6 ชั่วโมง → เพิ่ม hydrocortisone IV 200 mg/วัน",
-"Sepsis ความดัน 112/70 แต่ lactate 4.8 mmol/L → ยังต้องให้ crystalloid 30 mL/kg (hypoperfusion) และเจาะ lactate ซ้ำ"
+"Septic shock ได้ norepinephrine และต้องเพิ่มขนาดขึ้นเรื่อย ๆ MAP ยัง 58 → เพิ่ม vasopressin",
+"Septic shock ยังต้องใช้ vasopressor ต่อเนื่องหลายชั่วโมงทั้งที่ได้ norepinephrine + vasopressin → เพิ่ม hydrocortisone IV 200 mg/วัน",
+"Sepsis ความดัน 112/70 แต่ lactate 4.8 mmol/L → sepsis-induced hypoperfusion ให้ crystalloid อย่างน้อย 30 mL/kg และเจาะ lactate ซ้ำ"
 ],
 "src": "Unit 2.2 Emergency · Septic shock · Treatment · ปี 4–5 (Med / ER)",
 "tags": [
