@@ -2,7 +2,9 @@
    1) a back link at the top-left of the bar → โพยหมอ › ติว NL & Compre › ข้อสอบ (#/nl/exams) — user, 7 Nov 2026
    2) on each exam home (#/<ward>) a card linking to that exam's page in โพยหมอ (blueprint · analysis · reading plan) — CONFIG.poy.exams
    3) ward picker shows NL and Compre together, NL all → Compre all (user, 7 Nov 2026): the other bank's exams are added as cards
-      linking into that bank (CONFIG.poy.others = {inst, before, wards:[{id,name,short,sub,noExam}]}, counts from ../stats.js) */
+      linking into that bank (CONFIG.poy.others = {inst, before, wards:[{id,ids?,name,short,sub,noExam}]}, counts from ../stats.js · ids = sum of several wards)
+   4) NL Part 1 + Part 2 = one NL (user, 12 Dec 2026): CONFIG.poy.merge = {name,short,sub,wards:[…],parts:[…]} → the ward picker keeps one card
+      (counts summed) and each Part's home gets a Part 1 / Part 2 switch on top · the wards stay separate inside (ids = progress uid) */
 (function () {
   var P = (typeof CONFIG !== 'undefined' && CONFIG.poy) || {}, X = P.exams || {}, BASE = '../../';
   var bar = document.querySelector('.bar-in');
@@ -29,7 +31,7 @@
   var O = P.others || null, STAT = null;
   function esc(x) { return String(x == null ? '' : x).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
   function oCard(w) {
-    var no = w.noExam || [], c = (STAT && STAT[w.id]) || {}, n = Math.max.apply(null, String(w.short || w.id).split(' ').map(function (x) { return x.length; }));
+    var no = w.noExam || [], c = { n: (w.ids || [w.id]).reduce(function (a, id) { return a + (((STAT && STAT[id]) || {}).n || 0); }, 0) }, n = Math.max.apply(null, String(w.short || w.id).split(' ').map(function (x) { return x.length; }));
     var acn = '<span class="acn"><span class="acl">ข้อสอบเก่า AC</span>' + ['MCQ', 'MEQ', 'OSCE'].filter(function (k) { return no.indexOf(k) < 0; }).map(function (k) {
       var v = k === 'MCQ' ? (c.n || 0) : 0; return '<span class="act' + (v ? '' : ' z') + '">' + k + ' <b>' + v + '</b></span>'; }).join('') + '</span>';
     return '<a class="wcard poy-ow" href="../' + O.inst + '/#/' + esc(w.id) + '"><span class="wb" style="font-size:' + (n > 5 ? 11 : n > 4 ? 12.5 : 14) + 'px">' + esc(w.short || w.id) + '</span><span><b>' + esc(w.name) + '</b><span class="rd">' + esc(w.sub || '') + '</span>' + acn + '</span></a>';
@@ -50,7 +52,39 @@
     sc.onload = function () { STAT = window.POY_BANKSTAT || null; var b = document.querySelector('.poy-owrap'); if (b) { b.remove(); picker(); } };
     document.head.appendChild(sc);
   }
-  function all() { card(); picker(); }
+  /* NL Part 1 + Part 2 → one NL */
+  var M = P.merge || null;
+  function mergePick() {
+    if (!M || !(M.wards || []).length) return;
+    var h = location.hash || '', main = document.getElementById('main');
+    if (!(h === '' || h === '#' || h === '#/') || !main) return;
+    var cs = M.wards.map(function (id) { return main.querySelector('a.wcard[href="#/' + id + '"]'); }), first = cs[0];
+    if (!first || first.classList.contains('poy-merged')) return;
+    var sum = {};
+    cs.forEach(function (c) { if (c) c.querySelectorAll('.act').forEach(function (a) { var k = (a.firstChild && a.firstChild.nodeValue || '').trim(), b = a.querySelector('b'); if (k) sum[k] = (sum[k] || 0) + (+(b && b.textContent) || 0); }); });
+    cs.slice(1).forEach(function (c) { if (c) c.remove(); });
+    first.classList.add('poy-merged');
+    var wb = first.querySelector('.wb'); if (wb) { wb.textContent = M.short || M.name; wb.style.fontSize = '14px'; }
+    var b = first.querySelector('b'); if (b) b.textContent = M.name;
+    var rd = first.querySelector('.rd'); if (rd) rd.textContent = M.sub || '';
+    var acn = first.querySelector('.acn');
+    if (acn) { acn.querySelectorAll('.act').forEach(function (a) { a.remove(); }); ['MCQ', 'MEQ', 'OSCE'].filter(function (k) { return k in sum; }).forEach(function (k) {
+      var sp = document.createElement('span'); sp.className = 'act' + (sum[k] ? '' : ' z'); sp.innerHTML = k + ' <b>' + sum[k] + '</b>'; acn.appendChild(sp); }); }
+  }
+  function partBar() {
+    if (!M || !(M.wards || []).length) return;
+    var m = (location.hash || '').match(/^#\/([\w-]+)\/?$/), main = document.getElementById('main');
+    if (!m || !main || M.wards.indexOf(m[1]) < 0 || main.querySelector('.poy-parts')) return;
+    var head = main.querySelector('.whead'); if (!head) return;
+    var nav = document.createElement('nav');
+    nav.className = 'poy-parts'; nav.setAttribute('aria-label', 'เลือก Part');
+    nav.innerHTML = '<span class="pp-l">' + esc(M.name) + '</span>' + M.wards.map(function (id, k) {
+      var on = id === m[1];
+      return '<a href="#/' + esc(id) + '"' + (on ? ' class="on" aria-current="page"' : '') + '>' + esc((M.parts || [])[k] || id) + '</a>';
+    }).join('');
+    head.parentNode.insertBefore(nav, head);
+  }
+  function all() { card(); picker(); mergePick(); partBar(); }
   var main = document.getElementById('main');
   if (main) new MutationObserver(all).observe(main, { childList: true });
   window.addEventListener('hashchange', function () { setTimeout(all, 0); });

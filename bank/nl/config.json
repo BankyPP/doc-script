@@ -70,8 +70,8 @@
  },
  "poy": {
   "exams": {
-   "nl1": "#/nl/x/nl1",
-   "nl2": "#/nl/x/nl2"
+   "nl1": "#/nl/x/nl",
+   "nl2": "#/nl/x/nl?p=2"
   },
   "others": {
    "inst": "compre",
@@ -105,15 +105,29 @@
      ]
     }
    ]
+  },
+  "_merge": "NL Part 1 + Part 2 แสดงเป็นวอร์ด NL เดียว (ผู้ใช้สั่ง 12 ธ.ค. 2026): หน้าเลือกวอร์ดเหลือการ์ด NL ใบเดียว · หน้า home ของแต่ละ Part มีปุ่มสลับ Part ด้านบน · ข้อสอบ/หัวข้อ/progress แยกตาม Part (id nl1/nl2 คงเดิม = uid ความคืบหน้า) — bank/poy.js",
+  "merge": {
+   "name": "NL",
+   "short": "NL",
+   "sub": "Part 1 · Part 2",
+   "wards": [
+    "nl1",
+    "nl2"
+   ],
+   "parts": [
+    "Part 1",
+    "Part 2"
+   ]
   }
  },
  "wards": [
   {
    "id": "nl1",
-   "name": "NL part 1",
-   "short": "NL part 1",
+   "name": "NL Part 1",
+   "short": "NL Part 1",
    "sub": "NL",
-   "brand": "Past NL part 1 MCQ",
+   "brand": "Past NL Part 1 MCQ",
    "dir": "data_nl1",
    "scope": "National License Examination Part I (NLE Part I) — ใช้ blueprint ใหม่ (มีผล 1 ม.ค. 2570): ความรู้วิทยาศาสตร์การแพทย์ + clinical ถึงปี 5 = NL1 เก่า + NL2 เก่า",
    "dates": [],
@@ -132,10 +146,10 @@
   },
   {
    "id": "nl2",
-   "name": "NL part 2",
-   "short": "NL part 2",
+   "name": "NL Part 2",
+   "short": "NL Part 2",
    "sub": "NL",
-   "brand": "Past NL part 2 MCQ",
+   "brand": "Past NL Part 2 MCQ",
    "dir": "data_nl2",
    "scope": "National License Examination Part II (NLE Part II) = NL3 เก่า (clinical ถึงปี 6)",
    "dates": [],

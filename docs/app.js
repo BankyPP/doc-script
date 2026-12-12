@@ -2723,7 +2723,7 @@
       var src = saved[x.id] && saved[x.id].parts ? saved[x.id].parts : (x.parts || []), by = {};
       src.forEach(function (p) { if (p && p.type) by[p.type] = p; });
       return {
-        id: x.id, name: x.name, kind: x.kind,
+        id: x.id, name: x.name, kind: x.kind, group: x.group || '', part: x.part || '',
         parts: NL_TYPES.filter(function (t) { return by[t]; }).map(function (t) { var p = by[t]; return { type: t, date: p.date || '', time: p.time || '', n: p.n || '', min: p.min || '' }; })
       };
     });
@@ -2758,7 +2758,7 @@
   var NL_SUB = [
     ['board', 'บอร์ดประกาศ', 'ประกาศเรื่อง NL และ Compre — แยกตามเรื่องและสถาบัน เข้าสู่ระบบแล้วแปะ/แก้ได้ทุกประกาศ', '#A44A2A'],
     ['notes', 'สรุปเนื้อหา', 'เลคเชอร์ สรุป และ resource จากทั้งจุฬาฯ และศิริราช — บอกที่มาทุกเรื่อง', '#355A3A'],
-    ['exams', 'ข้อสอบ', 'NL part 1 · NL part 2 · Compre 1 · Compre 2 · Compre 3 — blueprint, แผนอ่าน และคลังข้อสอบเก่า', '#C9952E'],
+    ['exams', 'ข้อสอบ', 'NL (Part 1 · Part 2) · Compre 1 · Compre 2 · Compre 3 — blueprint, แผนอ่าน และคลังข้อสอบเก่า', '#C9952E'],
     ['settings', 'ตั้งค่า', 'วันสอบ รูปแบบ จำนวน และเวลาสอบของแต่ละการสอบ', '#4A5560']
   ];
   function nlHead(cur, h1, lede) {
@@ -2854,8 +2854,31 @@
   /* ---------- ข้อสอบ (รายการการสอบ) ---------- */
   function xBank(x) { var c = NLX().filter(function (y) { return y.id === x.id; })[0]; return c && c.bank; }
   function xInst(x) { var c = NLX().filter(function (y) { return y.id === x.id; })[0]; return (c && c.inst) || []; }
+  /* NL Part 1 + Part 2 = การ์ด NL ใบเดียว (ผู้ใช้สั่ง 12 ธ.ค. 2026) — รายการที่มี group เดียวกันรวมเป็นการ์ดเดียว แต่ละ Part มีบรรทัดของตัวเอง */
+  var GROUP = { nl: 'NL' };
+  function nlGroups() {
+    var out = [], seen = {};
+    nlSet().forEach(function (x) {
+      if (!x.group) { out.push(x); return; }
+      if (seen[x.group]) { seen[x.group].members.push(x); return; }
+      var g = { id: x.group, name: GROUP[x.group] || x.group, kind: x.kind, group: x.group, members: [x], parts: [] };
+      seen[x.group] = g; out.push(g);
+    });
+    return out;
+  }
   function nlExams() {
-    var cards = nlSet().map(function (x) {
+    var cards = nlGroups().map(function (x) {
+      if (x.members) {
+        var rowsG = x.members.map(function (m) {
+          return '<div style="display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 12px"><b class="k" style="font-size:17px;min-width:64px">' + esc(m.part) + '</b>' +
+            (m.parts.length ? '<span style="display:flex;flex-direction:column;gap:4px">' + m.parts.map(function (p) { return '<span>' + partLine(p) + '</span>'; }).join('') + '</span>'
+              : '<span class="muted">ยังไม่ได้ตั้งรูปแบบ — <a href="#/nl/settings">ไปที่ตั้งค่า</a></span>') + '</div>';
+        }).join('');
+        return '<div class="sheet xcard"><div class="xhead"><span class="label">' + KIND[x.kind] + ' · ' + x.members.map(function (m) { return esc(m.part); }).join(' · ') + '</span><h2 class="k" style="font-size:28px">' + esc(x.name) + '</h2></div>' +
+          '<div style="display:flex;flex-direction:column;gap:10px">' + rowsG + '</div>' +
+          '<p class="note" style="border-top:1px dashed var(--rule);padding-top:12px">ข้อสอบเก่ารวมจากทั้งสองฝั่ง กำกับที่มาทุกข้อ <span class="src mdcu">จุฬาฯ</span> <span class="src si">ศิริราช</span> · หน้าการสอบและคลังมีปุ่มสลับ Part</p>' +
+          '<div style="display:flex;flex-wrap:wrap;gap:8px"><a class="btn" href="#/nl/x/' + x.id + '">หน้าการสอบ</a>' + (xBank(x.members[0]) ? '<a class="btn ghost" href="' + esc(xBank(x.members[0])) + '">คลังข้อสอบเก่า</a>' : '') + '</div></div>';
+      }
       var inst = xInst(x);
       return '<div class="sheet xcard"><div class="xhead"><span class="label">' + KIND[x.kind] + (inst.length ? ' · ' + inst.map(function (k) { return SRC[k][1] + 'เท่านั้น'; }).join(' ') : '') + '</span><h2 class="k" style="font-size:28px">' + esc(x.name) + '</h2></div>' +
         (x.parts.length ? '<div style="display:flex;flex-direction:column;gap:6px">' + x.parts.map(function (p) { return '<div>' + partLine(p) + '</div>'; }).join('') + '</div>'
@@ -2890,22 +2913,31 @@
       (b ? '<a class="btn" href="' + esc(b) + '">เข้าคลังข้อสอบเก่า →</a>' : '') + '</div>';
   }
   function nlExam(id, r) {
+    var grp = nlGroups().filter(function (g) { return g.members && (g.id === id || g.members.some(function (m) { return m.id === id; })); })[0], ptab = '';
+    if (grp) {   /* NL: หน้าเดียว ปุ่มสลับ Part 1 / Part 2 (?p=2) — ลิงก์เก่า #/nl/x/nl1, nl2 เปิด Part นั้น */
+      var pi = grp.members.map(function (m) { return m.id; }).indexOf(id);
+      if (pi < 0) pi = Math.max(0, Math.min(grp.members.length - 1, (parseInt(r.q.get('p'), 10) || 1) - 1));
+      ptab = '<div class="subtabs" role="tablist" aria-label="Part">' + grp.members.map(function (m, k) {
+        return '<a class="chip' + (k === pi ? ' on' : '') + '" role="tab" aria-selected="' + (k === pi) + '" href="#/nl/x/' + grp.id + (k ? '?p=' + (k + 1) : '') + '">' + esc(m.part) + '</a>';
+      }).join('') + '</div>';
+      id = grp.members[pi].id;
+    }
     var x = nlSet().filter(function (y) { return y.id === id; })[0];
     if (!x) return { title: 'ไม่พบการสอบ', html: xHead({ name: 'ไม่พบ' }, 'ไม่พบการสอบนี้', '') };
-    remember({ href: '#/nl/x/' + id, title: x.name, crumb: 'ติว NL & Compre › ข้อสอบ', c: '#4A5560' });
+    remember({ href: '#/nl/x/' + (grp ? grp.id + (x.part === 'Part 1' ? '' : '?p=2') : id), title: x.name, crumb: 'ติว NL & Compre › ข้อสอบ', c: '#4A5560' });
     var body;
     if (id === 'nl1') body = bpNew(x, r);
     else if (id === 'c1') body = c1Page(x, r);
     else body = '<div class="empty"><p class="k" style="font-size:20px">' + (x.kind === 'compre' ? 'ยังไม่มีประกาศเรื่อง ' + esc(x.name) : 'ยังไม่มี blueprint ของ ' + esc(x.name)) + '</p><p class="muted" style="max-width:560px;margin:8px auto 0">' +
-      (x.kind === 'compre' ? 'ยังไม่รู้ว่าจะมีสอบจริงไหม และศิริราชจะมี Compre แบบไหน — ได้ข้อมูลเมื่อไรส่งมาในแชท แล้วจะขึ้นหน้านี้' : 'NL part 2 = NL3 เก่า — ส่ง blueprint มาเมื่อไร หน้านี้จะมีสัดส่วนข้อสอบ วิเคราะห์ และสิ่งที่ควรอ่านแบบ NL part 1') + '</p></div>';
+      (x.kind === 'compre' ? 'ยังไม่รู้ว่าจะมีสอบจริงไหม และศิริราชจะมี Compre แบบไหน — ได้ข้อมูลเมื่อไรส่งมาในแชท แล้วจะขึ้นหน้านี้' : 'NL Part 2 = NL3 เก่า — ส่ง blueprint มาเมื่อไร หน้านี้จะมีสัดส่วนข้อสอบ วิเคราะห์ และสิ่งที่ควรอ่านแบบ Part 1') + '</p></div>';
     return {
       title: x.name + ' — ติว NL & Compre',
-      html: xHead(x, esc(x.name), id === 'nl1' ? 'NL part 1 ใหม่ = NL1 เก่า + NL2 เก่า (ความรู้ถึงปี 5) — ปี 4 สอบได้ ไม่ผ่านสอบใหม่ปี 5 ได้' : id === 'c1' ? 'จุฬาฯ เท่านั้น (ศิริราชไม่มี) · ใช้ blueprint NL1 เก่า' : id === 'nl2' ? 'NL part 2 ใหม่ = NL3 เก่า' : '') +
-        '<section class="wrap" style="padding-bottom:80px;display:flex;flex-direction:column;gap:28px">' + xActions(x) + '<div data-ann="x:' + esc(id) + '">' + body + '</div></section>'
+      html: xHead(grp ? { name: grp.name } : x, esc(grp ? grp.name : x.name), id === 'nl1' ? 'Part 1 = NL1 เก่า + NL2 เก่า (ความรู้ถึงปี 5) — ปี 4 สอบได้ ไม่ผ่านสอบใหม่ปี 5 ได้' : id === 'c1' ? 'จุฬาฯ เท่านั้น (ศิริราชไม่มี) · ใช้ blueprint NL1 เก่า' : id === 'nl2' ? 'Part 2 = NL3 เก่า' : '') +
+        '<section class="wrap" style="padding-bottom:80px;display:flex;flex-direction:column;gap:28px">' + ptab + xActions(x) + '<div data-ann="x:' + esc(id) + '">' + body + '</div></section>'
     };
   }
 
-  /* NL part 1 — blueprint ใหม่ + วิเคราะห์ */
+  /* NL Part 1 — blueprint ใหม่ + วิเคราะห์ */
   function bpNew(x, r) {
     var B = BPD.nl1; if (!B) return '<p class="warn">ไม่พบข้อมูล blueprint</p>';
     var st = bstat('nl1'), T = B.total, P1 = B.parts[0], P2 = B.parts[1];
@@ -2936,7 +2968,7 @@
     if (sortN) list.sort(function (a, b) { return b.n - a.n || (b.g2 || 0) - (a.g2 || 0); });
     var mx = 14;
     var sysH = '<div class="sheet bpcard"><div class="bphead" style="flex-direction:row;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:10px"><div><span class="label">2.2 + 2.3 · ' + (emerg.n + sysN) + ' ข้อ</span><h2 class="k">ฉุกเฉิน + โรคตามระบบ</h2></div>' +
-      '<div class="filters"><a class="chip' + (sortN ? '' : ' on') + '" href="#/nl/x/nl1">เรียงตาม blueprint</a><a class="chip' + (sortN ? ' on' : '') + '" href="#/nl/x/nl1?s=n">เรียงตามจำนวนข้อ</a></div></div>' +
+      '<div class="filters"><a class="chip' + (sortN ? '' : ' on') + '" href="#/nl/x/nl">เรียงตาม blueprint</a><a class="chip' + (sortN ? ' on' : '') + '" href="#/nl/x/nl?s=n">เรียงตามจำนวนข้อ</a></div></div>' +
       '<p class="note"><span class="lg g2"></span> กลุ่ม 2 ดูแลเอง <span class="lg g3"></span> กลุ่ม 3 แยกโรค/ส่งต่อ · ตัวเลขขวา = จำนวนข้อ (% ของ 250)' + (st ? ' · 📚 = ข้อสอบเก่าในคลังที่ติดแท็กนี้' : '') + '</p>' +
       '<div class="bprow emerg"><span class="bpn"><b class="code">2.2</b> โรค/ภาวะ/กลุ่มอาการฉุกเฉิน (กลุ่มที่ 1)</span><span class="bpv"><span class="bpwrap" aria-hidden="true"><span class="bpbar e" style="width:100%"><i style="width:100%"></i></span></span><b>' + emerg.n + '</b> <span class="muted">' + pct(emerg.n, T) + '%</span>' + (st ? ' <span class="old">📚 ' + tagN(st, emerg.tag) + '</span>' : '') + '</span></div>' +
       list.map(function (i) {
@@ -2948,11 +2980,11 @@
       '<div class="bpread">' + B.read.map(function (x, i) { return '<div class="rd"><span class="n">' + (i + 1) + '</span><div><h3 class="k">' + esc(x.h) + '</h3><p>' + esc(x.p) + '</p></div></div>'; }).join('') + '</div></div>';
     var src = '';
     if (st && st.n) {
-      src = '<div class="sheet bpcard"><div class="bphead"><span class="label">ข้อสอบเก่าในคลัง NL part 1 · ' + st.n + ' ข้อ</span><h2 class="k">มาจากไหน</h2></div><div class="dests">' +
+      src = '<div class="sheet bpcard"><div class="bphead"><span class="label">ข้อสอบเก่าในคลัง NL Part 1 · ' + st.n + ' ข้อ</span><h2 class="k">มาจากไหน</h2></div><div class="dests">' +
         Object.keys(st.sets).map(function (k) { return '<div class="dest sheet"><span class="k" style="font-size:20px">' + st.sets[k] + ' ข้อ</span><span class="muted" style="font-size:14px">' + esc(k) + '</span></div>'; }).join('') + '</div></div>';
     }
     return over + read + grp + tasks + sysH + h1 + src +
-      '<p class="note">blueprint NL1 เก่า (300 ข้อ) ไม่ใช้กับ NL part 1 — อยู่ที่ <a href="#/nl/x/c1">Compre 1</a> · ที่มา: ' + esc(B.file) + '</p>';
+      '<p class="note">blueprint NL1 เก่า (300 ข้อ) ไม่ใช้กับ NL Part 1 — อยู่ที่ <a href="#/nl/x/c1">Compre 1</a> · ที่มา: ' + esc(B.file) + '</p>';
   }
 
   /* Compre 1 — blueprint NL1 เก่า + แผนอ่าน (Bank = จุฬาฯ · Fye = ศิริราช) */

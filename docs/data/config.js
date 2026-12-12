@@ -20,10 +20,12 @@ window.POY_CONFIG = {
      part: { type: 'MCQ'|'MEQ'|'OSCE', date: 'YYYY-MM-DD', time: 'HH:MM', n: จำนวนข้อ/สถานี, min: เวลาสอบ (นาที) } */
   nl: {
     exams: [
-      /* NL part 1 = NL1 เก่า + NL2 เก่า (blueprint ใหม่ มีผล 1 ม.ค. 2570) · NL part 2 = NL3 เก่า
+      /* NL Part 1 = NL1 เก่า + NL2 เก่า (blueprint ใหม่ มีผล 1 ม.ค. 2570) · NL Part 2 = NL3 เก่า
+         group 'nl' = รวมเป็นการสอบ NL เดียว (ผู้ใช้สั่ง 12 ธ.ค. 2026): หน้า ข้อสอบ แสดงการ์ด NL ใบเดียว · หน้า #/nl/x/nl มีปุ่มสลับ Part 1 / Part 2
+         id nl1/nl2 คงเดิม (ค่าตั้งค่าที่บันทึกไว้และคลังข้อสอบใช้ id นี้) · ลิงก์เก่า #/nl/x/nl1, #/nl/x/nl2 ยังใช้ได้
          bank = คลังข้อสอบเก่าของการสอบนั้น (โค้ดชุดเดียวกับเว็บข้อสอบเก่า — bank/build.py) · inst = สถาบันที่มีสอบ (ว่าง = ทุกสถาบัน) */
-      { id: 'nl1', name: 'NL part 1', kind: 'nl', bank: 'bank/nl/#/nl1', parts: [{ type: 'MCQ', date: '2027-05-01', time: '', n: '250', min: '' }] },
-      { id: 'nl2', name: 'NL part 2', kind: 'nl', bank: 'bank/nl/#/nl2', parts: [] },
+      { id: 'nl1', name: 'NL Part 1', group: 'nl', part: 'Part 1', kind: 'nl', bank: 'bank/nl/#/nl1', parts: [{ type: 'MCQ', date: '2027-05-01', time: '', n: '250', min: '' }] },
+      { id: 'nl2', name: 'NL Part 2', group: 'nl', part: 'Part 2', kind: 'nl', bank: 'bank/nl/#/nl2', parts: [] },
       { id: 'c1', name: 'Compre 1', kind: 'compre', inst: ['MDCU'], bank: 'bank/compre/#/c1', parts: [{ type: 'MCQ', date: '2026-03-16', time: '', n: '', min: '' }] }  /* จุฬาฯ สอบ 16 มี.ค. 69 (ผู้ใช้แจ้ง 6 พ.ย. 2026) */,
       { id: 'c2', name: 'Compre 2', kind: 'compre', bank: 'bank/compre/#/c2', parts: [] },
       { id: 'c3', name: 'Compre 3', kind: 'compre', bank: 'bank/compre/#/c3', parts: [] }
