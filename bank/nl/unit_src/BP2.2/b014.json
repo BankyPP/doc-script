@@ -1,0 +1,447 @@
+[
+{
+ "n": 131,
+ "stem": "A 28-year-old man dives into a shallow river and is brought to the emergency department with cervical spine immobilization. He cannot move his arms or legs and has no sensation below the clavicles. Blood pressure is 78/44 mmHg after 1.5 L of crystalloid, pulse 50/min, and his skin is warm and dry. Breath sounds are equal, and SpO₂ is 97% on oxygen. FAST is negative, and chest and pelvic radiographs are normal. Hemoglobin is 14.2 g/dL. CT shows a C5 burst fracture. What is the most appropriate next step to manage his blood pressure?",
+ "opts": [
+  "Norepinephrine infusion",
+  "Additional 3-L crystalloid bolus",
+  "Emergency spinal decompression",
+  "Exploratory laparotomy",
+  "Transcutaneous pacing"
+ ],
+ "ans": 0,
+ "interp": "กระโดดน้ำตื้น C5 burst fracture อ่อนแรงและชาตั้งแต่ไหปลาร้าลงไป → <b>ความดันต่ำ + ชีพจรช้า + ผิวอุ่นแห้ง</b> แม้ได้สารน้ำ 1.5 L · FAST ลบ CXR/pelvis ปกติ Hb ปกติ = ไม่มีแหล่งเลือดออก → <b>neurogenic shock</b>",
+ "why": "บาดเจ็บไขสันหลังเหนือ T6 ตัด sympathetic outflow (T1–L2) → หลอดเลือดขยาย (ความดันต่ำ ผิวอุ่น) และ vagus ทำงานเด่นต่อหัวใจ (<b>ชีพจรช้า</b>) ต่างจาก hemorrhagic shock ที่ชีพจรเร็วผิวเย็น (สรีรวิทยา/กายวิภาค ปี 1–2) · ต้อง<b>ตัดภาวะเสียเลือดก่อนเสมอ</b> เพราะผู้บาดเจ็บหลายระบบมักมีทั้งสองอย่าง · เมื่อให้สารน้ำพอแล้วยังต่ำ → <b>vasopressor</b> (norepinephrine มีทั้ง α และ β₁ ช่วยทั้งหลอดเลือดและอัตราเต้น; phenylephrine อาจทำให้ช้าลง) ให้ atropine/pacing เมื่อชีพจรช้ามีอาการ · เป้า MAP เพื่อให้ไขสันหลังได้เลือดพอ · ไม่ให้สารน้ำเกินเพราะเสี่ยงปอดบวมน้ำ · จากนั้นผ่าตัด decompression เร็ว (ภายใน 24 ชม.) เมื่อคงที่ · (AO Spine/Praxis 2024: <b>คง MAP อย่างน้อย 75–80 และไม่เกิน 90–95 mmHg นาน 3–7 วัน</b> หลัง SCI เฉียบพลัน)",
+ "wrong": {
+  "B": "ให้สารน้ำไปพอแล้ว neurogenic shock เกิดจากหลอดเลือดขยาย การให้สารน้ำเพิ่มมากเสี่ยงปอดบวมน้ำ (ยิ่งในผู้ป่วยที่กล้ามเนื้อหายใจอ่อนแรง) · จะถูกถ้าผู้ป่วยอีกรายมีกระดูก femur หักสองข้าง ชีพจรเร็ว ผิวเย็น ความดันต่ำ — additional crystalloid/blood resuscitation (ATLS 11 ให้ crystalloid ไม่เกิน 1 L แล้วใช้เลือด)",
+  "C": "ผ่าตัดลดการกดไขสันหลังควรทำเร็วแต่หลังแก้ภาวะช็อกให้คงที่ และไม่ใช่การรักษาความดัน · จะถูกถ้าผู้ป่วยอีกรายเป็น SCI ระดับ C6 ไม่สมบูรณ์ สัญญาณชีพคงที่ MRI พบไขสันหลังถูกกด — emergency spinal decompression (ภายใน 24 ชม.)",
+  "D": "FAST ลบ Hb ปกติ ไม่มีหลักฐานเลือดออกในช่องท้อง และชีพจรช้าไม่เข้ากับ hemorrhagic shock · จะถูกถ้าผู้ป่วยอีกรายถูกรถชน ความดันต่ำ ชีพจรเร็ว FAST พบน้ำใน Morison's pouch — exploratory laparotomy",
+  "E": "ชีพจร 50 จากการขาด sympathetic ยังไม่ใช่ปัญหาหลัก และการ pace ไม่แก้หลอดเลือดขยาย · จะถูกถ้าผู้ป่วยอีกรายเป็น complete heart block ชีพจร 30 หน้ามืด ไม่ตอบสนองต่อ atropine — transcutaneous pacing"
+ },
+ "trap": "ผู้บาดเจ็บความดันต่ำมักคิดแต่ ‘เสียเลือด’ แล้วเทสารน้ำต่อ — <b>ช็อก + ชีพจรช้า + ผิวอุ่น + SCI สูง = neurogenic shock</b> → vasopressor หลังตัดเลือดออกแล้ว",
+ "summary": [
+  "Neurogenic shock: SCI เหนือ T6 → ความดันต่ำ ชีพจรช้า ผิวอุ่นแห้ง",
+  "ตัด hemorrhagic shock ก่อนเสมอ (FAST, CXR, pelvis, Hb)",
+  "สารน้ำพอแล้วยังต่ำ → vasopressor (norepinephrine)",
+  "เป้า MAP ≥ 75–80 ถึง ≤ 90–95 mmHg นาน 3–7 วัน (AO Spine/Praxis 2024)",
+  "ชีพจรช้ามีอาการ → atropine ± pacing",
+  "Spinal shock = สูญเสีย reflex ชั่วคราวใต้รอยโรค ต่างจาก neurogenic shock"
+ ],
+ "opinion": "เห็นด้วยกับคำตอบ A ความมั่นใจสูง — ตาม ATLS ฉบับ 11 และ AO Spine/Praxis 2024 · ถ้าสถานการณ์เปลี่ยนเป็นชีพจรเร็ว ผิวเย็น FAST บวก คำตอบจะเป็นหาและหยุดแหล่งเลือดออก",
+ "mnemonic": "<b>'Neurogenic = Warm + Slow + Low → Pressor'</b>",
+ "guide": "Kwon BK, et al. A Clinical Practice Guideline for the Management of Patients With Acute Spinal Cord Injury: Recommendations on Hemodynamic Management (AO Spine/Praxis; Global Spine J 2024;14(3 Suppl):187S–211S); American College of Surgeons. Advanced Trauma Life Support (ATLS), 11th ed. (2025) — Spine and Spinal Cord Trauma",
+ "variants": [
+  "ผู้ป่วย SCI ระดับ T4 หลายสัปดาห์ต่อมา ความดันสูงมาก ปวดศีรษะ หน้าแดงเหงื่อออกเหนือรอยโรค → autonomic dysreflexia → นั่งตัวตรง หากระเพาะปัสสาวะเต็ม/อุจจาระอัด",
+  "SCI ระดับ C3–C5 → เฝ้าระวังหายใจล้มเหลวจาก phrenic nerve ตรวจ FVC บ่อย",
+  "ผู้สูงอายุหกล้มคอแหงน แขนอ่อนแรงมากกว่าขา → central cord syndrome"
+ ],
+ "src": "Unit 2.2 Emergency · Neurogenic shock after cervical SCI · Treatment · ปี 4–5 (Sx / Trauma, Neuro) + สรีรวิทยา ปี 1–2",
+ "tags": [
+  "2.2 Emergency",
+  "2.3.18 Injury & poisoning",
+  "2.3.6 Nervous system",
+  "2 Organ-system disorders",
+  "2.3 Diseases by system"
+ ]
+},
+{
+ "n": 132,
+ "stem": "A 30-year-old motorcyclist is brought to the emergency department after a high-speed crash. Bright red blood is spurting from a deep laceration on the medial right thigh and has soaked through the field dressing. He has snoring respirations and a GCS score of 12. Blood pressure is 84/50 mmHg, pulse 136/min, and SpO₂ 92% on room air. A team of several clinicians is present. According to current trauma life support principles, what should be done first?",
+ "opts": [
+  "Jaw thrust and airway suctioning",
+  "Rapid sequence intubation",
+  "Two large-bore IV lines",
+  "Focused assessment with sonography",
+  "Proximal thigh tourniquet"
+ ],
+ "ans": 4,
+ "interp": "เลือดแดง<b>พุ่ง</b>จากแผลลึกที่ต้นขาด้านในจนชุ่มผ้าปิดแผล (exsanguinating external hemorrhage) + ช็อก · หายใจกรน GCS 12 SpO₂ 92% → สิ่งที่ต้องทำก่อนตามหลักปัจจุบัน",
+ "why": "ATLS ฉบับ 11 (2025) เปลี่ยน primary survey จาก ABCDE เป็น <b>xABCDE</b> — <b>x = exsanguinating external hemorrhage</b> ต้องหยุดก่อนแม้แต่ airway เพราะเลือดออกจากหลอดเลือดแดงใหญ่ทำให้เสียชีวิตได้ในไม่กี่นาที เร็วกว่าการขาดออกซิเจนจากทางเดินหายใจที่ยังพอหายใจได้ และเป็นสาเหตุการตายที่ป้องกันได้มากที่สุดหลังบาดเจ็บ · แขนขา: <b>tourniquet วางเหนือแผล (สูง–แน่น) จนเลือดหยุดและคลำชีพจรปลายไม่ได้</b> บันทึกเวลา · บริเวณ junctional (ขาหนีบ รักแร้ คอ) ใช้ wound packing + กดแรง · ในทีมหลายคนทำหลายขั้นพร้อมกันได้ (เปิดทางเดินหายใจ เปิดเส้น) แต่ลำดับความสำคัญแรกคือหยุดเลือด · ATLS 11 ยังเน้น<b>แก้ช็อกก่อน RSI</b> (ยานำสลบทำให้ความดันตก) ให้เลือดมากกว่า crystalloid (crystalloid ไม่เกิน 1 L) และ permissive hypotension จนหยุดเลือดได้ · (ATLS ฉบับ 11: <b>xABCDE — ควบคุมเลือดออกภายนอกที่คุกคามชีวิตก่อน airway</b>)",
+ "wrong": {
+  "A": "ทางเดินหายใจสำคัญแต่ยังพอหายใจได้ (SpO₂ 92%) ขณะที่เลือดพุ่งคุกคามชีวิตเร็วกว่า · จะถูกถ้าผู้ป่วยอีกรายบาดเจ็บศีรษะ หายใจกรน มีเลือดและเศษฟันในปาก ไม่มีเลือดออกภายนอกรุนแรง — jaw thrust and airway suctioning",
+  "B": "RSI ขณะช็อกและเลือดยังพุ่งทำให้ความดันตกหรือหัวใจหยุด ATLS 11 ให้แก้ช็อกก่อน · จะถูกถ้าผู้ป่วยอีกรายบาดเจ็บศีรษะ GCS 6 ทางเดินหายใจไม่ปลอดภัย สัญญาณชีพคงที่หลังให้เลือดแล้ว ไม่มีเลือดออกภายนอก — rapid sequence intubation",
+  "C": "เปิดเส้นจำเป็นแต่ให้สารน้ำเข้าไปขณะเลือดยังพุ่งออกไม่ช่วย ต้องหยุดเลือดก่อน · จะถูกถ้าผู้ป่วยอีกรายถูกรถชน ช็อก ไม่มีเลือดออกภายนอก ทางเดินหายใจและการหายใจปกติ — two large-bore IV lines (circulation)",
+  "D": "FAST เป็น adjunct ของ circulation หาเลือดออกในช่องท้อง/เยื่อหุ้มหัวใจ ไม่ใช่สิ่งแรกเมื่อเห็นเลือดพุ่งภายนอก · จะถูกถ้าผู้ป่วยอีกรายถูกรถชน ช็อก ไม่มีแหล่งเลือดออกภายนอก ทางเดินหายใจและการหายใจปลอดภัย — focused assessment with sonography for trauma"
+ },
+ "trap": "ท่องจำ ‘A มาก่อนเสมอ’ จาก ATLS ฉบับเก่า — <b>ATLS 11: xABCDE เลือดพุ่งภายนอก → tourniquet ก่อน airway</b>",
+ "summary": [
+  "ATLS 11 (2025): xABCDE — x = exsanguinating external hemorrhage",
+  "แขนขา: tourniquet เหนือแผล แน่นจนเลือดหยุด บันทึกเวลา",
+  "Junctional: wound packing + กดแรง",
+  "แก้ช็อกก่อน RSI · เลือดแทน crystalloid (crystalloid ≤ 1 L)",
+  "Permissive hypotension จนกว่าจะหยุดเลือดได้ (ยกเว้น TBI)",
+  "ทีมทำหลายขั้นพร้อมกันได้ แต่ลำดับความสำคัญแรกคือหยุดเลือดที่คุกคามชีวิต"
+ ],
+ "opinion": "เห็นด้วยกับคำตอบ E ความมั่นใจสูง — ตาม ATLS ฉบับ 11 · ถ้าสถานการณ์เปลี่ยนเป็นเลือดซึมไม่พุ่งและทางเดินหายใจอุดตัน คำตอบจะเป็นเปิดทางเดินหายใจก่อน",
+ "mnemonic": "<b>'x ก่อน A: เลือดพุ่ง → รัดก่อน หายใจทีหลัง'</b>",
+ "guide": "American College of Surgeons Committee on Trauma. Advanced Trauma Life Support (ATLS), 11th ed. (2025) — Initial Assessment and Management (xABCDE)",
+ "variants": [
+  "แผลถูกยิงที่ขาหนีบ เลือดพุ่ง ใส่ tourniquet ไม่ได้ → wound packing ด้วย hemostatic gauze + กดแรง",
+  "ใส่ tourniquet ไว้นานกว่า 2 ชม. → ประเมินการถอดโดยทีมศัลยกรรม ระวัง reperfusion (K สูง)",
+  "ผู้บาดเจ็บช็อกที่ต้องใส่ท่อ → ให้เลือดและใช้ยานำสลบขนาดลด (เช่น ketamine) ก่อน RSI"
+ ],
+ "src": "Unit 2.2 Emergency · Trauma primary survey (xABCDE) · Treatment · ปี 4–5 (Sx / Trauma) · โจทย์หลอก (ลำดับใหม่ ATLS 11)",
+ "tags": [
+  "2.2 Emergency",
+  "2.3.18 Injury & poisoning",
+  "2 Organ-system disorders",
+  "2.3 Diseases by system"
+ ]
+},
+{
+ "n": 133,
+ "stem": "A 41-year-old man who works in a gold electroplating factory collapses after a chemical spill involving a cyanide salt solution. He had headache and dyspnea, then a generalized seizure. On arrival, he is unresponsive. Blood pressure is 76/40 mmHg, pulse 124/min, respiratory rate 28/min, and SpO₂ 98% on 100% oxygen. Arterial pH is 7.08 and lactate 14 mmol/L. Venous blood appears bright red, and venous PO₂ is markedly elevated. Methemoglobin and carboxyhemoglobin levels are normal. He has been decontaminated. What is the most appropriate antidote?",
+ "opts": [
+  "Hyperbaric oxygen",
+  "IV hydroxocobalamin",
+  "IV methylene blue",
+  "IV atropine",
+  "IV fomepizole"
+ ],
+ "ans": 1,
+ "interp": "ทำงานชุบทอง สัมผัสสารละลายเกลือ cyanide → ปวดศีรษะ หอบ ชัก หมดสติ ความดันต่ำ · <b>lactic acidosis รุนแรง (lactate 14) ทั้งที่ SpO₂ ปกติ</b> · <b>เลือดดำแดงสด PO₂ ในหลอดเลือดดำสูง</b> (เนื้อเยื่อใช้ O₂ ไม่ได้) · MetHb และ COHb ปกติ = พิษ cyanide",
+ "why": "Cyanide จับ Fe³⁺ ของ <b>cytochrome c oxidase (complex IV)</b> ในไมโทคอนเดรีย → oxidative phosphorylation หยุด เซลล์ใช้ O₂ ไม่ได้ → anaerobic metabolism → <b>lactic acidosis รุนแรง</b> · O₂ ไม่ถูกดึงไปใช้ เลือดดำจึงมี O₂ สูง (arteriovenous O₂ difference แคบ) และ SpO₂ ปกติ (ชีวเคมี/สรีรวิทยา ปี 1–2) · อวัยวะที่ใช้พลังงานสูงล้มเหลวก่อน: สมอง (ชัก หมดสติ) หัวใจ (ความดันต่ำ arrhythmia) · แหล่ง: อุตสาหกรรมชุบโลหะ/สกัดทอง ควันไฟไหม้พลาสติก มันสำปะหลังดิบ เมล็ดแอปริคอต nitroprusside ขนาดสูง · รักษา: O₂ 100% ประคับประคอง และ <b>hydroxocobalamin 5 g IV (เด็ก 70 mg/kg)</b> จับ cyanide เป็น <b>cyanocobalamin</b> ขับทางปัสสาวะ (ผิวและปัสสาวะสีแดง รบกวนผล lab ที่วัดด้วยสี) ปลอดภัยแม้ร่วมพิษ CO · ทางเลือก: sodium nitrite (สร้าง MetHb จับ cyanide ระวังในพิษ CO) + sodium thiosulfate (ให้ rhodanese เปลี่ยนเป็น thiocyanate) · (Goldfrank's / toxicology references: <b>พิษ cyanide ที่มีอาการรุนแรง → hydroxocobalamin เป็นยาต้านพิษลำดับแรก</b>)",
+ "wrong": {
+  "A": "HBO ไม่แก้การยับยั้ง cytochrome oxidase จาก cyanide และ COHb ปกติ · จะถูกถ้าผู้ป่วยอีกรายสูด CO จากเครื่องปั่นไฟในห้องปิด หมดสติไปชั่วคราว COHb 28% ทางเดินหายใจปลอดภัย — hyperbaric oxygen",
+  "C": "Methylene blue รักษา methemoglobinemia ซึ่งในโจทย์ MetHb ปกติ · จะถูกถ้าผู้ป่วยอีกรายได้ dapsone แล้วตัวเขียว SpO₂ ราว 85% ไม่ขึ้นแม้ให้ O₂ เลือดสีช็อกโกแลต MetHb 35% — IV methylene blue",
+  "D": "Atropine ใช้กับพิษ organophosphate (cholinergic) ซึ่งมีน้ำลาย เสมหะมาก ม่านตาเล็ก หลอดลมตีบ ไม่ใช่เลือดดำแดงสด · จะถูกถ้าผู้ป่วยอีกรายเป็นเกษตรกรพ่นยาฆ่าแมลง มีน้ำลายเสมหะมาก ม่านตาเล็ก หายใจมีเสียงวี้ด ชีพจรช้า — IV atropine",
+  "E": "Fomepizole ยับยั้ง alcohol dehydrogenase ใช้ในพิษ methanol/ethylene glycol · จะถูกถ้าผู้ป่วยอีกรายดื่มเหล้าเถื่อน 24 ชม.ก่อน ตามัว high anion gap metabolic acidosis และ osmolal gap สูง — IV fomepizole"
+ },
+ "trap": "เห็น SpO₂ 98% แล้วคิดว่าการขนส่ง O₂ ปกติ — <b>lactic acidosis รุนแรง + เลือดดำแดงสด/PO₂ ดำสูง = เซลล์ใช้ O₂ ไม่ได้ (cyanide)</b>",
+ "summary": [
+  "Cyanide ยับยั้ง cytochrome c oxidase → lactic acidosis, เลือดดำแดงสด, SpO₂ ปกติ",
+  "แหล่ง: ชุบโลหะ/สกัดทอง ควันไฟไหม้พลาสติก มันสำปะหลังดิบ nitroprusside",
+  "อาการ: ปวดศีรษะ หอบ ชัก หมดสติ ความดันต่ำ arrhythmia",
+  "Hydroxocobalamin 5 g IV → cyanocobalamin (ปลอดภัยในผู้สูดควันร่วม CO)",
+  "ทางเลือก: sodium nitrite + sodium thiosulfate",
+  "สูดควันไฟ + ซึม/ความดันต่ำ + lactate สูงมาก → ให้ hydroxocobalamin"
+ ],
+ "opinion": "เห็นด้วยกับคำตอบ B ความมั่นใจสูง — ตาม Goldfrank's Toxicologic Emergencies · ถ้าสถานการณ์เปลี่ยนเป็นเลือดสีช็อกโกแลตและ MetHb สูง คำตอบจะเป็น methylene blue",
+ "mnemonic": "<b>'Cyanide = แดงสดแต่หายใจไม่ได้ (เซลล์) → Hydroxo-cobalamin (B12a) จับ CN'</b>",
+ "guide": "Nelson LS, et al. Goldfrank's Toxicologic Emergencies, 11th ed. (2019) — Cyanide and Hydrogen Sulfide; Hydroxocobalamin (Antidotes in Depth)",
+ "variants": [
+  "เด็กกินมันสำปะหลังดิบหรือเมล็ดแอปริคอตจำนวนมาก แล้วซึม อาเจียน หายใจเร็ว lactate สูง → พิษ cyanide",
+  "ผู้ป่วยได้ sodium nitroprusside ขนาดสูงหลายวัน เกิด metabolic acidosis ซึม → cyanide toxicity → หยุดยา ให้ hydroxocobalamin/thiosulfate",
+  "คนงานลงบ่อบำบัดน้ำเสีย หมดสติทันที กลิ่นไข่เน่า → hydrogen sulfide → ออกจากที่เกิดเหตุ O₂"
+ ],
+ "src": "Unit 2.2 Emergency · Cyanide poisoning · Treatment · ปี 4–5 (Med / Tox) + ชีวเคมี ปี 1–2",
+ "tags": [
+  "2.2 Emergency",
+  "2.3.18 Injury & poisoning",
+  "2.3.19 External causes",
+  "2 Organ-system disorders",
+  "2.3 Diseases by system"
+ ]
+},
+{
+ "n": 134,
+ "stem": "A 36-year-old woman, G3P2, at 39 weeks' gestation is in active labor. Shortly after spontaneous rupture of membranes, she suddenly becomes agitated, says she feels something is wrong, and develops severe dyspnea, cyanosis, and a generalized seizure. Blood pressure falls to 62/30 mmHg, and SpO₂ is 76%. The fetal heart rate drops to 60/min. Within 20 minutes, she has bleeding from IV sites and continuous vaginal bleeding; fibrinogen is 80 mg/dL and platelets 52,000/µL. She had no fever, and blood pressure during pregnancy was normal. What is the most likely diagnosis?",
+ "opts": [
+  "Pulmonary thromboembolism",
+  "Eclampsia",
+  "Amniotic fluid embolism",
+  "Anaphylaxis",
+  "Peripartum cardiomyopathy"
+ ],
+ "ans": 2,
+ "interp": "ระหว่างเจ็บครรภ์คลอดหลังถุงน้ำแตก → <b>เกิดทันที: กระสับกระส่าย (รู้สึกว่าจะตาย) หอบ เขียว ชัก ความดันตก SpO₂ ตก</b> FHR ลดลง → ภายใน 20 นาที <b>เลือดออกตามรอยเข็มและทางช่องคลอด fibrinogen 80 เกล็ดเลือดต่ำ (DIC)</b> · ไม่มีไข้ ความดันระหว่างตั้งครรภ์ปกติ",
+ "why": "<b>Amniotic fluid embolism (AFE)</b> เกิดเมื่อส่วนประกอบของน้ำคร่ำ/ทารกเข้าสู่กระแสเลือดมารดาแล้วกระตุ้นปฏิกิริยาคล้าย anaphylactoid และ complement → ระยะแรกหลอดเลือดปอดหดตัวรุนแรง <b>RV ล้มเหลวเฉียบพลัน</b> hypoxia ช็อก ตามด้วย LV ล้มเหลว · tissue factor ในน้ำคร่ำกระตุ้น <b>DIC เกิดเร็วและรุนแรง</b> (พยาธิ/สรีรวิทยา ปี 2) · เกณฑ์ SMFM (Clark 2016) สำหรับรายงาน AFE: (1) หัวใจหยุดเต้นทันที หรือความดันต่ำร่วมกับหายใจล้มเหลว (2) overt DIC (3) เกิดระหว่างคลอดหรือภายใน 30 นาทีหลังรกคลอด (4) ไม่มีไข้ · รักษา: ABC/CPR คุณภาพสูง (เคลื่อนมดลูกไปทางซ้าย) · <b>perimortem cesarean ภายใน 5 นาทีถ้าหัวใจหยุดเต้น</b> เมื่อมดลูกสูงถึง/เหนือสะดือ · ยาเพิ่มการบีบตัว/ลด afterload ของ RV · <b>แก้ DIC เร็ว</b> (เลือด FFP cryoprecipitate เกล็ดเลือด) อย่ารอผล lab · (SMFM Clinical Guideline No. 9 2016: AFE เป็น<b>การวินิจฉัยทางคลินิก</b> — cardiorespiratory collapse ทันที + DIC ระหว่างคลอดหรือหลังคลอดทันที)",
+ "wrong": {
+  "A": "PE ทำให้หอบและช็อกได้ แต่ไม่ทำให้ DIC เกิดเร็วรุนแรงภายในไม่กี่นาที · จะถูกถ้าผู้ป่วยอีกรายเป็นหญิงหลังผ่าตัดคลอด 5 วัน ขาซ้ายบวม หอบเฉียบพลัน เจ็บหน้าอกเวลาหายใจ ชีพจรเร็ว การแข็งตัวของเลือดปกติ",
+  "B": "Eclampsia ชักร่วมความดันสูงและ preeclampsia ไม่ใช่ความดันตกและ DIC ทันที · จะถูกถ้าผู้ป่วยอีกรายตั้งครรภ์ 36 สัปดาห์ ความดัน 170/112 proteinuria ปวดศีรษะ แล้วชักเกร็งกระตุกทั้งตัว",
+  "D": "Anaphylaxis มีผื่นลมพิษ angioedema หลอดลมตีบ หลังได้ยา/สารก่อภูมิแพ้ และ DIC ไม่ใช่ลักษณะเด่น · จะถูกถ้าผู้ป่วยอีกรายได้ cefazolin ก่อนผ่าตัดคลอด แล้วภายใน 5 นาทีมีลมพิษทั่วตัว หายใจวี้ด ความดันตก",
+  "E": "Peripartum cardiomyopathy เกิดค่อยเป็นค่อยไปเป็นวัน–สัปดาห์ ในเดือนท้าย–หลังคลอด ด้วยอาการหัวใจล้มเหลว ไม่มี DIC · จะถูกถ้าผู้ป่วยอีกรายหลังคลอด 3 สัปดาห์ เหนื่อยง่ายขึ้นเรื่อย ๆ นอนราบไม่ได้ ขาบวม echo LVEF 30%"
+ },
+ "trap": "เห็นชักแล้วตอบ eclampsia หรือเห็นหอบช็อกแล้วตอบ PE — <b>cardiorespiratory collapse ทันทีระหว่างคลอด + DIC เร็ว = AFE</b>",
+ "summary": [
+  "AFE: ระหว่างคลอด/หลังรกคลอด ≤ 30 นาที — hypoxia + ความดันตก/หัวใจหยุด + DIC",
+  "อาการนำ: กระสับกระส่าย รู้สึกว่าจะตาย ชัก FHR ลดลง",
+  "กลไก: RV ล้มเหลวจากหลอดเลือดปอดหดตัว → LV ล้มเหลว + DIC (tissue factor)",
+  "วินิจฉัยทางคลินิก ไม่ต้องรอผลตรวจ",
+  "หัวใจหยุด: CPR + left uterine displacement + perimortem cesarean ภายใน 5 นาที",
+  "แก้ DIC เร็ว: FFP cryoprecipitate เกล็ดเลือด"
+ ],
+ "opinion": "เห็นด้วยกับคำตอบ C ความมั่นใจสูง — ครบเกณฑ์ SMFM 2016 · ถ้าสถานการณ์เปลี่ยนเป็นเกิดหลังคลอด 5 วันพร้อมขาบวมและไม่มี DIC คำตอบจะเป็น pulmonary embolism",
+ "mnemonic": "<b>'AFE = 3H ทันที: Hypoxia · Hypotension · Hemorrhage (DIC)'</b>",
+ "guide": "Society for Maternal-Fetal Medicine (SMFM), Pacheco LD, et al. Amniotic fluid embolism: diagnosis and management. Clinical Guideline No. 9 (Am J Obstet Gynecol 2016;215:B16–B24); Clark SL, et al. Proposed diagnostic criteria for the case definition of amniotic fluid embolism in research studies (Am J Obstet Gynecol 2016;215:408–412)",
+ "variants": [
+  "หญิงตั้งครรภ์ 34 สัปดาห์ หัวใจหยุดเต้น → CPR + ดันมดลูกไปทางซ้าย + perimortem cesarean ภายใน 5 นาที",
+  "หลังคลอดตกเลือดมาก fibrinogen &lt; 200 mg/dL → ให้ cryoprecipitate/fibrinogen concentrate เร็ว",
+  "หญิงหลังคลอดชักใน 48 ชม. ความดัน 168/110 → postpartum eclampsia → MgSO₄"
+ ],
+ "src": "Unit 2.2 Emergency · Amniotic fluid embolism · Diagnosis · ปี 4–5 (OB-GYN) + พยาธิวิทยา ปี 2",
+ "tags": [
+  "2.2 Emergency",
+  "2.3.15 Pregnancy, childbirth & puerperium",
+  "2 Organ-system disorders",
+  "2.3 Diseases by system"
+ ]
+},
+{
+ "n": 135,
+ "stem": "A 29-year-old woman, G1P0, at 35 weeks' gestation presents with headache. Blood pressure is 172/114 mmHg and remains 170/112 mmHg on repeat measurement 15 minutes later. She has 3+ proteinuria. Platelets are 168,000/µL, AST 32 U/L, and creatinine 0.7 mg/dL. She has no visual symptoms or epigastric pain. Fetal heart rate tracing is reassuring. IV access is available, and magnesium sulfate infusion has been started. What is the most appropriate next step?",
+ "opts": [
+  "Observe and recheck BP in 4 hours",
+  "IV enalaprilat",
+  "IV sodium nitroprusside",
+  "IV labetalol",
+  "Emergency cesarean delivery"
+ ],
+ "ans": 3,
+ "interp": "ตั้งครรภ์ 35 สัปดาห์ ปวดศีรษะ <b>ความดัน ≥ 160/110 ยืนยันซ้ำใน 15 นาที</b> + proteinuria = <b>preeclampsia with severe features</b> (acute-onset severe hypertension) · lab ปกติ ทารกปกติ · เริ่ม MgSO₄ แล้ว มีเส้นเลือด → ขั้นต่อไป",
+ "why": "ความดัน systolic ≥ 160 หรือ diastolic ≥ 110 ที่คงอยู่ ≥ 15 นาที = <b>acute-onset severe hypertension</b> เสี่ยงเลือดออกในสมองซึ่งเป็นสาเหตุสำคัญของการตายมารดา → <b>ให้ยาลดความดันโดยเร็ว ภายใน 30–60 นาที</b> · ยาแรก: <b>IV labetalol</b> (20 mg แล้วเพิ่มเป็น 40, 80 mg ทุก 10 นาที; ห้ามในหอบหืด/หัวใจล้มเหลว/ชีพจรช้า), IV hydralazine (5–10 mg) หรือ <b>oral immediate-release nifedipine</b> (10–20 mg; ใช้ได้โดยเฉพาะเมื่อไม่มีเส้นเลือด) · เป้าไม่ลดเร็วจนต่ำเกิน (ราว 140–150/90–100) เพราะเลือดไปรกลด · MgSO₄ ป้องกันชัก <b>ไม่ใช่ยาลดความดัน</b> · preeclampsia with severe features ที่ ≥ 34 สัปดาห์ → วางแผนคลอดหลังทำให้มารดาคงที่ (ไม่จำเป็นต้องผ่าตัดทันที ชักนำคลอดได้) · ห้าม ACE inhibitor/ARB ระหว่างตั้งครรภ์ · (ACOG CO 767 / PB 222: severe hypertension ที่ยืนยันแล้ว → <b>IV labetalol, IV hydralazine หรือ oral IR nifedipine ภายใน 30–60 นาที</b>)",
+ "wrong": {
+  "A": "ความดันรุนแรงที่ยืนยันแล้วต้องรักษาภายใน 30–60 นาที การรอ 4 ชม.เสี่ยง stroke · จะถูกถ้าผู้ป่วยอีกรายเป็น gestational hypertension ความดัน 146/94 ไม่มีอาการ lab ปกติ — observe and recheck BP in 4 hours",
+  "B": "ACE inhibitor ห้ามใช้ระหว่างตั้งครรภ์ (ไตทารกผิดปกติ oligohydramnios) · จะถูกถ้าผู้ป่วยอีกรายเป็น hypertensive emergency ที่ไม่ได้ตั้งครรภ์ มีหัวใจล้มเหลว (LV failure) — IV enalaprilat",
+  "C": "Nitroprusside ใช้เป็นทางเลือกสุดท้ายในหญิงตั้งครรภ์เพราะเสี่ยงพิษ cyanide ต่อทารกเมื่อใช้นาน · จะถูกถ้าผู้ป่วยอีกรายไม่ได้ตั้งครรภ์ เป็น hypertensive emergency ร่วม acute LV failure น้ำท่วมปอด ใน ICU ที่ monitor ความดันในหลอดเลือดแดงได้ — IV sodium nitroprusside",
+  "E": "ครรภ์ ≥ 34 สัปดาห์ควรคลอด แต่ต้องทำให้มารดาคงที่ก่อน (ลดความดัน MgSO₄) และไม่จำเป็นต้องผ่าตัดถ้าทารกปกติ · จะถูกถ้าผู้ป่วยอีกรายเป็น preeclampsia ที่ FHR ช้าค้าง (fetal bradycardia) ไม่ฟื้น ปากมดลูกยังไม่เปิด — emergency cesarean delivery"
+ },
+ "trap": "ให้ MgSO₄ แล้วคิดว่าพอ — <b>MgSO₄ ป้องกันชัก ไม่ลดความดัน</b> · ความดัน ≥ 160/110 ยืนยันแล้ว → <b>ยาลดความดันภายใน 30–60 นาที</b>",
+ "summary": [
+  "Severe hypertension ในครรภ์: ≥ 160/110 ยืนยันภายใน 15 นาที → รักษาภายใน 30–60 นาที",
+  "ยาแรก: IV labetalol, IV hydralazine, oral IR nifedipine",
+  "MgSO₄ ป้องกันชัก ไม่ใช่ยาลดความดัน",
+  "ห้าม ACE inhibitor/ARB ระหว่างตั้งครรภ์",
+  "Preeclampsia with severe features ≥ 34 สัปดาห์ → คลอดหลังมารดาคงที่",
+  "Labetalol ห้ามในหอบหืด หัวใจล้มเหลว ชีพจรช้า"
+ ],
+ "opinion": "เห็นด้วยกับคำตอบ D ความมั่นใจสูง — ตาม ACOG CO 767 และ PB 222 · ถ้าสถานการณ์เปลี่ยนเป็นไม่มีเส้นเลือด คำตอบจะเป็น oral immediate-release nifedipine",
+ "mnemonic": "<b>'160/110 × 15 นาที → ‘LHN’ (Labetalol · Hydralazine · Nifedipine) ภายใน 1 ชม.'</b>",
+ "guide": "American College of Obstetricians and Gynecologists. ACOG Committee Opinion No. 767: Emergent Therapy for Acute-Onset, Severe Hypertension During Pregnancy and the Postpartum Period (Obstet Gynecol 2019;133:e174–e180); ACOG Practice Bulletin No. 222: Gestational Hypertension and Preeclampsia (Obstet Gynecol 2020;135:e237–e260)",
+ "variants": [
+  "หญิงตั้งครรภ์ความดัน 170/112 ไม่มีเส้นเลือด → oral immediate-release nifedipine 10–20 mg",
+  "หลังคลอด 3 วัน ความดัน 168/110 ปวดศีรษะ → postpartum preeclampsia → ยาลดความดัน + MgSO₄",
+  "ได้ MgSO₄ แล้ว reflex หาย หายใจ 8/นาที → Mg toxicity → หยุดยา ให้ calcium gluconate"
+ ],
+ "src": "Unit 2.2 Emergency · Acute-onset severe hypertension in pregnancy · Treatment · ปี 4–5 (OB-GYN)",
+ "tags": [
+  "2.2 Emergency",
+  "2.3.15 Pregnancy, childbirth & puerperium",
+  "2.3.9 Circulatory",
+  "2 Organ-system disorders",
+  "2.3 Diseases by system"
+ ]
+},
+{
+ "n": 136,
+ "stem": "A 22-year-old woman presents 3 days after an unsafe induced abortion performed outside a health facility at about 12 weeks' gestation. She has fever, lower abdominal pain, and foul-smelling vaginal discharge. Temperature is 39.4 °C, blood pressure 92/58 mmHg, and pulse 122/min. The uterus is enlarged and tender, and the cervical os is open with tissue visible. Transvaginal ultrasound shows retained products of conception. There is no free air on radiograph. Blood cultures have been drawn, and IV fluids have been started. What is the most appropriate next step?",
+ "opts": [
+  "IV antibiotics and uterine evacuation",
+  "Oral antibiotics and outpatient review",
+  "IV antibiotics alone for 48 hours",
+  "Misoprostol and discharge home",
+  "Total abdominal hysterectomy"
+ ],
+ "ans": 0,
+ "interp": "ทำแท้งที่ไม่ปลอดภัย 3 วัน → ไข้ ปวดท้องน้อย ตกขาวเหม็น มดลูกโตกดเจ็บ ปากมดลูกเปิดเห็นชิ้นเนื้อ US พบเนื้อเยื่อค้าง · <b>ความดันต่ำ ชีพจรเร็ว</b> = <b>septic abortion ร่วม sepsis</b> · ไม่มีลมรั่ว (ไม่สงสัยมดลูก/ลำไส้ทะลุ)",
+ "why": "Septic abortion = การแท้ง (มักเป็นการทำแท้งไม่ปลอดภัยหรือแท้งไม่ครบ) ร่วมการติดเชื้อในมดลูก เชื้อผสมจากช่องคลอด/ลำไส้ (anaerobe, E. coli, Streptococcus, Clostridium) · <b>เนื้อเยื่อที่ค้างเป็นแหล่งเชื้อ</b> ยาปฏิชีวนะอย่างเดียวไม่พอ ต้อง<b>source control</b> (หลักการเดียวกับ sepsis ทั่วไป) · รักษา: resuscitation ตามหลัก sepsis + <b>IV broad-spectrum antibiotic ทันที</b> (เช่น clindamycin + gentamicin หรือ ampicillin + gentamicin + metronidazole หรือ piperacillin–tazobactam) + <b>uterine evacuation เร็ว (ภายในไม่กี่ชั่วโมงหลังเริ่มยา)</b> ด้วย vacuum aspiration · ไม่ดีขึ้น สงสัยทะลุ มี myometrial abscess หรือ Clostridium (ก๊าซในกล้ามเนื้อมดลูก เม็ดเลือดแดงแตก) → laparotomy ± hysterectomy · ให้ tetanus prophylaxis · (WHO Abortion care guideline 2022 และ ACOG: <b>septic abortion → IV antibiotic ร่วมกับ uterine evacuation โดยเร็ว</b> ไม่รอให้ไข้ลง)",
+ "wrong": {
+  "B": "Sepsis (ความดันต่ำ ชีพจรเร็ว) และเนื้อเยื่อค้าง ต้องรับไว้และให้ยาทางหลอดเลือด · จะถูกถ้าผู้ป่วยอีกรายหลังแท้งครบมี endometritis ไข้ต่ำ ๆ สัญญาณชีพคงที่ US ไม่มีเนื้อเยื่อค้าง ติดตามได้ — oral antibiotics and outpatient review",
+  "C": "ยาปฏิชีวนะอย่างเดียวไม่กำจัดแหล่งเชื้อ (เนื้อเยื่อที่ค้าง) การรอ 48 ชม.ทำให้ sepsis แย่ลง · จะถูกถ้าผู้ป่วยอีกรายเป็น pelvic inflammatory disease รุนแรงที่ไม่ได้ตั้งครรภ์ ไข้สูง กินยาไม่ได้ ไม่มี tubo-ovarian abscess — IV antibiotics และประเมินใน 48–72 ชม.",
+  "D": "ห้ามจำหน่ายผู้ป่วย sepsis และ misoprostol ขับเนื้อเยื่อช้าไม่แน่นอน · จะถูกถ้าผู้ป่วยอีกรายแท้งไม่ครบในไตรมาสแรก ไม่มีไข้ สัญญาณชีพคงที่ เลือดออกไม่มาก เลือกการรักษาด้วยยา — misoprostol and discharge home (นัดติดตาม)",
+  "E": "Hysterectomy ใช้เมื่อไม่ตอบสนองต่อยาและการขูด มดลูกทะลุ มีฝีในกล้ามเนื้อมดลูก หรือเนื้อตายจาก Clostridium · จะถูกถ้าผู้ป่วยอีกรายหลังขูดมดลูกและได้ยาแล้วยังช็อก มีเม็ดเลือดแดงแตกรุนแรง CT พบก๊าซในกล้ามเนื้อมดลูก — total abdominal hysterectomy"
+ },
+ "trap": "ให้ยาฆ่าเชื้อแล้ว ‘รอไข้ลงก่อนค่อยขูด’ — <b>septic abortion ต้อง source control: ขูด/ดูดเนื้อเยื่อค้างโดยเร็วหลังเริ่ม IV antibiotic</b>",
+ "summary": [
+  "Septic abortion: หลังแท้ง/ทำแท้ง + ไข้ ปวดท้อง ตกขาวเหม็น มดลูกกดเจ็บ ± sepsis",
+  "รักษา: resuscitation + IV broad-spectrum antibiotic + uterine evacuation โดยเร็ว",
+  "เนื้อเยื่อที่ค้างคือแหล่งเชื้อ — ยาอย่างเดียวไม่พอ",
+  "ไม่ดีขึ้น/ทะลุ/ฝี/Clostridium → laparotomy ± hysterectomy",
+  "ให้ tetanus prophylaxis",
+  "สงสัยมดลูกทะลุ: ลมใต้กระบังลม ปวดทั่วท้อง → ผ่าตัด"
+ ],
+ "opinion": "เห็นด้วยกับคำตอบ A ความมั่นใจสูง — ตาม WHO Abortion care guideline 2022 และหลัก sepsis source control (SSC) · ถ้าสถานการณ์เปลี่ยนเป็นมีก๊าซในกล้ามเนื้อมดลูกและช็อกไม่ตอบสนองหลังขูด คำตอบจะเป็น hysterectomy",
+ "mnemonic": "<b>'Septic abortion = ยา + ขูด (Antibiotics + Aspiration) ไม่รอไข้ลง'</b>",
+ "guide": "World Health Organization. Abortion care guideline (2022); Evans L, et al. Surviving Sepsis Campaign: international guidelines for management of sepsis and septic shock 2021 (Crit Care Med 2021;49:e1063–e1143) — source control",
+ "variants": [
+  "แท้งไม่ครบ เลือดออกมาก ความดันต่ำ ไม่มีไข้ → resuscitation + manual vacuum aspiration",
+  "หลังทำแท้ง ปวดท้องทั่ว ลมใต้กระบังลม → มดลูก/ลำไส้ทะลุ → laparotomy",
+  "หลังแท้ง 2 สัปดาห์ hCG ไม่ลด เลือดออกกระปริบกระปรอย → ตรวจหาเนื้อเยื่อค้างหรือ gestational trophoblastic disease"
+ ],
+ "src": "Unit 2.2 Emergency · Septic abortion · Treatment · ปี 4–5 (OB-GYN)",
+ "tags": [
+  "2.2 Emergency",
+  "2.3.15 Pregnancy, childbirth & puerperium",
+  "2.3.1 Infectious & parasitic",
+  "2 Organ-system disorders",
+  "2.3 Diseases by system"
+ ]
+},
+{
+ "n": 137,
+ "stem": "A 34-year-old man was hammering a steel chisel when he felt something strike his right eye. He now has pain and blurred vision. Visual acuity is counting fingers in the right eye. There is a small full-thickness corneal laceration with a positive Seidel test, a shallow anterior chamber, and a teardrop-shaped pupil pointing toward the wound. A rigid eye shield has been placed. Which imaging study is most appropriate?",
+ "opts": [
+  "MRI of the orbits",
+  "Ocular B-scan ultrasonography",
+  "Plain orbital radiographs",
+  "No imaging is necessary",
+  "Noncontrast CT of the orbits"
+ ],
+ "ans": 4,
+ "interp": "ตอกสิ่วเหล็ก (โลหะกระทบโลหะ ความเร็วสูง) → สายตาลด <b>แผลกระจกตาทะลุ Seidel บวก ช่องหน้าม่านตาตื้น รูม่านตารูปหยดน้ำชี้ไปที่แผล</b> = <b>open globe injury</b> ที่เสี่ยงมี <b>intraocular foreign body (IOFB) ที่เป็นโลหะ</b> → เลือกการตรวจภาพ",
+ "why": "Open globe = แผลทะลุผนังลูกตาเต็มความหนา (กระจกตา/ตาขาว) · สงสัยเมื่อ: กลไกความเร็วสูง (ตอกโลหะ เจียร์) Seidel บวก ช่องหน้าม่านตาตื้น/ลึกผิดปกติ รูม่านตาผิดรูป เลือดออกใต้เยื่อบุตาโดยรอบ 360° ความดันตาต่ำ · <b>หา IOFB ด้วย noncontrast thin-cut CT orbits</b> (ไวต่อโลหะ ทำได้เร็ว ไม่กดลูกตา) · <b>ห้าม MRI จนกว่าจะตัดโลหะได้</b> (เศษเหล็กเคลื่อนในสนามแม่เหล็ก) · หลีกเลี่ยงการกดลูกตา (B-scan ทำเมื่อปิดแผลแล้วหรือโดยผู้เชี่ยวชาญอย่างระมัดระวัง) · ดูแลก่อนผ่าตัด: ครอบตาด้วย rigid shield ไม่ปิดแผลกด ไม่หยอดยา/วัดความดันตา งดน้ำงดอาหาร ยาแก้ปวด/กันอาเจียน (การเบ่งทำให้เนื้อในลูกตาไหลออก) <b>IV antibiotic ป้องกัน endophthalmitis</b> tetanus prophylaxis ส่งจักษุแพทย์ผ่าตัดเย็บโดยเร็ว · (ACR Appropriateness Criteria และแนวทางจักษุวิทยา: สงสัย open globe/IOFB → <b>noncontrast CT orbits</b>)",
+ "wrong": {
+  "A": "MRI อาจทำให้เศษโลหะในตาเคลื่อนและทำลายลูกตา ห้ามจนกว่าจะตัดโลหะได้ · จะถูกถ้าผู้ป่วยอีกรายถูกกิ่งไม้แทงตา CT ไม่พบสิ่งแปลกปลอมแต่ยังสงสัยเศษไม้ (organic IOFB) และตัดโลหะได้แล้ว — MRI of the orbits",
+  "B": "B-scan ต้องวางหัวตรวจบนเปลือกตา แรงกดอาจทำให้เนื้อในลูกตาไหลออกทางแผล · จะถูกถ้าผู้ป่วยอีกรายถูกกระแทกตาแบบปิด (closed globe) มีเลือดออกในวุ้นตาจนมองจอตาไม่เห็น — ocular B-scan ultrasonography หา retinal detachment",
+  "C": "X-ray เห็นโลหะได้แต่บอกตำแหน่งไม่แม่นและพลาดชิ้นเล็ก/ไม่ใช่โลหะ · จะถูกถ้าผู้ป่วยอีกรายเป็นช่างเชื่อมที่จะทำ MRI สมองตามนัด ไม่มีอาการทางตา ต้องคัดกรองเศษโลหะในเบ้าตาก่อนเข้าเครื่อง — plain orbital radiographs",
+  "D": "กลไกตอกโลหะ + open globe ต้องหา IOFB เสมอ · จะถูกถ้าผู้ป่วยอีกรายมีแผลถลอกกระจกตาจากเล็บข่วน Seidel ลบ ช่องหน้าม่านตาปกติ ไม่มีกลไกความเร็วสูง — no imaging is necessary (ย้อม fluorescein ก็พอ)"
+ },
+ "trap": "นึกว่า MRI ดูเนื้อเยื่อละเอียดกว่า หรือส่ง B-scan หา IOFB — <b>open globe + กลไกโลหะ = CT orbits ไม่ฉีดสี</b> · MRI ห้าม · อย่ากดลูกตา",
+ "summary": [
+  "Open globe: Seidel บวก ช่องหน้าม่านตาผิดปกติ รูม่านตารูปหยดน้ำ เลือดใต้เยื่อบุตา 360°",
+  "หา IOFB: noncontrast thin-cut CT orbits",
+  "ห้าม MRI จนตัดโลหะได้ · หลีกเลี่ยงการกดลูกตา",
+  "ดูแล: rigid shield, NPO, ยาแก้ปวด/กันอาเจียน, IV antibiotic, tetanus",
+  "ส่งจักษุแพทย์ผ่าตัดเย็บโดยเร็ว (ป้องกัน endophthalmitis)",
+  "ไม่หยอดยา ไม่วัดความดันตา ไม่ดึงสิ่งที่ปักอยู่ออก"
+ ],
+ "opinion": "เห็นด้วยกับคำตอบ E ความมั่นใจสูง — ตาม ACR Appropriateness Criteria และหลักจักษุวิทยาฉุกเฉิน · ถ้าสถานการณ์เปลี่ยนเป็นเศษไม้และ CT ไม่พบ คำตอบจะเป็น MRI หลังตัดโลหะได้แล้ว",
+ "mnemonic": "<b>'Metal in eye → CT, not MRI · Shield, don't squeeze'</b>",
+ "guide": "American College of Radiology. ACR Appropriateness Criteria® Orbits, Vision and Visual Loss; American Academy of Ophthalmology. Basic and Clinical Science Course (BCSC) Section 8: External Disease and Cornea (2024–2025) — Ocular Trauma",
+ "variants": [
+  "สิ่วเหล็กยังปักคาอยู่ในตา → ห้ามดึงออก ยึดไว้ ครอบตาไม่ให้กด ส่งผ่าตัด",
+  "แผลกระจกตาทะลุ 2 วันต่อมา ปวดตามากขึ้น ตามัว hypopyon → endophthalmitis → intravitreal antibiotic",
+  "บาดเจ็บตาข้างหนึ่ง สัปดาห์ต่อมาอักเสบทั้งสองข้าง → sympathetic ophthalmia"
+ ],
+ "src": "Unit 2.2 Emergency · Open globe injury with suspected IOFB · Laboratory & imaging · ปี 4–5 (Eye / EM)",
+ "tags": [
+  "2.2 Emergency",
+  "2.3.7 Eye & adnexa",
+  "2.3.18 Injury & poisoning",
+  "2 Organ-system disorders",
+  "2.3 Diseases by system"
+ ]
+},
+{
+ "n": 138,
+ "stem": "A 74-year-old man with an indwelling urinary catheter is brought from a nursing home because of penile pain and swelling for 6 hours. The foreskin was retracted during catheter care and was not returned. Examination shows a tight, edematous ring of foreskin proximal to a swollen but pink glans. Capillary refill of the glans is normal, and the catheter is draining clear urine. What is the most appropriate initial management?",
+ "opts": [
+  "Warm compresses and observation",
+  "Manual reduction of the foreskin",
+  "Emergency circumcision",
+  "Removal of the urinary catheter",
+  "Topical corticosteroid cream"
+ ],
+ "ans": 1,
+ "interp": "ใส่สายสวนปัสสาวะ ร่นหนังหุ้มปลายแล้วไม่ได้ดึงกลับ 6 ชม. → <b>วงหนังหุ้มบวมรัดอยู่หลัง glans</b> glans บวมแต่ยังชมพู capillary refill ปกติ = <b>paraphimosis ที่ยังไม่ขาดเลือด</b>",
+ "why": "Paraphimosis = หนังหุ้มปลายที่ถูกร่นค้างไว้หลัง corona รัดเป็นวง → ขวางการไหลกลับของเลือดดำและน้ำเหลือง → glans และหนังหุ้มบวมมากขึ้น วงรัดแน่นขึ้น จนในที่สุดขาดเลือดแดง (glans ซีด/ดำ) · พบบ่อยในผู้ใส่สายสวน ผู้สูงอายุในสถานดูแล หรือหลังตรวจ/ทำความสะอาดแล้วลืมดึงกลับ (iatrogenic) · เป็น<b>ภาวะฉุกเฉินทางระบบทางเดินปัสสาวะ</b> · รักษาแรก: <b>manual reduction</b> — ยาชา (penile block/เจลชา) ลดบวมด้วยการบีบกด glans ต่อเนื่อง (ผ้าพัน น้ำแข็ง หรือเจาะเข็มหลายจุด) แล้วใช้นิ้วโป้งดัน glans กลับขณะดึงหนังหุ้มไปข้างหน้า · ไม่สำเร็จ → <b>dorsal slit</b> ฉุกเฉิน · ขลิบภายหลังเมื่อยุบบวมเพื่อป้องกันซ้ำ · สอนผู้ดูแลให้ดึงหนังหุ้มกลับทุกครั้ง · (Campbell-Walsh-Wein Urology: paraphimosis → <b>ลดบวมและดันกลับด้วยมือเป็นขั้นแรก</b> dorsal slit เมื่อไม่สำเร็จ)",
+ "wrong": {
+  "A": "การรอทำให้บวมและรัดมากขึ้นจนขาดเลือด และความร้อนเพิ่มบวม · ไม่มีสถานการณ์ใดของ paraphimosis ที่ประคบอุ่นและเฝ้าดูเป็นการจัดการแรกที่เหมาะสม เพราะต้องดันหนังหุ้มกลับโดยเร็วก่อนเกิดการขาดเลือด",
+  "C": "ขลิบฉุกเฉินในเนื้อเยื่อบวมเพิ่มภาวะแทรกซ้อน ควรดันกลับก่อนแล้วขลิบเมื่อยุบบวม · จะถูกถ้าผู้ป่วยอีกรายเป็น paraphimosis ที่ลดด้วยมือและ dorsal slit ไม่สำเร็จ หรือหนังหุ้มเริ่มเน่าตาย — emergency circumcision",
+  "D": "สายสวนไม่ใช่สาเหตุที่ต้องเอาออกทันที ปัสสาวะยังไหลดี และการถอดไม่แก้วงรัด · จะถูกถ้าผู้ป่วยอีกรายใส่สายสวนนาน มีไข้ ปัสสาวะขุ่น สงสัย catheter-associated UTI — removal (หรือเปลี่ยน) of the urinary catheter ก่อนเก็บปัสสาวะเพาะเชื้อ",
+  "E": "Steroid ทาใช้รักษา phimosis (หนังหุ้มตีบร่นไม่ได้) ไม่ใช่ paraphimosis ที่ต้องดันกลับเร่งด่วน · จะถูกถ้าผู้ป่วยอีกรายเป็นเด็กชาย 5 ขวบ หนังหุ้มตีบร่นไม่ได้ ปัสสาวะแล้วหนังหุ้มโป่ง ไม่มีอาการเฉียบพลัน — topical corticosteroid cream"
+ },
+ "trap": "สับสนกับ phimosis แล้วตอบ steroid ทา หรือคิดว่าต้องขลิบทันที — <b>paraphimosis = ลดบวม + ดันกลับด้วยมือก่อน</b> ไม่สำเร็จจึง dorsal slit",
+ "summary": [
+  "Paraphimosis: หนังหุ้มร่นค้างหลัง glans รัดเป็นวง → บวม → ขาดเลือด",
+  "สาเหตุพบบ่อย: ใส่สายสวน ทำความสะอาดแล้วลืมดึงกลับ",
+  "ขั้นแรก: ยาชา + ลดบวม (บีบกด/น้ำแข็ง/เจาะเข็ม) + manual reduction",
+  "ไม่สำเร็จ → dorsal slit ฉุกเฉิน · ขลิบภายหลัง",
+  "Phimosis (ร่นไม่ได้) ต่างจาก paraphimosis (ร่นแล้วกลับไม่ได้)",
+  "Glans ซีด/ดำ = ขาดเลือด ต้องผ่าตัดทันที"
+ ],
+ "opinion": "เห็นด้วยกับคำตอบ B ความมั่นใจสูง — ตามหลักระบบทางเดินปัสสาวะ (Campbell-Walsh-Wein) · ถ้าสถานการณ์เปลี่ยนเป็นดันกลับไม่สำเร็จ คำตอบจะเป็น dorsal slit",
+ "mnemonic": "<b>'Para = Pulled back & stuck → Push it back (ด้วยมือก่อน)'</b>",
+ "guide": "Partin AW, et al. Campbell-Walsh-Wein Urology, 12th ed. (2020) — Surgery of the Penis and Urethra / Urologic Emergencies",
+ "variants": [
+  "ชายปวดอวัยวะเพศแข็งตัวค้าง 6 ชม. หลังฉีดยา → ischemic priapism → aspiration + phenylephrine",
+  "ชายสูงอายุปัสสาวะไม่ออก ปวดท้องน้อย คลำกระเพาะปัสสาวะโป่ง → acute urinary retention → ใส่สายสวน",
+  "หลัง manual reduction สำเร็จ → นัดขลิบเมื่อยุบบวมเพื่อป้องกันการเกิดซ้ำ"
+ ],
+ "src": "Unit 2.2 Emergency · Paraphimosis · Treatment · ปี 4–5 (Sx / Uro)",
+ "tags": [
+  "2.2 Emergency",
+  "2.3.14 Genitourinary",
+  "2 Organ-system disorders",
+  "2.3 Diseases by system"
+ ]
+},
+{
+ "n": 139,
+ "stem": "A 72-year-old woman is brought in by her daughter because of increasing drowsiness over 3 days. She has hypothyroidism but stopped taking levothyroxine 6 months ago and recently developed pneumonia. She is stuporous. Rectal temperature is 34.2 °C, blood pressure 92/60 mmHg, pulse 48/min, and respiratory rate 10/min. She has periorbital puffiness, dry coarse skin, nonpitting edema, and delayed relaxation of deep tendon reflexes. Sodium is 124 mmol/L, glucose 62 mg/dL, and arterial PaCO₂ 58 mmHg. What is the most likely diagnosis?",
+ "opts": [
+  "Septic shock",
+  "Adrenal crisis",
+  "Wernicke encephalopathy",
+  "Myxedema coma",
+  "Accidental hypothermia"
+ ],
+ "ans": 3,
+ "interp": "เป็น hypothyroidism หยุดยามา 6 เดือน + ปอดอักเสบ (ตัวกระตุ้น) → <b>ซึมลง อุณหภูมิต่ำ ชีพจรช้า หายใจช้า (PaCO₂ สูง)</b> + หน้าบวม ผิวหยาบแห้ง nonpitting edema reflex คลายช้า + <b>Na ต่ำ น้ำตาลต่ำ</b>",
+ "why": "<b>Myxedema coma</b> = hypothyroidism รุนแรงที่ไม่ได้รักษา + ตัวกระตุ้น (ติดเชื้อ หนาว ยากดประสาท stroke MI) → ภาวะ decompensation · ไม่จำเป็นต้องโคม่า แกนคือ<b>ระดับความรู้สึกตัวลดลง + hypothermia</b> ร่วม ชีพจรช้า ความดันต่ำ หายใจช้า (CO₂ คั่งจาก hypoventilation) <b>Na ต่ำ</b> (ADH และการขับน้ำบกพร่อง) <b>น้ำตาลต่ำ</b> (มักร่วม adrenal insufficiency) · ไทรอยด์ฮอร์โมนควบคุม basal metabolic rate การสร้างความร้อน และ β-adrenergic response (สรีรวิทยา ปี 2) · ตรวจ: TSH สูงมาก free T4 ต่ำ (ถ้าเป็นจาก hypothalamus/pituitary TSH จะไม่สูง) cortisol · รักษาทันทีโดยไม่รอผล: <b>IV hydrocortisone ก่อน/พร้อม IV levothyroxine</b> (ขนาดเริ่ม 200–400 µg แล้วขนาดต่อวัน ลดลงในผู้สูงอายุ/โรคหัวใจ ± liothyronine) ช่วยหายใจ อุ่นแบบ passive แก้ Na น้ำตาล และรักษาตัวกระตุ้น · (ATA 2014 hypothyroidism guideline: myxedema coma → <b>IV levothyroxine + stress-dose glucocorticoid</b> และดูแลแบบ ICU)",
+ "wrong": {
+  "A": "ปอดอักเสบเป็นตัวกระตุ้น แต่ภาพรวม (อุณหภูมิต่ำ ชีพจรช้า reflex คลายช้า หน้าบวม ประวัติหยุด levothyroxine) อธิบายด้วย myxedema · จะถูกถ้าผู้ป่วยอีกรายไม่มีโรคไทรอยด์ ปอดอักเสบ ไข้ 39 °C ชีพจรเร็ว ความดันต่ำต้องใช้ vasopressor lactate 4 — septic shock",
+  "B": "Adrenal crisis มี Na ต่ำ น้ำตาลต่ำ ความดันต่ำได้ แต่ชีพจรมักเร็ว มี K สูง ปวดท้อง และไม่มีอุณหภูมิต่ำ/reflex คลายช้า · จะถูกถ้าผู้ป่วยอีกรายใช้ prednisolone นานแล้วหยุดเอง อาเจียน ปวดท้อง ความดันต่ำ ชีพจรเร็ว Na ต่ำ K สูง",
+  "C": "Wernicke มีสับสน ตากระตุก/กลอกตาผิดปกติ เดินเซ ในผู้ขาดไทอามีน ไม่มี hypothermia ร่วม Na ต่ำและ reflex คลายช้า · จะถูกถ้าผู้ป่วยอีกรายติดสุราเรื้อรัง สับสน nystagmus กลอกตาออกข้างไม่ได้ เดินเซ",
+  "E": "Accidental hypothermia ต้องมีการสัมผัสความเย็น และไม่อธิบายหน้าบวม ผิวหยาบ reflex คลายช้า Na ต่ำ · จะถูกถ้าผู้ป่วยอีกรายเมาสุราหลับกลางแจ้งในคืนหนาวจัด พบตอนเช้า อุณหภูมิ 31 °C ไม่มีประวัติโรคไทรอยด์"
+ },
+ "trap": "เห็นปอดอักเสบ + ความดันต่ำแล้วตอบ septic shock — <b>hypothermia + ชีพจรช้า + หายใจช้า + Na/น้ำตาลต่ำ + หยุด levothyroxine = myxedema coma</b> (ติดเชื้อเป็นตัวกระตุ้น และอาจไม่มีไข้)",
+ "summary": [
+  "Myxedema coma: hypothyroidism + ตัวกระตุ้น → ซึม + hypothermia",
+  "ร่วม: ชีพจรช้า ความดันต่ำ hypoventilation (CO₂ คั่ง) Na ต่ำ น้ำตาลต่ำ",
+  "ตัวกระตุ้น: ติดเชื้อ หนาว ยากดประสาท stroke หยุดยา",
+  "รักษาทันที: hydrocortisone IV + levothyroxine IV (± liothyronine)",
+  "ช่วยหายใจ อุ่นแบบ passive แก้ Na/น้ำตาล รักษาตัวกระตุ้น",
+  "ผู้ป่วย myxedema ที่ติดเชื้ออาจไม่มีไข้"
+ ],
+ "opinion": "เห็นด้วยกับคำตอบ D ความมั่นใจสูง — ตาม ATA 2014 hypothyroidism guideline · ถ้าสถานการณ์เปลี่ยนเป็นไข้ ชีพจรเร็ว ไม่มีประวัติไทรอยด์ คำตอบจะเป็น septic shock",
+ "mnemonic": "<b>'Myxedema = ทุกอย่าง ‘ต่ำ/ช้า’: Temp · HR · RR · Na · Glucose · สติ'</b>",
+ "guide": "Jonklaas J, et al. Guidelines for the treatment of hypothyroidism: prepared by the American Thyroid Association Task Force on Thyroid Hormone Replacement (Thyroid 2014;24:1670–1751)",
+ "variants": [
+  "Myxedema coma → ให้ hydrocortisone ก่อน levothyroxine เพราะอาจมี adrenal insufficiency ร่วม (ป้องกัน adrenal crisis)",
+  "ผู้สูงอายุโรคหัวใจขาดเลือดเริ่ม levothyroxine ขนาดสูงทันที → เสี่ยง angina/arrhythmia → เริ่มขนาดต่ำ (กรณีไม่ฉุกเฉิน)",
+  "หลังคลอดตกเลือดมาก ไม่มีน้ำนม เหนื่อยง่าย หนาวง่าย → Sheehan syndrome (TSH ไม่สูง)"
+ ],
+ "src": "Unit 2.2 Emergency · Myxedema coma · Diagnosis · ปี 4–5 (Med / Endocrine) + สรีรวิทยา ปี 2",
+ "tags": [
+  "2.2 Emergency",
+  "2.3.4 Endocrine, nutrition & metabolic",
+  "2 Organ-system disorders",
+  "2.3 Diseases by system"
+ ]
+},
+{
+ "n": 140,
+ "stem": "A 6-month-old boy has been crying inconsolably for 3 hours and has vomited twice. His mother noticed a firm swelling in the right groin. Temperature is 37.4 °C, heart rate 150/min, and he is well perfused. There is a firm, tender, nonfluctuant mass in the right inguinal region extending into the scrotum that does not reduce spontaneously. The overlying skin is not discolored, the abdomen is soft and not distended, and there is no blood in the stool. Both testes are palpable and normal in color. What is the most appropriate next step?",
+ "opts": [
+  "Immediate operative repair",
+  "Elective repair at 1 year of age",
+  "Manual reduction under sedation",
+  "Needle aspiration of the mass",
+  "Scrotal exploration for torsion"
+ ],
+ "ans": 2,
+ "interp": "ทารก 6 เดือน ร้องกวนอาเจียน + <b>ก้อนแข็งกดเจ็บที่ขาหนีบขวาลงถุงอัณฑะ ดันกลับเองไม่ได้</b> = <b>incarcerated inguinal hernia</b> · <b>ไม่มีลักษณะ strangulation</b> (ไม่มีไข้ ผิวไม่เปลี่ยนสี ท้องนุ่มไม่โป่ง ไม่มีถ่ายเป็นเลือด perfusion ดี) อัณฑะปกติ",
+ "why": "Inguinal hernia ในเด็กเป็นแบบ <b>indirect</b> จาก processus vaginalis ที่ไม่ปิด (embryology ปี 1) พบบ่อยในเพศชาย ทารกคลอดก่อนกำหนด ขวามากกว่าซ้าย · เสี่ยง incarceration สูงที่สุดในขวบปีแรก → ลำไส้หรือรังไข่ขาดเลือด และกดหลอดเลือดอัณฑะ · <b>Incarcerated ที่ไม่มี strangulation → manual reduction (taxis)</b> ภายใต้ยาแก้ปวด/ยานอนหลับ (ท่า Trendelenburg ดันอย่างนุ่มนวลต่อเนื่อง) สำเร็จส่วนใหญ่ แล้ว<b>ผ่าตัดซ่อมภายใน 24–72 ชม.</b>หลังยุบบวม (ไม่รอนานเพราะ incarcerate ซ้ำสูง) · <b>มี strangulation</b> (ผิวแดงคล้ำ ไข้ peritonitis ถ่ายเป็นเลือด ช็อก) หรือดันไม่สำเร็จ → <b>ผ่าตัดฉุกเฉิน</b> · ไส้เลื่อนที่ไม่มีอาการในทารก → ผ่าตัดเร็วหลังวินิจฉัย ไม่รอจนอายุ 1 ปี · (ตำราศัลยศาสตร์เด็ก: incarcerated inguinal hernia ที่ไม่มีลักษณะ strangulation → <b>ลดกลับด้วยมือภายใต้ sedation แล้วผ่าตัดซ่อมภายใน 1–3 วัน</b>)",
+ "wrong": {
+  "A": "ผ่าตัดในเนื้อเยื่อบวมทันทีมีภาวะแทรกซ้อนมากกว่า (ถุงไส้เลื่อนเปราะ บาด vas/หลอดเลือดอัณฑะ) ถ้ายังไม่มี strangulation ให้ลดกลับก่อน · จะถูกถ้าผู้ป่วยอีกรายมีไส้เลื่อนติดค้าง ผิวเหนือก้อนแดงคล้ำ ไข้ ท้องโป่ง ถ่ายเป็นเลือด หรือดันกลับไม่สำเร็จ — immediate operative repair",
+  "B": "ทารกเสี่ยง incarcerate ซ้ำสูงมาก ไม่ควรรอถึง 1 ปี · ไม่มีสถานการณ์ใดของ inguinal hernia ในทารกที่การรอผ่าตัดจนอายุ 1 ปีเหมาะสม เพราะความเสี่ยง incarceration สูงสุดในขวบปีแรก (ต่างจาก umbilical hernia ที่รอให้ปิดเองได้ถึงอายุ 4–5 ปี)",
+  "D": "การเจาะก้อนอาจแทงทะลุลำไส้ที่อยู่ในถุงไส้เลื่อน · ไม่มีสถานการณ์ใดของก้อนที่ขาหนีบในเด็กที่การเจาะดูดเป็นขั้นต่อไปที่เหมาะสม เพราะแยก hernia กับ hydrocele ได้ด้วยการตรวจและ ultrasound และ hydrocele ในเด็กรักษาด้วยการผ่าตัดเมื่อไม่ยุบเอง",
+  "E": "อัณฑะทั้งสองข้างคลำได้ปกติสีปกติ ก้อนมาจากขาหนีบ · จะถูกถ้าผู้ป่วยอีกรายเป็นวัยรุ่นปวดอัณฑะเฉียบพลัน อัณฑะอยู่สูงวางแนวขวาง cremasteric reflex หาย — scrotal exploration for torsion"
+ },
+ "trap": "ก้อนติดค้างในทารกแล้วรีบผ่าตัดทันที หรือคิดว่ารอได้ — <b>incarcerated ไม่มี strangulation → ดันกลับภายใต้ sedation แล้วผ่าตัดใน 24–72 ชม.</b> · strangulation หรือดันไม่ได้ → ผ่าตัดฉุกเฉิน",
+ "summary": [
+  "Inguinal hernia เด็ก = indirect (processus vaginalis ไม่ปิด) · เสี่ยง incarcerate สูงสุดขวบปีแรก",
+  "Incarcerated ไม่มี strangulation → manual reduction ภายใต้ sedation",
+  "ลดกลับสำเร็จ → ผ่าตัดซ่อมภายใน 24–72 ชม.",
+  "Strangulation (ผิวแดงคล้ำ ไข้ peritonitis ถ่ายเลือด) หรือดันไม่ได้ → ผ่าตัดฉุกเฉิน",
+  "ไส้เลื่อนไม่มีอาการในทารก → ผ่าตัดเร็ว ไม่รอ 1 ปี",
+  "Hydrocele: ส่องไฟผ่าน คลำขอบบนได้ ไม่ดันกลับ"
+ ],
+ "opinion": "เห็นด้วยกับคำตอบ C ความมั่นใจสูง — ตามหลักศัลยศาสตร์เด็ก (Nelson, Sabiston) · ถ้าสถานการณ์เปลี่ยนเป็นมีผิวแดงคล้ำหรือถ่ายเป็นเลือด คำตอบจะเป็นผ่าตัดฉุกเฉิน",
+ "mnemonic": "<b>'Incarcerated: Reduce → Repair (ใน 1–3 วัน) · Strangulated: Rush to OR'</b>",
+ "guide": "Kliegman RM, et al. Nelson Textbook of Pediatrics, 22nd ed. (2024) — Inguinal Hernias; Townsend CM, et al. Sabiston Textbook of Surgery, 21st ed. (2022) — Pediatric Surgery: Inguinal Hernia",
+ "variants": [
+  "ทารกเพศหญิงมีก้อนที่ขาหนีบ คลำได้ก้อนแข็งเล็ก → รังไข่ในถุงไส้เลื่อน → ผ่าตัดเร็ว",
+  "ทารกมีก้อนในถุงอัณฑะ ส่องไฟผ่านได้ ขนาดเปลี่ยนตามช่วงเวลา → communicating hydrocele → ผ่าตัดเมื่อไม่หายเอง",
+  "เด็กสะดือจุ่นโป่ง 1.5 ซม. ดันกลับได้ → umbilical hernia → รอปิดเองถึงอายุ 4–5 ปี"
+ ],
+ "src": "Unit 2.2 Emergency · Incarcerated inguinal hernia in infant · Treatment · ปี 4–5 (Sx / Ped Surgery) + embryology ปี 1",
+ "tags": [
+  "2.2 Emergency",
+  "2.3.11 Digestive",
+  "2 Organ-system disorders",
+  "2.3 Diseases by system"
+ ]
+}
+]

@@ -1,449 +1,449 @@
 [
-{
- "n": 121,
- "stem": "A 52-year-old man is found unresponsive on a mountain trail after a night outdoors in subfreezing weather. When rescuers arrive, he has a weak carotid pulse, but he becomes pulseless during transport, and CPR is started immediately. On arrival at the emergency department 40 minutes later, CPR is ongoing with a mechanical compression device. Esophageal temperature is 23.8 °C. The rhythm is ventricular fibrillation that has persisted after three defibrillation attempts. Serum potassium is 4.6 mmol/L. There is no evidence of trauma or asphyxia. An extracorporeal life support (ECLS) team is available on site. What is the most appropriate next step?",
- "opts": [
-  "Terminate resuscitation efforts",
-  "IV epinephrine every 3–5 minutes",
-  "Extracorporeal rewarming (ECLS)",
-  "Defibrillation every 2 minutes",
-  "Passive rewarming with blankets"
- ],
- "ans": 2,
- "interp": "อยู่กลางอากาศเย็นจัดทั้งคืน อุณหภูมิแกน 23.8 °C (Swiss stage IV) · <b>หัวใจหยุดเต้นต่อหน้าทีมกู้ภัย</b> ทำ CPR ต่อเนื่อง 40 นาที · VF ไม่ตอบสนองต่อการช็อก 3 ครั้ง · K 4.6 ปกติ ไม่มี asphyxia หรือบาดเจ็บ · รพ.มีทีม ECLS",
- "why": "อุณหภูมิกายที่ต่ำลงลดการใช้ออกซิเจนของสมองราว 6–7% ต่อ 1 °C (สรีรวิทยา ปี 1–2) สมองจึงทนการขาดเลือดได้นานมาก ผู้ป่วย hypothermic cardiac arrest จึง<b>รอดโดยสมองปกติได้แม้ CPR นานหลายชั่วโมง</b> (‘no one is dead until warm and dead’) · หัวใจที่เย็นต่ำกว่า 30 °C มักไม่ตอบสนองต่อไฟฟ้าและยา · การรักษาที่ดีที่สุดคือ <b>CPR ต่อเนื่อง (ใช้เครื่องกดหน้าอกได้) แล้วอุ่นด้วย ECLS (VA-ECMO/cardiopulmonary bypass)</b> ซึ่งทั้งอุ่นเร็วและพยุงการไหลเวียน · ปรับ ALS: <b>ช็อกได้ไม่เกิน 3 ครั้ง</b> ถ้ายัง VF ให้เลื่อนการช็อกจนอุณหภูมิ > 30 °C · <b>งด adrenaline จนอุณหภูมิ ≥ 30 °C</b> จากนั้นเว้นระยะ 6–10 นาทีจนถึง 35 °C · พยากรณ์ดีเมื่อหัวใจหยุดต่อหน้าผู้ช่วยเหลือ ไม่มี asphyxia K ไม่สูง · ใช้ HOPE score ประเมินโอกาสรอด (≥ 10% → ECLS) · Swiss staging: I รู้สึกตัว สั่น (35–32 °C) · II ซึม ไม่สั่น (32–28) · III หมดสติ ยังมีสัญญาณชีพ (28–24) · IV ไม่มีสัญญาณชีพ (&lt; 24) · (ERC 2025 Special Circumstances: hypothermic cardiac arrest → <b>CPR ต่อเนื่องและนำส่ง/อุ่นด้วย ECLS</b> ในศูนย์ที่ทำได้)",
- "wrong": {
-  "A": "หัวใจหยุดต่อหน้าผู้ช่วยเหลือ K ปกติ ไม่มี asphyxia — โอกาสรอดดี ห้ามหยุดเพียงเพราะ CPR นาน · จะถูกถ้าผู้ป่วยอีกรายถูกหิมะถล่มฝังนานกว่า 60 นาที ทางเดินหายใจอุดด้วยหิมะ และพบ asystole ตั้งแต่ขุดขึ้นมา — terminate resuscitation efforts",
-  "B": "ERC 2025 ให้งด adrenaline จนอุณหภูมิแกน ≥ 30 °C เพราะยาไม่ออกฤทธิ์และสะสมจนเป็นพิษเมื่ออุ่นขึ้น · จะถูกถ้าผู้ป่วยอีกรายเป็น cardiac arrest อุณหภูมิกายปกติ จังหวะ asystole ระหว่าง ACLS — IV epinephrine every 3–5 minutes",
-  "D": "VF ที่อุณหภูมิ &lt; 30 °C มักไม่ตอบสนองต่อไฟฟ้า หลังช็อก 3 ครั้งให้เลื่อนการช็อกครั้งต่อไปจนอุณหภูมิ > 30 °C · จะถูกถ้าผู้ป่วยอีกรายเป็น VF อุณหภูมิกายปกติระหว่าง ACLS — defibrillation every 2 minutes ตามรอบการประเมินจังหวะ",
-  "E": "Passive rewarming ใช้ได้เฉพาะ hypothermia ระดับเบาที่ยังสั่นได้และสร้างความร้อนเอง · จะถูกถ้าผู้ป่วยอีกรายเป็น hypothermia stage I รู้สึกตัว สั่น อุณหภูมิ 34 °C สัญญาณชีพคงที่ — passive rewarming with blankets (± เครื่องดื่มอุ่นหวาน)"
+ {
+  "n": 121,
+  "stem": "A 52-year-old man is found unresponsive on a mountain trail after a night outdoors in subfreezing weather. When rescuers arrive, he has a weak carotid pulse, but he becomes pulseless during transport, and CPR is started immediately. On arrival at the emergency department 40 minutes later, CPR is ongoing with a mechanical compression device. Esophageal temperature is 23.8 °C. The rhythm is ventricular fibrillation that has persisted after three defibrillation attempts. Serum potassium is 4.6 mmol/L. There is no evidence of trauma or asphyxia. An extracorporeal life support (ECLS) team is available on site. What is the most appropriate next step?",
+  "opts": [
+   "Terminate resuscitation efforts",
+   "IV epinephrine every 3–5 minutes",
+   "Extracorporeal rewarming (ECLS)",
+   "Defibrillation every 2 minutes",
+   "Passive rewarming with blankets"
+  ],
+  "ans": 2,
+  "interp": "อยู่กลางอากาศเย็นจัดทั้งคืน อุณหภูมิแกน 23.8 °C (Swiss stage IV) · <b>หัวใจหยุดเต้นต่อหน้าทีมกู้ภัย</b> ทำ CPR ต่อเนื่อง 40 นาที · VF ไม่ตอบสนองต่อการช็อก 3 ครั้ง · K 4.6 ปกติ ไม่มี asphyxia หรือบาดเจ็บ · รพ.มีทีม ECLS",
+  "why": "อุณหภูมิกายที่ต่ำลงลดการใช้ออกซิเจนของสมองราว 6–7% ต่อ 1 °C (สรีรวิทยา ปี 1–2) สมองจึงทนการขาดเลือดได้นานมาก ผู้ป่วย hypothermic cardiac arrest จึง<b>รอดโดยสมองปกติได้แม้ CPR นานหลายชั่วโมง</b> (‘no one is dead until warm and dead’) · หัวใจที่เย็นต่ำกว่า 30 °C มักไม่ตอบสนองต่อไฟฟ้าและยา · การรักษาที่ดีที่สุดคือ <b>CPR ต่อเนื่อง (ใช้เครื่องกดหน้าอกได้) แล้วอุ่นด้วย ECLS (VA-ECMO/cardiopulmonary bypass)</b> ซึ่งทั้งอุ่นเร็วและพยุงการไหลเวียน · ปรับ ALS: <b>ช็อกได้ไม่เกิน 3 ครั้ง</b> (ERC 2025; AHA 2025 ให้ช็อก 1 ครั้งแล้วรอ) ถ้ายัง VF ให้เลื่อนการช็อกจนอุณหภูมิ > 30 °C · <b>งด adrenaline จนอุณหภูมิ ≥ 30 °C</b> (ยกเว้นกำลังจะเข้า ECPR ตาม ERC) จากนั้นเว้นระยะ 6–10 นาทีจนถึง 35 °C · พยากรณ์ดีเมื่อหัวใจหยุดต่อหน้าผู้ช่วยเหลือ ไม่มี asphyxia K ไม่สูง · ใช้ HOPE score ประเมินโอกาสรอด (≥ 10% → ECLS) · Swiss staging: I รู้สึกตัว สั่น (35–32 °C) · II ซึม ไม่สั่น (32–28) · III หมดสติ ยังมีสัญญาณชีพ (28–24) · IV ไม่มีสัญญาณชีพ (&lt; 24) · (ERC 2025 Special Circumstances: hypothermic cardiac arrest → <b>CPR ต่อเนื่องและนำส่ง/อุ่นด้วย ECLS</b> ในศูนย์ที่ทำได้)",
+  "wrong": {
+   "A": "หัวใจหยุดต่อหน้าผู้ช่วยเหลือ K ปกติ ไม่มี asphyxia — โอกาสรอดดี ห้ามหยุดเพียงเพราะ CPR นาน · จะถูกถ้าผู้ป่วยอีกรายถูกหิมะถล่มฝังนานกว่า 60 นาที ทางเดินหายใจอุดด้วยหิมะ และพบ asystole ตั้งแต่ขุดขึ้นมา — terminate resuscitation efforts",
+   "B": "ERC 2025 ให้งด adrenaline จนอุณหภูมิแกน ≥ 30 °C เพราะยาไม่ออกฤทธิ์และสะสมจนเป็นพิษเมื่ออุ่นขึ้น · จะถูกถ้าผู้ป่วยอีกรายเป็น cardiac arrest อุณหภูมิกายปกติ จังหวะ asystole ระหว่าง ACLS — IV epinephrine every 3–5 minutes",
+   "D": "VF ที่อุณหภูมิ &lt; 30 °C มักไม่ตอบสนองต่อไฟฟ้า หลังช็อก 3 ครั้งให้เลื่อนการช็อกครั้งต่อไปจนอุณหภูมิ > 30 °C · จะถูกถ้าผู้ป่วยอีกรายเป็น VF อุณหภูมิกายปกติระหว่าง ACLS — defibrillation every 2 minutes ตามรอบการประเมินจังหวะ",
+   "E": "Passive rewarming ใช้ได้เฉพาะ hypothermia ระดับเบาที่ยังสั่นได้และสร้างความร้อนเอง · จะถูกถ้าผู้ป่วยอีกรายเป็น hypothermia stage I รู้สึกตัว สั่น อุณหภูมิ 34 °C สัญญาณชีพคงที่ — passive rewarming with blankets (± เครื่องดื่มอุ่นหวาน)"
+  },
+  "trap": "CPR นาน 40 นาทีแล้วคิดว่า ‘ควรหยุด’ หรือให้ adrenaline ตาม ACLS ปกติ — <b>hypothermic arrest: งดยา &lt; 30 °C ช็อกไม่เกิน 3 ครั้ง CPR ต่อจนได้ ECLS</b>",
+  "summary": [
+   "Swiss staging: I สั่น (35–32) · II ซึม ไม่สั่น (32–28) · III หมดสติ มีสัญญาณชีพ (28–24) · IV ไม่มีสัญญาณชีพ (&lt; 24)",
+   "Hypothermic arrest: CPR ต่อเนื่อง + ECLS rewarming",
+   "งด adrenaline จน ≥ 30 °C แล้วเว้นระยะ 6–10 นาทีจนถึง 35 °C",
+   "VF: ERC 2025 ช็อกไม่เกิน 3 ครั้ง (AHA 2025: 1 ครั้ง) แล้วรอจนอุณหภูมิ > 30 °C",
+   "พยากรณ์ดี: หัวใจหยุดต่อหน้าผู้ช่วยเหลือ ไม่มี asphyxia K ไม่สูง · ใช้ HOPE score",
+   "จับชีพจร/การหายใจนานถึง 1 นาทีในผู้ป่วยตัวเย็นหมดสติ"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ C ความมั่นใจสูง — ตาม ERC 2025 Special Circumstances และ ELSO 2025 hypothermia guideline · ถ้าสถานการณ์เปลี่ยนเป็นยังมีชีพจรและความดันคงที่ที่ stage III คำตอบจะเป็น active external และ minimally invasive rewarming โดยจับต้องตัวอย่างนุ่มนวล",
+  "mnemonic": "<b>'Cold heart: 3 shocks · No epi &lt; 30 · Warm with ECLS · Not dead until warm and dead'</b>",
+  "guide": "Lott C, et al. European Resuscitation Council Guidelines 2025: Special Circumstances in Resuscitation (Resuscitation 2025;215 Suppl 1:110753); Cools E, et al. ELSO 2025 Narrative Guideline on the Use of ECMO for Accidental Hypothermia (ASAIO J 2025;71:865–874)",
+  "variants": [
+   "ผู้ป่วยตัวเย็น 27 °C ยังมีชีพจร เคลื่อนย้ายแรง ๆ แล้วเกิด VF (rescue collapse) → จับต้องตัวอย่างนุ่มนวล อยู่ในท่านอนราบ",
+   "จมน้ำเย็นนาน 30 นาที K 10 mmol/L HOPE score ต่ำ → พยากรณ์แย่จากขาดออกซิเจนก่อนตัวเย็น",
+   "ระหว่างอุ่นผู้ป่วย stage III ความดันตกทันที (rewarming collapse) → ให้สารน้ำอุ่น เพราะหลอดเลือดขยายและขาดน้ำแฝง"
+  ],
+  "src": "Unit 2.2 Emergency · Hypothermic cardiac arrest · Treatment · ปี 4–5 (EM / Med) + สรีรวิทยา ปี 1–2 · โจทย์หลอก (ACLS ปกติใช้ไม่ได้)",
+  "tags": [
+   "2.2 Emergency",
+   "2.3.19 External causes",
+   "2.3.18 Injury & poisoning",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
  },
- "trap": "CPR นาน 40 นาทีแล้วคิดว่า ‘ควรหยุด’ หรือให้ adrenaline ตาม ACLS ปกติ — <b>hypothermic arrest: งดยา &lt; 30 °C ช็อกไม่เกิน 3 ครั้ง CPR ต่อจนได้ ECLS</b>",
- "summary": [
-  "Swiss staging: I สั่น (35–32) · II ซึม ไม่สั่น (32–28) · III หมดสติ มีสัญญาณชีพ (28–24) · IV ไม่มีสัญญาณชีพ (&lt; 24)",
-  "Hypothermic arrest: CPR ต่อเนื่อง + ECLS rewarming",
-  "งด adrenaline จน ≥ 30 °C แล้วเว้นระยะ 6–10 นาทีจนถึง 35 °C",
-  "VF: ช็อกไม่เกิน 3 ครั้ง แล้วรอจนอุณหภูมิ > 30 °C",
-  "พยากรณ์ดี: หัวใจหยุดต่อหน้าผู้ช่วยเหลือ ไม่มี asphyxia K ไม่สูง · ใช้ HOPE score",
-  "จับชีพจร/การหายใจนานถึง 1 นาทีในผู้ป่วยตัวเย็นหมดสติ"
- ],
- "opinion": "เห็นด้วยกับคำตอบ C ความมั่นใจสูง — ตาม ERC 2025 Special Circumstances และ ELSO 2025 hypothermia guideline · ถ้าสถานการณ์เปลี่ยนเป็นยังมีชีพจรและความดันคงที่ที่ stage III คำตอบจะเป็น active external และ minimally invasive rewarming โดยจับต้องตัวอย่างนุ่มนวล",
- "mnemonic": "<b>'Cold heart: 3 shocks · No epi &lt; 30 · Warm with ECLS · Not dead until warm and dead'</b>",
- "guide": "Lott C, et al. European Resuscitation Council Guidelines 2025: Special Circumstances in Resuscitation (Resuscitation 2025;215 Suppl 1:110753); Cools E, et al. ELSO 2025 Narrative Guideline on the Use of ECMO for Accidental Hypothermia (ASAIO J 2025;71:865–874)",
- "variants": [
-  "ผู้ป่วยตัวเย็น 27 °C ยังมีชีพจร เคลื่อนย้ายแรง ๆ แล้วเกิด VF (rescue collapse) → จับต้องตัวอย่างนุ่มนวล อยู่ในท่านอนราบ",
-  "จมน้ำเย็นนาน 30 นาที K 10 mmol/L HOPE score ต่ำ → พยากรณ์แย่จากขาดออกซิเจนก่อนตัวเย็น",
-  "ระหว่างอุ่นผู้ป่วย stage III ความดันตกทันที (rewarming collapse) → ให้สารน้ำอุ่น เพราะหลอดเลือดขยายและขาดน้ำแฝง"
- ],
- "src": "Unit 2.2 Emergency · Hypothermic cardiac arrest · Treatment · ปี 4–5 (EM / Med) + สรีรวิทยา ปี 1–2 · โจทย์หลอก (ACLS ปกติใช้ไม่ได้)",
- "tags": [
-  "2.2 Emergency",
-  "2.3.19 External causes",
-  "2.3.18 Injury & poisoning",
-  "2 Organ-system disorders",
-  "2.3 Diseases by system"
- ]
-},
-{
- "n": 122,
- "stem": "A 23-year-old man is brought to the emergency department 15 minutes after being stabbed in the left parasternal area at the fourth intercostal space. He is anxious and diaphoretic. Blood pressure is 76/52 mmHg, pulse 134/min, and respiratory rate 24/min. His neck veins are distended, heart sounds are muffled, breath sounds are equal bilaterally, and the trachea is midline. FAST shows a large pericardial effusion with right ventricular diastolic collapse. A trauma surgeon and an operating room are immediately available. What is the most appropriate next step?",
- "opts": [
-  "Pericardiocentesis",
-  "Emergency sternotomy",
-  "Needle thoracostomy",
-  "Chest tube insertion",
-  "CT angiography of the chest"
- ],
- "ans": 1,
- "interp": "ถูกแทงบริเวณ ‘cardiac box’ (parasternal ซ้าย ICS 4) + <b>Beck's triad</b> (ความดันต่ำ JVP โป่ง เสียงหัวใจเบา) + FAST มีน้ำในเยื่อหุ้มหัวใจและ RV แฟบช่วง diastole = <b>traumatic cardiac tamponade จากบาดแผลทะลุหัวใจ</b> · เสียงหายใจเท่ากัน หลอดลมอยู่กลาง · มีศัลยแพทย์และห้องผ่าตัดพร้อม",
- "why": "บาดแผลทะลุหัวใจ → เลือดสะสมในถุงเยื่อหุ้มหัวใจที่ยืดไม่ได้ทันที เพียง 60–100 mL ก็กดห้องหัวใจขวาจนเลือดไหลกลับลดและ cardiac output ตก (สรีรวิทยา ปี 2) · ต้นเหตุคือแผลที่หัวใจซึ่งยังเลือดออกอยู่ การรักษาที่แท้จริงจึงเป็น<b>การผ่าตัดเปิดเยื่อหุ้มหัวใจและเย็บซ่อมแผลที่หัวใจ (sternotomy หรือ thoracotomy) ทันที</b> · pericardiocentesis เป็นเพียงการประคองชั่วคราวเมื่อไม่มีศัลยแพทย์ และมักดูดไม่ออกเพราะเลือดแข็งตัว · ถ้าหัวใจหยุดเต้นในห้องฉุกเฉินหลังบาดแผลทะลุทรวงอกที่มีสัญญาณชีพเมื่อไม่นาน → resuscitative (ED) thoracotomy · ระหว่างเตรียม: สารน้ำ/เลือดพอประมาณเพื่อคง preload หลีกเลี่ยงยาระงับความรู้สึกที่ลด sympathetic ก่อนพร้อมเปิดอก · (ATLS ฉบับ 11: cardiac tamponade จากการบาดเจ็บ → <b>ผ่าตัดเปิดคลายแรงดันและซ่อมหัวใจโดยศัลยแพทย์</b> pericardiocentesis ใช้เมื่อผ่าตัดไม่ได้ทันที)",
- "wrong": {
-  "A": "Pericardiocentesis ไม่หยุดเลือดที่ออกจากแผลในหัวใจ และมักดูดเลือดที่แข็งตัวไม่ออก · จะถูกถ้าผู้ป่วยอีกรายเป็นมะเร็งปอดมี malignant pericardial effusion ความดันต่ำ JVP สูง echo พบ RV collapse — pericardiocentesis",
-  "C": "หลอดลมอยู่กลาง เสียงหายใจเท่ากัน ไม่ใช่ tension pneumothorax · จะถูกถ้าผู้ป่วยอีกรายถูกแทงทรวงอกซ้าย หายใจลำบาก เสียงหายใจซ้ายหายไป เคาะโปร่ง หลอดลมเอียงขวา ความดันต่ำ — needle thoracostomy",
-  "D": "ไม่มีหลักฐาน hemothorax/pneumothorax (เสียงหายใจเท่ากัน) และท่อระบายทรวงอกไม่แก้ tamponade · จะถูกถ้าผู้ป่วยอีกรายถูกแทงทรวงอกขวา เสียงหายใจลดลง เคาะทึบ สัญญาณชีพคงที่ CXR พบเลือดในช่องเยื่อหุ้มปอดปานกลาง — chest tube insertion",
-  "E": "ห้ามส่งผู้ป่วยที่ช็อกเข้า CT · จะถูกถ้าผู้ป่วยอีกรายถูกยิงทะลุ mediastinum สัญญาณชีพคงที่ FAST ไม่พบน้ำในเยื่อหุ้มหัวใจ — CT angiography of the chest เพื่อหาแนวทางกระสุนและการบาดเจ็บของหลอดเลือด"
+ {
+  "n": 122,
+  "stem": "A 23-year-old man is brought to the emergency department 15 minutes after being stabbed in the left parasternal area at the fourth intercostal space. He is anxious and diaphoretic. Blood pressure is 76/52 mmHg, pulse 134/min, and respiratory rate 24/min. His neck veins are distended, heart sounds are muffled, breath sounds are equal bilaterally, and the trachea is midline. FAST shows a large pericardial effusion with right ventricular diastolic collapse. A trauma surgeon and an operating room are immediately available. What is the most appropriate next step?",
+  "opts": [
+   "Pericardiocentesis",
+   "Emergency sternotomy",
+   "Needle thoracostomy",
+   "Chest tube insertion",
+   "CT angiography of the chest"
+  ],
+  "ans": 1,
+  "interp": "ถูกแทงบริเวณ ‘cardiac box’ (parasternal ซ้าย ICS 4) + <b>Beck's triad</b> (ความดันต่ำ JVP โป่ง เสียงหัวใจเบา) + FAST มีน้ำในเยื่อหุ้มหัวใจและ RV แฟบช่วง diastole = <b>traumatic cardiac tamponade จากบาดแผลทะลุหัวใจ</b> · เสียงหายใจเท่ากัน หลอดลมอยู่กลาง · มีศัลยแพทย์และห้องผ่าตัดพร้อม",
+  "why": "บาดแผลทะลุหัวใจ → เลือดสะสมในถุงเยื่อหุ้มหัวใจที่ยืดไม่ได้ทันที เพียง 60–100 mL ก็กดห้องหัวใจขวาจนเลือดไหลกลับลดและ cardiac output ตก (สรีรวิทยา ปี 2) · ต้นเหตุคือแผลที่หัวใจซึ่งยังเลือดออกอยู่ การรักษาที่แท้จริงจึงเป็น<b>การผ่าตัดเปิดเยื่อหุ้มหัวใจและเย็บซ่อมแผลที่หัวใจ (sternotomy หรือ thoracotomy) ทันที</b> · pericardiocentesis เป็นเพียงการประคองชั่วคราวเมื่อไม่มีศัลยแพทย์ และมักดูดไม่ออกเพราะเลือดแข็งตัว · ถ้าหัวใจหยุดเต้นในห้องฉุกเฉินหลังบาดแผลทะลุทรวงอกที่มีสัญญาณชีพเมื่อไม่นาน → resuscitative (ED) thoracotomy · ระหว่างเตรียม: สารน้ำ/เลือดพอประมาณเพื่อคง preload หลีกเลี่ยงยาระงับความรู้สึกที่ลด sympathetic ก่อนพร้อมเปิดอก · (ATLS ฉบับ 11: cardiac tamponade จากการบาดเจ็บ → <b>ผ่าตัดเปิดคลายแรงดันและซ่อมหัวใจโดยศัลยแพทย์</b> pericardiocentesis ใช้เมื่อผ่าตัดไม่ได้ทันที)",
+  "wrong": {
+   "A": "Pericardiocentesis ไม่หยุดเลือดที่ออกจากแผลในหัวใจ และมักดูดเลือดที่แข็งตัวไม่ออก · จะถูกถ้าผู้ป่วยอีกรายเป็นมะเร็งปอดมี malignant pericardial effusion ความดันต่ำ JVP สูง echo พบ RV collapse — pericardiocentesis",
+   "C": "หลอดลมอยู่กลาง เสียงหายใจเท่ากัน ไม่ใช่ tension pneumothorax · จะถูกถ้าผู้ป่วยอีกรายถูกแทงทรวงอกซ้าย หายใจลำบาก เสียงหายใจซ้ายหายไป เคาะโปร่ง หลอดลมเอียงขวา ความดันต่ำ — needle thoracostomy",
+   "D": "ไม่มีหลักฐาน hemothorax/pneumothorax (เสียงหายใจเท่ากัน) และท่อระบายทรวงอกไม่แก้ tamponade · จะถูกถ้าผู้ป่วยอีกรายถูกแทงทรวงอกขวา เสียงหายใจลดลง เคาะทึบ สัญญาณชีพคงที่ CXR พบเลือดในช่องเยื่อหุ้มปอดปานกลาง — chest tube insertion",
+   "E": "ห้ามส่งผู้ป่วยที่ช็อกเข้า CT · จะถูกถ้าผู้ป่วยอีกรายถูกยิงทะลุ mediastinum สัญญาณชีพคงที่ FAST ไม่พบน้ำในเยื่อหุ้มหัวใจ — CT angiography of the chest เพื่อหาแนวทางกระสุนและการบาดเจ็บของหลอดเลือด"
+  },
+  "trap": "เห็น tamponade แล้วตอบ pericardiocentesis ตามแบบโรคทางอายุรกรรม — <b>tamponade จากบาดแผลทะลุ = ผ่าตัดซ่อมหัวใจ</b> การเจาะเป็นแค่ทางเลือกชั่วคราวเมื่อไม่มีศัลยแพทย์",
+  "summary": [
+   "Beck's triad: ความดันต่ำ + JVP โป่ง + เสียงหัวใจเบา (± pulsus paradoxus)",
+   "FAST: น้ำในเยื่อหุ้มหัวใจ + RV/RA แฟบ = tamponade",
+   "Traumatic tamponade → sternotomy/thoracotomy ซ่อมหัวใจ",
+   "Pericardiocentesis = ประคองชั่วคราวเมื่อผ่าตัดไม่ได้ทันที",
+   "หัวใจหยุดหลังบาดแผลทะลุทรวงอกที่เพิ่งมีสัญญาณชีพ → resuscitative thoracotomy",
+   "แยก tension PTX: หลอดลมเอียง เสียงหายใจข้างหนึ่งหาย เคาะโปร่ง"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ B ความมั่นใจสูง — ตาม ATLS ฉบับ 11 · ถ้าสถานการณ์เปลี่ยนเป็น รพ.ชุมชนที่ไม่มีศัลยแพทย์และผู้ป่วยทรุดลง คำตอบจะเป็น pericardiocentesis เพื่อประคองระหว่างส่งต่อ",
+  "mnemonic": "<b>'Stab in the box + Beck = Box ไปห้องผ่าตัด (sternotomy)'</b>",
+  "guide": "American College of Surgeons Committee on Trauma. Advanced Trauma Life Support (ATLS), 11th ed. (2025) — Thoracic Trauma",
+  "variants": [
+   "ถูกแทงทรวงอก หัวใจหยุดเต้นในห้องฉุกเฉิน มีสัญญาณชีพเมื่อ 5 นาทีก่อน → resuscitative thoracotomy เปิดเยื่อหุ้มหัวใจ",
+   "บาดเจ็บทรวงอกกระแทกแรง ความดันต่ำ ECG มี arrhythmia ใหม่ troponin สูง → blunt cardiac injury → monitor + echo",
+   "Pulsus paradoxus = ความดัน systolic ลดลง > 10 mmHg ขณะหายใจเข้า พบใน tamponade"
+  ],
+  "src": "Unit 2.2 Emergency · Penetrating cardiac injury with tamponade · Treatment · ปี 4–5 (Sx / Trauma) + สรีรวิทยา ปี 2",
+  "tags": [
+   "2.2 Emergency",
+   "2.3.18 Injury & poisoning",
+   "2.3.9 Circulatory",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
  },
- "trap": "เห็น tamponade แล้วตอบ pericardiocentesis ตามแบบโรคทางอายุรกรรม — <b>tamponade จากบาดแผลทะลุ = ผ่าตัดซ่อมหัวใจ</b> การเจาะเป็นแค่ทางเลือกชั่วคราวเมื่อไม่มีศัลยแพทย์",
- "summary": [
-  "Beck's triad: ความดันต่ำ + JVP โป่ง + เสียงหัวใจเบา (± pulsus paradoxus)",
-  "FAST: น้ำในเยื่อหุ้มหัวใจ + RV/RA แฟบ = tamponade",
-  "Traumatic tamponade → sternotomy/thoracotomy ซ่อมหัวใจ",
-  "Pericardiocentesis = ประคองชั่วคราวเมื่อผ่าตัดไม่ได้ทันที",
-  "หัวใจหยุดหลังบาดแผลทะลุทรวงอกที่เพิ่งมีสัญญาณชีพ → resuscitative thoracotomy",
-  "แยก tension PTX: หลอดลมเอียง เสียงหายใจข้างหนึ่งหาย เคาะโปร่ง"
- ],
- "opinion": "เห็นด้วยกับคำตอบ B ความมั่นใจสูง — ตาม ATLS ฉบับ 11 · ถ้าสถานการณ์เปลี่ยนเป็น รพ.ชุมชนที่ไม่มีศัลยแพทย์และผู้ป่วยทรุดลง คำตอบจะเป็น pericardiocentesis เพื่อประคองระหว่างส่งต่อ",
- "mnemonic": "<b>'Stab in the box + Beck = Box ไปห้องผ่าตัด (sternotomy)'</b>",
- "guide": "American College of Surgeons Committee on Trauma. Advanced Trauma Life Support (ATLS), 11th ed. (2025) — Thoracic Trauma",
- "variants": [
-  "ถูกแทงทรวงอก หัวใจหยุดเต้นในห้องฉุกเฉิน มีสัญญาณชีพเมื่อ 5 นาทีก่อน → resuscitative thoracotomy เปิดเยื่อหุ้มหัวใจ",
-  "บาดเจ็บทรวงอกกระแทกแรง ความดันต่ำ ECG มี arrhythmia ใหม่ troponin สูง → blunt cardiac injury → monitor + echo",
-  "Pulsus paradoxus = ความดัน systolic ลดลง > 10 mmHg ขณะหายใจเข้า พบใน tamponade"
- ],
- "src": "Unit 2.2 Emergency · Penetrating cardiac injury with tamponade · Treatment · ปี 4–5 (Sx / Trauma) + สรีรวิทยา ปี 2",
- "tags": [
-  "2.2 Emergency",
-  "2.3.18 Injury & poisoning",
-  "2.3.9 Circulatory",
-  "2 Organ-system disorders",
-  "2.3 Diseases by system"
- ]
-},
-{
- "n": 123,
- "stem": "A 9-year-old boy has had nasal congestion and purulent nasal discharge for 7 days. Over the past 2 days, he has developed fever and progressive redness and swelling of the right eyelids. Temperature is 39.0 °C. The right eye shows proptosis, conjunctival chemosis, pain with eye movement, and limited upward and lateral gaze. Visual acuity is 20/40 in the right eye and 20/20 in the left eye. The left eye is normal. He is alert, without neck stiffness, and the remaining cranial nerves are intact. What is the most likely diagnosis?",
- "opts": [
-  "Orbital cellulitis",
-  "Preseptal cellulitis",
-  "Cavernous sinus thrombosis",
-  "Acute dacryocystitis",
-  "Idiopathic orbital inflammation"
- ],
- "ans": 0,
- "interp": "เด็กมีไซนัสอักเสบนำมา 7 วัน → ไข้ เปลือกตาขวาบวมแดง + <b>ตาโปน (proptosis) เจ็บเวลากลอกตา กลอกตาได้จำกัด chemosis และสายตาลดลง</b> ข้างเดียว · ตาอีกข้างและเส้นประสาทสมองอื่นปกติ ไม่มีคอแข็ง",
- "why": "Orbital septum (ต่อจาก periosteum ของขอบเบ้าตาไปยัง tarsal plate) แบ่งการติดเชื้อเป็น <b>preseptal</b> (เปลือกตาอย่างเดียว) และ <b>orbital/postseptal</b> (ในเบ้าตา) · ในเด็กส่วนใหญ่ลามจาก <b>ethmoid sinusitis ผ่าน lamina papyracea</b> ที่บางมากและรูหลอดเลือด (กายวิภาค ปี 1) · ลักษณะที่บอกว่าเป็น postseptal: <b>proptosis, เจ็บหรือกลอกตาได้จำกัด (ophthalmoplegia), สายตาลด, RAPD, chemosis</b> · Chandler classification: preseptal → orbital cellulitis → subperiosteal abscess → orbital abscess → cavernous sinus thrombosis · ดูแล: รับไว้ในโรงพยาบาล <b>IV antibiotic ครอบคลุม Streptococcus, S. aureus (รวม MRSA ตามระบาดวิทยา) และ anaerobe</b> ทำ <b>CT orbit/sinus with contrast</b> หา subperiosteal/orbital abscess ปรึกษาจักษุและหู คอ จมูก ผ่าตัดระบายเมื่อฝีใหญ่หรือสายตาแย่ลง · ภาวะแทรกซ้อน: ตาบอด cavernous sinus thrombosis เยื่อหุ้มสมองอักเสบ ฝีในสมอง (ophthalmic vein ไม่มีลิ้น) · (แนวทางจักษุวิทยา AAO/BCSC: <b>proptosis หรือการกลอกตาผิดปกติร่วมเปลือกตาบวม = orbital cellulitis</b> ต้องให้ยาทางหลอดเลือดและทำ CT)",
- "wrong": {
-  "B": "Preseptal cellulitis ไม่มีตาโปน กลอกตาได้ปกติไม่เจ็บ และสายตาปกติ · จะถูกถ้าผู้ป่วยอีกรายมีแผลแมลงกัดที่เปลือกตา เปลือกตาบวมแดง ลืมตาได้ กลอกตาได้สุดไม่เจ็บ สายตาปกติ ไม่มีตาโปน",
-  "C": "Cavernous sinus thrombosis มักเป็นสองข้าง มี CN III, IV, V1, V2, VI ผิดปกติหลายเส้น ปวดศีรษะ ซึม ป่วยหนัก · จะถูกถ้าผู้ป่วยอีกรายมีฝีที่ใบหน้าบริเวณ danger triangle แล้วไข้สูง ปวดศีรษะ ตาโปนทั้งสองข้าง กลอกตาไม่ได้หลายทิศ และชาบริเวณหน้าผาก",
-  "D": "Dacryocystitis บวมกดเจ็บใต้หัวตา (medial canthus) น้ำตาไหล กดแล้วมีหนองจาก punctum ไม่มีตาโปน · จะถูกถ้าผู้ป่วยอีกรายเป็นหญิงสูงอายุ น้ำตาไหลเรื้อรัง แล้วมีก้อนบวมแดงกดเจ็บใต้หัวตาขวา กดแล้วมีหนองออกจากรูท่อน้ำตา",
-  "E": "Idiopathic orbital inflammation ไม่มีไข้หรือไซนัสอักเสบนำ และตอบสนองต่อ steroid · จะถูกถ้าผู้ป่วยอีกรายเป็นผู้ใหญ่ ปวดตาและตาโปนข้างเดียวเฉียบพลัน ไม่มีไข้ ไม่มีไซนัสอักเสบ ผลเลือดไม่บ่งชี้การติดเชื้อ CT พบกล้ามเนื้อตาบวมรวมถึงจุดเกาะ tendon"
+ {
+  "n": 123,
+  "stem": "A 9-year-old boy has had nasal congestion and purulent nasal discharge for 7 days. Over the past 2 days, he has developed fever and progressive redness and swelling of the right eyelids. Temperature is 39.0 °C. The right eye shows proptosis, conjunctival chemosis, pain with eye movement, and limited upward and lateral gaze. Visual acuity is 20/40 in the right eye and 20/20 in the left eye. The left eye is normal. He is alert, without neck stiffness, and the remaining cranial nerves are intact. What is the most likely diagnosis?",
+  "opts": [
+   "Orbital cellulitis",
+   "Preseptal cellulitis",
+   "Cavernous sinus thrombosis",
+   "Acute dacryocystitis",
+   "Idiopathic orbital inflammation"
+  ],
+  "ans": 0,
+  "interp": "เด็กมีไซนัสอักเสบนำมา 7 วัน → ไข้ เปลือกตาขวาบวมแดง + <b>ตาโปน (proptosis) เจ็บเวลากลอกตา กลอกตาได้จำกัด chemosis และสายตาลดลง</b> ข้างเดียว · ตาอีกข้างและเส้นประสาทสมองอื่นปกติ ไม่มีคอแข็ง",
+  "why": "Orbital septum (ต่อจาก periosteum ของขอบเบ้าตาไปยัง tarsal plate) แบ่งการติดเชื้อเป็น <b>preseptal</b> (เปลือกตาอย่างเดียว) และ <b>orbital/postseptal</b> (ในเบ้าตา) · ในเด็กส่วนใหญ่ลามจาก <b>ethmoid sinusitis ผ่าน lamina papyracea</b> ที่บางมากและรูหลอดเลือด (กายวิภาค ปี 1) · ลักษณะที่บอกว่าเป็น postseptal: <b>proptosis, เจ็บหรือกลอกตาได้จำกัด (ophthalmoplegia), สายตาลด, RAPD, chemosis</b> · Chandler classification: preseptal → orbital cellulitis → subperiosteal abscess → orbital abscess → cavernous sinus thrombosis · ดูแล: รับไว้ในโรงพยาบาล <b>IV antibiotic ครอบคลุม Streptococcus, S. aureus (รวม MRSA ตามระบาดวิทยา) และ anaerobe</b> ทำ <b>CT orbit/sinus with contrast</b> หา subperiosteal/orbital abscess ปรึกษาจักษุและหู คอ จมูก ผ่าตัดระบายเมื่อฝีใหญ่หรือสายตาแย่ลง · ภาวะแทรกซ้อน: ตาบอด cavernous sinus thrombosis เยื่อหุ้มสมองอักเสบ ฝีในสมอง (ophthalmic vein ไม่มีลิ้น) · (แนวทางจักษุวิทยา AAO/BCSC: <b>proptosis หรือการกลอกตาผิดปกติร่วมเปลือกตาบวม = orbital cellulitis</b> ต้องให้ยาทางหลอดเลือดและทำ CT)",
+  "wrong": {
+   "B": "Preseptal cellulitis ไม่มีตาโปน กลอกตาได้ปกติไม่เจ็บ และสายตาปกติ · จะถูกถ้าผู้ป่วยอีกรายมีแผลแมลงกัดที่เปลือกตา เปลือกตาบวมแดง ลืมตาได้ กลอกตาได้สุดไม่เจ็บ สายตาปกติ ไม่มีตาโปน",
+   "C": "Cavernous sinus thrombosis มักเป็นสองข้าง มี CN III, IV, V1, V2, VI ผิดปกติหลายเส้น ปวดศีรษะ ซึม ป่วยหนัก · จะถูกถ้าผู้ป่วยอีกรายมีฝีที่ใบหน้าบริเวณ danger triangle แล้วไข้สูง ปวดศีรษะ ตาโปนทั้งสองข้าง กลอกตาไม่ได้หลายทิศ และชาบริเวณหน้าผาก",
+   "D": "Dacryocystitis บวมกดเจ็บใต้หัวตา (medial canthus) น้ำตาไหล กดแล้วมีหนองจาก punctum ไม่มีตาโปน · จะถูกถ้าผู้ป่วยอีกรายเป็นหญิงสูงอายุ น้ำตาไหลเรื้อรัง แล้วมีก้อนบวมแดงกดเจ็บใต้หัวตาขวา กดแล้วมีหนองออกจากรูท่อน้ำตา",
+   "E": "Idiopathic orbital inflammation ไม่มีไข้หรือไซนัสอักเสบนำ และตอบสนองต่อ steroid · จะถูกถ้าผู้ป่วยอีกรายเป็นผู้ใหญ่ ปวดตาและตาโปนข้างเดียวเฉียบพลัน ไม่มีไข้ ไม่มีไซนัสอักเสบ ผลเลือดไม่บ่งชี้การติดเชื้อ CT พบกล้ามเนื้อตาบวมรวมถึงจุดเกาะ tendon"
+  },
+  "trap": "เห็นเปลือกตาบวมแดงในเด็กแล้วตอบ preseptal — <b>ตาโปน/กลอกตาเจ็บหรือจำกัด/สายตาลด = postseptal (orbital) cellulitis</b> ต้อง IV antibiotic + CT",
+  "summary": [
+   "Preseptal: เปลือกตาบวมอย่างเดียว กลอกตาปกติ สายตาปกติ ไม่มีตาโปน",
+   "Orbital cellulitis: proptosis + เจ็บ/จำกัดการกลอกตา + chemosis ± สายตาลด/RAPD",
+   "ต้นเหตุในเด็ก: ethmoid sinusitis ผ่าน lamina papyracea",
+   "ดูแล: admit + IV antibiotic + CT orbit/sinus with contrast",
+   "ผ่าตัดระบายเมื่อฝีใหญ่ สายตาลด หรือไม่ดีขึ้น",
+   "Cavernous sinus thrombosis: สองข้าง CN III–VI หลายเส้น ป่วยหนัก"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ A ความมั่นใจสูง — ลักษณะ postseptal ครบ (Chandler) · ถ้าสถานการณ์เปลี่ยนเป็นเปลือกตาบวมแดงแต่กลอกตาได้ปกติไม่เจ็บและสายตาปกติ คำตอบจะเป็น preseptal cellulitis",
+  "mnemonic": "<b>'Orbital = 3P: Proptosis · Painful eye movement · Poor vision'</b>",
+  "guide": "American Academy of Ophthalmology. Basic and Clinical Science Course (BCSC) Section 7: Oculofacial Plastic and Orbital Surgery (2024–2025) — Orbital Infections; Chandler JR, et al. The pathogenesis of orbital complications in acute sinusitis (Laryngoscope 1970;80:1414–1428)",
+  "variants": [
+   "Orbital cellulitis รักษา 48 ชม.แล้วตาโปนมากขึ้น สายตาลด CT พบ subperiosteal abscess ขนาดใหญ่ → ผ่าตัดระบาย",
+   "เด็ก 2 ขวบเปลือกตาบวมแดงหลังยุงกัด กลอกตาปกติ ไม่มีไข้สูง → preseptal cellulitis → oral antibiotic และนัดดูอาการ",
+   "ผู้ป่วยเบาหวานคุมไม่ดี (DKA) มีเนื้อตายสีดำที่เพดานปากหรือโพรงจมูกร่วมตาโปน → rhino-orbital mucormycosis → amphotericin B + ผ่าตัด"
+  ],
+  "src": "Unit 2.2 Emergency · Orbital (postseptal) cellulitis · Diagnosis · ปี 4–5 (Eye / ENT / Ped) + กายวิภาค ปี 1",
+  "tags": [
+   "2.2 Emergency",
+   "2.3.7 Eye & adnexa",
+   "2.3.1 Infectious & parasitic",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
  },
- "trap": "เห็นเปลือกตาบวมแดงในเด็กแล้วตอบ preseptal — <b>ตาโปน/กลอกตาเจ็บหรือจำกัด/สายตาลด = postseptal (orbital) cellulitis</b> ต้อง IV antibiotic + CT",
- "summary": [
-  "Preseptal: เปลือกตาบวมอย่างเดียว กลอกตาปกติ สายตาปกติ ไม่มีตาโปน",
-  "Orbital cellulitis: proptosis + เจ็บ/จำกัดการกลอกตา + chemosis ± สายตาลด/RAPD",
-  "ต้นเหตุในเด็ก: ethmoid sinusitis ผ่าน lamina papyracea",
-  "ดูแล: admit + IV antibiotic + CT orbit/sinus with contrast",
-  "ผ่าตัดระบายเมื่อฝีใหญ่ สายตาลด หรือไม่ดีขึ้น",
-  "Cavernous sinus thrombosis: สองข้าง CN III–VI หลายเส้น ป่วยหนัก"
- ],
- "opinion": "เห็นด้วยกับคำตอบ A ความมั่นใจสูง — ลักษณะ postseptal ครบ (Chandler) · ถ้าสถานการณ์เปลี่ยนเป็นเปลือกตาบวมแดงแต่กลอกตาได้ปกติไม่เจ็บและสายตาปกติ คำตอบจะเป็น preseptal cellulitis",
- "mnemonic": "<b>'Orbital = 3P: Proptosis · Painful eye movement · Poor vision'</b>",
- "guide": "American Academy of Ophthalmology. Basic and Clinical Science Course (BCSC) Section 7: Oculofacial Plastic and Orbital Surgery (2024–2025) — Orbital Infections; Chandler JR, et al. The pathogenesis of orbital complications in acute sinusitis (Laryngoscope 1970;80:1414–1428)",
- "variants": [
-  "Orbital cellulitis รักษา 48 ชม.แล้วตาโปนมากขึ้น สายตาลด CT พบ subperiosteal abscess ขนาดใหญ่ → ผ่าตัดระบาย",
-  "เด็ก 2 ขวบเปลือกตาบวมแดงหลังยุงกัด กลอกตาปกติ ไม่มีไข้สูง → preseptal cellulitis → oral antibiotic และนัดดูอาการ",
-  "ผู้ป่วยเบาหวานคุมไม่ดี (DKA) มีเนื้อตายสีดำที่เพดานปากหรือโพรงจมูกร่วมตาโปน → rhino-orbital mucormycosis → amphotericin B + ผ่าตัด"
- ],
- "src": "Unit 2.2 Emergency · Orbital (postseptal) cellulitis · Diagnosis · ปี 4–5 (Eye / ENT / Ped) + กายวิภาค ปี 1",
- "tags": [
-  "2.2 Emergency",
-  "2.3.7 Eye & adnexa",
-  "2.3.1 Infectious & parasitic",
-  "2 Organ-system disorders",
-  "2.3 Diseases by system"
- ]
-},
-{
- "n": 124,
- "stem": "A 35-year-old man is extricated after being trapped for 6 hours under a collapsed wall during an earthquake, with his right thigh and leg compressed. He is alert. Blood pressure is 104/68 mmHg and pulse 118/min. The right thigh and leg are swollen, but the compartments are soft and distal pulses are palpable. His urine is dark brown; the dipstick is strongly positive for blood, but microscopy shows no red cells. Creatine kinase is 62,000 U/L, potassium 5.3 mmol/L, creatinine 1.5 mg/dL, and bicarbonate 19 mmol/L. ECG shows sinus tachycardia without peaked T waves. What is the most appropriate initial management?",
- "opts": [
-  "IV furosemide",
-  "Urgent hemodialysis",
-  "Fasciotomy of the thigh",
-  "IV calcium gluconate",
-  "Large-volume IV crystalloid"
- ],
- "ans": 4,
- "interp": "ถูกกำแพงทับขาขวานาน 6 ชม. → ปัสสาวะสีน้ำตาลเข้ม <b>dipstick เลือดบวกแรงแต่ไม่พบเม็ดเลือดแดง = myoglobinuria</b> CK 62,000 · ชีพจรเร็ว ความดันค่อนข้างต่ำ (ขาดน้ำ) Cr 1.5 เริ่มไตบาดเจ็บ K 5.3 ECG ไม่มีการเปลี่ยนแปลง compartment นุ่ม = <b>crush syndrome / traumatic rhabdomyolysis</b>",
- "why": "กล้ามเนื้อถูกกดนาน → ขาดเลือด เมื่อคลายแรงกด (reperfusion) เซลล์กล้ามเนื้อแตก ปล่อย <b>myoglobin, K, phosphate, กรด</b> เข้ากระแสเลือด และน้ำจำนวนมากรั่วเข้าไปในกล้ามเนื้อ → ขาดน้ำในหลอดเลือด · myoglobin ทำลายไตโดย (1) ตกตะกอนอุดท่อไตร่วมกับ Tamm–Horsfall protein โดยเฉพาะเมื่อปัสสาวะเป็นกรด (2) heme เป็นพิษต่อ tubule โดยตรง (3) หลอดเลือดไตหดตัว ร่วมกับ hypovolemia (สรีรวิทยา/ชีวเคมี ปี 2) · การรักษาหลักคือ<b>ให้ isotonic crystalloid ปริมาณมากโดยเร็วที่สุด</b> (ดีที่สุดคือเริ่มก่อนนำออกจากซากปรักหักพัง) ตั้งเป้าปัสสาวะสูงราว 200–300 mL/ชม. และเฝ้าระวังน้ำเกิน · แก้ hyperK (calcium เมื่อมี ECG เปลี่ยน, insulin–glucose) · bicarbonate/mannitol ไม่มีหลักฐานชัดว่าดีกว่าสารน้ำอย่างเดียว · <b>dialysis</b> เมื่อ K สูงดื้อต่อยา น้ำเกิน ไม่มีปัสสาวะ หรือ uremia · fasciotomy เฉพาะเมื่อมี compartment syndrome ชัดเจน (ในผู้ป่วยถูกทับนานเสี่ยงติดเชื้อสูง) · (Crush recommendations for mass disasters: <b>เริ่ม IV isotonic saline ให้เร็วและมาก</b> ตั้งแต่ก่อน/ทันทีหลังนำออก แล้วปรับตามปัสสาวะและภาวะน้ำเกิน)",
- "wrong": {
-  "A": "Furosemide ทำให้ขาดน้ำมากขึ้นและปัสสาวะเป็นกรด ส่งเสริมการตกตะกอนของ myoglobin · จะถูกถ้าผู้ป่วยอีกรายได้สารน้ำไปมากแล้วเกิดน้ำเกิน หอบ ปอดมีน้ำ ขณะที่ยังมีปัสสาวะออก — IV furosemide",
-  "B": "ยังไม่มีข้อบ่งชี้ (K 5.3 ECG ปกติ ไม่มีน้ำเกิน ยังไม่ได้ให้สารน้ำ) · จะถูกถ้าผู้ป่วยอีกรายเป็น crush syndrome ไม่มีปัสสาวะแม้ได้สารน้ำเพียงพอ K 7.1 ECG T สูงแหลมไม่ตอบสนองต่อยา และน้ำเกิน — urgent hemodialysis",
-  "C": "Compartment นุ่ม ไม่มี compartment syndrome และการผ่าในกล้ามเนื้อที่ถูกทับนานเพิ่มการติดเชื้อ · จะถูกถ้าผู้ป่วยอีกรายถูกทับต้นขา ปวดมากเกินสัดส่วน ต้นขาแข็งตึง ยืดกล้ามเนื้อแล้วปวด วัด ΔP (diastolic − compartment pressure) &lt; 30 mmHg — fasciotomy of the thigh",
-  "D": "Calcium ใช้เมื่อ hyperK มี ECG เปลี่ยน และใน rhabdomyolysis calcium จะสะสมในกล้ามเนื้อแล้วเกิด hypercalcemia ภายหลัง · จะถูกถ้าผู้ป่วยอีกรายมี K 7.0 ECG T สูงแหลม QRS กว้าง — IV calcium gluconate"
+ {
+  "n": 124,
+  "stem": "A 35-year-old man is extricated after being trapped for 6 hours under a collapsed wall during an earthquake, with his right thigh and leg compressed. He is alert. Blood pressure is 104/68 mmHg and pulse 118/min. The right thigh and leg are swollen, but the compartments are soft and distal pulses are palpable. His urine is dark brown; the dipstick is strongly positive for blood, but microscopy shows no red cells. Creatine kinase is 62,000 U/L, potassium 5.3 mmol/L, creatinine 1.5 mg/dL, and bicarbonate 19 mmol/L. ECG shows sinus tachycardia without peaked T waves. What is the most appropriate initial management?",
+  "opts": [
+   "IV furosemide",
+   "Urgent hemodialysis",
+   "Fasciotomy of the thigh",
+   "IV calcium gluconate",
+   "Large-volume IV crystalloid"
+  ],
+  "ans": 4,
+  "interp": "ถูกกำแพงทับขาขวานาน 6 ชม. → ปัสสาวะสีน้ำตาลเข้ม <b>dipstick เลือดบวกแรงแต่ไม่พบเม็ดเลือดแดง = myoglobinuria</b> CK 62,000 · ชีพจรเร็ว ความดันค่อนข้างต่ำ (ขาดน้ำ) Cr 1.5 เริ่มไตบาดเจ็บ K 5.3 ECG ไม่มีการเปลี่ยนแปลง compartment นุ่ม = <b>crush syndrome / traumatic rhabdomyolysis</b>",
+  "why": "กล้ามเนื้อถูกกดนาน → ขาดเลือด เมื่อคลายแรงกด (reperfusion) เซลล์กล้ามเนื้อแตก ปล่อย <b>myoglobin, K, phosphate, กรด</b> เข้ากระแสเลือด และน้ำจำนวนมากรั่วเข้าไปในกล้ามเนื้อ → ขาดน้ำในหลอดเลือด · myoglobin ทำลายไตโดย (1) ตกตะกอนอุดท่อไตร่วมกับ Tamm–Horsfall protein โดยเฉพาะเมื่อปัสสาวะเป็นกรด (2) heme เป็นพิษต่อ tubule โดยตรง (3) หลอดเลือดไตหดตัว ร่วมกับ hypovolemia (สรีรวิทยา/ชีวเคมี ปี 2) · การรักษาหลักคือ<b>ให้ isotonic crystalloid ปริมาณมากโดยเร็วที่สุด</b> (ดีที่สุดคือเริ่มก่อนนำออกจากซากปรักหักพัง) ตั้งเป้าปัสสาวะสูงราว 200–300 mL/ชม. และเฝ้าระวังน้ำเกิน · แก้ hyperK (calcium เมื่อมี ECG เปลี่ยน, insulin–glucose) · bicarbonate/mannitol ไม่มีหลักฐานชัดว่าดีกว่าสารน้ำอย่างเดียว · <b>dialysis</b> เมื่อ K สูงดื้อต่อยา น้ำเกิน ไม่มีปัสสาวะ หรือ uremia · fasciotomy เฉพาะเมื่อมี compartment syndrome ชัดเจน (ในผู้ป่วยถูกทับนานเสี่ยงติดเชื้อสูง) · (Crush recommendations for mass disasters: <b>เริ่ม IV isotonic saline ให้เร็วและมาก</b> ตั้งแต่ก่อน/ทันทีหลังนำออก แล้วปรับตามปัสสาวะและภาวะน้ำเกิน)",
+  "wrong": {
+   "A": "Furosemide ทำให้ขาดน้ำมากขึ้นและปัสสาวะเป็นกรด ส่งเสริมการตกตะกอนของ myoglobin · จะถูกถ้าผู้ป่วยอีกรายได้สารน้ำไปมากแล้วเกิดน้ำเกิน หอบ ปอดมีน้ำ ขณะที่ยังมีปัสสาวะออก — IV furosemide",
+   "B": "ยังไม่มีข้อบ่งชี้ (K 5.3 ECG ปกติ ไม่มีน้ำเกิน ยังไม่ได้ให้สารน้ำ) · จะถูกถ้าผู้ป่วยอีกรายเป็น crush syndrome ไม่มีปัสสาวะแม้ได้สารน้ำเพียงพอ K 7.1 ECG T สูงแหลมไม่ตอบสนองต่อยา และน้ำเกิน — urgent hemodialysis",
+   "C": "Compartment นุ่ม ไม่มี compartment syndrome และการผ่าในกล้ามเนื้อที่ถูกทับนานเพิ่มการติดเชื้อ · จะถูกถ้าผู้ป่วยอีกรายถูกทับต้นขา ปวดมากเกินสัดส่วน ต้นขาแข็งตึง ยืดกล้ามเนื้อแล้วปวด วัด ΔP (diastolic − compartment pressure) &lt; 30 mmHg — fasciotomy of the thigh",
+   "D": "Calcium ใช้เมื่อ hyperK มี ECG เปลี่ยน และใน rhabdomyolysis calcium จะสะสมในกล้ามเนื้อแล้วเกิด hypercalcemia ภายหลัง · จะถูกถ้าผู้ป่วยอีกรายมี K 7.0 ECG T สูงแหลม QRS กว้าง — IV calcium gluconate"
+  },
+  "trap": "เห็น CK สูงมากและ Cr เริ่มขึ้นแล้วคิดว่าต้องล้างไต หรือให้ furosemide ‘ขับ myoglobin’ — <b>crush/rhabdo = สารน้ำ isotonic ปริมาณมากก่อน</b> dialysis เฉพาะเมื่อมีข้อบ่งชี้",
+  "summary": [
+   "Myoglobinuria: ปัสสาวะสีน้ำตาล dipstick เลือดบวกแต่ไม่พบเม็ดเลือดแดง",
+   "Crush syndrome: hypovolemia + hyperK + AKI + acidosis หลังคลายแรงกด",
+   "รักษา: isotonic crystalloid ปริมาณมากโดยเร็ว (เริ่มก่อน/ทันทีหลังนำออก) เป้าปัสสาวะราว 200–300 mL/ชม.",
+   "แก้ hyperK ตามระดับและ ECG · calcium เมื่อ ECG เปลี่ยน",
+   "Dialysis: hyperK ดื้อยา น้ำเกิน ไม่มีปัสสาวะ uremia",
+   "Fasciotomy เฉพาะ compartment syndrome ที่ชัดเจน"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ E ความมั่นใจสูง — ตาม crush syndrome recommendations (Sever & Vanholder) และ NEJM review rhabdomyolysis · ถ้าสถานการณ์เปลี่ยนเป็นไม่มีปัสสาวะ K 7 และน้ำเกินแล้ว คำตอบจะเป็น hemodialysis",
+  "mnemonic": "<b>'Crush = Coca-cola urine → Crystalloid ให้มาก ๆ (ปัสสาวะ 200–300 mL/ชม.)'</b>",
+  "guide": "Sever MS, Vanholder R; RDRTF of ISN Work Group on Recommendations for the Management of Crush Victims in Mass Disasters. Recommendation for the management of crush victims in mass disasters (Nephrol Dial Transplant 2012;27 Suppl 1:i1–i67); Bosch X, et al. Rhabdomyolysis and acute kidney injury (N Engl J Med 2009;361:62–72)",
+  "variants": [
+   "นักวิ่งมาราธอน/ทหารฝึกหนัก ปวดกล้ามเนื้อ ปัสสาวะสีโค้ก CK 40,000 → exertional rhabdomyolysis → สารน้ำ",
+   "ผู้ป่วยใช้ statin + clarithromycin ปวดกล้ามเนื้อทั่วตัว CK สูงมาก → หยุดยา + สารน้ำ",
+   "ผู้ป่วยถูกทับ ระหว่างกู้ภัยยังติดอยู่ → เปิดเส้นให้ NSS ตั้งแต่ก่อนนำตัวออก"
+  ],
+  "src": "Unit 2.2 Emergency · Crush syndrome / traumatic rhabdomyolysis · Treatment · ปี 4–5 (Sx / Trauma, Med / Nephro) + สรีรวิทยา ปี 2",
+  "tags": [
+   "2.2 Emergency",
+   "2.3.18 Injury & poisoning",
+   "2.3.14 Genitourinary",
+   "2.3.13 Musculoskeletal & connective tissue",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
  },
- "trap": "เห็น CK สูงมากและ Cr เริ่มขึ้นแล้วคิดว่าต้องล้างไต หรือให้ furosemide ‘ขับ myoglobin’ — <b>crush/rhabdo = สารน้ำ isotonic ปริมาณมากก่อน</b> dialysis เฉพาะเมื่อมีข้อบ่งชี้",
- "summary": [
-  "Myoglobinuria: ปัสสาวะสีน้ำตาล dipstick เลือดบวกแต่ไม่พบเม็ดเลือดแดง",
-  "Crush syndrome: hypovolemia + hyperK + AKI + acidosis หลังคลายแรงกด",
-  "รักษา: isotonic crystalloid ปริมาณมากโดยเร็ว (เริ่มก่อน/ทันทีหลังนำออก) เป้าปัสสาวะราว 200–300 mL/ชม.",
-  "แก้ hyperK ตามระดับและ ECG · calcium เมื่อ ECG เปลี่ยน",
-  "Dialysis: hyperK ดื้อยา น้ำเกิน ไม่มีปัสสาวะ uremia",
-  "Fasciotomy เฉพาะ compartment syndrome ที่ชัดเจน"
- ],
- "opinion": "เห็นด้วยกับคำตอบ E ความมั่นใจสูง — ตาม crush syndrome recommendations (Sever & Vanholder) และ NEJM review rhabdomyolysis · ถ้าสถานการณ์เปลี่ยนเป็นไม่มีปัสสาวะ K 7 และน้ำเกินแล้ว คำตอบจะเป็น hemodialysis",
- "mnemonic": "<b>'Crush = Coca-cola urine → Crystalloid ให้มาก ๆ (ปัสสาวะ 200–300 mL/ชม.)'</b>",
- "guide": "Sever MS, Vanholder R; RDRTF of ISN Work Group on Recommendations for the Management of Crush Victims in Mass Disasters. Recommendation for the management of crush victims in mass disasters (Nephrol Dial Transplant 2012;27 Suppl 1:i1–i67); Bosch X, et al. Rhabdomyolysis and acute kidney injury (N Engl J Med 2009;361:62–72)",
- "variants": [
-  "นักวิ่งมาราธอน/ทหารฝึกหนัก ปวดกล้ามเนื้อ ปัสสาวะสีโค้ก CK 40,000 → exertional rhabdomyolysis → สารน้ำ",
-  "ผู้ป่วยใช้ statin + clarithromycin ปวดกล้ามเนื้อทั่วตัว CK สูงมาก → หยุดยา + สารน้ำ",
-  "ผู้ป่วยถูกทับ ระหว่างกู้ภัยยังติดอยู่ → เปิดเส้นให้ NSS ตั้งแต่ก่อนนำตัวออก"
- ],
- "src": "Unit 2.2 Emergency · Crush syndrome / traumatic rhabdomyolysis · Treatment · ปี 4–5 (Sx / Trauma, Med / Nephro) + สรีรวิทยา ปี 2",
- "tags": [
-  "2.2 Emergency",
-  "2.3.18 Injury & poisoning",
-  "2.3.14 Genitourinary",
-  "2.3.13 Musculoskeletal & connective tissue",
-  "2 Organ-system disorders",
-  "2.3 Diseases by system"
- ]
-},
-{
- "n": 125,
- "stem": "A 24-year-old woman with type 1 diabetes was admitted with diabetic ketoacidosis and treated with IV fluids and a fixed-rate IV insulin infusion; her usual insulin glargine was held on admission. After 14 hours, she is alert and asking to eat. Plasma glucose is 182 mg/dL, venous pH 7.34, bicarbonate 19 mmol/L, β-hydroxybutyrate 0.4 mmol/L, and potassium 4.1 mmol/L. Before admission, she used insulin glargine and insulin aspart. What is the most appropriate next step in insulin management?",
- "opts": [
-  "Stop IV insulin now and start SC insulin at the next meal",
-  "Continue IV insulin until glucose is below 120 mg/dL",
-  "Stop IV insulin and give SC correctional insulin only",
-  "Give SC basal insulin, then stop IV insulin 1–2 hours later",
-  "Continue IV insulin until bicarbonate is above 22 mmol/L"
- ],
- "ans": 3,
- "interp": "DKA ในเบาหวานชนิดที่ 1 รักษา 14 ชม. · ตอนนี้ <b>β-OHB 0.4 (&lt; 0.6) pH 7.34 (≥ 7.3) HCO₃⁻ 19 (≥ 18)</b> = DKA หายแล้ว รู้สึกตัวดี กินได้ · glargine ถูกหยุดไว้ตั้งแต่แรกรับ → ขั้นตอนเปลี่ยนจาก IV เป็น SC insulin",
- "why": "เกณฑ์ DKA หาย (2024 consensus): <b>ketone ในเลือด &lt; 0.6 mmol/L ร่วมกับ venous pH ≥ 7.3 หรือ HCO₃⁻ ≥ 18 mmol/L</b> (ไม่ใช้ระดับน้ำตาลเป็นเกณฑ์) · IV regular insulin มีครึ่งชีวิตเพียงไม่กี่นาที ถ้าหยุดก่อนที่ SC insulin จะออกฤทธิ์ ระดับ insulin จะตกทันที → lipolysis และ ketogenesis กลับมา (สรีรวิทยา/ชีวเคมี ปี 2) จึงต้อง<b>ให้ basal insulin SC ก่อนแล้วหยุด IV insulin หลังจากนั้นอย่างน้อย 1–2 ชม. (overlap)</b> · เบาหวานชนิดที่ 1 ต้องมี basal insulin ตลอด ใช้ basal–bolus ตามขนาดเดิมหรือประมาณจาก total daily dose · อาจให้ basal insulin ต่อเนื่องตั้งแต่ช่วงแรกของการรักษา DKA เพื่อลด rebound · HCO₃⁻ อาจค้างต่ำเล็กน้อยจาก hyperchloremic acidosis ที่เกิดจาก NSS ไม่ใช่ข้อบ่งชี้ให้ IV insulin ต่อ · (Hyperglycemic crises consensus 2024 ADA/EASD/JBDS/AACE/DTS: <b>เริ่ม basal insulin SC อย่างน้อย 1–2 ชม.ก่อนหยุด IV insulin</b>)",
- "wrong": {
-  "A": "หยุด IV insulin ทันทีโดยยังไม่มี basal insulin ทำให้ช่วงที่ไม่มี insulin และ DKA กลับมา · จะถูกถ้าผู้ป่วยอีกรายได้ insulin glargine SC ต่อเนื่องตลอดช่วงรักษา DKA (ไม่ได้หยุด basal) และ DKA หายแล้ว — stop IV insulin now and start SC insulin (prandial) at the next meal",
-  "B": "ระดับน้ำตาลไม่ใช่เกณฑ์ DKA หาย และการกดน้ำตาลให้ต่ำกว่า 120 ด้วย IV insulin เพิ่มความเสี่ยงน้ำตาลต่ำ · ไม่มีสถานการณ์ใดของการรักษา DKA ที่ต้องให้ IV insulin ต่อจนน้ำตาล &lt; 120 mg/dL เพราะเป้าระหว่างรักษาคือคงน้ำตาลราว 150–200 mg/dL และเกณฑ์หายใช้ ketone กับ pH/HCO₃⁻",
-  "C": "Correctional insulin อย่างเดียวไม่มี basal insulin เบาหวานชนิดที่ 1 จะเกิด ketosis ซ้ำ · ไม่มีสถานการณ์ใดของผู้ป่วยเบาหวานชนิดที่ 1 หลัง DKA ที่การใช้ correctional insulin อย่างเดียวเหมาะสม เพราะผู้ป่วยไม่มี insulin ของตัวเองจึงต้องมี basal insulin เสมอ",
-  "E": "HCO₃⁻ 19 ถือว่าหายแล้ว และอาจค้างต่ำจาก hyperchloremic acidosis จาก NSS ซึ่งไม่ต้องรักษาด้วย insulin · ไม่มีสถานการณ์ใดของ DKA ที่ต้องรอ HCO₃⁻ > 22 ก่อนเปลี่ยนเป็น SC insulin เพราะเกณฑ์หายคือ HCO₃⁻ ≥ 18 หรือ pH ≥ 7.3 ร่วมกับ ketone &lt; 0.6"
+ {
+  "n": 125,
+  "stem": "A 24-year-old woman with type 1 diabetes was admitted with diabetic ketoacidosis and treated with IV fluids and a fixed-rate IV insulin infusion. After 14 hours, she is alert and asking to eat. Plasma glucose is 182 mg/dL, venous pH 7.34, bicarbonate 19 mmol/L, β-hydroxybutyrate 0.4 mmol/L, and potassium 4.1 mmol/L. Before admission, she used insulin glargine and insulin aspart; the glargine was held on admission. What is the most appropriate next step in insulin management?",
+  "opts": [
+   "Stop IV insulin now and start SC insulin at the next meal",
+   "Continue IV insulin until glucose is below 120 mg/dL",
+   "Stop IV insulin and give SC correctional insulin only",
+   "Give SC basal insulin, then stop IV insulin 1–2 hours later",
+   "Continue IV insulin until bicarbonate is above 22 mmol/L"
+  ],
+  "ans": 3,
+  "interp": "DKA ในเบาหวานชนิดที่ 1 รักษา 14 ชม. · ตอนนี้ <b>β-OHB 0.4 (&lt; 0.6) pH 7.34 (≥ 7.3) HCO₃⁻ 19 (≥ 18)</b> = DKA หายแล้ว รู้สึกตัวดี กินได้ · glargine ถูกหยุดไว้ตั้งแต่แรกรับ → ขั้นตอนเปลี่ยนจาก IV เป็น SC insulin",
+  "why": "เกณฑ์ DKA หาย (2024 consensus): <b>ketone ในเลือด &lt; 0.6 mmol/L ร่วมกับ venous pH ≥ 7.3 หรือ HCO₃⁻ ≥ 18 mmol/L</b> (ไม่ใช้ระดับน้ำตาลเป็นเกณฑ์) · IV regular insulin มีครึ่งชีวิตเพียงไม่กี่นาที ถ้าหยุดก่อนที่ SC insulin จะออกฤทธิ์ ระดับ insulin จะตกทันที → lipolysis และ ketogenesis กลับมา (สรีรวิทยา/ชีวเคมี ปี 2) จึงต้อง<b>ให้ basal insulin SC ก่อนแล้วหยุด IV insulin หลังจากนั้นอย่างน้อย 1–2 ชม. (overlap)</b> · เบาหวานชนิดที่ 1 ต้องมี basal insulin ตลอด ใช้ basal–bolus ตามขนาดเดิมหรือประมาณจาก total daily dose · อาจให้ basal insulin ต่อเนื่องตั้งแต่ช่วงแรกของการรักษา DKA เพื่อลด rebound · HCO₃⁻ อาจค้างต่ำเล็กน้อยจาก hyperchloremic acidosis ที่เกิดจาก NSS ไม่ใช่ข้อบ่งชี้ให้ IV insulin ต่อ · (Hyperglycemic crises consensus 2024 ADA/EASD/JBDS/AACE/DTS: <b>เริ่ม basal insulin SC อย่างน้อย 1–2 ชม.ก่อนหยุด IV insulin</b>)",
+  "wrong": {
+   "A": "หยุด IV insulin ทันทีโดยยังไม่มี basal insulin ทำให้ช่วงที่ไม่มี insulin และ DKA กลับมา · จะถูกถ้าผู้ป่วยอีกรายได้ insulin glargine SC ต่อเนื่องตลอดช่วงรักษา DKA (ไม่ได้หยุด basal) และ DKA หายแล้ว — stop IV insulin now and start SC insulin (prandial) at the next meal",
+   "B": "ระดับน้ำตาลไม่ใช่เกณฑ์ DKA หาย และการกดน้ำตาลให้ต่ำกว่า 120 ด้วย IV insulin เพิ่มความเสี่ยงน้ำตาลต่ำ · ไม่มีสถานการณ์ใดของการรักษา DKA ที่ต้องให้ IV insulin ต่อจนน้ำตาล &lt; 120 mg/dL เพราะเป้าระหว่างรักษาคือคงน้ำตาลราว 200 mg/dL (consensus 2024) และเกณฑ์หายใช้ ketone กับ pH/HCO₃⁻",
+   "C": "Correctional insulin อย่างเดียวไม่มี basal insulin เบาหวานชนิดที่ 1 จะเกิด ketosis ซ้ำ · ไม่มีสถานการณ์ใดของผู้ป่วยเบาหวานชนิดที่ 1 หลัง DKA ที่การใช้ correctional insulin อย่างเดียวเหมาะสม เพราะผู้ป่วยไม่มี insulin ของตัวเองจึงต้องมี basal insulin เสมอ",
+   "E": "HCO₃⁻ 19 ถือว่าหายแล้ว และอาจค้างต่ำจาก hyperchloremic acidosis จาก NSS ซึ่งไม่ต้องรักษาด้วย insulin · ไม่มีสถานการณ์ใดของ DKA ที่ต้องรอ HCO₃⁻ > 22 ก่อนเปลี่ยนเป็น SC insulin เพราะเกณฑ์หายคือ HCO₃⁻ ≥ 18 หรือ pH ≥ 7.3 ร่วมกับ ketone &lt; 0.6"
+  },
+  "trap": "คิดว่าต้องให้น้ำตาลหรือ HCO₃⁻ ปกติก่อน หรือหยุดหยดแล้วค่อยฉีด — <b>DKA หายด้วย ketone &lt; 0.6 + pH ≥ 7.3/HCO₃⁻ ≥ 18</b> และ <b>ต้อง overlap basal SC 1–2 ชม.</b>",
+  "summary": [
+   "DKA หาย (2024): ketone &lt; 0.6 mmol/L + pH ≥ 7.3 หรือ HCO₃⁻ ≥ 18",
+   "ให้ basal insulin SC ก่อน แล้วหยุด IV insulin หลังจากนั้น 1–2 ชม.",
+   "IV insulin ครึ่งชีวิตไม่กี่นาที — หยุดโดยไม่มี overlap → DKA กลับมา",
+   "เบาหวานชนิดที่ 1 ต้องมี basal insulin เสมอ ใช้ basal–bolus",
+   "ระหว่างรักษา: เมื่อน้ำตาล &lt; 250 mg/dL เพิ่ม dextrose ไม่ลด insulin จนต่ำเกิน",
+   "HCO₃⁻ ค้างต่ำจาก hyperchloremia หลัง NSS ไม่ใช่ DKA ไม่หาย"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ D ความมั่นใจสูง — ตาม Hyperglycemic crises in adults with diabetes: consensus report 2024 · ถ้าสถานการณ์เปลี่ยนเป็นยังมี β-OHB 2.0 และ pH 7.25 คำตอบจะเป็นให้ IV insulin และ dextrose ต่อจนเข้าเกณฑ์หาย",
+  "mnemonic": "<b>'Basal ก่อน Bag ลง: ฉีด basal → รอ 1–2 ชม. → ปิด IV insulin'</b>",
+  "guide": "Umpierrez GE, et al. Hyperglycemic crises in adults with diabetes: a consensus report (ADA/EASD/JBDS/AACE/DTS) (Diabetes Care 2024;47:1257–1275; Diabetologia 2024;67:1455–1479)",
+  "variants": [
+   "DKA เล็กน้อย–ปานกลาง ไม่ซับซ้อน รู้สึกตัวดี → ใช้ SC rapid-acting insulin ทุก 1–2 ชม. ในหอผู้ป่วยทั่วไปได้ (2024)",
+   "ผู้ใช้ SGLT2 inhibitor น้ำตาล 190 แต่ pH 7.20 ketone 4.5 → euglycemic DKA → insulin + dextrose ตั้งแต่ต้น",
+   "DKA ใหม่ในผู้ไม่เคยใช้ insulin → ประมาณ total daily dose ราว 0.5–0.6 U/kg/วัน แบ่งเป็น basal–bolus"
+  ],
+  "src": "Unit 2.2 Emergency · DKA resolution & transition to SC insulin · Treatment · ปี 4–5 (Med / Endocrine) + สรีรวิทยา ปี 2 · โจทย์หลอก (เกณฑ์หายใหม่)",
+  "tags": [
+   "2.2 Emergency",
+   "2.3.4 Endocrine, nutrition & metabolic",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
  },
- "trap": "คิดว่าต้องให้น้ำตาลหรือ HCO₃⁻ ปกติก่อน หรือหยุดหยดแล้วค่อยฉีด — <b>DKA หายด้วย ketone &lt; 0.6 + pH ≥ 7.3/HCO₃⁻ ≥ 18</b> และ <b>ต้อง overlap basal SC 1–2 ชม.</b>",
- "summary": [
-  "DKA หาย (2024): ketone &lt; 0.6 mmol/L + pH ≥ 7.3 หรือ HCO₃⁻ ≥ 18",
-  "ให้ basal insulin SC ก่อน แล้วหยุด IV insulin หลังจากนั้น 1–2 ชม.",
-  "IV insulin ครึ่งชีวิตไม่กี่นาที — หยุดโดยไม่มี overlap → DKA กลับมา",
-  "เบาหวานชนิดที่ 1 ต้องมี basal insulin เสมอ ใช้ basal–bolus",
-  "ระหว่างรักษา: เมื่อน้ำตาล &lt; 250 mg/dL เพิ่ม dextrose ไม่ลด insulin จนต่ำเกิน",
-  "HCO₃⁻ ค้างต่ำจาก hyperchloremia หลัง NSS ไม่ใช่ DKA ไม่หาย"
- ],
- "opinion": "เห็นด้วยกับคำตอบ D ความมั่นใจสูง — ตาม Hyperglycemic crises in adults with diabetes: consensus report 2024 · ถ้าสถานการณ์เปลี่ยนเป็นยังมี β-OHB 2.0 และ pH 7.25 คำตอบจะเป็นให้ IV insulin และ dextrose ต่อจนเข้าเกณฑ์หาย",
- "mnemonic": "<b>'Basal ก่อน Bag ลง: ฉีด basal → รอ 1–2 ชม. → ปิด IV insulin'</b>",
- "guide": "Umpierrez GE, et al. Hyperglycemic crises in adults with diabetes: a consensus report (ADA/EASD/JBDS/AACE/DTS) (Diabetes Care 2024;47:1257–1275; Diabetologia 2024;67:1455–1479)",
- "variants": [
-  "DKA เล็กน้อย–ปานกลาง ไม่ซับซ้อน รู้สึกตัวดี → ใช้ SC rapid-acting insulin ทุก 1–2 ชม. ในหอผู้ป่วยทั่วไปได้ (2024)",
-  "ผู้ใช้ SGLT2 inhibitor น้ำตาล 190 แต่ pH 7.20 ketone 4.5 → euglycemic DKA → insulin + dextrose ตั้งแต่ต้น",
-  "DKA ใหม่ในผู้ไม่เคยใช้ insulin → ประมาณ total daily dose ราว 0.5–0.6 U/kg/วัน แบ่งเป็น basal–bolus"
- ],
- "src": "Unit 2.2 Emergency · DKA resolution & transition to SC insulin · Treatment · ปี 4–5 (Med / Endocrine) + สรีรวิทยา ปี 2 · โจทย์หลอก (เกณฑ์หายใหม่)",
- "tags": [
-  "2.2 Emergency",
-  "2.3.4 Endocrine, nutrition & metabolic",
-  "2 Organ-system disorders",
-  "2.3 Diseases by system"
- ]
-},
-{
- "n": 126,
- "stem": "A 72-year-old woman fell down five stairs at home 2 hours ago and now has posterior neck pain. She did not lose consciousness, her GCS score is 15, and she is not intoxicated. Neurologic examination of the upper and lower limbs is normal. There is midline tenderness at the level of C5–C6. She has no other painful distracting injuries. She is immobilized in a cervical collar. Which is the most appropriate imaging study?",
- "opts": [
-  "No imaging is required",
-  "Three-view cervical radiographs",
-  "CT of the cervical spine",
-  "MRI of the cervical spine",
-  "CT angiography of the neck"
- ],
- "ans": 2,
- "interp": "หญิงอายุ 72 ปี (≥ 65) ตกบันได 5 ขั้น (dangerous mechanism) ปวดคอ <b>กดเจ็บกลางคอ C5–C6</b> รู้สึกตัวดี ไม่เมา ระบบประสาทปกติ ไม่มีการบาดเจ็บอื่นที่ดึงความสนใจ → เลือกการตรวจภาพ",
- "why": "ตัดสินว่าต้องถ่ายภาพหรือไม่ด้วยกฎทางคลินิก · <b>Canadian C-spine rule</b>: high-risk factor (อายุ ≥ 65 ปี, dangerous mechanism เช่น ตกจากที่สูง ≥ 3 ฟุต/5 ขั้นบันได รถชนความเร็วสูง, อาการชาแขนขา) → ต้องถ่ายภาพ · <b>NEXUS</b>: กดเจ็บกลางคอ ซึม/เมา ระบบประสาทผิดปกติ หรือมี distracting injury → ต้องถ่ายภาพ · ในผู้ใหญ่ที่ต้องถ่ายภาพ ตรวจแรกคือ <b>CT cervical spine แบบไม่ฉีดสี</b> เพราะไวกว่า X-ray มาก (X-ray พลาดกระดูกหักได้มาก โดยเฉพาะผู้สูงอายุที่กระดูกเสื่อมและบริเวณ C1–C2/C7–T1) · ผู้สูงอายุกระดูกคอแข็งจากความเสื่อม หักได้จากแรงไม่มาก · MRI เมื่อมีอาการทางระบบประสาท สงสัยบาดเจ็บเอ็น/ไขสันหลัง หรือหมดสติไม่สามารถประเมินได้ · CTA คอเมื่อเข้าเกณฑ์ blunt cerebrovascular injury · (ACR Appropriateness Criteria Suspected Spine Trauma และ ATLS ฉบับ 11: ผู้ใหญ่ที่ต้องถ่ายภาพหลังบาดเจ็บ → <b>CT cervical spine เป็นการตรวจแรก</b>)",
- "wrong": {
-  "A": "อายุ ≥ 65 + dangerous mechanism + กดเจ็บกลางคอ จึงต้องถ่ายภาพ · จะถูกถ้าผู้ป่วยอีกรายอายุ 30 ปี รถถูกชนท้ายความเร็วต่ำ นั่งได้ในห้องฉุกเฉิน เดินได้ ไม่กดเจ็บกลางคอ หันคอได้ 45° ทั้งสองข้าง — no imaging is required (Canadian C-spine rule)",
-  "B": "X-ray คอพลาดกระดูกหักได้มาก จึงไม่ใช้เป็นการตรวจแรกในผู้ใหญ่ · จะถูกถ้าผู้ป่วยอีกรายเป็นเด็ก 8 ขวบ ล้มจากจักรยาน ปวดคอ รู้สึกตัวดี ระบบประสาทปกติ ไม่มีปัจจัยเสี่ยงสูง (PECARN) — three-view cervical radiographs เพื่อลดรังสี",
-  "D": "ระบบประสาทปกติ MRI ไม่ใช่การตรวจแรก และหากระดูกหักได้ไม่ดีเท่า CT · จะถูกถ้าผู้ป่วยอีกรายหกล้มคอแหงน แขนอ่อนแรงมากกว่าขา CT ไม่พบกระดูกหัก (สงสัย central cord syndrome) — MRI of the cervical spine",
-  "E": "ยังไม่มีเกณฑ์ blunt cerebrovascular injury · จะถูกถ้าผู้ป่วยอีกรายมี CT cervical spine พบกระดูก C2 หักผ่าน transverse foramen (Denver criteria) — CT angiography of the neck"
+ {
+  "n": 126,
+  "stem": "A 72-year-old woman fell down five stairs at home 2 hours ago and now has posterior neck pain. She did not lose consciousness, her GCS score is 15, and she is not intoxicated. Neurologic examination of the upper and lower limbs is normal. There is midline tenderness at the level of C5–C6. She has no other painful distracting injuries. She is immobilized in a cervical collar. Which is the most appropriate imaging study?",
+  "opts": [
+   "No imaging is required",
+   "Three-view cervical radiographs",
+   "CT of the cervical spine",
+   "MRI of the cervical spine",
+   "CT angiography of the neck"
+  ],
+  "ans": 2,
+  "interp": "หญิงอายุ 72 ปี (≥ 65) ตกบันได 5 ขั้น (dangerous mechanism) ปวดคอ <b>กดเจ็บกลางคอ C5–C6</b> รู้สึกตัวดี ไม่เมา ระบบประสาทปกติ ไม่มีการบาดเจ็บอื่นที่ดึงความสนใจ → เลือกการตรวจภาพ",
+  "why": "ตัดสินว่าต้องถ่ายภาพหรือไม่ด้วยกฎทางคลินิก · <b>Canadian C-spine rule</b>: high-risk factor (อายุ ≥ 65 ปี, dangerous mechanism เช่น ตกจากที่สูง ≥ 3 ฟุต/5 ขั้นบันได รถชนความเร็วสูง, อาการชาแขนขา) → ต้องถ่ายภาพ · <b>NEXUS</b>: กดเจ็บกลางคอ ซึม/เมา ระบบประสาทผิดปกติ หรือมี distracting injury → ต้องถ่ายภาพ · ในผู้ใหญ่ที่ต้องถ่ายภาพ ตรวจแรกคือ <b>CT cervical spine แบบไม่ฉีดสี</b> เพราะไวกว่า X-ray มาก (X-ray พลาดกระดูกหักได้มาก โดยเฉพาะผู้สูงอายุที่กระดูกเสื่อมและบริเวณ C1–C2/C7–T1) · ผู้สูงอายุกระดูกคอแข็งจากความเสื่อม หักได้จากแรงไม่มาก · MRI เมื่อมีอาการทางระบบประสาท หรือ CT ปกติแต่ยังสงสัยบาดเจ็บเอ็น/ไขสันหลัง · CTA คอเมื่อเข้าเกณฑ์ blunt cerebrovascular injury · (ACR Appropriateness Criteria Suspected Spine Trauma และ ATLS ฉบับ 11: ผู้ใหญ่ที่ต้องถ่ายภาพหลังบาดเจ็บ → <b>CT cervical spine เป็นการตรวจแรก</b>)",
+  "wrong": {
+   "A": "อายุ ≥ 65 + dangerous mechanism + กดเจ็บกลางคอ จึงต้องถ่ายภาพ · จะถูกถ้าผู้ป่วยอีกรายอายุ 30 ปี รถถูกชนท้ายความเร็วต่ำ นั่งได้ในห้องฉุกเฉิน เดินได้ ไม่กดเจ็บกลางคอ หันคอได้ 45° ทั้งสองข้าง — no imaging is required (Canadian C-spine rule)",
+   "B": "X-ray คอพลาดกระดูกหักได้มาก จึงไม่ใช้เป็นการตรวจแรกในผู้ใหญ่ · จะถูกถ้าผู้ป่วยอีกรายเป็นเด็ก 8 ขวบ ล้มจากจักรยาน ปวดคอ รู้สึกตัวดี ระบบประสาทปกติ ไม่มีปัจจัยเสี่ยงสูง (PECARN) — three-view cervical radiographs เพื่อลดรังสี",
+   "D": "ระบบประสาทปกติ MRI ไม่ใช่การตรวจแรก และหากระดูกหักได้ไม่ดีเท่า CT · จะถูกถ้าผู้ป่วยอีกรายหกล้มคอแหงน แขนอ่อนแรงมากกว่าขา CT ไม่พบกระดูกหัก (สงสัย central cord syndrome) — MRI of the cervical spine",
+   "E": "ยังไม่มีเกณฑ์ blunt cerebrovascular injury · จะถูกถ้าผู้ป่วยอีกรายมี CT cervical spine พบกระดูก C2 หักผ่าน transverse foramen (Denver criteria) — CT angiography of the neck"
+  },
+  "trap": "นึกถึง X-ray คอ 3 ท่าเป็นการตรวจแรกแบบตำราเก่า — <b>ผู้ใหญ่ที่ต้องถ่ายภาพ C-spine → CT เป็นมาตรฐาน</b> · และอายุ ≥ 65 เป็น high-risk แม้กลไกดูไม่รุนแรง",
+  "summary": [
+   "Canadian C-spine: อายุ ≥ 65, dangerous mechanism, ชาแขนขา → ถ่ายภาพ",
+   "Low-risk + หันคอได้ 45° ทั้งสองข้าง → ไม่ต้องถ่ายภาพ",
+   "NEXUS: กดเจ็บกลางคอ ซึม/เมา ระบบประสาทผิดปกติ distracting injury → ถ่ายภาพ",
+   "ผู้ใหญ่: CT cervical spine เป็นการตรวจแรก",
+   "MRI: อาการทางระบบประสาท สงสัยบาดเจ็บไขสันหลัง/เอ็น",
+   "เด็กความเสี่ยงไม่สูง: พิจารณา X-ray เพื่อลดรังสี (PECARN)"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ C ความมั่นใจสูง — ตาม Canadian C-spine rule, ACR Appropriateness Criteria และ ATLS ฉบับ 11 · ถ้าสถานการณ์เปลี่ยนเป็นมีแขนขาอ่อนแรงร่วมด้วย จะทำ CT ทันทีแล้วตามด้วย MRI",
+  "mnemonic": "<b>'65 + ตก 5 ขั้น + กดเจ็บกลางคอ = CT C-spine (ไม่ใช่ film)'</b>",
+  "guide": "Stiell IG, et al. The Canadian C-spine rule for radiography in alert and stable trauma patients (JAMA 2001;286:1841–1848); American College of Radiology. ACR Appropriateness Criteria® Suspected Spine Trauma; American College of Surgeons. Advanced Trauma Life Support (ATLS), 11th ed. (2025) — Spine and Spinal Cord Trauma; Leonard JC, et al. PECARN prediction rule for cervical spine imaging of children presenting to the emergency department with blunt trauma (Lancet Child Adolesc Health 2024;8:482–490)",
+  "variants": [
+   "ผู้ป่วยหมดสติจากอุบัติเหตุรถ ใส่ท่อช่วยหายใจ → CT cervical spine พร้อม CT ศีรษะ",
+   "ผู้ป่วย ankylosing spondylitis ล้มเบา ๆ ปวดคอ CT ปกติแต่ยังปวดมาก → MRI เพราะเสี่ยงกระดูกหักที่มองยาก",
+   "หลังบาดเจ็บคอ ชาแขนขาชั่วคราวแล้วหาย → ต้องถ่ายภาพ (high-risk factor ของ Canadian C-spine rule)"
+  ],
+  "src": "Unit 2.2 Emergency · Cervical spine imaging after trauma · Laboratory & imaging · ปี 4–5 (Sx / Trauma, Ortho, Radio) · โจทย์หลอก (X-ray)",
+  "tags": [
+   "2.2 Emergency",
+   "2.3.18 Injury & poisoning",
+   "2.3.13 Musculoskeletal & connective tissue",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
  },
- "trap": "นึกถึง X-ray คอ 3 ท่าเป็นการตรวจแรกแบบตำราเก่า — <b>ผู้ใหญ่ที่ต้องถ่ายภาพ C-spine → CT เป็นมาตรฐาน</b> · และอายุ ≥ 65 เป็น high-risk แม้กลไกดูไม่รุนแรง",
- "summary": [
-  "Canadian C-spine: อายุ ≥ 65, dangerous mechanism, ชาแขนขา → ถ่ายภาพ",
-  "Low-risk + หันคอได้ 45° ทั้งสองข้าง → ไม่ต้องถ่ายภาพ",
-  "NEXUS: กดเจ็บกลางคอ ซึม/เมา ระบบประสาทผิดปกติ distracting injury → ถ่ายภาพ",
-  "ผู้ใหญ่: CT cervical spine เป็นการตรวจแรก",
-  "MRI: อาการทางระบบประสาท สงสัยบาดเจ็บไขสันหลัง/เอ็น",
-  "เด็กความเสี่ยงไม่สูง: พิจารณา X-ray เพื่อลดรังสี (PECARN)"
- ],
- "opinion": "เห็นด้วยกับคำตอบ C ความมั่นใจสูง — ตาม Canadian C-spine rule, ACR Appropriateness Criteria และ ATLS ฉบับ 11 · ถ้าสถานการณ์เปลี่ยนเป็นมีแขนขาอ่อนแรงร่วมด้วย จะทำ CT ทันทีแล้วตามด้วย MRI",
- "mnemonic": "<b>'65 + ตก 5 ขั้น + กดเจ็บกลางคอ = CT C-spine (ไม่ใช่ film)'</b>",
- "guide": "Stiell IG, et al. The Canadian C-spine rule for radiography in alert and stable trauma patients (JAMA 2001;286:1841–1848); American College of Radiology. ACR Appropriateness Criteria® Suspected Spine Trauma; American College of Surgeons. Advanced Trauma Life Support (ATLS), 11th ed. (2025) — Spine and Spinal Cord Trauma; Leonard JC, et al. PECARN prediction rule for cervical spine imaging of children presenting to the emergency department with blunt trauma (Lancet Child Adolesc Health 2024;8:482–490)",
- "variants": [
-  "ผู้ป่วยหมดสติจากอุบัติเหตุรถ ใส่ท่อช่วยหายใจ → CT cervical spine พร้อม CT ศีรษะ",
-  "ผู้ป่วย ankylosing spondylitis ล้มเบา ๆ ปวดคอ CT ปกติแต่ยังปวดมาก → MRI เพราะเสี่ยงกระดูกหักที่มองยาก",
-  "หลังบาดเจ็บคอ ชาแขนขาชั่วคราวแล้วหาย → ต้องถ่ายภาพ (high-risk factor ของ Canadian C-spine rule)"
- ],
- "src": "Unit 2.2 Emergency · Cervical spine imaging after trauma · Laboratory & imaging · ปี 4–5 (Sx / Trauma, Ortho, Radio) · โจทย์หลอก (X-ray)",
- "tags": [
-  "2.2 Emergency",
-  "2.3.18 Injury & poisoning",
-  "2.3.13 Musculoskeletal & connective tissue",
-  "2 Organ-system disorders",
-  "2.3 Diseases by system"
- ]
-},
-{
- "n": 127,
- "stem": "A 45-year-old woman underwent total thyroidectomy for Graves disease 30 hours ago. She now has perioral numbness, tingling in both hands, and painful carpopedal spasm. Chvostek and Trousseau signs are positive. Blood pressure is 128/78 mmHg and pulse 88/min. Serum calcium is 6.4 mg/dL, albumin 4.0 g/dL, magnesium 2.0 mg/dL, and phosphate 5.1 mg/dL. ECG shows a QTc interval of 510 ms. What is the most appropriate immediate treatment?",
- "opts": [
-  "Oral calcium carbonate",
-  "IV calcium gluconate",
-  "IV magnesium sulfate",
-  "Oral calcitriol",
-  "Rebreathing into a paper bag"
- ],
- "ans": 1,
- "interp": "หลังผ่าตัดไทรอยด์ทั้งหมด 30 ชม. → <b>tetany (carpopedal spasm, Chvostek/Trousseau บวก) + QTc ยาว 510 ms</b> · Ca 6.4 (albumin ปกติ จึงไม่ต้องปรับ) Mg ปกติ <b>phosphate สูง</b> → hypocalcemia จาก hypoparathyroidism หลังผ่าตัด ที่มีอาการรุนแรง",
- "why": "ต่อมพาราไทรอยด์อาจถูกตัดหรือขาดเลือดระหว่างผ่าตัดไทรอยด์ทั้งหมด → PTH ต่ำ → Ca ต่ำ ร่วม <b>phosphate สูง</b> (ไม่มี PTH ขับ phosphate ทางไต) ต่างจาก hungry bone syndrome หลังผ่าตัดในผู้ป่วย Graves/hyperparathyroidism ที่ phosphate ต่ำ · Ca ในเลือดต่ำลดเกณฑ์การเปิด Na channel ของเส้นประสาท → เส้นประสาทถูกกระตุ้นง่าย เกิด tetany ชัก กล่องเสียงหดเกร็ง และ QT ยาว (สรีรวิทยา ปี 2) · <b>มีอาการ (tetany, ชัก, QT ยาว, arrhythmia) หรือ Ca ต่ำมาก → IV calcium gluconate</b> 10% 10–20 mL เจือจางให้ช้า ๆ ใน 10 นาทีพร้อม monitor หัวใจ แล้วต่อด้วยหยดต่อเนื่อง (ระวังในผู้ได้ digoxin) · calcium gluconate ให้ทางหลอดเลือดส่วนปลายได้ ส่วน calcium chloride ระคายหลอดเลือดมาก ควรให้ทาง central line · เมื่อคงที่ให้ oral calcium + <b>calcitriol</b> (active vitamin D เพราะไม่มี PTH กระตุ้น 1α-hydroxylase) · ตรวจและแก้ Mg ต่ำเสมอ · (Society for Endocrinology emergency guidance 2016: hypocalcemia เฉียบพลันที่มีอาการ → <b>IV calcium gluconate 10–20 mL ใน 10 นาที</b> แล้วต่อด้วย infusion)",
- "wrong": {
-  "A": "Oral calcium ออกฤทธิ์ช้าเกินไปสำหรับ tetany และ QT ยาว · จะถูกถ้าผู้ป่วยอีกรายหลังผ่าตัดไทรอยด์มีเพียงชาปลายนิ้วเล็กน้อย Ca 7.9 mg/dL ECG ปกติ ไม่มีเกร็ง — oral calcium carbonate (± calcitriol)",
-  "C": "Mg 2.0 ปกติ จึงไม่ใช่สาเหตุ · จะถูกถ้าผู้ป่วยอีกรายติดสุราและใช้ omeprazole นาน มี tetany Ca ต่ำ ให้ calcium แล้วไม่ขึ้น และ Mg 0.8 mg/dL — IV magnesium sulfate",
-  "D": "Calcitriol ต้องใช้ระยะยาวแต่ออกฤทธิ์ช้าหลายชั่วโมงถึงวัน · ไม่มีสถานการณ์ใดที่ calcitriol กินอย่างเดียวเป็นการรักษาทันทีที่เหมาะที่สุดของ hypocalcemia ที่มี tetany เพราะต้องเพิ่ม Ca ในเลือดภายในไม่กี่นาทีด้วย IV calcium",
-  "E": "การหายใจในถุงกระดาษเสี่ยง hypoxia และในโจทย์ Ca ต่ำจริงไม่ใช่จาก hyperventilation · ไม่มีสถานการณ์ใดที่ rebreathing into a paper bag เป็นการรักษาที่เหมาะที่สุด เพราะเสี่ยงขาดออกซิเจนและอาจพลาดโรคจริง (เช่น PE, MI) — hyperventilation syndrome ใช้การปลอบและฝึกหายใจช้า"
+ {
+  "n": 127,
+  "stem": "A 45-year-old woman underwent total thyroidectomy for Graves disease 30 hours ago. She now has perioral numbness, tingling in both hands, and painful carpopedal spasm. Chvostek and Trousseau signs are positive. Blood pressure is 128/78 mmHg and pulse 88/min. Serum calcium is 6.4 mg/dL, albumin 4.0 g/dL, magnesium 2.0 mg/dL, and phosphate 5.1 mg/dL. ECG shows a QTc interval of 510 ms. What is the most appropriate immediate treatment?",
+  "opts": [
+   "Oral calcium carbonate",
+   "IV calcium gluconate",
+   "IV magnesium sulfate",
+   "Oral calcitriol",
+   "Rebreathing into a paper bag"
+  ],
+  "ans": 1,
+  "interp": "หลังผ่าตัดไทรอยด์ทั้งหมด 30 ชม. → <b>tetany (carpopedal spasm, Chvostek/Trousseau บวก) + QTc ยาว 510 ms</b> · Ca 6.4 (albumin ปกติ จึงไม่ต้องปรับ) Mg ปกติ <b>phosphate สูง</b> → hypocalcemia จาก hypoparathyroidism หลังผ่าตัด ที่มีอาการรุนแรง",
+  "why": "ต่อมพาราไทรอยด์อาจถูกตัดหรือขาดเลือดระหว่างผ่าตัดไทรอยด์ทั้งหมด → PTH ต่ำ → Ca ต่ำ ร่วม <b>phosphate สูง</b> (ไม่มี PTH ขับ phosphate ทางไต) ต่างจาก hungry bone syndrome หลังผ่าตัดในผู้ป่วย Graves/hyperparathyroidism ที่ phosphate ต่ำ · Ca ในเลือดต่ำลดเกณฑ์การเปิด Na channel ของเส้นประสาท → เส้นประสาทถูกกระตุ้นง่าย เกิด tetany ชัก กล่องเสียงหดเกร็ง และ QT ยาว (สรีรวิทยา ปี 2) · <b>มีอาการ (tetany, ชัก, QT ยาว, arrhythmia) หรือ Ca ต่ำมาก → IV calcium gluconate</b> 10% 10–20 mL เจือจางให้ช้า ๆ ใน 10 นาทีพร้อม monitor หัวใจ แล้วต่อด้วยหยดต่อเนื่อง (ระวังในผู้ได้ digoxin) · calcium gluconate ให้ทางหลอดเลือดส่วนปลายได้ ส่วน calcium chloride ระคายหลอดเลือดมาก ควรให้ทาง central line · เมื่อคงที่ให้ oral calcium + <b>calcitriol</b> (active vitamin D เพราะไม่มี PTH กระตุ้น 1α-hydroxylase) · ตรวจและแก้ Mg ต่ำเสมอ · (Society for Endocrinology emergency guidance 2016: hypocalcemia เฉียบพลันที่มีอาการ → <b>IV calcium gluconate 10–20 mL ใน 10 นาที</b> แล้วต่อด้วย infusion)",
+  "wrong": {
+   "A": "Oral calcium ออกฤทธิ์ช้าเกินไปสำหรับ tetany และ QT ยาว · จะถูกถ้าผู้ป่วยอีกรายหลังผ่าตัดไทรอยด์มีเพียงชาปลายนิ้วเล็กน้อย Ca 7.9 mg/dL ECG ปกติ ไม่มีเกร็ง — oral calcium carbonate (± calcitriol)",
+   "C": "Mg 2.0 ปกติ จึงไม่ใช่สาเหตุ · จะถูกถ้าผู้ป่วยอีกรายติดสุราและใช้ omeprazole นาน มี tetany Ca ต่ำ ให้ calcium แล้วไม่ขึ้น และ Mg 0.8 mg/dL — IV magnesium sulfate",
+   "D": "Calcitriol ต้องใช้ระยะยาวแต่ออกฤทธิ์ช้าหลายชั่วโมงถึงวัน · ไม่มีสถานการณ์ใดที่ calcitriol กินอย่างเดียวเป็นการรักษาทันทีที่เหมาะที่สุดของ hypocalcemia ที่มี tetany เพราะต้องเพิ่ม Ca ในเลือดภายในไม่กี่นาทีด้วย IV calcium",
+   "E": "การหายใจในถุงกระดาษเสี่ยง hypoxia และในโจทย์ Ca ต่ำจริงไม่ใช่จาก hyperventilation · ไม่มีสถานการณ์ใดที่ rebreathing into a paper bag เป็นการรักษาที่เหมาะที่สุด เพราะเสี่ยงขาดออกซิเจนและอาจพลาดโรคจริง (เช่น PE, MI) — hyperventilation syndrome ใช้การปลอบและฝึกหายใจช้า"
+  },
+  "trap": "หลังผ่าตัดไทรอยด์แล้วนึกว่า ‘กิน calcium ก็พอ’ — <b>tetany หรือ QT ยาว = IV calcium gluconate ทันที</b> · phosphate สูงบอก hypoparathyroidism (hungry bone phosphate ต่ำ)",
+  "summary": [
+   "Hypocalcemia หลังผ่าตัดไทรอยด์: PTH ต่ำ Ca ต่ำ phosphate สูง",
+   "มีอาการ (tetany, ชัก, laryngospasm, QT ยาว) → IV calcium gluconate 10% 10–20 mL ใน 10 นาที + monitor หัวใจ แล้วหยดต่อ",
+   "Calcium chloride ให้ทาง central line · gluconate ทางส่วนปลายได้",
+   "ระยะต่อมา: oral calcium + calcitriol (active vitamin D)",
+   "ตรวจและแก้ Mg ต่ำเสมอ (Ca ไม่ขึ้นถ้า Mg ต่ำ)",
+   "อาการน้อย Ca ต่ำเล็กน้อย → oral calcium"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ B ความมั่นใจสูง — ตาม Society for Endocrinology emergency guidance: acute hypocalcaemia in adults · ถ้าสถานการณ์เปลี่ยนเป็นมีเพียงชาปลายนิ้วเล็กน้อย Ca 7.9 ECG ปกติ คำตอบจะเป็น oral calcium",
+  "mnemonic": "<b>'CATs go numb: Convulsions · Arrhythmia (QT ยาว) · Tetany → IV Ca gluconate'</b>",
+  "guide": "Turner J, et al. Society for Endocrinology Endocrine Emergency Guidance: Emergency management of acute hypocalcaemia in adult patients (Endocr Connect 2016;5:G7–G8); Khan AA, et al. Management of hypoparathyroidism: international guidelines (J Bone Miner Res 2022;37:2568–2585)",
+  "variants": [
+   "หลังผ่าตัด parathyroid adenoma Ca ต่ำ phosphate ต่ำ Mg ต่ำ ALP สูง → hungry bone syndrome → calcium ปริมาณมาก",
+   "ผู้ป่วยได้เลือดจำนวนมาก (massive transfusion) มีชาปากและความดันต่ำ → citrate จับ ionized Ca → ให้ calcium",
+   "ผู้ป่วย pancreatitis รุนแรงมี Ca ต่ำจาก saponification ของไขมัน → ตัวบ่งชี้ความรุนแรง"
+  ],
+  "src": "Unit 2.2 Emergency · Acute symptomatic hypocalcemia (post-thyroidectomy) · Treatment · ปี 4–5 (Sx / Med Endocrine) + สรีรวิทยา ปี 2",
+  "tags": [
+   "2.2 Emergency",
+   "2.3.4 Endocrine, nutrition & metabolic",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
  },
- "trap": "หลังผ่าตัดไทรอยด์แล้วนึกว่า ‘กิน calcium ก็พอ’ — <b>tetany หรือ QT ยาว = IV calcium gluconate ทันที</b> · phosphate สูงบอก hypoparathyroidism (hungry bone phosphate ต่ำ)",
- "summary": [
-  "Hypocalcemia หลังผ่าตัดไทรอยด์: PTH ต่ำ Ca ต่ำ phosphate สูง",
-  "มีอาการ (tetany, ชัก, laryngospasm, QT ยาว) → IV calcium gluconate 10% 10–20 mL ใน 10 นาที + monitor หัวใจ แล้วหยดต่อ",
-  "Calcium chloride ให้ทาง central line · gluconate ทางส่วนปลายได้",
-  "ระยะต่อมา: oral calcium + calcitriol (active vitamin D)",
-  "ตรวจและแก้ Mg ต่ำเสมอ (Ca ไม่ขึ้นถ้า Mg ต่ำ)",
-  "อาการน้อย Ca ต่ำเล็กน้อย → oral calcium"
- ],
- "opinion": "เห็นด้วยกับคำตอบ B ความมั่นใจสูง — ตาม Society for Endocrinology emergency guidance: acute hypocalcaemia in adults · ถ้าสถานการณ์เปลี่ยนเป็นมีเพียงชาปลายนิ้วเล็กน้อย Ca 7.9 ECG ปกติ คำตอบจะเป็น oral calcium",
- "mnemonic": "<b>'CATs go numb: Convulsions · Arrhythmia (QT ยาว) · Tetany → IV Ca gluconate'</b>",
- "guide": "Turner J, et al. Society for Endocrinology Endocrine Emergency Guidance: Emergency management of acute hypocalcaemia in adult patients (Endocr Connect 2016;5:G7–G8); Khan AA, et al. Management of hypoparathyroidism: international guidelines (J Bone Miner Res 2022;37:2568–2585)",
- "variants": [
-  "หลังผ่าตัด parathyroid adenoma Ca ต่ำ phosphate ต่ำ Mg ต่ำ ALP สูง → hungry bone syndrome → calcium ปริมาณมาก",
-  "ผู้ป่วยได้เลือดจำนวนมาก (massive transfusion) มีชาปากและความดันต่ำ → citrate จับ ionized Ca → ให้ calcium",
-  "ผู้ป่วย pancreatitis รุนแรงมี Ca ต่ำจาก saponification ของไขมัน → ตัวบ่งชี้ความรุนแรง"
- ],
- "src": "Unit 2.2 Emergency · Acute symptomatic hypocalcemia (post-thyroidectomy) · Treatment · ปี 4–5 (Sx / Med Endocrine) + สรีรวิทยา ปี 2",
- "tags": [
-  "2.2 Emergency",
-  "2.3.4 Endocrine, nutrition & metabolic",
-  "2 Organ-system disorders",
-  "2.3 Diseases by system"
- ]
-},
-{
- "n": 128,
- "stem": "A 3-year-old boy has had fever and sore throat for 4 days. He now refuses to move his neck, holds it stiffly, drools, and has a muffled voice. He has no stridor at rest. Temperature is 39.4 °C. Examination shows tender cervical lymphadenopathy and pain with neck extension. The tonsils are mildly erythematous and symmetric, and the uvula is midline. A lateral neck radiograph taken in extension shows prevertebral soft-tissue thickening of 14 mm at the level of C2 and a normal epiglottis. What is the most likely diagnosis?",
- "opts": [
-  "Acute epiglottitis",
-  "Peritonsillar abscess",
-  "Bacterial meningitis",
-  "Bacterial tracheitis",
-  "Retropharyngeal abscess"
- ],
- "ans": 4,
- "interp": "เด็ก 3 ขวบ เจ็บคอไข้นำมา 4 วัน → <b>ไม่ยอมขยับคอ เจ็บเวลาแหงนคอ น้ำลายไหล เสียงอู้อี้</b> · tonsil สมมาตร ลิ้นไก่อยู่กลาง · lateral neck X-ray: <b>prevertebral soft tissue หนา 14 มม. ที่ C2</b> (ปกติ ≤ 7 มม.) epiglottis ปกติ",
- "why": "Retropharyngeal space อยู่ระหว่าง buccopharyngeal fascia กับ alar fascia มีต่อมน้ำเหลือง (node of Rouvière) รับน้ำเหลืองจากโพรงจมูก คอหอย หูชั้นกลาง ซึ่ง<b>ฝ่อไปหลังอายุราว 5 ปี</b> จึงพบฝีบริเวณนี้มากในเด็กเล็ก หลังติดเชื้อทางเดินหายใจส่วนบน (กายวิภาค ปี 1) · อาการ: ไข้ <b>คอแข็ง/ไม่ยอมแหงนคอ (เจ็บเวลา extension)</b> torticollis กลืนเจ็บ น้ำลายไหล เสียงอู้อี้ ระยะท้ายหายใจเสียงดัง · lateral neck X-ray ท่าแหงน: <b>prevertebral soft tissue > 7 มม. ที่ C2</b> (หรือหนากว่าครึ่งหนึ่งของความกว้าง vertebral body) · ยืนยันและแยก abscess กับ phlegmon ด้วย <b>CT คอ with contrast</b> · รักษา: IV antibiotic (ampicillin–sulbactam หรือ clindamycin) ระบายหนองเมื่อฝีใหญ่หรือทางเดินหายใจถูกกด · ภาวะแทรกซ้อน: ทางเดินหายใจอุดกั้น ฝีแตกสำลัก <b>mediastinitis ผ่าน danger space</b> internal jugular thrombosis · (ตำรากุมารเวชศาสตร์และหู คอ จมูก: เด็กเล็กมีไข้ เจ็บคอ <b>ไม่ยอมแหงนคอ + prevertebral space กว้าง = retropharyngeal abscess</b>)",
- "wrong": {
-  "A": "Epiglottitis เริ่มเฉียบพลันใน ชม. เด็กดูป่วยหนัก นั่งโน้มตัว (tripod) และ X-ray พบ epiglottis บวม (thumb sign) ในโจทย์ epiglottis ปกติ · จะถูกถ้าผู้ป่วยอีกรายเป็นเด็กไม่ได้รับวัคซีน Hib ไข้สูงขึ้นเร็วใน 6 ชม. นั่งโน้มตัวไปหน้า น้ำลายไหล X-ray พบ thumb sign",
-  "B": "Peritonsillar abscess พบในวัยรุ่น/ผู้ใหญ่ มี trismus tonsil ข้างหนึ่งโป่ง ลิ้นไก่เบี้ยว · จะถูกถ้าผู้ป่วยอีกรายเป็นวัยรุ่น เจ็บคอข้างเดียว อ้าปากได้น้อย (trismus) เสียงอู้อี้ ลิ้นไก่เบี้ยวไปอีกข้าง tonsil ซ้ายโป่งดันมาแนวกลาง",
-  "C": "Meningitis เจ็บเวลาก้มคอ (nuchal rigidity) ร่วมซึม มี Kernig/Brudzinski และไม่ทำให้ prevertebral space กว้าง · จะถูกถ้าผู้ป่วยอีกรายมีไข้ ซึม อาเจียนพุ่ง ก้มคอไม่ได้ Brudzinski sign บวก ไม่มีน้ำลายไหล",
-  "D": "Bacterial tracheitis มักตามหลัง croup เด็กดูป่วยหนัก มี stridor เสมหะหนองมาก ไม่ตอบสนองต่อ nebulized epinephrine · จะถูกถ้าผู้ป่วยอีกรายเป็นเด็กไอเสียงก้องจาก croup 3 วัน แล้วไข้สูงขึ้น stridor มากขึ้นไม่ตอบสนองต่อยาพ่น ส่องกล้องพบหนองเหนียวในหลอดลม"
+ {
+  "n": 128,
+  "stem": "A 3-year-old boy has had fever and sore throat for 4 days. He now refuses to move his neck, holds it stiffly, drools, and has a muffled voice. He has no stridor at rest. Temperature is 39.4 °C. Examination shows tender cervical lymphadenopathy and pain with neck extension. The tonsils are mildly erythematous and symmetric, and the uvula is midline. A lateral neck radiograph taken in extension shows prevertebral soft-tissue thickening of 14 mm at the level of C2 and a normal epiglottis. What is the most likely diagnosis?",
+  "opts": [
+   "Acute epiglottitis",
+   "Peritonsillar abscess",
+   "Bacterial meningitis",
+   "Bacterial tracheitis",
+   "Retropharyngeal abscess"
+  ],
+  "ans": 4,
+  "interp": "เด็ก 3 ขวบ เจ็บคอไข้นำมา 4 วัน → <b>ไม่ยอมขยับคอ เจ็บเวลาแหงนคอ น้ำลายไหล เสียงอู้อี้</b> · tonsil สมมาตร ลิ้นไก่อยู่กลาง · lateral neck X-ray: <b>prevertebral soft tissue หนา 14 มม. ที่ C2</b> (ปกติ ≤ 7 มม.) epiglottis ปกติ",
+  "why": "Retropharyngeal space อยู่ระหว่าง buccopharyngeal fascia กับ alar fascia มีต่อมน้ำเหลือง (node of Rouvière) รับน้ำเหลืองจากโพรงจมูก คอหอย หูชั้นกลาง ซึ่ง<b>ฝ่อไปหลังอายุราว 5 ปี</b> จึงพบฝีบริเวณนี้มากในเด็กเล็ก หลังติดเชื้อทางเดินหายใจส่วนบน (กายวิภาค ปี 1) · อาการ: ไข้ <b>คอแข็ง/ไม่ยอมแหงนคอ (เจ็บเวลา extension)</b> torticollis กลืนเจ็บ น้ำลายไหล เสียงอู้อี้ ระยะท้ายหายใจเสียงดัง · lateral neck X-ray ท่าแหงน: <b>prevertebral soft tissue > 7 มม. ที่ C2</b> (หรือหนากว่าครึ่งหนึ่งของความกว้าง vertebral body) · ยืนยันและแยก abscess กับ phlegmon ด้วย <b>CT คอ with contrast</b> · รักษา: IV antibiotic (ampicillin–sulbactam หรือ clindamycin) ระบายหนองเมื่อฝีใหญ่หรือทางเดินหายใจถูกกด · ภาวะแทรกซ้อน: ทางเดินหายใจอุดกั้น ฝีแตกสำลัก <b>mediastinitis ผ่าน danger space</b> internal jugular thrombosis · (ตำรากุมารเวชศาสตร์และหู คอ จมูก: เด็กเล็กมีไข้ เจ็บคอ <b>ไม่ยอมแหงนคอ + prevertebral space กว้าง = retropharyngeal abscess</b>)",
+  "wrong": {
+   "A": "Epiglottitis เริ่มเฉียบพลันใน ชม. เด็กดูป่วยหนัก นั่งโน้มตัว (tripod) และ X-ray พบ epiglottis บวม (thumb sign) ในโจทย์ epiglottis ปกติ · จะถูกถ้าผู้ป่วยอีกรายเป็นเด็กไม่ได้รับวัคซีน Hib ไข้สูงขึ้นเร็วใน 6 ชม. นั่งโน้มตัวไปหน้า น้ำลายไหล X-ray พบ thumb sign",
+   "B": "Peritonsillar abscess พบในวัยรุ่น/ผู้ใหญ่ มี trismus tonsil ข้างหนึ่งโป่ง ลิ้นไก่เบี้ยว · จะถูกถ้าผู้ป่วยอีกรายเป็นวัยรุ่น เจ็บคอข้างเดียว อ้าปากได้น้อย (trismus) เสียงอู้อี้ ลิ้นไก่เบี้ยวไปอีกข้าง tonsil ซ้ายโป่งดันมาแนวกลาง",
+   "C": "Meningitis เจ็บเวลาก้มคอ (nuchal rigidity) ร่วมซึม มี Kernig/Brudzinski และไม่ทำให้ prevertebral space กว้าง · จะถูกถ้าผู้ป่วยอีกรายมีไข้ ซึม อาเจียนพุ่ง ก้มคอไม่ได้ Brudzinski sign บวก ไม่มีน้ำลายไหล",
+   "D": "Bacterial tracheitis มักตามหลัง croup เด็กดูป่วยหนัก มี stridor เสมหะหนองมาก ไม่ตอบสนองต่อ nebulized epinephrine · จะถูกถ้าผู้ป่วยอีกรายเป็นเด็กไอเสียงก้องจาก croup 3 วัน แล้วไข้สูงขึ้น stridor มากขึ้นไม่ตอบสนองต่อยาพ่น ส่องกล้องพบหนองเหนียวในหลอดลม"
+  },
+  "trap": "เห็นไข้ + คอแข็งแล้วตอบ meningitis หรือเห็นน้ำลายไหลแล้วตอบ epiglottitis — <b>เจ็บเวลาแหงนคอ (extension) + prevertebral กว้าง = retropharyngeal abscess</b> · meningitis เจ็บเวลาก้มคอ",
+  "summary": [
+   "Retropharyngeal abscess: เด็ก &lt; 5 ปี หลัง URI · ไข้ ไม่ยอมแหงนคอ น้ำลายไหล เสียงอู้อี้",
+   "X-ray lateral neck: prevertebral > 7 มม. ที่ C2",
+   "ยืนยันด้วย CT คอ with contrast",
+   "รักษา: IV antibiotic ± ระบายหนอง ดูแลทางเดินหายใจ",
+   "ภาวะแทรกซ้อน: ทางเดินหายใจอุดกั้น mediastinitis (danger space)",
+   "Peritonsillar abscess: วัยรุ่น trismus ลิ้นไก่เบี้ยว · Epiglottitis: thumb sign tripod"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ E ความมั่นใจสูง — อาการและภาพรังสีเข้าได้ทั้งหมด · ถ้าสถานการณ์เปลี่ยนเป็นวัยรุ่นที่มี trismus และลิ้นไก่เบี้ยว คำตอบจะเป็น peritonsillar abscess",
+  "mnemonic": "<b>'Retro = ‘แหงนไม่ได้’ (extension เจ็บ) · Meningitis = ‘ก้มไม่ได้’ (flexion เจ็บ)'</b>",
+  "guide": "Kliegman RM, et al. Nelson Textbook of Pediatrics, 22nd ed. (2024) — Retropharyngeal Abscess, Lateral Pharyngeal Abscess, and Peritonsillar Cellulitis/Abscess; Flint PW, et al. Cummings Otolaryngology–Head and Neck Surgery, 7th ed. (2021) — Deep Neck Space Infections",
+  "variants": [
+   "ผู้ใหญ่ถูกก้างปลาทิ่มคอ แล้วไข้ ปวดคอ เจ็บเวลากลืน CT พบฝีหลังคอหอย → ระบายหนอง + IV antibiotic",
+   "ฝีหลังคอหอยแล้วเจ็บอก หายใจลำบาก CT พบลมและน้ำใน mediastinum → descending necrotizing mediastinitis → ผ่าตัดระบาย",
+   "เด็กเจ็บคอ ไข้ คอบวมข้างเดียว คลำได้ต่อมน้ำเหลืองนุ่มบวมแดง → suppurative cervical lymphadenitis"
+  ],
+  "src": "Unit 2.2 Emergency · Retropharyngeal abscess (deep neck infection) · Diagnosis · ปี 4–5 (Ped / ENT) + กายวิภาค ปี 1",
+  "tags": [
+   "2.2 Emergency",
+   "2.3.10 Respiratory",
+   "2.3.1 Infectious & parasitic",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
  },
- "trap": "เห็นไข้ + คอแข็งแล้วตอบ meningitis หรือเห็นน้ำลายไหลแล้วตอบ epiglottitis — <b>เจ็บเวลาแหงนคอ (extension) + prevertebral กว้าง = retropharyngeal abscess</b> · meningitis เจ็บเวลาก้มคอ",
- "summary": [
-  "Retropharyngeal abscess: เด็ก &lt; 5 ปี หลัง URI · ไข้ ไม่ยอมแหงนคอ น้ำลายไหล เสียงอู้อี้",
-  "X-ray lateral neck: prevertebral > 7 มม. ที่ C2",
-  "ยืนยันด้วย CT คอ with contrast",
-  "รักษา: IV antibiotic ± ระบายหนอง ดูแลทางเดินหายใจ",
-  "ภาวะแทรกซ้อน: ทางเดินหายใจอุดกั้น mediastinitis (danger space)",
-  "Peritonsillar abscess: วัยรุ่น trismus ลิ้นไก่เบี้ยว · Epiglottitis: thumb sign tripod"
- ],
- "opinion": "เห็นด้วยกับคำตอบ E ความมั่นใจสูง — อาการและภาพรังสีเข้าได้ทั้งหมด · ถ้าสถานการณ์เปลี่ยนเป็นวัยรุ่นที่มี trismus และลิ้นไก่เบี้ยว คำตอบจะเป็น peritonsillar abscess",
- "mnemonic": "<b>'Retro = ‘แหงนไม่ได้’ (extension เจ็บ) · Meningitis = ‘ก้มไม่ได้’ (flexion เจ็บ)'</b>",
- "guide": "Kliegman RM, et al. Nelson Textbook of Pediatrics, 22nd ed. (2024) — Retropharyngeal Abscess, Lateral Pharyngeal Abscess, and Peritonsillar Cellulitis/Abscess; Flint PW, et al. Cummings Otolaryngology–Head and Neck Surgery, 7th ed. (2021) — Deep Neck Space Infections",
- "variants": [
-  "ผู้ใหญ่ถูกก้างปลาทิ่มคอ แล้วไข้ ปวดคอ เจ็บเวลากลืน CT พบฝีหลังคอหอย → ระบายหนอง + IV antibiotic",
-  "ฝีหลังคอหอยแล้วเจ็บอก หายใจลำบาก CT พบลมและน้ำใน mediastinum → descending necrotizing mediastinitis → ผ่าตัดระบาย",
-  "เด็กเจ็บคอ ไข้ คอบวมข้างเดียว คลำได้ต่อมน้ำเหลืองนุ่มบวมแดง → suppurative cervical lymphadenitis"
- ],
- "src": "Unit 2.2 Emergency · Retropharyngeal abscess (deep neck infection) · Diagnosis · ปี 4–5 (Ped / ENT) + กายวิภาค ปี 1",
- "tags": [
-  "2.2 Emergency",
-  "2.3.10 Respiratory",
-  "2.3.1 Infectious & parasitic",
-  "2 Organ-system disorders",
-  "2.3 Diseases by system"
- ]
-},
-{
- "n": 129,
- "stem": "A 78-year-old man who lives in a nursing home and has Parkinson disease and chronic constipation presents with 2 days of progressive abdominal distension and no passage of stool or flatus. Blood pressure is 132/78 mmHg, pulse 96/min, and temperature 37.2 °C. The abdomen is markedly distended and tympanic but soft, without guarding or rebound tenderness. WBC count is 9,800/µL and lactate 1.4 mmol/L. CT shows a massively dilated sigmoid loop with a whirl sign, without free air or pneumatosis. IV fluids have been started, and a nasogastric tube has been placed. What is the most appropriate next step?",
- "opts": [
-  "IV neostigmine",
-  "Right hemicolectomy",
-  "Emergency sigmoid colectomy",
-  "Endoscopic detorsion",
-  "Nasogastric decompression alone"
- ],
- "ans": 3,
- "interp": "ชายสูงอายุในสถานดูแล เป็น Parkinson ท้องผูกเรื้อรัง → ท้องอืดมาก ไม่ถ่าย ไม่ผายลม · CT พบ sigmoid โป่งมากและ whirl sign = <b>sigmoid volvulus</b> · <b>ไม่มีเยื่อบุช่องท้องอักเสบ lactate ปกติ ไม่มีลมรั่วหรือ pneumatosis</b> สัญญาณชีพคงที่",
- "why": "Sigmoid volvulus เกิดใน sigmoid ที่ยาวและ mesentery ฐานแคบ บิดรอบ mesentery → อุดตันแบบ closed loop และอาจขาดเลือด · พบในผู้สูงอายุ ท้องผูกเรื้อรัง โรคทางระบบประสาท/จิตเวช ผู้อยู่ในสถานดูแล (กายวิภาค ปี 1) · X-ray: ‘coffee bean’ หรือ inverted U จากอุ้งเชิงกราน · CT: whirl sign · <b>ไม่มี peritonitis/ขาดเลือด/ทะลุ → ส่องกล้อง (flexible sigmoidoscopy) คลายบิดและประเมินเยื่อบุ</b> ร่วมใส่ rectal tube ระบาย สำเร็จส่วนใหญ่ · แต่<b>เป็นซ้ำสูงมาก</b> จึงควรผ่าตัด sigmoid colectomy ในการนอนโรงพยาบาลครั้งเดียวกันเมื่อพร้อม · มี peritonitis เยื่อบุดำ ทะลุ หรือคลายบิดไม่สำเร็จ → ผ่าตัดฉุกเฉิน (มักทำ Hartmann) · cecal volvulus ต่างกัน: ส่องกล้องคลายได้น้อย จึงผ่าตัด (right hemicolectomy) · (ASCRS 2021: sigmoid volvulus ที่ไม่มี hemodynamic instability, peritonitis หรือทะลุ → <b>ส่องกล้องคลายบิดและระบายลม</b> แล้วพิจารณา sigmoid colectomy ในการนอนโรงพยาบาลครั้งเดียวกัน)",
- "wrong": {
-  "A": "Neostigmine ใช้ใน acute colonic pseudo-obstruction (Ogilvie) ที่ไม่มีการอุดตันทางกล ห้ามใช้ในลำไส้บิด · จะถูกถ้าผู้ป่วยอีกรายหลังผ่าตัดเปลี่ยนข้อสะโพก ลำไส้ใหญ่โป่งมาก CT ไม่พบจุดอุดตัน cecum 12 ซม. รักษาประคับประคอง 48 ชม.แล้วไม่ดีขึ้น — IV neostigmine",
-  "B": "Right hemicolectomy ใช้กับ cecal volvulus ไม่ใช่ sigmoid · จะถูกถ้าผู้ป่วยอีกรายเป็นหญิงอายุ 40 ปี ปวดท้องอืดเฉียบพลัน CT พบ cecum บิดย้ายไปช่องท้องซ้ายบน (cecal volvulus) — right hemicolectomy",
-  "C": "ยังไม่มีข้อบ่งชี้ผ่าตัดฉุกเฉิน (ไม่มี peritonitis, ขาดเลือด, ทะลุ) และผ่าตัดฉุกเฉินในผู้สูงอายุเสี่ยงสูงกว่าผ่าตัดหลังเตรียมพร้อม · จะถูกถ้าผู้ป่วยอีกรายมี sigmoid volvulus ร่วม guarding rebound ไข้ lactate 5 mmol/L หรือส่องกล้องพบเยื่อบุดำ — emergency sigmoid colectomy",
-  "E": "NG ไม่ระบายลมในลำไส้ใหญ่ที่บิด ลำไส้จะขาดเลือดหรือทะลุ · จะถูกถ้าผู้ป่วยอีกรายเป็น adhesive small-bowel obstruction หลังผ่าตัดช่องท้อง ไม่มีไข้ ไม่มีกดเจ็บเฉพาะที่ lactate ปกติ — nasogastric decompression (ร่วมกับสารน้ำ) โดยยังไม่ผ่าตัด"
+ {
+  "n": 129,
+  "stem": "A 78-year-old man who lives in a nursing home and has Parkinson disease and chronic constipation presents with 2 days of progressive abdominal distension and no passage of stool or flatus. Blood pressure is 132/78 mmHg, pulse 96/min, and temperature 37.2 °C. The abdomen is markedly distended and tympanic but soft, without guarding or rebound tenderness. WBC count is 9,800/µL and lactate 1.4 mmol/L. CT shows a massively dilated sigmoid loop with a whirl sign, without free air or pneumatosis. IV fluids have been started, and a nasogastric tube has been placed. What is the most appropriate next step?",
+  "opts": [
+   "IV neostigmine",
+   "Right hemicolectomy",
+   "Emergency sigmoid colectomy",
+   "Endoscopic detorsion",
+   "Nasogastric decompression alone"
+  ],
+  "ans": 3,
+  "interp": "ชายสูงอายุในสถานดูแล เป็น Parkinson ท้องผูกเรื้อรัง → ท้องอืดมาก ไม่ถ่าย ไม่ผายลม · CT พบ sigmoid โป่งมากและ whirl sign = <b>sigmoid volvulus</b> · <b>ไม่มีเยื่อบุช่องท้องอักเสบ lactate ปกติ ไม่มีลมรั่วหรือ pneumatosis</b> สัญญาณชีพคงที่",
+  "why": "Sigmoid volvulus เกิดใน sigmoid ที่ยาวและ mesentery ฐานแคบ บิดรอบ mesentery → อุดตันแบบ closed loop และอาจขาดเลือด · พบในผู้สูงอายุ ท้องผูกเรื้อรัง โรคทางระบบประสาท/จิตเวช ผู้อยู่ในสถานดูแล (กายวิภาค ปี 1) · X-ray: ‘coffee bean’ หรือ inverted U จากอุ้งเชิงกราน · CT: whirl sign · <b>ไม่มี peritonitis/ขาดเลือด/ทะลุ → ส่องกล้อง (flexible sigmoidoscopy) คลายบิดและประเมินเยื่อบุ</b> ร่วมใส่ rectal tube ระบาย สำเร็จส่วนใหญ่ · แต่<b>เป็นซ้ำสูงมาก</b> จึงควรผ่าตัด sigmoid colectomy ในการนอนโรงพยาบาลครั้งเดียวกันเมื่อพร้อม · มี peritonitis เยื่อบุดำ ทะลุ หรือคลายบิดไม่สำเร็จ → ผ่าตัดฉุกเฉิน (มักทำ Hartmann) · cecal volvulus ต่างกัน: ส่องกล้องคลายได้น้อย จึงผ่าตัด (right hemicolectomy) · (ASCRS 2021: sigmoid volvulus ที่ไม่มี hemodynamic instability, peritonitis หรือทะลุ → <b>ส่องกล้องคลายบิดและระบายลม</b> แล้วพิจารณา sigmoid colectomy ในการนอนโรงพยาบาลครั้งเดียวกัน)",
+  "wrong": {
+   "A": "Neostigmine ใช้ใน acute colonic pseudo-obstruction (Ogilvie) ที่ไม่มีการอุดตันทางกล ห้ามใช้ในลำไส้บิด · จะถูกถ้าผู้ป่วยอีกรายหลังผ่าตัดเปลี่ยนข้อสะโพก ลำไส้ใหญ่โป่งมาก CT ไม่พบจุดอุดตัน cecum 12 ซม. รักษาประคับประคอง 48 ชม.แล้วไม่ดีขึ้น — IV neostigmine",
+   "B": "Right hemicolectomy ใช้กับ cecal volvulus ไม่ใช่ sigmoid · จะถูกถ้าผู้ป่วยอีกรายเป็นหญิงอายุ 40 ปี ปวดท้องอืดเฉียบพลัน CT พบ cecum บิดย้ายไปช่องท้องซ้ายบน (cecal volvulus) — right hemicolectomy",
+   "C": "ยังไม่มีข้อบ่งชี้ผ่าตัดฉุกเฉิน (ไม่มี peritonitis, ขาดเลือด, ทะลุ) และผ่าตัดฉุกเฉินในผู้สูงอายุเสี่ยงสูงกว่าผ่าตัดหลังเตรียมพร้อม · จะถูกถ้าผู้ป่วยอีกรายมี sigmoid volvulus ร่วม guarding rebound ไข้ lactate 5 mmol/L หรือส่องกล้องพบเยื่อบุดำ — emergency sigmoid colectomy",
+   "E": "NG ไม่ระบายลมในลำไส้ใหญ่ที่บิด ลำไส้จะขาดเลือดหรือทะลุ · จะถูกถ้าผู้ป่วยอีกรายเป็น adhesive small-bowel obstruction หลังผ่าตัดช่องท้อง ไม่มีไข้ ไม่มีกดเจ็บเฉพาะที่ lactate ปกติ — nasogastric decompression (ร่วมกับสารน้ำ) โดยยังไม่ผ่าตัด"
+  },
+  "trap": "เห็นผู้สูงอายุลำไส้บิดแล้วรีบผ่าตัดฉุกเฉิน หรือสับสนกับ Ogilvie — <b>sigmoid volvulus ไม่มีขาดเลือด → ส่องกล้องคลายบิดก่อน</b> แล้วผ่าตัดเมื่อพร้อมเพราะเป็นซ้ำสูง",
+  "summary": [
+   "Sigmoid volvulus: ผู้สูงอายุ ท้องผูกเรื้อรัง โรคระบบประสาท · X-ray coffee bean · CT whirl sign",
+   "ไม่มี peritonitis/ขาดเลือด/ทะลุ → endoscopic detorsion + rectal tube",
+   "เป็นซ้ำสูง → sigmoid colectomy ในการนอนครั้งเดียวกัน",
+   "Peritonitis เยื่อบุดำ ทะลุ หรือคลายไม่สำเร็จ → ผ่าตัดฉุกเฉิน (Hartmann)",
+   "Cecal volvulus → ผ่าตัด (right hemicolectomy) ไม่ใช้ส่องกล้อง",
+   "Ogilvie (ไม่มีการอุดตันทางกล) → ประคับประคอง ± neostigmine"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ D ความมั่นใจสูง — ตาม ASCRS 2021 และ ASGE 2020 · ถ้าสถานการณ์เปลี่ยนเป็นมี guarding ไข้ lactate สูง หรือส่องกล้องพบเยื่อบุดำ คำตอบจะเป็นผ่าตัดฉุกเฉิน",
+  "mnemonic": "<b>'Sigmoid = Scope ก่อน (คลายบิด) · Cecum = Cut (ผ่าตัด)'</b>",
+  "guide": "Alavi K, et al. The American Society of Colon and Rectal Surgeons Clinical Practice Guidelines for the Management of Colonic Volvulus and Acute Colonic Pseudo-Obstruction (Dis Colon Rectum 2021;64:1046–1057); ASGE Standards of Practice Committee. ASGE guideline on the role of endoscopy in the management of acute colonic pseudo-obstruction and colonic volvulus (Gastrointest Endosc 2020;91:228–235)",
+  "variants": [
+   "คลายบิดสำเร็จ แต่ผู้ป่วยมีความเสี่ยงผ่าตัดสูงมาก → พิจารณา endoscopic fixation (PEC) หรือเฝ้าระวัง",
+   "หญิงตั้งครรภ์ไตรมาส 3 ปวดท้องอืดเฉียบพลัน ไม่ผายลม → ระวัง sigmoid volvulus ในครรภ์",
+   "ผู้ป่วยมี colon ‘cut-off’ ที่ splenic flexure น้ำหนักลด เลือดออกทางทวาร → มะเร็งลำไส้ใหญ่อุดตัน → CT + วางแผนผ่าตัด/stent"
+  ],
+  "src": "Unit 2.2 Emergency · Sigmoid volvulus (large-bowel obstruction) · Treatment · ปี 4–5 (Sx / Colorectal) + กายวิภาค ปี 1",
+  "tags": [
+   "2.2 Emergency",
+   "2.3.11 Digestive",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
  },
- "trap": "เห็นผู้สูงอายุลำไส้บิดแล้วรีบผ่าตัดฉุกเฉิน หรือสับสนกับ Ogilvie — <b>sigmoid volvulus ไม่มีขาดเลือด → ส่องกล้องคลายบิดก่อน</b> แล้วผ่าตัดเมื่อพร้อมเพราะเป็นซ้ำสูง",
- "summary": [
-  "Sigmoid volvulus: ผู้สูงอายุ ท้องผูกเรื้อรัง โรคระบบประสาท · X-ray coffee bean · CT whirl sign",
-  "ไม่มี peritonitis/ขาดเลือด/ทะลุ → endoscopic detorsion + rectal tube",
-  "เป็นซ้ำสูง → sigmoid colectomy ในการนอนครั้งเดียวกัน",
-  "Peritonitis เยื่อบุดำ ทะลุ หรือคลายไม่สำเร็จ → ผ่าตัดฉุกเฉิน (Hartmann)",
-  "Cecal volvulus → ผ่าตัด (right hemicolectomy) ไม่ใช้ส่องกล้อง",
-  "Ogilvie (ไม่มีการอุดตันทางกล) → ประคับประคอง ± neostigmine"
- ],
- "opinion": "เห็นด้วยกับคำตอบ D ความมั่นใจสูง — ตาม ASCRS 2021 และ ASGE 2020 · ถ้าสถานการณ์เปลี่ยนเป็นมี guarding ไข้ lactate สูง หรือส่องกล้องพบเยื่อบุดำ คำตอบจะเป็นผ่าตัดฉุกเฉิน",
- "mnemonic": "<b>'Sigmoid = Scope ก่อน (คลายบิด) · Cecum = Cut (ผ่าตัด)'</b>",
- "guide": "Alavi K, et al. The American Society of Colon and Rectal Surgeons Clinical Practice Guidelines for the Management of Colonic Volvulus and Acute Colonic Pseudo-Obstruction (Dis Colon Rectum 2021;64:1046–1057); ASGE Standards of Practice Committee. ASGE guideline on the role of endoscopy in the management of acute colonic pseudo-obstruction and colonic volvulus (Gastrointest Endosc 2020;91:228–235)",
- "variants": [
-  "คลายบิดสำเร็จ แต่ผู้ป่วยมีความเสี่ยงผ่าตัดสูงมาก → พิจารณา endoscopic fixation (PEC) หรือเฝ้าระวัง",
-  "หญิงตั้งครรภ์ไตรมาส 3 ปวดท้องอืดเฉียบพลัน ไม่ผายลม → ระวัง sigmoid volvulus ในครรภ์",
-  "ผู้ป่วยมี colon ‘cut-off’ ที่ splenic flexure น้ำหนักลด เลือดออกทางทวาร → มะเร็งลำไส้ใหญ่อุดตัน → CT + วางแผนผ่าตัด/stent"
- ],
- "src": "Unit 2.2 Emergency · Sigmoid volvulus (large-bowel obstruction) · Treatment · ปี 4–5 (Sx / Colorectal) + กายวิภาค ปี 1",
- "tags": [
-  "2.2 Emergency",
-  "2.3.11 Digestive",
-  "2 Organ-system disorders",
-  "2.3 Diseases by system"
- ]
-},
-{
- "n": 130,
- "stem": "A 2-year-old girl weighing 12 kg ingested about 12 of her mother's ferrous sulfate tablets (325 mg each, containing 65 mg of elemental iron) 5 hours ago. She has had several episodes of vomiting with streaks of blood and diarrhea, and she is now lethargic. Blood pressure is 72/40 mmHg, pulse 160/min, and capillary refill time 4 seconds. Venous pH is 7.18, bicarbonate 11 mmol/L, and lactate 6 mmol/L. Serum iron is 620 µg/dL. Abdominal radiograph shows no radiopaque tablets. IV crystalloid boluses have been started. What is the most appropriate next treatment?",
- "opts": [
-  "IV deferoxamine",
-  "Activated charcoal",
-  "Whole-bowel irrigation",
-  "IV N-acetylcysteine",
-  "Hemodialysis"
- ],
- "ans": 0,
- "interp": "เด็ก 12 kg กินยาเม็ดเหล็ก 12 เม็ด × 65 mg = elemental iron 780 mg = <b>65 mg/kg</b> (> 60 = รุนแรง) · อาเจียนปนเลือด ท้องเสีย ซึม <b>ช็อก + metabolic acidosis (pH 7.18 HCO₃⁻ 11 lactate 6)</b> · ระดับเหล็ก <b>620 µg/dL (> 500)</b> · X-ray ไม่เห็นเม็ดยา",
- "why": "เหล็กอิสระที่เกินความสามารถจับของ transferrin → ทำลายเยื่อบุทางเดินอาหารโดยตรง (อาเจียน/ถ่ายปนเลือด) และเข้าเซลล์รบกวน oxidative phosphorylation ในไมโทคอนเดรีย สร้างอนุมูลอิสระ → <b>lactic acidosis ช็อก ตับวาย</b> (ชีวเคมี/พยาธิ ปี 2) · ระยะ: GI (0–6 ชม.) → latent → shock/acidosis (6–72 ชม.) → ตับวาย (12–96 ชม.) → ลำไส้ตีบ (2–8 สัปดาห์) · ขนาดยา: &lt; 20 mg/kg พิษน้อย · 20–60 ปานกลาง · > 60 รุนแรง · ระดับเหล็กสูงสุด 4–6 ชม.: > 500 µg/dL = พิษรุนแรง · <b>IV deferoxamine</b> จับ Fe³⁺ เป็น ferrioxamine ขับทางปัสสาวะ (ปัสสาวะสีชมพูส้ม ‘vin rosé’) ข้อบ่งชี้: ช็อก, metabolic acidosis, ซึม, อาเจียน/ถ่ายมากต่อเนื่อง หรือระดับ > 500 µg/dL · ให้หยดต่อเนื่องราว 15 mg/kg/ชม. ระวังความดันตกถ้าให้เร็ว และ ARDS เมื่อให้นานเกิน 24 ชม. · ร่วมกับสารน้ำและแก้ acidosis · activated charcoal ไม่จับเหล็ก · WBI เมื่อ X-ray ยังเห็นเม็ดยา · (Iron ingestion consensus guideline และ Goldfrank's: <b>พิษเหล็กที่มีช็อก/acidosis หรือระดับ > 500 µg/dL → IV deferoxamine</b>)",
- "wrong": {
-  "B": "Activated charcoal ไม่ดูดซับเหล็ก (รวมถึงโลหะอื่นและ lithium) · จะถูกถ้าผู้ป่วยอีกรายเป็นเด็กโตกิน carbamazepine เกินขนาดเมื่อ 1 ชม. รู้สึกตัวดี ทางเดินหายใจปลอดภัย — activated charcoal",
-  "C": "X-ray ไม่เห็นเม็ดยาเหลือในทางเดินอาหาร และเด็กช็อกอยู่ · จะถูกถ้าผู้ป่วยอีกรายกินยาเม็ดเหล็กเกินขนาด X-ray ยังเห็นเม็ดยาจำนวนมากในลำไส้ สัญญาณชีพคงที่ ทางเดินหายใจปลอดภัย — whole-bowel irrigation ด้วย PEG",
-  "D": "NAC เป็นยาต้านพิษ paracetamol ไม่ใช่เหล็ก · จะถูกถ้าผู้ป่วยอีกรายกิน paracetamol เกินขนาด ระดับยาที่ 4 ชม.อยู่เหนือ treatment line — IV N-acetylcysteine",
-  "E": "เหล็กจับโปรตีนและอยู่ในเนื้อเยื่อ ล้างไตขจัดได้น้อย (ใช้เพียงช่วยขจัด ferrioxamine เมื่อไตวาย) · จะถูกถ้าผู้ป่วยอีกรายกิน metformin เกินขนาด lactate 22 mmol/L pH 6.95 ซึม (EXTRIP) — hemodialysis"
- },
- "trap": "นึกถึง activated charcoal ตามความเคยชินในพิษทุกชนิด — <b>charcoal ไม่จับเหล็ก</b> · ช็อก + acidosis + ระดับ > 500 = <b>deferoxamine ทันที</b>",
- "summary": [
-  "Elemental iron: &lt; 20 mg/kg น้อย · 20–60 ปานกลาง · > 60 รุนแรง",
-  "ระดับเหล็กสูงสุด 4–6 ชม.: > 500 µg/dL = พิษรุนแรง",
-  "ข้อบ่งชี้ deferoxamine: ช็อก, metabolic acidosis, ซึม, อาเจียน/ถ่ายมากต่อเนื่อง, ระดับ > 500",
-  "Deferoxamine IV หยด ~15 mg/kg/ชม. · ปัสสาวะ vin rosé · ระวังความดันตกและ ARDS",
-  "Charcoal ไม่จับเหล็ก · WBI เมื่อ X-ray เห็นเม็ดยา",
-  "ระยะ: GI → latent → shock/acidosis → ตับวาย → ลำไส้ตีบ"
- ],
- "opinion": "เห็นด้วยกับคำตอบ A ความมั่นใจสูง — ตาม iron ingestion consensus guideline และ Goldfrank's · ถ้าสถานการณ์เปลี่ยนเป็นเด็กกินเพียง 15 mg/kg ไม่มีอาการ ระดับเหล็ก 250 µg/dL คำตอบจะเป็นสังเกตอาการ",
- "mnemonic": "<b>'Iron: ช็อก/กรด/> 500 → DEFEROXAMINE · Charcoal จับไม่ได้'</b>",
- "guide": "Manoguerra AS, et al. Iron ingestion: an evidence-based consensus guideline for out-of-hospital management (Clin Toxicol 2005;43:553–570); Nelson LS, et al. Goldfrank's Toxicologic Emergencies, 11th ed. (2019) — Iron",
- "variants": [
-  "เด็กกินยาเม็ดเหล็ก 10 mg/kg ไม่มีอาการใน 6 ชม. → สังเกตอาการแล้วกลับบ้านได้",
-  "เด็กกินยาเม็ดเหล็ก 2 สัปดาห์ก่อน ตอนนี้อาเจียนซ้ำ ท้องอืด → gastric outlet obstruction จากแผลตีบ",
-  "ผู้ป่วย thalassemia ได้เลือดประจำ ferritin สูงมาก → chronic iron overload → iron chelation (deferasirox/deferiprone/deferoxamine)"
- ],
- "src": "Unit 2.2 Emergency · Acute iron poisoning · Treatment · ปี 4–5 (Ped / Tox) + ชีวเคมี ปี 2",
- "tags": [
-  "2.2 Emergency",
-  "2.3.18 Injury & poisoning",
-  "2 Organ-system disorders",
-  "2.3 Diseases by system"
- ]
-}
+ {
+  "n": 130,
+  "stem": "A 2-year-old girl weighing 12 kg ingested about 12 of her mother's ferrous sulfate tablets (325 mg each, containing 65 mg of elemental iron) 5 hours ago. She has had several episodes of vomiting with streaks of blood and diarrhea, and she is now lethargic. Blood pressure is 72/40 mmHg, pulse 160/min, and capillary refill time 4 seconds. Venous pH is 7.18, bicarbonate 11 mmol/L, and lactate 6 mmol/L. Serum iron is 620 µg/dL. Abdominal radiograph shows no radiopaque tablets. IV crystalloid boluses have been started. What is the most appropriate next treatment?",
+  "opts": [
+   "IV deferoxamine",
+   "Activated charcoal",
+   "Whole-bowel irrigation",
+   "IV N-acetylcysteine",
+   "Hemodialysis"
+  ],
+  "ans": 0,
+  "interp": "เด็ก 12 kg กินยาเม็ดเหล็ก 12 เม็ด × 65 mg = elemental iron 780 mg = <b>65 mg/kg</b> (> 60 = รุนแรง) · อาเจียนปนเลือด ท้องเสีย ซึม <b>ช็อก + metabolic acidosis (pH 7.18 HCO₃⁻ 11 lactate 6)</b> · ระดับเหล็ก <b>620 µg/dL (> 500)</b> · X-ray ไม่เห็นเม็ดยา",
+  "why": "เหล็กอิสระที่เกินความสามารถจับของ transferrin → ทำลายเยื่อบุทางเดินอาหารโดยตรง (อาเจียน/ถ่ายปนเลือด) และเข้าเซลล์รบกวน oxidative phosphorylation ในไมโทคอนเดรีย สร้างอนุมูลอิสระ → <b>lactic acidosis ช็อก ตับวาย</b> (ชีวเคมี/พยาธิ ปี 2) · ระยะ: GI (0–6 ชม.) → latent → shock/acidosis (6–72 ชม.) → ตับวาย (12–96 ชม.) → ลำไส้ตีบ (2–8 สัปดาห์) · ขนาดยา: &lt; 20 mg/kg พิษน้อย · 20–60 ปานกลาง · > 60 รุนแรง · ระดับเหล็กสูงสุด 4–6 ชม.: > 500 µg/dL = พิษรุนแรง · <b>IV deferoxamine</b> จับ Fe³⁺ เป็น ferrioxamine ขับทางปัสสาวะ (ปัสสาวะสีชมพูส้ม ‘vin rosé’) ข้อบ่งชี้: ช็อก, metabolic acidosis, ซึม, อาเจียน/ถ่ายมากต่อเนื่อง หรือระดับ > 500 µg/dL · ให้หยดต่อเนื่องราว 15 mg/kg/ชม. ระวังความดันตกถ้าให้เร็ว และ ARDS เมื่อให้นานเกิน 24 ชม. · ร่วมกับสารน้ำและแก้ acidosis · activated charcoal ไม่จับเหล็ก · WBI เมื่อ X-ray ยังเห็นเม็ดยา · (Iron ingestion consensus guideline และ Goldfrank's: <b>พิษเหล็กที่มีช็อก/acidosis หรือระดับ > 500 µg/dL → IV deferoxamine</b>)",
+  "wrong": {
+   "B": "Activated charcoal ไม่ดูดซับเหล็ก (รวมถึงโลหะอื่นและ lithium) · จะถูกถ้าผู้ป่วยอีกรายเป็นเด็กโตกิน carbamazepine เกินขนาดเมื่อ 1 ชม. รู้สึกตัวดี ทางเดินหายใจปลอดภัย — activated charcoal",
+   "C": "X-ray ไม่เห็นเม็ดยาเหลือในทางเดินอาหาร และเด็กช็อกอยู่ · จะถูกถ้าผู้ป่วยอีกรายกินยาเม็ดเหล็กเกินขนาด X-ray ยังเห็นเม็ดยาจำนวนมากในลำไส้ สัญญาณชีพคงที่ ทางเดินหายใจปลอดภัย — whole-bowel irrigation ด้วย PEG",
+   "D": "NAC เป็นยาต้านพิษ paracetamol ไม่ใช่เหล็ก · จะถูกถ้าผู้ป่วยอีกรายกิน paracetamol เกินขนาด ระดับยาที่ 4 ชม.อยู่เหนือ treatment line — IV N-acetylcysteine",
+   "E": "เหล็กจับโปรตีนและอยู่ในเนื้อเยื่อ ล้างไตขจัดได้น้อย (ใช้เพียงช่วยขจัด ferrioxamine เมื่อไตวาย) · จะถูกถ้าผู้ป่วยอีกรายกิน metformin เกินขนาด lactate 22 mmol/L pH 6.95 ซึม (EXTRIP) — hemodialysis"
+  },
+  "trap": "นึกถึง activated charcoal ตามความเคยชินในพิษทุกชนิด — <b>charcoal ไม่จับเหล็ก</b> · ช็อก + acidosis + ระดับ > 500 = <b>deferoxamine ทันที</b>",
+  "summary": [
+   "Elemental iron: &lt; 20 mg/kg น้อย · 20–60 ปานกลาง · > 60 รุนแรง",
+   "ระดับเหล็กสูงสุด 4–6 ชม.: > 500 µg/dL = พิษรุนแรง",
+   "ข้อบ่งชี้ deferoxamine: ช็อก, metabolic acidosis, ซึม, อาเจียน/ถ่ายมากต่อเนื่อง, ระดับ > 500",
+   "Deferoxamine IV หยด ~15 mg/kg/ชม. · ปัสสาวะ vin rosé · ระวังความดันตกและ ARDS",
+   "Charcoal ไม่จับเหล็ก · WBI เมื่อ X-ray เห็นเม็ดยา",
+   "ระยะ: GI → latent → shock/acidosis → ตับวาย → ลำไส้ตีบ"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ A ความมั่นใจสูง — ตาม iron ingestion consensus guideline และ Goldfrank's · ถ้าสถานการณ์เปลี่ยนเป็นเด็กกินเพียง 15 mg/kg ไม่มีอาการ ระดับเหล็ก 250 µg/dL คำตอบจะเป็นสังเกตอาการ",
+  "mnemonic": "<b>'Iron: ช็อก/กรด/> 500 → DEFEROXAMINE · Charcoal จับไม่ได้'</b>",
+  "guide": "Manoguerra AS, et al. Iron ingestion: an evidence-based consensus guideline for out-of-hospital management (Clin Toxicol 2005;43:553–570); Nelson LS, et al. Goldfrank's Toxicologic Emergencies, 11th ed. (2019) — Iron",
+  "variants": [
+   "เด็กกินยาเม็ดเหล็ก 10 mg/kg ไม่มีอาการใน 6 ชม. → สังเกตอาการแล้วกลับบ้านได้",
+   "เด็กกินยาเม็ดเหล็ก 2 สัปดาห์ก่อน ตอนนี้อาเจียนซ้ำ ท้องอืด → gastric outlet obstruction จากแผลตีบ",
+   "ผู้ป่วย thalassemia ได้เลือดประจำ ferritin สูงมาก → chronic iron overload → iron chelation (deferasirox/deferiprone/deferoxamine)"
+  ],
+  "src": "Unit 2.2 Emergency · Acute iron poisoning · Treatment · ปี 4–5 (Ped / Tox) + ชีวเคมี ปี 2",
+  "tags": [
+   "2.2 Emergency",
+   "2.3.18 Injury & poisoning",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ }
 ]
