@@ -1,332 +1,449 @@
 [
-{
- "n": 151,
- "stem": "A 26-year-old man wakes at 5 a.m. unable to move his legs after a large dinner with alcohol the night before. He had a milder episode of leg weakness 3 months ago that resolved within a day. He has lost 5 kg over 4 months despite a good appetite and reports frequent palpitations. There is no family history of similar episodes. He is alert. Blood pressure is 138/70 mmHg and pulse 122/min. He has a fine hand tremor and warm, moist skin. Proximal muscle power is grade 2/5 in the legs and 3/5 in the arms, deep tendon reflexes are absent, and sensation is normal. Serum potassium is 1.9 mmol/L, phosphate 1.6 mg/dL, and bicarbonate 25 mmol/L; the urine potassium-to-creatinine ratio is low. ECG shows sinus tachycardia with prominent U waves. What is the most likely diagnosis?",
- "opts": ["Thyrotoxic periodic paralysis", "Familial hypokalemic periodic paralysis", "Guillain–Barré syndrome", "Distal renal tubular acidosis", "Primary hyperaldosteronism"],
- "ans": 0,
- "interp": "ชายหนุ่ม อ่อนแรงแขนขาส่วนต้นเฉียบพลันตอนตื่นนอน หลังมื้อหนักและแอลกอฮอล์ · เป็นซ้ำ · <b>K 1.9 แต่ K ในปัสสาวะต่ำ ไม่มีกรด-ด่างผิดปกติ</b> = K เคลื่อนเข้าเซลล์ ไม่ใช่เสีย K · <b>น้ำหนักลด ใจสั่น ชีพจรเร็ว มือสั่น ผิวอุ่นชื้น</b> = thyrotoxicosis → <b>thyrotoxic periodic paralysis (TPP)</b>",
- "why": "ฮอร์โมนไทรอยด์เพิ่มจำนวนและการทำงานของ <b>Na⁺/K⁺-ATPase</b> ในกล้ามเนื้อ เมื่อมีตัวกระตุ้นเพิ่ม เช่น insulin จากมื้อคาร์โบไฮเดรต หรือ catecholamine จากแอลกอฮอล์/การออกกำลัง K จะถูกดึงเข้าเซลล์เฉียบพลัน (สรีรวิทยา ปี 1–2) · พบมากใน<b>ชายเอเชีย อายุ 20–40 ปี</b> แม้ hyperthyroidism พบในหญิงมากกว่า และอาการ thyrotoxic อาจน้อยจนมองข้าม · เบาะแสว่าเป็นการเคลื่อน K เข้าเซลล์: K ในปัสสาวะต่ำ phosphate ต่ำ ไม่มี acidosis และ<b>ชีพจรเร็ว</b> (ต่างจาก familial periodic paralysis) · ยืนยันด้วย TSH ต่ำ FT4/FT3 สูง · รักษาด้วย KCl <b>ขนาดน้อย</b> เพราะเมื่อหายอ่อนแรง K จะออกจากเซลล์จนเกิด rebound hyperkalemia ได้ (เสี่ยงเมื่อให้รวมเกิน 90 mEq ใน 24 ชม.) ร่วมกับ <b>propranolol</b> ซึ่งยับยั้งการดึง K เข้าเซลล์ · ป้องกันการเป็นซ้ำด้วยการรักษาไทรอยด์ให้ปกติ · (Kung 2006: <b>ควรนึกถึง TPP ในชายเอเชียที่อ่อนแรงเฉียบพลันร่วมกับ K ต่ำ แม้อาการ thyrotoxic ไม่ชัด</b>)",
- "wrong": {
-  "B": "familial hypokalemic periodic paralysis ถ่ายทอดแบบ autosomal dominant มักเริ่มก่อนอายุ 20 ปี มีประวัติครอบครัว และไม่มีลักษณะ thyrotoxic · จะถูกถ้าผู้ป่วยอีกรายเป็นเด็กชายอายุ 14 ปี อ่อนแรงเป็นพัก ๆ หลังออกกำลัง พ่อมีอาการแบบเดียวกัน K 2.4 ไทรอยด์ปกติ — familial hypokalemic periodic paralysis",
-  "C": "GBS อ่อนแรงแบบลามขึ้นค่อยเป็นหลายวัน มักมีการติดเชื้อนำมาก่อน K ปกติ และไม่หายเองภายใน 1 วันแบบเป็นพัก ๆ · จะถูกถ้าผู้ป่วยอีกรายมีขาอ่อนแรงลามขึ้นถึงแขนใน 5 วัน หลังท้องเสีย 2 สัปดาห์ reflex หาย K ปกติ น้ำไขสันหลังโปรตีนสูงแต่เซลล์ปกติ — Guillain–Barré syndrome",
-  "D": "distal RTA ทำให้เสีย K ทางไต (K ในปัสสาวะสูง) ร่วมกับ normal anion gap metabolic acidosis ปัสสาวะ pH > 5.5 · ในโจทย์ HCO₃⁻ ปกติและ K ในปัสสาวะต่ำ · จะถูกถ้าผู้ป่วยอีกรายเป็นหญิงที่มี Sjögren syndrome อ่อนแรง K 2.2 HCO₃⁻ 14 anion gap ปกติ ปัสสาวะ pH 6.5 — distal renal tubular acidosis",
-  "E": "primary hyperaldosteronism มีความดันสูง K ต่ำจากการเสียทางไต (K ในปัสสาวะสูง) และ metabolic alkalosis · จะถูกถ้าผู้ป่วยอีกรายเป็นหญิงอายุ 40 ปี ความดัน 170/105 ดื้อต่อยา 3 ชนิด K 2.8 HCO₃⁻ 31 renin ต่ำ aldosterone สูง — primary hyperaldosteronism"
+ {
+  "n": 151,
+  "stem": "A 26-year-old man wakes at 5 a.m. unable to move his legs after a large dinner with alcohol the night before. He had a milder episode of leg weakness 3 months ago that resolved within a day. He has lost 5 kg over 4 months despite a good appetite and reports frequent palpitations. There is no family history of similar episodes. He is alert. Blood pressure is 138/70 mmHg and pulse 122/min. He has a fine hand tremor and warm, moist skin. Proximal muscle power is grade 2/5 in the legs and 3/5 in the arms, deep tendon reflexes are absent, and sensation is normal. Serum potassium is 1.9 mmol/L, phosphate 1.6 mg/dL, and bicarbonate 25 mmol/L; the urine potassium-to-creatinine ratio is low. ECG shows sinus tachycardia with prominent U waves. What is the most likely diagnosis?",
+  "opts": [
+   "Thyrotoxic periodic paralysis",
+   "Familial hypokalemic periodic paralysis",
+   "Guillain–Barré syndrome",
+   "Distal renal tubular acidosis",
+   "Primary hyperaldosteronism"
+  ],
+  "ans": 0,
+  "interp": "ชายหนุ่ม อ่อนแรงแขนขาส่วนต้นเฉียบพลันตอนตื่นนอน หลังมื้อหนักและแอลกอฮอล์ · เป็นซ้ำ · <b>K 1.9 แต่ K ในปัสสาวะต่ำ ไม่มีกรด-ด่างผิดปกติ</b> = K เคลื่อนเข้าเซลล์ ไม่ใช่เสีย K · <b>น้ำหนักลด ใจสั่น ชีพจรเร็ว มือสั่น ผิวอุ่นชื้น</b> = thyrotoxicosis → <b>thyrotoxic periodic paralysis (TPP)</b>",
+  "why": "ฮอร์โมนไทรอยด์เพิ่มจำนวนและการทำงานของ <b>Na⁺/K⁺-ATPase</b> ในกล้ามเนื้อ เมื่อมีตัวกระตุ้นเพิ่ม เช่น insulin จากมื้อคาร์โบไฮเดรต หรือ catecholamine จากแอลกอฮอล์/การออกกำลัง K จะถูกดึงเข้าเซลล์เฉียบพลัน (สรีรวิทยา ปี 1–2) · พบมากใน<b>ชายเอเชีย อายุ 20–40 ปี</b> แม้ hyperthyroidism พบในหญิงมากกว่า และอาการ thyrotoxic อาจน้อยจนมองข้าม · เบาะแสว่าเป็นการเคลื่อน K เข้าเซลล์: K ในปัสสาวะต่ำ phosphate ต่ำ ไม่มี acidosis และ<b>ชีพจรเร็ว</b> (ต่างจาก familial periodic paralysis) · ยืนยันด้วย TSH ต่ำ FT4/FT3 สูง · รักษาด้วย KCl <b>ขนาดน้อย</b> เพราะเมื่อหายอ่อนแรง K จะออกจากเซลล์จนเกิด rebound hyperkalemia ได้ (เสี่ยงเมื่อให้รวมเกิน 90 mEq ใน 24 ชม.) ร่วมกับ <b>propranolol</b> ซึ่งยับยั้งการดึง K เข้าเซลล์ · ป้องกันการเป็นซ้ำด้วยการรักษาไทรอยด์ให้ปกติ · (Kung 2006: <b>ควรนึกถึง TPP ในชายเอเชียที่อ่อนแรงเฉียบพลันร่วมกับ K ต่ำ แม้อาการ thyrotoxic ไม่ชัด</b>)",
+  "wrong": {
+   "B": "familial hypokalemic periodic paralysis ถ่ายทอดแบบ autosomal dominant มักเริ่มก่อนอายุ 20 ปี มีประวัติครอบครัว และไม่มีลักษณะ thyrotoxic · จะถูกถ้าผู้ป่วยอีกรายเป็นเด็กชายอายุ 14 ปี อ่อนแรงเป็นพัก ๆ หลังออกกำลัง พ่อมีอาการแบบเดียวกัน K 2.4 ไทรอยด์ปกติ — familial hypokalemic periodic paralysis",
+   "C": "GBS อ่อนแรงแบบลามขึ้นค่อยเป็นหลายวัน มักมีการติดเชื้อนำมาก่อน K ปกติ และไม่หายเองภายใน 1 วันแบบเป็นพัก ๆ · จะถูกถ้าผู้ป่วยอีกรายมีขาอ่อนแรงลามขึ้นถึงแขนใน 5 วัน หลังท้องเสีย 2 สัปดาห์ reflex หาย K ปกติ น้ำไขสันหลังโปรตีนสูงแต่เซลล์ปกติ — Guillain–Barré syndrome",
+   "D": "distal RTA ทำให้เสีย K ทางไต (K ในปัสสาวะสูง) ร่วมกับ normal anion gap metabolic acidosis ปัสสาวะ pH > 5.5 · ในโจทย์ HCO₃⁻ ปกติและ K ในปัสสาวะต่ำ · จะถูกถ้าผู้ป่วยอีกรายเป็นหญิงที่มี Sjögren syndrome อ่อนแรง K 2.2 HCO₃⁻ 14 anion gap ปกติ ปัสสาวะ pH 6.5 — distal renal tubular acidosis",
+   "E": "primary hyperaldosteronism มีความดันสูง K ต่ำจากการเสียทางไต (K ในปัสสาวะสูง) และ metabolic alkalosis · จะถูกถ้าผู้ป่วยอีกรายเป็นหญิงอายุ 40 ปี ความดัน 170/105 ดื้อต่อยา 3 ชนิด K 2.8 HCO₃⁻ 31 renin ต่ำ aldosterone สูง — primary hyperaldosteronism"
+  },
+  "trap": "K ต่ำ + อ่อนแรงเป็นพัก ๆ ชวนตอบ ‘familial periodic paralysis’ — <b>ชายเอเชีย + ชีพจรเร็ว น้ำหนักลด มือสั่น = TPP</b> ตรวจไทรอยด์เสมอ และอย่าให้ K มากจน rebound",
+  "summary": [
+   "TPP: ชายเอเชีย 20–40 ปี อ่อนแรงเฉียบพลัน + K ต่ำมาก + thyrotoxicosis",
+   "ตัวกระตุ้น: มื้อคาร์โบไฮเดรตหนัก แอลกอฮอล์ การออกกำลัง (มักตื่นมาเป็น)",
+   "กลไก: K เคลื่อนเข้าเซลล์ (Na⁺/K⁺-ATPase เพิ่ม) ไม่ใช่เสีย K",
+   "เบาะแส: K ในปัสสาวะต่ำ phosphate ต่ำ ไม่มี acidosis ชีพจรเร็ว",
+   "รักษา: KCl ขนาดน้อย + propranolol ระวัง rebound hyperkalemia",
+   "ป้องกันการเป็นซ้ำ: รักษาไทรอยด์ให้ปกติ"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ A ความมั่นใจสูง — เข้ากับลักษณะเด่นของ TPP ครบ · ถ้าไม่มีอาการ thyrotoxic แต่มีประวัติครอบครัวและเริ่มตั้งแต่วัยรุ่น คำตอบจะเปลี่ยนเป็น familial hypokalemic periodic paralysis",
+  "mnemonic": "<b>'Young Asian man + Party meal → Paralysis + Fast Pulse → check Thyroid'</b>",
+  "guide": "Kung AWC. Thyrotoxic periodic paralysis: a diagnostic challenge (J Clin Endocrinol Metab 2006;91:2490–2495); Ross DS, et al. 2016 American Thyroid Association Guidelines for Diagnosis and Management of Hyperthyroidism and Other Causes of Thyrotoxicosis (Thyroid 2016;26:1343–1421)",
+  "variants": [
+   "TPP ได้ KCl ทางหลอดเลือดจนแข็งแรงขึ้น แล้ว K กลายเป็น 6.4 → rebound hyperkalemia (หยุด K ติดตาม ECG)",
+   "อ่อนแรงทั้งตัว K 2.0 ความดันสูง หลังกินชะเอมปริมาณมาก → apparent mineralocorticoid excess",
+   "K 2.5 ให้ KCl แล้วไม่ขึ้นตามคาด → ตรวจและแก้ Mg ต่ำร่วม"
+  ],
+  "src": "Unit 2.2 Emergency · Hypokalemic paralysis (thyrotoxic periodic paralysis) · Diagnosis · ปี 4–5 (Med / Endo) + สรีรวิทยา ปี 1–2",
+  "tags": [
+   "2.2 Emergency",
+   "2.3.4 Endocrine, nutrition & metabolic",
+   "2.3.6 Nervous system",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
  },
- "trap": "K ต่ำ + อ่อนแรงเป็นพัก ๆ ชวนตอบ ‘familial periodic paralysis’ — <b>ชายเอเชีย + ชีพจรเร็ว น้ำหนักลด มือสั่น = TPP</b> ตรวจไทรอยด์เสมอ และอย่าให้ K มากจน rebound",
- "summary": [
-  "TPP: ชายเอเชีย 20–40 ปี อ่อนแรงเฉียบพลัน + K ต่ำมาก + thyrotoxicosis",
-  "ตัวกระตุ้น: มื้อคาร์โบไฮเดรตหนัก แอลกอฮอล์ การออกกำลัง (มักตื่นมาเป็น)",
-  "กลไก: K เคลื่อนเข้าเซลล์ (Na⁺/K⁺-ATPase เพิ่ม) ไม่ใช่เสีย K",
-  "เบาะแส: K ในปัสสาวะต่ำ phosphate ต่ำ ไม่มี acidosis ชีพจรเร็ว",
-  "รักษา: KCl ขนาดน้อย + propranolol ระวัง rebound hyperkalemia",
-  "ป้องกันการเป็นซ้ำ: รักษาไทรอยด์ให้ปกติ"
- ],
- "opinion": "เห็นด้วยกับคำตอบ A ความมั่นใจสูง — เข้ากับลักษณะเด่นของ TPP ครบ · ถ้าไม่มีอาการ thyrotoxic แต่มีประวัติครอบครัวและเริ่มตั้งแต่วัยรุ่น คำตอบจะเปลี่ยนเป็น familial hypokalemic periodic paralysis",
- "mnemonic": "<b>'Young Asian man + Party meal → Paralysis + Fast Pulse → check Thyroid'</b>",
- "guide": "Kung AWC. Thyrotoxic periodic paralysis: a diagnostic challenge (J Clin Endocrinol Metab 2006;91:2490–2495); Ross DS, et al. 2016 American Thyroid Association Guidelines for Diagnosis and Management of Hyperthyroidism and Other Causes of Thyrotoxicosis (Thyroid 2016;26:1343–1421)",
- "variants": [
-  "TPP ได้ KCl ทางหลอดเลือดจนแข็งแรงขึ้น แล้ว K กลายเป็น 6.4 → rebound hyperkalemia (หยุด K ติดตาม ECG)",
-  "อ่อนแรงทั้งตัว K 2.0 ความดันสูง หลังกินชะเอมปริมาณมาก → apparent mineralocorticoid excess",
-  "K 2.5 ให้ KCl แล้วไม่ขึ้นตามคาด → ตรวจและแก้ Mg ต่ำร่วม"
- ],
- "src": "Unit 2.2 Emergency · Hypokalemic paralysis (thyrotoxic periodic paralysis) · Diagnosis · ปี 4–5 (Med / Endo) + สรีรวิทยา ปี 1–2",
- "tags": ["2.2 Emergency", "2.3.4 Endocrine, nutrition & metabolic", "2.3.6 Nervous system", "2 Organ-system disorders", "2.3 Diseases by system"]
-},
-{
- "n": 152,
- "stem": "A 34-year-old woman, gravida 3 para 2, at 32 weeks' gestation presents with sudden, painless, bright red vaginal bleeding of about 300 mL that began while she was resting. Both previous deliveries were by cesarean section. She has had no prenatal care in this pregnancy. Blood pressure is 112/70 mmHg and pulse 98/min. The uterus is soft and non-tender, and the fetus is in a transverse lie with the presenting part above the pelvic brim. Fetal heart rate is 148/min with a reassuring pattern. Membranes are intact. What is the most likely diagnosis?",
- "opts": ["Placental abruption", "Vasa previa", "Placenta previa", "Uterine rupture", "Cervical ectropion"],
- "ans": 2,
- "interp": "ไตรมาส 3 <b>เลือดสดออกทางช่องคลอดทันทีโดยไม่เจ็บ</b> ขณะพัก · มดลูกนุ่มไม่กดเจ็บ · <b>ท่าขวาง ส่วนนำอยู่เหนือขอบเชิงกราน</b> (รกขวางทาง) · ทารกปกติ ถุงน้ำยังไม่แตก · เคยผ่าคลอด 2 ครั้ง (ปัจจัยเสี่ยง) → <b>placenta previa</b>",
- "why": "รกเกาะต่ำปิดหรือชิด internal os · เมื่อ lower uterine segment ยืดบางในไตรมาส 3 รกที่เกาะอยู่ถูกดึงแยก → เลือดของ<b>มารดา</b>ออกโดยไม่เจ็บ ครั้งแรกมักไม่มาก (sentinel bleed) · รกที่ขวางทำให้ส่วนนำไม่ลงอุ้งเชิงกรานและท่าผิดปกติ · ปัจจัยเสี่ยง: เคยผ่าคลอด ครรภ์หลัง อายุมาก สูบบุหรี่ ครรภ์แฝด · <b>ห้ามตรวจภายในด้วยนิ้ว</b>จนกว่าจะตัด previa ด้วยอัลตราซาวนด์ (transvaginal US ปลอดภัยและแม่นกว่า transabdominal) · รกเกาะต่ำร่วมกับแผลผ่าคลอดเดิม → เสี่ยง <b>placenta accreta spectrum</b> สูง ต้องประเมินก่อนคลอด · ดูแลด้วยสารน้ำ/เลือด steroid เมื่ออายุครรภ์ก่อน 34–35 สัปดาห์ ถ้าเลือดออกมากหรือไม่คงที่ → ผ่าคลอดฉุกเฉิน · (RCOG GTG 27a: <b>ใช้ transvaginal ultrasound ยืนยันตำแหน่งรก และสงสัย placenta accreta spectrum ในผู้ที่รกเกาะต่ำร่วมกับเคยผ่าคลอด</b>)",
- "wrong": {
-  "A": "abruption ปวดท้อง มดลูกแข็ง กดเจ็บ หดรัดถี่ เลือดอาจคล้ำและออกน้อยกว่าที่เสียจริง มักร่วมความดันสูงหรืออุบัติเหตุ · จะถูกถ้าผู้ป่วยอีกรายเป็นครรภ์ 34 สัปดาห์ ความดัน 160/110 ปวดท้องรุนแรงทันที มดลูกแข็งตลอด เลือดคล้ำซึม ทารกหัวใจเต้นช้า — placental abruption",
-  "B": "vasa previa คือเส้นเลือดของทารกวิ่งผ่านเยื่อหุ้มเหนือ os เลือดออกเมื่อ<b>ถุงน้ำแตก</b> และเป็นเลือดของทารก จึงเกิด fetal bradycardia อย่างรวดเร็วแม้มารดาคงที่ · ในโจทย์ถุงน้ำยังไม่แตกและทารกปกติ · จะถูกถ้าผู้ป่วยอีกรายเจ็บครรภ์คลอด ถุงน้ำแตกแล้วมีเลือดสดออกทันที ตามด้วยหัวใจทารกเต้นช้า มารดาสัญญาณชีพปกติ — vasa previa",
-  "D": "uterine rupture เกิดระหว่างเจ็บครรภ์ (โดยเฉพาะ TOLAC) ปวดท้องรุนแรง ส่วนนำถอยขึ้น คลำส่วนของทารกได้ใต้ผนังหน้าท้อง ทารกหัวใจเต้นช้า · จะถูกถ้าผู้ป่วยอีกรายเคยผ่าคลอดและกำลังพยายามคลอดทางช่องคลอด ปวดท้องรุนแรงทันที การหดรัดตัวหยุด ส่วนนำถอยขึ้น ทารกหัวใจเต้นช้า — uterine rupture",
-  "E": "ectropion ทำให้มีเลือดออกเล็กน้อยหลังมีเพศสัมพันธ์หรือตรวจภายใน ไม่ใช่เลือดออก 300 mL ร่วมกับท่าทารกผิดปกติ · จะถูกถ้าผู้ป่วยอีกรายมีเลือดเป็นจุดเล็กน้อยหลังมีเพศสัมพันธ์ อัลตราซาวนด์พบรกเกาะสูงปกติ ส่องดูด้วย speculum พบปากมดลูกแดงมีเลือดซึมจากผิว — cervical ectropion"
+ {
+  "n": 152,
+  "stem": "A 34-year-old woman, gravida 3 para 2, at 32 weeks' gestation presents with sudden, painless, bright red vaginal bleeding of about 300 mL that began while she was resting. Both previous deliveries were by cesarean section. She has had no prenatal care in this pregnancy. Blood pressure is 112/70 mmHg and pulse 98/min. The uterus is soft and non-tender, and the fetus is in a transverse lie with the presenting part above the pelvic brim. Fetal heart rate is 148/min with a reassuring pattern. Membranes are intact. What is the most likely diagnosis?",
+  "opts": [
+   "Placental abruption",
+   "Vasa previa",
+   "Placenta previa",
+   "Uterine rupture",
+   "Cervical ectropion"
+  ],
+  "ans": 2,
+  "interp": "ไตรมาส 3 <b>เลือดสดออกทางช่องคลอดทันทีโดยไม่เจ็บ</b> ขณะพัก · มดลูกนุ่มไม่กดเจ็บ · <b>ท่าขวาง ส่วนนำอยู่เหนือขอบเชิงกราน</b> (รกขวางทาง) · ทารกปกติ ถุงน้ำยังไม่แตก · เคยผ่าคลอด 2 ครั้ง (ปัจจัยเสี่ยง) → <b>placenta previa</b>",
+  "why": "รกเกาะต่ำปิดหรือชิด internal os · เมื่อ lower uterine segment ยืดบางในไตรมาส 3 รกที่เกาะอยู่ถูกดึงแยก → เลือดของ<b>มารดา</b>ออกโดยไม่เจ็บ ครั้งแรกมักไม่มาก (sentinel bleed) · รกที่ขวางทำให้ส่วนนำไม่ลงอุ้งเชิงกรานและท่าผิดปกติ · ปัจจัยเสี่ยง: เคยผ่าคลอด ครรภ์หลัง อายุมาก สูบบุหรี่ ครรภ์แฝด · <b>ห้ามตรวจภายในด้วยนิ้ว</b>จนกว่าจะตัด previa ด้วยอัลตราซาวนด์ (transvaginal US ปลอดภัยและแม่นกว่า transabdominal) · รกเกาะต่ำร่วมกับแผลผ่าคลอดเดิม → เสี่ยง <b>placenta accreta spectrum</b> สูง ต้องประเมินก่อนคลอด · ดูแลด้วยสารน้ำ/เลือด steroid เมื่ออายุครรภ์ก่อน 34–35 สัปดาห์ ถ้าเลือดออกมากหรือไม่คงที่ → ผ่าคลอดฉุกเฉิน · (RCOG GTG 27a: <b>ใช้ transvaginal ultrasound ยืนยันตำแหน่งรก และสงสัย placenta accreta spectrum ในผู้ที่รกเกาะต่ำร่วมกับเคยผ่าคลอด</b>)",
+  "wrong": {
+   "A": "abruption ปวดท้อง มดลูกแข็ง กดเจ็บ หดรัดถี่ เลือดอาจคล้ำและออกน้อยกว่าที่เสียจริง มักร่วมความดันสูงหรืออุบัติเหตุ · จะถูกถ้าผู้ป่วยอีกรายเป็นครรภ์ 34 สัปดาห์ ความดัน 160/110 ปวดท้องรุนแรงทันที มดลูกแข็งตลอด เลือดคล้ำซึม ทารกหัวใจเต้นช้า — placental abruption",
+   "B": "vasa previa คือเส้นเลือดของทารกวิ่งผ่านเยื่อหุ้มเหนือ os เลือดออกเมื่อ<b>ถุงน้ำแตก</b> และเป็นเลือดของทารก จึงเกิด fetal bradycardia อย่างรวดเร็วแม้มารดาคงที่ · ในโจทย์ถุงน้ำยังไม่แตกและทารกปกติ · จะถูกถ้าผู้ป่วยอีกรายเจ็บครรภ์คลอด ถุงน้ำแตกแล้วมีเลือดสดออกทันที ตามด้วยหัวใจทารกเต้นช้า มารดาสัญญาณชีพปกติ — vasa previa",
+   "D": "uterine rupture เกิดระหว่างเจ็บครรภ์ (โดยเฉพาะ TOLAC) ปวดท้องรุนแรง ส่วนนำถอยขึ้น คลำส่วนของทารกได้ใต้ผนังหน้าท้อง ทารกหัวใจเต้นช้า · จะถูกถ้าผู้ป่วยอีกรายเคยผ่าคลอดและกำลังพยายามคลอดทางช่องคลอด ปวดท้องรุนแรงทันที การหดรัดตัวหยุด ส่วนนำถอยขึ้น ทารกหัวใจเต้นช้า — uterine rupture",
+   "E": "ectropion ทำให้มีเลือดออกเล็กน้อยหลังมีเพศสัมพันธ์หรือตรวจภายใน ไม่ใช่เลือดออก 300 mL ร่วมกับท่าทารกผิดปกติ · จะถูกถ้าผู้ป่วยอีกรายมีเลือดเป็นจุดเล็กน้อยหลังมีเพศสัมพันธ์ อัลตราซาวนด์พบรกเกาะสูงปกติ ส่องดูด้วย speculum พบปากมดลูกแดงมีเลือดซึมจากผิว — cervical ectropion"
+  },
+  "trap": "เลือดออกทางช่องคลอดในไตรมาส 3 แล้วรีบ<b>ตรวจภายในด้วยนิ้ว</b> — ถ้าเป็น previa จะตกเลือดรุนแรง · <b>เลือดสดไม่เจ็บ + มดลูกนุ่ม + ท่าผิด = previa → อัลตราซาวนด์ก่อน</b>",
+  "summary": [
+   "Placenta previa: เลือดสดออกทางช่องคลอดไม่เจ็บในไตรมาส 3 มดลูกนุ่ม",
+   "ส่วนนำไม่ลง/ท่าผิดปกติ ทารกมักปกติ",
+   "ห้ามตรวจภายในด้วยนิ้วก่อนตัด previa ด้วย US (TVUS ปลอดภัย)",
+   "ปัจจัยเสี่ยง: เคยผ่าคลอด ครรภ์หลัง อายุมาก สูบบุหรี่ ครรภ์แฝด",
+   "Previa + แผลผ่าคลอดเดิม → นึกถึง placenta accreta spectrum",
+   "Abruption = ปวด มดลูกแข็ง · Vasa previa = เลือดหลังถุงน้ำแตก + fetal bradycardia"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ C ความมั่นใจสูง — ลักษณะคลาสสิก · ถ้ามีปวดท้องและมดลูกแข็งกดเจ็บ คำตอบจะเปลี่ยนเป็น abruption",
+  "mnemonic": "<b>'Previa = Painless, Placenta Plugs the os → no finger, Probe (US) first'</b>",
+  "guide": "Jauniaux ERM, et al. Placenta Praevia and Placenta Accreta: Diagnosis and Management. RCOG Green-top Guideline No. 27a (BJOG 2019;126:e1–e48)",
+  "variants": [
+   "US ที่ 20 สัปดาห์พบรกเกาะต่ำ ไม่มีอาการ → ตรวจ TVUS ซ้ำราว 32 สัปดาห์ (ส่วนใหญ่รกเลื่อนห่าง os)",
+   "Previa ไม่มีเลือดออก ไม่มีภาวะแทรกซ้อน → นัดผ่าคลอดราว 36–37 สัปดาห์",
+   "รกเกาะต่ำบนแผลผ่าคลอดเดิม US พบ lacunae และ loss of clear zone → วางแผนผ่าตัดในศูนย์ที่พร้อม"
+  ],
+  "src": "Unit 2.2 Emergency · Antepartum hemorrhage (placenta previa) · Diagnosis · ปี 4–5 (OB-GYN)",
+  "tags": [
+   "2.2 Emergency",
+   "2.3.15 Pregnancy, childbirth & puerperium",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
  },
- "trap": "เลือดออกทางช่องคลอดในไตรมาส 3 แล้วรีบ<b>ตรวจภายในด้วยนิ้ว</b> — ถ้าเป็น previa จะตกเลือดรุนแรง · <b>เลือดสดไม่เจ็บ + มดลูกนุ่ม + ท่าผิด = previa → อัลตราซาวนด์ก่อน</b>",
- "summary": [
-  "Placenta previa: เลือดสดออกทางช่องคลอดไม่เจ็บในไตรมาส 3 มดลูกนุ่ม",
-  "ส่วนนำไม่ลง/ท่าผิดปกติ ทารกมักปกติ",
-  "ห้ามตรวจภายในด้วยนิ้วก่อนตัด previa ด้วย US (TVUS ปลอดภัย)",
-  "ปัจจัยเสี่ยง: เคยผ่าคลอด ครรภ์หลัง อายุมาก สูบบุหรี่ ครรภ์แฝด",
-  "Previa + แผลผ่าคลอดเดิม → นึกถึง placenta accreta spectrum",
-  "Abruption = ปวด มดลูกแข็ง · Vasa previa = เลือดหลังถุงน้ำแตก + fetal bradycardia"
- ],
- "opinion": "เห็นด้วยกับคำตอบ C ความมั่นใจสูง — ลักษณะคลาสสิก · ถ้ามีปวดท้องและมดลูกแข็งกดเจ็บ คำตอบจะเปลี่ยนเป็น abruption",
- "mnemonic": "<b>'Previa = Painless, Placenta Plugs the os → no finger, Probe (US) first'</b>",
- "guide": "Jauniaux ERM, et al. Placenta Praevia and Placenta Accreta: Diagnosis and Management. RCOG Green-top Guideline No. 27a (BJOG 2019;126:e1–e48)",
- "variants": [
-  "US ที่ 20 สัปดาห์พบรกเกาะต่ำ ไม่มีอาการ → ตรวจ TVUS ซ้ำราว 32 สัปดาห์ (ส่วนใหญ่รกเลื่อนห่าง os)",
-  "Previa ไม่มีเลือดออก ไม่มีภาวะแทรกซ้อน → นัดผ่าคลอดราว 36–37 สัปดาห์",
-  "รกเกาะต่ำบนแผลผ่าคลอดเดิม US พบ lacunae และ loss of clear zone → วางแผนผ่าตัดในศูนย์ที่พร้อม"
- ],
- "src": "Unit 2.2 Emergency · Antepartum hemorrhage (placenta previa) · Diagnosis · ปี 4–5 (OB-GYN)",
- "tags": ["2.2 Emergency", "2.3.15 Pregnancy, childbirth & puerperium", "2 Organ-system disorders", "2.3 Diseases by system"]
-},
-{
- "n": 153,
- "stem": "A 22-year-old woman took repeated supratherapeutic doses of paracetamol over 2 days for a toothache and presented 3 days later with vomiting and jaundice. Intravenous acetylcysteine was started on arrival. Today, 24 hours later, she is confused and drowsy but rousable. After 2 L of crystalloid, her blood pressure is 104/62 mmHg. Results: ALT 8,450 U/L, total bilirubin 5.2 mg/dL, INR 4.8, serum creatinine 2.1 mg/dL, arterial lactate 2.6 mmol/L, plasma glucose 92 mg/dL, and arterial pH 7.24. Which finding indicates that she meets the King's College criteria for emergency liver transplantation?",
- "opts": ["INR 4.8", "ALT 8,450 U/L", "Serum creatinine 2.1 mg/dL", "Arterial lactate 2.6 mmol/L", "Arterial pH 7.24"],
- "ans": 4,
- "interp": "ALF จาก paracetamol แบบรับประทานซ้ำเกินขนาด (staggered) · มี encephalopathy + INR สูง · หลังให้สารน้ำแล้ว <b>arterial pH 7.24 (&lt; 7.30)</b> = เข้าเกณฑ์ King's College ข้อแรกได้ด้วยตัวเอง → ส่งศูนย์ปลูกถ่ายตับด่วน",
- "why": "King's College Criteria (KCC) สำหรับ paracetamol: <b>arterial pH &lt; 7.30 หลังให้สารน้ำเพียงพอ</b> (เข้าเกณฑ์ได้เดี่ยว ๆ) <b>หรือ</b>ครบทั้งสามข้อ: INR > 6.5 (PT > 100 วินาที) + creatinine > 3.4 mg/dL (300 µmol/L) + hepatic encephalopathy grade III–IV · เกณฑ์ปรับปรุงเพิ่ม lactate > 3.5 mmol/L ที่ 4 ชม. หรือ > 3.0 mmol/L หลังให้สารน้ำ · ภาวะเป็นกรดสะท้อนเซลล์ตับตายปริมาณมากจนกำจัด lactate ไม่ได้ร่วมกับอวัยวะอื่นล้มเหลว · <b>ระดับ ALT ไม่บอกพยากรณ์โรค</b> (ALT อาจลดลงเพราะเหลือเซลล์ตับน้อย) · ให้ NAC ต่อจนตับฟื้นหรือได้ปลูกถ่าย และติดต่อศูนย์ปลูกถ่ายตั้งแต่เริ่มมี encephalopathy · (ACG 2023: <b>แนะนำใช้ King's College Criteria หรือ MELD ประเมินพยากรณ์และความจำเป็นต้องปลูกถ่ายตับใน ALF</b>)",
- "wrong": {
-  "A": "ใน KCC ของ paracetamol INR ต้อง > 6.5 และต้องครบทั้งสามข้อร่วมกัน · จะถูกถ้าผู้ป่วยอีกรายเป็น ALF จากปฏิกิริยาต่อยาชนิดอื่น (non-paracetamol) อายุ 45 ปี ดีซ่านนำ encephalopathy 3 วัน bilirubin 9 mg/dL — INR 4.8 จะเป็นเกณฑ์ข้อที่สามที่ทำให้ครบ 3 ใน 5 ข้อ (อายุ > 40, สาเหตุจากยา, INR > 3.5)",
-  "B": "ALT สะท้อนการบาดเจ็บของเซลล์ตับ ไม่ได้บอกการทำงานที่เหลือหรือพยากรณ์ · ไม่มีสถานการณ์ใดที่ ALT 8,450 U/L เป็นเกณฑ์ปลูกถ่ายตับตาม KCC เพราะ ALT ไม่อยู่ในเกณฑ์ทั้งของ paracetamol และ non-paracetamol",
-  "C": "creatinine 2.1 ยังไม่ถึงเกณฑ์ และต้องมี INR > 6.5 และ encephalopathy grade III–IV ร่วมด้วย · ไม่มีสถานการณ์ใดที่ creatinine 2.1 mg/dL ทำให้เข้าเกณฑ์ KCC เพราะเกณฑ์ใช้ creatinine > 3.4 mg/dL",
-  "D": "lactate 2.6 ยังต่ำกว่าเกณฑ์ปรับปรุง · ไม่มีสถานการณ์ใดที่ arterial lactate 2.6 mmol/L ทำให้เข้าเกณฑ์ KCC เพราะเกณฑ์ใช้ lactate > 3.5 ที่ 4 ชม. หรือ > 3.0 หลังให้สารน้ำ"
+ {
+  "n": 153,
+  "stem": "A 22-year-old woman took repeated supratherapeutic doses of paracetamol over 2 days for a toothache and presented 3 days later with vomiting and jaundice. Intravenous acetylcysteine was started on arrival. Today, 24 hours later, she is confused and drowsy but rousable. After 2 L of crystalloid, her blood pressure is 104/62 mmHg. Results: ALT 8,450 U/L, total bilirubin 5.2 mg/dL, INR 4.8, serum creatinine 2.1 mg/dL, arterial lactate 2.6 mmol/L, plasma glucose 92 mg/dL, and arterial pH 7.24. Which finding indicates that she meets the King's College criteria for emergency liver transplantation?",
+  "opts": [
+   "INR 4.8",
+   "ALT 8,450 U/L",
+   "Serum creatinine 2.1 mg/dL",
+   "Arterial lactate 2.6 mmol/L",
+   "Arterial pH 7.24"
+  ],
+  "ans": 4,
+  "interp": "ALF จาก paracetamol แบบรับประทานซ้ำเกินขนาด (staggered) · มี encephalopathy + INR สูง · หลังให้สารน้ำแล้ว <b>arterial pH 7.24 (&lt; 7.30)</b> = เข้าเกณฑ์ King's College ข้อแรกได้ด้วยตัวเอง → ส่งศูนย์ปลูกถ่ายตับด่วน",
+  "why": "King's College Criteria (KCC) สำหรับ paracetamol: <b>arterial pH &lt; 7.30 หลังให้สารน้ำเพียงพอ</b> (เข้าเกณฑ์ได้เดี่ยว ๆ) <b>หรือ</b>ครบทั้งสามข้อ: INR > 6.5 (PT > 100 วินาที) + creatinine > 3.4 mg/dL (300 µmol/L) + hepatic encephalopathy grade III–IV · เกณฑ์ปรับปรุงเพิ่ม lactate > 3.5 mmol/L ที่ 4 ชม. หรือ > 3.0 mmol/L หลังให้สารน้ำ · ภาวะเป็นกรดสะท้อนเซลล์ตับตายปริมาณมากจนกำจัด lactate ไม่ได้ร่วมกับอวัยวะอื่นล้มเหลว · <b>ระดับ ALT ไม่บอกพยากรณ์โรค</b> (ALT อาจลดลงเพราะเหลือเซลล์ตับน้อย) · ให้ NAC ต่อจนตับฟื้นหรือได้ปลูกถ่าย และติดต่อศูนย์ปลูกถ่ายตั้งแต่เริ่มมี encephalopathy · (ACG 2023: <b>แนะนำใช้ King's College Criteria หรือ MELD ประเมินพยากรณ์และความจำเป็นต้องปลูกถ่ายตับใน ALF</b>)",
+  "wrong": {
+   "A": "ใน KCC ของ paracetamol INR ต้อง > 6.5 และต้องครบทั้งสามข้อร่วมกัน · จะถูกถ้าผู้ป่วยอีกรายเป็น ALF จากปฏิกิริยาต่อยาชนิดอื่น (non-paracetamol) อายุ 45 ปี ดีซ่านนำ encephalopathy 3 วัน bilirubin 9 mg/dL — INR 4.8 จะเป็นเกณฑ์ข้อที่สามที่ทำให้ครบ 3 ใน 5 ข้อ (อายุ > 40, สาเหตุจากยา, INR > 3.5)",
+   "B": "ALT สะท้อนการบาดเจ็บของเซลล์ตับ ไม่ได้บอกการทำงานที่เหลือหรือพยากรณ์ · ไม่มีสถานการณ์ใดที่ ALT 8,450 U/L เป็นเกณฑ์ปลูกถ่ายตับตาม KCC เพราะ ALT ไม่อยู่ในเกณฑ์ทั้งของ paracetamol และ non-paracetamol",
+   "C": "creatinine 2.1 ยังไม่ถึงเกณฑ์ และต้องมี INR > 6.5 และ encephalopathy grade III–IV ร่วมด้วย · ไม่มีสถานการณ์ใดที่ creatinine 2.1 mg/dL ทำให้เข้าเกณฑ์ KCC เพราะเกณฑ์ใช้ creatinine > 3.4 mg/dL",
+   "D": "lactate 2.6 ยังต่ำกว่าเกณฑ์ปรับปรุง · ไม่มีสถานการณ์ใดที่ arterial lactate 2.6 mmol/L ทำให้เข้าเกณฑ์ KCC เพราะเกณฑ์ใช้ lactate > 3.5 ที่ 4 ชม. หรือ > 3.0 หลังให้สารน้ำ"
+  },
+  "trap": "เห็น ALT หลักพันหรือ INR สูงแล้วคิดว่าเป็นตัวบอกการปลูกถ่าย — <b>KCC paracetamol: pH &lt; 7.30 หลังให้สารน้ำ (เดี่ยว ๆ ก็พอ)</b> ส่วน INR/creatinine/HE ต้องครบทั้งสาม",
+  "summary": [
+   "KCC paracetamol: arterial pH &lt; 7.30 หลังให้สารน้ำ → เข้าเกณฑ์",
+   "หรือครบสาม: INR > 6.5 + creatinine > 3.4 mg/dL + HE grade III–IV",
+   "เกณฑ์เพิ่ม: lactate > 3.5 (4 ชม.) หรือ > 3.0 หลังให้สารน้ำ",
+   "ระดับ ALT ไม่บอกพยากรณ์",
+   "ให้ NAC ต่อจนตับฟื้นหรือได้ปลูกถ่าย",
+   "ติดต่อศูนย์ปลูกถ่ายตับตั้งแต่เริ่มมี encephalopathy"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ E ความมั่นใจสูง — ตาม King's College Criteria ที่ ACG 2023 แนะนำ · ในทางปฏิบัติควรติดต่อศูนย์ปลูกถ่ายก่อนถึงเกณฑ์ เพราะอาการเปลี่ยนเร็ว",
+  "mnemonic": "<b>'Paracetamol KCC: pH &lt; 7.3 alone — or 6.5 / 3.4 / III together (INR / Cr / HE)'</b>",
+  "guide": "Shingina A, et al. Acute Liver Failure Guidelines (American College of Gastroenterology) (Am J Gastroenterol 2023;118:1128–1153); O'Grady JG, et al. Early indicators of prognosis in fulminant hepatic failure (Gastroenterology 1989;97:439–445)",
+  "variants": [
+   "ALF ที่ encephalopathy ≥ grade 2 และแอมโมเนียสูงมาก → เสี่ยงสมองบวม พิจารณา CRRT ลดแอมโมเนีย (ACG 2023)",
+   "ALF จาก HBV reactivation หลังเคมีบำบัด → เริ่ม entecavir หรือ tenofovir",
+   "วัยรุ่น ALF + Coombs-negative hemolysis + ALP ต่ำผิดสัดส่วน → Wilson disease (ต้องปลูกถ่ายตับ)"
+  ],
+  "src": "Unit 2.2 Emergency · Paracetamol-induced acute liver failure (King's College Criteria) · Laboratory · ปี 4–5 (Med / GI / Tox)",
+  "tags": [
+   "2.2 Emergency",
+   "2.3.11 Digestive",
+   "2.3.18 Injury & poisoning",
+   "2.3.19 External causes",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
  },
- "trap": "เห็น ALT หลักพันหรือ INR สูงแล้วคิดว่าเป็นตัวบอกการปลูกถ่าย — <b>KCC paracetamol: pH &lt; 7.30 หลังให้สารน้ำ (เดี่ยว ๆ ก็พอ)</b> ส่วน INR/creatinine/HE ต้องครบทั้งสาม",
- "summary": [
-  "KCC paracetamol: arterial pH &lt; 7.30 หลังให้สารน้ำ → เข้าเกณฑ์",
-  "หรือครบสาม: INR > 6.5 + creatinine > 3.4 mg/dL + HE grade III–IV",
-  "เกณฑ์เพิ่ม: lactate > 3.5 (4 ชม.) หรือ > 3.0 หลังให้สารน้ำ",
-  "ระดับ ALT ไม่บอกพยากรณ์",
-  "ให้ NAC ต่อจนตับฟื้นหรือได้ปลูกถ่าย",
-  "ติดต่อศูนย์ปลูกถ่ายตับตั้งแต่เริ่มมี encephalopathy"
- ],
- "opinion": "เห็นด้วยกับคำตอบ E ความมั่นใจสูง — ตาม King's College Criteria ที่ ACG 2023 แนะนำ · ในทางปฏิบัติควรติดต่อศูนย์ปลูกถ่ายก่อนถึงเกณฑ์ เพราะอาการเปลี่ยนเร็ว",
- "mnemonic": "<b>'Paracetamol KCC: pH &lt; 7.3 alone — or 6.5 / 3.4 / III together (INR / Cr / HE)'</b>",
- "guide": "Shingina A, et al. Acute Liver Failure Guidelines (American College of Gastroenterology) (Am J Gastroenterol 2023;118:1128–1153); O'Grady JG, et al. Early indicators of prognosis in fulminant hepatic failure (Gastroenterology 1989;97:439–445)",
- "variants": [
-  "ALF ที่ encephalopathy ≥ grade 2 และแอมโมเนียสูงมาก → เสี่ยงสมองบวม พิจารณา CRRT ลดแอมโมเนีย (ACG 2023)",
-  "ALF จาก HBV reactivation หลังเคมีบำบัด → เริ่ม entecavir หรือ tenofovir",
-  "วัยรุ่น ALF + Coombs-negative hemolysis + ALP ต่ำผิดสัดส่วน → Wilson disease (ต้องปลูกถ่ายตับ)"
- ],
- "src": "Unit 2.2 Emergency · Paracetamol-induced acute liver failure (King's College Criteria) · Laboratory · ปี 4–5 (Med / GI / Tox)",
- "tags": ["2.2 Emergency", "2.3.11 Digestive", "2.3.18 Injury & poisoning", "2.3.19 External causes", "2 Organ-system disorders", "2.3 Diseases by system"]
-},
-{
- "n": 154,
- "stem": "A 66-year-old man weighing 80 kg is brought to the emergency department 2 hours after the sudden onset of right-sided weakness and expressive aphasia. The NIHSS score is 9. Blood pressure is 168/94 mmHg and capillary glucose 132 mg/dL. Non-contrast CT of the brain shows no hemorrhage or early ischemic changes, and CT angiography shows no large-vessel occlusion. He takes no anticoagulants and has no contraindications to thrombolysis. What is the most appropriate treatment?",
- "opts": ["Intravenous tenecteplase 45 mg bolus", "Intravenous tenecteplase 20 mg bolus", "Intravenous alteplase 72 mg as a single bolus", "Aspirin 300 mg and observation", "Intravenous unfractionated heparin infusion"],
- "ans": 1,
- "interp": "AIS ภายใน 4.5 ชม. NIHSS 9 (อ่อนแรง + aphasia = disabling) CT ไม่มีเลือดออก ไม่มี LVO ความดัน &lt; 185/110 ไม่มีข้อห้าม → <b>IV thrombolysis</b> · น้ำหนัก 80 kg → <b>tenecteplase 0.25 mg/kg = 20 mg</b>",
- "why": "Tenecteplase เป็น tPA ดัดแปลงที่จำเพาะต่อ fibrin มากกว่าและ half-life ยาวกว่า alteplase จึง<b>ฉีดครั้งเดียว</b>ได้ (เภสัชวิทยา ปี 2–3) · RCT หลายชิ้น (AcT, TRACE-2, ORIGINAL, ATTEST-2) พบว่าไม่ด้อยกว่า alteplase · <b>ขนาดสำหรับ stroke = 0.25 mg/kg สูงสุด 25 mg</b> ต่ำกว่าขนาดใน STEMI (ตามช่วงน้ำหนัก 30–50 mg) เพราะขนาดสูงกว่าไม่ได้ผลดีขึ้นแต่เพิ่มเลือดออกในสมอง · ทางเลือกคือ alteplase 0.9 mg/kg (สูงสุด 90 mg) ฉีด 10% แล้วหยดที่เหลือใน 60 นาที · หลังให้ยาคุมความดัน &lt; 180/105 mmHg 24 ชม. และงดยาต้านเกล็ดเลือด/ยาต้านการแข็งตัว 24 ชม. · (AHA/ASA 2026: <b>ผู้ป่วยที่เหมาะสมภายใน 4.5 ชม. ให้ tenecteplase 0.25 mg/kg (สูงสุด 25 mg) หรือ alteplase 0.9 mg/kg ได้ทั้งคู่</b>)",
- "wrong": {
-  "A": "45 mg เป็นขนาด tenecteplase ของ STEMI สำหรับน้ำหนัก 80–89 kg สูงกว่าขนาด stroke และเกินขนาดสูงสุด 25 mg จึงเพิ่มเลือดออกในสมอง · จะถูกถ้าผู้ป่วยอีกรายหนัก 85 kg เป็น STEMI ที่ทำ PCI ไม่ได้ภายใน 120 นาที และไม่มีข้อห้าม — intravenous tenecteplase 45 mg bolus",
-  "C": "alteplase half-life สั้น ต้องฉีด 10% (7.2 mg) แล้วหยดที่เหลือใน 60 นาที การฉีดทั้งหมดครั้งเดียวผิดวิธีและเสี่ยงเลือดออก · ไม่มีสถานการณ์ใดที่ intravenous alteplase 72 mg as a single bolus เป็นขนาดมาตรฐาน เพราะ alteplase ทุกข้อบ่งชี้ใช้ bolus เพียงบางส่วนตามด้วยการหยด",
-  "D": "aspirin ใช้ใน AIS ที่ไม่ได้ยาละลายลิ่มเลือด และต้องงด 24 ชม. หลังให้ยาละลายลิ่มเลือด · จะถูกถ้าผู้ป่วยอีกรายมาเมื่อ 12 ชม. หลังเริ่มอาการ CT ไม่มีเลือดออก ไม่มี LVO และกลืนผ่าน — aspirin 300 mg and observation",
-  "E": "heparin เต็มขนาดใน AIS ไม่ลดความพิการแต่เพิ่มเลือดออกในสมอง · จะถูกถ้าผู้ป่วยอีกรายเป็น cerebral venous sinus thrombosis ที่ยืนยันด้วย MR venography ปวดศีรษะและชัก — intravenous unfractionated heparin infusion"
+ {
+  "n": 154,
+  "stem": "A 66-year-old man weighing 80 kg is brought to the emergency department 2 hours after the sudden onset of right-sided weakness and expressive aphasia. The NIHSS score is 9. Blood pressure is 168/94 mmHg and capillary glucose 132 mg/dL. Non-contrast CT of the brain shows no hemorrhage or early ischemic changes, and CT angiography shows no large-vessel occlusion. He takes no anticoagulants and has no contraindications to thrombolysis. What is the most appropriate treatment?",
+  "opts": [
+   "Intravenous tenecteplase 45 mg bolus",
+   "Intravenous tenecteplase 20 mg bolus",
+   "Intravenous alteplase 72 mg as a single bolus",
+   "Aspirin 300 mg and observation",
+   "Intravenous unfractionated heparin infusion"
+  ],
+  "ans": 1,
+  "interp": "AIS ภายใน 4.5 ชม. NIHSS 9 (อ่อนแรง + aphasia = disabling) CT ไม่มีเลือดออก ไม่มี LVO ความดัน &lt; 185/110 ไม่มีข้อห้าม → <b>IV thrombolysis</b> · น้ำหนัก 80 kg → <b>tenecteplase 0.25 mg/kg = 20 mg</b>",
+  "why": "Tenecteplase เป็น tPA ดัดแปลงที่จำเพาะต่อ fibrin มากกว่าและ half-life ยาวกว่า alteplase จึง<b>ฉีดครั้งเดียว</b>ได้ (เภสัชวิทยา ปี 2–3) · RCT หลายชิ้น (AcT, TRACE-2, ORIGINAL, ATTEST-2) พบว่าไม่ด้อยกว่า alteplase · <b>ขนาดสำหรับ stroke = 0.25 mg/kg สูงสุด 25 mg</b> ต่ำกว่าขนาดใน STEMI (ตามช่วงน้ำหนัก 30–50 mg) เพราะขนาดสูงกว่าไม่ได้ผลดีขึ้นแต่เพิ่มเลือดออกในสมอง · ทางเลือกคือ alteplase 0.9 mg/kg (สูงสุด 90 mg) ฉีด 10% แล้วหยดที่เหลือใน 60 นาที · หลังให้ยาคุมความดัน &lt; 180/105 mmHg 24 ชม. และงดยาต้านเกล็ดเลือด/ยาต้านการแข็งตัว 24 ชม. · (AHA/ASA 2026: <b>ผู้ป่วยที่เหมาะสมภายใน 4.5 ชม. ให้ tenecteplase 0.25 mg/kg (สูงสุด 25 mg) หรือ alteplase 0.9 mg/kg ได้ทั้งคู่</b>)",
+  "wrong": {
+   "A": "45 mg เป็นขนาด tenecteplase ของ STEMI สำหรับน้ำหนัก 80–89 kg สูงกว่าขนาด stroke และเกินขนาดสูงสุด 25 mg จึงเพิ่มเลือดออกในสมอง · จะถูกถ้าผู้ป่วยอีกรายหนัก 85 kg เป็น STEMI ที่ทำ PCI ไม่ได้ภายใน 120 นาที และไม่มีข้อห้าม — intravenous tenecteplase 45 mg bolus",
+   "C": "alteplase half-life สั้น ใน stroke ต้องฉีด 10% (7.2 mg) แล้วหยดที่เหลือใน 60 นาที การฉีดทั้งหมดครั้งเดียวผิดวิธีและเสี่ยงเลือดออก · ไม่มีสถานการณ์ใดที่ intravenous alteplase 72 mg as a single bolus เป็นขนาดที่ถูกต้อง เพราะไม่มีข้อบ่งชี้ใดใช้ alteplase 72 mg ฉีดครั้งเดียว (stroke/STEMI/PE ทั่วไปให้ bolus บางส่วนแล้วหยด ส่วน PE ที่หัวใจหยุดเต้นใช้ bolus 50 mg)",
+   "D": "aspirin ใช้ใน AIS ที่ไม่ได้ยาละลายลิ่มเลือด และต้องงด 24 ชม. หลังให้ยาละลายลิ่มเลือด · จะถูกถ้าผู้ป่วยอีกรายมาเมื่อ 12 ชม. หลังเริ่มอาการ NIHSS 10 (ไม่ใช่ minor stroke ที่ใช้ยาต้านเกล็ดเลือดสองชนิด) CT ไม่มีเลือดออก ไม่มี LVO และกลืนผ่าน — aspirin 300 mg and observation",
+   "E": "heparin เต็มขนาดใน AIS ไม่ลดความพิการแต่เพิ่มเลือดออกในสมอง · จะถูกถ้าผู้ป่วยอีกรายเป็น cerebral venous sinus thrombosis ที่ยืนยันด้วย MR venography ปวดศีรษะและชัก — intravenous unfractionated heparin infusion"
+  },
+  "trap": "จำขนาด tenecteplase ของ STEMI (30–50 mg) มาใช้กับ stroke — <b>stroke ใช้ 0.25 mg/kg สูงสุด 25 mg</b> (80 kg = 20 mg)",
+  "summary": [
+   "AIS ≤ 4.5 ชม. ไม่มีข้อห้าม → tenecteplase หรือ alteplase (AHA/ASA 2026)",
+   "Tenecteplase stroke: 0.25 mg/kg ฉีดครั้งเดียว สูงสุด 25 mg",
+   "Alteplase: 0.9 mg/kg สูงสุด 90 mg — 10% bolus ที่เหลือหยด 60 นาที",
+   "STEMI tenecteplase ใช้ขนาดตามน้ำหนัก 30–50 mg (ห้ามสับสน)",
+   "ก่อนให้ BP &lt; 185/110 · หลังให้ &lt; 180/105 นาน 24 ชม.",
+   "มี LVO → ให้ยาละลายลิ่มเลือดแล้วทำ EVT ต่อโดยไม่รอดูผล"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ B ความมั่นใจสูง — ตาม AHA/ASA 2026 · alteplase 0.9 mg/kg แบบมาตรฐานก็ถูกต้อง (ช้อยไม่มี)",
+  "mnemonic": "<b>'Brain = Quarter (0.25), max 25 · Heart = by weight, up to 50'</b>",
+  "guide": "Prabhakaran S, et al. 2026 Guideline for the Early Management of Patients With Acute Ischemic Stroke: A Guideline From the American Heart Association/American Stroke Association (Stroke 2026)",
+  "variants": [
+   "ตื่นนอนมาพบอ่อนแรง ไม่ทราบเวลาเริ่ม MRI พบ DWI–FLAIR mismatch → ให้ยาละลายลิ่มเลือดได้",
+   "หลังให้ยาละลายลิ่มเลือด 30 นาที ลิ้นและริมฝีปากบวม → orolingual angioedema (พบมากในผู้ใช้ ACE inhibitor)",
+   "หลังให้ยาละลายลิ่มเลือด ปวดหัว อาเจียน ซึมลง → CT ด่วน ถ้ามีเลือดออกให้ cryoprecipitate + TXA"
+  ],
+  "src": "Unit 2.2 Emergency · Acute ischemic stroke — thrombolysis (tenecteplase dose) · Treatment · ปี 4–5 (Med / Neuro) + เภสัชวิทยา ปี 2–3",
+  "tags": [
+   "2.2 Emergency",
+   "2.3.6 Nervous system",
+   "2.3.9 Circulatory",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
  },
- "trap": "จำขนาด tenecteplase ของ STEMI (30–50 mg) มาใช้กับ stroke — <b>stroke ใช้ 0.25 mg/kg สูงสุด 25 mg</b> (80 kg = 20 mg)",
- "summary": [
-  "AIS ≤ 4.5 ชม. ไม่มีข้อห้าม → tenecteplase หรือ alteplase (AHA/ASA 2026)",
-  "Tenecteplase stroke: 0.25 mg/kg ฉีดครั้งเดียว สูงสุด 25 mg",
-  "Alteplase: 0.9 mg/kg สูงสุด 90 mg — 10% bolus ที่เหลือหยด 60 นาที",
-  "STEMI tenecteplase ใช้ขนาดตามน้ำหนัก 30–50 mg (ห้ามสับสน)",
-  "ก่อนให้ BP &lt; 185/110 · หลังให้ &lt; 180/105 นาน 24 ชม.",
-  "มี LVO → ให้ยาละลายลิ่มเลือดแล้วทำ EVT ต่อโดยไม่รอดูผล"
- ],
- "opinion": "เห็นด้วยกับคำตอบ B ความมั่นใจสูง — ตาม AHA/ASA 2026 · alteplase 0.9 mg/kg แบบมาตรฐานก็ถูกต้อง (ช้อยไม่มี)",
- "mnemonic": "<b>'Brain = Quarter (0.25), max 25 · Heart = by weight, up to 50'</b>",
- "guide": "Prabhakaran S, et al. 2026 Guideline for the Early Management of Patients With Acute Ischemic Stroke: A Guideline From the American Heart Association/American Stroke Association (Stroke 2026)",
- "variants": [
-  "ตื่นนอนมาพบอ่อนแรง ไม่ทราบเวลาเริ่ม MRI พบ DWI–FLAIR mismatch → ให้ยาละลายลิ่มเลือดได้",
-  "หลังให้ยาละลายลิ่มเลือด 30 นาที ลิ้นและริมฝีปากบวม → orolingual angioedema (พบมากในผู้ใช้ ACE inhibitor)",
-  "หลังให้ยาละลายลิ่มเลือด ปวดหัว อาเจียน ซึมลง → CT ด่วน ถ้ามีเลือดออกให้ cryoprecipitate + TXA"
- ],
- "src": "Unit 2.2 Emergency · Acute ischemic stroke — thrombolysis (tenecteplase dose) · Treatment · ปี 4–5 (Med / Neuro) + เภสัชวิทยา ปี 2–3",
- "tags": ["2.2 Emergency", "2.3.6 Nervous system", "2.3.9 Circulatory", "2 Organ-system disorders", "2.3 Diseases by system"]
-},
-{
- "n": 155,
- "stem": "A 24-year-old primigravida at 34 weeks' gestation had an eclamptic seizure 40 minutes ago. She received magnesium sulfate 4 g IV over 20 minutes followed by an infusion of 1 g/h. She now has another generalized tonic-clonic seizure lasting 1 minute. After the seizure, blood pressure is 152/98 mmHg, respiratory rate 18/min, and SpO₂ 97% on oxygen. Patellar reflexes are present, urine output has been 50 mL/h, and serum creatinine is 0.8 mg/dL. Fetal heart rate is 140/min. What is the most appropriate next step?",
- "opts": ["Intravenous phenytoin loading dose", "Immediate cesarean delivery", "Intravenous calcium gluconate 1 g", "Additional 2 g IV magnesium sulfate", "Await serum magnesium level first"],
- "ans": 3,
- "interp": "ชักซ้ำขณะได้ MgSO₄ maintenance · <b>ไม่มีอาการพิษ Mg</b> (reflex ยังมี หายใจ 18 ปัสสาวะ 50 mL/h ไตปกติ) · ความดันยังไม่ถึงเกณฑ์รุนแรง · ทารกปกติ → <b>recurrent eclamptic seizure → ให้ MgSO₄ เพิ่ม</b>",
- "why": "MgSO₄ เป็นยาหลักทั้งป้องกันและรักษาการชักใน eclampsia เหนือกว่า diazepam และ phenytoin (Collaborative Eclampsia Trial) · กลไก: ต้าน NMDA receptor และ Ca channel ขยายหลอดเลือดสมอง ลด vasospasm (เภสัชวิทยา ปี 2) · ชักซ้ำแม้ได้ maintenance → <b>ให้ MgSO₄ เพิ่ม 2–4 g IV ใน 5 นาที</b> โดยไม่ต้องรอระดับ Mg เมื่อไม่มีอาการพิษ · ยังชักต่อหลังให้ซ้ำ → ยาอื่น (benzodiazepine, phenytoin, thiopental) ร่วมกับทีมวิสัญญี ใส่ท่อช่วยหายใจ และพิจารณาภาพถ่ายสมอง · ทำให้มารดาหยุดชักและคงที่ก่อนจึงวางแผนคลอด · ติดตามพิษ Mg: reflex หายก่อน (ราว 7–10 mEq/L) แล้วจึงกดการหายใจ · (NICE NG133: <b>ชักซ้ำให้ MgSO₄ เพิ่ม 2–4 g ใน 5 นาที</b>)",
- "wrong": {
-  "A": "phenytoin ป้องกันการชักซ้ำใน eclampsia ได้ด้อยกว่า MgSO₄ ใช้เมื่อชักต่อแม้ให้ Mg ซ้ำแล้ว · จะถูกถ้าผู้ป่วยอีกรายชักเป็นครั้งที่สามแม้ได้ MgSO₄ เพิ่ม 2–4 g แล้ว ระดับ Mg อยู่ในช่วงรักษา — intravenous phenytoin loading dose (ร่วมกับทีมวิสัญญี)",
-  "B": "การผ่าตัดคลอดทันทีหลังชักเสี่ยงต่อมารดาที่ยังไม่คงที่ และ fetal bradycardia หลังชักมักกลับมาเองใน 3–10 นาที · จะถูกถ้าผู้ป่วยอีกรายหยุดชักแล้ว มารดาคงที่ แต่หัวใจทารกเต้นช้า 70 ครั้ง/นาทีต่อเนื่องเกิน 15 นาทีโดยไม่ดีขึ้น — immediate cesarean delivery",
-  "C": "calcium gluconate ใช้แก้พิษ Mg (reflex หาย หายใจกด) · ในโจทย์ไม่มีพิษ และ Ca จะลดฤทธิ์กันชักของ Mg · จะถูกถ้าผู้ป่วยอีกรายได้ MgSO₄ แล้ว reflex หาย หายใจ 8 ครั้ง/นาที ซึมลง — intravenous calcium gluconate 1 g",
-  "E": "การรอผลระดับ Mg ทำให้ชักต่อและเสี่ยงสมองขาดออกซิเจน ทั้งที่ประเมินพิษ Mg จากอาการได้ · ไม่มีสถานการณ์ใดที่ await serum magnesium level first เป็นขั้นต่อไปในผู้ป่วยที่ชักซ้ำจาก eclampsia เพราะต้องหยุดชักทันทีและตรวจพิษ Mg ได้จาก reflex การหายใจ และปัสสาวะ"
+ {
+  "n": 155,
+  "stem": "A 24-year-old primigravida at 34 weeks' gestation had an eclamptic seizure 40 minutes ago. She received magnesium sulfate 4 g IV over 20 minutes followed by an infusion of 1 g/h. She now has another generalized tonic-clonic seizure lasting 1 minute. After the seizure, blood pressure is 152/98 mmHg, respiratory rate 18/min, and SpO₂ 97% on oxygen. Patellar reflexes are present, urine output has been 50 mL/h, and serum creatinine is 0.8 mg/dL. Fetal heart rate is 140/min. What is the most appropriate next step?",
+  "opts": [
+   "Intravenous phenytoin loading dose",
+   "Immediate cesarean delivery",
+   "Intravenous calcium gluconate 1 g",
+   "Additional 2 g IV magnesium sulfate",
+   "Await serum magnesium level first"
+  ],
+  "ans": 3,
+  "interp": "ชักซ้ำขณะได้ MgSO₄ maintenance · <b>ไม่มีอาการพิษ Mg</b> (reflex ยังมี หายใจ 18 ปัสสาวะ 50 mL/h ไตปกติ) · ความดันยังไม่ถึงเกณฑ์รุนแรง · ทารกปกติ → <b>recurrent eclamptic seizure → ให้ MgSO₄ เพิ่ม</b>",
+  "why": "MgSO₄ เป็นยาหลักทั้งป้องกันและรักษาการชักใน eclampsia เหนือกว่า diazepam และ phenytoin (Collaborative Eclampsia Trial) · กลไก: ต้าน NMDA receptor และ Ca channel ขยายหลอดเลือดสมอง ลด vasospasm (เภสัชวิทยา ปี 2) · ชักซ้ำแม้ได้ maintenance → <b>ให้ MgSO₄ เพิ่ม 2–4 g IV ใน 5 นาที</b> โดยไม่ต้องรอระดับ Mg เมื่อไม่มีอาการพิษ · ยังชักต่อหลังให้ซ้ำ → ยาอื่น (benzodiazepine, phenytoin, thiopental) ร่วมกับทีมวิสัญญี ใส่ท่อช่วยหายใจ และพิจารณาภาพถ่ายสมอง · ทำให้มารดาหยุดชักและคงที่ก่อนจึงวางแผนคลอด · ติดตามพิษ Mg: reflex หายก่อน (ราว 7–10 mEq/L) แล้วจึงกดการหายใจ · (NICE NG133: <b>ชักซ้ำให้ MgSO₄ เพิ่ม 2–4 g ใน 5 นาที</b>)",
+  "wrong": {
+   "A": "phenytoin ป้องกันการชักซ้ำใน eclampsia ได้ด้อยกว่า MgSO₄ ใช้เมื่อชักต่อแม้ให้ Mg ซ้ำแล้ว · จะถูกถ้าผู้ป่วยอีกรายชักเป็นครั้งที่สามแม้ได้ MgSO₄ เพิ่ม 2–4 g แล้ว ระดับ Mg อยู่ในช่วงรักษา — intravenous phenytoin loading dose (ร่วมกับทีมวิสัญญี)",
+   "B": "การผ่าตัดคลอดทันทีหลังชักเสี่ยงต่อมารดาที่ยังไม่คงที่ และ fetal bradycardia หลังชักมักกลับมาเองใน 3–10 นาที · จะถูกถ้าผู้ป่วยอีกรายหยุดชักแล้ว มารดาคงที่ แต่หัวใจทารกเต้นช้า 70 ครั้ง/นาทีต่อเนื่องเกิน 15 นาทีโดยไม่ดีขึ้น — immediate cesarean delivery",
+   "C": "calcium gluconate ใช้แก้พิษ Mg (reflex หาย หายใจกด) · ในโจทย์ไม่มีพิษ และ Ca จะลดฤทธิ์กันชักของ Mg · จะถูกถ้าผู้ป่วยอีกรายได้ MgSO₄ แล้ว reflex หาย หายใจ 8 ครั้ง/นาที ซึมลง — intravenous calcium gluconate 1 g",
+   "E": "การรอผลระดับ Mg ทำให้ชักต่อและเสี่ยงสมองขาดออกซิเจน ทั้งที่ประเมินพิษ Mg จากอาการได้ · ไม่มีสถานการณ์ใดที่ await serum magnesium level first เป็นขั้นต่อไปในผู้ป่วยที่ชักซ้ำจาก eclampsia เพราะต้องหยุดชักทันทีและตรวจพิษ Mg ได้จาก reflex การหายใจ และปัสสาวะ"
+  },
+  "trap": "คิดว่า ‘ได้ Mg อยู่แล้วยังชัก = Mg ไม่ได้ผล ต้องเปลี่ยนยา’ — <b>ชักซ้ำให้ MgSO₄ เพิ่ม 2–4 g ก่อน</b> ไม่ต้องรอระดับ Mg ถ้าไม่มีอาการพิษ",
+  "summary": [
+   "Eclampsia: MgSO₄ loading 4–6 g IV แล้ว maintenance 1–2 g/ชม. นาน 24 ชม.",
+   "ชักซ้ำ → MgSO₄ เพิ่ม 2–4 g IV ใน 5 นาที",
+   "ยังชักต่อ → ยาอื่น (benzodiazepine/phenytoin/thiopental) + ใส่ท่อ + ภาพถ่ายสมอง",
+   "พิษ Mg: reflex หาย → หายใจกด → หัวใจหยุด · แก้ด้วย calcium gluconate 1 g",
+   "หยุดชักและทำให้มารดาคงที่ก่อนตัดสินใจคลอด",
+   "BP ≥ 160/110 → ลดความดันภายใน 30–60 นาที"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ D ความมั่นใจสูง — ตาม NICE NG133 และ ACOG · ขนาด 2–4 g ถูกทั้งช่วง",
+  "mnemonic": "<b>'Seize again → Mag again (2–4 g in 5 min)'</b>",
+  "guide": "National Institute for Health and Care Excellence. Hypertension in pregnancy: diagnosis and management (NICE guideline NG133, 2019, updated 2023); American College of Obstetricians and Gynecologists. Gestational Hypertension and Preeclampsia (Practice Bulletin No. 222, 2020)",
+  "variants": [
+   "Eclampsia ร่วมไตวาย creatinine 2.5 → ลดอัตรา maintenance MgSO₄ และวัดระดับ Mg บ่อย",
+   "ชักครั้งแรกหลังคลอด 5 วัน ความดันสูง → postpartum eclampsia → MgSO₄",
+   "Eclampsia ร่วมปวดหัวรุนแรง ตามัว MRI พบสมองบวมบริเวณท้ายทอย → PRES"
+  ],
+  "src": "Unit 2.2 Emergency · Recurrent eclamptic seizure · Treatment · ปี 4–5 (OB-GYN) + เภสัชวิทยา ปี 2",
+  "tags": [
+   "2.2 Emergency",
+   "2.3.15 Pregnancy, childbirth & puerperium",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
  },
- "trap": "คิดว่า ‘ได้ Mg อยู่แล้วยังชัก = Mg ไม่ได้ผล ต้องเปลี่ยนยา’ — <b>ชักซ้ำให้ MgSO₄ เพิ่ม 2–4 g ก่อน</b> ไม่ต้องรอระดับ Mg ถ้าไม่มีอาการพิษ",
- "summary": [
-  "Eclampsia: MgSO₄ loading 4–6 g IV แล้ว maintenance 1–2 g/ชม. นาน 24 ชม.",
-  "ชักซ้ำ → MgSO₄ เพิ่ม 2–4 g IV ใน 5 นาที",
-  "ยังชักต่อ → ยาอื่น (benzodiazepine/phenytoin/thiopental) + ใส่ท่อ + ภาพถ่ายสมอง",
-  "พิษ Mg: reflex หาย → หายใจกด → หัวใจหยุด · แก้ด้วย calcium gluconate 1 g",
-  "หยุดชักและทำให้มารดาคงที่ก่อนตัดสินใจคลอด",
-  "BP ≥ 160/110 → ลดความดันภายใน 30–60 นาที"
- ],
- "opinion": "เห็นด้วยกับคำตอบ D ความมั่นใจสูง — ตาม NICE NG133 และ ACOG · ขนาด 2–4 g ถูกทั้งช่วง",
- "mnemonic": "<b>'Seize again → Mag again (2–4 g in 5 min)'</b>",
- "guide": "National Institute for Health and Care Excellence. Hypertension in pregnancy: diagnosis and management (NICE guideline NG133, 2019, updated 2023); American College of Obstetricians and Gynecologists. Gestational Hypertension and Preeclampsia (Practice Bulletin No. 222, 2020)",
- "variants": [
-  "Eclampsia ร่วมไตวาย creatinine 2.5 → ลดอัตรา maintenance MgSO₄ และวัดระดับ Mg บ่อย",
-  "ชักครั้งแรกหลังคลอด 5 วัน ความดันสูง → postpartum eclampsia → MgSO₄",
-  "Eclampsia ร่วมปวดหัวรุนแรง ตามัว MRI พบสมองบวมบริเวณท้ายทอย → PRES"
- ],
- "src": "Unit 2.2 Emergency · Recurrent eclamptic seizure · Treatment · ปี 4–5 (OB-GYN) + เภสัชวิทยา ปี 2",
- "tags": ["2.2 Emergency", "2.3.15 Pregnancy, childbirth & puerperium", "2 Organ-system disorders", "2.3 Diseases by system"]
-},
-{
- "n": 156,
- "stem": "A 35-year-old man is rescued from a house fire with deep burns over 40% of his body surface area, including circumferential full-thickness burns of the chest and upper abdomen. He was intubated in the emergency department because of stridor and facial burns. Two hours later, peak airway pressure has risen from 24 to 46 cmH₂O, set tidal volumes cannot be delivered, and SpO₂ has fallen to 86%. Breath sounds are equal bilaterally, the endotracheal tube is correctly positioned on chest radiograph, and a suction catheter passes easily. The chest wall is hard and leathery and moves poorly with ventilation. What is the most appropriate next step?",
- "opts": ["Bedside escharotomy of the chest wall", "Bilateral needle thoracostomy", "Fiberoptic bronchoscopy with lavage", "Increase PEEP to 15 cmH₂O", "Increase the crystalloid infusion rate"],
- "ans": 0,
- "interp": "แผลไหม้ลึก (full-thickness) <b>รอบลำตัว</b> · ความดันทางเดินหายใจสูงขึ้นเรื่อย ๆ ช่วยหายใจไม่ได้ · ตัด tension PTX (เสียงหายใจเท่ากัน) และท่อตัน/เลื่อน (CXR ปกติ สายดูดผ่านง่าย) · ผนังทรวงอกแข็งเหมือนหนัง ขยับน้อย → <b>eschar รัดทรวงอก</b>",
- "why": "แผลไหม้ลึกทำให้ผิวหนังกลายเป็น <b>eschar</b> ที่แข็งและไม่ยืดหยุ่น เมื่อเนื้อเยื่อใต้แผลบวมจากการรั่วของหลอดเลือดและสารน้ำที่ให้ eschar ที่รัดรอบจะกดเหมือนเกราะ → ทรวงอกขยายไม่ได้ (compliance ลด) หรือรัดแขนขาจนเลือดไปเลี้ยงไม่พอ · รักษาด้วย <b>escharotomy</b>: กรีดผ่าน eschar ตามแนว anterior axillary line ทั้งสองข้าง เชื่อมด้วยแนวขวางใต้ชายโครง ทำข้างเตียงได้เพราะ eschar ไม่มีความรู้สึก · กรีดเฉพาะ eschar ไม่ต้องลึกถึง fascia (ต่างจาก fasciotomy) · (ATLS 11: <b>แผลไหม้ลึกรอบทรวงอกที่จำกัดการขยายตัวจนช่วยหายใจไม่ได้ ต้องทำ escharotomy</b>)",
- "wrong": {
-  "B": "needle thoracostomy ใช้กับ tension pneumothorax ซึ่งเสียงหายใจลดลงข้างหนึ่งและความดันต่ำ · ในโจทย์เสียงหายใจเท่ากันและปัญหาอยู่ที่ผนังทรวงอก · จะถูกถ้าผู้ป่วยอีกรายเป็นผู้บาดเจ็บทรวงอกจากอุบัติเหตุที่หัวใจหยุดเต้น (traumatic cardiac arrest) และยังไม่ได้ระบายลมทั้งสองข้าง — bilateral needle thoracostomy",
-  "C": "bronchoscopy ช่วยวินิจฉัยและล้างเขม่าใน inhalation injury แต่สายดูดผ่านง่าย และไม่แก้ผนังทรวงอกที่ถูกรัด · จะถูกถ้าผู้ป่วยอีกรายมี inhalation injury ใส่ท่อแล้วมีเสมหะดำเหนียวอุดหลอดลมจนสายดูดผ่านยาก ผนังทรวงอกปกติ — fiberoptic bronchoscopy with lavage",
-  "D": "การเพิ่ม PEEP ไม่แก้การรัดของ eschar และยิ่งเพิ่มความดันในทรวงอก ลดเลือดไหลกลับหัวใจ · จะถูกถ้าผู้ป่วยอีกรายเป็น ARDS ใช้ low tidal volume แล้วยังออกซิเจนต่ำทั้งที่ FiO₂ 0.8 ความดันทางเดินหายใจไม่สูง — increase PEEP to 15 cmH₂O",
-  "E": "การให้สารน้ำเพิ่มทำให้เนื้อเยื่อใต้ eschar บวมมากขึ้นและการรัดแย่ลง · จะถูกถ้าผู้ป่วยอีกรายเป็นแผลไหม้ 40% TBSA ปัสสาวะ 0.2 mL/kg/ชม. ใน 2 ชม. ความดันต่ำ ไม่มีปัญหาการหายใจ — increase the crystalloid infusion rate"
+ {
+  "n": 156,
+  "stem": "A 35-year-old man is rescued from a house fire with deep burns over 40% of his body surface area, including circumferential full-thickness burns of the chest and upper abdomen. He was intubated in the emergency department because of stridor and facial burns. Two hours later, peak airway pressure has risen from 24 to 46 cmH₂O, set tidal volumes cannot be delivered, and SpO₂ has fallen to 86%. Breath sounds are equal bilaterally, the endotracheal tube is correctly positioned on chest radiograph, and a suction catheter passes easily. The chest wall is hard and leathery and moves poorly with ventilation. What is the most appropriate next step?",
+  "opts": [
+   "Bedside escharotomy of the chest wall",
+   "Bilateral needle thoracostomy",
+   "Fiberoptic bronchoscopy with lavage",
+   "Increase PEEP to 15 cmH₂O",
+   "Increase the crystalloid infusion rate"
+  ],
+  "ans": 0,
+  "interp": "แผลไหม้ลึก (full-thickness) <b>รอบลำตัว</b> · ความดันทางเดินหายใจสูงขึ้นเรื่อย ๆ ช่วยหายใจไม่ได้ · ตัด tension PTX (เสียงหายใจเท่ากัน) และท่อตัน/เลื่อน (CXR ปกติ สายดูดผ่านง่าย) · ผนังทรวงอกแข็งเหมือนหนัง ขยับน้อย → <b>eschar รัดทรวงอก</b>",
+  "why": "แผลไหม้ลึกทำให้ผิวหนังกลายเป็น <b>eschar</b> ที่แข็งและไม่ยืดหยุ่น เมื่อเนื้อเยื่อใต้แผลบวมจากการรั่วของหลอดเลือดและสารน้ำที่ให้ eschar ที่รัดรอบจะกดเหมือนเกราะ → ทรวงอกขยายไม่ได้ (compliance ลด) หรือรัดแขนขาจนเลือดไปเลี้ยงไม่พอ · รักษาด้วย <b>escharotomy</b>: กรีดผ่าน eschar ตามแนว anterior axillary line ทั้งสองข้าง เชื่อมด้วยแนวขวางใต้ชายโครง ทำข้างเตียงได้เพราะ eschar ไม่มีความรู้สึก · กรีดเฉพาะ eschar ไม่ต้องลึกถึง fascia (ต่างจาก fasciotomy) · (ATLS 11: <b>แผลไหม้ลึกรอบทรวงอกที่จำกัดการขยายตัวจนช่วยหายใจไม่ได้ ต้องทำ escharotomy</b>)",
+  "wrong": {
+   "B": "needle thoracostomy ใช้กับ tension pneumothorax ซึ่งเสียงหายใจลดลงข้างหนึ่งและความดันต่ำ · ในโจทย์เสียงหายใจเท่ากันและปัญหาอยู่ที่ผนังทรวงอก · จะถูกถ้าผู้ป่วยอีกรายเป็นผู้บาดเจ็บทรวงอกจากอุบัติเหตุที่หัวใจหยุดเต้น (traumatic cardiac arrest) และยังไม่ได้ระบายลมทั้งสองข้าง — bilateral needle thoracostomy",
+   "C": "bronchoscopy ช่วยวินิจฉัยและล้างเขม่าใน inhalation injury แต่สายดูดผ่านง่าย และไม่แก้ผนังทรวงอกที่ถูกรัด · จะถูกถ้าผู้ป่วยอีกรายมี inhalation injury ใส่ท่อแล้วมีเสมหะดำเหนียวอุดหลอดลมจนสายดูดผ่านยาก ผนังทรวงอกปกติ — fiberoptic bronchoscopy with lavage",
+   "D": "การเพิ่ม PEEP ไม่แก้การรัดของ eschar และยิ่งเพิ่มความดันในทรวงอก ลดเลือดไหลกลับหัวใจ · จะถูกถ้าผู้ป่วยอีกรายเป็น ARDS ใช้ low tidal volume แล้วยังออกซิเจนต่ำทั้งที่ FiO₂ 0.8 ความดันทางเดินหายใจไม่สูง — increase PEEP to 15 cmH₂O",
+   "E": "การให้สารน้ำเพิ่มทำให้เนื้อเยื่อใต้ eschar บวมมากขึ้นและการรัดแย่ลง · จะถูกถ้าผู้ป่วยอีกรายเป็นแผลไหม้ 40% TBSA ปัสสาวะ 0.2 mL/kg/ชม. ใน 2 ชม. ความดันต่ำ ไม่มีปัญหาการหายใจ — increase the crystalloid infusion rate"
+  },
+  "trap": "ความดันทางเดินหายใจสูงขึ้นในผู้ใส่ท่อมักคิดถึง tension PTX หรือท่อตัน — ในแผลไหม้รอบทรวงอก <b>eschar รัดผนังทรวงอก → escharotomy</b>",
+  "summary": [
+   "Circumferential full-thickness burn → eschar รัดเมื่อเนื้อเยื่อบวม",
+   "ทรวงอก: ช่วยหายใจยาก peak pressure สูง → chest escharotomy",
+   "แขนขา: ชา ซีด ชีพจรลด → escharotomy แนว mid-medial/mid-lateral",
+   "กรีดเฉพาะ eschar ไม่ต้องถึง fascia ทำข้างเตียงได้",
+   "ตัด tension PTX และท่อตัน/เลื่อนก่อน (DOPE)",
+   "ระวังให้สารน้ำเกิน (fluid creep) ทำให้บวมและรัดมากขึ้น"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ A ความมั่นใจสูง — ตาม ATLS 11 และ ISBI · ถ้าเสียงหายใจข้างหนึ่งหายและความดันต่ำ คำตอบจะเปลี่ยนเป็นระบายลม",
+  "mnemonic": "<b>'Leather chest, can't bag → Cut the eschar'</b>",
+  "guide": "American College of Surgeons. Advanced Trauma Life Support (ATLS), 11th ed. (2025) — Thermal Injuries; ISBI Practice Guidelines Committee. ISBI Practice Guidelines for Burn Care (Burns 2016;42:953–1021)",
+  "variants": [
+   "แผลไหม้ลึกรอบแขน ปวดมาก ชา นิ้วเย็น capillary refill ช้า → escharotomy แขนแนว mid-medial และ mid-lateral",
+   "แผลไหม้ลึกรอบท้อง ความดันในกระเพาะปัสสาวะ 28 mmHg ปัสสาวะน้อย → abdominal compartment syndrome → escharotomy ± decompressive laparotomy",
+   "ไฟฟ้าแรงสูงผ่านแขน แผลผิวหนังเล็ก แต่แขนตึงแข็ง ปวดเมื่อเหยียดนิ้ว → fasciotomy (ไม่ใช่ escharotomy)"
+  ],
+  "src": "Unit 2.2 Emergency · Circumferential chest burn — escharotomy · Treatment · ปี 4–5 (Sx / Trauma / Burn)",
+  "tags": [
+   "2.2 Emergency",
+   "2.3.18 Injury & poisoning",
+   "2.3.19 External causes",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
  },
- "trap": "ความดันทางเดินหายใจสูงขึ้นในผู้ใส่ท่อมักคิดถึง tension PTX หรือท่อตัน — ในแผลไหม้รอบทรวงอก <b>eschar รัดผนังทรวงอก → escharotomy</b>",
- "summary": [
-  "Circumferential full-thickness burn → eschar รัดเมื่อเนื้อเยื่อบวม",
-  "ทรวงอก: ช่วยหายใจยาก peak pressure สูง → chest escharotomy",
-  "แขนขา: ชา ซีด ชีพจรลด → escharotomy แนว mid-medial/mid-lateral",
-  "กรีดเฉพาะ eschar ไม่ต้องถึง fascia ทำข้างเตียงได้",
-  "ตัด tension PTX และท่อตัน/เลื่อนก่อน (DOPE)",
-  "ระวังให้สารน้ำเกิน (fluid creep) ทำให้บวมและรัดมากขึ้น"
- ],
- "opinion": "เห็นด้วยกับคำตอบ A ความมั่นใจสูง — ตาม ATLS 11 และ ISBI · ถ้าเสียงหายใจข้างหนึ่งหายและความดันต่ำ คำตอบจะเปลี่ยนเป็นระบายลม",
- "mnemonic": "<b>'Leather chest, can't bag → Cut the eschar'</b>",
- "guide": "American College of Surgeons. Advanced Trauma Life Support (ATLS), 11th ed. (2025) — Thermal Injuries; ISBI Practice Guidelines Committee. ISBI Practice Guidelines for Burn Care (Burns 2016;42:953–1021)",
- "variants": [
-  "แผลไหม้ลึกรอบแขน ปวดมาก ชา นิ้วเย็น capillary refill ช้า → escharotomy แขนแนว mid-medial และ mid-lateral",
-  "แผลไหม้ลึกรอบท้อง ความดันในกระเพาะปัสสาวะ 28 mmHg ปัสสาวะน้อย → abdominal compartment syndrome → escharotomy ± decompressive laparotomy",
-  "ไฟฟ้าแรงสูงผ่านแขน แผลผิวหนังเล็ก แต่แขนตึงแข็ง ปวดเมื่อเหยียดนิ้ว → fasciotomy (ไม่ใช่ escharotomy)"
- ],
- "src": "Unit 2.2 Emergency · Circumferential chest burn — escharotomy · Treatment · ปี 4–5 (Sx / Trauma / Burn)",
- "tags": ["2.2 Emergency", "2.3.18 Injury & poisoning", "2.3.19 External causes", "2 Organ-system disorders", "2.3 Diseases by system"]
-},
-{
- "n": 157,
- "stem": "A 23-year-old electrician's apprentice touched a live 220-V household wire with his right hand 1 hour ago. He felt a brief jolt but did not lose consciousness and has no chest pain or palpitations. He is alert and well, and vital signs are normal. There is a 3-mm painless whitish burn on the right index fingertip and no exit wound. The hand and forearm are soft, with normal sensation, movement, and pulses. A 12-lead ECG shows normal sinus rhythm with normal intervals. What is the most appropriate management?",
- "opts": ["Admit for 24-hour cardiac monitoring", "Serial cardiac troponin measurements", "IV fluids to keep urine output 100 mL/h", "Transthoracic echocardiography", "Wound care and discharge with advice"],
- "ans": 4,
- "interp": "ไฟฟ้าแรงต่ำ (220 V &lt; 1,000 V) · ไม่หมดสติ ไม่มีอาการ · สัญญาณชีพปกติ · แผลเล็กที่นิ้ว แขนนุ่ม · <b>ECG ปกติ</b> → กลุ่มเสี่ยงต่ำ",
- "why": "ความรุนแรงของการบาดเจ็บจากไฟฟ้าขึ้นกับแรงดัน กระแส ความต้านทาน ทางผ่าน และระยะเวลาสัมผัส (ฟิสิกส์/สรีรวิทยา ปี 1) · ไฟฟ้ากระแสสลับแรงต่ำทำให้ VF ได้<b>ทันที</b>ขณะถูกไฟดูด แต่<b>หัวใจเต้นผิดจังหวะร้ายแรงที่เกิดภายหลังในผู้ที่ไม่มีอาการและ ECG แรกปกติแทบไม่พบ</b> · ข้อบ่งชี้ให้ monitor/admit: แรงดันสูง ≥ 1,000 V หมดสติ หัวใจหยุดเต้นหรือ ECG ผิดปกติ เจ็บหน้าอก แผลลึกหรือสงสัย compartment syndrome/rhabdomyolysis และหญิงตั้งครรภ์ (ประเมินทารก) · ผู้ป่วยในโจทย์ดูแลแผลแล้วให้กลับบ้านพร้อมคำแนะนำอาการที่ต้องกลับมา · (Bailey 2007 (prospective multicentre) และการทบทวนวรรณกรรม: <b>ผู้บาดเจ็บไฟฟ้าแรงต่ำที่ไม่หมดสติ ไม่มีอาการ และ ECG แรกปกติ ไม่จำเป็นต้อง monitor หัวใจ</b>)",
- "wrong": {
-  "A": "การ monitor 24 ชม. ในกลุ่มเสี่ยงต่ำไม่พบประโยชน์และสิ้นเปลืองเตียง · จะถูกถ้าผู้ป่วยอีกรายถูกไฟฟ้าแรงสูงจากสายไฟบนเสา หมดสติชั่วครู่ ECG มี ST-T เปลี่ยนแปลง — admit for 24-hour cardiac monitoring",
-  "B": "troponin ไม่จำเป็นในผู้ที่ไม่มีอาการและ ECG ปกติ และมักไม่สูงในการบาดเจ็บแรงต่ำ · จะถูกถ้าผู้ป่วยอีกรายถูกไฟดูดแล้วมีเจ็บหน้าอก ECG มี ST depression ใหม่ — serial cardiac troponin measurements",
-  "C": "การให้สารน้ำมากเพื่อป้องกันไตวายจาก myoglobin ใช้เมื่อกล้ามเนื้อถูกทำลายมาก · ในโจทย์ไม่มีการบาดเจ็บเนื้อเยื่อลึก · จะถูกถ้าผู้ป่วยอีกรายถูกไฟฟ้าแรงสูงผ่านแขนไปขา ปัสสาวะสีน้ำโค้ก CK 45,000 U/L — IV fluids to keep urine output 100 mL/h",
-  "D": "echocardiography ไม่ช่วยในผู้ที่ไม่มีอาการ ECG และสัญญาณชีพปกติ · จะถูกถ้าผู้ป่วยอีกรายหลังถูกไฟฟ้าแรงสูงมีความดันต่ำ หอบ troponin สูง สงสัยกล้ามเนื้อหัวใจบาดเจ็บ — transthoracic echocardiography"
+ {
+  "n": 157,
+  "stem": "A 23-year-old electrician's apprentice touched a live 220-V household wire with his right hand 1 hour ago. He felt a brief jolt but did not lose consciousness and has no chest pain or palpitations. He is alert and well, and vital signs are normal. There is a 3-mm painless whitish burn on the right index fingertip and no exit wound. The hand and forearm are soft, with normal sensation, movement, and pulses. A 12-lead ECG shows normal sinus rhythm with normal intervals. What is the most appropriate management?",
+  "opts": [
+   "Admit for 24-hour cardiac monitoring",
+   "Serial cardiac troponin measurements",
+   "IV fluids to keep urine output 100 mL/h",
+   "Transthoracic echocardiography",
+   "Wound care and discharge with advice"
+  ],
+  "ans": 4,
+  "interp": "ไฟฟ้าแรงต่ำ (220 V &lt; 1,000 V) · ไม่หมดสติ ไม่มีอาการ · สัญญาณชีพปกติ · แผลเล็กที่นิ้ว แขนนุ่ม · <b>ECG ปกติ</b> → กลุ่มเสี่ยงต่ำ",
+  "why": "ความรุนแรงของการบาดเจ็บจากไฟฟ้าขึ้นกับแรงดัน กระแส ความต้านทาน ทางผ่าน และระยะเวลาสัมผัส (ฟิสิกส์/สรีรวิทยา ปี 1) · ไฟฟ้ากระแสสลับแรงต่ำทำให้ VF ได้<b>ทันที</b>ขณะถูกไฟดูด แต่<b>หัวใจเต้นผิดจังหวะร้ายแรงที่เกิดภายหลังในผู้ที่ไม่มีอาการและ ECG แรกปกติแทบไม่พบ</b> · ข้อบ่งชี้ให้ monitor/admit: แรงดันสูง ≥ 1,000 V หมดสติ หัวใจหยุดเต้นหรือ ECG ผิดปกติ เจ็บหน้าอก แผลลึกหรือสงสัย compartment syndrome/rhabdomyolysis และหญิงตั้งครรภ์ (ประเมินทารก) · ผู้ป่วยในโจทย์ดูแลแผลแล้วให้กลับบ้านพร้อมคำแนะนำอาการที่ต้องกลับมา · (Bailey 2007 (prospective multicentre) และการทบทวนวรรณกรรม: <b>ผู้บาดเจ็บไฟฟ้าแรงต่ำที่ไม่หมดสติ ไม่มีอาการ และ ECG แรกปกติ ไม่จำเป็นต้อง monitor หัวใจ</b>)",
+  "wrong": {
+   "A": "การ monitor 24 ชม. ในกลุ่มเสี่ยงต่ำไม่พบประโยชน์และสิ้นเปลืองเตียง · จะถูกถ้าผู้ป่วยอีกรายถูกไฟฟ้าแรงสูงจากสายไฟบนเสา หมดสติชั่วครู่ ECG มี ST-T เปลี่ยนแปลง — admit for 24-hour cardiac monitoring",
+   "B": "troponin ไม่จำเป็นในผู้ที่ไม่มีอาการและ ECG ปกติ และมักไม่สูงในการบาดเจ็บแรงต่ำ · จะถูกถ้าผู้ป่วยอีกรายถูกไฟฟ้าแรงสูงและรับไว้ monitor หัวใจในหอผู้ป่วยวิกฤตแล้ว ต่อมามีเจ็บหน้าอก ECG มี ST depression ใหม่ — serial cardiac troponin measurements",
+   "C": "การให้สารน้ำมากเพื่อป้องกันไตวายจาก myoglobin ใช้เมื่อกล้ามเนื้อถูกทำลายมาก · ในโจทย์ไม่มีการบาดเจ็บเนื้อเยื่อลึก · จะถูกถ้าผู้ป่วยอีกรายถูกไฟฟ้าแรงสูงผ่านแขนไปขา ปัสสาวะสีน้ำโค้ก CK 45,000 U/L — IV fluids to keep urine output 100 mL/h",
+   "D": "echocardiography ไม่ช่วยในผู้ที่ไม่มีอาการ ECG และสัญญาณชีพปกติ · จะถูกถ้าผู้ป่วยอีกรายถูกไฟฟ้าแรงสูงและรับไว้ใน ICU พร้อม monitor แล้ว มีความดันต่ำ หอบ troponin สูง ต้องประเมินการบีบตัวของหัวใจ — transthoracic echocardiography"
+  },
+  "trap": "คิดว่า ‘ถูกไฟดูดต้อง admit monitor 24 ชม. ทุกราย’ — <b>ไฟฟ้าแรงต่ำ + ไม่หมดสติ + ไม่มีอาการ + ECG ปกติ → กลับบ้านได้</b>",
+  "summary": [
+   "แรงต่ำ (&lt; 1,000 V) ไม่มีอาการ ไม่หมดสติ ECG ปกติ → กลับบ้านได้",
+   "ข้อบ่งชี้ monitor: แรงสูง หมดสติ arrest ECG ผิดปกติ เจ็บหน้าอก",
+   "ไฟฟ้าแรงสูง: แผลผิวเล็กแต่เนื้อเยื่อลึกถูกทำลายมาก → compartment, rhabdomyolysis",
+   "Myoglobinuria → สารน้ำให้ปัสสาวะราว 100 mL/ชม. จนใส (ATLS)",
+   "กระแสสลับทำให้กล้ามเนื้อเกร็งจับไม่ปล่อย (tetany) สัมผัสนานขึ้น",
+   "หญิงตั้งครรภ์ถูกไฟดูด → ประเมินทารก"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ E ความมั่นใจปานกลางถึงสูง — หลักฐานจาก prospective cohort และการทบทวนวรรณกรรมสอดคล้องกัน แม้ยังไม่มี guideline สากลเฉพาะเรื่อง · บางสถาบันสังเกตอาการสั้น ๆ ก่อนให้กลับบ้าน",
+  "mnemonic": "<b>'Low volt + No LOC + Normal ECG = Go home'</b>",
+  "guide": "Bailey B, et al. Cardiac monitoring of high-risk patients after an electrical injury: a prospective multicentre study (Emerg Med J 2007;24:348–352); Waldmann V, et al. Electrical injury (BMJ 2017;357:j1418); American College of Surgeons. Advanced Trauma Life Support (ATLS), 11th ed. (2025) — Thermal Injuries",
+  "variants": [
+   "เด็กกัดสายไฟ แผลไหม้ที่มุมปาก → เฝ้าระวังเลือดออกจาก labial artery เมื่อสะเก็ดหลุดราววันที่ 5–10",
+   "ฟ้าผ่ากลุ่มคน หลายคนหัวใจหยุดเต้น → ช่วยคนที่ดูเหมือนเสียชีวิตก่อน (reverse triage)",
+   "ไฟฟ้าแรงสูงแล้วตกจากเสาไฟ → ประเมินกระดูกสันหลังและอวัยวะภายในร่วมด้วย"
+  ],
+  "src": "Unit 2.2 Emergency · Low-voltage electrical injury — disposition · Treatment · ปี 4–5 (ER / Sx) + ฟิสิกส์การแพทย์ ปี 1",
+  "tags": [
+   "2.2 Emergency",
+   "2.3.18 Injury & poisoning",
+   "2.3.19 External causes",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
  },
- "trap": "คิดว่า ‘ถูกไฟดูดต้อง admit monitor 24 ชม. ทุกราย’ — <b>ไฟฟ้าแรงต่ำ + ไม่หมดสติ + ไม่มีอาการ + ECG ปกติ → กลับบ้านได้</b>",
- "summary": [
-  "แรงต่ำ (&lt; 1,000 V) ไม่มีอาการ ไม่หมดสติ ECG ปกติ → กลับบ้านได้",
-  "ข้อบ่งชี้ monitor: แรงสูง หมดสติ arrest ECG ผิดปกติ เจ็บหน้าอก",
-  "ไฟฟ้าแรงสูง: แผลผิวเล็กแต่เนื้อเยื่อลึกถูกทำลายมาก → compartment, rhabdomyolysis",
-  "Myoglobinuria → สารน้ำให้ปัสสาวะราว 100 mL/ชม. จนใส (ATLS)",
-  "กระแสสลับทำให้กล้ามเนื้อเกร็งจับไม่ปล่อย (tetany) สัมผัสนานขึ้น",
-  "หญิงตั้งครรภ์ถูกไฟดูด → ประเมินทารก"
- ],
- "opinion": "เห็นด้วยกับคำตอบ E ความมั่นใจปานกลางถึงสูง — หลักฐานจาก prospective cohort และการทบทวนวรรณกรรมสอดคล้องกัน แม้ยังไม่มี guideline สากลเฉพาะเรื่อง · บางสถาบันสังเกตอาการสั้น ๆ ก่อนให้กลับบ้าน",
- "mnemonic": "<b>'Low volt + No LOC + Normal ECG = Go home'</b>",
- "guide": "Bailey B, et al. Cardiac monitoring of high-risk patients after an electrical injury: a prospective multicentre study (Emerg Med J 2007;24:348–352); Waldmann V, et al. Electrical injury (BMJ 2017;357:j1418); American College of Surgeons. Advanced Trauma Life Support (ATLS), 11th ed. (2025) — Thermal Injuries",
- "variants": [
-  "เด็กกัดสายไฟ แผลไหม้ที่มุมปาก → เฝ้าระวังเลือดออกจาก labial artery เมื่อสะเก็ดหลุดราววันที่ 5–10",
-  "ฟ้าผ่ากลุ่มคน หลายคนหัวใจหยุดเต้น → ช่วยคนที่ดูเหมือนเสียชีวิตก่อน (reverse triage)",
-  "ไฟฟ้าแรงสูงแล้วตกจากเสาไฟ → ประเมินกระดูกสันหลังและอวัยวะภายในร่วมด้วย"
- ],
- "src": "Unit 2.2 Emergency · Low-voltage electrical injury — disposition · Treatment · ปี 4–5 (ER / Sx) + ฟิสิกส์การแพทย์ ปี 1",
- "tags": ["2.2 Emergency", "2.3.18 Injury & poisoning", "2.3.19 External causes", "2 Organ-system disorders", "2.3 Diseases by system"]
-},
-{
- "n": 158,
- "stem": "A 58-year-old woman who had an abdominal hysterectomy 6 years ago presents with colicky periumbilical pain, abdominal distension, and bilious vomiting for 24 hours. She last passed flatus 12 hours ago. Temperature is 37.4 °C, blood pressure 128/80 mmHg, and pulse 96/min. The abdomen is distended with high-pitched bowel sounds and mild diffuse tenderness without guarding or rebound. There is no hernia. WBC is 10,800/mm³ and lactate 1.4 mmol/L. CT shows dilated small-bowel loops with a transition point in the pelvis, a collapsed colon, normal bowel-wall enhancement, and no free fluid or mesenteric edema. What is the most appropriate initial management?",
- "opts": ["Emergency laparotomy and adhesiolysis", "Nasogastric decompression and IV fluids", "Intravenous metoclopramide", "Colonoscopic decompression of the bowel", "Oral polyethylene glycol solution"],
- "ans": 1,
- "interp": "เคยผ่าตัดช่องท้อง · ปวดบิด ท้องอืด อาเจียนน้ำดี ไม่ผายลม · CT มี transition point ลำไส้ใหญ่แฟบ = <b>adhesive small-bowel obstruction</b> · <b>ไม่มีลักษณะ strangulation</b> (ไม่มีไข้สูง ชีพจรไม่เร็วมาก ไม่มี peritonitis lactate ปกติ ผนังลำไส้ enhance ปกติ ไม่มีน้ำ/mesenteric edema)",
- "why": "ASBO ส่วนใหญ่หายได้ด้วย<b>การรักษาแบบไม่ผ่าตัด</b>: งดน้ำงดอาหาร <b>ใส่ NG tube ระบายลมและน้ำ</b> ให้สารน้ำและแก้เกลือแร่ ตรวจท้องซ้ำ · ให้ water-soluble contrast ทาง NG ช่วยทำนาย ถ้า contrast ถึงลำไส้ใหญ่ใน 24 ชม. มักหายโดยไม่ต้องผ่าตัด · <b>ผ่าตัด</b>เมื่อมีสัญญาณ strangulation/ischemia (peritonitis ไข้ ชีพจรเร็ว lactate สูง ผนังลำไส้ไม่ enhance closed loop mesenteric edema free fluid) หรือรักษาแบบไม่ผ่าตัดแล้วไม่ดีขึ้นภายใน 72 ชม. · (WSES Bologna 2017: <b>ASBO ที่ไม่มีลักษณะ strangulation หรือ peritonitis ให้เริ่มด้วยการรักษาแบบไม่ผ่าตัดร่วมกับการระบายทาง NG และให้นานได้ถึง 72 ชม.</b>)",
- "wrong": {
-  "A": "ไม่จำเป็นต้องผ่าตัดทันทีเมื่อไม่มีลักษณะ strangulation และการผ่าตัดยังทำให้เกิดพังผืดใหม่ · จะถูกถ้าผู้ป่วยอีกรายมี SBO ร่วมไข้ ชีพจร 124 ปวดตลอดเวลา peritonitis lactate 4.5 CT ผนังลำไส้ไม่ enhance — emergency laparotomy and adhesiolysis",
-  "C": "metoclopramide เป็น prokinetic เพิ่มการบีบตัวของทางเดินอาหาร ห้ามใช้ในลำไส้อุดตันทางกลเพราะเพิ่มปวดและเสี่ยงทะลุ · จะถูกถ้าผู้ป่วยอีกรายเป็นเบาหวานที่มี gastroparesis คลื่นไส้อาเจียนกำเริบ ไม่มีการอุดตัน — intravenous metoclopramide",
-  "D": "colonoscopic decompression ใช้กับลำไส้ใหญ่อืด (Ogilvie) หรือ sigmoid volvulus · ในโจทย์ลำไส้ใหญ่แฟบ ปัญหาอยู่ที่ลำไส้เล็ก · จะถูกถ้าผู้ป่วยอีกรายเป็นผู้สูงอายุหลังผ่าตัดสะโพก ท้องอืดมาก cecum 13 cm ไม่มีจุดอุดตัน ไม่ตอบสนองต่อ neostigmine — colonoscopic decompression of the bowel",
-  "E": "การให้ยาระบายทางปากในลำไส้อุดตันทำให้อาเจียน สำลัก และเพิ่มแรงดันในลำไส้ · จะถูกถ้าผู้ป่วยอีกรายเตรียมลำไส้ก่อน colonoscopy คัดกรองมะเร็งลำไส้ใหญ่ ไม่มีอาการอุดตัน — oral polyethylene glycol solution"
+ {
+  "n": 158,
+  "stem": "A 58-year-old woman who had an abdominal hysterectomy 6 years ago presents with colicky periumbilical pain, abdominal distension, and bilious vomiting for 24 hours. She last passed flatus 12 hours ago. Temperature is 37.4 °C, blood pressure 128/80 mmHg, and pulse 96/min. The abdomen is distended with high-pitched bowel sounds and mild diffuse tenderness without guarding or rebound. There is no hernia. WBC is 10,800/mm³ and lactate 1.4 mmol/L. CT shows dilated small-bowel loops with a transition point in the pelvis, a collapsed colon, normal bowel-wall enhancement, and no free fluid or mesenteric edema. What is the most appropriate initial management?",
+  "opts": [
+   "Emergency laparotomy and adhesiolysis",
+   "Nasogastric decompression and IV fluids",
+   "Intravenous metoclopramide",
+   "Colonoscopic decompression of the bowel",
+   "Oral polyethylene glycol solution"
+  ],
+  "ans": 1,
+  "interp": "เคยผ่าตัดช่องท้อง · ปวดบิด ท้องอืด อาเจียนน้ำดี ไม่ผายลม · CT มี transition point ลำไส้ใหญ่แฟบ = <b>adhesive small-bowel obstruction</b> · <b>ไม่มีลักษณะ strangulation</b> (ไม่มีไข้สูง ชีพจรไม่เร็วมาก ไม่มี peritonitis lactate ปกติ ผนังลำไส้ enhance ปกติ ไม่มีน้ำ/mesenteric edema)",
+  "why": "ASBO ส่วนใหญ่หายได้ด้วย<b>การรักษาแบบไม่ผ่าตัด</b>: งดน้ำงดอาหาร <b>ใส่ NG tube ระบายลมและน้ำ</b> ให้สารน้ำและแก้เกลือแร่ ตรวจท้องซ้ำ · ให้ water-soluble contrast ทาง NG ช่วยทำนาย ถ้า contrast ถึงลำไส้ใหญ่ใน 24 ชม. มักหายโดยไม่ต้องผ่าตัด · <b>ผ่าตัด</b>เมื่อมีสัญญาณ strangulation/ischemia (peritonitis ไข้ ชีพจรเร็ว lactate สูง ผนังลำไส้ไม่ enhance closed loop mesenteric edema free fluid) หรือรักษาแบบไม่ผ่าตัดแล้วไม่ดีขึ้นภายใน 72 ชม. · (WSES Bologna 2017: <b>ASBO ที่ไม่มีลักษณะ strangulation หรือ peritonitis ให้เริ่มด้วยการรักษาแบบไม่ผ่าตัดร่วมกับการระบายทาง NG และให้นานได้ถึง 72 ชม.</b>)",
+  "wrong": {
+   "A": "ไม่จำเป็นต้องผ่าตัดทันทีเมื่อไม่มีลักษณะ strangulation และการผ่าตัดยังทำให้เกิดพังผืดใหม่ · จะถูกถ้าผู้ป่วยอีกรายมี SBO ร่วมไข้ ชีพจร 124 ปวดตลอดเวลา peritonitis lactate 4.5 CT ผนังลำไส้ไม่ enhance — emergency laparotomy and adhesiolysis",
+   "C": "metoclopramide เป็น prokinetic เพิ่มการบีบตัวของทางเดินอาหาร ห้ามใช้ในลำไส้อุดตันทางกลเพราะเพิ่มปวดและเสี่ยงทะลุ · จะถูกถ้าผู้ป่วยอีกรายเป็นเบาหวานที่มี gastroparesis คลื่นไส้อาเจียนกำเริบ ไม่มีการอุดตัน — intravenous metoclopramide",
+   "D": "colonoscopic decompression ใช้กับลำไส้ใหญ่อืด (Ogilvie) หรือ sigmoid volvulus · ในโจทย์ลำไส้ใหญ่แฟบ ปัญหาอยู่ที่ลำไส้เล็ก · จะถูกถ้าผู้ป่วยอีกรายเป็นผู้สูงอายุหลังผ่าตัดสะโพก ท้องอืดมาก cecum 13 cm ไม่มีจุดอุดตัน ไม่ตอบสนองต่อ neostigmine — colonoscopic decompression of the bowel",
+   "E": "การให้ยาระบายทางปากในลำไส้อุดตันทำให้อาเจียน สำลัก และเพิ่มแรงดันในลำไส้ · จะถูกถ้าผู้ป่วยอีกรายเตรียมลำไส้ก่อน colonoscopy คัดกรองมะเร็งลำไส้ใหญ่ ไม่มีอาการอุดตัน — oral polyethylene glycol solution"
+  },
+  "trap": "เห็น transition point บน CT แล้วรีบผ่าตัด — <b>ASBO ไม่มี strangulation → NG decompression + IV fluids ก่อน</b> ผ่าตัดเมื่อมีสัญญาณ ischemia หรือไม่ดีขึ้นใน 72 ชม.",
+  "summary": [
+   "ASBO: เคยผ่าตัดช่องท้อง ปวดบิด อาเจียน ท้องอืด ไม่ผายลม",
+   "CT: transition point ลำไส้ใหญ่แฟบ · ดูสัญญาณ strangulation",
+   "ไม่มี strangulation → NPO + NG decompression + IV fluids",
+   "Water-soluble contrast ถึง colon ใน 24 ชม. → ทำนายว่าหายโดยไม่ผ่าตัด",
+   "Strangulation/peritonitis หรือไม่ดีขึ้นใน 72 ชม. → ผ่าตัด",
+   "ไม่เคยผ่าตัดช่องท้อง → หาสาเหตุอื่น (ไส้เลื่อน มะเร็ง)"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ B ความมั่นใจสูง — ตาม WSES Bologna 2017 · หลักฐานใหม่ว่า water-soluble contrast ลดการผ่าตัดยังไม่ชัด แต่ยังใช้ทำนายผลได้",
+  "mnemonic": "<b>'No Strangulation → Suck (NG) and Drip (IV) — Cut if Sick'</b>",
+  "guide": "ten Broek RPG, et al. Bologna guidelines for diagnosis and management of adhesive small bowel obstruction (ASBO): 2017 update of the evidence-based guidelines from the World Society of Emergency Surgery ASBO working group (World J Emerg Surg 2018;13:24)",
+  "variants": [
+   "SBO ในผู้ไม่เคยผ่าตัด มีก้อนที่ขาหนีบกดเจ็บ ผิวแดง → strangulated hernia → ผ่าตัด",
+   "ผู้สูงอายุ SBO + ลมในท่อน้ำดี + นิ่วอุดลำไส้เล็กส่วนปลาย → gallstone ileus",
+   "SBO 5 วันหลังผ่าตัดช่องท้อง → early postoperative SBO ส่วนใหญ่รักษาแบบไม่ผ่าตัดได้"
+  ],
+  "src": "Unit 2.2 Emergency · Adhesive small-bowel obstruction · Treatment · ปี 4–5 (Sx)",
+  "tags": [
+   "2.2 Emergency",
+   "2.3.11 Digestive",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
  },
- "trap": "เห็น transition point บน CT แล้วรีบผ่าตัด — <b>ASBO ไม่มี strangulation → NG decompression + IV fluids ก่อน</b> ผ่าตัดเมื่อมีสัญญาณ ischemia หรือไม่ดีขึ้นใน 72 ชม.",
- "summary": [
-  "ASBO: เคยผ่าตัดช่องท้อง ปวดบิด อาเจียน ท้องอืด ไม่ผายลม",
-  "CT: transition point ลำไส้ใหญ่แฟบ · ดูสัญญาณ strangulation",
-  "ไม่มี strangulation → NPO + NG decompression + IV fluids",
-  "Water-soluble contrast ถึง colon ใน 24 ชม. → ทำนายว่าหายโดยไม่ผ่าตัด",
-  "Strangulation/peritonitis หรือไม่ดีขึ้นใน 72 ชม. → ผ่าตัด",
-  "ไม่เคยผ่าตัดช่องท้อง → หาสาเหตุอื่น (ไส้เลื่อน มะเร็ง)"
- ],
- "opinion": "เห็นด้วยกับคำตอบ B ความมั่นใจสูง — ตาม WSES Bologna 2017 · หลักฐานใหม่ว่า water-soluble contrast ลดการผ่าตัดยังไม่ชัด แต่ยังใช้ทำนายผลได้",
- "mnemonic": "<b>'No Strangulation → Suck (NG) and Drip (IV) — Cut if Sick'</b>",
- "guide": "ten Broek RPG, et al. Bologna guidelines for diagnosis and management of adhesive small bowel obstruction (ASBO): 2017 update of the evidence-based guidelines from the World Society of Emergency Surgery ASBO working group (World J Emerg Surg 2018;13:24)",
- "variants": [
-  "SBO ในผู้ไม่เคยผ่าตัด มีก้อนที่ขาหนีบกดเจ็บ ผิวแดง → strangulated hernia → ผ่าตัด",
-  "ผู้สูงอายุ SBO + ลมในท่อน้ำดี + นิ่วอุดลำไส้เล็กส่วนปลาย → gallstone ileus",
-  "SBO 5 วันหลังผ่าตัดช่องท้อง → early postoperative SBO ส่วนใหญ่รักษาแบบไม่ผ่าตัดได้"
- ],
- "src": "Unit 2.2 Emergency · Adhesive small-bowel obstruction · Treatment · ปี 4–5 (Sx)",
- "tags": ["2.2 Emergency", "2.3.11 Digestive", "2 Organ-system disorders", "2.3 Diseases by system"]
-},
-{
- "n": 159,
- "stem": "A 72-year-old man presents with inability to pass urine for 10 hours and severe suprapubic pain. He has had nocturia and a weak stream for 2 years, and yesterday he took an over-the-counter cold medicine containing an antihistamine and pseudoephedrine. A urethral catheter is inserted and drains 1,100 mL of urine. Digital rectal examination shows a smooth, symmetrically enlarged, non-tender prostate. Serum creatinine is 1.1 mg/dL and urinalysis is normal. A trial without catheter is planned in 2 days. Which medication should be started now to improve the chance of successful voiding?",
- "opts": ["Finasteride", "Oxybutynin", "Tamsulosin", "Bethanechol", "Ciprofloxacin"],
- "ans": 2,
- "interp": "ชายสูงอายุมี LUTS จาก BPH · กินยาแก้หวัดที่มี antihistamine (ฤทธิ์ anticholinergic) + pseudoephedrine (α-agonist) → <b>acute urinary retention</b> · ใส่สายสวนแล้ว ไตปกติ ไม่ติดเชื้อ วางแผน TWOC",
- "why": "anticholinergic ลดการบีบตัวของ detrusor และ α₁-agonist เพิ่มความตึงของกล้ามเนื้อเรียบที่คอกระเพาะปัสสาวะและต่อมลูกหมาก (เภสัชวิทยา/สรีรวิทยา ปี 2) ร่วมกับต่อมลูกหมากโต → ปัสสาวะไม่ออก · การดูแล: <b>ใส่สายสวนระบายทันที</b> หยุดยาที่เป็นเหตุ แล้วให้ <b>α₁-blocker (tamsulosin, alfuzosin, silodosin) 2–3 วันก่อนถอดสาย (TWOC)</b> ซึ่งเพิ่มโอกาสปัสสาวะได้เองชัดเจนเมื่อเทียบกับยาหลอก · ถอดสายภายในไม่กี่วันเพื่อลดการติดเชื้อ · TWOC ไม่สำเร็จ → พิจารณาผ่าตัดต่อมลูกหมาก · หลังระบายปัสสาวะปริมาณมากติดตาม post-obstructive diuresis · (Cochrane และ meta-analysis ของ EAU (Karavitakis 2019): <b>α₁-blocker ก่อนถอดสายสวนเพิ่มอัตรา TWOC สำเร็จ</b>)",
- "wrong": {
-  "A": "finasteride (5α-reductase inhibitor) ต้องใช้ 6–12 เดือนจึงลดขนาดต่อมลูกหมาก ไม่ช่วย TWOC ในไม่กี่วัน · จะถูกถ้าผู้ป่วยอีกรายมี LUTS จากต่อมลูกหมากโตมาก (> 40 mL) ใช้ α-blocker แล้วดีขึ้นบางส่วน ต้องการลดความเสี่ยง AUR และการผ่าตัดในระยะยาว — finasteride",
-  "B": "oxybutynin เป็น antimuscarinic ลดการบีบตัวของ detrusor ทำให้ปัสสาวะคั่งมากขึ้น · จะถูกถ้าผู้ป่วยอีกรายเป็นหญิงที่มี overactive bladder ปัสสาวะบ่อย กลั้นไม่อยู่ post-void residual น้อย — oxybutynin",
-  "D": "bethanechol (cholinergic agonist) ไม่มีหลักฐานว่าช่วย AUR จากต่อมลูกหมากโต และมีผลข้างเคียงมาก · ไม่มีสถานการณ์ใดที่ bethanechol เป็นยาที่เหมาะสมเพื่อเพิ่มโอกาส TWOC ใน AUR จากต่อมลูกหมากโต เพราะปัญหาคือการอุดตันทางออก ไม่ใช่ detrusor อ่อนแรง",
-  "E": "ปัสสาวะปกติ ไม่มีการติดเชื้อ ไม่ต้องให้ยาปฏิชีวนะป้องกันในการใส่สายสวนระยะสั้น · จะถูกถ้าผู้ป่วยอีกรายเป็นชายมีไข้หนาวสั่น ปวดฝีเย็บ ต่อมลูกหมากกดเจ็บมาก ปัสสาวะมีหนอง — ciprofloxacin"
+ {
+  "n": 159,
+  "stem": "A 72-year-old man presents with inability to pass urine for 10 hours and severe suprapubic pain. He has had nocturia and a weak stream for 2 years, and yesterday he took an over-the-counter cold medicine containing an antihistamine and pseudoephedrine. A urethral catheter is inserted and drains 1,100 mL of urine. Digital rectal examination shows a smooth, symmetrically enlarged, non-tender prostate. Serum creatinine is 1.1 mg/dL and urinalysis is normal. A trial without catheter is planned in 2 days. Which medication should be started now to improve the chance of successful voiding?",
+  "opts": [
+   "Finasteride",
+   "Oxybutynin",
+   "Tamsulosin",
+   "Bethanechol",
+   "Ciprofloxacin"
+  ],
+  "ans": 2,
+  "interp": "ชายสูงอายุมี LUTS จาก BPH · กินยาแก้หวัดที่มี antihistamine (ฤทธิ์ anticholinergic) + pseudoephedrine (α-agonist) → <b>acute urinary retention</b> · ใส่สายสวนแล้ว ไตปกติ ไม่ติดเชื้อ วางแผน TWOC",
+  "why": "anticholinergic ลดการบีบตัวของ detrusor และ α₁-agonist เพิ่มความตึงของกล้ามเนื้อเรียบที่คอกระเพาะปัสสาวะและต่อมลูกหมาก (เภสัชวิทยา/สรีรวิทยา ปี 2) ร่วมกับต่อมลูกหมากโต → ปัสสาวะไม่ออก · การดูแล: <b>ใส่สายสวนระบายทันที</b> หยุดยาที่เป็นเหตุ แล้วให้ <b>α₁-blocker (tamsulosin, alfuzosin, silodosin) 2–3 วันก่อนถอดสาย (TWOC)</b> ซึ่งเพิ่มโอกาสปัสสาวะได้เองชัดเจนเมื่อเทียบกับยาหลอก · ถอดสายภายในไม่กี่วันเพื่อลดการติดเชื้อ · TWOC ไม่สำเร็จ → พิจารณาผ่าตัดต่อมลูกหมาก · หลังระบายปัสสาวะปริมาณมากติดตาม post-obstructive diuresis · (Cochrane และ meta-analysis ของ EAU (Karavitakis 2019): <b>α₁-blocker ก่อนถอดสายสวนเพิ่มอัตรา TWOC สำเร็จ</b>)",
+  "wrong": {
+   "A": "finasteride (5α-reductase inhibitor) ต้องใช้ 6–12 เดือนจึงลดขนาดต่อมลูกหมาก ไม่ช่วย TWOC ในไม่กี่วัน · จะถูกถ้าผู้ป่วยอีกรายมี LUTS จากต่อมลูกหมากโตมาก (> 40 mL) ใช้ α-blocker แล้วดีขึ้นบางส่วน ต้องการลดความเสี่ยง AUR และการผ่าตัดในระยะยาว — finasteride",
+   "B": "oxybutynin เป็น antimuscarinic ลดการบีบตัวของ detrusor ทำให้ปัสสาวะคั่งมากขึ้น · จะถูกถ้าผู้ป่วยอีกรายเป็นหญิงที่มี overactive bladder ปัสสาวะบ่อย กลั้นไม่อยู่ post-void residual น้อย — oxybutynin",
+   "D": "bethanechol (cholinergic agonist) ไม่มีหลักฐานว่าช่วย AUR จากต่อมลูกหมากโต และมีผลข้างเคียงมาก · ไม่มีสถานการณ์ใดที่ bethanechol เป็นยาที่เหมาะสมเพื่อเพิ่มโอกาส TWOC ใน AUR จากต่อมลูกหมากโต เพราะปัญหาคือการอุดตันทางออก ไม่ใช่ detrusor อ่อนแรง",
+   "E": "ปัสสาวะปกติ ไม่มีการติดเชื้อ ไม่ต้องให้ยาปฏิชีวนะป้องกันในการใส่สายสวนระยะสั้น · จะถูกถ้าผู้ป่วยอีกรายเป็นชายมีไข้หนาวสั่น ปวดฝีเย็บ ต่อมลูกหมากกดเจ็บมาก ปัสสาวะมีหนอง — ciprofloxacin"
+  },
+  "trap": "คิดว่ายาแก้หวัดปลอดภัย — <b>antihistamine + decongestant กระตุ้น AUR ในชายสูงอายุที่มี BPH</b> และ<b>α-blocker ก่อน TWOC</b> ช่วยให้ถอดสายสำเร็จ",
+  "summary": [
+   "AUR ในชาย BPH: ปวดท้องน้อย ปัสสาวะไม่ออก กระเพาะปัสสาวะโป่ง",
+   "ตัวกระตุ้น: anticholinergic, α-agonist (decongestant), opioid, แอลกอฮอล์ ท้องผูก",
+   "ใส่สายสวนระบายทันที ติดตาม post-obstructive diuresis",
+   "α₁-blocker 2–3 วันก่อน TWOC → เพิ่มโอกาสสำเร็จ",
+   "TWOC ล้มเหลว → พิจารณาผ่าตัดต่อมลูกหมาก (TURP)",
+   "ใส่สายทางท่อปัสสาวะไม่ได้ (urethral stricture) → suprapubic catheter"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ C ความมั่นใจสูง — ตามหลักฐาน Cochrane/meta-analysis และแนวทาง EAU · alfuzosin หรือ silodosin ใช้ได้เช่นกัน",
+  "mnemonic": "<b>'Retention → Tube now, Tamsulosin, then Try (TWOC)'</b>",
+  "guide": "Karavitakis M, et al. Management of Urinary Retention in Patients with Benign Prostatic Obstruction: A Systematic Review and Meta-analysis (Eur Urol 2019;75:788–798); Fisher E, et al. Alpha blockers prior to removal of a catheter for acute urinary retention in adult men (Cochrane Database Syst Rev 2014;CD006744); European Association of Urology. Guidelines on Management of Non-neurogenic Male LUTS (2025)",
+  "variants": [
+   "หลังระบายปัสสาวะ ปัสสาวะออก 300 mL/ชม. ต่อเนื่อง → post-obstructive diuresis ติดตามเกลือแร่และสารน้ำ",
+   "ปัสสาวะไม่ออกหลังกระดูกเชิงกรานหัก มีเลือดที่รูท่อปัสสาวะ → retrograde urethrogram ก่อนใส่สายสวน",
+   "ปัสสาวะคั่งร่วมขาอ่อนแรงสองข้าง ชารอบก้น → cauda equina syndrome → MRI ด่วน"
+  ],
+  "src": "Unit 2.2 Emergency · Acute urinary retention (BPH) · Treatment · ปี 4–5 (Uro) + เภสัชวิทยา ปี 2",
+  "tags": [
+   "2.2 Emergency",
+   "2.3.14 Genitourinary",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
  },
- "trap": "คิดว่ายาแก้หวัดปลอดภัย — <b>antihistamine + decongestant กระตุ้น AUR ในชายสูงอายุที่มี BPH</b> และ<b>α-blocker ก่อน TWOC</b> ช่วยให้ถอดสายสำเร็จ",
- "summary": [
-  "AUR ในชาย BPH: ปวดท้องน้อย ปัสสาวะไม่ออก กระเพาะปัสสาวะโป่ง",
-  "ตัวกระตุ้น: anticholinergic, α-agonist (decongestant), opioid, แอลกอฮอล์ ท้องผูก",
-  "ใส่สายสวนระบายทันที ติดตาม post-obstructive diuresis",
-  "α₁-blocker 2–3 วันก่อน TWOC → เพิ่มโอกาสสำเร็จ",
-  "TWOC ล้มเหลว → พิจารณาผ่าตัดต่อมลูกหมาก (TURP)",
-  "ใส่สายทางท่อปัสสาวะไม่ได้ (urethral stricture) → suprapubic catheter"
- ],
- "opinion": "เห็นด้วยกับคำตอบ C ความมั่นใจสูง — ตามหลักฐาน Cochrane/meta-analysis และแนวทาง EAU · alfuzosin หรือ silodosin ใช้ได้เช่นกัน",
- "mnemonic": "<b>'Retention → Tube now, Tamsulosin, then Try (TWOC)'</b>",
- "guide": "Karavitakis M, et al. Management of Urinary Retention in Patients with Benign Prostatic Obstruction: A Systematic Review and Meta-analysis (Eur Urol 2019;75:788–798); Fisher E, et al. Alpha blockers prior to removal of a catheter for acute urinary retention in adult men (Cochrane Database Syst Rev 2014;CD006744); European Association of Urology. Guidelines on Management of Non-neurogenic Male LUTS (2025)",
- "variants": [
-  "หลังระบายปัสสาวะ ปัสสาวะออก 300 mL/ชม. ต่อเนื่อง → post-obstructive diuresis ติดตามเกลือแร่และสารน้ำ",
-  "ปัสสาวะไม่ออกหลังกระดูกเชิงกรานหัก มีเลือดที่รูท่อปัสสาวะ → retrograde urethrogram ก่อนใส่สายสวน",
-  "ปัสสาวะคั่งร่วมขาอ่อนแรงสองข้าง ชารอบก้น → cauda equina syndrome → MRI ด่วน"
- ],
- "src": "Unit 2.2 Emergency · Acute urinary retention (BPH) · Treatment · ปี 4–5 (Uro) + เภสัชวิทยา ปี 2",
- "tags": ["2.2 Emergency", "2.3.14 Genitourinary", "2 Organ-system disorders", "2.3 Diseases by system"]
-},
-{
- "n": 160,
- "stem": "A 70-year-old man with pneumonia and septic shock needs emergency tracheal intubation for worsening hypoxemia despite noninvasive ventilation. After 30 mL/kg of crystalloid, his blood pressure is 82/46 mmHg on norepinephrine 0.2 µg/kg/min, and pulse is 118/min. He has no history of adrenal disease and no drug allergies. Rapid sequence intubation with rocuronium is planned. Which is the most appropriate choice for induction?",
- "opts": ["Propofol", "Diazepam", "Dexmedetomidine", "Etomidate", "No induction agent, paralytic only"],
- "ans": 3,
- "interp": "ช็อกจากการติดเชื้อ ความดันต่ำทั้งที่ได้ norepinephrine · ต้องใส่ท่อด่วน → เลือกยานำสลบที่<b>กดระบบไหลเวียนน้อยที่สุด</b>",
- "why": "ช่วงใส่ท่อช่วยหายใจในผู้ป่วยวิกฤต ความดันอาจตกจนหัวใจหยุดเต้นจาก (1) ยานำสลบขยายหลอดเลือด/กดหัวใจ (2) sympathetic drive ลดลงทันที (3) ความดันในทรวงอกเพิ่มจากการช่วยหายใจแรงดันบวก · <b>etomidate</b> ออกฤทธิ์ที่ GABA-A กดหัวใจและหลอดเลือดน้อย (เภสัชวิทยา ปี 2–3) · ข้อเสีย: ยับยั้ง 11β-hydroxylase ชั่วคราวหลังให้ครั้งเดียว ผลต่อการตายจากการศึกษาก่อนหน้ายังขัดแย้ง · <b>RSI trial (NEJM 2025)</b> ในผู้ใหญ่วิกฤต 2,365 ราย: ketamine ไม่ลดการตายเทียบ etomidate (รวมกลุ่ม sepsis) แต่เกิด cardiovascular collapse ระหว่างใส่ท่อมากกว่า (22.1% vs 17.0%) · propofol และ benzodiazepine ขนาดนำสลบทำให้ความดันตกมาก · ร่วมกับเตรียม vasopressor ให้สารน้ำ preoxygenate และลดขนาดยา · (Casey 2025: <b>etomidate ไม่ทำให้การตายต่างจาก ketamine แต่ภาวะไหลเวียนล้มเหลวระหว่างใส่ท่อน้อยกว่า</b>)",
- "wrong": {
-  "A": "propofol ขยายหลอดเลือดและกดการบีบตัวของหัวใจ ความดันตกมากในผู้ป่วยช็อก · จะถูกถ้าผู้ป่วยอีกรายเป็นผู้ใหญ่สุขภาพดี ความดันปกติ มาผ่าตัดไส้ติ่ง ต้องการนำสลบ — propofol",
-  "B": "diazepam ออกฤทธิ์ช้าและไม่แน่นอน ไม่มีขนาดนำสลบที่เชื่อถือได้ และกดการไหลเวียนเมื่อให้ขนาดสูง · ไม่มีสถานการณ์ใดที่ diazepam เป็นยานำสลบที่เหมาะสมสำหรับ rapid sequence intubation เพราะ RSI ต้องการยาที่ออกฤทธิ์เร็วและคาดการณ์ได้",
-  "C": "dexmedetomidine ออกฤทธิ์ช้า ทำให้ชีพจรช้าและความดันต่ำ ไม่ใช่ยานำสลบสำหรับ RSI · จะถูกถ้าผู้ป่วยอีกรายคาดว่าใส่ท่อยากมาก วางแผนใส่ท่อแบบ awake fiberoptic โดยต้องการให้ยังหายใจเองได้ ความดันปกติ — dexmedetomidine",
-  "E": "การให้ยาหย่อนกล้ามเนื้อโดยไม่ให้ยานำสลบทำให้ผู้ป่วยรู้สึกตัวขณะเป็นอัมพาต (awareness) และเกิดความทุกข์ทรมานรุนแรง · ไม่มีสถานการณ์ใดที่ no induction agent, paralytic only เป็นทางเลือกที่เหมาะสมในผู้ที่ยังรู้สึกตัว เพราะต้องให้ยานำสลบขนาดลดลงแทนการงดยา"
- },
- "trap": "ใช้ propofol ตามความเคยชิน หรือเชื่อว่า ‘ketamine ดีที่สุดสำหรับช็อกเสมอ’ — ในช็อก<b>เลือกยาที่ไหลเวียนคงที่ (etomidate)</b> และ RSI trial 2025 พบ ketamine ทำให้ cardiovascular collapse มากกว่า",
- "summary": [
-  "ใส่ท่อในช็อก: เสี่ยงความดันตก/หัวใจหยุดเต้นระหว่างและหลังใส่ท่อ",
-  "Etomidate: กดระบบไหลเวียนน้อย ขนาดราว 0.3 mg/kg",
-  "RSI trial 2025: ketamine ไม่ลดการตาย แต่ CV collapse มากกว่า etomidate",
-  "Propofol/benzodiazepine ขนาดนำสลบ → ความดันตกมาก",
-  "เตรียม vasopressor สารน้ำ และ preoxygenation ก่อนใส่ท่อ",
-  "Etomidate ยับยั้ง 11β-hydroxylase ชั่วคราว — ผลต่อการตายยังขัดแย้ง"
- ],
- "opinion": "เห็นด้วยกับคำตอบ D ความมั่นใจปานกลางถึงสูง — อ้าง RSI trial (NEJM 2025) · ketamine ยังเป็นทางเลือกที่หลายสถาบันใช้ (ช้อยไม่มี) · สิ่งที่สำคัญพอกันคือลดขนาดยาและเตรียม vasopressor",
- "mnemonic": "<b>'Shock tube → E for Etomidate, E for Even pressure'</b>",
- "guide": "Casey JD, et al. Ketamine or Etomidate for Tracheal Intubation of Critically Ill Adults (RSI trial) (N Engl J Med 2025); Acquisto NM, et al. Society of Critical Care Medicine Clinical Practice Guidelines for Rapid Sequence Intubation in the Critically Ill Adult Patient (Crit Care Med 2023;51:1411–1430)",
- "variants": [
-  "Status asthmaticus ต้องใส่ท่อช่วยหายใจ → ketamine (ขยายหลอดลม)",
-  "ใส่ท่อแล้วความดันตกทันที → push-dose vasopressor ตรวจ tension PTX/auto-PEEP ลดอัตราช่วยหายใจ",
-  "แผลไหม้เกิน 24–72 ชม. หรือ hyperkalemia → หลีกเลี่ยง succinylcholine ใช้ rocuronium แทน"
- ],
- "src": "Unit 2.2 Emergency · RSI in septic shock — induction agent · Treatment · ปี 4–5 (ER / ICU / Anesth) + เภสัชวิทยา ปี 2–3",
- "tags": ["2.2 Emergency", "2.3.10 Respiratory", "2.3.1 Infectious & parasitic", "2 Organ-system disorders", "2.3 Diseases by system"]
-}
+ {
+  "n": 160,
+  "stem": "A 70-year-old man with pneumonia and septic shock needs emergency tracheal intubation for worsening hypoxemia despite noninvasive ventilation. After 30 mL/kg of crystalloid, his blood pressure is 82/46 mmHg on norepinephrine 0.2 µg/kg/min, and pulse is 118/min. He has no history of adrenal disease and no drug allergies. Rapid sequence intubation with rocuronium is planned. Which is the most appropriate choice for induction?",
+  "opts": [
+   "Propofol",
+   "Diazepam",
+   "Dexmedetomidine",
+   "Etomidate",
+   "No induction agent, paralytic only"
+  ],
+  "ans": 3,
+  "interp": "ช็อกจากการติดเชื้อ ความดันต่ำทั้งที่ได้ norepinephrine · ต้องใส่ท่อด่วน → เลือกยานำสลบที่<b>กดระบบไหลเวียนน้อยที่สุด</b>",
+  "why": "ช่วงใส่ท่อช่วยหายใจในผู้ป่วยวิกฤต ความดันอาจตกจนหัวใจหยุดเต้นจาก (1) ยานำสลบขยายหลอดเลือด/กดหัวใจ (2) sympathetic drive ลดลงทันที (3) ความดันในทรวงอกเพิ่มจากการช่วยหายใจแรงดันบวก · <b>etomidate</b> ออกฤทธิ์ที่ GABA-A กดหัวใจและหลอดเลือดน้อย (เภสัชวิทยา ปี 2–3) · ข้อเสีย: ยับยั้ง 11β-hydroxylase ชั่วคราวหลังให้ครั้งเดียว ผลต่อการตายจากการศึกษาก่อนหน้ายังขัดแย้ง · <b>RSI trial (NEJM 2025)</b> ในผู้ใหญ่วิกฤต 2,365 ราย: ketamine ไม่ลดการตายเทียบ etomidate (รวมกลุ่ม sepsis) แต่เกิด cardiovascular collapse ระหว่างใส่ท่อมากกว่า (22.1% vs 17.0%) · propofol และ benzodiazepine ขนาดนำสลบทำให้ความดันตกมาก · ร่วมกับเตรียม vasopressor ให้สารน้ำ preoxygenate และลดขนาดยา · (Casey 2025: <b>etomidate ไม่ทำให้การตายต่างจาก ketamine แต่ภาวะไหลเวียนล้มเหลวระหว่างใส่ท่อน้อยกว่า</b>)",
+  "wrong": {
+   "A": "propofol ขยายหลอดเลือดและกดการบีบตัวของหัวใจ ความดันตกมากในผู้ป่วยช็อก · จะถูกถ้าผู้ป่วยอีกรายเป็นผู้ใหญ่สุขภาพดี ความดันปกติ มาผ่าตัดไส้ติ่ง ต้องการนำสลบ — propofol",
+   "B": "diazepam ออกฤทธิ์ช้าและไม่แน่นอน ไม่มีขนาดนำสลบที่เชื่อถือได้ และกดการไหลเวียนเมื่อให้ขนาดสูง · ไม่มีสถานการณ์ใดที่ diazepam เป็นยานำสลบที่เหมาะสมสำหรับ rapid sequence intubation เพราะ RSI ต้องการยาที่ออกฤทธิ์เร็วและคาดการณ์ได้",
+   "C": "dexmedetomidine ออกฤทธิ์ช้า ทำให้ชีพจรช้าและความดันต่ำ ไม่ใช่ยานำสลบสำหรับ RSI · จะถูกถ้าผู้ป่วยอีกรายคาดว่าใส่ท่อยากมาก วางแผนใส่ท่อแบบ awake fiberoptic โดยต้องการให้ยังหายใจเองได้ ความดันปกติ — dexmedetomidine",
+   "E": "การให้ยาหย่อนกล้ามเนื้อโดยไม่ให้ยานำสลบทำให้ผู้ป่วยรู้สึกตัวขณะเป็นอัมพาต (awareness) และเกิดความทุกข์ทรมานรุนแรง · ไม่มีสถานการณ์ใดที่ no induction agent, paralytic only เป็นทางเลือกที่เหมาะสมในผู้ที่ยังรู้สึกตัว เพราะต้องให้ยานำสลบขนาดลดลงแทนการงดยา"
+  },
+  "trap": "ใช้ propofol ตามความเคยชิน หรือเชื่อว่า ‘ketamine ดีที่สุดสำหรับช็อกเสมอ’ — ในช็อก<b>เลือกยาที่ไหลเวียนคงที่ (etomidate)</b> และ RSI trial 2025 พบ ketamine ทำให้ cardiovascular collapse มากกว่า",
+  "summary": [
+   "ใส่ท่อในช็อก: เสี่ยงความดันตก/หัวใจหยุดเต้นระหว่างและหลังใส่ท่อ",
+   "Etomidate: กดระบบไหลเวียนน้อย ขนาดราว 0.3 mg/kg",
+   "RSI trial 2025: ketamine ไม่ลดการตาย แต่ CV collapse มากกว่า etomidate",
+   "Propofol/benzodiazepine ขนาดนำสลบ → ความดันตกมาก",
+   "เตรียม vasopressor สารน้ำ และ preoxygenation ก่อนใส่ท่อ",
+   "Etomidate ยับยั้ง 11β-hydroxylase ชั่วคราว — ผลต่อการตายยังขัดแย้ง"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ D ความมั่นใจปานกลางถึงสูง — อ้าง RSI trial (NEJM 2025) · ketamine ยังเป็นทางเลือกที่หลายสถาบันใช้ (ช้อยไม่มี) · สิ่งที่สำคัญพอกันคือลดขนาดยาและเตรียม vasopressor",
+  "mnemonic": "<b>'Shock tube → E for Etomidate, E for Even pressure'</b>",
+  "guide": "Casey JD, et al. Ketamine or Etomidate for Tracheal Intubation of Critically Ill Adults (RSI trial) (N Engl J Med 2025); Acquisto NM, et al. Society of Critical Care Medicine Clinical Practice Guidelines for Rapid Sequence Intubation in the Critically Ill Adult Patient (Crit Care Med 2023;51:1411–1430)",
+  "variants": [
+   "Status asthmaticus ต้องใส่ท่อช่วยหายใจ → ketamine (ขยายหลอดลม)",
+   "ใส่ท่อแล้วความดันตกทันที → push-dose vasopressor ตรวจ tension PTX/auto-PEEP ลดอัตราช่วยหายใจ",
+   "แผลไหม้เกิน 24–72 ชม. หรือ hyperkalemia → หลีกเลี่ยง succinylcholine ใช้ rocuronium แทน"
+  ],
+  "src": "Unit 2.2 Emergency · RSI in septic shock — induction agent · Treatment · ปี 4–5 (ER / ICU / Anesth) + เภสัชวิทยา ปี 2–3",
+  "tags": [
+   "2.2 Emergency",
+   "2.3.10 Respiratory",
+   "2.3.1 Infectious & parasitic",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ }
 ]
