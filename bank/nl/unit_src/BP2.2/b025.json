@@ -1,0 +1,449 @@
+[
+{
+ "n": 241,
+ "stem": "A 24-year-old man is undergoing laparoscopic appendectomy under general anesthesia induced with propofol and succinylcholine and maintained with sevoflurane. Twenty-five minutes after induction, end-tidal CO₂ rises from 38 to 72 mmHg despite doubling the minute ventilation. Heart rate increases from 88 to 146/min with frequent ventricular ectopy, generalized muscle rigidity develops, and the CO₂ absorber canister is hot. Temperature is 38.9°C and rising. Arterial blood gas shows pH 7.03, PaCO₂ 78 mmHg, and HCO₃⁻ 20 mEq/L. Serum potassium is 5.8 mEq/L, and the ECG shows sinus tachycardia without peaked T waves. He had an uneventful tonsillectomy under general anesthesia at age 10. Sevoflurane has been discontinued, and he is being hyperventilated with 100% oxygen at high fresh gas flow. Which of the following is the most appropriate next step?",
+ "opts": [
+  "Bromocriptine via nasogastric tube",
+  "Cyproheptadine via nasogastric tube",
+  "Intravenous dantrolene",
+  "Propylthiouracil via nasogastric tube",
+  "Intravenous phentolamine"
+ ],
+ "ans": 2,
+ "interp": "ระหว่างได้ยาดมสลบ (sevoflurane) + succinylcholine เกิดภาวะ hypermetabolic: <b>ETCO₂ สูงขึ้นทั้งที่เพิ่มการหายใจเป็นสองเท่า</b> (อาการแรกสุด) หัวใจเต้นเร็ว ventricular ectopy กล้ามเนื้อแข็งทั้งตัว CO₂ absorber ร้อน ไข้ขึ้นเรื่อย ๆ · ABG = respiratory acidosis ร่วมกับ metabolic acidosis (acute respiratory acidosis ควรมี HCO₃⁻ ราว 28 แต่ได้ 20) · K สูง → <b>malignant hyperthermia</b> · หยุดยากระตุ้นและ hyperventilate แล้ว → <b>dantrolene ทางหลอดเลือดดำทันที</b>",
+ "why": "MH เป็นโรคทางพันธุกรรมของกล้ามเนื้อลาย (ส่วนใหญ่ <b>RYR1</b> ส่วนน้อย CACNA1S/STAC3 ถ่ายทอดแบบ autosomal dominant) · ยาดมสลบกลุ่ม volatile และ succinylcholine ทำให้ ryanodine receptor ปล่อย Ca²⁺ จาก sarcoplasmic reticulum ไม่หยุด → กล้ามเนื้อหดตัวค้าง ใช้ ATP มหาศาล → สร้าง CO₂ ความร้อน lactate · เซลล์กล้ามเนื้อสลาย → K สูง myoglobinuria CK สูง (สรีรวิทยากล้ามเนื้อ/เภสัช ปี 1–2) · <b>เคยดมยาสลบปกติไม่ตัด MH</b> · dantrolene ออกฤทธิ์ที่ RYR1 ลดการปล่อย Ca²⁺ จึงหยุดกลไกต้นเหตุ · การจัดการ: หยุดยากระตุ้น เรียกความช่วยเหลือ hyperventilate O₂ 100% flow สูง เปลี่ยนเป็น TIVA · <b>dantrolene 2.5 mg/kg IV เร็ว ให้ซ้ำจน ETCO₂ อุณหภูมิ และหัวใจเต้นเร็วสงบ</b> · ลดอุณหภูมิ (หยุดเมื่อราว 38.5 °C) · รักษา K สูง (Ca insulin–glucose) acidosis (NaHCO₃ เมื่อ pH &lt; 7.2) หัวใจเต้นผิดจังหวะ (amiodarone/β-blocker · <b>ห้ามใช้ CCB ร่วมกับ dantrolene</b> เพราะทำให้ K สูงและหัวใจล้มเหลว) ให้ปัสสาวะออก > 2 mL/kg/ชม. · เฝ้าใน ICU ≥ 24 ชม. (กลับเป็นซ้ำ CK DIC) แล้วส่งตรวจผู้ป่วยและครอบครัว · (EMHG 2020 ทบทวน 2024: <b>dantrolene เริ่ม 2.5 mg/kg ทางหลอดเลือดดำและให้ซ้ำจนอาการ hypermetabolic สงบ</b>)",
+ "wrong": {
+  "A": "NMS เกิดในหลายวันหลังได้ยาต้านโรคจิต ไม่เกิดภายในไม่กี่นาทีหลังยาดมสลบพร้อม ETCO₂ พุ่ง · จะถูกถ้าผู้ป่วยอีกรายเป็นโรคจิตเภทได้ haloperidol ฉีดซ้ำหลายครั้งใน 3 วัน มีไข้ 39.6 °C กล้ามเนื้อแข็งแบบ lead-pipe สับสน ความดันแกว่ง CK 18,000 U/L และไม่ดีขึ้นหลังหยุดยาต้านโรคจิต ให้สารน้ำ ลดอุณหภูมิ และ lorazepam แล้ว — bromocriptine ทางสาย NG",
+  "B": "serotonin syndrome มี clonus reflex ไว ม่านตาขยาย หลังได้ยากลุ่ม serotonergic ไม่มีประวัติยาดังกล่าวและอาการเกิดตามยาดมสลบ · จะถูกถ้าผู้ป่วยอีกรายกิน sertraline อยู่ ได้ tramadol หลังผ่าตัดแล้วกระสับกระส่าย clonus ที่ข้อเท้า reflex ไว ม่านตาขยาย ไข้ 38.4 °C ไม่ดีขึ้นหลังหยุดยาและให้ benzodiazepine — cyproheptadine ทางสาย NG",
+  "D": "thyroid storm ไม่ทำให้กล้ามเนื้อแข็งหรือ ETCO₂ พุ่งเร็วขนาดนี้ และไม่มีประวัติไทรอยด์เป็นพิษ · จะถูกถ้าผู้ป่วยอีกรายเป็น Graves ที่ขาดยา มาด้วยไข้ 39.5 °C AF เร็ว 150 สับสน ได้ propranolol และ hydrocortisone แล้ว — propylthiouracil ทางสาย NG (ให้ iodine ตามหลังยาต้านไทรอยด์อย่างน้อย 1 ชม.)",
+  "E": "วิกฤต pheochromocytoma เด่นที่ความดันพุ่งเป็นพัก ๆ ไม่มีกล้ามเนื้อแข็งหรือ ETCO₂ เพิ่มมาก · จะถูกถ้าผู้ป่วยอีกรายกำลังผ่าตัดก้อนต่อมหมวกไตที่ไม่ได้เตรียม α-blocker ระหว่างจับก้อนความดันพุ่งเป็น 250/130 mmHg ชีพจร 140 ไม่มีกล้ามเนื้อแข็งและ ETCO₂ ปกติ — phentolamine ทางหลอดเลือดดำ"
+ },
+ "trap": "เห็นว่าเคยดมยาสลบผ่าตัดทอนซิลโดยไม่มีปัญหาจึงตัด MH หรือรอไข้สูงก่อน — <b>ETCO₂ สูงขึ้นทั้งที่เพิ่มการหายใจ = อาการแรก ไข้มาทีหลัง · ให้ dantrolene ทันที</b>",
+ "summary": [
+  "ตัวกระตุ้น: ยาดมสลบ volatile + succinylcholine · ยีน RYR1 · เคยดมยาปกติไม่ตัด MH",
+  "อาการแรก: ETCO₂ สูงขึ้นทั้งที่เพิ่มการหายใจ หัวใจเต้นเร็ว กล้ามเนื้อแข็ง/masseter spasm · ไข้มาช้า",
+  "ทันที: หยุดยากระตุ้น เรียกความช่วยเหลือ O₂ 100% flow สูง hyperventilate เปลี่ยนเป็น TIVA",
+  "dantrolene 2.5 mg/kg IV ให้ซ้ำจน ETCO₂ อุณหภูมิ และชีพจรลดลง",
+  "รักษาร่วม: ลดอุณหภูมิ K สูง acidosis หัวใจเต้นผิดจังหวะ (ห้าม CCB) ปัสสาวะ > 2 mL/kg/ชม.",
+  "หลังวิกฤต: ICU ≥ 24 ชม. เฝ้า CK myoglobin DIC การกลับเป็นซ้ำ · ตรวจยืนยันผู้ป่วยและญาติ"
+ ],
+ "opinion": "เห็นด้วยกับคำตอบ C ความมั่นใจสูง — ลักษณะครบทั้ง ETCO₂ เพิ่มไม่ตอบสนองต่อการหายใจ กล้ามเนื้อแข็ง และ mixed acidosis ระหว่างได้ยากระตุ้น · ทุกห้องผ่าตัดที่ใช้ยาดมสลบต้องมี dantrolene พร้อมใช้ทันที",
+ "mnemonic": "<b>'Some Hot Dude Better Give Iced Fluids Fast'</b> — Stop triggers · Hyperventilate · Dantrolene · Bicarbonate · Glucose–insulin · Iced cooling · Fluids/urine output · Fast HR treatment",
+ "guide": "Glahn KPE, et al. Recognizing and managing a malignant hyperthermia crisis: guidelines from the European Malignant Hyperthermia Group (Br J Anaesth 2020;125:133–140; reviewed v2024); Association of Anaesthetists. Quick Reference Handbook 3-8: Malignant hyperthermia crisis (2021)",
+ "variants": [
+  "เด็กได้ succinylcholine แล้วอ้าปากไม่ได้ (masseter spasm) โดยไม่มีอาการอื่น → เฝ้าระวัง MH ตรวจ CK/myoglobin พิจารณาหยุดยาดม",
+  "ผู้ป่วยรู้ว่าไวต่อ MH มาผ่าตัด → ใช้ TIVA/ยาชาเฉพาะที่ ล้างเครื่องดมยาหรือใช้ activated charcoal filter",
+  "หลังวิกฤต MH ปัสสาวะสีโคล่า CK 60,000 U/L → rhabdomyolysis: สารน้ำมาก เฝ้า K และไต"
+ ],
+ "src": "Unit 2.2 Emergency · Malignant hyperthermia → dantrolene · Treatment · ปี 4–5 (Anes / Sx) + สรีรวิทยากล้ามเนื้อ/เภสัช ปี 1–2",
+ "tags": [
+  "2.2 Emergency",
+  "2.3.18 Injury & poisoning",
+  "2.3.19 External causes",
+  "2 Organ-system disorders",
+  "2.3 Diseases by system"
+ ]
+},
+{
+ "n": 242,
+ "stem": "A 27-year-old woman with ulcerative colitis diagnosed 2 years ago, maintained on oral mesalazine, has had 9 bloody stools per day for 5 days. Temperature is 38.1°C, pulse 104/min, and blood pressure 112/70 mmHg. The abdomen is mildly tender without guarding, and bowel sounds are present. Hemoglobin is 9.6 g/dL, CRP 86 mg/L, and albumin 2.8 g/dL. Stool testing for Clostridioides difficile is negative. A plain abdominal radiograph shows a transverse colon diameter of 4.5 cm without free air. Flexible sigmoidoscopy shows deep ulcers, and biopsies have been sent for cytomegalovirus. She has been started on subcutaneous enoxaparin prophylaxis and intravenous fluids. Which of the following is the most appropriate treatment now?",
+ "opts": [
+  "Intravenous methylprednisolone",
+  "High-dose oral mesalazine",
+  "Intravenous infliximab",
+  "Oral vancomycin",
+  "Emergency subtotal colectomy"
+ ],
+ "ans": 0,
+ "interp": "UC ถ่ายเป็นเลือด 9 ครั้ง/วัน + มีอาการทั่วร่างกาย (ไข้ > 37.8 °C ชีพจร > 90 Hb &lt; 10.5 CRP > 30) → <b>acute severe ulcerative colitis</b> ตามเกณฑ์ Truelove–Witts · ลำไส้ใหญ่ 4.5 cm ยังไม่ใช่ toxic megacolon ไม่ทะลุ C. difficile ลบ → เริ่ม <b>corticosteroid ทางหลอดเลือดดำ</b> (methylprednisolone 60 mg/วัน) แล้วประเมินวันที่ 3",
+ "why": "UC อักเสบที่เยื่อบุต่อเนื่องจากทวารหนักขึ้นไป · ในการกำเริบรุนแรง การอักเสบลึกถึงชั้นกล้ามเนื้อ → ลำไส้ใหญ่ขยาย (toxic megacolon) และทะลุได้ (พยาธิ/ภูมิคุ้มกัน ปี 2–3) · ASUC เป็นภาวะฉุกเฉิน: รับไว้ ดูแลร่วมกับศัลยแพทย์ลำไส้ตั้งแต่วันแรก · ตรวจหา C. difficile และ CMV (ชิ้นเนื้อ) · ภาพรังสีช่องท้อง · แก้ K/Mg · <b>LMWH ป้องกันลิ่มเลือดแม้ถ่ายเป็นเลือด</b> (IBD กำเริบเสี่ยง VTE สูง) · เลี่ยงยาหยุดถ่าย opioid anticholinergic NSAID (กระตุ้น megacolon) · <b>IV methylprednisolone 60 mg/วัน หรือ hydrocortisone 100 mg ทุก 6 ชม.</b> · ประเมินวันที่ 3: ถ่าย > 8 ครั้ง หรือ 3–8 ครั้งร่วมกับ CRP > 45 mg/L (Oxford/Travis) ทำนายการตัดลำไส้ ~85% → rescue ด้วย infliximab หรือ ciclosporin หรือผ่าตัด · ผ่าตัดฉุกเฉินเมื่อทะลุ เลือดออกมาก หรือ megacolon ที่ไม่ดีขึ้น · (ECCO 2022: <b>ASUC เริ่มด้วย corticosteroid ทางหลอดเลือดดำ แล้วประเมินการตอบสนองราววันที่ 3 เพื่อพิจารณา rescue therapy</b>)",
+ "wrong": {
+  "B": "mesalazine ใช้ใน UC กำเริบเล็กน้อย–ปานกลาง ผู้ป่วยได้อยู่แล้วและมีอาการทั่วร่างกายรุนแรง · จะถูกถ้าผู้ป่วยอีกรายเป็น UC ทั้งลำไส้ใหญ่ ถ่ายเป็นเลือด 4 ครั้ง/วัน ไม่มีไข้ ชีพจร 80 Hb 12.8 g/dL CRP 8 mg/L และยังไม่เคยได้ยา — mesalazine ชนิดกินขนาดสูง (เช่น 4.8 g/วัน)",
+  "C": "infliximab เป็น rescue therapy เมื่อไม่ตอบสนองต่อ IV steroid ไม่ใช่ยาตัวแรก · จะถูกถ้าผู้ป่วยอีกรายเป็น ASUC ได้ IV methylprednisolone ครบ 3 วันแล้วยังถ่ายเป็นเลือด 9 ครั้ง/วัน CRP 70 mg/L ไม่พบ CMV หรือ C. difficile และไม่มี megacolon — infliximab ทางหลอดเลือดดำ",
+  "D": "ตรวจ C. difficile แล้วลบ · จะถูกถ้าผู้ป่วยอีกรายเป็น UC ที่ท้องเสียเพิ่มขึ้นหลังได้ amoxicillin–clavulanate ตรวจพบ C. difficile toxin ไม่มีอาการรุนแรง และโรงพยาบาลไม่มี fidaxomicin — vancomycin ชนิดกิน 125 mg วันละ 4 ครั้ง 10 วัน",
+  "E": "ยังไม่มีลำไส้ทะลุ เลือดออกมาก หรือ toxic megacolon และยังไม่ได้ลอง steroid · จะถูกถ้าผู้ป่วยอีกรายเป็น ASUC ที่ภาพรังสีพบลมใต้กระบังลมและท้องแข็งทั้งท้อง (ลำไส้ใหญ่ทะลุ) — subtotal colectomy + ileostomy ฉุกเฉิน"
+ },
+ "trap": "ข้ามไปให้ biologic หรือส่งผ่าตัดทันที หรือให้ยาหยุดถ่าย — <b>ASUC เริ่ม IV steroid + LMWH ประเมินวันที่ 3 แล้วจึง rescue/ผ่าตัด</b>",
+ "summary": [
+  "Truelove–Witts: ถ่ายเป็นเลือด ≥ 6 ครั้ง/วัน + อย่างน้อย 1 ข้อ: ชีพจร > 90 ไข้ > 37.8 °C Hb &lt; 10.5 ESR > 30 หรือ CRP > 30",
+  "รับไว้ ดูแลร่วมกับศัลยแพทย์ · ตรวจ C. difficile CMV ภาพรังสีช่องท้อง",
+  "IV methylprednisolone 60 mg/วัน หรือ hydrocortisone 100 mg ทุก 6 ชม. + LMWH",
+  "เลี่ยงยาหยุดถ่าย opioid anticholinergic NSAID",
+  "วันที่ 3: ถ่าย > 8 หรือ 3–8 + CRP > 45 → infliximab/ciclosporin หรือผ่าตัด",
+  "ผ่าตัดฉุกเฉิน: ทะลุ เลือดออกมาก toxic megacolon ที่ไม่ดีขึ้น"
+ ],
+ "opinion": "เห็นด้วยกับคำตอบ A ความมั่นใจสูง — ทุกแนวทาง (ECCO, BSG) ตรงกัน · จุดที่มักลืมคือ LMWH ป้องกันลิ่มเลือดและการให้ศัลยแพทย์ร่วมดูตั้งแต่วันแรก",
+ "mnemonic": "<b>'ASUC: Steroids on day 1, Score on day 3, Surgeon from day 1'</b>",
+ "guide": "Raine T, et al. ECCO Guidelines on Therapeutics in Ulcerative Colitis: Medical Treatment (J Crohns Colitis 2022;16:2–17); Moran GW, et al. British Society of Gastroenterology guidelines on inflammatory bowel disease in adults: 2025 (Gut 2025;74:s1–s101); Travis SP, et al. Predicting outcome in severe ulcerative colitis (Gut 1996;38:905–910)",
+ "variants": [
+  "ASUC ไม่ตอบสนอง steroid ชิ้นเนื้อพบ CMV inclusion → ganciclovir ทางหลอดเลือดดำ",
+  "ASUC ภาพรังสีลำไส้ใหญ่ขวาง 7 cm ไข้สูง ชีพจรเร็ว → toxic megacolon: NPO + IV steroid + ประเมินผ่าตัดใน 24–72 ชม.",
+  "UC กำเริบรุนแรงในหญิงตั้งครรภ์ 20 สัปดาห์ → IV steroid และ LMWH ได้เช่นเดิม"
+ ],
+ "src": "Unit 2.2 Emergency · Acute severe ulcerative colitis → IV corticosteroid · Treatment · ปี 4–5 (Med / GI / Sx) + พยาธิ/ภูมิคุ้มกัน ปี 2–3",
+ "tags": [
+  "2.2 Emergency",
+  "2.3.11 Digestive",
+  "2 Organ-system disorders",
+  "2.3 Diseases by system"
+ ]
+},
+{
+ "n": 243,
+ "stem": "A 46-year-old man who farms maize in Nan Province has had fever, severe headache, and myalgia for 7 days. Temperature is 39.2°C, pulse 96/min, and blood pressure 118/74 mmHg. There is bilateral conjunctival injection and a faint maculopapular rash on the trunk. A painless, 8-mm round black crusted lesion surrounded by a red rim is found in the right groin, with tender ipsilateral inguinal lymph nodes. There is no calf tenderness, jaundice, or bleeding. WBC is 7,800/μL, platelet count 96,000/μL, AST 112 U/L, ALT 96 U/L, and creatinine 1.0 mg/dL. Dengue NS1 antigen and IgM are negative. What is the most likely diagnosis?",
+ "opts": [
+  "Leptospirosis",
+  "Dengue fever",
+  "Murine typhus",
+  "Cutaneous anthrax",
+  "Scrub typhus"
+ ],
+ "ans": 4,
+ "interp": "ชาวไร่ภาคเหนือ ไข้ ปวดศีรษะ ปวดกล้ามเนื้อ 7 วัน ผื่น ตาแดง + <b>แผลไม่เจ็บสีดำขอบแดงในซอกขาหนีบ (eschar)</b> + <b>ต่อมน้ำเหลืองโตบริเวณเดียวกัน</b> + เกล็ดเลือดต่ำ AST/ALT สูง → <b>scrub typhus</b> (Orientia tsutsugamushi) · รักษา doxycycline",
+ "why": "Orientia tsutsugamushi เป็นแบคทีเรียอยู่ในเซลล์ ติดต่อจาก<b>ตัวอ่อนไรอ่อน (chigger)</b> ที่อยู่ในพงหญ้า ไร่ ชายป่า (จุลชีววิทยา ปี 2) · เชื้อแบ่งตัวที่ตำแหน่งกัด → เนื้อตายเป็น eschar แล้วเข้าทางน้ำเหลือง (ต่อมน้ำเหลืองโต) และกระจายเข้า endothelium/macrophage → หลอดเลือดอักเสบ → ผื่น ปอดอักเสบ สมองอักเสบ ไตวาย · ไรชอบกัดที่ที่อับชื้นและเสื้อผ้ารัด (ขาหนีบ รักแร้ เอว ใต้ราวนม) จึงต้อง<b>ตรวจหา eschar ทั่วตัว</b> · lab: เกล็ดเลือดต่ำ transaminase สูง WBC ปกติ · ยืนยันด้วย IgM (ELISA/IFA) หรือ PCR จาก eschar/เลือด (Weil–Felix ไม่ใช้แล้ว) แต่<b>ไม่ต้องรอผลจึงเริ่มยา</b> · รักษา doxycycline 100 mg วันละ 2 ครั้ง 7 วัน ไข้มักลงใน 24–48 ชม. · ตั้งครรภ์/เด็กเล็กใช้ azithromycin · รุนแรง (อวัยวะล้มเหลว) → doxycycline + azithromycin ทางหลอดเลือดดำ (INTREST 2023) · (CDC 2024: <b>scrub typhus มีไข้ ปวดศีรษะ ปวดกล้ามเนื้อ และ eschar · doxycycline เป็นยาหลัก</b>)",
+ "wrong": {
+  "A": "leptospirosis ไม่มี eschar หรือต่อมน้ำเหลืองโตเฉพาะที่ มักมีประวัติลุยน้ำ ปวดน่องกดเจ็บ ตัวเหลือง ไตวาย · จะถูกถ้าผู้ป่วยอีกรายลุยน้ำท่วมทำนาเมื่อ 10 วันก่อน ไข้สูง ปวดน่องกดเจ็บมาก conjunctival suffusion ตัวเหลือง creatinine 3.2 mg/dL ตรวจทั่วตัวไม่พบ eschar — leptospirosis",
+  "B": "ไข้วันที่ 7 แล้วทั้ง NS1 และ IgM ลบ WBC ไม่ต่ำ และ dengue ไม่มี eschar · จะถูกถ้าผู้ป่วยอีกรายไข้สูงวันที่ 3 ปวดกระบอกตา tourniquet test บวก WBC 2,600/μL เกล็ดเลือด 85,000/μL NS1 บวก — dengue fever",
+  "C": "murine typhus ติดจากหมัดหนูในเมือง/ตลาด โดยทั่วไปไม่มี eschar และต่อมน้ำเหลืองไม่โตเฉพาะที่ · จะถูกถ้าผู้ป่วยอีกรายเป็นแม่ค้าในตลาดกลางเมืองที่มีหนูชุก ไข้ ปวดศีรษะ ผื่นที่ลำตัว ตรวจทั่วตัวไม่พบ eschar และตรวจพบ IgM ต่อ Rickettsia typhi — murine typhus",
+  "D": "แผล anthrax ดำไม่เจ็บเช่นกัน แต่บวมน้ำรอบแผลมากและมีตุ่มน้ำล้อม มีประวัติสัมผัสสัตว์ป่วย/หนังสัตว์ · จะถูกถ้าผู้ป่วยอีกรายชำแหละวัวที่ตายเองเมื่อ 4 วันก่อน แล้วมีแผลไม่เจ็บที่แขน ตรงกลางดำ ล้อมด้วยตุ่มน้ำและบวมมาก ย้อมแกรมพบ gram-positive rods เรียงเป็นสาย — cutaneous anthrax"
+ },
+ "trap": "เห็นตาแดง ปวดกล้ามเนื้อ เกล็ดเลือดต่ำ จึงตอบ leptospirosis หรือ dengue โดยไม่ได้มองแผลที่ขาหนีบ — <b>ไข้เฉียบพลันในชาวไร่ + eschar + ต่อมน้ำเหลืองโต = scrub typhus</b>",
+ "summary": [
+  "เชื้อ Orientia tsutsugamushi · ตัวอ่อนไรอ่อน (chigger) กัด · ทำไร่ เดินป่า พงหญ้า",
+  "ไข้ ปวดศีรษะ ปวดกล้ามเนื้อ ผื่น maculopapular ตาแดง ต่อมน้ำเหลืองโต",
+  "eschar ไม่เจ็บ ดำ ขอบแดง ในที่อับ (ขาหนีบ รักแร้ เอว) — ต้องตรวจหาทั่วตัว",
+  "lab: เกล็ดเลือดต่ำ AST/ALT สูง · ยืนยัน IgM (ELISA/IFA) หรือ PCR จาก eschar",
+  "doxycycline 100 mg วันละ 2 ครั้ง 7 วัน ไข้ลงใน 24–48 ชม. · ตั้งครรภ์ใช้ azithromycin",
+  "รุนแรง (อวัยวะล้มเหลว): doxycycline + azithromycin ทางหลอดเลือดดำ"
+ ],
+ "opinion": "เห็นด้วยกับคำตอบ E ความมั่นใจสูง — eschar ร่วมต่อมน้ำเหลืองโตบริเวณเดียวกันในชาวไร่เป็นลักษณะเด่น · eschar พบไม่ทุกราย และเห็นยากในผิวคล้ำ ถ้าไม่พบแต่สงสัยควรให้ doxycycline ไปก่อน",
+ "mnemonic": "<b>'Scrub typhus = a black Scab in a Sweaty Spot'</b>",
+ "guide": "CDC. Clinical Overview of Scrub Typhus (2024); Varghese GM, et al. Intravenous Doxycycline, Azithromycin, or Both for Severe Scrub Typhus — INTREST (N Engl J Med 2023;388:792–803); Loscalzo J, et al. Harrison's Principles of Internal Medicine, 22nd ed. (2025) — Rickettsial Diseases",
+ "variants": [
+  "scrub typhus ในหญิงตั้งครรภ์ 20 สัปดาห์ → azithromycin",
+  "scrub typhus ไข้วันที่ 8 หอบ SpO₂ 88% creatinine 2.4 mg/dL → doxycycline + azithromycin ทางหลอดเลือดดำ",
+  "ไข้ไม่ทราบสาเหตุในชาวนา หลังให้ doxycycline ไข้ลงใน 36 ชม. → สนับสนุนโรคกลุ่ม rickettsia"
+ ],
+ "src": "Unit 2.2 Emergency · Scrub typhus · Diagnosis · ปี 4–5 (Med / ID) + จุลชีววิทยา ปี 2",
+ "tags": [
+  "2.2 Emergency",
+  "2.3.1 Infectious & parasitic",
+  "2 Organ-system disorders",
+  "2.3 Diseases by system"
+ ]
+},
+{
+ "n": 244,
+ "stem": "A 32-year-old man who works in a forested area along the border in Tak Province has had fever with chills every other day for 5 days. He is alert, eating well, and has no jaundice, bleeding, or respiratory distress. Temperature is 38.8°C and blood pressure 120/76 mmHg. Thick and thin blood films show Plasmodium vivax at 4,200/μL with no P. falciparum. Hemoglobin is 12.4 g/dL, platelet count 88,000/μL, glucose 102 mg/dL, and creatinine 0.9 mg/dL. A quantitative G6PD test shows 12% of normal activity. A 3-day course of chloroquine is started. Which of the following is the most appropriate regimen to prevent relapse?",
+ "opts": [
+  "Primaquine 0.5 mg/kg daily for 14 days",
+  "Primaquine 0.75 mg/kg weekly for 8 weeks",
+  "Tafenoquine 300 mg single dose",
+  "Primaquine 0.25 mg/kg single dose",
+  "Chloroquine 300 mg base once weekly"
+ ],
+ "ans": 1,
+ "interp": "P. vivax ไม่รุนแรง (รู้สึกตัวดี ไม่มีภาวะแทรกซ้อนตามเกณฑ์ WHO) ได้ chloroquine กำจัดเชื้อในเลือดแล้ว · ต้อง radical cure กำจัด hypnozoite ในตับ · G6PD <b>12% (&lt; 30% = ขาด)</b> → primaquine รายวันเสี่ยงเม็ดเลือดแดงแตกรุนแรง และห้าม tafenoquine → <b>primaquine 0.75 mg/kg สัปดาห์ละครั้ง 8 สัปดาห์</b> ภายใต้การติดตามใกล้ชิด",
+ "why": "P. vivax/ovale สร้าง<b>hypnozoite</b> หลบในเซลล์ตับ → กลับเป็นซ้ำหลายสัปดาห์–เดือน · chloroquine/ACT ฆ่าเฉพาะระยะในเลือด จึงต้องใช้ 8-aminoquinoline (primaquine, tafenoquine) · เมแทบอไลต์ของยาสร้าง reactive oxygen species · เม็ดเลือดแดงที่ขาด G6PD สร้าง NADPH ไม่พอ → glutathione ไม่ถูกฟื้นสภาพ → hemoglobin ถูกออกซิไดซ์เป็น Heinz body → เม็ดเลือดแดงแตก (ชีวเคมี ปี 1–2) · การแตกขึ้นกับขนาดยาต่อครั้ง การให้ขนาดสูงสัปดาห์ละครั้งทำให้เม็ดเลือดแดงอายุน้อยที่มี G6PD มากกว่ามาแทนระหว่างครั้ง · WHO: ตรวจ G6PD ก่อน · > 70% → primaquine 1 mg/kg/วัน 7 วัน หรือ 0.5 mg/kg/วัน 14 วัน หรือ tafenoquine ครั้งเดียว (ร่วมกับ chloroquine) · 30–70% (หญิง heterozygous) → 0.5 mg/kg/วัน 14 วัน · <b>&lt; 30% → 0.75 mg/kg สัปดาห์ละครั้ง 8 สัปดาห์</b> เฝ้าดูซีด ปัสสาวะสีเข้ม · ห้าม primaquine ในหญิงตั้งครรภ์ ทารกอายุ &lt; 1 เดือน และหญิงที่ให้นมทารกอายุ &lt; 1 เดือน · (WHO guidelines for malaria 2025: <b>ผู้ที่ขาด G6PD พิจารณา primaquine 0.75 mg base/kg สัปดาห์ละครั้ง 8 สัปดาห์ ภายใต้การดูแลใกล้ชิดเรื่องเม็ดเลือดแดงแตก</b>)",
+ "wrong": {
+  "A": "ขนาดรายวันในผู้ที่มี G6PD &lt; 30% ทำให้เม็ดเลือดแดงแตกรุนแรง · จะถูกถ้าผู้ป่วยอีกรายเป็นหญิงไม่ตั้งครรภ์ ไม่ได้ให้นมบุตร ติดเชื้อ vivax ได้ chloroquine แล้ว ตรวจ G6PD เชิงปริมาณได้ 55% ของปกติ (ระดับกลาง) — primaquine 0.5 mg/kg/วัน 14 วัน",
+  "C": "tafenoquine ออกฤทธิ์นานหยุดยาไม่ได้ ใช้ได้เฉพาะ G6PD > 70% · จะถูกถ้าผู้ป่วยอีกรายเป็นชายอายุ 30 ปีติดเชื้อ vivax ได้ chloroquine แล้ว G6PD เชิงปริมาณ 95% ของปกติ เป็นแรงงานข้ามแดนที่กินยาครบ 7–14 วันหรือกลับมาติดตามไม่ได้ — tafenoquine 300 mg ครั้งเดียว",
+  "D": "ไม่มีสถานการณ์ใดที่ primaquine 0.25 mg/kg ครั้งเดียวป้องกันการกลับเป็นซ้ำได้ เพราะขนาดรวมต่ำมากเมื่อเทียบกับขนาดที่ใช้ฆ่า hypnozoite (ขนาดรวมหลาย mg/kg ตลอดหลายวัน) — ขนาดนี้ใช้ทำลาย gametocyte ของ P. falciparum เพื่อลดการแพร่เชื้อ",
+  "E": "chloroquine รายสัปดาห์เพียงกดการกลับเป็นซ้ำชั่วคราว ไม่ได้กำจัด hypnozoite ใช้เมื่อห้ามให้ primaquine · จะถูกถ้าผู้ป่วยอีกรายเป็นหญิงตั้งครรภ์ 24 สัปดาห์ติดเชื้อ vivax รักษาด้วย chloroquine ครบแล้ว — chloroquine 300 mg base สัปดาห์ละครั้งจนคลอดและให้นมบุตรครบ แล้วจึงพิจารณา primaquine"
+ },
+ "trap": "ให้ primaquine 14 วันโดยไม่ดูผล G6PD หรือคิดว่าขาด G6PD ห้าม primaquine เด็ดขาด — <b>G6PD &lt; 30% → 0.75 mg/kg สัปดาห์ละครั้ง × 8 สัปดาห์</b>",
+ "summary": [
+  "vivax/ovale มี hypnozoite ในตับ → ต้อง radical cure ด้วย 8-aminoquinoline",
+  "ตรวจ G6PD ก่อนทุกราย: > 70% → primaquine 7 หรือ 14 วัน หรือ tafenoquine ครั้งเดียว",
+  "G6PD 30–70% (หญิง heterozygous) → primaquine 0.5 mg/kg/วัน 14 วัน",
+  "G6PD &lt; 30% → primaquine 0.75 mg/kg สัปดาห์ละครั้ง 8 สัปดาห์ เฝ้าดูซีด ปัสสาวะสีเข้ม",
+  "ห้าม primaquine: ตั้งครรภ์ ทารก &lt; 1 เดือน หญิงให้นมทารก &lt; 1 เดือน → chloroquine รายสัปดาห์ไปก่อน",
+  "falciparum: primaquine 0.25 mg/kg ครั้งเดียวเพื่อลดการแพร่เชื้อ ไม่ต้องตรวจ G6PD"
+ ],
+ "opinion": "เห็นด้วยกับคำตอบ B ความมั่นใจสูง — ตรงกับ WHO 2025 (คำแนะนำแบบมีเงื่อนไข หลักฐานส่วนใหญ่เป็นการศึกษาเชิงสังเกต) · ต้องนัดตรวจ Hb และสอนสังเกตปัสสาวะสีเข้มทุกสัปดาห์",
+ "mnemonic": "<b>'G6PD low → go slow: 0.75 once a week for 8'</b>",
+ "guide": "World Health Organization. WHO guidelines for malaria (13 August 2025); Taylor WRJ, et al. Weekly primaquine for radical cure of patients with Plasmodium vivax malaria and glucose-6-phosphate dehydrogenase deficiency (PLoS Negl Trop Dis 2023;17:e0011522)",
+ "variants": [
+  "ได้ primaquine รายวันวันที่ 3 แล้วปัสสาวะสีโค้ก Hb ลดลง 3 g/dL → หยุด primaquine ตรวจ G6PD ดูแลเม็ดเลือดแดงแตก",
+  "vivax กลับเป็นซ้ำ 2 เดือนหลังได้ chloroquine อย่างเดียว → relapse จาก hypnozoite: รักษาซ้ำ + radical cure ตามระดับ G6PD",
+  "vivax ที่มี parasitemia ต่ำแต่ซึม ชัก → severe malaria: IV artesunate ก่อน แล้วค่อย radical cure"
+ ],
+ "src": "Unit 2.2 Emergency · P. vivax + G6PD deficiency → weekly primaquine · Treatment · ปี 4–5 (Med / ID) + ชีวเคมี ปี 1–2",
+ "tags": [
+  "2.2 Emergency",
+  "2.3.1 Infectious & parasitic",
+  "2.3.3 Blood & immune",
+  "2 Organ-system disorders",
+  "2.3 Diseases by system"
+ ]
+},
+{
+ "n": 245,
+ "stem": "A 54-year-old man developed a sudden, severe headache 6 hours ago while lifting a heavy box, followed by vomiting and double vision. He has had decreased libido for 2 years. He is drowsy but oriented. Blood pressure is 88/56 mmHg, pulse 112/min, and temperature 37.6°C. The right eyelid is drooping, and the right eye is deviated down and out with a dilated pupil. Confrontation testing shows a bitemporal visual field defect, and visual acuity is 6/9 in both eyes. Serum sodium is 129 mEq/L, potassium 4.1 mEq/L, and glucose 62 mg/dL. Noncontrast CT of the brain shows a 2.8-cm sellar mass with hyperdense areas and no subarachnoid blood. Blood has been drawn for cortisol and other pituitary hormones, and an intravenous saline bolus has been started. Which of the following is the most appropriate next step?",
+ "opts": [
+  "Oral cabergoline",
+  "Oral nimodipine",
+  "Intravenous 3% saline bolus",
+  "Intravenous hydrocortisone",
+  "Emergency transsphenoidal decompression"
+ ],
+ "ans": 3,
+ "interp": "ปวดศีรษะรุนแรงทันที อาเจียน ตาเหล่จาก CN III ลานสายตาด้านขมับแคบทั้งสองข้าง + ก้อนใน sella มีเลือดออก + ประวัติ libido ลด (ก้อนเดิม) → <b>pituitary apoplexy</b> · ความดันต่ำ Na ต่ำ น้ำตาลต่ำ = <b>ACTH ขาดเฉียบพลัน (secondary adrenal insufficiency)</b> → เจาะ cortisol แล้ว<b>ให้ hydrocortisone ทางหลอดเลือดดำทันที</b> · การมองเห็นยังดีและรู้สึกตัว → การผ่าตัดตัดสินหลังภาวะคงที่",
+ "why": "macroadenoma โตเกินเลือดที่มาเลี้ยง หรือมีปัจจัยกระตุ้น (ความดันสูง/ต่ำเฉียบพลัน ผ่าตัดใหญ่ ยาต้านการแข็งตัวของเลือด การตรวจกระตุ้นฮอร์โมน ตั้งครรภ์) → เลือดออก/ขาดเลือดในก้อน → ความดันใน sella สูงทันที → กด optic chiasm (ลานสายตาด้านขมับ) และ cavernous sinus (CN III บ่อยสุด IV VI) ระคายเยื่อหุ้มสมอง (กายวิภาค ปี 1) · ต่อมใต้สมองส่วนหน้าถูกทำลาย → ACTH ขาดอันตรายที่สุด · Na ต่ำจาก cortisol ขาด (ADH หลั่งมากและขับน้ำไม่ได้) จะดีขึ้นเมื่อให้ steroid (ระวังแก้เร็วเกิน) · การดูแล: สารน้ำ <b>hydrocortisone 100–200 mg IV แล้วต่อ 2–4 mg/ชม. หรือ 50–100 mg ทุก 6 ชม.</b> ไม่ต้องรอผล cortisol · MRI · ทีมประสาทศัลย์ จักษุ ต่อมไร้ท่อ · ผ่าตัด transsphenoidal เมื่อการมองเห็น/ลานสายตาเสียรุนแรงหรือแย่ลง หรือระดับความรู้สึกตัวลด · ตาเหล่อย่างเดียวมักรักษาแบบประคับประคอง · (SfE 2011: <b>pituitary apoplexy ที่การไหลเวียนไม่คงที่ให้ steroid ทางหลอดเลือดดำทันทีแบบ empirical</b>)",
+ "wrong": {
+  "A": "cabergoline ใช้รักษา prolactinoma ไม่แก้ cortisol ขาดเฉียบพลัน · จะถูกถ้าผู้ป่วยอีกรายเป็นชายอายุ 35 ปีปวดศีรษะเรื้อรัง ลานสายตาด้านขมับแคบ MRI พบก้อน 3 cm prolactin 4,800 ng/mL ไม่มีอาการเฉียบพลัน — cabergoline ชนิดกิน (ก้อนยุบและลานสายตาดีขึ้นโดยไม่ต้องผ่าตัด)",
+  "B": "CT ไม่พบเลือดใน subarachnoid space · จะถูกถ้าผู้ป่วยอีกรายปวดศีรษะรุนแรงทันที CT พบเลือดใน basal cisterns จาก aneurysm แตก — nimodipine ชนิดกิน 60 mg ทุก 4 ชม. 21 วัน",
+  "C": "Na 129 ไม่มีอาการชัก และเกิดจาก cortisol ขาดซึ่งจะแก้ได้ด้วย hydrocortisone การให้ hypertonic saline เสี่ยงแก้เร็วเกิน · จะถูกถ้าผู้ป่วยอีกรายชักหลังวิ่งมาราธอนและดื่มน้ำมาก Na 114 mEq/L — 3% saline 150 mL ใน 20 นาที",
+  "E": "ยังไม่ได้แก้ภาวะ cortisol ขาดที่คุกคามชีวิต และการมองเห็นยังดี · จะถูกถ้าผู้ป่วยอีกรายเป็น pituitary apoplexy ที่ได้ hydrocortisone แล้วความดันคงที่ แต่สายตาแย่ลงเรื่อย ๆ จนนับนิ้วได้ที่ 1 เมตร — transsphenoidal decompression โดยเร็ว"
+ },
+ "trap": "เห็นตาเหล่และลานสายตาแคบจึงส่งผ่าตัดทันที หรือรอผล cortisol/MRI ก่อน — <b>apoplexy + ความดันต่ำ/Na ต่ำ/น้ำตาลต่ำ → hydrocortisone IV ทันที</b>",
+ "summary": [
+  "อาการ: ปวดศีรษะรุนแรงทันที อาเจียน ตามัว/ลานสายตาแคบ ตาเหล่ (CN III บ่อยสุด) ± ซึม",
+  "กลไก: macroadenoma เลือดออก/ขาดเลือด → กด chiasm และ cavernous sinus",
+  "อันตรายสุด: ACTH ขาดเฉียบพลัน → ความดันต่ำ Na ต่ำ น้ำตาลต่ำ",
+  "ทันที: เจาะ cortisol แล้วให้ hydrocortisone 100–200 mg IV ไม่ต้องรอผล + สารน้ำ",
+  "MRI ยืนยัน · ดูแลร่วมประสาทศัลย์ จักษุ ต่อมไร้ท่อ",
+  "ผ่าตัดเมื่อการมองเห็นเสียรุนแรง/แย่ลง หรือความรู้สึกตัวลด · ตาเหล่อย่างเดียวรักษาประคับประคองได้"
+ ],
+ "opinion": "เห็นด้วยกับคำตอบ D ความมั่นใจสูง — การให้ hydrocortisone เป็นขั้นแรกที่ช่วยชีวิต · การผ่าตัดในโจทย์ยังเป็นทางเลือกหลังภาวะคงที่ตามการประเมินสายตาซ้ำ",
+ "mnemonic": "<b>'Thunderclap + Bitemporal + Third nerve = Apoplexy → Hydrocortisone first'</b>",
+ "guide": "Rajasekaran S, et al. UK guidelines for the management of pituitary apoplexy (Clin Endocrinol 2011;74:9–20); Baldeweg SE, et al. Society for Endocrinology Endocrine Emergency Guidance: Emergency management of pituitary apoplexy in adult patients (Endocr Connect 2016;5:G12–G15)",
+ "variants": [
+  "หญิงหลังคลอดที่ตกเลือดจนช็อก ไม่มีน้ำนม ประจำเดือนไม่กลับมา → Sheehan syndrome: hydrocortisone ก่อน levothyroxine",
+  "apoplexy ได้ hydrocortisone แล้วปัสสาวะออกมาก Na 151 mEq/L → central diabetes insipidus: desmopressin",
+  "เริ่ม levothyroxine ใน panhypopituitarism โดยไม่ให้ steroid ก่อน → กระตุ้น adrenal crisis"
+ ],
+ "src": "Unit 2.2 Emergency · Pituitary apoplexy → IV hydrocortisone · Treatment · ปี 4–5 (Med / Endo / Neurosurg) + กายวิภาค ปี 1",
+ "tags": [
+  "2.2 Emergency",
+  "2.3.4 Endocrine, nutrition & metabolic",
+  "2.3.2 Neoplasm",
+  "2 Organ-system disorders",
+  "2.3 Diseases by system"
+ ]
+},
+{
+ "n": 246,
+ "stem": "A 32-year-old man is brought to the emergency department after a motorcycle collision. After 1 L of warmed crystalloid and placement of a pelvic binder, blood pressure is 118/72 mmHg and pulse 96/min. FAST is negative. CT of the chest, abdomen, and pelvis shows fractures of the bilateral superior and inferior pubic rami with diastasis of the pubic symphysis and no solid organ injury. He is unable to void, and a tender, distended bladder is palpable above the pubis. There is blood at the external urethral meatus and ecchymosis of the scrotum and perineum. Which of the following is the most appropriate next step?",
+ "opts": [
+  "Retrograde urethrography",
+  "Insertion of a Foley urethral catheter",
+  "CT cystography",
+  "Intravenous urography",
+  "Scrotal ultrasonography"
+ ],
+ "ans": 0,
+ "interp": "กระดูกเชิงกรานหักแบบ anterior ring (pubic rami ทั้งสองข้าง + symphysis แยก) + <b>เลือดที่รูเปิดท่อปัสสาวะ</b> + ปัสสาวะไม่ออก กระเพาะปัสสาวะเต็ม + ห้อเลือดถุงอัณฑะ/ฝีเย็บ → สงสัย <b>posterior urethral injury</b> · ความดันคงที่แล้ว → <b>retrograde urethrography ก่อนใส่สายสวนใด ๆ ทางท่อปัสสาวะ</b>",
+ "why": "ท่อปัสสาวะส่วนหลัง (membranous/bulbomembranous junction) ยึดแน่นกับกระดูก pubis ด้วย puboprostatic ligament และ urogenital diaphragm → ถูกเฉือนขาดเมื่อวงกระดูกเชิงกรานหัก · ส่วนหน้า (bulbar) บาดเจ็บจากตกคร่อม (กายวิภาค ปี 1) · อาการ: <b>เลือดที่รูเปิดเป็นอาการสำคัญที่สุด</b> ปัสสาวะไม่ออก กระเพาะปัสสาวะเต็ม ห้อเลือดฝีเย็บ/ถุงอัณฑะ · high-riding prostate เชื่อถือไม่ได้ · การสวนทางท่อปัสสาวะโดยไม่ดูก่อนอาจเปลี่ยนการฉีกบางส่วนเป็นขาดสมบูรณ์และทำให้ก้อนเลือดติดเชื้อ · RUG: ฉีดสารทึบรังสี 20–30 mL ทางปลายท่อ ถ่ายภาพท่าเฉียง ดู extravasation · ฉีกบางส่วน → ใส่สายสวนอย่างนุ่มนวลโดยแพทย์ระบบปัสสาวะหรือ suprapubic catheter · ขาดสมบูรณ์ → suprapubic catheter (หรือ primary realignment) แล้วผ่าตัดซ่อมภายหลัง · ผู้ป่วยที่ไม่คงที่ทำ RUG ไม่ได้ → suprapubic catheter · กระดูกเชิงกรานหัก + ปัสสาวะเป็นเลือดสด → retrograde cystography (CT หรือ plain) หลังรู้ว่าท่อปัสสาวะปกติ · (AUA Urotrauma 2014 แก้ไข 2020: <b>เลือดที่รูเปิดท่อปัสสาวะหลังบาดเจ็บเชิงกรานให้ทำ retrograde urethrography</b>)",
+ "wrong": {
+  "B": "การใส่สายสวนทางท่อปัสสาวะก่อนรู้ว่าท่อปัสสาวะปกติอาจทำให้ฉีกขาดมากขึ้น · จะถูกถ้าผู้ป่วยอีกรายมีกระดูกเชิงกรานหักแต่ไม่มีเลือดที่รูเปิดท่อปัสสาวะ ไม่มีห้อเลือดฝีเย็บ/ถุงอัณฑะ ปัสสาวะไม่เป็นเลือด และต้องเฝ้าปริมาณปัสสาวะระหว่างกู้ชีพ — ใส่สายสวน Foley ทางท่อปัสสาวะ",
+  "C": "CT cystography ต้องใส่สายสวนเข้ากระเพาะปัสสาวะก่อน และใช้หา bladder rupture · จะถูกถ้าผู้ป่วยอีกรายมีกระดูกเชิงกรานหัก ปัสสาวะเป็นเลือดสด ไม่มีเลือดที่รูเปิด ใส่สายสวนได้โดยไม่ติดขัด ความดันคงที่ — CT cystography",
+  "D": "IVU ดูไตและท่อไต ไม่ได้ประเมินท่อปัสสาวะส่วนหลัง · จะถูกถ้าผู้ป่วยอีกรายถูกยิงที่ท้องความดันไม่คงที่ ต้องเข้าห้องผ่าตัดทันทีโดยยังไม่ได้ทำ CT แล้วพบก้อนเลือดรอบไตขยายตัวขณะผ่าตัด — intravenous urography แบบถ่ายภาพครั้งเดียวบนโต๊ะผ่าตัดเพื่อดูการทำงานของไตอีกข้าง",
+  "E": "ห้อเลือดถุงอัณฑะในโจทย์เป็นผลจากเลือดที่ซึมจากการบาดเจ็บท่อปัสสาวะ ไม่ได้บ่งชี้อัณฑะแตก · จะถูกถ้าผู้ป่วยอีกรายถูกเตะที่ถุงอัณฑะ อัณฑะบวมเจ็บมาก คลำขอบอัณฑะไม่ได้ ไม่มีเลือดที่รูเปิดหรือกระดูกเชิงกรานหัก — ultrasonography ถุงอัณฑะหา testicular rupture"
+ },
+ "trap": "เห็นกระเพาะปัสสาวะเต็มจึงรีบใส่ Foley — <b>เลือดที่รูเปิดท่อปัสสาวะ → RUG ก่อนเสมอ ใส่สายสวนไม่ได้ → suprapubic catheter</b>",
+ "summary": [
+  "ท่อปัสสาวะส่วนหลังบาดเจ็บจากกระดูกเชิงกรานหัก · ส่วนหน้า (bulbar) จากตกคร่อม",
+  "อาการ: เลือดที่รูเปิด (สำคัญสุด) ปัสสาวะไม่ออก กระเพาะปัสสาวะเต็ม ห้อเลือดฝีเย็บ/ถุงอัณฑะ",
+  "high-riding prostate เชื่อถือไม่ได้",
+  "ห้ามใส่สายสวนทางท่อปัสสาวะก่อน RUG",
+  "RUG: สารทึบรังสี 20–30 mL ถ่ายท่าเฉียง ดู extravasation",
+  "ขาดสมบูรณ์ หรือไม่คงที่จนทำ RUG ไม่ได้ → suprapubic catheter",
+  "กระดูกเชิงกรานหัก + ปัสสาวะเป็นเลือดสด → retrograde cystography (CT/plain)"
+ ],
+ "opinion": "เห็นด้วยกับคำตอบ A ความมั่นใจสูง — ตรงกับ AUA, EAU และ ATLS · ในผู้ป่วยที่ไม่คงที่ไม่ต้องรอ RUG ให้ระบายด้วย suprapubic catheter",
+ "mnemonic": "<b>'Blood at the tip → RUG before the Foley slip'</b>",
+ "guide": "Morey AF, et al. Urotrauma: AUA Guideline (J Urol 2014;192:327–335; amended 2017, 2020); European Association of Urology. EAU Guidelines on Urological Trauma (2025); American College of Surgeons. ATLS Student Course Manual, 11th ed. (2025)",
+ "variants": [
+  "ตกคร่อมราวเหล็ก ห้อเลือดรูปผีเสื้อที่ฝีเย็บ เลือดที่รูเปิด → anterior (bulbar) urethral injury: RUG",
+  "RUG พบสารทึบรังสีรั่วและไม่เข้ากระเพาะปัสสาวะเลย → ท่อปัสสาวะขาดสมบูรณ์: suprapubic cystostomy ผ่าตัดซ่อมภายหลัง",
+  "6 เดือนหลังบาดเจ็บท่อปัสสาวะ ปัสสาวะลำเล็กต้องเบ่ง → urethral stricture"
+ ],
+ "src": "Unit 2.2 Emergency · Posterior urethral injury (pelvic fracture) · Lab · ปี 4–5 (Sx / Uro / EM) + กายวิภาค ปี 1",
+ "tags": [
+  "2.2 Emergency",
+  "2.3.18 Injury & poisoning",
+  "2.3.14 Genitourinary",
+  "2.3.19 External causes",
+  "2 Organ-system disorders",
+  "2.3 Diseases by system"
+ ]
+},
+{
+ "n": 247,
+ "stem": "A 29-year-old woman, gravida 2, para 1, has had light vaginal spotting and mild left lower abdominal discomfort for 2 days; her last menstrual period was 6 weeks ago. Blood pressure is 118/74 mmHg and pulse 78/min. The abdomen is soft without rebound tenderness. Transvaginal ultrasonography shows an empty uterus and a 2.2-cm left adnexal mass separate from the ovary, with no cardiac activity and a small amount of anechoic fluid in the cul-de-sac. Serum hCG is 2,100 IU/L and rises to 2,450 IU/L 48 hours later. Complete blood count, creatinine, and liver enzymes are normal. She is not breastfeeding and has no other medical illnesses. She wishes to avoid surgery and is able to return for follow-up. Which of the following is the most appropriate management?",
+ "opts": [
+  "Expectant management with serial hCG",
+  "Uterine aspiration",
+  "Mifepristone followed by misoprostol",
+  "Emergency laparotomy",
+  "Intramuscular methotrexate"
+ ],
+ "ans": 4,
+ "interp": "มดลูกว่าง + ก้อน adnexa แยกจากรังไข่ + hCG สูงขึ้นช้า → <b>tubal ectopic pregnancy ยังไม่แตก</b> · ความดันคงที่ ปวดไม่มาก ก้อน &lt; 35 mm ไม่มีหัวใจเต้น hCG &lt; 5,000 IU/L ไม่มีข้อห้าม (CBC ตับ ไตปกติ ไม่ให้นม) มาติดตามได้ และไม่ต้องการผ่าตัด → <b>methotrexate เข้ากล้าม</b> (50 mg/m² ครั้งเดียว)",
+ "why": "ตัวอ่อนฝังนอกโพรงมดลูก ส่วนใหญ่ที่ ampulla ของท่อนำไข่ · ปัจจัยเสี่ยง: เคยติดเชื้อในอุ้งเชิงกราน ผ่าตัดท่อนำไข่ เคยท้องนอกมดลูก IVF สูบบุหรี่ · methotrexate ยับยั้ง dihydrofolate reductase → trophoblast ที่แบ่งตัวเร็วสร้าง DNA ไม่ได้ (เภสัช ปี 2–3) · เงื่อนไข: ความดันคงที่ ไม่แตก ไม่ปวดมาก ก้อน &lt; 35 mm ไม่มีหัวใจเต้น hCG &lt; 5,000 IU/L ไม่มีครรภ์ในมดลูก มาติดตามได้ · ข้อห้าม: ไม่คงที่/แตก ให้นมบุตร ภูมิคุ้มกันบกพร่อง ตับ ไต หรือเลือดผิดปกติ โรคปอด แผลในกระเพาะ · ติดตาม hCG วันที่ 4 และ 7 ต้องลด ≥ 15% แล้วตรวจทุกสัปดาห์จนลบ · ไม่ลดพอ → MTX ครั้งที่ 2 หรือผ่าตัด · งดโฟเลต NSAID แอลกอฮอล์ และคุมกำเนิด 3 เดือน · น้ำเล็กน้อยใน cul-de-sac โดยไม่มีอาการไม่ใช่ข้อบ่งชี้ว่าแตก · (NICE NG126: <b>hCG ≥ 1,500 แต่ &lt; 5,000 IU/L ในผู้ที่เข้าเกณฑ์และติดตามได้ ให้เลือกระหว่าง methotrexate กับการผ่าตัด</b>)",
+ "wrong": {
+  "A": "hCG สูงขึ้นและเกิน 1,500 IU/L การรอดูเสี่ยงท่อนำไข่แตก · จะถูกถ้าผู้ป่วยอีกรายเป็น tubal ectopic ไม่ปวด ความดันคงที่ ก้อน 1.5 cm ไม่มีหัวใจเต้น hCG 850 แล้วลดลงเป็น 620 IU/L ใน 48 ชม. และมาติดตามได้ — expectant management ตรวจ hCG ซ้ำ",
+  "B": "US ไม่พบครรภ์ในมดลูกและเห็นก้อนนอกมดลูก การดูดโพรงมดลูกไม่รักษา ectopic · จะถูกถ้าผู้ป่วยอีกรายตั้งครรภ์ 9 สัปดาห์ เลือดออกมาก ปากมดลูกเปิดและมีเนื้อเยื่อค้าง (incomplete miscarriage) ชีพจร 110 — uterine aspiration",
+  "C": "ยาชุดนี้ใช้กับการแท้งในโพรงมดลูก ไม่รักษาครรภ์นอกมดลูก · จะถูกถ้าผู้ป่วยอีกรายเป็น missed miscarriage ถุงการตั้งครรภ์ในโพรงมดลูก 28 mm ไม่มีตัวอ่อน ไม่มีเลือดออกมาก และต้องการรักษาด้วยยา — mifepristone 200 mg แล้วตามด้วย misoprostol 800 μg ใน 48 ชม.",
+  "D": "ความดันคงที่ ไม่มีหลักฐานแตก · จะถูกถ้าผู้ป่วยอีกรายเป็น ectopic แตก ความดัน 70/40 mmHg ไม่ตอบสนองต่อสารน้ำ ในโรงพยาบาลที่ไม่มีการผ่าตัดผ่านกล้อง — laparotomy ฉุกเฉิน"
+ },
+ "trap": "เห็นน้ำใน cul-de-sac เล็กน้อยจึงคิดว่าแตกแล้วผ่าตัด หรือรอดูทั้งที่ hCG สูงขึ้น — <b>ectopic คงที่ ก้อน &lt; 35 mm ไม่มีหัวใจเต้น hCG &lt; 5,000 ติดตามได้ → methotrexate</b>",
+ "summary": [
+  "ectopic: ประจำเดือนขาด + เลือดออก + ปวดท้องน้อย · US มดลูกว่าง + ก้อน adnexa แยกจากรังไข่",
+  "MTX: คงที่ ไม่แตก ปวดไม่มาก ก้อน &lt; 35 mm ไม่มีหัวใจเต้น hCG &lt; 5,000 ไม่มี IUP ติดตามได้",
+  "MTX 50 mg/m² IM ครั้งเดียว · hCG วันที่ 4 และ 7 ต้องลด ≥ 15% แล้วตามทุกสัปดาห์จนลบ",
+  "ห้าม MTX: ไม่คงที่/แตก ให้นมบุตร ตับ ไต เลือดผิดปกติ ภูมิคุ้มกันบกพร่อง",
+  "ผ่าตัด: แตก ไม่คงที่ ปวดมาก hCG ≥ 5,000 มีหัวใจเต้น หรือ MTX ล้มเหลว",
+  "expectant: คงที่ ไม่ปวด ก้อนเล็ก hCG ต่ำและลดลง"
+ ],
+ "opinion": "เห็นด้วยกับคำตอบ E ความมั่นใจปานกลาง–สูง — ในช่วง hCG 1,500–5,000 การผ่าตัดผ่านกล้องก็เป็นทางเลือกที่ถูก แต่โจทย์ระบุความต้องการเลี่ยงการผ่าตัดและไม่มีช้อยผ่าตัดผ่านกล้อง · ต้องแจ้งว่าอาจต้องผ่าตัดภายหลังถ้า MTX ไม่ได้ผล",
+ "mnemonic": "<b>'MTX for ectopic: Mass &lt; 3.5, hCG &lt; 5k, No heartbeat, Stable, Shows up for follow-up'</b>",
+ "guide": "NICE guideline NG126: Ectopic pregnancy and miscarriage: diagnosis and initial management (2019, updated 2023); ACOG Practice Bulletin No. 193: Tubal Ectopic Pregnancy (Obstet Gynecol 2018;131:e91–e103)",
+ "variants": [
+  "วันที่ 3 หลัง MTX ปวดท้องน้อยเล็กน้อย ความดันปกติ → separation pain พบได้ แต่ต้องประเมินแยกจากการแตก",
+  "hCG วันที่ 7 ลดลงน้อยกว่า 15% จากวันที่ 4 → MTX ครั้งที่ 2 หรือผ่าตัด",
+  "ectopic ที่ US เห็นหัวใจตัวอ่อนเต้น ความดันปกติ → laparoscopic salpingectomy"
+ ],
+ "src": "Unit 2.2 Emergency · Unruptured tubal ectopic → methotrexate · Treatment · ปี 4–5 (OB-GYN) + เภสัช ปี 2–3",
+ "tags": [
+  "2.2 Emergency",
+  "2.3.15 Pregnancy, childbirth & puerperium",
+  "2 Organ-system disorders",
+  "2.3 Diseases by system"
+ ]
+},
+{
+ "n": 248,
+ "stem": "A 34-year-old man from northeastern Thailand is brought to the emergency department after his wife was awakened at night by his gurgling, labored breathing; he was unresponsive for about 1 minute and then woke up confused. He has had fever and sore throat for 2 days. His older brother died suddenly in his sleep at age 36. Temperature is 38.7°C, pulse 102/min, and blood pressure 124/78 mmHg. Cardiac examination is normal. ECG shows sinus rhythm, a coved ST-segment elevation of 3 mm followed by negative T waves in V1 and V2, a QTc of 410 ms, and no reciprocal ST depression. Serial high-sensitivity troponin is normal. Echocardiography shows normal ventricular size and function. What is the most likely diagnosis?",
+ "opts": [
+  "Acute anterior STEMI",
+  "Arrhythmogenic right ventricular cardiomyopathy",
+  "Brugada syndrome",
+  "Congenital long QT syndrome",
+  "Hypertrophic cardiomyopathy"
+ ],
+ "ans": 2,
+ "interp": "หายใจเสียงครืดคราดไม่ตอบสนองขณะหลับ (น่าจะ VF ที่หยุดเอง) + พี่ชายเสียชีวิตขณะหลับ (<b>ไหลตาย</b>) + มีไข้กระตุ้น + ECG <b>ST ยกแบบ coved ≥ 2 mm ตามด้วย T หัวกลับใน V1–V2 (type 1)</b> troponin และหัวใจปกติ → <b>Brugada syndrome</b> · หมดสติที่คิดว่าเกิดจากหัวใจ → พิจารณา ICD และลดไข้ทันที",
+ "why": "ส่วนหนึ่งเกิดจาก loss-of-function ของ <b>SCN5A</b> (Na⁺ channel) → I_Na ลดลงที่ epicardium ของ RVOT ขณะที่ I_to เด่น → ศักย์ไฟฟ้า phase 2 ต่างกันระหว่างชั้น → phase 2 reentry → polymorphic VT/VF (สรีรวิทยา ion channel ปี 1–2) · พบในชายหนุ่มเอเชียตะวันออกเฉียงใต้ เกิดขณะพัก/หลับ (vagal) และเมื่อมีไข้ (Na channel ที่กลายพันธุ์ทำงานแย่ลงเมื่ออุณหภูมิสูง) · วินิจฉัย: type 1 แบบเกิดเองใน ≥ 1 lead ของ V1–V2 (รวมการติดที่ช่องซี่โครง 2–3) · type 1 ที่เกิดจากยากระตุ้น (ajmaline/flecainide) ต้องมีลักษณะทางคลินิกร่วม · ดูแล: ลดไข้ทันที เลี่ยงยาที่กระตุ้น (Na-channel blocker, TCA บางชนิด) แอลกอฮอล์ อาหารมื้อใหญ่ · <b>ICD</b> ในผู้รอดจากหัวใจหยุดเต้นหรือ VT (class I) และผู้มี type 1 แบบเกิดเอง + หมดสติจากหัวใจเต้นผิดจังหวะ (IIa) · electrical storm → isoproterenol, quinidine · (ESC 2022: <b>Brugada วินิจฉัยเมื่อพบ type 1 แบบเกิดเอง · ควรพิจารณา ICD เมื่อมี type 1 แบบเกิดเองร่วมกับหมดสติที่คิดว่าเกิดจากหัวใจเต้นผิดจังหวะ</b>)",
+ "wrong": {
+  "A": "STEMI มี ST ยกตามเขตหลอดเลือดพร้อม reciprocal change troponin สูงขึ้น และผนังหัวใจเคลื่อนไหวผิดปกติ · จะถูกถ้าผู้ป่วยอีกรายเจ็บหน้าอกรุนแรง 1 ชม. ECG ST ยก V1–V4 ร่วมกับ ST กดใน II, III, aVF troponin สูงขึ้น echo ผนังหน้าเคลื่อนไหวน้อย — acute anterior STEMI",
+  "B": "ARVC มี T หัวกลับ V1–V3 epsilon wave VT รูปแบบ LBBB ขณะออกแรง และ RV ผิดปกติ ซึ่ง echo ในโจทย์ปกติ · จะถูกถ้าผู้ป่วยอีกรายใจสั่นหน้ามืดขณะเล่นฟุตบอล ECG T หัวกลับ V1–V3 มี epsilon wave VT รูปแบบ LBBB MRI พบ RV โตและมีพังผืด — arrhythmogenic right ventricular cardiomyopathy",
+  "D": "QTc 410 ms ปกติ · จะถูกถ้าผู้ป่วยอีกรายเป็นหญิงอายุ 16 ปีหมดสติทันทีที่ได้ยินเสียงนาฬิกาปลุก QTc 520 ms เกลือแร่ปกติ ไม่ได้ใช้ยาที่ทำให้ QT ยาว — congenital long QT syndrome",
+  "E": "echo ในโจทย์ผนังหัวใจปกติ · จะถูกถ้าผู้ป่วยอีกรายหมดสติขณะออกกำลัง มี systolic murmur ดังขึ้นเมื่อทำ Valsalva echo พบ septum หนา 22 mm และ LVOT obstruction — hypertrophic cardiomyopathy"
+ },
+ "trap": "เห็น ST ยกใน V1–V2 จึงคิดว่าเป็น STEMI แล้วให้ยาละลายลิ่มเลือด — <b>coved ST + T หัวกลับ V1–V2 ไม่มี reciprocal + ไหลตายในครอบครัว + ไข้ = Brugada</b>",
+ "summary": [
+  "Brugada: ชายหนุ่มเอเชียตะวันออกเฉียงใต้ เสียชีวิต/หมดสติขณะหลับ (ไหลตาย) ประวัติครอบครัว",
+  "type 1: ST ยกแบบ coved ≥ 2 mm ตามด้วย T หัวกลับใน V1–V2 (รวมช่องซี่โครง 2–3)",
+  "ตัวกระตุ้น: ไข้ ขณะหลับ/พัก แอลกอฮอล์ อาหารมื้อใหญ่ ยา Na-channel blocker",
+  "กลไก: SCN5A loss-of-function → phase 2 reentry ที่ RVOT → VF",
+  "ICD: รอดจากหัวใจหยุดเต้น/VT (I) · type 1 เกิดเอง + หมดสติจากหัวใจเต้นผิดจังหวะ (IIa)",
+  "มีไข้ให้ลดไข้ทันที · electrical storm → isoproterenol หรือ quinidine"
+ ],
+ "opinion": "เห็นด้วยกับคำตอบ C ความมั่นใจสูง — เป็นโรคที่พบบ่อยในภาคอีสานและต้องแยกจาก STEMI เสมอ · ควรรับไว้เฝ้าระวังจังหวะหัวใจระหว่างมีไข้และปรึกษาแพทย์โรคหัวใจเรื่อง ICD",
+ "mnemonic": "<b>'Brugada = Bedtime death, Brother died, Burning fever, Bent (coved) ST in V1–V2'</b>",
+ "guide": "Zeppenfeld K, et al. 2022 ESC Guidelines for the management of patients with ventricular arrhythmias and the prevention of sudden cardiac death (Eur Heart J 2022;43:3997–4126)",
+ "variants": [
+  "Brugada ไม่มีอาการ ECG type 1 ขึ้นเฉพาะช่วงมีไข้ → ลดไข้ เลี่ยงยา ไม่ใส่ ICD ป้องกันเป็นประจำ",
+  "พี่น้องของผู้ป่วย Brugada ไม่มีอาการ → ECG รวมช่องซี่โครงสูง และตรวจยีนแบบ cascade เมื่อพบยีนในผู้ป่วย",
+  "ECG ST ยก V1–V2 รูป saddleback (type 2) → ยังวินิจฉัยไม่ได้ ตรวจ ECG ช่องซี่โครงสูง/การทดสอบด้วยยา"
+ ],
+ "src": "Unit 2.2 Emergency · Brugada syndrome · Diagnosis · ปี 4–5 (Med / Cardio) + สรีรวิทยา ion channel ปี 1–2",
+ "tags": [
+  "2.2 Emergency",
+  "2.3.9 Circulatory",
+  "2 Organ-system disorders",
+  "2.3 Diseases by system"
+ ]
+},
+{
+ "n": 249,
+ "stem": "A 2-month-old girl weighing 5 kg is brought because of poor feeding and irritability for 6 hours. She is crying but consolable. Heart rate is 280/min, respiratory rate 48/min, blood pressure 84/52 mmHg, and capillary refill 2 seconds; peripheral pulses are strong, and SpO₂ is 98% on room air. ECG shows a regular narrow-QRS tachycardia (QRS 0.06 seconds) with no visible P waves and no beat-to-beat variation in rate. Applying an ice-water bag to the face for 15 seconds has not changed the rhythm. A peripheral intravenous line is in place in the antecubital fossa. Which of the following is the most appropriate next step?",
+ "opts": [
+  "Synchronized cardioversion at 0.5–1 J/kg",
+  "Adenosine 0.1 mg/kg by rapid IV push",
+  "Intravenous verapamil 0.1 mg/kg",
+  "Amiodarone 5 mg/kg IV over 20–60 minutes",
+  "Defibrillation at 2 J/kg"
+ ],
+ "ans": 1,
+ "interp": "ทารก HR 280 (≥ 220) QRS แคบ สม่ำเสมอ ไม่เห็น P อัตราไม่แปรผัน → <b>SVT</b> · ยังร้องได้ ความดันปกติ CRT 2 วินาที ชีพจรแรง = <b>ไม่มีภาวะช็อก</b> · vagal maneuver ไม่ได้ผล มีเส้นเลือดดำพร้อม → <b>adenosine 0.1 mg/kg ฉีดเร็วตามด้วย NSS flush</b> (สูงสุด 6 mg) ไม่ได้ผลให้ 0.2 mg/kg (สูงสุด 12 mg)",
+ "why": "SVT ในทารกส่วนใหญ่เป็น AVRT ผ่าน accessory pathway · adenosine จับ A1 receptor ที่ AV node → เปิด K⁺ channel ยับยั้งการนำไฟฟ้าชั่วขณะ → ตัดวงจร reentry (เภสัช ปี 2) · ครึ่งชีวิต &lt; 10 วินาที จึงฉีดเร็วที่เส้นใกล้หัวใจ ตามด้วย NSS flush ทันที (สองหลอดผ่าน three-way) · แยกจาก sinus tachycardia: &lt; 220 ในทารก อัตราแปรผัน มี P มีสาเหตุ (ไข้ ขาดน้ำ) · PALS: vagal maneuver (ถุงน้ำแข็งที่ใบหน้าทารก ห้ามกดลูกตา) → adenosine ถ้ามี IV/IO · มีภาวะหัวใจและการหายใจล้มเหลว (ความดันต่ำ ซึม ช็อก) → synchronized cardioversion 0.5–1 J/kg แล้ว 2 J/kg (adenosine ได้ถ้ามีเส้นพร้อมโดยไม่ทำให้ช้า) · ไม่หาย → ปรึกษาผู้เชี่ยวชาญ (amiodarone/procainamide) · <b>verapamil ห้ามในทารก &lt; 1 ปี</b> (กล้ามเนื้อหัวใจทารกพึ่ง Ca²⁺ จากนอกเซลล์ → ความดันตก หัวใจหยุดเต้น) · หลังแปลงจังหวะทำ ECG หา WPW · (PALS 2025: <b>SVT ที่มี IV/IO พร้อม ให้ adenosine 0.1 mg/kg (สูงสุด 6 mg) ไม่ได้ผลให้ 0.2 mg/kg (สูงสุด 12 mg)</b>)",
+ "wrong": {
+  "A": "ทารกยัง perfusion ดี ความดันปกติ และมีเส้นพร้อม ควรลอง adenosine ก่อน · จะถูกถ้าผู้ป่วยอีกรายเป็นทารก SVT 290/นาที ซึม ตัวลาย CRT 5 วินาที ความดันต่ำ และยังเปิดหลอดเลือดไม่ได้ — synchronized cardioversion 0.5–1 J/kg",
+  "C": "verapamil ในทารกอายุ &lt; 1 ปีทำให้ความดันตกและหัวใจหยุดเต้น · จะถูกถ้าผู้ป่วยอีกรายเป็นผู้ใหญ่อายุ 30 ปี น้ำหนัก 60 kg SVT ความดันปกติ หัวใจปกติ ไม่มี pre-excitation ได้ adenosine 6 และ 12 mg แล้วไม่หาย — verapamil 0.1 mg/kg (6 mg) ทางหลอดเลือดดำช้า ๆ",
+  "D": "amiodarone ใช้เมื่อ adenosine และ cardioversion ไม่ได้ผล หลังปรึกษาผู้เชี่ยวชาญ · จะถูกถ้าผู้ป่วยอีกรายเป็นเด็ก SVT ความดันปกติ ได้ adenosine 0.1 และ 0.2 mg/kg และ synchronized cardioversion 1 และ 2 J/kg แล้วยังไม่หาย แพทย์โรคหัวใจเด็กแนะนำยาต้านหัวใจเต้นผิดจังหวะ — amiodarone 5 mg/kg IV ใน 20–60 นาที",
+  "E": "ทารกยังมีชีพจรและจังหวะเป็น SVT ที่ต้อง synchronize · จะถูกถ้าผู้ป่วยอีกรายเป็นเด็กหมดสติ ไม่หายใจ คลำชีพจรไม่ได้ จอแสดง ventricular fibrillation — defibrillation 2 J/kg (ครั้งแรก) แล้ว CPR ต่อทันที"
+ },
+ "trap": "เห็นชีพจร 280 จึงช็อกไฟฟ้าทันที หรือให้ verapamil แบบผู้ใหญ่ — <b>SVT ที่ perfusion ดี + มีเส้น → vagal แล้ว adenosine 0.1 → 0.2 mg/kg</b>",
+ "summary": [
+  "SVT ทารก: HR มัก ≥ 220 (เด็กโต ≥ 180) คงที่ ไม่เห็น P · sinus tachycardia: &lt; 220 แปรผัน มี P มีสาเหตุ",
+  "perfusion ดี: vagal maneuver (ถุงน้ำแข็งที่ใบหน้าทารก) → adenosine IV/IO",
+  "adenosine 0.1 mg/kg (สูงสุด 6 mg) → 0.2 mg/kg (สูงสุด 12 mg) ฉีดเร็ว ตามด้วย NSS flush",
+  "ช็อก/ซึม/ความดันต่ำ → synchronized cardioversion 0.5–1 J/kg → 2 J/kg",
+  "ไม่หาย → ปรึกษาผู้เชี่ยวชาญ: amiodarone หรือ procainamide",
+  "ห้าม verapamil ในทารก &lt; 1 ปี"
+ ],
+ "opinion": "เห็นด้วยกับคำตอบ B ความมั่นใจสูง — ตรงกับ algorithm PALS 2025 · ระหว่างให้ adenosine ควรบันทึก ECG ต่อเนื่องเพื่อดูกลไกและหา WPW",
+ "mnemonic": "<b>'Baby SVT: Ice, then Adenosine 0.1 → 0.2 · Shock only if Shocked'</b>",
+ "guide": "American Heart Association. 2025 AHA Guidelines for Cardiopulmonary Resuscitation and Emergency Cardiovascular Care — Pediatric Advanced Life Support (Circulation 2025); AHA 2025 Pediatric Tachycardia With a Pulse Algorithm",
+ "variants": [
+  "หลังแปลงจังหวะ ECG พบ PR สั้น delta wave → WPW: ส่งแพทย์โรคหัวใจเด็ก ยาป้องกัน/ablation",
+  "เด็ก 8 ขวบ SVT 210/นาที ความดันปกติ → modified Valsalva (เป่าหลอดฉีดยาแล้วยกขา) ก่อน adenosine",
+  "ทารกหัวใจเต้น 190/นาที ไข้ 39 °C ขาดน้ำ เห็น P ปกติ อัตราแปรผัน → sinus tachycardia: รักษาสาเหตุ"
+ ],
+ "src": "Unit 2.2 Emergency · Infant SVT → adenosine · Treatment · ปี 4–5 (Ped / Ped cardio) + เภสัช ปี 2",
+ "tags": [
+  "2.2 Emergency",
+  "2.3.9 Circulatory",
+  "2 Organ-system disorders",
+  "2.3 Diseases by system"
+ ]
+},
+{
+ "n": 250,
+ "stem": "A 19-year-old woman receiving treatment for pulmonary tuberculosis is brought to the emergency department 1 hour after her mother found her with an empty pill bottle. She has had 3 generalized tonic-clonic seizures in 40 minutes. Diazepam 10 mg IV was given twice, and levetiracetam 60 mg/kg IV was infused, but the seizures recur. Temperature is 37.9°C, pulse 128/min, and blood pressure 132/80 mmHg. Pupils are 5 mm and reactive. Capillary glucose is 136 mg/dL. Serum sodium is 140 mEq/L, chloride 104 mEq/L, and HCO₃⁻ 8 mEq/L; arterial pH is 7.08 and PaCO₂ 28 mmHg. Serum lactate is 14 mmol/L. The number of tablets ingested is unknown. Which of the following is the most appropriate next step?",
+ "opts": [
+  "Intravenous phenytoin loading",
+  "Intravenous sodium bicarbonate",
+  "Intravenous flumazenil",
+  "Intravenous pyridoxine",
+  "Urgent hemodialysis"
+ ],
+ "ans": 3,
+ "interp": "ผู้ป่วยวัณโรคกินยาเกินขนาด → <b>ชักซ้ำดื้อต่อ benzodiazepine และ levetiracetam</b> + <b>high anion gap metabolic acidosis</b> (AG = 140 − 104 − 8 = 28, lactate 14) → <b>พิษ isoniazid</b> · PaCO₂ 28 สูงกว่าที่คาด (Winter 1.5 × 8 + 8 = 20 ± 2) → มี respiratory acidosis ร่วมจากการชัก · ไม่ทราบปริมาณ → <b>pyridoxine 5 g ทางหลอดเลือดดำ</b>",
+ "why": "isoniazid (hydrazine) ยับยั้ง pyridoxine phosphokinase และจับกับ pyridoxal-5-phosphate (วิตามิน B6 รูปออกฤทธิ์) → glutamic acid decarboxylase ขาด cofactor → <b>สร้าง GABA ไม่ได้</b> → ชัก (ชีวเคมี/เภสัช ปี 1–2) · benzodiazepine และ barbiturate ออกฤทธิ์ผ่าน GABA-A ซึ่งต้องมี GABA จึงได้ผลน้อย · lactic acidosis จากการชักและ INH รบกวนการเปลี่ยน lactate เป็น pyruvate · อาการภายใน 30 นาที–2 ชม. · พิษเมื่อ > 20 mg/kg ชักบ่อยเมื่อ ≥ 30–40 mg/kg · ยาต้านพิษ: <b>pyridoxine 1 g ต่อ INH 1 g</b> ไม่ทราบปริมาณให้ 5 g (เด็ก 70 mg/kg) ฉีดราว 0.5–1 g/นาทีจนหยุดชัก ที่เหลือหยดใน 4–6 ชม. ให้ซ้ำได้ · ใช้ร่วมกับ benzodiazepine (เสริมฤทธิ์) · ถ้ามียาฉีดไม่พอ ให้ยาเม็ดบดทาง NG ได้ · acidosis มักหายเองเมื่อหยุดชัก · activated charcoal หลังป้องกันทางเดินหายใจแล้ว · (ศูนย์พิษวิทยารามาธิบดี: <b>ให้ pyridoxine อย่างน้อยเท่ากับปริมาณ INH ที่กิน ถ้าไม่ทราบให้ 5 g</b>)",
+ "wrong": {
+  "A": "phenytoin ไม่ได้ผลในชักจาก INH เพราะไม่ได้แก้การขาด GABA · จะถูกถ้าผู้ป่วยอีกรายเป็นโรคลมชักที่ขาดยา ชักต่อเนื่องหลังได้ diazepam 2 ครั้ง ไม่มีประวัติกินยาเกินขนาดหรือความผิดปกติทางเมแทบอลิก — phenytoin loading 20 mg/kg ทางหลอดเลือดดำ (ยาขั้นที่สอง)",
+  "B": "acidosis เกิดจากการชักและจะหายเองเมื่อหยุดชัก NaHCO₃ ไม่แก้ต้นเหตุ · จะถูกถ้าผู้ป่วยอีกรายกิน amitriptyline เกินขนาด QRS 140 ms ความดันต่ำ — sodium bicarbonate 1–2 mEq/kg ทางหลอดเลือดดำ",
+  "C": "flumazenil ไม่แก้พิษ INH และกระตุ้นให้ชักมากขึ้นในผู้ที่ชักอยู่ · จะถูกถ้าผู้ป่วยอีกรายได้ midazolam เพื่อส่องกล้อง แล้วหายใจช้า 6 ครั้ง/นาที ไม่ได้ใช้ benzodiazepine เป็นประจำ ไม่มีประวัติชักหรือกินยาอื่นร่วม — flumazenil 0.2 mg ทางหลอดเลือดดำ",
+  "E": "ยาต้านพิษเฉพาะหยุดชักได้เร็วกว่า การฟอกเลือดไม่ใช่ขั้นแรก · จะถูกถ้าผู้ป่วยอีกรายกิน metformin เกินขนาด pH 6.85 lactate 22 mmol/L ซึมลง และไม่ตอบสนองต่อการรักษาประคับประคอง — hemodialysis ด่วน (EXTRIP)"
+ },
+ "trap": "ให้ยากันชักตัวที่สามโดยไม่นึกถึงยาวัณโรค — <b>ผู้ป่วย TB + ชักดื้อ benzodiazepine + HAGMA → พิษ INH → pyridoxine IV gram ต่อ gram (ไม่ทราบให้ 5 g)</b>",
+ "summary": [
+  "พิษ INH: ชักซ้ำดื้อยา + HAGMA (lactic) + โคม่า ภายใน 30 นาที–2 ชม.",
+  "กลไก: INH ลด pyridoxal-5-phosphate → GAD ทำงานไม่ได้ → GABA ต่ำ",
+  "pyridoxine IV 1 g ต่อ INH 1 g · ไม่ทราบปริมาณ 5 g (เด็ก 70 mg/kg) ให้ซ้ำได้",
+  "ใช้ร่วมกับ benzodiazepine · phenytoin ไม่ได้ผล",
+  "acidosis มักหายเองเมื่อหยุดชัก · activated charcoal หลังป้องกันทางเดินหายใจ",
+  "ขนาดพิษ: > 20 mg/kg มีอาการ · ≥ 30–40 mg/kg ชัก"
+ ],
+ "opinion": "เห็นด้วยกับคำตอบ D ความมั่นใจสูง — เป็นพิษที่ต้องนึกถึงในประเทศที่วัณโรคชุก · โรงพยาบาลควรสำรอง pyridoxine ฉีดให้พอ (5 g = 50 หลอด 100 mg) และติดต่อศูนย์พิษวิทยา 1367",
+ "mnemonic": "<b>'TB patient + Seizures that won't stop + Acidosis → INH → B6 gram for gram'</b>",
+ "guide": "ศูนย์พิษวิทยา โรงพยาบาลรามาธิบดี. Protocol 29: Isoniazid (INH) poisoning with pyridoxine; Nelson LS, Howland MA, et al. Goldfrank's Toxicologic Emergencies, 11th ed. (2019) — Isoniazid and Other Antituberculous Medications; Pyridoxine (Antidotes in Depth)",
+ "variants": [
+  "พิษ INH ทราบว่ากินไป 3 g → pyridoxine 3 g ทางหลอดเลือดดำ",
+  "ผู้ป่วยกินยา TB นาน 3 เดือน ชาปลายมือปลายเท้า → peripheral neuropathy จาก INH: ป้องกันด้วย pyridoxine 10–25 mg/วัน",
+  "รักษา TB ได้ 6 สัปดาห์ ตัวเหลือง ALT 520 U/L → ตับอักเสบจากยา: หยุด INH rifampicin pyrazinamide แล้วค่อยเริ่มใหม่ทีละตัว"
+ ],
+ "src": "Unit 2.2 Emergency · Isoniazid poisoning → pyridoxine · Treatment · ปี 4–5 (Tox / EM / Med) + ชีวเคมี/เภสัช ปี 1–2",
+ "tags": [
+  "2.2 Emergency",
+  "2.3.18 Injury & poisoning",
+  "2.3.6 Nervous system",
+  "2 Organ-system disorders",
+  "2.3 Diseases by system"
+ ]
+}
+]
