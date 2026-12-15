@@ -1114,3 +1114,15 @@ details.ospic .row2{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margi
 .hysum .hsset .hsgo .n{float:none;margin-left:8px;font-weight:600}
 /* เปิดโจทย์จากหน้าสรุป High-yield → ลิงก์กลับ (10 Dec 2026) */
 .hsret{display:inline-block;margin:2px 0 8px;font-size:13px;font-weight:600;color:var(--form);text-decoration:none}
+/* ทำวันนี้กี่ข้อ + ประวัติรายวัน (15 Dec 2026, ทวทว) */
+.dltoday{display:flex;flex-wrap:wrap;align-items:baseline;gap:2px 10px;margin:12px 0 4px;padding:10px 12px;border:1.5px solid var(--rule);border-radius:8px;background:var(--sheet);color:var(--ink);text-decoration:none}
+.dltoday .k{font-weight:700}
+.dltoday .v{font-size:14.5px}.dltoday .v b{font-family:var(--num);font-size:19px}.dltoday .v i{font-style:normal;color:var(--muted);margin:0 6px}
+.dltoday .go{margin-left:auto;font-size:13px;color:var(--form);white-space:nowrap}
+.dltoday .hint{flex-basis:100%;font-size:12px;color:var(--muted)}
+.dlmon{margin:0 0 8px}
+.dlmon>summary{display:flex;flex-wrap:wrap;align-items:baseline;gap:2px 10px;cursor:pointer;padding:6px 2px;font-size:15px}
+.dlmon>.mhlist{margin-top:4px}
+.dlrow .dlv{font-size:13.5px}.dlrow .dlv b{font-family:var(--num)}
+.dlbar{flex-basis:100%;order:3;height:5px;border-radius:3px;background:var(--rule);overflow:hidden}.dlbar i{display:block;height:100%;background:var(--form);border-radius:3px}
+.dldet{margin-top:8px;font-size:13.5px;display:flex;flex-direction:column;gap:3px}

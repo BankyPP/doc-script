@@ -325,7 +325,7 @@ function route(){
   let v=h.v||"home";
   if(v==="sess"&&!validSess())v="home";
   if(v==="result"&&!P_().sess)v="home";
-  if(!["home","service","svc","grand","sess","result","hy","kw","unit","quality","qedit","adm","spc","advisor","report","legend","exam","lres","lrev","admq","lcase","staff","launch","lhist","teach","mhist","dates","mqr","mq","mqhy","mqin","io","tch","taker","case","osl","osx","osr","osh","osq","osspc"].includes(v))v="home";
+  if(!["home","service","svc","grand","sess","result","hy","kw","unit","quality","qedit","adm","spc","advisor","report","legend","exam","lres","lrev","admq","lcase","staff","launch","lhist","teach","mhist","dhist","dates","mqr","mq","mqhy","mqin","io","tch","taker","case","osl","osx","osr","osh","osq","osspc"].includes(v))v="home";
   if((v==="mqr"||v==="mqhy")&&!mqL().length&&!mqXAny()&&!(v==="mqhy"&&(((W_()||{}).cfg||{}).hyGo||{})[mqKN()]))v="home";if(v==="mq"&&!mqL().length&&!mqFindU(mqS().v.u))v="home";
   if(v==="osx"&&!osRunCur())v=osLastRes()?"osr":"osl";if(v==="osr"&&!osLastRes())v="osl";
   if(v==="exam"&&!P_().leg)v="legend";
@@ -349,7 +349,7 @@ function show(v){
   document.title=CFG.title||"คลังข้อสอบเก่า";
   if(!quiz){$("prog").style.width="0";}
   paintAcct();
-  ({wards:rWards,signin:rSignin,grades:rGrades,home:rHome,service:rService,grand:rGrand,svc:rQuiz,sess:rQuiz,result:rResult,hy:rHY,kw:rKW,unit:rUnit,quality:rQuality,qedit:rQEdit,adm:rAdm,spc:rAdm,advisor:rAdvisor,report:rReport,legend:rLegend,exam:rExam,lres:rLRes,lrev:rQuiz,admq:rQuiz,lcase:rLCase,staff:rStaff,launch:rLaunch,lhist:rLHist,teach:rTeach,mhist:rMHist,dates:rDates,mqr:mqRList,mq:mqView,mqhy:mqHY,mqin:mqIn,io:rIO,tch:rTch,taker:rTaker,case:rCase,osl:osSetup,osx:osRunView,osr:osResView,osh:osHistView,osq:osQuality,osspc:osSpcView})[v]();
+  ({wards:rWards,signin:rSignin,grades:rGrades,home:rHome,service:rService,grand:rGrand,svc:rQuiz,sess:rQuiz,result:rResult,hy:rHY,kw:rKW,unit:rUnit,quality:rQuality,qedit:rQEdit,adm:rAdm,spc:rAdm,advisor:rAdvisor,report:rReport,legend:rLegend,exam:rExam,lres:rLRes,lrev:rQuiz,admq:rQuiz,lcase:rLCase,staff:rStaff,launch:rLaunch,lhist:rLHist,teach:rTeach,mhist:rMHist,dhist:rDHist,dates:rDates,mqr:mqRList,mq:mqView,mqhy:mqHY,mqin:mqIn,io:rIO,tch:rTch,taker:rTaker,case:rCase,osl:osSetup,osx:osRunView,osr:osResView,osh:osHistView,osq:osQuality,osspc:osSpcView})[v]();
   if(!quiz&&typeof HS_RET!=="undefined"&&!["mq","result","hy","mqhy"].includes(v))HS_RET=null;
   if(!quiz){if((v==="hy"||v==="mqhy")&&typeof hsRestoreY==="function"&&hsRestoreY())return;window.scrollTo(0,0);}
 }
@@ -601,6 +601,58 @@ function rMHist(){{const T=P_().type||"MCQ";if(T!=="MCQ"&&mhTypes().includes(T))
 function startMorning(){const m=morning(true);if(!m){toast(mOut?"Morning round ออกครบทุกข้อในวอร์ดนี้แล้ว — ไม่มีข้อใหม่ที่ยังไม่เคยออก":"ยังไม่มีข้อให้ทำ — ยังไม่มีข้อสอบเก่าหรือโจทย์ Unit round ในวอร์ดนี้");return;}
   qStop();const i=m.list.findIndex(u=>m.ans[u]===undefined);
   P_().sess={kind:"morning",title:"Morning round",ph:ph(),day:m.day,list:m.list.slice(),ans:Object.assign({},m.ans),cur:i<0?0:i,ts:now()};save();go(ward+"/sess");}
+/* ---------------- ทำวันนี้กี่ข้อ + ประวัติรายวัน (user 15 Dec 2026, ทวทว): every ward home shows how many questions of this ward were done today, and #/<ward>/dhist lists every day
+   a day = 07:30 → 07:29 next morning on the device clock (mDay, same cut as Morning round) · both Phases · every round
+   MCQ = distinct questions answered that day (old exams + Unit + Admission + Specialty + Legendary AI) — taken from the answer history (every answer has its time), so earlier days count too
+   MEQ = Parts submitted (and cases), OSCE = stations — logged in P.dlog[day] {meq:{H7(uid)#part:1}, os:{H7(uid):1}} on every submit (mqSubmit / mqSubmitReo);
+   before that log existed (submits before DLOG_T0) a fully submitted case/station counts on the day of its last submit (record .at) · Legendary / Quality OSCE runs count from P.osHist (run end) */
+const DLOG_T0=Date.parse("2026-12-16T07:30:00+07:00");
+function dlogAdd(kind,key){const P=P_();if(!P)return;const L=P.dlog=P.dlog||{},d=mDay(),o=L[d]=L[d]||{},m=o[kind]=o[kind]||{};m[key]=1;}
+function dlogMQ(q,pi){try{if(!q||!q.uid)return;if(mqIsOS())dlogAdd("os",H7(q.uid));else dlogAdd("meq",H7(q.uid)+"#"+(pi||0));}catch(e){}}
+function dlogMerge(l,r){if(!r.dlog)return;const L=l.dlog=l.dlog||{};for(const d in r.dlog){const a=L[d]=L[d]||{},c=r.dlog[d]||{};["meq","os"].forEach(k=>{if(c[k])a[k]=Object.assign(a[k]||{},c[k]);});}}
+const DL_SRC={ac:"ข้อสอบเก่า",unit:"Unit round",adm:"Admission",spc:"Specialty",lai:"Legendary (AI)"};
+function dayAct(wid){wid=wid||ward;const P=PWof(st,wid),D={};
+  const E=d=>D[d]||(D[d]={mcq:{},n:0,meq:{},os:{}});
+  const addM=(src,u,x)=>{const t=x&&x[1];if(!t||typeof t!=="number")return;const e=E(mDay(t)),k=src+"|"+u;let r=e.mcq[k];if(!r)r=e.mcq[k]={src,u,a:x[0],t};else if(t<r.t){r.t=t;r.a=x[0];}e.n++;};
+  [1,2].forEach(p=>{const A=(P.att||{})[p]||{};for(const u in A)(A[u]||[]).forEach(x=>addM("ac",u,x));});
+  const UA=(P.unit||{}).att||{};for(const u in UA)(UA[u]||[]).forEach(x=>addM("unit",u,x));
+  ["adm","spc","lai"].forEach(kd=>bankItems(kd,wid).forEach(it=>{const q=it.q;if(!q||!q.uid)return;
+    (kd==="lai"||it.a==null?[]:[[it.a,it.c||it.ts||0]]).concat(it.h||[]).forEach(x=>addM(kd,q.uid,x));}));
+  ["MEQ","OSCE"].forEach(K=>{const OS=K==="OSCE",m=mqInitP(P,K);[m.a1,m.a2].forEach(A=>{for(const u in A||{}){const r=A[u];if(!r||!r.sub||!r.at||r.at>=DLOG_T0)continue;const e=E(mDay(r.at));
+    if(OS)e.os[H7(u)]=1;else for(let i=0;i<Math.max(1,r.ps||0);i++)e.meq[H7(u)+"#"+i]=1;}});});
+  (P.osHist||[]).forEach(rs=>{const t=rs&&(rs.end||rs.ts);if(!t||!Array.isArray(rs.seq)||typeof osOrder!=="function")return;let O;try{O=osOrder(rs);}catch(e){return;}const lim=rs.reached||O.length;
+    rs.seq.forEach((sl,ix)=>{if(sl&&sl.k==="st"&&sl.u&&O.indexOf(ix)<lim)E(mDay(t)).os[H7(sl.u)]=1;});});
+  for(const d in P.dlog||{}){const o=P.dlog[d]||{},e=E(d);Object.assign(e.meq,o.meq||{});Object.assign(e.os,o.os||{});}
+  for(const d in D){const e=D[d],ks=Object.keys(e.meq);e.nq=Object.keys(e.mcq).length;e.np=ks.length;e.nc=new Set(ks.map(k=>k.split("#")[0])).size;e.ns=Object.keys(e.os).length;}
+  return D;}
+/* exam types this ward really has (MEQ examined together with OSCE = shown under OSCE only) */
+const dlTypes=w=>["MCQ","MEQ","OSCE"].filter(t=>!((w.noExam||[]).includes(t))&&!((w.hyGo||{})[t]));
+function dlParts(e,T,big){const b=x=>big?`<b>${x}</b>`:x,o=[];e=e||{nq:0,np:0,nc:0,ns:0};
+  if(T.includes("MCQ"))o.push(`MCQ ${b(e.nq)} ข้อ`);if(T.includes("MEQ"))o.push(`MEQ ${b(e.np)} Part${e.nc?` (${e.nc} เคส)`:""}`);if(T.includes("OSCE"))o.push(`OSCE ${b(e.ns)} สถานี`);return o;}
+function dlHomeCard(){const w=W_().cfg,T=dlTypes(w);if(!T.length)return "";const e=dayAct()[mDay()];
+  return `<a class="dltoday" href="#/${esc(ward)}/dhist"><span class="k">วันนี้ทำไป</span><span class="v">${dlParts(e,T,1).join('<i>·</i>')}</span><span class="go">📅 ประวัติรายวัน →</span><span class="hint">นับตั้งแต่ 07:30 · ทุก round ทั้ง 2 Phase</span></a>`;}
+function rDHist(){const W=W_(),w=W.cfg,T=dlTypes(w),D=dayAct(),today=mDay(),ks=Object.keys(D).filter(d=>{const e=D[d];return e.nq||e.np||e.ns;}).sort();
+  const first=ks.length?ks[0]:today,days=[];for(let d=today;d>=first&&days.length<800;d=addDay(d,-1))days.push(d);
+  const act=ks.filter(d=>d<=today),sum=k=>act.reduce((a,d)=>a+(D[d][k]||0),0),tq=sum("nq"),tn=sum("n"),tp=sum("np"),ts=sum("ns");
+  const tot=e=>(e.nq||0)+(e.np||0)+(e.ns||0),best=act.reduce((b,d)=>!b||tot(D[d])>tot(D[b])?d:b,null),mx=Math.max(1,...act.map(d=>tot(D[d])));
+  let h=`<h1 class="h2">ประวัติรายวัน · ทำไปกี่ข้อ</h1><p class="sub">วอร์ด ${esc(w.name)} · วันนับตั้งแต่ 07:30 ถึง 07:29 ของวันถัดไป (เวลาในเครื่อง เหมือน Morning round) · นับทุก round ทั้ง Phase 1 และ 2 · ข้อเดียวกันทำซ้ำในวันเดียวกันนับ 1 ข้อ${T.includes("MEQ")?" · MEQ นับเป็น Part ที่ส่ง":""}${T.includes("OSCE")?" · OSCE นับเป็นสถานี":""}</p>`;
+  h+=`<div class="card mhsum"><div><b>${act.length}</b><span>วันที่ทำ</span></div>${T.includes("MCQ")?`<div><b>${tq}</b><span>MCQ รวม (ข้อ)</span></div><div><b>${act.length?Math.round(tq/act.length):0}</b><span>MCQ เฉลี่ย/วันที่ทำ</span></div>`:""}${T.includes("MEQ")?`<div><b>${tp}</b><span>MEQ รวม (Part)</span></div>`:""}${T.includes("OSCE")?`<div><b>${ts}</b><span>OSCE รวม (สถานี)</span></div>`:""}<div><b>${best?dayTH(best).replace(/^\S+ /,""):"–"}</b><span>วันที่ทำมากที่สุด</span></div></div>`;
+  if(T.includes("MCQ")&&tn>tq)h+=`<p class="hint" style="margin:4px 2px 10px">MCQ ตอบทั้งหมด ${tn} ครั้ง (รวมข้อที่ทำซ้ำในวันเดียวกัน)</p>`;
+  if(T.includes("MEQ")||T.includes("OSCE"))h+=`<p class="hint" style="margin:4px 2px 10px">MEQ / OSCE ก่อน 16 ธ.ค. 69 07:30 นับจากเวลาที่ส่งครบทั้งเคส/สถานี (เว็บเพิ่งเริ่มจดเวลาส่งราย Part วันนี้)</p>`;
+  const byM={};days.forEach(d=>{(byM[d.slice(0,7)]=byM[d.slice(0,7)]||[]).push(d);});
+  h+=`<div class="mhlist">`;
+  Object.keys(byM).forEach((mk,mi)=>{const L=byM[mk],[y,m]=mk.split("-").map(Number),ma=L.filter(d=>D[d]&&tot(D[d])),ms={};["nq","np","nc","ns"].forEach(k=>{ms[k]=ma.reduce((a,d)=>a+(D[d][k]||0),0);});
+    h+=`<details class="dlmon"${mi===0?" open":""}><summary><b>${TH_MO[m-1]} ${String(y+543).slice(2)}</b><span class="hint">ทำ ${ma.length} วัน · ${dlParts(ms,T).join(" · ")}</span></summary><div class="mhlist">`;
+    L.forEach(d=>{const e=D[d],n=e?tot(e):0,lab=`<span class="mhd${d===today?" now":""}">${dayTH(d)}${d===today?" (วันนี้)":""}</span>`;
+      if(!n){h+=`<div class="mhrow dlrow">${lab}<span class="mhs ${d===today?"fut":"miss"}">${d===today?"ยังไม่ได้ทำ":"ไม่ได้ทำ"}</span></div>`;return;}
+      const bar=`<span class="dlbar"><i style="width:${Math.max(4,Math.round(n/mx*100))}%"></i></span>`;
+      const src={},rt={ok:0,n:0};Object.values(e.mcq).forEach(r=>{src[r.src]=(src[r.src]||0)+1;const q=qAny(r.u);if(q&&typeof q.ans==="number"&&r.a!=null&&r.a>=0){rt.n++;if(r.a===q.ans)rt.ok++;}});
+      const det=[];if(e.nq){det.push(`<div><b>MCQ ${e.nq} ข้อ</b>${e.n>e.nq?` <span class="hint">(ตอบ ${e.n} ครั้ง)</span>`:""}${rt.n?` · คำตอบแรกของวันถูก ${rt.ok}/${rt.n} (${Math.round(rt.ok/rt.n*100)}%)`:""}</div><div class="hint">${Object.keys(DL_SRC).filter(k=>src[k]).map(k=>`${DL_SRC[k]} ${src[k]}`).join(" · ")}</div>`);}
+      if(e.np&&T.includes("MEQ"))det.push(`<div><b>MEQ ${e.np} Part</b> จาก ${e.nc} เคส</div>`);if(e.ns&&T.includes("OSCE"))det.push(`<div><b>OSCE ${e.ns} สถานี</b></div>`);
+      h+=`<details class="mhrow dlrow"${d===today?" open":""}><summary>${lab}<span class="dlv">${dlParts(e,T,1).join(" · ")}</span>${bar}</summary><div class="dldet">${det.join("")}</div></details>`;});
+    h+=`</div></details>`;});
+  h+=`</div>`;
+  $("main").innerHTML=h;}
 /* questions outside the old-exam bank: Admission cases (bank "adm") and the AI questions written for one Legendary paper (bank "lai") — both live in the bank; Ward staff round is the only other place they come back */
 const extKey=(q,wid)=>(q.lai?"lai|":q.spc?"spc|":"adm|")+(wid||ward)+"|"+q.uid;
 const qAny=(u,wid)=>{wid=wid||ward;const W=WARDS[wid];return (W&&W.byU[u])||(bank["adm|"+wid+"|"+u]||{}).q||(bank["lai|"+wid+"|"+u]||{}).q||(bank["spc|"+wid+"|"+u]||{}).q||SHAREDQ[wid+"|"+u]||null;};
@@ -648,6 +700,7 @@ function rHome(){
   h+=`<div class="whead"><h1 class="h2">${esc(w.name)}</h1><a href="#/">เปลี่ยนวอร์ด</a></div><p class="sub" style="margin:0">${esc(w.sub||"")}</p>`;
   h+=`<div class="exdates">${ED.map(x=>{const c=cdOf(x),sc=x.score&&scoreOf(x.score);return `<span class="exd${c.hot?" hot":""}${c.done?" done":""}"><span class="k">สอบ${x.part?" "+esc(x.part):""}</span>${x.label?`<span class="v">${esc(x.label)}</span>`:""}${cdHTML(x)}${sc?`<span class="v">คะแนน ${esc(sc)}</span>`:""}</span>`;}).join("")}<a class="exedit" href="#/${esc(ward)}/dates">${ED.length?"✎ แก้วันสอบ":"+ ใส่วันสอบ"}</a></div>`;
   h+=tkHomeCard();
+  h+=dlHomeCard();
   h+=`<div class="tabs" role="tablist">${["MCQ","MEQ","OSCE"].map(t=>`<button class="tab" role="tab" aria-selected="${t===type}" data-type="${t}">${t}</button>`).join("")}</div>`;
   const joinEx=((w.hyGo)||{})[type],noEx=(w.noExam||[]).includes(type)||!!joinEx;   /* MEQ ที่สอบรวมกับ OSCE (config hyGo, Subspe Sx) → หน้าเหมือนวอร์ดที่ไม่มีสอบ แต่เขียนว่าสอบรวมกับ OSCE (ผู้ใช้สั่ง 22 พ.ย. 2026) */
   if(!noEx){h+=`<div class="seg" role="group" aria-label="Phase"><button data-ph="1" aria-pressed="${p===1}"><b>Phase 1</b>ช่วงเรียน</button><button data-ph="2" aria-pressed="${p===2}"><b>Phase 2</b>ช่วงใกล้สอบ</button></div>`;
@@ -2706,6 +2759,7 @@ function mergeSt(a,b){
       if(a&&a.day===c.day&&(a.list||[]).join()===(c.list||[]).join()){a.ans=Object.assign({},c.ans,a.ans);if(a.ot||c.ot)a.ot=Object.assign({},c.ot,a.ot);if(a.cn||c.cn)a.cn=Object.assign({},c.cn,a.cn);}
       else if(!a||c.day>a.day||(c.day===a.day&&(c.ts||0)>(a.ts||0)))l.morn[p]=c;});
     mornOne(l);
+    dlogMerge(l,r);
     if(r.mornX){l.mornX=l.mornX||{};for(const d in r.mornX){const a=l.mornX[d]||{},c=r.mornX[d]||{};l.mornX[d]={meq:a.meq||c.meq||0,os:a.os||c.os||0,meqP:Math.max(a.meqP||0,c.meqP||0),osP:Math.max(a.osP||0,c.osP||0)};}}
     for(const k in r.mornH){const a=l.mornH[k],c=r.mornH[k];if(!a)l.mornH[k]=c;else if((a.list||[]).join()===(c.list||[]).join()){a.ans=Object.assign({},c.ans,a.ans);if(a.ot||c.ot)a.ot=Object.assign({},c.ot,a.ot);if(a.cn||c.cn)a.cn=Object.assign({},c.cn,a.cn);}else if((c.ts||0)>(a.ts||0))l.mornH[k]=c;}
     if((r.adm.ts||0)>(l.adm.ts||0))l.adm=r.adm;
