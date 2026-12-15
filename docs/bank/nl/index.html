@@ -501,6 +501,8 @@ details.mhrow[open]>summary::after{content:"▴"}
 .dtrow.drag .dtgrip{cursor:grabbing;border-color:var(--form);color:var(--form)}
 /* password gate */
 body.gated header.bar,body.gated #legban,body.gated .nav,body.gated .qbar{display:none!important}
+/* typing on a touch keyboard (body.kbup, site/app.js 15 Dec 2026): the bottom bar would sit on the answer box */
+body.kbup .nav,body.kbup #stbar{display:none!important}
 .gate{min-height:70vh;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;max-width:320px;margin:0 auto;padding:0 16px}
 .gate .gl{font-size:34px;opacity:.55}
 .gate input{width:100%;font:inherit;font-size:17px;padding:11px 14px;border:1.5px solid var(--rule);border-radius:8px;background:var(--sheet);color:var(--ink);text-align:center}
@@ -1423,7 +1425,7 @@ body{background-image:radial-gradient(rgba(122,92,62,.045) 1px,transparent 1.2px
 const IMGS={};const WARDS={};
 Object.assign(IMGS,{"knl2neo_02": "img/knl2neo_02.jpg", "knl2neo_03a": "img/knl2neo_03a.jpg", "knl2neo_03c": "img/knl2neo_03c.jpg", "knl2neo_03d": "img/knl2neo_03d.jpg", "knl2neo_04a": "img/knl2neo_04a.jpg", "knl2neo_04b": "img/knl2neo_04b.jpg", "knl2neo_04c": "img/knl2neo_04c.jpg", "knl2neo_04d": "img/knl2neo_04d.jpg", "knl2neo_05a": "img/knl2neo_05a.jpg", "knl2neo_05b": "img/knl2neo_05b.jpg", "knl2neo_05c": "img/knl2neo_05c.jpg", "knl2neo_05d": "img/knl2neo_05d.jpg", "knl2neo_06a": "img/knl2neo_06a.jpg", "knl2neo_06b": "img/knl2neo_06b.jpg", "knl2neo_06c": "img/knl2neo_06c.jpg", "knl2neo_06d": "img/knl2neo_06d.jpg", "knl2neo_07a": "img/knl2neo_07a.jpg", "knl2neo_07b": "img/knl2neo_07b.jpg", "knl2neo_07c": "img/knl2neo_07c.jpg", "knl2neo_11c": "img/knl2neo_11c.jpg", "knl2neo_11d": "img/knl2neo_11d.jpg", "knl2neo_13a": "img/knl2neo_13a.jpg", "knl2neo_13b": "img/knl2neo_13b.jpg", "knl2neo_13d": "img/knl2neo_13d.jpg", "knl2neo_14a": "img/knl2neo_14a.jpg", "knl2neo_14b": "img/knl2neo_14b.jpg", "knl2neo_14c": "img/knl2neo_14c.jpg", "knl2neo_14d": "img/knl2neo_14d.jpg", "knl2neo_15a": "img/knl2neo_15a.jpg", "knl2neo_15b": "img/knl2neo_15b.jpg", "knl2neo_15d": "img/knl2neo_15d.jpg", "knl2neo_16a": "img/knl2neo_16a.jpg", "knl2neo_16b": "img/knl2neo_16b.jpg", "knl2neo_16c": "img/knl2neo_16c.jpg", "knl2neo_16d": "img/knl2neo_16d.jpg", "knl2neo_17": "img/knl2neo_17.jpg", "nl2neo_p01": "img/nl2neo_p01.jpg", "nl2neo_p02": "img/nl2neo_p02.jpg", "nl2neo_p03": "img/nl2neo_p03.jpg", "nl2neo_p04": "img/nl2neo_p04.jpg", "nl2neo_p05": "img/nl2neo_p05.jpg", "nl2neo_p06": "img/nl2neo_p06.jpg", "nl2neo_p07": "img/nl2neo_p07.jpg", "nl2neo_p08": "img/nl2neo_p08.jpg", "nl2neo_p09": "img/nl2neo_p09.jpg", "nl2neo_p10": "img/nl2neo_p10.jpg", "nl2neo_p11": "img/nl2neo_p11.jpg", "nl2neo_p12": "img/nl2neo_p12.jpg", "nl2neo_p13": "img/nl2neo_p13.jpg", "nl2neo_p14": "img/nl2neo_p14.jpg", "nl2neo_p15": "img/nl2neo_p15.jpg", "nl2neo_p16": "img/nl2neo_p16.jpg", "nl2neo_p17": "img/nl2neo_p17.jpg"});
 const CONFIG={"title": "คลังข้อสอบเก่า NL · โพยหมอ", "brand": "Past NL", "sub": "คลังข้อสอบเก่า", "storageKey": "poy-bank-nl-v1", "setLabel": "ชุด", "roLabel": "ที่มา", "chipStrip": "", "files": {"NL2NEO": "L42_Neonatology"}, "siteUrl": "https://bankypp.github.io/doc-script/bank/nl/", "siteName": "คลังข้อสอบเก่า NL", "firebase": {"apiKey": "AIzaSyDIzd81Qw7shAOj3uiGU1T8tm90HXtF4yg", "authDomain": "ac-mdcu.firebaseapp.com", "projectId": "ac-mdcu", "storageBucket": "ac-mdcu.firebasestorage.app", "messagingSenderId": "537236830552", "appId": "1:537236830552:web:40d77940f7adf0fecd8d2d", "measurementId": "G-BYB1HZMHK6"}, "fbPath": ["poymor", "{uid}", "bank", "nl"], "sharedPrefix": "poy_nl_", "homeBrand": "Past {short} by BankyPP", "quizBrand": "Past {short} {type}", "artifactUrl": "", "subjects": [{"id": "nl", "name": "National License (NL)", "wards": ["nl1", "nl2"]}], "gate": {"on": true, "salt": "06faf800614125fd", "h": "ed660d4b3559b47d9f0a826217ba1f983dcece43cd22b7e6a5f4413fdfc5d26b", "r": 0}, "_roundNamesSaved": "ชื่อ round แบบ SI ที่ NL เคยใช้ — ปิดใช้ 13 พ.ย. 2026 (ผู้ใช้สั่ง: ทุกวอร์ดทุกเว็บใช้ชื่อ round original) · เก็บไว้เผื่อกลับมาใช้: เปลี่ยนชื่อ key กลับเป็น roundNames", "roundNamesSaved": {"Grand round": "Random", "Service round": "Year by year", "Legendary round": "Real Experience", "Ward staff round": "Redo", "Teaching round": "Guidance", "Advisor round": "Revise", "Unit round": "Lecture quiz", "Quality round": "Timed", "Admission round": "Anything", "Specialty round": "Quiz by topics", "Round I/O": "Summary"}, "inst": {"id": "nl", "name": "NL", "th": "NL", "en": "National License Examination", "enShort": "NLE", "stu": "นิสิต/นักศึกษาแพทย์"}, "poy": {"exams": {"nl1": "#/nl/x/nl", "nl2": "#/nl/x/nl?p=2"}, "others": {"inst": "compre", "before": false, "wards": [{"id": "c1", "name": "Compre 1", "short": "Compre 1", "sub": "MDCU", "noExam": ["MEQ"]}, {"id": "c2", "name": "Compre 2", "short": "Compre 2", "sub": "", "noExam": ["MEQ"]}, {"id": "c3", "name": "Compre 3", "short": "Compre 3", "sub": "", "noExam": ["MEQ"]}]}, "_merge": "NL Part 1 + Part 2 = NL เดียว (ผู้ใช้สั่ง 12 ธ.ค. 2026) — ใช้ config \"groups\" ของ engine (ac-mdcu): การ์ดเดียวในหน้าเลือกวอร์ด + ปุ่มสลับ Part แทน Phase · วอร์ด nl1/nl2 คงเดิม (id = uid ความคืบหน้า)"}, "groups": [{"id": "nl", "name": "NL", "short": "NL", "sub": "Part 1 · Part 2", "wards": ["nl1", "nl2"], "labels": ["Part 1", "Part 2"], "hints": ["NL1 + NL2 เก่า", "NL3 เก่า"]}], "wards": [{"id": "nl1", "name": "NL Part 1", "short": "NL Part 1", "sub": "NL", "brand": "Past NL Part 1 MCQ", "dir": "data_nl1", "scope": "National License Examination Part I (NLE Part I) — ใช้ blueprint ใหม่ (มีผล 1 ม.ค. 2570): ความรู้วิทยาศาสตร์การแพทย์ + clinical ถึงปี 5 = NL1 เก่า + NL2 เก่า", "dates": [{"part": "MCQ", "at": "2027-05-01"}], "meqTopics": [], "osceTopics": [], "noExam": ["MEQ", "OSCE"], "lectures": [{"title": "L42_Neonatology — ติวสอบ NL2 (จุฬาฯ)", "topic": "2.3.16 Perinatal period"}], "steps": ["NL1", "NL2"]}, {"id": "nl2", "name": "NL Part 2", "short": "NL Part 2", "sub": "NL", "brand": "Past NL Part 2 MCQ", "dir": "data_nl2", "scope": "National License Examination Part II (NLE Part II) = NL3 เก่า (clinical ถึงปี 6)", "dates": [], "meqTopics": [], "osceTopics": [], "noExam": ["MEQ"]}]};
-const BUILD="15/12/2026 08:26";
+const BUILD="15/12/2026 08:41";
 WARDS["nl1"]={QB:[],HY:null};
 (function(QB){
 (function(){
@@ -5433,16 +5435,18 @@ function mqFrac(s,r){const i=s._i,g=r&&r.g&&r.g[i];if(g===undefined||g===null)re
 function mqScoreOf(subs,r){let tot=0,got=0,graded=0,full=0;subs.forEach(s=>{const m=mqMk(s);tot+=m;const f=mqFrac(s,r);if(f!==null){graded++;got+=m*f;if(f>=1)full++;}});
   return {tot,got,graded,full,n:subs.length,all:graded===subs.length,perfect:full===subs.length};}
 function mqScore(q){const r=mqRec(q);if(!r||!mqCaseDone(q,r))return null;return mqScoreOf(q.subs,r);}
-/* ---- one visit of a MEQ case / OSCE station (user 16 Nov 2026, ทวทว) ----
-   Like MCQ: a Part / sub-question answered again ("ทำข้อนี้ใหม่") without leaving the case keeps showing the new answer and grade,
-   but Ward staff, "ข้อที่ยังไม่ได้เต็ม", the Advisor filter and the average keep the grade of the FIRST answer of that visit — rec.cg[i] = {g,gm,c,cs}.
-   The visit ends when another case is opened, the question pages are left, or the page is reloaded. A new visit's first answer counts again (cg dropped). */
-var MQVIS={u:"",s:{}};
-function mqVisTouch(q){const u=q?q.uid:"";if(MQVIS.u!==u)MQVIS={u,s:{}};}
-function mqVisLeave(){MQVIS={u:"",s:{}};}
-function mqVisDone(q,ids){mqVisTouch(q);ids.forEach(i=>{MQVIS.s[i]=1;});}
-/* call before a sub is cleared to be answered again */
-function mqVisRedo(q,x,i){if(!x)return;if(MQVIS.u===q.uid&&MQVIS.s[i]){x.cg=x.cg||{};if(!(i in x.cg))x.cg[i]={g:x.g&&x.g[i],gm:x.gm&&x.gm[i],c:x.c&&x.c[i],cs:x.cs&&x.cs[i]};}else if(x.cg)delete x.cg[i];}
+/* ---- one visit of a MEQ case / OSCE station (user 16 Nov 2026; counting rule changed 15 Dec 2026, ทวทว — same as MCQ) ----
+   A Part / sub-question answered again keeps showing the new answer and grade. The new answer COUNTS (Ward staff, "ข้อที่ยังไม่ได้เต็ม",
+   the Advisor filter, the average) only when "ทำใหม่" was pressed in an EARLIER visit than the answer (press ทำใหม่ → leave → come back → answer).
+   Pressing ทำใหม่ and answering in the same visit is not counted: the grade counted before stays in rec.cg[i] = {g,gm,c,cs} (snapshot taken when ทำใหม่ is pressed).
+   The visit ends when another case is opened, the question pages are left, or the page is reloaded / closed. */
+var MQVIS={u:"",s:{},r:{}};
+function mqVisTouch(q){const u=q?q.uid:"";if(MQVIS.u!==u)MQVIS={u,s:{},r:{}};}
+function mqVisLeave(){MQVIS={u:"",s:{},r:{}};}
+/* answered now: a sub not cleared during this visit → its new answer counts (drop the kept grade) */
+function mqVisDone(q,ids){mqVisTouch(q);const x=mqRec(q);ids.forEach(i=>{MQVIS.s[i]=1;if(!MQVIS.r[i]&&x&&x.cg)delete x.cg[i];});}
+/* call before a sub is cleared to be answered again: keep the grade counted so far, remember the clear happened in this visit */
+function mqVisRedo(q,x,i){if(!x)return;mqVisTouch(q);MQVIS.r[i]=1;x.cg=x.cg||{};if(!(i in x.cg))x.cg[i]={g:x.g&&x.g[i],gm:x.gm&&x.gm[i],c:x.c&&x.c[i],cs:x.cs&&x.cs[i]};}
 /* the record as counted (uncounted re-answers replaced by the counted grade) */
 function mqCnt(r){if(!r||!r.cg||!Object.keys(r.cg).length)return r;const o=Object.assign({},r);["g","gm","c","cs"].forEach(k=>{o[k]=Object.assign({},r[k]||{});});
   for(const i in r.cg){const c=r.cg[i]||{};["g","gm","c","cs"].forEach(k=>{if(c[k]===undefined||c[k]===null)delete o[k][i];else o[k][i]=c[k];});}return o;}
@@ -5771,7 +5775,8 @@ function mqGrandNext(fromHome){const v=mqS().v,L=mqL();if(!L.length){toast("ย�
 function mqStep(d){const c=mqCur();if(!c)return;const {q,pi}=c,v=mqS().v;
   if(mqTM()){const TP=mqTParts(q),k=TP.indexOf(pi);if(d>0&&k>=0&&k<TP.length-1)return mqOpen(q.uid,TP[k+1],"unit");if(d<0&&k>0)return mqOpen(q.uid,TP[k-1],"unit");}
   else{if(d>0&&pi<q.parts.length-1&&pi<mqPs(q))return mqOpen(q.uid,pi+1,v.r);if(d<0&&pi>0)return mqOpen(q.uid,pi-1,v.r);}
-  if(v.r==="grand"){if(d>0)return mqGrandNext(false);const i=v.gl.indexOf(q.uid);if(i>0)return mqOpen(v.gl[i-1],undefined,"grand");return;}
+  /* 15 Dec 2026 (ทวทว): after going back, ถัดไป walks forward through the questions already drawn — a new random one only from the last */
+  if(v.r==="grand"){const i=v.gl.indexOf(q.uid);if(d>0)return i>=0&&i<v.gl.length-1?mqOpen(v.gl[i+1],undefined,"grand"):mqGrandNext(false);if(i>0)return mqOpen(v.gl[i-1],undefined,"grand");return;}
   if(v.r==="spc"&&d>0){const Q=mqList();if(Q.indexOf(q)===Q.length-1)return osSpcNext();}
   const Q=mqList(),i=Q.indexOf(q);let t;if(i>=0)t=Q[i+d];else t=d>0?Q.find(x=>x.n>q.n):[...Q].reverse().find(x=>x.n<q.n);
   if(!t){toast(d>0?"ข้อสุดท้ายในรายการแล้ว":"ข้อแรกในรายการแล้ว");return;}mqOpen(t.uid,d<0&&!mqTM()?mqDefPart(t):undefined,v.r);}
@@ -5818,7 +5823,7 @@ function mqView(){const c=mqCur();if(!c){go(ward);return;}const {q}=c;mqVisTouch
     if(tm?pi===TP[TP.length-1]:pi===NP-1)h+=mqExplain(q,r);}
   h+=`</section></div>`;
   {const done=Q.filter(x=>mqCaseDone(x)).length;$("pos").textContent=k>=0?`${k+1} / ${Q.length}`:"";$("count").textContent=`${done}/${Q.length}`;$("prog").style.width=(Q.length?done/Q.length*100:0)+"%";
-    $("prev").textContent="ก่อนหน้า";$("next").textContent=v.r==="grand"?"สุ่มข้อถัดไป":v.r==="spc"&&k===Q.length-1?"สร้างสถานีถัดไป":"ถัดไป";$("prev").disabled=false;$("next").disabled=false;$("next").classList.toggle("primary",pDone);$("next").classList.toggle("ghost",!pDone);}
+    $("prev").textContent="ก่อนหน้า";$("next").textContent=v.r==="grand"?(k>=0&&k<Q.length-1?"ถัดไป":"สุ่มข้อถัดไป"):v.r==="spc"&&k===Q.length-1?"สร้างสถานีถัดไป":"ถัดไป";$("prev").disabled=false;$("next").disabled=false;$("next").classList.toggle("primary",pDone);$("next").classList.toggle("ghost",!pDone);}
   $("main").innerHTML=h;mqBindView(q,pi);if(mqIsOS())osPicWire(q,()=>{const c2=mqCur();if(c2&&c2.q.uid===q.uid)mqView();});mqTStart();mqTPaint();
   if(pDone&&mqAiAvail()&&HAS_CLAUDE()){const kk=q.uid+"#"+pi;if(!MQAI.auto)MQAI.auto={};if(!MQAI.auto[kk]&&SUBS.some(x=>!mqReo(r,x._i)&&((r.t&&r.t[x._i])||"").trim()&&!(r.ai&&r.ai[x._i]))){MQAI.auto[kk]=1;setTimeout(()=>mqAiRun(q,pi,false),0);}}}
 function mqDoneSub(q,pi,s,r,t){const i=s._i,typed=!!t.trim(),ai=(r.ai&&r.ai[i])||null,kk=q.uid+"#"+pi,sg=mqSug(s,r);let h="";
@@ -5850,7 +5855,7 @@ function mqDoneSub(q,pi,s,r,t){const i=s._i,typed=!!t.trim(),ai=(r.ai&&r.ai[i])|
   if(s.flag)h+=`<div class="sub-meta"><span class="tag warn">${esc(s.flag)}</span></div>`;
   h+=`<div class="sblk sugbox"><span class="lab">⑤ คะแนนที่แนะนำ</span>${sg?`<div class="sugline"><span class="sug g${sg.grade}">${MQ_GL[sg.grade]}</span> ${mqNl(sg.why||"")}</div><div class="muted">เป็นคำแนะนำ${sg.src==="kw"?"จากคำสำคัญ":sg.src==="ai"?"จาก AI":""}เท่านั้น — กดเลือกคะแนนเองด้านล่างได้</div>`:typed?`<div class="muted">ยังไม่มีคำแนะนำ</div>`:""}${s.rubric?`<div class="rubric"><b>เกณฑ์:</b> ${s.rubric}</div>`:""}</div>`;
   const g=r.g?r.g[i]:undefined;
-  if(mqCntHas(r,i))h+=`<div class="ncnote">↺ ตอบซ้ำโดยยังไม่ออกจากข้อนี้ — เก็บคำตอบและคะแนนนี้ไว้ให้เห็น แต่<b>ไม่นับ</b> (Ward staff และสถิตินับคะแนนของคำตอบแรกในการเข้าข้อนี้ครั้งนั้น${(c=>c&&c.g!=null?` = ${MQ_GL[c.g]}`:"")(r.cg[i])}) · อยากให้นับ: ออกไปข้ออื่นหรือออกจากหน้าทำข้อสอบก่อน แล้วค่อยกลับมาทำใหม่</div>`;
+  if(mqCntHas(r,i))h+=`<div class="ncnote">↺ กดทำใหม่แล้วตอบเลยโดยยังไม่ได้ออกจากข้อนี้ — เก็บคำตอบและคะแนนนี้ไว้ให้เห็น แต่<b>ไม่นับ</b> (Ward staff และสถิติยังใช้คะแนนที่นับไว้ก่อนหน้า${(c=>c&&c.g!=null?` = ${MQ_GL[c.g]}`:"")(r.cg[i])}) · อยากให้นับ: กดทำใหม่ แล้วออกไปข้ออื่นหรือออกจากหน้าทำข้อสอบก่อน ค่อยกลับมาตอบ</div>`;
   h+=`<div class="grade"><span class="gl">ให้คะแนนตัวเอง${r.gm&&r.gm[i]?"":g!==undefined?" (ตอนนี้ใช้คะแนนแนะนำ — กดเลือกเองได้)":""}:</span>${[[2,"✓ ได้"],[1,"◐ บางส่วน"],[0,"✗ ไม่ได้"]].map(([x,tx])=>`<button class="mgbtn g${x}" data-ms="${i}" data-mg="${x}" aria-pressed="${g===x}">${tx}${sg&&sg.grade===x?' <span class="sm">แนะนำ</span>':""}</button>`).join("")}<button class="link sredo" type="button" data-msredo="${i}">↺ ทำข้อนี้ใหม่</button></div></div>`;
   return h;}
 const MQ_GL={2:"✓ ได้",1:"◐ บางส่วน",0:"✗ ไม่ได้"};
@@ -5889,7 +5894,8 @@ function mqSubmitReo(q,pi,ids){if(!ids.length)return;mqTStop();const x=mqEns(q);
   mqKwFill(q,ids.map(i=>q.subs[i]));mqVisDone(q,ids);mqSave(q);mqView();const e=$("mqs"+ids[0]);if(e)setTimeout(()=>e.scrollIntoView({block:"start"}),60);if(HAS_CLAUDE())mqAiRun(q,pi,false);}
 async function mqRedoSub(q,pi,i){if(!await uiAsk("ทำข้อนี้ใหม่? คำตอบ ติ๊ก และคะแนนของข้อนี้จะถูกล้าง (ข้ออื่นไม่เปลี่ยน)"))return;mqTStop();const x=mqEns(q);mqVisRedo(q,x,i);mqClearSub(x,i);x.reo=x.reo||{};x.reo[i]=1;x.sub=0;mqSave(q);mqView();
   const ta=$("mqa"+i);if(ta){ta.scrollIntoView({block:"center"});ta.focus({preventScroll:true});}}
-async function mqRedoPart(q,pi){if(!await uiAsk("ทำส่วนนี้ใหม่ทั้งหน้า? คำตอบ ติ๊ก คะแนน และเวลาของส่วนนี้จะถูกล้าง (ส่วนอื่นไม่เปลี่ยน)"))return;mqTStop();const x=mqEns(q);if(x.pz)delete x.pz[pi];x.reo=x.reo||{};
+/* OSCE: redoing the station (ทุกข้อย่อย) = the whole station from scratch — score, summary and every key hidden again, like a new attempt (user 15 Dec 2026) */
+async function mqRedoPart(q,pi){if(mqIsOS())return mqRedoCase(q);if(!await uiAsk("ทำส่วนนี้ใหม่ทั้งหน้า? คำตอบ ติ๊ก คะแนน และเวลาของส่วนนี้จะถูกล้าง (ส่วนอื่นไม่เปลี่ยน)"))return;mqTStop();const x=mqEns(q);if(x.pz)delete x.pz[pi];x.reo=x.reo||{};
   (mqTM()?mqTsubs(q,pi):q.parts[pi].subs).forEach(s=>{const was=mqSubDone(q,s,x);if(was)mqVisRedo(q,x,s._i);mqClearSub(x,s._i);if(was)x.reo[s._i]=1;});x.sub=0;x.pt=x.pt||{};x.time=Math.max(0,(x.time||0)-(x.pt[pi]||0));x.pt[pi]=0;mqSave(q);mqView();scrollTo(0,0);}
 async function mqRedoCase(q){if(!await uiAsk(mqTM()?"ล้างคำตอบและคะแนนของ Part ที่ตรงหัวข้อที่เลือกในข้อนี้ เพื่อทำใหม่?":"ล้างคำตอบ คะแนน และเวลาของข้อนี้ทั้งข้อ เพื่อทำใหม่?"))return;mqTStop();const A=mqA();
   if(mqTM()){const x=mqEns(q);x.reo=x.reo||{};q.subs.filter(mqTmatch).forEach(s=>{const was=mqSubDone(q,s,x);if(was)mqVisRedo(q,x,s._i);mqClearSub(x,s._i);if(x.sd)delete x.sd[s._i];if(was&&s._p<(x.ps||0))x.reo[s._i]=1;});x.sub=0;x.ts=now();}
@@ -8019,6 +8025,13 @@ setInterval(()=>{if(document.visibilityState==="visible")stCheck(1).then(o=>stAc
 /* 23 Nov 2026: also check 3 s after the page opens — a fresh open can still get the old index.html from the browser's HTTP cache
    (GitHub Pages lets it be kept up to 10 min), and until now the first check came only a minute later, so the old page showed no bar */
 setTimeout(()=>stCheck(1).then(o=>stAct(o,false)),3000);
+/* 15 Dec 2026 (iPad, ทวทว): the fixed bottom bar (ก่อนหน้า · n/N · ถัดไป) rode up with the on-screen keyboard / shortcut bar and sat on top of the
+   answer box being typed in. While a text field has focus on a touch device (or the visible area has shrunk for a keyboard) body gets "kbup",
+   which hides the bar (and the new-version bar) in extra.css — back as soon as the field loses focus. */
+(function(){const ed=e=>!!e&&(e.tagName==="TEXTAREA"||e.isContentEditable||(e.tagName==="INPUT"&&!/^(button|checkbox|radio|range|submit|reset|file|color|image|hidden)$/i.test(e.type||"")));
+  const touch=!!(window.matchMedia&&matchMedia("(any-pointer:coarse)").matches),vv=window.visualViewport;
+  const upd=()=>{const f=ed(document.activeElement),shrunk=!!vv&&innerHeight-vv.height>120;if(document.body)document.body.classList.toggle("kbup",f&&(touch||shrunk));};
+  document.addEventListener("focusin",upd);document.addEventListener("focusout",()=>setTimeout(upd,80));if(vv)vv.addEventListener("resize",upd);})();
 const CFG=(typeof CONFIG!=="undefined"&&CONFIG)||{};
 /* institution of this website (config "inst"): MDCU = repo root, SI = si/config.json — used in AI prompts */
 const INST=Object.assign({id:"mdcu",name:"MDCU",th:"จุฬาฯ",en:"Chulalongkorn University (MDCU)",enShort:"Chulalongkorn University",stu:"นิสิตแพทย์"},CFG.inst||{});
@@ -8449,7 +8462,7 @@ function rGrades(){
   document.querySelectorAll("[data-gw]").forEach(r=>r.onclick=()=>{if(r.dataset.gw&&WARDS[r.dataset.gw])go(r.dataset.gw);});
   $("grBack").onclick=()=>go("");}
 const ROUNDS=[
-  {k:"grand",n:"Grand round",d:"สุ่มจากคลังข้อสอบเก่า (AC) ทั้งหมดเท่านั้น ไม่สนว่าปีไหนหรือเรื่องอะไร"},
+  {k:"grand",n:"Grand round",d:"สุ่มจากคลังข้อสอบเก่า (AC) ทั้งหมดเท่านั้น ไม่สนว่าปีไหนหรือเรื่องอะไร · เลือกจำนวนข้อ หรือทำชิว ๆ สุ่มทีละข้อ"},
   {k:"service",n:"Service round",d:"เลือกปีและ rotation ที่อยากทำ ทำแบบกระดาษคำตอบ"},
   {k:"morning",n:"Morning round",d:"วันละ 15 ข้อ: ข้อสอบเก่าที่เคยทำแล้ว 5 ข้อ + โจทย์ Unit round 10 ข้อ ชุดใหม่ทุกวัน 07:30 · ชุดเดียวกันทั้ง 2 Phase"},
   {k:"legend",n:"Legendary round",d:"จำลองสอบจริง จำนวนข้อและเวลาเท่าสอบจริงของวอร์ด ทำรวดเดียว ส่งแล้วได้เกรด · มีโจทย์ใหม่ที่ AI สร้างเฉพาะชุดนั้นปนอยู่บางข้อ"},
@@ -8745,7 +8758,7 @@ document.addEventListener("click",e=>{const b=e.target.closest&&e.target.closest
 const pcChip=(d,n)=>{const full=n>0&&d>=n;return {c:" svchip"+(full?" done":""),s:` style="--pc:${n?Math.round(d/n*100):0}%"`,t:`${full?"✓ ครบ ":""}${d}/${n}`};};
 /* home "ทำต่อ" box: the unfinished round (a session, or the Service round sheet) used most recently first, the other one as a small link under it */
 function homeResume(P,p){qRestore();const W=W_(),out=[],s=P.sess;
-  if(s&&s.list&&s.list.length&&s.ph===p){const a=Object.keys(s.ans).length;if(a<s.list.length)out.push({k:"sess",t:Math.max(s.vt||0,s.ts||0),title:s.title,d:`ทำไป ${a}/${s.list.length} ข้อ · ล่าสุดอยู่ข้อ ${s.cur+1}${QR&&!QR.done&&QR.ward===ward&&s.kind==="quality"?" · กำลังจับเวลา":""}`});}
+  if(s&&s.list&&s.list.length&&s.ph===p){const a=Object.keys(s.ans).length;if(a<s.list.length||s.chill)out.push({k:"sess",t:Math.max(s.vt||0,s.ts||0),title:s.title,d:`ทำไป ${a}${s.chill?"":"/"+s.list.length} ข้อ · ล่าสุดอยู่ข้อ ${s.cur+1}${QR&&!QR.done&&QR.ward===ward&&s.kind==="quality"?" · กำลังจับเวลา":""}`});}
   const sv=P.svc[p];
   if(sv&&(sv.vt||sv.cur)&&W.QB.length){const L=svcList().filter(q=>!q.notice),d=L.filter(q=>lockedAns(P,p,q.uid)!==undefined).length,c=L.find(q=>lockedAns(P,p,q.uid)===undefined);
     if(L.length&&d<L.length){const ss=selSets(),nm=(sv.set==="all"?"ทุกชุด":ss.length>2?`${ss.slice(0,2).join(", ")} +${ss.length-2} ชุด`:ss.join(", "))+(tgActive(sv.tg)?` · ${sv.tg.tags.length} Tag`:"");
@@ -8920,22 +8933,34 @@ const YHD=y=>`<div class="yh" role="button" tabindex="0" title="แตะเพ�
 function rGrand(){
   const W=W_(),P=P_(),p=ph(),SP=wSteps(W.cfg),gs=SP&&SP.includes(P.grandStep)?P.grandStep:"all",QB=W.QB.filter(q=>!SP||stepOk(q,gs));
   if(!W.QB.length){$("main").innerHTML=`<div class="empty">ยังไม่มีข้อสอบในคลัง</div>`;return;}
-  let n=st.grandN||20,fresh=!!st.grandFresh;
+  let n=st.grandN||20,fresh=!!st.grandFresh,chill=!!st.grandChill;
   const opts=[10,20,40,60,0].filter(x=>!x||x<QB.length);
+  /* 15 Dec 2026 (ทวทว): "ทำชิว ๆ" = no set size — one random old-exam question at a time, like Grand round MEQ/OSCE (grandPick / step) */
   const h=`<h1 class="h2">Grand round</h1><p class="sub">สุ่มข้อจากทั้งคลัง (${QB.length} ข้อ) ไม่สนว่าปีไหนหรือเรื่องอะไร</p>
   ${SP?`<div class="yh" style="font-family:var(--num);font-weight:700;margin-bottom:6px">สุ่มจาก</div><div class="chips" style="margin-bottom:14px">${SP.concat("all").map(k=>`<button class="chip" data-gstep="${esc(k)}" aria-pressed="${k===gs}">${k==="all"?"รวมทั้งหมด":esc(k)} <span class="c">${W.QB.filter(q=>stepOk(q,k)).length}</span></button>`).join("")}</div>`:""}
-  <div class="yh" style="font-family:var(--num);font-weight:700;margin-bottom:6px">จำนวนข้อ</div>
-  <div class="chips" id="gN">${opts.map(x=>`<button class="chip" data-n="${x}" aria-pressed="${x===n||(!opts.includes(n)&&!x)}">${x?x+" ข้อ":"ทั้งหมด"}</button>`).join("")}</div>
+  <div class="yh" style="font-family:var(--num);font-weight:700;margin-bottom:6px">แบบ</div>
+  <div class="chips" id="gM"><button class="chip" data-m="0" aria-pressed="${!chill}">เป็นชุด</button><button class="chip" data-m="1" aria-pressed="${chill}">ทำชิว ๆ</button></div>
+  <p class="hint" id="gMd" style="margin:6px 0 0">${chill?"สุ่มมาทีละข้อ ไม่จำกัดจำนวน กด “สุ่มข้อถัดไป” ไปเรื่อย ๆ จะหยุดเมื่อไหร่ก็ได้":"สุ่มทั้งชุดตามจำนวนข้อที่เลือก แล้วดูสรุปตอนจบ"}</p>
+  <div id="gNw" ${chill?"hidden":""}><div class="yh" style="font-family:var(--num);font-weight:700;margin:14px 0 6px">จำนวนข้อ</div>
+  <div class="chips" id="gN">${opts.map(x=>`<button class="chip" data-n="${x}" aria-pressed="${x===n||(!opts.includes(n)&&!x)}">${x?x+" ข้อ":"ทั้งหมด"}</button>`).join("")}</div></div>
   <label style="display:flex;gap:8px;align-items:center;margin-top:14px;font-size:15px"><input type="checkbox" id="gFresh" ${fresh?"checked":""} style="width:20px;height:20px"> เฉพาะข้อที่ยังไม่เคยทำ${grpOf(ward)?"":"ใน Phase "+p}</label>
   <div class="row2"><span class="spacer"></span><button class="btn primary" id="gGo">เริ่มสุ่ม</button></div>`;
   $("main").innerHTML=h;
   document.querySelectorAll("[data-n]").forEach(b=>b.onclick=()=>{n=+b.dataset.n;document.querySelectorAll("[data-n]").forEach(x=>x.setAttribute("aria-pressed",x===b));});
-  document.querySelectorAll("[data-gstep]").forEach(b=>b.onclick=()=>{P.grandStep=b.dataset.gstep;st.grandN=n;st.grandFresh=$("gFresh").checked;save();rGrand();});
-  $("gGo").onclick=()=>{fresh=$("gFresh").checked;st.grandN=n;st.grandFresh=fresh;
+  document.querySelectorAll("[data-m]").forEach(b=>b.onclick=()=>{chill=b.dataset.m==="1";document.querySelectorAll("[data-m]").forEach(x=>x.setAttribute("aria-pressed",x===b));$("gNw").hidden=chill;
+    $("gMd").textContent=chill?"สุ่มมาทีละข้อ ไม่จำกัดจำนวน กด “สุ่มข้อถัดไป” ไปเรื่อย ๆ จะหยุดเมื่อไหร่ก็ได้":"สุ่มทั้งชุดตามจำนวนข้อที่เลือก แล้วดูสรุปตอนจบ";});
+  document.querySelectorAll("[data-gstep]").forEach(b=>b.onclick=()=>{P.grandStep=b.dataset.gstep;st.grandN=n;st.grandFresh=$("gFresh").checked;st.grandChill=chill;save();rGrand();});
+  $("gGo").onclick=()=>{fresh=$("gFresh").checked;st.grandN=n;st.grandFresh=fresh;st.grandChill=chill;
+    if(chill){const u=grandPick([],fresh,p);if(!u){toast("ทำครบทุกข้อใน Phase นี้แล้ว");return;}startSess("grand","Grand round · ทำชิว ๆ",[u],{chill:1,fresh:fresh?1:0,gstep:gs});return;}
     let pool=QB.filter(q=>!fresh||!atts(P,p,q.uid).length);
     if(!pool.length){toast("ทำครบทุกข้อใน Phase นี้แล้ว");return;}
     pool=shuffle(pool);if(n)pool=pool.slice(0,n);startSess("grand","Grand round",pool.map(q=>q.uid));};
 }
+/* one random old-exam question for Grand round "ทำชิว ๆ": not already in this round; "ยังไม่เคยทำ" → not answered in the Phase either
+   (none left → any not in this round); "" when the whole bank is in the round */
+function grandPick(have,fresh,p){const P=P_(),SP=wSteps(W_().cfg),gs=(P.sess&&P.sess.chill&&P.sess.gstep)||"all",QB=W_().QB.filter(q=>!SP||stepOk(q,gs)),hv=new Set(have);let pool=QB.filter(q=>!hv.has(q.uid));
+  if(fresh){const f=pool.filter(q=>!atts(P,p,q.uid).length);if(f.length)pool=f;else if(!have.length)return "";}
+  return pool.length?pool[Math.floor(Math.random()*pool.length)].uid:"";}
 
 /* ---------------- quiz (service = persistent sheet · session = a round) ---------------- */
 const svcS=()=>P_().svc[ph()];
@@ -8967,19 +8992,25 @@ const legPaper=()=>view==="exam"?P_().leg:bank[st.legSel];
 const legIdx=()=>view==="exam"?P_().leg.cur:Math.max(0,Math.min((legPaper().list.length-1),st.legIdx||0));
 function curQ(){if(isAIV())return AS().cur;if(view==="admq"){const it=bank[st.admSel];return it&&it.q;}if(view==="lrev"||view==="exam"){const X=legPaper();return X?legQ(X.list[legIdx()]):null;}if(isSess()){const s=P_().sess;return qAny(s.list[s.cur]);}return svcQ();}
 /* "ทำข้อนี้ใหม่" where answers aren't kept in a session: Legendary review, Admission (current case and bank), Advisor — null = answering again, a number = the new answer */
-const REDO={};
+/* 15 Dec 2026 (ทวทว): a question cleared with "ทำข้อนี้ใหม่" stays cleared after reload / closing the tab, so it can be answered in a later visit and counted */
+const REDO=(()=>{try{const o=JSON.parse(localStorage.getItem("acRedo1")||"{}"),r={};Object.keys(o).forEach(k=>{r[k]=null;});return r;}catch(e){return {};}})();
+function redoKeep(k,clr){try{const o=JSON.parse(localStorage.getItem("acRedo1")||"{}");if(clr)o[k]=now();else delete o[k];localStorage.setItem("acRedo1",JSON.stringify(o));}catch(e){}}
 function redoKey(q){if(!q)return "";if(view==="lrev")return "lrev|"+st.legSel+"|"+q.uid;if(view==="admq")return "admq|"+st.admSel;if(isAIV())return AM+"|"+q.uid;if(isAdv())return "adv|"+q.uid;return "";}
 function doneAns(q){{const k=redoKey(q);if(k&&k in REDO)return REDO[k]===null?undefined:REDO[k];}if(view==="admq"){const it=bank[st.admSel];return it&&it.a!=null?it.a:undefined;}if(view==="lrev"){const a=bank[st.legSel].ans[q.uid];return a==null?-2:a;}if(isAdv()){const d=dispOf(P_(),q,ph());if(d)return d[0];const h=hist(P_(),q.uid,P_().sess.hp,true);return h.length?h[h.length-1][0]:null;}if(isAIV()){const a=AS().ans;return a==null?undefined:a;}return isSess()?P_().sess.ans[q.uid]:lockedAns(P_(),ph(),q.uid);}
 
 /* ---------------- one visit of a question (user 16 Nov 2026, ทวทว) ----------------
-   Only the FIRST answer given during one visit of a question counts for right/wrong (Ward staff streak, stats, round scores).
-   Pressing "ทำข้อนี้ใหม่" and answering again while still on the same question is SAVED as the latest answer (shown when the question is opened again) but never counted.
+   Counting (user 15 Dec 2026, ทวทว — replaces the "first answer of each visit" rule of 16 Nov):
+   an answer counts for right/wrong (Ward staff, stats, round scores) unless "ทำข้อนี้ใหม่" was pressed in the SAME visit as the answer.
+   · press ทำใหม่ → answer straight away = not counted (saved as the latest answer, shown when the question is opened again)
+   · leave → come back → press ทำใหม่ → answer straight away = not counted
+   · press ทำใหม่ (answer + key hidden) → leave → come back → answer = counted (the cleared state is kept: P.open / session ans / REDO + localStorage)
    A visit ends when another question is shown (next / previous / another number in the answer sheet / a new case), when the quiz pages are left, or when the page is reloaded or closed.
    Tapping the number of the question already open in the answer sheet keeps the visit. */
-let VIS={k:"",done:0};
-function visTouch(q){const k=q?view+"|"+q.uid:"";if(VIS.k!==k)VIS={k,done:0};}
-function visLeave(){VIS={k:"",done:0};}
-const visRepeat=q=>!!q&&VIS.k===view+"|"+q.uid&&VIS.done>0;
+let VIS={k:"",done:0,rd:0};
+function visTouch(q){const k=q?view+"|"+q.uid:"";if(VIS.k!==k)VIS={k,done:0,rd:0};}
+function visLeave(){VIS={k:"",done:0,rd:0};}
+/* ทำใหม่ was pressed during this visit of the question → its next answer is not counted */
+const visRepeat=q=>!!q&&VIS.k===view+"|"+q.uid&&VIS.rd>0;
 /* the uncounted latest answer [pick, ts]: old exams P.disp[phase][uid] · Unit P.unit.disp[uid] · Admission / Specialty / Legendary AI questions bank item .dsp */
 function dispAC(P,p,u){const d=P.disp&&P.disp[p]&&P.disp[p][u];if(!d)return null;const r=P.reset&&P.reset[p]&&P.reset[p][u];return r&&r[0]&&d[1]<=r[0]?null:d;}
 function dispSet(P,p,q,pick){const x=[pick,now()];
@@ -9090,7 +9121,7 @@ function rQuiz0(){
   else if(view==="lrev"){const X=legPaper(),i=legIdx();h+=`<div class="sessbar">Legendary round · เฉลยข้อ ${i+1}/${X.list.length} · ได้เกรด ${esc(gradeOf(X.pct))}${X.star[q.uid]?" · ★ ติดดาวไว้":""}</div>`;}
   else if(view==="admq"){const L_=bankItems(AM,ward),i=L_.findIndex(x=>x.key===st.admSel);h+=`<div class="sessbar">${AMN()} · คลังของฉัน ข้อ ${i+1}/${L_.length} · สร้างเมื่อ ${fmtD(bank[st.admSel].c)}</div>`;}
   else if(isAdv()){const s=P.sess;h+=`<div class="sessbar">${esc(s.title)} · ข้อ ${s.cur+1}/${s.list.length} · อ่านเฉลย · ประวัติ${s.hp==="p"?` Phase ${s.ph}`:"ทั้ง 2 Phase"}</div>`;}
-  else if(isSess()){const s=P.sess;h+=`<div class="sessbar">${esc(s.title)}${s.kind==="morning"&&s.day&&!String(s.title).includes("·")?" · ชุดวัน "+esc(dayTH(s.day)):""} · ข้อ ${s.cur+1}/${s.list.length} · Phase ${s.ph}</div>`;}
+  else if(isSess()){const s=P.sess;h+=`<div class="sessbar">${esc(s.title)}${s.kind==="morning"&&s.day&&!String(s.title).includes("·")?" · ชุดวัน "+esc(dayTH(s.day)):""} · ข้อ ${s.cur+1}${s.chill?"":"/"+s.list.length} · Phase ${s.ph}${s.chill?` · <a href="#/${esc(ward)}/result" style="font-size:13px">จบ / ดูสรุป</a>`:""}</div>`;}
   if((view==="svc"||(view==="sess"&&P.sess&&P.sess.kind==="hy"))&&typeof hsRetTo==="function"&&hsRetTo("MCQ"))h+=`<a class="hsret" href="#/${esc(ward)}/hy">← กลับหน้าสรุป High-yield</a>`;   /* เปิดจากหน้าสรุป High-yield → กลับไปที่เดิม */
   const lab=q.lai?["โจทย์","Legendary"]:q.spc?["เคส","Specialty"]:q.adm?["เคส","Admission"]:q.unit?["Lecture","Unit"]:[CFG.setLabel||"ปี",CFG.roLabel||"Rotation"];
   h+=`<div class="qhead"><div class="qnum">${view==="lrev"?legIdx()+1:q.adm?"A":q.id}.</div><div class="fields"><span class="field"><b>${lab[0]}</b>${esc(q.set)}</span><span class="field"><b>${lab[1]}</b>${esc(q.ro)}</span>${view==="lrev"?legPreFields(legPaper(),q.uid):seenFields(q,curRK())}</div>${q.adm?"":`<button class="flag" id="flagBtn" aria-pressed="${flagged(P,q.uid)}" title="ทำเครื่องหมายข้อที่ยังไม่มั่นใจ">⚑ ไม่มั่นใจ</button>`}</div>`;
@@ -9136,7 +9167,7 @@ function paintNav(){
   if(view==="admq"){const L_=bankItems(AM,ward),i=L_.findIndex(x=>x.key===st.admSel);$("pos").textContent=`${i+1} / ${L_.length}`;$("prev").disabled=i<=0;$("next").disabled=i>=L_.length-1;$("next").textContent="ข้อถัดไป";
     const d=L_.filter(x=>x.a!=null);$("count").textContent=`${d.length}/${L_.length}`;$("prog").style.width="0";return;}
   if(isAIV()){const B=bankItems(AM,ward);$("count").textContent=`${B.filter(x=>x.a!=null).length}/${B.length}`;const A=AS(),ok=A.ans!=null;$("pos").textContent=`ข้อที่ ${A.n+(ok?0:1)}`;$("prev").disabled=true;$("next").disabled=!ok;$("next").textContent=ok?(A.next?"ข้อต่อไป":admBusy?(admWant?"รอสักครู่…":"ข้อต่อไป (กำลังสร้าง)"):"ข้อต่อไป"):"ข้อต่อไป";$("prog").style.width="0";return;}
-  if(isSess()){const s=P.sess;$("pos").textContent=`${s.cur+1} / ${s.list.length}`;$("prev").disabled=s.cur===0||!qNavOK(s.cur-1);$("next").disabled=s.cur<s.list.length-1?!qNavOK(s.cur+1):(qLock()||mLastOpen());$("next").textContent=s.cur===s.list.length-1?"ดูสรุปรอบนี้":"ข้อถัดไป";n=s.list.length;a=Object.keys(s.ans).filter(u=>s.list.includes(u)).length;}
+  if(isSess()){const s=P.sess;$("pos").textContent=`${s.cur+1} / ${s.list.length}`;$("prev").disabled=s.cur===0||!qNavOK(s.cur-1);$("next").disabled=s.cur<s.list.length-1?!qNavOK(s.cur+1):(qLock()||mLastOpen());$("next").textContent=s.cur===s.list.length-1?(s.chill?"สุ่มข้อถัดไป":"ดูสรุปรอบนี้"):"ข้อถัดไป";if(s.chill)$("pos").textContent=`ข้อที่ ${s.cur+1}`;n=s.list.length;a=Object.keys(s.ans).filter(u=>s.list.includes(u)).length;}
   else{const v=svcVisible(),q=svcQ(),i=v.findIndex(x=>x.uid===(q&&q.uid));$("pos").textContent=`${i>=0?i+1:"–"} / ${v.length}`;$("prev").disabled=v.length<2&&i>=0;$("next").disabled=v.length<2&&i>=0;$("next").textContent="ข้อถัดไป";
     const l=svcList();n=l.length;a=l.filter(x=>lockedAns(P,ph(),x.uid)!==undefined).length;}
   $("count").textContent=`${a}/${n}`;$("prog").style.width=(n?a/n*100:0)+"%";
@@ -9149,7 +9180,7 @@ function bindQuiz(q,locked){
   {const kb=$("keepBtn");if(kb)kb.onclick=()=>{const on=!kept(P,q.uid);P.skeep[q.uid]=[on?1:0,now()];save();toast(on?"เก็บข้อนี้ไว้ใน Ward staff round แล้ว":"เอาออกจากที่เก็บไว้แล้ว");rQuiz();};}
   if($("flagBtn"))$("flagBtn").onclick=()=>{const on=!flagged(P,q.uid);P.flag[q.uid]=[on?1:0,now()];save();$("flagBtn").setAttribute("aria-pressed",on);toast(on?"ทำเครื่องหมาย ไม่มั่นใจ แล้ว":"เอาเครื่องหมายออกแล้ว");};
   if(isAdv())bindAdv(q);
-  const rb=$("redo");if(rb)rb.onclick=()=>{const rk=redoKey(q);if(rk){REDO[rk]=null;pick=null;rQuiz();window.scrollTo(0,0);return;}if(isSess()){delete P.sess.ans[q.uid];if(P.sess.kind==="morning"&&P.morn[1]&&P.morn[1].day===P.sess.day)delete P.morn[1].ans[q.uid];}else P.open[ph()][q.uid]=now();if(P.sess)P.sess.ts=now();pick=null;save();rQuiz();window.scrollTo(0,0);};
+  const rb=$("redo");if(rb)rb.onclick=()=>{visTouch(q);VIS.rd++;const rk=redoKey(q);if(rk){REDO[rk]=null;redoKeep(rk,1);pick=null;rQuiz();window.scrollTo(0,0);return;}if(isSess()){delete P.sess.ans[q.uid];if(P.sess.kind==="morning"&&P.morn[1]&&P.morn[1].day===P.sess.day)delete P.morn[1].ans[q.uid];}else P.open[ph()][q.uid]=now();if(P.sess)P.sess.ts=now();pick=null;save();rQuiz();window.scrollTo(0,0);};
   const pb=$("preBox");if(pb)pb.addEventListener("toggle",()=>{if(pb.open)mountNotes(pb);});
   mountNotes(document);
   bindAsk(q);
@@ -9166,8 +9197,8 @@ function confirmAns0(){
     else if(q.unit)(P.unit.att[q.uid]=P.unit.att[q.uid]||[]).push([pick,t,curRK()]);
     else if(q.adm){if(bank[extKey(q)])extPush(q,[pick,t,curRK()]);else if(q.lai)bankPut(extKey(q),{q,h:[[pick,t,curRK()]]});else admBank(ward,q,pick);}
     else (P.att[ph()][q.uid]=P.att[ph()][q.uid]||[]).push([pick,t,curRK()]);
-    REDO[rdk]=pick;VIS.done++;save();rQuiz();const e=document.querySelector(".exp");if(e)setTimeout(()=>e.scrollIntoView({behavior:"smooth",block:"start"}),60);return;}
-  if(rdk&&rdk.startsWith("adv|"))delete REDO[rdk];
+    REDO[rdk]=pick;redoKeep(rdk,0);VIS.done++;save();rQuiz();const e=document.querySelector(".exp");if(e)setTimeout(()=>e.scrollIntoView({behavior:"smooth",block:"start"}),60);return;}
+  if(rdk&&rdk.startsWith("adv|")){delete REDO[rdk];redoKeep(rdk,0);}
   VIS.done++;
   if(isAIV()){admAnswer(pick);return;}
   if(view==="admq"){const it=bank[st.admSel];if(it){admBank(ward,it.q,pick);}rQuiz();return;}
@@ -9194,7 +9225,8 @@ function step(d){
   if(view==="admq"){const L_=bankItems(AM,ward),i=L_.findIndex(x=>x.key===st.admSel)+d;if(i<0||i>=L_.length)return;st.admSel=L_[i].key;persist();pick=null;rQuiz();window.scrollTo(0,0);return;}
   if(isSess()){const s=P_().sess;const to=s.cur+d;if(to>=0&&to<s.list.length&&!qNavOK(to)){toast(navMsg());return;}if(d>0&&s.cur===s.list.length-1&&(qLock()||mLastOpen())){toast(navMsg());return;}}
   pick=null;
-  if(isSess()){const s=P_().sess;if(d>0&&s.cur===s.list.length-1){go(ward+"/result");return;}s.cur=Math.max(0,Math.min(s.list.length-1,s.cur+d));s.ts=now();save();rQuiz();window.scrollTo(0,0);return;}
+  if(isSess()){const s=P_().sess;if(d>0&&s.cur===s.list.length-1&&s.chill){const u=grandPick(s.list,!!s.fresh,s.ph);if(!u){toast("สุ่มครบทุกข้อในคลังแล้ว");go(ward+"/result");return;}s.list.push(u);}
+    if(d>0&&s.cur===s.list.length-1){go(ward+"/result");return;}s.cur=Math.max(0,Math.min(s.list.length-1,s.cur+d));s.ts=now();save();rQuiz();window.scrollTo(0,0);return;}
   const v=svcVisible();if(!v.length)return;const q=svcQ();
   const nx=d>0?v.find(x=>ordId(x)>ordId(q)):[...v].reverse().find(x=>ordId(x)<ordId(q));
   const t=nx||(d>0?v[0]:v[v.length-1]);if(t.uid!==q.uid){svcS().cur=t.uid;save();rQuiz();window.scrollTo(0,0);}
@@ -9218,7 +9250,7 @@ function explain(q,done,R,p){
     if(X.star[q.uid])h+=`<span class="tag starTag">★ ติดดาวไว้ตอนสอบ</span>`;}
   if(adv)h+=advResetBtn(q);
   h+=`<button class="link redo" id="redo" type="button">ทำข้อนี้ใหม่</button>`;
-  {const dd=view!=="exam"&&Array.isArray(q.opts)?dispOf(P,q,s?s.ph:ph()):null;if(dd&&done===dd[0])h+=`<div class="ncnote">↺ ตอบซ้ำโดยยังไม่ออกจากข้อนี้ — เก็บคำตอบนี้ไว้ให้เห็น แต่<b>ไม่นับถูก/ผิด</b> (Ward staff และสถิตินับคำตอบแรกของการเข้าข้อนี้แต่ละครั้ง) · อยากให้นับ: เปลี่ยนข้อหรือออกจากหน้าทำข้อสอบก่อน แล้วค่อยกลับมาตอบ</div>`;}
+  {const dd=view!=="exam"&&Array.isArray(q.opts)?dispOf(P,q,s?s.ph:ph()):null;if(dd&&done===dd[0])h+=`<div class="ncnote">↺ กดทำใหม่แล้วตอบเลยโดยยังไม่ได้ออกจากข้อนี้ — เก็บคำตอบนี้ไว้ให้เห็น แต่<b>ไม่นับถูก/ผิด</b> (Ward staff และสถิติยังใช้ผลที่นับไว้ก่อนหน้า) · อยากให้นับ: กดทำใหม่ แล้วเปลี่ยนข้อหรือออกจากหน้าทำข้อสอบก่อน ค่อยกลับมาตอบ</div>`;}
   if(view!=="exam"&&Array.isArray(q.opts)){const a=qAttsOf(P,q),k=stk(a,q),fl=flagged(P,q.uid),kp=kept(P,q.uid),justNow=!adv&&done===q.ans&&k===2&&a.length&&a[a.length-1][1]>now()-5*60e3;
     /* status always reflects the LATEST answers of this question (any round) — so every place this explanation shows stays up to date */
     if(a.length||fl||kp)h+=`<div class="staffnote${k>=2&&!fl&&!kp?" grad":""}">${justNow?"🎓 ถูก 2 ครั้งติดกันแล้ว — ข้อนี้<b>พ้นจาก Ward staff round</b>":k>=2?`✓ <b>พ้นจาก Ward staff round แล้ว</b> · ถูกติดกัน ${k} ครั้งล่าสุด`:a.length?`อยู่ใน Ward staff round · ถูกติดกันล่าสุด ${k}/2 ครั้ง${a.length&&a[a.length-1][0]!==q.ans?" (ล่าสุดผิด — นับใหม่)":""}`:"ยังไม่เคยตอบข้อนี้"}${k>=2&&fl?" · แต่ยังอยู่ใน Ward staff round เพราะติด ⚑ ไม่มั่นใจไว้":""}${k>=2&&kp?" · แต่ยังอยู่ใน Ward staff round เพราะกด 📌 เก็บไว้":""}

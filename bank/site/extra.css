@@ -321,6 +321,8 @@ details.mhrow[open]>summary::after{content:"▴"}
 .dtrow.drag .dtgrip{cursor:grabbing;border-color:var(--form);color:var(--form)}
 /* password gate */
 body.gated header.bar,body.gated #legban,body.gated .nav,body.gated .qbar{display:none!important}
+/* typing on a touch keyboard (body.kbup, site/app.js 15 Dec 2026): the bottom bar would sit on the answer box */
+body.kbup .nav,body.kbup #stbar{display:none!important}
 .gate{min-height:70vh;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;max-width:320px;margin:0 auto;padding:0 16px}
 .gate .gl{font-size:34px;opacity:.55}
 .gate input{width:100%;font:inherit;font-size:17px;padding:11px 14px;border:1.5px solid var(--rule);border-radius:8px;background:var(--sheet);color:var(--ink);text-align:center}
