@@ -762,13 +762,14 @@ mark{background:#FFF176;color:#1a1a1a;border-radius:2px}mark.pk{background:#F8BB
 .tpct{font-family:var(--num);font-size:44px;font-weight:700;text-align:center;line-height:1.1}
 .tres ul{margin:2px 0 6px;padding-left:20px}.tres ul.ok li::marker{color:var(--right)}.tres ul.no li::marker{color:var(--wrong)}
 .tans{white-space:pre-wrap;font-size:14px;color:var(--muted)}
-.tkcard{display:grid;grid-template-columns:1fr 1fr 0.7fr;gap:8px;margin:12px 0 4px}
-.tkb{display:flex;flex-direction:column;align-items:flex-start;gap:1px;text-align:left;border:1.5px solid var(--rule);background:var(--sheet);border-radius:8px;padding:9px 10px;cursor:pointer;color:var(--ink)}
-.tkb:hover{border-color:var(--form)}.tkb .i{font-size:18px}.tkb b{font-family:var(--num);font-size:14px;line-height:1.2}.tkb .rd{font-size:11.5px;color:var(--muted)}
-/* 3 กล่องอยู่บรรทัดเดียวเสมอทุกขนาดจอ (14 พ.ย. 2026) — จอแคบย่อตัวอักษร/ช่องแทนการขึ้นบรรทัดใหม่ */
-.tkcard{grid-template-columns:minmax(0,1fr) minmax(0,1fr) minmax(0,.75fr)}.tkb{min-width:0}.tkb b,.tkb .rd{max-width:100%;overflow-wrap:break-word}
-@media (max-width:420px){.tkcard{gap:6px}.tkb{padding:8px 8px}.tkb .i{font-size:16px}.tkb b{font-size:13px}.tkb .rd{font-size:10.5px;line-height:1.35}}
-@media (max-width:350px){.tkcard{gap:5px}.tkb{padding:7px 6px}.tkb b{font-size:12px}.tkb .rd{font-size:10px}}
+.tkcard{display:flex;gap:8px;margin:12px 0 4px}
+/* one line per box, text to the right of the icon (15 Dec 2026) — tkFit (site/teach.js) sets data-lv by what fits now: 0 name + note · 1 name · 2 Hx / PE / Case */
+.tkb{display:flex;flex-direction:row;align-items:center;gap:7px;flex:1 1 auto;min-width:0;white-space:nowrap;overflow:hidden;text-align:left;border:1.5px solid var(--rule);background:var(--sheet);border-radius:8px;padding:9px 10px;cursor:pointer;color:var(--ink)}
+.tkb:hover{border-color:var(--form)}.tkb .i{font-size:18px;flex:none;line-height:1}.tkb b{font-family:var(--num);font-size:14px;line-height:1.2;flex:none}.tkb .rd{font-size:11.5px;color:var(--muted);flex:none}
+.tkb .sh{display:none}
+.tkcard[data-lv="1"] .tkb .rd,.tkcard[data-lv="2"] .tkb .rd{display:none}
+.tkcard[data-lv="2"] .tkb{flex:1 1 0;justify-content:center}.tkcard[data-lv="2"] .fl{display:none}.tkcard[data-lv="2"] .sh{display:inline}
+@media (max-width:420px){.tkcard{gap:6px}.tkb{padding:8px 8px;gap:5px}.tkb .i{font-size:16px}.tkb b{font-size:13px}}
 .tkt{display:flex;flex-direction:column;gap:4px;font-size:13px;color:var(--muted);margin-top:8px}.tkt input{font:inherit;font-size:15px;padding:7px 10px;border:1.5px solid var(--rule);border-radius:8px;background:var(--sheet);color:var(--ink)}
 .tch-chips i{font-style:normal;font-size:11.5px;border:1px solid var(--rule);border-radius:999px;padding:0 6px;margin-left:4px;color:var(--muted)}
 .tdoc{font-size:14.5px;line-height:1.6}.tdoc h3{font-size:16px;margin:12px 0 4px}.tdoc h4{font-size:15px;margin:10px 0 4px}.tdoc table{border-collapse:collapse;width:100%;font-size:13.5px}.tdoc td,.tdoc th{border:1px solid var(--rule);padding:4px 6px;vertical-align:top}

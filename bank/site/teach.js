@@ -304,7 +304,14 @@ function tPracCta(cur,R){const box=tT();
 
 /* ---------- ward home: History taker / Physical examinator ---------- */
 function tkHomeCard(){const n=bankItems("case",ward).filter(x=>!x.del).length;
-  return `<div class="tkcard"><button class="tkb" type="button" data-go="taker/hx"><span class="i">🗣️</span><b>History taker</b><span class="rd">บันทึกประวัติคนไข้จริง</span></button><button class="tkb" type="button" data-go="taker/pe"><span class="i">🩺</span><b>Physical examinator</b><span class="rd">บันทึกการตรวจร่างกายจริง</span></button><button class="tkb sm" type="button" data-go="case"><span class="i">📁</span><b>Case</b><span class="rd">${n?`${n} เคส`:"คลังเคส"}</span></button></div>`;}
+  /* one line per box (user 15 Dec 2026, ทวทว): icon · name · note side by side; tkFit picks the longest wording that fits the screen at that moment:
+     0 = name + note · 1 = name only · 2 = Hx / PE / Case */
+  setTimeout(tkFit,0);
+  return `<div class="tkcard"><button class="tkb" type="button" data-go="taker/hx" title="History taker — บันทึกประวัติคนไข้จริง"><span class="i">🗣️</span><b><span class="fl">History taker</span><span class="sh">Hx</span></b><span class="rd">บันทึกประวัติคนไข้จริง</span></button><button class="tkb" type="button" data-go="taker/pe" title="Physical examinator — บันทึกการตรวจร่างกายจริง"><span class="i">🩺</span><b><span class="fl">Physical examinator</span><span class="sh">PE</span></b><span class="rd">บันทึกการตรวจร่างกายจริง</span></button><button class="tkb sm" type="button" data-go="case" title="Case — คลังเคส"><span class="i">📁</span><b><span class="fl">Case</span><span class="sh">Case</span></b><span class="rd">${n?`${n} เคส`:"คลังเคส"}</span></button></div>`;}
+function tkFit(){document.querySelectorAll(".tkcard").forEach(c=>{const B=[...c.querySelectorAll(".tkb")];if(!B.length)return;
+  for(const lv of [0,1,2]){c.dataset.lv=lv;if(B.every(b=>b.scrollWidth<=b.clientWidth+1))break;}});}
+addEventListener("resize",()=>{clearTimeout(tkFit.t);tkFit.t=setTimeout(tkFit,60);});
+if(document.fonts&&document.fonts.ready)document.fonts.ready.then(()=>tkFit());   /* Kanit/Sarabun widths differ from the fallback font */
 const tCases=()=>bankItems("case",ward).filter(x=>!x.del).sort((a,b)=>(b.ts||0)-(a.ts||0));
 function rTaker(){const a=tSeg(),tool=a[0]==="pe"?"pe":"hx",cid=a[1]||"",C=cid&&bank[cid]&&!bank[cid].del?bank[cid]:null,R=tchGet(tool).rows.filter(r=>tOn(r)),D=(C&&C[tool])||{},cs=tCases();
   let h=`<div class="tchv"><div class="whead"><h1 class="h2">${tool==="pe"?"🩺 Physical examinator":"🗣️ History taker"}</h1><a href="#/${esc(ward)}">กลับหน้าวอร์ด</a></div>
