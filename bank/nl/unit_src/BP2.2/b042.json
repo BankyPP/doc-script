@@ -1,0 +1,463 @@
+[
+ {
+  "n": 411,
+  "stem": "A 24-year-old woman with type 1 diabetes and severe diabetic ketoacidosis is intubated because of exhaustion. Just before intubation she was breathing 40 times per minute, and arterial blood gas showed pH 6.98, PaCO2 14 mmHg, and HCO3- 3 mEq/L. Her height is 160 cm (predicted body weight, 52 kg). The ventilator is set at tidal volume 400 mL, rate 14/min, PEEP 5 cm H2O, and FiO2 0.4. Fluids, potassium, and insulin are being given. Twenty minutes later, pulse is 138/min, blood pressure has fallen to 84/48 mmHg, and oxygen saturation is 99%. Arterial blood gas shows pH 6.78, PaCO2 32 mmHg, and HCO3- 5 mEq/L. Plateau pressure is 16 cm H2O, and expiratory flow returns to zero. Which of the following is the most appropriate immediate change?",
+  "opts": [
+   "Give one ampule of sodium bicarbonate only",
+   "Reduce the tidal volume to 250 mL",
+   "Increase the PEEP to 15 cm H2O",
+   "Increase the respiratory rate to 30/min",
+   "Deepen sedation without changing the settings"
+  ],
+  "ans": 3,
+  "interp": "DKA รุนแรงที่เคยหายใจ 40 ครั้ง/นาทีชดเชย (PaCO₂ 14) พอใส่ท่อ<b>ตั้งเครื่องแค่ 14 ครั้ง/นาที → PaCO₂ 32 ซึ่ง 'ดูปกติ' แต่ pH ดิ่งเหลือ 6.78</b> → ต้อง<b>เพิ่ม minute ventilation โดยเพิ่ม RR เป็น ~30</b> (ยังหายใจออกหมด plateau ต่ำ จึงเพิ่มได้)",
+  "why": "pH = 6.1 + log[HCO₃⁻/(0.03 × PaCO₂)]: เมื่อ HCO₃⁻ ต่ำมาก PaCO₂ เพิ่มเท่าตัวทำให้ pH ตก ~0.3 ทันที (สรีรวิทยา ปี 2) · <b>Winter:</b> PaCO₂ ที่ควรเป็น = 1.5 × HCO₃⁻ + 8 ± 2 → HCO₃⁻ 3 ควร ~10–15 (ก่อนใส่ท่อ 14 = ชดเชยพอดี) ตอนนี้ HCO₃⁻ 5 ควร ~14–18 แต่ได้ 32 · minute ventilation เดิม ~20–25 L/นาที แต่เครื่องให้ 0.4 × 14 = 5.6 L → ตั้ง RR 28–35, TV 8 mL/kg PBW เฝ้า <b>auto-PEEP</b> และปรับตาม ETCO₂ เทียบค่าก่อนใส่ท่อ · กรดรุนแรงกดหัวใจและหลอดเลือดไม่ตอบสนองต่อ catecholamine → ความดันตก หัวใจหยุดเต้น · <b>ดีที่สุดคือเลี่ยงใส่ท่อใน metabolic acidosis ที่ยังหายใจไหว</b> ใช้ NIV/รักษาเหตุก่อน; ถ้าจำเป็น: คนชำนาญสุด, ไม่ให้หยุดหายใจนาน (ช่วยหายใจระหว่าง RSI), ยาคลายออกฤทธิ์สั้น · ใช้กับ salicylate, methanol, lactic acidosis เช่นกัน · (ADA/EASD consensus 2024: <b>bicarbonate พิจารณาเมื่อ pH &lt; 7.0 เป็นตัวเสริม ไม่ใช่สิ่งทดแทนการระบาย CO₂</b>)",
+  "wrong": {
+   "A": "ได้ CO₂ เพิ่มที่ต้องขับ ถ้าไม่เพิ่ม RR pH แทบไม่ขึ้น · จะถูกถ้าผู้ป่วยอีกรายกิน amitriptyline เกินขนาด QRS 150 ms ช่วยหายใจพอแล้ว PaCO₂ 34 — sodium bicarbonate bolus",
+   "B": "ลดการระบาย CO₂ ซ้ำเติม ปอดปกติ plateau 16 · จะถูกถ้าผู้ป่วยอีกราย ARDS สูง 150 cm (PBW 43 kg) TV 400 mL plateau 36 — reduce the tidal volume to 250 mL",
+   "C": "ออกซิเจนดีอยู่ PEEP สูงลดเลือดกลับหัวใจ · จะถูกถ้าผู้ป่วยอีกราย ARDS FiO₂ 0.9 PEEP 8 SpO₂ 85% ความดันดี — increase the PEEP to 15",
+   "E": "กดการหายใจที่เหลือ pH ยิ่งต่ำ · จะถูกถ้าผู้ป่วยอีกรายหอบหืดใส่ท่อ หายใจต้านเครื่อง RR 34 auto-PEEP สูง ตั้งเครื่องเหมาะแล้ว — deepen sedation"
+  },
+  "trap": "เห็น PaCO₂ 32 และ SpO₂ 99% แล้วคิดว่าเครื่องตั้งดี — <b>ใน metabolic acidosis PaCO₂ 'ปกติ' คืออันตราย ต้องตั้งให้เท่ากับที่ผู้ป่วยหายใจเอง</b>",
+  "summary": [
+   "ก่อนใส่ท่อ: จด RR และ ETCO₂ เป็นเป้า",
+   "RR 28–35 + TV 8 mL/kg เฝ้า auto-PEEP",
+   "Winter's formula หา PaCO₂ เป้า",
+   "เลี่ยงใส่ท่อถ้าทำได้",
+   "ABG ซ้ำ 15–30 นาที",
+   "ตรงข้ามกับหอบหืด/COPD ที่ต้อง RR ต่ำ",
+   "pH &lt; 7.0 ใน DKA: bicarbonate เป็นทางเลือกเสริม"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ D ความมั่นใจสูง — ความดันตกเกิดพร้อม pH ดิ่ง และไม่มี air trapping จึงเพิ่ม RR ได้ปลอดภัย",
+  "mnemonic": "<b>'Match the Kussmaul' — ตั้งเครื่องให้เร็วเท่าที่ผู้ป่วยเคยหายใจ</b>",
+  "guide": "Umpierrez GE, et al. Hyperglycemic Crises in Adults With Diabetes: A Consensus Report (Diabetes Care 2024;47:1257–75); Tintinalli's Emergency Medicine, 9th ed., บท Mechanical Ventilation",
+  "variants": [
+   "salicylate pH 7.40 หายใจ 38 ซึมลงต้องใส่ท่อ → ให้ NaHCO₃ ก่อน ตั้ง RR ≥ 30 และเตรียมฟอกไต",
+   "DKA HCO₃⁻ 8 หายใจเอง PaCO₂ 34 → สูงกว่า Winter (~20): กล้ามเนื้อหายใจล้า/มีโรคปอดร่วม",
+   "เพิ่ม RR 34 แล้ว flow ไม่กลับศูนย์ ความดันตก → auto-PEEP: ลด RR/เพิ่มเวลาหายใจออก"
+  ],
+  "src": "Unit 2.2 Emergency · Ventilator setting in severe metabolic acidosis → match compensatory minute ventilation · Treatment · ปี 4–5 (Med ICU / Endocrine) + สรีรวิทยา ปี 2",
+  "tags": [
+   "2.2 Emergency",
+   "2.3.10 Respiratory",
+   "2.3.4 Endocrine, nutrition & metabolic",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 412,
+  "stem": "An 18-month-old boy is brought to the emergency department because of noisy breathing for 2 days. The symptoms began suddenly with choking and coughing while he was eating roasted peanuts with his brother. He now plays normally but coughs often. Temperature is 37.2°C, pulse 124/min, respiratory rate 34/min, and oxygen saturation 96% on room air. Breath sounds are reduced on the right, with a localized expiratory wheeze that did not change after nebulized salbutamol. An inspiratory chest radiograph is normal; on a film taken in the right lateral decubitus position, the right lung stays fully inflated. Which of the following is the most appropriate next step in management?",
+  "opts": [
+   "Rigid bronchoscopy",
+   "Five back blows and five chest thrusts",
+   "Daily inhaled budesonide",
+   "Blind finger sweep of the pharynx",
+   "Right lateral thoracotomy"
+  ],
+  "ans": 0,
+  "interp": "เด็ก 18 เดือน <b>สำลักถั่วแล้วไอทันที</b> → wheeze ข้างเดียวไม่ตอบสนองต่อยาพ่น + ฟิล์มตะแคงขวา<b>ปอดขวาไม่ยุบ (air trapping จาก ball-valve)</b> = <b>foreign body ใน right bronchus</b> → <b>rigid bronchoscopy ภายใต้ดมยา</b> เอาออก",
+  "why": "ปกติตะแคงข้างใด ปอดล่างต้องยุบ ถ้ายังพอง = ลมเข้าได้ออกไม่ได้ (สรีรวิทยา ปี 2) · ถั่วและอาหารไม่ทึบรังสี ฟิล์มปกติได้ ~30% → <b>ประวัติสำลักที่ชัดพอให้ส่องกล้องแล้ว</b> · น้ำมันถั่วทำให้เยื่อบุอักเสบมาก (vegetal bronchitis) ยิ่งช้ายิ่งบวมและแตกยาก · <b>rigid</b>: คุมทางเดินหายใจ ช่วยหายใจผ่านกล้อง คีบชิ้นใหญ่ได้; flexible ใช้วินิจฉัยเมื่อไม่แน่ใจ · ขวา > ซ้ายในผู้ใหญ่ แต่เด็กเล็กใกล้เคียงกันเพราะมุมหลอดลมยังไม่ต่าง · <b>การช่วยสำลัก (back blow) เฉพาะอุดสนิท</b> (ไอไม่มีเสียง หายใจไม่ได้); ไอได้ดีอย่าไปเขย่าให้เลื่อนไปอุดกล่องเสียง · อยู่นาน → ปอดอักเสบซ้ำที่เดิม bronchiectasis · ป้องกัน: ไม่ให้ถั่ว ลูกอมแข็ง องุ่นทั้งลูกในเด็ก &lt; 4–5 ปี · (ตำรา Nelson: <b>สงสัยสิ่งแปลกปลอมในหลอดลมจากประวัติหรือตรวจร่างกาย ให้ rigid bronchoscopy แม้ฟิล์มปกติ</b>)",
+  "wrong": {
+   "B": "ไม่ได้อุดสนิท อาจเลื่อนขึ้นมาอุดกล่องเสียง และ chest thrusts ใช้ในทารก &lt; 1 ปี (≥ 1 ปีใช้ abdominal thrusts) · จะถูกถ้าทารกอีกรายอายุ 9 เดือน กำลังกินองุ่นแล้วเงียบ เขียว ไอไม่ออก ยังรู้ตัว — five back blows and five chest thrusts",
+   "C": "ไม่ใช่หอบหืด ทำให้เอาออกช้า · จะถูกถ้าเด็กอีกราย 5 ขวบ wheeze สองข้างซ้ำ ๆ ตอนกลางคืน ดีขึ้นหลังพ่น salbutamol — daily inhaled budesonide",
+   "D": "สิ่งแปลกปลอมอยู่หลอดลม และดันลึกได้ · ไม่มีสถานการณ์ใดที่แนะนำการกวาดนิ้วแบบมองไม่เห็นในเด็ก เพราะดันวัตถุลงลึกและทำให้บาดเจ็บ ให้หยิบเมื่อเห็นเท่านั้น",
+   "E": "รุกล้ำเกิน ใช้เมื่อส่องกล้องไม่สำเร็จ · จะถูกถ้าเด็กอีกรายสำลักฝาปากกาเข้าหลอดลมขวา 8 เดือนก่อน ส่องกล้อง 2 ครั้งเอาไม่ออก ปอดกลีบล่างเสียถาวร — thoracotomy"
+  },
+  "trap": "ฟิล์มปกติ เด็กเล่นได้ จึงรักษาเป็นหอบหืด — <b>ประวัติสำลัก + wheeze ข้างเดียว = ส่องกล้อง</b>",
+  "summary": [
+   "สามระยะ: สำลักทันที → ช่วงสงบ → ปอดอักเสบซ้ำ",
+   "wheeze ข้างเดียว เสียงลด",
+   "ฟิล์ม: expiratory/decubitus เห็น air trapping; CT low dose ถ้าไม่ชัด",
+   "rigid bronchoscopy รักษา",
+   "ไอแรงได้ → ให้ไอ; ไอไม่ได้ → back blows 5 + chest thrusts 5 (&lt; 1 ปี) หรือ abdominal thrusts 5 (≥ 1 ปี)",
+   "แม่เหล็ก/ถ่านกระดุม = ฉุกเฉินกว่า",
+   "อาหารเสี่ยง: ถั่ว ลูกชิ้น องุ่น ลูกอม"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ A ความมั่นใจสูง — ทั้งประวัติ ตรวจร่างกาย และฟิล์มตะแคงตรงกัน · งดอาหารและทำโดยทีมดมยาเด็ก",
+  "mnemonic": "<b>'Choke → Cough → Calm → Catch it with a Rigid scope'</b>",
+  "guide": "Nelson Textbook of Pediatrics, 22nd ed., บท Foreign Bodies in the Airway; Salih AM, et al. Airway foreign bodies: A critical review for a common pediatric emergency (World J Emerg Med 2016;7:5–12)",
+  "variants": [
+   "ระหว่างรอส่องกล้อง เด็กไอแล้วเขียว ไม่มีเสียงลม หมดสติ → ชิ้นเลื่อนมาที่กล่องเสียง: CPR + laryngoscopy คีบออก หรือใส่ท่อดันลงหลอดลมข้างเดียว",
+   "หลังเอาถั่วออก 2 ชม. stridor ตอนหายใจเข้า → subglottic edema: nebulized epinephrine + dexamethasone",
+   "ปอดอักเสบกลีบล่างขวาซ้ำ 3 ครั้งใน 6 เดือน → ส่องกล้องหาสิ่งแปลกปลอม"
+  ],
+  "src": "Unit 2.2 Emergency · Bronchial foreign body in a toddler → rigid bronchoscopy · Treatment · ปี 4–5 (Ped / ENT) + สรีรวิทยา ปี 2",
+  "tags": [
+   "2.2 Emergency",
+   "2.3.10 Respiratory",
+   "2.3.18 Injury & poisoning",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 413,
+  "stem": "A 42-year-old man is on the third day of intravenous ampicillin and ceftriaxone for aortic valve endocarditis caused by a susceptible viridans streptococcus. This morning he becomes severely breathless. Temperature is 37.9°C, pulse 124/min, respiratory rate 36/min, blood pressure 96/40 mmHg, and oxygen saturation 84% with a nonrebreather mask. There is a short early diastolic murmur, and crackles are heard throughout both lungs. Transesophageal echocardiography shows a 14-mm vegetation, a perforated aortic cusp, severe aortic regurgitation, and early closure of the mitral valve. Furosemide and noninvasive ventilation bring little improvement. He has no neurologic deficit, and CT of the head is normal. Which of the following is the most appropriate next step in management?",
+  "opts": [
+   "Surgery after 6 weeks of antibiotics",
+   "Intraaortic balloon pump",
+   "Emergency aortic valve surgery",
+   "Full-dose heparin infusion",
+   "Esmolol infusion"
+  ],
+  "ans": 2,
+  "interp": "IE ลิ้น aortic + <b>cusp ทะลุ → acute severe AR → น้ำท่วมปอดดื้อยา</b> (mitral ปิดก่อนเวลา = LVEDP สูงมาก) → <b>ผ่าตัดลิ้นฉุกเฉินภายใน 24 ชม.</b> แม้ได้ยาปฏิชีวนะแค่ 3 วัน",
+  "why": "AR เฉียบพลัน LV ไม่ทันขยาย → LVEDP พุ่ง ปิด mitral ก่อนเวลา murmur <b>สั้นเบา</b> pulse pressure ไม่กว้างมาก (สรีรวิทยา ปี 2) → หัวใจต้องเร็วเพื่อคง output · <b>ข้อบ่งชี้ผ่าตัด IE:</b> 1) <b>HF</b> (สำคัญสุด) 2) ติดเชื้อคุมไม่ได้: abscess, AV block, เชื้อค้าง, เชื้อรา/ดื้อยา 3) ป้องกัน embolism: vegetation ≥ 10 mm หลังมี emboli หรือร่วมข้ออื่น · <b>เวลา (ESC 2023):</b> emergency ≤ 24 ชม. = น้ำท่วมปอดดื้อยา/ช็อก; urgent 3–5 วัน = HF รุนแรงที่ยังคุมได้, uncontrolled infection; · ระยะเวลายาปฏิชีวนะ<b>ไม่ใช่เหตุรอ</b>; หลังผ่าให้ยาต่อจนครบ · stroke ขาดเลือดเล็ก/TIA ไม่ห้ามผ่า; เลือดออกในสมองเลื่อน ≥ 1 เดือนถ้าทำได้ · ระหว่างรอ: nitroprusside/dobutamine ประคองได้ <b>IABP ห้าม</b> · (ESC 2023: <b>IE ที่ลิ้นรั่วรุนแรงเฉียบพลันทำให้น้ำท่วมปอดดื้อยาหรือช็อก ให้ผ่าตัดฉุกเฉินภายใน 24 ชม.</b>)",
+  "wrong": {
+   "A": "รอ 6 สัปดาห์เสียชีวิตจากหัวใจล้มเหลวก่อน · จะถูกถ้าผู้ป่วยอีกราย IE ลิ้น mitral จบยาครบแล้ว ลิ้นรั่วรุนแรงเรื้อรัง เริ่มเหนื่อยเมื่อออกแรง การไหลเวียนคงที่ — surgery after antibiotics",
+   "B": "ลูกโป่งพองช่วง diastole ดันเลือดย้อนผ่านลิ้นที่รั่ว · จะถูกถ้าผู้ป่วยอีกราย ventricular septal rupture หลัง MI ช็อก ลิ้น aortic ปกติ รอผ่าตัด — intraaortic balloon pump",
+   "D": "เพิ่มเลือดออกในสมองใน IE ไม่แก้ลิ้นรั่ว · จะถูกถ้าผู้ป่วยอีกราย PE สองข้าง RV โต ความดันดี ไม่มี IE — full-dose heparin",
+   "E": "ชะลอหัวใจ ยืด diastole ให้รั่วนานขึ้น ตัดการชดเชย · จะถูกถ้าผู้ป่วยอีกราย type B dissection ปวดหลัง ความดัน 190/110 ไม่มี AR — esmolol infusion"
+  },
+  "trap": "ให้ยาปฏิชีวนะให้ครบก่อนผ่าเพราะกลัวลิ้นใหม่ติดเชื้อ — <b>HF จาก IE = ผ่าเดี๋ยวนี้ ไม่นับวันยา</b>",
+  "summary": [
+   "HF · Uncontrolled infection · Embolism = 3 ข้อบ่งชี้",
+   "≤ 24 ชม.: pulmonary edema ดื้อยา/ช็อก",
+   "PR ยาว/AV block ใหม่ → perivalvular abscess",
+   "acute AR: murmur สั้น ชีพจรเร็ว ไม่มี water hammer",
+   "ห้าม IABP ใน AR · เลี่ยง β-blocker",
+   "ไม่เริ่ม anticoagulant เพราะ IE",
+   "Endocarditis Team"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ C ความมั่นใจสูง — ไม่มีข้อห้ามทางสมอง และรักษาด้วยยาแล้วไม่ดีขึ้น",
+  "mnemonic": "<b>'HUE' : Heart failure · Uncontrolled infection · Emboli → ผ่า</b>",
+  "guide": "Delgado V, et al. 2023 ESC Guidelines for the management of endocarditis (Eur Heart J 2023;44:3948–4042)",
+  "variants": [
+   "IE aortic วันที่ 5 PR 180 → 280 ms ไข้ไม่ลง → perivalvular abscess: TEE + ผ่าตัด urgent",
+   "IE มี ICH 20 mL การไหลเวียนคงที่ → เลื่อนผ่าตัด ≥ 1 เดือนถ้าทำได้",
+   "IE ลิ้น mitral vegetation 12 mm มี emboli ที่ม้ามขณะได้ยาที่ถูก → ผ่าตัด urgent"
+  ],
+  "src": "Unit 2.2 Emergency · Endocarditis with acute severe AR and refractory pulmonary edema → emergency surgery · Treatment · ปี 4–5 (Med Cardio / Sx CVT) + สรีรวิทยา ปี 2",
+  "tags": [
+   "2.2 Emergency",
+   "2.3.9 Circulatory",
+   "2.3.1 Infectious & parasitic",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 414,
+  "stem": "A 36-year-old man is brought to the emergency department after a seizure that began with jerking of the left hand. He has had a progressively worse headache for 12 days, with low-grade fever, and clumsiness of the left arm for 3 days. A painful upper molar was extracted 4 weeks ago. Temperature is 38.1°C, pulse 92/min, and blood pressure 134/82 mmHg. Strength is 4/5 in the left arm. Optic disc margins are blurred. Anti-HIV test is negative. Contrast-enhanced MRI shows a 3.5-cm right frontal lesion with a smooth, thin enhancing rim and surrounding edema; the center is markedly bright on diffusion-weighted imaging, with a low apparent diffusion coefficient. Chest radiograph is normal. Which of the following is the most likely diagnosis?",
+  "opts": [
+   "Glioblastoma",
+   "Solitary brain metastasis",
+   "Cerebral toxoplasmosis",
+   "Tumefactive multiple sclerosis",
+   "Bacterial brain abscess"
+  ],
+  "ans": 4,
+  "interp": "ปวดหัวแย่ลง + ไข้ต่ำ + ชักเฉพาะที่/อ่อนแรงซ้าย หลังถอนฟัน + MRI <b>ring enhancement ผนังบางเรียบ + ตรงกลาง restricted diffusion (DWI สว่าง ADC ต่ำ = หนอง)</b> → <b>bacterial brain abscess</b> → ceftriaxone + metronidazole และดูด/ผ่าหนองเร็ว ห้าม LP",
+  "why": "หนองข้นเหนียวมีเซลล์มาก → โมเลกุลน้ำเคลื่อนที่ยาก → DWI สว่าง; เนื้อตายในมะเร็งเป็นน้ำใสกว่า → ADC สูง (ฟิสิกส์ภาพ/พยาธิ ปี 3) · ผนังฝีหนาด้าน cortex บางด้าน ventricle → แตกเข้า ventricle ตายสูง · แหล่ง: ฟัน/ไซนัส → frontal; หู → temporal/cerebellum; กระจายทางเลือด (IE, cyanotic CHD, ปอด) → หลายก้อนที่ gray–white junction · เชื้อ: <i>Streptococcus anginosus</i>, anaerobe, gram ลบ; หลังผ่าตัด/บาดเจ็บ → <i>S. aureus</i> · ไข้พบแค่ครึ่งเดียว · <b>LP ห้าม</b>: herniation ได้ประโยชน์น้อย · รักษา: <b>ceftriaxone 2 g q12h + metronidazole</b> 6–8 สัปดาห์; <b>ดูด/ตัดออกโดยเร็ว (ควรใน 24 ชม.)</b> ถ้าไม่มี sepsis หรือใกล้ herniation และผ่าได้ภายใน ~24 ชม. รอเก็บหนองก่อนให้ยาได้; ≤ 2.5 cm หลายก้อนอาจใช้ยาอย่างเดียว · dexamethasone เมื่อบวม/herniation · ยากันชักเมื่อชักแล้ว · (ESCMID 2024: <b>แนะนำ 3rd-gen cephalosporin + metronidazole และดูดหรือผ่าตัดเร็ว</b>)",
+  "wrong": {
+   "A": "GBM ขอบหนาไม่เรียบ ตรงกลาง ADC สูง ไม่มีไข้ · จะถูกถ้าผู้ป่วยอีกรายอายุ 62 ปวดหัว 6 สัปดาห์ ก้อนขอบหนาไม่สม่ำเสมอข้าม corpus callosum ตรงกลางไม่ restrict — glioblastoma",
+   "B": "metastasis มักอายุมาก มีมะเร็งเดิม ตรงกลางไม่ restrict · จะถูกถ้าผู้ป่วยอีกรายมะเร็งเต้านม ก้อนขอบติดสีที่ cerebellum ADC สูง ไม่มีไข้ — solitary brain metastasis",
+   "C": "toxoplasmosis ใน HIV CD4 &lt; 100 หลายก้อนที่ basal ganglia · จะถูกถ้าผู้ป่วยอีกราย CD4 32 ก้อน ring หลายก้อน Toxoplasma IgG บวก — cerebral toxoplasmosis",
+   "D": "ติดสีแบบวงไม่ครบ (open ring) ไม่มีไข้ · จะถูกถ้าผู้ป่วยอีกรายหญิง 28 ปี เคยเส้นประสาทตาอักเสบ รอยโรค open-ring ใน white matter มี oligoclonal bands — tumefactive multiple sclerosis"
+  },
+  "trap": "ring-enhancing แล้วเจาะ LP หาเชื้อ — <b>ก้อน + papilledema = ห้าม LP; DWI สว่างตรงกลาง = ฝี</b>",
+  "summary": [
+   "ring: MAGIC DR (Metastasis, Abscess, GBM, Infarct, Contusion, Demyelination, Radiation)",
+   "DWI สว่าง/ADC ต่ำตรงกลาง = abscess",
+   "triad ไข้+ปวดหัว+focal ครบแค่ ~20%",
+   "ceftriaxone + metronidazole ± vancomycin",
+   "ระบายเร็ว + เพาะเชื้อ/PCR",
+   "หาแหล่ง: ฟัน หู ไซนัส หัวใจ",
+   "melioidosis/TB/Nocardia ในไทยนึกถึง"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ E ความมั่นใจสูง — DWI/ADC ร่วมกับประวัติฟันและไข้ชี้ชัด ยืนยันด้วยหนองจากการดูด",
+  "mnemonic": "<b>'Pus is Packed → diffusion Restricted → Abscess'</b>",
+  "guide": "Bodilsen J, et al. ESCMID guidelines on diagnosis and treatment of brain abscess in children and adults (Clin Microbiol Infect 2024;30:66–89)",
+  "variants": [
+   "ฝีในสมอง ปวดหัวรุนแรงทันที ซึม คอแข็ง → แตกเข้า ventricle: EVD + ยา + ผ่าตัดด่วน",
+   "เด็ก TOF ไม่ได้ผ่าตัด ปวดหัว ไข้ ซึม → brain abscess จาก right-to-left shunt",
+   "ผู้ป่วยได้ steroid นาน ก้อน ring 4 ก้อน เสมหะ gram บวกแตกแขนง modified AFB บวก → Nocardia ในสมอง: TMP-SMX ร่วมกับ imipenem (± amikacin) นาน ~12 เดือน"
+  ],
+  "src": "Unit 2.2 Emergency · Bacterial brain abscess after dental infection · Diagnosis · ปี 4–5 (Med Neuro / Sx Neuro) + พยาธิวิทยา ปี 3",
+  "tags": [
+   "2.2 Emergency",
+   "2.3.6 Nervous system",
+   "2.3.1 Infectious & parasitic",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 415,
+  "stem": "A 29-year-old soldier comes to the emergency department because of high fever with shaking chills for 4 days. He returned 10 days ago from 3 weeks on patrol in a forest on the Thai–Myanmar border and did not use mosquito nets. Temperature is 39.8°C, pulse 112/min, and blood pressure 116/70 mmHg. He is alert. The spleen tip is palpable; there is no rash or eschar. Hemoglobin is 11.4 g/dL, platelet count is 64,000/mm³, total bilirubin is 1.9 mg/dL, and creatinine is 1.0 mg/dL. Dengue NS1 antigen and IgM are negative. A thick and thin blood film collected on arrival is reported as negative for parasites, and an HRP2-based malaria rapid test is also negative. Which of the following is the most appropriate next investigation?",
+  "opts": [
+   "Bone marrow aspiration and culture",
+   "Repeat blood films within 12 to 24 hours",
+   "Weil–Felix agglutination test",
+   "Serum antimalarial antibody titer",
+   "Abdominal CT with contrast"
+  ],
+  "ans": 1,
+  "interp": "ไข้หนาวสั่นหลังเข้าป่าชายแดน + ม้ามโต เกล็ดเลือดต่ำ bilirubin สูงเล็กน้อย = <b>สงสัย malaria สูงมาก</b> · <b>ฟิล์มแรกลบครั้งเดียวไม่ตัดออก</b> และ HRP2 RDT ตรวจได้เฉพาะ <i>P. falciparum</i> → <b>ทำ thick/thin film ซ้ำทุก 12–24 ชม. รวมอย่างน้อย 3 ครั้ง</b>",
+  "why": "ฟิล์มลบลวงเมื่อ: ปรสิตน้อย, <i>P. falciparum</i> ระยะแก่<b>เกาะหลอดเลือดฝอย (PfEMP1 sequestration)</b> เหลือในเลือดเป็นช่วง ๆ, ได้ยาบางส่วน, คนอ่านไม่ชำนาญ (ปรสิตวิทยา ปี 3) → เจาะซ้ำต่างเวลาจึงพบ · <b>thick = หาเชื้อ (ไวกว่า 10–20 เท่า)</b> · <b>thin = ระบุชนิดและนับ % parasitemia</b> · RDT: HRP2 เฉพาะ falciparum และบวกค้างได้หลายสัปดาห์หลังหาย; pLDH จับ non-falciparum; <i>pfhrp2</i> deletion ลบลวง · <b>ชายแดนไทย–เมียนมา: ส่วนใหญ่เป็น <i>P. vivax</i></b> (HRP2 ลบ) และยังมี <i>P. knowlesi</i> (ทางใต้/ป่าที่มีลิง) · PCR ไวสุดแต่ช้า ใช้ยืนยันชนิด · ระหว่างรอ: เฝ้าอาการ severe malaria, ตรวจ lepto/scrub typhus และให้ doxycycline ได้ตามความเสี่ยง · อาการรุนแรงและสงสัยมาก → เริ่ม artesunate โดยไม่รอ · (WHO และ CDC: <b>สงสัย malaria แต่ฟิล์มแรกลบ ให้ตรวจซ้ำทุก 12–24 ชม. ครบ 3 ชุดก่อนตัดออก</b>)",
+  "wrong": {
+   "A": "รุกล้ำ ใช้หาเหตุไข้ไม่ทราบสาเหตุนาน · จะถูกถ้าผู้ป่วยอีกรายไข้ 4 สัปดาห์ HIV CD4 20 pancytopenia ตับม้ามโต ฟิล์มมาลาเรียลบ 3 ครั้ง — bone marrow aspiration and culture",
+   "C": "ไวและจำเพาะต่ำ ไม่แนะนำแล้ว · ไม่มีสถานการณ์ใดที่เลือกเมื่อมี IFA/PCR เพราะผลลบ/บวกลวงสูงจนไม่ช่วยตัดสินใจ",
+   "D": "ขึ้นช้า บอกการติดเชื้อในอดีต · จะถูกถ้าผู้บริจาคเลือดอีกรายเคยอยู่พื้นที่ระบาด ไม่มีอาการ ต้องคัดกรองการติดเชื้อเก่าในงานธนาคารเลือด — antimalarial antibody",
+   "E": "ไม่มีอาการเฉพาะที่ในท้อง · จะถูกถ้าผู้ป่วยอีกราย vivax วันที่ 5 ปวดท้องซ้ายบนทันที ความดันตก Hb ลด — abdominal CT หา splenic rupture"
+  },
+  "trap": "ฟิล์มลบ + RDT ลบครั้งเดียวแล้วตัดมาลาเรีย — <b>3 ชุดห่างกัน 12–24 ชม. จึงตัดได้</b>",
+  "summary": [
+   "ไข้ + เข้าป่า/ชายแดน = malaria ก่อนเสมอ",
+   "thick หา · thin ชนิด/นับ",
+   "HRP2 = falciparum เท่านั้น",
+   "ฟิล์มซ้ำ 12–24 ชม. × 3",
+   "รุนแรง: artesunate ทันที",
+   "vivax/ovale: primaquine + G6PD",
+   "แยก: dengue, lepto, scrub typhus, melioid"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ B ความมั่นใจสูง — ความน่าจะเป็นก่อนตรวจสูงมาก ทำซ้ำได้ง่ายและเปลี่ยนการรักษา",
+  "mnemonic": "<b>'Three Thick films before you Throw malaria out'</b>",
+  "guide": "World Health Organization. WHO guidelines for malaria (2025); CDC. Malaria Diagnostic Tests — Clinical Guidance; กองโรคติดต่อนำโดยแมลง กรมควบคุมโรค แนวทางการรักษาไข้มาลาเรีย",
+  "variants": [
+   "ฟิล์มครั้งที่ 2 เห็นเม็ดเลือดแดงโต amoeboid trophozoite Schüffner dots → <i>P. vivax</i>: chloroquine + ตรวจ G6PD",
+   "ฟิล์มเห็น band form 2.5% Cr 2.4 เข้าป่าพังงา → <i>P. knowlesi</i> รุนแรง: IV artesunate",
+   "รักษา falciparum ครบ 2 สัปดาห์ ไม่มีไข้ HRP2 ยังบวก ฟิล์มลบ → antigen ค้าง ไม่ต้องรักษาซ้ำ"
+  ],
+  "src": "Unit 2.2 Emergency · Suspected malaria with negative first film → repeat thick and thin films · Lab/Investigation · ปี 4–5 (Med ID) + ปรสิตวิทยา ปี 3",
+  "tags": [
+   "2.2 Emergency",
+   "2.3.1 Infectious & parasitic",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 416,
+  "stem": "A 40-year-old man is being treated for a Malayan pit viper bite. He has bleeding from the gums and wound, a 20-minute whole blood clotting test that shows no clot, and a platelet count of 32,000/mm³. Ten minutes after the antivenom infusion begins, he develops generalized urticaria, wheezing, and a blood pressure of 76/44 mmHg. The infusion is stopped, and he receives intramuscular epinephrine, intravenous fluid, and oxygen. Thirty minutes later the rash and wheezing have cleared, and blood pressure is 122/74 mmHg. He has received one fifth of the planned dose. His gums are still bleeding, and the repeat clotting test again shows no clot. Which of the following is the most appropriate next step in management?",
+  "opts": [
+   "Give no further antivenom",
+   "Replace antivenom with fresh frozen plasma",
+   "Perform an intradermal test before continuing",
+   "Restart the antivenom slowly with epinephrine ready",
+   "Give chlorpheniramine and wait 24 hours"
+  ],
+  "ans": 3,
+  "interp": "เกิด <b>anaphylaxis ต่อเซรุ่ม</b> รักษาจนหายแล้ว แต่<b>พิษยังทำให้เลือดไม่แข็งตัวและเลือดออก</b> → ประโยชน์ของเซรุ่มยังมากกว่าความเสี่ยง → <b>เริ่มเซรุ่มใหม่อย่างช้า ๆ ใต้การเฝ้าใกล้ชิด เตรียม epinephrine (หยดคู่ได้)</b>",
+  "why": "เซรุ่มเป็น <b>F(ab′)₂ จากม้า</b> → ปฏิกิริยาเร็วส่วนใหญ่เป็น <b>anaphylactoid/complement ไม่ใช่ IgE</b> → ไม่ใช่การแพ้ถาวร และ<b>ทดสอบผิวหนังทำนายไม่ได้</b> (ภูมิคุ้มกัน ปี 2) · มีเพียงเซรุ่มที่ทำลายพิษในเลือด; FFP/เกล็ดเลือดถูกพิษใช้หมด · <b>ขั้นตอน:</b> หยุดหยด → epinephrine IM 0.5 mg → O₂ สารน้ำ → antihistamine/hydrocortisone เสริม → ดีขึ้นแล้วเริ่มใหม่อัตราช้า เพิ่มทีละขั้นจนหมดใน ~1 ชม. · แพ้ซ้ำ: หยด epinephrine คู่ไป · ตรวจ <b>20WBCT/VCT ทุก 6 ชม.</b>: ยังไม่แข็ง → ให้ซ้ำทั้งขนาด · ปฏิกิริยาอื่น: <b>pyrogenic</b> (ไข้หนาวสั่นใน 1–2 ชม.), <b>serum sickness</b> วันที่ 5–14 (ไข้ ปวดข้อ ผื่น → prednisolone 5 วัน) · premedication ด้วย epinephrine SC ขนาดต่ำลดปฏิกิริยาได้ในบางการศึกษา · ข้อบ่งชี้เซรุ่มงูพิษเลือด: เลือดออก, VCT > 20 นาที/20WBCT ไม่แข็ง, เกล็ดเลือด &lt; 50,000 · (WHO SEARO 2016 และสถานเสาวภา: <b>แพ้เซรุ่มไม่ใช่ข้อห้ามเด็ดขาดเมื่อพิษคุกคามชีวิต; รักษาแล้วให้ต่อได้</b>)",
+  "wrong": {
+   "A": "พิษยังอยู่ เสี่ยงเลือดออกในสมอง · จะถูกถ้าผู้ป่วยอีกรายแพ้เซรุ่ม แต่ตรวจซ้ำ 20WBCT แข็งแล้ว 2 ครั้ง ไม่มีเลือดออก เกล็ดเลือดกลับปกติ — give no further antivenom",
+   "B": "พิษทำลายปัจจัยใหม่ต่อทันที · จะถูกถ้าผู้ป่วยอีกรายตับแข็ง INR 2.6 เลือดออกจากแผลผ่าตัด ไม่ได้ถูกงูกัด — fresh frozen plasma",
+   "C": "ทำนายไม่ได้ เสียเวลา และกระตุ้นแพ้ได้ · ไม่มีสถานการณ์ใดที่แนะนำทดสอบผิวหนังก่อนให้เซรุ่มงู เพราะปฏิกิริยาส่วนใหญ่ไม่ผ่าน IgE",
+   "E": "รอ 24 ชม.เลือดยังไม่แข็ง · จะถูกถ้าผู้ป่วยอีกรายได้เซรุ่มครบ มีลมพิษเล็กน้อยอย่างเดียว เลือดแข็งปกติ — chlorpheniramine และเฝ้าดู"
+  },
+  "trap": "แพ้ครั้งแรกแล้วเขียนว่า 'แพ้เซรุ่ม ห้ามให้อีก' — <b>เลือดยังไม่แข็ง = ยังต้องได้เซรุ่ม</b>",
+  "summary": [
+   "แพ้เซรุ่ม: หยุด → epinephrine IM → เริ่มใหม่ช้า ๆ",
+   "ไม่ทำ skin test",
+   "ให้ในที่พร้อมกู้ชีพ เตรียม epinephrine ก่อนเสมอ",
+   "20WBCT ซ้ำทุก 6 ชม.",
+   "ขนาดเด็ก = ผู้ใหญ่ (พิษเท่ากัน)",
+   "serum sickness วันที่ 5–14",
+   "ห้ามกรีด ดูด ขันชะเนาะ"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ D ความมั่นใจสูง — ข้อบ่งชี้ยังอยู่ครบและอาการแพ้คุมได้แล้ว",
+  "mnemonic": "<b>'Stop – Shot (epi) – Settle – Slowly restart'</b>",
+  "guide": "WHO Regional Office for South-East Asia. Guidelines for the management of snakebites, 2nd ed. (2016); สถานเสาวภา สภากาชาดไทย แนวทางการดูแลผู้ป่วยถูกงูพิษกัด",
+  "variants": [
+   "8 วันหลังได้เซรุ่ม ไข้ ปวดข้อ ผื่น ปัสสาวะมีโปรตีน → serum sickness: prednisolone",
+   "หยดเซรุ่ม 45 นาที ไข้ 39 °C หนาวสั่น ความดันปกติ → pyrogenic reaction: ลดอัตรา paracetamol แล้วให้ต่อ",
+   "แพ้ซ้ำทุกครั้งที่เริ่มหยด → หยด epinephrine IV ขนาดต่ำคู่กันใน ICU"
+  ],
+  "src": "Unit 2.2 Emergency · Anaphylaxis to antivenom with persistent coagulopathy → cautious resumption · Treatment · ปี 4–5 (Med Toxicology) + ภูมิคุ้มกันวิทยา ปี 2",
+  "tags": [
+   "2.2 Emergency",
+   "2.3.18 Injury & poisoning",
+   "2.3.3 Blood & immune",
+   "2.3.19 External causes",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 417,
+  "stem": "A 58-year-old woman with poorly controlled type 2 diabetes comes to the emergency department because of fever, vomiting, and right flank pain for 3 days. Temperature is 39.4°C, pulse 124/min, and blood pressure 82/48 mmHg. There is marked right costovertebral angle tenderness. White blood cell count is 22,800/mm³, platelet count 92,000/mm³, glucose 466 mg/dL, and creatinine 2.4 mg/dL; urinalysis shows many white cells and gram-negative rods. She receives crystalloid, insulin, meropenem, and norepinephrine, and blood pressure improves to 108/64 mmHg. CT shows gas within the right renal parenchyma extending into the perinephric space, with a 5-cm fluid and gas collection; there is no ureteral stone or hydronephrosis. Which of the following is the most appropriate next step in management?",
+  "opts": [
+   "Immediate right nephrectomy",
+   "Ureteroscopy with laser lithotripsy",
+   "Percutaneous catheter drainage",
+   "Antibiotics alone for 14 days",
+   "Hyperbaric oxygen therapy"
+  ],
+  "ans": 2,
+  "interp": "เบาหวานคุมไม่ดี + pyelonephritis + septic shock + CT <b>แก๊สในเนื้อไตลามรอบไตและมีก้อนน้ำ–แก๊ส</b> = <b>emphysematous pyelonephritis (class 3)</b> · กู้ชีพและให้ยาแล้ว ไม่มีอุดกั้น → <b>percutaneous catheter drainage</b> ร่วมกับยาปฏิชีวนะ",
+  "why": "<i>E. coli</i>/<i>Klebsiella</i> หมักกลูโคสในเนื้อเยื่อที่ขาดเลือดเป็น <b>CO₂ + H₂</b> (จุลชีววิทยา ปี 3) → แก๊สเพิ่มแรงดัน เลือดเลี้ยงลด ยาเข้าไม่ถึง · 90% เป็นเบาหวาน ผู้หญิงมากกว่า · <b>Huang & Tseng:</b> 1 แก๊สใน collecting system (emphysematous pyelitis) · 2 ในเนื้อไต · 3A รอบไต · 3B pararenal · 4 สองข้าง/ไตเดียว · เสี่ยงตาย: เกล็ดเลือด &lt; 100,000, ช็อก, ซึม, AKI · <b>แนวทางปัจจุบัน: ยา + PCD เก็บไตได้ ตายน้อยกว่า nephrectomy ด่วน</b> (~13% เทียบ ~25%); ใส่สายใหญ่ ≥ 14 Fr CT ซ้ำ 4–7 วัน ปรับ/เพิ่มสาย · <b>nephrectomy</b> เมื่อระบายแล้วไม่ดี หรือไตเสียหมดและทรุด · อุดกั้นร่วม → JJ stent/nephrostomy ก่อน · คุมน้ำตาลเข้ม · แยก emphysematous cystitis: ส่วนใหญ่ยา + คาสาย · (EAU Urological Infections และ systematic review Somani 2008: <b>รักษาทางยาร่วมกับการระบายผ่านผิวหนังเป็นขั้นแรก</b>)",
+  "wrong": {
+   "A": "ตายสูงกว่าเมื่อทำทันทีในช็อก และเสียไตโดยไม่จำเป็น · จะถูกถ้าผู้ป่วยอีกรายระบาย 2 สายและให้ยา 5 วัน ยังช็อก ไตข้างนั้นไม่ทำงาน แก๊สเต็มไต อีกข้างปกติ — nephrectomy",
+   "B": "ไม่มีนิ่ว และห้ามทำขณะ sepsis · จะถูกถ้าผู้ป่วยอีกรายเคยใส่ JJ stent จากนิ่ว 9 mm ติดเชื้อหายแล้ว 2 สัปดาห์ — ureteroscopy with laser lithotripsy",
+   "D": "มีก้อนน้ำ–แก๊สนอกไตและปัจจัยเสี่ยงสูง · จะถูกถ้าผู้ป่วยอีกราย CT มีแก๊สเฉพาะในกรวยไต ความดันดี เกล็ดเลือดปกติ ไม่มีอุดกั้น — antibiotics alone",
+   "E": "ไม่มีหลักฐานและไม่แก้ก้อนหนอง · จะถูกถ้าผู้ป่วยอีกรายดำน้ำลึกแล้วขึ้นเร็ว ปวดข้อ ขาอ่อนแรง — hyperbaric oxygen"
+  },
+  "trap": "เห็นแก๊สในไตแล้วตัดไตทันทีตามตำราเก่า — <b>กู้ชีพ + ยา + ระบายผ่านผิวหนังก่อน ตัดไตเมื่อไม่ตอบสนอง</b>",
+  "summary": [
+   "เบาหวาน + pyelo ไม่ดีขึ้นใน 48–72 ชม. → CT",
+   "แก๊สในกรวยไตอย่างเดียว พยากรณ์ดีกว่า",
+   "เสี่ยง: plt &lt; 100,000, ช็อก, ซึม, AKI",
+   "carbapenem ถ้าเสี่ยง ESBL",
+   "PCD + CT ติดตาม",
+   "อุดกั้น → ระบายทางเดินปัสสาวะ",
+   "nephrectomy = ขั้นสุดท้าย"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ C ความมั่นใจสูง — ความดันตอบสนองแล้วและมี collection ที่ระบายได้ · หากทรุดใน 24–48 ชม.ต้องทบทวนผ่าตัด",
+  "mnemonic": "<b>'Gas in the Kidney: Glucose, Germ-killers, Gutter (drain) — then maybe Gone'</b>",
+  "guide": "EAU Guidelines on Urological Infections (2025); Somani BK, et al. Is percutaneous drainage the new gold standard in the management of emphysematous pyelonephritis? (J Urol 2008;179:1844–9)",
+  "variants": [
+   "เบาหวาน ปัสสาวะมีฟอง CT แก๊สในผนังกระเพาะปัสสาวะ ความดันดี → emphysematous cystitis: ยา + สายสวน",
+   "แก๊สในไตซ้าย + นิ่วท่อไต 12 mm hydronephrosis → percutaneous nephrostomy + ยา",
+   "ฝีไต 2 cm ไม่มีแก๊ส คงที่ → ยาปฏิชีวนะอย่างเดียวก่อน"
+  ],
+  "src": "Unit 2.2 Emergency · Emphysematous pyelonephritis → percutaneous drainage plus antibiotics · Treatment · ปี 4–5 (Sx Uro / Med ID) + จุลชีววิทยา ปี 3",
+  "tags": [
+   "2.2 Emergency",
+   "2.3.14 Genitourinary",
+   "2.3.1 Infectious & parasitic",
+   "2.3.4 Endocrine, nutrition & metabolic",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 418,
+  "stem": "A 28-year-old woman presents to the emergency department with abdominal bloating, vomiting, and increasing breathlessness for 3 days. Seven days ago she received human chorionic gonadotropin, and 22 oocytes were retrieved 2 days later; the embryos were frozen. Pulse is 118/min, respiratory rate 28/min, blood pressure 98/62 mmHg, and oxygen saturation 93% on room air. The abdomen is tense, and breath sounds are reduced at the right base. She has passed 180 mL of urine in 12 hours. Hematocrit is 53%, white blood cell count 24,000/mm³, sodium 129 mEq/L, and creatinine 1.4 mg/dL. Ultrasonography shows both ovaries enlarged to 12 cm with multiple cysts, normal flow on Doppler, and massive ascites. She has received 1 L of crystalloid. Which of the following is the most appropriate further treatment?",
+  "opts": [
+   "Paracentesis, albumin, and enoxaparin",
+   "Bilateral oophorectomy",
+   "Furosemide infusion",
+   "Chorionic gonadotropin injection",
+   "Fluid restriction to 500 mL daily"
+  ],
+  "ans": 0,
+  "interp": "หลัง hCG กระตุ้นไข่ 7 วัน + ascites ตึง หายใจลำบาก + <b>Hct 53% Na 129 Cr 1.4 ปัสสาวะน้อย</b> + รังไข่ 12 cm → <b>severe ovarian hyperstimulation syndrome (OHSS)</b> → <b>เจาะระบายน้ำในท้อง + albumin ขยายปริมาตร + LMWH ป้องกันลิ่มเลือด</b>",
+  "why": "hCG กระตุ้น granulosa-lutein cell หลั่ง <b>VEGF</b> → หลอดเลือดรั่ว → โปรตีนและน้ำไปช่องท้อง/ปอด ในขณะที่<b>เลือดในหลอดเลือดข้น</b> (สรีรวิทยา ปี 2) → Hct สูง AKI และ<b>ลิ่มเลือด</b> (แม้ตำแหน่งแปลก: คอ แขน) · severe: Hct > 45%, ปัสสาวะน้อย, hydrothorax · critical: ascites ตึง, Hct > 55%, WBC > 25,000, ลิ่มเลือด, ARDS · <b>paracentesis ช่วยทั้งหายใจและไต</b> (ลดความดันในช่องท้อง) ทำใต้ ultrasound เลี่ยงรังไข่ ทดแทน albumin · สารน้ำ: ดื่มตามกระหาย + crystalloid/albumin ให้ Hct &lt; 45 ปัสสาวะ > 0.5 mL/kg/ชม. · <b>LMWH ทุกรายที่รับไว้</b> · <b>เลี่ยง diuretic</b> ใช้เฉพาะเมื่อเติมปริมาตรพอ (Hct &lt; 38) แต่ยังปัสสาวะน้อย · รังไข่บิดขั้ว/แตกจึงผ่าตัด · early OHSS (≤ 9 วันหลัง hCG) มักหายใน 7–10 วันเพราะไม่ตั้งครรภ์ (แช่แข็งตัวอ่อน); late = จาก hCG ของครรภ์ รุนแรงกว่า · ป้องกัน: GnRH antagonist protocol, GnRH agonist trigger, cabergoline (ASRM 2024) · (RCOG Green-top 5: <b>OHSS รุนแรงให้ระบาย ascites ที่มีอาการ คุมปริมาตร และป้องกัน VTE</b>)",
+  "wrong": {
+   "B": "รังไข่ยุบเอง ผ่าแล้วเลือดออกง่าย เป็นหมัน · จะถูกถ้าผู้ป่วยอีกรายอายุ 64 มะเร็งรังไข่สองข้าง ตัดก้อนเพื่อรักษา — bilateral oophorectomy",
+   "C": "ในหลอดเลือดขาดน้ำ ทำให้เลือดข้นและไตแย่ · จะถูกถ้าผู้ป่วยอีกราย HFrEF น้ำท่วมปอด Hct 36 ดื้อ furosemide แบบ bolus — furosemide infusion",
+   "D": "คือต้นเหตุ ทำให้แย่ลง · จะถูกถ้าผู้ป่วยอีกราย follicle โต 18 mm 2 ใบ ความเสี่ยง OHSS ต่ำ พร้อมกระตุ้นไข่ตก — chorionic gonadotropin",
+   "E": "เลือดข้นและไตวายเพิ่ม · จะถูกถ้าผู้ป่วยอีกราย SIADH จากปอดอักเสบ Na 126 ปริมาตรปกติ ไม่มีอาการรุนแรง — fluid restriction"
+  },
+  "trap": "ท้องมาน + Na ต่ำ จึงจำกัดน้ำและให้ furosemide แบบตับแข็ง — <b>OHSS น้ำนอกหลอดเลือดมาก แต่ในหลอดเลือดแห้ง: ระบายท้อง + albumin + LMWH</b>",
+  "summary": [
+   "OHSS: หลัง hCG · PCOS, AMH สูง, ไข่ ≥ 15–20",
+   "VEGF → capillary leak",
+   "รุนแรง: Hct > 45, AKI, effusion, ลิ่มเลือด",
+   "รักษา: paracentesis, albumin, LMWH",
+   "ไม่ให้ diuretic ขณะเลือดข้น · ห้าม NSAID",
+   "ปวดมากทันที → torsion/แตก",
+   "หายเอง 1–2 สัปดาห์ (ตั้งครรภ์นานกว่า)"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ A ความมั่นใจสูง — เข้าเกณฑ์รุนแรงหลายข้อ และครบสามปัญหา: ความดันในท้อง ปริมาตร ลิ่มเลือด",
+  "mnemonic": "<b>'OHSS: Off-load belly, Hydrate with albumin, Stop clots, Spare the ovaries'</b>",
+  "guide": "Practice Committee of the American Society for Reproductive Medicine. Prevention of moderate and severe ovarian hyperstimulation syndrome: a guideline (Fertil Steril 2024;121:230–45); RCOG Green-top Guideline No. 5: The Management of Ovarian Hyperstimulation Syndrome (2016)",
+  "variants": [
+   "OHSS ปวดคอ บวมแขนขวา → internal jugular/subclavian DVT: LMWH ขนาดรักษา",
+   "OHSS ปวดท้องซ้ายทันที อาเจียน ไม่มี flow → ovarian torsion: detorsion",
+   "PCOS follicle 28 ใบ estradiol สูงมากก่อน trigger → GnRH agonist trigger + freeze-all"
+  ],
+  "src": "Unit 2.2 Emergency · Severe ovarian hyperstimulation syndrome → paracentesis, albumin, thromboprophylaxis · Treatment · ปี 4–5 (OB-GYN) + สรีรวิทยา ปี 2",
+  "tags": [
+   "2.2 Emergency",
+   "2.3.14 Genitourinary",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 419,
+  "stem": "A 20-year-old woman is brought to the emergency department 3 hours after swallowing about 60 tablets of aspirin 300 mg. She is nauseated and hears ringing in her ears but is fully alert. Temperature is 37.6°C, pulse 112/min, respiratory rate 34/min, blood pressure 112/70 mmHg, and oxygen saturation 99% on room air. The lungs are clear. She weighs 50 kg. Serum salicylate is 66 mg/dL. Sodium is 140 mEq/L, potassium 3.1 mEq/L, creatinine 0.8 mg/dL, and glucose 92 mg/dL. Arterial blood gas shows pH 7.44, PaCO2 20 mmHg, and HCO3- 13 mEq/L. Activated charcoal has been given. Which of the following is the most appropriate next treatment?",
+  "opts": [
+   "Acetazolamide to alkalinize the urine",
+   "Elective intubation to control breathing",
+   "Intravenous acetylcysteine for 21 hours",
+   "Emergency hemodialysis",
+   "Sodium bicarbonate infusion with potassium"
+  ],
+  "ans": 4,
+  "interp": "aspirin 18 g (360 mg/kg) ระดับ 66 mg/dL หูอื้อ หอบ + respiratory alkalosis ปน metabolic acidosis แต่<b>รู้ตัวดี ไตปกติ ปอดใส</b> → <b>ทำเลือดและปัสสาวะให้เป็นด่างด้วย NaHCO₃ หยด + เติม K</b> ยังไม่ถึงเกณฑ์ฟอกไต",
+  "why": "salicylate เป็นกรดอ่อน (pKa 3): pH สูง → แตกตัวเป็นไอออน <b>ผ่านเข้าสมองไม่ได้ และถูกกักในปัสสาวะ (ion trapping)</b> (เภสัช ปี 3) · ปัสสาวะ pH 5 → 8 เพิ่มการขับ ~10–20 เท่า · ขนาด: bolus 1–2 mEq/kg แล้วหยด 150 mEq ใน D5W 1 L อัตรา ~1.5–2 เท่า maintenance <b>เป้าปัสสาวะ pH 7.5–8 เลือด pH 7.45–7.55</b> · <b>K ต่ำ → ไตดูด K แลก H⁺ ปัสสาวะจึงไม่ยอมเป็นด่าง</b> → เติม KCl 20–40 mEq/L ให้ K ≥ 4 · ให้ dextrose เพราะน้ำตาลในสมองต่ำแม้ในเลือดปกติ · ตรวจระดับทุก 2 ชม.จนลด 2 ครั้ง (enteric-coated/bezoar ขึ้นช้า) · <b>ฟอกไต (EXTRIP):</b> แนะนำเมื่อ > 100 mg/dL, > 90 ถ้าไตเสีย, สมองผิดปกติ, hypoxemia ใหม่ต้องใช้ O₂; รักษาแล้วไม่ดีขึ้น พิจารณาเมื่อ > 90, > 80 ถ้าไตเสีย หรือ pH ≤ 7.20 · <b>หลีกเลี่ยงใส่ท่อ</b> · (AACT/EAPCCT: <b>urine alkalinization ในพิษปานกลางที่ยังไม่เข้าเกณฑ์ฟอกไต</b>)",
+  "wrong": {
+   "A": "ปัสสาวะด่างแต่เลือดเป็นกรด ดันยาเข้าสมอง · จะถูกถ้าผู้ป่วยอีกรายได้ high-dose methotrexate และ NaHCO₃ จน HCO₃⁻ 34 แต่ urine pH ยัง 6.5 — acetazolamide to alkalinize the urine",
+   "B": "กดการหายใจที่ชดเชย pH ตกเฉียบพลันถึงตาย · จะถูกถ้าผู้ป่วยอีกราย Guillain–Barré กลืนลำบาก vital capacity ลดเหลือ 12 mL/kg PaCO₂ เริ่มสูง — elective intubation",
+   "C": "ไม่ใช่ยาต้าน salicylate · จะถูกถ้าผู้ป่วยอีกรายกิน paracetamol 20 g ระดับที่ 6 ชม. 180 mcg/mL — acetylcysteine",
+   "D": "ยังไม่เข้าเกณฑ์ระดับ สมอง ไต หรือปอด · จะถูกถ้าผู้ป่วยอีกรายกิน aspirin เรื้อรัง สับสน ระดับ 58 mg/dL Cr 2.6 ปอดบวมน้ำ — emergency hemodialysis"
+  },
+  "trap": "pH 7.44 ดูปกติจึงให้แค่ charcoal หรือเห็นหอบแล้วใส่ท่อ — <b>salicylate: ด่าง + K + กลูโคส ปล่อยให้หอบ</b>",
+  "summary": [
+   "หูอื้อ + หอบ + mixed acid–base = salicylate",
+   "NaHCO₃ หยด: urine pH 7.5–8",
+   "K ≥ 4 จึงจะได้ผล",
+   "D5 ในสารน้ำ",
+   "ระดับทุก 2 ชม.",
+   "HD: > 100 (> 90 ถ้าไตเสีย), สมอง, ปอด, รักษาแล้วไม่ดีขึ้น",
+   "เรื้อรังในผู้สูงอายุ: อาการหนักที่ระดับต่ำกว่า"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ E ความมั่นใจสูง — พิษปานกลางไตดี · ต้องแจ้งหน่วยไตเทียมล่วงหน้าเพราะทรุดเร็วได้",
+  "mnemonic": "<b>'ASA: Alkalinize, Sugar, Add K' + ฟอกเมื่อสมองเบลอ</b>",
+  "guide": "Juurlink DN, et al. Extracorporeal Treatment for Salicylate Poisoning: EXTRIP Workgroup (Ann Emerg Med 2015;66:165–81); Goldfrank's Toxicologic Emergencies, 11th ed., บท Salicylates",
+  "variants": [
+   "หยด NaHCO₃ 4 ชม. urine pH ยัง 5.5 K 2.8 → เติม K ก่อน จึงจะเป็นด่าง",
+   "ระดับ 66 → 82 → 104 mg/dL เริ่มสับสน → hemodialysis ฉุกเฉิน",
+   "ทาน้ำมันระกำเข้าปาก 1 ช้อนโต๊ะ เด็ก 2 ขวบ → methyl salicylate เข้มข้นมาก: ส่งโรงพยาบาลทันที"
+  ],
+  "src": "Unit 2.2 Emergency · Moderate acute salicylate poisoning → serum and urine alkalinization with potassium · Treatment · ปี 4–5 (Med Toxicology) + เภสัชวิทยา ปี 3",
+  "tags": [
+   "2.2 Emergency",
+   "2.3.18 Injury & poisoning",
+   "2.3.4 Endocrine, nutrition & metabolic",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 420,
+  "stem": "A 36-year-old rice farmer is brought to the emergency department after coughing up blood since this morning. He has had high fever, headache, and severe calf pain for 6 days; his fields were recently flooded. Temperature is 38.9°C, pulse 124/min, respiratory rate 36/min, blood pressure 94/58 mmHg, and oxygen saturation 83% on room air. The conjunctivae are red without discharge, the sclerae are yellow, and squeezing the calves is very painful. Crackles are heard over both lungs. There is no eschar. Hemoglobin has fallen from 13.1 to 9.4 g/dL in 24 hours; platelet count is 58,000/mm³. Creatinine is 3.6 mg/dL, potassium 3.1 mEq/L, total bilirubin 11.2 mg/dL, AST 96 U/L, ALT 70 U/L, and creatine kinase 1,900 U/L. INR is 1.1. Three blood films for malaria are negative. Chest radiograph shows diffuse patchy infiltrates. Which of the following is the most likely diagnosis?",
+  "opts": [
+   "Dengue shock syndrome",
+   "Severe leptospirosis",
+   "Fulminant viral hepatitis",
+   "Scrub typhus pneumonitis",
+   "Hantavirus pulmonary syndrome"
+  ],
+  "ans": 1,
+  "interp": "ชาวนาลุยน้ำท่วม ไข้ 6 วัน <b>ปวดน่องมาก ตาแดงไม่มีขี้ตา (conjunctival suffusion) เหลือง</b> + <b>AKI ที่ K ต่ำ</b> + bilirubin 11 แต่ AST/ALT สูงเล็กน้อย + ไอเป็นเลือด Hb ตก ฝ้าทั่วปอด → <b>severe leptospirosis (Weil disease + severe pulmonary hemorrhage syndrome)</b> → ยาปฏิชีวนะทันที + ช่วยหายใจ + ฟอกไตเร็ว",
+  "why": "<i>Leptospira</i> ไชผ่านผิวถลอก/เยื่อบุ → vasculitis ทำลาย endothelium (จุลชีววิทยา ปี 3) → <b>ปอดเลือดออก</b> (ตาย > 50%), ไตอักเสบแบบ interstitial + <b>ยับยั้ง Na–K–2Cl ที่ thick ascending limb → ไตวายไม่ oliguria K ต่ำ</b> (จำเพาะ) · <b>เหลืองมากแต่ transaminase &lt; 200 INR ปกติ</b> = cholestasis ไม่ใช่ตับตาย → แยก viral hepatitis · CK สูงจากกล้ามเนื้อ · 2 ระยะ: septicemic (0–7 วัน เชื้อในเลือด → PCR/เพาะเลือด) → immune (IgM, ปัสสาวะ, meningitis, uveitis) · ตรวจ: PCR เลือด/ปัสสาวะ, IgM ELISA หลังวัน 5–7, MAT คู่ · รักษา: <b>ceftriaxone 1–2 g/วัน หรือ penicillin G 1.5 MU q6h × 7 วัน</b>; เบา: doxycycline/azithromycin (คลุม scrub typhus) · ปอด: lung-protective, PEEP; ฟอกไตเร็วทุกวันลดการตาย; pulse steroid หลักฐานไม่ชัด · Jarisch–Herxheimer หลังยาโดสแรกได้ · ป้องกัน: รองเท้าบูต, doxycycline 200 mg/สัปดาห์เมื่อเสี่ยงสูง · (WHO และกรมควบคุมโรค: <b>สงสัย lepto รุนแรงให้เริ่มยาทันทีไม่รอผลยืนยัน</b>)",
+  "wrong": {
+   "A": "dengue: Hct <b>สูง</b> จากรั่ว น้ำในปอด ช็อกช่วงไข้ลง ไม่มี Cr 3.6 เหลือง 11 · จะถูกถ้าผู้ป่วยอีกรายไข้ 4 วันแล้วลง มือเท้าเย็น Hct 52 เกล็ดเลือด 24,000 น้ำในเยื่อหุ้มปอดขวา — dengue shock syndrome",
+   "C": "AST/ALT หลักพัน INR ยาว สับสน · จะถูกถ้าผู้ป่วยอีกราย AST 3,800 ALT 4,400 INR 4.2 ซึม HBsAg IgM anti-HBc บวก — fulminant viral hepatitis",
+   "D": "scrub มี eschar ไม่ค่อยเหลือง/ปอดเลือดออก · จะถูกถ้าผู้ป่วยอีกรายเข้าสวนป่า ไข้ 9 วัน แผลดำที่รักแร้ ฝ้า interstitial สองข้าง — scrub typhus pneumonitis",
+   "E": "พบในทวีปอเมริกา Hct สูง ไม่เหลือง · จะถูกถ้าผู้ป่วยอีกรายทำความสะอาดโรงนามีมูลหนูในนิวเม็กซิโก ไข้แล้วหายใจล้มเหลวเร็ว Hct 55 — hantavirus pulmonary syndrome"
+  },
+  "trap": "เหลือง + ไข้ → ตับอักเสบ หรือฝ้าปอด → ปอดอักเสบ — <b>น้ำท่วม + ปวดน่อง + ตาแดง + ไตวาย K ต่ำ = lepto</b>",
+  "summary": [
+   "lepto: น้ำ/โคลน ปวดน่อง conjunctival suffusion",
+   "AKI + hypokalemia = เบาะแสทอง",
+   "bili สูงมาก ALT สูงน้อย",
+   "SPHS: Hb ตก ฝ้าทั่ว ตายสูง",
+   "รักษา: ceftriaxone/PenG + ICU + HD เร็ว",
+   "ให้ doxycycline คลุม scrub ถ้าแยกไม่ได้",
+   "แจ้งโรค · ป้องกันผู้ร่วมงาน"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ B ความมั่นใจสูง — K ต่ำทั้งที่ Cr 3.6 และตับ/INR ไม่สมกับความเหลืองเป็นตัวแยกเด่น",
+  "mnemonic": "<b>LEPTO: Liver yellow (ALT น้อย) · Eyes red · Pulmonary blood · Tender calves · Oops—low K AKI</b>",
+  "guide": "กรมควบคุมโรค กระทรวงสาธารณสุข แนวทางการวินิจฉัยและรักษาโรคเลปโตสไปโรสิส; Harrison's Principles of Internal Medicine, 22nd ed., บท Leptospirosis",
+  "variants": [
+   "lepto ได้ penicillin 3 ชม. ไข้พุ่ง หนาวสั่น ความดันตก → Jarisch–Herxheimer: ประคับประคอง ให้ยาต่อ",
+   "3 สัปดาห์หลังหาย ปวดตา ตามัวสองข้าง → uveitis ระยะ immune",
+   "ทหารต้องลุยน้ำท่วม 5 วัน → doxycycline 200 mg สัปดาห์ละครั้ง + บูต"
+  ],
+  "src": "Unit 2.2 Emergency · Severe leptospirosis with pulmonary hemorrhage · Diagnosis · ปี 4–5 (Med ID) + จุลชีววิทยา ปี 3",
+  "tags": [
+   "2.2 Emergency",
+   "2.3.1 Infectious & parasitic",
+   "2.3.10 Respiratory",
+   "2.3.14 Genitourinary",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ }
+]
