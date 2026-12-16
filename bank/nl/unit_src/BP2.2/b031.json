@@ -1,0 +1,342 @@
+[
+{
+"n": 301,
+"stem": "A 44-year-old man is in the intensive care unit on the second day of severe acute pancreatitis. He has received 11 L of crystalloid and is mechanically ventilated. Over the past 6 hours his urine output has fallen to 10 mL/h, and peak airway pressure has risen from 24 to 42 cm H₂O. Pulse is 124/min and blood pressure 92/58 mmHg. Central venous pressure is 19 mmHg. The lungs are clear, and lung sliding is present on both sides. The abdomen is tense and markedly distended. The urinary catheter is patent and flushes easily. Serum creatinine has increased from 1.0 to 2.4 mg/dL. Which of the following is the most appropriate next study?",
+"opts": ["Renal ultrasonography", "Intravesical pressure measurement", "Contrast-enhanced CT of the abdomen", "Fractional excretion of sodium", "Transesophageal echocardiography"],
+"ans": 1,
+"interp": "pancreatitis รุนแรงได้สารน้ำ 11 L + <b>ท้องตึงแข็ง + ปัสสาวะออกน้อย + airway pressure สูงขึ้น + CVP สูงแต่ความดันต่ำ</b> โดยปอดและ lung sliding ปกติ → <b>abdominal compartment syndrome (ACS)</b> → <b>วัดความดันในช่องท้องทางกระเพาะปัสสาวะทันที</b> · &gt; 20 mmHg ร่วมกับอวัยวะล้มเหลวใหม่ = วินิจฉัยได้",
+"why": "ช่องท้องขยายได้จำกัด น้ำรั่วจาก capillary leak + ลำไส้บวม ascites ทำให้ intra-abdominal pressure (IAP) สูง → กด IVC (<b>preload ลด</b>), ดันกะบังลม (<b>compliance ลด airway pressure สูง</b>), กดหลอดเลือดดำไต (<b>ปัสสาวะน้อย</b>) และกดลำไส้ (สรีรวิทยา ปี 1–2) · CVP สูงหลอกเพราะความดันส่งผ่านขึ้นทรวงอก <b>จึงไม่ได้แปลว่าสารน้ำพอหรือหัวใจล้มเหลว</b> · abdominal perfusion pressure = MAP − IAP เช่น MAP 69 − IAP 28 = 41 (ควร ≥ 60) · คลำท้องเชื่อไม่ได้ (ไวราวครึ่งเดียว) ต้องวัด · วิธีวัด: นอนราบ ใส่ saline ≤ 25 mL ในกระเพาะปัสสาวะ ตั้งศูนย์ที่ midaxillary line อ่านตอนหายใจออกสุด กล้ามเนื้อท้องคลายตัว หน่วย mmHg · รักษาเป็นขั้น: ระบายลมและน้ำ (NG, rectal tube, percutaneous drainage ascites), sedation/ยาหย่อนกล้ามเนื้อ, หยุดให้สารน้ำเกินและเอาน้ำออก, ปรับเครื่องช่วยหายใจ · ไม่ดีขึ้นและอวัยวะล้มเหลว → <b>decompressive laparotomy</b> · (WSACS 2013: <b>แนะนำวัดความดันในช่องท้องเมื่อมีปัจจัยเสี่ยง ด้วยวิธีผ่านกระเพาะปัสสาวะเป็นมาตรฐาน และผ่าตัดเปิดท้องลดความดันใน ACS ที่ชัดเจน</b>)",
+"wrong": {
+"A": "สายสวนไม่ตันและไตวายเกิดพร้อมท้องตึงกับ airway pressure สูง · จะถูกถ้าผู้ป่วยอีกราย 72 ปี ต่อมลูกหมากโต ปัสสาวะไม่ออก 1 วัน Cr 4.1 ใส่สายสวนแล้วยังไม่แน่ใจว่าอุดกั้นส่วนบน — renal ultrasonography",
+"C": "ต้องย้ายผู้ป่วยไม่คงที่ สารทึบรังสีซ้ำเติมไต และไม่บอกค่าความดัน · จะถูกถ้าผู้ป่วยอีกรายเป็น pancreatitis วันที่ 10 ไข้กลับมา WBC 22,000 ท้องนุ่ม ไตปกติ สงสัย infected necrosis — contrast-enhanced CT ของช่องท้อง",
+"D": "FENa แยก prerenal กับ ATN แต่ใน ACS ได้ค่าต่ำเหมือน prerenal จึงพลาดสาเหตุ · จะถูกถ้าผู้ป่วยอีกรายท้องเสีย 3 วัน ไม่ได้ยาขับปัสสาวะ Cr 2.2 ท้องนุ่ม ได้สารน้ำแล้วยังไม่แน่ใจว่าเป็น ATN — fractional excretion of sodium",
+"E": "ปัญหาหลักอยู่ที่ช่องท้อง การตรวจหัวใจไม่อธิบายท้องตึง · จะถูกถ้าผู้ป่วยอีกรายหลังผ่าตัดลิ้นหัวใจ ใส่เครื่องช่วยหายใจ ความดันตก CVP สูง ท้องนุ่ม TTE มองไม่ชัด สงสัยก้อนเลือดกดหลังหัวใจ — transesophageal echocardiography"
+},
+"trap": "ปัสสาวะน้อย ความดันต่ำ จึงให้สารน้ำเพิ่ม — <b>ท้องตึง + ปัสสาวะน้อย + airway pressure สูง หลังได้สารน้ำมาก = วัด IAP ก่อน สารน้ำเพิ่มทำให้แย่ลง</b>",
+"summary": [
+"IAP ปกติในผู้ป่วยวิกฤต 5–7 mmHg · IAH ≥ 12 · ACS = &gt; 20 ต่อเนื่อง + อวัยวะล้มเหลวใหม่",
+"เกรด IAH: I 12–15 · II 16–20 · III 21–25 · IV &gt; 25",
+"เสี่ยง: pancreatitis รุนแรง burn ใหญ่ massive transfusion AAA แตก ปิดท้องตึง",
+"สามสัญญาณ: ปัสสาวะน้อย · airway pressure สูง · ความดันต่ำทั้งที่ CVP สูง",
+"วัดทางกระเพาะปัสสาวะ ทุก 4–6 ชม.",
+"รักษา: ระบายลม/น้ำ → คลายผนังท้อง → สมดุลน้ำ → decompressive laparotomy",
+"ป้องกัน: เลี่ยงให้สารน้ำเกินใน pancreatitis"
+],
+"opinion": "เห็นด้วยกับคำตอบ B ความมั่นใจสูง — ทำได้ข้างเตียงใน 5 นาที · ระหว่างรอผลให้ NG ระบายลมและงดสารน้ำ bolus",
+"mnemonic": "<b>'TIGHT belly: Tense, Increased airway pressure, GFR falls, Hypotension, Transduce the bladder'</b>",
+"guide": "Kirkpatrick AW, et al. Intra-abdominal hypertension and the abdominal compartment syndrome: updated consensus definitions and clinical practice guidelines from the WSACS (Intensive Care Med 2013;39:1190–1206)",
+"variants": [
+"IAP 27 mmHg ระบายลม น้ำ และให้ยาหย่อนกล้ามเนื้อแล้ว ยังไม่มีปัสสาวะ → decompressive laparotomy + temporary abdominal closure",
+"burn 60% TBSA ได้สารน้ำ 8 mL/kg/%TBSA ท้องตึง มี eschar รอบลำตัว → escharotomy ลำตัว + วัด IAP",
+"ตับแข็ง ascites ตึงมาก IAP 22 Cr เพิ่ม → ระบาย ascites + albumin"
+],
+"src": "Unit 2.2 Emergency · Abdominal compartment syndrome → bladder pressure measurement · Lab/Investigation · ปี 4–5 (Sx / ICU) + สรีรวิทยา ปี 1–2",
+"tags": ["2.2 Emergency", "2.3.11 Digestive", "2.3.14 Genitourinary", "2 Organ-system disorders", "2.3 Diseases by system"]
+},
+{
+"n": 302,
+"stem": "A 51-year-old man with cirrhosis is admitted because of massive hematemesis. He has received octreotide, ceftriaxone, and packed red blood cells and has been intubated. Endoscopy shows actively bleeding esophageal varices, and band ligation is performed. Six hours later he vomits blood again, and blood pressure falls to 78/44 mmHg. A second endoscopy shows continued spurting from the esophageal varices despite repeat ligation. A balloon tube is inserted, and the bleeding stops temporarily. Bilirubin is 2.6 mg/dL, INR 1.9, and albumin 2.7 g/dL. Echocardiography is normal, and the portal vein is patent. Which of the following is the most appropriate next treatment?",
+"opts": ["Balloon tamponade for another 72 hours", "Intravenous tranexamic acid", "Oral carvedilol", "Transjugular intrahepatic portosystemic shunt", "Endoscopic cyanoacrylate injection"],
+"ans": 3,
+"interp": "variceal bleeding ที่<b>ยังออกแม้ได้ vasoactive + ยาปฏิชีวนะ + รัดยางซ้ำ 2 ครั้ง</b> = refractory (treatment failure) · balloon เป็นเพียงสะพานชั่วคราว → <b>salvage TIPS</b> โดยเร็ว หัวใจและ portal vein ปกติ จึงไม่มีข้อห้าม",
+"why": "เลือดออกจากความดัน portal สูง (HVPG มักเกิน 20 mmHg ในรายที่ล้มเหลว) การรัดยางไม่ลดความดันต้นเหตุ · TIPS สร้างทางเชื่อม <b>hepatic vein–portal vein</b> ในตับ ลด gradient ให้ต่ำกว่า 12 mmHg (กายวิภาค/สรีรวิทยา ปี 1–2) หยุดเลือดได้ราว 90% · แลกกับเลือดที่ไม่ผ่านตับ → <b>hepatic encephalopathy</b> เพิ่ม, ตับขาดเลือด และ preload สูงจนหัวใจขวาล้มเหลว จึงต้อง echo ก่อน · balloon tamponade: หยุดเลือดได้ 80–90% แต่เลือดออกซ้ำครึ่งหนึ่งหลังปล่อยลม ใช้<b>ไม่เกิน 24 ชม.</b> ต้องใส่ท่อช่วยหายใจก่อน · self-expanding covered metal stent เป็นสะพานที่ปลอดภัยกว่าถ้ามี (ไม่อุดหลอดอาหาร คาได้ราว 1–2 สัปดาห์) · แยก 2 คำ: <b>pre-emptive TIPS</b> = เลือดหยุดแล้วแต่เสี่ยงสูง ทำใน 72 ชม. · <b>salvage/rescue TIPS</b> = เลือดไม่หยุดหรือออกซ้ำใน 5 วัน · โรงพยาบาลที่ไม่มี IR → คุมชั่วคราวแล้วส่งต่อทันที · (Baveno VIII 2026: <b>คุมไม่ได้ด้วยยาร่วมกับส่องกล้อง รักษาดีที่สุดด้วย salvage TIPS พิจารณารายบุคคลไม่ว่าอายุ Child-Pugh หรือ MELD เท่าใด · covered stent เหมาะกว่า balloon เป็นสะพาน</b>)",
+"wrong": {
+"A": "ไม่มีสถานการณ์ใดที่ควรคาบอลลูนเกินราว 24 ชม. ต่ออีก 72 ชม. เพราะกดผนังจนเนื้อตาย ทะลุ และสำลัก โดยไม่ได้แก้ความดัน portal",
+"B": "TXA ไม่ช่วยในเลือดออกทางเดินอาหาร (HALT-IT) และเพิ่มลิ่มเลือดดำ · จะถูกถ้าผู้ป่วยอีกรายถูกรถชน 1 ชม. ความดัน 82/50 ชีพจร 132 FAST บวก — tranexamic acid IV",
+"C": "β-blocker ใช้ป้องกันหลังเลือดหยุดและความดันคงที่ ให้ตอนช็อกยิ่งอันตราย · จะถูกถ้าผู้ป่วยอีกรายเป็น cirrhosis ชดเชยได้ ส่องกล้องพบ varices ขนาดใหญ่ ไม่เคยเลือดออก ความดัน 124/76 — oral carvedilol",
+"E": "cyanoacrylate ใช้กับ gastric varices · จะถูกถ้าผู้ป่วยอีกรายเป็น cirrhosis อาเจียนเป็นเลือด ส่องกล้องพบ isolated gastric varix ที่ fundus (IGV1) เลือดพุ่ง — endoscopic cyanoacrylate injection"
+},
+"trap": "เลือดหยุดแล้วด้วยบอลลูน จึงรอดูต่อหรือรัดยางครั้งที่ 3 — <b>บอลลูนคือสะพาน ต้องมีปลายทางใน 24 ชม.: TIPS</b>",
+"summary": [
+"treatment failure = เลือดไม่หยุดหรือออกซ้ำใน 5 วัน",
+"ลำดับ: vasoactive + ยาปฏิชีวนะ → EVL ใน 12 ชม. → รัดซ้ำได้ 1 ครั้ง → salvage TIPS",
+"สะพาน: covered metal stent &gt; balloon (≤ 24 ชม.)",
+"pre-emptive TIPS ใน 72 ชม.: Child-Pugh C 10–13 · B &gt; 7 + active bleeding · HVPG ≥ 20 mmHg",
+"ข้อห้ามหลักของ TIPS: หัวใจล้มเหลว pulmonary hypertension รุนแรง ติดเชื้อที่คุมไม่ได้ ท่อน้ำดีอุดกั้น",
+"หลัง TIPS: เฝ้า encephalopathy ตับวาย stent ตีบ (Doppler)",
+"เป้า Hb 7–8 g/dL · FFP ไม่ช่วยแก้ INR ของ cirrhosis"
+],
+"opinion": "เห็นด้วยกับคำตอบ D ความมั่นใจสูง — หัวใจปกติและ portal vein เปิด จึงทำได้ · ควรเริ่มประสานทีม IR/ปลูกถ่ายตับตั้งแต่รัดยางครั้งแรกล้มเหลว",
+"mnemonic": "<b>'Bands fail twice → Balloon buys a Bridge → TIPS'</b>",
+"guide": "Baveno VIII Faculty. Baveno VIII – Advancing Consensus in Portal Hypertension (J Hepatol 2026), statements 5.31–5.37; Gralnek IM, et al. ESGE Guideline: Endoscopic diagnosis and management of esophagogastric variceal hemorrhage (Endoscopy 2022;54:1094–1120)",
+"variants": [
+"Child-Pugh C11 รัดยางแล้วเลือดหยุด 10 ชม. ก่อน ไม่มีข้อห้าม → pre-emptive TIPS ภายใน 72 ชม.",
+"หลังรัดยาง 8 วัน อาเจียนเป็นเลือด ส่องพบแผลที่ตำแหน่งยาง ไม่มี varix พุ่ง → post-banding ulcer: PPI ± stent",
+"หลังทำ TIPS 5 วัน สับสน มี asterixis → hepatic encephalopathy: lactulose ± rifaximin ไม่ดีขึ้นลดขนาด stent"
+],
+"src": "Unit 2.2 Emergency · Refractory esophageal variceal bleeding → salvage TIPS · Treatment · ปี 4–5 (Med GI / Sx) + กายวิภาค portal system ปี 1",
+"tags": ["2.2 Emergency", "2.3.11 Digestive", "2 Organ-system disorders", "2.3 Diseases by system"]
+},
+{
+"n": 303,
+"stem": "A 68-year-old man on a medical ward is found unresponsive and not breathing. No carotid pulse is palpable. A nurse starts chest compressions immediately, and another provides bag-mask ventilation with 100% oxygen. A functioning 18-gauge intravenous line is already in place. The resuscitation team attaches the defibrillator 1 minute later; during the rhythm check, the monitor shows a regular narrow-complex rhythm at 72/min, and there is still no palpable pulse. Chest compressions are resumed. Which of the following should be given now?",
+"opts": ["Epinephrine", "Defibrillation", "Atropine", "Sodium bicarbonate", "Amiodarone"],
+"ans": 0,
+"interp": "หมดสติ ไม่มีชีพจร แต่จอเห็น<b>จังหวะเป็นระเบียบ 72 ครั้ง/นาที = pulseless electrical activity (PEA)</b> → <b>nonshockable</b> → CPR ต่อทันที + <b>epinephrine 1 mg IV เร็วที่สุด</b> แล้วซ้ำทุก 3–5 นาที พร้อมหา 5H5T",
+"why": "PEA = หัวใจมีไฟฟ้าแต่บีบไม่พอให้คลำชีพจรได้ ช็อกไฟฟ้าไม่มีประโยชน์เพราะไม่มีจังหวะผิดปกติให้ล้าง · epinephrine ผล <b>α₁ หดหลอดเลือด เพิ่ม aortic diastolic pressure → coronary perfusion pressure (= aortic diastolic − RA pressure)</b> ต้อง ≥ ~15 mmHg จึงมีโอกาส ROSC (สรีรวิทยา/เภสัช ปี 2) · <b>ใน nonshockable ยิ่งให้เร็วยิ่งมี ROSC และรอดชีวิตมากขึ้น</b> ต่างจาก VF/pVT ซึ่งช็อกก่อนและให้ epinephrine หลังช็อกไม่สำเร็จ · รอบ: CPR 2 นาที → ตรวจจังหวะ ≤ 10 วินาที → ให้ epinephrine ทุกรอบเว้นรอบ · <b>สาเหตุแก้ได้ (5H5T)</b>: Hypovolemia, Hypoxia, H⁺, Hypo/HyperK, Hypothermia · Tension pneumothorax, Tamponade, Toxins, Thrombosis (PE), Thrombosis (MI) · QRS แคบชี้ปัญหา 'เชิงกล' (เสียเลือด tamponade tension PTX PE) · QRS กว้างชี้ 'เมแทบอลิก' (hyperK, พิษยา, MI ใหญ่) · POCUS ทำระหว่างตรวจจังหวะโดยไม่ยืดเวลาหยุดกด · ETCO₂ ดูคุณภาพ CPR · (AHA 2025: <b>จังหวะ nonshockable ให้ epinephrine เร็วที่สุดเท่าที่ทำได้ · ไม่แนะนำ calcium และ bicarbonate เป็นประจำ</b>)",
+"wrong": {
+"B": "PEA เป็น nonshockable การช็อกทำให้เสียเวลากดหน้าอก · จะถูกถ้าผู้ป่วยอีกรายหมดสติไม่มีชีพจร จอเป็น wide-complex tachycardia 200 ครั้ง/นาที (pulseless VT) — defibrillation",
+"C": "atropine ไม่อยู่ในแนวทาง PEA/asystole แล้วเพราะไม่พบประโยชน์ · จะถูกถ้าผู้ป่วยอีกรายยังมีชีพจร sinus bradycardia 34 ครั้ง/นาที ความดัน 76/40 ซึม — atropine 1 mg IV",
+"D": "ไม่ให้เป็นประจำ ใช้เฉพาะสาเหตุจำเพาะ · จะถูกถ้าผู้ป่วยอีกรายกิน amitriptyline เกินขนาด ยังมีชีพจร QRS 160 ms ความดัน 80/46 — sodium bicarbonate IV bolus",
+"E": "amiodarone ใช้ใน VF/pVT ที่ดื้อต่อการช็อก · จะถูกถ้าผู้ป่วยอีกรายเป็น VF ช็อก 3 ครั้งและได้ epinephrine แล้วยังเป็น VF — amiodarone 300 mg IV"
+},
+"trap": "เห็นคลื่นไฟฟ้าปกติ 72 ครั้ง/นาทีแล้วหยุด CPR หรือช็อก — <b>ดูชีพจรไม่ใช่จอ · nonshockable = epinephrine ทันที</b>",
+"summary": [
+"nonshockable: PEA, asystole → CPR + epinephrine 1 mg IV/IO เร็วที่สุด",
+"shockable: VF, pVT → ช็อกก่อน · epinephrine หลังช็อกไม่สำเร็จ · amiodarone/lidocaine เมื่อดื้อ",
+"ซ้ำ epinephrine ทุก 3–5 นาที",
+"IV ก่อน IO · ให้ยาแล้วตามด้วย saline 20 mL ยกแขน",
+"QRS แคบ → สาเหตุเชิงกล · QRS กว้าง → เมแทบอลิก/พิษ/MI",
+"CPR คุณภาพ: ลึก 5–6 cm, 100–120/นาที, ปล่อยคืนตัวสุด, หยุด &lt; 10 วินาที",
+"ไม่ให้ atropine, Ca, NaHCO₃ เป็นประจำ"
+],
+"opinion": "เห็นด้วยกับคำตอบ A ความมั่นใจสูง — มีเส้นพร้อม จึงไม่มีเหตุให้รอ · ยาไม่แทนการหาสาเหตุ ต้องให้คนหนึ่งไล่ 5H5T ทันที",
+"mnemonic": "<b>'PEA = Pump, Epi, And find the cause'</b>",
+"guide": "AHA. Part 9: Adult Advanced Life Support: 2025 AHA Guidelines for CPR and ECC (Circulation 2025;152(suppl 2):S538–S577); Soar J, et al. ERC Guidelines 2025 Adult Advanced Life Support (Resuscitation 2025;215(Suppl 1):110769)",
+"variants": [
+"PEA หลังใส่ central line ข้างขวา 5 นาที เสียงหายใจขวาหาย → tension pneumothorax: decompression ทันที",
+"PEA QRS กว้างในผู้ป่วยฟอกไตที่ขาดฟอก → hyperkalemia: calcium IV + NaHCO₃",
+"CPR 20 นาที ETCO₂ 8 mmHg → สัญญาณพยากรณ์แย่ แต่ไม่ใช้ค่าเดียวตัดสินหยุด CPR"
+],
+"src": "Unit 2.2 Emergency · PEA arrest → early epinephrine · Treatment · ปี 4–5 (EM / Med) + สรีรวิทยา/เภสัช ปี 2",
+"tags": ["2.2 Emergency", "2.3.9 Circulatory", "2 Organ-system disorders", "2.3 Diseases by system"]
+},
+{
+"n": 304,
+"stem": "A 14-hour-old boy is evaluated in the newborn nursery because of grunting and poor feeding. He was born vaginally at 39 weeks' gestation and weighed 3,100 g; Apgar scores were 8 and 9. His mother had a temperature of 38.8°C during labor, and her membranes had been ruptured for 22 hours. She did not receive antibiotics, and her group B streptococcal status is unknown. The infant's temperature is 35.9°C, pulse 182/min, respiratory rate 78/min, and oxygen saturation 90% on room air. He is lethargic, and capillary refill time is 4 seconds. Serum glucose is 62 mg/dL. Chest radiograph shows bilateral hazy infiltrates. Oxygen, warming, and intravenous fluids are started, and a blood culture is obtained. Which of the following is the most appropriate empiric therapy?",
+"opts": ["Vancomycin and ceftazidime", "Ceftriaxone", "Ampicillin and gentamicin", "Acyclovir", "Meropenem"],
+"ans": 2,
+"interp": "ทารก 14 ชม. + แม่ไข้ขณะคลอด ถุงน้ำแตก 22 ชม. ไม่ได้ยา + หายใจเร็ว ตัวเย็น ซึม CRT ช้า → <b>early-onset neonatal sepsis (EOS) + pneumonia</b> → <b>ampicillin + gentamicin IV ทันที</b> (ในทารก 3.1 kg: ampicillin 100 mg/kg/ครั้ง = 310 mg · gentamicin 4–5 mg/kg = 12–15 mg) หลังเจาะเลือดเพาะเชื้อ",
+"why": "EOS (≤ 72 ชม.) ได้เชื้อจากช่องคลอดแม่: <b>group B streptococcus, <i>E. coli</i></b> และพบน้อยคือ <i>Listeria</i> (จุลชีววิทยา ปี 3) · ampicillin คลุม GBS, <i>Listeria</i>, enterococcus · gentamicin คลุมแกรมลบและ<b>เสริมฤทธิ์</b>กับ ampicillin ต่อ GBS/<i>Listeria</i> · ทารกภูมิไม่สมบูรณ์ neutrophil สำรองน้อย IgG จากแม่ได้น้อยถ้าก่อนกำหนด <b>อาการไม่จำเพาะ: ตัวเย็นพบบ่อยกว่าไข้</b> หายใจเร็ว ไม่ดูดนม ซึม น้ำตาลแกว่ง · RDS/TTN/GBS pneumonia ฟิล์มคล้ายกัน จึงต้องรักษาไว้ก่อน · เจาะน้ำไขสันหลังเมื่อคงที่ (โดยเฉพาะเพาะเชื้อเลือดขึ้นหรืออาการชัด) · <b>เลี่ยง ceftriaxone ในทารกแรกเกิด</b>: แย่ง bilirubin จาก albumin (kernicterus) และตกตะกอนกับสารน้ำที่มี calcium · เพาะเชื้อลบ 36–48 ชม. + อาการดี + CRP ไม่สูง → หยุดยา · เพาะเชื้อขึ้น ~7–10 วัน, meningitis 14–21 วัน · โรงพยาบาลที่ <i>E. coli</i> ดื้อ ampicillin/gentamicin สูงหรือทารกทรุด → ปรับตาม antibiogram · (AAP 2018: <b>ampicillin + gentamicin เป็นยาแรกของ EOS · NICE NG195 ใช้ benzylpenicillin + gentamicin ในหลักเดียวกัน</b>)",
+"wrong": {
+"A": "คลุม coagulase-negative staphylococci/<i>Pseudomonas</i> ของ late-onset ในโรงพยาบาล ไม่ใช่เชื้อจากแม่ และไม่คลุม <i>Listeria</i> ดีเท่า ampicillin · จะถูกถ้าผู้ป่วยอีกรายเป็นทารกเกิด 28 สัปดาห์ อายุ 20 วัน ใส่ PICC ตัวเย็น apnea บ่อยขึ้น เกล็ดเลือดต่ำ — vancomycin + ceftazidime",
+"B": "เสี่ยง kernicterus และตกตะกอนกับ calcium ทั้งไม่คลุม <i>Listeria</i>/enterococcus · จะถูกถ้าผู้ป่วยอีกรายเป็นทารก 3 เดือน ไข้ 39.2°C อาเจียน ปัสสาวะพบ nitrite บวก WBC มาก CSF ปกติ — ceftriaxone",
+"D": "HSV มักเริ่มวันที่ 5–21 มีตุ่มน้ำ ชัก หรือตับวาย ไม่อธิบายประวัติถุงน้ำแตกนาน · จะถูกถ้าผู้ป่วยอีกรายเป็นทารก 9 วัน ซึม ชักเฉพาะที่ มีตุ่มน้ำที่หนังศีรษะ CSF lymphocyte เด่น — acyclovir IV",
+"E": "กว้างเกินจำเป็น เร่งเชื้อดื้อยา เก็บไว้เมื่อมีหลักฐานเชื้อดื้อ · จะถูกถ้าผู้ป่วยอีกรายเป็นทารก 12 วันในไอซียูทารก เพาะเชื้อเลือดขึ้น ESBL-producing <i>Klebsiella</i> ยังช็อก — meropenem"
+},
+"trap": "ไม่มีไข้ และฟิล์มคล้าย TTN/RDS จึงเฝ้าดู — <b>ทารกแรกเกิดตัวเย็น หายใจเร็ว มีปัจจัยเสี่ยงจากแม่ = เพาะเชื้อแล้วให้ ampicillin + gentamicin ทันที</b>",
+"summary": [
+"EOS ≤ 72 ชม. (GBS นับ &lt; 7 วัน): GBS, <i>E. coli</i>, <i>Listeria</i>",
+"LOS &gt; 72 ชม. ในโรงพยาบาล: CoNS, <i>S. aureus</i>, แกรมลบ, <i>Candida</i>",
+"เสี่ยง: แม่ไข้/intraamniotic infection · PROM ≥ 18 ชม. · GBS · ก่อนกำหนด",
+"ป้องกัน: penicillin G ให้แม่ระหว่างคลอด ≥ 4 ชม. ก่อนคลอด",
+"เพาะเชื้อเลือด ≥ 1 mL · LP เมื่อคงที่ · CBC/CRP อย่างเดียวตัดออกไม่ได้",
+"ห้าม ceftriaxone ในแรกเกิดที่เหลืองหรือได้ calcium IV → ใช้ cefotaxime",
+"ช็อก: สารน้ำ 10 mL/kg ระวังน้ำเกิน → epinephrine · สงสัย PPHN ประเมิน echo"
+],
+"opinion": "เห็นด้วยกับคำตอบ C ความมั่นใจสูง — โจทย์เป็นทารกครบกำหนดติดเชื้อจากแม่ตามแบบฉบับ · ในไทยต้องดูอัตราเชื้อแกรมลบดื้อยาของโรงพยาบาลประกอบเมื่อไม่ดีขึ้นใน 24–48 ชม.",
+"mnemonic": "<b>'GEL from mom: GBS, E. coli, Listeria → Amp + Gent'</b>",
+"guide": "Puopolo KM, et al. Management of Neonates Born at ≥35 0/7 Weeks' Gestation With Suspected or Proven Early-Onset Bacterial Sepsis (AAP; Pediatrics 2018;142:e20182894); NICE NG195 Neonatal infection: antibiotics for prevention and treatment (2021, updated 2026)",
+"variants": [
+"ครบกำหนด คลอดผ่าตัดโดยไม่เจ็บครรภ์ แม่ไม่มีไข้ หายใจ 70 ครั้ง/นาที อายุ 1 ชม. ดูดี fluid ใน fissure → TTN: O₂ เฝ้าดู",
+"ทารก 14 ชม. สบายดี แม่ไข้ 38.1°C ได้ penicillin 5 ชม. ก่อนคลอด → ใช้ EOS calculator/เฝ้าอาการ ไม่ต้องให้ยาทุกราย",
+"GBS meningitis ในทารก 10 วัน → penicillin G/ampicillin ขนาด meningitis ≥ 14 วัน + ตรวจการได้ยิน"
+],
+"src": "Unit 2.2 Emergency · Early-onset neonatal sepsis → ampicillin + gentamicin · Treatment · ปี 4–5 (Ped Neonatology) + จุลชีววิทยา ปี 3",
+"tags": ["2.2 Emergency", "2.3.16 Perinatal period", "2.3.1 Infectious & parasitic", "2 Organ-system disorders", "2.3 Diseases by system"]
+},
+{
+"n": 305,
+"stem": "A 42-year-old woman comes to the emergency department because of fever and a spreading rash for 5 days. Five weeks ago she began taking phenytoin after craniotomy for a meningioma. Temperature is 39.1°C, pulse 112/min, and blood pressure 118/72 mmHg. The face is swollen, and there is a confluent, pruritic maculopapular eruption over about 70% of the body surface area. The skin does not separate with lateral pressure, and the conjunctivae, oral mucosa, and genitalia are normal. Cervical, axillary, and inguinal lymph nodes are enlarged and tender. Laboratory studies show leukocyte count 16,800/mm³ with 24% eosinophils and 8% atypical lymphocytes, ALT 640 U/L, and creatinine 1.0 mg/dL. Which of the following is the most likely diagnosis?",
+"opts": ["Stevens–Johnson syndrome", "Acute generalized exanthematous pustulosis", "Infectious mononucleosis", "Staphylococcal scalded skin syndrome", "Drug reaction with eosinophilia and systemic symptoms"],
+"ans": 4,
+"interp": "เริ่ม phenytoin <b>5 สัปดาห์</b> + ไข้ + <b>หน้าบวม</b> ผื่นกว้าง &gt; 50% + ต่อมน้ำเหลืองโตหลายแห่ง + eosinophil 16,800 × 24% ≈ 4,000/mm³ + atypical lymphocyte + <b>ตับอักเสบ ALT 640</b> โดยเยื่อบุปกติ → <b>DRESS</b> · <b>หยุด phenytoin ทันที</b> + รับไว้ + corticosteroid ทั่วร่างกายเพราะมีอวัยวะภายในอักเสบชัด",
+"why": "ยากันชักกลุ่ม aromatic ถูก CYP เปลี่ยนเป็น arene oxide กระตุ้น T cell จำเพาะยา หลั่ง <b>IL-5</b> → eosinophilia (ภูมิคุ้มกัน/เภสัช ปี 2–3) ร่วมกับ <b>HHV-6/EBV/CMV reactivation</b> ราวสัปดาห์ที่ 2–4 ทำให้อาการกำเริบเป็นระลอก · ระยะฟักตัว <b>2–8 สัปดาห์</b> นานกว่าผื่นแพ้ยาทั่วไป (4–14 วัน) SJS/TEN (4–28 วัน) และ AGEP (&lt; 4 วัน) · ยาที่พบบ่อย: phenytoin, carbamazepine, phenobarbital, lamotrigine, allopurinol, sulfonamide, dapsone, vancomycin, minocycline · HLA: <b>B*58:01–allopurinol · B*13:01–dapsone · A*31:01–carbamazepine</b> · อวัยวะที่อันตราย: ตับ (ตายมากสุด) ไต ปอด และ <b>myocarditis</b> (เกิดช้าได้) → ตรวจ LFT, Cr, troponin, ECG, CXR · รักษา: เบา = topical steroid; ปานกลาง–รุนแรง = prednisolone ~0.5–1 mg/kg/วัน <b>ลดช้า ๆ หลายสัปดาห์ถึงเดือน</b> กันกำเริบ · ดื้อ → cyclosporine/anti–IL-5 · <b>ห้ามเปลี่ยนเป็น carbamazepine/phenobarbital/lamotrigine</b> (แพ้ข้ามกัน) เลี่ยง valproate ขณะตับอักเสบ → levetiracetam · ติดตาม thyroiditis และ type 1 diabetes หลังหายหลายเดือน · (Delphi 2024: <b>แบ่งความรุนแรงตามตับ ไต เลือด และอวัยวะอื่น แล้วเลือกการรักษาตามระดับ</b>)",
+"wrong": {
+"A": "SJS ผิวเจ็บ จุดม่วง/เป้ายิงปืน ผิวลอก &lt; 10% และเยื่อบุอักเสบ ≥ 2 แห่ง · จะถูกถ้าผู้ป่วยอีกรายเริ่ม co-trimoxazole 10 วัน ไข้ เจ็บผิว ปากและตาเป็นแผล ผิวลอก 6% Nikolsky บวก eosinophil ปกติ — Stevens–Johnson syndrome",
+"B": "AGEP เริ่มภายใน 1–4 วัน เป็นตุ่มหนองเล็ก ๆ ตามข้อพับ neutrophil เด่น · จะถูกถ้าผู้ป่วยอีกรายได้ amoxicillin 2 วัน ไข้ 39°C รักแร้และขาหนีบแดงมีตุ่มหนองหัวเข็มหมุดนับร้อย WBC 18,000 neutrophil 86% — acute generalized exanthematous pustulosis",
+"C": "mononucleosis ไม่มี eosinophilia สูง ผื่นมักเกิดหลังได้ amoxicillin · จะถูกถ้าผู้ป่วยอีกราย 18 ปี ไข้ เจ็บคอ ทอนซิลมีฝ้า ต่อมน้ำเหลืองคอหลังโต ม้ามโต heterophile antibody บวก ไม่ได้ยาใด — infectious mononucleosis",
+"D": "SSSS พบในเด็กเล็ก ผิวแดงเจ็บ ลอกตื้น Nikolsky บวก · จะถูกถ้าผู้ป่วยอีกรายเป็นเด็ก 2 ปี ไข้ งอแง ผิวแดงเจ็บรอบปากและข้อพับ ตุ่มน้ำแตกง่าย เยื่อบุปกติ — staphylococcal scalded skin syndrome"
+},
+"trap": "กินยามานาน 5 สัปดาห์จึงคิดว่าไม่ใช่แพ้ยา หรือให้ยาปฏิชีวนะเพราะไข้กับ WBC สูง — <b>ไข้ + ผื่น + หน้าบวม + eosinophil + ตับ หลังเริ่มยา 2–8 สัปดาห์ = DRESS</b>",
+"summary": [
+"RegiSCAR: ไข้ ต่อมน้ำเหลือง eosinophilia atypical lymphocyte ผื่น &gt; 50% อวัยวะภายใน หายช้า ≥ 15 วัน",
+"ระยะฟักตัว: AGEP ชั่วโมง–4 วัน · SJS/TEN 4–28 วัน · DRESS 2–8 สัปดาห์",
+"หยุดยาต้นเหตุเร็วลดการตาย · อัตราตาย ~5–10% จากตับวายหรือ myocarditis",
+"ตรวจ: CBC LFT Cr UA troponin ECG · HBV/HCV ก่อนเริ่ม steroid",
+"ยากันชักทดแทน: levetiracetam · benzodiazepine",
+"ลด steroid ช้า · เฝ้ากำเริบและ autoimmune ภายหลัง",
+"บัตรแพ้ยา + แจ้งญาติสายตรง"
+],
+"opinion": "เห็นด้วยกับคำตอบ E ความมั่นใจสูง — เข้าเกณฑ์ RegiSCAR หลายข้อ · ต้องแยกการติดเชื้อโดยเพาะเชื้อเลือดและไม่ให้ยาปฏิชีวนะโดยไม่จำเป็นเพราะเสี่ยงแพ้ซ้อน",
+"mnemonic": "<b>'DRESS: Delay 2–8 wk, Rash + face edema, Eosinophils, Swollen nodes, Systemic (liver)'</b>",
+"guide": "Brüggen MC, et al. Management of Adult Patients With Drug Reaction With Eosinophilia and Systemic Symptoms: A Delphi-Based International Consensus (JAMA Dermatol 2024;160:37–44)",
+"variants": [
+"DRESS ลด prednisolone เร็วใน 10 วัน ไข้ ผื่น ALT กลับขึ้น → กำเริบ: เพิ่มขนาดกลับแล้วลดช้ากว่าเดิม",
+"DRESS สัปดาห์ที่ 3 เจ็บอก troponin สูง LVEF 35% → eosinophilic myocarditis: methylprednisolone ขนาดสูง + ICU",
+"ผื่นแดงคันวันที่ 8 ของ amoxicillin ไม่มีไข้ LFT eosinophil ปกติ → maculopapular drug eruption: หยุดยา + antihistamine/topical steroid"
+],
+"src": "Unit 2.2 Emergency · DRESS from phenytoin · Diagnosis · ปี 4–5 (Med Derm / Allergy) + ภูมิคุ้มกัน/เภสัช ปี 2–3",
+"tags": ["2.2 Emergency", "2.3.12 Skin & subcutaneous", "2.3.3 Blood & immune", "2.3.19 External causes", "2 Organ-system disorders", "2.3 Diseases by system"]
+},
+{
+"n": 306,
+"stem": "A 4-month-old boy is brought to the emergency department after a generalized seizure. His caregiver says that he was well until he rolled off a 40-cm-high sofa onto a carpet this morning; another relative reports that he was found limp in his crib. He was born at term and received intramuscular vitamin K at birth. Temperature is 36.7°C, pulse 168/min, and respirations are irregular. He is lethargic with a bulging anterior fontanelle. There are small bruises on the left ear and the trunk. Funduscopy shows numerous multilayered retinal hemorrhages extending to the periphery in both eyes. CT of the head shows thin bilateral subdural hemorrhages and cerebral edema without a skull fracture. Platelet count, prothrombin time, and activated partial thromboplastin time are normal. Which of the following is the most likely diagnosis?",
+"opts": ["Accidental short-distance fall", "Vitamin K deficiency bleeding", "Abusive head trauma", "Bacterial meningitis", "Hemophilia A"],
+"ans": 2,
+"interp": "ทารก 4 เดือน + <b>ประวัติไม่ตรงกันและไม่สมกับความรุนแรง</b> + subdural สองข้าง สมองบวม + <b>retinal hemorrhage หลายชั้นถึงขอบจอ</b> + จ้ำที่ใบหูและลำตัวในเด็กที่ยังไม่คลาน + coagulation ปกติ → <b>abusive head trauma</b> · ช่วยชีวิตก่อน แล้ว<b>รับไว้ในโรงพยาบาลทุกราย</b> + skeletal survey + แจ้งทีมคุ้มครองเด็กและพนักงานเจ้าหน้าที่",
+"why": "ศีรษะทารกใหญ่ คอกล้ามเนื้ออ่อน สมองมีน้ำมาก subarachnoid space กว้าง → แรงเร่ง–หมุนฉีก <b>bridging vein</b> เป็น subdural บาง ๆ สองข้าง และดึง vitreous–retina เกิดเลือดออกในจอตา (กายวิภาค ปี 1) · สมองขาดออกซิเจนจาก apnea ทำให้บวมและแย่กว่าปริมาณเลือดที่เห็น · <b>ตกจากที่ต่ำ (&lt; 1–1.5 m)</b> มักได้แค่หัวโน กะโหลกแตกเส้นตรง หรือ epidural เล็ก ไม่ทำให้ subdural สองข้าง + จอตาเลือดออกกว้าง · คำเตือน <b>TEN-4-FACESp</b>: จ้ำที่ Torso, Ear, Neck ในเด็ก &lt; 4 ปี, จ้ำใด ๆ ในทารก &lt; 5 เดือน, Frenulum, Angle of jaw, Cheek, Eyelid, Subconjunctiva, patterned · ตรวจต่อ: skeletal survey (&lt; 2 ปี; ซ้ำใน ~2 สัปดาห์) หากระดูกซี่โครงด้านหลังและ metaphyseal corner fracture, MRI สมอง/ไขสันหลังคอ, LFT/lipase หาบาดเจ็บช่องท้อง, coagulation แยกโรคเลือด · บันทึกคำพูดผู้ดูแลตามจริง ถ่ายภาพบาดแผล ไม่กล่าวหา · ดูแลพี่น้องในบ้านด้วย · (AAP 2025: <b>วินิจฉัยจากประวัติ ตรวจร่างกาย ภาพ และจอตาร่วมกัน ไม่มีสิ่งตรวจพบใดอย่างเดียวที่ยืนยันได้</b>)",
+"wrong": {
+"A": "ตก 40 cm ลงพรมไม่ให้ subdural สองข้าง สมองบวม และจอตาเลือดออกหลายชั้น · จะถูกถ้าผู้ป่วยอีกรายเป็นเด็ก 13 เดือน ตกเก้าอี้สูง 60 cm มีคนเห็นหลายคน หัวโนที่หน้าผาก ร้องทันที กินนมได้ จอตาปกติ ไม่มีจ้ำที่อื่น — accidental short-distance fall",
+"B": "ได้ vitamin K ตอนเกิดและ PT ปกติ · จะถูกถ้าผู้ป่วยอีกรายเป็นทารก 6 สัปดาห์ คลอดที่บ้าน ไม่ได้ vitamin K กินนมแม่อย่างเดียว ซึม กระหม่อมโป่ง เลือดออกจากรอยเจาะ PT &gt; 100 วินาที — vitamin K deficiency bleeding",
+"D": "ไม่มีไข้ และไม่อธิบาย subdural เฉียบพลัน จ้ำที่หู กับจอตาเลือดออกกว้าง · จะถูกถ้าผู้ป่วยอีกรายเป็นทารก 4 เดือน ไข้ 39.6°C 1 วัน ไม่ดูดนม ชัก กระหม่อมโป่ง จอตาปกติ CSF neutrophil 2,400 — bacterial meningitis",
+"E": "hemophilia A ต้องมี aPTT ยาว · จะถูกถ้าผู้ป่วยอีกรายเป็นเด็กชาย 10 เดือน เริ่มคลาน จ้ำใหญ่ที่หน้าแข้ง เลือดออกในข้อเข่า aPTT 92 วินาที PT ปกติ น้าชายเลือดออกง่าย — hemophilia A"
+},
+"trap": "เชื่อประวัติตกโซฟาแล้วรักษาเฉพาะการชัก — <b>ประวัติไม่สมกับการบาดเจ็บในทารก = สงสัยทารุณกรรมจนกว่าจะพิสูจน์ · แพทย์มีหน้าที่แจ้ง</b>",
+"summary": [
+"สามสิ่งที่พบร่วมบ่อย: subdural · encephalopathy/apnea · retinal hemorrhage",
+"เบาะแสประวัติ: เปลี่ยนไปมา ไม่ตรงพัฒนาการ มาช้า ไม่มีพยาน",
+"กระดูกจำเพาะ: ซี่โครงด้านหลัง metaphyseal corner scapula sternum",
+"แยกโรค: VKDB, hemophilia, glutaric aciduria type 1, ติดเชื้อ, อุบัติเหตุจริง",
+"รักษา: airway, คุมชัก, ICP, ปรึกษาประสาทศัลยกรรม",
+"กฎหมายไทย: พ.ร.บ.คุ้มครองเด็ก พ.ศ. 2546 มาตรา 29 แพทย์ต้องรายงานพนักงานเจ้าหน้าที่โดยไม่ชักช้า · สายด่วน 1300",
+"รับไว้นอนโรงพยาบาลเพื่อความปลอดภัยแม้อาการเบา"
+],
+"opinion": "เห็นด้วยกับคำตอบ C ความมั่นใจสูง — หลายสิ่งตรวจพบชี้ทางเดียวกันและตัดโรคเลือดแล้ว · การวินิจฉัยทางการแพทย์ไม่เท่ากับระบุตัวผู้กระทำ ให้เขียนตามที่พบ",
+"mnemonic": "<b>'TEN-4-FACESp: those who don't cruise rarely bruise'</b>",
+"guide": "Narang SK, et al. Abusive Head Trauma in Infants and Children: Technical Report (AAP; Pediatrics 2025;155(3)); พระราชบัญญัติคุ้มครองเด็ก พ.ศ. 2546",
+"variants": [
+"ทารก 3 เดือน ร้องเวลาอุ้ม ฟิล์มพบซี่โครงด้านหลังหักระยะต่างกัน → ทารุณกรรม: CT/MRI สมอง + ตรวจตา + แจ้งทีมคุ้มครองเด็ก",
+"ทารกศีรษะโต เคลื่อนไหวผิดปกติ subdural สองข้าง สมองส่วน frontotemporal ฝ่อ ไม่มีกระดูกหัก → ตรวจ urine organic acid หา glutaric aciduria type 1",
+"มารดาจะพาลูกที่สงสัยถูกทำร้ายกลับบ้านทันที → ไม่ให้กลับจนประเมินความปลอดภัย ประสานพนักงานเจ้าหน้าที่"
+],
+"src": "Unit 2.2 Emergency · Abusive head trauma in an infant · Diagnosis · ปี 4–5 (Ped / Forensic) + กายวิภาค ปี 1",
+"tags": ["2.2 Emergency", "2.3.18 Injury & poisoning", "2.3.19 External causes", "1.6 Medicolegal examination & reports", "1 Normal & general care", "2 Organ-system disorders", "2.3 Diseases by system"]
+},
+{
+"n": 307,
+"stem": "A 24-year-old woman with type 1 diabetes mellitus is being treated for diabetic ketoacidosis in the emergency department. Two hours ago she was given 0.9% saline and an insulin infusion at 0.1 U/kg/h. She is alert and passing urine. Pulse is 108/min, respirations are 28/min and deep, and blood pressure is 112/70 mmHg. Serum glucose has fallen from 520 to 412 mg/dL. Current laboratory studies show sodium 134 mEq/L, potassium 4.2 mEq/L, chloride 101 mEq/L, bicarbonate 5 mEq/L, and phosphate 2.6 mg/dL. Arterial blood gas analysis shows pH 7.09 and PaCO₂ 17 mmHg. Which of the following is the most appropriate next step in management?",
+"opts": ["Give sodium bicarbonate, 100 mmol, intravenously", "Stop insulin until potassium is above 5.0 mEq/L", "Give intravenous potassium phosphate over 1 hour", "Continue insulin and add potassium to the saline", "Change the saline to 5% dextrose in water"],
+"ans": 3,
+"interp": "DKA รุนแรงแต่กำลังตอบสนอง (glucose ลด 54 mg/dL/ชม.) · AG 134 − 101 − 5 = 28 · <b>pH 7.09 ≥ 7.0 → ไม่ให้ bicarbonate</b> · <b>K 4.2 (&lt; 5.0) และปัสสาวะออก → เติม K 20–30 mmol ต่อสารน้ำ 1 L</b> แล้วให้ insulin ต่อ เป้า K 4–5",
+"why": "insulin หยุด lipolysis และการสร้างคีโตน คีโตนที่ค้างถูกเผาเป็น HCO₃⁻ เอง → กรดหายโดยไม่ต้องเติมด่าง (ชีวเคมี ปี 1–2) · PaCO₂ คาด (Winter) = 1.5 × 5 + 8 = 15.5 ± 2 → 17 ชดเชยเหมาะสม ยังหายใจไหว · โทษของ NaHCO₃: <b>K เข้าเซลล์จนต่ำ</b>, CO₂ ผ่านเข้าสมองเร็วกว่า HCO₃⁻ (paradoxical CNS acidosis), O₂ ปล่อยยาก, เสี่ยงสมองบวมในเด็ก และไม่พบว่าฟื้นเร็วขึ้น · K รวมของร่างกายขาด 3–6 mmol/kg แม้ค่าแรกปกติ เพราะขาด insulin และ osmolality สูงดัน K ออกนอกเซลล์ เมื่อเริ่ม insulin <b>K จะลดเร็ว</b> → หัวใจเต้นผิดจังหวะ/หายใจอ่อนแรง · เกณฑ์ K ฉบับ 2024: <b>&lt; 3.5 ชะลอ insulin เติม K ก่อน · 3.5–5.0 เติมคู่ insulin · &gt; 5.0 ยังไม่เติม ตรวจซ้ำใน 2 ชม.</b> · glucose &lt; 250 → เพิ่ม dextrose 5–10% และลด insulin เป็น 0.05 U/kg/ชม. อย่าหยุดก่อนกรดหาย · (ADA/EASD 2024: <b>ไม่ให้ bicarbonate เป็นประจำ พิจารณาเมื่อ pH &lt; 7.0 ขนาด 100 mmol ใน 400 mL ทุก 2 ชม. จน pH &gt; 7.0</b>)",
+"wrong": {
+"A": "pH 7.09 ยังไม่ถึงเกณฑ์ และเสี่ยงทำให้ K ต่ำ · จะถูกถ้าผู้ป่วยอีกรายเป็น DKA pH 6.88 ซึม ความดัน 84/50 K 4.8 — sodium bicarbonate 100 mmol ใน 400 mL ใน 2 ชม. พร้อมเติม K",
+"B": "เกณฑ์หยุด/ชะลอ insulin คือ K &lt; 3.5 ไม่ใช่ &lt; 5.0 การหยุดทำให้คีโตนสร้างต่อ · ไม่มีสถานการณ์ใดใน DKA ที่ต้องรอให้ K เกิน 5.0 จึงให้ insulin เพราะ K ≥ 3.5 ให้ insulin พร้อมเติม K ได้",
+"C": "phosphate 2.6 mg/dL โดยไม่มีกล้ามเนื้ออ่อนแรงหรือหายใจ/หัวใจแย่ลง จึงไม่มีข้อบ่งชี้ และให้เร็วเสี่ยง hypocalcemia · จะถูกถ้าผู้ป่วยอีกรายรักษา DKA มา 18 ชม. phosphate 0.8 mg/dL K 3.6 เริ่มหายใจอ่อนแรง Ca ปกติ — potassium phosphate IV",
+"E": "glucose ยัง 412 และ D5W ไม่อยู่ในหลอดเลือด · จะถูกถ้าผู้ป่วยอีกรายเป็น central diabetes insipidus Na 158 สัญญาณชีพปกติ กินน้ำไม่ได้ — 5% dextrose in water"
+},
+"trap": "เห็น pH 7.09 แล้วรีบให้ bicarbonate หรือเห็น K ปกติแล้วไม่เติม — <b>เกณฑ์ bicarbonate คือ pH &lt; 7.0 · K ปกติใน DKA คือ K ที่กำลังจะต่ำ</b>",
+"summary": [
+"DKA 2024: glucose ≥ 200 หรือเป็นเบาหวาน · β-OHB ≥ 3.0 · pH &lt; 7.3 และ/หรือ HCO₃⁻ &lt; 18",
+"รักษา: สารน้ำ → K → insulin → หาเหตุ",
+"K &lt; 3.5 ชะลอ insulin · 3.5–5.0 เติม 20–30 mmol/L · &gt; 5.0 รอ",
+"NaHCO₃ เฉพาะ pH &lt; 7.0",
+"phosphate ไม่เติมเป็นประจำ · ฉบับ 2024 เติมเมื่อ &lt; 1.0 mmol/L (≈ 3.1 mg/dL) ร่วมกับกล้ามเนื้ออ่อนแรงหรือหายใจ/หัวใจแย่ลง",
+"glucose &lt; 250 → dextrose + insulin 0.05 U/kg/ชม.",
+"เฝ้า: glucose ทุก 1–2 ชม. · K, HCO₃⁻, β-OHB ทุก 2–4 ชม."
+],
+"opinion": "เห็นด้วยกับคำตอบ D ความมั่นใจสูง — ค่าเดิมในตำราเก่าใช้ pH &lt; 6.9 ส่วนฉบับ 2024 ใช้ &lt; 7.0 แต่ 7.09 ไม่เข้าทั้งสองเกณฑ์",
+"mnemonic": "<b>'Seven-oh or no go (bicarb) · K under Five → keep it alive'</b>",
+"guide": "Umpierrez GE, et al. Hyperglycaemic crises in adults with diabetes: a consensus report (ADA/EASD/JBDS/AACE/DTS; Diabetologia 2024;67:1455–1479)",
+"variants": [
+"DKA ชั่วโมงที่ 14 pH 7.31 HCO₃⁻ 15 β-OHB 0.4 Cl 116 → hyperchloremic acidosis จาก saline ไม่ใช่ DKA ดื้อ: เปลี่ยนเป็น balanced crystalloid/กินเอง",
+"DKA ให้ insulin 2 ชม. glucose ลดเพียง 10 mg/dL/ชม. → ตรวจสายและปั๊ม แล้วเพิ่มอัตรา insulin หาเหตุติดเชื้อ",
+"DKA + ไตวายเรื้อรังไม่มีปัสสาวะ K 6.6 QRS กว้าง → Ca gluconate + insulin ไม่เติม K และให้สารน้ำทีละน้อย"
+],
+"src": "Unit 2.2 Emergency · DKA with pH 7.09 → no bicarbonate, continue insulin with potassium · Treatment · ปี 4–5 (Med Endocrine) + ชีวเคมี/สรีรวิทยา ปี 1–2",
+"tags": ["2.2 Emergency", "2.3.4 Endocrine, nutrition & metabolic", "2 Organ-system disorders", "2.3 Diseases by system"]
+},
+{
+"n": 308,
+"stem": "A 60-year-old woman is in the intensive care unit with septic shock caused by an obstructed, infected kidney. Appropriate antibiotics were started within 1 hour, and percutaneous nephrostomy was performed 7 hours ago with good drainage. She has received 30 mL/kg of balanced crystalloid, and passive leg raising no longer increases cardiac output. For the past 6 hours she has required norepinephrine, 0.32 μg/kg/min, and vasopressin, 0.03 U/min. Mean arterial pressure is 56 mmHg. Extremities are warm. Lactate is 3.9 mmol/L, arterial pH 7.30, and hemoglobin 10.1 g/dL. Echocardiography shows vigorous left ventricular contraction. She takes no long-term medications. Which of the following should be added next?",
+"opts": ["Hydrocortisone", "Dobutamine", "Balanced crystalloid, 2 L", "Sodium bicarbonate", "Vitamin C"],
+"ans": 0,
+"interp": "septic shock ที่คุมแหล่งติดเชื้อแล้ว ยาปฏิชีวนะเร็ว สารน้ำพอ (PLR ไม่ตอบสนอง) แต่<b>ยังต้องใช้ norepinephrine ≥ 0.25 μg/kg/min นาน ≥ 4 ชม. + vasopressin</b> → <b>hydrocortisone IV 200 mg/วัน</b> (50 mg ทุก 6 ชม. หรือหยดต่อเนื่อง)",
+"why": "sepsis ทำให้ cortisol ทำงานไม่พอ (critical illness–related corticosteroid insufficiency) และ α₁-receptor ลดจำนวน/ตอบสนองน้อย · glucocorticoid เพิ่มการแสดงออกของ <b>α₁-adrenergic receptor</b> ยับยั้ง iNOS และ NF-κB → หลอดเลือดตอบสนอง catecholamine ดีขึ้น (เภสัช/สรีรวิทยา ปี 2–3) · ผลที่แน่ชัดคือ<b>หายช็อกเร็วขึ้นและใช้ vasopressor สั้นลง</b> ส่วนอัตราตายผลการศึกษาไม่ตรงกัน (ADRENAL ไม่ต่าง · APROCCHSS ซึ่งเพิ่ม fludrocortisone ลดลง) · ไม่ต้องเจาะ cortisol หรือทำ ACTH test ก่อนให้ · ผลเสีย: น้ำตาลสูง Na สูง กล้ามเนื้ออ่อนแรง · หยุดเมื่อไม่ต้องใช้ vasopressor แล้ว (มัก 5–7 วัน) · ก่อนบอกว่า 'ดื้อ' ต้องทบทวน: แหล่งติดเชื้อ ยาปฏิชีวนะครอบคลุม ช็อกชนิดอื่น Ca ต่ำ adrenal insufficiency · ขั้นถัดไป: epinephrine · LV บีบไม่ดี → dobutamine · (SSC 2021: <b>แนะนำ corticosteroid IV เมื่อยังต้องใช้ vasopressor ต่อเนื่อง เกณฑ์คือ norepinephrine ≥ 0.25 μg/kg/min อย่างน้อย 4 ชม.</b> · SSC 2026: <b>แนะนำใน septic shock โดยไม่ระบุเงื่อนไขนี้ในตัวคำแนะนำ หลักฐานระดับ low</b>)",
+"wrong": {
+"B": "LV บีบแรงดี มือเท้าอุ่น ปัญหาคือหลอดเลือดขยาย dobutamine ยิ่งลดความดัน · จะถูกถ้าผู้ป่วยอีกรายเป็น septic shock MAP 66 หลังได้ norepinephrine มือเย็น CRT 5 วินาที LVEF 25% ใหม่ — dobutamine",
+"C": "PLR ไม่เพิ่ม cardiac output แปลว่าสารน้ำไม่ช่วยแต่เพิ่มน้ำเกิน · จะถูกถ้าผู้ป่วยอีกรายท้องเสีย 4 วัน ชีพจร 126 ความดัน 86/50 IVC แฟบ PLR เพิ่ม cardiac output 20% เพิ่งได้สารน้ำ 500 mL — balanced crystalloid 2 L",
+"D": "pH 7.30 ไม่ต้องแก้ด้วยด่าง · จะถูกถ้าผู้ป่วยอีกรายเป็น septic shock pH 7.12 HCO₃⁻ 9 AKI stage 3 กำลังรอฟอกไต — sodium bicarbonate",
+"E": "การศึกษาไม่พบประโยชน์ใน sepsis และอาจเป็นโทษ (LOVIT) · จะถูกถ้าผู้ป่วยอีกรายดื่มสุราเรื้อรัง กินแต่บะหมี่ เหงือกบวมเลือดออก จุดเลือดรอบรูขุมขน ขนม้วน — vitamin C"
+},
+"trap": "ความดันยังต่ำจึงเติมสารน้ำอีก 2 L — <b>สารน้ำไม่ตอบสนองแล้ว + NE ≥ 0.25 นาน ≥ 4 ชม. = เพิ่ม hydrocortisone</b>",
+"summary": [
+"ลำดับ: NE → vasopressin (NE เพิ่มเรื่อย ๆ) → hydrocortisone (≥ 0.25 × ≥ 4 ชม.) → epinephrine",
+"hydrocortisone 200 mg/วัน · ± fludrocortisone 50 μg/วัน",
+"เร่งหายช็อก · ผลต่ออัตราตายไม่แน่นอน",
+"ไม่ต้องทำ ACTH stimulation test",
+"ประเมินสารน้ำด้วยตัววัดแบบ dynamic: PLR, SVV, echo",
+"แหล่งติดเชื้อที่ระบายได้ต้องระบายเร็ว (ในโจทย์ทำแล้ว)",
+"เฝ้าน้ำตาล เป้า ≤ 180 mg/dL · Na · delirium"
+],
+"opinion": "เห็นด้วยกับคำตอบ A ความมั่นใจสูง — เงื่อนไขครบและเหตุอื่นถูกตัดออก · ถ้าสงสัย adrenal insufficiency เดิม (กิน steroid มาก่อน) ต้องให้ตั้งแต่ชั่วโมงแรก ไม่ต้องรอ 4 ชม.",
+"mnemonic": "<b>'Quarter (0.25) for Four hours → Cortisol'</b>",
+"guide": "Prescott HC, et al. Surviving Sepsis Campaign: International Guidelines for Management of Sepsis and Septic Shock 2026 (Crit Care Med 2026); Evans L, et al. Surviving Sepsis Campaign 2021 (Crit Care Med 2021;49:e1063–e1143)",
+"variants": [
+"กิน prednisolone 10 mg/วัน 3 ปีเพราะ RA เข้ามาด้วย pneumonia ความดัน 78/40 → hydrocortisone 100 mg IV ทันทีพร้อมสารน้ำ",
+"septic shock ดื้อยาทุกขนาน CT พบลำไส้ทะลุที่ยังไม่ได้ผ่าตัด → source control สำคัญกว่าเพิ่มยา",
+"septic shock ได้ hydrocortisone 4 วัน หยุด vasopressor ได้ 24 ชม. → หยุด hydrocortisone และเฝ้าความดันตกซ้ำ"
+],
+"src": "Unit 2.2 Emergency · Vasopressor-dependent septic shock → hydrocortisone · Treatment · ปี 4–5 (Med ICU) + เภสัช/สรีรวิทยา ปี 2–3",
+"tags": ["2.2 Emergency", "2.3.1 Infectious & parasitic", "2.3.9 Circulatory", "2 Organ-system disorders", "2.3 Diseases by system"]
+},
+{
+"n": 309,
+"stem": "A 71-year-old man with severe chronic obstructive pulmonary disease is brought to the emergency department because of increased dyspnea and cough for 2 days. During the 40-minute ambulance ride he received oxygen at 15 L/min through a nonrebreather mask and nebulized salbutamol and ipratropium. He now has a headache but answers questions appropriately. Respiratory rate is 24/min, pulse 102/min, blood pressure 144/82 mmHg, and oxygen saturation 99%. There are diffuse expiratory wheezes. Arterial blood gas analysis shows pH 7.38, PaCO₂ 60 mmHg, PaO₂ 168 mmHg, and bicarbonate 34 mEq/L. Corticosteroid therapy is started. Which of the following is the most appropriate respiratory support now?",
+"opts": ["High-flow oxygen to keep SpO₂ at 94–98%", "Controlled oxygen to keep SpO₂ at 88–92%", "Removal of all supplemental oxygen", "Bilevel noninvasive ventilation", "Endotracheal intubation"],
+"ans": 1,
+"interp": "COPD รุนแรง + ได้ O₂ 15 L/min จน <b>PaO₂ 168 SpO₂ 99%</b> + PaCO₂ 60 HCO₃⁻ 34 (CO₂ คั่งเรื้อรัง ชดเชยแล้ว <b>pH 7.38 ยังปกติ</b>) + ปวดหัวจาก CO₂ → <b>ลด O₂ เป็นแบบควบคุม (Venturi 24–28% หรือ cannula 1–2 L/min) เป้า SpO₂ 88–92%</b> แล้วตรวจ ABG ซ้ำ 30–60 นาที",
+"why": "O₂ มากเกินทำให้ CO₂ สูงใน COPD จาก 3 กลไก (สรีรวิทยา ปี 1–2): (1) <b>ยกเลิก hypoxic pulmonary vasoconstriction → V/Q mismatch เพิ่ม dead space</b> (สำคัญที่สุด) (2) <b>Haldane effect</b>: Hb ที่จับ O₂ ปล่อย CO₂ ออกมา (3) ลด hypoxic drive (ส่วนน้อย) · ตรวจค่า: pH = 6.1 + log[34/(0.03 × 60)] = 7.38 → chronic respiratory acidosis ที่ชดเชยแล้ว ยังไม่เข้าเกณฑ์ NIV (pH &lt; 7.35) · RCT ในรถพยาบาล (Austin 2010): ปรับ O₂ เป้า 88–92% ลดการตายได้ราวครึ่งหนึ่งหรือมากกว่าเทียบกับให้ O₂ สูง · <b>ห้ามถอด O₂ ออกทันที</b>: CO₂ ที่สะสมในถุงลมทำให้ PaO₂ ตกต่ำกว่าก่อนได้ O₂ (rebound hypoxemia) → ลดทีละขั้น · Venturi ให้ FiO₂ คงที่ไม่ขึ้นกับการหายใจ · พ่นยาด้วยแรงลม (air-driven) แล้วให้ O₂ ทาง cannula · ยังให้ SABA+SAMA, prednisolone 40 mg × 5 วัน, ยาปฏิชีวนะเมื่อเสมหะเป็นหนอง · (BTS 2017 และ GOLD 2026: <b>เป้า 88–92% ในผู้เสี่ยง CO₂ คั่ง และตรวจก๊าซซ้ำหลังเริ่ม/ปรับ O₂</b>)",
+"wrong": {
+"A": "คือสาเหตุของปัญหา จะทำให้ CO₂ คั่งและ pH ตก · จะถูกถ้าผู้ป่วยอีกรายอายุ 40 ปี ไม่มีโรคปอด pneumonia ทั้งสองข้าง SpO₂ 82% ห้องอากาศ PaCO₂ 32 — high-flow oxygen เป้า 94–98%",
+"C": "ถอดทันทีเกิด rebound hypoxemia เพราะ CO₂ ในถุงลมยังสูง · จะถูกถ้าผู้ป่วยอีกรายเป็น STEMI SpO₂ 97% ห้องอากาศ ไม่เหนื่อย แต่มีคนให้ O₂ mask ไว้ — หยุด O₂ ได้",
+"D": "pH 7.38 ยังไม่เป็น acute respiratory acidosis · จะถูกถ้าผู้ป่วยอีกรายเป็น COPD กำเริบ ได้ยาและ O₂ เป้า 88–92% ครบ 1 ชม. แล้ว pH 7.27 PaCO₂ 74 หายใจ 32 ครั้ง/นาที รู้สึกตัวดี — bilevel noninvasive ventilation",
+"E": "รู้สึกตัวดี พูดได้ pH ปกติ · จะถูกถ้าผู้ป่วยอีกรายเป็น COPD ใช้ NIV 2 ชม. แล้วซึมจนปลุกไม่ตื่น หายใจเฮือก pH 7.10 — endotracheal intubation"
+},
+"trap": "SpO₂ 99% ดูดีจึงคงไว้ หรือเห็น PaCO₂ 60 แล้วใส่ NIV ทันที — <b>ดู pH และประวัติได้ O₂: ลด O₂ ให้ตรงเป้าก่อน แล้วเจาะซ้ำ</b>",
+"summary": [
+"เป้า SpO₂: COPD/OHS/neuromuscular/kyphoscoliosis 88–92% · ทั่วไป 94–98%",
+"อุปกรณ์: Venturi 24–28% · cannula 1–2 L/min",
+"ABG ซ้ำ 30–60 นาทีหลังปรับ",
+"NIV: pH &lt; 7.35 + PaCO₂ &gt; 45–49 หลังรักษาเต็มที่ ~1 ชม.",
+"ไม่ถอด O₂ ทันที ลดทีละขั้น",
+"PaCO₂ สูง + HCO₃⁻ สูง + pH ปกติ = เรื้อรัง",
+"บัตรเตือน O₂ (oxygen alert card) ให้ผู้ที่เคย CO₂ คั่ง"
+],
+"opinion": "เห็นด้วยกับคำตอบ B ความมั่นใจสูง — pH ปกติทำให้ตัด NIV ออกได้ · ถ้าเจาะซ้ำแล้ว pH &lt; 7.35 จึงเริ่ม NIV",
+"mnemonic": "<b>'COPD: 88 to 92 will do'</b>",
+"guide": "O'Driscoll BR, et al. BTS guideline for oxygen use in adults in healthcare and emergency settings (Thorax 2017;72(Suppl 1):ii1–ii90); GOLD Report 2026; Austin MA, et al. (BMJ 2010;341:c5462)",
+"variants": [
+"BMI 52 ง่วงกลางวัน SpO₂ 84% PaCO₂ 66 pH 7.36 → obesity hypoventilation: O₂ เป้า 88–92% + ประเมิน NIV",
+"COPD เคย PaCO₂ ปกติทุกครั้ง ABG ครั้งนี้ PaCO₂ 38 → ปรับเป้าเป็น 94–98% ได้ตาม BTS แล้วเจาะซ้ำ",
+"หอบหืดเฉียบพลัน อายุ 22 ปี SpO₂ 89% → ให้ O₂ เป้า ≥ 92% ไม่เกิน 95% (GINA 2026) ไม่ใช่ 88–92%"
+],
+"src": "Unit 2.2 Emergency · Oxygen-induced hypercapnia in COPD → controlled oxygen 88–92% · Treatment · ปี 4–5 (Med Chest / EM) + สรีรวิทยา ปี 1–2",
+"tags": ["2.2 Emergency", "2.3.10 Respiratory", "2 Organ-system disorders", "2.3 Diseases by system"]
+},
+{
+"n": 310,
+"stem": "A 29-year-old man is brought to a regional hospital 45 minutes after being stabbed once with a kitchen knife just to the left of the umbilicus. He is alert. Pulse is 104/min, respiratory rate 20/min, and blood pressure 118/74 mmHg. About 20 cm of pink small bowel protrudes through a 4-cm wound. The rest of the abdomen is soft, with tenderness only around the wound. There are no other injuries. FAST shows no free fluid. Hemoglobin is 13.8 g/dL. The bowel has been covered with saline-moistened gauze, and intravenous cefoxitin and tetanus prophylaxis have been given. Which of the following is the most appropriate next step in management?",
+"opts": ["Reduction of the bowel and skin closure", "Contrast-enhanced CT of the abdomen", "Local exploration of the wound", "Admission for serial abdominal examinations", "Urgent exploratory laparotomy"],
+"ans": 4,
+"interp": "แผลแทงหน้าท้อง + <b>ลำไส้โผล่ (organ evisceration)</b> = ทะลุ peritoneum แน่นอนและเสี่ยงอวัยวะภายในบาดเจ็บสูง → <b>exploratory laparotomy เร่งด่วน แม้สัญญาณชีพปกติ ท้องนุ่ม FAST ลบ</b> · ระหว่างรอ: คลุมด้วยผ้าชุบ saline อุ่น ไม่ดันกลับ",
+"why": "การแทงทะลุ peritoneum แล้วมีลำไส้โผล่พบการบาดเจ็บที่ต้องซ่อมราว 2 ใน 3 ขึ้นไป โดยเฉพาะลำไส้เล็ก mesentery และลำไส้ใหญ่ · <b>FAST หาเลือด ไม่ไวต่อลำไส้ทะลุ</b> และอาการ peritonitis จากลำไส้เล็กอาจช้า 6–12 ชม. เพราะเชื้อและเอนไซม์น้อยกว่าลำไส้ใหญ่ · ลำไส้นอกท้องเสียน้ำ ความร้อน และถูกรัดที่ปากแผลจนขาดเลือด → คลุมชื้น (ไม่ใช้ผ้าแห้ง) ถ้าปากแผลรัดจนสีคล้ำให้ขยายแผล · ไม่ดันกลับที่ห้องฉุกเฉินเพราะปนเปื้อน บิดขั้ว และซ่อนรูทะลุ · ยาปฏิชีวนะครั้งเดียวก่อนผ่าตัดคลุมแกรมลบ + anaerobe ต่อ ≤ 24 ชม. แม้มีลำไส้ทะลุ · <b>ข้อบ่งชี้ผ่าตัดทันทีในแผลแทงท้อง: ช็อก · peritonitis · organ evisceration · ของคา/เลือดออกทางเดินอาหาร</b> · ไม่มีข้อใดเลยและรู้สึกตัวดี → เลือกไม่ผ่าตัดได้ (selective nonoperative: ตรวจแผลเฉพาะที่, CT, ตรวจท้องซ้ำ 24 ชม.) · omentum โผล่อย่างเดียวและคงที่: บางศูนย์เฝ้าดูได้ · (WTA 2018 และ EAST 2010: <b>แผลแทงท้องที่ไม่คงที่ มี peritonitis หรือ evisceration ให้ผ่าตัด ส่วนรายที่คงที่และไม่มีสัญญาณเหล่านี้ไม่ต้องผ่าตัดทุกราย</b>)",
+"wrong": {
+"A": "ไม่มีสถานการณ์ใดที่ควรดันลำไส้ที่โผล่จากแผลแทงกลับแล้วเย็บปิดผิวหนังโดยไม่สำรวจ เพราะซ่อนลำไส้ทะลุ ปนเปื้อน และอาจบิดขั้วหรือขาดเลือดในท้อง",
+"B": "CT ลบไม่ตัดลำไส้ทะลุและไม่เปลี่ยนข้อบ่งชี้ผ่าตัด · จะถูกถ้าผู้ป่วยอีกรายถูกแทงที่สีข้างซ้าย สัญญาณชีพปกติ ท้องไม่เจ็บ ไม่มีอวัยวะโผล่ ปัสสาวะมีเม็ดเลือดแดง — contrast-enhanced CT ของช่องท้อง",
+"C": "รู้แล้วว่าทะลุ peritoneum · จะถูกถ้าผู้ป่วยอีกรายถูกแทงหน้าท้อง แผล 1.5 cm ไม่มีอวัยวะโผล่ คงที่ ท้องนุ่ม ไม่แน่ใจว่าทะลุ anterior fascia — local wound exploration",
+"D": "ใช้กับรายที่ไม่มีข้อบ่งชี้ผ่าตัดเท่านั้น · จะถูกถ้าผู้ป่วยอีกรายถูกแทงหน้าท้อง ตรวจแผลพบทะลุ fascia แต่คงที่ รู้สึกตัวดี ไม่มี peritonitis ไม่มีอวัยวะโผล่ CT ปกติ — รับไว้ตรวจท้องซ้ำเป็นระยะ 24 ชม."
+},
+"trap": "สัญญาณชีพปกติ FAST ลบ จึงส่ง CT หรือเฝ้าดู — <b>ลำไส้โผล่ = ผ่าตัด โดยไม่ต้องหาหลักฐานเพิ่ม</b>",
+"summary": [
+"ผ่าตัดทันที: hypotension · peritonitis · evisceration ของอวัยวะ · GI bleeding · ของปักคา",
+"ดูแลลำไส้: ผ้าชุบ saline อุ่น + แผ่นพลาสติกคลุมกันแห้งและเย็น ไม่ดันกลับ",
+"FAST ลบไม่ตัด hollow viscus injury",
+"แผลต่ำกว่าระดับหัวนม (T4) ถือว่าอาจเข้าช่องท้อง · thoracoabdominal ซ้าย → คิดถึงกะบังลม",
+"ไม่มีข้อบ่งชี้ → local wound exploration / CT / ตรวจซ้ำ 24 ชม.",
+"แผลปืนทะลุช่องท้อง: ส่วนใหญ่ต้องผ่าตัด",
+"ยาปฏิชีวนะก่อนลงมีด ต่อไม่เกิน 24 ชม."
+],
+"opinion": "เห็นด้วยกับคำตอบ E ความมั่นใจสูง — งานวิจัยใหม่บางชิ้นเฝ้าดูได้ในรายที่ omentum โผล่อย่างเดียว แต่ลำไส้โผล่ยังเป็นข้อบ่งชี้ผ่าตัดในทุกแนวทาง",
+"mnemonic": "<b>'HOPE to operate: Hypotension, Organ out, Peritonitis, Exsanguinating GI bleed'</b>",
+"guide": "Martin MJ, et al. Evaluation and management of abdominal stab wounds: A Western Trauma Association critical decisions algorithm (J Trauma Acute Care Surg 2018;85:1007–1015); Como JJ, et al. EAST Practice Management Guidelines for Selective Nonoperative Management of Penetrating Abdominal Trauma (J Trauma 2010;68:721–733)",
+"variants": [
+"แทงชายโครงซ้ายช่องที่ 8 คงที่ CT ปกติ → diagnostic laparoscopy หากะบังลมทะลุ",
+"หลังผ่าตัดช่องท้อง 7 วัน ไอแล้วมีน้ำสีชมพูทะลัก ลำไส้โผล่ทางแผล → wound dehiscence/evisceration: คลุมชื้นแล้วกลับห้องผ่าตัด",
+"มีดยังปักคาหน้าท้อง ความดันปกติ → ไม่ดึงออก ยึดให้นิ่ง เอาออกในห้องผ่าตัด"
+],
+"src": "Unit 2.2 Emergency · Abdominal stab wound with bowel evisceration → laparotomy · Treatment · ปี 4–5 (Sx Trauma)",
+"tags": ["2.2 Emergency", "2.3.18 Injury & poisoning", "2.3.19 External causes", "2 Organ-system disorders", "2.3 Diseases by system"]
+}
+]

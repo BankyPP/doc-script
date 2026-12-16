@@ -1,0 +1,341 @@
+[
+{
+"n": 321,
+"stem": "A 36-year-old woman is brought to the emergency department because of worsening shortness of breath for 5 days; tonight she could not lie flat. Three weeks ago she delivered twins vaginally after an uncomplicated pregnancy with normal blood pressure. She has no chest pain, fever, or previous heart disease. Temperature is 36.8°C, pulse 124/min, respiratory rate 32/min, blood pressure 108/70 mmHg, and oxygen saturation 87% on room air. Jugular venous pressure is elevated, an S3 is heard at a laterally displaced apex, and crackles are present in both lungs. There is bilateral leg edema. ECG shows sinus tachycardia. Serum troponin is slightly elevated, and NT-proBNP is 8,900 pg/mL. Echocardiography shows a dilated left ventricle with global hypokinesis, an ejection fraction of 28%, and normal valves. Which of the following is the most likely diagnosis?",
+"opts": ["Acute pulmonary embolism", "Pulmonary edema from postpartum preeclampsia", "Peripartum cardiomyopathy", "Rheumatic mitral stenosis", "Spontaneous coronary artery dissection"],
+"ans": 2,
+"interp": "หลังคลอด 3 สัปดาห์ ไม่มีโรคหัวใจเดิม + น้ำท่วมปอด S3 หัวใจโต + <b>LVEF 28% (&lt; 45%) บีบน้อยทั่วทั้งห้อง ลิ้นปกติ</b> ความดันไม่สูง → <b>peripartum cardiomyopathy (PPCM)</b> · รักษาแบบ acute HF: O₂/NIV, furosemide, vasodilator ถ้าความดันพอ + ยาต้านการแข็งตัวเมื่อ LVEF ต่ำมาก",
+"why": "ช่วงท้ายครรภ์–หลังคลอด: ฮอร์โมน <b>prolactin ชนิด 16-kDa</b> (ถูกตัดโดย cathepsin D จาก oxidative stress) และ sFlt-1 จากรกทำลายหลอดเลือดฝอยหัวใจ บวกพันธุกรรม (TTN) (พยาธิสรีรวิทยา ปี 2–3) · ปัจจัยเสี่ยง: อายุ &gt; 30 แฝด preeclampsia หลายครรภ์ เชื้อสายแอฟริกัน · อาการคล้ายครรภ์ปกติ (เหนื่อย บวม) จึงวินิจฉัยช้า → <b>นอนราบไม่ได้/ไอกลางคืนหลังคลอด = ตรวจ NT-proBNP และ echo</b> · รักษา: หลังคลอดใช้ยา HFrEF ได้ (enalapril, β-blocker, spironolactone เข้ากับการให้นมบางตัว) · ขณะตั้งครรภ์<b>ห้าม ACEi/ARB/ARNI/MRA</b> ใช้ hydralazine–nitrate + β₁-blocker · ลิ่มเลือดใน LV พบบ่อยเพราะเลือดแข็งตัวง่าย · bromocriptine ยับยั้ง prolactin เป็นทางเลือกเสริม หลักฐานจำกัด ต้องให้คู่ยาต้านการแข็งตัว · ครึ่งหนึ่งหรือมากกว่า LVEF กลับปกติใน 6 เดือน → ยังไม่รีบใส่ ICD (ใช้ wearable defibrillator ได้) · (ESC 2025: <b>LV ไม่กลับเป็นปกติ ไม่แนะนำตั้งครรภ์อีก</b>)",
+"wrong": {
+"A": "PE ปอดใส RV โตและบีบแย่ LV ปกติ · จะถูกถ้าผู้ป่วยอีกรายหลังผ่าตัดคลอด 6 วัน เหนื่อยทันที เจ็บอกเวลาหายใจ ขาซ้ายบวม ปอดใส echo RV โต LV ปกติ — acute pulmonary embolism",
+"B": "ความดันปกติตลอดและไม่มีโปรตีน LVEF มักปกติใน preeclampsia · จะถูกถ้าผู้ป่วยอีกรายหลังคลอด 3 วัน ความดัน 188/114 ปวดหัว เหนื่อย crackles LVEF 65% — pulmonary edema from postpartum preeclampsia",
+"D": "mitral stenosis ลิ้นต้องผิดปกติ LV ไม่โต · จะถูกถ้าผู้ป่วยอีกรายตั้งครรภ์ 28 สัปดาห์ AF เหนื่อย diastolic rumble ที่ apex echo mitral valve area 0.9 cm² LVEF 62% — rheumatic mitral stenosis",
+"E": "SCAD เจ็บอกเฉียบพลัน ST เปลี่ยน ผนังหัวใจบีบแย่เฉพาะส่วน · จะถูกถ้าผู้ป่วยอีกรายหลังคลอด 10 วัน เจ็บอกทันที ST ยก V2–V5 troponin สูงมาก ผนังหน้าไม่ขยับ — spontaneous coronary artery dissection"
+},
+"trap": "เหนื่อยและขาบวมหลังคลอดแล้วบอกว่าปกติ หรือคิดถึงแต่ PE — <b>หลังคลอด + นอนราบไม่ได้ + crackles = echo หา PPCM</b>",
+"summary": [
+"นิยาม: HF + LVEF &lt; 45% ช่วงท้ายครรภ์ถึงหลายเดือนหลังคลอด ไม่มีสาเหตุอื่น",
+"ส่วนใหญ่เกิดในเดือนแรกหลังคลอด",
+"ตรวจ: NT-proBNP ปกติแทบตัดออก · ECG · echo",
+"รักษา: BOARD = Bromocriptine (เลือกราย), Oral HF drugs, Anticoagulant, Relaxant (vasodilator), Diuretic",
+"ช็อก → dobutamine ระวัง พิจารณา mechanical support เร็ว",
+"พยากรณ์แย่: LVEF &lt; 30%, LVEDD &gt; 60 mm, RV แย่",
+"คุมกำเนิดที่ไม่มี estrogen · ครรภ์ต่อไปเสี่ยงซ้ำ"
+],
+"opinion": "เห็นด้วยกับคำตอบ C ความมั่นใจสูง — echo ตัดลิ้นและ PE ออก · ก่อนสรุปต้องถามประวัติครอบครัว cardiomyopathy และยาเคมีบำบัด",
+"mnemonic": "<b>'PPCM: Postpartum, Pump weak (&lt; 45%), no Cause, Months window'</b>",
+"guide": "De Backer J, et al. 2025 ESC Guidelines for the management of cardiovascular disease and pregnancy (Eur Heart J 2025; doi:10.1093/eurheartj/ehaf193)",
+"variants": [
+"PPCM LVEF 20% แขนขวาอ่อนแรงทันที echo พบก้อนใน LV → cardioembolic stroke: ประเมิน thrombectomy/thrombolysis",
+"PPCM ขณะตั้งครรภ์ 37 สัปดาห์ คุมอาการไม่ได้ → คลอดโดยทีมหัวใจ–สูติ แล้วเริ่ม ACEi หลังคลอด",
+"8 เดือนหลัง PPCM LVEF 60% ขอตั้งครรภ์ → ให้คำปรึกษาความเสี่ยงซ้ำ หยุด ACEi ก่อน ติดตาม echo ตลอดครรภ์"
+],
+"src": "Unit 2.2 Emergency · Peripartum cardiomyopathy with acute heart failure · Diagnosis · ปี 4–5 (Med Cardio / OB-GYN) + พยาธิสรีรวิทยา ปี 2–3",
+"tags": ["2.2 Emergency", "2.3.9 Circulatory", "2.3.15 Pregnancy, childbirth & puerperium", "2 Organ-system disorders", "2.3 Diseases by system"]
+},
+{
+"n": 322,
+"stem": "A 27-year-old man is brought to the emergency department after his motorcycle struck a truck at high speed. He is hoarse and has coughed up small amounts of blood. Pulse is 118/min, respiratory rate 34/min, blood pressure 126/78 mmHg, and oxygen saturation 86% with high-flow oxygen. There is crepitus over the neck, face, and upper chest. Breath sounds are absent on the right. A chest tube is inserted in the right fifth intercostal space, and air bubbles continuously through the drainage chamber during both phases of respiration. After a second chest tube is placed, the lung remains collapsed on chest radiograph, and the bubbling continues. Both tubes are correctly positioned, and all connections are tight. Which of the following is the most likely diagnosis?",
+"opts": ["Severe pulmonary contusion", "Esophageal perforation", "Diaphragmatic rupture", "Tracheobronchial injury", "Simple traumatic pneumothorax"],
+"ans": 3,
+"interp": "บาดเจ็บแรงสูง + <b>subcutaneous emphysema มาก + เสียงแหบ + ไอเป็นเลือด</b> + pneumothorax ที่<b>ลมรั่วต่อเนื่องทั้งหายใจเข้าและออก ปอดไม่ขยายแม้ใส่ 2 ท่อ</b> → <b>tracheobronchial injury</b> → bronchoscopy ทันที ใส่ท่อผ่านกล้องให้ cuff พ้นรอยฉีก/เลือกข้าง แล้วผ่าตัดซ่อม",
+"why": "แรงกดหน้าอกขณะ glottis ปิดทำให้ความดันในหลอดลมพุ่ง และแรงเฉือนที่จุดยึด (carina, cricoid) → <b>ส่วนใหญ่ฉีกภายใน ~2–2.5 cm จาก carina โดยเฉพาะ right main bronchus</b> (สั้น ไม่มี aorta ป้องกัน) (กายวิภาค ปี 1) · ลมรั่วจากหลอดลมใหญ่เร็วกว่าที่ท่อระบายได้ ปอดจึงไม่ขยาย · ฟิล์มคลาสสิก <b>fallen lung sign</b>: ปอดยุบตกลงข้างล่างห่างจากขั้ว · ตรวจก่อนว่าลมรั่วไม่ใช่จากสาย/รูท่ออยู่นอกทรวงอก (ในโจทย์ตรวจแล้ว) · <b>PPV แรงดันสูงทำให้ลมรั่วมากขึ้น</b> → ใส่ท่อโดยผู้ชำนาญผ่าน flexible bronchoscope ให้หายใจเองไว้ถ้าทำได้ · รักษา: ผ่าตัดซ่อมเร็ว; รอยเล็ก &lt; 1/3 ของเส้นรอบวง ปอดขยายดี รักษาประคับประคองได้ · วินิจฉัยช้า → หลอดลมตีบ ปอดแฟบติดเชื้อซ้ำ · (ATLS 11: <b>ลมรั่วมากต่อเนื่องและปอดไม่ขยายหลังใส่ท่อระบายให้สงสัย tracheobronchial injury อาจต้องใส่ท่อระบายมากกว่า 1 เส้น และยืนยันด้วย bronchoscopy</b>)",
+"wrong": {
+"A": "contusion ทำให้ hypoxia และฝ้าในปอด ค่อยเป็นมากขึ้นใน 24–48 ชม. ไม่มีลมรั่ว · จะถูกถ้าผู้ป่วยอีกรายถูกกระแทกอก ซี่โครงหัก 4 ซี่ 12 ชม.ต่อมาหายใจเร็วขึ้น ฝ้าที่ปอดขวาไม่เป็นไปตามกลีบ ไม่มี pneumothorax — severe pulmonary contusion",
+"B": "หลอดอาหารทะลุจากแรงกระแทกพบน้อย เจ็บอก ไข้ น้ำในเยื่อหุ้มปอดมี amylase สูง ไม่มีลมรั่วต่อเนื่อง · จะถูกถ้าผู้ป่วยอีกรายถูกแทงที่คอ กลืนเจ็บ ไข้ในวันถัดมา contrast รั่วจากหลอดอาหาร — esophageal perforation",
+"C": "กะบังลมแตก มักข้างซ้าย เห็นกระเพาะ/ลำไส้ในอก · จะถูกถ้าผู้ป่วยอีกรายรถชนด้านข้าง หายใจลำบาก ฟิล์มพบปลาย NG tube ขดอยู่ในทรวงอกซ้าย — diaphragmatic rupture",
+"E": "pneumothorax ทั่วไปปอดขยายหลังใส่ท่อเส้นเดียวและลมหยุดรั่วในไม่นาน · จะถูกถ้าผู้ป่วยอีกรายซี่โครงหัก 1 ซี่ pneumothorax 30% ใส่ท่อแล้วปอดขยายเต็ม ลมหยุดใน 1 วัน — simple traumatic pneumothorax"
+},
+"trap": "ลมรั่วไม่หยุดแล้วใส่ท่อเส้นที่ 3 หรือเพิ่มแรงดูด — <b>ลมรั่วมาก + ปอดไม่ขยาย = หลอดลมใหญ่ขาด ทำ bronchoscopy</b>",
+"summary": [
+"อาการ: emphysema ใต้ผิวหนังมาก เสียงแหบ ไอเป็นเลือด pneumothorax/pneumomediastinum",
+"ตำแหน่ง: ภายใน ~2–2.5 cm จาก carina ขวา &gt; ซ้าย",
+"ตรวจสาย/ตำแหน่งท่อระบายก่อนสรุป",
+"ยืนยัน: bronchoscopy · CT ช่วย",
+"airway: ท่อผ่านกล้อง ให้ cuff พ้นรอยฉีก เลี่ยงแรงดันสูง",
+"ผ่าตัดซ่อมเร็วลดหลอดลมตีบ",
+"แรงมาก: หาบาดเจ็บ aorta, หัวใจ, หลอดอาหารร่วม"
+],
+"opinion": "เห็นด้วยกับคำตอบ D ความมั่นใจสูง — โจทย์ตัดความผิดพลาดทางเทคนิคแล้ว · ถ้า SpO₂ ยังตกก่อนได้ bronchoscopy ให้ดันท่อลงหลอดลมข้างซ้ายชั่วคราว",
+"mnemonic": "<b>'Big leak, Broken Bronchus → Bronchoscopy'</b>",
+"guide": "American College of Surgeons. ATLS Student Course Manual, 11th ed. (2025), Thoracic Trauma",
+"variants": [
+"ใส่ท่อช่วยหายใจแล้ว emphysema พองเร็วขึ้น SpO₂ ตก → PPV ดันลมผ่านรอยฉีก: ดันท่อผ่านกล้องให้พ้นรอยฉีก",
+"ท่อระบายมีฟองเฉพาะตอนไอ วันที่ 2 ปอดขยายเต็ม → ลมรั่วเล็กจากถุงลม: รอหยุดเอง",
+"2 เดือนหลังรถชน ปอดกลีบบนขวาแฟบซ้ำ wheeze เฉพาะที่ → post-traumatic bronchial stenosis"
+],
+"src": "Unit 2.2 Emergency · Tracheobronchial injury with persistent air leak · Diagnosis · ปี 4–5 (Sx Trauma / CVT) + กายวิภาค ปี 1",
+"tags": ["2.2 Emergency", "2.3.18 Injury & poisoning", "2.3.10 Respiratory", "2.3.19 External causes", "2 Organ-system disorders", "2.3 Diseases by system"]
+},
+{
+"n": 323,
+"stem": "A 58-year-old woman is referred to the emergency department because a routine laboratory test showed a serum potassium level of 7.1 mEq/L. She feels well. She has essential thrombocythemia and takes aspirin. She takes no other medications. Vital signs are normal. Muscle strength and reflexes are normal. A 12-lead ECG is normal. Repeat blood testing of a sample collected in the same type of clot-activator tube shows potassium 6.9 mEq/L, sodium 140 mEq/L, bicarbonate 25 mEq/L, creatinine 0.8 mg/dL, glucose 94 mg/dL, hemoglobin 13.1 g/dL, and platelet count 1,480,000/mm³. The laboratory reports no hemolysis. Which of the following is the most appropriate next study?",
+"opts": ["Plasma potassium in a heparinized sample", "Plasma renin activity and aldosterone level", "Urine potassium and creatinine concentrations", "Serum cortisol after ACTH stimulation", "Serum creatine kinase activity"],
+"ans": 0,
+"interp": "K 7 แต่<b>ไม่มีอาการ ECG ปกติ ไตและกรดด่างปกติ ไม่มียาเสี่ยง</b> + <b>เกล็ดเลือด 1.48 ล้าน</b> ในหลอดที่ปล่อยให้เลือดแข็งตัว (serum) → <b>pseudohyperkalemia</b> → ตรวจ <b>plasma K ในหลอด heparin</b> (หรือ whole blood จากเครื่อง ABG) ส่งทันที · ถ้าปกติ ไม่ต้องรักษา",
+"why": "K ในเซลล์ ~140 mEq/L เทียบกับ 4 ในพลาสมา · ขณะเลือด<b>แข็งตัวในหลอด serum</b> เกล็ดเลือดแตกปล่อย K ออกมา (จุลกายวิภาค/สรีรวิทยา ปี 1–2) → serum K สูงกว่า plasma K ปกติ 0.1–0.4 และมากขึ้นเมื่อ<b>เกล็ดเลือด &gt; 500,000–1,000,000</b> (ราว 0.15 mEq/L ต่อเกล็ดเลือดทุก 100,000) · ความต่าง serum − plasma &gt; 0.4 = ยืนยัน · สาเหตุอื่น: hemolysis จากเจาะยาก รัดแขนนาน กำมือซ้ำ ๆ, ทิ้งตัวอย่างนาน/แช่เย็น, WBC สูงมาก · <b>ข้อยกเว้น CLL WBC สูงมาก</b>: lymphocyte มะเร็งเปราะ แตกง่ายจากแรงสั่นในท่อลมหรือ heparin → <b>reverse pseudohyperkalemia</b> (plasma สูงกว่า serum) ให้เดินส่งและใช้ ABG whole blood · อันตรายของการรักษาผิด: insulin ทำให้น้ำตาลและ K ต่ำ · แต่ถ้ามี ECG เปลี่ยนหรือผู้ป่วยเสี่ยง (ไตวาย) ให้รักษาไปก่อนพร้อมตรวจซ้ำ · (UKKA: <b>สงสัย pseudohyperkalemia ให้ตรวจ K จาก serum และ plasma (lithium heparin) พร้อมกันหรือใช้ blood gas</b>)",
+"wrong": {
+"B": "ต้องยืนยันว่าสูงจริงก่อนหาสาเหตุ · จะถูกถ้าผู้ป่วยอีกรายเป็นเบาหวาน 15 ปี K 5.9 จริงจาก plasma HCO₃⁻ 18 eGFR 52 ไม่มียาเสี่ยง สงสัย hyporeninemic hypoaldosteronism — plasma renin activity และ aldosterone",
+"C": "ใช้แยกว่าไตขับ K พอไหมในรายที่สูงจริง · จะถูกถ้าผู้ป่วยอีกรายอ่อนแรง K 2.3 ความดันปกติ ไม่แน่ใจว่าเสียทางไตหรือลำไส้ — urine potassium และ creatinine",
+"D": "ไม่มีความดันต่ำ Na ต่ำ ผิวคล้ำ หรือน้ำตาลต่ำ · จะถูกถ้าผู้ป่วยอีกรายอ่อนเพลีย น้ำหนักลด ผิวคล้ำ ความดัน 92/56 Na 126 K 5.9 — serum cortisol หลังฉีด ACTH",
+"E": "ไม่มีปวดกล้ามเนื้อ ปัสสาวะดำ หรือไตวาย · จะถูกถ้าผู้ป่วยอีกรายหมดสตินอนกับพื้น 18 ชม. ปัสสาวะสีโคล่า K 6.6 Cr 3.1 — serum creatine kinase"
+},
+"trap": "K 7.1 แล้วให้ calcium + insulin ทันทีโดยไม่ดู ECG และ CBC — <b>K สูงมากในคนสบายดี ECG ปกติ เกล็ดเลือดสูง = ตรวจ plasma K ก่อน</b>",
+"summary": [
+"pseudohyperK: K สูงในหลอด ไม่ใช่ในตัว",
+"เหตุ: hemolysis, รัดแขน/กำมือ, เกล็ดเลือด &gt; 500,000, WBC &gt; 70,000–100,000, ส่งช้า",
+"ยืนยัน: plasma (heparin) หรือ ABG whole blood · serum − plasma &gt; 0.4",
+"CLL: reverse pseudohyperK (plasma สูงกว่า)",
+"ECG ปกติไม่ตัด hyperK จริงในไตวาย → ดูบริบท",
+"สูงจริง ≥ 6.5 หรือ ECG เปลี่ยน → รักษาทันที"
+],
+"opinion": "เห็นด้วยกับคำตอบ A ความมั่นใจสูง — ตรวจซ้ำในหลอดชนิดเดิมได้ค่าเดิมเป็นเบาะแสว่าปัญหาอยู่ที่ชนิดหลอด ไม่ใช่การเจาะ",
+"mnemonic": "<b>'Platelets Pop in the clot → Potassium Pseudo-high → Plasma please'</b>",
+"guide": "UK Kidney Association. Clinical Practice Guidelines: Treatment of Acute Hyperkalaemia in Adults (ปรับปรุง ก.ค. 2026); Harrison's Principles of Internal Medicine, 22nd ed., บท Fluid and Electrolyte Disturbances",
+"variants": [
+"CLL WBC 320,000/mm³ plasma K 7.8 serum K 4.6 ECG ปกติ → reverse pseudohyperkalemia: ใช้ whole blood ABG ไม่รักษา",
+"เจาะเลือดยาก รัดแขนนาน K 6.2 hemolysis index สูง ไตปกติ → เจาะใหม่โดยไม่รัดแขนนาน",
+"CKD 5 ขาดฟอก K 7.0 เกล็ดเลือด 1,100,000 peaked T → hyperK จริง: Ca gluconate ทันที"
+],
+"src": "Unit 2.2 Emergency · Pseudohyperkalemia from thrombocytosis → plasma potassium · Lab/Investigation · ปี 4–5 (Med Nephro / Hemato) + สรีรวิทยา ปี 1–2",
+"tags": ["2.2 Emergency", "2.3.4 Endocrine, nutrition & metabolic", "2.3.3 Blood & immune", "2 Organ-system disorders", "2.3 Diseases by system"]
+},
+{
+"n": 324,
+"stem": "An 82-year-old woman with advanced dementia is brought from a nursing home because of drowsiness. She has had fever and diarrhea for 4 days and has drunk very little. She weighs 50 kg. Temperature is 38.1°C, pulse 126/min, respiratory rate 22/min, and blood pressure 78/44 mmHg. Mucous membranes are dry, capillary refill time is 4 seconds, and skin turgor is poor. Laboratory studies show sodium 168 mEq/L, potassium 3.9 mEq/L, glucose 118 mg/dL, blood urea nitrogen 88 mg/dL, and creatinine 2.3 mg/dL. Urine osmolality is 790 mOsm/kg. Blood cultures are obtained, and antibiotics are started. Which of the following is the most appropriate initial intravenous therapy?",
+"opts": ["5% dextrose in water", "0.9% saline", "0.45% saline", "3% saline", "Desmopressin"],
+"ans": 1,
+"interp": "hypernatremia 168 จากขาดน้ำมากกว่าเกลือ แต่<b>ช็อก (78/44, CRT 4 วินาที)</b> → <b>0.9% saline (หรือ balanced crystalloid) เป็น bolus จนไหลเวียนดีก่อน</b> · 0.9% saline (154) ยัง<b>ต่ำกว่า</b> Na 168 จึงไม่ทำให้แย่ลง · จากนั้นเติม free water (D5W/น้ำทาง NG) ~4.5 L ใน 2–3 วัน",
+"why": "แยกสองปัญหา: <b>ขาดปริมาตร (ช็อก) ใช้ isotonic · ขาดน้ำ (Na สูง) ใช้น้ำเปล่า</b> · D5W 1 L เหลือในหลอดเลือดเพียง ~1/12 (80 mL) เทียบกับ saline ~1/4 (250 mL) (สรีรวิทยา ปี 1) จึงกู้ช็อกไม่ได้ · free water deficit = TBW × (Na/140 − 1) = (0.45 × 50) × (168/140 − 1) = 22.5 × 0.2 = <b>4.5 L</b> แล้วบวกที่เสียต่อวัน (~1 L) · เป้าลด Na ในรายเรื้อรัง (&gt; 48 ชม.): <b>ราว 10–12 mEq/L/วัน (~0.5/ชม.)</b> เพราะสมองสร้าง idiogenic osmole ไว้ ลดเร็วกลัวสมองบวม (หลักฐานชัดในทารก; ข้อมูลผู้ใหญ่ช่วงหลังไม่พบอันตรายจากการลดเร็วกว่านี้ และการลดช้าเกินสัมพันธ์กับการตายที่สูงขึ้น) · urine osm 790 = ไตเข้มข้นได้ดี → เหตุ<b>นอกไต</b>/ดื่มไม่พอ; ถ้า &lt; 300 คิดถึง diabetes insipidus · ผู้สูงอายุสมองเสื่อมไม่รู้สึกกระหาย/ขอน้ำไม่ได้ · ให้ทางเดินอาหารดีที่สุดเมื่อกินได้ · ตรวจ Na ทุก 4–6 ชม. · (หลักมาตรฐานใน Harrison's 22nd: <b>แก้ภาวะช็อกด้วยสารน้ำ isotonic ก่อน แล้วจึงแก้การขาดน้ำอิสระด้วยสารน้ำ hypotonic</b>)",
+"wrong": {
+"A": "ไม่อยู่ในหลอดเลือด ช็อกไม่ดีขึ้น และลด Na เร็วเกิน · จะถูกถ้าผู้ป่วยอีกรายกู้ช็อกแล้ว ความดัน 124/70 ปัสสาวะออกดี Na 164 กินทางปากไม่ได้ — 5% dextrose in water",
+"C": "hypotonic เหมาะช่วงหลัง อยู่ในหลอดเลือดน้อยกว่า isotonic · จะถูกถ้าผู้ป่วยอีกรายเป็น HHS ได้ 0.9% saline 2 L แล้วความดันปกติ corrected Na 156 osmolality ไม่ลด — 0.45% saline",
+"D": "hypertonic ทำให้ Na สูงขึ้นอีก · จะถูกถ้าผู้ป่วยอีกรายวิ่งมาราธอน ดื่มน้ำมาก ชัก Na 116 — 3% saline bolus",
+"E": "ไตเข้มข้นปัสสาวะได้ 790 ADH ทำงานดี · จะถูกถ้าผู้ป่วยอีกรายหลังผ่าตัดต่อมใต้สมอง ปัสสาวะ 600 mL/ชม. urine osm 95 Na 154 — desmopressin"
+},
+"trap": "Na สูงจึงกลัว saline แล้วให้ D5W ทั้งที่ช็อก — <b>ช็อกมาก่อน Na: isotonic ก่อนเสมอ (154 &lt; 168)</b>",
+"summary": [
+"hypernatremia = ขาดน้ำเทียบกับเกลือ เกือบทุกรายเข้าถึงน้ำไม่ได้",
+"ช็อก → isotonic bolus · คงที่ → น้ำทาง NG/D5W/0.45%",
+"deficit = TBW × (Na/140 − 1) · TBW: ชาย 0.6 หญิง/ชายสูงอายุ 0.5 หญิงสูงอายุ 0.45",
+"เป้า ~10–12 mEq/L/วัน ในรายเรื้อรัง · เฉียบพลัน &lt; 48 ชม. ลดเร็วกว่าได้",
+"urine osm &gt; 600 นอกไต · &lt; 300 DI · 300–600 osmotic diuresis/partial DI",
+"D5W เร็ว → น้ำตาลสูง ปัสสาวะมาก: ไม่เกินราว 250–300 mL/ชม.",
+"หาสาเหตุร่วม: ติดเชื้อ น้ำตาลสูง ยาขับปัสสาวะ การดูแล"
+],
+"opinion": "เห็นด้วยกับคำตอบ B ความมั่นใจสูง — ขนาดเริ่ม 500–1,000 mL แล้วประเมินซ้ำ (สงสัย septic shock ร่วม รวมราว 30 mL/kg ≈ 1.5 L ใน 3 ชม.แรก) · ตัวเลือก balanced crystalloid ก็ใช้ได้แต่ไม่อยู่ในช้อย",
+"mnemonic": "<b>'Shock first, Salt second, Slow water third'</b>",
+"guide": "Harrison's Principles of Internal Medicine, 22nd ed. (2025), บท Fluid and Electrolyte Disturbances; Rate of Correction and All-Cause Mortality in Patients With Severe Hypernatremia (JAMA Netw Open 2023;6:e2335415); Rate of correction of hypernatremia and health outcomes in critically ill patients (Clin J Am Soc Nephrol 2019)",
+"variants": [
+"ทารก 10 วัน กินนมแม่ไม่พอ น้ำหนักลด 16% Na 162 ไม่ช็อก → แก้ช้า ≤ 0.5 mEq/L/ชม. ใน 48 ชม. เสี่ยงสมองบวม",
+"ให้ D5W 400 mL/ชม. Na ลดดี แต่ glucose 380 ปัสสาวะมากขึ้น → ลดอัตรา/เปลี่ยนให้น้ำทาง NG",
+"กินลิเทียม 12 ปี ปัสสาวะ 7 L/วัน Na 150 urine osm 140 ไม่เพิ่มหลัง desmopressin → nephrogenic DI"
+],
+"src": "Unit 2.2 Emergency · Severe hypernatremia with hypovolemic shock → isotonic saline first · Treatment · ปี 4–5 (Med Nephro / Geriatrics) + สรีรวิทยา ปี 1",
+"tags": ["2.2 Emergency", "2.3.4 Endocrine, nutrition & metabolic", "2 Organ-system disorders", "2.3 Diseases by system"]
+},
+{
+"n": 325,
+"stem": "A 52-year-old farmer comes to a district hospital 10 hours after stepping on a rusty nail in a cattle pen. The nail went through his rubber sandal and was pulled out at home. He has no fever, jaw stiffness, or muscle spasms. He has never been in the military and does not recall receiving any vaccine as a child or an adult; no immunization record exists. He has no drug allergies. Examination shows a 2-cm-deep puncture wound on the sole, contaminated with soil, without pus or cellulitis. The wound is irrigated and debrided. Which of the following is the most appropriate tetanus prophylaxis?",
+"opts": ["Tetanus toxoid–containing vaccine only", "Tetanus immune globulin only", "Tetanus toxoid–containing vaccine and oral metronidazole", "Antitoxin titer, with vaccine only if the titer is low", "Tetanus toxoid–containing vaccine and tetanus immune globulin"],
+"ans": 4,
+"interp": "แผลลึกเปื้อนดิน/มูลสัตว์ = <b>แผลเสี่ยงบาดทะยัก (dirty)</b> + <b>ไม่เคย/ไม่ทราบประวัติวัคซีน (&lt; 3 เข็ม)</b> → <b>วัคซีน Td/Tdap + TIG 250 IU IM คนละตำแหน่ง คนละกระบอก</b> แล้วนัดให้วัคซีนครบ 3 เข็ม (0, 1, 6–12 เดือน)",
+"why": "<i>C. tetani</i> สร้างสปอร์อยู่ในดินและมูลสัตว์ งอกเมื่อ<b>ไม่มีออกซิเจน</b> (แผลลึก เนื้อตาย) → <b>tetanospasmin</b> เดินย้อน axon ไปตัด <b>synaptobrevin</b> ใน inhibitory interneuron (GABA/glycine) → กล้ามเนื้อเกร็ง (จุลชีววิทยา ปี 3) · toxin เข้าเซลล์ประสาทแล้วแก้ไม่ได้ ต้องป้องกัน · วัคซีนเข็มแรกในคนไม่เคยได้<b>ใช้เวลาหลายสัปดาห์</b>กว่ามีภูมิ ระยะฟักตัวเฉลี่ย 8 วัน → ต้องมี <b>passive antibody (TIG)</b> คุ้มครองทันที ~3–4 สัปดาห์ · การล้างและตัดเนื้อตายสำคัญเท่ายา · ยาปฏิชีวนะไม่ใช้แทนวัคซีน/TIG · <b>ตารางจำ: เคยได้ ≥ 3 เข็ม — แผลสะอาดกระตุ้นเมื่อ ≥ 10 ปี · แผลเสี่ยงกระตุ้นเมื่อ ≥ 5 ปี ไม่ต้อง TIG · เคย &lt; 3 เข็ม/ไม่ทราบ — แผลสะอาดวัคซีนอย่างเดียว · แผลเสี่ยงวัคซีน + TIG</b> · HIV/ภูมิคุ้มกันบกพร่องรุนแรง แผลเสี่ยงให้ TIG ไม่ว่าประวัติใด · แผลเท้าทะลุรองเท้าเสี่ยง <i>Pseudomonas</i> osteomyelitis → นัดดูแผล · (CDC: <b>ประวัติไม่ชัดให้ถือว่าไม่เคยได้ และแผลสกปรกให้ TIG 250 IU ร่วมกับวัคซีน</b>)",
+"wrong": {
+"A": "ไม่มีภูมิพื้นฐาน วัคซีนอย่างเดียวไม่ทัน · จะถูกถ้าผู้ป่วยอีกรายเป็นทหารผ่านศึกได้วัคซีนครบ 5 เข็ม เข็มสุดท้าย 7 ปีก่อน เหยียบตะปูในคอกวัว — วัคซีนกระตุ้น 1 เข็มอย่างเดียว",
+"B": "ไม่สร้างภูมิระยะยาว แผลหน้าก็เสี่ยงอีก · จะถูกถ้าผู้ป่วยอีกรายเคยได้วัคซีน 1 เข็มเมื่อ 5 วันก่อนจากคลินิกสำหรับแผลเปื้อนดิน แต่ยังไม่ได้ immune globulin — วันนี้ให้ tetanus immune globulin อย่างเดียว แล้วนัดวัคซีนเข็มถัดไป",
+"C": "metronidazole ใช้รักษาบาดทะยักที่เป็นแล้ว ไม่แทน TIG · ไม่มีสถานการณ์ใดที่ใช้วัคซีนร่วมกับ metronidazole ชนิดกินเป็นการป้องกันบาดทะยักมาตรฐานได้ เพราะยาปฏิชีวนะไม่ลบล้าง toxin และไม่มีแนวทางใดใช้แทนภูมิคุ้มกัน",
+"D": "ผลใช้เวลานาน ไม่ใช้ตัดสินที่ห้องฉุกเฉิน · ไม่มีสถานการณ์ใดในการดูแลบาดแผลเฉียบพลันที่ต้องรอ titer ก่อนให้วัคซีน เพราะการให้เกินปลอดภัยกว่าการรอ"
+},
+"trap": "ให้วัคซีนเข็มเดียวทุกรายที่ถูกตะปูตำ — <b>ต้องถาม 2 ข้อ: แผลสกปรกไหม และเคยได้ ≥ 3 เข็มไหม · สกปรก + ไม่ครบ = เพิ่ม TIG</b>",
+"summary": [
+"แผลเสี่ยง: ลึก เปื้อนดิน/มูลสัตว์/น้ำลาย บดขยี้ ไหม้ หิมะกัด ปล่อยไว้นาน",
+"&lt; 3 เข็ม/ไม่ทราบ + แผลเสี่ยง → วัคซีน + TIG 250 IU",
+"≥ 3 เข็ม + แผลเสี่ยง → กระตุ้นเมื่อเข็มสุดท้าย ≥ 5 ปี · แผลสะอาด ≥ 10 ปี",
+"TIG ได้ทุกอายุในขนาดเดียวกัน ฉีดคนละข้างกับวัคซีน",
+"ไม่มี TIG → equine tetanus antitoxin (TAT) 1,500 IU (3,000 IU ถ้าเกิน 24 ชม.) หลังทดสอบการแพ้",
+"ชุดปฐมภูมิผู้ใหญ่: 0, 1, 6–12 เดือน แล้วทุก 10 ปี",
+"หญิงตั้งครรภ์: Tdap ทุกครรภ์ 27–36 สัปดาห์"
+],
+"opinion": "เห็นด้วยกับคำตอบ E ความมั่นใจสูง — ชายไทยที่ไม่เคยเกณฑ์ทหารและเกิดก่อน EPI ครอบคลุมมักไม่เคยได้วัคซีน ประวัติในโจทย์จึงสมจริง",
+"mnemonic": "<b>'Dirty + Don't know = Double (vaccine + TIG)'</b>",
+"guide": "CDC. Tetanus: Clinical guidance for wound management to prevent tetanus; กรมควบคุมโรค กระทรวงสาธารณสุข. ตำราวัคซีนและการสร้างเสริมภูมิคุ้มกันโรค",
+"variants": [
+"มีดสะอาดบาดนิ้วในครัว ไม่ทราบประวัติวัคซีน → วัคซีนอย่างเดียว เริ่มชุด 3 เข็ม",
+"แผลเปื้อนดิน วัคซีนครบ เข็มสุดท้าย 3 ปีก่อน → ไม่ต้องให้อะไรเพิ่ม",
+"2 สัปดาห์หลังตะปูตำทะลุรองเท้าผ้าใบ ส้นเท้าปวดบวม ESR สูง → <i>Pseudomonas</i> osteomyelitis: MRI + ยาคลุม <i>Pseudomonas</i>"
+],
+"src": "Unit 2.2 Emergency · Tetanus-prone wound, unimmunized → vaccine plus TIG · Treatment · ปี 4–5 (Sx / Prevent Med) + จุลชีววิทยา ปี 3",
+"tags": ["2.2 Emergency", "2.3.1 Infectious & parasitic", "2.3.18 Injury & poisoning", "2.3.19 External causes", "2 Organ-system disorders", "2.3 Diseases by system"]
+},
+{
+"n": 326,
+"stem": "A 28-year-old woman comes to the emergency department for advice. Her husband was admitted this morning with fever, confusion, and purpura, and gram-negative diplococci were seen in his cerebrospinal fluid. They live in a one-room apartment and share a bed. She is pregnant at 18 weeks' gestation. She feels well and has no fever, headache, or rash. Vital signs and physical examination are normal. She has no drug allergies and received no meningococcal vaccine. Which of the following is the most appropriate prophylaxis for her?",
+"opts": ["Oral rifampin for 2 days", "Oral ciprofloxacin, single dose", "Intramuscular ceftriaxone, single dose", "Oral amoxicillin for 7 days", "Meningococcal vaccine only"],
+"ans": 2,
+"interp": "สามีเป็น <b>invasive meningococcal disease</b> · ภรรยานอนร่วมห้อง = <b>ผู้สัมผัสใกล้ชิด</b> เสี่ยงสูงกว่าคนทั่วไปหลายร้อยเท่า → ให้ยาป้องกันโดยเร็วที่สุด (ใน 24 ชม.) · <b>ตั้งครรภ์ → ceftriaxone 250 mg IM ครั้งเดียว</b>",
+"why": "<i>N. meningitidis</i> อาศัยใน nasopharynx แพร่ทาง droplet/น้ำลาย ผู้สัมผัสที่เพิ่งได้เชื้อเสี่ยงสูงสุดใน 10 วันแรก · ยาป้องกันต้อง<b>กำจัดเชื้อใน nasopharynx</b> จึงต้องเข้าเยื่อบุและน้ำลายดี: rifampin, ciprofloxacin, ceftriaxone, azithromycin · penicillin/amoxicillin <b>รักษาโรคได้แต่ไม่ล้างพาหะ</b> → ผู้ป่วยที่รักษาด้วย penicillin ต้องได้ยากำจัดเชื้อก่อนกลับบ้าน (ใช้ ceftriaxone รักษาไม่ต้อง) · rifampin: เลี่ยงในครรภ์ ลดฤทธิ์ยาคุม/warfarin น้ำตาส้มเปื้อนคอนแทคเลนส์ · fluoroquinolone: เลี่ยงในครรภ์ และ<b>มีสายพันธุ์ดื้อ ciprofloxacin เพิ่มขึ้น</b> (เภสัช ปี 2–3) · ผู้สัมผัสใกล้ชิด = คนในบ้าน เนิร์สเซอรี ผู้สัมผัสน้ำลายโดยตรง (จูบ) ผู้ใส่ท่อ/ดูดเสมหะโดยไม่สวม mask, นั่งติดกันบนเครื่องบิน ≥ 8 ชม. · <b>เพื่อนร่วมงาน บุคลากรที่ไม่ได้สัมผัสน้ำลาย ไม่ต้องได้</b> · เกิน 14 วันหลังสัมผัสไม่มีประโยชน์ · วัคซีนเสริมในการระบาดของ serogroup ที่ป้องกันได้ · แจ้งกรมควบคุมโรคทันที · (CDC: <b>ยาหลักคือ rifampin, ciprofloxacin, ceftriaxone · พื้นที่ที่พบเชื้อดื้อ ciprofloxacin ให้ใช้ตัวอื่นแทน</b>)",
+"wrong": {
+"A": "ได้ผลดีแต่ไม่แนะนำในหญิงตั้งครรภ์ · จะถูกถ้าผู้ป่วยอีกรายเป็นน้องชาย 10 ปีของผู้ป่วย นอนห้องเดียวกัน ไม่ชอบฉีดยา ไม่กินยาอื่น — oral rifampin 10 mg/kg ทุก 12 ชม. 2 วัน",
+"B": "เลี่ยงในครรภ์และพื้นที่ที่มีเชื้อดื้อ · จะถูกถ้าผู้ป่วยอีกรายเป็นพยาบาลชายที่ใส่ท่อช่วยหายใจผู้ป่วยโดยไม่สวม mask พื้นที่ไม่พบเชื้อดื้อ — ciprofloxacin 500 mg ครั้งเดียว",
+"D": "ไม่กำจัดเชื้อใน nasopharynx · จะถูกถ้าผู้ป่วยอีกรายตั้งครรภ์ 18 สัปดาห์ ปัสสาวะแสบ เพาะเชื้อขึ้น <i>Enterococcus</i> ไวต่อ ampicillin — oral amoxicillin 7 วัน",
+"E": "วัคซีนใช้เวลา ~1–2 สัปดาห์จึงมีภูมิ ไม่ทันช่วงเสี่ยงสูง · จะถูกถ้าผู้ป่วยอีกรายแข็งแรง ไม่ได้สัมผัสโรค จะเดินทางไปพิธีฮัจญ์อีก 1 เดือน — meningococcal (ACWY) vaccine"
+},
+"trap": "จำ ciprofloxacin/rifampin เป็นยาหลักแล้วให้โดยไม่ถามเรื่องตั้งครรภ์ — <b>ตั้งครรภ์ = ceftriaxone IM</b>",
+"summary": [
+"ให้ผู้สัมผัสใกล้ชิดทุกคนภายใน 24 ชม. ไม่รอผลเพาะเชื้อ · ช้าสุด 14 วัน",
+"ceftriaxone IM: ≥ 15 ปี 250 mg · &lt; 15 ปี 125 mg",
+"rifampin 600 mg ทุก 12 ชม. × 4 · ciprofloxacin 500 mg × 1 · azithromycin 500 mg × 1 (พื้นที่ดื้อยา)",
+"ผู้ป่วย: droplet precaution จนได้ยาครบ 24 ชม.",
+"ผู้ป่วยรักษาด้วย penicillin ต้องล้างพาหะก่อนกลับบ้าน",
+"Hib: rifampin 4 วันเมื่อมีเด็กเล็กวัคซีนไม่ครบในบ้าน · pneumococcus ไม่ต้องป้องกันผู้สัมผัส",
+"สอนให้กลับมาทันทีถ้าไข้ ปวดหัว ผื่น"
+],
+"opinion": "เห็นด้วยกับคำตอบ C ความมั่นใจสูง — เป็นตัวเดียวในช้อยที่ได้ผลและปลอดภัยในครรภ์",
+"mnemonic": "<b>'Pregnant contact → Ceftriaxone: one Clean shot'</b>",
+"guide": "CDC. Selection of Antibiotics as Prophylaxis for Close Contacts of Patients with Meningococcal Disease in Areas with Ciprofloxacin Resistance — United States, 2024 (MMWR 2024;73(5)); AAP Red Book: Meningococcal Infections",
+"variants": [
+"เพื่อนร่วมสำนักงานนั่งห่าง 3 เมตร กังวล → ไม่ต้องให้ยา ให้ความรู้เรื่องอาการเตือน",
+"ผู้ป่วย meningococcus รักษาด้วย penicillin G ครบ 7 วัน จะกลับบ้าน → ให้ rifampin หรือ ceftriaxone ล้างพาหะ",
+"ผู้สัมผัสเริ่มไข้ 39°C ปวดขา มือเท้าเย็น → ไม่ใช่ยาป้องกัน: รักษาแบบ meningococcemia ceftriaxone 2 g IV ทันที"
+],
+"src": "Unit 2.2 Emergency · Meningococcal contact prophylaxis in pregnancy → ceftriaxone IM · Treatment · ปี 4–5 (Med ID / Prevent / OB) + เภสัช/จุลชีววิทยา ปี 2–3",
+"tags": ["2.2 Emergency", "2.3.1 Infectious & parasitic", "2.3.6 Nervous system", "2 Organ-system disorders", "2.3 Diseases by system"]
+},
+{
+"n": 327,
+"stem": "A 55-year-old man with alcohol use disorder has been treated in the hospital with ceftriaxone and azithromycin for right lower lobe pneumonia for 5 days. His fever has not resolved, and he has right-sided chest pain when he breathes. Temperature is 39.1°C, pulse 112/min, respiratory rate 28/min, blood pressure 118/70 mmHg, and oxygen saturation 92% on room air. Breath sounds are decreased, and there is dullness to percussion at the right base. Ultrasonography shows a moderate right pleural effusion with a few septations. Ultrasound-guided thoracentesis yields turbid fluid with pH 7.04, glucose 24 mg/dL, and lactate dehydrogenase 2,600 U/L. Gram stain shows no organisms. Which of the following is the most appropriate next step?",
+"opts": ["Change to intravenous meropenem and observe", "Repeat thoracentesis in 48 hours", "Open thoracotomy with decortication", "Chest tube drainage", "Chemical pleurodesis"],
+"ans": 3,
+"interp": "pneumonia 5 วันไข้ไม่ลง + น้ำขุ่น <b>pH 7.04 (≤ 7.2)</b> glucose ต่ำ LDH สูง มี septation → <b>pleural infection (complicated parapneumonic effusion/empyema)</b> แม้ Gram stain ลบ → <b>ใส่ chest tube ทันที</b> (small-bore ≤ 14 Fr ภายใต้ US ใช้ได้) + ยาคลุม anaerobe · ระบายไม่หมด → tPA + DNase หรือ VATS",
+"why": "ระยะ: exudative (ใส pH &gt; 7.2) → <b>fibrinopurulent</b> (เชื้อ/neutrophil เข้า ใช้ glucose สร้าง lactate และ CO₂ → <b>pH และ glucose ต่ำ</b>, เซลล์ตาย LDH สูง, fibrin กั้นเป็นช่อง) → organizing (เปลือกหุ้มปอด trapped lung) (พยาธิ ปี 2–3) · ยาปฏิชีวนะเข้าไม่ถึงโพรงที่เป็นกรดและมี fibrin → <b>ต้องระบาย = source control</b> · เพาะเชื้อน้ำขึ้นเพียงครึ่งเดียว <b>ผลลบไม่ตัดออก</b> ใส่ขวดเพาะเชื้อเลือดเพิ่มโอกาส · ดื่มสุรา/ฟันผุ → anaerobe, <i>Streptococcus anginosus</i>; ไทยระวัง <i>B. pseudomallei</i> และวัณโรค · วัด pH ด้วยเครื่อง ABG ในกระบอก heparin (ไล่ heparin ส่วนเกินออก) ไม่มีฟองอากาศ/ยาชา · MIST2: tPA + DNase คู่กันลดการผ่าตัดและวันนอน (ตัวเดียวไม่ได้ผล) · ยา 2–6 สัปดาห์ · RAPID score พยากรณ์อัตราตาย · (BTS 2023: <b>pH ≤ 7.2 ใส่ท่อระบาย · pH 7.2–7.4 ให้ดู LDH ถ้า &gt; 900 พิจารณาใส่ท่อ โดยเฉพาะเมื่อ glucose ≤ 4.0 mmol/L (72 mg/dL) มี septation หรือไข้ไม่ลง · เริ่มด้วยท่อขนาดเล็ก</b>)",
+"wrong": {
+"A": "เปลี่ยนยาอย่างเดียวไม่แก้หนองที่กั้นเป็นช่อง · จะถูกถ้าผู้ป่วยอีกรายเป็น hospital-acquired pneumonia เพาะเชื้อขึ้น ESBL-producing <i>K. pneumoniae</i> ไม่มีน้ำในเยื่อหุ้มปอด ไข้ยังสูงจาก ceftriaxone — เปลี่ยนเป็น meropenem IV",
+"B": "รอ 48 ชม. fibrin หนาขึ้น ระบายยากขึ้น · จะถูกถ้าผู้ป่วยอีกรายเป็น pneumonia มีน้ำปานกลาง pH 7.36 glucose 92 LDH 310 ไข้ยังไม่ลงและน้ำเพิ่มขึ้น — เจาะซ้ำใน 24–48 ชม.",
+"C": "รุกล้ำมาก เก็บไว้เมื่อท่อ + fibrinolytic ล้มเหลวและ VATS ทำไม่ได้ · จะถูกถ้าผู้ป่วยอีกรายเป็น empyema 8 สัปดาห์ เปลือกหนาหุ้มปอด ปอดไม่ขยายหลังท่อและ VATS ล้มเหลว — open thoracotomy with decortication",
+"E": "pleurodesis ห้ามในโพรงติดเชื้อ · จะถูกถ้าผู้ป่วยอีกรายเป็นมะเร็งเต้านม น้ำกลับซ้ำหลังระบาย cytology บวก ปอดขยายเต็ม — chemical pleurodesis ด้วย talc"
+},
+"trap": "Gram stain ลบจึงเปลี่ยนยาแล้วรอ — <b>ดู pH: ≤ 7.2 = ใส่ท่อ 'อย่าให้ตะวันตกดิน'</b>",
+"summary": [
+"pneumonia ไข้ไม่ลงใน 48–72 ชม. → US หาน้ำ",
+"ใส่ท่อ: หนอง · Gram/เพาะเชื้อบวก · pH ≤ 7.2 · พิจารณาเมื่อ pH 7.2–7.4 + LDH &gt; 900 (ยิ่งถ้า glucose ≤ 72, septation, ไข้ไม่ลง)",
+"ท่อเล็ก ≤ 14 Fr ภาพนำ ล้าง saline สม่ำเสมอ",
+"ไม่หมด → tPA 10 mg + DNase 5 mg วันละ 2 ครั้ง × 3 วัน → VATS",
+"ยา: β-lactam/β-lactamase inhibitor หรือ ceftriaxone + metronidazole",
+"pH ต่ำอื่น: TB, rheumatoid, มะเร็ง, หลอดอาหารทะลุ (amylase)",
+"Light's criteria: protein &gt; 0.5 · LDH &gt; 0.6 · LDH &gt; 2/3 ของค่าบน"
+],
+"opinion": "เห็นด้วยกับคำตอบ D ความมั่นใจสูง — pH ต่ำกว่าเกณฑ์ชัด · ควรเพิ่มการคลุม anaerobe ไปพร้อมกันเพราะดื่มสุราและเสี่ยงสำลัก",
+"mnemonic": "<b>'pH under 7.2 → put a tube through'</b>",
+"guide": "Roberts ME, et al. British Thoracic Society Guideline for pleural disease (Thorax 2023;78(Suppl 3):s1–s42)",
+"variants": [
+"ใส่ท่อ 3 วัน ยังเหลือโพรงกั้นเป็นช่อง ไข้ 38.8°C → intrapleural tPA + DNase หรือ VATS",
+"น้ำขุ่นขาว triglyceride 320 mg/dL หลังผ่าตัดหลอดอาหาร → chylothorax ไม่ใช่ empyema",
+"น้ำ lymphocyte 88% ADA 72 U/L glucose 52 ไข้ต่ำ 4 สัปดาห์ → tuberculous pleuritis: ยาวัณโรค ไม่ต้องใส่ท่อเป็นประจำ"
+],
+"src": "Unit 2.2 Emergency · Complicated parapneumonic effusion (pH 7.04) → chest tube drainage · Treatment · ปี 4–5 (Med Chest) + พยาธิ ปี 2–3",
+"tags": ["2.2 Emergency", "2.3.10 Respiratory", "2.3.1 Infectious & parasitic", "2 Organ-system disorders", "2.3 Diseases by system"]
+},
+{
+"n": 328,
+"stem": "A 20-hour-old girl in the neonatal unit has rhythmic jerking of the right arm and leg that does not stop when the limbs are held. The episodes last 2 to 3 minutes and have occurred four times in the past hour. She was born at 40 weeks' gestation and weighed 3,000 g; labor was complicated by a prolonged fetal bradycardia, and Apgar scores were 2 and 4 at 1 and 5 minutes. No relatives have had seizures. Vital signs are stable, and oxygen saturation is 97%. Serum glucose is 78 mg/dL, calcium 9.0 mg/dL, sodium 138 mEq/L, and magnesium 2.0 mg/dL. Electroencephalography confirms electrographic seizures during the episodes. Which of the following is the most appropriate initial antiseizure medication?",
+"opts": ["Phenobarbital", "Phenytoin", "Levetiracetam", "Pyridoxine", "Valproate"],
+"ans": 0,
+"interp": "ทารกครบกำหนด 20 ชม. ขาดออกซิเจนตอนคลอด (Apgar 2, 4) + กระตุกเป็นจังหวะ<b>จับแล้วไม่หยุด</b> + EEG ยืนยัน + น้ำตาล Ca Na Mg ปกติ → <b>neonatal seizure จาก hypoxic–ischemic encephalopathy</b> → <b>phenobarbital 20 mg/kg IV</b> = 60 mg ช้า ๆ ใน ~15–20 นาที (ซ้ำ 10–20 mg/kg ได้ รวมไม่เกิน ~40 mg/kg)",
+"why": "HIE เป็นสาเหตุชักในทารกแรกเกิดที่พบบ่อยที่สุด มักเริ่มใน 12–24 ชม. · แยก jitteriness: หยุดเมื่อจับ ไม่มีตาเบน กระตุ้นแล้วเป็น · ก่อนให้ยากันชัก<b>แก้ glucose &lt; 47, Ca, Mg, Na เสมอ</b> · phenobarbital เพิ่มเวลาเปิดของ GABA-A chloride channel (เภสัช ปี 2) แต่ในทารก NKCC1 เด่นทำให้ Cl⁻ ในเซลล์สูง GABA จึงยับยั้งได้ไม่เต็มที่ → หยุดชักได้ราวครึ่งหนึ่งถึงสามในสี่ · RCT NEOLEV2: phenobarbital หยุดชักได้ 80% เทียบ levetiracetam 28% ใน 24 ชม. · เฝ้ากดหายใจและความดันต่ำ · ชักในทารกมักไม่แสดงอาการ (electroclinical uncoupling) → <b>ติดตามด้วย EEG</b> · หา/รักษาเหตุพร้อมกัน: ติดเชื้อ (LP, ampicillin + gentamicin ± acyclovir), stroke, เลือดออก, metabolic · HIE ปานกลาง–รุนแรงอายุ ≤ 6 ชม. → therapeutic hypothermia (ในโจทย์เลยเวลาแล้ว) · หยุดยาก่อนกลับบ้านได้ถ้าไม่ชักซ้ำ · (ILAE 2023: <b>phenobarbital เป็นยาแรกไม่ว่าสาเหตุใด ยกเว้นสงสัย channelopathy · ขั้นที่ 2: phenytoin, levetiracetam, midazolam หรือ lidocaine</b>)",
+"wrong": {
+"B": "เป็นขั้นที่ 2 และจลนศาสตร์ในทารกไม่แน่นอน · จะถูกถ้าผู้ป่วยอีกรายเป็นทารก 3 วัน สบายดีระหว่างชัก tonic สั้น ๆ หลายครั้ง พ่อและปู่ชักตอนแรกเกิดแล้วหายเอง (สงสัย KCNQ2) — phenytoin",
+"C": "หยุดชักได้น้อยกว่าใน RCT เก็บเป็นขั้นที่ 2 · จะถูกถ้าผู้ป่วยอีกรายเป็นทารกหลังผ่าตัดหัวใจ ชัก ได้ phenobarbital 40 mg/kg แล้วยังชัก ความดันต่ำง่าย — levetiracetam",
+"D": "ใช้ทดลองเมื่อชักดื้อยาไม่ทราบสาเหตุ ไม่ใช่รายที่มี HIE ชัดและเพิ่งเริ่ม · จะถูกถ้าผู้ป่วยอีกรายเป็นทารก 2 วัน คลอดปกติ ชักไม่หยุดหลังยา 3 ชนิด แม่รู้สึกทารกกระตุกในครรภ์ — pyridoxine 100 mg IV ภายใต้ EEG",
+"E": "เสี่ยงตับวายในเด็กเล็ก โดยเฉพาะ mitochondrial disease ไม่ใช้ในทารกแรกเกิด · จะถูกถ้าผู้ป่วยอีกรายเป็นเด็กชาย 12 ปี ชักเกร็งกระตุกและ myoclonus ตอนเช้า EEG generalized 4-Hz spike-and-wave — valproate"
+},
+"trap": "เลือก levetiracetam เพราะเป็นยายอดนิยมในผู้ใหญ่ — <b>ทารกแรกเกิด: phenobarbital ยังเป็นยาแรก</b>",
+"summary": [
+"สาเหตุ: HIE &gt; stroke &gt; เลือดออก &gt; ติดเชื้อ &gt; metabolic &gt; channelopathy",
+"ลำดับ: ABC → glucose (D10W 2 mL/kg) → Ca, Mg → ยากันชัก",
+"phenobarbital 20 mg/kg → ซ้ำ 10–20 → ขั้นที่ 2",
+"หัวใจผิดปกติ → levetiracetam เหมาะเป็นขั้นที่ 2",
+"ดื้อยาไม่ทราบเหตุ → pyridoxine",
+"jitteriness หยุดเมื่อจับ ตาไม่เบน",
+"HIE: cooling 33.5°C × 72 ชม. เริ่ม ≤ 6 ชม. อายุครรภ์ ≥ 36 สัปดาห์"
+],
+"opinion": "เห็นด้วยกับคำตอบ A ความมั่นใจสูง — หลักฐาน RCT และ ILAE ตรงกัน · ผลระยะยาวต่อพัฒนาการของ phenobarbital ยังเป็นข้อกังวลจึงใช้ให้สั้นที่สุด",
+"mnemonic": "<b>'Newborn seizure: Sugar, Calcium, then PHENO'</b>",
+"guide": "Pressler RM, et al. Treatment of seizures in the neonate: Guidelines and consensus-based recommendations — Special report from the ILAE Task Force on Neonatal Seizures (Epilepsia 2023;64:2550–2570)",
+"variants": [
+"ทารก 30 ชม. แม่เป็นเบาหวาน ชัก glucose 22 → D10W 2 mL/kg IV ก่อนยากันชัก",
+"ทารก 7 วัน กินนมวัวผสมเอง ชัก Ca 5.9 phosphate สูง → Ca gluconate IV ช้า ๆ ดู ECG",
+"ทารกมือสั่นเร็วเมื่อร้อง จับแล้วหยุด glucose ปกติ ดูดนมดี → jitteriness: ไม่ต้องให้ยา"
+],
+"src": "Unit 2.2 Emergency · Neonatal seizures from hypoxic–ischemic encephalopathy → phenobarbital · Treatment · ปี 4–5 (Ped Neuro / Neonatology) + เภสัช ปี 2",
+"tags": ["2.2 Emergency", "2.3.16 Perinatal period", "2.3.6 Nervous system", "2 Organ-system disorders", "2.3 Diseases by system"]
+},
+{
+"n": 329,
+"stem": "A 22-year-old woman is brought to the emergency department by her roommate 50 minutes after she intentionally swallowed an unknown number of immediate-release paracetamol tablets; two empty 30-tablet packages were found. She denies taking anything else. She is tearful but alert and cooperative and has a normal gag reflex. She has not vomited. Vital signs and physical examination are normal. Blood is drawn for baseline studies, and continuous observation is arranged. A serum paracetamol concentration will be measured 4 hours after ingestion. Which of the following is the most appropriate treatment at this time?",
+"opts": ["Syrup of ipecac", "Orogastric lavage", "Hemodialysis", "Whole-bowel irrigation", "Activated charcoal"],
+"ans": 4,
+"interp": "กินยาที่ <b>charcoal จับได้ดี</b> ปริมาณอาจเป็นพิษ <b>มาถึงภายใน 1 ชม. ตื่นดี ป้องกันทางเดินหายใจได้</b> ไม่อาเจียน → <b>activated charcoal 1 g/kg (ผู้ใหญ่ ~50 g) ครั้งเดียว</b> · เจาะระดับยาที่ 4 ชม. แล้วตัดสิน acetylcysteine ตาม nomogram · ประเมินจิตเวชหลังพ้นภาวะฉุกเฉิน",
+"why": "charcoal มีพื้นที่ผิว ~1,000 m²/g จับโมเลกุลยาในลำไส้ก่อนดูดซึม (เภสัช ปี 2) ได้ผลมากที่สุดใน 1 ชม. · paracetamol ดูดซึมเร็ว ระดับสูงสุด ~1–2 ชม. ในขนาดปกติและช้าลงเมื่อเกินขนาด จึงยังคุ้มเมื่อมาภายใน ~4 ชม. · <b>NAC ให้ผลป้องกันเต็มที่ถ้าเริ่มภายใน 8 ชม.</b> จึงรอผลระดับยา 4 ชม. ได้ ไม่ต้องให้ทันทีในรายนาทีที่ 50 (ยกเว้นผลจะออกช้ากว่า 8 ชม. หรือมีตับอักเสบแล้ว) · ระดับยา<b>ก่อน 4 ชม. แปลผลไม่ได้</b> · ข้อห้าม charcoal: ซึม/ไม่มี gag โดยไม่ใส่ท่อ, กรด–ด่าง, hydrocarbon, ลำไส้อุดตัน/ทะลุ · <b>charcoal ไม่จับ PHAILS</b>: Pesticides (บางชนิด), Heavy metals, Acid/Alkali/Alcohol, Iron, Lithium, Solvents · กินรวม ≥ 30 g = high-risk ingestion ให้ charcoal เกิน 4 ชม. ได้และปรึกษาศูนย์พิษเรื่องขนาด acetylcysteine · ต้องหาพิษร่วมเสมอ: ECG, salicylate, glucose, ตั้งครรภ์ · (consensus สหรัฐฯ–แคนาดา 2023: <b>ให้ activated charcoal ได้เมื่อมาภายใน 4 ชม.หลังกินและไม่มีข้อห้าม · ระดับยาเจาะที่ ≥ 4 ชม.</b>)",
+"wrong": {
+"A": "ไม่มีสถานการณ์ใดในโรงพยาบาลที่แนะนำ syrup of ipecac แล้ว เพราะไม่ลดการตาย ทำให้อาเจียนนานจนให้ charcoal/ยากินไม่ได้ และเสี่ยงสำลัก",
+"B": "เสี่ยงสำลักและหลอดอาหารบาดเจ็บ ประโยชน์น้อยกว่า charcoal ในยาที่จับได้ดี · จะถูกถ้าผู้ป่วยอีกรายกิน colchicine ขนาดถึงตายมา 30 นาที ใส่ท่อช่วยหายใจป้องกันทางเดินหายใจแล้ว — orogastric lavage",
+"C": "ใช้ในรายระดับยาสูงมากร่วมกับโคม่าและกรดเลือด · จะถูกถ้าผู้ป่วยอีกรายกิน paracetamol มาก ระดับยา 980 μg/mL โคม่า pH 7.12 lactate 9 — hemodialysis ร่วมกับ acetylcysteine ขนาดเพิ่ม",
+"D": "ใช้กับสารที่ charcoal ไม่จับหรือยาออกฤทธิ์นาน · จะถูกถ้าผู้ป่วยอีกรายกิน ferrous sulfate จำนวนมากมา 2 ชม. ภาพรังสีเห็นเม็ดยาเต็มลำไส้ สัญญาณชีพปกติ ลำไส้เคลื่อนไหวดี — whole-bowel irrigation ด้วย polyethylene glycol"
+},
+"trap": "ทำ gastric lavage ทุกรายที่กินยาเกินขนาด — <b>มาเร็ว + ตื่นดี + ยาที่ charcoal จับได้ = charcoal อย่างเดียว</b>",
+"summary": [
+"charcoal: ≤ 1 ชม. ดีที่สุด (paracetamol ≤ 4 ชม.) ต้องป้องกันทางเดินหายใจได้",
+"multiple-dose: carbamazepine, dapsone, phenobarbital, quinine, theophylline",
+"WBI: ยา SR, เหล็ก, ลิเทียม, body packer",
+"lavage: ≤ 1 ชม. พิษถึงตาย ใส่ท่อแล้ว — ใช้น้อยมาก",
+"paracetamol: ระดับที่ ≥ 4 ชม. → nomogram (เส้น 150) → NAC",
+"ทุกราย: ECG + paracetamol + salicylate + glucose",
+"หลังคงที่: ประเมินความต้องการทางจิตใจและวางแผนความปลอดภัยทุกราย"
+],
+"opinion": "เห็นด้วยกับคำตอบ E ความมั่นใจสูง — ไม่มี acetylcysteine เป็นช้อย จึงไม่กำกวม · ถ้าโรงพยาบาลส่งตรวจระดับยาไม่ได้ ให้เริ่ม acetylcysteine ตามประวัติ",
+"mnemonic": "<b>'Charcoal: Awake, ASAP (1 h), Adsorbable' · ไม่จับ: PHAILS</b>",
+"guide": "Dart RC, et al. Management of Acetaminophen Poisoning in the US and Canada: A Consensus Statement (JAMA Netw Open 2023;6:e2327739); AACT/EAPCCT Position Paper: Single-Dose Activated Charcoal (Clin Toxicol 2005;43:61–87)",
+"variants": [
+"กินยาไม่ทราบชนิด GCS 8 ยังไม่ใส่ท่อ → ห้ามให้ charcoal ทาง NG จนกว่าทางเดินหายใจจะปลอดภัย",
+"เด็กกินน้ำมันก๊าด ไอเล็กน้อย → ห้าม charcoal/lavage: เฝ้า 6 ชม. ± CXR",
+"กิน theophylline SR เกินขนาดเฉียบพลัน ระดับยา 60 μg/mL ใจสั่น → multiple-dose charcoal + ตรวจระดับยาซ้ำ · hemodialysis ถ้า &gt; 100 μg/mL ชัก arrhythmia หรือช็อก (EXTRIP)"
+],
+"src": "Unit 2.2 Emergency · GI decontamination — early paracetamol ingestion → single-dose activated charcoal · Treatment · ปี 4–5 (EM / Tox / Psych) + เภสัช ปี 2",
+"tags": ["2.2 Emergency", "2.3.18 Injury & poisoning", "2.3.5 Mental & behavioral", "2.3.19 External causes", "2 Organ-system disorders", "2.3 Diseases by system"]
+},
+{
+"n": 330,
+"stem": "A 34-year-old man with complete paraplegia from a T3 spinal cord injury 2 years ago is brought to the emergency department because of a pounding headache for 30 minutes. He has an indwelling urinary catheter, and no urine has drained into the bag for 5 hours. Blood pressure is 214/116 mmHg; his usual blood pressure is 104/62 mmHg. Pulse is 50/min. His face and neck are flushed and sweating, and the skin of the abdomen and legs is pale and cool. The suprapubic area is distended. Neurologic examination shows no new deficits. He has been seated upright, and his clothing has been loosened. Which of the following is the most appropriate next step?",
+"opts": ["Intravenous atropine", "Irrigation or replacement of the urinary catheter", "Intravenous labetalol infusion", "Noncontrast CT of the head", "Placement in the supine position with legs raised"],
+"ans": 1,
+"interp": "SCI <b>ที่/เหนือ T6</b> + ปวดหัวตุบ ๆ ความดันพุ่งจาก 104 เป็น 214 + <b>หัวใจช้า</b> + แดงเหงื่อออกเหนือระดับบาดเจ็บ ซีดเย็นใต้ระดับ → <b>autonomic dysreflexia</b> · ตัวกระตุ้นคือ<b>กระเพาะปัสสาวะโป่งจากสายอุดตัน</b> → นั่งตัวตรงแล้ว ขั้นต่อไป<b>แก้สายสวนทันที</b>",
+"why": "สิ่งกระตุ้นใต้ระดับบาดเจ็บ (กระเพาะปัสสาวะ ~80%, ลำไส้/อุจจาระอัด, แผลกดทับ เล็บขบ) ส่งสัญญาณขึ้นไขสันหลัง → กระตุ้น<b>sympathetic T5–L2 (splanchnic)</b> ปล่อย norepinephrine หดหลอดเลือดช่องท้อง · สมองส่งสัญญาณยับยั้งลงผ่านรอยโรคไม่ได้ ความดันจึงพุ่งไม่หยุด · baroreceptor ทำงานผ่าน CN IX, X → <b>bradycardia + หลอดเลือดขยายเหนือรอยโรค</b> (แดง เหงื่อ คัดจมูก) (สรีรวิทยา/ประสาทกายวิภาค ปี 1–2) · บาดเจ็บใต้ T6 splanchnic ยังถูกควบคุมจึงไม่ค่อยเกิด · <b>ความดันพื้นฐานของผู้ป่วยต่ำ (90–110) → เพิ่ม ≥ 20–40 mmHg ก็นับ</b> 150 อาจอันตรายแล้ว · ลำดับ: <b>นั่งตัวตรงห้อยขา (ลดความดันจาก orthostasis) → คลายเสื้อผ้า/เข็มขัด → ตรวจสายสวน (หัก พับ อุด → ล้าง ≤ 10–15 mL หรือเปลี่ยน ใช้เจลยาชา) → ล้วงตรวจอุจจาระด้วยเจลยาชา → ตรวจผิวหนัง</b> วัดความดันทุก 2–5 นาที · SBP ยัง ≥ 150 ระหว่างหาเหตุ → ยาเร็วและสั้น: nitroglycerin paste (ห้ามถ้าใช้ PDE-5 inhibitor), captopril, hydralazine · ปล่อยไว้ → เลือดออกในสมอง ชัก น้ำท่วมปอด · (Consortium for Spinal Cord Medicine 2020: <b>จัดท่านั่ง คลายสิ่งรัด หาและแก้สิ่งกระตุ้นโดยเริ่มที่ระบบปัสสาวะ แล้วใช้ยาเมื่อ SBP ยังเกิน 150</b>)",
+"wrong": {
+"A": "หัวใจช้าเป็นผลสะท้อนจากความดันสูง atropine ตัดกลไกป้องกันทำให้ความดันสูงขึ้น · จะถูกถ้าผู้ป่วยอีกรายบาดเจ็บไขสันหลัง C4 วันที่ 2 ดูดเสมหะแล้วชีพจร 32 ความดัน 70/40 — atropine IV",
+"C": "ยังไม่แก้ต้นเหตุ ออกฤทธิ์นาน พอแก้สายสวนแล้วความดันตกได้ และ β-blockade ซ้ำเติมหัวใจช้า · จะถูกถ้าผู้ป่วยอีกรายเป็น aortic dissection ความดัน 206/110 ชีพจร 108 — labetalol IV",
+"D": "ไม่มีอาการใหม่ทางระบบประสาท การส่ง CT ทำให้แก้ต้นเหตุช้า · จะถูกถ้าผู้ป่วยอีกรายแก้สิ่งกระตุ้นแล้วความดันปกติ แต่ซึมลงและแขนซ้ายอ่อนแรงใหม่ — noncontrast CT ของศีรษะ",
+"E": "นอนราบยกขาเพิ่มเลือดกลับและความดันในสมอง · จะถูกถ้าผู้ป่วยอีกรายบาดเจ็บไขสันหลัง ลุกนั่งแล้วหน้ามืด ความดัน 62/40 — นอนหงายยกขา (orthostatic hypotension)"
+},
+"trap": "ความดัน 214 แล้วรีบให้ยาลดความดันหยด — <b>SCI ≥ T6 + ปวดหัว + ความดันพุ่ง = นั่ง แล้วไล่สายสวน ก่อนยา</b>",
+"summary": [
+"เกิดใน SCI ระดับ T6 ขึ้นไป หลังพ้น spinal shock",
+"เหนือรอยโรค: แดง เหงื่อ ปวดหัว คัดจมูก · ใต้รอยโรค: ซีด เย็น ขนลุก",
+"นั่ง → คลาย → กระเพาะปัสสาวะ → ลำไส้ → ผิวหนัง",
+"SBP ≥ 150 ยังอยู่ → nitroglycerin paste/captopril",
+"ถาม PDE-5 inhibitor ก่อนให้ nitrate",
+"เฝ้าอย่างน้อย 2 ชม. หลังหาย · ให้บัตรเตือนและสอนผู้ดูแล",
+"ตั้งครรภ์/คลอดใน SCI สูง: ใช้ epidural ป้องกัน"
+],
+"opinion": "เห็นด้วยกับคำตอบ B ความมั่นใจสูง — โจทย์บอกต้นเหตุชัดและทำท่านั่งแล้ว · ถ้าแก้สายใช้เวลา ให้ทา nitroglycerin ไปพร้อมกันได้",
+"mnemonic": "<b>'SIT: Sit up, Inspect catheter, Then bowel — drugs if SBP &gt; 150'</b>",
+"guide": "Krassioukov A, et al. Evaluation and Management of Autonomic Dysreflexia and Other Autonomic Dysfunctions: Preventing the Highs and Lows (Consortium for Spinal Cord Medicine, Clinical Practice Guideline 2020)",
+"variants": [
+"เปลี่ยนสายสวนแล้วปัสสาวะออก 900 mL ความดันยัง 170/100 → ทาเจล lidocaine แล้วตรวจอุจจาระอัด",
+"SCI T4 กำลังส่องกล้องกระเพาะปัสสาวะ ความดัน 190/110 → หยุด ปล่อยน้ำออก นั่งขึ้น",
+"SCI C5 ใหม่ 6 ชม. ความดัน 78/42 ชีพจร 48 ผิวอุ่น → neurogenic shock ไม่ใช่ dysreflexia"
+],
+"src": "Unit 2.2 Emergency · Autonomic dysreflexia from blocked catheter → relieve bladder distension · Treatment · ปี 4–5 (Rehab / Med Neuro / EM) + ประสาทกายวิภาค ปี 1–2",
+"tags": ["2.2 Emergency", "2.3.6 Nervous system", "2.3.9 Circulatory", "2.3.14 Genitourinary", "2 Organ-system disorders", "2.3 Diseases by system"]
+}
+]

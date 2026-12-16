@@ -1,0 +1,341 @@
+[
+{
+"n": 311,
+"stem": "A 67-year-old man is in the coronary care unit on the second day after a large anterior myocardial infarction. He suddenly becomes confused and clammy. Blood pressure is 72/40 mmHg, pulse is 28/min, and oxygen saturation is 95% with supplemental oxygen. The monitor shows regular P waves at 88/min with no relation to wide QRS complexes at 28/min. Atropine, 1 mg intravenously, has been given three times without any change in heart rate. Serum potassium is 4.1 mEq/L, and he takes no β-blocker or calcium channel blocker. The catheterization team will need about 40 minutes to place a transvenous wire. Which of the following is the most appropriate next step?",
+"opts": ["Intravenous adenosine", "Transcutaneous pacing", "Intravenous lidocaine", "Synchronized cardioversion", "A further 1-mg dose of atropine"],
+"ans": 1,
+"interp": "<b>complete heart block + QRS กว้าง 28 ครั้ง/นาที</b> หลัง anterior MI + ความดันตก ซึม · atropine ครบ <b>3 mg (สูงสุด)</b> ไม่ตอบสนอง K ปกติ → <b>transcutaneous pacing (TCP) ทันที เป็นสะพานไป transvenous pacing</b> · ให้ยาแก้ปวด/sedation และยืนยัน mechanical capture ด้วยชีพจร",
+"why": "anterior MI (LAD) ทำลาย septum ที่มี bundle branch → block <b>ใต้ AV node (infranodal)</b> escape มาจาก ventricle จึงช้า QRS กว้าง ไม่เสถียร เสี่ยง asystole · atropine ยับยั้ง vagus ซึ่งเลี้ยง SA/AV node แต่แทบไม่ถึง His–Purkinje จึง<b>ไม่ได้ผลใน block ระดับต่ำ</b> (กายวิภาค/เภสัช ปี 1–2) · ต่างจาก inferior MI (RCA เลี้ยง AV node): block ชั่วคราว QRS แคบ ตอบสนอง atropine มักหายเอง · วิธี TCP: แผ่นหน้า–หลัง ตั้ง 60–80 ครั้ง/นาที เพิ่มกระแสจนได้ capture (QRS กว้าง + T ตามทุก spike) แล้วเพิ่มอีก 5–10 mA · <b>ดูชีพจรที่ femoral หรือ pleth/arterial line</b> เพราะกล้ามเนื้อคอกระตุกหลอกได้ · ระหว่างเตรียมหรือ pace ไม่ติด → dopamine 5–20 μg/kg/min หรือ epinephrine 2–10 μg/min หยด · infranodal block ถาวรหลัง MI → ใส่ permanent pacemaker · (AHA 2025: <b>bradycardia ไม่คงที่และดื้อต่อยา ใส่ temporary transvenous pacing สมเหตุผล (2a) · ไม่ตอบสนอง atropine ใช้ TCP หรือ epinephrine/dopamine หยดได้ระหว่างเตรียม (2b)</b>)",
+"wrong": {
+"A": "adenosine กด AV node ทำให้ block แย่ลง · จะถูกถ้าผู้ป่วยอีกรายใจสั่น ชีพจร 190 QRS แคบสม่ำเสมอ ความดันปกติ ทำ modified Valsalva แล้วไม่หยุด — adenosine IV",
+"C": "QRS กว้างที่ช้าคือ escape rhythm ซึ่งเป็นจังหวะเดียวที่เลี้ยงชีวิต lidocaine อาจทำให้ asystole · จะถูกถ้าผู้ป่วยอีกรายเป็น VF ช็อก 3 ครั้งและได้ epinephrine แล้วยังเป็น VF ไม่มี amiodarone — lidocaine IV",
+"D": "cardioversion ใช้กับหัวใจเต้นเร็ว · จะถูกถ้าผู้ป่วยอีกรายชีพจร 188 QRS กว้างสม่ำเสมอ มีชีพจร ความดัน 74/42 ซึม — synchronized cardioversion",
+"E": "ครบขนาดสูงสุด 3 mg แล้ว และ block อยู่ใต้ AV node · จะถูกถ้าผู้ป่วยอีกรายเป็น inferior MI sinus bradycardia 38 ความดัน 80/50 ได้ atropine 1 mg ครั้งเดียว ชีพจรขึ้นเป็น 48 แต่ยังเวียนศีรษะ — atropine 1 mg ซ้ำ"
+},
+"trap": "ให้ atropine ซ้ำไปเรื่อย ๆ หรือให้ lidocaine เพราะ QRS กว้าง — <b>anterior MI + CHB = block ใต้ node: pace</b>",
+"summary": [
+"bradycardia ไม่คงที่: atropine 1 mg ทุก 3–5 นาที สูงสุด 3 mg → TCP และ/หรือ dopamine/epinephrine → transvenous",
+"Mobitz II และ CHB QRS กว้าง: เตรียม pace ตั้งแต่แรก",
+"inferior MI: AV node, QRS แคบ, ชั่วคราว · anterior MI: His–Purkinje, QRS กว้าง, พยากรณ์แย่",
+"electrical capture ต้องมี mechanical capture",
+"TCP เจ็บ → fentanyl/midazolam ขนาดน้อยตามความดัน",
+"หาสาเหตุอื่น: hyperK, β-blocker/CCB, digoxin, hypothermia, Lyme",
+"CHB ถาวรหรือ Mobitz II → permanent pacemaker"
+],
+"opinion": "เห็นด้วยกับคำตอบ B ความมั่นใจสูง — ยารอได้แต่ escape 28 ครั้ง/นาทีรอไม่ได้ · dopamine/epinephrine ไม่อยู่ในช้อย ใช้พร้อมกันได้ถ้า pace ไม่ติด",
+"mnemonic": "<b>'Low block, Low atropine effect → Pace'</b>",
+"guide": "AHA. Part 9: Adult Advanced Life Support: 2025 AHA Guidelines for CPR and ECC (Circulation 2025;152(suppl 2):S538–S577); Kusumoto FM, et al. 2018 ACC/AHA/HRS Guideline on Bradycardia and Cardiac Conduction Delay (Circulation 2019;140:e382–e482)",
+"variants": [
+"TCP spike ครบทุกครั้งแต่ไม่มี QRS ตาม → เพิ่มกระแส เปลี่ยนตำแหน่งแผ่นเป็นหน้า–หลัง แก้กรด/hypoxia",
+"inferior MI วันที่ 1 Wenckebach ชีพจร 54 ความดัน 124/76 → เฝ้าดู ไม่ต้อง pace",
+"ปลูกถ่ายหัวใจแล้ว ชีพจร 34 ความดันตก → atropine ไม่ได้ผลเพราะไม่มีเส้นประสาท vagus: epinephrine หยด/pace"
+],
+"src": "Unit 2.2 Emergency · Infranodal complete heart block after anterior MI, atropine failure → transcutaneous pacing · Treatment · ปี 4–5 (Med Cardio / EM) + กายวิภาค/เภสัช ปี 1–2",
+"tags": ["2.2 Emergency", "2.3.9 Circulatory", "2 Organ-system disorders", "2.3 Diseases by system"]
+},
+{
+"n": 312,
+"stem": "A 38-year-old man with a bicuspid aortic valve comes to the emergency department because of severe dyspnea that began this morning. He has had fever and chills for 10 days. Temperature is 38.9°C, pulse 128/min, respiratory rate 34/min, blood pressure 94/56 mmHg, and oxygen saturation 86% on room air. There are splinter hemorrhages under several fingernails. The first heart sound is soft. A short, low-pitched diastolic murmur is heard along the left sternal border, and there is no thrill. Crackles are heard throughout both lungs. ECG shows sinus tachycardia with a PR interval of 260 ms; it was 150 ms last year. Chest radiograph shows pulmonary edema with a normal heart size. Which of the following is the most likely cause of his acute deterioration?",
+"opts": ["Chordal rupture with acute mitral regurgitation", "Purulent pericarditis with cardiac tamponade", "Septic pulmonary emboli", "Acute severe aortic regurgitation", "Progression to critical aortic stenosis"],
+"ans": 3,
+"interp": "bicuspid valve + ไข้ 10 วัน + splinter hemorrhage → infective endocarditis · น้ำท่วมปอดทันที ช็อก + <b>diastolic murmur สั้นเบา + S1 เบา + หัวใจไม่โต + pulse pressure ไม่กว้าง</b> → <b>acute severe aortic regurgitation</b> · <b>PR ยาวขึ้นใหม่ → สงสัย perivalvular (root) abscess จนกว่า TEE จะตัดออก</b> → echo (TEE), ยาปฏิชีวนะ และ<b>ผ่าตัดลิ้นฉุกเฉินภายใน 24 ชม.</b>",
+"why": "ลิ้นทะลุ/ขาด → เลือดไหลย้อนเข้า LV ที่<b>ยังไม่ขยาย (compliance ปกติ)</b> → LVEDP พุ่งจนเท่า aortic diastolic pressure (สรีรวิทยา pressure–volume ปี 1–2) → (1) ความต่างความดันหมดเร็ว <b>murmur สั้นและเบา</b> (2) mitral ปิดก่อนเวลา <b>S1 เบา</b> (3) stroke volume สุทธิลด จึง<b>ไม่มี wide pulse pressure, water-hammer หรือ Corrigan</b> แบบเรื้อรัง (4) LA pressure สูง น้ำท่วมปอดทันที · aortic annulus อยู่ติด AV node/His → ฝีลามทำ PR ยาวจน complete heart block: <b>ตรวจ ECG ทุกวันในผู้ป่วย IE ลิ้น aortic</b> · การพยุง: nitroprusside ลด afterload ถ้าความดันพอ ± dobutamine · <b>ห้าม IABP</b> (พองช่วง diastole เพิ่มเลือดย้อน) · <b>เลี่ยง β-blocker</b> เพราะ diastole ยาวขึ้นเลือดย้อนมากขึ้นและตัดการชดเชยด้วยชีพจร · แยก aortic dissection type A เสมอถ้าเจ็บอกแบบฉีก · (ESC 2023: <b>IE ที่ลิ้นรั่วเฉียบพลันรุนแรงจนน้ำท่วมปอดดื้อยาหรือ cardiogenic shock ให้ผ่าตัดฉุกเฉินภายใน 24 ชม.</b>)",
+"wrong": {
+"A": "acute MR เป็น systolic murmur ที่ apex ไม่ใช่ diastolic ที่ขอบกระดูกอก · จะถูกถ้าผู้ป่วยอีกรายเป็น mitral valve prolapse เหนื่อยทันที early systolic murmur ที่ apex ร้าวไปรักแร้ น้ำท่วมปอด echo พบ flail leaflet — chordal rupture with acute mitral regurgitation",
+"B": "tamponade ปอดใส หลอดเลือดดำคอโป่ง เสียงหัวใจเบา ไม่มี murmur · จะถูกถ้าผู้ป่วยอีกรายเป็น <i>S. aureus</i> bacteremia ความดัน 84/60 pulsus paradoxus หลอดเลือดดำคอโป่ง ปอดใส หัวใจโตรูปขวดน้ำ — purulent pericarditis with cardiac tamponade",
+"C": "septic emboli มาจากลิ้น tricuspid เห็นก้อน/โพรงหลายจุดชายปอด ไม่ใช่น้ำท่วมปอด · จะถูกถ้าผู้ป่วยอีกรายฉีดเฮโรอีน ไข้ เจ็บอกเวลาหายใจ ไอเป็นเลือด ฟิล์มพบก้อนมีโพรงหลายตำแหน่ง holosystolic murmur ดังขึ้นเมื่อหายใจเข้า — septic pulmonary emboli",
+"E": "AS ค่อย ๆ แย่เป็นปี murmur เป็น systolic ejection ร้าวไปคอ · จะถูกถ้าผู้ป่วยอีกราย 72 ปี เหนื่อยและหน้ามืดเวลาออกแรง 6 เดือน crescendo–decrescendo murmur ชีพจรขึ้นช้า — progression to critical aortic stenosis"
+},
+"trap": "มองหา wide pulse pressure และ murmur ยาวแบบ AR เรื้อรัง — <b>AR เฉียบพลัน: murmur สั้นเบา pulse pressure ปกติ น้ำท่วมปอด + ช็อก</b>",
+"summary": [
+"สาเหตุ acute AR: IE, aortic dissection type A, บาดเจ็บทรวงอก, ลิ้นเทียมเสีย",
+"สัญญาณ: S1 เบา, early diastolic murmur สั้น, หัวใจไม่โต, mitral ปิดก่อนเวลาบน echo",
+"PR ยาวขึ้นใหม่ใน IE ลิ้น aortic → สงสัย root abscess จนกว่า TEE จะตัดออก",
+"IE: Duke-ISCVID 2023 · เพาะเชื้อ ≥ 2–3 ชุดก่อนยา · TEE",
+"ผ่าตัด: หัวใจล้มเหลว · ติดเชื้อคุมไม่ได้/abscess · ป้องกัน emboli",
+"ห้าม IABP · เลี่ยง β-blocker และ bradycardia",
+"empiric ลิ้นธรรมชาติ: ESC 2023 ใช้ ampicillin + ceftriaxone (± gentamicin ตามสูตร) · เสี่ยง MRSA เพิ่ม vancomycin · ปรับตามเชื้อ"
+],
+"opinion": "เห็นด้วยกับคำตอบ D ความมั่นใจสูง — โจทย์ให้ทั้ง murmur ช่วง diastole และหลักฐานฝีที่ราก aortic · ห้ามรอให้ยาปฏิชีวนะครบก่อนผ่าตัดเพราะช็อกแล้ว",
+"mnemonic": "<b>'Acute AR = Abrupt, Abbreviated murmur, Absent wide pulse pressure, Avoid IABP'</b>",
+"guide": "Delgado V, et al. 2023 ESC Guidelines for the management of endocarditis (Eur Heart J 2023;44:3948–4042)",
+"variants": [
+"IE ลิ้น aortic วันที่ 4 ECG เป็น complete heart block ความดัน 100/60 → temporary pacing + ผ่าตัดด่วนเพราะ root abscess",
+"AR เรื้อรังไม่มีอาการ LVEF 48% LV end-systolic diameter 54 mm → นัดผ่าตัดเปลี่ยนลิ้น",
+"IE ลิ้น mitral อ่อนแรงซีกขวาเฉียบพลัน CT ไม่มีเลือดออก → septic embolic stroke: ไม่ให้ alteplase พิจารณา thrombectomy"
+],
+"src": "Unit 2.2 Emergency · Acute severe aortic regurgitation from infective endocarditis · Diagnosis · ปี 4–5 (Med Cardio / ID) + สรีรวิทยา ปี 1–2",
+"tags": ["2.2 Emergency", "2.3.9 Circulatory", "2.3.1 Infectious & parasitic", "2 Organ-system disorders", "2.3 Diseases by system"]
+},
+{
+"n": 313,
+"stem": "A 54-year-old man collapses at a shopping mall. A bystander starts cardiopulmonary resuscitation immediately, and ventricular fibrillation is terminated with the second shock; spontaneous circulation returns 12 minutes after the collapse. On arrival at a hospital with a catheterization laboratory he remains unresponsive and is intubated. Temperature is 36.2°C, pulse 96/min, and blood pressure 104/66 mmHg with low-dose norepinephrine. Oxygen saturation is 96%. The pupils react to light. An ECG recorded 20 minutes after return of circulation shows 4-mm ST-segment elevation in leads V1 through V4. CT of the head shows no hemorrhage. Which of the following is the most appropriate next step?",
+"opts": ["Intravenous tenecteplase", "Cooling to 33°C for 24 hours before other treatment", "Immediate coronary angiography", "Electroencephalography to predict neurologic outcome", "Placement of an implantable cardioverter–defibrillator"],
+"ans": 2,
+"interp": "VF arrest มีคนเห็น + ROSC 12 นาที + <b>ECG 20 นาทีหลัง ROSC ยัง ST ยก V1–V4</b> → anterior STEMI เป็นสาเหตุ → <b>สวนหัวใจและเปิดหลอดเลือดทันที แม้ยังไม่รู้สึกตัว</b> ทำคู่กับการควบคุมอุณหภูมิ (กันไข้ ≤ 37.5°C) ไม่ต้องรอให้ตื่น",
+"why": "ST ยกหลัง ROSC ทำนายหลอดเลือดอุดตันเฉียบพลันได้ราว 85% · ECG ใน 8–10 นาทีแรกหลัง ROSC หลอกได้ (ขาดเลือดทั่วหัวใจ + epinephrine) → <b>ทำซ้ำเมื่อพ้นช่วงนั้น</b> · <b>อาการโคม่าใน 72 ชม. แรกไม่ใช่เหตุผลงดสวนหัวใจ</b> เพราะยังพยากรณ์สมองไม่ได้ ถูกรบกวนจากยานอนหลับและอุณหภูมิ · ในโจทย์มีปัจจัยดี: มีผู้เห็น CPR ทันที shockable ROSC เร็ว รูม่านตาตอบสนอง · <b>ไม่มี ST ยก + คงที่ → ไม่ต้องสวนฉุกเฉิน</b> (COACT, TOMAHAWK ไม่ต่างจากรอ) แต่ควรสวนก่อนกลับบ้านถ้าสงสัยเหตุหัวใจ · เป้าหลัง ROSC: MAP ≥ 65, SpO₂ 90–98%, PaCO₂ 35–45, glucose 140–180 mg/dL, ป้องกันไข้ · สมอง: reperfusion injury จาก Ca²⁺/free radical (พยาธิสรีรวิทยา ปี 2–3) · พยากรณ์สมองแบบหลายวิธีร่วมกัน ≥ 72 ชม. · (AHA 2025: <b>สวนหัวใจฉุกเฉินเมื่อ ST ยกต่อเนื่อง Class 1 รวมผู้ที่ยังไม่รู้สึกตัว · ERC/ESICM 2025 ให้ลำดับความสำคัญเช่นกันเมื่อ ST ยกชัดหรือไหลเวียน/ไฟฟ้าหัวใจไม่คงที่</b>)",
+"wrong": {
+"A": "มีห้องสวนพร้อม PCI ดีกว่า และ CPR/ใส่ท่อเพิ่มเสี่ยงเลือดออก · จะถูกถ้าผู้ป่วยอีกรายเจ็บอก 2 ชม. ST ยก V1–V4 รู้สึกตัวดี อยู่โรงพยาบาลที่ไปถึงห้องสวนต้องใช้เวลาเกิน 3 ชม. ไม่มีข้อห้าม — tenecteplase IV",
+"B": "การทำให้เย็น 33°C ไม่ดีกว่าป้องกันไข้ (TTM2) และไม่ควรเลื่อนการเปิดหลอดเลือด · ไม่มีสถานการณ์ใดที่ควรรอ cooling ครบ 24 ชม. ก่อนรักษาสาเหตุของหัวใจหยุดเต้น เพราะควบคุมอุณหภูมิทำคู่กับการรักษาอื่นได้",
+"D": "ทำ EEG หาการชักได้แต่ไม่ใช่สิ่งแรก และยังเร็วเกินไปที่จะพยากรณ์ · จะถูกถ้าผู้ป่วยอีกรายเปิดหลอดเลือดแล้ว หลัง ROSC 80 ชม. หยุดยานอนหลับ 24 ชม. ยังโคม่า motor score 2 — EEG ร่วมกับ SSEP และ NSE",
+"E": "VF จาก STEMI เฉียบพลันใน 48 ชม. แรกเป็นสาเหตุที่แก้ได้ ไม่ใช่ข้อบ่งชี้ ICD · จะถูกถ้าผู้ป่วยอีกราย 46 ปี รอดจาก VF หลอดเลือดหัวใจปกติ เป็น hypertrophic cardiomyopathy ฟื้นสติดี — implantable cardioverter–defibrillator"
+},
+"trap": "ยังไม่ตื่นจึงรอดูสมองก่อนสวนหัวใจ — <b>ST ยกหลัง ROSC = ไปห้องสวนทันที · พยากรณ์สมองทีหลัง ≥ 72 ชม.</b>",
+"summary": [
+"หลัง ROSC: 12-lead ECG ซ้ำเมื่อพ้น ~8–10 นาที",
+"ST ยก หรือช็อก/หัวใจเต้นผิดจังหวะซ้ำ → สวนฉุกเฉิน",
+"ไม่มี ST ยกและคงที่ → หาเหตุอื่น (CT หัวถึงเชิงกราน) สวนภายหลัง",
+"MAP ≥ 65 · SpO₂ 90–98% · PaCO₂ ปกติ · ไม่มีไข้",
+"hypothermia 33°C ไม่จำเป็นทุกราย ป้องกันไข้ ≤ 37.5°C",
+"ชัก/myoclonus → EEG + ยากันชัก",
+"พยากรณ์ ≥ 72 ชม. หลายวิธี ไม่ใช้ตัวเดียว"
+],
+"opinion": "เห็นด้วยกับคำตอบ C ความมั่นใจสูง — CT สมองทำแล้วและไม่มีข้อห้ามยาต้านลิ่มเลือด · รายที่ arrest นาน ไม่มีคนเห็น pH ต่ำมาก ต้องชั่งใจเป็นรายบุคคล",
+"mnemonic": "<b>'ROSC + ST up → Cath up, even if eyes are shut'</b>",
+"guide": "AHA. Part 11: Post–Cardiac Arrest Care: 2025 AHA Guidelines for CPR and ECC (Circulation 2025); Nolan JP, et al. ERC and ESICM Guidelines 2025: Post-resuscitation care (Intensive Care Med 2025;51:2213–2288)",
+"variants": [
+"ROSC จาก PEA, ECG S1Q3T3 RV โตกว่า LV บน echo → PE: CTPA/thrombolysis ไม่ใช่สวนหัวใจ",
+"ROSC ได้ 4 นาที ST ยก 1 mm หลายลีดไม่ตรงหลอดเลือด ช็อกหลายครั้ง → ทำ ECG ซ้ำก่อนตัดสิน",
+"หลังเปิด LAD แล้ว 12 ชม. ไข้ 38.3°C ยังโคม่า → ลดไข้ด้วยยา/เครื่องควบคุมอุณหภูมิ ≤ 37.5°C"
+],
+"src": "Unit 2.2 Emergency · ROSC after VF with persistent ST elevation → immediate coronary angiography · Treatment · ปี 4–5 (Med Cardio / EM)",
+"tags": ["2.2 Emergency", "2.3.9 Circulatory", "2 Organ-system disorders", "2.3 Diseases by system"]
+},
+{
+"n": 314,
+"stem": "A 58-year-old man develops generalized urticaria, vomiting, and lightheadedness 5 minutes after the start of an intravenous ceftriaxone infusion. He has essential tremor, for which he takes propranolol, 160 mg daily. The ceftriaxone is stopped, and he is given three intramuscular doses of epinephrine at 5-minute intervals, 100% oxygen, and 3 L of crystalloid. An epinephrine infusion is started and increased. Ten minutes later, blood pressure is 70/38 mmHg, pulse 56/min, and oxygen saturation 95%. There is no stridor, and the lungs have only faint wheezes. Which of the following is the most appropriate medication to give next?",
+"opts": ["Diphenhydramine", "Hydrocortisone", "Calcium gluconate", "Nebulized salbutamol", "Glucagon"],
+"ans": 4,
+"interp": "anaphylaxis ช็อก ได้ epinephrine IM 3 ครั้ง + หยด + สารน้ำ 3 L แล้วยังไม่ดี และ<b>ชีพจร 56 ทั้งที่ช็อกและได้ epinephrine</b> + กิน <b>propranolol</b> → β-receptor ถูกปิด → <b>glucagon 1–5 mg IV ช้า ๆ ใน 5 นาที</b> แล้วหยด 5–15 μg/min โดยให้ epinephrine ต่อ",
+"why": "epinephrine ช่วยผ่าน α₁ (หดหลอดเลือด) β₁ (บีบหัวใจ) β₂ (ขยายหลอดลม หยุด mast cell) · propranolol ปิด β₁/β₂ → หัวใจไม่เร่ง หลอดลมยังตีบ และ α เด่นฝ่ายเดียว · <b>glucagon receptor อยู่แยกจาก β-receptor แต่กระตุ้น Gs → adenylyl cyclase → cAMP เหมือนกัน</b> จึงข้ามการปิดกั้นได้ เพิ่มแรงบีบและอัตราหัวใจ (เภสัช/ชีวเคมี ปี 2) · β-blocker ทำให้ anaphylaxis รุนแรงขึ้นและดื้อต่อการรักษา · ผลข้างเคียงสำคัญคือ<b>อาเจียน</b> → ระวังสำลัก จัดท่า เตรียมดูด/ใส่ท่อในรายที่ซึม และน้ำตาลสูง K ต่ำ · หลักฐานเป็นรายงานผู้ป่วย จึงใช้เสริมไม่ใช่แทน epinephrine · อื่น ๆ เมื่อดื้อ: เพิ่มสารน้ำ, vasopressin, ECMO · antihistamine/steroid รักษาผื่นและไม่แก้ช็อก · หลังหาย: ปรึกษาเปลี่ยน β-blocker, บันทึกแพ้ยา, tryptase ที่ 1–2 ชม. (ไม่เกิน 4 ชม.) · (AAAAI/ACAAI 2023: <b>ยังให้ epinephrine เป็นยาหลักเสมอแม้ผู้ป่วยได้ β-blocker</b> · RCUK 2021 ระบุ glucagon เป็นตัวเลือกเมื่อไม่ตอบสนองในผู้ได้ β-blocker)",
+"wrong": {
+"A": "H1 antihistamine บรรเทาคัน ไม่แก้ช็อก และชนิดง่วงทำให้ความดันตกเพิ่ม · จะถูกถ้าผู้ป่วยอีกรายกินกุ้งแล้วมีลมพิษทั่วตัว คันมาก ไม่มีอาการระบบอื่น ความดัน 122/78 — diphenhydramine",
+"B": "steroid ออกฤทธิ์หลายชั่วโมงและไม่พบว่าป้องกันอาการระลอกสอง · จะถูกถ้าผู้ป่วยอีกรายกิน prednisolone ประจำมา 2 ปี หยุดยาเอง 3 วัน ติดเชื้อ ความดัน 78/44 glucose 58 — hydrocortisone 100 mg IV",
+"C": "Ca ใช้ในพิษ calcium channel blocker หรือ hyperK ไม่ใช่ β-blockade ใน anaphylaxis · จะถูกถ้าผู้ป่วยอีกรายไตวาย K 7.4 QRS กว้าง ชีพจร 40 — calcium gluconate IV",
+"D": "salbutamol เป็น β₂-agonist ซึ่งถูก propranolol ปิดกั้นเช่นกัน และปัญหาหลักคือช็อก · จะถูกถ้าผู้ป่วยอีกรายเป็น anaphylaxis ได้ epinephrine IM แล้วความดันปกติ 118/70 แต่ยังมี wheeze ชัด ไม่ได้กิน β-blocker — nebulized salbutamol"
+},
+"trap": "ให้ antihistamine กับ steroid ขนาดเพิ่มเพราะยังไม่ดีขึ้น — <b>ช็อกดื้อ epinephrine + ชีพจรช้า + กิน β-blocker = glucagon</b>",
+"summary": [
+"anaphylaxis: epinephrine IM 0.5 mg ทุก 5 นาที → ดื้อ ≥ 2 ครั้ง: หยด epinephrine + สารน้ำเร็ว",
+"ได้ β-blocker: glucagon 1–5 mg IV ใน 5 นาที → 5–15 μg/min · เด็ก 20–30 μg/kg (สูงสุด 1 mg)",
+"glucagon: Gs/cAMP ไม่ผ่าน β-receptor",
+"ระวังอาเจียน/สำลัก น้ำตาลสูง",
+"ชีพจรไม่เร็วในช็อก → ถามยา β-blocker, CCB, digoxin",
+"tryptase 1–2 ชม. หลังเริ่ม เทียบค่าพื้นฐาน ≥ 24 ชม.",
+"แพ้ ceftriaxone รุนแรง → เลี่ยง cephalosporin ที่ side chain R1 เหมือนกัน เช่น cefotaxime, cefepime"
+],
+"opinion": "เห็นด้วยกับคำตอบ E ความมั่นใจสูง — ชีพจร 56 ขณะหยด epinephrine เป็นเบาะแสที่ชัด · ต้องให้ต่อเนื่องกับ epinephrine ไม่ใช่เปลี่ยนแทน",
+"mnemonic": "<b>'Beta Blocked? Bypass with Glucagon (Gs)'</b>",
+"guide": "Golden DBK, et al. Anaphylaxis: A 2023 practice parameter update (Ann Allergy Asthma Immunol 2024;132:124–176); Resuscitation Council UK. Emergency treatment of anaphylaxis: Guidelines for healthcare providers (2021)",
+"variants": [
+"ผู้ป่วยกิน metoprolol จะเริ่มฉีดวัคซีนภูมิแพ้ (allergen immunotherapy) → ทบทวนความเสี่ยงและเปลี่ยนยาก่อนถ้าทำได้",
+"ระหว่างดมยาสลบ หลังได้ rocuronium ความดัน 50/30 airway pressure สูง ไม่มีผื่น → perioperative anaphylaxis: epinephrine IV titrate",
+"ฉีด glucagon 3 mg เร็วในรายที่ซึม อาเจียนแล้ว SpO₂ ตก → สำลัก: ดูดเสมหะ ใส่ท่อช่วยหายใจ"
+],
+"src": "Unit 2.2 Emergency · Refractory anaphylaxis in a patient taking a β-blocker → glucagon · Treatment · ปี 4–5 (EM / Allergy) + เภสัช/ชีวเคมี ปี 2",
+"tags": ["2.2 Emergency", "2.3.3 Blood & immune", "2.3.19 External causes", "2 Organ-system disorders", "2.3 Diseases by system"]
+},
+{
+"n": 315,
+"stem": "A 23-year-old woman with asthma is being treated in the emergency department for severe shortness of breath. One hour ago she could speak only single words; diffuse wheezes were heard, and respiratory rate was 36/min. She has received oxygen, three doses of nebulized salbutamol with ipratropium, and intravenous hydrocortisone. She now appears sleepy and is no longer trying to sit forward. Respiratory rate is 26/min, pulse 134/min, and oxygen saturation 92% with 40% oxygen. Breath sounds are faint bilaterally with little wheezing. Arterial blood gas analysis shows pH 7.38, PaCO₂ 42 mmHg, and bicarbonate 24 mEq/L. Which of the following is the most accurate interpretation of the blood gas findings?",
+"opts": ["Impending ventilatory failure from fatigue", "Adequate response to treatment", "Compensated chronic carbon dioxide retention", "Anxiety-related hyperventilation", "Metabolic acidosis with respiratory compensation"],
+"ans": 0,
+"interp": "หอบหืดรุนแรงควร<b>หายใจเร็วจน PaCO₂ ต่ำ (&lt; 35)</b> · ครั้งนี้ <b>PaCO₂ 42 'ปกติ' + ซึม + หายใจช้าลง + เสียงปอดเบา (silent chest)</b> → <b>กล้ามเนื้อหายใจกำลังหมดแรง = ใกล้ ventilatory failure</b> → เรียกทีม ICU/วิสัญญี ให้ MgSO₄ และเตรียมใส่ท่อ",
+"why": "PaCO₂ = VCO₂ × 0.863 / alveolar ventilation (สรีรวิทยา ปี 1) · ระยะแรก hypoxia/ความกลัวกระตุ้นให้หายใจมาก → PaCO₂ 25–35 pH สูง (respiratory alkalosis) · เมื่อหลอดลมตีบมากขึ้น dead space และ auto-PEEP เพิ่ม กล้ามเนื้อล้า alveolar ventilation ลด <b>PaCO₂ จึงไต่ขึ้น 'ผ่าน' ค่าปกติ</b> ก่อนสูงจริง → ค่าปกติเป็นภาพนิ่งของกราฟขาขึ้น · ลำดับ: 1) PaCO₂ ต่ำ pH สูง = ปานกลาง/รุนแรง 2) <b>PaCO₂ ปกติ = life-threatening</b> 3) PaCO₂ สูง pH ต่ำ = near-fatal · wheeze หายเพราะลมแทบไม่ผ่าน ไม่ใช่ดีขึ้น · ต้องอ่าน ABG คู่กับอาการเสมอ: ดีขึ้นจริง = พูดได้เป็นประโยค ตื่นดี เสียงลมเข้าดี PEF เพิ่ม · HCO₃⁻ 24 ไม่มีการชดเชยเรื้อรัง · ขั้นต่อไป: พ่น salbutamol ต่อเนื่อง, MgSO₄ 2 g IV ใน 20 นาที, ยกระดับไป ICU · ใส่ท่อเมื่อซึมมาก/หมดแรง/หยุดหายใจ: ketamine + rocuronium ท่อใหญ่ ตั้งอัตราหายใจช้า · (BTS/SIGN 2019: <b>PaCO₂ ปกติในหอบหืดเฉียบพลันรุนแรงจัดเป็นสัญญาณ life-threatening</b>)",
+"wrong": {
+"B": "ดีขึ้นจริงต้องตื่นดี พูดได้ ลมเข้าดี และ PEF เพิ่ม · จะถูกถ้าผู้ป่วยอีกรายหลังพ่นยา 1 ชม. พูดเป็นประโยค หายใจ 18 ครั้ง/นาที ลมเข้าดี SpO₂ 97% ห้องอากาศ PEF 78% PaCO₂ 39 — adequate response to treatment",
+"C": "คั่งเรื้อรัง PaCO₂ ต้องสูงและ HCO₃⁻ สูง · จะถูกถ้าผู้ป่วยอีกรายเป็น COPD อาการคงที่ pH 7.37 PaCO₂ 58 HCO₃⁻ 33 — compensated chronic carbon dioxide retention",
+"D": "hyperventilation ต้อง PaCO₂ ต่ำ pH สูง · จะถูกถ้าผู้ป่วยอีกรายชารอบปาก มือจีบ ปอดใส SpO₂ 100% pH 7.52 PaCO₂ 24 — anxiety-related hyperventilation",
+"E": "HCO₃⁻ ปกติ ไม่มี metabolic acidosis · จะถูกถ้าผู้ป่วยอีกรายเบาหวาน หายใจหอบลึก ปอดใส pH 7.18 PaCO₂ 20 HCO₃⁻ 7 — metabolic acidosis with respiratory compensation"
+},
+"trap": "ABG 'ปกติทุกค่า' และ wheeze หาย จึงคิดว่าดีขึ้น — <b>หอบหืดรุนแรง + PaCO₂ ปกติ + silent chest = กำลังหยุดหายใจ</b>",
+"summary": [
+"หอบหืดกำเริบปกติ: PaCO₂ ต่ำ pH สูง",
+"PaCO₂ 35–45 ในคนที่ยังหอบ = life-threatening · &gt; 45 = near-fatal",
+"life-threatening อื่น: silent chest, cyanosis, SpO₂ &lt; 92%, PEF &lt; 33%, ซึม, bradycardia, ความดันต่ำ",
+"ยกระดับ: MgSO₄, พ่นต่อเนื่อง, ICU, เตรียมใส่ท่อ",
+"ยานอนหลับเพื่อให้สงบโดยไม่พร้อมใส่ท่อ = อันตราย",
+"ใส่ท่อแล้ว: rate ช้า เวลาหายใจออกยาว ระวัง breath stacking",
+"VBG ใช้คัดกรองได้: PvCO₂ ≤ 45 แทบตัด hypercapnia"
+],
+"opinion": "เห็นด้วยกับคำตอบ A ความมั่นใจสูง — อาการซึมและเสียงปอดเบายืนยันการอ่านนี้ · ตัวเลขเดียวกันในคนที่ตื่นดีพูดได้จะแปลว่าดีขึ้น",
+"mnemonic": "<b>'A Normal CO₂ in a bad asthmatic is NOT normal'</b>",
+"guide": "BTS/SIGN 158. British guideline on the management of asthma (2019), Acute asthma severity; Global Initiative for Asthma. GINA Strategy Report 2026",
+"variants": [
+"หอบหืด 10 นาทีแรก pH 7.48 PaCO₂ 28 ตื่นดีพูดเป็นวลี → รุนแรงแต่ยังสู้ไหว: รักษาเต็มที่และตรวจซ้ำ",
+"หอบหืดเริ่มซึม หยุดหายใจเป็นช่วง → ใส่ท่อทันทีไม่รอ ABG",
+"หอบหืดพ่น salbutamol ต่อเนื่อง 4 ชม. ลมเข้าดีขึ้น แต่ lactate 6 pH 7.30 PaCO₂ 32 → lactic acidosis จาก β₂-agonist: ลดขนาดยา"
+],
+"src": "Unit 2.2 Emergency · Normal PaCO₂ in severe asthma — impending respiratory failure · Lab/Investigation · ปี 4–5 (Med Chest / EM) + สรีรวิทยา ปี 1",
+"tags": ["2.2 Emergency", "2.3.10 Respiratory", "2 Organ-system disorders", "2.3 Diseases by system"]
+},
+{
+"n": 316,
+"stem": "A 6-year-old boy weighing 20 kg is brought to the emergency department because of wheezing and breathlessness that have worsened since last night. He has asthma and uses a salbutamol inhaler as needed. He can speak only one or two words at a time. Temperature is 37.2°C, pulse 138/min, respiratory rate 44/min, and oxygen saturation 88% on room air. There are suprasternal and intercostal retractions and loud expiratory wheezes bilaterally. He is alert. Oxygen, a first dose of nebulized salbutamol, and oral prednisolone are given. Which of the following should be added to his treatment during the first hour?",
+"opts": ["Intravenous aminophylline", "Amoxicillin–clavulanate", "Oral montelukast", "Nebulized ipratropium", "Intravenous magnesium sulfate"],
+"ans": 3,
+"interp": "เด็ก 6 ปี หอบหืดกำเริบ<b>รุนแรง</b> (พูดได้ 1–2 คำ SpO₂ 88% retractions) ได้ O₂ + salbutamol + prednisolone แล้ว → <b>ผสม ipratropium 0.25–0.5 mg กับ salbutamol พ่นทุก 20 นาที × 3 ครั้งในชั่วโมงแรก</b> · ไม่ดีขึ้นหลังครบชั่วโมง จึงเพิ่ม MgSO₄ IV",
+"why": "salbutamol ขยายหลอดลมผ่าน β₂–cAMP · ipratropium ปิด <b>M₃ ที่กล้ามเนื้อเรียบหลอดลม</b> (ลด IP₃/Ca²⁺) และลดเสมหะ คนละกลไกจึงเสริมฤทธิ์ (เภสัช ปี 2) เป็น quaternary amine ดูดซึมน้อย ผลข้างเคียงต่ำ · meta-analysis ในเด็กอาการปานกลาง–รุนแรง: ลดการนอนโรงพยาบาลราว 1 ใน 4 ได้ประโยชน์เฉพาะ<b>ช่วงแรกที่ห้องฉุกเฉินแบบหลายโดส</b> ไม่ได้เพิ่มเมื่อรับไว้แล้ว · steroid เร็วใน 1 ชม.: prednisolone 1–2 mg/kg (สูงสุด 40 mg) × 3–5 วัน หรือ dexamethasone 0.3–0.6 mg/kg × 1–2 วัน · MDI + spacer ได้ผลเท่าเครื่องพ่นในรายไม่รุนแรง · O₂: เริ่มเมื่อ SpO₂ &lt; 92% เป้า 92–95% (GINA 2026) · ขั้นต่อ: MgSO₄ 40–50 mg/kg IV ใน 20 นาที (สูงสุด 2 g) → HFNC/NIV → ICU · ยาปฏิชีวนะไม่ให้เป็นประจำเพราะส่วนใหญ่กระตุ้นด้วยไวรัส (rhinovirus) · ก่อนกลับ: เริ่ม ICS สอนพ่นยา แผนปฏิบัติตัว นัดใน 1 สัปดาห์ · (WHO 2026: <b>แนะนำอย่างหนักแน่นให้เพิ่ม ipratropium พ่นกับ SABA และ corticosteroid ในหอบหืดกำเริบรุนแรงของเด็ก</b>)",
+"wrong": {
+"A": "therapeutic window แคบ อาเจียน ชัก หัวใจเต้นผิดจังหวะ ไม่ดีกว่ายาพ่น · จะถูกถ้าผู้ป่วยอีกรายเป็นเด็ก 10 ปี อยู่ ICU หอบหืดดื้อต่อ salbutamol ต่อเนื่อง ipratropium steroid และ MgSO₄ แล้ว มีการวัดระดับยาได้ — aminophylline IV",
+"B": "ไม่มีไข้หรือหลักฐานติดเชื้อแบคทีเรีย · จะถูกถ้าผู้ป่วยอีกรายเป็นเด็ก 6 ปี น้ำมูกเขียวข้น ไข้ 39°C ปวดหน้า 4 วันติดต่อกัน แก้มกดเจ็บ ไม่มี wheeze — amoxicillin–clavulanate",
+"C": "montelukast เป็นยาควบคุม ไม่ช่วยในภาวะเฉียบพลันรุนแรง · จะถูกถ้าผู้ป่วยอีกรายเป็นเด็ก 8 ปี หอบเฉพาะเวลาออกกำลังกาย ใช้ ICS ขนาดต่ำแล้วยังมีอาการ ผู้ปกครองไม่สะดวกใช้ยาสูดเพิ่ม (ทางเลือกรอง ต้องเตือนผลข้างเคียงทางจิตประสาท) — oral montelukast",
+"E": "เป็นขั้นที่ 2 เมื่อไม่ตอบสนองต่อการรักษาชั่วโมงแรก · จะถูกถ้าผู้ป่วยอีกรายเป็นเด็ก 7 ปี ได้ salbutamol + ipratropium 3 ครั้งและ steroid ครบ 1 ชม. แล้ว SpO₂ ยัง 89% พูดได้เป็นคำ — magnesium sulfate IV"
+},
+"trap": "ข้ามไปให้ MgSO₄ หรือ aminophylline ทันที — <b>ชั่วโมงแรกของรายรุนแรง: O₂ + SABA + SAMA ทุก 20 นาที × 3 + steroid</b>",
+"summary": [
+"รุนแรงในเด็ก: พูดเป็นคำ SpO₂ &lt; 92% ชีพจรเร็วตามอายุ ใช้กล้ามเนื้อช่วย PEF ≤ 50%",
+"ชั่วโมงแรก: salbutamol 2.5–5 mg + ipratropium 0.25–0.5 mg ทุก 20 นาที × 3",
+"steroid ภายใน 1 ชม.",
+"ไม่ดีขึ้น → MgSO₄ 40–50 mg/kg (สูงสุด 2 g) ใน 20 นาที",
+"life-threatening: silent chest ซึม cyanosis → ICU",
+"ไม่ให้ยาปฏิชีวนะ/aminophylline/ยานอนหลับเป็นประจำ",
+"กลับบ้าน: ICS + action plan + นัด ≤ 1 สัปดาห์"
+],
+"opinion": "เห็นด้วยกับคำตอบ D ความมั่นใจสูง — MgSO₄ เป็นตัวหลอกที่ดีเพราะใช้ต่อได้ภายหลัง แต่ลำดับต้องมาหลัง SAMA",
+"mnemonic": "<b>'First hour: O-S-I-S = Oxygen, Salbutamol, Ipratropium, Steroid'</b>",
+"guide": "World Health Organization. Consolidated guidelines for the management of common childhood illness: management of asthma in children and adolescents and bronchiolitis in infants and young children (2026); Global Initiative for Asthma. GINA Strategy Report 2026",
+"variants": [
+"เด็ก 14 เดือน ครั้งแรกที่มี wheeze น้ำมูก ไข้ต่ำ เดือน ต.ค. → bronchiolitis: O₂ + ประคับประคอง ไม่ให้ ipratropium",
+"เด็กหอบหืดกลับมาดี 2 ชม. SpO₂ 96% PEF 75% → กลับบ้านพร้อม prednisolone ต่อ + เริ่ม ICS",
+"เด็ก 5 ปี wheeze ร่วมลมพิษและอาเจียนหลังกินถั่ว → anaphylaxis: epinephrine IM ก่อนยาพ่น"
+],
+"src": "Unit 2.2 Emergency · Severe pediatric asthma exacerbation → add ipratropium in the first hour · Treatment · ปี 4–5 (Ped Chest / EM) + เภสัช ปี 2",
+"tags": ["2.2 Emergency", "2.3.10 Respiratory", "2 Organ-system disorders", "2.3 Diseases by system"]
+},
+{
+"n": 317,
+"stem": "A 63-year-old man with obstructing esophageal cancer has eaten very little for 3 weeks and has lost 16% of his body weight. A gastrostomy tube is placed, and full-calorie feeding is started. Forty-eight hours later he develops generalized weakness, shortness of breath, leg edema, and paresthesias. Temperature is 36.9°C, pulse 112/min, respiratory rate 28/min and shallow, and blood pressure 106/64 mmHg. Serum studies show phosphate 0.8 mg/dL (3.1 mg/dL before feeding), potassium 2.9 mEq/L, magnesium 1.3 mg/dL, calcium 8.8 mg/dL, and glucose 172 mg/dL. Creatinine is normal. The feeding rate is reduced, and intravenous thiamine, potassium, and magnesium are given. Which of the following should also be given now?",
+"opts": ["Furosemide", "Insulin infusion", "Calcium gluconate", "Levothyroxine", "Intravenous phosphate"],
+"ans": 4,
+"interp": "อดอาหารนาน + เริ่มอาหารเต็มที่ 48 ชม. → <b>phosphate 3.1 → 0.8 (ลด 74%) + K, Mg ต่ำ + บวม หายใจตื้น</b> → <b>refeeding syndrome รุนแรง</b> · หายใจอ่อนแรงจาก ATP ไม่พอ → <b>เติม phosphate ทางหลอดเลือดดำทันที</b> (ราว 0.6–1 mmol/kg หยดหลายชั่วโมง) พร้อมลดแคลอรี + thiamine + K + Mg",
+"why": "อดอาหาร: insulin ต่ำ ใช้ไขมัน/คีโตน แร่ธาตุในเซลล์พร่องแต่ค่าในเลือดดูปกติ · ได้คาร์โบไฮเดรต → <b>insulin พุ่ง</b> ดัน glucose, phosphate, K, Mg เข้าเซลล์ และใช้ phosphate สร้าง ATP, glycolytic intermediate, 2,3-BPG (ชีวเคมี ปี 1–2) → ค่าในเลือดดิ่งใน 1–5 วัน · phosphate &lt; 1.0: กะบังลมอ่อนแรง หัวใจบีบแย่ rhabdomyolysis เม็ดเลือดแดงแตก ชัก และ O₂ ปล่อยจาก Hb ยาก (2,3-BPG ต่ำ) · insulin ทำให้ไตเก็บ Na → <b>บวม</b> · thiamine เป็น cofactor ของ pyruvate dehydrogenase ต้องให้<b>ก่อนหรือพร้อม glucose</b> กัน Wernicke/lactic acidosis · การเติม IV: ระวัง Ca ต่ำ/ตกตะกอน ห้ามผสมสายเดียวกับ calcium ตรวจซ้ำทุก 6–12 ชม. · ป้องกัน: เริ่ม 10–20 kcal/kg ใน 24 ชม.แรก เพิ่มทีละ ~1 ใน 3 ของเป้าทุก 1–2 วัน แก้แร่ธาตุก่อน · (ASPEN 2020: <b>นิยามจากแร่ธาตุลด ≥ 10% ใน 5 วันหลังเริ่มอาหาร รุนแรงเมื่อลด &gt; 30% หรืออวัยวะผิดปกติ · แนะนำ thiamine 100 mg ก่อนเริ่มอาหารในผู้เสี่ยงและลดแคลอรีเมื่อแร่ธาตุตก</b>)",
+"wrong": {
+"A": "บวมจาก insulin ทำให้เก็บ Na ยาขับปัสสาวะทำให้ K, Mg, thiamine ต่ำลงอีก · จะถูกถ้าผู้ป่วยอีกรายเป็นหัวใจล้มเหลวกำเริบ นอนราบไม่ได้ JVP 14 cm crackles ทั้งสองข้าง K 4.4 — furosemide IV",
+"B": "insulin ผลัก phosphate และ K เข้าเซลล์มากขึ้น · จะถูกถ้าผู้ป่วยอีกรายอยู่ ICU glucose 260 mg/dL สองครั้งติดกัน phosphate และ K ปกติ — insulin infusion เป้า 140–180 mg/dL",
+"C": "Ca ไม่ต่ำ และการให้คู่ phosphate ทำให้ตกตะกอน · จะถูกถ้าผู้ป่วยอีกรายหลังตัดต่อมไทรอยด์ มือจีบ QT ยาว Ca 6.4 mg/dL — calcium gluconate IV",
+"D": "ไม่มีอาการหรือผลตรวจของ hypothyroidism · จะถูกถ้าผู้ป่วยอีกรายเป็นหญิง 70 ปี ซึม T 33.8°C ชีพจร 44 Na 120 TSH 88 ได้ hydrocortisone แล้ว — levothyroxine IV"
+},
+"trap": "เห็นบวมและเหนื่อยแล้วให้ furosemide — <b>เพิ่งเริ่มอาหารหลังอดนาน = เช็ก phosphate, K, Mg แล้วเติม</b>",
+"summary": [
+"เสี่ยง: กินน้อย &gt; 5–10 วัน น้ำหนักลด &gt; 10–15% BMI ต่ำ ดื่มสุรา มะเร็ง ใช้ยาขับปัสสาวะ/antacid",
+"เกิดใน 5 วันแรก มักวันที่ 2–3",
+"hypophosphatemia เด่น + hypoK + hypoMg + thiamine ขาด + น้ำเกิน",
+"รักษา: ลดแคลอรี ~50% เติมแร่ธาตุ thiamine เฝ้า ECG",
+"phosphate IV เมื่อ &lt; 1.0 mg/dL หรือมีอาการ · กินเมื่อ 1.0–2.5 ไม่มีอาการ",
+"ป้องกัน: thiamine ก่อน เริ่มช้า ตรวจแร่ธาตุทุก 12–24 ชม. ช่วง 3 วันแรก",
+"สาเหตุอื่นของ phosphate ต่ำเฉียบพลัน: รักษา DKA, respiratory alkalosis, hungry bone"
+],
+"opinion": "เห็นด้วยกับคำตอบ E ความมั่นใจสูง — การลดของ phosphate ชัดและมีอาการทางหายใจ · ต้องเฝ้าใน ICU เพราะอาจต้องช่วยหายใจชั่วคราว",
+"mnemonic": "<b>'Refeed: Phosphate Falls First — Feed slow, Thiamine first'</b>",
+"guide": "da Silva JSV, et al. ASPEN Consensus Recommendations for Refeeding Syndrome (Nutr Clin Pract 2020;35:178–195)",
+"variants": [
+"ก่อนเริ่มอาหารในผู้อดอาหาร 12 วัน phosphate 1.6 K 3.0 → แก้แร่ธาตุและให้ thiamine ก่อน แล้วเริ่มช้า",
+"ถอดเครื่องช่วยหายใจไม่ได้ 5 วัน phosphate 0.9 เหตุอื่นปกติ → เติม phosphate แล้วลองถอดใหม่",
+"เริ่มอาหารหลังอดนาน วันที่ 3 สับสน ตาเหล่ เดินเซ → Wernicke encephalopathy: thiamine 500 mg IV ทุก 8 ชม."
+],
+"src": "Unit 2.2 Emergency · Refeeding syndrome with severe hypophosphatemia → IV phosphate · Treatment · ปี 4–5 (Med Endocrine / Nutrition) + ชีวเคมี ปี 1–2",
+"tags": ["2.2 Emergency", "2.3.4 Endocrine, nutrition & metabolic", "2 Organ-system disorders", "2.3 Diseases by system"]
+},
+{
+"n": 318,
+"stem": "A 45-year-old woman is sitting upright in bed when a large-bore right internal jugular catheter is removed. As she takes a deep breath, a hissing sound is heard at the site. Within seconds she becomes breathless and lightheaded. Blood pressure is 78/44 mmHg, pulse 132/min, respiratory rate 34/min, and oxygen saturation 82%. Breath sounds are normal and symmetric. A churning sound is heard over the precordium throughout the cardiac cycle. The site is immediately covered with an occlusive dressing, and 100% oxygen is started. In which of the following positions should she be placed?",
+"opts": ["Sitting upright with the legs dependent", "Left lateral decubitus with the head down", "Right lateral decubitus", "Supine with the head elevated 30 degrees", "Prone"],
+"ans": 1,
+"interp": "ถอดสาย IJ ขณะ<b>นั่ง + หายใจเข้าลึก + เสียงลมดูด</b> → ช็อก hypoxia ปอดปกติ + <b>mill-wheel murmur</b> → <b>venous air embolism</b> · ปิดแผลกันลมเข้า + O₂ 100% + <b>ตะแคงซ้ายศีรษะต่ำ (Durant maneuver)</b> ให้อากาศลอยไปค้างที่ปลาย RV ห่างจากทางออก",
+"why": "คออยู่เหนือหัวใจ + หายใจเข้า → ความดันในหลอดเลือดดำ<b>ต่ำกว่าบรรยากาศ</b> อากาศจึงถูกดูดเข้า (สรีรวิทยา ปี 1) อัตราผ่านรูใหญ่อาจถึงราว 100 mL/วินาที ขนาดที่ถึงตายประมาณ 3–5 mL/kg · อากาศเป็นฟองที่<b>อัดได้</b> RV บีบแล้วไม่ดันไปข้างหน้า เกิด <b>air lock ที่ RVOT</b> → obstructive shock, ETCO₂ ตกทันที · อากาศลอยขึ้นที่สูง: ตะแคงซ้ายศีรษะต่ำทำให้ RVOT อยู่ต่ำกว่า ฟองค้างที่ apex/RA เลือดผ่านได้ (หลักฐานจากสัตว์ทดลองและรายงานผู้ป่วย) · <b>O₂ 100% ล้าง N₂ ออกจากฟอง</b>ให้เล็กลงเร็ว · มีสายกลางคาอยู่ → ดูดอากาศออก · หัวใจหยุด → CPR (แรงกดช่วยแตกฟอง) นอนหงาย · มีอาการทางสมอง/หลอดเลือดแดง (paradoxical ผ่าน PFO) → <b>hyperbaric O₂</b> และนอนราบ ไม่ต้องศีรษะต่ำเพราะสมองบวม · ป้องกัน: ถอดสายท่า<b>นอนหงายหรือศีรษะต่ำ</b> ให้หายใจออก/กลั้น (Valsalva) กดและปิด occlusive dressing 24–48 ชม. นอนราบต่อ ~30 นาที · (Intensive Care Society 2019: <b>หยุดทางเข้าของอากาศ ให้ O₂ 100% จัดท่า และปรึกษา hyperbaric ในรายรุนแรง</b>)",
+"wrong": {
+"A": "ท่านั่งคือสาเหตุ ทำให้อากาศเข้าเพิ่มและลอยไปสมอง · จะถูกถ้าผู้ป่วยอีกรายน้ำท่วมปอดเฉียบพลัน ความดัน 210/120 crackles ทั้งสองข้าง — นั่งตัวตรงห้อยขา",
+"C": "ตะแคงขวาทำให้ RVOT อยู่สูง อากาศอุดทางออก · จะถูกถ้าผู้ป่วยอีกรายเพิ่งเจาะชิ้นเนื้อตับผ่านผิวหนัง สัญญาณชีพปกติ ต้องกดรอยเจาะกันเลือดออก — นอนตะแคงขวา",
+"D": "ศีรษะสูงทำให้ความดันหลอดเลือดดำคอต่ำ อากาศเข้าเพิ่มได้ · จะถูกถ้าผู้ป่วยอีกรายเป็น TBI ใส่ท่อ ICP 24 mmHg ความดันปกติ — นอนหงายศีรษะสูง 30 องศา",
+"E": "ท่าคว่ำไม่ย้ายอากาศจาก RVOT และทำ CPR ลำบาก · จะถูกถ้าผู้ป่วยอีกรายเป็น ARDS PaO₂/FiO₂ 110 แม้ตั้งเครื่องแบบ lung protective ครบ — prone ≥ 12–16 ชม./วัน"
+},
+"trap": "เหนื่อย SpO₂ ต่ำแล้วจับนั่ง — <b>สงสัย air embolism ห้ามนั่ง: ปิดรู O₂ 100% ตะแคงซ้ายศีรษะต่ำ</b>",
+"summary": [
+"เหตุ: ใส่/ถอดสายกลาง ฟอกไต ผ่าตัดท่านั่ง laparoscopy ปอดบาดเจ็บ+เครื่องช่วยหายใจ",
+"อาการ: เหนื่อยทันที ช็อก mill-wheel murmur ETCO₂ ตก · echo เห็นฟองใน RV",
+"รักษา: หยุดอากาศ → O₂ 100% → ท่า Durant → ดูดผ่านสายกลาง → สารน้ำ/vasopressor",
+"paradoxical emboli (PFO) → stroke/MI → hyperbaric",
+"ถอดสาย: นอนราบ/ศีรษะต่ำ หายใจออก กด ≥ 5 นาที occlusive dressing",
+"แยก: PE, pneumothorax, MI"
+],
+"opinion": "เห็นด้วยกับคำตอบ B ความมั่นใจสูงในเชิงข้อสอบ — หลักฐานเรื่องท่าไม่แข็งแรง สิ่งที่สำคัญกว่าคือหยุดอากาศเข้า O₂ 100% และ CPR ถ้าหัวใจหยุด",
+"mnemonic": "<b>'Air rises: Left side Down, Head Down (Durant)'</b>",
+"guide": "Intensive Care Society (UK). Management of Patients With Gas Embolism: Guidance For Intensive Care And Resuscitation Teams (2019); Air Embolism: Practical Tips for Prevention and Treatment (J Clin Med 2016;5:93)",
+"variants": [
+"air embolism แล้วอ่อนแรงซีกซ้าย CT พบอากาศในหลอดเลือดสมอง → นอนราบ O₂ 100% + hyperbaric oxygen โดยเร็ว",
+"นักดำน้ำขึ้นเร็ว หมดสติภายใน 5 นาที → arterial gas embolism: O₂ 100% + recompression",
+"ระหว่างผ่าตัดสมองท่านั่ง ETCO₂ ตกจาก 36 เป็น 18 → แจ้งศัลยแพทย์ท่วมน้ำเกลือที่แผล ลดศีรษะ ดูดผ่านสายกลาง"
+],
+"src": "Unit 2.2 Emergency · Venous air embolism after central line removal → left lateral decubitus, head down · Treatment · ปี 4–5 (Med ICU / Anes) + สรีรวิทยา ปี 1",
+"tags": ["2.2 Emergency", "2.3.9 Circulatory", "2.3.19 External causes", "2 Organ-system disorders", "2.3 Diseases by system"]
+},
+{
+"n": 319,
+"stem": "A 69-year-old man with ischemic cardiomyopathy comes to the emergency department because of worsening dyspnea and palpitations for 5 days. He is alert, and his extremities are warm. Pulse is 146/min and irregularly irregular, blood pressure 106/68 mmHg, respiratory rate 26/min, and oxygen saturation 91% on room air. Jugular venous pressure is elevated, and crackles are heard in the lower half of both lungs. ECG shows atrial fibrillation without ischemic changes. Echocardiography shows a left ventricular ejection fraction of 25%. Serum potassium is 4.4 mEq/L, and creatinine is 1.1 mg/dL. He has not been taking an anticoagulant. Intravenous furosemide and heparin are started. Which of the following is the most appropriate additional treatment?",
+"opts": ["Intravenous digoxin", "Intravenous diltiazem", "Oral flecainide", "Intravenous adenosine", "Immediate synchronized cardioversion"],
+"ans": 0,
+"interp": "AF เร็ว 146 + <b>decompensated HF + LVEF 25%</b> แต่ความดันพอ มือเท้าอุ่น (ไม่ช็อก) + เริ่มมา 5 วันไม่ได้ยาต้านการแข็งตัว → ควบคุมอัตราด้วยยาที่ไม่กดการบีบตัว: <b>digoxin IV</b> 0.25–0.5 mg แล้วซ้ำได้ (รวม 0.75–1.5 mg/24 ชม.) · ทางเลือก: amiodarone IV · β-blocker เริ่มเมื่อน้ำเกินดีขึ้น",
+"why": "digoxin ยับยั้ง Na⁺/K⁺-ATPase → Ca²⁺ ในเซลล์เพิ่ม <b>บีบตัวแรงขึ้น</b> และเพิ่ม vagal tone ที่ AV node → ชะลออัตรา (เภสัช ปี 2) ออกฤทธิ์ช้ากว่า β-blocker/diltiazem (ทาง IV เริ่ม 5–30 นาที เต็มที่ 1–4 ชม.) คุมขณะออกแรงได้ไม่ดี · <b>diltiazem/verapamil กดการบีบตัว → ทรุด/ช็อกใน LVEF ≤ 40%</b> · อัตราเร็วทำให้ diastole สั้น LV เติมเลือดไม่ทัน LA pressure สูง และอาจเป็นต้นเหตุของ cardiomyopathy เอง · การขับน้ำและรักษาเหตุกระตุ้นทำให้ชีพจรลดลงเองได้มาก · AF &gt; 24–48 ชม. ไม่ได้ยาต้านการแข็งตัว → <b>ห้าม cardioversion ในรายที่คงที่</b>จนกว่าจะได้ TEE หรือยาครบ ≥ 3 สัปดาห์ · ขนาด digoxin ต้องลดในไตเสื่อม ผู้สูงอายุ และเมื่อได้ amiodarone · K ต่ำเพิ่มพิษ · ระยะยาว: β-blocker + digoxin, anticoagulation ตาม CHA₂DS₂-VA และพิจารณา catheter ablation ใน HFrEF · (ESC 2024: <b>LVEF ≤ 40% ใช้ β-blocker และ/หรือ digoxin คุมอัตรา · ACC/AHA 2023: ไม่ให้ non-DHP CCB เมื่อ LV บีบตัวแย่หรือหัวใจล้มเหลวกำเริบ</b>)",
+"wrong": {
+"B": "กดการบีบตัวใน LVEF 25% เสี่ยงช็อก · จะถูกถ้าผู้ป่วยอีกราย 64 ปี AF 138 ครั้ง/นาที ใจสั่น ปอดใส LVEF 62% ความดัน 134/82 เป็นหอบหืด — diltiazem IV",
+"C": "class IC ห้ามในโรคหัวใจขาดเลือด/โครงสร้างผิดปกติเพราะกระตุ้น VT (CAST) · จะถูกถ้าผู้ป่วยอีกราย 42 ปี paroxysmal AF 3 ชม. หัวใจปกติ เคยทดลองยาในโรงพยาบาลแล้ว — oral flecainide แบบ pill-in-the-pocket ร่วมกับ β-blocker",
+"D": "adenosine หยุด AF ไม่ได้ แค่ชะลอไม่กี่วินาที · จะถูกถ้าผู้ป่วยอีกรายชีพจร 188 สม่ำเสมอ QRS แคบ ความดันปกติ Valsalva ไม่หาย — adenosine IV",
+"E": "ยังไม่ช็อก และ AF 5 วันไม่ได้ยาต้านการแข็งตัวเสี่ยง stroke · จะถูกถ้าผู้ป่วยอีกราย AF 170 ความดัน 72/40 ซึม มือเย็น — immediate synchronized cardioversion"
+},
+"trap": "AF เร็วแล้วหยิบ diltiazem ตามความเคยชิน — <b>ดู LVEF ก่อน: ≤ 40% หรือหัวใจล้มเหลวกำเริบ ห้าม non-DHP CCB</b>",
+"summary": [
+"คงที่ LVEF &gt; 40%: β-blocker หรือ diltiazem/verapamil",
+"LVEF ≤ 40%/HF กำเริบ: digoxin หรือ amiodarone IV · β-blocker เมื่อหายน้ำเกิน",
+"ไม่คงที่: synchronized cardioversion",
+"pre-excited AF: ห้าม AV nodal blocker → procainamide/cardioversion",
+"เป้าแรก &lt; 110 ครั้ง/นาที (ไม่มีอาการ)",
+"AF &gt; 24 ชม. (ESC 2024) ไม่ได้ยาต้านการแข็งตัว → TEE หรือ 3 สัปดาห์ก่อน cardioversion",
+"พิษ digoxin: คลื่นไส้ เห็นเหลือง PVC atrial tachycardia with block"
+],
+"opinion": "เห็นด้วยกับคำตอบ A ความมั่นใจสูง — amiodarone ก็ใช้ได้แต่ไม่อยู่ในช้อย และมีโอกาสเปลี่ยนจังหวะโดยไม่ตั้งใจในรายที่ยังไม่ได้ยาต้านการแข็งตัว",
+"mnemonic": "<b>'Weak pump → Digoxin; CCB = Crash, Cardiogenic, Bad'</b>",
+"guide": "Van Gelder IC, et al. 2024 ESC Guidelines for the management of atrial fibrillation (Eur Heart J 2024;45:3314–3414); Joglar JA, et al. 2023 ACC/AHA/ACCP/HRS Guideline for Atrial Fibrillation (Circulation 2024;149:e1–e156)",
+"variants": [
+"AF 160 LVEF 25% ความดัน 92/58 ไม่ตอบสนองต่อ digoxin → amiodarone IV 150–300 mg ระวังความดันตกและเปลี่ยนจังหวะ",
+"AF ชีพจร 130 ใน sepsis ไข้ 39.5°C LVEF 60% → รักษา sepsis และสารน้ำก่อนเร่งคุมอัตรา",
+"หัวใจล้มเหลว AF ชีพจรช้าลงเป็น 78 แล้ว LVEF กลับเป็น 55% ใน 3 เดือน → tachycardia-induced cardiomyopathy"
+],
+"src": "Unit 2.2 Emergency · Rapid AF with decompensated HFrEF → IV digoxin, avoid diltiazem · Treatment · ปี 4–5 (Med Cardio) + เภสัช ปี 2",
+"tags": ["2.2 Emergency", "2.3.9 Circulatory", "2 Organ-system disorders", "2.3 Diseases by system"]
+},
+{
+"n": 320,
+"stem": "A 30-year-old primigravid woman at 37 weeks' gestation is admitted in early labor. She conceived by in vitro fertilization and has had no prenatal care since 16 weeks. Her membranes rupture spontaneously, and about 100 mL of dark red blood mixed with fluid passes from the vagina at the same time. She has no abdominal pain between contractions. Her blood pressure is 118/74 mmHg and pulse 80/min. The uterus is soft and nontender. Fetal heart rate tracing, which was normal before the membranes ruptured, shows a sinusoidal pattern that progresses within minutes to bradycardia at 75/min. Which of the following is the most likely diagnosis?",
+"opts": ["Placental abruption", "Placenta previa", "Vasa previa", "Uterine rupture", "Umbilical cord prolapse"],
+"ans": 2,
+"interp": "เลือดออก<b>พร้อมถุงน้ำแตก</b> + ไม่ปวด มดลูกนุ่ม แม่สัญญาณชีพปกติ แต่<b>ทารก sinusoidal → bradycardia ทันที</b> = <b>เลือดที่ออกเป็นเลือดทารก → ruptured vasa previa</b> → <b>ผ่าตัดคลอดฉุกเฉินทันที</b> + เตรียมให้เลือด O Rh-negative ทารก",
+"why": "หลอดเลือดสายสะดือวิ่งในเยื่อหุ้มทารกโดย<b>ไม่มี Wharton's jelly หรือรกหุ้ม</b> พาดผ่าน/ใกล้ internal os (ภายใน 2 cm) — type 1 velamentous cord insertion, type 2 เชื่อมรกสองแฉก/รกน้อย (กายวิภาค/คัพภะ ปี 1) · ถุงน้ำแตกฉีกหลอดเลือด · <b>ปริมาตรเลือดทารกเพียง ~80–100 mL/kg ≈ 300 mL</b> เสีย 100 mL = หนึ่งในสาม → ช็อกและตายในไม่กี่นาที ทั้งที่แม่ปกติ · sinusoidal = ซีดรุนแรง · ไม่รู้ก่อนคลอดทารกตายราว 60% · รู้ก่อนและผ่าตัดตามนัดรอดเกือบทั้งหมด · ปัจจัยเสี่ยง: IVF, รกเกาะต่ำที่เลื่อนขึ้นในไตรมาส 2, รกสองแฉก, ครรภ์แฝด · วินิจฉัยก่อนคลอด: transvaginal color Doppler · การทดสอบเลือดทารก (Apt) <b>ไม่ควรทำให้ผ่าตัดช้า</b> · หลังคลอด: เลือด 10–20 mL/kg ให้ทารกทันที · (RCOG 27b 2018: <b>ruptured vasa previa ผ่าตัดคลอดฉุกเฉินและกู้ชีพทารกรวมถึงให้เลือด · รายที่วินิจฉัยก่อนและไม่มีอาการผ่าตัดตามนัดที่ 34–36 สัปดาห์</b>)",
+"wrong": {
+"A": "abruption ปวดท้อง มดลูกแข็งกดเจ็บ แม่มักความดันสูงหรือช็อก · จะถูกถ้าผู้ป่วยอีกราย 34 สัปดาห์ ความดัน 168/110 ปวดท้องตลอดเวลา มดลูกแข็งเป็นไม้ เลือดสีคล้ำ late deceleration — placental abruption",
+"B": "previa เป็นเลือดแม่ ออกเองหรือหลังเจ็บครรภ์ ไม่ผูกกับถุงน้ำแตก ทารกมักปกติช่วงแรก · จะถูกถ้าผู้ป่วยอีกราย 31 สัปดาห์ เลือดแดงสด 300 mL ไม่ปวด เคยผ่าตัดคลอด หัวใจทารกปกติ US พบรกคลุม os — placenta previa",
+"D": "uterine rupture มักมีแผลผ่าตัดเดิม ปวดมาก ส่วนนำถอยขึ้น แม่ช็อก · จะถูกถ้าผู้ป่วยอีกรายเคยผ่าตัดคลอด กำลังลองคลอดเอง ปวดท้องฉีก หัวใจทารกช้า ศีรษะทารกลอยขึ้น — uterine rupture",
+"E": "cord prolapse ทำหัวใจทารกช้าหลังถุงน้ำแตกได้ แต่ไม่มีเลือดออกและคลำสายสะดือได้ · จะถูกถ้าผู้ป่วยอีกรายครรภ์แฝดน้ำมาก ส่วนนำลอย ถุงน้ำแตกแล้วหัวใจทารก 80 ตรวจภายในคลำสายเต้นได้ ไม่มีเลือด — umbilical cord prolapse"
+},
+"trap": "เลือดออกไม่มากและแม่ปกติจึงเฝ้าดู — <b>เลือดพร้อมถุงน้ำแตก + ทารกแย่ทันที = เลือดทารก ผ่าตัดทันทีไม่รอ US/Apt test</b>",
+"summary": [
+"สามอย่าง: ถุงน้ำแตก + เลือดออกไม่ปวด + หัวใจทารกผิดปกติ",
+"previa/abruption = เลือดแม่ · vasa previa = เลือดทารก",
+"เสี่ยง: velamentous insertion, รกสองแฉก, low-lying ไตรมาส 2, IVF, แฝด",
+"คัดกรองรายเสี่ยงด้วย TVUS + color Doppler",
+"วินิจฉัยก่อนคลอด: steroid ~32 สัปดาห์ รับไว้ 30–34 สัปดาห์พิจารณารายบุคคล ผ่าตัด 34–36 สัปดาห์",
+"ห้ามเจาะถุงน้ำถ้าคลำได้หลอดเลือดเต้น",
+"แตกแล้ว: category 1 cesarean + เลือดให้ทารก"
+],
+"opinion": "เห็นด้วยกับคำตอบ C ความมั่นใจสูง — เวลาที่ตรงกันของถุงน้ำแตก เลือด และ sinusoidal เป็นลักษณะจำเพาะ · ไม่มี US ก่อนคลอดจึงไม่รู้ตำแหน่งรก แต่ไม่เปลี่ยนการรักษา",
+"mnemonic": "<b>'VASA: Vessels Across the os, Amniotomy/ROM bleeds, Sinusoidal, Abdominal delivery now'</b>",
+"guide": "Jauniaux E, et al. Vasa Praevia: Diagnosis and Management. RCOG Green-top Guideline No. 27b (BJOG 2019;126:e49–e61); SMFM Consult Series #37: Diagnosis and management of vasa previa (Am J Obstet Gynecol 2015;213:615–619)",
+"variants": [
+"US 20 สัปดาห์พบ velamentous insertion หลอดเลือดผ่าน os → ตรวจ TVUS ซ้ำไตรมาส 3 ราวหนึ่งในห้าหายไปเอง",
+"vasa previa 35 สัปดาห์ไม่มีอาการ ให้ steroid แล้ว → ผ่าตัดคลอดตามนัดก่อนเจ็บครรภ์",
+"ทารกคลอดซีด ชีพจร 70 Hb 5 g/dL หลัง vasa previa แตก → PPV + O-negative PRC 10–20 mL/kg ทาง umbilical vein"
+],
+"src": "Unit 2.2 Emergency · Ruptured vasa previa · Diagnosis · ปี 4–5 (OB-GYN) + กายวิภาค/คัพภวิทยา ปี 1",
+"tags": ["2.2 Emergency", "2.3.15 Pregnancy, childbirth & puerperium", "2.3.16 Perinatal period", "2 Organ-system disorders", "2.3 Diseases by system"]
+}
+]
