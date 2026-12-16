@@ -32,7 +32,7 @@
   "mnemonic": "<b>'S-yphilis: Snuffles, Skin peel (palms), Skeleton, Spleen'</b>",
   "guide": "Workowski KA, et al. STI Treatment Guidelines, 2021 — Congenital Syphilis; AAP Red Book 2024–2027: Syphilis; Nelson Textbook of Pediatrics, 22nd ed., บท Syphilis",
   "variants": [
-   "แม่ RPR 1:16 ฉีดยาเข็มเดียว 10 วันก่อนคลอด ทารกตรวจปกติ RPR 1:8 → possible: ประเมินครบ + penicillin G 10 วัน",
+   "แม่ RPR 1:16 ฉีดยาเข็มเดียว 10 วันก่อนคลอด ทารกตรวจปกติ RPR 1:8 → possible: ประเมินครบ (CSF, CBC, x-ray) + penicillin G 10 วัน หรือ benzathine 50,000 U/kg ครั้งเดียวเมื่อผลปกติทั้งหมดและติดตามได้แน่นอน",
    "แม่รักษาครบในไตรมาส 2 RPR ลด 4 เท่า ทารกปกติ RPR ≤ แม่ → benzathine penicillin G 50,000 U/kg ครั้งเดียว",
    "อายุ 9 ปี ฟันหน้าเป็นบาก ตาแดงกลัวแสง หูตึง → late congenital syphilis"
   ],
@@ -145,7 +145,7 @@
   ],
   "ans": 0,
   "interp": "MSM คู่หลายคน ใช้ถุงยางไม่สม่ำเสมอ เพิ่งเป็น STI → <b>เสี่ยงสูงต่อเนื่อง HIV ลบ ไตปกติ</b> เสี่ยงครั้งสุดท้าย 5 สัปดาห์ก่อน (เลย PEP) → <b>PrEP: TDF/FTC กินทุกวัน</b>",
-  "why": "TDF/FTC เป็น NRTI สะสมในเยื่อบุทวารหนัก/ช่องคลอดและ PBMC → หยุด reverse transcription ก่อนฝังตัวใน genome (เภสัช ปี 3) · กินสม่ำเสมอลดการติด <b>~99%</b> · <b>ก่อนเริ่ม: HIV Ag/Ab (± RNA ถ้ามีอาการ/เสี่ยงใน 4 สัปดาห์), CrCl ≥ 60, HBsAg, STI</b> — ติดเชื้อแล้วกินแค่สองตัว = ดื้อยา · <b>เริ่ม 2 เม็ดวันแรก</b>ให้ระดับถึงเร็ว (MSM 2–24 ชม.) · <b>on-demand 2-1-1</b> ใช้ใน MSM ที่ไม่เป็น HBV · ติดตามทุก 3 เดือน: HIV, STI, การกินยา; Cr ทุก 6–12 เดือน · <b>ตัวเลือกฉีด: cabotegravir ทุก 2 เดือน, lenacapavir ทุก 6 เดือน</b> (WHO 2025) · HBsAg บวกหยุด TDF → flare · PrEP ไม่กัน STI อื่น → ถุงยาง วัคซีน HPV/HAV/HBV, doxy-PEP ใน MSM · (แนวทาง HIV ไทย และ WHO: <b>ผู้มีความเสี่ยงต่อเนื่องให้ PrEP ร่วมกับถุงยาง</b>)",
+  "why": "TDF/FTC เป็น NRTI สะสมในเยื่อบุทวารหนัก/ช่องคลอดและ PBMC → หยุด reverse transcription ก่อนฝังตัวใน genome (เภสัช ปี 3) · กินสม่ำเสมอลดการติด <b>~99%</b> · <b>ก่อนเริ่ม: HIV Ag/Ab (± RNA ถ้ามีอาการ/เสี่ยงใน 4 สัปดาห์), CrCl ≥ 60, HBsAg, STI</b> — ติดเชื้อแล้วกินแค่สองตัว = ดื้อยา · <b>เริ่ม 2 เม็ดวันแรก</b>ให้ระดับถึงเร็ว (MSM 2–24 ชม.) · <b>on-demand 2-1-1</b> ใช้ใน MSM ที่ไม่เป็น HBV · ติดตาม: HIV ซ้ำที่ 1 เดือน (เสี่ยงครั้งสุดท้าย 5 สัปดาห์ ยังไม่พ้น 45 วันของ Ag/Ab) แล้วทุก 3 เดือน: HIV, STI, การกินยา; Cr ทุก 6–12 เดือน · <b>ตัวเลือกฉีด: cabotegravir ทุก 2 เดือน, lenacapavir ทุก 6 เดือน</b> (WHO 2025) · HBsAg บวกหยุด TDF → flare · PrEP ไม่กัน STI อื่น → ถุงยาง วัคซีน HPV/HAV/HBV, doxy-PEP ใน MSM · (แนวทาง HIV ไทย และ WHO: <b>ผู้มีความเสี่ยงต่อเนื่องให้ PrEP ร่วมกับถุงยาง</b>)",
   "wrong": {
    "B": "PEP ต้องเริ่มใน 72 ชม. · จะถูกถ้าผู้ป่วยอีกรายถุงยางแตกกับคู่ที่ไม่ทราบผลเมื่อคืนนี้ — three antiretroviral drugs for 28 days",
    "C": "ไม่มีสถานการณ์ใดที่ lamivudine เดี่ยวใช้เป็น PrEP เพราะป้องกันไม่พอและดื้อ M184V ง่าย",
@@ -190,8 +190,8 @@
    "Granuloma annulare"
   ],
   "ans": 3,
-  "interp": "รอยเดี่ยวสีจาง แห้ง ขนร่วง ขอบชัด <b>ชาต่อสัมผัส ความเจ็บ ความร้อน + เส้นประสาท ulnar โต</b> smear ลบ → <b>tuberculoid leprosy (paucibacillary)</b>",
-  "why": "<i>M. leprae</i> ชอบ <b>Schwann cell และอุณหภูมิเย็น (27–33°C)</b> · <b>TT: Th1 แรง (IL-2, IFN-γ) → granuloma ล้อมเส้นประสาท เชื้อน้อย lepromin +; LL: Th2 → เชื้อเต็ม macrophage รอยเยอะสมมาตร ชาปลายมือเท้าช้า</b> (ภูมิคุ้มกัน/พยาธิ ปี 3) · <b>เกณฑ์ WHO (ข้อใดข้อหนึ่ง):</b> รอยชา, เส้นประสาทโต + ชา/อ่อนแรง, พบ AFB · <b>PB: 1–5 รอย smear ลบ; MB: > 5 รอย หรือเส้นประสาท > 1 เส้น หรือ smear บวก</b> · <b>รักษา PB 6 เดือน, MB 12 เดือน (ไทย 24): rifampicin เดือนละครั้ง + dapsone + clofazimine</b> (WHO 2018 ใช้สามตัวทั้งสองกลุ่ม) · ตรวจ G6PD ก่อน dapsone · เฝ้า type 1 reaction · ผู้สัมผัส: ตรวจ + rifampicin ครั้งเดียว (SDR-PEP) · สอนดูแลมือ–เท้า–ตา · (WHO 2018: <b>รอยผิวหนังที่ชาชัดเจนพอสำหรับวินิจฉัยโรคเรื้อน แม้ smear ลบ</b>)",
+  "interp": "รอยเดี่ยวสีจาง แห้ง ขนร่วง ขอบชัด <b>ชาต่อสัมผัส ความเจ็บ ความร้อน + เส้นประสาท ulnar โต</b> smear ลบ → <b>tuberculoid leprosy</b> (เชื้อน้อย)",
+  "why": "<i>M. leprae</i> ชอบ <b>Schwann cell และอุณหภูมิเย็น (27–33°C)</b> · <b>TT: Th1 แรง (IL-2, IFN-γ) → granuloma ล้อมเส้นประสาท เชื้อน้อย lepromin +; LL: Th2 → เชื้อเต็ม macrophage รอยเยอะสมมาตร ชาปลายมือเท้าช้า</b> (ภูมิคุ้มกัน/พยาธิ ปี 3) · <b>เกณฑ์ WHO (ข้อใดข้อหนึ่ง):</b> รอยชา, เส้นประสาทโต + ชา/อ่อนแรง, พบ AFB · <b>PB: 1–5 รอย smear ลบ; MB: > 5 รอย หรือ smear บวก หรือมี nerve involvement (WHO 2018)</b> → ในโจทย์เส้นประสาทโตจึงจัดเป็น MB ตาม WHO แม้เป็นแบบ tuberculoid · <b>รักษา PB 6 เดือน, MB 12 เดือน (ไทย 24): rifampicin เดือนละครั้ง + dapsone + clofazimine</b> (WHO 2018 ใช้สามตัวทั้งสองกลุ่ม) · ตรวจ G6PD ก่อน dapsone · เฝ้า type 1 reaction · ผู้สัมผัส: ตรวจ + rifampicin ครั้งเดียว (SDR-PEP) · สอนดูแลมือ–เท้า–ตา · (WHO 2018: <b>รอยผิวหนังที่ชาชัดเจนพอสำหรับวินิจฉัยโรคเรื้อน แม้ smear ลบ</b>)",
   "wrong": {
    "A": "มีขุย ไม่ชา KOH เห็น spaghetti–meatballs · จะถูกถ้าผู้ป่วยอีกรายรอยขาวหลายวงที่หลังมีขุยละเอียด ชัดขึ้นหน้าร้อน KOH บวก — pityriasis versicolor",
    "B": "คัน ขอบมีขุย ไม่ชา · จะถูกถ้าผู้ป่วยอีกรายวงแดงคัน ขอบนูนมีขุย ตรงกลางจาง KOH พบ septate hyphae — tinea corporis",
@@ -202,8 +202,8 @@
   "summary": [
    "รอยชา + เส้นประสาทโต",
    "TT = Th1 เชื้อน้อย",
-   "PB 1–5 รอย smear ลบ",
-   "MDT 6 เดือน (PB)",
+   "PB = 1–5 รอย smear ลบ ไม่มีเส้นประสาท",
+   "MDT: PB 6 / MB 12 เดือน (ไทย 24)",
    "G6PD ก่อน dapsone",
    "ทดสอบความรู้สึกทุกรอยจาง",
    "ตรวจผู้สัมผัส"
@@ -216,7 +216,7 @@
    "ระหว่าง dapsone Hb ลดจาก 14 เป็น 8 ปัสสาวะเข้ม → hemolysis: หยุด dapsone ตรวจ G6PD",
    "หูหนา คิ้วร่วง รอยจางสมมาตรกว่า 20 รอย smear 5+ → lepromatous: สูตร MB"
   ],
-  "src": "Unit 2.3.1 Infectious & parasitic · Tuberculoid (paucibacillary) leprosy · Diagnosis · ปี 4–5 (Derm) + ภูมิคุ้มกันวิทยา ปี 3",
+  "src": "Unit 2.3.1 Infectious & parasitic · Tuberculoid leprosy · Diagnosis · ปี 4–5 (Derm) + ภูมิคุ้มกันวิทยา ปี 3",
   "tags": [
    "2.3.1 Infectious & parasitic",
    "2.3.12 Skin & subcutaneous",
@@ -242,7 +242,7 @@
    "A": "บอกระยะ HBV ไม่อธิบาย DNA ต่ำ · จะถูกถ้าผู้ป่วยอีกราย HBsAg บวกเพิ่งตรวจพบ DNA 3 ล้าน ALT 130 ต้องเลือกเกณฑ์รักษา — hepatitis B e antigen",
    "C": "HBsAg ยังบวก · จะถูกถ้าผู้ป่วยอีกรายรับวัคซีนครบ 3 เข็ม เป็นพยาบาล ต้องการดูภูมิ — antibody to hepatitis B surface antigen",
    "D": "Wilson: อายุน้อย hemolysis ALP ต่ำ · จะถูกถ้าผู้ป่วยอีกรายอายุ 17 ตับอักเสบ HBsAg ลบ Coombs-negative hemolysis มือสั่น — serum ceruloplasmin",
-   "E": "ใช้ก่อน interferon/พยากรณ์ · ไม่มีสถานการณ์ใดที่ genotype หาเหตุของตับอักเสบเฉียบพลันได้ เพราะบอกสายพันธุ์ HBV ไม่บอกว่ามีอะไรมาซ้ำ"
+   "E": "ไม่บอกเหตุของตับอักเสบซ้ำ · จะถูกถ้าผู้ป่วยอีกรายอายุ 28 HBeAg บวก ALT 150 ไม่มีตับแข็ง อยากรักษาแบบมีกำหนดจบด้วย peginterferon ต้องประเมินโอกาสตอบสนอง — hepatitis B genotype"
   },
   "trap": "พาหะ B ตับอักเสบ = B กำเริบ ให้ tenofovir — <b>DNA ต่ำขัดกับ flare ต้องหาเหตุอื่นก่อน</b>",
   "summary": [
@@ -254,7 +254,7 @@
    "วัคซีน HBV กัน HDV",
    "peg-IFN/bulevirtide"
   ],
-  "opinion": "เห็นด้วยกับคำตอบ B ความมั่นใจสูง — ตัด A, C, E ไวรัส และ flare ออกด้วยข้อมูลในโจทย์แล้ว",
+  "opinion": "เห็นด้วยกับคำตอบ B ความมั่นใจสูง — โจทย์ตัดไวรัสตับอักเสบเอ ซี อี และ HBV flare ออกให้แล้ว",
   "mnemonic": "<b>'D ต้องพึ่ง B: Super = Serious + Stays (เรื้อรัง)'</b>",
   "guide": "EASL Clinical Practice Guidelines on hepatitis delta virus (J Hepatol 2023;79:433–60); Ghany MG, et al. AASLD/IDSA Practice Guideline on treatment of chronic hepatitis B (Hepatology 2025)",
   "variants": [
@@ -276,7 +276,7 @@
   "opts": [
    "Oral fluconazole",
    "Oral metronidazole",
-   "Clotrimazole vaginal tablets",
+   "Vaginal clotrimazole",
    "Oral ketoconazole",
    "Oral nystatin"
   ],
@@ -327,20 +327,20 @@
   ],
   "ans": 3,
   "interp": "กดไวรัสได้ 6 ปี หยุดยา 3 เดือน → VL กลับ 86,000 <b>เชื้อเดิม ไม่ดื้อยา</b> → ไวรัสมาจาก <b>latent reservoir: proviral DNA ใน resting memory CD4 T cell</b>",
-  "why": "reverse transcriptase → DNA → <b>integrase ฝังเข้าโครโมโซม</b>; เซลล์พักไม่ถอดรหัส จึง<b>ยาและภูมิคุ้มกันมองไม่เห็น</b>; อายุครึ่งชีวิตของ reservoir ~44 เดือน → ต้อง > 70 ปีจึงหมด (ไวรัสวิทยา ปี 3) · ART หยุดการติดเซลล์ใหม่ <b>ไม่ลบ provirus</b> → หยุดยามัก rebound ใน <b>2–4 สัปดาห์</b> · ผลของการหยุด: CD4 ลด OI <b>โรคหัวใจ/ตายเพิ่ม (SMART)</b> แพร่เชื้อได้อีก (U=U หมดไป), HBV flare ถ้าติดร่วม · <b>จัดการ: เริ่ม ART สูตรเดิมทันที</b> (DTG กำแพงดื้อสูง) ตรวจ VL ที่ 4–8 สัปดาห์ ช่วยเรื่องเข้าถึงยา · หายขาดมีเพียงรายปลูกถ่ายไขกระดูก CCR5Δ32 ไม่กี่ราย · sanctuary: ต่อมน้ำเหลือง ลำไส้ สมอง · เริ่ม ART เร็ว reservoir เล็กกว่า · (DHHS: <b>ไม่แนะนำหยุด ART เพราะไวรัสกลับและความเสี่ยงทางคลินิกเพิ่ม</b>)",
+  "why": "reverse transcriptase → DNA → <b>integrase ฝังเข้าโครโมโซม</b>; เซลล์พักไม่ถอดรหัส จึง<b>ยาและภูมิคุ้มกันมองไม่เห็น</b>; อายุครึ่งชีวิตของ reservoir ~44 เดือน → ต้อง > 70 ปีจึงหมด (ไวรัสวิทยา ปี 3) · ART หยุดการติดเซลล์ใหม่ <b>ไม่ลบ provirus</b> → หยุดยามัก rebound ใน <b>2–4 สัปดาห์</b> · ผลของการหยุด: CD4 ลด OI <b>โรคหัวใจ/ตายเพิ่ม (SMART)</b> แพร่เชื้อได้อีก (U=U หมดไป), HBV flare ถ้าติดร่วม · <b>จัดการ: เริ่ม ART สูตรเดิมทันที</b> (DTG กำแพงดื้อสูง) ตรวจ VL ที่ 4–8 สัปดาห์ ช่วยเรื่องเข้าถึงยา · หายขาดมีเพียงไม่กี่รายหลังปลูกถ่ายไขกระดูก (ส่วนใหญ่ผู้บริจาคเป็น CCR5Δ32) · sanctuary: ต่อมน้ำเหลือง ลำไส้ สมอง · เริ่ม ART เร็ว reservoir เล็กกว่า · (DHHS: <b>ไม่แนะนำหยุด ART เพราะไวรัสกลับและความเสี่ยงทางคลินิกเพิ่ม</b>)",
   "wrong": {
    "A": "genotype ไม่มี mutation · จะถูกถ้าผู้ป่วยอีกรายกิน efavirenz ขาด ๆ หาย ๆ VL 12,000 พบ K103N และ M184V — mutation of the virus during treatment",
    "B": "เชื้อเดิมและไม่มีความเสี่ยงใหม่ · จะถูกถ้าผู้ป่วยอีกรายมีคู่ใหม่ sequence เป็นคนละ subtype กับเดิม — infection with a second strain of HIV",
    "C": "ไม่ได้กินยาเลย · จะถูกถ้าผู้ป่วยอีกรายกินยาทุกวันพร้อมแคลเซียมและเหล็กตอนท้องว่าง VL ขึ้นเล็กน้อย — failure of dolutegravir to be absorbed",
    "E": "ไม่มีสถานการณ์ใดที่เม็ดเลือดแดงเป็นแหล่งเก็บ HIV เพราะไม่มีนิวเคลียสและไม่มี reverse transcription ให้ไวรัสคงอยู่"
   },
-  "trap": "ตรวจไม่พบเชื้อ 6 ปี = หาย — <b>undetectable หมายถึงไม่มีการแบ่งตัว ไม่ใช่ไม่มี provirus</b>",
+  "trap": "ตรวจไม่พบเชื้อ 6 ปี = หาย — <b>undetectable = ไวรัสในเลือดต่ำกว่าที่ตรวจพบ ไม่ใช่ไม่มี provirus</b>",
   "summary": [
    "integrated provirus ใน resting CD4",
    "ART ไม่ลบ reservoir",
    "rebound 2–4 สัปดาห์",
    "เริ่มสูตรเดิมทันที",
-   "ไม่ดื้อถ้าหยุดพร้อมกันหมด",
+   "หยุดสูตร efavirenz เสี่ยงดื้อ (ครึ่งชีวิตยาว)",
    "undetectable ≠ cured",
    "ตรวจ HBsAg ก่อนหยุดใด ๆ"
   ],
@@ -348,7 +348,7 @@
   "mnemonic": "<b>'HIV หลับใน memory: หยุดยา = ปลุก'</b>",
   "guide": "DHHS. Guidelines for the Use of Antiretroviral Agents in Adults and Adolescents With HIV: Discontinuation or Interruption of ART; SMART Study Group (N Engl J Med 2006;355:2283–96); Harrison's, 22nd ed., บท HIV Disease",
   "variants": [
-   "6 สัปดาห์หลังเริ่มยาใหม่ VL 60 → ตอบสนองดี: ยาต่อ ตรวจซ้ำ 3 เดือน",
+   "6 สัปดาห์หลังเริ่มยาใหม่ VL 60 → ตอบสนองดี: ยาต่อ ตรวจซ้ำทุก 4–8 สัปดาห์จน &lt; 50 แล้วจึงห่างเป็นทุก 3–6 เดือน",
    "VL 64 ครั้งเดียวขณะกินยาครบ ครั้งถัดไป &lt; 20 → blip: ไม่ต้องเปลี่ยนยา",
    "HBsAg บวกร่วม หยุดยา 2 เดือน ALT 1,400 → HBV flare: ให้ tenofovir กลับทันที"
   ],
@@ -374,7 +374,7 @@
   "interp": "เด็กกินดิน + <b>ลูกสุนัขไม่ถ่ายพยาธิ</b> + หอบ ตับโต <b>eosinophil 52% IgE สูง แต่ตรวจอุจจาระไม่พบไข่</b> + จุดในตับ → <b>visceral larva migrans จาก <i>Toxocara canis</i></b>",
   "why": "กินไข่จากดิน → ตัวอ่อนออกในลำไส้ → เข้าเลือดไปตับ ปอด ตา สมอง แต่<b>โตเป็นตัวแก่ในคนไม่ได้ → ไม่มีไข่ในอุจจาระ</b> → granuloma eosinophil (ปรสิตวิทยา ปี 3) · <b>3 แบบ:</b> visceral (เด็ก 1–5 ปี), <b>ocular (เด็กโต ข้างเดียว ตาเหล่ granuloma จอตา eosinophil มักปกติ ต้องแยก retinoblastoma)</b>, covert · ยืนยัน: <b>IgG ELISA (excretory–secretory antigen)</b> ± Western blot · <b>รักษา: albendazole 400 mg วันละ 2 ครั้ง 5 วัน</b> เมื่อมีอาการ; หอบมาก/ตา/หัวใจ/สมอง → prednisolone · ไม่มีอาการ หายเองได้ · <b>eosinophil สูงมาก + ตับโต:</b> Toxocara, <i>Fasciola</i>, trichinosis, Opisthorchis, HES/มะเร็ง · ป้องกัน: ถ่ายพยาธิลูกสุนัข ล้างมือ ปิดบ่อทราย · (CDC/Nelson: <b>toxocariasis วินิจฉัยด้วยซีโรโลยี ไม่ใช่ตรวจอุจจาระ รักษาด้วย albendazole</b>)",
   "wrong": {
-   "A": "Löffler อยู่แค่ 1–2 สัปดาห์ แล้วพบไข่ในอุจจาระ · จะถูกถ้าผู้ป่วยอีกรายไอ 10 วัน แล้วอาเจียนเป็นพยาธิตัวกลมยาว 20 ซม. อุจจาระพบไข่เปลือกขรุขระ — ascariasis",
+   "A": "ระยะปอด (Löffler) มักหายใน 1–2 สัปดาห์ ไม่ทำให้ตับโตมีจุด ไข่พบราว 2–3 เดือนหลังติด · จะถูกถ้าผู้ป่วยอีกรายไอ 10 วัน แล้วอาเจียนเป็นพยาธิตัวกลมยาว 20 ซม. อุจจาระพบไข่เปลือกขรุขระ — ascariasis",
    "B": "พบ larva ในอุจจาระ ผื่นวิ่งเร็ว · จะถูกถ้าผู้ป่วยอีกรายชาวนา ปวดลิ้นปี่ ท้องเสียเรื้อรัง ผื่นเส้นที่ก้นวิ่งเร็ว อุจจาระพบ rhabditiform larva — strongyloidiasis",
    "C": "เปลือกตาบวม ปวดกล้ามเนื้อ CK สูง · จะถูกถ้าผู้ป่วยอีกรายกินหมูดิบทั้งบ้าน เปลือกตาบวม น่องเจ็บ CK 3,000 — trichinosis",
    "D": "ซีดขาดเหล็กเด่น พบไข่เปลือกบาง · จะถูกถ้าผู้ป่วยอีกรายเดินเท้าเปล่า Hb 6.5 MCV 60 อุจจาระพบไข่เปลือกบาง — hookworm infection"

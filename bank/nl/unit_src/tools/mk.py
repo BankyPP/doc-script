@@ -4,7 +4,7 @@ import json,sys,re,glob,collections
 code,fn,start=sys.argv[1],sys.argv[2],int(sys.argv[3])
 R='/home/claude/doc-script/bank/nl/unit_src/BP'+code+'/'
 d=json.load(open(sys.argv[4]))
-out=[];T1={'2.2':'2.2 Emergency','2.3.1':'2.3.1 Infectious & parasitic'}
+out=[];T1={'2.2':'2.2 Emergency','2.3.1':'2.3.1 Infectious & parasitic','2.3.9':'2.3.9 Circulatory','2.3.10':'2.3.10 Respiratory','2.3.6':'2.3.6 Nervous system','2.3.11':'2.3.11 Digestive','2.3.14':'2.3.14 Genitourinary','2.3.15':'2.3.15 Pregnancy, childbirth & puerperium','2.3.4':'2.3.4 Endocrine, nutrition & metabolic','2.3.3':'2.3.3 Blood & immune','2.3.5':'2.3.5 Mental & behavioral'}
 old=set()
 for f in glob.glob(R+'b*.json'):
     if f.endswith(fn):continue
