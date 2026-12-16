@@ -3,7 +3,7 @@
   "n": 1,
   "stem": "A 37-year-old factory worker has had a cough with yellow sputum, evening fever, night sweats, and a 6-kg weight loss over 2 months. He has never been treated for tuberculosis. He drinks alcohol rarely and takes no medications. Temperature is 37.9°C, pulse 92/min, and oxygen saturation 97% on room air. Crackles are heard at the right apex. Chest radiograph shows a cavity in the right upper lobe. Sputum smear is 3+ for acid-fast bacilli, and a rapid molecular test detects <i>Mycobacterium tuberculosis</i> without rifampin or isoniazid resistance. HIV test is negative, and liver enzymes and creatinine are normal. He weighs 54 kg. Which of the following is the most appropriate initial treatment?",
   "opts": [
-   "Isoniazid and rifampin for 6 months",
+   "Isoniazid and rifampin",
    "Isoniazid alone for 9 months",
    "Levofloxacin for 14 days",
    "Isoniazid, rifampin, pyrazinamide, ethambutol",
@@ -13,10 +13,10 @@
   "interp": "วัณโรคปอดรายใหม่ AFB 3+ มีโพรง <b>ไวต่อ rifampicin และ isoniazid</b> HIV ลบ ตับไตปกติ → สูตรมาตรฐาน <b>2HRZE/4HR</b> (เข้มข้น 4 ตัว 2 เดือน → HR 4 เดือน)",
   "why": "ในโพรงมีเชื้อ ~10⁸ ตัว → มีเชื้อดื้อ INH ตามธรรมชาติ (1 ใน 10⁶) และ RIF (1 ใน 10⁸) อยู่แล้ว → <b>ใช้หลายตัวพร้อมกันกันดื้อยา</b> (จุลชีววิทยา ปี 3) · หน้าที่: <b>H</b> ฆ่าเชื้อแบ่งตัวเร็ว · <b>R</b> ฆ่าเชื้อกึ่งหลับ (sterilizing) · <b>Z</b> เชื้อในกรดภายใน macrophage → ย่นเหลือ 6 เดือน · <b>E</b> กันดื้อถ้า INH ดื้อ · ขนาด: H 5, R 10, Z 25, E 15 mg/kg วันละครั้ง · ตรวจก่อนเริ่ม: LFT, Cr, HIV, น้ำตาล, ตา (E) · <b>ติดตาม:</b> เสมหะสิ้นเดือน 2 และ 5/6; มีโพรง + culture เดือน 2 ยังบวก → พิจารณายืด HR เป็น 7 เดือน (ATS) · แยกตัว/หน้ากากจนตอบสนอง, ตรวจผู้สัมผัส, แจ้งโรค, DOT · pyridoxine ในกลุ่มเสี่ยง (เบาหวาน สุรา ครรภ์ HIV) · ทางเลือก 4 เดือน (HPMZ) ในศูนย์ที่พร้อม · (แนวทางการควบคุมวัณโรคประเทศไทย 2564 และ WHO 2025: <b>วัณโรคไวต่อยารายใหม่ใช้ 2HRZE/4HR</b>)",
   "wrong": {
-   "A": "ช่วงแรกมีเชื้อมาก 2 ตัวไม่พอ · จะถูกถ้าผู้ป่วยอีกรายกิน HRZE ครบ 2 เดือนแล้ว เสมหะลบ — isoniazid and rifampin ต่อ (4 เดือน)",
+   "A": "ช่วงแรกมีเชื้อมาก 2 ตัวไม่พอ · จะถูกถ้าผู้ป่วยอีกรายกิน HRZE ครบ 2 เดือนแล้ว เสมหะลบ — isoniazid and rifampin (ระยะต่อเนื่อง 4 เดือน)",
    "B": "เป็นการรักษาวัณโรคแฝง ยาเดียวในโรคกำเริบทำให้ดื้อ · จะถูกถ้าผู้ป่วยอีกราย IGRA บวก ไม่มีอาการ CXR ปกติ กินยาที่ตีกับ rifamycin — isoniazid alone for 9 months",
    "C": "กดอาการชั่วคราว ทำให้วินิจฉัยช้าและดื้อ FQ · จะถูกถ้าผู้ป่วยอีกราย prostatitis เฉียบพลัน ไข้ ปัสสาวะแสบ — levofloxacin for 14 days",
-   "E": "ใช้ใน MDR/RR-TB · จะถูกถ้าผู้ป่วยอีกราย Xpert พบ rifampicin ดื้อ ยืนยันซ้ำ อายุ 40 ไม่ตั้งครรภ์ — bedaquiline, pretomanid, linezolid (± moxifloxacin)"
+   "E": "ใช้ใน MDR/RR-TB · จะถูกถ้าผู้ป่วยอีกราย Xpert พบดื้อ rifampicin และผลไวต่อยาพบดื้อ fluoroquinolone ด้วย อายุ 40 — bedaquiline, pretomanid, linezolid (ไม่ดื้อ FQ ให้เพิ่ม moxifloxacin = BPaLM)"
   },
   "trap": "ผลไวต่อยาแล้วให้แค่ HR — <b>ต้องมี Z ใน 2 เดือนแรกจึงจบที่ 6 เดือนได้</b>",
   "summary": [
@@ -46,7 +46,7 @@
  },
  {
   "n": 2,
-  "stem": "A 48-year-old farmer is evaluated for many skin lumps that have appeared slowly over 2 years. He has also burned his fingers several times without feeling pain. He has no fever or weight loss. There are numerous shiny, symmetric, skin-colored papules and nodules on the face and earlobes, the outer third of both eyebrows is missing, and the nasal bridge is slightly sunken. Light touch and temperature sensation is reduced over the hands and feet, and both ulnar nerves are thick and firm. Complete blood count and HIV test are negative or normal. Slit-skin smear from the earlobe shows abundant acid-fast bacilli in clumps. Which of the following is the most likely diagnosis?",
+  "stem": "A 48-year-old farmer is evaluated for many skin lumps that have appeared slowly over 2 years. He has also burned his fingers several times without feeling pain. He has no fever or weight loss. There are numerous shiny, symmetric, skin-colored papules and nodules on the face and earlobes, the outer third of both eyebrows is missing, and the nasal bridge is slightly sunken. Light touch and temperature sensation is reduced over the hands and feet, and both ulnar nerves are thick and firm. Complete blood count is normal, and HIV test is negative. Slit-skin smear from the earlobe shows abundant acid-fast bacilli in clumps. Which of the following is the most likely diagnosis?",
   "opts": [
    "Neurofibromatosis type 1",
    "Lepromatous leprosy",
@@ -56,7 +56,7 @@
   ],
   "ans": 1,
   "interp": "ตุ่มเป็นมันสมมาตรทั้งหน้า ใบหู + <b>คิ้วร่วงด้านนอก (madarosis) ชาแบบถุงมือ–ถุงเท้า เส้นประสาท ulnar โต</b> + slit-skin smear <b>AFB มากเป็นกระจุก (globi)</b> → <b>lepromatous leprosy (multibacillary)</b>",
-  "why": "<i>M. leprae</i> ชอบที่เย็น (~30 °C) → ผิว จมูก ใบหู เส้นประสาทตื้น โตใน Schwann cell/macrophage · รูปแบบโรคขึ้นกับ<b>ภูมิคุ้มกันแบบเซลล์</b>: <b>Th1 ดี → tuberculoid</b> (รอย 1–5 ขอบชัด ชามาก เชื้อน้อย lepromin +) · <b>Th2 เด่น → lepromatous</b> (หลายรอยสมมาตร เชื้อมาก foam cell lepromin −) (ภูมิคุ้มกัน/พยาธิ ปี 3) · <b>WHO:</b> PB = 1–5 รอย smear ลบ; <b>MB = > 5 รอย หรือ smear บวก หรือเส้นประสาทเสีย</b> · <b>รักษา MDT: rifampicin 600 + clofazimine 300 เดือนละครั้ง + dapsone 100 + clofazimine 50 ทุกวัน</b> → MB 12 เดือน (แนวทางไทย MB 2 ปีในบางฉบับ), PB 6 เดือน · ตรวจ G6PD ก่อน dapsone · <b>reaction:</b> type 1 (รอยแดงบวม เส้นประสาทปวด → prednisolone), type 2 ENL (ตุ่มแดงเจ็บ ไข้ → steroid/thalidomide) · ไม่หยุด MDT ขณะเกิด reaction · ตรวจผู้สัมผัสในบ้าน · หมดการแพร่ใน 1–2 สัปดาห์หลังเริ่มยา · (WHO 2018: <b>วินิจฉัยเมื่อมีรอยผิวหนังชา หรือเส้นประสาทโตร่วมเสียความรู้สึก หรือพบ AFB ใน slit-skin smear</b>)",
+  "why": "<i>M. leprae</i> ชอบที่เย็น (~30 °C) → ผิว จมูก ใบหู เส้นประสาทตื้น โตใน Schwann cell/macrophage · รูปแบบโรคขึ้นกับ<b>ภูมิคุ้มกันแบบเซลล์</b>: <b>Th1 ดี → tuberculoid</b> (รอย 1–5 ขอบชัด ชามาก เชื้อน้อย lepromin +) · <b>Th2 เด่น → lepromatous</b> (หลายรอยสมมาตร เชื้อมาก foam cell lepromin −) (ภูมิคุ้มกัน/พยาธิ ปี 3) · <b>WHO:</b> PB = 1–5 รอย smear ลบ; <b>MB = > 5 รอย หรือ smear บวก หรือเส้นประสาทเสีย</b> · <b>รักษา MDT: rifampicin 600 + clofazimine 300 เดือนละครั้ง + dapsone 100 + clofazimine 50 ทุกวัน</b> → PB 6 เดือน; MB: WHO 12 เดือน ไทยใช้ 24 เดือน · ตรวจ G6PD ก่อน dapsone · <b>reaction:</b> type 1 (รอยแดงบวม เส้นประสาทปวด → prednisolone), type 2 ENL (ตุ่มแดงเจ็บ ไข้ → steroid/thalidomide) · ไม่หยุด MDT ขณะเกิด reaction · ตรวจผู้สัมผัสในบ้าน · หมดการแพร่ใน 1–2 สัปดาห์หลังเริ่มยา · (WHO 2018: <b>วินิจฉัยเมื่อมีรอยผิวหนังชา หรือเส้นประสาทโตร่วมเสียความรู้สึก หรือพบ AFB ใน slit-skin smear</b>)",
   "wrong": {
    "A": "NF1 มี café-au-lait ตุ่มนุ่ม ไม่ชา · จะถูกถ้าผู้ป่วยอีกรายปื้นสีกาแฟใส่นม 9 จุดแต่เด็ก ตุ่มนุ่มบุ๋มได้ Lisch nodule — neurofibromatosis type 1",
    "C": "แผลขอบนูน พบ amastigote · จะถูกถ้าผู้ป่วยอีกรายกลับจากตะวันออกกลาง แผลไม่เจ็บที่แขน 2 เดือน smear พบ amastigote — cutaneous leishmaniasis",
@@ -73,7 +73,7 @@
    "type 1 vs ENL reaction",
    "ป้องกันพิการ: ตา มือ เท้า"
   ],
-  "opinion": "เห็นด้วยกับคำตอบ B ความมั่นใจสูง — มีครบทั้ง 3 cardinal sign",
+  "opinion": "เห็นด้วยกับคำตอบ B ความมั่นใจสูง — เข้าเกณฑ์ 2 ใน 3 ข้อ (เส้นประสาทโตร่วมเสียความรู้สึก + พบ AFB) ซึ่งข้อเดียวก็วินิจฉัยได้",
   "mnemonic": "<b>'Lepromatous = Lots (รอย, เชื้อ) · Tuberculoid = Tough immunity'</b>",
   "guide": "World Health Organization. Guidelines for the diagnosis, treatment and prevention of leprosy (2018); สถาบันราชประชาสมาสัย กรมควบคุมโรค แนวทางการวินิจฉัยและรักษาโรคเรื้อน",
   "variants": [
@@ -192,10 +192,10 @@
   ],
   "ans": 0,
   "interp": "ครรภ์ 18 สัปดาห์ RPR 1:32 + treponemal บวก แผลไม่เจ็บ 4 เดือนก่อน = <b>early latent syphilis (&lt; 1 ปี)</b> + แพ้ penicillin จริง (skin test บวก) → ในครรภ์มียาเดียวที่รักษาทารกได้ → <b>desensitize แล้วให้ benzathine penicillin G 2.4 ล้านยูนิต IM</b>",
-  "why": "<i>T. pallidum</i> ผ่านรกได้ตั้งแต่ ~9–16 สัปดาห์ ยิ่งระยะต้นของแม่ยิ่งส่งผ่านมาก (~60–80%) → ทารกตาย, hydrops, congenital syphilis (จุลชีววิทยา ปี 3) · <b>penicillin เท่านั้นที่พิสูจน์ว่าป้องกันและรักษาทารก</b>: macrolide ผ่านรกน้อย + ดื้อ; doxycycline ฟัน/กระดูกทารก · <b>desensitization</b>: กิน/IV ขนาดเพิ่มทีละขั้นใน ~4–12 ชม. ในที่กู้ชีพได้ → mast cell ไม่ตอบสนองชั่วคราว → ต้องให้ยาทันทีและไม่เว้นช่วง · <b>ขนาด:</b> primary/secondary/early latent 1 ครั้ง (บางแห่งให้ซ้ำ 1 สัปดาห์ในครรภ์); late latent/ไม่ทราบเวลา <b>3 ครั้งห่าง 7 วัน</b> (เว้นเกิน 9 วันในครรภ์ → เริ่มใหม่); neurosyphilis → aqueous penicillin IV 10–14 วัน · เตือน <b>Jarisch–Herxheimer</b> (ไข้ มดลูกหดตัวใน 24 ชม.) · ติดตาม RPR ลด 4 เท่า; รักษาคู่; ตรวจซ้ำ 28 สัปดาห์และคลอด · (CDC 2021: <b>หญิงตั้งครรภ์ที่แพ้ penicillin ให้ desensitize แล้วรักษาด้วย penicillin</b>)",
+  "why": "<i>T. pallidum</i> ผ่านรกได้ตั้งแต่ ~9–16 สัปดาห์ ยิ่งระยะต้นของแม่ยิ่งส่งผ่านมาก (primary/secondary ~60–80%, early latent ~40%) → ทารกตาย, hydrops, congenital syphilis (จุลชีววิทยา ปี 3) · <b>penicillin เท่านั้นที่พิสูจน์ว่าป้องกันและรักษาทารก</b>: macrolide ผ่านรกน้อย + ดื้อ; doxycycline ฟัน/กระดูกทารก · <b>desensitization</b>: กิน/IV ขนาดเพิ่มทีละขั้นใน ~4–12 ชม. ในที่กู้ชีพได้ → mast cell ไม่ตอบสนองชั่วคราว → ต้องให้ยาทันทีและไม่เว้นช่วง · <b>ขนาด:</b> primary/secondary/early latent 1 ครั้ง (บางแห่งให้ซ้ำ 1 สัปดาห์ในครรภ์); late latent/ไม่ทราบเวลา <b>3 ครั้งห่าง 7 วัน</b> (เว้นเกิน 9 วันในครรภ์ → เริ่มใหม่); neurosyphilis → aqueous penicillin IV 10–14 วัน · เตือน <b>Jarisch–Herxheimer</b> (ไข้ มดลูกหดตัวใน 24 ชม.) · ติดตาม RPR ลด 4 เท่า; รักษาคู่; ตรวจซ้ำ 28 สัปดาห์และคลอด · (CDC 2021: <b>หญิงตั้งครรภ์ที่แพ้ penicillin ให้ desensitize แล้วรักษาด้วย penicillin</b>)",
   "wrong": {
    "B": "ห้ามในครรภ์ · จะถูกถ้าผู้ป่วยอีกรายชาย แผลริมแข็ง แพ้ penicillin แบบ anaphylaxis ไม่มีอาการประสาท — doxycycline for 14 days",
-   "C": "ดื้อ A2058G แพร่หลาย และรักษาทารกไม่ได้ · จะถูกถ้าผู้ป่วยอีกรายไม่ตั้งครรภ์ ท้องเสียเป็นไข้จากเดินทางในเอเชีย แบบไม่ต้องนอนโรงพยาบาล — azithromycin (ใช้ 1 g หรือ 500 mg 3 วัน)",
+   "C": "ดื้อ A2058G แพร่หลาย และรักษาทารกไม่ได้ · จะถูกถ้าผู้ป่วยอีกรายอายุ 16 จากปาปัวนิวกินี ตุ่มนูนคล้ายราสป์เบอร์รีที่ขา treponemal และ RPR บวก = yaws — azithromycin 2 g once",
    "D": "ปล่อยให้ทารกติดเชื้อ · ไม่มีสถานการณ์ใดที่ควรเลื่อนรักษา syphilis ในครรภ์ไปหลังคลอด เพราะการรักษาก่อนคลอดอย่างน้อย 30 วันเป็นสิ่งที่ป้องกันทารก",
    "E": "ผ่านรกไม่พอ · จะถูกถ้าผู้ป่วยอีกรายเป็น diphtheria แพ้ penicillin ได้ antitoxin แล้ว — erythromycin for 14 days"
   },
@@ -215,7 +215,7 @@
   "variants": [
    "หลังฉีด 6 ชม. ไข้ 38.8 หนาวสั่น มดลูกหดตัว → Jarisch–Herxheimer: ประคับประคอง เฝ้าทารก",
    "ประวัติแพ้คลุมเครือวัยเด็ก skin test ลบ → ให้ penicillin ได้เลยภายใต้การเฝ้า",
-   "RPR 1:32 → 6 เดือนเป็น 1:64 → ล้มเหลว/ติดซ้ำ: ตรวจ HIV, CSF, รักษาซ้ำ"
+   "RPR 1:32 → 6 เดือนเป็น 1:128 (ขึ้น 4 เท่า) → ล้มเหลว/ติดซ้ำ: ตรวจ HIV, CSF, รักษาซ้ำ"
   ],
   "src": "Unit 2.3.1 Infectious & parasitic · Early latent syphilis in pregnancy with penicillin allergy → desensitization · Treatment · ปี 4–5 (OB-GYN / Med ID) + จุลชีววิทยา ปี 3",
   "tags": [
@@ -282,7 +282,7 @@
   ],
   "ans": 2,
   "interp": "HIV CD4 18 จาก<b>ภาคเหนือ</b> ไข้ น้ำหนักลด ตับม้ามโต pancytopenia + <b>ตุ่มมีรอยบุ๋มกลาง (umbilicated) สีคล้ำ</b> + <b>ยีสต์ใน macrophage มีผนังกั้นกลาง (แบ่งตัวแบบ fission)</b> + ราผลิต<b>สีแดง</b> → <b>talaromycosis (<i>Talaromyces marneffei</i>)</b>",
-  "why": "เชื้อราสองรูป (dimorphic) เฉพาะถิ่นเอเชียตะวันออกเฉียงใต้ พบในหนูอ้น/ดิน สูดสปอร์ → macrophage → กระจายเมื่อ CD4 &lt; 100 (จุลชีววิทยา ปี 3) · <b>แบ่งตัวด้วย binary fission → septum กลาง</b> ต่างจาก histoplasma ที่<b>แตกหน่อคอแคบ</b> · วินิจฉัยเร็ว: smear ผิวหนัง/ต่อมน้ำเหลือง/ไขกระดูก (Wright/GMS), blood culture ~75%, Mp1p antigen · รักษา: <b>amphotericin B (liposomal 3–5 หรือ deoxycholate 0.7–1 mg/kg/วัน) 2 สัปดาห์ → itraconazole 400 mg/วัน 10 สัปดาห์ → 200 mg/วัน</b> จน CD4 > 100 นาน 6 เดือน (IVAP trial: amphotericin ตายน้อยกว่า itraconazole) · เริ่ม <b>ART ใน 1–2 สัปดาห์</b>หลังเริ่มยาฆ่ารา · ป้องกันปฐมภูมิ: itraconazole 200 mg ในภาคเหนือ CD4 &lt; 100 ที่ยังไม่ได้ ART · itraconazole ตีกับ rifampicin, efavirenz · (แนวทาง HIV ไทย และ NIH OI guidelines: <b>talaromycosis ให้ amphotericin B นำ 2 สัปดาห์ ทุกระดับความรุนแรง</b>)",
+  "why": "เชื้อราสองรูป (dimorphic) เฉพาะถิ่นเอเชียตะวันออกเฉียงใต้ พบในหนูอ้น/ดิน สูดสปอร์ → macrophage → กระจายเมื่อ CD4 &lt; 100 (จุลชีววิทยา ปี 3) · <b>แบ่งตัวด้วย binary fission → septum กลาง</b> ต่างจาก histoplasma ที่<b>แตกหน่อคอแคบ</b> · วินิจฉัยเร็ว: smear ผิวหนัง/ต่อมน้ำเหลือง/ไขกระดูก (Wright/GMS), blood culture ~50–70% (ผิวหนัง ~90% ไขกระดูก ~100%), Mp1p antigen · รักษา: <b>amphotericin B (liposomal 3–5 หรือ deoxycholate 0.7–1 mg/kg/วัน) 2 สัปดาห์ → itraconazole 400 mg/วัน 10 สัปดาห์ → 200 mg/วัน</b> จน CD4 > 100 นาน 6 เดือน (IVAP trial: amphotericin ตายน้อยกว่า itraconazole) · เริ่ม <b>ART ใน 1–2 สัปดาห์</b>หลังเริ่มยาฆ่ารา · ป้องกันปฐมภูมิ: itraconazole 200 mg ในภาคเหนือ CD4 &lt; 100 ที่เริ่ม ART ไม่ได้หรือ ART ล้มเหลว · itraconazole ตีกับ rifampicin, efavirenz · (NIH OI guidelines: <b>talaromycosis ให้ amphotericin B นำ 2 สัปดาห์ ทุกระดับความรุนแรง</b>)",
   "wrong": {
    "A": "ยีสต์เล็กใน macrophage เหมือนกัน แต่แตกหน่อ ไม่มี septum ไม่สร้างสีแดง · จะถูกถ้าผู้ป่วยอีกราย HIV แผลในปากเรื้อรัง ต่อมหมวกไตโต ยีสต์ 2–4 μm แตกหน่อคอแคบ รามี tuberculate macroconidia — Histoplasma capsulatum",
    "B": "มี capsule แตกหน่อ นอกเซลล์ CrAg บวก · จะถูกถ้าผู้ป่วยอีกราย HIV ปวดหัว ตุ่มบุ๋มที่หน้า india ink พบยีสต์มีวงใส — Cryptococcus neoformans",
@@ -305,7 +305,7 @@
   "variants": [
    "ได้ amphotericin วันที่ 5 K 2.6 Cr 1.9 → ให้ NSS ก่อนยา แทน K/Mg หรือเปลี่ยนเป็น liposomal",
    "เริ่ม ART 3 สัปดาห์ ต่อมน้ำเหลืองโตแตก ไข้กลับ → IRIS: ให้ทั้งสองต่อ ± steroid",
-   "รักษาวัณโรคด้วย rifampicin อยู่ ต้องใช้ itraconazole → ระดับยาต่ำมาก: เปลี่ยน rifabutin/ปรับแผนกับผู้เชี่ยวชาญ"
+   "รักษาวัณโรคด้วย rifampicin อยู่ ต้องใช้ itraconazole → ระดับยาต่ำมาก: เลี่ยงใช้คู่กัน ให้ amphotericin B ต่อ ปรึกษาผู้เชี่ยวชาญ (rifabutin ก็ลดระดับ itraconazole)"
   ],
   "src": "Unit 2.3.1 Infectious & parasitic · Disseminated talaromycosis in advanced HIV · Diagnosis · ปี 4–5 (Med ID) + จุลชีววิทยา ปี 3",
   "tags": [
@@ -411,16 +411,16 @@
   "stem": "A 38-year-old woman is diagnosed with HIV infection and drug-susceptible pulmonary tuberculosis during the same admission. She has no headache, neck stiffness, or confusion. Temperature is 38.2°C, pulse 98/min, and oxygen saturation 96% on room air. CD4+ T-cell count is 32/mm³. Serum cryptococcal antigen and hepatitis B surface antigen are negative, and liver enzymes and creatinine are normal. Isoniazid, rifampin, pyrazinamide, and ethambutol were started 8 days ago, and she is tolerating them well. She asks when treatment for HIV should begin. Which of the following is the most appropriate plan?",
   "opts": [
    "Start antiretroviral therapy now",
-   "Start after 8 weeks of tuberculosis treatment",
+   "Start after 4 to 8 weeks of tuberculosis treatment",
    "Start after 6 months of tuberculosis treatment",
    "Start when the CD4+ count falls below 10/mm³",
    "Stop rifampin, then start in 1 month"
   ],
   "ans": 0,
   "interp": "HIV + วัณโรคปอด (ไม่ใช่เยื่อหุ้มสมอง) <b>CD4 32 (&lt; 50)</b> กินยาวัณโรค 8 วันทนได้ดี CrAg ลบ → <b>เริ่ม ART ภายใน 2 สัปดาห์ = ตอนนี้</b>",
-  "why": "CD4 &lt; 50 → เสี่ยงตายจาก OI สูงมาก → เริ่มเร็วลดตาย (SAPIT, CAMELIA, STRIDE) แม้ <b>IRIS เพิ่ม ~2 เท่า</b> (T cell ฟื้นแล้วตอบสนองต่อ antigen) (ภูมิคุ้มกัน ปี 3) · <b>เวลา:</b> TB ทั่วไป ≤ 2 สัปดาห์ (WHO: ทุก CD4; ไทย: CD4 &lt; 50 ≤ 2 สัปดาห์, ≥ 50 ใน 2–8 สัปดาห์) · <b>TB meningitis รอ 4–8 สัปดาห์</b> · cryptococcal meningitis รอ 4–6 สัปดาห์ · <b>ยากับ rifampicin:</b> TDF + 3TC/FTC + <b>DTG 50 mg วันละ 2 ครั้ง</b> (ต่อจนหลังหยุด R 2 สัปดาห์) หรือ <b>EFV 600/400</b>; ห้าม PI, TAF (ไม่แนะนำ), bictegravir · <b>ป้องกัน IRIS:</b> prednisone 40 mg 14 วัน → 20 mg 14 วัน ใน CD4 &lt; 100 ที่ดีขึ้นจากยา TB (PredART) · co-trimoxazole ป้องกัน PJP · IRIS: ไข้ ต่อมโต ใน 4–8 สัปดาห์ → ทำต่อทั้งสอง + steroid/NSAID · (WHO 2021 และแนวทางไทย: <b>ผู้ติดเชื้อ HIV ที่เป็นวัณโรคให้เริ่ม ART โดยเร็วภายใน 2 สัปดาห์ ยกเว้นวัณโรคเยื่อหุ้มสมอง</b>)",
+  "why": "CD4 &lt; 50 → เสี่ยงตายจาก OI สูงมาก → เริ่มเร็วลดตาย (SAPIT, CAMELIA, STRIDE) แม้ <b>IRIS เพิ่ม ~2 เท่า</b> (T cell ฟื้นแล้วตอบสนองต่อ antigen) (ภูมิคุ้มกัน ปี 3) · <b>เวลา:</b> TB ทั่วไป ≤ 2 สัปดาห์ ทุกระดับ CD4 (ยิ่งต่ำยิ่งเร่ง) · <b>TB meningitis รอ 4–8 สัปดาห์</b> · cryptococcal meningitis รอ 4–6 สัปดาห์ · <b>ยากับ rifampicin:</b> TDF + 3TC/FTC + <b>DTG 50 mg วันละ 2 ครั้ง</b> (ต่อจนหลังหยุด R 2 สัปดาห์) หรือ <b>EFV 600/400</b>; ห้าม PI, TAF (ไม่แนะนำ), bictegravir · <b>ป้องกัน IRIS:</b> prednisone 40 mg 14 วัน → 20 mg 14 วัน ใน CD4 &lt; 100 ที่ดีขึ้นจากยา TB (PredART) · co-trimoxazole ป้องกัน PJP · IRIS: ไข้ ต่อมโต มัก 1–4 สัปดาห์หลังเริ่ม ART (ส่วนใหญ่ใน 3 เดือน) → ทำต่อทั้งสอง + steroid/NSAID · (WHO 2021 และแนวทางไทย: <b>ผู้ติดเชื้อ HIV ที่เป็นวัณโรคให้เริ่ม ART โดยเร็วภายใน 2 สัปดาห์ ยกเว้นวัณโรคเยื่อหุ้มสมอง</b>)",
   "wrong": {
-   "B": "CD4 ต่ำมาก รอแล้วตายเพิ่ม · จะถูกถ้าผู้ป่วยอีกราย HIV มีวัณโรคเยื่อหุ้มสมอง เพิ่งเริ่มยาวัณโรค — start after 8 weeks (4–8 สัปดาห์)",
+   "B": "CD4 ต่ำมาก รอแล้วตายเพิ่ม · จะถูกถ้าผู้ป่วยอีกราย HIV มีวัณโรคเยื่อหุ้มสมอง เพิ่งเริ่มยาวัณโรค — start after 4 to 8 weeks",
    "C": "ช้าเกินไปในทุกกรณี · ไม่มีสถานการณ์ใดที่ควรรอจนรักษาวัณโรคครบ 6 เดือนก่อนเริ่ม ART เพราะการทดลองพบว่าตายเพิ่มกว่าเริ่มระหว่างรักษา",
    "D": "ไม่ใช้ CD4 เป็นตัวตัดสินเริ่มแล้ว · ไม่มีสถานการณ์ใดที่รอ CD4 ลดลงก่อนเริ่ม ART เพราะแนะนำให้รักษาผู้ติดเชื้อทุกรายทันทีที่พร้อม",
    "E": "rifampicin คือแกนของการรักษา ปรับ ART แทน · จะถูกถ้าผู้ป่วยอีกรายเกิดตับอักเสบจากยาวัณโรค ALT 12 เท่า ต้องหยุดยาที่เป็นพิษต่อตับจนฟื้นก่อน แล้วจึงวางเวลา ART ใหม่ — stop rifampin"

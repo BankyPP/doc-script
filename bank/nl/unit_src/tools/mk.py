@@ -12,7 +12,7 @@ for f in glob.glob(R+'b*.json'):
 for i,q in enumerate(d):
     q={'n':start+i,**{k:v for k,v in q.items() if k!='n'}}
     q['ans']='ABCDE'.index(q['ans']) if isinstance(q['ans'],str) else q['ans']
-    t=[T1.get(code,q['tags'][0])]+[x for x in q['tags'] if x!=T1.get(code)]
+    t=[T1.get(code) or q['tags'][0]]+[x for x in q['tags'] if x!=T1.get(code)]
     if any(x[0]=='2' for x in t):t.append('2 Organ-system disorders')
     if any(x.startswith('2.3.') for x in t):t.append('2.3 Diseases by system')
     if any(x[0]=='1' for x in t):t.append('1 Normal & general care')

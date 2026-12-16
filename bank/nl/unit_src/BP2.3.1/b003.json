@@ -1,0 +1,456 @@
+[
+ {
+  "n": 21,
+  "stem": "A 31-year-old man living with HIV has had a headache for 12 days and has been vomiting since yesterday. He stopped antiretroviral therapy 2 years ago. Temperature is 38.1°C, pulse 84/min, and blood pressure 128/78 mmHg. He is drowsy but oriented, and his neck is slightly stiff. There is no focal weakness or papilledema. CD4+ T-cell count is 41/mm³. CT of the head is normal. Lumbar puncture shows an opening pressure of 34 cm H2O, 28 white cells/mm³ (mostly lymphocytes), protein 88 mg/dL, and glucose 30 mg/dL. India ink preparation shows round yeasts with a clear halo. Creatinine is 0.8 mg/dL, and potassium is 4.0 mEq/L. Enough spinal fluid has been removed to bring the pressure to 15 cm H2O. Which of the following is the most appropriate initial drug treatment?",
+  "opts": [
+   "Fluconazole 200 mg daily",
+   "Amphotericin B plus flucytosine",
+   "Itraconazole plus rifampin",
+   "Caspofungin",
+   "Antiretroviral therapy alone"
+  ],
+  "ans": 1,
+  "interp": "HIV CD4 41 ปวดหัว + ความดันเปิด 34 + india ink พบ<b>ยีสต์มี capsule</b> = <b>cryptococcal meningitis</b> → induction ด้วย <b>amphotericin B + flucytosine</b> (WHO: liposomal 10 mg/kg ครั้งเดียว + flucytosine + fluconazole 14 วัน) + LP ลดความดัน",
+  "why": "<i>C. neoformans</i> จากมูลนก → ปอด → CNS; <b>capsule (GXM) กัน phagocytosis และอุด arachnoid villi → ICP สูง</b> (จุลชีววิทยา ปี 3) · amphotericin จับ ergosterol เจาะรู; flucytosine ถูก cytosine deaminase ของราเปลี่ยนเป็น 5-FU → <b>เสริมฤทธิ์ ลดตาย</b> · <b>3 ระยะ:</b> induction 1–2 สัปดาห์ → consolidation fluconazole 800 (400–800) mg 8 สัปดาห์ → maintenance 200 mg ≥ 1 ปี และ CD4 > 100–200 + VL กดได้ · ไม่มี flucytosine: AmB + fluconazole 1,200 mg · <b>LP ซ้ำทุกวัน</b>จน &lt; 20 cmH₂O · <b>ไม่ให้ dexamethasone/mannitol/acetazolamide</b> · <b>ART รอ 4–6 สัปดาห์</b> · พิษ AmB: ไต K/Mg ต่ำ ซีด → NSS 1 L ก่อนยา + K/Mg · คัดกรอง <b>serum CrAg เมื่อ CD4 &lt; 100 (–200)</b>: บวกไม่มีอาการ → LP แล้ว fluconazole นำ · (WHO 2022: <b>liposomal amphotericin B ครั้งเดียวร่วม flucytosine และ fluconazole 14 วันเป็นสูตรแรก</b>)",
+  "wrong": {
+   "A": "fluconazole เดี่ยวในช่วงแรกฆ่าช้า ตายมาก · จะถูกถ้าผู้ป่วยอีกรายรักษา cryptococcal meningitis ครบ 10 สัปดาห์ CSF ปลอดเชื้อ เข้าระยะ maintenance — fluconazole 200 mg daily",
+   "C": "ระดับใน CSF ต่ำ และ rifampicin ลด itraconazole · ไม่มีสถานการณ์ใดที่ให้ itraconazole คู่ rifampicin เพื่อรักษาเชื้อรา เพราะ rifampicin ทำให้ระดับยาต่ำจนไม่ได้ผล",
+   "D": "echinocandin ไม่มีฤทธิ์ต่อ Cryptococcus · จะถูกถ้าผู้ป่วยอีกราย candidemia จากสายสวน ความดันต่ำ — caspofungin",
+   "E": "เสี่ยง IRIS ตายเพิ่มถ้าเริ่มทันที · จะถูกถ้าผู้ป่วยอีกรายเพิ่งรู้ว่า HIV บวก CD4 310 ไม่มีโรคฉวยโอกาส — antiretroviral therapy"
+  },
+  "trap": "CT ปกติ CSF cell 28 คิดว่าไม่รุนแรง — <b>cell น้อยใน HIV = ภูมิไม่ตอบสนอง = พยากรณ์แย่</b>",
+  "summary": [
+   "india ink/CrAg",
+   "L-AmB 10 mg/kg ×1 + 5-FC + FLU 14 วัน",
+   "LP ลดความดันทุกวัน",
+   "ไม่ steroid",
+   "ART 4–6 สัปดาห์",
+   "fluconazole 800 → 200",
+   "CrAg screen CD4 &lt; 100–200"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ B ความมั่นใจสูง — ไตปกติ ไม่มีข้อห้าม; หากไม่มี flucytosine ใช้ fluconazole ขนาดสูงคู่แทน",
+  "mnemonic": "<b>'Crypto: Ampho + Flucy first, Fluco forever, tap the Fluid'</b>",
+  "guide": "WHO. Guidelines for diagnosing, preventing and managing cryptococcal disease among adults, adolescents and children living with HIV (2022); Jarvis JN, et al. AMBITION-cm (N Engl J Med 2022;386:1109–20)",
+  "variants": [
+   "CrAg serum บวก ไม่มีอาการ CSF CrAg ลบ → fluconazole 1,200 mg 2 สัปดาห์ → 800 → 200 แล้ว ART หลัง 2 สัปดาห์",
+   "วันที่ 10 flucytosine WBC 1,800 plt 60,000 → กดไขกระดูก: ลด/หยุด ตรวจไต",
+   "เริ่ม ART 6 สัปดาห์ ปวดหัวกลับ culture ลบ → paradoxical IRIS: LP + steroid พิจารณา"
+  ],
+  "src": "Unit 2.3.1 Infectious & parasitic · Cryptococcal meningitis in advanced HIV → amphotericin B plus flucytosine · Treatment · ปี 4–5 (Med ID) + เภสัชวิทยา ปี 3",
+  "tags": [
+   "2.3.1 Infectious & parasitic",
+   "2.3.6 Nervous system",
+   "2.3.3 Blood & immune",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 22,
+  "stem": "A 55-year-old man from Ubon Ratchathani Province with poorly controlled diabetes has had fever, cough, and weight loss for 6 weeks. He farms rice and often works barefoot. He was treated for presumed tuberculosis for 4 weeks without improvement, although three sputum smears were negative. Temperature is 38.6°C, pulse 104/min, and blood pressure 118/70 mmHg. There is a fluctuant swelling over the right parotid region, and the left knee is warm and swollen. Chest radiograph shows a cavity in the right upper lobe. Ultrasonography shows several small abscesses in the spleen. Hemoglobin A1c is 11.2%. Pus from the neck shows gram-negative rods with bipolar staining; on Ashdown agar, purple wrinkled colonies grow after 3 days. Which of the following is the most likely causative organism?",
+  "opts": [
+   "Klebsiella pneumoniae",
+   "Nocardia asteroides",
+   "Mycobacterium tuberculosis",
+   "Pseudomonas aeruginosa",
+   "Burkholderia pseudomallei"
+  ],
+  "ans": 4,
+  "interp": "อีสาน ชาวนา เบาหวาน + โพรงปอดคล้าย TB แต่ยาไม่ได้ผล + <b>ฝี parotid ข้อ ม้ามหลายจุด</b> + gram ลบย้อม<b>ปลายสองข้าง (เข็มกลัด)</b> โคโลนีย่นสีม่วงบน Ashdown → <b>melioidosis เรื้อรัง (<i>B. pseudomallei</i>)</b>",
+  "why": "อยู่ในดิน/น้ำ → แผล สูด กิน → อยู่รอดใน phagocyte (type III/VI secretion) → ฝีหลายอวัยวะ แฝงได้เป็นสิบปี (จุลชีววิทยา ปี 3) · เบาหวาน → neutrophil ทำงานแย่ เสี่ยง ~12 เท่า; ไตวาย สุรา thalassemia ก็เสี่ยง · <b>ฝี parotid พบในเด็กไทยบ่อย; ฝีม้าม/ตับ 'honeycomb' และต่อมลูกหมาก</b>ในผู้ใหญ่ → <b>CT ท้อง/เชิงกรานทุกราย</b> · แล็บอาจรายงานเป็น Pseudomonas spp./contaminant → <b>ดื้อ gentamicin + colistin แต่ไวต่อ amoxicillin–clavulanate</b> เป็นลายเซ็น · culture ไวแค่ ~60% → เก็บเลือด ปัสสาวะ คอ หนอง · <b>รักษา:</b> ceftazidime 2 g q6–8h หรือ meropenem (ICU) ≥ 2 สัปดาห์ (ฝีลึก ≥ 4, CNS ≥ 8) → <b>co-trimoxazole ≥ 12 สัปดาห์</b> + ระบายฝี + คุมเบาหวาน; กลับเป็นซ้ำ ~5–10% · ป้องกัน: รองเท้าบู๊ต น้ำต้ม · (Darwin guideline 2024/แนวทางไทย: <b>melioidosis ต้องมีระยะเข้มข้น IV แล้วตามด้วยระยะกำจัดเชื้ออย่างน้อย 3 เดือน</b>)",
+  "wrong": {
+   "A": "capsule โคโลนีเยิ้ม ไม่ย่น มักฝีตับเดี่ยว · จะถูกถ้าผู้ป่วยอีกรายเบาหวาน ฝีตับเดี่ยว 7 cm โคโลนียืดเป็นสาย ตามัว — Klebsiella pneumoniae",
+   "B": "gram บวกเป็นสาย weakly AFB · จะถูกถ้าผู้ป่วยอีกรายปลูกถ่ายไต ก้อนปอดและฝีสมอง ย้อมเห็น branching filament weakly acid-fast — Nocardia",
+   "C": "smear ลบ ยาไม่ได้ผล และพบ gram ลบ · จะถูกถ้าผู้ป่วยอีกรายไอ 2 เดือน โพรงปอดบน AFB 2+ Xpert บวก — Mycobacterium tuberculosis",
+   "D": "สร้าง pyocyanin เขียว กลิ่นองุ่น ไม่ทำฝีหลายอวัยวะแบบนี้ · จะถูกถ้าผู้ป่วยอีกราย cystic fibrosis/ใส่ท่อ 12 วัน เสมหะเขียว โคโลนีสีเขียวกลิ่นองุ่น — Pseudomonas aeruginosa"
+  },
+  "trap": "โพรงปอดบน = TB รักษาต่อไปเรื่อย ๆ — <b>smear ลบ + เบาหวานอีสาน + ฝีที่อื่น = melioid</b>",
+  "summary": [
+   "DM + ดิน + ฝีหลายที่",
+   "parotid (เด็ก), ม้าม, ต่อมลูกหมาก",
+   "Ashdown, safety pin",
+   "ดื้อ gentamicin ไว amox-clav",
+   "ceftazidime/meropenem → TMP-SMX 3 เดือน",
+   "CT หาฝี",
+   "ไม่ใช้ ceftriaxone"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ E ความมั่นใจสูง — ระบาดวิทยา ฝีหลายอวัยวะ และโคโลนีเป็นหลักฐานครบ",
+  "mnemonic": "<b>'Melioid = Mimic (เลียนแบบ TB) + Multiple abscess + Mud'</b>",
+  "guide": "Sullivan RP, et al. 2020 Review and revision of the 2015 Darwin melioidosis treatment guideline (PLoS Negl Trop Dis 2020;14:e0008659); Harrison's Principles of Internal Medicine, 22nd ed., บท Infections Due to Burkholderia Species",
+  "variants": [
+   "ได้ ceftazidime 5 วัน ไข้ยังสูง → ปกติ (ไข้ลงเฉลี่ย ~9 วัน): หาฝีที่ยังไม่ได้ระบาย ก่อนเปลี่ยนยา",
+   "TMP-SMX 3 สัปดาห์ K 6.1 Cr ขึ้นเล็กน้อย → trimethoprim ทำ K สูง: ปรับขนาด/เปลี่ยน amox-clav",
+   "เพื่อนร่วมแล็บเปิดจานเพาะนอกตู้ → PEP TMP-SMX 21 วันตามความเสี่ยง"
+  ],
+  "src": "Unit 2.3.1 Infectious & parasitic · Chronic disseminated melioidosis mimicking tuberculosis · Diagnosis · ปี 4–5 (Med ID) + จุลชีววิทยา ปี 3",
+  "tags": [
+   "2.3.1 Infectious & parasitic",
+   "2.3.10 Respiratory",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 23,
+  "stem": "A 25-year-old man wants to know whether he has HIV infection. Sixteen days ago he had receptive anal intercourse without a condom with a partner who is now known to have untreated HIV. He has had fever, sore throat, and a rash on his trunk for 3 days. Temperature is 38.4°C; there are shallow ulcers in the mouth and enlarged cervical and axillary lymph nodes. A fourth-generation HIV antigen–antibody test done today is negative. Rapid plasma reagin test is nonreactive, and infectious mononucleosis heterophile test is negative. He has never taken preexposure or postexposure prophylaxis. Which of the following is the most appropriate next test?",
+  "opts": [
+   "HIV antibody test in 6 months",
+   "CD4+ T-cell count alone",
+   "HIV RNA assay",
+   "Viral culture of the throat",
+   "HIV genotype resistance test alone"
+  ],
+  "ans": 2,
+  "interp": "สัมผัสเสี่ยงสูง 16 วัน + ไข้ เจ็บคอ ผื่น แผลปาก ต่อมโต = <b>acute retroviral syndrome</b> แต่ Ag/Ab ลบ (อาจยังอยู่ใน window) → <b>HIV RNA (NAT)</b>",
+  "why": "<b>ลำดับตัวบ่งชี้:</b> RNA ~10–12 วัน → <b>p24 antigen ~15–20 วัน</b> (4th gen) → IgM ~20–23 → IgG ~25–30+ → Western blot หลายสัปดาห์ (จุลชีววิทยา ปี 3) · <b>window period สรุป:</b> NAT 10–33 วัน; Ag/Ab จากเลือดดำ 18–45; rapid จากปลายนิ้ว 18–90 · ระยะเฉียบพลัน VL 10⁶–10⁷ <b>แพร่เชื้อสูงสุด</b>, CD4 ลดชั่วคราว → <b>เริ่ม ART ทันที (วันเดียวกันได้)</b> ลด reservoir/การแพร่ · RNA &lt; ~1,000–10,000 copies ต้องยืนยันซ้ำ (ผลบวกลวง) · RNA ลบ + เลย 72 ชม. → ไม่ PEP ตรวจ Ag/Ab ซ้ำ 4–6 และ 12 สัปดาห์ → เสนอ <b>PrEP</b> · ได้ PrEP/PEP แล้วติด: ผลตรวจล่าช้า/ก้ำกึ่ง · แยก: EBV, CMV, syphilis ระยะสอง, dengue · ก่อน ART: genotype (ไม่ต้องรอผล), HBV, Cr, CD4 · (CDC/DHHS: <b>สงสัย acute HIV ให้ตรวจ Ag/Ab ร่วมกับ HIV RNA</b>)",
+  "wrong": {
+   "A": "ช้า ระหว่างนั้นแพร่เชื้อ และ 4th gen สรุปได้ที่ ~45 วัน · ไม่มีสถานการณ์ใดที่ควรรอ 6 เดือนเพื่อตรวจผู้มีอาการ acute HIV เพราะการตรวจปัจจุบันสรุปได้ใน 6–12 สัปดาห์",
+   "B": "CD4 ต่ำได้จากหลายโรค ไม่ยืนยัน · จะถูกถ้าผู้ป่วยอีกรายยืนยัน HIV แล้ว ต้องประเมินว่าต้องป้องกันโรคฉวยโอกาสหรือไม่ — CD4+ T-cell count",
+   "D": "ไม่ใช้วินิจฉัย · จะถูกถ้าผู้ป่วยอีกรายกดภูมิ มีแผลในคอ สงสัย HSV ดื้อ acyclovir ต้องทดสอบความไวของเชื้อ — viral culture of the throat",
+   "E": "ใช้หลังยืนยันติดเชื้อ · จะถูกถ้าผู้ป่วยอีกรายกิน ART สม่ำเสมอ VL เดิมกดได้ กลับขึ้นเป็น 12,000 — HIV genotype resistance test"
+  },
+  "trap": "4th gen ลบที่ 16 วันแล้วบอกว่าไม่ติด — <b>มีอาการ + เสี่ยงสูง ต้องส่ง RNA</b>",
+  "summary": [
+   "RNA 10 วัน · p24 15–20 · Ab 3–4 สัปดาห์",
+   "acute HIV: ไข้ ผื่น แผลปาก ต่อมโต",
+   "VL สูงสุด = แพร่สูงสุด",
+   "เริ่ม ART วันเดียวกัน",
+   "ตรวจ STI อื่น",
+   "ลบ → PrEP",
+   "ยืนยันซ้ำถ้า RNA ต่ำ"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ C ความมั่นใจสูง — เวลาและอาการอยู่ในช่วงที่ RNA บวกแต่ Ag/Ab ยังลบได้",
+  "mnemonic": "<b>'RNA → Antigen → Antibody = 10 → 17 → 25 วัน'</b>",
+  "guide": "DHHS Panel on Antiretroviral Guidelines for Adults and Adolescents. Guidelines for the Use of Antiretroviral Agents in Adults and Adolescents With HIV: Acute and Recent HIV Infection; CDC. Clinical Testing Guidance for HIV",
+  "variants": [
+   "RNA 4,800,000 Ag/Ab ลบ → acute HIV: TDF/3TC/DTG วันนี้ ตรวจ genotype",
+   "สัมผัส 30 ชม.ก่อน ไม่มีอาการ → PEP 28 วัน ไม่ใช่รอตรวจ",
+   "RNA 600 copies ไม่มีอาการ ไม่มีความเสี่ยง → ตรวจซ้ำตัวอย่างใหม่ก่อนสรุป"
+  ],
+  "src": "Unit 2.3.1 Infectious & parasitic · Suspected acute HIV infection with negative antigen–antibody test → HIV RNA · Lab/Investigation · ปี 4–5 (Med ID) + จุลชีววิทยา ปี 3",
+  "tags": [
+   "2.3.1 Infectious & parasitic",
+   "2.3.3 Blood & immune",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 24,
+  "stem": "A 5-year-old girl develops itchy red spots that turn into fluid-filled blisters, with lesions at different stages on her scalp, trunk, and limbs. She is otherwise healthy, and the illness began yesterday. Temperature is 38.0°C. Her mother, who is 34 weeks pregnant, has no memory of having chickenpox and has never been vaccinated. The mother feels well. She has been with her daughter constantly. Her varicella-zoster virus IgG test, done today, is negative. Blood pressure is 112/70 mmHg, and fetal heart rate is normal. Which of the following is the most appropriate management of the mother?",
+  "opts": [
+   "Varicella-zoster immune globulin now",
+   "Varicella vaccine now",
+   "Delivery of the baby at once",
+   "Intravenous acyclovir for 10 days",
+   "No action unless a rash appears"
+  ],
+  "ans": 0,
+  "interp": "ลูกเป็น <b>varicella</b> (ตุ่มหลายระยะพร้อมกัน) + แม่ครรภ์ 34 สัปดาห์ <b>IgG ลบ = ไม่มีภูมิ</b> สัมผัสใกล้ชิด ≤ 10 วัน → <b>VZIG โดยเร็วที่สุด (ภายใน 10 วัน)</b>",
+  "why": "varicella ในผู้ใหญ่/ครรภ์ → <b>pneumonitis</b> ตายสูงขึ้น (โดยเฉพาะไตรมาส 3); ทารก: ติดก่อน 20 สัปดาห์ → <b>congenital varicella syndrome 1–2%</b> (แผลเป็นตามผิว แขนขาสั้น ตา สมอง); แม่ผื่น <b>5 วันก่อนถึง 2 วันหลังคลอด → neonatal varicella ตาย ~20–30%</b> เพราะ IgG ยังไม่ผ่านรก (ภูมิคุ้มกัน ปี 3) · VZIG 125 U/10 kg (สูงสุด 625 U) IM ลดความรุนแรง ยืดฟักตัวเป็น <b>28 วัน</b> → แยกตัวช่วงวันที่ 8–28 · ไม่มี VZIG: <b>IVIG 400 mg/kg</b> หรือ <b>acyclovir/valacyclovir กิน วันที่ 7–14 หลังสัมผัส</b> (RCOG/UKHSA ใช้เป็นตัวแรก) · ผื่นขึ้น: acyclovir กิน ≤ 24 ชม.; หอบ → IV acyclovir + รับไว้ · แพร่ 1–2 วันก่อนผื่นถึงตกสะเก็ดหมด; airborne + contact · หลังคลอด: วัคซีน 2 เข็ม (ไม่ให้ในครรภ์) · เด็กในโจทย์: ประคับประคอง <b>ห้าม aspirin (Reye)</b> · (CDC/ACOG: <b>หญิงตั้งครรภ์ไม่มีภูมิที่สัมผัสอีสุกอีใสให้ VZIG เร็วที่สุดภายใน 10 วัน</b>)",
+  "wrong": {
+   "B": "วัคซีนเชื้อเป็นห้ามในครรภ์ · จะถูกถ้าผู้สัมผัสอีกรายพี่ชายอายุ 12 ไม่มีภูมิ แข็งแรง สัมผัสเมื่อ 2 วันก่อน — varicella vaccine now",
+   "C": "ยังไม่ป่วย ทารกก่อนกำหนด · ไม่มีสถานการณ์ใดที่ควรเร่งคลอดเพราะสัมผัสอีสุกอีใสอย่างเดียว เพราะทารกจะเกิดก่อนกำหนดและไม่ได้แอนติบอดีจากแม่",
+   "D": "IV ใช้เมื่อเป็นโรครุนแรง · จะถูกถ้าผู้ป่วยอีกรายครรภ์ 30 สัปดาห์ ผื่นอีสุกอีใส 4 วัน หอบ SpO₂ 88% — intravenous acyclovir",
+   "E": "เสียโอกาสป้องกัน · จะถูกถ้าผู้สัมผัสอีกรายครรภ์ 20 สัปดาห์ เคยเป็นอีสุกอีใส IgG บวก — no action"
+  },
+  "trap": "ฉีดวัคซีนแม่ทันทีเพราะเป็น PEP — <b>เชื้อเป็นห้ามในครรภ์: ใช้ passive (VZIG/IVIG) หรือยาต้านไวรัส</b>",
+  "summary": [
+   "IgG ลบ + สัมผัส → VZIG ≤ 10 วัน",
+   "ไม่มี → IVIG/valacyclovir วัน 7–14",
+   "วัคซีน PEP ≤ 3–5 วันในคนไม่ตั้งครรภ์",
+   "pneumonitis → IV acyclovir",
+   "แม่ผื่น −5 ถึง +2 วัน → ทารก VZIG",
+   "ฟักตัว 28 วันหลัง VZIG",
+   "ไม่ aspirin ในเด็ก"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ A ความมั่นใจสูง — เข้าเกณฑ์ครบ; ถ้าโรงพยาบาลไม่มี VZIG ใช้ทางเลือกทันทีไม่ควรรอ",
+  "mnemonic": "<b>'Pregnant + Pox exposure = Passive protection'</b>",
+  "guide": "CDC. Updated Recommendations for Use of VariZIG — United States, 2013 (MMWR 2013;62:574–6); ACOG Practice Bulletin No. 151: Cytomegalovirus, Parvovirus B19, Varicella Zoster, and Toxoplasmosis in Pregnancy (2015)",
+  "variants": [
+   "แม่ผื่นขึ้น 1 วันก่อนคลอด → ทารกได้ VZIG ทันที + เฝ้า + acyclovir ถ้ามีผื่น",
+   "แม่ผื่นขึ้นวันแรก 34 สัปดาห์ ไม่หอบ → acyclovir กิน 7 วัน นัดใกล้ชิด",
+   "เด็ก ALL ได้เคมี สัมผัสเพื่อนเป็นอีสุกอีใส → VZIG/IVIG ไม่ให้วัคซีน"
+  ],
+  "src": "Unit 2.3.1 Infectious & parasitic · Varicella exposure in a nonimmune pregnant woman → VZIG · Treatment · ปี 4–5 (OB-GYN / Ped ID) + ภูมิคุ้มกันวิทยา ปี 3",
+  "tags": [
+   "2.3.1 Infectious & parasitic",
+   "2.3.15 Pregnancy, childbirth & puerperium",
+   "2.3.12 Skin & subcutaneous",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 25,
+  "stem": "A 41-year-old man is brought to a clinic because of jaw stiffness for 2 days. Nine days ago he stepped on a rusty nail and did not seek care; he does not remember ever being vaccinated. He is alert and oriented. Temperature is 37.6°C. He cannot open his mouth more than 1 cm, the facial muscles are contracted, and the back arches painfully when a door slams. Deep tendon reflexes are brisk. There is a small, dirty wound on the right sole. Serum calcium is normal, and he has not taken antipsychotic or antiemetic drugs. The toxin responsible for these findings acts by which of the following mechanisms?",
+  "opts": [
+   "Blocking acetylcholine release at the neuromuscular junction",
+   "Opening sodium channels in motor axons",
+   "Destroying motor neurons in the anterior horn",
+   "Preventing release of inhibitory neurotransmitters",
+   "Binding to postsynaptic acetylcholine receptors"
+  ],
+  "ans": 3,
+  "interp": "แผลตะปู 9 วัน ไม่เคยฉีดวัคซีน + <b>trismus, risus sardonicus, opisthotonus กระตุ้นด้วยเสียง</b> สติดี → <b>tetanus</b> → <b>tetanospasmin ตัด synaptobrevin (VAMP) ใน Renshaw cell/interneuron → ไม่หลั่ง glycine และ GABA</b>",
+  "why": "<i>C. tetani</i> spore ในแผลขาดออกซิเจน → toxin เข้าเส้นประสาท motor → <b>retrograde axonal transport (dynein)</b> → ไขสันหลัง → ข้ามไป<b>inhibitory interneuron</b> → SNARE protease → motor neuron ไม่ถูกยับยั้ง = เกร็ง + reflex แรง; sympathetic ก็หลุด → <b>autonomic storm</b> ความดันแกว่ง (จุลชีววิทยา/สรีรวิทยา ปี 2–3) · <b>botulinum ใช้ SNARE ชุดเดียวกัน แต่ที่ NMJ → ขวาง ACh → อ่อนปวกเปียก</b> · สติดีเสมอ (ต่างจาก meningitis/ชัก) · ฟักตัว 3–21 วัน ยิ่งสั้นยิ่งหนัก · spatula test: แตะคอหอยแล้วกัด · รักษา: <b>TIG 500 IU (HTIG)</b> จับ toxin อิสระเท่านั้น, ล้างแผล, <b>metronidazole</b>, diazepam/MgSO₄, ICU มืดเงียบ, <b>วัคซีนครบชุด</b> (เป็นแล้วไม่มีภูมิ) · (CDC 2025: <b>tetanus วินิจฉัยทางคลินิก ให้ TIG วัคซีน ยาปฏิชีวนะ และคุมการเกร็ง</b>)",
+  "wrong": {
+   "A": "เป็น botulinum toxin · จะถูกถ้าผู้ป่วยอีกรายกินหน่อไม้ปี๊บ เห็นภาพซ้อน กลืนไม่ได้ แขนขาอ่อนปวกเปียก pupil โต — blocking acetylcholine release",
+   "B": "ciguatoxin ทำให้ Na channel เปิดค้าง · จะถูกถ้าผู้ป่วยอีกรายกินปลาแนวปะการังใหญ่ ท้องเสีย ชารอบปาก ร้อน–เย็นสลับ — opening sodium channels",
+   "C": "poliovirus ทำให้อ่อนแรงไม่สมมาตร reflex หาย · จะถูกถ้าผู้ป่วยอีกรายเด็กไม่ได้วัคซีน ไข้ แล้วขาซ้ายลีบอ่อนแรง ความรู้สึกปกติ — destroying motor neurons in the anterior horn",
+   "E": "α-bungarotoxin/งูเห่า · จะถูกถ้าผู้ป่วยอีกรายถูกงูเห่ากัด หนังตาตก หายใจอ่อนแรง — binding to postsynaptic acetylcholine receptors"
+  },
+  "trap": "ตอบว่าขวาง ACh เพราะ 'clostridium' — <b>tetanus ขวางตัวยับยั้งในไขสันหลัง → เกร็ง; botulism ขวาง ACh ที่ปลาย → อ่อน</b>",
+  "summary": [
+   "SNARE ตัวเดียวกัน ตำแหน่งต่างกัน",
+   "glycine (ไขสันหลัง) + GABA (สมอง)",
+   "สติดี reflex แรง",
+   "TIG จับเฉพาะ toxin อิสระ",
+   "metronidazole",
+   "autonomic storm สัปดาห์ 2",
+   "ฉีดวัคซีนหลังหาย"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ D ความมั่นใจสูง — ภาพเกร็งที่ถูกกระตุ้นเป็นผลตรงจากการเสียการยับยั้ง",
+  "mnemonic": "<b>'Tetanus = Tight (no GABA/Gly) · Botulism = Floppy (no ACh)'</b>",
+  "guide": "Jawetz, Melnick & Adelberg's Medical Microbiology, 28th ed., บท Spore-Forming Gram-Positive Bacilli; CDC. Clinical Guidance for Wound Management to Prevent Tetanus และ Clinical Care of Tetanus (2025)",
+  "variants": [
+   "ทารก 6 วัน คลอดที่บ้าน ตัดสายสะดือด้วยไม้ไผ่ ดูดไม่ได้ เกร็ง → neonatal tetanus",
+   "วันที่ 10 ความดัน 220/120 แล้วตก 70/40 → autonomic: MgSO₄/dexmedetomidine เลี่ยง β-blocker เดี่ยว",
+   "คอบิด ลูกตาเหลือก หลังฉีด metoclopramide 2 ชม. → acute dystonia: benztropine/diphenhydramine"
+  ],
+  "src": "Unit 2.3.1 Infectious & parasitic · Tetanospasmin blocks inhibitory neurotransmitter release · Pathophysiology · ปี 4–5 (Med ID) + จุลชีววิทยา/สรีรวิทยา ปี 2–3",
+  "tags": [
+   "2.3.1 Infectious & parasitic",
+   "2.3.6 Nervous system",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 26,
+  "stem": "A 36-year-old man with untreated HIV infection has had fever, dry cough, and increasing breathlessness on exertion for 3 weeks. Temperature is 38.3°C, pulse 106/min, respiratory rate 26/min, and oxygen saturation 95% on room air, falling to 86% after walking. The lungs are clear, and there is oral thrush. CD4+ T-cell count is 62/mm³. PaO2 is 78 mmHg on room air, and the alveolar–arterial gradient is 28 mmHg. LDH is 540 U/L, and serum beta-D-glucan is markedly elevated. Chest radiograph shows bilateral perihilar ground-glass haziness. Glucose-6-phosphate dehydrogenase activity is normal, and sputum tests for tuberculosis are negative. He has no drug allergies. Which of the following is the most appropriate treatment?",
+  "opts": [
+   "Trimethoprim–sulfamethoxazole",
+   "Azithromycin alone",
+   "Ceftriaxone plus azithromycin",
+   "Voriconazole",
+   "Prednisolone alone"
+  ],
+  "ans": 0,
+  "interp": "HIV CD4 62 + หอบค่อยเป็นค่อยไป ไอแห้ง ปอดโปร่ง <b>SpO₂ ตกเมื่อเดิน LDH/β-D-glucan สูง ground-glass</b> → <b>Pneumocystis pneumonia (PJP)</b> ระดับเล็กน้อย (PaO₂ ≥ 70, A–a &lt; 35) → <b>TMP-SMX 15–20 mg/kg/วัน (TMP) 21 วัน ไม่ต้อง steroid</b>",
+  "why": "<i>P. jirovecii</i> เป็นรา ผนังไม่มี <b>ergosterol</b> → azole/amphotericin ไม่ได้ผล · TMP-SMX ขวาง <b>folate 2 จุด (DHPS + DHFR)</b> (เภสัช ปี 3) · foamy exudate ในถุงลม → diffusion เสีย → <b>desaturation ตอนออกแรง</b> · ยืนยัน: induced sputum/BAL — GMS, immunofluorescence, PCR · <b>steroid เมื่อ PaO₂ &lt; 70 หรือ A–a ≥ 35 (ห้องอากาศ)</b>: prednisone 40 mg bid ×5 วัน → 40 daily ×5 → 20 ×11 · ทางเลือก: clindamycin + primaquine (ตรวจ G6PD), TMP + dapsone, atovaquone (เบา), pentamidine · ไม่ดีขึ้นใน 4–8 วันจึงถือว่าล้มเหลว · ผลข้างเคียงใน HIV: ผื่น ไข้ K สูง กดไขกระดูก · <b>ART ใน 2 สัปดาห์</b> · <b>secondary prophylaxis</b> TMP-SMX 1 DS/วัน จน CD4 > 200 นาน 3 เดือน (หรือ 100–200 + VL กดได้) · pneumothorax พบได้ · (NIH OI guidelines: <b>TMP-SMX 21 วันเป็นยาหลักของ PJP ทุกระดับ</b>)",
+  "wrong": {
+   "B": "ใช้ atypical/MAC · จะถูกถ้าผู้ป่วยอีกรายแข็งแรง อายุ 20 ไอ 10 วัน bullous myringitis สงสัย Mycoplasma — azithromycin",
+   "C": "คลุม bacteria · จะถูกถ้าผู้ป่วยอีกราย HIV ไข้ 1 วัน เสมหะสนิม lobar consolidation — ceftriaxone plus azithromycin",
+   "D": "ไม่มีเป้า ergosterol · จะถูกถ้าผู้ป่วยอีกราย neutropenia 3 สัปดาห์ CT halo sign galactomannan บวก — voriconazole",
+   "E": "ไม่ฆ่าเชื้อ และยังไม่เข้าเกณฑ์ steroid · จะถูกถ้าผู้ป่วยอีกราย PJP PaO₂ 58 ได้ TMP-SMX ขนาดเต็มแล้ว ต้องเพิ่มยา — prednisolone (เพิ่มจาก TMP-SMX ไม่ใช่แทน)"
+  },
+  "trap": "ใส่ steroid ทุกราย PJP — <b>ดู PaO₂ &lt; 70 หรือ A–a ≥ 35 เท่านั้น</b>",
+  "summary": [
+   "CD4 &lt; 200, หอบช้า, ปอดโปร่ง",
+   "LDH, β-D-glucan",
+   "TMP-SMX 21 วัน",
+   "steroid ตามเกณฑ์ PaO₂",
+   "G6PD ก่อน dapsone/primaquine",
+   "ART ≤ 2 สัปดาห์",
+   "prophylaxis CD4 &lt; 200/thrush"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ A ความมั่นใจสูง — ภาพครบและค่าออกซิเจนบอกชัดว่าไม่ต้อง steroid",
+  "mnemonic": "<b>'PCP: 21 days · 70 / 35 → Steroid'</b>",
+  "guide": "NIH/CDC/IDSA. Guidelines for the Prevention and Treatment of Opportunistic Infections in Adults and Adolescents With HIV: Pneumocystis Pneumonia",
+  "variants": [
+   "วันที่ 9 ของยา ผื่นแดงไม่มีตุ่มน้ำ ไม่มีแผลเยื่อบุ → รักษาตามอาการ ให้ยาต่อ; มีแผลเยื่อบุ = หยุด (SJS)",
+   "วันที่ 3 เจ็บอกทันที SpO₂ 80% → pneumothorax จาก pneumatocele",
+   "CD4 150 ไม่เคยเป็น PJP → primary prophylaxis TMP-SMX"
+  ],
+  "src": "Unit 2.3.1 Infectious & parasitic · Mild Pneumocystis pneumonia in HIV → trimethoprim–sulfamethoxazole without corticosteroid · Treatment · ปี 4–5 (Med ID/Chest) + เภสัชวิทยา ปี 3",
+  "tags": [
+   "2.3.1 Infectious & parasitic",
+   "2.3.10 Respiratory",
+   "2.3.3 Blood & immune",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 27,
+  "stem": "A 50-year-old pig farmer is evaluated after his first generalized seizure. He is now fully alert. He has no fever, headache, or weight loss. He sometimes eats undercooked pork, and one month ago he noticed flat, whitish, moving segments in his stool. Vital signs, neurologic examination, and fundi are normal. HIV test is negative. MRI of the brain shows two 10-mm cysts in the gray–white junction, each with a tiny bright dot inside and slight surrounding edema, and one small calcified spot. There is no hydrocephalus. Which of the following is the most likely way in which he acquired the brain lesions?",
+  "opts": [
+   "Eating larval cysts in undercooked pork",
+   "Skin penetration by larvae in soil",
+   "Bite of an infected tsetse fly",
+   "Eating raw freshwater fish",
+   "Swallowing eggs shed in his own stool"
+  ],
+  "ans": 4,
+  "interp": "ชัก + ถุงในสมองมี <b>scolex (จุดใน)</b> = <b>neurocysticercosis</b> + มีปล้องตืดในอุจจาระ (<b>taeniasis</b>) → ถุงในสมองเกิดจาก<b>กลืนไข่ <i>Taenia solium</i></b> (อุจจาระ–ปาก จากตัวเองหรือคนในบ้าน) ไม่ใช่จากกินหมู",
+  "why": "<b>สองทาง:</b> กิน <b>cysticercus ในหมูไม่สุก → ตืดตัวแก่ในลำไส้ (taeniasis)</b> · กิน <b>ไข่ (อุจจาระคน) → oncosphere ทะลุลำไส้ → สมอง กล้ามเนื้อ ตา = cysticercosis</b> (คนกลายเป็น intermediate host แทนหมู) (ปรสิตวิทยา ปี 3) · คนกินมังสวิรัติก็เป็นได้ · <b>ระยะ:</b> vesicular (ยังมีชีวิต scolex ชัด ไม่บวม) → colloidal (ตาย บวม ชัก) → granular → calcified · <b>รักษา:</b> ยากันชัก → <b>1–2 ถุงมีชีวิต: albendazole 15 mg/kg/วัน 10–14 วัน + steroid</b>; > 2 ถุง: albendazole + praziquantel; calcified อย่างเดียว: ยากันชัก · <b>ก่อนยาฆ่าพยาธิ: ตรวจตา</b> (ในตา ห้าม), ICP สูง/encephalitis → steroid/ผ่าตัดก่อน · รักษา taeniasis: praziquantel ครั้งเดียว/niclosamide + <b>ตรวจอุจจาระคนในบ้าน</b> · <i>T. saginata</i> (วัว) ไม่ทำ cysticercosis · (IDSA/ASTMH 2017: <b>neurocysticercosis เกิดจากกินไข่ที่ปนเปื้อนอุจจาระผู้มีตืด และต้องคัดกรองคนในบ้าน</b>)",
+  "wrong": {
+   "A": "ทำให้เกิดตืดในลำไส้ ไม่ใช่ถุงในสมอง · จะถูกถ้าผู้ป่วยอีกรายไม่มีอาการ แค่พบปล้องตืดในอุจจาระ ถามว่าได้ตืดในลำไส้มาอย่างไร — eating larval cysts in undercooked pork",
+   "B": "hookworm/Strongyloides · จะถูกถ้าผู้ป่วยอีกรายเดินเท้าเปล่า ซีดขาดเหล็ก eosinophil สูง — skin penetration by larvae in soil",
+   "C": "African trypanosomiasis · จะถูกถ้าผู้ป่วยอีกรายกลับจากซาฟารีแอฟริกา แผล chancre ไข้ หลับกลางวัน — bite of an infected tsetse fly",
+   "D": "Opisthorchis/Gnathostoma · จะถูกถ้าผู้ป่วยอีกรายกินปลาดิบ บวมย้ายที่ ปวดร้าวตามเส้นประสาท — eating raw freshwater fish"
+  },
+  "trap": "เลี้ยงหมู กินหมูดิบ จึงตอบกินหมู — <b>หมูดิบ = ตืดในลำไส้; ไข่จากมือ = ถุงในสมอง</b>",
+  "summary": [
+   "หมู (cyst) → ลำไส้ · ไข่ → สมอง",
+   "scolex ใน MRI จำเพาะ",
+   "albendazole + steroid",
+   "ตรวจตาก่อน",
+   "calcified: กันชักอย่างเดียว",
+   "ตรวจ/รักษาคนในบ้าน",
+   "ล้างมือ ปรุงหมูสุก"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ E ความมั่นใจสูง — การมีตืดอยู่แล้วทำให้ autoinfection ทางอุจจาระ–ปากเป็นคำอธิบายที่ดีที่สุด",
+  "mnemonic": "<b>'Eat meat → worm in gut · Eat eggs → cysts in brain'</b>",
+  "guide": "White AC Jr, et al. Diagnosis and Treatment of Neurocysticercosis: 2017 Clinical Practice Guidelines by IDSA and ASTMH (Clin Infect Dis 2018;66:e49–75)",
+  "variants": [
+   "MRI มีถุงหลายสิบ สมองบวมทั่ว ซึม → cysticercal encephalitis: steroid ไม่ให้ยาฆ่าพยาธิช่วงแรก",
+   "ถุงใน 4th ventricle + hydrocephalus → endoscopic removal/shunt",
+   "จุดแคลเซียมเดียว ชักซ้ำ → ยากันชักระยะยาว ไม่ต้อง albendazole"
+  ],
+  "src": "Unit 2.3.1 Infectious & parasitic · Neurocysticercosis acquired by ingesting Taenia solium eggs · Pathophysiology · ปี 4–5 (Med Neuro/ID) + ปรสิตวิทยา ปี 3",
+  "tags": [
+   "2.3.1 Infectious & parasitic",
+   "2.3.6 Nervous system",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 28,
+  "stem": "A 68-year-old woman has had burning pain around the right side of her chest for 4 days, and clusters of small blisters on a red base appeared there 30 hours ago. The rash forms a band from the spine to the area below the right breast and does not cross the midline. She is in considerable pain but feels otherwise well. She has hypertension and takes amlodipine. Temperature is 37.2°C, and other vital signs are normal. There are no lesions elsewhere, and the eyes are normal. Creatinine is 0.9 mg/dL. She has never received a shingles vaccine. Which of the following is the most appropriate treatment now?",
+  "opts": [
+   "Topical acyclovir cream",
+   "Zoster vaccine today",
+   "Valacyclovir for 7 days",
+   "Prednisolone alone",
+   "Cephalexin for 7 days"
+  ],
+  "ans": 2,
+  "interp": "ปวดแสบตามแนว + ตุ่มน้ำกลุ่มเป็นแถบ<b>ข้างเดียวไม่ข้ามกลางลำตัว (T5–6)</b> = <b>herpes zoster</b> · อายุ ≥ 50 ผื่น 30 ชม. (<b>≤ 72 ชม.</b>) ไตปกติ → <b>valacyclovir 1 g วันละ 3 ครั้ง 7 วัน</b> + แก้ปวด",
+  "why": "VZV แฝงใน <b>dorsal root ganglion</b> → T-cell ลดตามอายุ → กลับขึ้นตามเส้นประสาท (จุลชีววิทยา ปี 3) · valacyclovir ดูดซึมดี (bioavailability ~55% เทียบ acyclovir 15–20%) → thymidine kinase ไวรัสเติม phosphate → chain termination (เภสัช ปี 3) · <b>ให้เมื่อ:</b> ≤ 72 ชม.; เกินแล้วให้ถ้ายังมีตุ่มใหม่, อายุ ≥ 50, ตา, กดภูมิ, ปวดรุนแรง · ลดเวลาปวด/ตุ่ม ผลต่อ <b>postherpetic neuralgia (PHN > 90 วัน)</b> ไม่ชัด · steroid ลดปวดเฉียบพลันได้บ้าง ไม่กัน PHN · ปวด: paracetamol, NSAID, gabapentin/nortriptyline · <b>IV acyclovir 10 mg/kg</b>: แพร่กระจาย (> 20 ตุ่มนอกแถบ), CNS, กดภูมิรุนแรง · <b>V1 + ปลายจมูก (Hutchinson)</b> → ตรวจตาด่วน; หู + หน้าเบี้ยว = Ramsay Hunt · แพร่เป็นอีสุกอีใสให้คนไม่มีภูมิ → ปิดผื่น · <b>วัคซีน RZV 2 เข็ม ≥ 50 ปี</b> หลังหายเฉียบพลัน · อายุน้อย/หลายแถบ → ตรวจ HIV · (IDSA/CDC: <b>zoster ในผู้อายุ ≥ 50 ให้ยาต้านไวรัสชนิดกินภายใน 72 ชม.</b>)",
+  "wrong": {
+   "A": "ทาไม่เข้าเส้นประสาท ไม่ได้ผล · จะถูกถ้าผู้ป่วยอีกรายเริมริมฝีปากเล็ก ๆ เริ่มคันยุบยิบ ภูมิปกติ ไม่อยากกินยา — topical acyclovir cream",
+   "B": "ป้องกัน ไม่รักษาช่วงเฉียบพลัน · จะถูกถ้าผู้ป่วยอีกรายอายุ 66 แข็งแรง เคยเป็นงูสวัดหายแล้ว 1 ปี ยังไม่เคยฉีด — zoster vaccine today",
+   "D": "เดี่ยว ๆ ไม่ยับยั้งไวรัส · จะถูกถ้าผู้ป่วยอีกรายหน้าเบี้ยวครึ่งซีก 1 วัน ไม่มีผื่นหรือตุ่มในหู — prednisolone (Bell palsy)",
+   "E": "ไม่มีหนองติดเชื้อแบคทีเรีย · จะถูกถ้าผู้ป่วยอีกรายงูสวัดวันที่ 8 สะเก็ดมีหนอง รอบ ๆ แดงร้อนลาม — cephalexin"
+  },
+  "trap": "ปวดอกข้างเดียวก่อนผื่น 3 วันถูกส่งทำ ECG แล้วให้กลับ — <b>ปวดแสบแบบเส้นประสาท: บอกให้กลับมาถ้ามีผื่นเพื่อให้ทัน 72 ชม.</b>",
+  "summary": [
+   "≤ 72 ชม. หรือยังมีตุ่มใหม่",
+   "valacyclovir 1 g tid 7 วัน · acyclovir 800 ×5",
+   "ปรับขนาดไต",
+   "IV: แพร่/CNS/กดภูมิ",
+   "จมูก = ตา",
+   "PHN: gabapentin, TCA, lidocaine",
+   "RZV ≥ 50"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ C ความมั่นใจสูง — อยู่ในช่วงเวลาทองและอายุเสี่ยง PHN",
+  "mnemonic": "<b>'72 hours, 7 days, 50 years'</b>",
+  "guide": "Dworkin RH, et al. Recommendations for the management of herpes zoster (Clin Infect Dis 2007;44 Suppl 1:S1–26); CDC. Clinical Overview of Shingles",
+  "variants": [
+   "ตุ่มที่ปลายจมูกและหน้าผากขวา ตาแดง → herpes zoster ophthalmicus: ยาต้านไวรัส + จักษุวันนี้",
+   "ปวดหูขวา ตุ่มในช่องหู หน้าเบี้ยว เวียน → Ramsay Hunt: valacyclovir + prednisolone",
+   "4 เดือนหลังผื่นหาย ยังแสบเมื่อเสื้อโดน → PHN: gabapentin/pregabalin หรือ nortriptyline"
+  ],
+  "src": "Unit 2.3.1 Infectious & parasitic · Herpes zoster within 72 hours in an older adult → valacyclovir · Treatment · ปี 4–5 (Skin / Med ID) + เภสัชวิทยา ปี 3",
+  "tags": [
+   "2.3.1 Infectious & parasitic",
+   "2.3.12 Skin & subcutaneous",
+   "2.3.6 Nervous system",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 29,
+  "stem": "A 34-year-old man has had bloody, mucus-containing stools 6 to 8 times daily with lower abdominal cramps for 12 days. He lives in a crowded dormitory where the water supply is poor. He has had no recent antibiotics. Temperature is 37.7°C, pulse 88/min, and blood pressure 120/74 mmHg. There is mild tenderness over the cecum and sigmoid colon, and the liver is not enlarged. White blood cell count is 10,900/mm³ without eosinophilia. Fresh stool microscopy shows few white cells, many red cells, and motile trophozoites that contain ingested red cells. Stool culture and toxin test for <i>Clostridioides difficile</i> are negative. Which of the following best describes the typical microscopic appearance of the colonic lesions caused by this organism?",
+  "opts": [
+   "Transmural granulomas with skip lesions",
+   "Flask-shaped ulcers with undermined edges",
+   "Pseudomembranes that erupt like a volcano",
+   "Crypt abscesses in continuous mucosal inflammation",
+   "Owl's-eye nuclear inclusions in endothelial cells"
+  ],
+  "ans": 1,
+  "interp": "ถ่ายมูกเลือดค่อยเป็นค่อยไป 12 วัน ไข้ต่ำ WBC ในอุจจาระน้อย + <b>trophozoite กินเม็ดเลือดแดง (erythrophagocytosis)</b> = <b><i>Entamoeba histolytica</i> — amebic colitis</b> → <b>แผลรูปขวดคอแคบฐานกว้าง (flask-shaped)</b>",
+  "why": "trophozoite จับ <b>Gal/GalNAc lectin</b> → amoebapore + cysteine protease ละลายเยื่อบุ → ทะลุ mucosa ผ่านรูเล็กแล้ว<b>แผ่ใต้ชั้น submucosa</b> (muscularis ต้าน) = ขวด (พยาธิ/ปรสิต ปี 3) → เข้า portal → <b>ฝีตับ 'anchovy sauce'</b> · ตำแหน่ง: cecum, ascending > sigmoid · neutrophil ถูกทำลาย → WBC ในอุจจาระน้อย (ต่างจาก shigella) · วินิจฉัย: smear สด ≤ 30 นาที, <b>antigen/PCR แยก <i>E. dispar</i></b> (ไม่ก่อโรค) · <b>รักษา 2 ขั้น:</b> <b>metronidazole 500–750 mg tid 7–10 วัน (หรือ tinidazole)</b> → <b>luminal agent: paromomycin 7 วัน</b> (หรือ diloxanide/iodoquinol) ฆ่า cyst · <b>ห้ามให้ steroid</b> เพราะเข้าใจผิดเป็น UC → fulminant, toxic megacolon, ทะลุ · ameboma เลียนแบบมะเร็ง · (CDC Yellow Book 2026: <b>amebiasis รุกรานให้ nitroimidazole แล้วตามด้วยยาฆ่าเชื้อในโพรงลำไส้ทุกราย</b>)",
+  "wrong": {
+   "A": "Crohn · จะถูกถ้าผู้ป่วยอีกรายปวด RLQ เรื้อรัง ฝีคัณฑสูตร ส่องเห็นแผลเป็นหย่อม ileum ตีบ — transmural granulomas with skip lesions",
+   "C": "C. difficile · จะถูกถ้าผู้ป่วยอีกรายได้ clindamycin 2 สัปดาห์ ถ่ายน้ำ 12 ครั้ง WBC 24,000 toxin บวก — pseudomembranes",
+   "D": "ulcerative colitis · จะถูกถ้าผู้ป่วยอีกรายถ่ายมูกเลือด 6 เดือน ส่องเห็นอักเสบต่อเนื่องจาก rectum เชื้อลบ — crypt abscesses",
+   "E": "CMV colitis · จะถูกถ้าผู้ป่วยอีกราย HIV CD4 20 ถ่ายเป็นเลือด แผลลึกใหญ่ — owl's-eye inclusions"
+  },
+  "trap": "ถ่ายเป็นเลือด เชื้อแบคทีเรียลบ จึงให้ steroid เป็น UC — <b>ในไทยต้องตัด ameba ก่อน steroid เสมอ</b>",
+  "summary": [
+   "erythrophagocytosis = histolytica",
+   "flask-shaped ulcer",
+   "cecum/ascending",
+   "metronidazole → paromomycin",
+   "ฝีตับขวาเดี่ยว ไม่ต้องเจาะส่วนใหญ่",
+   "ห้าม steroid",
+   "ไม่มี eosinophilia"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ B ความมั่นใจสูง — trophozoite ที่กินเม็ดเลือดแดงระบุชนิดได้",
+  "mnemonic": "<b>'Ameba carves a Flask, drinks the Red (cells), pours Anchovy in the liver'</b>",
+  "guide": "Robbins & Cotran Pathologic Basis of Disease, 10th ed., บท The Gastrointestinal Tract; CDC Yellow Book 2026: Amebiasis",
+  "variants": [
+   "หลัง metronidazole ครบ ไม่มีอาการ ยังพบ cyst → paromomycin 25–35 mg/kg/วัน 7 วัน",
+   "ไข้ ปวดชายโครงขวา ฝี 8 cm กลีบขวา serology + ไม่มีท้องเสีย → metronidazole ไม่ต้องเจาะถ้าดีขึ้นใน 3–5 วัน",
+   "ไม่มีอาการ พบ E. dispar จาก PCR → ไม่ต้องรักษา"
+  ],
+  "src": "Unit 2.3.1 Infectious & parasitic · Amebic colitis — flask-shaped ulcer · Pathophysiology · ปี 4–5 (Med GI/ID) + พยาธิวิทยา/ปรสิตวิทยา ปี 3",
+  "tags": [
+   "2.3.1 Infectious & parasitic",
+   "2.3.11 Digestive",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 30,
+  "stem": "A 30-year-old woman has had an intensely itchy rash for 5 weeks. The itching is worst at night and keeps her awake. Her 2-year-old son and her husband are also itching. She is healthy and is not pregnant. Vital signs are normal. There are small red papules and scratch marks between the fingers, on the flexor surfaces of the wrists, around the navel, and on the buttocks. Several thin, gray, wavy lines 5 mm long are seen in the finger webs. Scraping of one line shows an eight-legged mite and oval eggs. Hydrocortisone cream has not helped. Which of the following is the most appropriate management?",
+  "opts": [
+   "Oral terbinafine for 2 weeks",
+   "Clobetasol ointment twice daily",
+   "Permethrin for her only, once",
+   "Permethrin twice for the household",
+   "Oral cephalexin for the household"
+  ],
+  "ans": 3,
+  "interp": "คันกลางคืน + คนในบ้านคัน + ตุ่มง่ามนิ้ว ข้อมือ สะดือ ก้น + <b>burrow พบตัวไร</b> = <b>scabies (หิด)</b> → <b>permethrin 5% ทาทั้งตัวตั้งแต่คอลงมา 8–12 ชม. ซ้ำใน 1 สัปดาห์ + รักษาคนในบ้านพร้อมกันทุกคน</b> + ซักผ้า",
+  "why": "<i>Sarcoptes scabiei</i> ตัวเมียขุดใน stratum corneum วางไข่ 2–3 ฟอง/วัน ฟัก 3–4 วัน → <b>ซ้ำวันที่ 7–14 ฆ่าตัวที่ฟักใหม่</b> (ปรสิต ปี 3) · คันจาก <b>type IV hypersensitivity</b> → ครั้งแรก 4–6 สัปดาห์จึงคัน (แพร่โดยไม่รู้ตัว) ครั้งหลัง 1–3 วัน · permethrin เปิด Na⁺ channel ของไร · <b>ทั้งบ้านวันเดียวกันแม้ไม่คัน</b> · ทารก/สูงอายุ ทาหน้าและหนังศีรษะด้วย · ทางเลือก: <b>ivermectin 200 μg/kg กิน 2 ครั้งห่าง 7–14 วัน</b> (≥ 15 kg ไม่ตั้งครรภ์); sulfur 5–10% (ทารก &lt; 2 เดือน ครรภ์) · ผ้า/ที่นอน: ซักน้ำร้อน ≥ 60 °C หรือใส่ถุงปิด ≥ 3 วัน · <b>คันต่อ 2–4 สัปดาห์หลังหายได้</b> → antihistamine/steroid อ่อน ไม่ใช่ดื้อ · <b>crusted (Norwegian):</b> HIV/ผู้สูงอายุ ไรเป็นล้าน → permethrin + ivermectin หลายครั้ง แยกตัว · แทรกซ้อน: impetigo → PSGN · (CDC 2024/IUSTI: <b>รักษาผู้ป่วยและผู้สัมผัสใกล้ชิดพร้อมกัน และให้ซ้ำ</b>)",
+  "wrong": {
+   "A": "ยาฆ่าเชื้อรา · จะถูกถ้าผู้ป่วยอีกรายผื่นวงขอบแดงมีขุยหลายวง KOH พบ hyphae ทาไม่หาย — oral terbinafine",
+   "B": "ทำให้ไรเพิ่ม ภาพเปลี่ยน (scabies incognito) · จะถูกถ้าผู้ป่วยอีกรายปื้นหนาขอบชัดขุยเงินที่ศอกเข่า Auspitz + — clobetasol ointment",
+   "C": "ติดกลับจากคนในบ้าน และไข่ฟักใหม่ · ไม่มีสถานการณ์ใดที่ควรรักษาหิดผู้ป่วยคนเดียวครั้งเดียวเมื่อมีผู้สัมผัสร่วมบ้าน เพราะผู้สัมผัสเป็นพาหะก่อนมีอาการและยาฆ่าไข่ได้ไม่หมด",
+   "E": "ไม่ฆ่าไร · จะถูกถ้าครอบครัวอีกราย เด็กสามคนมีตุ่มหนองแตกสะเก็ดสีน้ำผึ้งหลายแห่งพร้อมกัน ไม่มีคันกลางคืนหรือ burrow — oral cephalexin"
+  },
+  "trap": "ทายาแล้วยังคันสัปดาห์ที่ 2 จึงทา permethrin ทุกวัน — <b>คันค้างเป็นภูมิแพ้ต่อซากไร: รักษาตามอาการ</b>",
+  "summary": [
+   "คันกลางคืน + คนในบ้าน",
+   "burrow ง่ามนิ้ว",
+   "permethrin คอลงไป 8–12 ชม. ซ้ำ 7 วัน",
+   "ทั้งบ้านพร้อมกัน",
+   "ivermectin ทางเลือก",
+   "คันต่อ ≤ 4 สัปดาห์ปกติ",
+   "crusted: แยก + 2 ยา"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ D ความมั่นใจสูง — เหตุล้มเหลวอันดับหนึ่งคือไม่รักษาคนในบ้าน",
+  "mnemonic": "<b>'Everyone, Everywhere (neck down), Every 7 days ×2'</b>",
+  "guide": "CDC. Clinical Care of Scabies (2024); Salavastru CM, et al. European guideline for the management of scabies (J Eur Acad Dermatol Venereol 2017;31:1248–53)",
+  "variants": [
+   "ทารก 5 สัปดาห์ → sulfur 5–10% 3 วัน หรือ permethrin ภายใต้แพทย์ ไม่ใช้ ivermectin",
+   "ผู้สูงอายุ bedridden ขุยหนาที่มือ ไม่คันมาก ไรจำนวนมาก → crusted scabies: แยกห้อง permethrin + ivermectin",
+   "คันหนังศีรษะ ไข่ขาวติดโคนผม → pediculosis capitis: permethrin 1% ซ้ำ 7–9 วัน + หวี"
+  ],
+  "src": "Unit 2.3.1 Infectious & parasitic · Scabies → permethrin for all household members, repeated in 1 week · Treatment · ปี 4–5 (Skin) + ปรสิตวิทยา ปี 3",
+  "tags": [
+   "2.3.1 Infectious & parasitic",
+   "2.3.12 Skin & subcutaneous",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ }
+]
