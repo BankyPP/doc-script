@@ -1,0 +1,467 @@
+[
+ {
+  "n": 441,
+  "stem": "A 47-year-old woman arrives at the emergency department with sudden severe breathlessness and near-fainting. She returned yesterday from a 14-hour flight, and her right calf has been swollen since this morning. Before she can be taken for imaging, she becomes unresponsive and pulseless. The monitor shows sinus tachycardia at 120/min. High-quality compressions are in progress, the trachea has been intubated with a good capnography trace (14 mmHg), and epinephrine has been given. During a brief pulse check, ultrasonography shows a hugely dilated right ventricle, no pericardial fluid, and lung sliding on both sides; there is a noncompressible right femoral vein. She has had no surgery, bleeding, or stroke. Which of the following is the most appropriate additional treatment?",
+  "opts": [
+   "Unsynchronized shock at 200 J",
+   "Alteplase 50 mg as an intravenous bolus",
+   "Subxiphoid pericardiocentesis",
+   "Subcutaneous enoxaparin 1 mg/kg",
+   "Needle decompression of the right chest"
+  ],
+  "ans": 1,
+  "interp": "PEA arrest + เดินทางไกล ขาบวม <b>DVT (เส้นเลือดดำกดไม่แฟบ) + RV โป่งมาก</b> ไม่มี tamponade/pneumothorax → <b>หัวใจหยุดเต้นจาก massive PE</b> ไม่มีข้อห้าม → <b>alteplase 50 mg IV bolus</b> (ซ้ำ 50 mg ได้ใน 15 นาที) แล้ว <b>CPR ต่ออย่างน้อย 60–90 นาที</b>",
+  "why": "PEA = ไฟฟ้าดีแต่ไม่มี output → หา <b>4H 4T</b>; ลิ่มเลือดอุด pulmonary outflow ทำให้ LV ไม่มีเลือดเข้า กดหน้าอกก็ไม่พอจนกว่าลิ่มจะแตก (สรีรวิทยา ปี 2) · ช่วง CPR ทุกรายมี RV โป่งได้บ้าง → ใช้ร่วมกับประวัติและ DVT · ยาละลายลิ่มเลือดขณะ CPR: เลือดออกรุนแรงไม่ได้เพิ่มจนเกินประโยชน์ใน PE ที่ยืนยัน/สงสัยสูง · <b>CPR ไม่ใช่ข้อห้าม</b> · ให้เวลายาออกฤทธิ์ ห้ามหยุดเร็ว · ทางเลือกตามศูนย์: ECPR, surgical embolectomy, mechanical thrombectomy · หลัง ROSC: norepinephrine, UFH, เฝ้าเลือดออก · ไม่ใช้ยาละลายลิ่มเลือดใน arrest ที่ไม่สงสัย PE (TROICA ไม่ได้ประโยชน์) · สารน้ำจำกัด · (AHA 2025: <b>หัวใจหยุดเต้นจาก PE ที่ยืนยันแล้ว thrombolysis, surgical embolectomy หรือ mechanical embolectomy เป็นทางเลือกฉุกเฉินที่สมเหตุผล และพิจารณา thrombolysis เมื่อสงสัย PE</b>)",
+  "wrong": {
+   "A": "PEA ไม่ใช่จังหวะที่ช็อกได้ · จะถูกถ้าผู้ป่วยอีกรายหมดสติ จอเป็น coarse VF — unsynchronized shock at 200 J",
+   "C": "ไม่มีน้ำในเยื่อหุ้มหัวใจ · จะถูกถ้าผู้ป่วยอีกรายมะเร็งเต้านม PEA ultrasound น้ำรอบหัวใจมาก RV ยุบ — subxiphoid pericardiocentesis",
+   "D": "ดูดซึมใต้ผิวหนังไม่ได้ขณะไม่มีการไหลเวียน และไม่ละลายลิ่ม · จะถูกถ้าผู้ป่วยอีกราย PE ความดัน 124/78 RV ปกติ ไตปกติ — subcutaneous enoxaparin 1 mg/kg",
+   "E": "lung sliding มีสองข้าง · จะถูกถ้าผู้ป่วยอีกรายใส่เครื่องช่วยหายใจ PEA อกขวาไม่มีเสียง ไม่มี lung sliding trachea เอนซ้าย — needle decompression of the right chest"
+  },
+  "trap": "ให้ alteplase แล้วหยุด CPR ที่ 20 นาทีตามปกติ — <b>ให้ยาละลายลิ่มแล้วต้องกดต่อ ≥ 60–90 นาที</b>",
+  "summary": [
+   "PEA: 4H (Hypoxia, Hypovolemia, H⁺/K, Hypothermia) 4T (Tension, Tamponade, Toxin, Thrombosis)",
+   "PE arrest: alteplase 50 mg bolus ± ซ้ำ",
+   "CPR 60–90 นาทีหลังยา",
+   "POCUS ≤ 10 วินาทีในช่วงเช็กชีพจร",
+   "ไม่ให้ lysis ถ้าไม่สงสัย PE",
+   "ECPR ถ้าพร้อม",
+   "หลัง ROSC: UFH ไม่ใช่ DOAC ทันที"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ B ความมั่นใจสูง — หลักฐานก่อนหยุดเต้นและ ultrasound หนักแน่นพอโดยไม่ต้องมี CT",
+  "mnemonic": "<b>'PEA + RV big + Leg big → Fifty (mg) & Sixty (min CPR)'</b>",
+  "guide": "2025 AHA Guidelines for CPR and ECC — Adult Advanced Life Support และ Special Circumstances (Circulation 2025;152(suppl 2)); 2026 AHA/ACC Guideline for Acute Pulmonary Embolism in Adults",
+  "variants": [
+   "CPR 45 นาทีหลัง alteplase ETCO₂ 12 → 38 → ROSC น่าจะเกิด: ตรวจชีพจร แล้วเริ่ม norepinephrine",
+   "PEA ในคนฟอกไต T สูงแหลมก่อนหยุดเต้น → calcium + bicarbonate ไม่ใช่ alteplase",
+   "PE arrest หลังผ่าตัดสมอง 3 วัน ศูนย์มี ECMO → ECPR + embolectomy"
+  ],
+  "src": "Unit 2.2 Emergency · PEA arrest from suspected massive PE → systemic thrombolysis during CPR · Treatment · ปี 4–5 (EM / Med Cardio) + สรีรวิทยา ปี 2",
+  "tags": [
+   "2.2 Emergency",
+   "2.3.9 Circulatory",
+   "2.3.10 Respiratory",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 442,
+  "stem": "A 22-year-old man is rushed into the emergency department with a single stab wound 2 cm to the left of the sternum in the fourth intercostal space. Paramedics report that he was talking at the scene and had a blood pressure of 70/40 mmHg, but he lost his pulse 3 minutes before arrival. On arrival he has no palpable pulse, his pupils react to light, and the monitor shows organized electrical activity at 90/min. He is intubated, and ultrasonography shows a large pericardial collection with weak cardiac contractions. A trauma surgeon is present, and the operating room is two floors away. Which of the following is the most appropriate immediate step?",
+  "opts": [
+   "Continued closed-chest compressions for 10 minutes",
+   "Pericardiocentesis, then transfer to the operating room",
+   "CT angiography of the chest",
+   "Left anterolateral resuscitative thoracotomy",
+   "Epinephrine every 3 minutes until a pulse returns"
+  ],
+  "ans": 3,
+  "interp": "แผลแทงอกใน cardiac box + <b>หมดชีพจรมา 3 นาที (&lt; 15 นาที) ยังมี signs of life</b> (pupil ตอบสนอง, PEA, หัวใจยังบีบ) + tamponade + มีศัลยแพทย์ → <b>ED resuscitative thoracotomy (ซ้าย ช่องซี่โครงที่ 4–5)</b> เปิด pericardium ระบายลิ่ม กดรูรั่ว",
+  "why": "<b>tamponade จากเลือดแข็งเป็นลิ่ม</b> เข็มดูดไม่ออก; กดหน้าอกภายนอกไม่ได้ผลเมื่อหัวใจถูกรัดหรือไม่มีเลือด (สรีรวิทยา ปี 2) → เปิดอกทำได้ 5 อย่าง: <b>ปล่อย tamponade, อุดรูหัวใจ, cross-clamp descending aorta, คุมเลือดปอด/air embolism, open cardiac massage</b> · เปิด pericardium ตามยาวหน้า <b>phrenic nerve</b> (กายวิภาค ปี 1) · <b>โอกาสรอด:</b> แทงหัวใจ ~15–35% > ยิง > บาดเจ็บกระแทก ~1–2% · <b>เกณฑ์:</b> ทะลุอก CPR &lt; 15 นาที (ทะลุนอกอก &lt; 5 นาที; กระแทก &lt; 10 นาที) หรือช็อกลึก SBP &lt; 60 · ไม่ทำ: ไม่มี signs of life ตั้งแต่ที่เกิดเหตุ, asystole โดยไม่มี tamponade, ไม่มีศัลยแพทย์/ห้องผ่าตัดรองรับ · หลังได้ชีพจร → ห้องผ่าตัดทันที + MTP · traumatic arrest อื่น: แก้ <b>HOTT</b> (Hypovolemia, Oxygenation, Tension, Tamponade) ก่อน epinephrine · (EAST 2015 และ WTA: <b>แผลทะลุทรวงอกที่ไม่มีชีพจรแต่มี signs of life แนะนำ ED thoracotomy อย่างหนักแน่น</b>)",
+  "wrong": {
+   "A": "กดภายนอกไม่ได้ผลใน tamponade เสียเวลา · จะถูกถ้าผู้ป่วยอีกรายหัวใจหยุดเต้นจาก hyperkalemia กำลังให้ calcium — continued closed-chest compressions",
+   "B": "เลือดเป็นลิ่มดูดไม่ออก และไม่อุดรู · จะถูกถ้าผู้ป่วยอีกรายยังมีชีพจร ความดัน 72/50 หลังถูกแทง ไม่มีใครเปิดอกได้ ต้องส่งต่อ — pericardiocentesis เป็นสะพาน",
+   "C": "ไม่มีชีพจร ห้ามเข้า CT · จะถูกถ้าผู้ป่วยอีกรายรถชน ความดัน 128/76 mediastinum กว้าง — CT angiography",
+   "E": "ไม่แก้เหตุ หลอดเลือดหดอยู่แล้ว · จะถูกถ้าผู้ป่วยอีกราย asystole จากขาดอากาศ ไม่มีบาดเจ็บ — epinephrine every 3–5 นาที"
+  },
+  "trap": "ใช้ ACLS ปกติกับ traumatic arrest — <b>แทงอก + เพิ่งหมดชีพจร = มีดเปิดอก ไม่ใช่ epinephrine</b>",
+  "summary": [
+   "signs of life: หายใจ เคลื่อนไหว pupil ECG ชีพจร",
+   "penetrating chest &lt; 15 นาที → ทำ",
+   "blunt &lt; 10 นาที + signs of life → พิจารณา",
+   "4th–5th ICS ซ้าย ใต้หัวนม ขยายเป็น clamshell ได้",
+   "phrenic nerve ด้านข้าง",
+   "HOTT ใน traumatic arrest",
+   "ต้องมีทีม/ห้องผ่าตัดรองรับ"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ D ความมั่นใจสูง — เป็นกลุ่มที่ได้ประโยชน์มากที่สุดและทีมพร้อม",
+  "mnemonic": "<b>'Stabbed, Seen alive, Seconds ago → Split the chest'</b>",
+  "guide": "Seamon MJ, et al. An evidence-based approach to patient selection for emergency department thoracotomy: EAST practice management guideline (J Trauma Acute Care Surg 2015;79:159–73); Burlew CC, et al. WTA critical decisions: resuscitative thoracotomy (2012)",
+  "variants": [
+   "รถชน ไม่มี signs of life ที่เกิดเหตุ asystole CPR 20 นาที → ไม่ทำ thoracotomy ยุติการกู้ชีพ",
+   "traumatic arrest จากอกกระแทก อกซ้ายโป่งไม่มีเสียง → bilateral finger thoracostomy ก่อน",
+   "เปิดอกแล้วหัวใจเต้น รูที่ RV 1 cm → กดนิ้ว/เย็บ staple แล้วเข้าห้องผ่าตัด"
+  ],
+  "src": "Unit 2.2 Emergency · Penetrating cardiac injury with recent loss of pulse → resuscitative thoracotomy · Treatment · ปี 4–5 (Sx Trauma) + กายวิภาค ปี 1",
+  "tags": [
+   "2.2 Emergency",
+   "2.3.18 Injury & poisoning",
+   "2.3.9 Circulatory",
+   "2.3.19 External causes",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 443,
+  "stem": "A 5-week-old boy is brought to the emergency department because of fever, abdominal swelling, and vomiting since yesterday. He has passed stool only every 4 to 5 days since birth, and his parents recall that his first stool came on the third day of life. Temperature is 39.0°C, pulse 178/min, blood pressure 68/38 mmHg, and capillary refill 4 seconds. He is lethargic. The abdomen is markedly distended and tympanitic. When a finger is withdrawn after rectal examination, a gush of foul-smelling liquid stool and gas follows; the anal canal feels tight and the rectum empty. Abdominal radiograph shows greatly dilated loops of colon with an abrupt cutoff at the pelvic brim. Which of the following is the most likely diagnosis?",
+  "opts": [
+   "Hirschsprung-associated enterocolitis",
+   "Malrotation with midgut volvulus",
+   "Cow's milk protein proctocolitis",
+   "Infant botulism",
+   "Viral gastroenteritis"
+  ],
+  "ans": 0,
+  "interp": "<b>ถ่ายขี้เทาช้า (วันที่ 3) + ท้องผูกตั้งแต่เกิด</b> → ไข้ ท้องโป่งมาก ซึม ช็อก + <b>ถ่ายพุ่งเหม็นหลังสวนทวาร (squirt sign)</b> rectum ว่าง + ลำไส้ใหญ่โป่งตัดที่ pelvic brim → <b>Hirschsprung-associated enterocolitis (HAEC)</b> → สารน้ำ ยาปฏิชีวนะ <b>rectal irrigation</b> ระบายลมทันที",
+  "why": "neural crest เดินทางลงไม่ถึงปลายลำไส้ (RET, EDNRB) → ไม่มี <b>ganglion ใน Meissner/Auerbach</b> → ส่วนนั้นหดค้าง (คัพภวิทยา ปี 1–2) → ลำไส้เหนือขึ้นไปโป่ง อุจจาระค้าง เชื้อโต เยื่อบุเสีย → translocation, sepsis = <b>สาเหตุตายหลักของ Hirschsprung</b> เกิดได้ทั้งก่อนและหลังผ่าตัด (~30%) · <b>รักษา:</b> NPO, NG, สารน้ำ, metronidazole + ampicillin/gentamicin (หรือ pip-tazo), <b>สวนล้างด้วย NSS 10–20 mL/kg วันละ 2–4 ครั้งผ่านสายใหญ่</b> (ไม่ใช่สวนแบบขังน้ำ); ไม่ดีขึ้น → colostomy ด่วน · <b>contrast enema ห้ามขณะ enterocolitis</b> (ทะลุ) · ยืนยันภายหลัง: <b>rectal suction biopsy</b> ไม่มี ganglion cell, AChE/calretinin → pull-through · 95% ของทารกครบกำหนดถ่ายขี้เทาใน 24 ชม. · สัมพันธ์ Down syndrome · (APSA 2017: <b>HAEC ให้สารน้ำ ยาปฏิชีวนะครอบ anaerobe และ rectal irrigation โดยเร็ว</b>)",
+  "wrong": {
+   "B": "volvulus อาเจียนเขียว ท้องไม่โป่งมากช่วงแรก ไม่มีท้องผูกแต่เกิด · จะถูกถ้าทารกอีกราย 6 วัน เคยถ่ายปกติ อาเจียนเขียวทันที ช็อก upper GI เห็น corkscrew — malrotation with midgut volvulus",
+   "C": "ถ่ายมีเลือดปนมูก ทารกดูดี โตปกติ · จะถูกถ้าทารกอีกราย 6 สัปดาห์ ดูดนมดี น้ำหนักขึ้น อุจจาระมีเส้นเลือดปน — cow's milk protein proctocolitis",
+   "D": "botulism ท้องผูกแล้วหนังตาตก ดูดไม่แรง ตัวอ่อน ไม่มีไข้ · จะถูกถ้าทารกอีกราย 4 เดือน กินน้ำผึ้ง ท้องผูก 5 วัน หน้าเฉย คออ่อน — infant botulism",
+   "E": "ไม่อธิบายท้องผูกแต่เกิดและ cutoff · จะถูกถ้าทารกอีกรายถ่ายปกติมาตลอด ถ่ายเหลว 10 ครั้ง อาเจียน พี่เป็นเหมือนกัน ท้องแฟบ — viral gastroenteritis"
+  },
+  "trap": "ถ่ายเหลวพุ่งแล้วรักษาเป็นท้องเสีย — <b>ท้องโป่ง + ท้องผูกแต่เกิด + ถ่ายพุ่งเมื่อสวน = HAEC ถึงตายได้</b>",
+  "summary": [
+   "ขี้เทา > 48 ชม. → คัดกรอง Hirschsprung",
+   "HAEC: ไข้ ท้องโป่ง ถ่ายเหม็นพุ่ง",
+   "rectal irrigation ช่วยชีวิต",
+   "metronidazole + คลุม gram ลบ",
+   "ไม่ contrast enema ขณะป่วย",
+   "ยืนยัน: suction biopsy",
+   "หลัง pull-through ยังเกิดได้: สอนพ่อแม่"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ A ความมั่นใจสูง — ประวัติขี้เทาช้าและ squirt sign เป็นคู่ที่จำเพาะ",
+  "mnemonic": "<b>'No meconium, No ganglia, No flow → Squirt, Sepsis, Saline washout'</b>",
+  "guide": "Gosain A, et al. Guidelines for the diagnosis and management of Hirschsprung-associated enterocolitis (American Pediatric Surgical Association, Pediatr Surg Int 2017;33:517–21)",
+  "variants": [
+   "สวนล้าง 24 ชม. ท้องยังโป่ง ช็อก → colostomy ฉุกเฉิน",
+   "เด็ก 2 ขวบ หลัง pull-through 4 เดือน ไข้ ท้องโป่ง ถ่ายเหม็น → HAEC ซ้ำ: irrigation + metronidazole",
+   "ทารกถ่ายขี้เทาไม่ออก ฟิล์มมี soap-bubble ในท้องขวาล่าง → meconium ileus: cystic fibrosis"
+  ],
+  "src": "Unit 2.2 Emergency · Hirschsprung-associated enterocolitis · Diagnosis · ปี 4–5 (Sx Ped / Ped) + คัพภวิทยา ปี 1",
+  "tags": [
+   "2.2 Emergency",
+   "2.3.11 Digestive",
+   "2.3.17 Congenital & chromosomal",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 444,
+  "stem": "A 56-year-old man with type 2 diabetes comes to the emergency department because of fever with chills, right upper abdominal pain, and fatigue for 8 days. Temperature is 39.4°C, pulse 112/min, and blood pressure 106/64 mmHg. The liver is enlarged and tender. White blood cell count is 21,400/mm³, alkaline phosphatase is 310 U/L, and total bilirubin is 1.6 mg/dL. CT shows a single 9-cm, partly liquefied, rim-enhancing collection in the right lobe of the liver and no bile duct dilation. Serology for Entamoeba histolytica is negative. Blood cultures are growing gram-negative rods. Ceftriaxone and metronidazole have been started, and platelet count and INR are normal. Which of the following is the most appropriate additional treatment?",
+  "opts": [
+   "Right hepatic lobectomy",
+   "Albendazole for 28 days",
+   "ERCP with biliary stenting",
+   "Adding fluconazole",
+   "Percutaneous catheter drainage"
+  ],
+  "ans": 4,
+  "interp": "เบาหวาน ไข้ ปวดชายโครงขวา + CT ฝีตับเดี่ยว <b>9 cm</b> + เพาะเลือดได้ gram ลบ amoeba serology ลบ = <b>pyogenic liver abscess</b> · ได้ยาแล้ว ก้อน <b>> 5 cm</b> → <b>ใส่สายระบายผ่านผิวหนัง (percutaneous catheter drainage)</b>",
+  "why": "เชื้อในเอเชีย: <b><i>Klebsiella pneumoniae</i> hypervirulent (K1/K2)</b> ในคนเบาหวาน ไม่ต้องมีโรคทางเดินน้ำดี → แพร่ไป <b>ตา (endophthalmitis), สมอง, ปอด</b> → <b>ตรวจตาทุกราย</b> (จุลชีววิทยา ปี 3) · อีสาน/เบาหวาน/ชาวนา: <b>melioidosis</b> (ฝีหลายก้อน honeycomb + ฝีม้าม) → ceftazidime/meropenem ไม่ใช่ ceftriaxone · ขนาด: &lt; 3 cm ยาอย่างเดียว; 3–5 cm ยา ± เจาะดูด; <b>> 5 cm สายระบาย</b> (ดีกว่าเจาะซ้ำ); ล้มเหลว/หลายห้องหนืด/แตก → ผ่าตัด · ยา: ceftriaxone + metronidazole ปรับตามเชื้อ 4–6 สัปดาห์ (IV แล้วกิน) · หาแหล่ง: ท่อน้ำดี, ไส้ติ่ง/diverticulitis (portal vein), <b>มะเร็งลำไส้ใหญ่</b> → colonoscopy ภายหลัง · <b>amoebic abscess</b>: ชายหนุ่ม ก้อนเดี่ยวขวา serology บวก → metronidazole ได้ผลโดยไม่ต้องระบาย (ระบายเมื่อใหญ่มาก/กลีบซ้าย/ไม่ดีใน 3–5 วัน) + paromomycin · (ACG focal liver lesions/Harrison's: <b>pyogenic abscess ใหญ่ให้ยาปฏิชีวนะร่วมกับการระบายผ่านผิวหนัง</b>)",
+  "wrong": {
+   "A": "รุกล้ำเกิน ใช้เมื่อระบายล้มเหลว · จะถูกถ้าผู้ป่วยอีกราย HCC ก้อนเดียว 6 cm กลีบขวา ไม่มีตับแข็ง ตับเหลือพอ — right hepatic lobectomy",
+   "B": "รักษาพยาธิ · จะถูกถ้าผู้ป่วยอีกรายเลี้ยงแกะ ถุงน้ำตับมี daughter cyst serology Echinococcus บวก — albendazole 28 วัน (ร่วมกับ PAIR/ผ่าตัด)",
+   "C": "ท่อน้ำดีไม่อุด · จะถูกถ้าผู้ป่วยอีกรายไข้ เหลือง ท่อน้ำดีร่วม 15 mm มีนิ่ว ความดันต่ำ — ERCP with stenting",
+   "D": "ไม่มีเชื้อรา · จะถูกถ้าผู้ป่วยอีกรายหลังเคมี neutrophil ฟื้นแล้วไข้กลับ ฝีเล็กหลายจุดในตับม้าม เพาะได้ Candida albicans — fluconazole (หลัง echinocandin)"
+  },
+  "trap": "ให้ยาอย่างเดียวเพราะเพาะเชื้อไวต่อยา — <b>ก้อนใหญ่ > 5 cm ยาเข้าไม่ถึง ต้องระบาย</b>",
+  "summary": [
+   "pyogenic > 5 cm → catheter + ATB 4–6 สัปดาห์",
+   "Klebsiella + เบาหวาน: ตรวจตา",
+   "melioid: honeycomb, ฝีม้าม",
+   "amoebic: serology +, metronidazole พอ",
+   "หา colon cancer",
+   "แทรกซ้อน: แตกเข้าอก/ท้อง",
+   "ติดตาม US/CRP"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ E ความมั่นใจสูง — ก้อนเดี่ยวเหลวบางส่วนและการแข็งตัวปกติ เหมาะกับการระบายผ่านผิวหนัง",
+  "mnemonic": "<b>'Pus over 5 → Pipe it' · 'Klebsiella → Check the eyes'</b>",
+  "guide": "Harrison's Principles of Internal Medicine, 22nd ed., บท Intraabdominal Infections and Abscesses; Frenette C, et al. ACG Clinical Guideline: Focal Liver Lesions (2024)",
+  "variants": [
+   "ฝีตับ Klebsiella วันที่ 3 ตาขวามัวปวด → endogenous endophthalmitis: intravitreal antibiotic ด่วน",
+   "ชาย 32 เพิ่งกลับจากค่าย ฝีเดี่ยว 6 cm serology amoeba บวก ไม่ใกล้แตก → metronidazole 10 วัน + paromomycin",
+   "ชาวนาอีสานเบาหวาน ฝีตับ+ม้ามหลายก้อน เพาะได้ rod ย้อมแบบเข็มกลัด → melioidosis: ceftazidime"
+  ],
+  "src": "Unit 2.2 Emergency · Large pyogenic liver abscess → percutaneous catheter drainage · Treatment · ปี 4–5 (Sx HBP / Med ID) + จุลชีววิทยา ปี 3",
+  "tags": [
+   "2.2 Emergency",
+   "2.3.11 Digestive",
+   "2.3.1 Infectious & parasitic",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 445,
+  "stem": "A 29-year-old woman at 30 weeks' gestation is brought to the emergency department 1 hour after a car crash in which she was a belted passenger. She has mild abdominal soreness but no vaginal bleeding or fluid leakage. Pulse is 92/min, and blood pressure is 114/68 mmHg. The uterus is soft and nontender, and fetal heart rate tracing is reactive, with occasional mild contractions. Her blood type is A, Rh-negative, and her antibody screen is negative; her husband is Rh-positive. Routine anti-D immune globulin was given at 28 weeks. A standard 300-mcg dose of anti-D immune globulin is ordered now. Which of the following tests is needed to decide whether she should receive more than the standard dose?",
+  "opts": [
+   "Indirect antiglobulin titer",
+   "Fetal fibronectin",
+   "Kleihauer–Betke test",
+   "Biophysical profile",
+   "Nitrazine test of vaginal fluid"
+  ],
+  "ans": 2,
+  "interp": "แม่ Rh ลบ ยังไม่สร้างแอนติบอดี + อุบัติเหตุท้องกระแทก → เสี่ยง <b>fetomaternal hemorrhage (FMH)</b> · anti-D 300 μg คุ้มเลือดทารกได้แค่ <b>30 mL (เม็ดเลือดแดง 15 mL)</b> → ต้องวัดปริมาณด้วย <b>Kleihauer–Betke (หรือ flow cytometry)</b> เพื่อคำนวณขนาดเพิ่ม",
+  "why": "<b>หลักการ:</b> HbF ทนกรด → เม็ดเลือดแดงทารกติดสีชมพู ของแม่เป็นเงาซีด (ghost) (ชีวเคมี/โลหิต ปี 2) · คำนวณ: FMH (mL) = % fetal cell × ปริมาตรเลือดแม่ (~5,000 mL) → <b>จำนวนหลอด = FMH ÷ 30</b> ปัดขึ้น +1 · เช่น 1.2% → 60 mL → 2 หลอด (+1) · ให้ภายใน <b>72 ชม.</b> · แม่ sensitize แล้ว (indirect Coombs บวก anti-D แท้) anti-D ไม่ช่วย · <b>KB ลบไม่ตัดรกลอก</b> และไม่ใช้วินิจฉัยรกลอก → ใช้ <b>เฝ้า FHR/มดลูกอย่างน้อย 4–6 ชม.</b> (นานขึ้น 24 ชม.ถ้าบีบตัว ≥ 6 ครั้ง/ชม., กดเจ็บ, เลือดออก) · ลวง: แม่ β-thal trait/HPFH มี HbF สูง → ใช้ flow cytometry · trauma ในครรภ์: <b>ช่วยแม่ก่อน</b>, ดันมดลูกไปซ้าย > 20 สัปดาห์, CT ที่จำเป็นทำได้, คาดเข็มขัดใต้ท้อง · ต้องให้ anti-D เหตุอื่น: แท้ง, ectopic, เจาะน้ำคร่ำ, ECV, คลอดลูก Rh+ · (ACOG PB 181 และ SOGC 2015: <b>หญิง Rh ลบที่บาดเจ็บหลัง 20 สัปดาห์ให้ anti-D และตรวจปริมาณ FMH เพื่อกำหนดขนาดเพิ่ม</b>)",
+  "wrong": {
+   "A": "บอกว่าแม่สร้างแอนติบอดีหรือยัง ไม่บอกปริมาณเลือด และบวกจาก anti-D ที่ได้ไป · จะถูกถ้าผู้ป่วยอีกรายฝากครรภ์ครั้งแรก 10 สัปดาห์ Rh ลบ เคยแท้งไม่ได้ anti-D — indirect antiglobulin titer",
+   "B": "ทำนายคลอดก่อนกำหนด · จะถูกถ้าผู้ป่วยอีกรายครรภ์ 28 สัปดาห์ เจ็บครรภ์เป็นพัก ปากมดลูกยาว 24 mm ถุงน้ำไม่แตก — fetal fibronectin",
+   "D": "ประเมินสุขภาพทารก · จะถูกถ้าผู้ป่วยอีกรายครรภ์ 37 สัปดาห์ ลูกดิ้นน้อย NST ไม่ reactive — biophysical profile",
+   "E": "ตรวจน้ำเดิน · จะถูกถ้าผู้ป่วยอีกรายครรภ์ 32 สัปดาห์ น้ำใสไหลจากช่องคลอด มี pooling ไม่แน่ใจ — nitrazine test"
+  },
+  "trap": "ให้ 300 μg แล้วคิดว่าพอทุกราย — <b>อุบัติเหตุ/รกลอก/คลอดมีเลือดมาก ต้องวัด FMH แล้วคิดขนาด</b>",
+  "summary": [
+   "300 μg = 30 mL เลือดทารก",
+   "KB/flow cytometry คิดขนาด",
+   "ภายใน 72 ชม.",
+   "เฝ้า CTG ≥ 4–6 ชม.",
+   "KB ลบไม่ตัด abruption",
+   "HPFH/thal ทำให้ KB สูงลวง",
+   "แม่คงที่ = ทารกได้โอกาสดีที่สุด"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ C ความมั่นใจสูง — คำถามถามขนาดยา ไม่ใช่สุขภาพทารกหรือรกลอก",
+  "mnemonic": "<b>'Kleihauer Counts the fetal Cells → 300 per 30'</b>",
+  "guide": "ACOG Practice Bulletin No. 181: Prevention of Rh D Alloimmunization (2017, reaffirmed); Jain V, et al. SOGC Guidelines for the Management of a Pregnant Trauma Patient (J Obstet Gynaecol Can 2015;37:553–74)",
+  "variants": [
+   "KB 2% เลือดแม่ 5,000 mL → FMH 100 mL: anti-D 4–5 หลอด",
+   "หลังรถชน 3 ชม. มดลูกแข็งกดเจ็บ FHR late deceleration → placental abruption: คลอดด่วน",
+   "ครรภ์ 9 สัปดาห์ Rh ลบ แท้งคุกคามเลือดออกน้อย → แนวทางใหม่หลายแห่งไม่จำเป็นต้องให้ก่อน 12 สัปดาห์"
+  ],
+  "src": "Unit 2.2 Emergency · Trauma in an Rh-negative pregnant patient → quantify fetomaternal hemorrhage · Lab/Investigation · ปี 4–5 (OB-GYN / Trauma) + โลหิตวิทยา ปี 2",
+  "tags": [
+   "2.2 Emergency",
+   "2.3.15 Pregnancy, childbirth & puerperium",
+   "2.3.18 Injury & poisoning",
+   "2.3.3 Blood & immune",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 446,
+  "stem": "A 30-year-old woman is brought to the emergency department by her husband 8 days after the uncomplicated birth of her first child. For 4 days she has hardly slept but says she feels full of energy. She talks rapidly, jumps between topics, and is at times confused. She believes that the baby has been replaced by an evil spirit and that she has been chosen to drive it out. She has stopped feeding the infant. Temperature is 36.8°C, pulse 88/min, and blood pressure 118/74 mmHg. Neurologic examination, complete blood count, electrolytes, thyroid function, urinalysis, and CT of the head are normal. Urine toxicology is negative. Her mother has bipolar disorder. Which of the following is the most appropriate management?",
+  "opts": [
+   "Reassurance and help with sleep at home",
+   "Urgent psychiatric admission with medication",
+   "Weekly outpatient cognitive therapy",
+   "Sertraline with review in 4 weeks",
+   "Hormone replacement with estradiol"
+  ],
+  "ans": 1,
+  "interp": "หลังคลอด 8 วัน + ไม่นอนแต่มีพลัง พูดเร็ว สับสนเป็นช่วง + <b>หลงผิดเกี่ยวกับลูก</b> + แม่เป็น bipolar → <b>postpartum psychosis</b> = ภาวะฉุกเฉินทางจิตเวช เสี่ยงต่อชีวิตแม่และลูก → <b>รับไว้รักษาทันที ไม่ให้อยู่กับลูกลำพัง ให้ antipsychotic + lithium/benzodiazepine</b>",
+  "why": "พบ 1–2 ต่อ 1,000 การคลอด เริ่มใน 2 สัปดาห์แรก สัมพันธ์กับ <b>bipolar I</b> มาก (ประวัติเดิมเสี่ยง ~1 ใน 5) · estrogen/progesterone ตกเร็ว + อดนอน กระตุ้นระบบ dopamine/วงจรวัน–คืน (สรีรวิทยา ปี 2) · <b>แยก 3 ภาวะ:</b> baby blues (วันที่ 3–10 ร้องไห้ง่าย หายใน 2 สัปดาห์ ไม่ต้องรักษา) · postpartum depression (≥ 2 สัปดาห์ เศร้า → จิตบำบัด/SSRI) · psychosis (หลงผิด สับสน ขึ้นลงเร็ว) · <b>ตัดโรคทางกายก่อน:</b> ติดเชื้อ, CVT, eclampsia/PRES, thyroiditis, anti-NMDA encephalitis, ยา — ในโจทย์ตรวจแล้ว · รักษา: <b>lithium (หลักฐานดีสุดทั้งเฉียบพลันและป้องกันซ้ำ)</b>, olanzapine/quetiapine, lorazepam ระยะสั้น; รุนแรง/ดื้อ → <b>ECT</b> · <b>ไม่ให้ SSRI เดี่ยว</b> → กระตุ้น mania · นมแม่: olanzapine ได้ lithium ต้องระวัง/มักงด · พ.ร.บ.สุขภาพจิตใช้เมื่อปฏิเสธการรักษาและมีภาวะอันตราย · ครรภ์ต่อไป: เริ่ม lithium หลังคลอดทันที · (NICE CG192: <b>สงสัย postpartum psychosis ให้ส่งประเมินจิตเวชทันที (ภายใน 4 ชม.)</b>)",
+  "wrong": {
+   "A": "ไม่ใช่ baby blues · จะถูกถ้าผู้ป่วยอีกรายหลังคลอด 4 วัน ร้องไห้ง่าย กังวลเล็กน้อย ยังดูแลลูกได้ ไม่มีหลงผิด — reassurance",
+   "C": "ช้า และความคิดไม่อยู่ในความจริง · จะถูกถ้าผู้ป่วยอีกรายหลังคลอด 2 เดือน เศร้าระดับเล็กน้อย–ปานกลาง ไม่มีความคิดทำร้าย — cognitive therapy",
+   "D": "antidepressant เดี่ยวใน bipolar spectrum ทำให้แย่ลง · จะถูกถ้าผู้ป่วยอีกรายหลังคลอด 6 สัปดาห์ เศร้า เบื่อ นอนไม่หลับ 3 สัปดาห์ ไม่มี mania ในประวัติ — sertraline (นัดเร็วกว่า 1–2 สัปดาห์แรก)",
+   "E": "หลักฐานไม่พอ เสี่ยงลิ่มเลือดหลังคลอด · จะถูกถ้าผู้ป่วยอีกรายอายุ 51 ร้อนวูบวาบมาก ไม่มีมดลูก ไม่มีข้อห้าม — estradiol"
+  },
+  "trap": "บอกว่าเป็นอารมณ์หลังคลอดปกติแล้วให้กลับไปนอนกับลูก — <b>หลงผิด + ไม่นอน หลังคลอด = admit วันนี้</b>",
+  "summary": [
+   "blues &lt; 2 สัปดาห์ · depression ≥ 2 สัปดาห์ · psychosis ใน 2 สัปดาห์แรก",
+   "bipolar/ประวัติครอบครัวเสี่ยงสูงสุด",
+   "ตัด organic ก่อน",
+   "ไม่ปล่อยแม่กับลูกลำพัง",
+   "lithium ± antipsychotic ± ECT",
+   "ไม่ SSRI เดี่ยว",
+   "ป้องกันครรภ์หน้า"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ B ความมั่นใจสูง — มีหลงผิดเกี่ยวกับทารกซึ่งเป็นสัญญาณอันตรายเฉพาะ ต้องจัดผู้ดูแลทารกและประเมินความปลอดภัยทั้งคู่",
+  "mnemonic": "<b>'Blues = cry · Depression = low · Psychosis = lost reality → Admit'</b>",
+  "guide": "NICE CG192: Antenatal and postnatal mental health (ปรับปรุง 2020); Bergink V, et al. Postpartum Psychosis: Madness, Mania, and Melancholia in Motherhood (Am J Psychiatry 2016;173:1179–88)",
+  "variants": [
+   "หลังคลอด 7 วัน สับสน ไข้ 38.9 °C ชัก → หาสาเหตุทางกายก่อน: CVT/encephalitis/sepsis",
+   "ไม่กินไม่ดื่ม นิ่งแข็ง ไม่ดีขึ้นด้วย lorazepam → catatonia: ECT",
+   "bipolar I ครรภ์ 36 สัปดาห์ เคย postpartum psychosis → วางแผน lithium ทันทีหลังคลอด"
+  ],
+  "src": "Unit 2.2 Emergency · Postpartum psychosis → urgent psychiatric admission and medication · Treatment · ปี 4–5 (Psych / OB-GYN) + สรีรวิทยา ปี 2",
+  "tags": [
+   "2.2 Emergency",
+   "2.3.5 Mental & behavioral",
+   "2.3.15 Pregnancy, childbirth & puerperium",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 447,
+  "stem": "A 26-year-old woman at 22 weeks' gestation is brought to the emergency department after she fainted in a bathroom with a gas water heater and the window closed. Her husband also has a headache. She regained consciousness within minutes in fresh air and now has a headache and nausea. Temperature is 36.8°C, pulse 112/min, respiratory rate 20/min, blood pressure 112/68 mmHg, and oxygen saturation by pulse oximetry 99%. Neurologic examination is now normal. Fetal heart rate is 172/min. Carboxyhemoglobin is 22%, lactate is 2.4 mmol/L, and ECG and troponin are normal. She is receiving 100% oxygen by a nonrebreather mask. A specialized center is 30 minutes away. Which of the following is the most appropriate next step?",
+  "opts": [
+   "Stop oxygen when the headache resolves",
+   "Intravenous methylene blue",
+   "Intravenous hydroxocobalamin",
+   "Transfer for hyperbaric oxygen",
+   "Emergency cesarean delivery"
+  ],
+  "ans": 3,
+  "interp": "พิษ CO (เครื่องทำน้ำอุ่นแก๊ส ห้องปิด) + <b>ตั้งครรภ์ + COHb 22% (≥ 15–20%) + หมดสติชั่วครู่ + ทารกหัวใจเร็ว</b> → เข้าข้อบ่งชี้ <b>hyperbaric oxygen (HBO)</b> ซึ่งในครรภ์ใช้เกณฑ์ต่ำกว่า → ให้ O₂ 100% ต่อเนื่องแล้วส่งต่อ",
+  "why": "CO จับ Hb แน่นกว่า O₂ ~240 เท่า + เลื่อนกราฟซ้าย + จับ cytochrome oxidase และกระตุ้นการอักเสบสมอง (สรีรวิทยา/ชีวเคมี ปี 2) · <b>HbF จับ CO แน่นกว่า</b> ระดับในทารกสูงกว่าแม่ 10–15% และลดช้ากว่า 3–5 เท่า → <b>แม่ดูดีแต่ทารกยังขาด O₂</b> (ตาย/สมองพิการ) · half-life COHb: ห้องอากาศ ~4–5 ชม. → O₂ 100% ~60–90 นาที → HBO 2.5–3 atm ~20–30 นาที · <b>SpO₂ ปกติลวง</b> ต้อง co-oximetry · <b>ข้อบ่งชี้ HBO ที่ใช้ทั่วไป:</b> หมดสติ/อาการทางสมอง, COHb > 25% (<b>ครรภ์ > 15–20%</b>), หัวใจขาดเลือด, กรดรุนแรง; ดีที่สุดใน 6 ชม. (ถึง 24) · หลักฐานลด delayed neurologic sequelae ขัดแย้ง จึงตัดสินร่วมศูนย์ · ในครรภ์ให้ O₂ 100% <b>นานกว่าปกติ ~5 เท่า</b> ของเวลาที่แม่หาย · ตรวจคนร่วมบ้านทุกคน แจ้งตรวจเครื่องแก๊ส · นัดดูอาการ 4–6 สัปดาห์ (ความจำ บุคลิก) · (UHMS และ ACEP 2017/2025: <b>HBO หรือ O₂ ความเข้มข้นสูงใช้ได้ในพิษ CO ที่มีอาการ โดยครรภ์เป็นกลุ่มที่พิจารณา HBO เร็ว</b>)",
+  "wrong": {
+   "A": "ทารกขับ CO ช้ากว่า หยุดเร็วไม่ได้ · จะถูกถ้าผู้ป่วยอีกรายไม่ตั้งครรภ์ ไม่เคยหมดสติ COHb 9% หายปวดหัวแล้ว ตรวจซ้ำ COHb 2% — หยุดออกซิเจน",
+   "B": "แก้ methemoglobin ไม่ใช่ CO · จะถูกถ้าผู้ป่วยอีกรายกิน dapsone มาก ตัวเขียว เลือดสีช็อกโกแลต metHb 34% G6PD ปกติ — methylene blue",
+   "C": "แก้ cyanide · จะถูกถ้าผู้ป่วยอีกรายติดในไฟไหม้ เขม่าในปาก ซึม lactate 14 ความดันต่ำ — hydroxocobalamin",
+   "E": "ทารก 22 สัปดาห์ยังไม่รอด และแก้ได้ด้วย O₂ · จะถูกถ้าผู้ป่วยอีกรายครรภ์ 38 สัปดาห์ สายสะดือย้อย FHR 60 ปากมดลูก 3 cm — emergency cesarean delivery"
+  },
+  "trap": "SpO₂ 99% แม่รู้ตัวดี จึงให้กลับบ้าน — <b>ครรภ์ + CO = คิดถึงทารก: COHb ≥ 15–20% ปรึกษา HBO</b>",
+  "summary": [
+   "CO: ปวดหัวหลายคนในบ้าน",
+   "co-oximeter ไม่ใช่ SpO₂",
+   "O₂ 100% ทันที",
+   "HBO: หมดสติ, neuro, หัวใจ, > 25%, ครรภ์ > 15–20%",
+   "ทารก COHb สูงและนานกว่า",
+   "ไฟไหม้: คิด cyanide ร่วม",
+   "ติดตาม delayed neuro 2–40 วัน"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ D ความมั่นใจสูงปานกลาง — หลักฐาน HBO ยังถกเถียง แต่ครรภ์ที่มีหมดสติและ COHb > 20% เป็นกลุ่มที่ผู้เชี่ยวชาญส่วนใหญ่แนะนำ และศูนย์อยู่ใกล้",
+  "mnemonic": "<b>'CO + Conceived → Chamber sooner (15–20%)'</b>",
+  "guide": "Moon RE, ed. Undersea and Hyperbaric Medical Society: Hyperbaric Oxygen Therapy Indications, 15th ed.; Goldfrank's Toxicologic Emergencies, 11th ed., บท Carbon Monoxide",
+  "variants": [
+   "ไม่มีศูนย์ HBO ใน 12 ชม. → O₂ 100% ต่อเนื่องจน COHb ปกติและนานกว่าปกติในครรภ์ + ติดตามทารก",
+   "3 สัปดาห์หลังพิษ CO ความจำแย่ เดินเซ ปัสสาวะเล็ด → delayed neurologic sequelae",
+   "ดับเพลิง COHb 12% เจ็บอก troponin สูง → myocardial injury: ปรึกษา HBO + เฝ้าหัวใจ"
+  ],
+  "src": "Unit 2.2 Emergency · Carbon monoxide poisoning in pregnancy → hyperbaric oxygen · Treatment · ปี 4–5 (EM / OB-GYN) + ชีวเคมี ปี 2",
+  "tags": [
+   "2.2 Emergency",
+   "2.3.18 Injury & poisoning",
+   "2.3.15 Pregnancy, childbirth & puerperium",
+   "2.3.19 External causes",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 448,
+  "stem": "A 62-year-old man with a 45-pack-year smoking history comes to the emergency department because of increasing swelling of the face and neck for 3 weeks. It is worst on waking and when he bends forward. He also has a cough, hoarseness, and 7 kg of weight loss. Temperature is 36.8°C, pulse 92/min, respiratory rate 20/min, blood pressure 134/78 mmHg, and oxygen saturation 95% on room air. The face and both arms are swollen and dusky. Neck veins are distended and do not pulsate, and there are many dilated veins over the front of the chest. The liver is not enlarged, and there is no leg edema or ascites. Urine is negative for protein. Which of the following is the most likely cause of these findings?",
+  "opts": [
+   "Right-sided heart failure",
+   "Constrictive pericarditis",
+   "Hereditary angioedema",
+   "Nephrotic syndrome",
+   "Superior vena cava obstruction"
+  ],
+  "ans": 4,
+  "interp": "หน้า คอ แขนบวมคล้ำ เป็นมากตอนตื่น/ก้ม + <b>หลอดเลือดคอโป่งไม่เต้นตามชีพจร + เส้นเลือดขอดที่หน้าอก</b> แต่ไม่มีตับโตหรือขาบวม + สูบบุหรี่ ไอ เสียงแหบ น้ำหนักลด → <b>superior vena cava (SVC) syndrome</b> จากมะเร็งปอด → หัวสูง CT venography + ตัดชิ้นเนื้อ ก่อนเลือก stent/เคมี/ฉายแสง",
+  "why": "SVC ผนังบาง ความดันต่ำ ล้อมด้วยต่อมน้ำเหลือง paratracheal ขวา (กายวิภาค ปี 1) → ถูกกดง่าย → เลือดย้อนผ่าน <b>azygos, internal thoracic, lateral thoracic</b> · อุด<b>เหนือ azygos</b> อาการเบากว่าใต้ azygos · เหตุ: <b>มะเร็ง ~60–85%</b> (lung: small cell/squamous, lymphoma, germ cell), <b>สายสวน/pacemaker</b> เพิ่มขึ้น, fibrosing mediastinitis · <b>ไม่ใช่ฉุกเฉินทุกราย</b>: ส่วนใหญ่มีเวลาหาชิ้นเนื้อ (ฉายแสงก่อนทำให้อ่านชิ้นเนื้อยาก) · <b>ฉุกเฉินจริง:</b> stridor (กล่องเสียงบวม), ซึม/สมองบวม, ความดันตก → <b>endovascular stent ทันที</b> (ดีขึ้นใน 24–72 ชม.) · เฉพาะโรค: SCLC/lymphoma/germ cell → เคมี; NSCLC → stent + ฉายแสง/ยา · มีลิ่มเลือดจากสาย → anticoagulant ± thrombolysis · dexamethasone เฉพาะ lymphoma/กล่องเสียงบวม · <b>ให้สารน้ำ/ยาทางขา ไม่ใช่แขน</b> · เลี่ยงดมยาโดยไม่เตรียมเรื่องทางเดินหายใจ · (ACCP lung cancer guideline: <b>SVC obstruction จากมะเร็งปอดให้ยืนยันชนิดเนื้อเยื่อก่อนรักษา และใช้ stent เมื่ออาการมากหรือไม่ตอบสนอง</b>)",
+  "wrong": {
+   "A": "หัวใจขวาวายบวมที่ขา ตับโต JVP เต้นตามจังหวะ · จะถูกถ้าผู้ป่วยอีกราย COPD ขาบวม ตับโตกดเจ็บ JVP สูงมี v wave — right-sided heart failure",
+   "B": "Kussmaul sign, pericardial knock, ascites เด่น · จะถูกถ้าผู้ป่วยอีกรายเคยวัณโรค ท้องมาน ขาบวม JVP สูงขึ้นเมื่อหายใจเข้า CT เห็นแคลเซียมหุ้มหัวใจ — constrictive pericarditis",
+   "C": "บวมเป็นชั่วโมง หายใน 2–3 วัน ไม่มีหลอดเลือดขอด · จะถูกถ้าผู้ป่วยอีกรายอายุ 18 ปากบวมซ้ำ ๆ ปวดท้อง C4 ต่ำ พ่อเป็นเหมือนกัน — hereditary angioedema",
+   "D": "บวมรอบตา + ขา โปรตีนรั่วมาก · จะถูกถ้าผู้ป่วยอีกรายบวมหน้าเช้า ขาเย็น ปัสสาวะเป็นฟอง albumin 1.8 — nephrotic syndrome"
+  },
+  "trap": "หน้าบวม = แพ้/ไต/หัวใจ ให้ยาขับปัสสาวะ — <b>บวมเฉพาะครึ่งบน + เส้นเลือดอกโป่ง = SVC</b>",
+  "summary": [
+   "Pemberton sign: ยกแขนแล้วหน้าแดงคล้ำ",
+   "JVP สูงไม่เต้น",
+   "CT contrast + ชิ้นเนื้อ",
+   "stent เมื่อ stridor/ซึม/ความดันตก",
+   "เคมีไว: SCLC, lymphoma, germ cell",
+   "เจาะเลือด/ให้ยาที่ขา",
+   "เสียงแหบ = recurrent laryngeal nerve"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ E ความมั่นใจสูง — การกระจายของบวมและหลอดเลือดดำบอกตำแหน่งอุด · ยังไม่มีสัญญาณอันตรายจึงมีเวลาตัดชิ้นเนื้อ",
+  "mnemonic": "<b>'Top half swollen, Chest veins showing → SVC'</b>",
+  "guide": "Kvale PA, et al. Palliative care in lung cancer: ACCP evidence-based clinical practice guidelines (Chest 2007;132(3 Suppl):368S–403S); Wilson LD, et al. Superior vena cava syndrome with malignant causes (N Engl J Med 2007;356:1862–9)",
+  "variants": [
+   "SVC syndrome มี stridor ซึม → endovascular stent ฉุกเฉิน + เตรียม airway",
+   "หลังใส่ PICC 3 สัปดาห์ แขนและหน้าบวม CT ลิ่มเลือดใน SVC → anticoagulant ± catheter-directed lysis",
+   "อายุ 24 ก้อน mediastinum 14 cm AFP สูง หน้าบวม → germ cell tumor: เคมีเร่งด่วน"
+  ],
+  "src": "Unit 2.2 Emergency · Superior vena cava syndrome from lung cancer · Diagnosis · ปี 4–5 (Med Onco / Chest) + กายวิภาค ปี 1",
+  "tags": [
+   "2.2 Emergency",
+   "2.3.2 Neoplasm",
+   "2.3.9 Circulatory",
+   "2.3.10 Respiratory",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 449,
+  "stem": "A 3-year-old boy weighing 15 kg is brought to the emergency department 2 hours after a pot of boiling soup spilled over him. Partial-thickness burns cover 20% of his body surface area on the chest, abdomen, and thighs. He received no fluid before arrival. He is crying but alert. Temperature is 36.6°C, pulse 138/min, respiratory rate 28/min, blood pressure 94/56 mmHg, and oxygen saturation 99% on room air. There is no sign of airway injury. Glucose is 88 mg/dL. Fluid is to be started using 3 mL/kg for each percent of body surface area burned, and urine output will be monitored. Which of the following is the most appropriate initial fluid order?",
+  "opts": [
+   "Lactated Ringer's at 75 mL/h plus D5LR at 50 mL/h",
+   "Lactated Ringer's at 75 mL/h alone",
+   "Lactated Ringer's at 56 mL/h plus D5LR at 50 mL/h",
+   "Lactated Ringer's at 38 mL/h plus D5LR at 50 mL/h",
+   "5% dextrose in water at 125 mL/h"
+  ],
+  "ans": 0,
+  "interp": "เด็ก 15 kg ไหม้ 20% TBSA: 3 × 15 × 20 = <b>900 mL/24 ชม.</b> → ครึ่งแรก <b>450 mL ภายใน 8 ชม.นับจากเวลาถูกลวก</b> ผ่านมา 2 ชม. เหลือ 6 ชม. → <b>75 mL/ชม.</b> · เด็ก <b>&lt; 30 kg ต้องบวก maintenance ที่มีกลูโคส</b> (4-2-1: 40 + 10 = <b>50 mL/ชม.</b>)",
+  "why": "ไหม้ > 10% ในเด็ก (> 20% ผู้ใหญ่) → capillary รั่วทั้งตัว 24 ชม.แรก (พยาธิสรีรวิทยา ปี 3) · <b>เด็กต่างจากผู้ใหญ่:</b> พื้นที่ผิวต่อน้ำหนักมาก เสียน้ำมาก, <b>glycogen น้อย → น้ำตาลต่ำ</b> จึงต้อง D5LR maintenance, เริ่มให้สารน้ำที่ TBSA ต่ำกว่า, ใช้ <b>3 mL</b> (ผู้ใหญ่ 2 mL; ไฟฟ้าแรงสูง 4 mL) · สูตรเป็นแค่จุดเริ่ม → <b>ปรับด้วยปัสสาวะ: เด็ก ≤ 30 kg 1 mL/kg/ชม.</b> ผู้ใหญ่ 0.5 → เพิ่ม/ลดทีละ ~10–20% เฉพาะส่วน LR (maintenance คงที่) · ให้มากเกิน ('fluid creep') → compartment syndrome, ปอดบวมน้ำ · TBSA เด็กใช้ <b>Lund–Browder</b> (ศีรษะโต ขาเล็ก) หรือฝ่ามือรวมนิ้ว = 1%; <b>ไม่นับ first-degree</b> · แผลต้มลวก: ประเมินทารุณกรรม (ขอบเรียบ ถุงมือ–ถุงเท้า) · ส่งศูนย์: เด็ก > 10% TBSA หรือหน้า มือ เท้า อวัยวะเพศ ข้อ · แก้ปวด, tetanus, กันตัวเย็น, ไม่ให้ ATB ป้องกัน · (ABLS/ATLS 11: <b>เด็กใช้ LR 3 mL × kg × %TBSA และเพิ่ม maintenance ที่มี dextrose ในเด็กเล็ก</b>)",
+  "wrong": {
+   "B": "ขาด maintenance กลูโคส เสี่ยงน้ำตาลต่ำ · จะถูกถ้าเด็กอีกรายหนัก 40 kg ไหม้ 10% มาทันที (3 × 40 × 10 = 1,200 → 600 ใน 8 ชม. = 75 mL/ชม.) น้ำหนัก > 30 kg — LR at 75 mL/h alone",
+   "C": "หาร 8 ชม.โดยไม่หักเวลาที่ผ่านไป · จะถูกถ้าเด็กอีกรายหนักและไหม้เท่ากัน แต่มาถึงทันทีหลังถูกลวก (450 ÷ 8 = 56) — LR 56 + D5LR 50",
+   "D": "เอา 900 หาร 24 แล้วลืมให้ครึ่งแรกเร็ว · จะถูกถ้าเด็กอีกรายหนัก 15 kg ไหม้ 10% มาถึง 2 ชม.หลังเกิดเหตุ (3 × 15 × 10 = 450 → 225 ใน 6 ชม. ≈ 38) — LR 38 + D5LR 50",
+   "E": "ไม่มี Na → Na ต่ำ สมองบวม · ไม่มีสถานการณ์ใดที่ใช้ D5W กู้ชีพแผลไหม้ เพราะไม่อยู่ในหลอดเลือดและทำให้ Na ต่ำ"
+  },
+  "trap": "นับ 8 ชม.จากเวลามาถึง และลืม maintenance — <b>นับจากเวลาบาดเจ็บ + เด็กเล็กบวก D5LR</b>",
+  "summary": [
+   "ผู้ใหญ่ 2 · เด็ก 3 · ไฟฟ้า 4 mL/kg/%TBSA",
+   "ครึ่งแรกใน 8 ชม.จากเวลาไหม้",
+   "&lt; 30 kg + D5LR (4-2-1)",
+   "UO เด็ก 1 · ผู้ใหญ่ 0.5 mL/kg/ชม.",
+   "Lund–Browder/ฝ่ามือ 1%",
+   "ไม่นับ 1st degree",
+   "ปรับ LR ไม่ปรับ maintenance"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ A ความมั่นใจสูง — คำนวณตรงทั้งอัตราและส่วนบำรุง · หลังชั่วโมงแรกต้องปรับตามปัสสาวะ ไม่ยึดสูตร",
+  "mnemonic": "<b>'3 for wee ones + Sugar' นับเวลาจากเตา ไม่ใช่จากประตู ER</b>",
+  "guide": "American Burn Association. Advanced Burn Life Support (ABLS) Provider Manual; American College of Surgeons. ATLS Student Course Manual, 11th ed. (2025), บท Thermal Injuries",
+  "variants": [
+   "ชั่วโมงที่ 3 ปัสสาวะ 6 mL/ชม. (0.4 mL/kg) → เพิ่ม LR ~20% ไม่ bolus ถ้าความดันดี",
+   "ปัสสาวะ 45 mL/ชม. (3 mL/kg) → ลด LR ลง",
+   "ทารก 8 เดือน แผลลวกขอบเรียบสองเท้าเท่ากัน → สงสัยทารุณกรรม: รับไว้ แจ้งทีมคุ้มครองเด็ก"
+  ],
+  "src": "Unit 2.2 Emergency · Pediatric burn resuscitation with maintenance dextrose fluid · Treatment · ปี 4–5 (Sx Burn / Ped) + พยาธิสรีรวิทยา ปี 3",
+  "tags": [
+   "2.2 Emergency",
+   "2.3.18 Injury & poisoning",
+   "2.3.12 Skin & subcutaneous",
+   "2.3.19 External causes",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 450,
+  "stem": "An 84-year-old woman becomes agitated on the second night after repair of a hip fracture. She pulls at her intravenous line and calls for her late husband. In the morning she is drowsy and loses track of questions; her son says that she was thinking clearly before the fracture. The state varies from hour to hour. Temperature is 36.9°C, pulse 88/min, blood pressure 132/74 mmHg, and oxygen saturation 96% on room air. She has no focal weakness and no signs of infection; hemoglobin, glucose, and electrolytes are normal, and bladder scan shows 60 mL. She was given lorazepam at bedtime for sleep and oxybutynin for urgency. Her glasses and hearing aids are in a drawer. Which of the following is the most appropriate management?",
+  "opts": [
+   "Double the bedtime dose of lorazepam",
+   "Apply wrist restraints overnight",
+   "Stop both drugs and reorient her",
+   "Start donepezil",
+   "Scheduled haloperidol for 2 weeks"
+  ],
+  "ans": 2,
+  "interp": "หลังผ่าตัดสะโพกวันที่ 2 + <b>เฉียบพลัน ขึ้นลง ไม่มีสมาธิ ระดับรู้ตัวเปลี่ยน</b> เดิมปกติ = <b>delirium (CAM บวก)</b> · ตัวกระตุ้น: <b>lorazepam + oxybutynin</b> + ไม่มีแว่น/เครื่องช่วยฟัง → <b>หยุดยาต้นเหตุ + มาตรการไม่ใช้ยา</b> (แว่น หูฟัง บอกวันเวลา ลุกเดิน นอนกลางคืน ญาติอยู่ด้วย)",
+  "why": "สมองสำรองน้อย + <b>ACh ลด/dopamine เพิ่ม + neuroinflammation</b> หลังผ่าตัด (เภสัช/สรีรวิทยา ปี 2–3) → benzodiazepine และ anticholinergic ซ้ำเติม · <b>CAM:</b> 1) เฉียบพลัน ขึ้นลง + 2) ไม่มีสมาธิ + (3 ความคิดสับสน หรือ 4 ระดับรู้ตัวเปลี่ยน) · <b>หาเหตุ DELIRIUM:</b> Drugs, Electrolytes, Lack of drugs/sleep, Infection, Reduced sensory, Intracranial, Urinary/fecal, Myocardial/Pulmonary · <b>มาตรการหลายด้าน (HELP) ลดการเกิด ~40%</b> · แก้ปวดให้พอ (paracetamol, nerve block) เพราะปวดก็ทำให้เกิด · <b>antipsychotic ไม่ลดระยะเวลาหรือความรุนแรง</b> ใช้ haloperidol ขนาดต่ำ (0.25–0.5 mg) ระยะสั้นเฉพาะทุกข์มาก/อันตราย และปรับด้วยวิธีอื่นไม่ได้; ห้ามใน Parkinson/Lewy body, QT ยาว · benzodiazepine ใช้เฉพาะ<b>ถอนสุรา/ถอน benzo</b> · มัดตัวเพิ่มบาดเจ็บและ delirium · hypoactive พลาดบ่อย พยากรณ์แย่กว่า · (NICE CG103 และ AGS: <b>รักษาสาเหตุ ใช้วิธีไม่ใช้ยาเป็นหลัก และเลี่ยง benzodiazepine</b>)",
+  "wrong": {
+   "A": "เป็นตัวต้นเหตุ ทำให้หนักขึ้น ล้มซ้ำ · จะถูกถ้าผู้ป่วยอีกรายดื่มสุราหนัก หยุด 2 วัน มือสั่น เหงื่อแตก HR 124 เห็นภาพหลอน ได้ lorazepam แล้วยังไม่พอ — เพิ่ม lorazepam",
+   "B": "เพิ่มบาดเจ็บ แผลกดทับ และสับสน · ไม่มีสถานการณ์ใดที่ใช้การมัดเป็นการรักษา delirium เพราะไม่แก้เหตุและเพิ่มอันตราย (ใช้ชั่วคราวได้เฉพาะปกป้องท่อช่วยชีวิตเมื่อวิธีอื่นล้มเหลว)",
+   "D": "ไม่ป้องกัน/รักษา delirium · จะถูกถ้าผู้ป่วยอีกรายความจำเสื่อมค่อยเป็นค่อยไป 2 ปี MMSE 19 ไม่มีสับสนเฉียบพลัน — donepezil",
+   "E": "ไม่อันตรายขนาดต้องใช้ยา และ 2 สัปดาห์นานเกิน · จะถูกถ้าผู้ป่วยอีกราย schizophrenia เดิม หยุดยา หูแว่วกลับมา เคยตอบสนองต่อ haloperidol — scheduled haloperidol"
+  },
+  "trap": "กระวนกระวายกลางคืนแล้วเติมยานอนหลับ — <b>delirium: เอายาออก ไม่ใช่เติมยา</b>",
+  "summary": [
+   "delirium = เฉียบพลัน + ขึ้นลง + สมาธิเสีย",
+   "dementia = ค่อยเป็น สมาธิดีช่วงแรก",
+   "ยาเสี่ยง: benzo, anticholinergic, opioid มาก, H1/H2",
+   "แว่น หู นอน เดิน น้ำ ญาติ",
+   "หา urinary retention/ท้องผูก/ปวด",
+   "haloperidol ต่ำ ๆ เฉพาะอันตราย",
+   "หลังหาย: ติดตามความจำ"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ C ความมั่นใจสูง — มียาต้นเหตุสองตัวชัดและตัดเหตุอื่นครบแล้ว",
+  "mnemonic": "<b>'Delirium: Drugs out, Daylight in, Devices on (แว่น/หูฟัง)'</b>",
+  "guide": "NICE CG103: Delirium: prevention, diagnosis and management in hospital and long-term care (ปรับปรุง 2023); American Geriatrics Society 2023 Updated Beers Criteria (J Am Geriatr Soc 2023;71:2052–81)",
+  "variants": [
+   "ผู้สูงอายุหลังผ่าตัดเงียบ ซึม ไม่กิน คิดว่าเศร้า CAM บวก → hypoactive delirium: หาเหตุ",
+   "Parkinson หลังผ่าตัดกระวนกระวายอันตราย → quetiapine ขนาดต่ำ ไม่ใช้ haloperidol",
+   "สับสนเฉียบพลัน bladder scan 780 mL → urinary retention: สวนปัสสาวะแล้วดีขึ้น"
+  ],
+  "src": "Unit 2.2 Emergency · Postoperative delirium → stop deliriogenic drugs and nonpharmacologic care · Treatment · ปี 4–5 (Psych / Med Geriatric) + เภสัชวิทยา ปี 3",
+  "tags": [
+   "2.2 Emergency",
+   "2.3.5 Mental & behavioral",
+   "2.3.6 Nervous system",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ }
+]
