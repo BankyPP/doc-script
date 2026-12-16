@@ -1,0 +1,451 @@
+[
+ {
+  "n": 61,
+  "stem": "A 41-year-old man has had nausea, vomiting, and dark urine for 3 days. He began daily isoniazid, rifampin, pyrazinamide, and ethambutol for smear-positive pulmonary tuberculosis 24 days ago, and his cough is improving. He does not drink alcohol and takes no other medication. Temperature is 37.1°C, pulse 92/min, and blood pressure 118/74 mmHg. He is alert, has scleral icterus, and has no asterixis. Serum alanine aminotransferase is 386 U/L (28 U/L before treatment), total bilirubin 3.4 mg/dL, and INR 1.1. Tests for hepatitis A, B, and C are negative. Which of the following is the most appropriate management of his tuberculosis drugs?",
+  "opts": [
+   "Continue all four drugs and test weekly",
+   "Stop pyrazinamide and continue the others",
+   "Stop isoniazid, rifampin, and pyrazinamide",
+   "Stop ethambutol and continue the others",
+   "Halve the doses of all four drugs"
+  ],
+  "ans": 2,
+  "interp": "วันที่ 24 ของ HRZE มีอาการตับอักเสบ + ดีซ่าน ALT 386 (&gt; 5 เท่า) ไวรัสลบ → <b>ตับอักเสบจากยาวัณโรค (anti-TB DILI)</b> ยังไม่ตับวาย (รู้ตัวดี INR ปกติ) → <b>หยุด H, R, Z ทั้งสามตัวทันที</b>",
+  "why": "<b>เกณฑ์หยุดยา:</b> ALT ≥ 3 เท่า + มีอาการ/ดีซ่าน หรือ ≥ 5 เท่าแม้ไม่มีอาการ · <b>พิษตับ: Z > H > R ส่วน E แทบไม่มี</b> · isoniazid ถูก NAT2 เติม acetyl; slow acetylator เหลือ hydrazine มาก → พิษมากขึ้น, rifampin กระตุ้น CYP เสริมพิษ (เภสัช ปี 3) · <b>ระหว่างรอ:</b> วัณโรครุนแรงหรือเสมหะยังบวกมาก → ใช้ E + levofloxacin ± amikacin/streptomycin ที่ตับทนได้; อาการน้อยรอได้ · <b>เริ่มใหม่เมื่อ ALT &lt; 2 เท่าและหายดีซ่าน ทีละตัวห่าง 3–7 วัน:</b> R (± E) → H → Z; เคยรุนแรง/ดีซ่านมาก ไม่ให้ Z อีก → 9 เดือน HRE · เสี่ยง: สูงอายุ สุรา HBV/HCV HIV ขาดอาหาร · สอนผู้ป่วยหยุดยาเองเมื่อคลื่นไส้ ตาเหลือง · INR ยาว/ซึม → ส่งศูนย์ตับ · (ATS 2006 และ ATS/CDC/IDSA 2016: <b>ถึงเกณฑ์แล้วต้องหยุดยาที่เป็นพิษต่อตับทุกตัว ไม่เลือกหยุดตัวเดียว</b>)",
+  "wrong": {
+   "A": "เกินเกณฑ์หยุดยาแล้ว เสี่ยงตับวาย · จะถูกถ้าผู้ป่วยอีกราย ALT 92 ไม่มีอาการ bilirubin ปกติ ตรวจพบตอนติดตาม — continue all four drugs and test weekly",
+   "B": "H และ R ก็เป็นพิษต่อตับ ยังบอกไม่ได้ว่าตัวไหน · จะถูกถ้าผู้ป่วยอีกรายข้ออักเสบเกาต์กำเริบซ้ำ uric acid 13.5 mg/dL ตับปกติ — stop pyrazinamide and continue the others",
+   "D": "ethambutol เป็นพิษต่อตา ไม่ใช่ตับ · จะถูกถ้าผู้ป่วยอีกรายตามัว เห็นสีแดง–เขียวเพี้ยนสองข้าง ตับปกติ — stop ethambutol and continue the others",
+   "E": "ไม่มีสถานการณ์ใดที่ลดขนาดยาทั้งสูตรครึ่งหนึ่งแล้วเหมาะสม เพราะระดับยาไม่พอฆ่าเชื้อ ชักนำให้ดื้อยา และไม่แก้พิษแบบ idiosyncratic"
+  },
+  "trap": "หยุดแค่ pyrazinamide เพราะพิษตับมากที่สุด — <b>H กับ R ยังทำตับแย่ลงต่อได้ หยุดทั้งสามแล้วค่อยใส่กลับทีละตัว</b>",
+  "summary": [
+   "≥ 3 เท่า + อาการ หรือ ≥ 5 เท่า = หยุด",
+   "หยุด H R Z เหลือ E ได้",
+   "ใส่กลับ R → H → Z",
+   "รอ ALT &lt; 2 เท่า",
+   "รุนแรงมาก: ไม่ใส่ Z",
+   "ตรวจ HAV/HBV/HCV ทุกครั้ง",
+   "ดู INR + สติ"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ C ความมั่นใจสูง — เข้าเกณฑ์ทั้งสองทาง (มีดีซ่าน และ ALT เกิน 5 เท่า)",
+  "mnemonic": "<b>'3 มีอาการ 5 ไม่มีอาการ — หยุด HRZ; กลับเข้า Rifampin ก่อน'</b>",
+  "guide": "Saukkonen JJ, et al. ATS Statement: Hepatotoxicity of Antituberculosis Therapy (Am J Respir Crit Care Med 2006;174:935–52); Nahid P, et al. ATS/CDC/IDSA Clinical Practice Guidelines: Treatment of Drug-Susceptible Tuberculosis (Clin Infect Dis 2016;63:e147–95); กองวัณโรค กรมควบคุมโรค. แนวทางการควบคุมวัณโรคประเทศไทย พ.ศ. 2564",
+  "variants": [
+   "ใส่ R กลับแล้วปกติ พอใส่ H วันที่ 4 ALT พุ่งเป็น 300 → H เป็นเหตุ: หยุด H ถาวร ใช้ R + E + levofloxacin; จะเติม Z ได้เฉพาะรายที่ครั้งแรกไม่รุนแรง และปรึกษาผู้เชี่ยวชาญเรื่องระยะเวลา",
+   "วันที่ 10 ตัวเหลือง bilirubin 3 แต่ ALT 40 ไม่มีอาการ → rifampin แย่งขับ bilirubin: เฝ้าดู มักหายเอง",
+   "ปัสสาวะสีส้ม ตาไม่เหลือง ไม่มีอาการ → สีของ rifampin: อธิบาย กินต่อ"
+  ],
+  "src": "Unit 2.3.1 Infectious & parasitic · Antituberculosis drug-induced liver injury → stop isoniazid, rifampin, and pyrazinamide · Treatment · ปี 4–5 (Med) + เภสัชวิทยา ปี 3",
+  "tags": [
+   "2.3.1 Infectious & parasitic",
+   "2.3.11 Digestive",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 62,
+  "stem": "A 38-year-old man has had increasing clumsiness of his right hand and trouble reading for 5 weeks. He has no headache or fever. HIV infection was diagnosed 2 years ago, but he never began treatment. Temperature is 36.8°C, and other vital signs are normal. He is alert. There is right-sided weakness, loss of the right half of the visual field in both eyes, and no neck stiffness. CD4+ T-cell count is 38/mm³. MRI shows asymmetric white matter lesions in the left parietal and occipital lobes that extend to the cortical border, without enhancement or mass effect. Serum cryptococcal antigen and <i>Toxoplasma</i> IgG are negative. Which of the following is the most likely diagnosis?",
+  "opts": [
+   "Progressive multifocal leukoencephalopathy",
+   "Cerebral toxoplasmosis",
+   "Primary central nervous system lymphoma",
+   "HIV-associated neurocognitive disorder",
+   "Cytomegalovirus ventriculoencephalitis"
+  ],
+  "ans": 0,
+  "interp": "HIV CD4 38 อาการเฉพาะที่ค่อย ๆ แย่ลงเป็นสัปดาห์ ไม่มีไข้ + MRI <b>white matter ไม่สมมาตรถึงขอบ cortex ไม่ enhance ไม่มี mass effect</b> → <b>PML จาก JC virus</b>",
+  "why": "<b>JC virus</b> (polyomavirus) ติดตั้งแต่เด็ก แฝงในไต/ไขกระดูก → T cell ต่ำจึงกลับมาทำลาย <b>oligodendrocyte → demyelination</b> (ไวรัสวิทยา/พยาธิ ปี 3) · <b>รอยโรคกินถึง subcortical U-fiber</b> จึงเห็นขอบหยักติด cortex · ยืนยันด้วย <b>JCV PCR ใน CSF</b> (ลบไม่ตัดออก → ตรวจซ้ำ/ตัดชิ้นเนื้อ) · <b>แยกด้วย enhancement + mass effect:</b> toxoplasma ring หลายก้อนที่ basal ganglia; lymphoma ก้อนเดียวใหญ่ติดโพรงสมอง EBV PCR บวก; HIV encephalopathy สมมาตรสองข้าง ความจำช้า; CMV ขอบโพรงสมอง enhance · <b>ไม่มียาฆ่าไวรัส: เริ่ม ART เร็วที่สุด</b> · คนไม่มี HIV: natalizumab, rituximab, มะเร็งเลือด → หยุดยา · หลังเริ่ม ART แย่ลงและ enhance → PML-IRIS → พิจารณา steroid · (NIH OI guidelines: <b>วินิจฉัยจากอาการ + MRI + JCV DNA ใน CSF และรักษาด้วยการฟื้นภูมิคุ้มกัน</b>)",
+  "wrong": {
+   "B": "ring-enhancing มีบวม มักมี IgG บวก · จะถูกถ้าผู้ป่วยอีกราย CD4 45 ไข้ ปวดศีรษะ ชัก MRI ก้อน ring หลายตำแหน่งที่ basal ganglia IgG บวก — cerebral toxoplasmosis",
+   "C": "enhance + mass effect ติดโพรงสมอง · จะถูกถ้าผู้ป่วยอีกราย CD4 20 ก้อนเดียว 4.5 ซม. ที่ corpus callosum EBV PCR ใน CSF บวก — primary CNS lymphoma",
+   "D": "ช้าและสมมาตร ไม่มีอ่อนแรงครึ่งซีก · จะถูกถ้าผู้ป่วยอีกรายคิดช้า ลืมง่าย เดินเชื่องช้าใน 8 เดือน MRI white matter จางสมมาตร — HIV-associated neurocognitive disorder",
+   "E": "ซึมเร็ว enhance รอบโพรงสมอง · จะถูกถ้าผู้ป่วยอีกรายมี CMV retinitis แล้วซึมใน 1 สัปดาห์ cranial nerve palsy ขอบโพรงสมอง enhance — CMV ventriculoencephalitis"
+  },
+  "trap": "HIV + รอยโรคสมอง = toxoplasmosis รักษาก่อน — <b>ไม่ enhance ไม่บวม + IgG ลบ ให้คิด PML</b>",
+  "summary": [
+   "JC virus → oligodendrocyte",
+   "ไม่ enhance ไม่มี mass effect",
+   "กินถึง U-fiber",
+   "JCV PCR ใน CSF",
+   "รักษา = ART",
+   "natalizumab ก็เสี่ยง",
+   "แย่ลงหลัง ART = IRIS"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ A ความมั่นใจสูง — MRI แยกจากอีกสี่โรคได้ครบ",
+  "mnemonic": "<b>'PML: Patchy, Matter-white, Lacks enhancement — JC = Just Cells (oligodendro) ตาย'</b>",
+  "guide": "NIH/CDC/IDSA. Guidelines for the Prevention and Treatment of Opportunistic Infections in Adults and Adolescents With HIV: Progressive Multifocal Leukoencephalopathy/JC Virus Infection; Berger JR, et al. PML diagnostic criteria: AAN Neuroinfectious Disease Section (Neurology 2013;80:1430–8)",
+  "variants": [
+   "หญิง MS ได้ natalizumab 3 ปี พูดลำบาก MRI รอยโรคใหม่ไม่ enhance → หยุดยา ส่ง JCV PCR",
+   "เริ่ม ART 5 สัปดาห์ อาการแย่ลง รอยโรคบวมและ enhance → PML-IRIS: ให้ ART ต่อ พิจารณา corticosteroid",
+   "JCV PCR ครั้งแรกลบ แต่ MRI เข้าได้ → เจาะซ้ำหรือตัดชิ้นเนื้อสมอง"
+  ],
+  "src": "Unit 2.3.1 Infectious & parasitic · Progressive multifocal leukoencephalopathy in HIV · Diagnosis · ปี 4–5 (Med ID / Neuro) + ไวรัสวิทยา ปี 3",
+  "tags": [
+   "2.3.1 Infectious & parasitic",
+   "2.3.6 Nervous system",
+   "2.3.3 Blood & immune",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 63,
+  "stem": "A 26-year-old soldier stationed near the border in Sisaket Province has had fever, chills, and headache for 3 days. He is able to eat and drink. Temperature is 38.9°C, pulse 104/min, blood pressure 116/70 mmHg, and respirations 18/min. He is fully alert, and there is no jaundice, bleeding, or pallor. Hemoglobin is 12.9 g/dL, glucose 98 mg/dL, and creatinine 1.0 mg/dL. Glucose-6-phosphate dehydrogenase activity is normal. A thin blood film shows delicate ring forms, several in the same red cell, and crescent-shaped gametocytes; 0.4% of red cells are infected. Which of the following is the most appropriate treatment?",
+  "opts": [
+   "Chloroquine plus 14 days of primaquine",
+   "Intravenous artesunate",
+   "Oral artesunate alone without a partner drug",
+   "Oral quinine plus clindamycin",
+   "Artesunate–pyronaridine plus one primaquine dose"
+  ],
+  "ans": 4,
+  "interp": "ring เล็กหลายตัวในเม็ดเดียว + gametocyte รูปเสี้ยวจันทร์ = <b><i>P. falciparum</i></b> กินได้ รู้ตัวดี parasitemia 0.4% ไม่มีเกณฑ์รุนแรง → <b>ACT กิน 3 วัน + primaquine ครั้งเดียว</b>",
+  "why": "<b>ACT = artemisinin (ลดเชื้อเร็ว ครึ่งชีวิตสั้น) + ยาคู่ออกฤทธิ์ยาวเก็บเชื้อที่เหลือ</b> → หายขาดและชะลอดื้อยา (เภสัช ปี 3) · <b>primaquine ครั้งเดียวฆ่า gametocyte</b> ตัดการแพร่สู่ยุง (WHO 0.25 mg/kg ไม่ต้องรอผล G6PD) ไม่ใช่เพื่อฆ่า hypnozoite เพราะ falciparum ไม่มี · ไทย: <b>ศรีสะเกษพบ DHA–piperaquine ล้มเหลวมาก จึงเปลี่ยนเป็น artesunate–pyronaridine</b>; pyronaridine ระวังตับอักเสบ · ติดตามฟิล์มวันที่ 3, 7, 28, 42 · <b>รุนแรง (อาการใดอาการหนึ่ง):</b> ซึม ชัก หอบ ช็อก Hb &lt; 7 Cr &gt; 3 น้ำตาล &lt; 40 ดีซ่านร่วมกับเชื้อ &gt; 100,000/μL parasitemia &gt; 10% → IV artesunate · อาเจียนภายใน 30 นาทีให้ซ้ำ · (WHO guidelines for malaria 2025: <b>falciparum ไม่รุนแรงใช้ ACT 3 วัน ร่วมกับ primaquine ขนาดต่ำครั้งเดียวในพื้นที่ที่มุ่งกำจัดโรค</b>)",
+  "wrong": {
+   "A": "falciparum ดื้อ chloroquine ทั่วไทย · จะถูกถ้าผู้ป่วยอีกรายฟิล์มพบเม็ดเลือดแดงโต มี Schüffner dots และ trophozoite รูปร่างไม่แน่นอน G6PD ปกติ — chloroquine plus 14 days of primaquine",
+   "B": "ไม่มีเกณฑ์รุนแรงและกินได้ · จะถูกถ้าผู้ป่วยอีกราย falciparum ซึม อาเจียนตลอด parasitemia 12% — intravenous artesunate",
+   "C": "ไม่มีสถานการณ์ใดที่ oral artesunate เดี่ยวเป็นการรักษาที่เหมาะสม เพราะครึ่งชีวิตสั้น กลับเป็นซ้ำสูง และเร่งการดื้อ artemisinin",
+   "D": "กินนาน 7 วัน ผลข้างเคียงมาก เป็นทางสำรอง · จะถูกถ้าผู้ป่วยอีกราย falciparum กลับซ้ำวันที่ 21 หลังได้ ACT ครบ และพื้นที่ไม่มี ACT ขนานอื่น — oral quinine plus clindamycin"
+  },
+  "trap": "ให้ primaquine 14 วันเหมือน vivax — <b>falciparum ไม่มีระยะแฝงในตับ ใช้ครั้งเดียวเพื่อฆ่า gametocyte</b>",
+  "summary": [
+   "ring หลายตัว + เสี้ยวจันทร์ = falciparum",
+   "ไม่รุนแรง → ACT 3 วัน",
+   "primaquine ครั้งเดียว = gametocyte",
+   "รุนแรง → IV artesunate",
+   "ห้าม artemisinin เดี่ยว",
+   "ศรีสะเกษ: AS–pyronaridine",
+   "ติดตามถึงวันที่ 42"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ E ความมั่นใจสูง — เป็นช้อยเดียวที่เป็น ACT; ชื่อยาคู่เปลี่ยนตามพื้นที่แต่หลักการไม่เปลี่ยน",
+  "mnemonic": "<b>'ACT fast + 1 PQ: ฆ่าเร็ว เก็บให้หมด ปิดทางยุง'</b>",
+  "guide": "WHO. WHO guidelines for malaria (13 August 2025); กองโรคติดต่อนำโดยแมลง กรมควบคุมโรค. แนวทางเวชปฏิบัติในการรักษาผู้ป่วยโรคไข้มาลาเรีย สำหรับแพทย์ ประเทศไทย พ.ศ. 2568",
+  "variants": [
+   "วันที่ 2 ของยาเริ่มสับสน น้ำตาล 38 mg/dL → severe malaria: glucose IV + IV artesunate",
+   "เชื้อยังพบในฟิล์มวันที่ 3 แต่ไข้ลงแล้ว → delayed clearance สงสัยดื้อ artemisinin บางส่วน: กินยาให้ครบและติดตามฟิล์ม",
+   "หญิงตั้งครรภ์ 8 สัปดาห์ falciparum ไม่รุนแรง → artemether–lumefantrine ได้ แต่งด primaquine"
+  ],
+  "src": "Unit 2.3.1 Infectious & parasitic · Uncomplicated falciparum malaria → artemisinin-based combination plus single-dose primaquine · Treatment · ปี 4–5 (Med ID) + ปรสิตวิทยา/เภสัช ปี 3",
+  "tags": [
+   "2.3.1 Infectious & parasitic",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 64,
+  "stem": "A 14-year-old girl with hereditary spherocytosis is brought to the hospital because she has become very tired and pale during the past 2 days. She had a low-grade fever and runny nose last week, and her younger brother recently had bright red cheeks. Her hemoglobin is usually about 9.5 g/dL. Temperature is 37.2°C, pulse 126/min, and blood pressure 100/58 mmHg. She is pale but not more jaundiced than usual, and the spleen is 3 cm below the costal margin, unchanged from previous visits. Hemoglobin is 4.8 g/dL, reticulocytes 0.1%, leukocytes 5,600/mm³, and platelets 182,000/mm³. Which of the following best explains the fall in hemoglobin?",
+  "opts": [
+   "Pooling of red cells in the spleen",
+   "Infection of erythroid progenitor cells",
+   "Antibody binding to red cell membranes",
+   "Oxidative damage to hemoglobin",
+   "Replacement of marrow by blast cells"
+  ],
+  "ans": 1,
+  "interp": "โรคเม็ดเลือดแดงแตกเรื้อรัง + Hb ตกเร็ว + <b>reticulocyte 0.1%</b> ม้ามเท่าเดิม เม็ดเลือดขาว/เกล็ดเลือดปกติ + น้องแก้มแดง → <b>transient aplastic crisis จาก parvovirus B19 ซึ่งติดเซลล์ต้นกำเนิดเม็ดเลือดแดง</b>",
+  "why": "B19 = DNA สายเดี่ยว ไม่มีเปลือก จับ <b>P antigen (globoside)</b> ต้องใช้เซลล์ที่กำลังแบ่งตัว → ทำลาย <b>pronormoblast</b> การสร้างหยุด 7–10 วัน (ไวรัสวิทยา ปี 3) · คนปกติเม็ดเลือดแดงอยู่ 120 วัน Hb แทบไม่ลด; <b>spherocytosis/HbH/sickle อยู่แค่ 10–20 วัน จึงทรุด</b> · <b>reticulocyte คือตัวแยก:</b> ต่ำ = ไม่สร้าง; สูง = แตก/ม้ามกัก/เลือดออก · ไขกระดูก: giant pronormoblast มี nuclear inclusion · ตรวจ B19 IgM/PCR · รักษา: <b>ให้ PRC ประคอง</b> รอ 1–2 สัปดาห์ · กลุ่มอื่น: เด็กปกติ = fifth disease; ผู้ใหญ่ = ข้ออักเสบสมมาตร; <b>ครรภ์ = hydrops fetalis</b>; กดภูมิ = pure red cell aplasia เรื้อรัง → IVIG · ระยะ aplastic crisis แพร่เชื้อได้ → droplet precautions เลี่ยงหญิงครรภ์ · (Nelson: <b>parvovirus B19 เป็นสาเหตุหลักของ aplastic crisis ในโรคเม็ดเลือดแดงอายุสั้น</b>)",
+  "wrong": {
+   "A": "ม้ามเท่าเดิม และ reticulocyte ควรสูง · จะถูกถ้าผู้ป่วยอีกรายเด็ก sickle cell ม้ามโตเร็วจนถึงสะดือ ช็อก reticulocyte 18% — pooling of red cells in the spleen",
+   "C": "autoimmune hemolysis มี reticulocyte สูง DAT บวก · จะถูกถ้าผู้ป่วยอีกราย SLE ซีดเร็ว spherocyte DAT บวก reticulocyte 14% — antibody binding to red cell membranes",
+   "D": "G6PD: ปัสสาวะดำ bite cell · จะถูกถ้าผู้ป่วยอีกรายเด็กชายกินถั่วปากอ้าแล้วปัสสาวะสีโคล่า bite cells — oxidative damage to hemoglobin",
+   "E": "เม็ดเลือดขาวและเกล็ดเลือดต้องผิดปกติด้วย · จะถูกถ้าผู้ป่วยอีกรายเกล็ดเลือด 18,000 blast 60% ในเลือด ซีด — replacement of marrow by blast cells"
+  },
+  "trap": "โรคเม็ดเลือดแดงแตก + Hb ตก = แตกมากขึ้น — <b>reticulocyte ต่ำบอกว่าไขกระดูกหยุดสร้าง</b>",
+  "summary": [
+   "B19 จับ P antigen",
+   "ทำลาย pronormoblast",
+   "reticulocyte &lt; 1% = aplastic crisis",
+   "ม้ามโต + retic สูง = sequestration",
+   "ให้ PRC ประคอง",
+   "ครรภ์ → hydrops",
+   "กดภูมิเรื้อรัง → IVIG"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ B ความมั่นใจสูง — reticulocyte เกือบศูนย์กับสายเม็ดเลือดอื่นปกติชี้ตำแหน่งชัด",
+  "mnemonic": "<b>'P-arvo จับ P antigen ที่ P-ronormoblast → retic หาย'</b>",
+  "guide": "Nelson Textbook of Pediatrics, 22nd ed., บท Parvoviruses และ Hereditary Spherocytosis; AAP Red Book 2024–2027: Parvovirus B19",
+  "variants": [
+   "พี่สาวตั้งครรภ์ 16 สัปดาห์สัมผัสน้อง B19 IgM บวก → อัลตราซาวนด์ + MCA Doppler ทุก 1–2 สัปดาห์นาน 8–12 สัปดาห์",
+   "ผู้ป่วย HIV CD4 40 ซีดเรื้อรัง retic ต่ำ B19 PCR บวก → IVIG + ART",
+   "2 สัปดาห์ต่อมา reticulocyte 12% มี nucleated red cell → ไขกระดูกฟื้น ไม่ใช่แตกเพิ่ม"
+  ],
+  "src": "Unit 2.3.1 Infectious & parasitic · Parvovirus B19 aplastic crisis (erythroid progenitor infection) · Pathophysiology · ปี 4–5 (Ped Hemato) + ไวรัสวิทยา ปี 3",
+  "tags": [
+   "2.3.1 Infectious & parasitic",
+   "2.3.3 Blood & immune",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 65,
+  "stem": "A 45-year-old rice farmer has had headache and recurrent fever for 2 days. Twelve days ago, shortly after plowing flooded fields, he had sudden high fever, red eyes, and severe pain in his calves and lower back; these symptoms improved after 5 days without treatment. Temperature is 38.4°C, pulse 96/min, and blood pressure 122/76 mmHg. He is alert. Both conjunctivae are red without discharge, and there is no eschar, rash, or enlarged lymph node. Leukocyte count is 12,400/mm³, platelets 168,000/mm³, creatinine 1.3 mg/dL, and total bilirubin 1.6 mg/dL. Which of the following tests is most likely to confirm the diagnosis at this stage?",
+  "opts": [
+   "Routine aerobic blood culture",
+   "Widal test",
+   "Immunofluorescence assay for scrub typhus",
+   "Microscopic agglutination test",
+   "Dark-field examination of blood"
+  ],
+  "ans": 3,
+  "interp": "ลุยน้ำ + ไข้ ตาแดงไม่มีขี้ตา ปวดน่อง → ดีขึ้นแล้วไข้กลับ (<b>biphasic</b>) วันที่ 12 = <b>ระยะ immune ของ leptospirosis</b> เชื้อหายจากเลือดแล้ว แอนติบอดีขึ้น → <b>microscopic agglutination test (MAT)</b>",
+  "why": "<b>ระยะที่ 1 (วัน 1–7) leptospiremic:</b> เชื้อในเลือด/CSF → PCR เลือด, เพาะเลือดใน EMJH · <b>ระยะที่ 2 (หลังวัน 7) immune:</b> IgM ขึ้น เชื้อไปปัสสาวะ → <b>MAT/IgM ELISA</b>; aseptic meningitis, uveitis (จุลชีววิทยา ปี 3) · <b>MAT มาตรฐาน: ไตเตอร์ขึ้น ≥ 4 เท่าในซีรัมคู่ห่าง ~2 สัปดาห์</b> หรือค่าเดี่ยวสูง (เช่น ≥ 1:400–1:800 ตามพื้นที่) ร่วมกับอาการ · spirochete บางมาก ย้อม Gram ไม่เห็น ไม่ขึ้นในขวดเพาะทั่วไป · <b>อย่ารอผลก่อนรักษา:</b> เบา doxycycline หรือ amoxicillin; รุนแรง ceftriaxone/penicillin G · ระวัง Jarisch–Herxheimer · ไตวายจาก leptospirosis มัก <b>ไม่ oliguria, K ต่ำ</b> · ป้องกัน: รองเท้าบูต, doxycycline 200 mg/สัปดาห์เมื่อเสี่ยงสูง · (WHO และ CDC: <b>MAT ในซีรัมคู่เป็นการทดสอบอ้างอิงทางซีโรโลยีของ leptospirosis</b>)",
+  "wrong": {
+   "A": "leptospira ไม่ขึ้นในอาหารเลี้ยงเชื้อทั่วไป และพ้นระยะในเลือดแล้ว · จะถูกถ้าผู้ป่วยอีกรายไข้สูงขึ้นทีละวัน 5 วัน ท้องผูก ชีพจรช้า สงสัย typhoid — routine aerobic blood culture",
+   "B": "ไม่มีสถานการณ์ใดที่ Widal ครั้งเดียวเป็นการตรวจยืนยันที่ดีที่สุด เพราะข้ามกลุ่มกับเชื้ออื่น ผลบวกค้างนาน และไวต่ำในสัปดาห์แรก",
+   "C": "ไม่มี eschar/ผื่น/ต่อมน้ำเหลือง · จะถูกถ้าผู้ป่วยอีกรายไข้ 10 วัน มีสะเก็ดดำที่ขาหนีบ ต่อมน้ำเหลืองโต ปอดอักเสบ — immunofluorescence assay for scrub typhus",
+   "E": "ไม่มีสถานการณ์ใดที่ส่อง dark-field ของเลือดเป็นการตรวจยืนยันที่ดีที่สุด เพราะไวต่ำและเส้นไฟบรินลวงเป็น spirochete ได้ง่าย"
+  },
+  "trap": "ไข้ = ต้องเพาะเลือด — <b>ดูวันของโรค: สัปดาห์แรกหาเชื้อ สัปดาห์ที่สองหาแอนติบอดี</b>",
+  "summary": [
+   "สัปดาห์ 1: PCR/เพาะเลือด EMJH",
+   "สัปดาห์ 2: MAT/IgM",
+   "ซีรัมคู่ ≥ 4 เท่า",
+   "ตาแดงไม่มีขี้ตา + ปวดน่อง",
+   "รักษาโดยไม่รอผล",
+   "ไตวาย non-oliguric K ต่ำ",
+   "แยก scrub: eschar"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ D ความมั่นใจสูง — วันที่ 12 และไข้รอบสองเป็นระยะแอนติบอดี",
+  "mnemonic": "<b>'Lepto: Blood first, Antibody after — สัปดาห์แรก PCR สัปดาห์หลัง MAT'</b>",
+  "guide": "WHO. Human leptospirosis: guidance for diagnosis, surveillance and control (2003); CDC. Leptospirosis: Clinical Overview / Laboratory testing (Health Care Providers); Harrison's Principles of Internal Medicine, 22nd ed., บท Leptospirosis",
+  "variants": [
+   "วันที่ 3 ของไข้ ปวดน่อง → ส่ง PCR เลือด + เริ่ม doxycycline เลย",
+   "MAT วันที่ 5 ลบ → ไม่ตัดออก ส่งซ้ำอีก 2 สัปดาห์",
+   "คอแข็ง CSF lymphocyte 80 น้ำตาลปกติ วันที่ 12 → aseptic meningitis ระยะ immune: ประคับประคอง + ยาปฏิชีวนะ"
+  ],
+  "src": "Unit 2.3.1 Infectious & parasitic · Leptospirosis, immune phase → microscopic agglutination test · Lab/Investigation · ปี 4–5 (Med ID) + จุลชีววิทยา ปี 3",
+  "tags": [
+   "2.3.1 Infectious & parasitic",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 66,
+  "stem": "A 22-year-old woman, gravida 1, at 14 weeks' gestation is told that a vaginal swab taken at her first prenatal visit is positive for <i>Chlamydia trachomatis</i> by nucleic acid amplification. The same swab is negative for <i>Neisseria gonorrhoeae</i> and <i>Trichomonas vaginalis</i>. She has no discharge, pelvic pain, or fever. Vital signs are normal, and the uterus is nontender and appropriate in size for dates. Tests for HIV and syphilis are negative. She has no drug allergies. Her partner has also been called for treatment. Which of the following is the most appropriate treatment?",
+  "opts": [
+   "Doxycycline",
+   "Azithromycin",
+   "Ceftriaxone",
+   "Levofloxacin",
+   "Metronidazole"
+  ],
+  "ans": 1,
+  "interp": "ครรภ์ 14 สัปดาห์ <i>Chlamydia</i> NAAT บวก ไม่มีอาการ ไม่มี GC/PID → <b>azithromycin 1 g กินครั้งเดียว</b> (doxycycline ซึ่งเป็นตัวเลือกแรกในคนทั่วไปเลี่ยงในครรภ์)",
+  "why": "<i>Chlamydia</i> อยู่ในเซลล์ (elementary body ติดเชื้อ ↔ reticulate body แบ่งตัว) ผนังไม่มี peptidoglycan แบบทั่วไป → ใช้ยายับยั้ง ribosome (จุลชีววิทยา/เภสัช ปี 3) · <b>คนทั่วไป: doxycycline 100 mg วันละ 2 ครั้ง 7 วัน</b> ดีกว่า azithromycin โดยเฉพาะทวารหนัก · <b>ครรภ์: azithromycin 1 g</b>; สำรอง amoxicillin 500 mg วันละ 3 ครั้ง 7 วัน · <b>เฉพาะครรภ์ต้อง test of cure NAAT ~4 สัปดาห์</b> และตรวจซ้ำที่ 3 เดือน · รักษาคู่นอนใน 60 วัน งดเพศสัมพันธ์ 7 วัน · ไม่รักษา: ทารก <b>conjunctivitis วันที่ 5–14, ปอดอักเสบ 1–3 เดือนไม่มีไข้ ไอแบบ staccato eosinophil สูง</b> → erythromycin กิน (ยาหยอดตาไม่พอ) · ผู้หญิง 70–80% ไม่มีอาการ → PID, ectopic, มีบุตรยาก · (CDC STI guidelines 2021: <b>หญิงตั้งครรภ์ใช้ azithromycin และต้องตรวจยืนยันว่าเชื้อหาย</b>)",
+  "wrong": {
+   "A": "เลี่ยงในครรภ์ โดยเฉพาะไตรมาส 2–3 (ฟัน/กระดูกทารก) · จะถูกถ้าผู้ป่วยอีกรายชายอายุ 24 ติดเชื้อ Chlamydia ในทวารหนัก ไม่มีต่อมน้ำเหลืองโต — doxycycline",
+   "C": "beta-lactam ฉีดครั้งเดียวไม่ครอบคลุม Chlamydia · จะถูกถ้าผู้ป่วยอีกรายตั้งครรภ์ NAAT บวกเฉพาะ N. gonorrhoeae — ceftriaxone",
+   "D": "เลี่ยง fluoroquinolone ในครรภ์ · จะถูกถ้าผู้ป่วยอีกรายไม่ตั้งครรภ์ ติดเชื้อ Chlamydia แพ้ทั้ง tetracycline และ macrolide — levofloxacin",
+   "E": "ฆ่า Trichomonas/anaerobe · จะถูกถ้าผู้ป่วยอีกรายตั้งครรภ์ ตกขาวฟองสีเขียว wet mount มีตัวเคลื่อนไหว — metronidazole"
+  },
+  "trap": "ตอบ doxycycline เพราะ guideline ใหม่ยกเป็นตัวแรก — <b>ครรภ์เป็นข้อยกเว้น</b>",
+  "summary": [
+   "คนทั่วไป: doxycycline 7 วัน",
+   "ครรภ์: azithromycin 1 g",
+   "ครรภ์ต้อง test of cure 4 สัปดาห์",
+   "ตรวจซ้ำ 3 เดือนทุกคน",
+   "รักษาคู่นอน 60 วัน",
+   "ทารก: ตา 5–14 วัน ปอด 1–3 เดือน"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ B ความมั่นใจสูง — ข้อนี้วัดแค่ว่ารู้ข้อยกเว้นในครรภ์",
+  "mnemonic": "<b>'Doxy for Dads, Azithro for moms-to-be (A = Antenatal)'</b>",
+  "guide": "Workowski KA, et al. Sexually Transmitted Infections Treatment Guidelines, 2021 (MMWR Recomm Rep 2021;70(4):1–187) — Chlamydial infections; WHO. Updated recommendations for the treatment of N. gonorrhoeae, C. trachomatis and T. pallidum (2024)",
+  "variants": [
+   "NAAT ที่ 10 วันหลังรักษายังบวก → เร็วเกินไป เป็นซากเชื้อ: ตรวจใหม่ที่ 4 สัปดาห์",
+   "ทารกอายุ 8 วันตาบวมมีขี้ตา แม่ไม่ฝากครรภ์ Chlamydia บวก → erythromycin กิน 14 วัน",
+   "ครรภ์ 7 สัปดาห์ ปวดท้องน้อย กดเจ็บปากมดลูก ไข้ → แยกครรภ์นอกมดลูก/ไส้ติ่งก่อน เป็น PID จริงให้รับไว้ ใช้ยาทางหลอดเลือดโดยเลี่ยง doxycycline"
+  ],
+  "src": "Unit 2.3.1 Infectious & parasitic · Chlamydia in pregnancy → azithromycin · Treatment · ปี 4–5 (OB-GYN) + จุลชีววิทยา ปี 3",
+  "tags": [
+   "2.3.1 Infectious & parasitic",
+   "2.3.15 Pregnancy, childbirth & puerperium",
+   "2.3.14 Genitourinary",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 67,
+  "stem": "A 10-month-old girl is brought to the clinic because of a rash that appeared this morning. She had fever as high as 39.8°C for 4 days, but the fever stopped last night. During the fever she was somewhat irritable but continued to feed and play. She has had no cough, eye discharge, or diarrhea, and she is up to date with vaccines, including one dose of measles–mumps–rubella vaccine at 9 months. Temperature is 36.9°C, pulse 118/min, and respirations 28/min. She is smiling. There are many small, pink, nonitchy macules on the trunk and neck that blanch with pressure. The lips, palms, and soles are normal. Which of the following is the most likely diagnosis?",
+  "opts": [
+   "Measles",
+   "Hand, foot, and mouth disease",
+   "Kawasaki disease",
+   "Rubella",
+   "Roseola infantum"
+  ],
+  "ans": 4,
+  "interp": "ทารก 10 เดือน ไข้สูง 4 วันแต่ยังเล่นได้ → <b>ไข้ลงแล้วผื่นจึงขึ้น</b>ที่ลำตัว → <b>roseola infantum (exanthem subitum)</b> จาก HHV-6 (± HHV-7)",
+  "why": "<b>HHV-6B</b> ติดทางน้ำลายจากผู้ใหญ่เมื่ออายุ 6–24 เดือน (ภูมิจากแม่หมด) → แฝงใน T cell/monocyte ตลอดชีวิต (ไวรัสวิทยา ปี 3) · <b>ลำดับไข้–ผื่นคือตัวแยก:</b> roseola ผื่นหลังไข้ลง; หัดผื่นขณะไข้สูงสุด + 3C + Koplik; หัดเยอรมันผื่นพร้อมไข้ต่ำ ต่อมหลังหูโต; scarlet ผื่นสากใน 1–2 วัน; dengue ผื่นระยะฟื้นตัว · <b>ภาวะแทรกซ้อนหลัก = ชักจากไข้ (~10–15%)</b> · จุด Nagayama ที่เพดานอ่อน, กระหม่อมโป่งเล็กน้อยได้ · รักษาประคับประคอง ผื่นหายใน 1–3 วัน ไม่ลอก ไม่ต้องหยุดเนิร์สเซอรีเมื่อไข้ลง · ระวัง: ได้ยาปฏิชีวนะก่อนแล้วผื่นขึ้น ถูกติดป้ายแพ้ยาผิด · ปลูกถ่ายไขกระดูก: HHV-6 encephalitis → ganciclovir/foscarnet · (Nelson: <b>roseola วินิจฉัยจากอาการ ผื่นขึ้นเมื่อไข้ลด ให้การรักษาประคับประคอง</b>)",
+  "wrong": {
+   "A": "ผื่นขึ้นขณะไข้สูง + ไอ น้ำมูก ตาแดง · จะถูกถ้าผู้ป่วยอีกรายไม่เคยได้วัคซีน ไข้ ไอ ตาแดง 4 วัน ผื่นเริ่มจากไรผมขณะไข้ 40°C — measles",
+   "B": "ตุ่มน้ำที่มือ เท้า ปาก · จะถูกถ้าผู้ป่วยอีกรายอายุ 2 ปี ไข้ต่ำ แผลในปาก ตุ่มน้ำฝ่ามือฝ่าเท้าและก้น — hand, foot, and mouth disease",
+   "C": "ไข้ ≥ 5 วันไม่ลงเอง + ปากแดง ตาแดง มือเท้าบวม · จะถูกถ้าผู้ป่วยอีกรายไข้ 6 วันยังสูง ริมฝีปากแตกแดง ตาแดงไม่มีขี้ตา มือบวม — Kawasaki disease",
+   "D": "ไข้ต่ำพร้อมผื่น ต่อมน้ำเหลืองหลังหูโต · จะถูกถ้าผู้ป่วยอีกรายอายุ 8 ปี ไม่เคยได้วัคซีน ไข้ 37.9°C วันเดียวกับผื่นหน้า ต่อมท้ายทอยโตเจ็บ — rubella"
+  },
+  "trap": "ทารกไข้แล้วมีผื่น = หัด — <b>ถามว่าผื่นมาตอนไข้สูงหรือหลังไข้ลง</b>",
+  "summary": [
+   "ไข้ลง → ผื่นขึ้น",
+   "อายุ 6–24 เดือน HHV-6",
+   "ลำตัวก่อน หายใน 1–3 วัน",
+   "ชักจากไข้พบบ่อยสุด",
+   "ประคับประคอง",
+   "ไม่ใช่แพ้ยา"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ E ความมั่นใจสูง — ลำดับเวลาและเด็กดูสบายเข้าได้ตรง",
+  "mnemonic": "<b>'Roseola: Rash when the fever is Over'</b>",
+  "guide": "Nelson Textbook of Pediatrics, 22nd ed., บท Roseola (Human Herpesviruses 6 and 7); AAP Red Book 2024–2027: Human Herpesvirus 6 and 7",
+  "variants": [
+   "วันที่ 2 ของไข้ ชักเกร็งทั้งตัว 2 นาทีแล้วตื่นปกติ → simple febrile seizure: หาแหล่งไข้ ไม่ต้องทำ EEG/CT",
+   "ได้ amoxicillin วันที่ 3 ไข้ลงพร้อมผื่นชมพูไม่คัน → ไม่ใช่แพ้ยา อย่าบันทึกแพ้ penicillin",
+   "ไข้ 4 วันยังไม่ลง ซึม ไม่ดูดนม อายุ 10 เดือน → หา UTI/เยื่อหุ้มสมองอักเสบ ไม่ใช่ roseola"
+  ],
+  "src": "Unit 2.3.1 Infectious & parasitic · Roseola infantum (HHV-6) · Diagnosis · ปี 4–5 (Ped) + ไวรัสวิทยา ปี 3",
+  "tags": [
+   "2.3.1 Infectious & parasitic",
+   "2.3.12 Skin & subcutaneous",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 68,
+  "stem": "A 35-year-old man is seen after a routine screening test shows HIV infection, which is confirmed. He has no symptoms and wants to begin treatment. He has no history of tuberculosis or kidney disease and takes no medication. Vital signs and physical examination are normal; chest x-ray is clear. CD4+ T-cell count is 310/mm³, and plasma HIV RNA is 65,000 copies/mL. Hepatitis B surface antigen is positive, hepatitis B virus DNA is 480,000 IU/mL, and hepatitis C antibody is negative. Serum creatinine is 0.9 mg/dL, and alanine aminotransferase is 52 U/L. Which of the following is the most appropriate initial regimen?",
+  "opts": [
+   "Tenofovir, lamivudine, and dolutegravir",
+   "Lamivudine and dolutegravir",
+   "Abacavir, lamivudine, and dolutegravir",
+   "Zidovudine, lamivudine, and nevirapine",
+   "Tenofovir and emtricitabine"
+  ],
+  "ans": 0,
+  "interp": "HIV ใหม่ + <b>HBsAg บวก (ติดเชื้อร่วม HBV)</b> ไตปกติ → <b>TDF (หรือ TAF) + 3TC/FTC + dolutegravir</b>: ครบ HIV และมียา HBV ที่แรงสองตัว",
+  "why": "<b>tenofovir + 3TC ยับยั้ง HBV polymerase ด้วย</b>; 3TC เดี่ยวต่อ HBV ดื้อ (YMDD) ~90% ใน 4 ปี → <b>ห้ามสูตรที่มีแค่ 3TC ใน HIV/HBV</b> (DTG/3TC, ABC/3TC/DTG) (เภสัช ปี 3) · <b>dolutegravir (INSTI):</b> ยับยั้ง integrase, ดื้อยาก, VL ลดเร็ว; กินก่อน 2 ชม. หรือหลัง 6 ชม. ของ antacid/Ca/Fe (Ca/Fe กินพร้อมอาหารมื้อเดียวกันได้); กับ <b>rifampin ต้องให้ DTG 50 mg วันละ 2 ครั้ง</b>; metformin สูงสุด 1,000 mg/วัน · <b>เริ่ม ART ทุก CD4 ทันทีที่พร้อม (วันเดียวกันได้)</b> ยกเว้นสงสัย crypto/TB เยื่อหุ้มสมอง · ก่อนเริ่ม: Cr, HBsAg, anti-HCV, คัดกรอง TB, CrAg เมื่อ CD4 &lt; 200 · <b>ห้ามหยุด TDF กะทันหันใน HBV → ตับอักเสบกำเริบรุนแรง</b> · ไตเสื่อม → TAF หรือ entecavir ร่วม · ติดตาม VL · (แนวทาง HIV ไทยและ WHO: <b>สูตรแรก TDF + 3TC/FTC + DTG และผู้ติดเชื้อ HBV ร่วมต้องมี tenofovir ในสูตร</b>)",
+  "wrong": {
+   "B": "เหลือ 3TC ตัวเดียวต่อ HBV · จะถูกถ้าผู้ป่วยอีกราย HBsAg ลบ VL 65,000 ไม่มีการดื้อ 3TC มีกระดูกพรุน/โรคไตเรื้อรัง — lamivudine and dolutegravir",
+   "C": "abacavir ไม่คุม HBV · จะถูกถ้าผู้ป่วยอีกราย HBsAg ลบ eGFR 35 HLA-B*57:01 ลบ ไม่มีโรคหัวใจ VL 900,000 และโรงพยาบาลไม่มี TAF — abacavir, lamivudine, and dolutegravir",
+   "D": "ไม่มีสถานการณ์ใดที่สูตรนี้เป็นสูตรเริ่มต้นที่เหมาะที่สุดของผู้ใหญ่ในปัจจุบัน เพราะซีด พิษตับ/ผื่นรุนแรงจาก nevirapine และดื้อง่ายกว่าสูตร INSTI",
+   "E": "ไม่มีสถานการณ์ใดที่ NRTI สองตัวใช้รักษาผู้ติดเชื้อ HIV ได้ เพราะกดไวรัสไม่พอและดื้อเร็ว (ใช้เป็น PrEP ในคนที่ยังไม่ติดเชื้อ)"
+  },
+  "trap": "สูตรสองตัว DTG/3TC สะดวกและ guideline รับรอง — <b>ใช้ไม่ได้เมื่อ HBsAg บวก</b>",
+  "summary": [
+   "ตรวจ HBsAg ก่อนเลือกสูตร",
+   "TDF + 3TC + DTG",
+   "3TC เดี่ยว → HBV ดื้อ",
+   "rifampin → DTG วันละ 2 ครั้ง",
+   "ห้ามหยุด TDF ใน HBV",
+   "เริ่ม ART ทุก CD4",
+   "2 NRTI = PrEP ไม่ใช่รักษา"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ A ความมั่นใจสูง — เป็นช้อยเดียวที่คุมทั้งสองไวรัส",
+  "mnemonic": "<b>'HBV needs Tenofovir: T = Two viruses'</b>",
+  "guide": "กรมควบคุมโรค. แนวทางการตรวจรักษาและป้องกันการติดเชื้อเอชไอวี ประเทศไทย พ.ศ. 2564/2565; WHO updated recommendations on HIV clinical management: recommendations for a public health approach (2026); DHHS. Guidelines for the Use of Antiretroviral Agents in Adults and Adolescents With HIV",
+  "variants": [
+   "เริ่ม HRZE ร่วมด้วย → เพิ่ม dolutegravir เป็น 50 mg วันละ 2 ครั้ง",
+   "3 ปีต่อมาหยุดยาเอง ALT 1,200 ตาเหลือง → HBV flare: ให้ TDF กลับทันที",
+   "eGFR ลดเหลือ 28 → หยุด TDF แต่ห้ามขาดยา HBV: DTG + 3TC + entecavir ปรับขนาดตามไต หรือสูตรที่มี TAF ตามเกณฑ์ไตของเม็ดยานั้น"
+  ],
+  "src": "Unit 2.3.1 Infectious & parasitic · Initial antiretroviral therapy in HIV/HBV coinfection → tenofovir-based regimen · Treatment · ปี 4–5 (Med ID) + เภสัชวิทยา ปี 3",
+  "tags": [
+   "2.3.1 Infectious & parasitic",
+   "2.3.3 Blood & immune",
+   "2.3.11 Digestive",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 69,
+  "stem": "Five people staying at a camp in Bangladesh develop jaundice 5 to 7 weeks after a flood that contaminated the drinking water. All of them have a positive test for hepatitis E virus IgM; tests for hepatitis A, B, and C are negative. None has a history of liver disease, and none has confusion or bleeding at present. They ask whether any of them should be moved to a hospital with a liver unit. Which of the following people is at greatest risk of acute liver failure and death from this infection?",
+  "opts": [
+   "A 7-year-old boy with mild iron deficiency",
+   "A 24-year-old man with no medical problems",
+   "A 30-year-old woman who is breast-feeding",
+   "A 26-year-old woman at 32 weeks' gestation",
+   "A 35-year-old kidney transplant recipient"
+  ],
+  "ans": 3,
+  "interp": "ระบาดจากน้ำในบังกลาเทศ = <b>HEV genotype 1/2</b> → ผู้ที่เสี่ยงตับวายและตายสูงสุด = <b>หญิงครรภ์ไตรมาส 3</b> (อัตราตายราว 15–25%) ส่วนคนทั่วไปต่ำกว่า 1–2%",
+  "why": "HEV = RNA ไม่มีเปลือก ติดทาง fecal–oral ฟักตัว 2–10 สัปดาห์ เฉลี่ย 5–6 (ไวรัสวิทยา ปี 3) · <b>genotype 1/2:</b> คนเท่านั้น น้ำปนเปื้อน เอเชียใต้/แอฟริกา ระบาดใหญ่ รุนแรงในครรภ์ · <b>genotype 3/4:</b> zoonosis หมู/ตับดิบ พบในไทย มักไม่มีอาการ; <b>เรื้อรังในคนกดภูมิ</b> → ลดยากดภูมิ ± ribavirin · กลไกในครรภ์: ฮอร์โมนสูง + Th2 → ไวรัสเพิ่มและเนื้อตับตาย; แทรกซ้อน DIC ตกเลือด ทารกตาย ติดสู่ทารก · <b>ดูแล:</b> รับไว้ใกล้ศูนย์ตับ ตรวจ INR สติ น้ำตาล; รักษาประคับประคอง; <b>ribavirin ห้ามในครรภ์</b>; การเร่งคลอดไม่พิสูจน์ว่าช่วยแม่ · กลุ่มเสี่ยงอีกกลุ่ม: <b>โรคตับเรื้อรังเดิม</b> (acute-on-chronic) · ป้องกัน: น้ำต้ม สุก สุขาภิบาล; วัคซีน HEV 239 ใช้ในบางประเทศ · (WHO: <b>ไวรัสตับอักเสบอีในครรภ์ไตรมาสสุดท้ายเสี่ยงตับวาย แท้ง และเสียชีวิตสูงกว่ากลุ่มอื่น</b>)",
+  "wrong": {
+   "A": "ไม่มีสถานการณ์ใดที่เด็กแข็งแรงเสี่ยงกว่าหญิงครรภ์ไตรมาส 3 เพราะเด็กมักติดแบบไม่มีอาการหรืออาการน้อย และขาดเหล็กเล็กน้อยไม่เพิ่มความรุนแรง",
+   "B": "ไม่มีสถานการณ์ใดที่ชายหนุ่มไม่มีโรคประจำตัวเป็นกลุ่มเสี่ยงสูงสุด เพราะแม้มีดีซ่านบ่อย แต่หายเองเกือบทุกคน อัตราตายต่ำกว่า 1–2%",
+   "C": "ไม่มีสถานการณ์ใดที่การให้นมบุตรเพิ่มความเสี่ยงตับวายเท่าครรภ์ไตรมาส 3 เพราะภาวะฮอร์โมนและภูมิคุ้มกันของครรภ์สิ้นสุดแล้ว",
+   "E": "ไม่มีสถานการณ์ใดที่ผู้ปลูกถ่ายไตเสี่ยงตับวายเฉียบพลันมากกว่าครรภ์ไตรมาส 3 เพราะยากดภูมิทำให้ติดเชื้อเรื้อรัง (genotype 3/4) มากกว่าเนื้อตับตายเฉียบพลัน"
+  },
+  "trap": "เลือกผู้ปลูกถ่ายไตเพราะกดภูมิ — <b>กดภูมิ = เรื้อรัง; ครรภ์ = ตับวายเฉียบพลัน</b>",
+  "summary": [
+   "HEV + ครรภ์ไตรมาส 3 = ตาย 15–25%",
+   "genotype 1/2 น้ำ; 3/4 หมู",
+   "กดภูมิ → เรื้อรัง",
+   "ribavirin ห้ามในครรภ์",
+   "โรคตับเดิมก็เสี่ยง",
+   "HAV ไม่รุนแรงขึ้นในครรภ์"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ D ความมั่นใจสูง — เป็นความเสี่ยงจำเพาะของ HEV ที่ออกสอบบ่อย",
+  "mnemonic": "<b>'HEV: E = Expectant mothers die, Enteric, Epidemic'</b>",
+  "guide": "WHO. Hepatitis E: Fact sheet; EASL Clinical Practice Guidelines on hepatitis E virus infection (J Hepatol 2018;68:1256–71); Harrison's Principles of Internal Medicine, 22nd ed., บท Acute Viral Hepatitis",
+  "variants": [
+   "ผู้ปลูกถ่ายไต ALT 110 นาน 5 เดือน HEV RNA บวก → chronic HEV: ลด tacrolimus ก่อน ไม่พอให้ ribavirin 3 เดือน",
+   "หญิงครรภ์ 32 สัปดาห์เริ่มสับสน INR 2.8 → acute liver failure: ICU + ปรึกษาปลูกถ่ายตับ",
+   "ชายไทยกินลาบหมูดิบ ตับอักเสบไม่รุนแรง → HEV genotype 3: ประคับประคอง เตือนเรื่องเนื้อหมูสุก"
+  ],
+  "src": "Unit 2.3.1 Infectious & parasitic · Hepatitis E in the third trimester (fulminant hepatitis risk) · Prognosis/Risk · ปี 4–5 (Med / OB-GYN) + ไวรัสวิทยา ปี 3",
+  "tags": [
+   "2.3.1 Infectious & parasitic",
+   "2.3.15 Pregnancy, childbirth & puerperium",
+   "2.3.11 Digestive",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 70,
+  "stem": "For the past 2 days, a 6-year-old boy has had fever and sore throat; a rash appeared yesterday. He has vomited once but has no cough, runny nose, or red eyes. Temperature is 39.1°C, pulse 122/min, and blood pressure 98/60 mmHg. The tonsils are enlarged with white exudate, and the tongue is bright red with prominent papillae. Tender lymph nodes are felt at the angle of the jaw. A fine, red rash that feels rough covers the trunk and is darker in the skin folds of the elbows and groin; the area around the mouth is pale. There are no blisters, and the palms are normal. Which of the following is the most likely diagnosis?",
+  "opts": [
+   "Measles",
+   "Kawasaki disease",
+   "Scarlet fever",
+   "Infectious mononucleosis",
+   "Staphylococcal scalded skin syndrome"
+  ],
+  "ans": 2,
+  "interp": "คออักเสบมีหนอง + <b>ผื่นสากคล้ายกระดาษทราย เข้มในข้อพับ (Pastia) รอบปากซีด ลิ้นสตรอว์เบอร์รี</b> ไม่ไอ → <b>scarlet fever (GAS ที่สร้าง erythrogenic toxin)</b>",
+  "why": "<i>S. pyogenes</i> ที่มี bacteriophage สร้าง <b>pyrogenic exotoxin A/C (superantigen)</b> → ผื่นจากปฏิกิริยาต่อ toxin (จุลชีววิทยา ปี 3) · ผื่นขึ้นใน 12–48 ชม. จางด้วยการกด → <b>ลอกที่ปลายนิ้วหลัง 1–2 สัปดาห์</b> · ยืนยัน: rapid antigen test/เพาะคอ (เด็ก RADT ลบให้เพาะยืนยัน) · รักษา: <b>amoxicillin 50 mg/kg/วัน (สูงสุด 1 g) 10 วัน</b> หรือ penicillin V; แพ้ไม่รุนแรง → cephalexin; แพ้รุนแรง → clindamycin/azithromycin · <b>เป้าหมายหลัก = ป้องกัน acute rheumatic fever (เริ่มใน 9 วันได้ผล)</b>; ไม่ป้องกัน PSGN · หยุดเรียนจนได้ยาครบ 12–24 ชม. และไข้ลง · แทรกซ้อน: ฝีทอนซิล หูชั้นกลาง TSS · เกิดซ้ำได้ (toxin หลายชนิด) · <b>Kawasaki:</b> ตาแดง ไม่มีหนองคอ ไข้ ≥ 5 วัน · (AAP/CDC: <b>scarlet fever รักษาเหมือน GAS pharyngitis ด้วย penicillin หรือ amoxicillin 10 วัน</b>)",
+  "wrong": {
+   "A": "ต้องมีไอ น้ำมูก ตาแดง ผื่นไล่จากหน้า · จะถูกถ้าผู้ป่วยอีกรายไม่ได้วัคซีน ไอ ตาแดง จุดขาวกระพุ้งแก้ม ผื่นเริ่มหลังหู — measles",
+   "B": "ไม่มีหนองที่คอ ตาแดงสองข้าง · จะถูกถ้าผู้ป่วยอีกรายอายุ 2 ปี ไข้ 6 วัน ตาแดงไม่มีขี้ตา ปากแตก มือเท้าบวม ต่อมคอข้างเดียว — Kawasaki disease",
+   "D": "วัยรุ่น ต่อมหลังคอ ม้ามโต ผื่นหลัง amoxicillin · จะถูกถ้าผู้ป่วยอีกรายอายุ 17 เพลีย 2 สัปดาห์ ต่อมหลังคอโต ม้ามโต atypical lymphocyte 25% — infectious mononucleosis",
+   "E": "ผิวเจ็บ ลอกเป็นแผ่น Nikolsky บวก · จะถูกถ้าผู้ป่วยอีกรายอายุ 1 ปี ผิวแดงเจ็บรอบปากและรักแร้ ลอกเป็นแผ่นเมื่อถู — staphylococcal scalded skin syndrome"
+  },
+  "trap": "ลิ้นสตรอว์เบอร์รี = Kawasaki — <b>มีหนองที่ทอนซิล ผื่นสาก ไม่มีตาแดง ไข้ 2 วัน = GAS</b>",
+  "summary": [
+   "ผื่นสาก + Pastia + ปากซีด",
+   "exotoxin A/C จาก phage",
+   "RADT/เพาะคอ",
+   "amoxicillin 10 วัน",
+   "กัน ARF ไม่กัน PSGN",
+   "ลอกปลายนิ้วทีหลัง",
+   "ตาแดง → นึก Kawasaki/หัด"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ C ความมั่นใจสูง — ผื่นและคอเข้ากันครบ ไม่มีอาการไวรัส",
+  "mnemonic": "<b>'Scarlet = Sandpaper, Strawberry, Sore throat, Skin folds'</b>",
+  "guide": "CDC. Clinical Guidance for Scarlet Fever / Strep Throat (Group A Strep, 2025); AAP Red Book 2024–2027: Group A Streptococcal Infections; Shulman ST, et al. IDSA 2012 (Clin Infect Dis 2012;55:e86–102) สำหรับการรักษา; IDSA 2025 GAS Pharyngitis Guideline Update: Risk Assessment Using Clinical Scoring Systems สำหรับการเลือกส่งตรวจ",
+  "variants": [
+   "3 สัปดาห์ต่อมาปัสสาวะสีน้ำล้างเนื้อ หน้าบวม ความดันสูง C3 ต่ำ → PSGN: คุมความดัน/furosemide",
+   "แพ้ penicillin แบบ anaphylaxis → clindamycin 10 วัน หรือ azithromycin 5 วันตามความไว",
+   "วันที่ 10 ผิวปลายนิ้วลอก สบายดี → ระยะหายตามปกติ ไม่ต้องรักษาเพิ่ม"
+  ],
+  "src": "Unit 2.3.1 Infectious & parasitic · Scarlet fever · Diagnosis · ปี 4–5 (Ped) + จุลชีววิทยา ปี 3",
+  "tags": [
+   "2.3.1 Infectious & parasitic",
+   "2.3.12 Skin & subcutaneous",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ }
+]
