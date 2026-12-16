@@ -46,24 +46,24 @@
  },
  {
   "n": 472,
-  "stem": "A 13-month-old girl weighing 8 kg is brought to the emergency department because of rapid breathing and fever during a measles outbreak. She is severely wasted and has edema of both feet. She has had diarrhea for 3 days and is lethargic. Temperature is 35.2°C, pulse 168/min, respiratory rate 44/min, and blood pressure 62/34 mmHg. Hands are cold, and capillary refill is 5 seconds. Capillary glucose was 44 mg/dL; 10% dextrose has been given, and it is now 96 mg/dL. Hemoglobin is 8.4 g/dL. An intravenous line is in place. Antibiotics have been given, and she is being kept warm. Which of the following is the most appropriate fluid therapy?",
+  "stem": "A 13-month-old girl weighing 8 kg is brought to the emergency department because of rapid breathing and fever during a measles outbreak. The upper arms are visibly wasted (mid-upper arm circumference, 10.6 cm), and there is edema of both feet and lower legs. She has had diarrhea for 3 days and is lethargic. Temperature is 35.2°C, pulse 168/min, respiratory rate 44/min, and blood pressure 62/34 mmHg. Hands are cold, and capillary refill is 5 seconds. Capillary glucose was 44 mg/dL; 10% dextrose has been given, and it is now 96 mg/dL. Hemoglobin is 8.4 g/dL. An intravenous line is in place. Antibiotics have been given, and she is being kept warm. Which of the following is the most appropriate fluid therapy?",
   "opts": [
    "0.9% saline 60 mL/kg over 15 minutes",
    "Oral rehydration solution by cup only",
    "20% albumin with furosemide",
    "Packed red cells 20 mL/kg immediately",
-   "Isotonic fluid 15 mL/kg over 1 hour"
+   "Ringer lactate–dextrose 15 mL/kg over 1 hour"
   ],
   "ans": 4,
-  "interp": "<b>severe acute malnutrition (ผอมมาก + บวมสองเท้า) + ช็อก</b> (มือเย็น CRT 5 ซึม ความดันต่ำ) → ให้สารน้ำ<b>ช้ากว่าเด็กปกติ: 15 mL/kg ใน 1 ชม. (RL + D5 หรือ half-strength Darrow + D5)</b> เฝ้า HR/RR ทุก 10 นาที แล้วประเมินซ้ำ",
-  "why": "เด็กขาดสารอาหาร: <b>กล้ามเนื้อหัวใจบาง, Na⁺/K⁺-ATPase ลด → Na ในเซลล์สูง K รวมต่ำ, albumin ต่ำ</b> → bolus เร็วทำให้<b>หัวใจวาย/ปอดบวมน้ำ</b> (สรีรวิทยา/ชีวเคมี ปี 2) · <b>ดีขึ้น</b> (HR, RR ลด) → ซ้ำ 15 mL/kg อีก 1 ชม. แล้วเปลี่ยนเป็น <b>ReSoMal</b> ทาง NG 5–10 mL/kg/ชม. · <b>ไม่ดีขึ้น</b> → ถือเป็น septic shock: maintenance 4 mL/kg/ชม. + <b>เลือดสด/PRC 10 mL/kg ช้าใน 3 ชม.</b> · <b>แย่ลง (RR +5, HR +25)</b> → หยุดทันที · <b>10 ขั้น WHO:</b> น้ำตาลต่ำ, ตัวเย็น, น้ำ, เกลือแร่ (K, Mg; ไม่ให้ธาตุเหล็กช่วงแรก), ติดเชื้อ (ATB ทุกราย), วิตามิน (<b>vitamin A โดยเฉพาะหัด</b>), F-75 น้อยบ่อย → F-100/RUTF, ฟื้นฟู, กระตุ้น, ติดตาม · <b>refeeding</b>: PO₄ K Mg · ไม่ช็อก → ห้ามสารน้ำ IV ใช้ ReSoMal ทางปาก/NG · (WHO guideline: <b>เด็ก SAM ที่ช็อกให้ isotonic fluid 15 mL/kg ใน 1 ชม. และเฝ้าอย่างใกล้ชิด</b>)",
+  "interp": "<b>severe acute malnutrition (MUAC 10.6 &lt; 11.5 cm + บวมสองเท้า; น้ำหนัก 8 kg รวมน้ำที่บวม) + ช็อก</b> (มือเย็น CRT 5 ซึม ความดันต่ำ) → ให้สารน้ำ<b>ช้ากว่าเด็กปกติ: 15 mL/kg ใน 1 ชม. (RL + D5 หรือ half-strength Darrow + D5)</b> เฝ้า HR/RR ทุก 5–10 นาที แล้วประเมินซ้ำ",
+  "why": "เด็กขาดสารอาหาร: <b>กล้ามเนื้อหัวใจบาง, Na⁺/K⁺-ATPase ลด → Na ในเซลล์สูง K รวมต่ำ, albumin ต่ำ</b> → bolus เร็วทำให้<b>หัวใจวาย/ปอดบวมน้ำ</b> (สรีรวิทยา/ชีวเคมี ปี 2) · <b>ดีขึ้น</b> (HR, RR ลด) → ซ้ำ 15 mL/kg อีก 1 ชม. แล้วเปลี่ยนเป็น <b>ReSoMal</b> ทาง NG 5–10 mL/kg/ชม. · <b>ไม่ดีขึ้น</b> → ถือเป็น septic shock: maintenance 4 mL/kg/ชม. + <b>เลือดสด/PRC 10 mL/kg ช้าใน 3 ชม.</b> · <b>แย่ลง (RR +5, HR +15/นาที, ตับโต, crackles, JVP สูง)</b> → หยุดทันที · <b>10 ขั้น WHO:</b> น้ำตาลต่ำ, ตัวเย็น, น้ำ, เกลือแร่ (K, Mg; ไม่ให้ธาตุเหล็กช่วงแรก), ติดเชื้อ (ATB ทุกราย), วิตามิน (<b>vitamin A โดยเฉพาะหัด</b>), F-75 น้อยบ่อย → F-100/RUTF, ฟื้นฟู, กระตุ้น, ติดตาม · <b>refeeding</b>: PO₄ K Mg · ไม่ช็อก → ห้ามสารน้ำ IV ใช้ ReSoMal ทางปาก/NG · (WHO: <b>เด็ก SAM ที่ช็อกให้ half-strength Darrow + D5 หรือ RL + D5 15 mL/kg ใน 1 ชม. และเฝ้าอย่างใกล้ชิด</b>)",
   "wrong": {
-   "A": "เร็วและมากเกิน หัวใจวาย · จะถูกถ้าเด็กอีกรายโภชนาการดี septic shock ใน PICU ตับไม่โต ไม่มี crackle — NSS ทีละ 10–20 mL/kg รวมถึง 60 mL/kg ได้ในชั่วโมงแรก",
+   "A": "เร็วและมากเกิน หัวใจวาย · ไม่มีสถานการณ์ใดที่ให้ 60 mL/kg รวดเดียวใน 15 นาทีตั้งแต่ต้น เพราะแม้เด็กโภชนาการดีก็ให้ทีละ 10–20 mL/kg แล้วประเมินซ้ำ",
    "B": "ช็อก ซึม ดื่มไม่ได้ · จะถูกถ้าเด็กอีกรายท้องเสีย some dehydration ตื่นดี กระหายน้ำ โภชนาการดี — ORS by cup",
-   "C": "albumin ดึงน้ำเข้าหลอดเลือดเร็ว furosemide ลดปริมาตรในช็อก · จะถูกถ้าเด็กอีกราย nephrotic syndrome บวมมาก ปอดบวมน้ำจาก pleural effusion ใหญ่ ความดันปกติ albumin 1.2 — 20% albumin with furosemide",
+   "C": "albumin ดึงน้ำเข้าหลอดเลือดเร็ว furosemide ลดปริมาตรในช็อก · จะถูกถ้าเด็กอีกราย nephrotic syndrome บวมมาก หายใจลำบากจาก pleural effusion ใหญ่ ความดันปกติ albumin 1.2 — 20% albumin with furosemide",
    "D": "Hb 8.4 ยังไม่ถึงเกณฑ์ และ 20 mL/kg เร็วเกิน · จะถูกถ้าเด็กอีกรายช็อกเลือดออกจากม้ามแตก โภชนาการดี Hb 5 — packed red cells 20 mL/kg"
   },
-  "trap": "เห็นช็อกแล้วอัด 20–60 mL/kg เหมือนเด็กทั่วไป — <b>SAM: 15 mL/kg ใน 1 ชม. เฝ้าทุก 10 นาที</b>",
+  "trap": "เห็นช็อกแล้วอัด 20–60 mL/kg เหมือนเด็กทั่วไป — <b>SAM: 15 mL/kg ใน 1 ชม. เฝ้าทุก 5–10 นาที</b>",
   "summary": [
    "SAM: WHZ &lt; −3, MUAC &lt; 11.5 cm, หรือบวมสองเท้า",
    "ช็อก 15 mL/kg/ชม. ซ้ำ 1 ครั้งถ้าดีขึ้น",
@@ -99,7 +99,7 @@
    "FENa 3.8%, osmolality 310 mOsm/kg, granular casts",
    "FENa 0.5%, red cell casts, proteinuria",
    "FENa 1.2%, white cell casts, eosinophils",
-   "FENa 0.2%, bland sediment, sodium &lt; 10 mEq/L"
+   "FENa 0.2%, bland sediment, sodium 8 mEq/L"
   ],
   "ans": 1,
   "interp": "หลังช็อก + gentamicin ไตวายเฉียบพลัน ปริมาตรปกติแล้ว BUN:Cr ≈ 12 ไม่อุดกั้น → <b>acute tubular necrosis (ATN)</b> → ท่อไตดูด Na/ทำปัสสาวะเข้มข้นไม่ได้: <b>FENa > 2%, osmolality ~300, muddy-brown granular cast</b>",
@@ -242,12 +242,12 @@
   ],
   "ans": 2,
   "interp": "น้ำเดินก่อนเจ็บครรภ์ 31 สัปดาห์ (<b>preterm prelabor rupture of membranes, PPROM</b>) ไม่มี chorioamnionitis/รกลอก/ทารกผิดปกติ → <b>expectant management ในโรงพยาบาล + latency antibiotics (ampicillin IV + azithromycin/erythromycin แล้วเปลี่ยนกินครบ 7 วัน)</b> + steroid",
-  "why": "เชื้อ/การอักเสบย่อยเยื่อหุ้ม (MMP) ทั้งเป็นเหตุและผล (พยาธิ ปี 3) → <b>ยาปฏิชีวนะ 7 วันยืดครรภ์ ลดติดเชื้อแม่–ทารก ลด RDS/IVH</b> · สูตร: <b>ampicillin 2 g IV q6h 48 ชม. + azithromycin 1 g ครั้งเดียว (หรือ erythromycin) → amoxicillin 5 วัน</b> · <b>ห้าม amoxicillin–clavulanate → NEC</b> · steroid 24⁰–33⁶ (และ 34–36⁶ ถ้ายังไม่เคย) · <b>MgSO₄ neuroprotection &lt; 32 สัปดาห์ เมื่อคาดว่าจะคลอด</b> (ยังไม่เจ็บครรภ์ = ยังไม่ให้ แต่เตรียม) · <b>เวลาคลอด:</b> ≥ 34 → คลอดหรือเฝ้าถึง 37 โดยตัดสินร่วม (ACOG 2020); ก่อน 34 → เฝ้า; <b>คลอดทันที:</b> chorioamnionitis (ไข้ ≥ 39 หรือ 38 + WBC/HR ทารกสูง/หนอง), รกลอก, สายสะดือย้อย, NRFHT · <b>ไม่ตรวจภายในด้วยนิ้ว</b> · GBS prophylaxis เมื่อเจ็บครรภ์ · แทรกซ้อน: pulmonary hypoplasia (ก่อน 23), cord prolapse · (ACOG PB 217: <b>PPROM ก่อน 34 สัปดาห์ให้ expectant care พร้อมยาปฏิชีวนะ 7 วันและ corticosteroid</b>)",
+  "why": "เชื้อ/การอักเสบย่อยเยื่อหุ้ม (MMP) ทั้งเป็นเหตุและผล (พยาธิ ปี 3) → <b>ยาปฏิชีวนะ 7 วันยืดครรภ์ ลดติดเชื้อแม่–ทารก ลด RDS/IVH</b> · สูตร: <b>ampicillin 2 g IV q6h 48 ชม. + azithromycin 1 g กินครั้งเดียว (หรือ erythromycin) → amoxicillin 5 วัน</b> · <b>ห้าม amoxicillin–clavulanate → NEC</b> · steroid 24⁰–33⁶ (และ 34–36⁶ ถ้ายังไม่เคย) · <b>MgSO₄ neuroprotection &lt; 32 สัปดาห์ เมื่อคาดว่าจะคลอด</b> (ยังไม่เจ็บครรภ์ = ยังไม่ให้ แต่เตรียม) · <b>เวลาคลอด:</b> ≥ 34 → คลอดหรือเฝ้าถึง 37 โดยตัดสินร่วม (ACOG 2020); ก่อน 34 → เฝ้า; <b>คลอดทันที:</b> chorioamnionitis (ไข้ ≥ 39 หรือ 38 + WBC/HR ทารกสูง/หนอง), รกลอก, สายสะดือย้อย, NRFHT · <b>ไม่ตรวจภายในด้วยนิ้ว</b> · GBS prophylaxis เมื่อเจ็บครรภ์ · แทรกซ้อน: pulmonary hypoplasia (ก่อน 23), cord prolapse · (ACOG PB 217: <b>PPROM ก่อน 34 สัปดาห์ให้ expectant care พร้อมยาปฏิชีวนะ 7 วันและ corticosteroid</b>)",
   "wrong": {
    "A": "ทารก 31 สัปดาห์ยังได้ประโยชน์จากการอยู่ต่อ ไม่มีข้อบ่งชี้คลอด · จะถูกถ้าผู้ป่วยอีกรายน้ำเดินที่ 38 สัปดาห์ ไม่เจ็บครรภ์ — induction of labor with oxytocin",
    "B": "ถุงน้ำแตกแล้วห้ามเย็บ · จะถูกถ้าผู้ป่วยอีกราย 20 สัปดาห์ เคยคลอดก่อนกำหนดที่ 26 สัปดาห์ ปากมดลูกยาว 18 mm ถุงน้ำดี — cervical cerclage",
    "D": "เสี่ยงติดเชื้อ สายสะดือย้อย คลอดเร็ว ต้องเฝ้าในโรงพยาบาล · จะถูกถ้าผู้ป่วยอีกราย 31 สัปดาห์ ตกขาวเปียก ไม่มี pooling nitrazine ลบ AFI ปกติ — discharge",
-   "E": "ไม่มีการหดตัว และ tocolysis นานเพิ่มติดเชื้อ · จะถูกถ้าผู้ป่วยอีกราย 30 สัปดาห์ ถุงน้ำดี เจ็บครรภ์ ปากมดลูกเปิด 3 cm ระหว่างให้ steroid — nifedipine (48 ชม.)"
+   "E": "ไม่มีการหดตัว และ tocolysis นานเพิ่มติดเชื้อ · ไม่มีสถานการณ์ใดที่ให้ nifedipine ยับยั้งคลอดนาน 2 สัปดาห์ เพราะ tocolysis ใช้ไม่เกิน ~48 ชม.เพื่อให้ steroid ออกฤทธิ์/ส่งต่อ ให้นานกว่านั้นไม่ช่วยทารก"
   },
   "trap": "น้ำเดินแล้วเร่งคลอดทุกราย — <b>ก่อน 34 สัปดาห์ไม่มีติดเชื้อ = ยา + steroid + รอ</b>",
   "summary": [
@@ -278,7 +278,7 @@
  },
  {
   "n": 477,
-  "stem": "A 45-year-old fisherman is brought to a hospital on the Andaman coast 2 hours after a sea snake bit his ankle while he was emptying a net. The bite was almost painless. He now has aching and stiffness of the neck, trunk, and limbs, and moving any joint is painful. His eyelids have begun to droop. Temperature is 37.0°C, pulse 96/min, respiratory rate 20/min, blood pressure 138/84 mmHg, and oxygen saturation 97% on room air. There are two small puncture marks without swelling. Jaw opening is limited. Urine is dark brown; dipstick is strongly positive for blood, but microscopy shows no red cells. Creatine kinase is 38,000 U/L, potassium 5.9 mEq/L, and 20-minute whole blood clotting test is normal. ECG is normal. Intravenous fluids are running. Which of the following is the most important specific treatment?",
+  "stem": "A 45-year-old fisherman is brought to a hospital on the Andaman coast 7 hours after a sea snake bit his ankle while he was emptying a net. The bite was almost painless. He now has aching and stiffness of the neck, trunk, and limbs, and moving any joint is painful. His eyelids have begun to droop. Temperature is 37.0°C, pulse 96/min, respiratory rate 20/min, blood pressure 138/84 mmHg, and oxygen saturation 97% on room air. There are two small puncture marks without swelling. Jaw opening is limited. Urine is dark brown; dipstick is strongly positive for blood, but microscopy shows no red cells. Creatine kinase is 38,000 U/L, potassium 5.9 mEq/L, and 20-minute whole blood clotting test is normal. ECG is normal. Intravenous fluids are running, and the poison center has located all available antivenoms. Which of the following is the most important specific treatment?",
   "opts": [
    "Green pit viper antivenom",
    "Sea snake antivenom",
@@ -288,7 +288,7 @@
   ],
   "ans": 1,
   "interp": "งูทะเลกัด แผลแทบไม่เจ็บ ไม่บวม → <b>myotoxicity (ปวดตึงกล้ามเนื้อทั่วตัว อ้าปากลำบาก CK 38,000 myoglobinuria K 5.9)</b> + เริ่ม <b>neurotoxicity (หนังตาตก)</b> การแข็งตัวปกติ → <b>sea snake antivenom</b> โดยเร็ว + สารน้ำป้องกันไต + เตรียมช่วยหายใจ",
-  "why": "พิษมี <b>postsynaptic α-neurotoxin + phospholipase A₂ ที่ทำลายกล้ามเนื้อ</b> (เภสัช/สรีรวิทยา ปี 2–3) → rhabdomyolysis ภายใน 1–3 ชม. → K สูง หัวใจหยุด, AKI; อัมพาตกล้ามเนื้อหายใจ · ปัสสาวะ heme + แต่ไม่มี RBC = <b>myoglobin</b> · <b>งูไทยแยกตามพิษ:</b> เห่า/จงอาง/สามเหลี่ยม = ประสาท (เห่ามีเนื้อตาย) · แมวเซา/กะปะ/เขียวหางไหม้ = เลือด · <b>ทะเล = กล้ามเนื้อ + ประสาท</b> · antivenom ให้เร็วก่อนพิษจับกล้ามเนื้อ; ไม่มี sea snake antivenom → ปรึกษาศูนย์พิษ (บางแห่งใช้ tiger snake/polyvalent ที่มีการข้าม) · เตรียม epinephrine สำหรับ anaphylaxis · <b>สารน้ำ NSS</b> ให้ปัสสาวะ 200–300 mL/ชม., แก้ K (calcium, insulin) , dialysis ก็ได้ · เฝ้า RR, NIF/VC, ยกคอ ทุกชั่วโมง → ใส่ท่อเร็ว (<b>เลี่ยง succinylcholine เพราะ K</b>) · ปฐมพยาบาล: ตรึงแขนขา ไม่ขันชะเนาะ ไม่กรีดดูด · ศูนย์พิษวิทยารามาธิบดี 1367 · (WHO SEARO 2016: <b>งูทะเลกัดที่มีอาการทั่วตัวให้ antivenom จำเพาะ รักษา hyperkalemia และ rhabdomyolysis</b>)",
+  "why": "พิษมี <b>postsynaptic α-neurotoxin + phospholipase A₂ ที่ทำลายกล้ามเนื้อ</b> (เภสัช/สรีรวิทยา ปี 2–3) → ปวดตึงกล้ามเนื้อใน 30 นาที–3.5 ชม., myoglobinuria 3–8 ชม., K สูง 6–12 ชม. → K สูง หัวใจหยุด, AKI; อัมพาตกล้ามเนื้อหายใจ · ปัสสาวะ heme + แต่ไม่มี RBC = <b>myoglobin</b> · <b>งูไทยแยกตามพิษ:</b> เห่า/จงอาง/สามเหลี่ยม = ประสาท (เห่ามีเนื้อตาย) · แมวเซา/กะปะ/เขียวหางไหม้ = เลือด · <b>ทะเล = กล้ามเนื้อ + ประสาท</b> · antivenom ให้เร็วก่อนพิษจับกล้ามเนื้อ; <b>ตัวจำเพาะผลิตในออสเตรเลีย หายากในไทย</b> → โทร 1367 ทันที ระหว่างหา การรักษาหลักคือสารน้ำ แก้ K ฟอกไต และช่วยหายใจ · เตรียม epinephrine สำหรับ anaphylaxis · <b>สารน้ำ NSS</b> ให้ปัสสาวะ 200–300 mL/ชม., แก้ K (calcium, insulin) , dialysis ก็ได้ · เฝ้า RR, NIF/VC, ยกคอ ทุกชั่วโมง → ใส่ท่อเร็ว (<b>เลี่ยง succinylcholine เพราะ K</b>) · ปฐมพยาบาล: ตรึงแขนขา ไม่ขันชะเนาะ ไม่กรีดดูด · ศูนย์พิษวิทยารามาธิบดี 1367 · (WHO SEARO 2016: <b>งูทะเลกัดที่มีอาการทั่วตัวให้ antivenom จำเพาะ รักษา hyperkalemia และ rhabdomyolysis</b>)",
   "wrong": {
    "A": "พิษต่อเลือด ไม่ข้ามกับงูทะเล · จะถูกถ้าผู้ป่วยอีกรายถูกงูเขียวหางไหม้กัด มือบวมมาก 20WBCT ไม่แข็งตัว เกล็ดเลือด 18,000 — green pit viper antivenom",
    "C": "อาจช่วยประสาทบ้าง แต่ไม่หยุดพิษกล้ามเนื้อ · จะถูกถ้าผู้ป่วยอีกรายถูกงูเห่ากัด หนังตาตก ไม่มี antivenom ในโรงพยาบาล กำลังส่งต่อ — neostigmine with atropine ชั่วคราว",
@@ -310,7 +310,7 @@
   "guide": "WHO SEARO. Guidelines for the management of snakebites, 2nd ed. (2016); สมาคมพิษวิทยาคลินิก (ประเทศไทย)/ศูนย์พิษวิทยารามาธิบดี แนวทางการดูแลผู้ป่วยถูกงูพิษกัด",
   "variants": [
    "K 7.4 QRS กว้าง → calcium gluconate + insulin–dextrose แล้ว HD",
-   "ถูกงูทะเลกัด 8 ชม. ไม่มีอาการ CK ปกติ → น่าจะ dry bite: สังเกตครบแล้วกลับได้",
+   "ถูกงูทะเลกัด 8 ชม. ไม่มีอาการ CK ปกติ → น่าจะ dry bite: สังเกตครบ 24 ชม. ตรวจ CK/K ซ้ำปกติจึงกลับ",
    "งูแมวเซากัด ปัสสาวะแดงมี RBC 20WBCT ไม่แข็งตัว → Russell viper antivenom + เฝ้าไต"
   ],
   "src": "Unit 2.2 Emergency · Sea snake envenomation with rhabdomyolysis → specific antivenom · Treatment · ปี 4–5 (EM / Tox) + เภสัชวิทยา ปี 3",
@@ -381,7 +381,7 @@
   ],
   "ans": 0,
   "interp": "ไข้วันที่ 4 NS1 บวก เกล็ดเลือดต่ำ + <b>AST/ALT หลายพัน INR 2.6 ammonia สูง น้ำตาลต่ำ asterixis สับสน</b> CT และ Na ปกติ → <b>severe dengue มีตับวายเฉียบพลันและ hepatic encephalopathy</b>",
-  "why": "ไวรัสเข้าเซลล์ตับ/Kupffer + T-cell/cytokine + <b>ขาดเลือดจาก plasma leakage/ช็อก</b> → centrilobular necrosis; <b>AST > ALT</b> (มาจากกล้ามเนื้อด้วย) (พยาธิ ปี 3) · <b>severe dengue (WHO):</b> plasma leak รุนแรง/ช็อก · เลือดออกรุนแรง · <b>อวัยวะล้มเหลว: AST/ALT ≥ 1,000, สมอง, หัวใจ</b> · pulse pressure 26 + Hct 43 = กำลังรั่ว → เฝ้าช็อก · <b>ALF = INR ≥ 1.5 + encephalopathy</b> (เด็ก INR ≥ 2 ไม่ว่าจะมี enceph) · รักษา: <b>สารน้ำพอดี (ลดจากปกติ ~20–30% เพื่อกันสมองบวม), D10/คงน้ำตาล, lactulose ระวัง, vitamin K, PRC/เกล็ดเลือดเมื่อเลือดออก, เลี่ยง paracetamol/ยาตับ, รักษา ICP (ศีรษะสูง 30°, Na 145–150)</b>; NAC มีหลักฐานระดับรายงาน พิจารณาใช้; CRRT, ปลูกถ่ายแทบไม่ทำ · เหตุอื่นของสมองใน dengue: เลือดออก, Na ต่ำ, ช็อกนาน, encephalitis ตรง → ตรวจ CT, Na, น้ำตาล, ammonia ทุกราย · <b>ห้าม aspirin/NSAID</b> · (แนวทางกรมการแพทย์/WHO SEARO 2011: <b>dengue ที่มี hepatic encephalopathy ให้จำกัดสารน้ำ คุมน้ำตาล และลดความดันในกะโหลก</b>)",
+  "why": "ไวรัสเข้าเซลล์ตับ/Kupffer + T-cell/cytokine + <b>ขาดเลือดจาก plasma leakage/ช็อก</b> → midzonal ± centrilobular necrosis; <b>AST > ALT</b> (มาจากกล้ามเนื้อด้วย) (พยาธิ ปี 3) · <b>severe dengue (WHO):</b> plasma leak รุนแรง/ช็อก · เลือดออกรุนแรง · <b>อวัยวะล้มเหลว: AST/ALT ≥ 1,000, สมอง, หัวใจ</b> · pulse pressure 26 + Hct 43 = กำลังรั่ว → เฝ้าช็อก · <b>ALF = INR ≥ 1.5 + encephalopathy</b> (เด็ก INR ≥ 2 ไม่ว่าจะมี enceph) · รักษา: <b>สารน้ำพอดี (ลดจากปกติ ~20–30% เพื่อกันสมองบวม), D10/คงน้ำตาล, lactulose ระวัง, vitamin K, PRC/เกล็ดเลือดเมื่อเลือดออก, เลี่ยง paracetamol/ยาตับ, รักษา ICP (ศีรษะสูง 30°, Na 145–150)</b>; NAC หลักฐานจำกัดใน dengue พิจารณาเป็นราย; CRRT, ปลูกถ่ายแทบไม่ทำ · เหตุอื่นของสมองใน dengue: เลือดออก, Na ต่ำ, ช็อกนาน, encephalitis ตรง → ตรวจ CT, Na, น้ำตาล, ammonia ทุกราย · <b>ห้าม aspirin/NSAID</b> · (แนวทางกรมการแพทย์/WHO SEARO 2011: <b>dengue ที่มี hepatic encephalopathy ให้จำกัดสารน้ำ คุมน้ำตาล และลดความดันในกะโหลก</b>)",
   "wrong": {
    "B": "CT ปกติ · จะถูกถ้าผู้ป่วยอีกราย dengue เกล็ดเลือด 9,000 ปวดหัวรุนแรงทันที แขนขวาอ่อนแรง CT เห็นเลือด — intracranial hemorrhage",
    "C": "Reye เกิดหลังไข้หวัดใหญ่/อีสุกอีใส + aspirin bilirubin ปกติ เกล็ดเลือดไม่ต่ำมาก NS1 ลบ · จะถูกถ้าผู้ป่วยอีกรายกำลังหายจาก influenza B ได้ aspirin อาเจียนมาก ซึม — Reye syndrome",
@@ -400,7 +400,7 @@
   ],
   "opinion": "เห็นด้วยกับคำตอบ A ความมั่นใจสูง — แก้น้ำตาล 58 ทันทีด้วย แต่ ammonia/INR บอกว่าเป็นตับวาย ไม่ใช่น้ำตาลต่ำอย่างเดียว",
   "mnemonic": "<b>'Dengue Drowsy? DIALS: Dextrose, INR, Ammonia, Lytes (Na), Scan'</b>",
-  "guide": "WHO SEARO. Comprehensive Guidelines for Prevention and Control of Dengue and Dengue Haemorrhagic Fever (2011); กรมการแพทย์/ราชวิทยาลัยกุมารแพทย์ฯ แนวทางการวินิจฉัยและรักษาโรคไข้เดงกี",
+  "guide": "WHO SEARO. Comprehensive Guidelines for Prevention and Control of Dengue and Dengue Haemorrhagic Fever (2011); WHO guidelines for clinical management of arboviral diseases (2025); กรมการแพทย์/ราชวิทยาลัยกุมารแพทย์ฯ แนวทางการวินิจฉัยและรักษาโรคไข้เดงกี",
   "variants": [
    "ICU วันที่ 2 pupil โตสองข้าง ความดันสูง หัวใจช้า → ICP สูง: hypertonic saline + ศีรษะสูง",
    "dengue วันที่ 5 AST 320 INR 1.1 ตื่นดี → ตับอักเสบทั่วไป: เฝ้าดู ไม่ต้อง NAC",

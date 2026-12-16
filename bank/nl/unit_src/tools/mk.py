@@ -4,7 +4,7 @@ import json,sys,re,glob,collections
 code,fn,start=sys.argv[1],sys.argv[2],int(sys.argv[3])
 R='/home/claude/doc-script/bank/nl/unit_src/BP'+code+'/'
 d=json.load(open(sys.argv[4]))
-out=[];T1={'2.2':'2.2 Emergency'}
+out=[];T1={'2.2':'2.2 Emergency','2.3.1':'2.3.1 Infectious & parasitic'}
 old=set()
 for f in glob.glob(R+'b*.json'):
     if f.endswith(fn):continue

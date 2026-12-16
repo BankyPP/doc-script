@@ -26,11 +26,11 @@ ul{margin:2px 0 0 0;padding-left:18px}li{margin:1px 0}
 """
 L = 'ABCDE'
 def wc(s): return len(s.split())
-parts = [f'<h1>{html.escape(title)}</h1><div class="sub">ตัวอย่างเฉลยให้ตรวจก่อนทำต่อ · {len(qs)} ข้อ</div>']
+parts = [f'<h1>{html.escape(title)}</h1><div class="sub">{len(qs)} ข้อ · โจทย์พร้อมเฉลยเต็ม</div>']
 for q in qs:
     a = q['ans']
     h = f'<div class="q"><div class="chips"><span class="chip">ข้อ {q["n"]}</span><span class="chip">โจทย์ {wc(q["stem"])} คำ</span><span class="chip">เฉลย {L[a]}</span></div>'
-    h += f'<div class="stem">{html.escape(q["stem"])}</div><ol class="op">' + ''.join(f'<li class="{"ok" if i == a else ""}"><b class="l">{L[i]}.</b>{html.escape(o)}</li>' for i, o in enumerate(q['opts'])) + '</ol>'
+    h += f'<div class="stem">{q["stem"]}</div><ol class="op">' + ''.join(f'<li class="{"ok" if i == a else ""}"><b class="l">{L[i]}.</b>{html.escape(o)}</li>' for i, o in enumerate(q['opts'])) + '</ol>'
     box = lambda t, b, c='': f'<div class="box {c}"><h3>{t}</h3>{b}</div>'
     h += box('ตีความโจทย์', q['interp'])
     h += box(f'ทำไมตอบ {L[a]}', q['why'], 'why')
