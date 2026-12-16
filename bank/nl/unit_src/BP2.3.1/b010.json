@@ -1,0 +1,452 @@
+[
+ {
+  "n": 91,
+  "stem": "A girl is born vaginally at 39 weeks' gestation to a 24-year-old woman who received no prenatal care. The mother's blood tests, sent in labor, show that hepatitis B surface antigen and hepatitis B e antigen are positive; her HIV and syphilis tests are negative. Her hepatitis B virus DNA level is not yet known. The newborn is now 3 hours old and weighs 3,100 g. Apgar scores were 9 and 10. Temperature is 36.9°C, pulse 142/min, and respirations 44/min. Physical examination is normal. The mother wishes to breast-feed. Which of the following is the most appropriate step for the newborn?",
+  "opts": [
+   "Hepatitis B vaccine and immune globulin now",
+   "Vaccine now and immune globulin at 1 month",
+   "Hepatitis B vaccine alone now",
+   "Hepatitis B immune globulin alone now",
+   "Surface antigen test, then vaccine if negative"
+  ],
+  "ans": 0,
+  "interp": "แม่ <b>HBsAg + HBeAg บวก</b> (ไวรัสสูง ไม่ได้ยาต้าน) → ทารกเสี่ยงติด 70–90% → <b>HBV vaccine + HBIG 0.5 mL คนละขา ภายใน 12 ชม.</b> ไม่รอผลใด",
+  "why": "ติดตอนคลอด → ภูมิทารกยังทนต่อไวรัส (HBeAg ผ่านรก) → <b>เรื้อรัง ~90%</b> → cirrhosis/HCC ตอนผู้ใหญ่ (ภูมิคุ้มกัน ปี 3) · <b>passive (HBIG คุ้มทันที) + active (วัคซีนคุ้มระยะยาว)</b> ลดติด ~90–95% · HBIG หลัง 7 วันไม่มีประโยชน์ · <b>ตารางไทยเมื่อแม่ HBsAg บวก:</b> แรกเกิด, <b>1 เดือน</b>, แล้วรวมในวัคซีน 2, 4, 6 เดือน · ทารก &lt; 2,000 g: ไม่นับเข็มแรก ต้องครบอีก 3 เข็ม · <b>ตรวจ HBsAg + anti-HBs ที่ 9–12 เดือน</b> (ไม่ตรวจก่อน 9 เดือน เพราะ HBIG/วัคซีนรบกวน) · <b>ให้นมแม่ได้</b> · ผ่าคลอดไม่ลดความเสี่ยง · <b>ครรภ์หน้า:</b> DNA > 200,000 IU/mL หรือ HBeAg บวก → tenofovir ตั้งแต่ ~28 สัปดาห์ · ไม่ทราบสถานะแม่: ให้วัคซีนทันที ตรวจแม่ด่วน; ≥ 2,000 g ให้ HBIG เมื่อผลแม่บวก (ใน 7 วัน) · (CDC/ACIP 2018: <b>ทารกจากแม่ HBsAg บวกได้วัคซีนและ HBIG ภายใน 12 ชม.</b>; WHO เน้นวัคซีนเข็มแรกภายใน 24 ชม.)",
+  "wrong": {
+   "B": "ไม่มีสถานการณ์ใดที่เลื่อน HBIG ไป 1 เดือนแล้วเหมาะสม เพราะไวรัสเข้าตับไปแล้ว ประโยชน์หมดหลังราว 7 วัน",
+   "C": "กันได้ ~70–75% ไม่พอเมื่อ HBeAg บวก · จะถูกถ้าผู้ป่วยอีกรายแม่ตรวจ HBsAg ลบตอนฝากครรภ์ ทารก 3,000 g (ตารางไทยให้ทุกราย) — hepatitis B vaccine alone now",
+   "D": "คุ้มแค่ 3–6 เดือน · ไม่มีสถานการณ์ใดที่ HBIG อย่างเดียวเหมาะกับทารกแรกเกิด เพราะไม่สร้างภูมิระยะยาว และวัคซีนให้พร้อมกันได้",
+   "E": "ไม่มีสถานการณ์ใดที่รอผล HBsAg ทารกก่อนให้วัคซีน เพราะผลแรกเกิดลบได้แม้ติด และเสียเวลา 12 ชม. แรก"
+  },
+  "trap": "ทารกแข็งแรง ให้แค่วัคซีนตามปกติ — <b>แม่ HBsAg บวกต้องบวก HBIG เสมอ</b>",
+  "summary": [
+   "วัคซีน + HBIG ≤ 12 ชม. คนละขา",
+   "HBIG หมดประโยชน์หลัง 7 วัน",
+   "เข็มที่ 1 เดือนเพิ่ม",
+   "ตรวจ HBsAg/anti-HBs 9–12 เดือน",
+   "ให้นมแม่ได้",
+   "&lt; 2,000 g ไม่นับเข็มแรก",
+   "ครรภ์หน้า: TDF 28 สัปดาห์"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ A ความมั่นใจสูง — เป็นมาตรฐานทั้งไทยและสากล",
+  "mnemonic": "<b>'แม่ B บวก: ลูกได้ 2 ขา (Vaccine + Ig) ใน 12 ชม.'</b>",
+  "guide": "Schillie S, et al. Prevention of Hepatitis B Virus Infection in the United States: ACIP Recommendations (MMWR Recomm Rep 2018;67(1):1–31); ราชวิทยาลัยกุมารแพทย์แห่งประเทศไทย/สมาคมโรคติดเชื้อในเด็ก. ตารางการให้วัคซีนในเด็กไทย",
+  "variants": [
+   "อายุ 10 เดือน HBsAg ลบ anti-HBs 4 mIU/mL → ไม่มีภูมิ: ฉีดซ้ำ 1 เข็มแล้วตรวจใหม่",
+   "อายุ 10 เดือน HBsAg บวก → ติดเชื้อ: ส่งต่อกุมารตับ ติดตาม ALT/DNA",
+   "ทารก 1,700 g ไม่ทราบผล HBsAg แม่ → วัคซีน + HBIG ใน 12 ชม. ไม่รอผลแม่"
+  ],
+  "src": "Unit 2.3.1 Infectious & parasitic · Newborn of an HBsAg-positive mother → hepatitis B vaccine plus immune globulin within 12 hours · Treatment · ปี 4–5 (Ped) + ภูมิคุ้มกันวิทยา ปี 3",
+  "tags": [
+   "2.3.1 Infectious & parasitic",
+   "2.3.16 Perinatal period",
+   "2.3.11 Digestive",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 92,
+  "stem": "A 46-year-old goat farmer from Kanchanaburi Province has had fever for 6 weeks. The fever comes in the afternoon and eases by morning, with heavy, foul-smelling sweats. He also has low back pain and has lost 5 kg. Two of his goats miscarried 2 months ago, and he handled the remains without gloves. Temperature is 38.4°C, pulse 84/min, and blood pressure 122/78 mmHg. The liver and spleen are slightly enlarged, the right testis is tender, and pressing on the left sacroiliac joint causes pain. Leukocyte count is 4,300/mm³ with 48% lymphocytes. Chest x-ray is normal. Blood cultures become positive after 6 days with tiny gram-negative coccobacilli. Which of the following is the most likely diagnosis?",
+  "opts": [
+   "Typhoid fever",
+   "Melioidosis",
+   "Brucellosis",
+   "Q fever",
+   "Disseminated tuberculosis"
+  ],
+  "ans": 2,
+  "interp": "สัมผัสแพะแท้ง ไข้เป็นระลอกเรื้อรัง เหงื่อเหม็น <b>sacroiliitis + orchitis</b> + เลือดขึ้นช้าเป็น <b>gram-negative coccobacilli ขนาดเล็กมาก</b> → <b>brucellosis (<i>Brucella melitensis</i>)</b>",
+  "why": "เข้าทางผิวหนังมีแผล/นมดิบ/หายใจ → อยู่ใน <b>macrophage (กัน phagosome–lysosome fusion)</b> → ตับ ม้าม ไขกระดูก ข้อ ระบบสืบพันธุ์ (จุลชีววิทยา ปี 3) · อวัยวะที่เป็นบ่อยสุด = <b>กระดูก–ข้อ (sacroiliitis, spondylitis)</b>; ตายจาก endocarditis (ลิ้น aortic) · วินิจฉัย: เพาะเลือด/ไขกระดูก (แจ้งแล็บ <b>ติดเชื้อในห้องแล็บง่าย ใช้ BSL-3</b>), Rose Bengal + SAT ≥ 1:160 · <b>รักษา: doxycycline 6 สัปดาห์ + gentamicin 7–10 วัน (กลับซ้ำน้อยสุด)</b> หรือ + rifampicin 6 สัปดาห์; spondylitis ≥ 12 สัปดาห์; endocarditis สามตัวนานหลายเดือน ± ผ่าตัด · ครรภ์/เด็ก &lt; 8 ปี: TMP-SMX + rifampicin · ยาเดี่ยวกลับซ้ำสูง · ป้องกัน: ต้มนม ถุงมือ แจ้งปศุสัตว์ · (WHO/FAO/OIE 2006: <b>doxycycline 6 สัปดาห์ร่วมกับ aminoglycoside ช่วงแรก หรือ rifampicin 6 สัปดาห์</b>)",
+  "wrong": {
+   "A": "แท่งแกรมลบ ขึ้นเร็ว 1–3 วัน ไม่มี sacroiliitis/orchitis เด่น · จะถูกถ้าผู้ป่วยอีกรายไข้ไล่ขึ้น 8 วัน ปวดท้อง rose spot เลือดขึ้นแท่งแกรมลบ lactose-negative วันที่ 2 — typhoid fever",
+   "B": "แท่งแกรมลบ ฝีหลายที่ เบาหวาน · จะถูกถ้าผู้ป่วยอีกรายชาวนาเบาหวาน ฝีม้ามหลายก้อน ปอดอักเสบ เลือดขึ้นแท่งแกรมลบขั้วเข้มคล้ายเข็มกลัด — melioidosis",
+   "D": "Coxiella ไม่ขึ้นในขวดเพาะ · จะถูกถ้าผู้ป่วยอีกรายช่วยแกะคลอด ปอดอักเสบ ตับอักเสบ เพาะเลือดไม่ขึ้น phase II IgG สูง — Q fever",
+   "E": "ฟิล์มปอดปกติ และย้อมแกรมไม่ใช่ · จะถูกถ้าผู้ป่วยอีกรายไข้เรื้อรัง ฟิล์มปอด miliary AFB ในไขกระดูก — disseminated tuberculosis"
+  },
+  "trap": "ไข้นาน + ปวดหลัง = วัณโรคกระดูก — <b>ประวัติแพะแท้ง + coccobacilli ขึ้นช้า ต้องบอกแล็บ</b>",
+  "summary": [
+   "แพะ/นมดิบ/รกสัตว์",
+   "undulant fever + sacroiliitis + orchitis",
+   "coccobacilli ขึ้นช้า เตือนแล็บ",
+   "doxy 6 สัปดาห์ + genta 7–10 วัน",
+   "หรือ + rifampicin",
+   "ยาเดี่ยวกลับซ้ำ",
+   "ตายจาก endocarditis"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ C ความมั่นใจสูง — ย้อมและเวลาที่เชื้อขึ้นแยกได้ครบ",
+  "mnemonic": "<b>'BRUCE: Back, Reproductive, Undulant, Cattle/goat, Endocarditis'</b>",
+  "guide": "WHO/FAO/OIE. Brucellosis in humans and animals (2006); Harrison's Principles of Internal Medicine, 22nd ed., บท Brucellosis; Rubach MP, et al. Brucellosis in low-income and middle-income countries (Curr Opin Infect Dis 2013;26:404–12)",
+  "variants": [
+   "เสียงฟู่ใหม่ที่ลิ้น aortic ไข้ไม่ลง → Brucella endocarditis: echo, ยา 3 ตัว, ปรึกษาผ่าตัด",
+   "เจ้าหน้าที่แล็บเปิดจานเพาะนอกตู้ → doxycycline + rifampicin ป้องกัน 3 สัปดาห์ + ติดตามซีโรโลยี 6 เดือน",
+   "หยุดยาหลัง 2 สัปดาห์ ไข้กลับใน 3 เดือน → กลับซ้ำจากยาไม่ครบ ไม่ใช่ดื้อยา: ให้สูตรเดิมครบ"
+  ],
+  "src": "Unit 2.3.1 Infectious & parasitic · Brucellosis in a goat farmer · Diagnosis · ปี 4–5 (Med ID) + จุลชีววิทยา ปี 3",
+  "tags": [
+   "2.3.1 Infectious & parasitic",
+   "2.3.13 Musculoskeletal & connective tissue",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 93,
+  "stem": "A 30-year-old park ranger has had chills, high fever, and sweating every other day for a week. Four months ago, while working in a forest in Tak Province, he had malaria caused by <i>Plasmodium vivax</i> and took chloroquine for 3 days; he was well by the end of treatment, and a blood film 4 weeks later was negative. He has worked only in an office in Bangkok since then. Temperature is 39.2°C, pulse 106/min, and blood pressure 114/70 mmHg. The spleen tip is felt. Blood film again shows enlarged red cells with fine pink dots and irregular, ameba-like parasites. Glucose-6-phosphate dehydrogenase activity is normal. Which of the following best explains the return of malaria?",
+  "opts": [
+   "Blood parasites that are resistant to chloroquine",
+   "A new infection from an Anopheles mosquito bite",
+   "Persistence of a few parasites in the blood for years",
+   "Change of gametocytes back into asexual parasites",
+   "Activation of dormant parasites in liver cells"
+  ],
+  "ans": 4,
+  "interp": "vivax หายจากเลือดแล้ว (ฟิล์ม 4 สัปดาห์ลบ) กลับเป็นใน 4 เดือนโดยไม่เข้าป่าอีก และ<b>ไม่เคยได้ primaquine</b> → <b>relapse จาก hypnozoite ในตับ</b>",
+  "why": "sporozoite เข้าตับ → ส่วนหนึ่งเป็น schizont ส่วนหนึ่งหลับเป็น <b>hypnozoite (เฉพาะ <i>P. vivax</i> และ <i>P. ovale</i>)</b> ตื่นเป็นสัปดาห์ถึงปี (ปรสิตวิทยา ปี 3) · chloroquine ฆ่าแค่ระยะเม็ดเลือดแดง · <b>แยกคำ:</b> <b>recrudescence</b> = เชื้อในเลือดไม่หมด/ดื้อ มัก ≤ 28 วัน (falciparum ถึง 42); <b>relapse</b> = จากตับ; <b>reinfection</b> = ยุงกัดใหม่ · <b>radical cure:</b> primaquine (ไทย 15 mg/วัน 14 วัน) หรือ <b>tafenoquine 300 mg ครั้งเดียวคู่กับ chloroquine เมื่อ G6PD ≥ 70% (~6.1 U/g Hb)</b> ซึ่งไทยเริ่มใช้ตามแนวทางปี 2568; G6PD พร่อง → primaquine 0.75 mg/kg สัปดาห์ละครั้ง 8 สัปดาห์; <b>ห้ามในครรภ์</b> · ยาทั้งสองสร้าง reactive oxygen → เม็ดเลือดแดงแตกใน G6PD พร่อง · CYP2D6 poor metabolizer → primaquine ล้มเหลว · ครรภ์: คุมด้วย chloroquine สัปดาห์ละครั้งจนคลอด · (WHO 2025: <b>vivax ต้องได้ยากัน relapse ร่วมกับยาฆ่าเชื้อในเลือดเสมอเมื่อไม่มีข้อห้าม</b>)",
+  "wrong": {
+   "A": "จะกลับภายใน ~28 วัน · จะถูกถ้าผู้ป่วยอีกรายกิน chloroquine ครบ เชื้อ vivax กลับมาวันที่ 16 ระดับยาในเลือดยังสูง — blood parasites that are resistant to chloroquine",
+   "B": "ไม่ได้อยู่ในพื้นที่ยุงก้นปล่อง · จะถูกถ้าผู้ป่วยอีกรายได้ primaquine ครบ 14 วัน กลับเข้าป่าชายแดน 3 สัปดาห์ แล้วเป็น vivax — a new infection from an Anopheles mosquito bite",
+   "C": "เป็นลักษณะของ P. malariae · จะถูกถ้าผู้ป่วยอีกรายอายุ 70 ออกจากป่ามา 30 ปี ไข้ทุก 72 ชม. ฟิล์มพบ band form — persistence of a few parasites in the blood for years",
+   "D": "ไม่มีสถานการณ์ใดที่ gametocyte กลับเป็นระยะไม่อาศัยเพศในคน เพราะเป็นระยะสิ้นสุดที่รอเข้ายุง"
+  },
+  "trap": "เป็นซ้ำ = ดื้อ chloroquine — <b>ดูเวลา: เกิน 28 วัน + ไม่ได้ primaquine = relapse</b>",
+  "summary": [
+   "vivax/ovale มี hypnozoite",
+   "chloroquine ไม่ฆ่าระยะตับ",
+   "relapse ≠ recrudescence",
+   "primaquine 14 วัน หรือ tafenoquine",
+   "วัด G6PD ก่อน",
+   "ครรภ์: chloroquine รายสัปดาห์",
+   "P. malariae อยู่ในเลือดเป็นสิบปี"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ E ความมั่นใจสูง — ช่วงเวลาและการไม่ได้ primaquine ชี้ตรงกัน",
+  "mnemonic": "<b>'Vivax & Ovale: VO-cation in liver (หลับพักร้อนในตับ)'</b>",
+  "guide": "WHO. WHO guidelines for malaria (13 August 2025); กองโรคติดต่อนำโดยแมลง กรมควบคุมโรค. แนวทางเวชปฏิบัติในการรักษาผู้ป่วยโรคไข้มาลาเรีย สำหรับแพทย์ ประเทศไทย พ.ศ. 2568",
+  "variants": [
+   "รักษารอบนี้ G6PD 3.2 U/g Hb → chloroquine + primaquine 0.75 mg/kg สัปดาห์ละครั้ง 8 สัปดาห์ เฝ้า Hb",
+   "กิน primaquine ครบสองรอบภายใต้การดูแล ยังกลับเป็นซ้ำ → คิดถึง CYP2D6 หรือขนาดต่ำ: เพิ่มขนาดรวมเป็น 7 mg/kg",
+   "ได้รับเลือดแล้วเป็น vivax → ไม่มีระยะตับ: chloroquine อย่างเดียวพอ"
+  ],
+  "src": "Unit 2.3.1 Infectious & parasitic · Relapse of P. vivax from hypnozoites · Pathophysiology · ปี 4–5 (Med ID) + ปรสิตวิทยา ปี 3",
+  "tags": [
+   "2.3.1 Infectious & parasitic",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 94,
+  "stem": "A 32-year-old woman has had itching and a heavy, bad-smelling vaginal discharge for 10 days. She also has burning when she urinates. She has had one male partner for the past 4 months; he has no symptoms. Her last menstrual period was 2 weeks ago, and a urine pregnancy test is negative. Temperature is 36.8°C, and other vital signs are normal. The vulva is red, and there is a frothy, yellow-green discharge. The cervix has small red spots, and there is no cervical motion tenderness. Vaginal pH is 6.0. Wet mount shows many neutrophils and motile, pear-shaped organisms slightly larger than the neutrophils. Tests for other sexually transmitted infections are sent. Which of the following is the most appropriate treatment?",
+  "opts": [
+   "Clotrimazole vaginal tablets for her alone",
+   "Metronidazole for her and her partner",
+   "Metronidazole for her alone",
+   "Doxycycline for her and her partner",
+   "Clindamycin vaginal cream for her alone"
+  ],
+  "ans": 1,
+  "interp": "ตกขาวฟองเขียวเหลือง ปากมดลูกจุดแดง (strawberry) <b>pH 6.0 + ตัวเคลื่อนไหวรูปลูกแพร์</b> → <b>trichomoniasis</b> → <b>metronidazole 500 mg วันละ 2 ครั้ง 7 วัน + รักษาคู่นอนแม้ไม่มีอาการ</b>",
+  "why": "<i>Trichomonas vaginalis</i> = โปรโตซัวมี flagella ไม่มี cyst ไม่มีไมโตคอนเดรีย (hydrogenosome) → ferredoxin รีดิวซ์ nitro group ของ metronidazole เป็นอนุมูลทำลาย DNA (ปรสิตวิทยา/เภสัช ปี 3) · <b>หญิง: 7 วัน ดีกว่า 2 g ครั้งเดียว</b>; <b>ชาย: 2 g ครั้งเดียว</b>; tinidazole 2 g เป็นทางเลือก · <b>ต้องกิน ยาทาช่องคลอดหายไม่พอ</b> (เชื้อใน urethra/Skene) · ตั้งครรภ์ใช้ขนาดเดิม · wet mount ไว 44–68% → ลบแต่สงสัยส่ง <b>NAAT</b> · <b>ตรวจซ้ำที่ 3 เดือนทุกราย</b> (ติดซ้ำบ่อย) · เพิ่มเสี่ยงติด HIV, คลอดก่อนกำหนด · งดเพศสัมพันธ์จนทั้งคู่หาย · <b>เทียบตกขาว:</b> BV pH > 4.5 clue cell ไม่อักเสบ; candida pH ปกติ คัน ก้อนขาว · (CDC 2021: <b>หญิงใช้ metronidazole 7 วัน และรักษาคู่นอนพร้อมกัน</b>)",
+  "wrong": {
+   "A": "เชื้อรา pH &lt; 4.5 · จะถูกถ้าผู้ป่วยอีกรายคันมาก ตกขาวเป็นก้อนคล้ายนมบูด pH 4.0 KOH พบ pseudohyphae — clotrimazole vaginal tablets for her alone",
+   "C": "คู่นอนเป็นแหล่งติดซ้ำ · จะถูกถ้าผู้ป่วยอีกรายครั้งแรก ตกขาวบางสีเทา กลิ่นคาว pH 5.5 clue cell ไม่มีตัวเคลื่อนไหว — metronidazole for her alone",
+   "D": "Chlamydia · จะถูกถ้าผู้ป่วยอีกรายปากมดลูกมีหนอง เลือดออกง่าย wet mount ไม่มีเชื้อ NAAT บวก Chlamydia — doxycycline for her and her partner",
+   "E": "ทางเลือกของ BV · จะถูกถ้าผู้ป่วยอีกรายเป็น BV clue cell บวก แพ้ metronidazole — clindamycin vaginal cream for her alone"
+  },
+  "trap": "คู่นอนไม่มีอาการ ไม่ต้องรักษา — <b>ชายส่วนใหญ่ไม่มีอาการแต่แพร่ได้</b>",
+  "summary": [
+   "ฟองเขียว + strawberry cervix + pH > 4.5",
+   "หญิง metronidazole 7 วัน",
+   "คู่นอน 2 g ครั้งเดียว",
+   "ยาทาไม่พอ",
+   "wet mount ลบ → NAAT",
+   "ตรวจซ้ำ 3 เดือน",
+   "ตรวจ STI อื่น/HIV"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ B ความมั่นใจสูง — เห็นตัวเชื้อแล้ว ประเด็นคือการรักษาคู่นอน",
+  "mnemonic": "<b>'Tricho = Two people treated'</b>",
+  "guide": "Workowski KA, et al. Sexually Transmitted Infections Treatment Guidelines, 2021 (MMWR Recomm Rep 2021;70(4):1–187) — Trichomoniasis",
+  "variants": [
+   "2 เดือนต่อมาเป็นซ้ำ คู่ไม่ได้กินยา → ติดซ้ำ: metronidazole 7 วันอีกครั้งพร้อมคู่",
+   "กินครบทั้งคู่ ไม่มีเพศสัมพันธ์ใหม่ ยังพบเชื้อ → สงสัยดื้อ: metronidazole หรือ tinidazole 2 g/วัน 7 วัน",
+   "แพ้ metronidazole แบบ anaphylaxis → ไม่มียากลุ่มอื่นที่ได้ผลดี: ปรึกษา desensitize"
+  ],
+  "src": "Unit 2.3.1 Infectious & parasitic · Trichomoniasis → metronidazole for patient and partner · Treatment · ปี 4–5 (OB-GYN) + ปรสิตวิทยา ปี 3",
+  "tags": [
+   "2.3.1 Infectious & parasitic",
+   "2.3.14 Genitourinary",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 95,
+  "stem": "A 45-year-old man is told that a syphilis test done when he donated blood was abnormal. He feels well and recalls no genital sore or rash. He has never been tested or treated for syphilis. He had two partners without using condoms several years ago and has had none since. Vital signs, skin, lymph nodes, and neurologic examination are normal. A chemiluminescence immunoassay for antibodies to <i>Treponema pallidum</i> is reactive twice, but rapid plasma reagin is nonreactive, even after the serum is diluted. HIV antigen–antibody test is negative. Which of the following is the most appropriate next test?",
+  "opts": [
+   "Rapid plasma reagin again in 1 week",
+   "Cerebrospinal fluid examination",
+   "Plasma HIV RNA level",
+   "A different type of treponemal test",
+   "Dark-field examination of a skin scraping"
+  ],
+  "ans": 3,
+  "interp": "<b>Reverse algorithm ขัดกัน: CLIA บวก RPR ลบ</b> (ไม่ใช่ prozone เพราะเจือจางแล้ว) ไม่เคยรักษา → <b>ตัดสินด้วย treponemal test อีกชนิด (เช่น TPPA/TPHA)</b>",
+  "why": "<b>Treponemal (CLIA, TPPA, FTA-ABS)</b> = แอนติบอดีต่อเชื้อ บวกก่อนและ<b>บวกตลอดชีวิต</b>; <b>Nontreponemal (RPR/VDRL)</b> = ต่อ cardiolipin ใช้ติดตาม จางได้เองใน late latent (~25–30%) (ภูมิคุ้มกัน/จุลชีววิทยา ปี 3) · <b>แปลผลเมื่อ CLIA + RPR −:</b> TPPA <b>บวก</b> = เคยติด (รักษาแล้ว/late latent/ต้นมาก) → <b>ไม่เคยรักษา = benzathine penicillin G 3 เข็ม</b>; TPPA <b>ลบ</b> = CLIA บวกลวงน่าจะใช่ ไม่เสี่ยง → ไม่ต้องรักษา · เพิ่งเสี่ยงใน 2–4 สัปดาห์ → ตรวจซ้ำ · <b>prozone:</b> แอนติบอดีมากใน secondary → เจือจาง · RPR บวกลวง: ครรภ์ SLE/APS สูงอายุ มาลาเรีย · CSF เมื่อมีอาการทางประสาทหรือรักษาล้มเหลว (ตา/หูอย่างเดียว ตรวจประสาทปกติ รักษาแบบ neurosyphilis ได้เลย) · TPPA ใช้ดูว่าหายไม่ได้ · (CDC 2024 laboratory recommendations: <b>ผลขัดกันใน reverse algorithm ให้ทำ TPPA เป็นตัวตัดสิน</b>)",
+  "wrong": {
+   "A": "1 สัปดาห์ไม่เปลี่ยน ไม่มีเสี่ยงใหม่ · จะถูกถ้าผู้ป่วยอีกรายมีแผลที่องคชาต 3 วัน ได้ benzathine penicillin G แล้ว ซีโรโลยีครั้งแรกยังลบ ต้องการยืนยันการวินิจฉัย — rapid plasma reagin again in 1 week",
+   "B": "ไม่มีอาการประสาท · จะถูกถ้าผู้ป่วยอีกราย RPR 1:64 เส้นประสาทหน้าอ่อนแรง เดินเซ — cerebrospinal fluid examination",
+   "C": "ไม่ได้เสี่ยงใหม่ Ag/Ab ลบพอ · จะถูกถ้าผู้ป่วยอีกรายไข้ ผื่น เจ็บคอ 12 วันหลังเพศสัมพันธ์เสี่ยง Ag/Ab ยังลบ — plasma HIV RNA level",
+   "E": "ต้องมีแผลที่มีเชื้อ · จะถูกถ้าผู้ป่วยอีกรายมีแผลแข็งไม่เจ็บ น้ำเหลืองซึม ซีโรโลยียังลบ — dark-field examination of a skin scraping"
+  },
+  "trap": "RPR ลบ = ไม่เป็น syphilis — <b>late latent ที่ไม่เคยรักษา RPR จางเองได้ ต้องพิสูจน์ด้วย treponemal ตัวที่สอง</b>",
+  "summary": [
+   "CLIA+ RPR− → TPPA",
+   "TPPA+ ไม่เคยรักษา → 3 เข็ม",
+   "TPPA− เสี่ยงต่ำ → บวกลวง",
+   "treponemal บวกตลอดชีวิต",
+   "RPR ใช้ติดตาม",
+   "prozone → เจือจาง",
+   "CSF เมื่อมีอาการทางประสาท"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ D ความมั่นใจสูง — ผลตัวที่สองแยกรักษา/ไม่รักษาทันที",
+  "mnemonic": "<b>'CLIA เถียง RPR ให้ TPPA เป็นกรรมการ'</b>",
+  "guide": "Papp JR, et al. CDC Laboratory Recommendations for Syphilis Testing, United States, 2024 (MMWR Recomm Rep 2024;73(1):1–32); Workowski KA, et al. STI Treatment Guidelines, 2021",
+  "variants": [
+   "TPPA บวก มีบันทึกฉีดยา 3 เข็มครบเมื่อ 6 ปีก่อน → ไม่ต้องรักษาซ้ำ",
+   "RPR 1:2 treponemal ลบทั้งสองชนิด หญิง SLE → biologic false positive",
+   "RPR 1:64 ตามัวจาก uveitis ตรวจประสาทปกติ → ocular syphilis: penicillin G IV 10–14 วัน ไม่ต้องรอเจาะ CSF"
+  ],
+  "src": "Unit 2.3.1 Infectious & parasitic · Discordant reverse-sequence syphilis screening → second treponemal test · Lab/Investigation · ปี 4–5 (Med) + ภูมิคุ้มกันวิทยา ปี 3",
+  "tags": [
+   "2.3.1 Infectious & parasitic",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 96,
+  "stem": "A 37-year-old man has had fever and a painful, rapidly growing lump in his neck for 5 days. He was diagnosed with HIV infection and lymph node tuberculosis 6 weeks ago. Isoniazid, rifampin, pyrazinamide, and ethambutol were started then, and his fever and nodes improved. Antiretroviral therapy was added 18 days ago. He has taken every dose. Temperature is 38.9°C, pulse 108/min, and blood pressure 118/74 mmHg. A 6-cm, hot, tender node mass on the left presses on the trachea and makes swallowing difficult; he is alert with no neck stiffness. CD4+ T-cell count has risen from 38 to 124/mm³, and viral load has dropped from 310,000 to 900 copies/mL. The original isolate is susceptible to all first-line drugs, and new cultures show no other organism. Which of the following is the most appropriate management?",
+  "opts": [
+   "Stop antiretroviral therapy for 2 months",
+   "Stop tuberculosis drugs and observe",
+   "Change to drugs for resistant tuberculosis",
+   "Add prednisolone and continue all drugs",
+   "Add azithromycin and extra ethambutol"
+  ],
+  "ans": 3,
+  "interp": "วัณโรคดีขึ้นแล้ว → เริ่ม ART 18 วัน <b>CD4 ขึ้น VL ลง แต่ต่อมอักเสบแย่ลง</b> เชื้อไวต่อยา กินยาครบ = <b>paradoxical TB-IRIS</b> กดหลอดลม/กลืนลำบาก → <b>prednisolone + ให้ ART และยาวัณโรคต่อ</b>",
+  "why": "ภูมิฟื้น → Th1 กลับมาตอบสนองต่อแอนติเจนวัณโรคที่ค้าง → IFN-γ/TNF พุ่ง (ภูมิคุ้มกัน ปี 3) · <b>paradoxical</b> (วินิจฉัยวัณโรคก่อน ART) vs <b>unmasking</b> (โผล่หลัง ART) · มักใน 3 เดือน (กลาง ~2–4 สัปดาห์) · เสี่ยง: CD4 &lt; 100 VL สูง เริ่ม ART เร็ว วัณโรคกระจาย · <b>เป็นการวินิจฉัยหลังตัด:</b> ดื้อยา, ไม่กินยา, เชื้ออื่น (MAC, crypto), แพ้ยา, lymphoma · <b>รักษา:</b> เบา = NSAID ± ดูดหนอง; ปานกลาง–รุนแรง = <b>prednisone 1.5 mg/kg/วัน 2 สัปดาห์ แล้ว 0.75 mg/kg 2 สัปดาห์</b> · <b>หยุด ART เฉพาะคุกคามชีวิต (มักเป็น CNS)</b> · ป้องกันในกลุ่มเสี่ยงสูง: prednisone 40 mg 2 สัปดาห์ → 20 mg 2 สัปดาห์ (PredART) ในผู้ CD4 ≤ 100 · rifampicin ลดระดับ prednisolone; DTG ต้องวันละ 2 ครั้ง · ห้ามให้ steroid ใน Kaposi · (NIH OI guidelines: <b>TB-IRIS ให้ ART และยาวัณโรคต่อ ใช้ corticosteroid เมื่ออาการมาก</b>)",
+  "wrong": {
+   "A": "ART กำลังได้ผล หยุดแล้วเสี่ยง OI/ดื้อ · จะถูกถ้าผู้ป่วยอีกรายวัณโรคเยื่อหุ้มสมอง หลัง ART 10 วันซึมลึก สมองบวมคุกคามชีวิตแม้ได้ dexamethasone — stop antiretroviral therapy ชั่วคราว",
+   "B": "เชื้อยังมีชีวิต หยุดแล้วลุกลาม/ดื้อยา · จะถูกถ้าผู้ป่วยอีกรายกิน HRZE 3 สัปดาห์ คลื่นไส้ ตัวเหลือง ALT 420 วัณโรคไม่รุนแรง — stop tuberculosis drugs and observe (แล้วใส่กลับทีละตัว)",
+   "C": "เชื้อไวต่อยาทั้งหมด กินครบ · จะถูกถ้าผู้ป่วยอีกรายต่อมโตขึ้นระหว่างรักษา Xpert พบ rifampicin resistance — change to drugs for resistant tuberculosis",
+   "E": "เพาะไม่พบ MAC · จะถูกถ้าผู้ป่วยอีกราย CD4 12 เลือดขึ้น M. avium ระหว่างกินยาวัณโรค — add azithromycin and extra ethambutol (ให้รวมเป็นขนาดมาตรฐาน)"
+  },
+  "trap": "แย่ลงระหว่างรักษา = ยาไม่ได้ผล — <b>CD4 ขึ้น VL ลง เชื้อไว = ภูมิฟื้น ไม่ใช่ล้มเหลว</b>",
+  "summary": [
+   "paradoxical vs unmasking",
+   "ตัดดื้อยา/เชื้ออื่นก่อน",
+   "ให้ ART + ยาวัณโรคต่อ",
+   "prednisone 1.5 → 0.75 mg/kg",
+   "เบา: NSAID/ดูดหนอง",
+   "CNS อันตรายสุด",
+   "กันด้วย prednisone เมื่อ CD4 ≤ 100"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ D ความมั่นใจสูง — กดหลอดลมทำให้เข้าเกณฑ์ steroid ชัด",
+  "mnemonic": "<b>'IRIS = Immune Rises, Infection Seems worse → Steroid ไม่ใช่ Stop'</b>",
+  "guide": "NIH/CDC/IDSA. Opportunistic Infections Guidelines: Mycobacterium tuberculosis (TB-IRIS); Meintjes G, et al. Prednisone for the Prevention of Paradoxical TB-IRIS (N Engl J Med 2018;379:1915–25)",
+  "variants": [
+   "เริ่ม ART 3 สัปดาห์ ไม่เคยเป็นวัณโรค ไข้สูง ต่อมโต Xpert บวก → unmasking TB-IRIS: เริ่ม HRZE + ART ต่อ",
+   "ต่อมนุ่มเป็นหนอง ไม่กดอะไร ไข้ต่ำ → NSAID + ดูดหนองด้วยเข็ม",
+   "หยุด prednisone แล้วบวมกลับ → ลดช้าลง ทบทวนเชื้อดื้อยา/lymphoma"
+  ],
+  "src": "Unit 2.3.1 Infectious & parasitic · Paradoxical tuberculosis-associated IRIS → prednisolone, continue ART and TB drugs · Treatment · ปี 4–5 (Med ID) + ภูมิคุ้มกันวิทยา ปี 3",
+  "tags": [
+   "2.3.1 Infectious & parasitic",
+   "2.3.3 Blood & immune",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 97,
+  "stem": "A 20-month-old boy is brought to the clinic because he has had fever for 4 days and has refused food since yesterday. He drools and cries when he is offered a cup. He goes to day care. His mother had a \"cold sore\" on her lip last week. Temperature is 39.0°C, pulse 136/min, and respirations 30/min. He is irritable but alert, and his mouth is still moist. The gums are red, swollen, and bleed when touched. There are many small blisters and shallow ulcers on the gums, the front of the tongue, and the inside of the lips, and a few blisters on the skin of the chin. The glands under the jaw are enlarged and tender. The palms, soles, and buttocks are clear. Which of the following is the most likely diagnosis?",
+  "opts": [
+   "Primary herpetic gingivostomatitis",
+   "Herpangina",
+   "Hand, foot, and mouth disease",
+   "Acute necrotizing ulcerative gingivitis",
+   "Oral candidiasis"
+  ],
+  "ans": 0,
+  "interp": "เด็กเล็กไข้สูง + <b>เหงือกบวมแดงเลือดออกง่าย + แผลด้านหน้าปาก ริมฝีปาก คาง</b> + ต่อมใต้คางโต + แม่เป็นเริมที่ปาก → <b>primary herpetic gingivostomatitis (HSV-1)</b>",
+  "why": "HSV-1 ติดครั้งแรก → ไปตาม axon แฝงใน <b>trigeminal ganglion</b> (LAT) → กลับเป็น herpes labialis (ไวรัสวิทยา ปี 3) · <b>ตำแหน่งแยกโรค: HSV = ด้านหน้า + เหงือก; herpangina = เพดานอ่อน/ทอนซิลด้านหลัง ไม่มีเหงือกอักเสบ; HFMD = ปาก + มือ เท้า ก้น</b> · ไข้ 3–7 วัน หายใน 10–14 วัน · ปัญหาหลัก = <b>ขาดน้ำ</b>: น้ำเย็น ยาแก้ปวดก่อนมื้อ · <b>acyclovir 15 mg/kg (สูงสุด 200 mg) วันละ 5 ครั้ง 7 วัน เมื่อเริ่มใน 72–96 ชม.แรก</b> หรือภูมิต่ำ · <b>ห้าม topical benzocaine/viscous lidocaine ในเด็กเล็ก</b> (methemoglobinemia, ชัก) · แทรกซ้อน: herpetic whitlow (ดูดนิ้ว), eczema herpeticum, keratitis · Tzanck: multinucleated giant cell; ยืนยัน PCR · หยุดเนิร์สเซอรีจนน้ำลายไม่ไหล (คุมไม่ได้) · (AAP Red Book: <b>gingivostomatitis ที่มาเร็วให้ acyclovir กินช่วยลดไข้ แผล และการแพร่เชื้อ</b>)",
+  "wrong": {
+   "B": "แผลอยู่เพดานอ่อน/ทอนซิล เหงือกปกติ · จะถูกถ้าผู้ป่วยอีกรายไข้สูง 1 วัน แผลเล็กขอบแดงที่เพดานอ่อนและเสาทอนซิล เหงือกปกติ — herpangina",
+   "C": "ต้องมีผื่นมือ เท้า ก้น · จะถูกถ้าผู้ป่วยอีกรายไข้ต่ำ แผลกระพุ้งแก้ม ตุ่มน้ำรูปรีที่ฝ่ามือและก้น — hand, foot, and mouth disease",
+   "D": "วัยรุ่น/ผู้ใหญ่ ขอบเหงือกเน่า กลิ่นเหม็น · จะถูกถ้าผู้ป่วยอีกรายอายุ 22 สูบบุหรี่ เหงือกระหว่างฟันเป็นแผลกร่อน มีเยื่อเทา กลิ่นเหม็น — acute necrotizing ulcerative gingivitis",
+   "E": "แผ่นขาวขูดออก ไม่มีไข้สูง · จะถูกถ้าผู้ป่วยอีกรายทารก 2 เดือน แผ่นขาวที่ลิ้นและกระพุ้งแก้ม ขูดออกเห็นพื้นแดง — oral candidiasis"
+  },
+  "trap": "แผลในปากเด็กเนิร์สเซอรี = enterovirus — <b>ดูเหงือก: บวมแดงเลือดออก = HSV</b>",
+  "summary": [
+   "เหงือก + ด้านหน้าปาก = HSV-1",
+   "เพดานอ่อน = herpangina",
+   "มือ เท้า ก้น = HFMD",
+   "ระวังขาดน้ำ",
+   "acyclovir ≤ 72–96 ชม.",
+   "ห้าม benzocaine",
+   "แฝง trigeminal ganglion"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ A ความมั่นใจสูง — เหงือกบวมแดงเลือดออกไม่ใช่ลักษณะของ enterovirus และมือ เท้า ก้นไม่มีผื่น",
+  "mnemonic": "<b>'Herpes: หน้าปาก + เหงือก; herpAngina: A = ด้านหลัง (Arch)'</b>",
+  "guide": "AAP Red Book 2024–2027: Herpes Simplex; Nelson Textbook of Pediatrics, 22nd ed., บท Herpes Simplex Virus",
+  "variants": [
+   "ไม่ปัสสาวะ 10 ชม. ปากแห้ง กลืนไม่ได้ → รับไว้ให้สารน้ำ IV + acyclovir IV",
+   "ปลายนิ้วชี้บวมแดงมีตุ่มน้ำหลังดูดนิ้ว → herpetic whitlow: ไม่กรีด ให้ acyclovir",
+   "เด็กมี atopic dermatitis ตุ่มน้ำกลมเท่ากันลามทั่วหน้า ไข้ → eczema herpeticum: acyclovir ทันที"
+  ],
+  "src": "Unit 2.3.1 Infectious & parasitic · Primary herpetic gingivostomatitis · Diagnosis · ปี 4–5 (Ped) + ไวรัสวิทยา ปี 3",
+  "tags": [
+   "2.3.1 Infectious & parasitic",
+   "2.3.11 Digestive",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 98,
+  "stem": "A 24-year-old wrestler returns because a painful boil on his thigh has become larger. Five days ago, the boil was opened and drained, and cephalexin was prescribed; he has taken every dose. Two of his teammates have had similar boils this month. Temperature is 37.8°C, pulse 88/min, and blood pressure 124/76 mmHg. There is a 5-cm, warm, tender, fluctuant swelling with surrounding redness. The pus taken at the first visit grew gram-positive cocci in clusters that are coagulase positive. The isolate is resistant to cefoxitin and susceptible to trimethoprim–sulfamethoxazole, doxycycline, and vancomycin. Which of the following mechanisms best explains why cephalexin failed?",
+  "opts": [
+   "An enzyme that opens the beta-lactam ring",
+   "A pump that removes the drug from the cell",
+   "A changed target in the cell-wall side chain",
+   "Loss of channels in the outer membrane",
+   "A binding protein with low drug affinity"
+  ],
+  "ans": 4,
+  "interp": "ระบาดในทีมนักกีฬา <i>S. aureus</i> <b>ดื้อ cefoxitin = MRSA (community-associated)</b> → <b><i>mecA</i> สร้าง PBP2a ที่ beta-lactam จับไม่ติด</b> จึงดื้อ cephalexin และ beta-lactam เกือบทุกตัว",
+  "why": "beta-lactam จับ <b>PBP (transpeptidase)</b> → หยุดเชื่อม peptidoglycan; <b>PBP2a ยังเชื่อมได้แม้มียา</b> (จุลชีววิทยา/เภสัช ปี 3) · ยกเว้น <b>ceftaroline/ceftobiprole</b> จับ PBP2a ได้ · cefoxitin ใช้ตรวจ <i>mecA</i> แทน methicillin · <b>กลไกดื้อ:</b> penicillinase (S. aureus > 90% ดื้อ penicillin → ใช้ cloxacillin); ESBL/AmpC/carbapenemase = enzyme; VRE/VRSA = <b>D-Ala–D-Lac</b>; pneumococcus ดื้อ penicillin = PBP เปลี่ยน; tetracycline = pump/ปกป้อง ribosome; macrolide = methylate 23S (<b>D-test</b>); <i>Pseudomonas</i> ดื้อ imipenem = porin OprD · CA-MRSA มี <b>PVL</b> ฝีซ้ำ ปอดเนื้อตาย · <b>รักษาฝี: กรีดระบายซ้ำ + TMP-SMX หรือ doxycycline 5–7 วัน</b>; รุนแรง → vancomycin · ไม่ใช้ของร่วมกัน ปิดแผล · (IDSA 2011/2014: <b>ฝีเป็นหนองใช้การระบายเป็นหลัก และเลือกยาที่ครอบคลุม MRSA เมื่อยาเดิมล้มเหลว</b>)",
+  "wrong": {
+   "A": "cephalexin ทน penicillinase ของ staph · จะถูกถ้าผู้ป่วยอีกรายกรวยไตอักเสบ ceftriaxone ไม่ได้ผล E. coli ดื้อ cephalosporin แต่ไวเมื่อเติม clavulanate — an enzyme that opens the beta-lactam ring",
+   "B": "กลไกของ tetracycline/FQ · จะถูกถ้าผู้ป่วยอีกรายฝี S. aureus มียีน tetK รักษาด้วย tetracycline แล้วไม่ดีขึ้น — a pump that removes the drug from the cell",
+   "C": "ดื้อ glycopeptide และ isolate นี้ไวต่อ vancomycin · จะถูกถ้าผู้ป่วยอีกราย Enterococcus faecium ในเลือด ดื้อ vancomycin มี vanA — a changed target in the cell-wall side chain",
+   "D": "gram-positive ไม่มี outer membrane · จะถูกถ้าผู้ป่วยอีกราย Pseudomonas ดื้อ imipenem แต่ไวต่อ cefepime ขาด OprD — loss of channels in the outer membrane"
+  },
+  "trap": "ดื้อ beta-lactam = beta-lactamase เติม clavulanate ก็พอ — <b>MRSA เปลี่ยนเป้าหมาย ตัวยับยั้งเอนไซม์ช่วยไม่ได้</b>",
+  "summary": [
+   "mecA → PBP2a",
+   "cefoxitin ดื้อ = MRSA",
+   "ceftaroline ยังจับได้",
+   "VRE = D-Ala–D-Lac",
+   "ฝี: ระบาย + TMP-SMX/doxy",
+   "D-test ก่อนใช้ clindamycin",
+   "CA-MRSA: PVL"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ E ความมั่นใจสูง — ผล cefoxitin ระบุกลไกตรงตัว",
+  "mnemonic": "<b>'MecA Makes A bad binder (PBP2a)'</b>",
+  "guide": "Liu C, et al. IDSA Clinical Practice Guidelines for MRSA Infections (Clin Infect Dis 2011;52:e18–55); Stevens DL, et al. IDSA SSTI 2014 Update; CLSI M100 Performance Standards for Antimicrobial Susceptibility Testing",
+  "variants": [
+   "ไข้หวัดใหญ่แล้วปอดอักเสบมีโพรง ไอเป็นเลือด ช็อก → CA-MRSA necrotizing pneumonia: linezolid หรือ vancomycin",
+   "erythromycin ดื้อ clindamycin ไว D-test บวก → อย่าใช้ clindamycin",
+   "ฝี 1.5 ซม. ครั้งแรก ไม่มีไข้ ไม่มี cellulitis → กรีดระบายอย่างเดียวก็พอได้"
+  ],
+  "src": "Unit 2.3.1 Infectious & parasitic · MRSA resistance (mecA, PBP2a) · Pathophysiology · ปี 4–5 (Med / Sx) + จุลชีววิทยา/เภสัช ปี 3",
+  "tags": [
+   "2.3.1 Infectious & parasitic",
+   "2.3.12 Skin & subcutaneous",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 99,
+  "stem": "A 43-year-old man with cavitary pulmonary tuberculosis is called back to the clinic because of a laboratory result. He began isoniazid, rifampin, pyrazinamide, and ethambutol 10 days ago and has no side effects. He has never been treated for tuberculosis before, and his HIV test is negative. Temperature is 37.4°C, pulse 86/min, and blood pressure 118/72 mmHg. He coughs less than before. Alanine aminotransferase and creatinine are normal, and QTc interval is 410 ms. Molecular testing of his sputum shows a <i>katG</i> mutation that causes high-level isoniazid resistance. No mutation for resistance to rifampin, pyrazinamide, or fluoroquinolones is found. Which of the following is the most appropriate regimen now?",
+  "opts": [
+   "Isoniazid, rifampin, and ethambutol",
+   "Isoniazid, rifampin, pyrazinamide, and streptomycin",
+   "Rifampin, ethambutol, pyrazinamide, and levofloxacin",
+   "Bedaquiline, pretomanid, linezolid, and moxifloxacin",
+   "Rifampin and ethambutol"
+  ],
+  "ans": 2,
+  "interp": "วัณโรคปอดมีโพรง <b>ดื้อ isoniazid อย่างเดียว (Hr-TB) ไวต่อ rifampicin และ FQ</b> → <b>6 เดือน rifampicin + ethambutol + pyrazinamide + levofloxacin</b>",
+  "why": "isoniazid เป็น prodrug ต้องให้ <b>KatG กระตุ้น</b> แล้วยับยั้ง InhA → mycolic acid; <b>katG กลายพันธุ์ = ดื้อระดับสูง; inhA promoter = ดื้อระดับต่ำ (และดื้อ ethionamide)</b> (เภสัช/จุลชีววิทยา ปี 3) · <b>ถ้าปล่อย HRZE ตามเดิม ช่วงต่อเนื่องจะเหลือ rifampicin เกือบเดี่ยว → ดื้อเพิ่มเป็น MDR</b> · เติม FQ เพิ่มความสำเร็จ; <b>ไม่เติมยาฉีด</b> · <b>ต้องยืนยันว่าไวต่อ rifampicin และ FQ ก่อน</b> · Xpert MTB/RIF บอกแค่ rifampicin → ไวต่อ rifampicin ไม่ได้แปลว่าไวต่อ INH จึงต้องส่ง LPA/DST · <b>MDR/RR-TB:</b> BPaLM 6 เดือน (อายุ ≥ 14 ไม่ตั้งครรภ์) หรือ BDLLfxC (WHO 2025) · ติดตาม QTc, ปวดเอ็น, น้ำตาล, เพาะเสมหะทุกเดือน · ผู้สัมผัส: 4R แทน INH · (WHO 2025: <b>Hr-TB ใช้ (H)REZ + levofloxacin 6 เดือน ไม่แนะนำ streptomycin</b>)",
+  "wrong": {
+   "A": "INH ไม่ออกฤทธิ์ เหลือยาได้ผล 2 ตัวขณะเชื้อยังมาก · จะถูกถ้าผู้ป่วยอีกรายเชื้อไวต่อยาทุกตัว มีตับแข็งที่ยังชดเชยได้ ต้องเลี่ยง pyrazinamide — isoniazid, rifampin, and ethambutol (2HRE/7HR)",
+   "B": "ไม่มีสถานการณ์ใดที่เติม streptomycin ใน Hr-TB เป็นตัวเลือกแรกในปัจจุบัน เพราะไม่เพิ่มการหาย มีพิษต่อหู/ไต และ WHO ไม่แนะนำ",
+   "D": "สำหรับดื้อ rifampicin · จะถูกถ้าผู้ป่วยอีกรายอายุ 30 ดื้อทั้ง rifampicin และ isoniazid ไวต่อ FQ ไม่เคยได้ยาเหล่านี้ — bedaquiline, pretomanid, linezolid, and moxifloxacin",
+   "E": "ไม่มีสถานการณ์ใดที่ rifampicin คู่ ethambutol เป็นสูตรเริ่มที่ดีที่สุดของวัณโรคปอดมีโพรง เพราะเชื้อมาก ยาได้ผลน้อย เสี่ยงดื้อ rifampicin"
+  },
+  "trap": "Xpert บอกไวต่อ rifampicin = ใช้สูตรมาตรฐานได้เลย — <b>ต้องรู้ผล isoniazid ด้วย</b>",
+  "summary": [
+   "Hr-TB = REZ + levofloxacin 6 เดือน",
+   "katG สูง / inhA ต่ำ",
+   "ยืนยันไว RIF + FQ ก่อน",
+   "ไม่เติมยาฉีด",
+   "MDR → BPaLM",
+   "เฝ้า QTc",
+   "ผู้สัมผัส: 4R"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ C ความมั่นใจสูง — ตรงคำแนะนำ WHO และไม่มีข้อห้าม FQ",
+  "mnemonic": "<b>'H หาย L เข้า: HRZE → L-RZE'</b>",
+  "guide": "WHO. WHO consolidated guidelines on tuberculosis, Module 4: treatment and care (2025) — rifampicin-susceptible, isoniazid-resistant TB",
+  "variants": [
+   "ตรวจซ้ำพบดื้อ levofloxacin ด้วย → 6 เดือน REZ โดยไม่มี FQ ปรึกษาผู้เชี่ยวชาญ",
+   "ปวดเอ็นร้อยหวายหลังเริ่ม levofloxacin 3 สัปดาห์ → หยุด FQ เสี่ยงเอ็นขาด",
+   "ผล inhA promoter กลายพันธุ์อย่างเดียว → ดื้อระดับต่ำ: ยังใช้สูตรมี levofloxacin และอาจใช้ INH ขนาดสูง"
+  ],
+  "src": "Unit 2.3.1 Infectious & parasitic · Isoniazid-resistant, rifampicin-susceptible tuberculosis → REZ plus levofloxacin · Treatment · ปี 4–5 (Med Pulm) + เภสัชวิทยา ปี 3",
+  "tags": [
+   "2.3.1 Infectious & parasitic",
+   "2.3.10 Respiratory",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 100,
+  "stem": "A 34-year-old man has had purple spots on his skin for 3 months. They began on his legs and now involve his nose and chest; they do not hurt or itch. He has also noticed swelling of his left leg. He has HIV infection and has missed follow-up for 2 years. Temperature is 36.9°C, and other vital signs are normal. There are about 20 oval, violet plaques and nodules, 0.5 to 2 cm in diameter, some following the skin lines of the back, and a flat purple patch on the hard palate. CD4+ T-cell count is 96/mm³. Biopsy of a nodule shows spindle-shaped cells, slit-like spaces containing red cells, and hemosiderin. Warthin–Starry stain is negative. Which of the following is the most likely diagnosis?",
+  "opts": [
+   "Bacillary angiomatosis",
+   "Kaposi sarcoma",
+   "Pyogenic granuloma",
+   "Secondary syphilis",
+   "Talaromycosis"
+  ],
+  "ans": 1,
+  "interp": "HIV CD4 96 ปื้น/ก้อนสีม่วงไม่เจ็บ รวมเพดานปาก ขาบวม + <b>spindle cell + ช่องเลือดเป็นร่อง + เม็ดเลือดแดงรั่ว</b> Warthin–Starry ลบ → <b>Kaposi sarcoma (HHV-8)</b>",
+  "why": "<b>HHV-8 (KSHV)</b> ติด endothelium → LANA กด p53/Rb, viral GPCR กระตุ้น VEGF; HIV Tat ส่งเสริม (พยาธิ/ไวรัสวิทยา ปี 3) · ยืนยันด้วย LANA-1 · <b>ประเมินอวัยวะภายในเมื่อมีอาการ:</b> ปอด (ไอเป็นเลือด น้ำในช่องปอดมีเลือด), ทางเดินอาหาร (เลือดออก) · <b>รักษา: เริ่ม ART ทุกราย</b> (ระยะจำกัดยุบเองได้); กระจาย/อวัยวะภายใน/บวมมาก → <b>liposomal doxorubicin</b> หรือ paclitaxel · <b>ห้าม corticosteroid</b> → ลุกลาม · HHV-8 ก่อโรคอื่น: primary effusion lymphoma, multicentric Castleman · <b>แยก bacillary angiomatosis:</b> ตุ่มแดงคล้ายเชอร์รี ไข้ neutrophil และแบคทีเรียติด Warthin–Starry → doxycycline/erythromycin · KS-IRIS ได้หลัง ART · ชนิดอื่น: classic (ชายสูงอายุเมดิเตอร์เรเนียน), endemic แอฟริกา, หลังปลูกถ่าย → ลดยากดภูมิ/เปลี่ยนเป็น sirolimus · (NIH OI guidelines/HHV-8: <b>ART เป็นพื้นฐานของการรักษา KS ทุกราย เพิ่มเคมีบำบัดเมื่อโรคลุกลาม</b>)",
+  "wrong": {
+   "A": "เจ็บ แดงเลือดออกง่าย Warthin–Starry บวก · จะถูกถ้าผู้ป่วยอีกรายเลี้ยงลูกแมว ไข้ ตุ่มแดงสดเจ็บ ชิ้นเนื้อมี neutrophil และแบคทีเรียย้อมเงินติด — bacillary angiomatosis",
+   "C": "ก้อนเดี่ยวโตเร็วเลือดออก · จะถูกถ้าผู้ป่วยอีกรายตุ่มแดงเดี่ยวที่นิ้วหลังบาดเจ็บ โตใน 2 สัปดาห์ เลือดออกง่าย ชิ้นเนื้อเป็น lobular capillary — pyogenic granuloma",
+   "D": "ผื่นแดงน้ำตาลมีขุย ฝ่ามือ RPR สูง · จะถูกถ้าผู้ป่วยอีกรายผื่นแดงน้ำตาลทั่วตัวและฝ่ามือ 2 สัปดาห์ condyloma lata RPR 1:128 ชิ้นเนื้อ plasma cell เด่น — secondary syphilis",
+   "E": "ตุ่มบุ๋มกลาง ไข้ ยีสต์มีผนังกั้น · จะถูกถ้าผู้ป่วยอีกรายไข้ ผอม ตุ่มบุ๋มกลางที่หน้า ชิ้นเนื้อพบยีสต์มี septum กลาง — talaromycosis"
+  },
+  "trap": "ก้อนสีม่วงใน HIV = KS ทุกครั้งไม่ต้องตัดชิ้นเนื้อ — <b>bacillary angiomatosis เหมือนกันมากแต่หายด้วยยาปฏิชีวนะ</b>",
+  "summary": [
+   "HHV-8 + spindle cell + slit",
+   "ปาก/ขาบวม",
+   "ART ทุกราย",
+   "ลุกลาม → liposomal doxorubicin",
+   "ห้าม steroid",
+   "Warthin–Starry + = Bartonella",
+   "PEL, Castleman ก็ HHV-8"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ B ความมั่นใจสูง — ชิ้นเนื้อและย้อมเงินลบแยกคู่เหมือนได้",
+  "mnemonic": "<b>'KS: Ka-posi 8 (HHV-8), Slits & Spindles, no Steroids'</b>",
+  "guide": "NIH/CDC/IDSA. Opportunistic Infections Guidelines: Human Herpesvirus-8 Disease; Robbins & Cotran Pathologic Basis of Disease, 10th ed., บท Blood Vessels",
+  "variants": [
+   "ไอเป็นเลือด CXR ปื้นรอบขั้วปอด หลอดลมเห็นปื้นม่วง → pulmonary KS: ART + liposomal doxorubicin ไม่ตัดชิ้นเนื้อหลอดลม",
+   "HIV CD4 ต่ำ น้ำในช่องเยื่อหุ้มปอดไม่มีก้อน พบเซลล์ lymphoma ขนาดใหญ่ HHV-8 บวก → primary effusion lymphoma: ART + เคมีบำบัด",
+   "เริ่ม ART 4 สัปดาห์ รอยโรคบวมขึ้นเร็ว → KS-IRIS: ART ต่อ พิจารณาเคมีบำบัด ไม่ใช้ steroid"
+  ],
+  "src": "Unit 2.3.1 Infectious & parasitic · AIDS-related Kaposi sarcoma · Diagnosis · ปี 4–5 (Med ID / Derm) + พยาธิวิทยา ปี 3",
+  "tags": [
+   "2.3.1 Infectious & parasitic",
+   "2.3.2 Neoplasm",
+   "2.3.12 Skin & subcutaneous",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ }
+]
