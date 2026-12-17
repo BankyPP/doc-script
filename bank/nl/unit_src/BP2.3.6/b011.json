@@ -1,0 +1,450 @@
+[
+ {
+  "n": 101,
+  "stem": "A 61-year-old man has fallen 12 times in the past year, mostly after standing up. His blood pressure is 148/86 mm Hg lying down and 96/58 mm Hg after 3 minutes of standing, with a pulse that rises by only 4 beats. He lost erections 5 years ago and now has trouble emptying his bladder. For 2 years he has been slow and stiff on both sides. His speech is slurred, he walks with a wide base, and his wife hears a harsh, high-pitched sound when he breathes in during sleep. Levodopa 1,000 mg a day for 3 months has not helped. His memory is good. Which of the following is the most likely diagnosis?",
+  "opts": [
+   "Multiple system atrophy",
+   "Parkinson disease",
+   "Progressive supranuclear palsy",
+   "Normal pressure hydrocephalus",
+   "Diabetic autonomic neuropathy"
+  ],
+  "ans": 0,
+  "interp": "<b>autonomic failure เด่น (OH ชีพจรไม่ขึ้น, ปัสสาวะค้าง, ED) + parkinsonism ไม่ตอบ levodopa + cerebellar + stridor ขณะหลับ</b> → <b>multiple system atrophy (MSA)</b>",
+  "why": "<b>พยาธิ (ปี 3):</b> α-synuclein ใน <b>oligodendrocyte (glial cytoplasmic inclusion)</b> — PD/DLB อยู่ใน neuron · <b>แบบ:</b> <b>MSA-P</b> (parkinsonism), <b>MSA-C</b> (cerebellar; 'hot cross bun' ที่ pons) · <b>เกณฑ์ MDS 2022:</b> เริ่ม > 30 ปี + <b>autonomic failure (OH ≥ 20/10 ใน 3 นาที, ปัสสาวะค้าง ≥ 100 mL, urge incontinence)</b> + parkinsonism ตอบ levodopa แย่ หรือ cerebellar · <b>neurogenic OH: ΔHR/ΔSBP &lt; 0.5</b> — ในโจทย์ 4/52 ≈ 0.08 · <b>parkinsonism-plus:</b> <table><tr><th>โรค</th><th>เบาะแส</th></tr><tr><td><b>MSA</b></td><td>autonomic, stridor, คอก้มมาก</td></tr><tr><td><b>PSP</b></td><td>มองลงไม่ได้ ล้มหงายหลังปีแรก</td></tr><tr><td><b>CBD</b></td><td>แขนข้างเดียว apraxia alien limb</td></tr><tr><td><b>DLB</b></td><td>ภาพหลอน แกว่ง</td></tr></table> · <b>ดูแล:</b> OH — น้ำ เกลือ ถุงน่อง/รัดท้อง หัวสูง 30° → <b>midodrine, droxidopa, fludrocortisone</b> (ระวัง supine HT); CIC; <b>stridor → PSG + CPAP (เสี่ยงตายกะทันหัน)</b>; กายภาพ · มัธยฐานชีวิต ~6–10 ปี",
+  "wrong": {
+   "B": "ตอบ levodopa ดี เริ่มข้างเดียว autonomic มาช้า · จะถูกถ้าผู้ป่วยอีกรายมือขวาสั่นขณะพักและเคลื่อนไหวช้าข้างเดียว 3 ปี ดมกลิ่นไม่ได้ levodopa แล้วคล่องขึ้นมาก ไม่มีหน้ามืด — Parkinson disease",
+   "C": "ตาและการล้มหงายนำ ไม่มี OH เด่น · จะถูกถ้าผู้ป่วยอีกรายล้มหงายหลังตั้งแต่ปีแรก มองลงไม่ได้ คอแหงน หน้าตาตื่น BP ยืนปกติ — progressive supranuclear palsy",
+   "D": "ไม่อธิบาย OH/stridor · จะถูกถ้าผู้ป่วยอีกรายเดินเท้าติดพื้น ปัสสาวะราด คิดช้า ventricle โต เดินดีขึ้นหลังระบาย CSF 40 mL — normal pressure hydrocephalus",
+   "E": "ไม่มีเบาหวาน และไม่ให้ parkinsonism · จะถูกถ้าผู้ป่วยอีกรายเบาหวาน 20 ปี หน้ามืดเมื่อยืน อิ่มเร็ว เท้าชา ไม่แข็ง ไม่เดินเซกว้าง — diabetic autonomic neuropathy"
+  },
+  "trap": "ตัวแข็งช้า = Parkinson เพิ่ม levodopa ต่อ — <b>ไม่ตอบยา + OH + ปัสสาวะค้าง = MSA (levodopa ทำ OH แย่)</b>",
+  "summary": [
+   "GCI ใน oligodendrocyte",
+   "autonomic + parkinson/cerebellar",
+   "levodopa ไม่ตอบ",
+   "ΔHR/ΔSBP &lt; 0.5",
+   "stridor → CPAP",
+   "midodrine/droxidopa",
+   "hot cross bun"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ A ความมั่นใจสูง",
+  "mnemonic": "<b>'MSA: Micturition, Standing BP ตก, Ataxia'</b>",
+  "guide": "Wenning GK, et al. MDS criteria for the diagnosis of multiple system atrophy (Mov Disord 2022;37:1131–48)",
+  "variants": [
+   "BP นอน 190/100 หลังเริ่ม fludrocortisone → supine hypertension: ลด/หยุด fludrocortisone นอนหัวสูง (midodrine ให้มื้อสุดท้ายก่อนนอน ≥ 4 ชม.)",
+   "MRI pons มีลายกากบาท เดินเซนำ → MSA แบบ cerebellar",
+   "ปัสสาวะค้าง 350 mL ได้ oxybutynin จากคลินิก → หยุด และเริ่ม CIC"
+  ],
+  "src": "Unit 2.3.6 Nervous · Multiple system atrophy · Diagnosis · ปี 4–5 (Med Neuro) + พยาธิ ปี 3",
+  "tags": [
+   "2.3.6 Nervous system",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 102,
+  "stem": "A 4.4-kg boy is born vaginally to a mother with gestational diabetes. The head delivered quickly, but the shoulders took 90 seconds and extra maneuvers. He breathes well and cries loudly. His left arm lies still at his side, turned inward with the elbow straight, the forearm rolled in, and the wrist bent. His left hand grips a finger firmly. The Moro reflex is absent in the left arm and normal in the right. The collarbones feel smooth and even, and his eyelids and pupils are equal. Which of the following is the most likely diagnosis?",
+  "opts": [
+   "Klumpke palsy",
+   "Fracture of the clavicle",
+   "Spastic hemiplegic cerebral palsy",
+   "Erb palsy",
+   "Septic arthritis of the shoulder"
+  ],
+  "ans": 3,
+  "interp": "shoulder dystocia + <b>แขนแนบตัว หมุนเข้าใน ศอกเหยียด คว่ำมือ งอข้อมือ ('waiter's tip') แต่ยังกำมือได้</b> → <b>Erb palsy (C5–C6 ± C7)</b>",
+  "why": "<b>กายวิภาค (ปี 1):</b> ดึงศีรษะห่างไหล่ → upper trunk <b>C5–6</b>: deltoid, supraspinatus (กาง), infraspinatus (หมุนออก), biceps (งอ หงายมือ); C7 ร่วม → wrist drop/งอข้อมือ · <table><tr><th></th><th>ราก</th><th>มือ</th><th>Grasp</th><th>อื่น</th></tr><tr><td><b>Erb</b></td><td>C5–6(7)</td><td>ดี</td><td><b>มี</b></td><td>ระวัง <b>phrenic (C3–5)</b> หายใจเร็ว</td></tr><tr><td><b>Klumpke</b></td><td>C8–T1</td><td>claw</td><td><b>ไม่มี</b></td><td><b>Horner</b></td></tr><tr><td><b>Total</b></td><td>C5–T1</td><td>อ่อนทั้งแขน</td><td>ไม่มี</td><td></td></tr></table> · <b>แนวทาง:</b> X-ray clavicle/humerus ถ้าสงสัย, CXR ถ้าหายใจเร็ว · <b>รักษา:</b> <b>กายภาพเบา ๆ ตั้งแต่ ~1 สัปดาห์ กันไหล่ติด</b>; ไม่ตรึงแขนนาน · <b>พยากรณ์:</b> ส่วนใหญ่ฟื้นภายใน 1–3 เดือน; <b>ไม่งอศอก (biceps) ที่ 3 เดือน → ส่งศูนย์ brachial plexus พิจารณา nerve graft/transfer 3–9 เดือน</b>; Horner/total = แย่ · เกิดได้แม้ไม่มี shoulder dystocia → บันทึกเหตุการณ์ครบ",
+  "wrong": {
+   "A": "มือต้องเสียและกำไม่ได้ · จะถูกถ้าผู้ป่วยอีกรายคลอดท่าก้นแขนเหยียดเหนือศีรษะ มือซ้ายไม่กำ นิ้วงอแบบ claw ไหล่และศอกขยับดี หนังตาซ้ายตก pupil เล็ก — Klumpke palsy",
+   "B": "clavicle เรียบ; ขยับน้อยเพราะเจ็บ · จะถูกถ้าผู้ป่วยอีกรายหลังคลอดยาก คลำกรอบแกรบที่ไหปลาร้า ร้องเมื่อขยับ Moro ลดข้างนั้นแต่กล้ามเนื้อหดได้ — fracture of the clavicle",
+   "C": "แสดงหลายเดือนต่อมา tone สูง · จะถูกถ้าผู้ป่วยอีกรายอายุ 8 เดือน กำมือขวาตลอด ใช้แต่มือซ้าย แขนขาขวาเกร็ง reflex ขวาไว — spastic hemiplegic cerebral palsy",
+   "E": "มีไข้ ร้องเมื่อขยับ เกิดหลังวันแรก · จะถูกถ้าผู้ป่วยอีกรายอายุ 12 วัน แขนซ้ายเคยขยับดีแล้วหยุดขยับ ไข้ 38.4 °C ไหล่บวมร้องเมื่อจับ — septic arthritis of the shoulder"
+  },
+  "trap": "ทารกไม่ขยับแขน = กระดูกหัก — <b>ดูท่าแขนและ grasp: waiter's tip + กำได้ = C5–6</b>",
+  "summary": [
+   "C5–6 upper trunk",
+   "waiter's tip",
+   "grasp ยังมี",
+   "ตรวจ clavicle และหายใจ (phrenic)",
+   "กายภาพเร็ว",
+   "biceps ไม่มาใน 3 เดือน → ส่งต่อ",
+   "Klumpke = claw + Horner"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ D ความมั่นใจสูง",
+  "mnemonic": "<b>'ERB: Elbow เหยียด, Rotated เข้า, Biceps หาย'</b>",
+  "guide": "ACOG Task Force: Neonatal brachial plexus palsy, executive summary (Obstet Gynecol 2014;123:902–4)",
+  "variants": [
+   "หายใจเร็ว SpO₂ 90% กะบังลมซ้ายสูง → phrenic nerve palsy ร่วม: ultrasound กะบังลม",
+   "อายุ 3 เดือนครึ่ง ยังงอศอกไม่ได้ → ส่งศูนย์ศัลยกรรมเส้นประสาท",
+   "อายุ 5 ปีแขนหมุนออกไม่ได้ ไหล่ติด → glenohumeral dysplasia: ortho พิจารณา tendon transfer"
+  ],
+  "src": "Unit 2.3.6 Nervous · Erb palsy after shoulder dystocia · Diagnosis · ปี 4–5 (Ped/OB/Ortho) + กายวิภาค ปี 1",
+  "tags": [
+   "2.3.6 Nervous system",
+   "2.3.16 Perinatal period",
+   "2.3.18 Injury & poisoning",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 103,
+  "stem": "A 14-year-old girl has become more and more unsteady on her feet over 4 years. Her speech is slow and slurred, and her handwriting is untidy. She sways and falls when she closes her eyes. Vibration and position sense are lost at the ankles, the knee and ankle reflexes are absent, and both big toes go up. Her feet have high arches, and her spine is curved. ECG shows widespread T-wave inversion. Fasting glucose is 128 mg/dL on two mornings. Her eyes and skin show no dilated vessels, serum vitamin E is normal, and MRI shows a thin cervical cord. Her parents are healthy first cousins. Which of the following is the most likely diagnosis?",
+  "opts": [
+   "Ataxia–telangiectasia",
+   "Spinocerebellar ataxia type 3",
+   "Multiple sclerosis",
+   "Posterior fossa tumor",
+   "Friedreich ataxia"
+  ],
+  "ans": 4,
+  "interp": "ataxia เริ่มวัยเด็ก + <b>reflex หายแต่ Babinski บวก + dorsal column เสีย + เท้าโก่ง หลังคด + หัวใจ (T กลับหัว) + เบาหวาน</b> พ่อแม่เป็นญาติ (AR) → <b>Friedreich ataxia</b>",
+  "why": "<b>พันธุศาสตร์ (ปี 2):</b> <b>AR, GAA repeat ใน intron 1 ของ FXN (9q)</b> → frataxin ลด → <b>เหล็กสะสมใน mitochondria, ROS</b> → ยาว = เริ่มเร็ว/หัวใจหนัก; <b>ไม่มี anticipation แบบ AD</b> · <b>รอยโรค:</b> dorsal root ganglion (reflex/สั่นหาย) + dorsal column + <b>corticospinal (Babinski)</b> + spinocerebellar + dentate → 'reflex หาย + Babinski บวก' (ชุดเดียวกับ SCD, MND + neuropathy) · <b>ระบบอื่น:</b> <b>hypertrophic cardiomyopathy (สาเหตุตายหลัก), arrhythmia</b>; DM ~10–30%; หูตึง · <b>ตรวจ:</b> ยีน GAA; <b>echo + ECG ทุกปี, HbA1c/น้ำตาลทุกปี</b>; ตัด <b>vitamin E deficiency (AVED) เพราะรักษาได้</b> · <b>รักษา:</b> <b>omaveloxolone (กระตุ้น Nrf2) อายุ ≥ 16</b> — เฝ้า AST/ALT, BNP; กายภาพ, ผ่าตัดหลัง/เท้า; อายุ 14 ยังไม่ถึงเกณฑ์อายุที่อนุมัติเดิม ให้ตรวจฉลากล่าสุด · นั่งรถเข็นราว 10–15 ปีหลังเริ่ม · ญาติ: เสี่ยงซ้ำ 25%",
+  "wrong": {
+   "A": "ต้องมีเส้นเลือดฝอยที่ตา/หู ติดเชื้อบ่อย AFP สูง · จะถูกถ้าผู้ป่วยอีกรายเดินเซตั้งแต่ 3 ปี เส้นเลือดฝอยที่ตาขาว ปอดติดเชื้อซ้ำ IgA ต่ำ AFP สูง — ataxia–telangiectasia",
+   "B": "AD ผู้ใหญ่ reflex มักไว · จะถูกถ้าผู้ป่วยอีกรายอายุ 41 เดินเซ ตาโปนเห็นภาพซ้อน กล้ามเนื้อเกร็ง แม่และยายเป็นแบบเดียวกัน — spinocerebellar ataxia type 3",
+   "C": "เป็นพัก ๆ reflex ไว MRI มีรอยโรค · จะถูกถ้าผู้ป่วยอีกรายอายุ 26 เดินเซ 2 สัปดาห์แล้วดี เคยตามัวข้างเดียว รอยโรครอบ ventricle — multiple sclerosis",
+   "D": "เป็นสัปดาห์ มี ICP สูง · จะถูกถ้าผู้ป่วยอีกรายเดินเซ 5 สัปดาห์ อาเจียนเช้า papilledema reflex ปกติ — posterior fossa tumor"
+  },
+  "trap": "เท้าโก่ง reflex หาย = Charcot–Marie–Tooth — <b>Babinski บวก + ataxia + หัวใจ = Friedreich</b>",
+  "summary": [
+   "GAA, FXN, AR",
+   "reflex หาย + Babinski บวก",
+   "pes cavus หลังคด",
+   "HCM = สาเหตุตาย",
+   "DM",
+   "ตัด vitamin E ต่ำ",
+   "omaveloxolone"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ E ความมั่นใจสูง",
+  "mnemonic": "<b>'FRIEDreich: Foot arch, Reflex หาย, Insulin, Extensor plantar, Dorsal column + หัวใจ 'fried''</b>",
+  "guide": "Corben LA, et al. Clinical management guidelines for Friedreich ataxia (Orphanet J Rare Dis 2022;17:415)",
+  "variants": [
+   "ใจสั่น เป็นลม echo ผนังหนา 18 มม. → Holter และ cardiology พิจารณา ICD",
+   "น้องชายอายุ 8 ปีไม่มีอาการ → ให้คำปรึกษาพันธุกรรมก่อนตัดสินใจตรวจ",
+   "ataxia เหมือนกัน vitamin E 0.8 mg/L ไม่มีโรคดูดซึม → AVED: vitamin E ขนาดสูงหยุดโรคได้"
+  ],
+  "src": "Unit 2.3.6 Nervous · Friedreich ataxia · Diagnosis · ปี 4–5 (Ped/Med Neuro) + พันธุศาสตร์ ปี 2",
+  "tags": [
+   "2.3.6 Nervous system",
+   "2.3.17 Congenital & chromosomal",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 104,
+  "stem": "A 52-year-old man has had drooping of his left eyelid and double vision for 3 months. Both are mild in the morning and worse by evening and after reading. On sustained upward gaze, the left lid falls further, and two minutes of ice on the lid lifts it by 3 mm. The pupils are equal and react normally. He has no trouble with speech, swallowing, or limb strength. Thyroid tests, antibodies to the acetylcholine receptor and muscle-specific kinase, and MRI of the brain and orbits are normal. Slow repetitive nerve stimulation of the hand and face is normal. Which of the following is the most appropriate next test?",
+  "opts": [
+   "Serum creatine kinase",
+   "Lumbar puncture",
+   "Single-fiber electromyography",
+   "Genetic test for myotonic dystrophy",
+   "CT angiography of the brain"
+  ],
+  "ans": 2,
+  "interp": "<b>ptosis + diplopia ล้าตามเวลา + ice-pack บวก pupil ปกติ แต่ AChR, MuSK, RNS ปกติ</b> → <b>ocular myasthenia gravis แบบ seronegative</b> → <b>single-fiber EMG (SFEMG)</b> ของกล้ามเนื้อใบหน้า",
+  "why": "<b>สรีรวิทยา (ปี 2):</b> safety factor ที่ endplate ลด → เวลาระหว่าง fiber คู่แกว่ง = <b>jitter เพิ่ม/blocking</b> — จับได้แม้กล้ามเนื้อยังไม่อ่อนแรง · <b>ความไวใน ocular MG:</b> <table><tr><th>ตรวจ</th><th>ไว</th></tr><tr><td>AChR antibody</td><td>~50%</td></tr><tr><td>RNS (2–3 Hz, ลด > 10%)</td><td>~30–50%</td></tr><tr><td><b>SFEMG (frontalis/orbicularis)</b></td><td><b>~90–95%</b> (ไม่จำเพาะ 100%: ALS, myopathy)</td></tr><tr><td>Ice-pack 2–5 นาที</td><td>~80–90% เมื่อมี ptosis</td></tr></table> · <b>ทางเลือก:</b> cell-based assay AChR แบบ clustered, LRP4 · <b>ทุกราย: CT chest หา thymoma, TSH, คัดกรองยาที่ทำแย่ (fluoroquinolone, macrolide, Mg, β-blocker)</b> · <b>ocular → generalized ~50% ใน 2 ปี</b> → สอนสัญญาณกลืน/หายใจ · <b>รักษา:</b> pyridostigmine → prednisolone ขนาดต่ำค่อยเพิ่ม · <b>pupil โตหรือปวด → ไม่ใช่ MG: CN III palsy ตรวจหลอดเลือด</b>",
+  "wrong": {
+   "A": "กล้ามเนื้อตาล้าตามเวลาไม่ใช่ myositis · จะถูกถ้าผู้ป่วยอีกรายลุกจากเก้าอี้ไม่ขึ้น 2 เดือน ผื่นม่วงรอบตา ไม่มีเห็นภาพซ้อน — serum creatine kinase",
+   "B": "ไม่มีอาการเยื่อหุ้มสมอง/หลายเส้นประสาท · จะถูกถ้าผู้ป่วยอีกรายกลอกตาไม่ได้สองข้าง เดินเซ reflex หายมา 10 วัน หลังเป็นหวัด 2 สัปดาห์ก่อน ภาพสมองปกติ — lumbar puncture",
+   "D": "DM1 หนังตาตกคงที่และมักไม่เห็นภาพซ้อน ไม่ล้าตามเวลา · จะถูกถ้าผู้ป่วยอีกรายหนังตาตกคงที่สองข้าง ปล่อยมือช้า ผมบางขมับ แม่ใส่ pacemaker — genetic test for myotonic dystrophy",
+   "E": "pupil ปกติและขึ้นลงตามเวลา · จะถูกถ้าผู้ป่วยอีกรายปวดหลังตาซ้าย หนังตาตก ตา down-and-out pupil ซ้าย 7 มม. — CT angiography of the brain"
+  },
+  "trap": "antibody ลบ = ไม่ใช่ MG — <b>ocular MG antibody ลบได้ครึ่งหนึ่ง: SFEMG</b>",
+  "summary": [
+   "ล้าตามเวลา pupil ปกติ",
+   "ice-pack บวก",
+   "AChR ไว ~50% ใน ocular",
+   "SFEMG ไวสุด",
+   "CT chest ทุกราย",
+   "generalize ~50% ใน 2 ปี",
+   "pupil โต = CN III"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ C ความมั่นใจสูง",
+  "mnemonic": "<b>'Seronegative → Single fiber'</b>",
+  "guide": "Gilhus NE, et al. Myasthenia gravis (Nat Rev Dis Primers 2019;5:30)",
+  "variants": [
+   "SFEMG jitter เพิ่ม ยืนยันแล้ว → pyridostigmine 30–60 มก.วันละ 3–4 ครั้ง และ CT chest",
+   "2 เดือนต่อมาเสียงขึ้นจมูก สำลักน้ำ → generalized: วัด FVC รับไว้ดูแล",
+   "ได้ azithromycin จากร้านยา หนังตาตกมากขึ้นทันที → หยุดและเปลี่ยนยา"
+  ],
+  "src": "Unit 2.3.6 Nervous · Seronegative ocular myasthenia gravis: single-fiber EMG · Investigation · ปี 4–5 (Med Neuro/Eye) + สรีรวิทยา ปี 2",
+  "tags": [
+   "2.3.6 Nervous system",
+   "2.3.7 Eye & adnexa",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 105,
+  "stem": "A 30-year-old woman with focal epilepsy is 24 weeks pregnant. She had no seizures for 3 years before pregnancy on lamotrigine 200 mg twice a day, with a level of 8.2 mg/L. She has had two seizures this month, one of them a convulsion. She has taken every dose, sleeps well, and drinks no alcohol. Her level is now 3.1 mg/L. Blood pressure is 108/66 mm Hg, urine protein is negative, and glucose and sodium are normal. The fetal ultrasound is normal. Which of the following is the most appropriate next step?",
+  "opts": [
+   "Change lamotrigine to valproate",
+   "Raise the dose of lamotrigine",
+   "Stop all drugs until delivery",
+   "Give magnesium sulfate now",
+   "Change lamotrigine to phenobarbital"
+  ],
+  "ans": 1,
+  "interp": "ครรภ์ 24 สัปดาห์ ชักซ้ำ <b>กินยาครบ แต่ระดับ lamotrigine ลดเหลือ ~38% ของก่อนท้อง</b> → <b>เพิ่มขนาด lamotrigine กลับสู่ระดับเดิม</b>",
+  "why": "<b>เภสัช (ปี 3):</b> <b>estrogen กระตุ้น UGT1A4 → ขจัด lamotrigine เพิ่ม 2–3 เท่า</b> ตั้งแต่ไตรมาสแรก สูงสุดไตรมาส 3 (ยาคุมที่มี estrogen ก็เช่นกัน) · <b>ระดับ &lt; ~65% ของค่าก่อนท้อง → ชักเพิ่ม</b> → ในโจทย์ 3.1/8.2 = 38% · <b>ติดตาม:</b> เก็บค่าก่อนท้อง ตรวจ <b>ทุก 4 สัปดาห์</b> (levetiracetam, oxcarbazepine ลดด้วย) · <b>หลังคลอด clearance กลับใน ~2–3 สัปดาห์ → ต้องลดขนาดเป็นขั้น</b> มิฉะนั้นเป็นพิษ (มึน เดินเซ เห็นภาพซ้อน) · <b>AAN/AES/SMFM 2024:</b> lamotrigine, levetiracetam, oxcarbazepine เสี่ยงพิการต่ำ; <b>เลี่ยง valproate</b> (พิการ ~10%, IQ ลด, autism), <b>topiramate/phenobarbital</b>; <b>ลดชัก convulsive ให้น้อยสุดเพราะอันตรายแม่–ลูก</b>; <b>folic acid ≥ 0.4 มก.</b> · <b>ไม่เปลี่ยนยากลางครรภ์ถ้ายาเดิมใช้ได้</b> · ให้นมได้ (เฝ้าผื่น/ซึม) · <b>ชักใหม่ > 20 สัปดาห์ + BP สูง = eclampsia จนกว่าจะตัดได้</b>",
+  "wrong": {
+   "A": "พิการ/IQ แม้พ้นไตรมาสแรก · จะถูกถ้าผู้ป่วยอีกรายชายอายุ 19 juvenile myoclonic epilepsy ได้ lamotrigine แล้วกระตุกตอนเช้าถี่ขึ้น คุยความเสี่ยงต่อบุตรในอนาคตแล้ว — change lamotrigine to valproate",
+   "C": "ชักทั้งตัวทำแม่และลูกขาดออกซิเจน SUDEP · ไม่มีสถานการณ์ใดที่ควร stop all drugs until delivery ในคนที่ลมชักยังคุมไม่ได้ เพราะความเสี่ยงชักสูงกว่าความเสี่ยงยา",
+   "D": "BP และโปรตีนปกติ · จะถูกถ้าผู้ป่วยอีกรายครรภ์ 34 สัปดาห์ ไม่เคยชัก ปวดศีรษะ ตามัว BP 172/112 โปรตีน 3+ ชักครั้งแรก — give magnesium sulfate now",
+   "E": "พิการหัวใจและ IQ ลด · ไม่มีสถานการณ์ใดที่ควร change lamotrigine to phenobarbital ระหว่างครรภ์ในที่ที่มียาปลอดภัยกว่า เพราะเสี่ยงต่อทารกมากกว่า lamotrigine"
+  },
+  "trap": "ชักตอนท้อง = เพิ่มยาตัวใหม่/เปลี่ยนยา — <b>เช็กระดับก่อน: lamotrigine ตกตามครรภ์</b>",
+  "summary": [
+   "estrogen ↑ UGT → ระดับตก",
+   "ค่าก่อนท้อง + ตรวจทุกเดือน",
+   "&lt; 65% ของเดิม → เพิ่ม",
+   "หลังคลอดต้องลดกลับ",
+   "เลี่ยง valproate TPM PB",
+   "folic ≥ 0.4 มก.",
+   "BP สูง → eclampsia"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ B ความมั่นใจสูง",
+  "mnemonic": "<b>'LAMotrigine = Level drops As Mother grows'</b>",
+  "guide": "Pack AM, et al. AAN/AES/SMFM Practice Guideline: antiseizure medication in utero (Neurology 2024;102:e209279)",
+  "variants": [
+   "หลังคลอด 12 วัน ขนาดเท่าช่วงท้อง มึน เห็นภาพซ้อน เดินเซ → ลดขนาดกลับใกล้ก่อนท้อง",
+   "เริ่มยาคุมชนิดผสมหลังหยุดให้นม แล้วชักซ้ำ → estrogen ลดระดับยา: ใช้ progestin/ห่วง",
+   "ใช้ levetiracetam ครรภ์ 30 สัปดาห์ ชักถี่ขึ้น → ตรวจระดับและเพิ่มขนาดแบบเดียวกัน"
+  ],
+  "src": "Unit 2.3.6 Nervous · Falling lamotrigine level in pregnancy → raise the dose · Treatment · ปี 4–5 (Med Neuro/OB) + เภสัช ปี 3",
+  "tags": [
+   "2.3.6 Nervous system",
+   "2.3.15 Pregnancy, childbirth & puerperium",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 106,
+  "stem": "An 83-year-old woman with moderate Alzheimer dementia lives in a nursing home. For 2 weeks she has shouted and hit out, mostly when she is turned or bathed. Between these times she is calm. She has not fallen. She moans when her right hip is moved, and she has begun to refuse to walk. She is as alert as usual, and her attention has not changed. She has no hallucinations. Temperature is 36.7 °C, and urinalysis, electrolytes, and chest examination are normal. Hip radiographs show severe osteoarthritis and no fracture. She takes donepezil. Which of the following is the most appropriate next step?",
+  "opts": [
+   "Haloperidol twice a day",
+   "Lorazepam before each bath",
+   "Soft wrist restraints during care",
+   "Stopping donepezil at once",
+   "Regular paracetamol and gentler care"
+  ],
+  "ans": 4,
+  "interp": "dementia ก้าวร้าว<b>เฉพาะตอนพลิก/อาบน้ำ + เจ็บสะโพก</b> ไม่มี delirium → <b>ความปวดคือเหตุ</b> → <b>paracetamol ให้เป็นเวลา + ปรับวิธีดูแล</b>",
+  "why": "<b>BPSD ใช้หลัก DICE:</b> <b>D</b>escribe (ก่อน–ระหว่าง–หลัง) · <b>I</b>nvestigate (<b>ปวด</b> ติดเชื้อ ท้องผูก ปัสสาวะคั่ง หิว หูตึง ยา ซึมเศร้า สิ่งแวดล้อม) · <b>C</b>reate · <b>E</b>valuate · <b>ประเมินปวดในคนสื่อสารไม่ได้: PAINAD</b> · <b>หลักฐาน:</b> ให้ยาแก้ปวดแบบขั้นบันไดในสถานดูแล ลดกระวนกระวายได้ชัดเทียบกับการดูแลปกติ (Husebo BMJ 2011) · <b>ไม่ใช้ยา:</b> ดูแลแบบเฉพาะบุคคล อาบน้ำบนเตียงด้วยผ้าอุ่น ดนตรี กิจกรรม แสง สอนผู้ดูแล · <b>antipsychotic เมื่อ:</b> <b>รุนแรง อันตราย หรือทุกข์มาก และไม่ใช้ยาไม่ได้ผล</b> → ขนาดต่ำสุด ทบทวนที่ 4 สัปดาห์ <b>ลองหยุดใน 4 เดือน</b> (APA 2016); brexpiprazole มีข้อบ่งชี้ใน Alzheimer agitation; <b>คำเตือนกรอบดำ: ตายเพิ่ม ~1.6–1.7 เท่า</b>; เสี่ยง stroke เพิ่มด้วย · citalopram ช่วยได้ (ระวัง QT) · <b>เลี่ยง benzodiazepine, การผูกมัด</b> · <b>เปลี่ยนเฉียบพลัน attention แกว่ง = delirium</b>",
+  "wrong": {
+   "A": "ไม่แก้ปวด เพิ่มตาย/stroke · จะถูกถ้าผู้ป่วยอีกรายอายุ 30 schizophrenia กำเริบ หูแว่วสั่งให้ทำร้ายคน ตอบสนองยานี้ดีมาก่อน ไม่มี dementia — haloperidol twice a day",
+   "B": "ล้ม สับสน สำลัก · ไม่มีสถานการณ์ใดที่ lorazepam before each bath เป็นแนวทางดูแล dementia ที่แนะนำ เพราะให้ซ้ำทุกวันเพิ่มล้มและสับสนโดยไม่แก้เหตุ",
+   "C": "เพิ่มบาดเจ็บ แผลกดทับ กระวนกระวาย · ไม่มีสถานการณ์ใดที่ soft wrist restraints during care เหมาะกับการดูแลประจำวันใน dementia เพราะผิดหลักศักดิ์ศรีและทำอาการแย่",
+   "D": "หยุดทันทีอาจทรุด และไม่สัมพันธ์กับอาการ · จะถูกถ้าผู้ป่วยอีกรายได้ donepezil แล้วเป็นลม ชีพจร 36 มี sinus pause — stopping donepezil at once"
+  },
+  "trap": "ก้าวร้าว = โรคลุกลาม ให้ยากล่อม — <b>ถามว่าเกิดเมื่อไร: ตอนขยับ = ปวด</b>",
+  "summary": [
+   "พฤติกรรม = การสื่อสาร",
+   "หาปวด ติดเชื้อ ท้องผูก ปัสสาวะคั่ง",
+   "PAINAD",
+   "paracetamol เป็นเวลา",
+   "เริ่มด้วยวิธีไม่ใช้ยา",
+   "antipsychotic: อันตราย/ทุกข์มาก ทบทวน 4 สัปดาห์–4 เดือน",
+   "กรอบดำเรื่องตาย"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ E ความมั่นใจสูง",
+  "mnemonic": "<b>'DICE: Describe Investigate Create Evaluate'</b>",
+  "guide": "Reus VI, et al. APA Practice Guideline: antipsychotics for agitation or psychosis in dementia (Am J Psychiatry 2016;173:543–6); NICE NG97 Dementia (2018)",
+  "variants": [
+   "ได้ paracetamol 1 g × 3 แล้วยังเจ็บมาก ไม่ยอมเดิน → MRI สะโพกหา occult fracture; ไม่มีจึงเพิ่มยาตามขั้น ปรึกษา ortho และกายภาพ",
+   "ตีเพื่อนร่วมห้องบาดเจ็บ หวาดระแวงว่าถูกวางยา ทำทุกอย่างแล้ว → risperidone 0.25–0.5 มก.ระยะสั้น คุยความเสี่ยงกับญาติ",
+   "จู่ ๆ ซึมสลับกระวนกระวายใน 1 วัน สมาธิไม่อยู่ → delirium: หาเหตุเฉียบพลันใหม่"
+  ],
+  "src": "Unit 2.3.6 Nervous · Agitation in dementia caused by pain → treat pain and change care · Treatment · ปี 4–5 (Geriatrics/Psych/Neuro)",
+  "tags": [
+   "2.3.6 Nervous system",
+   "2.3.5 Mental & behavioral",
+   "2.3.13 Musculoskeletal & connective tissue",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 107,
+  "stem": "A 54-year-old man has had electric shock-like pain in his right cheek for 3 years. Shaving or a cool breeze sets off dozens of attacks a day, each lasting a few seconds. Feeling in his face is normal. Carbamazepine helped at first, but at the dose that controlled the pain his sodium fell to 124 mEq/L, and oxcarbazepine did the same. Lamotrigine and baclofen have given little relief. MRI shows an artery pressing on and bending the right trigeminal nerve where it leaves the brainstem, with no plaques or tumor. He is otherwise healthy and wants the most lasting relief. Which of the following is the most appropriate treatment?",
+  "opts": [
+   "Extraction of the right molars",
+   "Sumatriptan at each attack",
+   "Microvascular decompression",
+   "Percutaneous thermal ablation",
+   "High-dose prednisolone"
+  ],
+  "ans": 2,
+  "interp": "classical trigeminal neuralgia <b>ยาได้ผลแต่ทนไม่ได้ (Na 124) ยาอื่นไม่พอ + หลอดเลือดกดเส้นประสาทจนงอ + แข็งแรง</b> → <b>microvascular decompression (MVD)</b>",
+  "why": "<b>กลไก:</b> หลอดเลือด (มัก superior cerebellar artery) กดที่ <b>root entry zone</b> → demyelination → ephaptic transmission · <b>ชนิด (ICHD-3/EAN):</b> <b>classical (กดจนเส้นประสาทเปลี่ยนรูป)</b>, secondary (MS, ก้อน CP angle), idiopathic · <b>ขั้นตอน (EAN 2019):</b> carbamazepine/oxcarbazepine → เสริม/เปลี่ยน lamotrigine, baclofen, gabapentin, botulinum toxin → <b>ยาไม่พอหรือทนไม่ได้ → ผ่าตัด; มีการกดชัด MVD เป็นตัวเลือกแรก</b> · <table><tr><th></th><th>MVD</th><th>Ablative (RF, glycerol, balloon, gamma knife)</th></tr><tr><td>หายปวดที่ 5 ปี</td><td><b>~70–80%</b></td><td>~50%</td></tr><tr><td>ชาหน้า</td><td>น้อย</td><td><b>บ่อย</b>, anesthesia dolorosa</td></tr><tr><td>เหมาะ</td><td>แข็งแรง มีการกด</td><td>สูงอายุ เสี่ยงดมยา MS</td></tr></table> · <b>เสี่ยง MVD:</b> หูตึง CSF รั่ว stroke ตาย ~0.3% · <b>กำเริบจนกินไม่ได้:</b> น้ำเกลือ + <b>fosphenytoin/lidocaine IV</b> · <b>carbamazepine: hypoNa จาก SIADH; ตรวจ HLA-B*15:02 ก่อนเริ่ม</b>",
+  "wrong": {
+   "A": "ปวดจากเส้นประสาท ไม่ใช่ฟัน · จะถูกถ้าผู้ป่วยอีกรายปวดตุบต่อเนื่อง ฟันกรามขวาสองซี่ผุทะลุโพรง เคาะเจ็บ เหงือกบวม บูรณะไม่ได้ — extraction of the right molars",
+   "B": "สั้นเกินกว่ายาจะออกฤทธิ์ และกลไกต่าง · จะถูกถ้าผู้ป่วยอีกรายปวดรอบตาขวาครั้งละ 60 นาทีวันละ 1–2 ครั้งมา 3 สัปดาห์ น้ำตาไหล อยู่นิ่งไม่ได้ ไม่มีโรคหัวใจ (ฉีดใต้ผิวหนัง) — sumatriptan at each attack",
+   "D": "กลับเป็นบ่อยกว่าและชาหน้า · จะถูกถ้าผู้ป่วยอีกรายอายุ 86 EF 25% ดมยาไม่ไหว ปวดแบบเดียวกัน ยาไม่ได้ผล — percutaneous thermal ablation",
+   "E": "ไม่มีการอักเสบ · จะถูกถ้าผู้ป่วยอีกรายอายุ 75 ปวดขมับใหม่ เมื่อยกรามเวลาเคี้ยว ESR 88 — high-dose prednisolone"
+  },
+  "trap": "ปวดฟันหลายซี่ ถอนไปเรื่อย ๆ — <b>เสี้ยววินาที มี trigger = เส้นประสาท อย่าถอนฟัน</b>",
+  "summary": [
+   "SCA กด root entry zone",
+   "CBZ/OXC ก่อน ระวัง Na",
+   "ทนไม่ได้ → ผ่าตัด",
+   "MVD: แข็งแรง + มีการกด",
+   "ablative: สูงอายุ/MS",
+   "ชาหน้า/สองข้าง/อายุน้อย → หา MS",
+   "กำเริบ: fosphenytoin IV"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ C ความมั่นใจสูง",
+  "mnemonic": "<b>'MVD = Move the Vessel, Durable'</b>",
+  "guide": "Bendtsen L, et al. EAN guideline on trigeminal neuralgia (Eur J Neurol 2019;26:831–49)",
+  "variants": [
+   "หลังผ่า 3 วัน น้ำใสไหลจากจมูกเมื่อก้ม → CSF รั่ว: β2-transferrin นอนหัวสูง ~30° ห้ามเบ่ง/สั่งน้ำมูก ปรึกษาศัลยกรรมประสาท",
+   "หญิง 28 ปวดแบบเดียวกันสองข้าง หน้าชา → secondary จาก MS: MRI และไม่ใช่ MVD ก่อน",
+   "ปวดถี่จนดื่มน้ำไม่ได้ 2 วัน → รับไว้ น้ำเกลือ IV fosphenytoin ใต้การเฝ้าหัวใจ"
+  ],
+  "src": "Unit 2.3.6 Nervous · Drug-intolerant classical trigeminal neuralgia → microvascular decompression · Treatment · ปี 4–5 (Med Neuro/Neuro Sx)",
+  "tags": [
+   "2.3.6 Nervous system",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 108,
+  "stem": "A 29-year-old woman has had generalized myasthenia gravis for 14 months, with antibodies to the acetylcholine receptor. She takes the highest dose of pyridostigmine she can tolerate and prednisolone 25 mg a day. Each time the prednisolone is cut below 20 mg, her chewing and arm weakness return. At present she is stable, swallows well, and has a forced vital capacity of 92% of predicted. CT of the chest shows no mass in the mediastinum. Which of the following treatments is most likely to lessen her symptoms and her need for prednisolone over the next 3 years?",
+  "opts": [
+   "Thymectomy",
+   "Radiotherapy to the neck",
+   "Weekly plasma exchange",
+   "Stopping all drugs now",
+   "Daily oral magnesium"
+  ],
+  "ans": 0,
+  "interp": "generalized MG <b>AChR บวก อายุน้อย เป็น &lt; 5 ปี ไม่มี thymoma</b> พึ่ง steroid อาการคงที่ → <b>thymectomy</b>",
+  "why": "<b>กลไก (ภูมิคุ้มกัน ปี 2):</b> <b>thymic hyperplasia มี germinal center และ myoid cell แสดง AChR</b> → B cell สร้าง antibody · <b>MGTX (NEJM 2016):</b> อายุ 18–65, AChR+, &lt; 5 ปี → <b>อาการน้อยกว่า ใช้ prednisone เฉลี่ยน้อยกว่า (44 vs 60 มก.วันเว้นวัน) ที่ 3 ปี</b> คงอยู่ถึง 5 ปี · <b>แนวทาง:</b> <b>MGFA 2020: พิจารณาเร็วในอายุ 18–50; > 50 เลือกราย</b> · <b>ทำเมื่ออาการคงที่ ไม่ฉุกเฉิน</b>; bulbar/หายใจไม่ดี → IVIG/PLEX ก่อน; ผลมาช้า <b>เป็นเดือน–ปี</b> · <b>ข้อยกเว้น:</b> <b>thymoma → ตัดทุกราย</b>; <b>MuSK บวก → ไม่ได้ประโยชน์ ให้ rituximab</b>; ocular ล้วน/LRP4 หลักฐานไม่พอ · <b>ยาประหยัด steroid:</b> azathioprine (ตรวจ TPMT/NUDT15), mycophenolate; ดื้อ → FcRn inhibitor, C5 inhibitor (วัคซีน meningococcus) · <b>วิธี:</b> VATS/robotic ใช้แพร่หลาย · <b>วิสัญญี: ไวต่อ rocuronium มาก ดื้อ succinylcholine → sugammadex</b>",
+  "wrong": {
+   "B": "ไม่มี thymoma และเสี่ยงมะเร็ง · ไม่มีสถานการณ์ใดที่ radiotherapy to the neck ใช้ลดอาการ MG เพราะ thymus อยู่ anterior mediastinum และการฉายแสงใช้กับ thymoma ที่ลุกลามหรือตัดไม่หมด",
+   "C": "ผลอยู่ 4–6 สัปดาห์ ใช้ระยะสั้น · จะถูกถ้าผู้ป่วยอีกราย MuSK บวก ดื้อ rituximab และยากดภูมิทุกตัว อาการดีและลด prednisolone ได้เฉพาะช่วงที่ฟอกพลาสมาทุกสัปดาห์ เว้นเมื่อไรกำเริบ — weekly plasma exchange",
+   "D": "จะกำเริบถึง crisis · ไม่มีสถานการณ์ใดที่ stopping all drugs now ลดอาการใน MG ที่ยังพึ่ง prednisolone เพราะเสี่ยง myasthenic crisis และ adrenal insufficiency",
+   "E": "Mg ยับยั้งการหลั่ง ACh · ไม่มีสถานการณ์ใดที่ daily oral magnesium รักษา MG เพราะทำให้อ่อนแรงมากขึ้นและกระตุ้น crisis"
+  },
+  "trap": "ไม่มี thymoma = ไม่ต้องผ่า — <b>AChR+ อายุน้อย ไม่มี thymoma ก็ได้ประโยชน์ (MGTX)</b>",
+  "summary": [
+   "AChR+ generalized 18–50 → เร็ว",
+   "MGTX ศึกษาในคนที่เป็น &lt; 5 ปี",
+   "ผลช้าเป็นเดือน–ปี",
+   "thymoma ตัดทุกราย",
+   "MuSK ไม่ตัด → rituximab",
+   "ทำเมื่ออาการคงที่",
+   "เลี่ยง Mg fluoroquinolone"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ A ความมั่นใจสูง",
+  "mnemonic": "<b>'THYMectomy: Under 50, AChR+, No rush'</b>",
+  "guide": "Narayanaswami P, et al. International consensus guidance for MG: 2020 update (Neurology 2021;96:114–22); Wolfe GI, et al. MGTX (N Engl J Med 2016;375:511–22)",
+  "variants": [
+   "กลืนลำบาก FVC 55% ก่อนวันผ่า → เลื่อนผ่า ให้ IVIG/plasma exchange จนคงที่",
+   "ก้อน 5 ซม.ใน anterior mediastinum → thymoma: ตัดทั้งก้อนไม่เจาะ biopsy ถ้าตัดได้",
+   "วางแผนตั้งครรภ์ ได้ mycophenolate → หยุดก่อน ≥ 6 สัปดาห์ เปลี่ยนเป็น azathioprine"
+  ],
+  "src": "Unit 2.3.6 Nervous · Generalized AChR-positive myasthenia gravis without thymoma → thymectomy · Treatment · ปี 4–5 (Med Neuro/CVT) + ภูมิคุ้มกัน ปี 2",
+  "tags": [
+   "2.3.6 Nervous system",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 109,
+  "stem": "A 73-year-old woman with atrial fibrillation suddenly cannot smile on the left side, and her left arm is weak. When she is asked to raise her eyebrows, both sides of her forehead wrinkle equally, and she can close both eyes tightly. Taste and hearing are normal. CT angiography shows a clot in the right middle cerebral artery. Which of the following best explains why her forehead still moves on both sides?",
+  "opts": [
+   "The forehead muscles are supplied by the trigeminal nerve",
+   "The upper facial motor cells receive input from both hemispheres",
+   "The facial nerve is only partly compressed in the temporal bone",
+   "The forehead muscles contract without any nerve supply",
+   "The lesion lies beyond the branches to the forehead"
+  ],
+  "ans": 1,
+  "interp": "หน้าเบี้ยวซ้ายครึ่งล่าง + แขนซ้ายอ่อนแรง <b>เว้นหน้าผาก = central (UMN) facial palsy</b> → <b>facial nucleus ส่วนบนรับ corticobulbar จากสมองสองซีก</b>",
+  "why": "<b>กายวิภาค (ปี 1):</b> motor cortex → corticobulbar (genu ของ internal capsule) → <b>facial nucleus ที่ pons</b>: <b>ส่วนบน (frontalis, orbicularis oculi) ได้สองข้าง; ส่วนล่างได้จากฝั่งตรงข้ามเป็นหลัก</b> · <table><tr><th></th><th>UMN (stroke)</th><th>LMN (Bell)</th></tr><tr><td>หน้าผาก</td><td><b>ยกได้</b></td><td><b>ยกไม่ได้</b></td></tr><tr><td>หลับตา</td><td>ได้</td><td>ไม่ได้ (Bell phenomenon)</td></tr><tr><td>รส/หู/น้ำตา</td><td>ปกติ</td><td>เสียตามระดับ</td></tr><tr><td>แขนขา</td><td>อ่อนแรงร่วม</td><td>ปกติ</td></tr></table> · <b>emotional smile:</b> ยิ้มขำได้แต่ยิ้มตามสั่งไม่ได้ใน cortical lesion (เส้นทาง limbic แยก) · <b>ข้อยกเว้น:</b> <b>stroke ที่ pons โดน nucleus/fascicle → หน้าผากเสียด้วย</b> แต่มี CN VI หรือแขนขาอ่อนตรงข้าม (Millard–Gubler) · <b>CN อื่นที่ได้สองข้าง:</b> V motor, IX, X (XII บางส่วน เว้น genioglossus ที่ได้จากฝั่งตรงข้าม) → unilateral stroke กลืนลำบากไม่มาก · <b>ใช้จริง: หน้าผากยังยกได้ = เปิด stroke code</b> — ในโจทย์ clot MCA ขวา → thrombectomy/lysis ตามเวลา",
+  "wrong": {
+   "A": "CN V ให้ความรู้สึกหน้าและกล้ามเนื้อเคี้ยว · ไม่มีสถานการณ์ใดที่ the forehead muscles are supplied by the trigeminal nerve เป็นจริง เพราะ frontalis มาจาก temporal branch ของ CN VII",
+   "C": "แขนอ่อนแรงและรส/หูปกติ · จะถูกถ้าผู้ป่วยอีกราย Bell palsy แบบไม่สมบูรณ์ หน้าทั้งครึ่งซีกอ่อนแต่ยังย่นหน้าผากได้บ้าง เสียงดังผิดปกติ ลิ้นไม่รับรส แขนขาแรงดี — the facial nerve is only partly compressed in the temporal bone",
+   "D": "skeletal muscle ต้องมีเส้นประสาทสั่ง · ไม่มีสถานการณ์ใดที่ the forehead muscles contract without any nerve supply เพราะตัดเส้นประสาทแล้วเป็น flaccid และฝ่อ",
+   "E": "รอยโรคอยู่ในสมอง · จะถูกถ้าผู้ป่วยอีกรายก้อนแข็งที่ parotid มุมปากซ้ายตกแต่หน้าผากปกติ แขนขาปกติ — the lesion lies beyond the branches to the forehead"
+  },
+  "trap": "ย่นหน้าผากได้ = ไม่รุนแรง — <b>ตรงข้าม: หน้าผากดี = สมอง รีบเปิด stroke</b>",
+  "summary": [
+   "หน้าผากได้ input สองซีก",
+   "UMN: เว้นหน้าผาก",
+   "LMN: เสียทั้งครึ่งหน้า",
+   "pons lesion เป็นข้อยกเว้น",
+   "parotid เสียเฉพาะแขนง",
+   "ดู CN VI แขนขา",
+   "UMN = stroke code"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ B ความมั่นใจสูง",
+  "mnemonic": "<b>'หน้าผากมีสองนาย (สองซีก) ปากมีนายเดียว'</b>",
+  "guide": "Moore KL, et al. Clinically Oriented Anatomy, 9th ed. (บท Summary of Cranial Nerves); Blumenfeld H. Neuroanatomy through Clinical Cases, 3rd ed. (2021)",
+  "variants": [
+   "หน้าขวาเบี้ยวทั้งซีก ตาขวามองออกไม่ได้ แขนขาซ้ายอ่อน → ventral pons ขวา (Millard–Gubler)",
+   "ยิ้มตามสั่งไม่ได้แต่หัวเราะแล้วหน้าเท่ากัน → รอยโรค motor cortex/corticobulbar ไม่ใช่เส้นประสาท",
+   "หน้าผากยกไม่ได้สองข้าง ขาอ่อน reflex หาย → GBS: วัด FVC"
+  ],
+  "src": "Unit 2.3.6 Nervous · Central versus peripheral facial palsy · Pathophysiology · ปี 1 (กายวิภาค) + ปี 4–5 (Med Neuro)",
+  "tags": [
+   "2.3.6 Nervous system",
+   "2.3.9 Circulatory",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 110,
+  "stem": "A 27-year-old woman has had attacks of throbbing pain behind her right eye for 5 years, each lasting a day. Light and movement make the pain worse, and she vomits. Examination and MRI between attacks are normal. During an attack, a blood sample taken from her right jugular vein shows a raised level of a small peptide that falls to normal after a drug relieves the pain. Which of the following best explains the pain in her attacks?",
+  "opts": [
+   "Blood in the subarachnoid space irritates the meninges",
+   "The brain sags and pulls on the dura when she stands",
+   "Giant cells narrow the artery over her temple",
+   "Activated trigeminal endings inflame the dural vessels",
+   "High spinal fluid pressure stretches the dura"
+  ],
+  "ans": 3,
+  "interp": "ไมเกรน + <b>CGRP ใน jugular vein สูงขณะปวด ลดเมื่อได้ triptan</b> → <b>trigeminovascular activation: ปลาย trigeminal หลั่ง CGRP รอบหลอดเลือด dura</b>",
+  "why": "<b>กลไก (สรีรวิทยา/เภสัช ปี 2–3):</b> hypothalamus/brainstem เปลี่ยน → (aura = <b>cortical spreading depression ~3 มม./นาที</b>) → <b>trigeminal ganglion ปลายที่ dura หลั่ง CGRP, substance P</b> → vasodilation + neurogenic inflammation + mast cell → สัญญาณไป <b>trigeminal nucleus caudalis → thalamus → cortex</b> · <b>peripheral sensitization = ปวดตุบ แย่เมื่อขยับ; central sensitization = allodynia</b> (หวีผมเจ็บ) → <b>ยาได้ผลน้อยลง จึงให้กินเร็ว</b> · <b>หลอดเลือดขยายไม่ใช่ต้นเหตุหลัก</b> (เปลี่ยนจากทฤษฎีเดิม) · <b>จุดออกฤทธิ์ยา:</b> <table><tr><th>ยา</th><th>เป้า</th></tr><tr><td>Triptan</td><td>5-HT<sub>1B/1D</sub>: หดหลอดเลือด + ลดหลั่ง CGRP</td></tr><tr><td>Lasmiditan</td><td>5-HT<sub>1F</sub>: ไม่หดหลอดเลือด</td></tr><tr><td>Gepant</td><td>ปิด CGRP receptor</td></tr><tr><td>-mab</td><td>จับ CGRP/receptor</td></tr></table> · <b>คลื่นไส้</b>จาก area postrema/NTS · V1 (ophthalmic) → ปวดรอบตา; C2 convergence → ปวดคอร่วม · <b>familial hemiplegic: CACNA1A, ATP1A2, SCN1A</b>",
+  "wrong": {
+   "A": "ปวดสุดใน 1 นาที ครั้งเดียว · จะถูกถ้าผู้ป่วยอีกรายปวดรุนแรงที่สุดในชีวิตใน 30 วินาที คอแข็ง CT พบเลือดรอบ circle of Willis — blood in the subarachnoid space irritates the meninges",
+   "B": "ปวดตามท่า · จะถูกถ้าผู้ป่วยอีกรายปวดทุกครั้งที่ยืน นอนแล้วหาย หลังเจาะหลัง 2 วัน — the brain sags and pulls on the dura when she stands",
+   "C": "อายุ > 50 · จะถูกถ้าผู้ป่วยอีกรายอายุ 76 ปวดขมับ เจ็บหนังศีรษะ เมื่อยกรามเวลาเคี้ยว ESR 95 — giant cells narrow the artery over her temple",
+   "E": "ปวดทุกวัน มี papilledema · จะถูกถ้าผู้ป่วยอีกรายอ้วน ปวดมากตอนนอน มัวชั่วครู่เมื่อก้ม papilledema CSF pressure 33 ซม.น้ำ — high spinal fluid pressure stretches the dura"
+  },
+  "trap": "ไมเกรน = หลอดเลือดขยายอย่างเดียว — <b>ปัจจุบัน: โรคของวงจร trigeminal + CGRP หลอดเลือดเป็นผลตาม</b>",
+  "summary": [
+   "trigeminovascular system",
+   "CGRP สูงขณะปวด",
+   "aura = CSD 3 มม./นาที",
+   "central sensitization → allodynia",
+   "triptan ลด CGRP",
+   "gepant ปิด receptor",
+   "กินยาเร็ว"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ D ความมั่นใจสูง",
+  "mnemonic": "<b>'CGRP = Cause of Grinding Pain'</b>",
+  "guide": "Ashina M. Migraine (N Engl J Med 2020;383:1866–76); Goadsby PJ, et al. Pathophysiology of migraine (Physiol Rev 2017;97:553–622)",
+  "variants": [
+   "เห็นเส้นซิกแซกขยายช้า ๆ 25 นาทีก่อนปวด → cortical spreading depression ใน occipital",
+   "หวีผมแล้วเจ็บหลังปวด 4 ชม. triptan ไม่ได้ผล → central sensitization: ครั้งหน้ากินเร็วขึ้น",
+   "อายุ 55 เคย stroke ปวดไมเกรน → ยาที่ไม่หดหลอดเลือด: lasmiditan หรือ gepant (เลี่ยง gepant ช่วง stroke ใหม่)"
+  ],
+  "src": "Unit 2.3.6 Nervous · Trigeminovascular activation and CGRP in migraine · Pathophysiology · ปี 2–3 (สรีรวิทยา/เภสัช)",
+  "tags": [
+   "2.3.6 Nervous system",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ }
+]
