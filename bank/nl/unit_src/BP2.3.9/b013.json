@@ -1,0 +1,450 @@
+[
+ {
+  "n": 121,
+  "stem": "A 66-year-old woman has had a painful lump in her right groin since yesterday. Three days ago, she had coronary angiography through the right femoral artery, and a stent was placed. She takes aspirin, clopidogrel, and atorvastatin. She has not strained or lifted anything. Temperature is 36.9°C, pulse is 84/min, and blood pressure is 134/76 mmHg. Below the right inguinal ligament, there is a tender, 4-cm mass that widens with each heartbeat; a systolic bruit is heard over it. The skin is bruised but not red or hot. The right leg is warm, foot pulses are equal, and there is no swelling of the leg. Hemoglobin is 12.1 g/dL (12.4 g/dL before the procedure). Which of the following is the most likely diagnosis?",
+  "opts": [
+   "Femoral hernia",
+   "Femoral pseudoaneurysm",
+   "Simple groin hematoma",
+   "Arteriovenous fistula",
+   "Femoral lymphadenitis"
+  ],
+  "ans": 1,
+  "interp": "3 วันหลังเจาะ femoral artery + DAPT → ก้อนเจ็บ<b>เต้นแบบขยายออก (expansile)</b> + <b>systolic bruit</b> → <b>femoral pseudoaneurysm</b>",
+  "why": "รูเจาะไม่ปิด → เลือดไหลออกไปอยู่ในโพรงที่ล้อมด้วยเนื้อเยื่อ/ลิ่ม ยังต่อกับหลอดเลือดด้วย 'คอ' → <b>ไม่มีผนังครบสามชั้น</b> (ต่างจาก true aneurysm) (พยาธิ ปี 3) · <b>เสี่ยง:</b> เจาะต่ำกว่า common femoral, sheath ใหญ่, กดไม่นานพอ, ยาต้านเกล็ดเลือด/กันเลือดแข็ง, อ้วน, หญิง; <b>เข้าทาง radial ลดได้มาก</b> · <b>ยืนยัน: duplex</b> เห็นคอ + <b>to-and-fro flow, yin–yang sign</b> · <b>รักษา:</b> <b>&lt; 2 ซม. ไม่โต → ติดตาม</b> (มักตันเอง); <b>≥ 2 ซม./เจ็บ/โต/ต้องกินยากันเลือด → ฉีด thrombin ผ่านอัลตราซาวนด์ (สำเร็จ > 95%)</b>; <b>ผ่าตัดเมื่อ</b> แตก กดเส้นประสาท/ขาขาดเลือด ติดเชื้อ ผิวจะตาย คอกว้าง · แทรกซ้อนหลังเจาะอื่น: hematoma, <b>retroperitoneal bleed (ปวดหลัง/สีข้าง BP ตก)</b>, AV fistula, dissection, ลิ่มอุด · ห้ามกรีดก้อนที่ขาหนีบก่อนคลำและฟัง · ไม่หยุด DAPT ใน 1 เดือนแรกหลัง stent · (ESC 2024 PAAD/Schwartz: <b>เริ่มด้วย duplex และเลือกฉีด thrombin ก่อนผ่าตัดในรายไม่ซับซ้อน</b>)",
+  "wrong": {
+   "A": "ไม่เต้นแบบขยาย ไม่มี bruit · จะถูกถ้าผู้ป่วยอีกรายหญิงอายุ 72 ก้อนใต้ inguinal ligament เข้าไม่ได้ ปวดท้องอาเจียน — femoral hernia",
+   "C": "ไม่มี bruit และไม่ขยายตามชีพจร · จะถูกถ้าผู้ป่วยอีกรายหลังสวนหัวใจ ก้อนแข็งช้ำ ไม่เต้น duplex ไม่มีเลือดไหลเข้า — simple groin hematoma",
+   "D": "ต้องเป็น continuous bruit + thrill · จะถูกถ้าผู้ป่วยอีกรายหลังสวน 2 เดือน เสียงดังต่อเนื่องที่ขาหนีบ ขาบวม หลอดเลือดดำโป่ง ไม่มีก้อน — arteriovenous fistula",
+   "E": "ไม่มีไข้/แดงร้อน · จะถูกถ้าผู้ป่วยอีกรายแผลที่เท้าติดเชื้อ ไข้ ก้อนขาหนีบกดเจ็บหลายก้อน ไม่เต้น — femoral lymphadenitis"
+  },
+  "trap": "ช้ำหลังสวนเป็นเรื่องปกติ — <b>ก้อนเต้นขยายพร้อม bruit ต้อง duplex ห้ามเจาะหรือกรีด</b>",
+  "summary": [
+   "expansile + systolic bruit",
+   "duplex: to-and-fro",
+   "&lt; 2 ซม. เฝ้าดู",
+   "≥ 2 ซม. → ฉีด thrombin",
+   "แตก/ติดเชื้อ/ขาดเลือด → ผ่า",
+   "continuous bruit = AV fistula",
+   "radial access ลดความเสี่ยง"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ B ความมั่นใจสูง",
+  "mnemonic": "<b>'ก้อนเต้น = อย่ากรีด'</b>",
+  "guide": "Mazzolai L, et al. 2024 ESC Guidelines for peripheral arterial and aortic diseases (Eur Heart J 2024;45:3538–700); Schwartz's Principles of Surgery, 11th ed., บท Arterial Disease",
+  "variants": [
+   "6 ชม. หลังสวน ปวดสีข้างขวา BP 88/54 ขาหนีบดูปกติ → retroperitoneal hemorrhage: CT + ให้เลือด",
+   "ฉีด thrombin แล้วปลายเท้าซีดเย็นทันที → thrombin หลุดเข้าหลอดเลือดแดง: ประเมิน embolectomy",
+   "ผู้ใช้ยาฉีด ไข้ 39 °C ก้อนเต้นขาหนีบแดงร้อน → infected pseudoaneurysm: ผ่าตัด + ยาปฏิชีวนะ"
+  ],
+  "src": "Unit 2.3.9 Circulatory · Femoral artery pseudoaneurysm after catheterization · Diagnosis · ปี 4–5 (Sx Vascular / Med Cardio) + พยาธิวิทยา ปี 3",
+  "tags": [
+   "2.3.9 Circulatory",
+   "2.3.18 Injury & poisoning",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 122,
+  "stem": "A 51-year-old woman has had increasing shortness of breath and swelling of her ankles for 6 weeks. Two years ago, she had cancer of the left breast, which was treated with surgery, radiation to the chest wall, and a full course of chemotherapy with a red-colored intravenous drug and cyclophosphamide. Her heart study before treatment was normal. Scans last month showed no cancer. She does not drink alcohol, and no relative has heart disease. Pulse is 98/min and regular, and blood pressure is 108/72 mmHg. The neck veins are distended, and an S3 is heard. ECG shows sinus rhythm with a normal QRS. Echocardiography shows a dilated left ventricle with weak contraction of all walls, an ejection fraction of 34%, and no effusion. Thyroid function and iron studies are normal, and coronary CT angiography is normal. Which of the following is the most likely cause?",
+  "opts": [
+   "Radiation-induced coronary disease",
+   "Takotsubo cardiomyopathy",
+   "Malignant pericardial effusion",
+   "Anthracycline cardiomyopathy",
+   "Constrictive pericarditis"
+  ],
+  "ans": 3,
+  "interp": "ได้ยาเคมี<b>สีแดง (doxorubicin)</b> 2 ปีก่อน หัวใจเดิมปกติ → <b>dilated cardiomyopathy EF 34% บีบอ่อนทั่วกัน</b> หลอดเลือดปกติ → <b>anthracycline cardiomyopathy</b>",
+  "why": "doxorubicin จับ <b>topoisomerase-2β</b> ใน myocyte → DNA ขาด + mitochondria เสีย + free radical (กับเหล็ก) → <b>เซลล์ตายถาวร</b> (เภสัช ปี 3) · <b>ขึ้นกับขนาดสะสม:</b> HF ~5% ที่ 400, 26% ที่ 550 mg/m² → <b>จำกัด ≤ 450–550</b> · ส่วนใหญ่เกิดใน 1 ปีแรก แต่มาช้าได้หลายปี · <b>เสี่ยง:</b> ฉายทรวงอก, trastuzumab ร่วม, อายุมาก/เด็ก, ความดันสูง, EF เดิมต่ำ · <b>เทียบ trastuzumab (anti-HER2):</b> ไม่ขึ้นกับขนาดสะสม <b>กลับได้เมื่อหยุด</b> · <b>เฝ้าระวัง:</b> echo + GLS (ลด > 15%) + troponin/NT-proBNP ก่อน ระหว่าง และ 12 เดือนหลังจบ · <b>ป้องกัน:</b> <b>dexrazoxane</b>, liposomal, จำกัดขนาด · <b>รักษา: ยา HFrEF ครบสี่กลุ่มเร็ว</b> ยิ่งเร็วยิ่งฟื้น · <b>ยาอื่น:</b> 5-FU → หดเกร็ง; ICI → myocarditis; VEGF inhibitor → ความดันสูง; cyclophosphamide ขนาดสูง → hemorrhagic myocarditis เฉียบพลัน · (ESC 2022 cardio-oncology: <b>ให้ยา HF ในผู้มี dysfunction ปานกลาง–รุนแรงจาก anthracycline</b>)",
+  "wrong": {
+   "A": "หลอดเลือดปกติ · จะถูกถ้าผู้ป่วยอีกรายฉายทรวงอกรักษา Hodgkin lymphoma 18 ปีก่อน EF 34% ผนังด้านหน้าไม่บีบ LAD ต้นตีบ 90% — radiation-induced coronary disease",
+   "B": "ค่อยเป็นค่อยไป บีบอ่อนทั่ว ไม่โป่งเฉพาะ apex · จะถูกถ้าผู้ป่วยอีกรายเหนื่อยเฉียบพลันหลังเสียสามี apex โป่ง ฐานบีบแรง หลอดเลือดปกติ — Takotsubo cardiomyopathy",
+   "C": "echo ไม่มีน้ำ · จะถูกถ้าผู้ป่วยอีกรายมะเร็งเต้านมลุกลาม คอโป่ง เสียงหัวใจเบา น้ำรอบหัวใจ 30 มม. EF ปกติ — malignant pericardial effusion",
+   "E": "EF ต้องปกติ · จะถูกถ้าผู้ป่วยอีกรายฉายแสง 12 ปีก่อน บวม ท้องมาน Kussmaul sign EF 60% เยื่อหุ้มหัวใจหนามีหินปูน — constrictive pericarditis"
+  },
+  "trap": "มะเร็งหายแล้ว เคมีจบไป 2 ปี ไม่เกี่ยว — <b>พิษของ anthracycline มาช้าได้หลายปี</b>",
+  "summary": [
+   "ยาสีแดง = doxorubicin",
+   "DCM ขึ้นกับขนาดสะสม",
+   "topoisomerase-2β, ถาวร",
+   "trastuzumab กลับได้",
+   "เฝ้า GLS + troponin/BNP",
+   "dexrazoxane ป้องกัน",
+   "ยา HFrEF ครบเร็ว"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ D ความมั่นใจสูง",
+  "mnemonic": "<b>'Doxo แดง = Dilated · Trastu = Transient'</b>",
+  "guide": "Lyon AR, et al. 2022 ESC Guidelines on cardio-oncology (Eur Heart J 2022;43:4229–361); Vanderah TW. Katzung’s Basic & Clinical Pharmacology, 16th ed., บท Cancer Chemotherapy",
+  "variants": [
+   "กำลังได้ trastuzumab EF 62 → 44% ไม่มีอาการ → พักยา เริ่ม ACEI + β-blocker ตรวจซ้ำ 3 สัปดาห์–2 เดือน",
+   "เด็กรอดจาก leukemia อยากตั้งครรภ์ตอนอายุ 24 → echo ก่อนและไตรมาสแรก",
+   "วันที่ 2 ของ 5-FU เจ็บหน้าอก ST ยก → coronary vasospasm: หยุด ให้ nitrate/CCB"
+  ],
+  "src": "Unit 2.3.9 Circulatory · Anthracycline-induced cardiomyopathy · Diagnosis · ปี 4–5 (Med Cardio/Onco) + เภสัชวิทยา ปี 3",
+  "tags": [
+   "2.3.9 Circulatory",
+   "2.3.2 Neoplasm",
+   "2.3.18 Injury & poisoning",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 123,
+  "stem": "A 17-year-old boy is brought to the clinic by his mother 2 months after his father died suddenly at age 42. The autopsy showed a heart muscle that was much thicker in the septum than elsewhere, with disorganized muscle fibers. No tissue or blood was kept for genetic testing. The boy feels well and plays on his school volleyball team. Pulse is 66/min, and blood pressure is 114/68 mmHg. There is no murmur when he lies down, stands, or squats, and the rest of the examination is normal. His mother asks which tests he should have now. Which of the following is the most appropriate?",
+  "opts": [
+   "ECG and echocardiography",
+   "ECG only",
+   "Coronary CT angiography",
+   "No tests unless symptoms appear",
+   "Electrophysiologic study"
+  ],
+  "ans": 0,
+  "interp": "พ่อเสียชีวิตจาก <b>hypertrophic cardiomyopathy</b> (septum หนา myofiber disarray) ไม่มีผลยีน → ลูก = ญาติสายตรงเสี่ยง 50% → <b>ECG + echocardiography ทันที แม้ไม่มีอาการและตรวจร่างกายปกติ</b>",
+  "why": "HCM = <b>AD</b> (<i>MYBPC3, MYH7</i>) แสดงออกไม่ครบ/ตามอายุ มักปรากฏช่วงวัยรุ่น (พันธุศาสตร์ ปี 2) · <b>ไม่มี murmur ไม่ตัดออก</b> (ชนิดไม่อุดกั้น) · <b>ถ้าพ่อมียีนก่อโรคที่รู้แล้ว → ตรวจยีนลูก (cascade)</b>: ลบ = เลิกติดตาม, บวก = ติดตาม; ไม่มีข้อมูลยีน → ตรวจคลินิกซ้ำ · <b>ความถี่ (AHA 2024):</b> <b>เด็ก/วัยรุ่นทุก 1–2 ปี, ผู้ใหญ่ทุก 3–5 ปี</b> แม้ครั้งแรกปกติ · <b>เกณฑ์ญาติสายตรง:</b> ผนัง ≥ 13 มม. (ทั่วไป ≥ 15; เด็ก Z ≥ 2.5) · <b>ปัจจัยเสี่ยง SCD:</b> ญาติ SCD จาก HCM &lt; 50 ปี, ผนัง ≥ 30, เป็นลม, NSVT, EF &lt; 50, apical aneurysm, LGE มาก · <b>มียีนแต่ยังไม่แสดง → เล่นกีฬาได้</b> (AHA 2024) · หลักเดียวกัน: DCM, ARVC, LQTS, Brugada → ตรวจญาติสายตรง · <b>SCD ไม่ทราบเหตุ: เก็บเลือด/ม้ามไว้ตรวจยีน (molecular autopsy)</b> · (AHA/ACC 2024 HCM: <b>ตรวจ ECG และ echo ในญาติสายตรงทุกคน ซ้ำตามช่วงอายุ</b>)",
+  "wrong": {
+   "B": "ECG ปกติได้ ~5–10% และไม่เห็นความหนา · จะถูกถ้าผู้ป่วยอีกรายพี่ชายเป็น congenital long QT syndrome ยืนยันแล้ว หัวใจโครงสร้างปกติ คัดกรองญาติขั้นแรก — ECG only",
+   "C": "ไม่ใช่โรคหลอดเลือดหัวใจ · จะถูกถ้าผู้ป่วยอีกรายเป็นลมและเจ็บหน้าอกขณะวิ่ง echo สงสัย left coronary ออกจาก sinus ขวา — coronary CT angiography",
+   "D": "อาการแรกอาจเป็นเสียชีวิตเฉียบพลัน · จะถูกถ้าผู้ป่วยอีกรายพ่อเสียชีวิตจากอุบัติเหตุรถ ชันสูตรหัวใจปกติ — no tests unless symptoms appear",
+   "E": "รุกล้ำ ไม่คัดกรอง · จะถูกถ้าผู้ป่วยอีกราย ECG มี delta wave ใจสั่น เป็นลม ต้องประเมินทางลัด — electrophysiologic study"
+  },
+  "trap": "ไม่มีอาการ ไม่มี murmur = ไม่ต้องตรวจ — <b>HCM เป็น AD และเงียบได้จนเสียชีวิต</b>",
+  "summary": [
+   "ญาติสายตรง → ECG + echo",
+   "วัยรุ่นทุก 1–2 ปี ผู้ใหญ่ 3–5 ปี",
+   "รู้ยีนแล้ว → cascade gene test",
+   "ผนัง ≥ 13 มม. ในญาติ",
+   "ไม่มี murmur ไม่ตัดออก",
+   "ยีน+ ยังไม่แสดง เล่นกีฬาได้",
+   "เก็บตัวอย่างตรวจยีนเมื่อ SCD"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ A ความมั่นใจสูง",
+  "mnemonic": "<b>'พ่อหนา ลูกต้องส่อง'</b>",
+  "guide": "Ommen SR, et al. 2024 AHA/ACC/Multisociety Guideline for the Management of Hypertrophic Cardiomyopathy (Circulation 2024;149:e1239–311); Arbelo E, et al. 2023 ESC Guidelines for the management of cardiomyopathies (Eur Heart J 2023;44:3503–626)",
+  "variants": [
+   "ผลปกติทั้งคู่ → นัดตรวจซ้ำ 1–2 ปี ไม่ปล่อยจบ",
+   "septum 31 มม. ไม่มีอาการ → คุยเรื่อง ICD primary prevention",
+   "ป้าอายุ 50 ตรวจพบ HCM ยีน MYH7 บวก → ใช้ยีนนี้ตรวจลูกและญาติทุกคน"
+  ],
+  "src": "Unit 2.3.9 Circulatory · Family screening for hypertrophic cardiomyopathy · Investigation · ปี 4–5 (Med Cardio) + พันธุศาสตร์ ปี 2",
+  "tags": [
+   "2.3.9 Circulatory",
+   "2.3.17 Congenital & chromosomal",
+   "1.7 Autopsy & forensic",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system",
+   "1 Normal & general care"
+  ]
+ },
+ {
+  "n": 124,
+  "stem": "A 77-year-old man has become short of breath when he walks across a room. He had a heart attack 9 years ago. Blood pressure is 104/72 mmHg, and pulse is 74/min and regular. The carotid pulse is weak, and a soft systolic murmur is heard at the right upper sternal border. A few crackles are heard at the lung bases. Echocardiography shows an ejection fraction of 30%, a calcified aortic valve with a calculated area of 0.8 cm², and a mean gradient of 24 mmHg; the stroke volume is low. His team is not certain whether the valve is severely narrowed or only opens poorly because the ventricle is weak. He takes full treatment for heart failure. Which of the following tests is the most appropriate next step?",
+  "opts": [
+   "Same study repeated in 6 months",
+   "Treadmill exercise test",
+   "Low-dose dobutamine echocardiography",
+   "Coronary CT angiography",
+   "24-hour ECG recording"
+  ],
+  "ans": 2,
+  "interp": "<b>low-flow low-gradient AS + EF ลด</b> (area 0.8 แต่ gradient 24) → ต้องแยก <b>true severe กับ pseudo-severe</b> → <b>low-dose dobutamine stress echo</b>",
+  "why": "gradient ∝ <b>flow²</b> → SV ต่ำ gradient จึงต่ำแม้ลิ้นตีบมาก; area คำนวณก็เล็กลวงได้เมื่อแรงบีบไม่พอเปิดลิ้น (สรีรวิทยา ปี 2) · <b>dobutamine ≤ 20 μg/kg/min เพิ่ม flow:</b> <b>true severe:</b> gradient ขึ้น ≥ 40 และ area ยัง ≤ 1.0 → <b>เปลี่ยนลิ้น</b>; <b>pseudo-severe:</b> area > 1.0 gradient ไม่ขึ้น → รักษา HF · <b>ไม่มี contractile reserve (SV เพิ่ม &lt; 20%) หรือยังก้ำกึ่ง → CT calcium score:</b> <b>ชาย > 2,000, หญิง > 1,200 AU = น่าจะ severe</b> (ESC 2025 ให้ใช้ทำก่อนได้เช่นกัน) · <b>paradoxical low-flow:</b> EF ≥ 50% LV เล็กหนา SVi ≤ 35 mL/m² → ใช้ CT calcium · <b>สามรูปแบบ severe AS:</b> high-gradient; LFLG EF ลด; LFLG EF ปกติ · ยังตีบจริงแม้ EF 30% → <b>TAVI ได้ประโยชน์ EF มักดีขึ้น</b> · คิดถึง amyloid ร่วมในชายสูงอายุ · (ESC/EACTS 2025: <b>ใช้ dobutamine echo หรือ CT calcium แยกความรุนแรงใน low-flow low-gradient AS</b>)",
+  "wrong": {
+   "A": "มีอาการหนัก รอไม่ได้ · จะถูกถ้าผู้ป่วยอีกราย severe AS ไม่มีอาการ EF 64% exercise test และ BNP ปกติ เสี่ยงหัตถการสูง — same study repeated in 6 months",
+   "B": "มีอาการขณะเดินในห้อง อันตราย · จะถูกถ้าผู้ป่วยอีกราย severe AS gradient 46 EF 65% บอกว่าไม่มีอาการแต่ไม่ค่อยออกแรง — treadmill exercise test",
+   "D": "ตอบเรื่องหลอดเลือด ไม่ตอบความรุนแรงของลิ้น · จะถูกถ้าผู้ป่วยอีกรายจะซ่อมลิ้น mitral เสี่ยง CAD ต่ำ ต้องดูหลอดเลือดก่อนผ่าตัด — coronary CT angiography",
+   "E": "ไม่เกี่ยวกับความรุนแรงของลิ้น · จะถูกถ้าผู้ป่วยอีกรายหลังทำ TAVI หน้ามืดเป็นพัก ECG มี PR ยาวใหม่ สงสัย AV block เป็นช่วง — 24-hour ECG recording"
+  },
+  "trap": "gradient 24 = moderate ไม่ต้องทำอะไร — <b>EF ต่ำทำให้ gradient ต่ำลวง</b>",
+  "summary": [
+   "area ≤ 1 + gradient &lt; 40 + EF ต่ำ → DSE",
+   "true severe: ≥ 40, area ≤ 1",
+   "pseudo: area > 1",
+   "CT calcium ชาย 2,000 / หญิง 1,200",
+   "true severe → TAVI แม้ EF 30",
+   "EF ปกติ SVi ≤ 35 → CT calcium"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ C ความมั่นใจสูง — CT calcium ก็ใช้ได้ แต่ไม่มีในช้อย",
+  "mnemonic": "<b>'บีบแรงขึ้นแล้วดู: gradient พุ่ง = ตีบจริง, ลิ้นกว้าง = ตีบปลอม'</b>",
+  "guide": "Praz F, et al. 2025 ESC/EACTS Guidelines for the management of valvular heart disease (Eur Heart J 2025, doi 10.1093/eurheartj/ehaf194)",
+  "variants": [
+   "SV เพิ่ม 30% gradient 48 area 0.8 → true severe: ส่งทำ TAVI",
+   "SV เพิ่ม 28% area 1.3 gradient 26 → pseudo-severe: ยา HF + ติดตาม",
+   "SV เพิ่มเพียง 8% → CT: calcium 3,100 AU → ถือว่า severe ปรึกษา heart team"
+  ],
+  "src": "Unit 2.3.9 Circulatory · Low-flow low-gradient aortic stenosis with reduced LVEF → dobutamine stress echocardiography · Investigation · ปี 4–5 (Med Cardio) + สรีรวิทยา ปี 2",
+  "tags": [
+   "2.3.9 Circulatory",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 125,
+  "stem": "A 57-year-old man is seen 3 months after an anterior myocardial infarction that was treated late. He feels well and goes up four flights of stairs without stopping. He takes aspirin, ticagrelor, and rosuvastatin; he was told that he needed no other medicines because he had no symptoms. Pulse is 82/min and regular, and blood pressure is 128/80 mmHg. The neck veins are flat, the lungs are clear, and there is no edema. Creatinine is 0.9 mg/dL, and potassium is 4.2 mEq/L. Echocardiography shows an ejection fraction of 37%, the same as when he left the hospital, and no clot. Which of the following should be added now to lower his risk of heart failure and death?",
+  "opts": [
+   "Digoxin",
+   "Furosemide",
+   "Amlodipine",
+   "Nothing until symptoms appear",
+   "Ramipril and bisoprolol"
+  ],
+  "ans": 4,
+  "interp": "หลัง MI <b>EF 37% ไม่มีอาการ = pre-HF (stage B)</b> ยังไม่ได้ยาที่กัน remodeling → <b>ACEI + β-blocker</b>",
+  "why": "infarct → RAAS + sympathetic กระตุ้นเรื้อรัง → LV โตบางลง (<b>remodeling</b>) → HF/ตายเฉียบพลันแม้ยังไม่มีอาการ (พยาธิสรีรวิทยา ปี 3) · <b>หลักฐานในผู้ไม่มีอาการ:</b> <b>ACEI — SAVE (EF ≤ 40% หลัง MI), SOLVD-Prevention; β-blocker — CAPRICORN</b> ลดตาย ~20–25% · <b>ระยะ HF:</b> A เสี่ยง (HT, DM) → คุมปัจจัย + <b>SGLT2i ในเบาหวาน/CKD</b>; <b>B โครงสร้าง/EF ผิดปกติ ไม่มีอาการ → ACEI/ARB + β-blocker (± SGLT2i, MRA หลัง MI ที่มีเบาหวาน)</b>; C มีอาการ → สี่เสา; D ก้าวหน้า · <b>เริ่มต่ำ เพิ่มทุก 1–2 สัปดาห์</b> ตรวจ K Cr · <b>β-blocker ที่พิสูจน์ใน EF ต่ำ:</b> bisoprolol, carvedilol, metoprolol succinate · <b>EF ≥ 50% หลัง MI:</b> meta-analysis 2025 (NEJM) ไม่พบประโยชน์ของ β-blocker ระยะยาว → ต่างจาก EF &lt; 50% ที่ยังได้ประโยชน์ · echo ซ้ำ ≥ 3 เดือนหลัง PCI ขณะได้ยาเต็ม → ICD ถ้า ≤ 30 (NYHA I) หรือ ≤ 35 (II–III) · (ESC HF 2026: <b>เน้นเริ่มยาตั้งแต่ระยะก่อนมีอาการเพื่อกัน HF</b>)",
+  "wrong": {
+   "A": "ไม่กันตาย · จะถูกถ้าผู้ป่วยอีกราย HFrEF มีอาการ ได้ยาหลักครบแล้ว AF ชีพจร 112 — digoxin",
+   "B": "ไม่มีน้ำเกิน · จะถูกถ้าผู้ป่วยอีกราย EF 37% นอนราบไม่ได้ ขาบวม ได้ ramipril + bisoprolol แล้ว — furosemide",
+   "C": "เป็นกลางต่อการตาย (PRAISE) · จะถูกถ้าผู้ป่วยอีกรายหลัง MI EF 60% ได้ ramipril แล้ว BP ยัง 152/88 — amlodipine",
+   "D": "ปล่อยให้หัวใจโต · จะถูกถ้าผู้ป่วยอีกรายหลัง MI เล็ก EF 62% BP 112/70 ไม่มีเบาหวาน ได้ยาต้านเกล็ดเลือดและ statin ครบ — nothing until symptoms appear"
+  },
+  "trap": "ไม่มีอาการ = ไม่ต้องยา HF — <b>EF ≤ 40% หลัง MI ต้อง ACEI + β-blocker ทันที</b>",
+  "summary": [
+   "EF ≤ 40 ไม่มีอาการ = stage B",
+   "ACEI + β-blocker",
+   "SAVE, SOLVD-P, CAPRICORN",
+   "bisoprolol/carvedilol/metoprolol succinate",
+   "EF ≥ 50 หลัง MI: BB ไม่ช่วยชัด",
+   "echo ซ้ำตัดสิน ICD",
+   "stage A: คุม HT + SGLT2i ใน DM"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ E ความมั่นใจสูง",
+  "mnemonic": "<b>'B = Before symptoms → Beta + ACE'</b>",
+  "guide": "2026 ESC Guidelines for the management of heart failure (Eur Heart J 2026, doi 10.1093/eurheartj/ehag100); Pfeffer MA, et al. SAVE (N Engl J Med 1992;327:669–77); Dargie HJ. CAPRICORN (Lancet 2001;357:1385–90)",
+  "variants": [
+   "เริ่มยา 2 สัปดาห์ Cr 0.9 → 1.1 K 4.8 → กินต่อและเพิ่มขนาด",
+   "3 เดือนต่อมา EF 48% → ยังกินยาต่อ ไม่ต้อง ICD",
+   "เหนื่อยเมื่อขึ้นบันได EF 33% → stage C: เปลี่ยนเป็น ARNI เพิ่ม MRA + SGLT2i"
+  ],
+  "src": "Unit 2.3.9 Circulatory · Asymptomatic LV systolic dysfunction after MI (stage B) → ACE inhibitor + beta-blocker · Treatment · ปี 4–5 (Med Cardio) + พยาธิสรีรวิทยา ปี 3",
+  "tags": [
+   "2.3.9 Circulatory",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 126,
+  "stem": "A 39-year-old mechanic has been short of breath and has had chest tightness when he carries tires for 8 months. He has never fainted. His brother has the same heart disease. Pulse is 84/min and regular, and blood pressure is 126/74 mmHg. The carotid pulse rises quickly. A harsh systolic murmur at the lower left sternal border becomes louder when he strains against a closed throat. The lungs are clear, and there is no edema. Echocardiography shows a septum that is 22 mm thick, a gradient of 76 mmHg across the left ventricular outflow tract at rest, and an ejection fraction of 70%. ECG recordings for 48 hours show no arrhythmia. He takes no medicines. Which of the following is the most appropriate initial treatment?",
+  "opts": [
+   "Amlodipine",
+   "Metoprolol",
+   "Isosorbide mononitrate",
+   "Furosemide",
+   "Digoxin"
+  ],
+  "ans": 1,
+  "interp": "<b>obstructive HCM มีอาการ</b> (LVOT gradient 76 mmHg) ยังไม่ได้ยา → <b>β-blocker ชนิดไม่ขยายหลอดเลือด (metoprolol) เป็นตัวแรก</b>",
+  "why": "β-blocker → <b>แรงบีบ ↓ + ชีพจรช้า → LV เติมเลือดมากขึ้น ห้องกว้าง → LVOT เปิด gradient ลด</b> + ใช้ออกซิเจนลด (สรีรวิทยา ปี 2) · <b>เลี่ยงสิ่งที่ทำให้ห้องเล็ก/บีบแรง:</b> <b>dihydropyridine CCB, nitrate, ACEI/ARB ขนาดมาก, ยาขับปัสสาวะมาก, digoxin, dobutamine, PDE-5 inhibitor</b>, ขาดน้ำ · <b>ขั้นบันได (AHA 2024):</b> β-blocker (propranolol, metoprolol, nadolol ปรับจนชีพจร 55–65) → verapamil/diltiazem (<b>เลี่ยงเมื่อ gradient > 100, HF หนัก, BP ต่ำ</b>) → <b>mavacamten/aficamten</b> หรือ disopyramide → <b>septal myectomy / alcohol ablation</b> เมื่อ gradient ≥ 50 ยังมีอาการ · <b>mavacamten: EF อาจตก &lt; 50 → พักยา; ห้ามครรภ์; CYP2C19/3A4</b> · ประเมิน SCD แยกจากการลด gradient (ผนัง ≥ 30, เป็นลม, ญาติ SCD, NSVT, EF &lt; 50, apical aneurysm) · <b>AF → กันเลือดแข็งทุกราย</b> · ช็อก → สารน้ำ + phenylephrine · (AHA/ACC 2024 HCM: <b>β-blocker ที่ไม่ขยายหลอดเลือดเป็นยาแรกในผู้มีอาการจากการอุดกั้น</b>)",
+  "wrong": {
+   "A": "ขยายหลอดเลือด → gradient พุ่ง · จะถูกถ้าผู้ป่วยอีกรายความดันสูง 152/94 หัวใจปกติ ไม่มี HCM มี Raynaud ร่วม — amlodipine",
+   "C": "ลด preload ห้องเล็กลง · จะถูกถ้าผู้ป่วยอีกราย stable angina จาก LAD ตีบ ได้ β-blocker + CCB แล้วยังเจ็บ ผนังหัวใจปกติ — isosorbide mononitrate",
+   "D": "ไม่มีน้ำเกิน ลด preload · จะถูกถ้าผู้ป่วยอีกราย HFpEF ไม่มีการอุดกั้น ขาบวม ปอดคั่ง — furosemide",
+   "E": "เพิ่มแรงบีบ → อุดกั้นมากขึ้น · จะถูกถ้าผู้ป่วยอีกราย HFrEF EF 26% AF ชีพจร 116 ได้ยาหลักครบแล้ว — digoxin"
+  },
+  "trap": "เจ็บหน้าอก + เหนื่อย = nitrate และยาขับปัสสาวะ — <b>ใน HOCM ทำให้แย่ลงหรือเป็นลม</b>",
+  "summary": [
+   "HOCM มีอาการ → β-blocker ก่อน",
+   "แล้ว verapamil → mavacamten/disopyramide",
+   "gradient ≥ 50 ดื้อยา → myectomy/ablation",
+   "เลี่ยง nitrate, DHP, digoxin, diuretic มาก",
+   "mavacamten เฝ้า EF",
+   "ประเมิน ICD แยก",
+   "AF กันเลือดแข็งทุกราย"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ B ความมั่นใจสูง",
+  "mnemonic": "<b>'HOCM: ช้า เต็ม อ่อน' (ชีพจรช้า เลือดเต็ม บีบอ่อน)</b>",
+  "guide": "Ommen SR, et al. 2024 AHA/ACC/Multisociety Guideline for the Management of Hypertrophic Cardiomyopathy (Circulation 2024;149:e1239–311)",
+  "variants": [
+   "metoprolol เต็มที่ 3 เดือน gradient ยัง 64 NYHA III → เพิ่ม mavacamten หรือส่ง septal reduction",
+   "จะดมยาผ่าตัดไส้เลื่อน → ให้น้ำพอ กิน β-blocker ต่อ เลี่ยงหลอดเลือดขยาย",
+   "ความดันสูงร่วม 150/92 ได้ lisinopril แล้วหน้ามืด → หยุด ใช้ β-blocker/verapamil คุมทั้งสองอย่าง"
+  ],
+  "src": "Unit 2.3.9 Circulatory · Symptomatic obstructive hypertrophic cardiomyopathy → beta-blocker · Treatment · ปี 4–5 (Med Cardio) + สรีรวิทยา ปี 2",
+  "tags": [
+   "2.3.9 Circulatory",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 127,
+  "stem": "A 49-year-old cook has had aching, heaviness, and evening swelling in her left leg for 3 years. She wore compression stockings for 6 months, but the heat at work makes them hard to bear, and her symptoms continue. She is otherwise healthy and takes no medicines. The left calf and inner thigh have twisted, bulging veins, and the skin above the inner ankle is brown and itchy but not broken. Foot pulses are strong. The right leg is normal. Duplex ultrasonography shows backward flow lasting 2.4 seconds in the left great saphenous vein, starting at its junction with the femoral vein. The deep veins are open and have working valves. Which of the following is the most appropriate treatment?",
+  "opts": [
+   "Daily low-dose aspirin",
+   "Stent in the iliac vein",
+   "Cream for the skin only",
+   "Long-term antibiotics",
+   "Endovenous vein ablation"
+  ],
+  "ans": 4,
+  "interp": "<b>varicose veins มีอาการ + ผิวเปลี่ยน (C4) + great saphenous vein reflux (2.4 วินาที > 0.5)</b> deep vein ปกติ compression ไม่ได้ผล → <b>endovenous thermal ablation</b>",
+  "why": "ลิ้นที่ saphenofemoral junction เสีย → ความดันดำสูงขณะยืน → ขอด → RBC รั่ว (hemosiderin) → แผล (พยาธิ ปี 3) · <b>CEAP:</b> C0 ปกติ, C1 เส้นฝอย, <b>C2 varicose</b>, C3 บวม, <b>C4 ผิวเปลี่ยน</b>, C5 แผลหาย, C6 แผลเปิด · <b>reflux:</b> superficial > 0.5 วินาที, femoropopliteal > 1 วินาที · <b>รักษา reflux หลัก:</b> <b>laser/radiofrequency ablation เป็นอันดับแรก</b> (ดีเท่าผ่าตัด เจ็บน้อย กลับทำงานเร็ว) > foam sclerotherapy/กาว > high ligation + stripping; ร่วม phlebectomy · ต้อง <b>deep vein เปิด</b> (เคย DVT ตันสนิท ห้ามตัดทางเลี่ยง) · แทรกซ้อน: <b>EHIT</b> (ลิ่มยื่นเข้า femoral), DVT &lt; 1%, ชา saphenous nerve ใต้เข่า, ผิวไหม้ · <b>compression</b> ใช้ระหว่างรอ/ครรภ์/ไม่ผ่าตัด ไม่ต้องบังคับ 6 เดือนก่อนส่ง · ครรภ์: รอ ≥ 6 เดือนหลังคลอด · C2 ไม่มีอาการ → ไม่ต้องทำ · (ESVS 2022: <b>แนะนำ endovenous thermal ablation ก่อนผ่าตัดและ foam ใน great saphenous reflux ที่มีอาการ</b>)",
+  "wrong": {
+   "A": "ไม่แก้ reflux · จะถูกถ้าผู้ป่วยอีกรายปวดน่องเมื่อเดิน ABI 0.7 ไม่มียาใด ๆ — daily low-dose aspirin (ร่วม statin)",
+   "B": "deep vein ปกติ · จะถูกถ้าผู้ป่วยอีกรายเคย iliofemoral DVT บวมทั้งขา แผลไม่หาย venography เห็น iliac vein ตีบ 80% — stent in the iliac vein",
+   "C": "ไม่แก้ต้นเหตุ · จะถูกถ้าผู้ป่วยอีกรายผิวข้อเท้าคันแดงตรงรอยผ้าปิดแผลที่แพ้ duplex ปกติ — cream for the skin only",
+   "D": "ไม่ติดเชื้อ · จะถูกถ้าผู้ป่วยอีกราย lymphedema มี cellulitis 4 ครั้งในปีเดียว — long-term antibiotics (penicillin V ป้องกัน)"
+  },
+  "trap": "เส้นเลือดขอดเป็นเรื่องความสวยงาม — <b>ผิวเปลี่ยนสีคือ C4 เสี่ยงเป็นแผล ควรแก้ reflux</b>",
+  "summary": [
+   "reflux > 0.5 วินาที + อาการ → แก้",
+   "EVLA/RFA อันดับแรก",
+   "ตรวจ deep vein ก่อน",
+   "C4 = ผิวเปลี่ยน เสี่ยงแผล",
+   "EHIT หลังทำ → duplex",
+   "ครรภ์ → compression รอหลังคลอด"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ E ความมั่นใจสูง",
+  "mnemonic": "<b>'ขอด + รั่ว + ร้อน (thermal) = หาย'</b>",
+  "guide": "De Maeseneer MG, et al. ESVS 2022 Clinical Practice Guidelines on the Management of Chronic Venous Disease of the Lower Limbs (Eur J Vasc Endovasc Surg 2022;63:184–267)",
+  "variants": [
+   "สัปดาห์แรกหลังทำ duplex พบลิ่มยื่นเข้า femoral vein เกินครึ่ง lumen → EHIT III: กันเลือดแข็งขนาดรักษา",
+   "ชาด้านในน่องหลังทำ → saphenous nerve ถูกความร้อน มักดีขึ้นเอง",
+   "ขอดที่ขาซ้ายตั้งแต่เด็ก ปานแดง ขายาวกว่า → Klippel–Trenaunay: ตรวจ deep vein ก่อนทำอะไร"
+  ],
+  "src": "Unit 2.3.9 Circulatory · Symptomatic varicose veins with great saphenous reflux → endovenous ablation · Treatment · ปี 4–5 (Sx Vascular) + พยาธิวิทยา ปี 3",
+  "tags": [
+   "2.3.9 Circulatory",
+   "2.3.12 Skin & subcutaneous",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 128,
+  "stem": "A 9-year-old girl weighing 26 kg has had fever and joint pain for 6 days. The pain and swelling began in her right knee, moved to the left ankle, and are now in the left wrist. She had an untreated sore throat 3 weeks ago. She has had no rash, abnormal movements, or allergy to medicines. Temperature is 38.6°C, pulse is 110/min, and blood pressure is 98/60 mmHg. The left wrist is hot and very tender. A soft systolic murmur is heard at the apex. She breathes comfortably, the liver is not enlarged, and the heart is of normal size on x-ray. Echocardiography shows mild mitral regurgitation. C-reactive protein is 88 mg/L, antistreptolysin O titer is 800 Todd units, and blood cultures are sterile. Which of the following is the most appropriate treatment now?",
+  "opts": [
+   "Penicillin G and naproxen",
+   "Prednisolone only",
+   "Intravenous immunoglobulin",
+   "Azithromycin only",
+   "Ceftriaxone for 4 weeks"
+  ],
+  "ans": 0,
+  "interp": "migratory polyarthritis + <b>carditis เล็กน้อย</b> + ไข้ CRP สูง + ASO สูง = <b>acute rheumatic fever</b> → <b>benzathine penicillin กำจัดเชื้อ + NSAID (naproxen/aspirin) ลดการอักเสบ</b>",
+  "why": "<b>Jones 2015:</b> major carditis + polyarthritis + หลักฐาน GAS = ครบ · <b>รักษา 3 ส่วน:</b> (1) <b>กำจัด GAS ทุกรายแม้เพาะไม่ขึ้น:</b> benzathine penicillin G IM ครั้งเดียว (<b>&lt; 27 กก. 600,000; ≥ 27 กก. 1.2 ล้าน units</b> — AHA; WHO ใช้ &lt; 20 กก. 600,000) (2) <b>ต้านอักเสบ:</b> <b>naproxen 10–20 mg/kg/วัน</b> หรือ aspirin 50–100 mg/kg/วัน จนหาย 1–2 สัปดาห์แล้วลด; ข้อดีขึ้นใน 48–72 ชม. (ถ้าไม่ดีให้ทบทวนวินิจฉัย) (3) <b>prednisolone เฉพาะ carditis รุนแรง/HF</b> (ไม่ลดโรคลิ้นระยะยาว) · HF: furosemide, ACEI; chorea: valproate/carbamazepine · <b>(4) ป้องกันทุติยภูมิ:</b> benzathine ทุก 3–4 สัปดาห์ — ไม่มี carditis 5 ปี/ถึง 21; <b>มี carditis ไม่เหลือโรคลิ้น 10 ปี/ถึง 21; เหลือโรคลิ้น 10 ปี/ถึง 40 (เอาที่นานกว่า)</b> · naproxen สะดวกกว่า ไม่ต้องห่วง Reye · ก่อนให้ NSAID ต้องแน่ใจการวินิจฉัย (กลบลักษณะย้ายข้อ) · (WHO 2024: <b>ให้ยาปฏิชีวนะกำจัดเชื้อ ยาต้านอักเสบตามอาการ และป้องกันซ้ำระยะยาว</b>)",
+  "wrong": {
+   "B": "ไม่กำจัดเชื้อ และ carditis ไม่รุนแรง · จะถูกถ้าผู้ป่วยอีกรายได้ benzathine แล้ว เกิด HF หัวใจโต MR รุนแรงจาก carditis — prednisolone only (เพิ่มจากยา HF)",
+   "C": "ไม่ได้ผลใน ARF · จะถูกถ้าผู้ป่วยอีกรายอายุ 3 ปี ไข้ 6 วัน ตาแดง ปากแดงแตก มือบวม ต่อมคอโต — intravenous immunoglobulin",
+   "D": "ไม่ลดการอักเสบ และไม่แพ้ penicillin · จะถูกถ้าผู้ป่วยอีกรายคออักเสบ GAS ไม่มีอาการข้อ/หัวใจ เคย anaphylaxis จาก penicillin — azithromycin only",
+   "E": "ไม่ใช่ IE เพาะเลือดลบ · จะถูกถ้าผู้ป่วยอีกรายมี VSD ไข้ 3 สัปดาห์ เพาะเลือดขึ้น viridans streptococci 3 ชุด vegetation ที่ tricuspid valve — ceftriaxone for 4 weeks"
+  },
+  "trap": "มี carditis ต้องให้ steroid ทุกราย — <b>เฉพาะรุนแรง/HF; ทุกรายต้องได้ penicillin</b>",
+  "summary": [
+   "benzathine ทุกราย + NSAID",
+   "steroid เฉพาะ HF/รุนแรง",
+   "ข้อดีขึ้นใน 2–3 วัน",
+   "echo ทุกราย",
+   "ป้องกัน 5/10 ปี หรือถึง 21/40",
+   "chorea → valproate/carbamazepine",
+   "&lt; 27 กก. 600,000 units"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ A ความมั่นใจสูง",
+  "mnemonic": "<b>'ฆ่าเชื้อ–ดับอักเสบ–กันซ้ำ'</b>",
+  "guide": "WHO guideline on the prevention and diagnosis of rheumatic fever and rheumatic heart disease (2024); Gewitz MH, et al. Revision of the Jones Criteria (Circulation 2015;131:1806–18); Gerber MA, et al. AHA Prevention of Rheumatic Fever (Circulation 2009;119:1541–51)",
+  "variants": [
+   "ให้ naproxen 5 วัน ข้อไม่ดีขึ้น ไข้แกว่งสูงวันละครั้ง ผื่นสีแซลมอน → สงสัย systemic JIA",
+   "ครบ 1 ปีแม่ขอหยุดฉีดเพราะแข็งแรงดี → ไม่หยุด กลับซ้ำทำลายลิ้นเพิ่ม ลดเจ็บด้วย lidocaine ผสม",
+   "นอนราบไม่ได้ ตับโต MR รุนแรงวันที่ 8 → prednisolone 1–2 mg/kg + furosemide"
+  ],
+  "src": "Unit 2.3.9 Circulatory · Acute rheumatic fever with mild carditis → benzathine penicillin + NSAID · Treatment · ปี 4–5 (Ped Cardio) + ภูมิคุ้มกันวิทยา ปี 2",
+  "tags": [
+   "2.3.9 Circulatory",
+   "2.3.1 Infectious & parasitic",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 129,
+  "stem": "A 26-year-old man is seen because his mother died of a torn aorta at age 38. He is 194 cm tall, and his arm span is 205 cm. His thumb sticks out beyond the palm when he makes a fist around it. He has a sunken breastbone, stretch marks on his shoulders, and nearsightedness; an eye examination shows that both lenses have moved upward. He has no learning problems, and plasma homocysteine is normal. Blood pressure is 118/66 mmHg. Echocardiography shows that the root of the aorta is 44 mm wide, and the mitral valve bulges into the left atrium during systole. Which of the following best explains the widening of his aorta?",
+  "opts": [
+   "Cholesterol plaque in the intima",
+   "Weak cross-links in type III collagen",
+   "Defective fibrillin-1 and high TGF-beta activity",
+   "Destruction of the vasa vasorum by spirochetes",
+   "Granulomatous inflammation of the media"
+  ],
+  "ans": 2,
+  "interp": "สูง แขนยาว thumb sign pectus lens เคลื่อน<b>ขึ้นบน</b> root 44 มม. MVP แม่ aortic dissection → <b>Marfan syndrome</b> → <b><i>FBN1</i>: fibrillin-1 ผิดปกติ → elastic fiber อ่อนแอ + TGF-β สูงเกิน</b>",
+  "why": "fibrillin-1 เป็นโครง microfibril ของ elastin และ<b>กัก latent TGF-β</b> → ผิดปกติ → (1) เส้นใยยืดหยุ่นขาด = <b>medial degeneration (cystic medial necrosis)</b> (2) TGF-β หลุดออกมากระตุ้น MMP/SMAD → root โต (ชีวเคมี ปี 2/พยาธิ ปี 3) · <b>AD</b> 25% กลายพันธุ์ใหม่ · <b>Ghent 2010:</b> root Z ≥ 2 + ectopia lentis (หรือ <i>FBN1</i>/systemic score ≥ 7) = วินิจฉัย · <b>แยกโรค:</b> <b>homocystinuria</b> lens ลงล่าง ปัญญาช้า ลิ่มเลือด (AR); <b>Loeys–Dietz</b> (<i>TGFBR1/2</i>) ลิ้นไก่แฉก หลอดเลือดคด แตกที่ขนาดเล็กกว่า; vascular EDS (<i>COL3A1</i>) · <b>รักษา:</b> β-blocker และ/หรือ ARB (losartan), เลี่ยงยกของหนัก/กีฬาปะทะ, <b>เลี่ยง fluoroquinolone</b>, echo ทุก 6–12 เดือน · <b>ผ่าตัด root ≥ 50 มม.; ≥ 45 มม. เมื่อมีปัจจัยเสี่ยง</b> (ญาติ dissection, โต ≥ 3 มม./ปี, AR มาก, วางแผนตั้งครรภ์) — ในโจทย์ 44 แม่ dissection → ใกล้เกณฑ์ ติดตามถี่ · (ESC 2024 PAAD: <b>แนะนำ β-blocker หรือ ARB ขนาดเต็มใน Marfan เพื่อชะลอการโต</b>)",
+  "wrong": {
+   "A": "อายุน้อย ตำแหน่ง root ไม่ใช่ใต้ไต · จะถูกถ้าผู้ป่วยอีกรายอายุ 71 สูบบุหรี่ 40 ปี aneurysm ใต้ไต 5.2 ซม. ผนังมีหินปูน — cholesterol plaque in the intima",
+   "B": "เป็น vascular Ehlers–Danlos ไม่ทำให้ lens เคลื่อน · จะถูกถ้าผู้ป่วยอีกรายผิวบางเห็นเส้นเลือด ช้ำง่าย เคยลำไส้ทะลุ iliac artery โป่ง — weak cross-links in type III collagen",
+   "D": "เป็น syphilitic aortitis ที่ ascending aorta ระยะท้าย · จะถูกถ้าผู้ป่วยอีกรายอายุ 58 ascending aorta โป่งมีหินปูนเป็นแนว AR treponemal test บวก — destruction of the vasa vasorum by spirochetes",
+   "E": "ไม่มีไข้/ESR สูง · จะถูกถ้าผู้ป่วยอีกรายหญิงอายุ 74 ปวดขมับ ESR 98 thoracic aorta หนาและโป่ง — granulomatous inflammation of the media"
+  },
+  "trap": "aneurysm = atherosclerosis — <b>อายุน้อยที่ root ให้คิดโรคเนื้อเยื่อเกี่ยวพัน</b>",
+  "summary": [
+   "FBN1 → elastin อ่อน + TGF-β ↑",
+   "medial degeneration",
+   "lens ขึ้นบน (homocystinuria ลงล่าง)",
+   "β-blocker/ARB",
+   "ผ่า ≥ 50 หรือ ≥ 45 + เสี่ยง",
+   "เลี่ยง fluoroquinolone",
+   "ตรวจญาติสายตรง"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ C ความมั่นใจสูง",
+  "mnemonic": "<b>'Marfan: lens ขึ้นฟ้า · Homocystinuria: lens ลงดิน'</b>",
+  "guide": "Robbins & Cotran Pathologic Basis of Disease, 10th ed., บท Genetic Disorders; Mazzolai L, et al. 2024 ESC Guidelines for peripheral arterial and aortic diseases (Eur Heart J 2024;45:3538–700)",
+  "variants": [
+   "1 ปีต่อมา root 48 มม. → ผ่าตัดเปลี่ยน root แบบเก็บลิ้น (David) เพราะมีประวัติครอบครัวและโตเร็ว",
+   "ไอเจ็บหน้าอกฉับพลัน หายใจไม่เท่ากัน → spontaneous pneumothorax พบบ่อยใน Marfan",
+   "ลิ้นไก่สองแฉก ตาห่าง หลอดเลือดคดทั่วตัว root 42 มม. → Loeys–Dietz: ผ่าตัดที่ขนาดเล็กกว่า"
+  ],
+  "src": "Unit 2.3.9 Circulatory · Marfan syndrome: fibrillin-1 defect and TGF-β in aortic root dilation · Pathophysiology · พยาธิวิทยา ปี 3 + ชีวเคมี ปี 2",
+  "tags": [
+   "2.3.9 Circulatory",
+   "2.3.17 Congenital & chromosomal",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 130,
+  "stem": "A 24-year-old teacher is told that a heart murmur found at a job examination is caused by an aortic valve that has had only two leaflets since birth. She has no symptoms. Blood pressure is 114/70 mmHg. A click is heard soon after the first heart sound, followed by a short, soft systolic murmur at the right upper sternal border. Femoral pulses are normal. Echocardiography shows a valve that opens well with no leak, an aortic root of 33 mm, and a normal left ventricle. She does not plan to become pregnant in the near future. She asks what problem she is most likely to have from this valve during her life. Which of the following is the most accurate answer?",
+  "opts": [
+   "Tear of the aorta",
+   "Infection of the valve",
+   "Complete heart block",
+   "Narrowing of the aortic valve",
+   "Sudden death during sports"
+  ],
+  "ans": 3,
+  "interp": "<b>bicuspid aortic valve</b> ทำงานปกติ อายุ 24 → ภาวะแทรกซ้อนที่พบบ่อยที่สุดในระยะยาวคือ <b>aortic stenosis จากลิ้นเสื่อมและมีหินปูนเร็ว</b>",
+  "why": "สองแผ่น → แรงเฉือน/ความเครียดสูง → fibrosis + หินปูน <b>เร็วกว่าลิ้นสามแผ่น 10–20 ปี</b> → AS อายุ 50–60 (พยาธิ ปี 3) · <b>พบ 1–2% ของประชากร (CHD ที่พบบ่อยสุด) ชาย 3:1</b>; <i>NOTCH1</i>; พบร่วม <b>coarctation, Turner</b> · <b>ตลอดชีวิต:</b> <b>ต้องเปลี่ยนลิ้น ~25–50%</b> (AS เป็นเหตุหลัก; AR ในคนอายุน้อยกว่า); <b>aorta โต ~40–50%</b>; <b>IE ~2–5%; dissection ต่ำ (&lt; 1% แต่สูงกว่าคนทั่วไป ~8 เท่า)</b> · อายุขัยใกล้ปกติเมื่อติดตาม · <b>ติดตาม:</b> echo ทุก 3–5 ปี (ถี่ขึ้นเมื่อ aorta ≥ 40 มม.), CT/MRI aorta ครั้งหนึ่งถ้า echo เห็นไม่ครบ · <b>ผ่าตัด aorta:</b> ≥ 55 มม.; <b>≥ 50 มม. เมื่อมีปัจจัยเสี่ยง/root phenotype</b>; ≥ 45 เมื่อผ่าลิ้นอยู่แล้ว · <b>echo ญาติสายตรง</b> (~9–10% เป็นด้วย) · <b>ไม่ต้องให้ยาป้องกัน IE ก่อนทำฟัน</b> · ครรภ์: ประเมิน aorta ก่อน · (ESC/EACTS 2025/ESC 2024: <b>ติดตามทั้งลิ้นและ aorta ตลอดชีวิต</b>)",
+  "wrong": {
+   "A": "เสี่ยงเพิ่มแต่พบน้อยมาก · จะถูกถ้าผู้ป่วยอีกราย vascular Ehlers–Danlos (COL3A1) มารดาเสียชีวิตจากหลอดเลือดฉีก — tear of the aorta",
+   "B": "2–5% ตลอดชีวิต · จะถูกถ้าผู้ป่วยอีกรายเคยเป็น IE และยังฉีดยาเสพติดต่อเนื่อง — infection of the valve",
+   "C": "ไม่เกี่ยวโดยตรง · จะถูกถ้าผู้ป่วยอีกราย congenitally corrected transposition (เสี่ยง AV block ~2%/ปี) — complete heart block",
+   "E": "ไม่เพิ่มเมื่อลิ้นและ aorta ปกติ · จะถูกถ้าผู้ป่วยอีกราย left coronary ออกจาก sinus ขวาวิ่งระหว่าง aorta กับ pulmonary artery — sudden death during sports"
+  },
+  "trap": "bicuspid valve = aortic dissection — <b>น่ากลัวที่สุด แต่ AS พบบ่อยกว่ามาก</b>",
+  "summary": [
+   "AS พบบ่อยสุด เร็วกว่า 10–20 ปี",
+   "aorta โต ~ครึ่งหนึ่ง",
+   "dissection &lt; 1%",
+   "echo ทุก 3–5 ปี",
+   "echo ญาติสายตรง",
+   "ไม่ต้องป้องกัน IE ก่อนทำฟัน",
+   "หา coarctation, Turner"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ D ความมั่นใจสูง",
+  "mnemonic": "<b>'Bi-valve: Bi-ปัญหา = ลิ้นตีบ + aorta โต'</b>",
+  "guide": "Praz F, et al. 2025 ESC/EACTS Guidelines for the management of valvular heart disease (Eur Heart J 2025, doi 10.1093/eurheartj/ehaf194); Michelena HI, et al. Incidence of Aortic Complications in Patients With Bicuspid Aortic Valves (JAMA 2011;306:1104–12)",
+  "variants": [
+   "อายุ 52 เหนื่อย gradient 48 ascending aorta 46 มม. → เปลี่ยนลิ้นพร้อม aorta (≥ 45)",
+   "อยากมีบุตร aorta 51 มม. → ผ่าตัด aorta ก่อนตั้งครรภ์",
+   "BP แขน 160/90 ขา 120/80 ในผู้มีลิ้นสองแผ่น → coarctation: CT/MR angiography"
+  ],
+  "src": "Unit 2.3.9 Circulatory · Natural history of bicuspid aortic valve (early calcific stenosis) · Prognosis · ปี 4–5 (Med Cardio) + พยาธิวิทยา ปี 3",
+  "tags": [
+   "2.3.9 Circulatory",
+   "2.3.17 Congenital & chromosomal",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ }
+]
