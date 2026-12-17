@@ -1,0 +1,454 @@
+[
+ {
+  "n": 131,
+  "stem": "A 74-year-old woman has had swelling of her legs and abdomen for 4 months and loses her appetite after a few bites of food. She sleeps flat with one pillow. She has had permanent atrial fibrillation for 12 years and takes apixaban and bisoprolol. Pulse is 72/min and irregular, blood pressure is 122/70 mmHg, and oxygen saturation is 97% on room air. The neck veins show a tall wave with every heartbeat, and the enlarged liver pulsates at the same time. A holosystolic murmur at the lower left sternal border becomes louder when she breathes in. The lungs are clear, and there is pitting edema to the thighs. Echocardiography shows a normal left ventricle, very large atria, an enlarged right ventricle with normal function, and an estimated pulmonary artery pressure of 34 mmHg. Which of the following is the most likely cause of her illness?",
+  "opts": [
+   "Severe tricuspid regurgitation",
+   "Constrictive pericarditis",
+   "Mitral regurgitation",
+   "Cirrhosis of the liver",
+   "Pulmonary arterial hypertension"
+  ],
+  "ans": 0,
+  "interp": "AF ถาวร 12 ปี ห้องบนโตมาก + <b>v wave สูง ตับเต้น murmur ดังเมื่อหายใจเข้า</b> บวม ปอดใส PASP 34 → <b>severe tricuspid regurgitation (atrial secondary TR)</b>",
+  "why": "AF นาน → RA/annulus ขยาย → ลิ้นไม่ชนกัน → เลือดย้อนเข้า RA ทุก systole → <b>v wave (c–v) สูง y descent ชัด ตับคั่งเต้น</b> (สรีรวิทยา ปี 2) · <b>Carvallo sign:</b> หายใจเข้า → venous return ↑ → murmur ดังขึ้น; TR รุนแรงมากอาจเบาหรือไม่ได้ยิน · <b>> 90% เป็น secondary:</b> โรคหัวใจซ้าย/PH (ventricular), <b>AF (atrial)</b>, <b>สาย pacemaker/ICD</b>; primary: IE ในผู้ใช้ยาฉีด, รูมาติก, carcinoid, Ebstein, อุบัติเหตุ · <b>ผล:</b> congestive hepatopathy, cardiorenal, protein-losing enteropathy · <b>รักษา:</b> ยาขับปัสสาวะ (loop ± MRA), คุม AF/PH, <b>ผ่าตัด annuloplasty เมื่อผ่าลิ้นซ้ายอยู่แล้ว</b>, ผ่า TR เดี่ยวก่อน RV ล้มเหลว; <b>transcatheter (T-TEER, ลิ้นเทียม) ในผู้เสี่ยงผ่าตัดสูง</b> ลดอาการและเพิ่มคุณภาพชีวิต (TRILUMINATE, TRISCEND II) · ใช้ TRI-SCORE ประเมินความเสี่ยง · (ESC/EACTS 2025: <b>ส่ง heart team เร็วใน severe TR ที่มีอาการ ก่อน RV เสียถาวร</b>)",
+  "wrong": {
+   "B": "ไม่มี murmur และตับไม่เต้นแบบ systolic · จะถูกถ้าผู้ป่วยอีกรายเคยวัณโรคเยื่อหุ้มหัวใจ คอโป่งเพิ่มเมื่อหายใจเข้า pericardial knock ไม่มี murmur — constrictive pericarditis",
+   "C": "murmur ที่ apex ร้าวรักแร้ ดังเมื่อหายใจออก และต้องมีปอดคั่ง · จะถูกถ้าผู้ป่วยอีกรายนอนราบไม่ได้ crackles murmur ที่ apex ร้าวรักแร้ LV โต — mitral regurgitation",
+   "D": "คอโป่งไม่เข้ากับตับแข็ง · จะถูกถ้าผู้ป่วยอีกรายไวรัสตับอักเสบบี ท้องมาน spider nevi คอแบน albumin 2.5 — cirrhosis of the liver",
+   "E": "PASP 34 ไม่สูง · จะถูกถ้าผู้ป่วยอีกรายหญิงอายุ 33 เหนื่อย P₂ ดัง PASP 88 ห้องซ้ายปกติ — pulmonary arterial hypertension"
+  },
+  "trap": "บวม ท้องมาน ตับโต = ตับแข็ง — <b>ดูคอก่อนเสมอ คอโป่งเต้นใหญ่คือหัวใจขวา</b>",
+  "summary": [
+   "v wave + ตับเต้น + Carvallo",
+   "AF นาน → atrial secondary TR",
+   "สาย pacemaker ก็เป็นเหตุ",
+   "ปอดใส นอนราบได้",
+   "ขับปัสสาวะ + heart team เร็ว",
+   "T-TEER เมื่อเสี่ยงผ่าตัดสูง",
+   "ผ่าลิ้นซ้ายให้ทำ TR พร้อมกัน"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ A ความมั่นใจสูง",
+  "mnemonic": "<b>'TR: Throb ที่คอ Throb ที่ตับ'</b>",
+  "guide": "Praz F, et al. 2025 ESC/EACTS Guidelines for the management of valvular heart disease (Eur Heart J 2025, doi 10.1093/eurheartj/ehaf194); Sorajja P, et al. TRILUMINATE Pivotal (N Engl J Med 2023;388:1833–42)",
+  "variants": [
+   "3 เดือนหลังใส่ pacemaker บวมเร็ว echo เห็นสายดัน septal leaflet → lead-related TR: ปรึกษาถอน/ย้ายสาย",
+   "หน้าแดงเป็นพัก ท้องเสีย 5-HIAA สูง ลิ้นขวาหนาแข็ง → carcinoid heart disease",
+   "albumin 2.1 แต่ปัสสาวะปกติ ท้องเสีย → protein-losing enteropathy จาก TR"
+  ],
+  "src": "Unit 2.3.9 Circulatory · Severe atrial secondary tricuspid regurgitation · Diagnosis · ปี 4–5 (Med Cardio) + สรีรวิทยา ปี 2",
+  "tags": [
+   "2.3.9 Circulatory",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 132,
+  "stem": "A 52-year-old woman has had heaviness, aching, and itching in her left leg for a year. The symptoms are worse after standing and better when the leg is raised. Two years ago, she had a large clot in the left iliac and femoral veins after an operation and took rivaroxaban for 6 months. Her right leg is normal. Temperature is 36.8°C. The left calf measures 3 cm more than the right, with pitting edema, small dilated veins around the ankle, and brown skin above the inner side of the ankle; there is no ulcer. Foot pulses are strong. D-dimer is normal. Duplex ultrasonography shows no new clot, but the femoral vein has thick walls and does not close completely, and blood flows backward in the popliteal vein for 2 seconds. Which of the following is the most likely diagnosis?",
+  "opts": [
+   "Recurrent deep venous thrombosis",
+   "Secondary lymphedema",
+   "Post-thrombotic syndrome",
+   "Cellulitis",
+   "Peripheral artery disease"
+  ],
+  "ans": 2,
+  "interp": "เคย <b>iliofemoral DVT 2 ปีก่อน</b> + ปวดหนัก บวม ผิวคล้ำเมื่อยืน + duplex <b>แผลเป็นเก่า + reflux</b> ไม่มีลิ่มใหม่ D-dimer ปกติ → <b>post-thrombotic syndrome (PTS)</b>",
+  "why": "ลิ่มหาย → ผนังหนาเป็นพังผืด (อุดกั้นค้าง) + ลิ้นพัง (reflux) → <b>ambulatory venous hypertension</b> → บวม hemosiderin แผล (พยาธิ ปี 3) · <b>พบ 20–50% หลัง proximal DVT; รุนแรง/แผล 5–10%</b> · <b>เสี่ยง:</b> iliofemoral, DVT ซ้ำข้างเดิม, อ้วน, INR ต่ำใน 3 เดือนแรก, ขอดเดิม · <b>วินิจฉัยทางคลินิก ≥ 3–6 เดือนหลัง DVT: Villalta score ≥ 5</b> (≥ 15 หรือมีแผล = รุนแรง) · <b>แยก DVT ซ้ำ:</b> เทียบอัลตราซาวนด์ฐาน (ส่วนใหม่ที่กดไม่แฟบ/โตขึ้น > 4 มม.), D-dimer → จึงควรมีภาพฐานเมื่อจบการรักษา · <b>รักษา:</b> ถุงน่อง 20–40 mmHg ลดอาการ, ออกกำลังน่อง, ยกขา, ลดน้ำหนัก, ดูแลแผล; <b>iliac vein อุดค้างมีอาการมาก → stent</b> · <b>ป้องกัน:</b> กันเลือดแข็งให้ดี เดินเร็ว; ถุงน่องไม่กัน PTS ชัด (SOX) แต่ลดบวม; catheter-directed lysis เฉพาะ iliofemoral รายเลือก (ATTRACT: ลดความรุนแรง ไม่ลดอัตราเกิด) · <b>PTS ไม่ใช่ข้อบ่งชี้ให้กันเลือดแข็งต่อ</b> · (ESVS 2021/2022: <b>ใช้ compression และออกกำลังกายเป็นหลัก พิจารณาเปิด iliac vein ในรายรุนแรง</b>)",
+  "wrong": {
+   "A": "ไม่มีลิ่มใหม่ D-dimer ปกติ อาการเรื้อรัง · จะถูกถ้าผู้ป่วยอีกรายเคย DVT ขาบวมเพิ่มใน 2 วัน popliteal vein ที่เคยเปิดกดไม่แฟบแล้ว — recurrent deep venous thrombosis",
+   "B": "กดบุ๋ม ผิวคล้ำ ไม่บวมหลังเท้า · จะถูกถ้าผู้ป่วยอีกรายเลาะต่อมน้ำเหลืองขาหนีบ บวมถึงนิ้วเท้า กดไม่บุ๋ม Stemmer sign บวก — secondary lymphedema",
+   "D": "ไม่แดงร้อน ไม่มีไข้ · จะถูกถ้าผู้ป่วยอีกรายขาแดงร้อนลามใน 2 วัน ไข้ 38.6 °C — cellulitis",
+   "E": "ชีพจรดี ดีขึ้นเมื่อยกขา · จะถูกถ้าผู้ป่วยอีกรายปวดน่องเมื่อเดิน 200 ม. หายเมื่อหยุด ยกขาแล้วซีด ABI 0.6 — peripheral artery disease"
+  },
+  "trap": "ขาบวมในคนเคย DVT = กลับซ้ำ ต้องเริ่มยากันเลือดแข็ง — <b>เทียบภาพเก่าก่อน อาการเรื้อรังคือ PTS</b>",
+  "summary": [
+   "20–50% หลัง proximal DVT",
+   "Villalta ≥ 5",
+   "ผนังหนา + reflux, ไม่มีลิ่มใหม่",
+   "compression + ออกกำลัง",
+   "iliac อุด → stent",
+   "ไม่ใช่ข้อบ่งชี้ต่อยา",
+   "ทำภาพฐานเมื่อจบการรักษา"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ C ความมั่นใจสูง",
+  "mnemonic": "<b>'ลิ่มไป รอยไหม้ยังอยู่'</b>",
+  "guide": "Kakkos SK, et al. ESVS 2021 Clinical Practice Guidelines on the Management of Venous Thrombosis (Eur J Vasc Endovasc Surg 2021;61:9–82); Kahn SR, et al. The Postthrombotic Syndrome: AHA Scientific Statement (Circulation 2014;130:1636–61)",
+  "variants": [
+   "แผลเปิดเหนือตาตุ่มใน 5 เดือน MRV เห็น left common iliac vein ตีบ 85% → stent + compression",
+   "เดินแล้วขาปวดตึงเหมือนจะแตก ต้องนั่งยกขา 20 นาที → venous claudication จาก iliofemoral obstruction",
+   "ครบการรักษา DVT 3 เดือนวันนี้ → อัลตราซาวนด์ฐานไว้เทียบในอนาคต"
+  ],
+  "src": "Unit 2.3.9 Circulatory · Post-thrombotic syndrome · Diagnosis · ปี 4–5 (Sx Vascular / Med) + พยาธิวิทยา ปี 3",
+  "tags": [
+   "2.3.9 Circulatory",
+   "2.3.12 Skin & subcutaneous",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 133,
+  "stem": "A 38-year-old office worker has become short of breath when she climbs to the third floor during the past year. She has had several chest infections since childhood, and she was told as a child that she had a harmless murmur. Pulse is 82/min and regular, blood pressure is 116/72 mmHg, and oxygen saturation is 98%. The lips and nails are pink. A lift is felt along the left sternal border. The two parts of the second heart sound are widely separated, and the distance between them does not change when she breathes in or out. A soft systolic murmur is heard at the left upper sternal border. ECG shows right axis deviation and an rSR' pattern in V1. Chest x-ray shows large pulmonary arteries and more vessel markings in both lungs. Which of the following is the most likely diagnosis?",
+  "opts": [
+   "Ventricular septal defect",
+   "Pulmonary valve stenosis",
+   "Patent ductus arteriosus",
+   "Atrial septal defect",
+   "Hypertrophic cardiomyopathy"
+  ],
+  "ans": 3,
+  "interp": "<b>wide fixed split S2</b> + systolic murmur เบาที่ขอบซ้ายบน + RV lift + RBBB แบบ rSR′ + เลือดไปปอดมาก ไม่เขียว → <b>atrial septal defect (secundum)</b>",
+  "why": "LA → RA shunt ตลอด → RV volume overload → <b>pulmonic valve ปิดช้าเสมอ ไม่ว่าหายใจเข้า/ออก (RA รับเลือดเท่ากันทั้งสองช่วง) = fixed split</b>; <b>murmur มาจากเลือดผ่าน pulmonary valve มาก ไม่ใช่ผ่านรู</b> (สรีรวิทยา ปี 2) · <b>ชนิด:</b> secundum 75% (RAD), <b>primum (LAD, ลิ้น mitral แฉก, Down)</b>, sinus venosus (หลอดเลือดดำปอดผิดตำแหน่ง) · <b>มักไม่มีอาการจนอายุ 30–40</b>: เหนื่อย, <b>AF/flutter</b>, RV failure, <b>paradoxical embolism</b>, PH (Eisenmenger ~5%) · <b>ยืนยัน:</b> TTE + bubble → TEE ดูขอบ; cardiac MRI/RHC วัด Qp:Qs · <b>ปิดเมื่อ:</b> <b>RV โต (Qp:Qs ≥ 1.5) และ PVR &lt; 3 WU</b> ไม่ว่ามีอาการหรือไม่; PVR 3–5 พิจารณา; <b>Eisenmenger/เขียวเมื่อออกแรง = ห้ามปิด</b> · secundum ขอบพอ ≤ ~38 มม. → <b>อุปกรณ์ทางสายสวน</b>; primum/sinus venosus → ผ่าตัด · หลังปิด: aspirin 6 เดือน, ป้องกัน IE 6 เดือนแรก · (ESC 2020 ACHD: <b>แนะนำปิด ASD ที่ทำให้ RV โตเมื่อไม่มี PH/โรคหัวใจซ้าย</b>)",
+  "wrong": {
+   "A": "holosystolic หยาบขอบซ้ายล่าง S2 แยกปกติ · จะถูกถ้าผู้ป่วยอีกรายมี murmur หยาบตลอด systole พร้อม thrill ช่องซี่โครงที่ 4 ซ้าย ไม่มีอาการ — ventricular septal defect",
+   "B": "ปอดต้องมีเลือดน้อย/ปกติ และมี ejection click · จะถูกถ้าผู้ป่วยอีกราย ejection click เบาลงเมื่อหายใจเข้า murmur ดังหยาบขอบซ้ายบน P₂ เบา — pulmonary valve stenosis",
+   "C": "continuous murmur และ pulse pressure กว้าง · จะถูกถ้าผู้ป่วยอีกรายเสียงต่อเนื่องใต้ไหปลาร้าซ้าย ชีพจรกระแทก — patent ductus arteriosus",
+   "E": "ไม่มี fixed split · จะถูกถ้าผู้ป่วยอีกราย murmur ดังขึ้นเมื่อ Valsalva carotid สองยอด ECG LV หนา — hypertrophic cardiomyopathy"
+  },
+  "trap": "murmur เบาตั้งแต่เด็ก = innocent — <b>innocent murmur ไม่มี fixed split และ ECG ปกติ</b>",
+  "summary": [
+   "wide fixed split S2",
+   "murmur จาก pulmonary flow",
+   "RBBB + RAD (primum = LAD)",
+   "มาตอนอายุ 30–40: เหนื่อย AF",
+   "Qp:Qs ≥ 1.5 + RV โต → ปิด",
+   "Eisenmenger ห้ามปิด",
+   "ปิดด้วย device ถ้า secundum"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ D ความมั่นใจสูง",
+  "mnemonic": "<b>'ASD: Always Split Definitely'</b>",
+  "guide": "Baumgartner H, et al. 2020 ESC Guidelines for the management of adult congenital heart disease (Eur Heart J 2021;42:563–645); Braunwald's Heart Disease, 12th ed.",
+  "variants": [
+   "หลังนั่งเครื่องบิน ขาบวมแล้วพูดไม่ชัดฉับพลัน → paradoxical embolism ผ่าน ASD/PFO",
+   "RHC: PVR 8 WU SpO₂ 86% เมื่อเดิน → ห้ามปิด รักษา PAH",
+   "ขนาด 18 มม. ขอบดี Qp:Qs 2.1 PVR 1.8 → ปิดด้วย device"
+  ],
+  "src": "Unit 2.3.9 Circulatory · Secundum atrial septal defect in an adult · Diagnosis · ปี 4–5 (Med Cardio) + สรีรวิทยา ปี 2",
+  "tags": [
+   "2.3.9 Circulatory",
+   "2.3.17 Congenital & chromosomal",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 134,
+  "stem": "A 50-year-old bank clerk returns to the clinic after high blood pressure was confirmed by home measurements averaging 148/94 mmHg. He feels well and has no other illness. He takes no medicines and does not smoke. Pulse is 74/min, and body mass index is 26 kg/m². The optic fundi, heart, abdomen, and peripheral pulses are normal. The following tests have been done and are normal: fasting glucose, hemoglobin A1c, complete blood count, sodium, potassium, calcium, creatinine, lipid panel, thyroid-stimulating hormone, aldosterone-to-renin ratio, urine dipstick, and ECG. Before treatment is begun, which of the following additional tests is recommended for every adult with newly diagnosed hypertension?",
+  "opts": [
+   "Renal artery ultrasonography",
+   "Urine albumin-to-creatinine ratio",
+   "24-hour urine cortisol",
+   "Cardiac MRI",
+   "Plasma metanephrines"
+  ],
+  "ans": 1,
+  "interp": "hypertension ใหม่ ตรวจพื้นฐานเกือบครบ <b>ขาดการวัด albuminuria</b> → <b>urine albumin-to-creatinine ratio (UACR)</b> แนะนำทุกราย",
+  "why": "ความดันสูง → glomerular pressure + endothelium เสีย → <b>albumin รั่วก่อน creatinine ขึ้นหลายปี</b>; <b>dipstick จับได้เมื่อ > ~300 mg/L จึงพลาดช่วง 30–300</b> (สรีรวิทยา ปี 2) · <b>UACR:</b> &lt; 30 ปกติ; 30–300 ปานกลาง (A2); > 300 มาก (A3) mg/g; ยืนยัน 2 ใน 3 ครั้งใน 3–6 เดือน; สูงลวง: ออกกำลังหนัก ไข้ UTI ประจำเดือน · <b>เปลี่ยนการรักษา:</b> ≥ 30 → <b>ACEI/ARB เป็นตัวแรก + SGLT2i</b>, นับเป็น CKD, เสี่ยงหัวใจสูงขึ้น · <b>ชุดพื้นฐาน AHA/ACC 2025:</b> CBC, Na K Ca, Cr/eGFR, glucose/HbA1c, lipid, TSH, UA, <b>UACR</b>, ECG; echo เมื่อสงสัย HF/ECG ผิดปกติ · <b>คัดกรอง PA กว้างขึ้น</b> (stage 2 หรือดื้อยา, K ต่ำ, OSA; Endocrine Society 2025 ทุกราย) · <b>ตรวจสาเหตุรองอื่นเฉพาะเมื่อมีเบาะแส:</b> อายุ &lt; 30–40, ดื้อยา, เกิดเร็ว, bruit, อาการเป็นพัก, Cushingoid · (AHA/ACC 2025: <b>วัด UACR ในผู้ใหญ่ที่เป็นความดันโลหิตสูงทุกราย</b> เดิมเป็นทางเลือก)",
+  "wrong": {
+   "A": "ไม่มี bruit/ดื้อยา · จะถูกถ้าผู้ป่วยอีกรายหญิงอายุ 27 BP 178/108 bruit ข้างสะดือ — renal artery ultrasonography",
+   "C": "ไม่มีลักษณะ Cushing · จะถูกถ้าผู้ป่วยอีกราย BP สูงใหม่ หน้ากลม striae ม่วง กล้ามเนื้อต้นขาอ่อนแรง — 24-hour urine cortisol",
+   "D": "แพง ไม่ใช่การตรวจพื้นฐาน · จะถูกถ้าผู้ป่วยอีกรายความดันสูงเล็กน้อยแต่ผนัง LV 17 มม. voltage ต่ำ ต้องแยกโรคแทรกซึม — cardiac MRI",
+   "E": "ไม่มีอาการเป็นพัก · จะถูกถ้าผู้ป่วยอีกราย BP สูงเป็นพัก ปวดหัว เหงื่อแตก ใจสั่น — plasma metanephrines"
+  },
+  "trap": "dipstick ลบ = ไม่มีโปรตีนรั่ว — <b>dipstick พลาด moderately increased albuminuria</b>",
+  "summary": [
+   "UACR ทุกรายที่ HT ใหม่",
+   "dipstick พลาด 30–300",
+   "≥ 30 → ACEI/ARB",
+   "ยืนยัน 2 ใน 3 ครั้ง",
+   "พื้นฐาน: CBC Cr K Ca glucose lipid TSH UA ECG",
+   "สาเหตุรอง ตรวจเมื่อมีเบาะแส",
+   "PA คัดกรองกว้างขึ้น"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ B ความมั่นใจสูง — ราคาถูกและเปลี่ยนยาตัวแรก",
+  "mnemonic": "<b>'ความดันใหม่ อย่าลืมฉี่ (UACR)'</b>",
+  "guide": "Jones DW, et al. 2025 AHA/ACC High Blood Pressure Guideline (Circulation 2025); KDIGO 2024 Clinical Practice Guideline for CKD (Kidney Int 2024;105(4S))",
+  "variants": [
+   "UACR 180 mg/g ซ้ำ 2 ครั้ง → losartan + amlodipine และพิจารณา SGLT2i",
+   "UACR 60 วันที่วิ่งมาราธอนมา → ตรวจซ้ำปัสสาวะเช้าเมื่อพักแล้ว",
+   "UACR 900 RBC cast → ไม่ใช่จากความดัน: หา glomerulonephritis"
+  ],
+  "src": "Unit 2.3.9 Circulatory · Baseline evaluation of new hypertension: urine albumin-to-creatinine ratio for all · Investigation · ปี 4–5 (Med Cardio / Family Med)",
+  "tags": [
+   "2.3.9 Circulatory",
+   "2.3.14 Genitourinary",
+   "1.5 Check-up, screening & certificates",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system",
+   "1 Normal & general care"
+  ]
+ },
+ {
+  "n": 135,
+  "stem": "A 34-year-old flight attendant has had sudden attacks of fast heartbeat for 6 years. They used to come twice a year, but she has had five in the past 2 months, and one began during a flight. Each starts and stops abruptly and lasts about an hour. During the last attack, an ECG showed a regular, narrow-complex rhythm of 190/min with a small extra wave at the end of the QRS complex in V1; adenosine stopped it at once. Straining maneuvers sometimes help. Metoprolol made her too tired to work. Between attacks, the physical examination, ECG, thyroid function, and echocardiography are normal. She is planning a pregnancy next year and wishes to avoid daily medicines. Which of the following is the most appropriate treatment?",
+  "opts": [
+   "Daily amiodarone",
+   "Daily apixaban",
+   "Implantable defibrillator",
+   "Catheter ablation",
+   "Permanent pacemaker"
+  ],
+  "ans": 3,
+  "interp": "<b>AVNRT</b> (narrow regular 190/min, pseudo-R′ ใน V1, หยุดด้วย adenosine) กำเริบถี่ ทนยาไม่ได้ วางแผนตั้งครรภ์ → <b>catheter ablation (slow pathway)</b>",
+  "why": "AV node มี <b>slow และ fast pathway</b> → reentry วนใน node → atrium กับ ventricle ทำงานพร้อมกัน → P′ ซ่อน/ท้าย QRS (สรีรวิทยา ปี 2) · <b>ablation slow pathway สำเร็จ > 95–97% กลับซ้ำ ~3–5% AV block &lt; 1%</b> → <b>ทางเลือกแรกในผู้กำเริบและมีอาการ</b> · <b>ยา (ทางเลือก):</b> β-blocker, verapamil/diltiazem; กำเริบห่าง → 'pill in the pocket' หรือ modified Valsalva · <b>SVT สามชนิด:</b> AVNRT (~60%, หญิง), AVRT/WPW (~30%), atrial tachycardia (~10%) · <b>เฉียบพลัน:</b> คงที่ → modified Valsalva → adenosine 6–12 mg → verapamil; ไม่คงที่ → synchronized cardioversion · <b>ก่อนตั้งครรภ์ควรจี้ให้เสร็จ</b> เพราะ SVT กำเริบบ่อยขึ้นขณะครรภ์ และเลี่ยงยา/รังสี · ไม่เพิ่มเสี่ยง stroke → <b>ไม่ต้องกันเลือดแข็ง</b> · อาชีพเสี่ยง (นักบิน ขับรถ) → จี้เร็ว · (ESC 2019 SVT: <b>แนะนำ catheter ablation ใน AVNRT ที่มีอาการและกลับซ้ำ</b>)",
+  "wrong": {
+   "A": "พิษไทรอยด์ ตับ ปอด ไม่เหมาะกับคนอายุน้อยและครรภ์ · จะถูกถ้าผู้ป่วยอีกรายอายุ 70 AF กลับซ้ำ EF 30% จี้แล้วไม่สำเร็จ — daily amiodarone",
+   "B": "ไม่ใช่ AF · จะถูกถ้าผู้ป่วยอีกรายอายุ 72 ความดันสูง เบาหวาน ECG เป็น AF ไม่มีอาการ — daily apixaban",
+   "C": "ไม่เสี่ยงเสียชีวิตเฉียบพลัน · จะถูกถ้าผู้ป่วยอีกรายรอดจาก VF MI เก่า EF 28% — implantable defibrillator",
+   "E": "ไม่มีชีพจรช้า · จะถูกถ้าผู้ป่วยอีกรายเป็นลม ECG third-degree AV block ไม่มีเหตุกลับคืนได้ — permanent pacemaker"
+  },
+  "trap": "หยุดเองได้ ไม่อันตราย ให้ยาไปเรื่อย ๆ — <b>จี้ครั้งเดียวหายขาด > 95% ดีกว่ากินยาตลอดชีวิต</b>",
+  "summary": [
+   "AVNRT: pseudo-R′ V1, 150–220/min",
+   "กำเริบ + อาการ → ablation",
+   "สำเร็จ > 95%, AV block &lt; 1%",
+   "ทำก่อนตั้งครรภ์",
+   "ไม่ต้องกันเลือดแข็ง",
+   "เฉียบพลัน: Valsalva → adenosine"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ D ความมั่นใจสูง",
+  "mnemonic": "<b>'วนใน node จี้ทาง slow'</b>",
+  "guide": "Brugada J, et al. 2019 ESC Guidelines for the management of patients with supraventricular tachycardia (Eur Heart J 2020;41:655–720)",
+  "variants": [
+   "ขณะปกติ PR 100 ms มี delta wave → WPW: จี้ accessory pathway ห้าม verapamil/digoxin เมื่อมี AF",
+   "ครรภ์ 24 สัปดาห์ใจสั่น 200/min BP 110/70 Valsalva ไม่หาย → adenosine ใช้ได้",
+   "ปีละครั้ง นาน 10 นาที หยุดด้วย Valsalva → สอนวิธีทำ ไม่ต้องยา/จี้"
+  ],
+  "src": "Unit 2.3.9 Circulatory · Recurrent symptomatic AVNRT → catheter ablation · Treatment · ปี 4–5 (Med Cardio) + สรีรวิทยา ปี 2",
+  "tags": [
+   "2.3.9 Circulatory",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 136,
+  "stem": "A 31-year-old graduate student is worried because she feels her heart 'skip' several times a day, mostly at night when she lies quietly. She has never fainted and has no chest pain or shortness of breath; the skipping goes away when she jogs. She drinks three cups of coffee a day and has been sleeping badly before her thesis defense. No relative has died suddenly. Pulse is 70/min with an occasional early beat followed by a pause, and blood pressure is 112/70 mmHg. Physical examination, potassium, magnesium, and thyroid function are normal. ECG shows sinus rhythm with one wide, early beat. A 24-hour recording shows 640 ventricular premature beats of one shape (0.7% of all beats) and no runs. Echocardiography is normal. Which of the following is the most appropriate management?",
+  "opts": [
+   "Daily flecainide",
+   "Catheter ablation",
+   "Implantable defibrillator",
+   "Coronary angiography",
+   "Reassurance"
+  ],
+  "ans": 4,
+  "interp": "<b>PVC รูปเดียว 0.7% หัวใจโครงสร้างปกติ หายเมื่อออกกำลัง ไม่มีเป็นลม/ญาติ SCD</b> → <b>benign PVC → ให้ความมั่นใจ ลดตัวกระตุ้น</b>",
+  "why": "จุดใน ventricle (มัก <b>RVOT</b>) ยิงก่อนเวลา → QRS กว้าง ไม่มี P นำ + compensatory pause; <b>จังหวะถัดไปเติมเลือดนานกว่าจึงรู้สึก 'กระตุก'</b> (สรีรวิทยา ปี 2) · พบได้ > 50% ของคนปกติใน Holter · <b>สัญญาณอันตราย → ตรวจต่อ (MRI, exercise test, EP):</b> เป็นลม, ญาติ SCD, <b>เพิ่มเมื่อออกแรง</b>, หลายรูปแบบ/วิ่งต่อกัน, โรคหัวใจโครงสร้าง, ECG ผิดปกติ, <b>ภาระ > 10%</b> · <b>> 10–20% → เสี่ยง PVC-induced cardiomyopathy:</b> echo ทุกปี; EF ลด/อาการมาก → <b>ablation</b> · <b>รักษาเมื่อมีอาการรบกวน:</b> ลดคาเฟอีน สุรา เครียด นอนพอ → β-blocker หรือ non-DHP CCB → ablation/flecainide (หัวใจปกติเท่านั้น) · <b>CAST:</b> กด PVC ด้วย class IC หลัง MI ตายเพิ่ม · แก้ K Mg ไทรอยด์ · (ESC 2022 VA/SCD: <b>ผู้ไม่มีโรคหัวใจ PVC น้อยและไม่มีอาการรบกวนไม่ต้องรักษา</b>)",
+  "wrong": {
+   "A": "เสี่ยงมากกว่าประโยชน์ · จะถูกถ้าผู้ป่วยอีกราย PVC จาก RVOT 12% ใจสั่นรบกวนมาก หัวใจปกติ β-blocker ไม่ได้ผล ไม่ยอมจี้ — daily flecainide",
+   "B": "ภาระน้อยมาก · จะถูกถ้าผู้ป่วยอีกราย PVC รูปเดียว 26% EF ลดจาก 60 เหลือ 44% — catheter ablation",
+   "C": "ไม่เสี่ยง SCD · จะถูกถ้าผู้ป่วยอีกรายรอดจาก VF ไม่มีเหตุกลับคืนได้ — implantable defibrillator",
+   "D": "อายุน้อย ไม่มีลักษณะขาดเลือด · จะถูกถ้าผู้ป่วยอีกรายอายุ 60 สูบบุหรี่ PVC เพิ่มขณะวิ่งพร้อม ST กด 3 มม. ที่แรงต่ำ — coronary angiography"
+  },
+  "trap": "PVC = เสี่ยงตายเฉียบพลัน ต้องกดด้วยยา — <b>หัวใจปกติ ภาระน้อย หายเมื่อออกแรง = ไม่อันตราย</b>",
+  "summary": [
+   "หัวใจปกติ + &lt; 10% → ให้ความมั่นใจ",
+   "หายเมื่อออกแรง = ดี",
+   "เพิ่มเมื่อออกแรง/เป็นลม → ตรวจต่อ",
+   "> 10–20% → echo, cardiomyopathy",
+   "EF ลด → ablation",
+   "class IC ห้ามหลัง MI",
+   "ลดคาเฟอีน นอนพอ"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ E ความมั่นใจสูง",
+  "mnemonic": "<b>'PVC 10%: ต่ำกว่าปล่อย สูงกว่าส่อง'</b>",
+  "guide": "Zeppenfeld K, et al. 2022 ESC Guidelines for the management of patients with ventricular arrhythmias and the prevention of sudden cardiac death (Eur Heart J 2022;43:3997–4126)",
+  "variants": [
+   "ยังรบกวนจนนอนไม่หลับแม้งดกาแฟ → metoprolol ขนาดต่ำ",
+   "ตรวจซ้ำ 1 ปี ภาระ 17% EF 58% → ติดตาม echo ทุกปี คุยเรื่องจี้",
+   "PVC คู่สลับทิศขณะวิ่ง ญาติเป็นลมจมน้ำ → CPVT: nadolol งดกีฬา"
+  ],
+  "src": "Unit 2.3.9 Circulatory · Benign ventricular premature beats in a structurally normal heart → reassurance · Treatment · ปี 4–5 (Med Cardio) + สรีรวิทยา ปี 2",
+  "tags": [
+   "2.3.9 Circulatory",
+   "2.1 Key symptoms & problems",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 137,
+  "stem": "A 64-year-old man has had tightness in his chest for 5 months when he walks uphill or carries shopping bags. It goes away within 5 minutes of rest. Coronary CT angiography shows a 75% narrowing in the middle of the right coronary artery and no disease of the left main artery. Stress testing shows a small area of reduced flow in the lower wall. Aspirin and rosuvastatin were started last week, and he has a nitroglycerin spray for attacks. He has hypertension but no asthma, heart block, or leg pain on walking. Pulse is 88/min and regular, and blood pressure is 142/84 mmHg. The lungs are clear, and the ejection fraction is 60%. He wants to have fewer attacks. Which of the following is the most appropriate first drug to add?",
+  "opts": [
+   "Ivabradine",
+   "Ranolazine",
+   "Bisoprolol",
+   "Short-acting nifedipine",
+   "Digoxin"
+  ],
+  "ans": 2,
+  "interp": "<b>chronic coronary syndrome มี angina</b> ขาดเลือดบริเวณเล็ก · <b>ชีพจร 88 BP 142/84</b> ไม่มีข้อห้าม → <b>β-blocker (bisoprolol) เป็นยาลดอาการตัวแรก</b> (หรือ CCB)",
+  "why": "β₁ ถูกกั้น → ชีพจร แรงบีบ ความดัน ↓ → <b>ใช้ออกซิเจนลด + diastole ยาวขึ้น</b> (เภสัช ปี 3) เป้าชีพจรพัก 55–60 · <b>เลือกยาตามผู้ป่วย (ESC 2024):</b> <b>ชีพจรเร็ว/AF/HFrEF → β-blocker; ชีพจรช้า/หอบหืด/spasm → CCB (DHP ถ้าชีพจรช้า); BP ต่ำ → ranolazine, ivabradine (sinus ≥ 70), trimetazidine</b> · ไม่พอ → <b>β-blocker + dihydropyridine CCB</b> → nitrate ออกฤทธิ์ยาว (เว้นช่วง) · <b>ห้าม β-blocker + verapamil/diltiazem</b> (AV block) · <b>ยาลดเหตุการณ์ (ทุกราย):</b> antiplatelet, statin เป้า LDL &lt; 55, ACEI/ARB เมื่อ HT/DM/EF ต่ำ, SGLT2i/GLP-1 ในเบาหวาน, เลิกบุหรี่ · <b>β-blocker ลดอาการ แต่ไม่ยืดอายุเมื่อ EF ปกติและไม่เคย MI</b> · <b>revascularize เมื่อ:</b> อาการไม่ดีขึ้นด้วยยา, left main, 3 เส้น + DM/EF ต่ำ (ISCHEMIA: ไม่ลดตายในรายทั่วไป) · (ESC CCS 2024: <b>เริ่มด้วย β-blocker และ/หรือ CCB เพื่อคุมชีพจรและอาการ</b>)",
+  "wrong": {
+   "A": "เป็นลำดับรอง และห้ามใช้เพื่อ angina เมื่อคุมด้วย β-blocker ได้ · จะถูกถ้าผู้ป่วยอีกราย angina + HFrEF EF 32% β-blocker เต็มที่ BP 98/60 sinus 80 — ivabradine",
+   "B": "เป็นยาเสริม QT ยาว · จะถูกถ้าผู้ป่วยอีกรายยังเจ็บแม้ได้ bisoprolol + amlodipine ชีพจร 54 BP 102/62 QTc ปกติ — ranolazine",
+   "D": "ความดันตกเร็ว ใจเร็ว ทำ angina แย่ลง · ไม่มีสถานการณ์ใดที่เริ่ม nifedipine ออกฤทธิ์สั้นเดี่ยวรักษา angina จาก plaque ตีบเหมาะสม เพราะเพิ่ม MI/การตาย ใช้ชนิดออกฤทธิ์นานแทน",
+   "E": "เพิ่มแรงบีบและการใช้ออกซิเจน · ไม่มีสถานการณ์ใดที่ digoxin ใช้ลด stable angina ในผู้ EF และจังหวะปกติ เพราะเพิ่มการใช้ออกซิเจนโดยไม่เพิ่มเลือดไปเลี้ยง"
+  },
+  "trap": "ตีบ 75% ต้องใส่ stent ก่อน — <b>ขาดเลือดน้อย ไม่ใช่ left main เริ่มยาก่อนได้ผลเท่ากัน</b>",
+  "summary": [
+   "CCS: β-blocker และ/หรือ CCB",
+   "เลือกตามชีพจร BP โรคร่วม",
+   "เป้าชีพจร 55–60",
+   "ห้ามคู่ verapamil/diltiazem",
+   "เสริม DHP → nitrate/ranolazine",
+   "aspirin + statin ทุกราย",
+   "ISCHEMIA: ยาก่อนได้"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ C ความมั่นใจสูง — amlodipine ก็เป็นตัวแรกได้ แต่ไม่มีในช้อย",
+  "mnemonic": "<b>'เร็ว→B, ช้า→DHP, ต่ำ→Ranolazine'</b>",
+  "guide": "Vrints C, et al. 2024 ESC Guidelines for the management of chronic coronary syndromes (Eur Heart J 2024;45:3415–537); Maron DJ, et al. ISCHEMIA (N Engl J Med 2020;382:1395–407)",
+  "variants": [
+   "6 สัปดาห์ ชีพจร 60 ยังเจ็บสัปดาห์ละ 3 ครั้ง BP 136/80 → เพิ่ม amlodipine",
+   "ได้ยาสองตัวเต็มที่ยังทำงานไม่ได้ → PCI RCA เพื่อลดอาการ",
+   "เจ็บขณะพัก 20 นาที เหงื่อแตก → ไม่ใช่ stable แล้ว: ส่งฉุกเฉิน"
+  ],
+  "src": "Unit 2.3.9 Circulatory · Chronic coronary syndrome: first antianginal drug chosen by heart rate and blood pressure · Treatment · ปี 4–5 (Med Cardio) + เภสัชวิทยา ปี 3",
+  "tags": [
+   "2.3.9 Circulatory",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 138,
+  "stem": "A 56-year-old woman with a 6-year history of type 2 diabetes is seen for a routine visit. She has never had chest pain, stroke, or leg pain on walking. She takes metformin and lisinopril. She does not smoke and has no history of liver or muscle disease. Menopause occurred at age 50. Blood pressure is 126/74 mmHg, and body mass index is 25 kg/m². Physical examination is normal. Hemoglobin A1c is 6.8%, LDL cholesterol is 112 mg/dL, HDL cholesterol is 48 mg/dL, triglycerides are 160 mg/dL, and liver tests, creatinine, and urine albumin are normal. Which of the following is the most appropriate addition to her treatment?",
+  "opts": [
+   "Atorvastatin",
+   "Fenofibrate",
+   "Evolocumab",
+   "Fish oil capsules",
+   "No lipid drug at this LDL level"
+  ],
+  "ans": 0,
+  "interp": "<b>เบาหวาน อายุ 40–75 ไม่มี ASCVD</b> LDL 112 → <b>เริ่ม statin อย่างน้อยระดับปานกลางทุกราย ไม่ต้องรอ LDL สูง</b>",
+  "why": "เบาหวาน → LDL เล็กแน่น, glycation, endothelium เสีย → atherosclerosis เร็ว (พยาธิ ปี 3) · <b>CARDS:</b> atorvastatin 10 mg ในเบาหวานที่ LDL เฉลี่ย ~118 <b>ลดเหตุการณ์หัวใจ 37% stroke 48%</b> → ประโยชน์ขึ้นกับความเสี่ยง ไม่ใช่ LDL ตั้งต้น · <b>ความแรง:</b> <b>สูง (↓ ≥ 50%)</b> atorvastatin 40–80, rosuvastatin 20–40; <b>ปานกลาง (30–49%)</b> atorvastatin 10–20, rosuvastatin 5–10, simvastatin 20–40, pravastatin 40–80 · <b>เบาหวาน + ปัจจัยเสี่ยงหลายข้อ/เป็นนาน ≥ 10 ปี/albuminuria/eGFR &lt; 60/retinopathy → statin แรงสูง เป้า LDL &lt; 70</b>; มี ASCVD → &lt; 55 · <b>เป้าเบาหวานทั่วไป &lt; 100</b> (ACC/AHA 2026) และ ADA ใช้ &lt; 70 ในผู้เสี่ยงสูง · <b>คนเอเชียเริ่ม rosuvastatin 5 mg</b> ระดับยาสูงกว่า · ตรวจ lipid 4–12 สัปดาห์; ALT ก่อนเริ่ม · statin เพิ่มน้ำตาลเล็กน้อย ประโยชน์มากกว่า · <b>หญิงวัยเจริญพันธุ์คุมกำเนิด</b> · (ACC/AHA 2026/ADA: <b>statin ความแรงอย่างน้อยปานกลางในเบาหวานอายุ 40–75 ทุกราย</b>)",
+  "wrong": {
+   "B": "ไม่ลดเหตุการณ์หัวใจเมื่อ TG ไม่สูงมาก (ACCORD-Lipid, PROMINENT) · จะถูกถ้าผู้ป่วยอีกรายเบาหวาน ได้ statin แล้ว TG 1,250 ซ้ำแม้คุมน้ำตาลดี — fenofibrate",
+   "C": "เกินจำเป็น · จะถูกถ้าผู้ป่วยอีกรายเบาหวาน หลัง MI LDL 92 บน atorvastatin 80 + ezetimibe — evolocumab",
+   "D": "omega-3 ขนาดต่ำ/ผสม DHA ไม่ลดเหตุการณ์ (ASCEND, STRENGTH) · ไม่มีสถานการณ์ใดที่ fish oil แบบอาหารเสริมใช้แทน statin ในเบาหวาน เพราะไม่ลดเหตุการณ์หัวใจ",
+   "E": "เบาหวานคือข้อบ่งชี้ในตัว · จะถูกถ้าผู้ป่วยอีกรายอายุ 35 ไม่มีเบาหวาน ความดันปกติ ไม่สูบบุหรี่ PREVENT 0.8% — no lipid drug at this LDL level"
+  },
+  "trap": "LDL 112 'เกือบปกติ' ไม่ต้องกินยา — <b>เบาหวาน ≥ 40 ปีให้ statin ไม่ว่า LDL เท่าใด (≥ 70)</b>",
+  "summary": [
+   "DM 40–75 → statin ทุกราย",
+   "เสี่ยงหลายข้อ → แรงสูง เป้า &lt; 70",
+   "ทั่วไป &lt; 100, ASCVD &lt; 55",
+   "CARDS ลด CV 37%",
+   "fibrate/fish oil ไม่แทน statin",
+   "ตรวจ 4–12 สัปดาห์",
+   "เอเชียเริ่ม rosuva 5"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ A ความมั่นใจสูง",
+  "mnemonic": "<b>'หวาน 40 = statin'</b>",
+  "guide": "2026 ACC/AHA Multisociety Guideline on the Management of Dyslipidemia (Circulation 2026); American Diabetes Association. Standards of Care in Diabetes—2026, Cardiovascular Disease and Risk Management (Diabetes Care 2026;49(Suppl 1)); Colhoun HM, et al. CARDS (Lancet 2004;364:685–96)",
+  "variants": [
+   "8 สัปดาห์ LDL 58 HbA1c 6.9% → คงยาเดิม ไม่ลดขนาด",
+   "เบาหวาน 14 ปี UACR 120 สูบบุหรี่ LDL 112 → atorvastatin 40–80 เป้า &lt; 70",
+   "ลูกสาวอายุ 29 เบาหวานชนิดที่ 1 อยากมีบุตรปีนี้ LDL 118 → ยังไม่เริ่ม statin คุมน้ำตาลก่อน"
+  ],
+  "src": "Unit 2.3.9 Circulatory · Type 2 diabetes age 40–75 without ASCVD → statin regardless of baseline LDL · Treatment · ปี 4–5 (Med Cardio/Endocrine) + เภสัชวิทยา ปี 3",
+  "tags": [
+   "2.3.9 Circulatory",
+   "2.3.4 Endocrine, nutrition & metabolic",
+   "1.1 Health system & promotion",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system",
+   "1 Normal & general care"
+  ]
+ },
+ {
+  "n": 139,
+  "stem": "A 63-year-old man who takes aspirin 81 mg daily because of a past heart attack is being prepared for removal of a tumor in his brain. The surgeon asks him to stop the drug 7 days before the operation. The patient has read that the drug is gone from the blood within a few hours and asks why he must stop so early. Platelet count, prothrombin time, and activated partial thromboplastin time are normal. Which of the following best explains why the effect on bleeding lasts for several days?",
+  "opts": [
+   "The drug slowly leaves fat tissue",
+   "The drug blocks the platelet ADP receptor",
+   "The liver makes fewer clotting factors",
+   "The spleen destroys treated platelets",
+   "Platelets cannot replace the blocked enzyme"
+  ],
+  "ans": 4,
+  "interp": "aspirin ครึ่งชีวิต ~20 นาที แต่<b>acetylate COX-1 ถาวร</b> · <b>เกล็ดเลือดไม่มีนิวเคลียส สร้าง COX-1 ใหม่ไม่ได้</b> → ฤทธิ์อยู่ตลอดอายุเกล็ดเลือด (7–10 วัน)",
+  "why": "aspirin เติม acetyl ที่ <b>serine 529 ของ COX-1</b> → ไม่มี TXA₂ → เกาะกลุ่มและหดหลอดเลือดลดลง (เภสัช ปี 3) · endothelium มีนิวเคลียส สร้าง COX ใหม่ได้ใน ~6 ชม. → <b>PGI₂ ฟื้น; ขนาดต่ำ 75–100 mg จึงเลือกกดเกล็ดเลือดมากกว่า</b> · ไขกระดูกสร้างเกล็ดเลือดใหม่ ~10%/วัน → <b>3–5 วันห้ามเลือดพอใช้ 7 วันเกือบปกติ</b> · <b>PT/aPTT/จำนวนเกล็ดเลือดปกติ</b> (ผิดที่หน้าที่) · <b>NSAID อื่นกั้นแบบกลับได้</b> (ibuprofen ~24 ชม.); <b>ibuprofen กินก่อน aspirin บังตำแหน่งจับ → ลดผลปกป้องหัวใจ</b> · <b>หยุดก่อนผ่าตัดเมื่อ:</b> สมอง ไขสันหลัง ลูกตาส่วนหลัง (ปิดพื้นที่); <b>ผ่าตัดอื่นส่วนใหญ่ในผู้มี ASCVD/stent → กินต่อ</b> · clopidogrel 5 วัน, prasugrel 7 วัน, ticagrelor 3–5 วัน · ฉุกเฉิน: ให้เกล็ดเลือด ± desmopressin · aspirin แพ้: AERD จาก leukotriene · (CHEST 2022: <b>หยุด aspirin ≤ 7 วันเมื่อจำเป็นต้องหยุด และคงไว้ในการผ่าตัดทั่วไปส่วนใหญ่</b>)",
+  "wrong": {
+   "A": "aspirin ไม่สะสมในไขมัน · จะถูกถ้าผู้ป่วยอีกรายหยุด amiodarone แล้ว 2 เดือนยังชีพจรช้าและ QT ยาว — the drug slowly leaves fat tissue",
+   "B": "เป็นกลไกของ clopidogrel/ticagrelor · จะถูกถ้าผู้ป่วยอีกรายกิน clopidogrel ต้องหยุด 5 วันก่อนผ่าตัดเพราะจับ P2Y₁₂ ถาวร — the drug blocks the platelet ADP receptor",
+   "C": "PT/aPTT ปกติ · จะถูกถ้าผู้ป่วยอีกรายกิน warfarin INR 2.6 ต้องหยุด 5 วันก่อนผ่า — the liver makes fewer clotting factors",
+   "D": "จำนวนเกล็ดเลือดปกติ · จะถูกถ้าผู้ป่วยอีกรายกิน quinine แล้วเกล็ดเลือดเหลือ 8,000 จ้ำเลือดทั่วตัว ไขกระดูกมี megakaryocyte มาก — the spleen destroys treated platelets"
+  },
+  "trap": "ครึ่งชีวิตยาสั้น = ฤทธิ์สั้น — <b>ยับยั้งถาวร ฤทธิ์ขึ้นกับอายุเซลล์ ไม่ใช่ระดับยา</b>",
+  "summary": [
+   "acetylate COX-1 ถาวร",
+   "เกล็ดเลือดไม่มีนิวเคลียส",
+   "7–10 วัน; ฟื้น ~10%/วัน",
+   "PT/aPTT/plt ปกติ",
+   "ขนาดต่ำเลือกกด TXA₂",
+   "ibuprofen ต้านฤทธิ์ aspirin",
+   "หยุดก่อนผ่าสมอง/ไขสันหลัง"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ E ความมั่นใจสูง",
+  "mnemonic": "<b>'เกล็ดเลือดไม่มีโรงงาน (nucleus) พังแล้วพังเลย'</b>",
+  "guide": "Vanderah TW. Katzung’s Basic & Clinical Pharmacology, 16th ed., บท Nonsteroidal Anti-Inflammatory Drugs; Douketis JD, et al. Perioperative Management of Antithrombotic Therapy: CHEST Guideline (Chest 2022;162:e207–43)",
+  "variants": [
+   "ใส่ stent 5 สัปดาห์ก่อน ต้องผ่าถุงน้ำดีแบบนัด → เลื่อนผ่าตัด ไม่หยุด DAPT",
+   "กิน ibuprofen ทุกวันร่วมกับ aspirin → เปลี่ยนเป็น paracetamol หรือกิน aspirin ก่อน ≥ 30 นาที",
+   "โพรงจมูกมีติ่งเนื้อ หอบหลังกิน aspirin → AERD: เลี่ยง COX-1 inhibitor หรือ desensitization"
+  ],
+  "src": "Unit 2.3.9 Circulatory · Aspirin: irreversible COX-1 acetylation in anucleate platelets · Pathophysiology/Pharmacology · เภสัชวิทยา ปี 3",
+  "tags": [
+   "2.3.9 Circulatory",
+   "2.3.3 Blood & immune",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 140,
+  "stem": "A 19-year-old motorcyclist dies of a head injury. At autopsy, the inner surface of the thoracic aorta shows several flat, yellow streaks a few millimeters wide near the openings of the branch vessels. They do not narrow the vessel. Under the microscope, the intima there contains many large cells with pale, bubbly cytoplasm that stain for a macrophage marker, along with a few T lymphocytes; there is no fibrous cap, calcium, or clot. Which of the following processes best explains how these cells became filled with lipid?",
+  "opts": [
+   "LDL receptors increased as the cells filled",
+   "Scavenger receptors took up oxidized LDL",
+   "HDL delivered cholesterol to the cells",
+   "Lipid leaked from dying smooth muscle",
+   "Insulin increased fat synthesis in the cells"
+  ],
+  "ans": 1,
+  "interp": "ชายอายุ 19 <b>fatty streak</b> — <b>foam cell จาก macrophage</b> ใต้ intima ยังไม่มี cap/หินปูน → <b>กิน oxidized LDL ผ่าน scavenger receptor ซึ่งไม่ถูก down-regulate</b>",
+  "why": "<b>ลำดับ atherosclerosis (พยาธิ ปี 3):</b> endothelium เสียหน้าที่ตรง<b>จุดเลือดไหลปั่นป่วน (ทางแยก)</b> → LDL เข้า intima จับ proteoglycan → <b>oxidized</b> → endothelium แสดง VCAM-1 + MCP-1 → monocyte เข้า → macrophage รับผ่าน <b>SR-A, CD36</b> → foam cell = <b>fatty streak</b> (พบได้ตั้งแต่วัยรุ่น กลับได้) → PDGF เรียก smooth muscle สร้าง collagen = <b>fibrous plaque</b> → necrotic core, หินปูน → แตก · <b>LDL receptor ปกติ down-regulate เมื่อ cholesterol ในเซลล์พอ (SREBP)</b> จึงไม่ทำให้ล้น · <b>HDL รับ cholesterol ออก</b> (ABCA1, reverse cholesterol transport) · cholesterol crystal → NLRP3 → IL-1β (CANTOS; colchicine 0.5 mg ลดเหตุการณ์ — LoDoCo2) · <b>ตำแหน่งเป็นมาก:</b> abdominal aorta > coronary > popliteal > ICA > circle of Willis · ความหมาย: สะสม LDL × เวลา → คุมแต่เด็ก/หนุ่มสาว · (Robbins: <b>fatty streak ไม่อุดกั้น แต่เป็นจุดเริ่มของ plaque ได้</b>; ACC/AHA 2026 primary prevention เน้นลดการสัมผัส LDL ตลอดชีวิต)",
+  "wrong": {
+   "A": "LDL receptor ลดลงเมื่อเซลล์มี cholesterol พอ · ไม่มีสถานการณ์ใดที่ LDL receptor เพิ่มขึ้นเมื่อ cholesterol ในเซลล์ล้น เพราะ SREBP ถูกกด (จะเพิ่มเมื่อ cholesterol ในตับลด เช่น ได้ statin)",
+   "C": "HDL ขนออก ไม่ใช่นำเข้า · ไม่มีสถานการณ์ใดที่ HDL เป็นตัวเติมไขมันจน macrophage กลายเป็น foam cell เพราะทำ reverse cholesterol transport",
+   "D": "เกิดในระยะ plaque ก้าวหน้า · จะถูกถ้าผู้ป่วยอีกรายอายุ 66 plaque หนา มี necrotic core และ cholesterol cleft นอกเซลล์ใต้ fibrous cap — lipid leaked from dying smooth muscle",
+   "E": "อธิบายไขมันพอกตับ ไม่ใช่ผนังหลอดเลือด · จะถูกถ้าผู้ป่วยอีกรายอ้วน ดื้ออินซูลิน ชิ้นเนื้อตับมี hepatocyte เต็มไปด้วยหยดไขมัน — insulin increased fat synthesis in the cells"
+  },
+  "trap": "atherosclerosis เริ่มตอนสูงอายุ — <b>fatty streak พบตั้งแต่วัยรุ่น</b>",
+  "summary": [
+   "fatty streak = macrophage foam cell",
+   "scavenger receptor ไม่ down-regulate",
+   "เริ่มที่ทางแยก turbulent",
+   "HDL ขน cholesterol ออก",
+   "PDGF → smooth muscle → cap",
+   "abdominal aorta เป็นมากสุด",
+   "กลับได้ คุม LDL แต่เนิ่น"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ B ความมั่นใจสูง",
+  "mnemonic": "<b>'Scavenger = คนเก็บขยะไม่รู้จักอิ่ม'</b>",
+  "guide": "Robbins & Cotran Pathologic Basis of Disease, 10th ed., บท Blood Vessels; 2026 ACC/AHA Multisociety Guideline on the Primary Prevention of Cardiovascular Disease",
+  "variants": [
+   "ชายอายุ 8 ปี LDL 600 มี plaque ที่ aortic root → homozygous FH: LDL receptor ไม่มี แต่ scavenger ยังทำงาน",
+   "stable CAD hsCRP สูง ได้ยาครบแล้ว → พิจารณา colchicine 0.5 mg/วัน",
+   "ต่อมทอนซิลสีส้ม HDL 4 mg/dL → Tangier disease (ABCA1)"
+  ],
+  "src": "Unit 2.3.9 Circulatory · Fatty streak: scavenger receptor uptake of oxidized LDL by macrophages · Pathophysiology · พยาธิวิทยา ปี 3 + ชีวเคมี ปี 2",
+  "tags": [
+   "2.3.9 Circulatory",
+   "1.7 Autopsy & forensic",
+   "2.3.4 Endocrine, nutrition & metabolic",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system",
+   "1 Normal & general care"
+  ]
+ }
+]
