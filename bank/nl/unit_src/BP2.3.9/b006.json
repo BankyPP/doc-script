@@ -21,12 +21,12 @@
   "trap": "หลัง ACS ต้อง DAPT 1 ปีเสมอ — <b>เมื่อมี OAC ให้ตัด aspirin ออกก่อน</b>",
   "summary": [
    "3 ตัว 1–4 สัปดาห์",
-   "แล้ว DOAC + clopidogrel",
+   "แล้วหยุด aspirin เหลือ DOAC + clopidogrel",
    "ACS 12 เดือน / CCS 6 เดือน",
    "จากนั้น DOAC เดี่ยว",
-   "ไม่ใช้ ticagrelor/prasugrel คู่ OAC",
+   "เลี่ยง ticagrelor/prasugrel คู่ OAC",
    "PPI ทุกราย",
-   "AUGUSTUS"
+   "AUGUSTUS: ตัด aspirin เลือดออกน้อยลง"
   ],
   "opinion": "เห็นด้วยกับคำตอบ C ความมั่นใจสูง",
   "mnemonic": "<b>'3-2-1': 3 ตัว (≤ 1 เดือน) → 2 ตัว (≤ 1 ปี) → 1 ตัวตลอด</b>",
@@ -56,12 +56,12 @@
   ],
   "ans": 4,
   "interp": "<b>secondary (functional) MR รุนแรง</b> — ลิ้นปกติแต่ถูก LV ที่โตดึงลง · EF 32% LVESD 55 มม. ได้ยาเต็ม 8 เดือนยัง NYHA III QRS แคบ → <b>transcatheter edge-to-edge repair (TEER)</b>",
-  "why": "LV โต → papillary muscle เคลื่อนออก → chordae ดึงลิ้น (<b>tethering</b>) + annulus กว้าง → ลิ้นไม่ชนกัน → volume overload → LV โตขึ้นอีก (พยาธิสรีรวิทยา ปี 3) · <b>แยก primary MR:</b> ตัวลิ้นผิด (prolapse, chordae ขาด, รูมาติก, IE) → รักษาที่ลิ้นด้วยการผ่าตัดซ่อม · <b>secondary MR ลำดับ:</b> (1) ยา HF เต็มที่ ≥ 3 เดือน (2) <b>CRT ถ้า LBBB QRS ≥ 150 (≥ 130 พิจารณา)</b> (3) ยังมีอาการ → <b>TEER</b> · <b>เกณฑ์ COAPT:</b> EF 20–50%, LVESD ≤ 70 มม., PASP ≤ 70, ลิ้นเหมาะ → <b>ตายและนอน รพ. ลดลงชัด (NNT ~6 ใน 2 ปี)</b>; MITRA-FR ไม่ได้ผลเพราะ LV โตมากกว่าและยายังไม่เต็ม · มีข้อบ่งชี้ CABG → ผ่าตัดลิ้นพร้อมกัน · <b>atrial secondary MR</b> (AF เรื้อรัง EF ปกติ annulus โต) → คุม AF, ผ่าตัด/TEER · (ESC/EACTS 2025: <b>TEER เป็น Class I ใน ventricular secondary MR ที่ยังมีอาการทั้งที่รักษาเต็มที่ EF &lt; 50% และเข้าเกณฑ์</b>)",
+  "why": "LV โต → papillary muscle เคลื่อนออก → chordae ดึงลิ้น (<b>tethering</b>) + annulus กว้าง → ลิ้นไม่ชนกัน → volume overload → LV โตขึ้นอีก (พยาธิสรีรวิทยา ปี 3) · <b>แยก primary MR:</b> ตัวลิ้นผิด (prolapse, chordae ขาด, รูมาติก, IE) → รักษาที่ลิ้นด้วยการผ่าตัดซ่อม · <b>secondary MR ลำดับ:</b> (1) ยา HF เต็มที่ ≥ 3 เดือน (2) <b>CRT ถ้า LBBB QRS ≥ 150 (≥ 130 พิจารณา)</b> (3) ยังมีอาการ → <b>TEER</b> · <b>เกณฑ์ COAPT:</b> EF 20–50%, LVESD ≤ 70 มม., PASP ≤ 70, ลิ้นเหมาะ → <b>ตายและนอน รพ. ลดลงชัด (ใน 2 ปี NNT ~6 กันตาย, ~3 กันนอน รพ. จาก HF)</b>; MITRA-FR ไม่ได้ผล เชื่อว่าเพราะ LV โตมากกว่าและยายังไม่เต็ม · มีข้อบ่งชี้ CABG → ผ่าตัดลิ้นพร้อมกัน · <b>atrial secondary MR</b> (AF เรื้อรัง EF ปกติ annulus โต) → คุม AF, ผ่าตัด/TEER · (ESC/EACTS 2025: <b>TEER เป็น Class I ใน ventricular secondary MR ที่ยังมีอาการทั้งที่รักษาเต็มที่ EF &lt; 50% และเข้าเกณฑ์</b>)",
   "wrong": {
    "A": "QRS 94 ms ไม่มี dyssynchrony · จะถูกถ้าผู้ป่วยอีกราย EF 30% NYHA III ได้ยาเต็ม ECG เป็น LBBB QRS 164 ms — cardiac resynchronization",
    "B": "ใช้กับลิ้นตีบ ไม่ใช่รั่ว · จะถูกถ้าผู้ป่วยอีกราย rheumatic MS area 1.0 ซม.² มีอาการ ลิ้นยังอ่อน ไม่มีลิ่มใน LA MR เล็กน้อย — balloon mitral valvuloplasty",
    "C": "เพิ่มการตาย ใช้ประคับประคอง · จะถูกถ้าผู้ป่วยอีกราย HF ระยะ D ปลูกถ่ายและ LVAD ไม่ได้ หยุด inotrope แล้วช็อกทุกครั้ง เลือกบรรเทาอาการที่บ้าน — long-term milrinone infusion",
-   "D": "ไม่มีสถานการณ์ใดที่ผ่าตัดลิ้นเพียงเพื่อป้องกัน endocarditis เพราะลิ้นเทียมกลับเพิ่มความเสี่ยง IE"
+   "D": "ไม่มีสถานการณ์ใดที่ผ่าตัดลิ้นเพียงเพื่อป้องกัน endocarditis เพราะวัสดุเทียม (ลิ้นหรือ ring) กลับเพิ่มความเสี่ยง IE"
   },
   "trap": "MR รุนแรง = ผ่าตัดลิ้น — <b>secondary MR ปัญหาอยู่ที่ LV: ยาเต็ม → CRT ถ้า QRS กว้าง → TEER</b>",
   "summary": [
@@ -78,7 +78,7 @@
   "guide": "Praz F, et al. 2025 ESC/EACTS Guidelines for the management of valvular heart disease (Eur Heart J 2025, doi 10.1093/eurheartj/ehaf194); Stone GW, et al. COAPT (N Engl J Med 2018;379:2307–18)",
   "variants": [
    "EF 66% flail posterior leaflet มีอาการ เสี่ยงผ่าตัดต่ำ → ผ่าตัดซ่อมลิ้น",
-   "AF ถาวร 10 ปี EF 60% LA โตมาก MR รุนแรง ลิ้นปกติ → atrial secondary MR",
+   "AF ถาวร 10 ปี EF 60% LA โตมาก MR รุนแรง ลิ้นปกติ → atrial secondary MR: ยาขับปัสสาวะ คุม AF; ยังมีอาการ → ผ่าตัดลิ้น หรือ TEER ถ้าเสี่ยงสูง",
    "EF 18% LVESD 78 มม. PASP 75 → เกินเกณฑ์ TEER: ประเมิน LVAD/ปลูกถ่ายหัวใจ"
   ],
   "src": "Unit 2.3.9 Circulatory · Severe secondary mitral regurgitation despite optimal therapy → transcatheter edge-to-edge repair · Treatment · ปี 4–5 (Med Cardio)",
@@ -103,7 +103,7 @@
   "why": "ผู้กิน statin บ่นปวดกล้ามเนื้อ ~10% แต่ <b>เทียบ placebo ต่างจริง &lt; 1–2% (nocebo; SAMSON)</b> → <b>กว่า 90% กลับมากินตัวใดตัวหนึ่งได้</b> · <b>ขั้นตอน:</b> (1) หาปัจจัย: ไทรอยด์ต่ำ vitamin D ต่ำ ไต/ตับ ยาตีกัน <b>CYP3A4 (clarithromycin, azole, diltiazem, grapefruit)</b>, gemfibrozil, ออกกำลังหนัก (2) พักยาแล้วดูว่าหายไหม (3) ลอง <b>hydrophilic statin (rosuvastatin, pravastatin)</b> ขนาดต่ำหรือวันเว้นวัน (4) ไม่ได้จริง ≥ 2 ตัว → ezetimibe, <b>bempedoic acid (ไม่ออกฤทธิ์ในกล้ามเนื้อ)</b>, PCSK9 inhibitor · <b>ระดับความรุนแรง:</b> myalgia (CK ปกติ) → myositis → <b>CK > 10 เท่า หยุด</b> → rhabdomyolysis (CK > 40 เท่า/ไตวาย ปัสสาวะสีโคล่า) · <b>immune-mediated necrotizing myopathy (anti-HMGCR):</b> อ่อนแรงและ CK สูงต่อแม้หยุดยา → กดภูมิ ห้าม statin ตลอดไป · ยีน <i>SLCO1B1</i> เพิ่มระดับ simvastatin · <b>ไม่ต้องตรวจ CK ประจำ</b>ในคนไม่มีอาการ · (ACC/AHA 2026 dyslipidemia: <b>ผู้มีอาการกล้ามเนื้อที่ไม่รุนแรงควรประเมินและลอง statin ใหม่ก่อนสรุปว่าทนไม่ได้</b>)",
   "wrong": {
    "B": "เสียประโยชน์ใน ASCVD · จะถูกถ้าผู้ป่วยอีกรายอ่อนแรงสะโพก CK 8,600 ไม่ลดหลังหยุดยา 2 เดือน anti-HMGCR บวก — avoid all statins for life",
-   "C": "ไม่มีสถานการณ์ใดที่คงขนาดแล้วเติม coenzyme Q10 เป็นคำตอบของอาการกล้ามเนื้อจาก statin เพราะการทดลองแบบสุ่มไม่พบว่าลดอาการ",
+   "C": "ไม่มีสถานการณ์ใดที่คงขนาดแล้วเติม coenzyme Q10 เป็นคำตอบของอาการกล้ามเนื้อจาก statin เพราะผลการทดลองแบบสุ่มไม่สม่ำเสมอ และไม่แนะนำให้ใช้เป็นประจำ",
    "D": "ไม่มีสถานการณ์ใดที่ใช้ gemfibrozil แทน statin ใน coronary artery disease ที่ต้องลด LDL เพราะแทบไม่ลด LDL; ใช้ fibrate เมื่อ triglyceride สูงมากเพื่อกันตับอ่อนอักเสบ",
    "E": "CK ปกติ แรงปกติ · จะถูกถ้าผู้ป่วยอีกรายหยุด statin 3 เดือนแล้ว ลุกเก้าอี้ไม่ได้ CK 5,200 autoantibody ลบ — order a muscle biopsy"
   },
@@ -123,7 +123,7 @@
   "variants": [
    "หลังกิน clarithromycin 5 วัน ปวดทั้งตัว CK 32,000 Cr 2.9 → rhabdomyolysis: หยุดทั้งคู่ ให้สารน้ำทางหลอดเลือด",
    "ALT ขึ้น 2 เท่าโดยไม่มีอาการ → กินต่อ ตรวจซ้ำ (หยุดเมื่อ ≥ 3 เท่าซ้ำ)",
-   "ลอง rosuvastatin 5 mg แล้วปวดอีก LDL 110 → ezetimibe + bempedoic acid"
+   "ทน statin ไม่ได้ 2 ตัวและเป็นเก๊าท์กำเริบบ่อย → เลี่ยง bempedoic acid (uric acid ขึ้น) ใช้ ezetimibe ± PCSK9 inhibitor"
   ],
   "src": "Unit 2.3.9 Circulatory · Statin-associated muscle symptoms with normal CK → pause and rechallenge · Treatment · ปี 4–5 (Med Cardio) + เภสัชวิทยา ปี 3",
   "tags": [
@@ -146,12 +146,12 @@
   ],
   "ans": 3,
   "interp": "BP ที่บ้านสูงทั้งที่ได้ <b>ACEI + CCB + thiazide-like เต็มขนาด กินครบ</b> ไม่มีสาเหตุรอง = <b>true resistant hypertension</b> → ยาตัวที่ 4 คือ <b>spironolactone</b>",
-  "why": "ดื้อยาส่วนใหญ่มาจาก<b>คั่งเกลือและ aldosterone ที่ยังออกฤทธิ์</b> (aldosterone escape) → กั้น mineralocorticoid receptor ได้ผลที่สุด (<b>PATHWAY-2:</b> ลด SBP มากกว่า bisoprolol/doxazosin) · <b>นิยาม:</b> ไม่ถึงเป้าด้วยยา 3 กลุ่มขนาดเหมาะที่มียาขับปัสสาวะ หรือใช้ ≥ 4 ตัว · <b>ตัด pseudoresistance ก่อน:</b> กินไม่ครบ วัดผิด/cuff เล็ก <b>white-coat effect</b> ขนาดยาน้อย · <b>หาเหตุเสริม:</b> เกลือ สุรา NSAID, ยาลดน้ำมูก, steroid, ชะเอม, OSA, อ้วน · <b>สาเหตุรอง:</b> PA (พบบ่อยสุด ~10–20%), CKD, renal artery stenosis, pheochromocytoma · <b>ปรับก่อนเพิ่ม:</b> HCTZ → chlorthalidone/indapamide; eGFR &lt; 30 → loop หรือ chlorthalidone · <b>spironolactone 25 mg</b> เมื่อ K &lt; 4.5 และ eGFR > 45; ตรวจ K ใน 1–2 สัปดาห์; เต้านมโต → eplerenone · <b>ต่อไป:</b> β-blocker, aprocitentan, renal denervation · (AHA/ACC 2025: <b>เพิ่ม mineralocorticoid receptor antagonist เป็นตัวที่สี่เมื่อไตและ K เหมาะสม</b>)",
+  "why": "ดื้อยาส่วนใหญ่มาจาก<b>คั่งเกลือและ aldosterone ที่ยังออกฤทธิ์</b> (aldosterone breakthrough) → กั้น mineralocorticoid receptor ได้ผลที่สุด (<b>PATHWAY-2:</b> ลด SBP มากกว่า bisoprolol/doxazosin) · <b>นิยาม:</b> ไม่ถึงเป้าด้วยยา 3 กลุ่มขนาดเหมาะที่มียาขับปัสสาวะ หรือใช้ ≥ 4 ตัว · <b>ตัด pseudoresistance ก่อน:</b> กินไม่ครบ วัดผิด/cuff เล็ก <b>white-coat effect</b> ขนาดยาน้อย · <b>หาเหตุเสริม:</b> เกลือ สุรา NSAID, ยาลดน้ำมูก, steroid, ชะเอม, OSA, อ้วน · <b>สาเหตุรอง:</b> PA (ทางต่อมไร้ท่อพบบ่อยสุด ~10–20%), CKD, renal artery stenosis, pheochromocytoma · <b>ปรับก่อนเพิ่ม:</b> HCTZ → chlorthalidone/indapamide; eGFR &lt; 30 → loop หรือ chlorthalidone · <b>spironolactone 25 mg</b> เมื่อ K &lt; 4.5 และ eGFR ≥ 45; ตรวจ K ใน 1–2 สัปดาห์; เต้านมโต → eplerenone · <b>ต่อไป:</b> β-blocker, aprocitentan, renal denervation · (AHA/ACC 2025: <b>เพิ่ม mineralocorticoid receptor antagonist เป็นตัวที่สี่เมื่อไตและ K เหมาะสม</b>)",
   "wrong": {
    "A": "ลดได้น้อยกว่า ไม่มีข้อบ่งชี้เฉพาะ · จะถูกถ้าผู้ป่วยอีกรายความดันดื้อยา K 5.3 eGFR 40 ใช้ MRA ไม่ได้ ชีพจร 92 และมี angina — atenolol",
-   "B": "ต้องกินวันละหลายครั้ง ใจเร็ว คั่งน้ำ lupus · จะถูกถ้าผู้ป่วยอีกรายดื้อยา ไตเสื่อมระยะ 5 K สูง ได้ β-blocker และยาขับปัสสาวะแล้วยังสูง — hydralazine",
-   "C": "ซึม และความดันเด้งเมื่อลืมยา · จะถูกถ้าผู้ป่วยอีกรายใช้ยาทุกกลุ่มไม่ได้ผล/แพ้ มีคนจัดยาให้ครบ ใช้แผ่นแปะ — clonidine",
-   "E": "ซ้ำกลุ่มกับ amlodipine · จะถูกถ้าผู้ป่วยอีกรายยังไม่ได้ CCB มี AF ชีพจร 110 EF ปกติ — verapamil"
+   "B": "ต้องกินวันละหลายครั้ง ใจเร็ว คั่งน้ำ lupus · จะถูกถ้าผู้ป่วยอีกราย EF 30% ได้ β-blocker และยาขับปัสสาวะแล้ว K ขึ้น 5.9 ทุกครั้งที่ใช้ ACEI/ARB/MRA BP ยัง 158/94 — hydralazine (คู่ isosorbide dinitrate)",
+   "C": "ซึม และความดันเด้งเมื่อลืมยา · จะถูกถ้าผู้ป่วยอีกรายได้ ACEI + CCB + ยาขับปัสสาวะ + hydralazine แล้วยังสูง K 5.4 ใช้ MRA ไม่ได้ หอบหืดรุนแรงใช้ β-blocker ไม่ได้ มีคนจัดยาให้ครบทุกมื้อ — clonidine",
+   "E": "ซ้ำกลุ่มกับ amlodipine · จะถูกถ้าผู้ป่วยอีกรายยังไม่ได้ CCB มี AF ชีพจร 110 EF ปกติ หอบหืดรุนแรงใช้ β-blocker ไม่ได้ — verapamil"
   },
   "trap": "K ปกติ aldosterone ปกติ จึงไม่ต้องใช้ spironolactone — <b>ได้ผลแม้ไม่มี primary aldosteronism</b>",
   "summary": [
@@ -159,7 +159,7 @@
    "ตัด adherence, white-coat ก่อน",
    "หา NSAID, OSA, PA",
    "ตัวที่ 4 = spironolactone",
-   "K &lt; 4.5, eGFR > 45",
+   "K &lt; 4.5, eGFR ≥ 45",
    "ตรวจ K 1–2 สัปดาห์",
    "HCTZ → chlorthalidone"
   ],
@@ -167,7 +167,7 @@
   "mnemonic": "<b>'A + C + D แล้วตามด้วย S'</b> (ACEI/ARB, CCB, Diuretic, Spironolactone)",
   "guide": "Jones DW, et al. 2025 AHA/ACC High Blood Pressure Guideline (Circulation 2025); Williams B, et al. PATHWAY-2 (Lancet 2015;386:2059–68)",
   "variants": [
-   "3 เดือนต่อมาเจ็บเต้านมทั้งสองข้าง BP 124/76 → เปลี่ยนเป็น eplerenone",
+   "หญิงอายุ 33 ความดันดื้อยา วางแผนตั้งครรภ์ → หยุด ACEI และ spironolactone เปลี่ยนเป็น labetalol/nifedipine",
    "K 5.7 หลังเริ่ม 10 วัน → หยุด MRA แก้ K พิจารณา K binder หรือยาตัวอื่น",
    "อ้วน กรน หยุดหายใจขณะหลับ → polysomnography และ CPAP ช่วยลด BP"
   ],
@@ -190,14 +190,14 @@
   ],
   "ans": 1,
   "interp": "หญิงอายุน้อย BP 184/112 + <b>bruit ข้างสะดือทั้ง systole–diastole</b> + <b>pulsatile tinnitus (carotid ร่วม)</b> + <b>renin และ aldosterone สูงทั้งคู่</b> → <b>fibromuscular dysplasia ของ renal artery</b>",
-  "why": "หลอดเลือดไตตีบ → ความดันที่ <b>juxtaglomerular</b> ต่ำ → <b>renin ↑ → angiotensin II → หดหลอดเลือด + aldosterone ↑ → K ต่ำ</b> (secondary hyperaldosteronism) (สรีรวิทยา ปี 2) · FMD: <b>medial fibroplasia</b> ไม่ใช่ไขมัน/อักเสบ → ภาพ <b>'string of beads'</b> ที่ <b>ส่วนกลาง–ปลาย</b> ของ renal artery · <b>เทียบ atherosclerosis:</b> > 50 ปี สูบบุหรี่ ตีบที่<b>ต้น</b> (ostium) flash pulmonary edema Cr ขึ้นหลัง ACEI · <b>แปลผล aldosterone/renin:</b> ทั้งคู่สูง = ไตตีบ/ขับปัสสาวะ/renin tumor; aldo สูง renin ต่ำ = PA; ทั้งคู่ต่ำ = Cushing, Liddle, ชะเอม · <b>ตรวจ:</b> duplex → <b>CT/MR angiography</b>; ตรวจหลอดเลือดคอ–สมองครั้งหนึ่ง (aneurysm, dissection) · <b>รักษา:</b> ACEI/ARB + <b>balloon angioplasty โดยไม่ใส่ stent</b> หายหรือดีขึ้น ~50–80%; atherosclerosis ใช้ยาเป็นหลัก (CORAL) · (International FMD consensus 2019: <b>ความดันสูงเพิ่งเกิดใน FMD ควรพิจารณาบอลลูน</b>)",
+  "why": "หลอดเลือดไตตีบ → ความดันที่ <b>juxtaglomerular</b> ต่ำ → <b>renin ↑ → angiotensin II → หดหลอดเลือด + aldosterone ↑ → K ต่ำ</b> (secondary hyperaldosteronism) (สรีรวิทยา ปี 2) · FMD: <b>medial fibroplasia</b> ไม่ใช่ไขมัน/อักเสบ → ภาพ <b>'string of beads'</b> ที่ <b>ส่วนกลาง–ปลาย</b> ของ renal artery · <b>เทียบ atherosclerosis:</b> > 50 ปี สูบบุหรี่ ตีบที่<b>ต้น</b> (ostium) flash pulmonary edema Cr ขึ้นหลัง ACEI; <b>เทียบ Takayasu:</b> ESR สูง ชีพจรแขนไม่เท่ากัน ผนัง aorta หนา · <b>แปลผล aldosterone/renin:</b> ทั้งคู่สูง = ไตตีบ/ขับปัสสาวะ/renin tumor; aldo สูง renin ต่ำ = PA; ทั้งคู่ต่ำ = Cushing, Liddle, ชะเอม · <b>ตรวจ:</b> duplex → <b>CT/MR angiography</b>; ตรวจหลอดเลือดคอ–สมองครั้งหนึ่ง (aneurysm, dissection) · <b>รักษา:</b> ACEI/ARB + <b>balloon angioplasty โดยไม่ใส่ stent</b> หายหรือดีขึ้น ~50–80%; atherosclerosis ใช้ยาเป็นหลัก (CORAL) · (International FMD consensus 2019: <b>ความดันสูงเพิ่งเกิดใน FMD ควรพิจารณาบอลลูน</b>)",
   "wrong": {
    "A": "renin ต้องต่ำ · จะถูกถ้าผู้ป่วยอีกราย BP 170/104 K 2.9 aldosterone สูงแต่ renin ถูกกด ไม่มี bruit — primary aldosteronism",
    "C": "อายุมากและมีปัจจัยเสี่ยง · จะถูกถ้าผู้ป่วยอีกรายอายุ 68 สูบบุหรี่ มี PAD BP คุมยากขึ้นใหม่ Cr ขึ้น 45% หลัง ramipril — renal artery atherosclerosis",
    "D": "ชีพจรขาปกติ · จะถูกถ้าผู้ป่วยอีกราย femoral pulse มาช้าและเบา BP ขาต่ำกว่าแขน 40 — coarctation of the aorta",
    "E": "BMI 21 ไม่มีลักษณะ · จะถูกถ้าผู้ป่วยอีกรายหน้ากลม ผิวบางช้ำง่าย striae สีม่วง น้ำตาลสูง — Cushing syndrome"
   },
-  "trap": "K ต่ำ + aldosterone สูง = primary aldosteronism — <b>ต้องดู renin: สูงด้วยคือไตขาดเลือด</b>",
+  "trap": "K ต่ำ + aldosterone สูง = primary aldosteronism — <b>ต้องดู renin: สูงด้วยให้นึกถึงไตขาดเลือด</b>",
   "summary": [
    "หญิง &lt; 50 + bruit = FMD",
    "renin สูง aldosterone สูง",
@@ -235,7 +235,7 @@
   ],
   "ans": 3,
   "interp": "เป็นลมเมื่อ<b>ได้ยินเสียงดังฉับพลัน</b> + ญาติเสียชีวิตอายุน้อย + <b>QT 480 ที่ชีพจร 72 → QTc ≈ 526 ms</b> T เตี้ยหยัก ไม่มียา/เกลือแร่ผิดปกติ → <b>congenital long QT syndrome (LQT2)</b>",
-  "why": "<b>QTc (Bazett) = QT/√RR</b> = 480/√(60/72) = 480/0.913 ≈ <b>526</b> (ปกติ &lt; 450 ชาย, &lt; 460 หญิง) · กระแส K⁺ ออกลดลง → repolarization ยืด → <b>early afterdepolarization → torsades de pointes</b> (สรีรวิทยา ปี 2) · <b>ชนิดกับตัวกระตุ้น:</b> <b>LQT1 (<i>KCNQ1</i>) ออกแรง/ว่ายน้ำ</b>; <b>LQT2 (<i>KCNH2</i>) ตกใจเสียงดัง หลังคลอด</b> T หยัก; <b>LQT3 (<i>SCN5A</i>) ขณะหลับ</b> · Jervell–Lange-Nielsen (AR) หูหนวกแต่กำเนิด · ชักกระตุกสั้น ๆ เกิดได้ใน syncope ทุกชนิด (สมองขาดเลือด) ≠ ลมชัก · <b>รักษา:</b> <b>nadolol/propranolol ทุกราย</b>, เลี่ยงยายืด QT, รักษา K ≥ 4, เอานาฬิกาปลุก/โทรศัพท์เสียงดังออกจากห้องนอน (LQT2); LQT3 เสริม mexiletine; <b>ICD เมื่อเคยหัวใจหยุดเต้น หรือเป็นลมทั้งที่กิน β-blocker</b> · ตรวจ ECG + ยีนญาติสายตรง · (ESC 2022: <b>วินิจฉัยได้เมื่อ QTc ≥ 480 ms หรือ Schwartz score > 3 หรือพบยีนก่อโรค</b>)",
+  "why": "<b>QTc (Bazett) = QT/√RR</b> = 480/√(60/72) = 480/0.913 ≈ <b>526</b> (ปกติ &lt; 450 ชาย, &lt; 460 หญิง) · กระแส K⁺ ออกลดลง (LQT3: Na⁺ เข้าค้าง) → repolarization ยืด → <b>early afterdepolarization → torsades de pointes</b> (สรีรวิทยา ปี 2) · <b>ชนิดกับตัวกระตุ้น:</b> <b>LQT1 (<i>KCNQ1</i>) ออกแรง/ว่ายน้ำ</b>; <b>LQT2 (<i>KCNH2</i>) ตกใจเสียงดัง หลังคลอด</b> T หยัก; <b>LQT3 (<i>SCN5A</i>) ขณะหลับ</b> · Jervell–Lange-Nielsen (AR) หูหนวกแต่กำเนิด · ชักกระตุกสั้น ๆ เกิดได้ใน syncope ทุกชนิด (สมองขาดเลือด) ≠ ลมชัก · <b>รักษา:</b> <b>nadolol/propranolol ทุกราย</b>, เลี่ยงยายืด QT, รักษา K ≥ 4, เอานาฬิกาปลุก/โทรศัพท์เสียงดังออกจากห้องนอน (LQT2); LQT3 เสริม mexiletine; <b>ICD เมื่อเคยหัวใจหยุดเต้น หรือเป็นลมทั้งที่กิน β-blocker</b> · ตรวจ ECG + ยีนญาติสายตรง · (ESC 2022: <b>วินิจฉัยได้เมื่อ QTc ≥ 480 ms หรือ Schwartz score > 3 หรือพบยีนก่อโรค</b>)",
   "wrong": {
    "A": "ไม่มีอาการนำ และ QT ยาว · จะถูกถ้าผู้ป่วยอีกรายยืนเข้าแถวกลางแดด หน้าซีด คลื่นไส้ ตาลาย แล้วล้ม ECG ปกติ — vasovagal syncope",
    "B": "เกิดขณะหลับเหมือนกัน แต่ ECG คนละแบบ · จะถูกถ้าผู้ป่วยอีกรายชายอายุ 34 หายใจเฮือกขณะหลับ ST ยกแบบ coved ใน V1–V2 — Brugada syndrome",
@@ -245,7 +245,7 @@
   "trap": "กระตุกหลังหมดสติ = ลมชัก — <b>ถูกกระตุ้นด้วยเสียงดัง ฟื้นเร็ว ต้องคำนวณ QTc</b>",
   "summary": [
    "QTc = QT/√RR",
-   "≥ 480 ms วินิจฉัยได้",
+   "QTc ≥ 480 ซ้ำ ไม่มีสาเหตุรอง = วินิจฉัยได้",
    "LQT1 ว่ายน้ำ · LQT2 เสียงดัง · LQT3 หลับ",
    "nadolol/propranolol ทุกราย",
    "เลี่ยงยายืด QT",
@@ -256,7 +256,7 @@
   "mnemonic": "<b>'1 ว่าย 2 ตกใจ 3 หลับ'</b>",
   "guide": "Zeppenfeld K, et al. 2022 ESC Guidelines for the management of patients with ventricular arrhythmias and the prevention of sudden cardiac death (Eur Heart J 2022;43:3997–4126)",
   "variants": [
-   "หมดสติขณะว่ายน้ำในแม่อายุ 25 QTc 500 → LQT1: งดว่ายน้ำตามลำพัง nadolol",
+   "คลอดบุตรได้ 2 เดือน ขอหยุดยา → ห้ามหยุด β-blocker: LQT2 เสี่ยงสูงช่วง ~9 เดือนหลังคลอด",
    "เป็นไซนัสอักเสบ ขอยาฆ่าเชื้อ → เลี่ยง clarithromycin/moxifloxacin ใช้ amoxicillin",
    "น้องชายอายุ 16 ไม่มีอาการ QTc 490 ยีนตรงกัน → เริ่ม β-blocker แม้ไม่มีอาการ"
   ],
@@ -280,11 +280,11 @@
   ],
   "ans": 2,
   "interp": "ปวด<b>ก้น–ต้นขาสองข้าง</b>เมื่อเดิน หยุดยืนแล้วหาย + <b>อวัยวะเพศไม่แข็งตัว + femoral pulse เบาทั้งสองข้าง</b> = <b>Leriche syndrome (aortoiliac occlusive disease)</b>",
-  "why": "<b>ตำแหน่งปวดอยู่ต่ำกว่ารอยตีบหนึ่งระดับ:</b> aortoiliac → ก้น สะโพก ต้นขา; common femoral → ต้นขา; <b>femoropopliteal → น่อง</b>; tibial → เท้า (กายวิภาค ปี 1–2) · internal iliac → internal pudendal → <b>erectile dysfunction</b> · atherosclerosis ที่ aortic bifurcation (บุหรี่ ไขมัน) มักอายุ 50–60 · <b>แยก neurogenic claudication:</b> ปวด/ชาเมื่อยืนหรือเดินลงเนิน ดีขึ้นเมื่อ<b>นั่ง/ก้มตัว</b> ไม่ใช่แค่หยุดยืน ชีพจรปกติ · <b>ตรวจ:</b> ABI → duplex → <b>CT angiography</b> ก่อนวางแผนแก้ไข · <b>รักษา:</b> เลิกบุหรี่ statin แรง antiplatelet ฝึกเดิน; รบกวนชีวิต → <b>iliac stent</b> (รอยสั้น เปิดอยู่ 5 ปี ~80%) หรือ <b>aortobifemoral bypass</b> (ยาว/ตันหมด) · ตัดขาน้อย &lt; 2% ต่อปี แต่เสี่ยงตายจากหัวใจสูง · (ACC/AHA PAD 2024: <b>ทุกรายที่สงสัยเริ่มด้วย resting ABI</b>)",
+  "why": "<b>ตำแหน่งปวดอยู่ต่ำกว่ารอยตีบหนึ่งระดับ:</b> aortoiliac → ก้น สะโพก ต้นขา; common femoral → ต้นขา; <b>femoropopliteal → น่อง</b>; tibial → เท้า (กายวิภาค ปี 1–2) · internal iliac → internal pudendal → <b>erectile dysfunction</b> · atherosclerosis ที่ aortic bifurcation (บุหรี่ ไขมัน) มักอายุ 50–60 · <b>แยก neurogenic claudication:</b> ปวด/ชาเมื่อยืนหรือเดินลงเนิน ดีขึ้นเมื่อ<b>นั่ง/ก้มตัว</b> ไม่ใช่แค่หยุดยืน ชีพจรปกติ · <b>ตรวจ:</b> ABI → duplex → <b>CT angiography</b> ก่อนวางแผนแก้ไข · <b>รักษา:</b> เลิกบุหรี่ statin แรง antiplatelet ฝึกเดิน; รบกวนชีวิต → <b>iliac stent</b> (รอยสั้น เปิดอยู่ 5 ปี ~80%) หรือ <b>aortobifemoral bypass</b> (ยาว/ตันหมด) · ตัดขาน้อย (&lt; 5% ใน 5 ปี) แต่เสี่ยงตายจากหัวใจสูง · (ACC/AHA PAD 2024: <b>ทุกรายที่สงสัยเริ่มด้วย resting ABI</b>)",
   "wrong": {
    "A": "ชีพจรหายและหยุดยืนก็หายปวด · จะถูกถ้าผู้ป่วยอีกรายปวดชาสองขาเมื่อยืนนาน เข็นรถเข็นก้มตัวแล้วดีขึ้น ABI 1.08 — lumbar spinal stenosis",
    "B": "คนอายุน้อย ปวดน่อง · จะถูกถ้าผู้ป่วยอีกรายนักฟุตบอลอายุ 22 ปวดน่องเมื่อวิ่ง ชีพจรเท้าหายเมื่อกดปลายเท้าลง — popliteal artery entrapment",
-   "D": "ข้อสะโพกขยับปกติ · จะถูกถ้าผู้ป่วยอีกรายปวดขาหนีบเมื่อเริ่มเดิน หมุนสะโพกเข้าในได้น้อย ชีพจรปกติ — osteoarthritis of both hips",
+   "D": "ข้อสะโพกขยับปกติ · จะถูกถ้าผู้ป่วยอีกรายปวดขาหนีบสองข้างเมื่อเริ่มเดิน หมุนสะโพกเข้าในได้น้อยทั้งสองข้าง ชีพจรปกติ — osteoarthritis of both hips",
    "E": "femoral pulse ต้องดี ปวดที่น่อง · จะถูกถ้าผู้ป่วยอีกรายปวดน่องหลังเดิน 200 ม. femoral pulse แรงแต่ popliteal คลำไม่ได้ — femoropopliteal occlusive disease"
   },
   "trap": "ปวดก้นและขาสองข้าง = กระดูกสันหลัง — <b>หยุดยืนแล้วหาย + femoral pulse เบา คือหลอดเลือด</b>",
@@ -314,7 +314,7 @@
  },
  {
   "n": 58,
-  "stem": "A 46-year-old rice farmer has had low fever, night sweats, and a weight loss of 7 kg during the past 2 months, with increasing shortness of breath for 2 weeks. His HIV test is negative. Temperature is 38.0°C, pulse is 104/min, and blood pressure is 112/76 mmHg with a normal fall during inspiration. Heart sounds are distant. Chest x-ray shows a large, globe-shaped heart and clear lungs. Echocardiography shows 26 mm of fluid around the heart with fine strands. Straw-colored, slightly bloody fluid is drained; it has a protein level of 5.6 g/dL and 1,400 white cells/mm³, of which 85% are lymphocytes. Which additional test on the fluid would best support the suspected diagnosis within a few days?",
+  "stem": "A 46-year-old rice farmer has had low fever, night sweats, and a weight loss of 7 kg during the past 2 months, with increasing shortness of breath for 2 weeks. His HIV test is negative. Temperature is 38.0°C, pulse is 104/min, and blood pressure is 112/76 mmHg with a normal fall during inspiration. Heart sounds are distant. Chest x-ray shows a large, globe-shaped heart and clear lungs. Echocardiography shows 26 mm of fluid around the heart with fine strands. Slightly blood-tinged fluid is drained; it has a protein level of 5.6 g/dL and 1,400 white cells/mm³, of which 85% are lymphocytes. Which additional test on the fluid would best support the suspected diagnosis within a few days?",
   "opts": [
    "Cytologic examination",
    "Triglyceride level",
@@ -347,7 +347,7 @@
   "variants": [
    "สัปดาห์ที่ 8 ของยา คอโป่ง Kussmaul sign ท้องมาน → constriction: echo/CT และปรึกษา pericardiectomy",
    "pulsus paradoxus 22 mmHg BP 84/60 → tamponade: เจาะระบายทันที",
-   "HIV บวก CD4 60 วินิจฉัยเดียวกัน → ยาวัณโรคก่อน เริ่ม ART ภายใน 2 สัปดาห์ ไม่ให้ steroid ประจำ"
+   "HIV บวก CD4 30 วินิจฉัยเดียวกัน → ยาวัณโรคก่อน เริ่ม ART ภายใน 2 สัปดาห์ ไม่ให้ steroid ประจำ"
   ],
   "src": "Unit 2.3.9 Circulatory · Tuberculous pericardial effusion → adenosine deaminase · Investigation · ปี 4–5 (Med Cardio/ID) + ภูมิคุ้มกันวิทยา ปี 2",
   "tags": [
@@ -414,7 +414,7 @@
   ],
   "ans": 0,
   "interp": "7 สัปดาห์หลัง anterior MI ไม่มีอาการ แต่ <b>LVEF 30%</b> → <b>ตัวทำนายการตายระยะยาวที่แรงที่สุด</b> ทั้งจาก HF และ sudden cardiac death",
-  "why": "กล้ามเนื้อตายมาก → <b>remodeling</b> (LV โต ผนังบาง) → HF; แผลเป็น → <b>reentry VT/VF</b> (พยาธิ ปี 3) · การตายเพิ่มชัดเมื่อ EF &lt; 40% และสูงเมื่อ ≤ 30% · ตัวทำนายอื่น: อายุ, ไตเสื่อม, Killip class, MR, หลายเส้น, มาช้า · <b>ต้องทำต่อ:</b> (1) ยา HFrEF ครบแม้ไม่มีอาการ: ACEI/ARNI + β-blocker + <b>MRA (EPHESUS: EF ≤ 40% + HF/เบาหวาน)</b> + SGLT2i (2) <b>echo ซ้ำ ≥ 40 วันหลัง MI และ ≥ 90 วันหลัง PCI</b> → ยัง <b>EF ≤ 35% NYHA II–III หรือ ≤ 30% NYHA I → ICD</b> (MADIT-II) · <b>ใส่ ICD เร็วกว่านั้นไม่ลดตาย (DINAMIT)</b> เพราะ EF ฟื้นได้จาก stunning · cardiac rehabilitation ลดการตาย · ตรวจ LV thrombus ใน anterior MI EF ต่ำ · (ACC/AHA ACS 2025: <b>วัด LVEF ก่อนกลับบ้านทุกราย และวัดซ้ำหลังรักษาเมื่อ EF ลดลงเพื่อตัดสิน ICD</b>)",
+  "why": "กล้ามเนื้อตายมาก → <b>remodeling</b> (LV โต ผนังบาง) → HF; แผลเป็น → <b>reentry VT/VF</b> (พยาธิ ปี 3) · การตายเพิ่มชัดเมื่อ EF &lt; 40% และสูงเมื่อ ≤ 30% · ตัวทำนายอื่น: อายุ, ไตเสื่อม, Killip class, MR, หลายเส้น, มาช้า · <b>ต้องทำต่อ:</b> (1) ยา HFrEF ครบแม้ไม่มีอาการ: ACEI/ARNI + β-blocker + <b>MRA (EPHESUS: EF ≤ 40% + HF/เบาหวาน)</b> + SGLT2i (2) <b>echo ซ้ำ ≥ 40 วันหลัง MI และ ≥ 90 วันหลัง PCI</b> → ยัง <b>EF ≤ 35% NYHA II–III หรือ ≤ 30% NYHA I → ICD</b> (MADIT-II) · <b>ใส่ ICD เร็วกว่านั้นไม่ลดตายรวม (DINAMIT: ตายจาก arrhythmia ลด แต่ตายจากเหตุอื่นเพิ่ม)</b> และ EF อาจฟื้นจาก stunning · cardiac rehabilitation ลดการตาย · ตรวจ LV thrombus ใน anterior MI EF ต่ำ · (ACC/AHA ACS 2025: <b>วัด LVEF ก่อนกลับบ้านทุกราย และวัดซ้ำหลังรักษาเมื่อ EF ลดลงเพื่อตัดสิน ICD</b>)",
   "wrong": {
    "B": "ไม่มีสถานการณ์ใดที่ HbA1c 7.2% เป็นตัวทำนายการตายแรงที่สุดหลัง MI เพราะใกล้เป้าหมายและผลน้อยกว่าการบีบตัวของหัวใจมาก",
    "C": "บอกว่าเปิดหลอดเลือดแล้ว · ไม่มีสถานการณ์ใดที่จำนวน stent อย่างเดียวทำนายการตายได้ดีกว่า EF เพราะสะท้อนการรักษา ไม่ใช่ปริมาณกล้ามเนื้อที่เหลือ",
@@ -423,7 +423,7 @@
   },
   "trap": "เดินได้ 2 กม. ไม่เหนื่อย = พยากรณ์ดี — <b>EF 30% เสี่ยงตายเฉียบพลันแม้ไม่มีอาการ</b>",
   "summary": [
-   "LVEF = ตัวทำนายแรงสุดหลัง MI",
+   "LVEF = หนึ่งในตัวทำนายตายแรงสุดหลัง MI",
    "EF &lt; 40 → ACEI/ARNI + BB + MRA + SGLT2i",
    "echo ซ้ำ ≥ 40 วัน / ≥ 90 วันหลัง PCI",
    "ICD: ≤ 35 NYHA II–III, ≤ 30 NYHA I",
@@ -437,7 +437,7 @@
   "variants": [
    "3 เดือนหลัง PCI ยากครบ EF ขึ้นเป็น 46% → ไม่ต้อง ICD กินยาต่อ",
    "วันที่ 60 เป็นลม จอพบ VT ไม่หยุดเอง → ICD เพื่อ secondary prevention ไม่ต้องรอ 90 วัน",
-   "echo พบลิ่มเคลื่อนไหวที่ apex 1.5 ซม. → กันเลือดแข็ง 3 เดือนแล้วตรวจซ้ำ"
+   "echo พบลิ่มเคลื่อนไหวที่ apex 1.5 ซม. → กันเลือดแข็ง 3 เดือนแล้วตรวจซ้ำ หยุด aspirin และเปลี่ยน ticagrelor เป็น clopidogrel"
   ],
   "src": "Unit 2.3.9 Circulatory · Left ventricular ejection fraction as the main predictor of mortality after myocardial infarction · Prognosis · ปี 4–5 (Med Cardio) + พยาธิวิทยา ปี 3",
   "tags": [
