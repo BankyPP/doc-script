@@ -11,7 +11,7 @@
   ],
   "ans": 1,
   "interp": "<b>กลืนลำบากทั้งน้ำและของแข็งตั้งแต่แรก + สำรอกอาหารไม่ย่อยตอนนอน + barium ปลายเรียวเรียบ (bird beak)</b> → <b>achalasia</b>",
-  "why": "<b>กลไก (สรีรวิทยา ปี 2):</b> inhibitory neuron (<b>NO/VIP</b>) ใน myenteric plexus หายไป → <b>LES ไม่คลาย + ไม่มี peristalsis</b> · <b>แยกจากอาการ:</b> ของแข็งอย่างเดียวแล้วค่อยเป็นของเหลว = ตีบ/มะเร็ง; <b>ทั้งคู่ตั้งแต่แรก = การบีบตัวผิดปกติ</b> · <b>ยืนยัน: high-resolution manometry</b> (IRP สูง + peristalsis ล้มเหลว 100%) — type I ไม่บีบ, <b>type II panesophageal pressurization (ผลรักษาดีสุด)</b>, type III spastic · <b>ส่องกล้องทุกรายก่อน</b> ตัด <b>pseudoachalasia</b> (มะเร็งที่ cardia: อายุ > 55, อาการสั้น &lt; 1 ปี, น้ำหนักลดมาก, scope ผ่านยาก) → CT/EUS · <b>รักษา (ACG 2020):</b> <b>pneumatic dilation, laparoscopic Heller myotomy + partial fundoplication, POEM</b> ได้ผลใกล้เคียงกัน; <b>type III → POEM</b>; ทำหัตถการไม่ไหว → botulinum toxin; nitrate/CCB ได้ผลน้อย · POEM เกิด GERD มากกว่า · <b>เสี่ยง squamous cell carcinoma ระยะยาว</b> · เหตุอื่น: Chagas",
+  "why": "<b>กลไก (สรีรวิทยา ปี 2):</b> inhibitory neuron (<b>NO/VIP</b>) ใน myenteric plexus หายไป → <b>LES ไม่คลาย + ไม่มี peristalsis</b> · <b>แยกจากอาการ:</b> ของแข็งอย่างเดียวแล้วค่อยเป็นของเหลว = ตีบ/มะเร็ง; <b>ทั้งคู่ตั้งแต่แรก = การบีบตัวผิดปกติ</b> · <b>ยืนยัน: high-resolution manometry</b> (IRP สูง + ไม่มี peristalsis ปกติ) — type I ไม่บีบ, <b>type II panesophageal pressurization (ผลรักษาดีสุด)</b>, type III spastic (premature contraction ≥ 20%) · <b>ส่องกล้องทุกรายก่อน</b> ตัด <b>pseudoachalasia</b> (มะเร็งที่ cardia: อายุ > 55, อาการสั้น &lt; 1 ปี, น้ำหนักลดมาก, scope ผ่านยาก) → CT/EUS · <b>รักษา (ACG 2020):</b> <b>pneumatic dilation, laparoscopic Heller myotomy + partial fundoplication, POEM</b> ได้ผลใกล้เคียงกัน; <b>type III → POEM</b>; ทำหัตถการไม่ไหว → botulinum toxin; nitrate/CCB ได้ผลน้อย · POEM เกิด GERD มากกว่า · <b>เสี่ยง squamous cell carcinoma ระยะยาว</b> · เหตุอื่น: Chagas",
   "wrong": {
    "A": "ติดของแข็งก่อน มี heartburn นาน · จะถูกถ้าผู้ป่วยอีกราย heartburn 12 ปี ติดเฉพาะเนื้อและข้าวสวย น้ำกลืนได้ ส่องกล้องพบตีบสั้นที่รอยต่อพร้อมแผล — peptic stricture",
    "C": "ดำเนินเร็ว ขอบไม่เรียบ · จะถูกถ้าผู้ป่วยอีกรายอายุ 66 สูบบุหรี่ดื่มเหล้า ติดข้าวแล้วเป็นน้ำใน 3 เดือน น้ำหนักลด 12 กก. barium ตีบขอบขรุขระ — esophageal cancer",
@@ -45,7 +45,7 @@
  },
  {
   "n": 2,
-  "stem": "A 24-year-old man has had cramping pain in his right lower abdomen and loose stools without blood for 8 months. He has lost 9 kg and has sores in his mouth. A painful opening beside his anus drains pus. Colonoscopy shows deep, patchy ulcers in the terminal ileum and cecum with normal areas between them, and the rectum is normal. Biopsy shows inflammation through all layers with small granulomas that have no central necrosis. Acid-fast stain, tuberculosis culture, and polymerase chain reaction on the tissue are negative, and chest CT is normal. Stool tests for infection are negative. Which of the following is the most likely diagnosis?",
+  "stem": "A 24-year-old man has had cramping pain in his right lower abdomen and loose stools without blood for 8 months. He has lost 9 kg and has sores in his mouth. A painful opening beside his anus drains pus. Colonoscopy shows deep, patchy ulcers in the terminal ileum and cecum with normal areas between them, and the rectum is normal. MR enterography shows thickening of the full wall of the terminal ileum. Biopsy shows patchy chronic inflammation with small granulomas that have no central necrosis. Acid-fast stain, tuberculosis culture, and polymerase chain reaction on the tissue are negative, and chest CT is normal. Stool tests for infection are negative. Which of the following is the most likely diagnosis?",
   "opts": [
    "Ulcerative colitis",
    "Intestinal tuberculosis",
@@ -54,13 +54,13 @@
    "Amebic colitis"
   ],
   "ans": 3,
-  "interp": "ท้องเสียไม่มีเลือด ปวด RLQ น้ำหนักลด <b>perianal fistula + แผลลึกเว้นช่วง (skip) ที่ ileum + transmural + granuloma ไม่มี caseation + ตรวจ TB ลบ</b> → <b>Crohn disease</b>",
-  "why": "<b>Crohn vs UC:</b> <table><tr><th></th><th>Crohn</th><th>UC</th></tr><tr><td>ตำแหน่ง</td><td>ปาก–ทวาร <b>skip, terminal ileum</b></td><td><b>rectum ขึ้นไปต่อเนื่อง</b></td></tr><tr><td>ความลึก</td><td><b>transmural</b> → fistula ตีบ ฝี</td><td>mucosa/submucosa</td></tr><tr><td>Granuloma</td><td>~30% (non-caseating)</td><td>ไม่มี</td></tr><tr><td>บุหรี่</td><td><b>แย่ลง</b></td><td>เป็นหลังเลิก</td></tr><tr><td>ผ่าตัด</td><td>ไม่หายขาด</td><td>colectomy หาย</td></tr></table> · <b>ในไทยต้องตัด intestinal TB ก่อนให้ยากดภูมิ:</b> TB = แผลขวาง ileocecal valve อ้า granuloma ใหญ่ caseating ต่อมน้ำเหลืองขอบกินสี/ascites; <b>ไม่แน่ใจ → ลองยา TB 8–12 สัปดาห์แล้วส่องซ้ำ</b> · <b>ตรวจ:</b> CRP, <b>fecal calprotectin</b>, MR enterography, MRI pelvis (fistula) · <b>รักษา (ACG 2025):</b> ปานกลาง–รุนแรง/มี fistula → <b>เริ่ม biologic เร็ว (infliximab ± thiopurine; IL-23, vedolizumab, upadacitinib)</b> ไม่ต้องล้มเหลวยาพื้นฐานก่อน; steroid ใช้สั้นเพื่อ induction; <b>mesalamine ไม่แนะนำ</b> · <b>ก่อน anti-TNF: IGRA/CXR, HBV</b> · เลิกบุหรี่, B12/เหล็ก/vit D",
+  "interp": "ท้องเสียไม่มีเลือด ปวด RLQ น้ำหนักลด <b>perianal fistula + แผลลึกเว้นช่วง (skip) ที่ ileum + ผนังหนาทั้งชั้นใน MRE + granuloma ไม่มี caseation + ตรวจ TB ลบ</b> → <b>Crohn disease</b>",
+  "why": "<b>Crohn vs UC:</b> <table><tr><th></th><th>Crohn</th><th>UC</th></tr><tr><td>ตำแหน่ง</td><td>ปาก–ทวาร <b>skip, terminal ileum</b></td><td><b>rectum ขึ้นไปต่อเนื่อง</b></td></tr><tr><td>ความลึก</td><td><b>transmural</b> → fistula ตีบ ฝี</td><td>mucosa/submucosa</td></tr><tr><td>Granuloma</td><td>~30% (non-caseating)</td><td>ไม่มี</td></tr><tr><td>บุหรี่</td><td><b>แย่ลง</b></td><td>เป็นหลังเลิก</td></tr><tr><td>ผ่าตัด</td><td>ไม่หายขาด</td><td>colectomy หาย</td></tr></table> · <b>ในไทยต้องตัด intestinal TB ก่อนให้ยากดภูมิ:</b> TB = แผลขวาง ileocecal valve อ้า granuloma ใหญ่ caseating ต่อมน้ำเหลืองขอบกินสี/ascites; <b>ไม่แน่ใจ → ลองยา TB 8–12 สัปดาห์แล้วส่องซ้ำ</b> · <b>ตรวจ:</b> CRP, <b>fecal calprotectin</b>, MR enterography, MRI pelvis (fistula) · <b>รักษา (ACG 2025):</b> ปานกลาง–รุนแรง/มี fistula → <b>เริ่ม biologic เร็ว (infliximab ± thiopurine; IL-23, vedolizumab, upadacitinib)</b> ไม่ต้องล้มเหลวยาพื้นฐานก่อน; steroid ใช้สั้นเพื่อ induction; <b>mesalamine ไม่แนะนำ</b> (sulfasalazine เฉพาะ colonic Crohn เล็กน้อย) · <b>ก่อน anti-TNF: IGRA/CXR, HBV</b> · เลิกบุหรี่, B12/เหล็ก/vit D",
   "wrong": {
-   "A": "rectum ปกติ มี fistula และ ileum · จะถูกถ้าผู้ป่วยอีกรายถ่ายเป็นเลือดปนมูกวันละ 8 ครั้ง แผลตื้นต่อเนื่องจาก rectum ถึง splenic flexure biopsy มี crypt abscess — ulcerative colitis",
-   "B": "AFB/PCR/culture ลบ ไม่มี caseation · จะถูกถ้าผู้ป่วยอีกรายไข้เย็น แผลขวางที่ ileocecal valve granuloma ใหญ่มี caseation ต่อมน้ำเหลืองกลางเน่า — intestinal tuberculosis",
-   "C": "มีน้ำหนักลด fistula แผล · จะถูกถ้าผู้ป่วยอีกรายปวดท้องสัปดาห์ละ 2 วันดีขึ้นหลังถ่าย 1 ปี น้ำหนักคงที่ calprotectin ปกติ — irritable bowel syndrome",
-   "E": "ตรวจ stool ลบ ไม่มี perianal fistula · จะถูกถ้าผู้ป่วยอีกรายกลับจากเดินป่า ถ่ายมูกเลือด แผลก้นขวดที่ cecum พบ trophozoite กินเม็ดเลือดแดง — amebic colitis"
+   "A": "rectum ปกติ มี fistula และ ileum · จะถูกถ้าผู้ป่วยอีกรายถ่ายเป็นเลือดปนมูกวันละ 8 ครั้งมา 3 เดือน ตรวจเชื้อลบ แผลตื้นต่อเนื่องจาก rectum ถึง splenic flexure biopsy มี crypt abscess — ulcerative colitis",
+   "B": "AFB/PCR/culture ลบ ไม่มี caseation · จะถูกถ้าผู้ป่วยอีกรายไข้เย็น แผลขวางที่ ileocecal valve granuloma ใหญ่มี caseation ต่อมน้ำเหลืองกลางเน่า PCR TB บวก — intestinal tuberculosis",
+   "C": "มีน้ำหนักลด fistula แผล · จะถูกถ้าผู้ป่วยอีกรายปวดท้องสัปดาห์ละ 2 วันมา 1 ปี ดีขึ้นหลังถ่าย ช่วงปวดถ่ายเหลวบ่อยขึ้น น้ำหนักคงที่ CBC และ calprotectin ปกติ — irritable bowel syndrome",
+   "E": "ตรวจ stool ลบ และไม่อธิบาย perianal fistula/granuloma · จะถูกถ้าผู้ป่วยอีกรายกลับจากเดินป่า ถ่ายมูกเลือด แผลก้นขวดที่ cecum พบ trophozoite กินเม็ดเลือดแดง — amebic colitis"
   },
   "trap": "granuloma ใน ileum ของคนไทย = TB ทันที หรือ Crohn ทันที — <b>ต้องมีหลักฐานทั้งสองทางก่อนให้ anti-TNF</b>",
   "summary": [
@@ -98,11 +98,11 @@
    "Common bile duct stones"
   ],
   "ans": 0,
-  "interp": "หญิงวัยกลางคน <b>คัน + ALP สูงเด่น > 1.5 เท่า + AMA บวก</b> ท่อน้ำดีปกติ → <b>primary biliary cholangitis (PBC)</b> — ครบเกณฑ์โดยไม่ต้อง biopsy",
-  "why": "<b>กลไก (ภูมิคุ้มกัน ปี 2–3):</b> T cell ทำลาย <b>small intrahepatic (interlobular) bile duct</b>; AMA ต่อ <b>PDC-E2</b>; พยาธิ <b>florid duct lesion</b> granuloma · <b>เกณฑ์ ≥ 2 ใน 3:</b> ALP > 1.5 เท่านาน ≥ 6 เดือน · AMA ≥ 1:40 (หรือ anti-sp100/gp210) · พยาธิเข้าได้ · <b>โรคร่วม:</b> <b>Sjögren</b>, thyroid, SSc (CREST) · <b>รักษา:</b> <b>ursodeoxycholic acid 13–15 มก./กก./วันตลอดชีวิต</b>; ประเมินที่ 12 เดือน (ALP, bilirubin); <b>ไม่พอ → PPAR agonist (elafibranor, seladelpar; fibrate ในที่ที่ไม่มี)</b>; <b>obeticholic acid ถูกถอนจากตลาดแล้ว</b> · <b>คัน:</b> cholestyramine (ห่าง UDCA 4 ชม.) → rifampicin → naltrexone; IBAT inhibitor (linerixibat) เป็นทางเลือกใหม่ · <b>แทรกซ้อน:</b> <b>osteoporosis (DXA)</b>, ขาด A D E K, ไขมันสูง; ตับแข็ง → เฝ้า HCC/varices · bilirubin สูง = พยากรณ์ไม่ดี → ส่งปลูกถ่าย",
+  "interp": "หญิงวัยกลางคน <b>คัน + ALP สูงเด่น (3.6 เท่า) + AMA บวก</b> ท่อน้ำดีปกติ → <b>primary biliary cholangitis (PBC)</b> — ครบเกณฑ์โดยไม่ต้อง biopsy",
+  "why": "<b>กลไก (ภูมิคุ้มกัน ปี 2–3):</b> T cell ทำลาย <b>small intrahepatic (interlobular) bile duct</b>; AMA ต่อ <b>PDC-E2</b>; พยาธิ <b>florid duct lesion</b> granuloma · <b>เกณฑ์ ≥ 2 ใน 3:</b> ALP สูงแบบ cholestasis · AMA ≥ 1:40 (หรือ anti-sp100/gp210) · พยาธิเข้าได้ · <b>โรคร่วม:</b> <b>Sjögren</b>, thyroid, SSc (CREST) · <b>รักษา:</b> <b>ursodeoxycholic acid 13–15 มก./กก./วันตลอดชีวิต</b>; ประเมินที่ 12 เดือน (ALP, bilirubin); <b>ไม่พอ → PPAR agonist (elafibranor, seladelpar; fibrate ในที่ที่ไม่มี)</b>; <b>obeticholic acid ถูกถอนจากตลาด EU/สหรัฐฯ แล้ว</b> · <b>คัน:</b> cholestyramine (ห่าง UDCA 4 ชม.) → rifampicin → naltrexone; <b>linerixibat (IBAT inhibitor)</b> FDA อนุมัติ มี.ค. 2026 · <b>แทรกซ้อน:</b> <b>osteoporosis (DXA)</b>, ขาด A D E K, ไขมันสูง; ตับแข็ง → เฝ้า HCC/varices · bilirubin สูง = พยากรณ์ไม่ดี → ส่งปลูกถ่าย",
   "wrong": {
    "B": "ท่อน้ำดีใหญ่เป็นลูกประคำ AMA ลบ · จะถูกถ้าผู้ป่วยอีกรายชายอายุ 34 เป็น ulcerative colitis คัน ALP สูง MRCP ตีบสลับโป่ง AMA ลบ — primary sclerosing cholangitis",
-   "C": "ALT เด่น IgG สูง · จะถูกถ้าผู้ป่วยอีกรายหญิงอายุ 28 ตัวเหลือง ALT 840 IgG 2 เท่า ANA และ anti-smooth muscle บวก — autoimmune hepatitis",
+   "C": "ALT เด่น IgG สูง · จะถูกถ้าผู้ป่วยอีกรายหญิงอายุ 28 ตัวเหลือง ALT 840 IgG 2 เท่า ANA และ anti-smooth muscle บวก ไวรัสลบ biopsy พบ interface hepatitis — autoimmune hepatitis",
    "D": "ไม่ได้ใช้ยา AMA บวก · จะถูกถ้าผู้ป่วยอีกรายคันและเหลือง 2 สัปดาห์หลังได้ amoxicillin–clavulanate AMA ลบ ท่อน้ำดีปกติ ดีขึ้นหลังหยุดยา — drug-induced cholestasis",
    "E": "ท่อปกติ เป็นปี · จะถูกถ้าผู้ป่วยอีกรายปวดใต้ชายโครงขวาเป็นพัก เหลือง ท่อน้ำดีร่วม 12 มม. มีเงานิ่ว — common bile duct stones"
   },
@@ -147,7 +147,7 @@
   "why": "<b>คำนวณ FIB-4</b> = (อายุ × AST) ÷ (เกล็ดเลือด[10⁹/L] × √ALT) = (55 × 52) ÷ (205 × 6.93) ≈ <b>2.0</b> · <b>ขั้นตอน (AASLD 2023/EASL 2024):</b> <table><tr><th>FIB-4</th><th>ทำต่อ</th></tr><tr><td><b>&lt; 1.3</b> (> 65 ปีใช้ &lt; 2.0)</td><td>เสี่ยงต่ำ: ซ้ำ 1–3 ปี (DM ทุก 1–2 ปี)</td></tr><tr><td><b>1.3–2.67</b></td><td><b>VCTE หรือ ELF</b></td></tr><tr><td>> 2.67</td><td>ส่งโรคตับ</td></tr></table> · <b>VCTE:</b> &lt; 8 kPa ตัด advanced fibrosis; 8–12 ก้ำกึ่ง; > 12 น่าจะ advanced · <b>นิยาม MASLD:</b> steatosis + cardiometabolic ≥ 1 + เหล้า &lt; 20 ก./วันหญิง &lt; 30 ก./วันชาย · <b>fibrosis เป็นตัวทำนายตาย ไม่ใช่ ALT</b>; เหตุตายอันดับหนึ่ง = <b>หัวใจและหลอดเลือด</b> → statin ใช้ได้ · <b>รักษา:</b> <b>ลดน้ำหนัก ≥ 7–10%</b>, GLP-1 RA/SGLT2i ใน DM; <b>MASH F2–F3 ไม่ใช่ตับแข็ง → resmetirom หรือ semaglutide 2.4 มก.</b> · ตับแข็ง → เฝ้า HCC + varices",
   "wrong": {
    "A": "รุกล้ำ ใช้เมื่อผล noninvasive ขัดกัน/สงสัยโรคอื่น · จะถูกถ้าผู้ป่วยอีกราย ALT 420 IgG สูง ANA 1:640 ต้องยืนยัน autoimmune hepatitis ก่อนให้ steroid — liver biopsy",
-   "B": "FIB-4 ช่วงกลางและเป็นเบาหวาน รอไม่ได้ · จะถูกถ้าผู้ป่วยอีกรายอายุ 38 ไม่มีเบาหวาน ไขมันพอกตับ FIB-4 0.7 — repeat blood tests in 3 years",
+   "B": "FIB-4 ช่วงกลางและเป็นเบาหวาน รอไม่ได้ · จะถูกถ้าผู้ป่วยอีกรายอายุ 38 ไม่มีเบาหวาน มีปัจจัย metabolic ข้อเดียว ไขมันพอกตับ FIB-4 0.7 — repeat blood tests in 3 years",
    "C": "วัด fibrosis ไม่ได้ · จะถูกถ้าผู้ป่วยอีกรายตับแข็งจาก HBV ultrasound พบก้อนใหม่ 2.4 ซม. — contrast CT of the abdomen",
    "D": "iron ปกติ · จะถูกถ้าผู้ป่วยอีกรายผิวคล้ำ ปวดข้อ MCP เบาหวาน transferrin saturation 78% ferritin 1,900 ไม่ได้รับเลือด — hemochromatosis gene test"
   },
@@ -166,7 +166,7 @@
   "guide": "Rinella ME, et al. AASLD Practice Guidance: NAFLD (Hepatology 2023;77:1797–835); EASL–EASD–EASO Guidelines: MASLD (J Hepatol 2024;81:492–542)",
   "variants": [
    "VCTE 10.4 kPa ไม่มีตับแข็ง BMI 31 DM → MASH-directed: semaglutide เหมาะเพราะได้น้ำหนักและน้ำตาล",
-   "VCTE 22 kPa เกล็ดเลือด 128,000 → compensated cirrhosis: ultrasound ทุก 6 เดือน และ carvedilol ตามเกณฑ์ CSPH",
+   "VCTE 22 kPa เกล็ดเลือด 128,000 → น่าจะมี cirrhosis + CSPH: ultrasound ทุก 6 เดือน และพิจารณา carvedilol หรือส่องกล้องหา varices",
    "อายุ 72 FIB-4 1.8 ไม่มี DM → ใช้ cutoff 2.0 ในคน > 65 ปี: เสี่ยงต่ำ"
   ],
   "src": "Unit 2.3.11 Digestive · MASLD with indeterminate FIB-4: transient elastography · Investigation · ปี 4–5 (Med GI/FM)",
@@ -193,8 +193,8 @@
   "wrong": {
    "A": "แผลหายแต่กลับซ้ำเพราะเชื้อยังอยู่ · จะถูกถ้าผู้ป่วยอีกรายแผล gastric จาก naproxen หยุดยาแล้ว H. pylori ลบจากสองวิธี biopsy ไม่พบมะเร็ง — omeprazole alone for 8 weeks",
    "B": "เคยได้ macrolide และ 7 วันสั้นเกิน · ไม่มีสถานการณ์ใดที่ clarithromycin triple therapy for 7 days เป็นสูตรที่แนะนำตาม ACG 2024 เพราะแม้เชื้อไวก็ต้อง 14 วัน",
-   "D": "ไม่กำจัดเชื้อ · จะถูกถ้าผู้ป่วยอีกรายครรภ์ 12 สัปดาห์ แสบท้องเล็กน้อย H. pylori ลบ antacid ไม่พอ ต้องการยาที่แทบไม่ดูดซึม — sucralfate for 4 weeks",
-   "E": "ยาเดี่ยวหายน้อยมาก · ไม่มีสถานการณ์ใดที่ amoxicillin alone for 14 days กำจัด H. pylori ได้ดี เพราะต้องกดกรดและใช้ยาร่วม"
+   "D": "ไม่กำจัดเชื้อ · จะถูกถ้าผู้ป่วยอีกรายครรภ์ 12 สัปดาห์ แสบร้อนกลางอกหลังอาหาร ไม่มี alarm ปรับพฤติกรรมและ antacid แล้วไม่พอ ยังไม่ต้องการใช้ PPI — sucralfate for 4 weeks",
+   "E": "ยาเดี่ยวหายน้อยมาก · จะถูกถ้าผู้ป่วยอีกรายตั้งครรภ์ กลับจากแหล่งระบาด Lyme ในสหรัฐฯ ถูกเห็บกัด ผื่นวงแดงขยาย 8 ซม. ไม่มีอาการประสาท/หัวใจ — amoxicillin alone for 14 days"
   },
   "trap": "สูตรสามตัว 7 วันตามความเคยชิน — <b>ถามประวัติ macrolide และใช้ 14 วันเสมอ</b>",
   "summary": [
@@ -224,7 +224,7 @@
  },
  {
   "n": 6,
-  "stem": "A 42-year-old teacher has had burning behind his breastbone for 4 months, about 4 days a week, mostly after large meals and when he lies down. Sour fluid comes up into his throat. He has no trouble or pain on swallowing, weight loss, vomiting, or black stools, and no relative has had stomach or esophageal cancer. He does not smoke. Body mass index is 28 kg/m². Antacids help for an hour. He has no chest pain on exertion, and his ECG is normal. Which of the following is the most appropriate initial management?",
+  "stem": "A 42-year-old teacher has had burning behind his breastbone for 4 months, about 4 days a week, mostly after large meals and when he lies down. Sour fluid comes up into his throat. He has no trouble or pain on swallowing, weight loss, vomiting, or black stools, and no relative has had stomach or esophageal cancer. He does not smoke. Body mass index is 28 kg/m². Antacids help for an hour. He has no chest pain on exertion, and his ECG is normal. Which of the following is the most appropriate next step in management?",
   "opts": [
    "Omeprazole before breakfast for 8 weeks",
    "Upper endoscopy before any drug",
@@ -239,7 +239,7 @@
    "B": "ไม่มี alarm ลองยาก่อนได้ · จะถูกถ้าผู้ป่วยอีกรายอายุ 60 แสบอก 6 เดือน เริ่มติดข้าว น้ำหนักลด 7 กก. Hb 9.6 — upper endoscopy before any drug",
    "C": "ไม่แนะนำใน GERD ที่ไม่มี gastroparesis เสี่ยง TD · จะถูกถ้าผู้ป่วยอีกรายเบาหวาน 18 ปี อิ่มเร็ว อาเจียนอาหารเก่า gastric emptying ช้า ไม่มีการอุดตัน — metoclopramide before each meal",
    "D": "ยังไม่ได้ลองยา/พิสูจน์ reflux · จะถูกถ้าผู้ป่วยอีกราย PPI วันละ 2 ครั้งยังสำรอกมาก pH study ผิดปกติ hiatal hernia 5 ซม. peristalsis ดี — laparoscopic fundoplication",
-   "E": "barium ไม่ใช่การตรวจ GERD · จะถูกถ้าผู้ป่วยอีกรายกลืนลำบากที่คอ อาหารย้อนออกมาไม่ย่อย กลิ่นปาก สงสัย Zenker diverticulum — barium swallow and a change of diet"
+   "E": "barium ไม่ใช่การตรวจ GERD · จะถูกถ้าผู้ป่วยอีกรายอายุ 78 กลืนติดที่คอ อาหารไม่ย่อยย้อนออกมา กลิ่นปาก สงสัย Zenker diverticulum ส่องกล้องก่อนเสี่ยงทะลุ ต้องปรับอาหารกันสำลักระหว่างรอ — barium swallow and a change of diet"
   },
   "trap": "GERD ทุกคนต้องส่องกล้อง — <b>แบบฉบับไม่มี alarm: PPI 8 สัปดาห์คือทั้งตรวจและรักษา</b>",
   "summary": [
@@ -249,7 +249,7 @@
    "LA C/D, Barrett → ต่อเนื่อง",
    "ลดน้ำหนัก ยกหัวเตียง",
    "ตัดหัวใจก่อน",
-   "ไม่ใช้ metoclopramide"
+   "metoclopramide เฉพาะมี gastroparesis"
   ],
   "opinion": "เห็นด้วยกับคำตอบ A ความมั่นใจสูง",
   "mnemonic": "<b>'PPI: Prior to breakfast, Proton pump ที่ตื่น'</b>",
@@ -257,7 +257,7 @@
   "variants": [
    "กิน omeprazole ก่อนนอนพร้อมมื้อดึก ไม่ดีขึ้น → แก้วิธีกินก่อนเพิ่มยา",
    "8 สัปดาห์แล้วหาย → ค่อยหยุด ใช้เมื่อมีอาการ",
-   "ส่องกล้องพบแผลรอบวงเกิน 75% (LA grade D) → PPI ต่อเนื่องและส่องซ้ำหาหลัง Barrett"
+   "ส่องกล้องพบแผล ≥ 75% ของเส้นรอบวง (LA grade D) → PPI ต่อเนื่อง และส่องซ้ำหลัง 8 สัปดาห์เพื่อหา Barrett"
   ],
   "src": "Unit 2.3.11 Digestive · Typical GERD without alarm features → empirical PPI · Treatment · ปี 4–5 (Med GI/FM) + เภสัช ปี 3",
   "tags": [
@@ -277,11 +277,11 @@
    "Linaclotide"
   ],
   "ans": 4,
-  "interp": "ปวดท้องสัมพันธ์กับการถ่าย ≥ 1 วัน/สัปดาห์ > 3 เดือน + อุจจาระแข็ง ไม่มี alarm → <b>IBS-C</b>; fiber/PEG ไม่ช่วยปวด → <b>linaclotide</b>",
-  "why": "<b>Rome IV:</b> ปวด ≥ 1 วัน/สัปดาห์ใน 3 เดือน + ≥ 2 ใน: สัมพันธ์กับถ่าย, ความถี่เปลี่ยน, รูปอุจจาระเปลี่ยน · <b>แบ่งตาม Bristol:</b> C (1–2 > 25%), D (6–7), M · <b>วินิจฉัยเชิงบวก ไม่ต้องส่องกล้องทุกคน:</b> <b>CBC, CRP, celiac serology ± calprotectin (IBS-D)</b>; colonoscopy เมื่อ alarm หรือ ≥ 45 ปีตามคัดกรอง · <b>กลไก:</b> gut–brain interaction, visceral hypersensitivity, motility, microbiome, หลังติดเชื้อ · <b>รักษาตามชนิด (ACG 2021/AGA 2022):</b> <table><tr><th>ชนิด</th><th>ยา</th></tr><tr><td>ทุกชนิด</td><td>soluble fiber, <b>low FODMAP ระยะสั้น</b>, peppermint oil, <b>TCA ขนาดต่ำ (ปวด)</b>, gut-directed CBT</td></tr><tr><td><b>IBS-C</b></td><td><b>linaclotide/plecanatide (GC-C → cGMP → Cl⁻/น้ำ + ลดปวด)</b>, lubiprostone, tenapanor</td></tr><tr><td>IBS-D</td><td>rifaximin 14 วัน, eluxadoline (ห้ามถ้าไม่มีถุงน้ำดี), loperamide คุมถ่ายแต่ไม่ลดปวด</td></tr></table> · <b>PEG แก้ท้องผูกแต่ไม่ลดปวด</b> · linaclotide: ท้องเสีย; <b>ห้ามเด็ก &lt; 2 ปี</b>; กินก่อนอาหารเช้า 30 นาที 290 μg",
+  "interp": "ปวดท้องสัมพันธ์กับการถ่าย ≥ 1 วัน/สัปดาห์ใน 3 เดือนหลัง (เริ่มมา ≥ 6 เดือน) + อุจจาระแข็ง ไม่มี alarm → <b>IBS-C</b>; fiber/PEG ไม่ช่วยปวด → <b>linaclotide</b>",
+  "why": "<b>Rome IV:</b> ปวด ≥ 1 วัน/สัปดาห์ใน 3 เดือน + ≥ 2 ใน: สัมพันธ์กับถ่าย, ความถี่เปลี่ยน, รูปอุจจาระเปลี่ยน; เริ่ม ≥ 6 เดือนก่อน · <b>แบ่งตาม Bristol:</b> C (1–2 > 25%), D (6–7), M · <b>วินิจฉัยเชิงบวก ไม่ต้องส่องกล้องทุกคน:</b> <b>CBC, CRP, celiac serology ± calprotectin (IBS-D)</b>; colonoscopy เมื่อ alarm หรือ ≥ 45 ปีตามคัดกรอง · <b>กลไก:</b> gut–brain interaction, visceral hypersensitivity, motility, microbiome, หลังติดเชื้อ · <b>รักษาตามชนิด (ACG 2021/AGA 2022):</b> <table><tr><th>ชนิด</th><th>ยา</th></tr><tr><td>ทุกชนิด</td><td>soluble fiber, <b>low FODMAP ระยะสั้น</b>, peppermint oil, <b>TCA ขนาดต่ำ (ปวด)</b>, gut-directed CBT</td></tr><tr><td><b>IBS-C</b></td><td><b>linaclotide/plecanatide (GC-C → cGMP → Cl⁻/น้ำ + ลดปวด)</b>, lubiprostone, tenapanor</td></tr><tr><td>IBS-D</td><td>rifaximin 14 วัน, eluxadoline (ห้ามถ้าไม่มีถุงน้ำดี), loperamide คุมถ่ายแต่ไม่ลดปวด</td></tr></table> · <b>PEG แก้ท้องผูกแต่ไม่ลดปวด</b> · linaclotide: ท้องเสีย; <b>ห้ามเด็ก &lt; 2 ปี</b>; กินก่อนอาหารเช้า 30 นาที 290 μg",
   "wrong": {
    "A": "ทำท้องผูกแย่ลง · จะถูกถ้าผู้ป่วยอีกรายถ่ายเหลววันละ 5 ครั้งก่อนออกจากบ้าน ไม่ค่อยปวด ตรวจปกติ อยากคุมถ่ายเมื่อเดินทาง — loperamide",
-   "B": "สำหรับ IBS-D · จะถูกถ้าผู้ป่วยอีกรายปวดและท้องอืด ถ่ายเหลวเกือบทุกวัน calprotectin ปกติ loperamide ไม่ลดปวด — rifaximin",
+   "B": "สำหรับ IBS-D · จะถูกถ้าผู้ป่วยอีกรายปวดท้องสัปดาห์ละ 3 วันมา 1 ปี สัมพันธ์กับการถ่าย ถ่ายเหลวเกือบทุกวัน CBC celiac calprotectin ปกติ loperamide ไม่ลดปวด — rifaximin",
    "C": "ไม่มี colitis · จะถูกถ้าผู้ป่วยอีกรายถ่ายเป็นเลือดวันละ 4 ครั้ง ส่องกล้องพบ ulcerative colitis ซ้ายเล็กน้อย–ปานกลาง — mesalamine",
    "D": "ไม่มีการอักเสบ · จะถูกถ้าผู้ป่วยอีกราย Crohn ที่ ileum กำเริบปานกลาง รอเริ่ม biologic ตัดติดเชื้อแล้ว — prednisolone"
   },
@@ -299,7 +299,7 @@
   "mnemonic": "<b>'Constipation → Cyclase-C (GC-C) agonist'</b>",
   "guide": "Lacy BE, et al. ACG Clinical Guideline: management of irritable bowel syndrome (Am J Gastroenterol 2021;116:17–44)",
   "variants": [
-   "ท้องเสียวันละ 6 ครั้งหลัง linaclotide 290 μg → หยุดพัก เริ่มใหม่ 145/72 μg",
+   "ท้องเสียวันละ 6 ครั้งหลัง linaclotide 290 μg → หยุดพัก เริ่มใหม่ 145/72 μg (นอกฉลากสำหรับ IBS-C)",
    "อายุ 52 อาการใหม่ 3 เดือน Hb 10 → alarm: colonoscopy",
    "อยากลอง low FODMAP → 4–6 สัปดาห์แล้วค่อยเติมกลับโดยนักโภชนาการ ไม่งดตลอด"
   ],
@@ -322,12 +322,12 @@
   ],
   "ans": 1,
   "interp": "<b>biliary colic ซ้ำ + นิ่วในถุงน้ำดี ไม่มีอักเสบ ท่อน้ำดีและ LFT ปกติ</b> → <b>symptomatic cholelithiasis</b> → <b>laparoscopic cholecystectomy แบบนัด</b>",
-  "why": "<b>สเปกตรัมนิ่ว:</b> <table><tr><th>ภาวะ</th><th>ปวด</th><th>ไข้/WBC</th><th>LFT</th><th>ทำ</th></tr><tr><td>ไม่มีอาการ</td><td>–</td><td>–</td><td>ปกติ</td><td>เฝ้าดู</td></tr><tr><td><b>Biliary colic</b></td><td><b>&lt; 6 ชม. หายสนิท</b></td><td>–</td><td>ปกติ</td><td><b>LC นัด</b></td></tr><tr><td>Cholecystitis</td><td>> 6 ชม. Murphy</td><td>+</td><td>ปกติ/น้อย</td><td>ABx + LC เร็ว</td></tr><tr><td>Choledocholithiasis</td><td>± เหลือง</td><td>–</td><td>↑ ALP/bili</td><td>ERCP แล้ว LC</td></tr><tr><td>Cholangitis</td><td>Charcot</td><td>++</td><td>↑</td><td>ABx + ERCP ด่วน</td></tr></table> · <b>เคยมีอาการ → กลับมีอาการ/แทรกซ้อน ~1–3%/ปี และปวดซ้ำ > 50% ใน 1–2 ปี</b> → ผ่า · <b>กลไก (ปี 2–3):</b> cholesterol อิ่มตัวเกิน + ถุงน้ำดีบีบไม่ดี + nucleation; เสี่ยง: หญิง อ้วน <b>ลดน้ำหนักเร็ว</b> ครรภ์ estrogen octreotide; <b>pigment ดำ = hemolysis (thalassemia)</b>, น้ำตาล = ติดเชื้อ/พยาธิ · <b>รอผ่า:</b> NSAID แก้ปวด อาหารไขมันต่ำ · <b>ไม่มีอาการแต่ควรผ่า:</b> porcelain gallbladder, polyp ≥ 10 มม., นิ่ว > 3 ซม. · <b>ระหว่างผ่า: critical view of safety</b> กัน bile duct injury",
+  "why": "<b>สเปกตรัมนิ่ว:</b> <table><tr><th>ภาวะ</th><th>ปวด</th><th>ไข้/WBC</th><th>LFT</th><th>ทำ</th></tr><tr><td>ไม่มีอาการ</td><td>–</td><td>–</td><td>ปกติ</td><td>เฝ้าดู</td></tr><tr><td><b>Biliary colic</b></td><td><b>&lt; 6 ชม. หายสนิท</b></td><td>–</td><td>ปกติ</td><td><b>LC นัด</b></td></tr><tr><td>Cholecystitis</td><td>> 6 ชม. Murphy</td><td>+</td><td>ปกติ/น้อย</td><td>ABx + LC เร็ว</td></tr><tr><td>Choledocholithiasis</td><td>± เหลือง</td><td>–</td><td>↑ ALP/bili</td><td>ERCP แล้ว LC</td></tr><tr><td>Cholangitis</td><td>Charcot</td><td>++</td><td>↑</td><td>ABx + ERCP ด่วน</td></tr></table> · <b>เคยมีอาการ → กลับมีอาการ/แทรกซ้อน ~1–3%/ปี และปวดซ้ำ > 50% ใน 1–2 ปี</b> → ผ่า · <b>กลไก (ปี 2–3):</b> cholesterol อิ่มตัวเกิน + ถุงน้ำดีบีบไม่ดี + nucleation; เสี่ยง: หญิง อ้วน <b>ลดน้ำหนักเร็ว</b> ครรภ์ estrogen octreotide; <b>pigment ดำ = hemolysis (thalassemia)</b>, pigment สีน้ำตาล = ติดเชื้อ/พยาธิท่อน้ำดี · <b>รอผ่า:</b> NSAID แก้ปวด อาหารไขมันต่ำ · <b>ไม่มีอาการแต่ควรผ่า:</b> porcelain gallbladder, polyp ≥ 10 มม., นิ่ว > 3 ซม. · <b>ระหว่างผ่า: critical view of safety</b> กัน bile duct injury",
   "wrong": {
    "A": "ละลายได้น้อย กลับซ้ำ · จะถูกถ้าผู้ป่วยอีกรายผ่าตัดไม่ได้จากปอดรุนแรง นิ่ว cholesterol 4 มม.ไม่มีหินปูน ถุงน้ำดีบีบดี ปวดเป็นพัก — ursodeoxycholic acid for 2 years",
    "C": "ท่อไม่โต LFT ปกติ เสี่ยงตับอ่อนอักเสบ · จะถูกถ้าผู้ป่วยอีกรายปวดและเหลือง bilirubin 5.6 ท่อน้ำดีร่วม 11 มม.มีนิ่วชัด — endoscopic retrograde cholangiography",
-   "D": "มีอาการแล้ว · จะถูกถ้าผู้ป่วยอีกรายไม่มีอาการ polyp ถุงน้ำดี 7 มม. ไม่มีปัจจัยเสี่ยงมะเร็ง — repeat ultrasound in 1 year",
-   "E": "ไม่มีการติดเชื้อ · จะถูกถ้าผู้ป่วยอีกราย diverticulitis ซ้ายไม่ซับซ้อนจาก CT ไข้ กดภูมิจาก prednisolone กินยาได้ — antibiotics for 7 days"
+   "D": "มีอาการแล้ว · จะถูกถ้าผู้ป่วยอีกรายไม่มีอาการ polyp ถุงน้ำดี 7 มม. ขนาดเท่าเดิมในการตรวจที่ 6 เดือนและ 1 ปี ไม่มีปัจจัยเสี่ยงมะเร็ง — repeat ultrasound in 1 year",
+   "E": "ไม่มีการติดเชื้อ · จะถูกถ้าผู้ป่วยอีกราย อายุ 76 ปวดท้องน้อยซ้าย 6 วัน ไข้ CRP 190 CT เป็น diverticulitis ไม่ซับซ้อน ไม่กดภูมิ กินยาได้ — antibiotics for 7 days"
   },
   "trap": "หายปวดแล้ว LFT ปกติ = ไม่ต้องทำอะไร — <b>เคยปวดจากนิ่ว = ผ่านัด ก่อนเกิด cholecystitis/ตับอ่อนอักเสบ</b>",
   "summary": [
@@ -343,7 +343,7 @@
   "mnemonic": "<b>'Colic → Clip (LC); Charcot → ERCP'</b>",
   "guide": "EASL Clinical Practice Guidelines: gallstones (J Hepatol 2016;65:146–81)",
   "variants": [
-   "พบโดยบังเอิญ ไม่เคยปวด → ไม่ผ่า ให้ความรู้อาการเตือน",
+   "ไม่เคยปวด แต่นิ่วก้อนเดียว 3.5 ซม. → เสี่ยงมะเร็งถุงน้ำดีเพิ่ม: คุยเรื่องผ่าตัดป้องกัน",
    "ครรภ์ 18 สัปดาห์ ปวดซ้ำ 4 ครั้งจนน้ำหนักลด → LC ในไตรมาส 2 ได้",
    "หลัง LC 3 วัน ปวดมากขึ้น ไข้ ท้องอืด bilirubin สูง → bile leak: CT แล้ว ERCP ใส่ stent"
   ],
@@ -356,7 +356,7 @@
  },
  {
   "n": 9,
-  "stem": "A 31-year-old woman has had loose, bulky stools and bloating for a year and has lost 6 kg. She has an itchy, blistering rash on both elbows. Hemoglobin is 9.4 g/dL with a ferritin of 5 ng/mL. Tissue transglutaminase IgA is more than 10 times the upper limit. Biopsy of the second part of the duodenum shows flat villi, deep crypts, and many lymphocytes within the epithelium. Her symptoms clear after she stops eating bread and noodles made from wheat. Which of the following best explains the damage to her small intestine?",
+  "stem": "A 31-year-old woman has had loose, bulky stools and bloating for a year and has lost 6 kg. She has an itchy, blistering rash on both elbows. Hemoglobin is 9.4 g/dL with a ferritin of 5 ng/mL. Tissue transglutaminase IgA is more than 10 times the upper limit. Biopsy of the second part of the duodenum shows flat villi, deep crypts, and many lymphocytes within the epithelium. Her symptoms clear after she stops eating bread and noodles made from wheat. Which of the following best explains her loose stools?",
   "opts": [
    "The brush border has lost its lactase",
    "Bacteria overgrow in a loop of small bowel",
@@ -370,8 +370,8 @@
   "wrong": {
    "A": "villi ปกติ ไม่มี antibody/ขาดเหล็ก · จะถูกถ้าผู้ป่วยอีกรายท้องอืดถ่ายเหลวหลังดื่มนม 1 ชม. น้ำหนักคงที่ hydrogen breath test บวก — the brush border has lost its lactase",
    "B": "มี blind loop/motility ผิดปกติ · จะถูกถ้าผู้ป่วยอีกรายเคยผ่าตัดกระเพาะแบบ Billroth II ท้องเสียไขมัน B12 ต่ำ folate สูง ดีขึ้นด้วย rifaximin — bacteria overgrow in a loop of small bowel",
-   "C": "ชายสูงวัย ปวดข้อ PAS บวก · จะถูกถ้าผู้ป่วยอีกรายชายอายุ 54 ปวดข้อย้ายที่หลายปี ท้องเสีย ความจำเสื่อม biopsy พบ macrophage PAS บวก — macrophages fill with Tropheryma whipplei",
-   "E": "villi ปกติ · จะถูกถ้าผู้ป่วยอีกรายดื่มเหล้า 20 ปี ปวดท้องร้าวหลัง หินปูนที่ตับอ่อน fecal elastase ต่ำ — the pancreas releases too little lipase"
+   "C": "ชายสูงวัย ปวดข้อ PAS บวก · จะถูกถ้าผู้ป่วยอีกรายชายอายุ 54 ปวดข้อย้ายที่หลายปี ท้องเสีย ความจำเสื่อม biopsy พบ foamy macrophage PAS บวก acid-fast ลบ PCR T. whipplei บวก — macrophages fill with Tropheryma whipplei",
+   "E": "villi ปกติ · จะถูกถ้าผู้ป่วยอีกรายดื่มเหล้า 20 ปี ปวดท้องร้าวหลัง หินปูนที่ตับอ่อน ถ่ายเป็นมันลอยน้ำ fecal elastase ต่ำ — the pancreas releases too little lipase"
   },
   "trap": "ขาดเหล็กในหญิงวัยมีประจำเดือน = ประจำเดือน — <b>กินเหล็กไม่ขึ้น + ท้องเสีย = tTG-IgA</b>",
   "summary": [
@@ -416,7 +416,7 @@
    "A": "hepatocyte ไม่ใช่แหล่งหลัก · ไม่มีสถานการณ์ใดที่ hepatocytes turned into fibroblasts เป็นแหล่งหลักของ collagen ในตับแข็ง เพราะหลักฐานติดตามเซลล์ชี้ที่ stellate cell และ portal fibroblast",
    "B": "เป็นตัวสั่งการ ไม่ใช่ผู้สร้าง · ไม่มีสถานการณ์ใดที่ Kupffer cells laid down the fibers themselves เพราะ macrophage หลั่ง cytokine แต่ไม่สร้าง fibrillar collagen",
    "D": "ลิ่มเลือดไม่ใช่ collagen · ไม่มีสถานการณ์ใดที่ clotting factors hardened in the sinusoids กลายเป็นพังผืดของตับแข็ง เพราะ fibrin ถูกสลายและไม่มีโครงสร้าง collagen",
-   "E": "cholestasis กระตุ้นพังผืดผ่านเซลล์ ไม่ใช่ผลึก · ไม่มีสถานการณ์ใดที่ bile salts formed crystals between the cells เป็นตัว collagen เพราะ bile salt เป็นตัวกระตุ้นการอักเสบเท่านั้น"
+   "E": "cholestasis กระตุ้นพังผืดผ่านเซลล์ ไม่ใช่ผลึก · ไม่มีสถานการณ์ใดที่ bile salts formed crystals between the cells เป็นตัว collagen เพราะ bile salt เพียงทำเซลล์บาดเจ็บและกระตุ้น stellate cell ให้สร้าง collagen ไม่ได้กลายเป็นเส้นใยเอง"
   },
   "trap": "Kupffer = สร้างพังผืด — <b>Kupffer สั่ง (TGF-β) Stellate ทำ</b>",
   "summary": [
