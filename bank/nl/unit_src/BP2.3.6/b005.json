@@ -1,0 +1,448 @@
+[
+ {
+  "n": 41,
+  "stem": "A 9-year-old boy is seen because he is falling behind at school. He has eleven flat, evenly colored brown patches on his trunk and limbs, each more than 1 cm across, that have been present since infancy. There are many small freckles in both armpits. Slit-lamp examination shows several tiny tan bumps on each iris, and vision is normal. His mother has dozens of soft lumps in her skin. He has had no seizures, and his hearing is normal. Which of the following is the most likely diagnosis?",
+  "opts": [
+   "Tuberous sclerosis complex",
+   "Sturge–Weber syndrome",
+   "Neurofibromatosis type 1",
+   "McCune–Albright syndrome",
+   "NF2-related schwannomatosis"
+  ],
+  "ans": 2,
+  "interp": "<b>café-au-lait ≥ 6 จุด + axillary freckling + Lisch nodule สองตา + แม่มี neurofibroma</b> → ครบเกณฑ์ <b>neurofibromatosis type 1 (NF1)</b>",
+  "why": "<b>พันธุศาสตร์ (ปี 2):</b> NF1 บน <b>17q11.2</b> สร้าง <b>neurofibromin (ยับยั้ง RAS)</b> → RAS–MAPK ทำงานเกิน; <b>AD, ครึ่งหนึ่งกลายพันธุ์ใหม่</b>, แสดงออกต่างกันแม้ในบ้านเดียวกัน · <b>เกณฑ์ 2021 (≥ 2 ข้อ):</b> café-au-lait ≥ 6 (<b>> 5 มม.ก่อนวัยรุ่น, > 15 มม.หลังวัยรุ่น</b>) · freckling รักแร้/ขาหนีบ · neurofibroma ≥ 2 หรือ plexiform 1 · <b>optic pathway glioma</b> · Lisch nodule ≥ 2 หรือ choroidal abnormality ≥ 2 · กระดูกจำเพาะ (sphenoid dysplasia, tibia โค้ง) · พบยีน · พ่อ/แม่เป็น · <b>มีแค่จุดสีกับกระ → ต้องนึก Legius syndrome (SPRED1) ตรวจยีน</b> · <b>เฝ้าระวัง:</b> ตรวจตาทุกปีในวัยเด็ก (glioma มักก่อน 6–7 ปี), <b>วัดความดันทุกครั้ง (renal artery stenosis, pheochromocytoma)</b>, หลังคด, การเรียน/ADHD; <b>ก้อนโตเร็ว ปวด แข็ง → MPNST</b> (เสี่ยงตลอดชีวิต ~10%); หญิงเริ่มคัดกรองมะเร็งเต้านมเร็ว · <b>รักษา plexiform ที่มีอาการและผ่าไม่ได้: MEK inhibitor (selumetinib, mirdametinib)</b> · <b>เกณฑ์สากลให้วินิจฉัยจากอาการได้ ไม่ต้องรอยีน</b>",
+  "wrong": {
+   "A": "จุดขาวไม่ใช่จุดน้ำตาล ไม่มี Lisch · จะถูกถ้าผู้ป่วยอีกรายเคยมี infantile spasms มีจุดขาวรูปใบไม้ ตุ่มแดงข้างจมูก และ angiomyolipoma ที่ไต — tuberous sclerosis complex",
+   "B": "ปานแดงไม่ใช่จุดน้ำตาล · จะถูกถ้าผู้ป่วยอีกรายมี port-wine stain ที่หน้าผากขวาตั้งแต่เกิด ชักแขนขาซ้าย ตาขวาต้อหิน — Sturge–Weber syndrome",
+   "D": "จุดมักใหญ่ ขอบหยัก อยู่ซีกเดียว ไม่มี Lisch · จะถูกถ้าผู้ป่วยอีกรายเด็กหญิง 5 ปีมีเลือดประจำเดือน จุดน้ำตาลใหญ่ขอบหยักซีกซ้าย กระดูกหักจาก fibrous dysplasia — McCune–Albright syndrome",
+   "E": "จุดน้ำตาลน้อย ไม่มี Lisch เด่นที่หู · จะถูกถ้าผู้ป่วยอีกรายอายุ 22 หูอื้อสองข้าง MRI พบ vestibular schwannoma ทั้งสองข้าง — NF2-related schwannomatosis"
+  },
+  "trap": "เรียนไม่ทัน = ADHD อย่างเดียว — <b>นับจุดน้ำตาล เปิดรักแร้ดูกระ และตรวจแม่</b>",
+  "summary": [
+   "AD 17q, neurofibromin ยับยั้ง RAS",
+   "CAL ≥ 6 (> 5 มม.ก่อนวัยรุ่น)",
+   "กระรักแร้ + Lisch",
+   "ตรวจตาทุกปี (optic glioma)",
+   "วัดความดันเสมอ",
+   "ก้อนโตเร็ว/ปวด → MPNST",
+   "plexiform → MEK inhibitor"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ C ความมั่นใจสูง",
+  "mnemonic": "<b>'CAFE SPOT: CAL, Axillary freckle, Fibroma, Eye (Lisch), Skeletal, Parent, Optic Tumor'</b>",
+  "guide": "Legius E, et al. Revised diagnostic criteria for neurofibromatosis type 1 and Legius syndrome (Genet Med 2021;23:1506–13)",
+  "variants": [
+   "อายุ 5 ปี ตาขวามัวลง optic disc ซีด → MRI orbit/brain หา optic pathway glioma",
+   "อายุ 24 ก้อนต้นขาที่มีมานานโตเร็วใน 2 เดือน ปวดกลางคืน → PET/MRI + biopsy",
+   "ความดัน 158/96 ซ้ำ ๆ ในเด็กที่เป็นโรคนี้ → Doppler renal artery และ plasma metanephrine"
+  ],
+  "src": "Unit 2.3.6 Nervous · Neurofibromatosis type 1 · Diagnosis · ปี 4–5 (Ped/Neuro) + พันธุศาสตร์ ปี 2",
+  "tags": [
+   "2.3.6 Nervous system",
+   "2.3.17 Congenital & chromosomal",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 42,
+  "stem": "A 63-year-old woman is brought in by her husband. Five hours ago, just after a swim in cold water, she began asking, 'How did we get here?' She has asked the same question every few minutes since then. She knows her own name and her husband, speaks normally, and can give driving directions from memory, but she cannot recall three words after 2 minutes and has no memory of this morning. She did not fall, and her husband saw no staring or jerking. She has never had a similar spell. Examination of the cranial nerves, strength, and gait is normal. Glucose is 102 mg/dL. Which of the following is the most likely diagnosis?",
+  "opts": [
+   "Transient global amnesia",
+   "Transient epileptic amnesia",
+   "Dissociative amnesia",
+   "Posterior circulation transient ischemic attack",
+   "Concussion with memory loss"
+  ],
+  "ans": 0,
+  "interp": "ลืมสิ่งใหม่ทันที ถามซ้ำ ๆ 5 ชม. <b>แต่รู้ตัวว่าเป็นใคร ไม่มีอาการเฉพาะที่ ไม่มีการล้ม</b> หลังลงน้ำเย็น → <b>transient global amnesia (TGA)</b>",
+  "why": "<b>เกณฑ์ Hodges–Warlow:</b> มีผู้เห็นเหตุการณ์ · <b>anterograde amnesia ชัด</b> · ไม่ซึม ไม่เสีย identity · ไม่มี focal sign · ไม่มีลักษณะชัก · <b>หายใน 24 ชม.</b> · ไม่มีบาดเจ็บศีรษะหรือลมชัก active · <b>กลไก:</b> รบกวนชั่วคราวที่ <b>hippocampus CA1</b> — ตัวกระตุ้น: น้ำเย็น/ร้อน ออกแรงเบ่ง (Valsalva) เพศสัมพันธ์ เครียด; สัมพันธ์ไมเกรน · <b>ช่วงอายุ 50–70</b> · <b>ตรวจ:</b> แยก hypoglycemia, stroke; <b>MRI DWI จุดเล็ก 1–5 มม.ใน hippocampus เห็นดีที่สุด 24–72 ชม.</b> (ภาพแรกปกติได้); <b>EEG เมื่อเป็นซ้ำ สั้น หรือเกิดตอนเพิ่งตื่นนอน</b> · <b>รักษา:</b> เฝ้าดูจนความจำกลับ ให้ความมั่นใจ <b>ไม่ต้องให้ antiplatelet หรือยากันชัก</b> · <b>พยากรณ์:</b> หายเอง เหลือช่องว่างความจำช่วงนั้น; ซ้ำราว 1 ใน 10; <b>ไม่เพิ่มความเสี่ยง stroke ชัดเจน</b>",
+  "wrong": {
+   "B": "ครั้งละสั้นและเป็นซ้ำ · จะถูกถ้าผู้ป่วยอีกรายลืมครั้งละ 30 นาทีหลังตื่นนอน เดือนละครั้ง ได้กลิ่นประหลาดนำ EEG พบ temporal spikes — transient epileptic amnesia",
+   "C": "มักลืมตัวตน/เรื่องส่วนตัวแต่จำเรื่องใหม่ได้ · จะถูกถ้าผู้ป่วยอีกรายอายุ 25 หลังเหตุสะเทือนใจบอกชื่อตัวเองไม่ได้ แต่จำคำใหม่สามคำได้ปกติ — dissociative amnesia",
+   "D": "มักมีอาการ brainstem/ลานสายตาร่วม · จะถูกถ้าผู้ป่วยอีกรายอายุ 70 HT เห็นภาพซ้อน พูดไม่ชัด เดินเซ 20 นาทีแล้วหายสนิท — posterior circulation transient ischemic attack",
+   "E": "ไม่มีการกระแทก · จะถูกถ้าผู้ป่วยอีกรายเล่นรักบี้ศีรษะชนกัน ถามซ้ำ ๆ ปวดศีรษะ จำเกมก่อนหน้าไม่ได้ — concussion with memory loss"
+  },
+  "trap": "ลืมเฉียบพลัน = stroke ให้ alteplase — <b>ถามซ้ำแต่รู้ตัวตน ตรวจ neuro ปกติ = TGA</b>",
+  "summary": [
+   "ถามซ้ำ จำใหม่ไม่ได้",
+   "identity ดี ไม่มี focal sign",
+   "&lt; 24 ชม.",
+   "น้ำเย็น/Valsalva กระตุ้น",
+   "DWI hippocampus 24–72 ชม.",
+   "ไม่ต้องใช้ยา",
+   "เป็นซ้ำสั้น ๆ ตอนเพิ่งตื่นนอน → EEG"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ A ความมั่นใจสูง",
+  "mnemonic": "<b>'TGA: Times the same question, Good identity, All clear in 24 h'</b>",
+  "guide": "Arena JE, Rabinstein AA. Transient global amnesia (Mayo Clin Proc 2015;90:264–72); Hodges JR, Warlow CP (J Neurol Neurosurg Psychiatry 1990;53:834–43)",
+  "variants": [
+   "เช้าวันถัดไปความจำปกติ ถามว่าต้องกิน aspirin ไหม → ไม่ต้อง ให้กลับไปใช้ชีวิตปกติ",
+   "ยังลืมอยู่หลัง 36 ชม. ร่วมกับไข้ → ไม่ใช่ TGA: LP และ acyclovir สำหรับ HSV encephalitis",
+   "ดื่มเหล้าหนัก ตากระตุก เดินเซ จำไม่ได้ → thiamine IV ทันที (Wernicke–Korsakoff)"
+  ],
+  "src": "Unit 2.3.6 Nervous · Transient global amnesia · Diagnosis · ปี 4–5 (Med Neuro/EM)",
+  "tags": [
+   "2.3.6 Nervous system",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 43,
+  "stem": "A 3-year-old girl walks on her toes. She was born at 29 weeks and spent 2 months in the hospital. She sat at 12 months and first walked at 28 months, and she has slowly gained skills since then without losing any. She speaks in short sentences and feeds herself well. Her thighs cross as she walks. Tone is high in both legs, knee and ankle reflexes are brisk with clonus, and her hands are nearly normal. Her spine looks normal, she is dry by day, and no relative has trouble walking. Which of the following is the most likely diagnosis?",
+  "opts": [
+   "Hereditary spastic paraplegia",
+   "Tethered spinal cord",
+   "Duchenne muscular dystrophy",
+   "Idiopathic toe walking",
+   "Spastic cerebral palsy"
+  ],
+  "ans": 4,
+  "interp": "คลอด 29 สัปดาห์ + <b>ขาเกร็งสองข้างมากกว่าแขน (scissoring, clonus) + ช้าแต่ไม่ถดถอย</b> → <b>spastic diplegic cerebral palsy</b>",
+  "why": "<b>นิยาม:</b> ความผิดปกติของการเคลื่อนไหว/ท่าทางถาวรจากสมองที่กำลังพัฒนาถูกทำลาย — <b>รอยโรคไม่ลุกลาม</b> แต่อาการแสดงเปลี่ยนตามวัย · <b>กายวิภาค/พยาธิ (ปี 1–3):</b> ทารก &lt; 32 สัปดาห์ → <b>periventricular leukomalacia</b>; ใยขาของ corticospinal tract วิ่งชิด ventricle ที่สุด → <b>ขา > แขน</b> · <table><tr><th>แบบ</th><th>สาเหตุเด่น</th></tr><tr><td><b>Diplegia</b></td><td>preterm, PVL</td></tr><tr><td><b>Hemiplegia</b></td><td>perinatal stroke (ใช้มือข้างเดียวก่อน 12 เดือน)</td></tr><tr><td><b>Quadriplegia</b></td><td>HIE รุนแรง ติดเชื้อในครรภ์</td></tr><tr><td><b>Dyskinetic</b></td><td>kernicterus, HIE ที่ basal ganglia</td></tr></table> · <b>วินิจฉัยเร็วได้ก่อน 6 เดือน:</b> MRI + General Movements + HINE · <b>ดูแล:</b> จัดระดับ <b>GMFCS</b>; ฝึกแบบมีเป้าหมายที่ผู้ป่วยลงมือเอง; <b>เฝ้าสะโพกเลื่อนด้วย X-ray ตามระดับ GMFCS</b>; botulinum toxin เฉพาะกล้ามเนื้อ; selective dorsal rhizotomy ในรายเหมาะ; ตรวจตา หู ชัก กลืน · <b>ป้องกัน:</b> MgSO₄ ให้มารดาก่อนคลอด preterm, cooling ใน HIE ครบกำหนด · <b>ถดถอย ประวัติครอบครัว หรือ MRI ปกติ → หาโรคพันธุกรรม/เมแทบอลิก</b>",
+  "wrong": {
+   "A": "ค่อยแย่ลงและมีประวัติครอบครัว · จะถูกถ้าผู้ป่วยอีกรายคลอดครบกำหนด พ่อและปู่ขาเกร็ง เดินแย่ลงทุกปี MRI สมองปกติ — hereditary spastic paraplegia",
+   "B": "หลังปกติ ไม่มีปัสสาวะราด · จะถูกถ้าผู้ป่วยอีกรายมีกระจุกขนกลางหลังล่าง เท้าผิดรูปข้างเดียว เริ่มปัสสาวะราดหลังเคยแห้ง — tethered spinal cord",
+   "C": "reflex ลด ไม่ใช่ไว และเป็นเด็กชาย · จะถูกถ้าผู้ป่วยอีกรายเด็กชาย 4 ปีเดินเขย่ง น่องโต ลุกโดยใช้มือไต่ขา CK 14,000 — Duchenne muscular dystrophy",
+   "D": "ต้อง tone/reflex ปกติ · จะถูกถ้าผู้ป่วยอีกรายพัฒนาการปกติ เดินเขย่งแต่ลงส้นได้เมื่อบอก tone และ reflex ปกติ — idiopathic toe walking"
+  },
+  "trap": "เดินเขย่ง = เส้นเอ็นตึงธรรมดา — <b>เคาะ reflex ทุกราย: ไว + clonus = UMN</b>",
+  "summary": [
+   "รอยโรคไม่ลุกลาม",
+   "preterm → PVL → diplegia",
+   "ขาใกล้ ventricle",
+   "ใช้มือเดียวก่อน 12 เดือน → hemiplegia",
+   "GMFCS",
+   "เฝ้าสะโพกเลื่อน",
+   "ถดถอย = ไม่ใช่ CP"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ E ความมั่นใจสูง",
+  "mnemonic": "<b>'CP = Constant lesion, Preterm → ขา'</b>",
+  "guide": "Novak I, et al. Early, accurate diagnosis and early intervention in cerebral palsy (JAMA Pediatr 2017;171:897–907); Jackman M, et al. (Dev Med Child Neurol 2022;64:536–49)",
+  "variants": [
+   "ทารก 7 เดือนกำมือขวาตลอด หยิบด้วยมือซ้ายอย่างเดียว → MRI หา perinatal stroke เริ่มฝึกทันที",
+   "ตัวเหลืองรุนแรงแรกเกิด บิดเกร็งไปมา หูตึง มองขึ้นไม่ได้ → kernicterus (dyskinetic)",
+   "เดินไม่ได้ กางขาได้น้อยลง เจ็บตอนเปลี่ยนผ้าอ้อม → X-ray เชิงกรานหาสะโพกเลื่อน"
+  ],
+  "src": "Unit 2.3.6 Nervous · Spastic diplegic cerebral palsy · Diagnosis · ปี 4–5 (Ped/Rehab) + กายวิภาค/พยาธิ ปี 1–3",
+  "tags": [
+   "2.3.6 Nervous system",
+   "2.3.16 Perinatal period",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 44,
+  "stem": "A 54-year-old man has had slowly increasing weakness for 5 months. He first had trouble climbing stairs, then opening jars, and his toes and fingertips tingle. He has no back pain, bladder trouble, double vision, or weight loss. Strength is 4/5 in the hips, shoulders, ankles, and hands on both sides. Vibration sense is reduced at the toes, and all tendon reflexes are absent. Both soles are downgoing. Fasting glucose, vitamin B12, thyroid tests, and serum protein electrophoresis are normal. He drinks little alcohol and takes no medicine. Which of the following is the most appropriate next test to support the diagnosis?",
+  "opts": [
+   "MRI of the brain",
+   "Nerve conduction studies",
+   "Acetylcholine receptor antibodies",
+   "Muscle biopsy",
+   "Serum GQ1b antibodies"
+  ],
+  "ans": 1,
+  "interp": "อ่อนแรง<b>ทั้ง proximal และ distal สมมาตร + ชา + ไม่มี reflex ทุกที่ + ลามเกิน 8 สัปดาห์</b> → <b>CIDP</b> → <b>nerve conduction studies (NCS)</b> หา demyelination",
+  "why": "<b>GBS vs CIDP:</b> GBS ถึงจุดต่ำสุด <b>≤ 4 สัปดาห์</b>; CIDP ลุกลาม/เป็นซ้ำ <b>> 8 สัปดาห์</b> · <b>พยาธิ:</b> macrophage/antibody ทำลาย myelin → <b>onion bulb</b> · <b>เกณฑ์ EAN/PNS 2021 = อาการ + NCS:</b> distal latency ยาว, velocity ช้า, F-wave ช้า/หาย, <b>conduction block, temporal dispersion</b> ใน ≥ 2 เส้นประสาท · <b>ตรวจเสริมเมื่อ NCS ไม่ชัด:</b> CSF (<b>โปรตีนสูง เซลล์ &lt; 10</b>), ultrasound/MRI plexus หนา, ลองรักษา; <b>biopsy เฉพาะสงสัยโรคอื่น</b> · <b>ทุกรายตรวจ SPEP + immunofixation</b> (anti-MAG, <b>POEMS</b>) · <b>รักษา:</b> <b>IVIG 2 g/kg แบ่ง 2–5 วัน หรือ corticosteroid</b>; plasma exchange เมื่อไม่ได้ผล; ต่อเนื่องด้วย IVIG/SCIg; efgartigimod เป็นทางเลือกใหม่ · <b>ไม่ตอบสนอง IVIG + สั่น/ataxia → autoimmune nodopathy (anti-NF155, contactin-1) → rituximab</b> · <b>แนวทางย้ำว่าต้องมีหลักฐานไฟฟ้า กันวินิจฉัยเกินใน DM neuropathy</b>",
+  "wrong": {
+   "A": "reflex หายหมด ไม่มี UMN sign · จะถูกถ้าผู้ป่วยอีกรายอายุ 29 ตามัวแล้วหาย ตอนนี้ขาเกร็ง reflex ไว Babinski บวก — MRI of the brain",
+   "C": "MG ไม่ชา reflex ปกติ · จะถูกถ้าผู้ป่วยอีกรายหนังตาตกและเห็นภาพซ้อนตอนเย็น เคี้ยวแล้วล้า ความรู้สึกและ reflex ปกติ — acetylcholine receptor antibodies",
+   "D": "มีชาและ reflex หาย = เส้นประสาท · จะถูกถ้าผู้ป่วยอีกรายต้นแขนต้นขาอ่อนแรง 4 เดือน ไม่ชา CK 4,800 ไม่มีผื่น แอนติบอดีลบ NCS ปกติและ EMG พบ myopathic แล้ว — muscle biopsy",
+   "E": "กลุ่ม Miller Fisher เฉียบพลัน · จะถูกถ้าผู้ป่วยอีกรายหลังท้องเสีย 10 วัน กลอกตาไม่ได้ เดินเซ reflex หาย แขนขายังแรงดี — serum GQ1b antibodies"
+  },
+  "trap": "ชาปลายมือเท้า = neuropathy เบาหวาน/แอลกอฮอล์ — <b>ต้นแขนต้นขาอ่อนแรง + reflex หายทั้งตัว = demyelinating รักษาได้</b>",
+  "summary": [
+   "> 8 สัปดาห์",
+   "proximal + distal + areflexia",
+   "NCS: block/dispersion",
+   "CSF โปรตีนสูงเซลล์ต่ำ",
+   "SPEP ทุกราย",
+   "IVIG หรือ steroid",
+   "ไม่ตอบ IVIG → nodal antibody"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ B ความมั่นใจสูง",
+  "mnemonic": "<b>'CIDP: Chronic > 8 wk, Immune, Demyelinating → Pour IVIG'</b>",
+  "guide": "Van den Bergh PYK, et al. EAN/PNS Guideline on CIDP (Eur J Neurol 2021;28:3556–83)",
+  "variants": [
+   "ได้ IVIG แล้วดีชัด แต่อ่อนแรงกลับทุก 4 สัปดาห์ → ให้ซ้ำตามรอบ หรือเปลี่ยนเป็น subcutaneous immunoglobulin",
+   "M-protein lambda ตับม้ามโต ผิวคล้ำ VEGF สูง → POEMS: ส่งโลหิตวิทยา ไม่ใช่ IVIG",
+   "มือขวาอ่อนแรงล้วน ไม่ชา conduction block → multifocal motor neuropathy: IVIG, steroid ทำแย่ลง"
+  ],
+  "src": "Unit 2.3.6 Nervous · Chronic inflammatory demyelinating polyneuropathy: nerve conduction studies · Investigation · ปี 4–5 (Med Neuro)",
+  "tags": [
+   "2.3.6 Nervous system",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 45,
+  "stem": "An 18-year-old man had his first generalized convulsion this morning after a late night with friends. For the past year he has had quick jerks of both arms soon after waking, which make him drop his toothbrush, but he stays alert. He has no staring spells and no aura. Birth, development, and examination are normal. EEG shows bursts of generalized 4- to 5-Hz polyspike-and-wave discharges that increase with flashing light. Liver enzymes and platelet count are normal. Fertility and family planning have been discussed, and he has no plans for children in the coming years. Which of the following is the most appropriate drug to start?",
+  "opts": [
+   "Carbamazepine",
+   "Phenytoin",
+   "Gabapentin",
+   "Valproate",
+   "Ethosuximide"
+  ],
+  "ans": 3,
+  "interp": "วัยรุ่น <b>แขนกระตุกหลังตื่น + GTC หลังอดนอน + polyspike-wave 4–5 Hz ไวแสง</b> → <b>juvenile myoclonic epilepsy (JME)</b>; ชาย → <b>valproate</b> ได้ผลดีที่สุดในกลุ่มนี้",
+  "why": "<b>หลัก (เภสัช ปี 3):</b> ลมชัก generalized ต้องใช้ <b>broad-spectrum</b>; <b>sodium-channel blocker แบบแคบ (carbamazepine, oxcarbazepine, phenytoin) และ gabapentinoid/vigabatrin/tiagabine ทำ myoclonus และ absence แย่ลงได้</b> · <b>SANAD II (2021):</b> valproate ดีกว่า levetiracetam ใน generalized/จำแนกไม่ได้ · <b>ขนาด:</b> เริ่ม 500 มก./วัน เพิ่มช้า ๆ เป็น ~1,000 มก./วัน · <b>ผลข้างเคียง:</b> น้ำหนักขึ้น สั่น ผมร่วง เกล็ดเลือดต่ำ ตับ/ตับอ่อนอักเสบ ammonia สูง · <b>หญิงวัยเจริญพันธุ์: เลี่ยง valproate</b> (malformation ~10%, IQ ลด) → <b>levetiracetam หรือ lamotrigine</b> (lamotrigine อาจทำ myoclonus แย่) · <b>ชาย:</b> MHRA ให้คุยความเสี่ยงที่อาจมีต่อลูก (คุมกำเนิดระหว่างใช้และ ≥ 3 เดือนหลังหยุด) และ<b>ในสหราชอาณาจักร เริ่มยาใหม่อายุ &lt; 55 ต้องมีแพทย์เฉพาะทางเห็นพ้อง 2 คน</b> · <b>พฤติกรรม:</b> นอนพอ งดเหล้า เลี่ยงแสงกะพริบ งดขับรถตามเกณฑ์ · <b>มักต้องกินยายาว หยุดแล้วกลับเป็นบ่อย</b>",
+  "wrong": {
+   "A": "ทำ myoclonus แย่ลง · จะถูกถ้าผู้ป่วยอีกรายปวดแปลบแก้มขวาเมื่อแปรงฟัน MRI พบหลอดเลือดกดเส้นประสาทคู่ที่ 5 HLA-B*15:02 ลบ — carbamazepine",
+   "B": "spectrum แคบ ทำ myoclonic/absence แย่ · จะถูกถ้าผู้ป่วยอีกรายชักเฉพาะที่ต่อเนื่องหลังได้ lorazepam ครบขนาด เคยตับอ่อนอักเสบจาก valproate ECG ปกติ โรงพยาบาลมียากันชักชนิดฉีดแค่ valproate กับ phenytoin — phenytoin",
+   "C": "ไม่คุม generalized และกระตุ้น myoclonus · จะถูกถ้าผู้ป่วยอีกรายปวดแสบตามรอยงูสวัดเดิม 4 เดือน — gabapentin",
+   "E": "คุมเฉพาะ absence ไม่คุม GTC · จะถูกถ้าผู้ป่วยอีกรายเด็ก 7 ปีเหม่อวันละหลายสิบครั้ง EEG 3-Hz spike-wave ไม่เคยชักเกร็งกระตุก — ethosuximide"
+  },
+  "trap": "ชัก GTC ครั้งแรก = ให้ phenytoin — <b>ถามเรื่องของหล่นตอนเช้าทุกราย: JME ห้าม sodium-channel blocker แบบแคบ</b>",
+  "summary": [
+   "กระตุกหลังตื่น + อดนอน",
+   "EEG 4–6 Hz polyspike-wave",
+   "ชาย → valproate",
+   "หญิง → levetiracetam/lamotrigine",
+   "เลี่ยง CBZ/PHT/GBP",
+   "นอนพอ งดเหล้า",
+   "หยุดยาแล้วกลับเป็นบ่อย"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ D ความมั่นใจสูง",
+  "mnemonic": "<b>'JME: Jerk Morning, Epilim สำหรับชาย'</b>",
+  "guide": "Marson A, et al. SANAD II: valproate vs levetiracetam (Lancet 2021;397:1375–86); MHRA Drug Safety Update: valproate (Jun 2025); NICE NG217 Epilepsies (2022, ปรับปรุง 2025)",
+  "variants": [
+   "แฟนสาววัย 18 มีอาการและ EEG แบบเดียวกัน → levetiracetam + folic acid + วางแผนคุมกำเนิด",
+   "คุมดี 3 ปี อยากหยุดยาเพราะน้ำหนักขึ้น → ไม่หยุดเฉย ๆ: เปลี่ยนเป็น levetiracetam แบบค่อย ๆ ไขว้ยา",
+   "กิน valproate 3 เดือน ซึม อาเจียน AST ปกติ → ตรวจ ammonia"
+  ],
+  "src": "Unit 2.3.6 Nervous · Juvenile myoclonic epilepsy in a young man → valproate · Treatment · ปี 4–5 (Med Neuro/Ped) + เภสัช ปี 3",
+  "tags": [
+   "2.3.6 Nervous system",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 46,
+  "stem": "A 34-year-old man woke at noon unable to lift his right hand. He had drunk heavily and slept in a chair with that arm hanging over its back. He cannot extend the wrist, thumb, or fingers, and bending the elbow with the thumb up is weak on that side. He can straighten his elbow with full strength. Feeling is dull over the back of the hand between the thumb and index finger. The upper arm is not swollen, there is no wound or bone tenderness, pulses are normal, and speech, face, and leg are normal. Which of the following is the most appropriate management?",
+  "opts": [
+   "Surgical exploration today",
+   "High-dose prednisolone",
+   "Wrist splint with follow-up",
+   "MRI of the brain",
+   "Carpal tunnel release"
+  ],
+  "ans": 2,
+  "interp": "<b>wrist drop + brachioradialis อ่อน + triceps ดี + ชา first web space หลังแขนถูกกด</b> → <b>radial nerve compression ที่ spiral groove ('Saturday night palsy')</b> → <b>ใส่ splint + ติดตาม</b>",
+  "why": "<b>กายวิภาค (ปี 1) หาตำแหน่ง:</b> <table><tr><th>ตำแหน่ง</th><th>triceps</th><th>brachioradialis</th><th>กระดกข้อมือ</th><th>ชา</th></tr><tr><td><b>รักแร้ (ไม้ค้ำ)</b></td><td>อ่อน</td><td>อ่อน</td><td>ตก</td><td>มี</td></tr><tr><td><b>spiral groove</b></td><td><b>ดี</b></td><td>อ่อน</td><td>ตก</td><td>มี</td></tr><tr><td><b>posterior interosseous</b></td><td>ดี</td><td>ดี</td><td>ได้ เบนไปทางหัวแม่มือ</td><td><b>ไม่มี</b></td></tr></table> · <b>กลไก:</b> neurapraxia → ส่วนใหญ่ฟื้นเองใน <b>สัปดาห์–3 เดือน</b> · <b>รักษา:</b> <b>cock-up/dynamic splint</b> กันเอ็นยืดและข้อติด, กายภาพ, เลิกเหล้า · <b>EMG/NCS ถ้าไม่ดีขึ้นที่ ~3–4 สัปดาห์</b> (ทำวันแรกยังไม่เห็น denervation); <b>ไม่ฟื้นใน 3–4 เดือน → พิจารณาผ่าตัดสำรวจ</b> · <b>กระดูกต้นแขนหักปิด + radial palsy → เฝ้าดูก่อน</b> (ฟื้นเอง ~70%) · <b>อย่าเพิ่งสรุปว่ามือกำไม่แรงเพราะ median/ulnar เสีย:</b> พยุงข้อมือให้ตรงก่อนตรวจ",
+  "wrong": {
+   "A": "ไม่มีบาดแผล/กระดูกหัก ฟื้นเองได้ · จะถูกถ้าผู้ป่วยอีกรายถูกมีดฟันต้นแขนลึก แผลเปิด กระดกข้อมือไม่ได้ทันที — surgical exploration today",
+   "B": "ไม่มีการอักเสบ · จะถูกถ้าผู้ป่วยอีกรายมีผื่น purpura ไข้ น้ำหนักลด มือตกแล้วตามด้วยเท้าตกใน 2 สัปดาห์ p-ANCA บวก — high-dose prednisolone",
+   "D": "รูปแบบเป็นเส้นประสาทเดียวพร้อมชา · จะถูกถ้าผู้ป่วยอีกรายมือขวาอ่อนแรงทันทีทั้งเหยียด กำ และกางนิ้ว มุมปากขวาตกเล็กน้อยมา 2 วัน ไม่ชา มี atrial fibrillation CT ยังไม่เห็นรอยโรค — MRI of the brain",
+   "E": "median nerve ไม่ใช่ radial · จะถูกถ้าผู้ป่วยอีกรายชานิ้วโป้งถึงกลาง 2 ปี กล้ามเนื้อโคนหัวแม่มือลีบ NCS ช้ามากที่ข้อมือ — carpal tunnel release"
+  },
+  "trap": "มือตกทันที = stroke — <b>ตรวจ brachioradialis + ชาหลังมือ: เสียพร้อมกัน = radial nerve</b>",
+  "summary": [
+   "spiral groove: triceps ดี",
+   "รักแร้: triceps อ่อน",
+   "PIN: ไม่ชา",
+   "splint + กายภาพ",
+   "EMG หลัง 3–4 สัปดาห์",
+   "3–4 เดือนไม่ฟื้น → ผ่า",
+   "หักปิดต้นแขน → เฝ้าดูก่อน"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ C ความมั่นใจสูง",
+  "mnemonic": "<b>'Saturday night = Spiral groove, Splint, Spontaneous recovery'</b>",
+  "guide": "Bumbasirevic M, et al. Radial nerve palsy (EFORT Open Rev 2016;1:286–94); Shao YC, et al. (J Bone Joint Surg Br 2005;87:1647–52)",
+  "variants": [
+   "4 เดือนแล้วยังกระดกไม่ได้ EMG ไม่มี reinnervation → ส่งศัลยกรรมมือ: สำรวจ/nerve หรือ tendon transfer",
+   "ใช้ไม้ค้ำยันรักแร้ 3 สัปดาห์ มือตกและเหยียดศอกอ่อน → ปรับไม้ค้ำ/เปลี่ยนเป็นแบบปลายแขน",
+   "เหยียดนิ้วไม่ได้แต่กระดกข้อมือได้ ไม่ชา ก้อนใต้ข้อศอก → PIN ถูก lipoma กด: ultrasound/MRI"
+  ],
+  "src": "Unit 2.3.6 Nervous · Compressive radial neuropathy at the spiral groove → splint and observation · Treatment · ปี 4–5 (Ortho/Neuro/Rehab) + กายวิภาค ปี 1",
+  "tags": [
+   "2.3.6 Nervous system",
+   "2.3.18 Injury & poisoning",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 47,
+  "stem": "A 5-year-old boy has frequent falls and can no longer keep up with his friends. He pushes on his thighs with his hands to rise from the floor, and his calves look large. He walks without help. Creatine kinase is 17,600 U/L, and genetic testing shows an out-of-frame deletion in the dystrophin gene. Echocardiography is normal, and his vaccines, including live vaccines, are complete. Which of the following treatments is most likely to prolong his ability to walk?",
+  "opts": [
+   "Daily prednisolone",
+   "Intrathecal nusinersen",
+   "Intravenous immunoglobulin",
+   "Oral pyridostigmine",
+   "Strict bed rest"
+  ],
+  "ans": 0,
+  "interp": "<b>Gowers sign + น่องโต + CK สูงมาก + out-of-frame deletion</b> → <b>Duchenne muscular dystrophy (DMD)</b> ยังเดินได้ วัคซีนเชื้อเป็นครบ → <b>เริ่ม corticosteroid</b>",
+  "why": "<b>พันธุศาสตร์/พยาธิ (ปี 2–3):</b> X-linked; <b>out-of-frame → ไม่มี dystrophin (Duchenne)</b>, in-frame → สั้นแต่ใช้ได้ (Becker); sarcolemma ฉีกเมื่อหดตัว → Ca เข้า → ตาย แทนด้วยไขมัน/พังผืด · <b>corticosteroid:</b> prednisolone <b>0.75 มก./กก./วัน</b> หรือ deflazacort 0.9 — <b>เริ่มก่อนเริ่มเดินถดถอย (มัก 4–6 ปี)</b>; ยืดเวลาเดินได้หลายปี ชะลอหลังคดและปอด; <b>FOR-DMD: ทุกวันดีกว่าแบบ 10 วันเว้น 10 วัน</b>; vamorolone เป็นตัวเลือกที่กดการโตน้อยกว่า · <b>เฝ้า:</b> ส่วนสูง น้ำหนัก กระดูก (กระดูกสันหลังยุบ), ต้อกระจก, พฤติกรรม, <b>ห้ามหยุดยาทันที + stress dose</b> · <b>หัวใจ:</b> ตรวจตั้งแต่วินิจฉัยและทุกปี; <b>ACEI/ARB ภายในอายุ ~10 ปี</b> แม้ EF ปกติ · <b>ปอด:</b> FVC ทุก 6–12 เดือน, NIV เมื่อพร่อง · <b>ยาใหม่:</b> givinostat, exon skipping ตามตำแหน่ง, gene therapy (delandistrogene) เฉพาะเดินได้ ≥ 4 ปี <b>มีคำเตือนกรอบดำเรื่องตับวาย</b> · <b>ห้าม succinylcholine/ยาดมสลบ</b> (hyperK, rhabdomyolysis)",
+  "wrong": {
+   "B": "สำหรับ SMA (SMN2) ไม่ใช่ dystrophin · จะถูกถ้าผู้ป่วยอีกรายเด็กเดินได้แต่ต้นขาอ่อนแรง ลิ้นเต้นพลิ้ว reflex หาย CK ปกติ ยีน SMN1 หาย — intrathecal nusinersen",
+   "C": "ไม่ใช่โรคภูมิคุ้มกัน · จะถูกถ้าผู้ป่วยอีกรายเดินลำบากลง 3 เดือน reflex หาย CK ปกติ NCS พบ demyelination CSF โปรตีนสูง ได้ prednisolone แล้วแย่ลง — intravenous immunoglobulin",
+   "D": "รอยต่อประสาท–กล้ามเนื้อปกติ · จะถูกถ้าผู้ป่วยอีกรายหนังตาตก ขาล้าตอนเย็นจนเดินไม่ไหว พักแล้วดี AChR antibody บวก เพิ่งวินิจฉัยยังไม่เคยรักษา — oral pyridostigmine",
+   "E": "ทำให้อ่อนแรงและข้อติดเร็วขึ้น · ไม่มีสถานการณ์ใดที่ strict bed rest ช่วยยืดการเดินในโรคกล้ามเนื้อเสื่อม เพราะกล้ามเนื้อที่ไม่ใช้ฝ่อและข้อติดเร็ว"
+  },
+  "trap": "CK สูง = กล้ามเนื้ออักเสบ/ตับอักเสบ (AST ALT สูง) — <b>เด็กชายเดินล้ม + น่องโต เจาะ CK ก่อนเสมอ</b>",
+  "summary": [
+   "Gowers + น่องโต + CK สูงมาก",
+   "out-of-frame = Duchenne",
+   "steroid ก่อนเดินถดถอย",
+   "ให้วัคซีนเชื้อเป็นก่อน",
+   "ACEI ภายใน ~10 ปี",
+   "stress dose",
+   "ห้าม succinylcholine"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ A ความมั่นใจสูง",
+  "mnemonic": "<b>'DMD: Daily steroid, Monitor heart, Do not stop suddenly'</b>",
+  "guide": "Birnkrant DJ, et al. Diagnosis and management of DMD, part 1 (Lancet Neurol 2018;17:251–67); Guglieri M, et al. FOR-DMD (JAMA 2022;327:1456–68)",
+  "variants": [
+   "น้องสาวของแม่วางแผนตั้งครรภ์ → ตรวจพาหะและให้คำปรึกษาพันธุกรรม พาหะต้องตรวจหัวใจด้วย",
+   "กิน prednisolone 2 ปี อาเจียน ไข้ ความดันต่ำ → hydrocortisone stress dose ทันที",
+   "อายุ 16 ปวดศีรษะตอนเช้า FVC 38% → วัด CO₂ ขณะหลับ เริ่ม NIV"
+  ],
+  "src": "Unit 2.3.6 Nervous · Duchenne muscular dystrophy, ambulatory → corticosteroid · Treatment · ปี 4–5 (Ped/Neuro) + พันธุศาสตร์ ปี 2",
+  "tags": [
+   "2.3.6 Nervous system",
+   "2.3.13 Musculoskeletal & connective tissue",
+   "2.3.17 Congenital & chromosomal",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 48,
+  "stem": "A 46-year-old accountant has slept badly for 8 months. At least 4 nights a week she lies awake for over an hour, then wakes at 3 a.m. and watches the clock. She is tired and irritable at work. She now goes to bed at 8 p.m. to 'catch up' and naps on weekends. She drinks one coffee each morning and no alcohol. She does not snore, has no urge to move her legs, and screens negative for depression and anxiety. Examination and thyroid tests are normal. She can attend clinic weekly. Which of the following is the most appropriate first treatment?",
+  "opts": [
+   "Lorazepam by mouth or injection",
+   "Low-dose quetiapine at bedtime",
+   "Melatonin in the early evening",
+   "Bright light for 30 minutes every morning",
+   "Cognitive behavioral therapy for insomnia"
+  ],
+  "ans": 4,
+  "interp": "นอนไม่หลับ <b>≥ 3 คืน/สัปดาห์ ≥ 3 เดือน + มีผลกลางวัน</b> ไม่มี OSA/RLS/ซึมเศร้า → <b>chronic insomnia disorder</b> → <b>CBT-I เป็นอันดับแรก</b>",
+  "why": "<b>แบบจำลอง 3P:</b> predisposing, precipitating, <b>perpetuating (นอนเร็วเกิน งีบ จ้องนาฬิกา)</b> — CBT-I แก้ตัวสุดท้าย · <b>สรีรวิทยา (ปี 2):</b> นอนเร็ว/งีบ → <b>adenosine (sleep drive) สะสมไม่พอ</b> + hyperarousal · <b>ส่วนประกอบ:</b> <b>stimulus control</b> (ง่วงจึงเข้านอน ไม่หลับใน ~20 นาทีให้ลุก ตื่นเวลาเดิม) · <b>sleep restriction</b> (จำกัดเวลาบนเตียง ≈ เวลาหลับจริง ไม่ต่ำกว่า 5 ชม. แล้วขยายเมื่อ efficiency ≥ 85%) · cognitive therapy · relaxation; <b>sleep hygiene อย่างเดียวไม่พอ</b> · <b>AASM 2021 (strong) ให้ CBT-I; AASM 2026: CBT-I เดี่ยวเป็นตัวตั้งต้น — ไม่แนะนำให้เริ่มยาพร้อมกันเป็นประจำ แต่ถ้าจะใช้ยา ให้มี CBT-I ร่วมดีกว่ายาเดี่ยว</b> · <b>ยาเมื่อเข้าไม่ถึง/ไม่พอ ระยะสั้น:</b> dual orexin antagonist, doxepin 3–6 มก., Z-drug (ละเมอขับรถ) · <b>ระวัง sleep restriction</b> ในคนขับรถ ลมชัก bipolar · <b>สูงอายุ: เลี่ยง benzodiazepine/antihistamine (Beers)</b>",
+  "wrong": {
+   "A": "ติดยา ล้ม ความจำเสีย ไม่แก้เหตุ · จะถูกถ้าผู้ป่วยอีกรายนิ่งไม่พูด ค้างท่าแขนที่จัดไว้ 2 วัน (catatonia) — lorazepam by mouth or injection",
+   "B": "แนวทางไม่แนะนำขนาดต่ำเพื่อให้หลับ น้ำหนักขึ้น metabolic · จะถูกถ้าผู้ป่วยอีกรายอายุ 74 เป็น Parkinson เห็นคนแปลกหน้าในห้องทุกคืนและหวาดระแวง ไม่มีติดเชื้อ ลดยา Parkinson เท่าที่ทำได้แล้วยังไม่หาย — low-dose quetiapine at bedtime",
+   "C": "AASM ไม่แนะนำในนอนไม่หลับเรื้อรังทั่วไป · จะถูกถ้าผู้ป่วยอีกรายอายุ 17 หลับได้เองตี 3 ตื่นเที่ยง ถ้าได้นอนตามเวลานั้นหลับดี มีโรคจอตาต้องเลี่ยงแสงจ้า (delayed sleep–wake phase) — melatonin in the early evening",
+   "D": "ไม่มีอารมณ์เศร้าตามฤดู · จะถูกถ้าผู้ป่วยอีกรายย้ายไปนอร์เวย์ ซึมเศร้า นอนมาก อยากแป้งทุกฤดูหนาว ดีเองในฤดูใบไม้ผลิ — bright light for 30 minutes every morning"
+  },
+  "trap": "นอนไม่พอให้เข้านอนเร็วขึ้น — <b>ตรงข้าม: นอนให้น้อยลงแต่หลับแน่น แล้วค่อยขยาย</b>",
+  "summary": [
+   "≥ 3 คืน/สัปดาห์ ≥ 3 เดือน",
+   "ตัด OSA RLS ซึมเศร้า",
+   "CBT-I ก่อนยา",
+   "stimulus control + sleep restriction",
+   "sleep hygiene เดี่ยวไม่พอ",
+   "ยาระยะสั้นร่วม CBT-I",
+   "สูงอายุเลี่ยง benzodiazepine"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ E ความมั่นใจสูง",
+  "mnemonic": "<b>'CBT-I: Clock ซ่อน, Bed เฉพาะนอน, Time จำกัด'</b>",
+  "guide": "Edinger JD, et al. AASM Guideline: behavioral and psychological treatments (J Clin Sleep Med 2021;17:255–62); Buysse DJ, et al. AASM Guideline: combination treatment (J Clin Sleep Med 2026;22:56)",
+  "variants": [
+   "กิน zolpidem 10 มก.ทุกคืน 5 ปี อยากเลิก → ลดขนาดทีละน้อยควบคู่ CBT-I ไม่หยุดทันที",
+   "พนักงานกะดึกหลับไม่ได้ตอนกลางวัน → ห้องมืด งีบก่อนเข้ากะ จัดตารางกะ",
+   "ตื่นตี 3 ร่วมกับเบื่ออาหาร น้ำหนักลด รู้สึกไร้ค่า → ประเมินและรักษา major depressive disorder"
+  ],
+  "src": "Unit 2.3.6 Nervous · Chronic insomnia disorder → cognitive behavioral therapy for insomnia · Treatment · ปี 4–5 (Psych/FM/Neuro) + สรีรวิทยา ปี 2",
+  "tags": [
+   "2.3.6 Nervous system",
+   "2.3.5 Mental & behavioral",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 49,
+  "stem": "A 66-year-old retired teacher became forgetful and unsteady 10 weeks ago. He is now bedbound and mute, and his limbs jerk when someone claps. No relative has had a similar illness. Cerebrospinal fluid has no cells. MRI shows bright signal along the cortex and in both caudate nuclei on diffusion-weighted images, and EEG shows sharp waves about once a second. He dies 4 weeks later. The cortex is full of tiny holes, with neuron loss, many astrocytes, and no inflammatory cells. Which of the following best explains the mechanism of this disease?",
+  "opts": [
+   "Amyloid-beta plaques build up outside neurons",
+   "A normal protein is refolded into a beta-sheet form",
+   "T cells and antibodies strip myelin from axons",
+   "A virus multiplies inside oligodendrocytes",
+   "A repeated CAG sequence makes a toxic protein"
+  ],
+  "ans": 1,
+  "interp": "<b>สมองเสื่อมเร็วเป็นสัปดาห์ + myoclonus เมื่อตกใจ + cortical ribboning/caudate สว่าง + periodic sharp wave + spongiform ไม่มีอักเสบ</b> → <b>sporadic Creutzfeldt–Jakob disease (CJD)</b> = <b>prion</b>",
+  "why": "<b>กลไก (พยาธิ ปี 3):</b> <b>PrP<sup>C</sup> (α-helix) ถูก PrP<sup>Sc</sup> (β-sheet) บังคับให้พับตาม</b> → ลูกโซ่ ทน protease, รังสี, ความร้อนปกติ, ไม่มีกรดนิวคลีอิก; เป็นโปรตีนของร่างกายเอง ภูมิคุ้มกันไม่ตอบสนอง → <b>ไม่มีไข้ ไม่มีอักเสบ</b> · <b>พยาธิ:</b> spongiform, neuron หาย, gliosis · <b>แบบ:</b> <b>sporadic ~85%</b> (อายุ ~60–70), genetic PRNP (fCJD, GSS, fatal familial insomnia), iatrogenic (dura graft, human GH), <b>variant (BSE; อายุน้อย จิตเวชนำ pulvinar sign)</b> · <b>ตรวจ:</b> <b>RT-QuIC ใน CSF (ไว ~90% จำเพาะ ~100%)</b>; MRI DWI; 14-3-3 ไม่จำเพาะ · <b>ก่อนสรุปต้องตัดสิ่งที่รักษาได้:</b> autoimmune encephalitis, Hashimoto, B12, ติดเชื้อ, nonconvulsive status · <b>ไม่มียารักษา</b> ประคับประคอง (myoclonus → clonazepam/levetiracetam); เสียชีวิตมัก &lt; 1 ปี · <b>เครื่องมือผ่าตัดสมองปนเปื้อน: NaOH/hypochlorite + autoclave พิเศษหรือทิ้ง</b>; ดูแลทั่วไปใช้ standard precautions",
+  "wrong": {
+   "A": "Alzheimer ดำเนินเป็นปี ไม่มี spongiform · จะถูกถ้าผู้ป่วยอีกรายลืมเรื่องใหม่ค่อย ๆ มากขึ้น 6 ปี ชิ้นสมองพบ neuritic plaque กับ neurofibrillary tangle — amyloid-beta plaques build up outside neurons",
+   "C": "ไม่มีเซลล์อักเสบ · จะถูกถ้าผู้ป่วยอีกรายหญิงอายุ 27 ตามัวแล้วหาย ต่อมาขาอ่อนแรง รอยโรครอบ ventricle มี oligoclonal band — T cells and antibodies strip myelin from axons",
+   "D": "เป็น PML อยู่ที่ white matter · จะถูกถ้าผู้ป่วยอีกรายเป็น HIV CD4 40 แขนอ่อนแรงใน 6 สัปดาห์ รอยโรค white matter ไม่กินสี JC virus บวก — a virus multiplies inside oligodendrocytes",
+   "E": "Huntington ถ่ายทอดแบบ autosomal dominant ดำเนินราว 15 ปี · จะถูกถ้าผู้ป่วยอีกรายอายุ 42 เคลื่อนไหวแบบเต้นรำ พ่อเป็นเหมือนกัน caudate ฝ่อ — a repeated CAG sequence makes a toxic protein"
+  },
+  "trap": "ความจำเสื่อมอายุ 66 = Alzheimer — <b>เสื่อมเป็นสัปดาห์ + กระตุก = CJD หรือโรคที่รักษาได้ ต้องหาเร็ว</b>",
+  "summary": [
+   "PrPC → PrPSc (β-sheet)",
+   "spongiform ไม่มีอักเสบ",
+   "sporadic ~85%",
+   "myoclonus + DWI ribboning",
+   "RT-QuIC",
+   "ตัด autoimmune/B12 ก่อน",
+   "ฆ่าเชื้อเครื่องมือพิเศษ"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ B ความมั่นใจสูง",
+  "mnemonic": "<b>'PRION: Protein Refolds, Ignores heat, Open holes, No inflammation'</b>",
+  "guide": "Zerr I, et al. Creutzfeldt–Jakob disease and other prion diseases (Nat Rev Dis Primers 2024;10:14); Robbins & Cotran Pathologic Basis of Disease, 10th ed. (บท The Central Nervous System)",
+  "variants": [
+   "อายุ 27 ซึมเศร้า ปวดขา 8 เดือน ตามด้วยเดินเซ MRI thalamus ส่วนหลังสว่าง → variant CJD",
+   "อายุ 50 นอนไม่ได้เลยหลายเดือน เหงื่อออก พ่อเสียแบบเดียวกัน → fatal familial insomnia (PRNP D178N)",
+   "เสื่อมเร็ว 6 สัปดาห์ Na 126 หน้า–แขนกระตุกสั้น ๆ RT-QuIC ลบ → ตรวจ LGI1 antibody และเริ่ม immunotherapy"
+  ],
+  "src": "Unit 2.3.6 Nervous · Prion protein misfolding in Creutzfeldt–Jakob disease · Pathophysiology · ปี 3 (พยาธิ) + ปี 4–5 (Med Neuro)",
+  "tags": [
+   "2.3.6 Nervous system",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 50,
+  "stem": "A 31-year-old woman had numbness of both legs last year and painful loss of vision in her right eye 4 months ago. MRI showed several white matter lesions around the ventricles and in the cervical cord. Her vision is now nearly normal, but it dims for about 20 minutes whenever she takes a hot shower or exercises, and then it clears. Which of the following best explains this patient's symptom?",
+  "opts": [
+   "Less acetylcholine is released from the nerve ending",
+   "Antibodies block the receptors on the next cell",
+   "The cell bodies of the neurons die within minutes",
+   "Current leaks through axon membrane without myelin",
+   "A high potassium level keeps the axon depolarized"
+  ],
+  "ans": 3,
+  "interp": "MS เคยเป็น optic neuritis แล้ว<b>ตามัวชั่วคราวเมื่อร้อน (Uhthoff phenomenon)</b> → <b>conduction block ในส่วนที่ myelin หาย</b> ไม่ใช่การกำเริบ",
+  "why": "<b>สรีรวิทยา (ปี 1–2):</b> myelin <b>เพิ่ม membrane resistance ลด capacitance</b> → length constant ยาว → action potential กระโดดระหว่าง <b>node of Ranvier (Na⁺ channel หนาแน่น)</b> = saltatory conduction เร็วถึง ~100 m/s เทียบ unmyelinated ~1 m/s · <b>myelin หาย:</b> กระแสรั่วออกที่ internode ซึ่งมี Na⁺ channel น้อยและเผย K⁺ channel → <b>นำช้า/หยุด</b>; safety factor เหลือใกล้ 1 · <b>ความร้อน:</b> Na⁺ channel ปิดเร็วขึ้น → ประจุเข้าน้อยลง → ต่ำกว่า threshold → block ชั่วคราว; <b>เย็นลงกลับมา</b> · <b>การฟื้นหลังกำเริบ:</b> บวมลด, Na⁺ channel กระจายใหม่ตามแกน, remyelination บางส่วน · <b>คลินิก:</b> <b>pseudo-relapse</b> จากไข้/UTI/ร้อน <b>ไม่ให้ methylprednisolone → หาและรักษาการติดเชื้อ</b>; กำเริบจริง = อาการใหม่ > 24 ชม. ไม่มีไข้ ห่างครั้งก่อน ≥ 30 วัน · <b>ใช้หลักเดียวกันใน VEP latency ยาว</b> และใน <b>dalfampridine (ปิด K⁺ channel)</b> ช่วยเดิน",
+  "wrong": {
+   "A": "เป็นปัญหาที่ synapse · จะถูกถ้าผู้ป่วยอีกรายต้นขาอ่อนแรง ปากแห้ง แรงขึ้นหลังออกแรงสั้น ๆ มีมะเร็งปอด small cell — less acetylcholine is released from the nerve ending",
+   "B": "optic nerve ไม่ใช่ neuromuscular junction · จะถูกถ้าผู้ป่วยอีกรายหนังตาตกและเคี้ยวล้าตอนเย็น ความรู้สึกปกติ ตอบสนอง pyridostigmine — antibodies block the receptors on the next cell",
+   "C": "เซลล์ตายไม่กลับใน 20 นาที · จะถูกถ้าผู้ป่วยอีกรายหัวใจหยุดเต้น 12 นาที ฟื้นแล้วไม่ตื่น สัญญาณสมองหายถาวร — the cell bodies of the neurons die within minutes",
+   "E": "ไม่มีเหตุให้ K สูง และอาบน้ำไม่เพิ่ม K · จะถูกถ้าผู้ป่วยอีกรายไตวายขาดฟอกเลือด กล้ามเนื้ออ่อนแรงทั่วตัว K 8.1 ECG T แหลม — a high potassium level keeps the axon depolarized"
+  },
+  "trap": "ตามัวอีกครั้งหลังอาบน้ำ = MS กำเริบ ให้ steroid — <b>ชั่วคราว &lt; 24 ชม.ตามความร้อน = Uhthoff</b>",
+  "summary": [
+   "myelin ↑ resistance ↓ capacitance",
+   "saltatory ที่ node",
+   "demyelination → กระแสรั่ว",
+   "ร้อน → Na channel ปิดเร็ว",
+   "Uhthoff ไม่ใช่กำเริบ",
+   "กำเริบจริง > 24 ชม.ไม่มีไข้",
+   "VEP latency ยาว"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ D ความมั่นใจสูง",
+  "mnemonic": "<b>'Hot → Halt: ร้อนแล้วสัญญาณหยุด เย็นแล้วไปต่อ'</b>",
+  "guide": "Frohman TC, et al. Uhthoff's phenomena in MS (Nat Rev Neurol 2013;9:535–40); Guyton and Hall Textbook of Medical Physiology, 14th ed. (บท Membrane Potentials and Action Potentials)",
+  "variants": [
+   "ก้มคอแล้วเสียวแปลบลงหลัง → Lhermitte จาก demyelination ใน dorsal column คอ",
+   "เป็น MS ไข้ 38.5 °C ปัสสาวะขุ่น ขาอ่อนแรงกว่าเดิม → ตรวจปัสสาวะและรักษา UTI",
+   "เด็กมือเท้าลีบ เท้าโก่ง NCS ช้าสม่ำเสมอ 20 m/s ทุกเส้น → CMT1 (PMP22 duplication)"
+  ],
+  "src": "Unit 2.3.6 Nervous · Demyelination, saltatory conduction, and Uhthoff phenomenon · Pathophysiology · ปี 1–2 (สรีรวิทยา)",
+  "tags": [
+   "2.3.6 Nervous system",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ }
+]
