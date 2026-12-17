@@ -1,0 +1,449 @@
+[
+ {
+  "n": 61,
+  "stem": "A 73-year-old man has had a dull ache in the right side of his chest and growing breathlessness for 4 months. He has lost 6 kg. He worked for 20 years in a factory that made roofing sheets and water pipes from asbestos cement, and he left 25 years ago. He has never smoked. The right side of the chest moves less, is dull to percussion, and has quiet breath sounds. CT shows a large right pleural effusion and a thick, lumpy pleura that surrounds the whole lung, including the side facing the mediastinum. No mass is seen inside the lung. The pleural fluid is bloody, and cytology has been negative twice. Which of the following is the most likely diagnosis?",
+  "opts": [
+   "Benign asbestos pleural effusion",
+   "Metastatic lung adenocarcinoma",
+   "Tuberculous pleurisy",
+   "Malignant pleural mesothelioma",
+   "Empyema with pleural thickening"
+  ],
+  "ans": 3,
+  "interp": "ทำงานโรงงานกระเบื้องใยหิน 20 ปี หยุดมา 25 ปี <b>ปวดอกตื้อ น้ำหนักลด เยื่อหุ้มปอดหนาเป็นก้อนรอบปอดรวมด้าน mediastinum + น้ำปนเลือด</b> ไม่มีก้อนในปอด → <b>malignant pleural mesothelioma</b>",
+  "why": "<b>ระยะแฝง 20–50 ปี</b> ไม่สัมพันธ์กับบุหรี่ (ต่างจากมะเร็งปอดที่ asbestos × บุหรี่ คูณความเสี่ยง) · <b>กลไก (พยาธิ ปี 3):</b> เส้นใย amphibole (crocidolite) ถึงเยื่อหุ้มปอด → ROS, HMGB1 อักเสบเรื้อรัง → เสีย <b>BAP1, NF2, CDKN2A</b> · <b>CT ชี้มะเร็ง:</b> หนา > 1 ซม., เป็นก้อน, รอบวง, <b>ด้าน mediastinum</b> · <b>cytology ไว ~30–50%</b> → ลบไม่ตัดโรค → <b>thoracoscopic pleural biopsy</b> · <b>IHC:</b> <b>calretinin, WT-1, CK5/6, D2-40 บวก</b>; TTF-1, claudin-4, CEA ลบ · <b>ชนิด:</b> epithelioid (ดีกว่า), sarcomatoid (แย่), biphasic · <b>รักษา:</b> nivolumab + ipilimumab หรือ platinum–pemetrexed ± pembrolizumab; IPC/talc; ผ่าตัดใหญ่ไม่เพิ่มการรอด (MARS 2) · มัธยฐานรอด ~12–18 เดือน · แจ้งโรคจากการทำงาน · ไทยยังพบแร่ใยหินในกระเบื้องเก่า รื้อถอนเสี่ยง · (BTS 2018/2023: <b>สงสัยแล้วเก็บชิ้นเนื้อเยื่อหุ้มปอดแม้ cytology ลบ</b>)",
+  "wrong": {
+   "A": "เกิดเร็วกว่า (มัก &lt; 15–20 ปี) หายเอง ไม่มีก้อนหรือน้ำหนักลด · จะถูกถ้าผู้ป่วยอีกรายสัมผัส 12 ปีก่อน น้ำปริมาณน้อย เยื่อเรียบ ชิ้นเนื้อเป็น fibrinous pleuritis หายใน 4 เดือน — benign asbestos pleural effusion",
+   "B": "ไม่มีก้อนในปอด ไม่สูบบุหรี่ ประวัติแร่ใยหินเด่น แต่แยกขาดด้วย IHC · จะถูกถ้าผู้ป่วยอีกรายก้อน 4 ซม.ในปอด น้ำพบเซลล์ TTF-1 บวก calretinin ลบ — metastatic lung adenocarcinoma",
+   "C": "เยื่อมักเรียบ น้ำเหลืองใส lymphocyte เด่น · จะถูกถ้าผู้ป่วยอีกรายอายุ 28 ไข้ 5 สัปดาห์ น้ำสีฟาง lymphocyte 90% ADA 78 — tuberculous pleurisy",
+   "E": "ไม่มีไข้/หนอง · จะถูกถ้าผู้ป่วยอีกรายไข้สูง ปอดอักเสบ 3 สัปดาห์ก่อน น้ำเป็นหนอง pH 6.9 split pleura sign — empyema with pleural thickening"
+  },
+  "trap": "cytology ลบ 2 ครั้ง = ไม่ใช่มะเร็ง — <b>mesothelioma cytology พลาดเกินครึ่ง ต้องตัดชิ้นเนื้อ</b>",
+  "summary": [
+   "แฝง 20–50 ปี ไม่เกี่ยวบุหรี่",
+   "หนาเป็นก้อนรอบวง + mediastinal",
+   "cytology ลบบ่อย → thoracoscopy",
+   "calretinin, WT-1, CK5/6 +",
+   "TTF-1/CEA −",
+   "epithelioid ดีกว่า sarcomatoid",
+   "nivo + ipi หรือ chemo"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ D ความมั่นใจสูง",
+  "mnemonic": "<b>'Meso: Mediastinal rind, MARKERS calretinin'</b>",
+  "guide": "Popat S, et al. Malignant pleural mesothelioma: ESMO Clinical Practice Guidelines (Ann Oncol 2022;33:129–42); Woolhouse I, et al. BTS guideline for malignant pleural mesothelioma (Thorax 2018;73 Suppl 1:i1–30)",
+  "variants": [
+   "พบ pleural plaque มีหินปูนบนกะบังลมโดยบังเอิญ ไม่มีอาการ → เครื่องหมายการสัมผัส ไม่ใช่ก่อนมะเร็ง: ไม่ตาม CT เพราะ plaque อย่างเดียว (คัดกรองตามเกณฑ์บุหรี่/อายุ)",
+   "ภรรยาซักชุดทำงานให้ 15 ปี มีน้ำเยื่อหุ้มปอดข้างเดียว → paraoccupational exposure ก็เป็นได้",
+   "สัมผัสแร่ใยหิน + สูบบุหรี่ 30 pack-years ก้อนกลีบล่าง 3 ซม. → มะเร็งปอด พบบ่อยกว่า mesothelioma"
+  ],
+  "src": "Unit 2.3.10 Respiratory · Malignant pleural mesothelioma · Diagnosis · ปี 4–5 (Med Chest) + พยาธิ ปี 3",
+  "tags": [
+   "2.3.10 Respiratory",
+   "2.3.2 Neoplasm",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 62,
+  "stem": "A 50-year-old woman has had a blocked nose with bloody crusts for 5 months, and the bridge of her nose has begun to sink. For 3 weeks she has coughed up streaks of blood, and her ankles ache. She takes no medicine and does not use cocaine. Temperature is 37.8 °C, and blood pressure is 152/94 mmHg. CT of the chest shows several round nodules in both lungs, two with central cavities. Serum creatinine has risen from 0.8 to 1.9 mg/dL in a month. Urine contains protein, many misshapen red cells, and red cell casts. Sputum tests for tuberculosis and cancer cells are negative. Which of the following is the most likely diagnosis?",
+  "opts": [
+   "Anti–glomerular basement membrane disease",
+   "Granulomatosis with polyangiitis",
+   "Eosinophilic granulomatosis with polyangiitis",
+   "Metastatic nasopharyngeal carcinoma",
+   "Extranodal NK/T-cell lymphoma"
+  ],
+  "ans": 1,
+  "interp": "<b>จมูกมีสะเก็ดเลือด ดั้งยุบ + ก้อนปอดมีโพรง ไอเป็นเลือด + glomerulonephritis (RBC cast, Cr ขึ้นเร็ว)</b> → <b>granulomatosis with polyangiitis (GPA)</b>",
+  "why": "<b>triad:</b> ทางเดินหายใจบน + ปอด + ไต · <b>PR3-ANCA (c-ANCA) ~80–90%</b> ในรายลุกลาม; MPA → MPO-ANCA ไม่มี granuloma · <b>กลไก (ภูมิคุ้มกัน ปี 3):</b> ANCA จับ PR3 บนผิว neutrophil ที่ถูกกระตุ้น → degranulation + NETs ในหลอดเลือดเล็ก → <b>necrotizing granulomatous vasculitis</b>; complement C5a ขยายผล · ไต: <b>pauci-immune crescentic GN</b> · <b>ยืนยัน:</b> ชิ้นเนื้อไต (ผลสูง) หรือปอด; ตรวจ ANCA แบบ antigen-specific (PR3/MPO ELISA) เป็นตัวแรก · <b>ฉุกเฉินเมื่อ RPGN/DAH:</b> ไม่รอชิ้นเนื้อ · <b>รักษา:</b> <b>rituximab หรือ cyclophosphamide + glucocorticoid ลดเร็ว (เป้า 5 mg ใน 4–5 เดือน)</b> ± avacopan; plasma exchange เมื่อ Cr สูงมาก (> 3.4 mg/dL)/anti-GBM ร่วม; PJP prophylaxis; คงด้วย rituximab 2–4 ปี · <b>เลียนแบบ:</b> cocaine + levamisole, วัณโรค, lymphoma · (EULAR 2022/KDIGO 2024: <b>เริ่มรักษาเร็วเมื่อภาพชัด + ANCA บวก แม้ยังไม่ได้ชิ้นเนื้อ</b>)",
+  "wrong": {
+   "A": "ไม่มีอาการจมูก/ก้อนมีโพรง; เป็นเลือดออกทั่วปอด · จะถูกถ้าผู้ป่วยอีกรายชายอายุ 26 สูบบุหรี่ ไอเลือดมาก ground-glass ทั่วปอด ไตวายใน 1 สัปดาห์ IgG เรียงเป็นเส้นที่ GBM — anti–glomerular basement membrane disease",
+   "C": "ไม่มีหอบหืด/eosinophilia · จะถูกถ้าผู้ป่วยอีกรายหอบหืดเริ่มผู้ใหญ่ polyp ข้อเท้าตก eosinophil 4,800 — eosinophilic granulomatosis with polyangiitis",
+   "D": "ไม่อธิบาย RBC cast/ไตวายเร็ว · จะถูกถ้าผู้ป่วยอีกรายก้อนคอสูง หูอื้อข้างเดียว ชิ้นเนื้อหลังโพรงจมูก EBER+ ปอดมีก้อนหลายจุดไม่มีโพรง — metastatic nasopharyngeal carcinoma",
+   "E": "ทำลายกลางหน้าได้คล้ายกัน แต่ไม่ทำ GN แบบ RBC cast · จะถูกถ้าผู้ป่วยอีกรายแผลเน่ากลางจมูกเพดานทะลุ ไข้ LDH สูง ชิ้นเนื้อ CD56+ EBER+ ปัสสาวะปกติ — extranodal NK/T-cell lymphoma"
+  },
+  "trap": "ไซนัสเรื้อรัง + โพรงในปอด = วัณโรค/เชื้อรา — <b>ตรวจปัสสาวะเสมอ RBC cast เปลี่ยนการวินิจฉัย</b>",
+  "summary": [
+   "จมูก + ปอด + ไต",
+   "PR3-ANCA (c-ANCA)",
+   "pauci-immune crescentic GN",
+   "ดั้งยุบ (saddle nose)",
+   "RTX/CYC + steroid ลดเร็ว ± avacopan",
+   "RPGN/DAH ไม่รอชิ้นเนื้อ",
+   "cocaine–levamisole เลียนแบบ"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ B ความมั่นใจสูง",
+  "mnemonic": "<b>'GPA: Granuloma, PR3, Airway + (Nephr)'</b>",
+  "guide": "Hellmich B, et al. EULAR recommendations for the management of ANCA-associated vasculitis: 2022 update (Ann Rheum Dis 2024;83:30–47); KDIGO 2024 ANCA-Associated Vasculitis Guideline (Kidney Int 2024;105 Suppl 3S:S71–116)",
+  "variants": [
+   "เสียงแหบ stridor ระหว่างโรคสงบ → subglottic stenosis จาก GPA: ขยายผ่านกล้อง ± ฉีด steroid",
+   "ไอเลือดมาก Hb ลด 3 g SpO₂ 84% → diffuse alveolar hemorrhage: ช่วยหายใจใน ICU + pulse methylprednisolone + rituximab/cyclophosphamide",
+   "ได้ rituximab คงโรค 8 เดือน IgG 320 mg/dL ปอดอักเสบซ้ำ → hypogammaglobulinemia จาก rituximab: พิจารณา IVIG"
+  ],
+  "src": "Unit 2.3.10 Respiratory · Granulomatosis with polyangiitis · Diagnosis · ปี 4–5 (Med Chest/Nephro/Rheum) + ภูมิคุ้มกัน ปี 3",
+  "tags": [
+   "2.3.10 Respiratory",
+   "2.3.14 Genitourinary",
+   "2.3.13 Musculoskeletal & connective tissue",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 63,
+  "stem": "A 56-year-old man with cirrhosis from hepatitis C has become breathless over 6 months. Unusually, he feels worse when he sits up and better when he lies flat. He has many spider-shaped vessels on his chest, clubbed fingers, and blue lips, but no leg swelling and only a trace of ascites. The lungs are clear, and the chest radiograph is normal. Oxygen saturation is 95% lying flat and 87% standing. Spirometry is normal, and the diffusing capacity is 48%. Echocardiography shows normal pulmonary artery pressure. After agitated saline is injected into an arm vein, bubbles reach the left atrium after the fourth heartbeat. Which of the following is the most likely diagnosis?",
+  "opts": [
+   "Portopulmonary hypertension",
+   "Hepatic hydrothorax",
+   "Patent foramen ovale",
+   "Pulmonary embolism",
+   "Hepatopulmonary syndrome"
+  ],
+  "ans": 4,
+  "interp": "ตับแข็ง <b>เหนื่อยเมื่อนั่ง (platypnea) SpO₂ ตกเมื่อยืน (orthodeoxia) + DLCO ต่ำ ปอดใส + bubble ถึง LA หลังจังหวะที่ 4</b> PAP ปกติ → <b>hepatopulmonary syndrome (HPS)</b>",
+  "why": "<b>triad:</b> โรคตับ/portal hypertension + <b>A–a gradient ≥ 15 mmHg (≥ 20 ถ้า ≥ 65 ปี)</b> + <b>intrapulmonary vasodilatation (IPVD)</b> · <b>กลไก (สรีรวิทยา ปี 2):</b> ตับที่ป่วยหลั่ง endothelin-1 (จับ ETB) + endotoxin จากลำไส้กระตุ้น macrophage ในปอด → NO ↑ → <b>capillary ปอดกว้าง 15–100 µm</b> (ปกติ ~8–15) → O₂ แพร่ไม่ถึงกลางลำเลือด (diffusion–perfusion) + V/Q ต่ำ; ยืนแล้วเลือดไปฐานปอดที่ขยายมาก → SpO₂ ตก · <b>bubble echo:</b> ในหัวใจ (PFO/ASD) เห็น<b>ภายใน 3 จังหวะแรก</b>; ในปอด<b>หลังจังหวะที่ 3</b> (มัก 4–6) · <b>ความรุนแรง PaO₂:</b> ≥ 80 เบา, 60–79, 50–59, &lt; 50 รุนแรงมาก · <b>รักษา:</b> O₂; <b>ปลูกถ่ายตับเท่านั้นที่หาย</b> — PaO₂ &lt; 60 ได้คะแนน MELD exception; TIPS/ยาไม่มีหลักฐานพอ · แยก <b>portopulmonary HT</b>: PAP สูง เหนื่อยเวลาออกแรง ไม่ desat มาก · (EASL 2018/ILTS 2016: <b>คัดกรองด้วย SpO₂ ในผู้รอปลูกถ่ายตับ &lt; 96% → ABG + bubble echo</b>)",
+  "wrong": {
+   "A": "PAP ปกติ · จะถูกถ้าผู้ป่วยอีกรายตับแข็ง เหนื่อยเวลาเดิน P₂ ดัง RHC mPAP 42 PAWP 10 PVR 5 WU ไม่ตกเมื่อยืน — portopulmonary hypertension",
+   "B": "CXR ปกติ ไม่มีน้ำ · จะถูกถ้าผู้ป่วยอีกรายตับแข็ง ท้องมาน CXR น้ำขวา 2/3 ของอก transudate — hepatic hydrothorax",
+   "C": "ฟองต้องถึง LA ใน ≤ 3 จังหวะ · จะถูกถ้าผู้ป่วยอีกรายหลังผ่าปอดขวา desat เมื่อนั่ง ฟองเห็นใน LA จังหวะที่ 1 — patent foramen ovale",
+   "D": "ค่อยเป็น 6 เดือน ไม่อธิบายฟองใน LA และ platypnea · จะถูกถ้าผู้ป่วยอีกรายขาบวมข้างเดียว เหนื่อยฉับพลัน CTPA เห็นลิ่ม — pulmonary embolism"
+  },
+  "trap": "ตับแข็งเหนื่อย = ท้องมานหรือน้ำในปอด — <b>ปอดใส + แย่เมื่อยืน ให้วัด SpO₂ ทั้งท่านอนและยืน</b>",
+  "summary": [
+   "platypnea–orthodeoxia",
+   "IPVD จาก NO",
+   "A–a ≥ 15 + bubble หลังจังหวะที่ 3",
+   "≤ 3 จังหวะ = PFO",
+   "DLCO ต่ำ PAP ปกติ",
+   "O₂ + ปลูกถ่ายตับ",
+   "PoPH = PAP สูง"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ E ความมั่นใจสูง",
+  "mnemonic": "<b>'HPS: Horizontal better, Pulmonary vessels dilated, Spiders'</b>",
+  "guide": "Krowka MJ, et al. ILTS Practice Guidelines: Diagnosis and Management of Hepatopulmonary Syndrome and Portopulmonary Hypertension (Transplantation 2016;100:1440–52); EASL Clinical Practice Guidelines for the management of patients with decompensated cirrhosis (J Hepatol 2018;69:406–60)",
+  "variants": [
+   "ตับแข็งรอปลูกถ่าย ไม่เหนื่อย SpO₂ 94% → ABG ท่านั่ง + bubble echo",
+   "หลังปลูกถ่ายตับ 8 เดือน SpO₂ ยืน 96% → HPS หายได้ใน 6–12 เดือน",
+   "ให้ O₂ 100% PaO₂ ขึ้นเป็น 480 → ไม่ใช่ true shunt แบบ AVM: สอดคล้อง diffusion–perfusion defect"
+  ],
+  "src": "Unit 2.3.10 Respiratory · Hepatopulmonary syndrome · Diagnosis · ปี 4–5 (Med Chest/GI) + สรีรวิทยา ปี 2",
+  "tags": [
+   "2.3.10 Respiratory",
+   "2.3.11 Digestive",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 64,
+  "stem": "A 39-year-old man of Swedish parents, who grew up in Thailand, has had breathlessness on exertion for 3 years. He smoked 5 cigarettes a day for 6 years and stopped. He has had no infections, dusty work, or childhood asthma. His father died of liver cirrhosis at 52 and did not drink alcohol. Breath sounds are reduced at both lung bases. FEV₁ after salbutamol is 49% of the predicted value, with an FEV₁/FVC ratio of 0.46. CT shows emphysema that is worse in the lower lobes. Alanine aminotransferase is slightly raised. Which of the following blood tests is most likely to show the cause of his lung disease?",
+  "opts": [
+   "Alpha-1 antitrypsin level",
+   "Serum angiotensin-converting enzyme",
+   "Total immunoglobulin E",
+   "Antinuclear antibody",
+   "Serum ceruloplasmin"
+  ],
+  "ans": 0,
+  "interp": "COPD อายุ 39 สูบบุหรี่น้อยมาก <b>emphysema กลีบล่าง (panacinar) + พ่อตับแข็งไม่ดื่มสุรา ALT สูง</b> เชื้อสายยุโรปเหนือ → <b>alpha-1 antitrypsin deficiency → วัดระดับ AAT</b>",
+  "why": "<b>AAT (SERPINA1 โครโมโซม 14)</b> สร้างที่ตับ ยับยั้ง <b>neutrophil elastase</b> ในปอด · <b>PiZZ:</b> Glu342Lys → โปรตีนพับผิด<b>ติดค้างใน ER ของ hepatocyte</b> (PAS+ diastase-resistant globule) → <b>ตับเสียจากของค้าง ปอดเสียจากของขาด</b> (ชีวเคมี/พยาธิ ปี 2–3) · บุหรี่ oxidize methionine 358 → AAT ที่เหลือทำงานไม่ได้ → emphysema เร็วขึ้นราว 10–20 ปี · <b>ตรวจ:</b> ระดับ &lt; 11 µM (~57 mg/dL by nephelometry) = เสี่ยง → <b>phenotype/genotype</b>; AAT เป็น acute-phase reactant → วัดคู่ CRP · <b>ใครควรตรวจ:</b> <b>COPD ทุกรายครั้งเดียวในชีวิต</b>, emphysema &lt; 45 ปี/กลีบล่าง, ตับแข็งไม่ทราบเหตุ, necrotizing panniculitis, ญาติสายตรง · <b>รักษา:</b> เลิกบุหรี่สำคัญสุด, ยา COPD, วัคซีนตับอักเสบ, <b>IV augmentation</b> (60 mg/kg/สัปดาห์) เมื่อ FEV₁ 35–65% ไม่สูบบุหรี่, ปลูกถ่าย · พบน้อยมากในคนไทยแท้ · (GOLD 2027/WHO: <b>ตรวจ AAT ครั้งเดียวในผู้ป่วย COPD ทุกราย</b>)",
+  "wrong": {
+   "B": "สูงใน sarcoidosis แต่ไม่จำเพาะ · จะถูกถ้าผู้ป่วยอีกรายต่อมขั้วปอดโตสองข้าง ก้อนตามหลอดลม Ca 11.8 ต้องการข้อมูลสนับสนุนก่อนตัดชิ้นเนื้อ — serum angiotensin-converting enzyme",
+   "C": "หา ABPA/แพ้ ซึ่งทำหลอดลมโป่งตรงกลาง · จะถูกถ้าผู้ป่วยอีกรายหอบหืด เสมหะก้อนน้ำตาล central bronchiectasis — total immunoglobulin E",
+   "D": "หา CTD-ILD ซึ่งเป็น restrictive · จะถูกถ้าผู้ป่วยอีกรายนิ้วซีดเขียว ผิวตึง พังผืดฐานปอด ratio 0.86 — antinuclear antibody",
+   "E": "Wilson disease ทำตับแข็งได้แต่ไม่ทำ emphysema · ไม่มีสถานการณ์ใดที่ ceruloplasmin บอกสาเหตุของโรคปอด เพราะใช้หา Wilson disease ซึ่งเป็นที่ตับ สมอง และตา"
+  },
+  "trap": "สูบบุหรี่แล้วเป็น emphysema = จากบุหรี่ จบ — <b>อายุน้อย สูบน้อย กลีบล่าง ต้องหา AAT</b>",
+  "summary": [
+   "AAT ยับยั้ง neutrophil elastase",
+   "PiZZ: ค้างในตับ ขาดในปอด",
+   "panacinar กลีบล่าง",
+   "COPD ทุกรายตรวจครั้งเดียว",
+   "acute-phase → ดู CRP คู่",
+   "เลิกบุหรี่ + augmentation",
+   "ตรวจญาติสายตรง"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ A ความมั่นใจสูง",
+  "mnemonic": "<b>'A1AT: Anti-elastase ขาด, Basal, Cirrhosis'</b>",
+  "guide": "GOLD 2027 Report (goldcopd.org); Sandhaus RA, et al. The Diagnosis and Management of Alpha-1 Antitrypsin Deficiency in the Adult (Chronic Obstr Pulm Dis 2016;3:668–82)",
+  "variants": [
+   "ทารกตัวเหลืองนาน 5 สัปดาห์ direct bilirubin สูง ระดับ AAT ต่ำ → สงสัย PiZZ: genotype + ตัด biliary atresia โดยเร็ว ห้ามคนในบ้านสูบบุหรี่",
+   "ก้อนแดงเจ็บที่ก้นแตกเป็นน้ำมัน → AAT panniculitis: augmentation",
+   "น้องสาว PiMZ ไม่สูบบุหรี่ → เสี่ยงเพิ่มน้อย: เลี่ยงบุหรี่ ไม่ต้อง augmentation"
+  ],
+  "src": "Unit 2.3.10 Respiratory · Alpha-1 antitrypsin deficiency · Investigation · ปี 4–5 (Med Chest) + ชีวเคมี ปี 2",
+  "tags": [
+   "2.3.10 Respiratory",
+   "2.3.4 Endocrine, nutrition & metabolic",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 65,
+  "stem": "A 7-year-old girl coughs and wheezes 2 or 3 days a week and wakes with cough about twice a month. Salbutamol through a spacer helps within minutes. She has never been admitted but missed 4 school days last month. She had eczema as a baby. Her parents do not smoke. Weight and height are on the 50th percentile. The lungs are clear today, and FEV₁ rises by 15% after salbutamol. She uses the spacer correctly. Her clinic has salbutamol, budesonide, montelukast, and prednisolone, but no combination inhaler. Which of the following is the most appropriate long-term treatment?",
+  "opts": [
+   "Salbutamol only when needed",
+   "Salbutamol four times a day",
+   "Daily low-dose inhaled budesonide",
+   "Daily oral montelukast",
+   "Daily oral prednisolone"
+  ],
+  "ans": 2,
+  "interp": "เด็ก 7 ปี <b>อาการ 2–3 วัน/สัปดาห์ ตื่นกลางคืนเดือนละ 2 ครั้ง BDR บวก</b> ไม่มียาสูดผสม → <b>step 2: daily low-dose ICS + SABA เมื่อมีอาการ</b>",
+  "why": "<b>GINA 6–11 ปี:</b> <b>step 1</b> อาการ &lt; 2 ครั้ง/เดือน → ICS ทุกครั้งที่ใช้ SABA (ไม่ใช้ SABA เดี่ยวแล้ว) หรือ ICS–formoterol PRN; <b>step 2</b> อาการ ≥ 2 ครั้ง/เดือนแต่ไม่ทุกวัน → <b>daily low-dose ICS</b>; <b>step 3</b> ≥ 4 วัน/สัปดาห์ หรือตื่น ≥ สัปดาห์ละครั้ง → low-dose ICS–LABA, medium ICS หรือ very-low-dose ICS–formoterol MART; step 4 medium ICS–LABA/low-dose MART ส่งต่อ · <b>ขนาด low dose:</b> budesonide 100–200 mcg/วัน (DPI) · <b>ความสูง:</b> ICS ลด ~0.5–1 ซม.ในปีแรก ไม่สะสมต่อ → <b>ประโยชน์มากกว่า; หอบหืดคุมไม่ได้ก็ทำให้เตี้ย</b> · <b>พ่นผ่าน spacer ทุกอายุที่ใช้ MDI</b> แล้วบ้วนปาก/เช็ดหน้า · <b>montelukast</b> มี boxed warning เรื่องพฤติกรรม/ฆ่าตัวตาย · นัด 1–3 เดือน, แผนปฏิบัติตัวเขียน, โรงเรียน, ลดไรฝุ่น/ควัน · (GINA 2026: <b>SABA อย่างเดียวไม่แนะนำตั้งแต่อายุ 6 ปี</b>)",
+  "wrong": {
+   "A": "ไม่คุมการอักเสบ เพิ่มเสี่ยงกำเริบ · จะถูกถ้าผู้ป่วยอีกรายอายุ 2 ปี wheeze เฉพาะเวลาเป็นหวัด ปีละ 2 ครั้ง ระหว่างนั้นปกติ ไม่เคยรุนแรง — salbutamol only when needed",
+   "B": "ใช้ประจำทำให้ receptor ลด เสี่ยงมากขึ้น · ไม่มีสถานการณ์ใดที่พ่น salbutamol วันละ 4 ครั้งเป็นการรักษาระยะยาวของหอบหืดเด็กเหมาะ เพราะไม่ลดการอักเสบและเพิ่มการกำเริบ",
+   "D": "ผลด้อยกว่า ICS และเสี่ยงทางจิตเวช · จะถูกถ้าผู้ป่วยอีกรายอายุ 8 ปี อาการเบา ครอบครัวไม่ยอมใช้ยาสูดทุกชนิดแม้อธิบายแล้ว ไม่มีปัญหาพฤติกรรม — daily oral montelukast",
+   "E": "ใช้เฉพาะกำเริบ 3–5 วัน · ไม่มีสถานการณ์ใดที่ prednisolone ทุกวันเป็นยาคุมระยะยาวตัวแรกในเด็กที่ยังไม่เคยลอง ICS เพราะกดการเจริญเติบโตและต่อมหมวกไต"
+  },
+  "trap": "กลัว steroid ทำให้เตี้ยจึงให้ salbutamol ไปก่อน — <b>ICS ขนาดต่ำเตี้ยลง ~1 ซม. แต่กันกำเริบและตาย</b>",
+  "summary": [
+   "step 2 เด็ก 6–11 = daily low ICS",
+   "ไม่ใช้ SABA เดี่ยวตั้งแต่ 6 ปี",
+   "budesonide 100–200 mcg/วัน",
+   "เตี้ยลง ~0.5–1 ซม. ปีแรก",
+   "spacer + บ้วนปาก",
+   "montelukast: เตือนพฤติกรรม",
+   "step 3: MART ขนาดต่ำมาก"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ C ความมั่นใจสูง",
+  "mnemonic": "<b>'เด็กหอบเกือบทุกสัปดาห์ → ICS ทุกวัน'</b>",
+  "guide": "Global Initiative for Asthma. Global Strategy for Asthma Management and Prevention, 2026 (ginasthma.org); CAMP Research Group. Effect of inhaled glucocorticoids in childhood on adult height (N Engl J Med 2012;367:904–12)",
+  "variants": [
+   "3 เดือนต่อมาอาการเดือนละครั้ง FEV₁ ปกติ → คงอีก ~3 เดือนแล้วลดขั้น",
+   "ใช้ ICS ทุกวันถูกวิธียังตื่นทุกสัปดาห์ รพ.มี budesonide–formoterol 100/6 → วันละ 1 สูด + 1 สูดเมื่อมีอาการ รวม ≤ 8 สูด/วัน",
+   "อายุ 4 ปี ไอ wheeze ตอนวิ่งและหัวเราะ ไม่เป็นหวัด ตรวจ spirometry ไม่ได้ → ลอง ICS 2–3 เดือนแล้วประเมิน"
+  ],
+  "src": "Unit 2.3.10 Respiratory · Childhood asthma step 2 → daily low-dose ICS · Treatment · ปี 4–5 (Ped)",
+  "tags": [
+   "2.3.10 Respiratory",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 66,
+  "stem": "A 5-year-old boy of normal weight has snored loudly almost every night for 10 months. His parents have filmed him stopping breathing for several seconds and then gasping. He breathes through his mouth, is hard to wake, and has become irritable at preschool. He has no other illness, muscle weakness, or unusual facial features, and no bleeding problems. Intranasal mometasone for 3 months has not helped. The tonsils fill more than three-quarters of the space between the pillars. An overnight sleep study shows 8 obstructive events per hour. Which of the following is the most appropriate treatment?",
+  "opts": [
+   "Removal of tonsils and adenoids",
+   "Nightly positive airway pressure",
+   "Oral montelukast for 1 year",
+   "Penicillin every day for 6 months",
+   "Removal of the uvula and soft palate"
+  ],
+  "ans": 0,
+  "interp": "เด็ก 5 ปี แข็งแรง <b>OSA ยืนยัน (AHI 8 = ปานกลาง) ทอนซิล 4+ INCS ไม่ได้ผล</b> → <b>adenotonsillectomy (T&A) เป็นการรักษาแรก</b>",
+  "why": "<b>เหตุหลักในเด็ก 2–8 ปี = adenotonsillar hypertrophy</b> (ต่อมโตเร็วกว่าช่องคอ) · <b>CHAT:</b> T&A ดีกว่าเฝ้าดูเรื่องพฤติกรรม คุณภาพชีวิต (attention ซึ่งเป็นผลหลักไม่ต่าง) และ PSG หาย 79% เทียบ 46% ในกลุ่มเฝ้าดู (AHI ต่ำ/เส้นรอบเอวปกติหายเองได้บ้าง) · <b>ก่อนผ่า:</b> ถามเลือดออกง่าย (ตรวจ coag เฉพาะมีประวัติ), คอ/submucous cleft palate (กันเสียงขึ้นจมูก), โรคหวัดเฉียบพลันเลื่อน 2–4 สัปดาห์ · <b>หลังผ่า:</b> ibuprofen + paracetamol ได้ <b>ห้าม codeine/tramadol &lt; 12 ปี และ &lt; 18 ปีหลังผ่าทอนซิล/อะดีนอยด์</b>; dexamethasone 1 ครั้งในห้องผ่าตัดลดคลื่นไส้ · <b>เลือดออก:</b> ปฐมภูมิ &lt; 24 ชม., <b>ทุติยภูมิวันที่ 5–10 (สะเก็ดหลุด)</b> → มา รพ.ทันที · <b>นอนค้างเมื่อ</b> &lt; 3 ปี, AHI ≥ 10, อ้วนมาก, โรคร่วม · ประเมินซ้ำ 6–8 สัปดาห์; เหลืออาการ → PSG ซ้ำ/CPAP · (AAO-HNSF 2019/AAP 2012: <b>T&A เป็นทางเลือกแรกในเด็ก OSA ที่ทอนซิลโต</b>)",
+  "wrong": {
+   "B": "ใช้เมื่อผ่าไม่ได้หรือเหลือหลังผ่า เด็กทนยาก · จะถูกถ้าผู้ป่วยอีกรายผ่าทอนซิลและอะดีนอยด์ไปแล้ว 6 เดือน BMI > P99 PSG AHI 14 — nightly positive airway pressure",
+   "C": "ได้ผลบ้างในรายเล็กน้อย · ไม่มีสถานการณ์ใดที่ montelukast ต่อเนื่อง 1 ปีเป็นการรักษาหลักของ OSA เด็ก เพราะหลักฐานมีเพียง 12–16 สัปดาห์ในรายเล็กน้อย และมีคำเตือนเรื่องพฤติกรรม",
+   "D": "ใช้ป้องกันไข้รูมาติก ไม่ลดการอุดกั้น · ไม่มีสถานการณ์ใดที่ penicillin ทุกวันรักษา OSA เพราะต่อมโตไม่ได้เกิดจากติดเชื้อที่ยานี้ยุบได้",
+   "E": "UPPP เป็นของผู้ใหญ่เลือกราย เสี่ยงเสียงขึ้นจมูก · ไม่มีสถานการณ์ใดที่ตัดลิ้นไก่และเพดานอ่อนเป็นการรักษาแรกของ OSA เด็กแข็งแรง เพราะจุดอุดกั้นคือทอนซิลและอะดีนอยด์"
+  },
+  "trap": "รอโตแล้วหายเอง — <b>AHI ปานกลาง + กระทบพฤติกรรม ผ่าได้ผลดีกว่ารอ</b>",
+  "summary": [
+   "เด็ก OSA + ทอนซิลโต → T&A",
+   "หาย ~79% (CHAT) น้อยลงถ้าอ้วน",
+   "ห้าม codeine &lt; 12 ปี",
+   "เลือดออกทุติยภูมิวัน 5–10",
+   "ตรวจ submucous cleft ก่อน",
+   "เหลือ → CPAP",
+   "นอนค้าง: &lt; 3 ปี/AHI ≥ 10"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ A ความมั่นใจสูง",
+  "mnemonic": "<b>'เด็กกรน: ตัดก่อน CPAP ทีหลัง; ผู้ใหญ่: CPAP ก่อน ตัดทีหลัง'</b>",
+  "guide": "Mitchell RB, et al. AAO-HNSF Clinical Practice Guideline: Tonsillectomy in Children (Otolaryngol Head Neck Surg 2019;160 Suppl 1:S1–42); Marcus CL, et al. CHAT (N Engl J Med 2013;368:2366–76)",
+  "variants": [
+   "วันที่ 7 หลังผ่า บ้วนเลือดสด 2 ช้อนโต๊ะ ชีพจร 130 → กลับ รพ.ทันที IV + เตรียมห้องผ่าตัด",
+   "เห็น bifid uvula ก่อนผ่า → submucous cleft: ตัด adenoid บางส่วนหรือปรึกษาก่อน",
+   "ทอนซิลอักเสบ GAS ยืนยัน 7 ครั้งใน 1 ปี ไม่มี OSA → เข้าเกณฑ์ Paradise พิจารณาตัดทอนซิล"
+  ],
+  "src": "Unit 2.3.10 Respiratory · Pediatric OSA → adenotonsillectomy · Treatment · ปี 4–5 (ENT/Ped)",
+  "tags": [
+   "2.3.10 Respiratory",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 67,
+  "stem": "A 23-year-old tall, thin man has his third collapse of the right lung in 14 months. The first two were treated with a small drain and resolved. He smokes 10 cigarettes a day and plans to work as a flight attendant. The current collapse has been drained, and his lung is now fully expanded without an air leak. He has no Marfan features and no family history of lung collapse. CT shows four small air blisters at the top of the right lung and normal lung elsewhere. In addition to stopping smoking, which of the following is the most appropriate treatment?",
+  "opts": [
+   "Watchful follow-up with yearly radiographs",
+   "Removal of the right upper lobe",
+   "Home oxygen for 3 months",
+   "Inhaled corticosteroid every day",
+   "Keyhole removal of blebs with pleurodesis"
+  ],
+  "ans": 4,
+  "interp": "primary spontaneous pneumothorax <b>ข้างเดิมครั้งที่ 3 มี bleb ยอดปอด อาชีพเสี่ยง (ลูกเรือ)</b> → <b>ป้องกันถาวร: VATS blebectomy + pleurodesis</b>",
+  "why": "<b>กลับซ้ำหลังครั้งแรก ~30%, หลังครั้งที่สอง ~60–80%</b> → <b>ข้อบ่งชี้ผ่า:</b> ซ้ำข้างเดิมครั้งที่ 2, เป็นสองข้าง/อีกข้าง, ลมรั่ว > 5–7 วัน, hemopneumothorax, <b>อาชีพเสี่ยง (นักบิน นักดำน้ำ) แม้ครั้งแรก</b>, เคยรั่วระหว่างครรภ์ (ผ่าหลังคลอด) · <b>กลไก:</b> bleb ใต้ visceral pleura ที่ยอดปอด (ความดันลบมากกว่าในคนสูงผอม) แตก; บุหรี่เพิ่มเสี่ยง ~20 เท่า · <b>วิธี:</b> stapled bullectomy + mechanical abrasion/pleurectomy/talc → กลับซ้ำ ~1–5%; VATS เจ็บน้อยกว่า open แต่กลับซ้ำสูงกว่าเล็กน้อย · <b>ก่อนบิน:</b> รอ ≥ 7 วันหลัง CXR หายสนิท (BTS) · <b>ดำน้ำห้ามถาวร</b> เว้นได้ bilateral pleurectomy · <b>หาโรคซ่อน:</b> LAM (หญิง), Birt–Hogg–Dubé (ถุงกลีบล่าง + fibrofolliculoma ที่หน้า + ก้อนไต), Marfan, catamenial, PLCH · (BTS 2023: <b>พิจารณาผ่าตัดเมื่อกลับซ้ำหรือเมื่อป้องกันซ้ำสำคัญต่อผู้ป่วย</b>)",
+  "wrong": {
+   "A": "โอกาสซ้ำสูงมาก · ไม่มีสถานการณ์ใดที่ฟิล์มทุกปีเหมาะกับปอดรั่วซ้ำข้างเดิมครั้งที่ 3 ในคนแข็งแรง เพราะฟิล์มไม่ลดการกลับซ้ำ",
+   "B": "bleb เล็กที่ยอด ไม่ต้องตัดทั้งกลีบ · จะถูกถ้าผู้ป่วยอีกราย adenocarcinoma 4 ซม.กลีบบนขวา N0 — removal of the right upper lobe",
+   "C": "O₂ เร่งดูดซึมลมช่วงมีลมค้าง ไม่กันซ้ำ · จะถูกถ้าผู้ป่วยอีกราย COPD PaO₂ 52 หลังกำเริบ ต้องประเมินซ้ำใน 60–90 วัน — home oxygen for 3 months",
+   "D": "ไม่มีการอักเสบหลอดลม · จะถูกถ้าผู้ป่วยอีกรายหอบหืด step 2 — inhaled corticosteroid every day"
+  },
+  "trap": "ปอดขยายแล้ว = จบ — <b>ครั้งที่ 3 ต้องทำให้ไม่เกิดอีก ไม่ใช่แค่รักษาครั้งนี้</b>",
+  "summary": [
+   "ซ้ำข้างเดิม → VATS + pleurodesis",
+   "ครั้งแรกซ้ำ ~30%",
+   "อาชีพเสี่ยงผ่าตั้งแต่ครั้งแรกได้",
+   "บุหรี่เพิ่ม ~20 เท่า",
+   "บินได้ ≥ 7 วันหลังหาย",
+   "ดำน้ำห้ามเว้นผ่าสองข้าง",
+   "หา LAM, BHD, catamenial"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ E ความมั่นใจสูง",
+  "mnemonic": "<b>'Pneumothorax ซ้ำ = Pleurodesis'</b>",
+  "guide": "Roberts ME, et al. BTS Guideline for pleural disease (Thorax 2023;78 Suppl 3:s1–42); Walker S, et al. Joint ERS/EACTS/ESTS clinical practice guidelines on adults with spontaneous pneumothorax (Eur Respir J 2024;63:2300797)",
+  "variants": [
+   "หญิงอายุ 36 ปอดขวารั่วทุกครั้งใน 72 ชม.ของประจำเดือน → catamenial: VATS ซ่อมรูกะบังลม + ฮอร์โมน",
+   "พ่อและพี่ปอดรั่ว ตุ่มขาวที่จมูก ถุงกลีบล่าง → Birt–Hogg–Dubé: ตรวจ FLCN + MRI ไต",
+   "ครั้งแรก ลมขนาดใหญ่แต่แทบไม่มีอาการ สัญญาณชีพปกติ → เฝ้าดูแบบ conservative นัดใกล้ชิดได้ (BTS 2023)"
+  ],
+  "src": "Unit 2.3.10 Respiratory · Recurrent primary spontaneous pneumothorax → VATS pleurodesis · Treatment · ปี 4–5 (Sx/Med Chest)",
+  "tags": [
+   "2.3.10 Respiratory",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 68,
+  "stem": "A 29-year-old woman who is 9 weeks pregnant has asthma that has been well controlled for a year. She takes budesonide–formoterol 160/4.5 mcg, one puff twice a day and as needed. She has read that steroids harm babies and wants to stop the inhaler today. Two years ago she needed a hospital stay for asthma after she stopped treatment on her own. She has no symptoms now, her lungs are clear, and FEV₁ is 93% of the predicted value. Which of the following is the most appropriate advice?",
+  "opts": [
+   "Stop all inhalers until after birth",
+   "Continue the same inhaler",
+   "Use only salbutamol during pregnancy",
+   "Change to daily oral montelukast",
+   "Change to daily oral prednisolone"
+  ],
+  "ans": 1,
+  "interp": "ครรภ์ 9 สัปดาห์ หอบหืด <b>คุมดีบน ICS–formoterol MART เคยหยุดยาแล้วนอน รพ.</b> → <b>ใช้ยาเดิมต่อ</b>",
+  "why": "<b>หอบหืดคุมไม่ได้อันตรายกว่ายา:</b> preeclampsia, คลอดก่อนกำหนด, ทารกน้ำหนักน้อย, ตายปริกำเนิด (มารดาขาด O₂ → ทารกขาด) · <b>ธรรมชาติในครรภ์: 1/3 ดีขึ้น 1/3 เท่าเดิม 1/3 แย่ลง</b> กำเริบบ่อยช่วงไตรมาส 2 · <b>ยาสูดปลอดภัย:</b> ICS (budesonide ข้อมูลมากสุด), SABA, formoterol/salmeterol; ไม่เพิ่มความพิการ · <b>ไม่ลดขั้นยาระหว่างครรภ์</b> แม้คุมดี · <b>กำเริบ:</b> รักษาเต็มที่เหมือนไม่ท้อง รวม prednisolone; เป้า <b>SpO₂ ≥ 95%</b> · <b>สรีรวิทยาครรภ์:</b> progesterone → หายใจลึก → PaCO₂ ~30 pH 7.44; <b>PaCO₂ 38–40 ตอนหอบ = ใกล้หยุดหายใจ</b>; FEV₁ ไม่เปลี่ยน FRC ลด · <b>คลอด:</b> ใช้ยาต่อ, oxytocin และ PGE₂ ใช้ได้, <b>เลี่ยง carboprost (PGF₂α)</b> และ NSAID ในรายไว; กิน prednisolone ≥ 5 mg/วัน นานเกิน ~3–4 สัปดาห์ → hydrocortisone ตอนคลอด · ให้นมได้ · ติดตามทุก 4–6 สัปดาห์ วัคซีน influenza, Tdap, RSV · (GINA 2026: <b>ห้ามหยุด ICS ในครรภ์</b>)",
+  "wrong": {
+   "A": "เสี่ยงกำเริบรุนแรง เคยเกิดแล้ว · ไม่มีสถานการณ์ใดที่หยุดยาสูดทุกชนิดจนคลอดเหมาะในหอบหืดที่ต้องใช้ยาคุม เพราะการกำเริบทำร้ายทั้งแม่และทารก",
+   "C": "SABA เดี่ยวเพิ่มกำเริบ · ไม่มีสถานการณ์ใดที่เปลี่ยนจาก ICS–formoterol เป็น salbutamol อย่างเดียวในครรภ์เหมาะ เพราะไม่คุมการอักเสบ",
+   "D": "ผลด้อยกว่าและข้อมูลน้อยกว่า budesonide · จะถูกถ้าผู้ป่วยอีกรายครรภ์ 9 สัปดาห์ หอบหืดเบา ได้ ICS อยู่แต่ใช้ยาสูดทุกชนิดต่อไม่ได้จริง ไม่มีโรคจิตเวช — change to daily oral montelukast",
+   "E": "steroid ทั้งตัวเพิ่มเบาหวาน/ความดันในครรภ์ · ไม่มีสถานการณ์ใดที่เปลี่ยนจากยาสูดไปเป็น prednisolone กินทุกวันแทนเหมาะ เพราะแม้หอบหืดรุนแรงที่ต้องใช้ก็ให้เสริม ICS–LABA ไม่ใช่แทน"
+  },
+  "trap": "ท้องแล้วยาน้อยดีกว่า — <b>โรคที่คุมไม่ได้อันตรายกว่า ICS</b>",
+  "summary": [
+   "ใช้ยาเดิมต่อ ไม่ลดขั้น",
+   "budesonide ข้อมูลดีสุด",
+   "1/3 ดี 1/3 เท่า 1/3 แย่",
+   "SpO₂ ≥ 95%",
+   "PaCO₂ 40 ในครรภ์ = อันตราย",
+   "เลี่ยง carboprost",
+   "ติดตามทุก 4–6 สัปดาห์"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ B ความมั่นใจสูง",
+  "mnemonic": "<b>'แม่หายใจดี ลูกหายใจได้'</b>",
+  "guide": "Global Initiative for Asthma. Global Strategy for Asthma Management and Prevention, 2026 (ginasthma.org); ACOG Practice Bulletin No. 90: Asthma in Pregnancy (Obstet Gynecol 2008;111:457–64, reaffirmed)",
+  "variants": [
+   "หลังคลอดเลือดออก มดลูกไม่หดตัว ได้ oxytocin แล้ว → TXA + misoprostol ไม่ใช้ carboprost; methylergometrine ใช้อย่างระวัง (หลอดลมหดได้)",
+   "ครรภ์ 24 สัปดาห์ หอบ PEF 55% หลังพ่น 1 ชม. → prednisolone 40–50 mg 5–7 วัน + เฝ้าทารก",
+   "ครรภ์ 16 สัปดาห์ ใช้ omalizumab ก่อนท้องคุมดี → ให้ต่อได้ชั่งร่วมกับผู้เชี่ยวชาญ"
+  ],
+  "src": "Unit 2.3.10 Respiratory · Well-controlled asthma in early pregnancy → continue ICS–formoterol · Treatment · ปี 4–5 (OB/Med Chest)",
+  "tags": [
+   "2.3.10 Respiratory",
+   "2.3.15 Pregnancy, childbirth & puerperium",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 69,
+  "stem": "A 36-year-old man has a biopsy of an enlarged lymph node beside his trachea. It shows tight round clusters of large pale cells with indistinct borders, some joined into giant cells, surrounded by lymphocytes. There is no necrosis. Stains and cultures for mycobacteria and fungi are negative. He has bumps on his shins and a dry cough. Which of the following signals from T lymphocytes is most responsible for changing macrophages into these large pale cells?",
+  "opts": [
+   "Interleukin-4",
+   "Interleukin-5",
+   "Interferon gamma",
+   "Interleukin-10",
+   "Histamine"
+  ],
+  "ans": 2,
+  "interp": "<b>noncaseating granuloma</b> (epithelioid cell + giant cell ล้อมด้วย lymphocyte) ไม่มีเชื้อ + erythema nodosum → <b>sarcoidosis</b>; ตัวเปลี่ยน macrophage เป็น epithelioid = <b>IFN-γ จาก Th1</b>",
+  "why": "<b>ลำดับ (ภูมิคุ้มกัน/พยาธิ ปี 2–3):</b> APC ส่งแอนติเจนผ่าน MHC II → CD4 + <b>IL-12 → Th1 (T-bet, STAT4)</b> → <b>IFN-γ → STAT1 ใน macrophage</b> → iNOS, MHC II เพิ่ม, กลายเป็น <b>epithelioid cell</b> และรวมเป็น Langhans giant cell; <b>TNF</b> จาก macrophage คงรูป granuloma (จึงรักษาด้วย infliximab และยา anti-TNF ปลุกวัณโรค) · <b>type IV hypersensitivity</b> · <b>sarcoid:</b> CD4:CD8 ใน BAL > 3.5, <b>1α-hydroxylase ใน macrophage → 1,25-(OH)₂D → Ca สูง</b>, ACE สูง; asteroid body, Schaumann body (ไม่จำเพาะ) · <b>caseating:</b> TB, histoplasma; <b>noncaseating:</b> sarcoid, Crohn, berylliosis, foreign body, HP (หลวม) · <b>ขาด IFN-γ/IL-12 receptor</b> → ติด mycobacteria/Salmonella กระจาย · <b>ต้องตัดวัณโรคและเชื้อราก่อนเรียก sarcoidosis เสมอ</b> · (ATS 2020: <b>วินิจฉัย = คลินิกเข้าได้ + noncaseating granuloma + ตัดเหตุอื่น</b>)",
+  "wrong": {
+   "A": "IL-4 เป็น Th2: ทำให้ B cell สร้าง IgE และ macrophage แบบ M2 · จะถูกถ้าผู้ป่วยอีกราย granuloma ล้อมไข่ Schistosoma ในตับ มี eosinophil มาก (ขับด้วย Th2) — interleukin-4",
+   "B": "IL-5 สร้างและเรียก eosinophil · ไม่มีสถานการณ์ใดที่ IL-5 เปลี่ยน macrophage เป็น epithelioid cell เพราะตัวรับอยู่บน eosinophil/basophil เป็นหลัก",
+   "D": "IL-10 ยับยั้ง macrophage · ไม่มีสถานการณ์ใดที่ IL-10 สร้าง granuloma เพราะกด IL-12 และ MHC II",
+   "E": "มาจาก mast cell ไม่ใช่ T cell · ไม่มีสถานการณ์ใดที่ histamine เปลี่ยน macrophage เป็น epithelioid cell เพราะออกฤทธิ์ที่หลอดเลือดและกล้ามเนื้อเรียบช่วงนาที"
+  },
+  "trap": "granuloma ไม่เน่า = sarcoid แน่นอน — <b>ต้องย้อม/เพาะเชื้อก่อน วัณโรคระยะแรกก็ไม่เน่าได้</b>",
+  "summary": [
+   "IL-12 → Th1 → IFN-γ → epithelioid",
+   "TNF คงรูป granuloma",
+   "type IV hypersensitivity",
+   "sarcoid BAL CD4:CD8 > 3.5",
+   "macrophage สร้าง calcitriol",
+   "anti-TNF ปลุก TB",
+   "ตัดเชื้อก่อนเรียก sarcoid"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ C ความมั่นใจสูง",
+  "mnemonic": "<b>'Gamma ทำ Granuloma'</b>",
+  "guide": "Abbas AK, et al. Cellular and Molecular Immunology, 10th ed.; Crouser ED, et al. ATS Sarcoidosis Guideline (Am J Respir Crit Care Med 2020;201:e26–51)",
+  "variants": [
+   "ช่างขัดโลหะผสม beryllium ปอดมี noncaseating granuloma → beryllium lymphocyte proliferation test",
+   "เริ่ม ICI รักษา melanoma 3 เดือน ต่อมขั้วปอดโต ชิ้นเนื้อ granuloma ไม่พบมะเร็ง → sarcoid-like reaction ไม่ใช่ลุกลาม",
+   "granuloma มีจุดเน่าตรงกลาง AFB ลบ → ส่ง TB PCR จากชิ้นเนื้อและเริ่มรักษาถ้าคลินิกเข้าได้"
+  ],
+  "src": "Unit 2.3.10 Respiratory · Sarcoid granuloma formation: interferon gamma · Pathophysiology · ปี 2–3 (ภูมิคุ้มกัน/พยาธิ)",
+  "tags": [
+   "2.3.10 Respiratory",
+   "2.3.3 Blood & immune",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 70,
+  "stem": "A healthy 22-year-old man suddenly develops pain in his left chest while sitting in class. A radiograph shows air around the left lung, which has shrunk toward the hilum. On the same side the ribs are set slightly wider apart than on the right, although he is not in distress and the mediastinum is central. Which of the following best explains why the lung became smaller while the chest wall on that side moved outward?",
+  "opts": [
+   "The diaphragm on that side is paralyzed",
+   "The airway supplying the lung is blocked",
+   "The lung tissue has lost its elastic fibers",
+   "The opposing recoil forces are no longer coupled",
+   "The pressure in the pleural space is more negative"
+  ],
+  "ans": 3,
+  "interp": "primary spontaneous pneumothorax (ไม่ tension) → ปอดแฟบ + ผนังอกกาง → <b>ความดันลบในช่องเยื่อหุ้มปอดหายไป แรงดึงกลับของปอด (เข้า) กับผนังอก (ออก) จึงแยกทางกัน</b>",
+  "why": "<b>สมดุลปกติที่ FRC (สรีรวิทยา ปี 2):</b> ปอดมี elastic recoil ดึงเข้า (collagen/elastin + แรงตึงผิว) ผนังอกดึงออก → <b>เท่ากันที่ FRC</b> → pleural pressure ≈ <b>−5 cmH₂O</b> · ลมเข้าช่องเยื่อหุ้มปอด → pleural pressure = 0 (บรรยากาศ) → transpulmonary pressure = 0 → <b>ปอดหดลงสู่ปริมาตรพัก ผนังอกเด้งออก</b> · <b>transpulmonary pressure = alveolar − pleural</b> เป็นตัวพยุงปอด · <b>เทียบ:</b> emphysema recoil ปอด ↓ → FRC ↑ (อกถัง); พังผืด recoil ↑ → FRC ↓; อ้วน/ท้องมาน ผนังอกถูกกด → FRC ↓ · <b>tension:</b> ลิ้นทางเดียว → pleural pressure บวก → ดัน mediastinum, venous return ↓ → ช็อก · ลมในช่องเยื่อหุ้มปอดดูดกลับ ~1–2% ของครึ่งอก/วัน; O₂ ความเข้มข้นสูงเร่งโดยลด N₂ ในเลือด · ยอดปอดมีความดันลบมากสุดตอนยืน → bleb ยอดปอดในคนสูง",
+  "wrong": {
+   "A": "กะบังลมเป็นอัมพาตทำให้ขึ้นสูง ปอดเล็กลงโดยไม่มีลมรอบปอด · ไม่มีสถานการณ์ใดที่กะบังลมอัมพาตทำให้ผนังอกกางออก เพราะไม่ได้ตัดแรงเกาะระหว่างปอดกับผนังอก",
+   "B": "อุดกั้น → atelectasis: ผนังอกหุบเข้า mediastinum เข้าหาข้างนั้น · ไม่มีสถานการณ์ใดที่หลอดลมอุดทำให้ปอดแฟบพร้อมผนังอกกาง เพราะอุดสนิทผนังอกหุบ ส่วนอุดแบบลิ้นผนังอกกางแต่ปอดโป่ง",
+   "C": "เสีย elastin ทำให้ปอดใหญ่ ไม่ใช่แฟบ · ไม่มีสถานการณ์ใดที่เสียเส้นใยยืดหยุ่นทำให้ปอดหดสู่ขั้ว เพราะแรงหดของปอดลดลง",
+   "E": "ตรงข้าม ความดันกลายเป็นศูนย์หรือบวก · ไม่มีสถานการณ์ใดที่ความดันลบมากขึ้นเป็นสาเหตุให้ปอดแฟบ เพราะยิ่งลบยิ่งพยุงปอดให้กาง"
+  },
+  "trap": "ปอดแฟบเพราะลมดันจากข้างนอกเสมอ — <b>ใน simple pneumothorax ปอดหดเองเพราะไม่มีความดันลบพยุง</b>",
+  "summary": [
+   "FRC = สมดุลปอดดึงเข้า อกดึงออก",
+   "pleural −5 cmH₂O",
+   "transpulmonary = alveolar − pleural",
+   "ลมเข้า → 0 → แยกทาง",
+   "atelectasis ผนังหุบ/ดึง mediastinum",
+   "tension = บวก → ช็อก",
+   "emphysema FRC ↑ พังผืด ↓"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ D ความมั่นใจสูง",
+  "mnemonic": "<b>'ปอดอยากหด อกอยากกาง ความดันลบจับมือไว้'</b>",
+  "guide": "West JB, Luks AM. West's Respiratory Physiology: The Essentials, 11th ed. (บท Mechanics of Breathing); Hall JE. Guyton and Hall Textbook of Medical Physiology",
+  "variants": [
+   "ใส่เครื่อง PEEP 15 BP ตกทันที เสียงหายใจขวาหาย หลอดลมคอเอียงซ้าย → tension pneumothorax: ระบายลม ไม่รอฟิล์ม",
+   "BMI 42 นอนราบก่อนดมยา SpO₂ ตกเร็ว → FRC ลดจากผนังอก/ท้องกด: preoxygenate ท่าศีรษะสูง",
+   "ระบายลมปอดที่แฟบมา 5 วันเร็วเกินไป ไอฟองชมพู → re-expansion pulmonary edema"
+  ],
+  "src": "Unit 2.3.10 Respiratory · Pneumothorax: uncoupling of lung and chest wall recoil · Pathophysiology · ปี 2 (สรีรวิทยา)",
+  "tags": [
+   "2.3.10 Respiratory",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ }
+]
