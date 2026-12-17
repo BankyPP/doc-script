@@ -16,12 +16,12 @@ function hsRot(q){return (String(q.set||"")+" "+String(q.ro||"")).trim();}
 function hsShortRot(q){return hsRot(q).replace(/^(MDCU|SI)(\d+)/,"$2").replace(/\bRo/,"");}
 /* base key set|ro|orig; shared by two questions → "@p<page>", further tie "~n" (same as tools/sumlib.js) */
 function hsKeys(L){const c={};L.forEach(q=>{const b=q.set+"|"+(q.ro||"")+"|"+q.orig;c[b]=(c[b]||0)+1;});
-  const m=new Map(),seen={};L.forEach(q=>{let b=q.set+"|"+(q.ro||"")+"|"+q.orig;if(c[b]>1)b+="@p"+q.page;if(seen[b])b+="~"+(++seen[b]);else seen[b]=1;m.set(q,b);});return m;}
+  const m=new Map(),seen={};L.forEach(q=>{if(q.hk){m.set(q,q.hk);return;}let b=q.set+"|"+(q.ro||"")+"|"+q.orig;if(c[b]>1)b+="@p"+q.page;if(seen[b])b+="~"+(++seen[b]);else seen[b]=1;m.set(q,b);});return m;}
 /* every Service-round item of a type: {key, q, s, tags, rot} */
 function hsItems(type){const W=W_();if(!W)return [];
   if(type==="MCQ"){const K=hsKeys([...W.QB].sort((a,b)=>a.rid-b.rid));return W.QB.map(q=>{let t=qTags(q);if(!t.length){const tp=topicOf(W,q);t=tp&&tp!=="Others"?[tp]:[];}return {key:K.get(q),q,s:null,tags:t,rot:hsRot(q),sty:""};});}
   const L=mqL(ward,type),out=[],K=hsKeys(L);
-  L.forEach(q=>q.subs.forEach(s=>{let t=(s.tags||[]).slice();if(!t.length&&q.topic)t=[q.topic];out.push({key:K.get(q)+"#"+(s._i+1),q,s,tags:t,rot:hsRot(q),sty:q.sa?"sa":"case"});}));
+  L.forEach(q=>q.subs.forEach(s=>{let t=(s.tags||[]).slice();if(!t.length&&q.topic)t=[q.topic];out.push({key:K.get(q)+"#"+(s._i+1),q,s,tags:t,xt:q.xt||null,rot:hsRot(q),sty:mqSa(q)?"sa":"case"});}));
   return out;}
 function hsTopicNames(type){const W=W_();if(type==="MCQ")return null;const T=((type==="OSCE"?W.cfg.osceTopics:W.cfg.meqTopics)||[]).map(t=>Array.isArray(t)?t:[t.id,t.name]);return T;}
 function hsStatus(type,it){const P=P_(),p=ph();
@@ -46,7 +46,7 @@ function hsSaveY(){const P=P_();if(!P)return;P.hyY=P.hyY||{};P.hyY[HS_CUR]=Math.
 function hsRestoreY(){const P=P_(),y=P&&(P.hyY||{})[HS_CUR];if(y==null)return false;window.scrollTo(0,y);requestAnimationFrame(()=>window.scrollTo(0,y));return true;}
 function hsRetTo(type){return HS_RET&&HS_RET.w===ward&&HS_RET.t===type;}
 function hsSetUids(type,subs,only){const out=[];subs.forEach(o=>{if(only&&hsStatus(type,o)==="ok")return;if(!out.includes(o.q.uid))out.push(o.q.uid);});return out;}
-function hsSetBtns(type,id,title,subs){HS_SETS[id]={title,subs};const W=type==="OSCE"?"สถานี":type==="MCQ"?"ข้อ":"เคส",nA=hsSetUids(type,subs).length,nT=hsSetUids(type,subs,1).length;
+function hsSetBtns(type,id,title,subs){HS_SETS[id]={title,subs};const W=type==="OSCE"?"สถานี":type==="MCQ"||subs.some(o=>o.q.mst)?"ข้อ":"เคส",nA=hsSetUids(type,subs).length,nT=hsSetUids(type,subs,1).length;
   if(!nA)return "";
   return `<div class="hsset"><button class="tool hsgo" type="button" data-hsset="${esc(id)}">▶ ทำโจทย์เซตนี้ <span class="n">${nA} ${W}</span></button>${nT&&nT<nA?`<button class="chip" type="button" data-hsset="${esc(id)}" data-hsonly="1">เฉพาะที่ยังไม่ทำ / ไม่แม่น · ${nT}</button>`:""}</div>`;}
 function hsStartSet(type,id,only){const S=HS_SETS[id];if(!S)return;const L=hsSetUids(type,S.subs,only);if(!L.length){toast("ไม่มีข้อที่เข้าเงื่อนไข");return;}
@@ -54,9 +54,12 @@ function hsStartSet(type,id,only){const S=HS_SETS[id];if(!S)return;const L=hsSet
   HS_RET={w:ward,t:type};
   if(type==="MCQ")return startSess("hy",t,L,{hyType:type});
   const P=P_();P.type=type;mqVset({r:"hyset",hyl:L,hyt:t});mqOpen(L[0],undefined,"hyset");}
+/* สรุป MEQ ที่มาจากสรุป OSCE (tools/osce2meq.js, 17 ธ.ค. 2026): groups อ้าง id → เนื้อหาอยู่ที่ W.SUMM.MEQS · 2 มุมมอง vw "x" แบบข้อ (หัวข้อแบบ OSCE) / "m" เรื่อง medical */
+const hsSec=x=>typeof x==="string"?(((W_().SUMM||{}).MEQS||{})[x]||{id:x,title:x,members:[]}):x;
+const HS_VW=[["x","หัวข้อแบบ OSCE"],["m","ตามเรื่อง medical"]];
 /* how many Service-round items are not yet in any summary section (shown on the Phase 2 button) */
 function hsPendingN(type){const W=W_();if(!W)return 0;const its=hsItems(type);if(!its.length)return 0;const S=(W.SUMM||{})[type]||[],m=new Set();
-  S.forEach(t=>t.groups.forEach(g=>g.sections.forEach(x=>(x.members||[]).forEach(k=>m.add(k)))));return its.filter(o=>!m.has(o.key)).length;}
+  S.forEach(t=>t.groups.forEach(g=>g.sections.forEach(x0=>{const x=hsSec(x0);(x.members||[]).forEach(k=>m.add(k));})));return its.filter(o=>!m.has(o.key)).length;}
 const HS_STY=[["case","Case"],["sa","Short answer"]];
 /* 📊 ตารางสถิติ (ผู้ใช้สั่ง 9 พ.ย. 2026 — ทุกวอร์ด ทุกเว็บ): หัวข้อใหญ่ → หัวข้อเล็ก/หัตถการย่อย (OSCE) → เรื่องย่อย
    นับจำนวนข้อ/สถานี (ไม่ซ้ำ) + % ของข้อสอบเก่าทั้งหมด + คอลัมน์ปี (ปีใหม่สุดซ้ายสุด) กดหัวปีเพื่อแตกเป็นราย Ro · แถวเปิดปิดได้ */
@@ -116,30 +119,26 @@ function hsStatsBind(type,OPEN,keep){const SO=OPEN._st;if(!SO)return;const re=()
     $("stRoNone").onclick=()=>{SO.y={};re();};}}
 function rHySum(type){HS_CUR=type;HS_RET=null;
   const W=W_(),P=P_();
-  /* วอร์ดที่ MEQ สอบรวมกับ OSCE (config ward.hyGo={MEQ:"OSCE"}, ผู้ใช้สั่ง 21 พ.ย. 2026 Subspe Sx): สรุป MEQ = ป้ายให้ไปดูสรุป OSCE */
-  const GO=type==="MEQ"&&W.cfg&&W.cfg.hyGo&&W.cfg.hyGo.MEQ;
-  if(GO){$("main").innerHTML=`<div class="mqv hysum"><div class="whead"><h1 class="h2">สรุป High-yield · MEQ</h1><a href="#/${esc(ward)}">กลับหน้าวอร์ด</a></div>
-    <div class="empty">MEQ ของวอร์ดนี้<b>สอบรวมกับ OSCE</b> (วันเวลาเดียวกัน) — ข้อสอบเก่าพาร์ท MEQ อยู่ในแท็บ OSCE (พาร์ท Short Answers) จึงสรุปรวมไว้ใน <b>สรุป High-yield OSCE</b><br><br><button class="tool" type="button" id="hsGoOs">📘 ไปดูสรุป High-yield OSCE</button></div></div>`;
-    $("hsGoOs").onclick=()=>{P.type=GO;save();go(ward+"/mqhy");};return;}
-  const ALL=hsItems(type);
+  const AL0=hsItems(type);
   P.hyOpen=P.hyOpen||{};const OPEN=P.hyOpen[type]=P.hyOpen[type]||{};
+  const VW=((W.SUMM||{})[type]||[]).some(x=>x.vw),vw=VW?(OPEN._vw==="m"?"m":"x"):"",ALL=vw==="x"?AL0.map(o=>Object.assign({},o,{tags:o.xt||o.tags})):AL0;
   const STY=type==="MEQ"&&ALL.some(o=>o.sty==="sa")&&ALL.some(o=>o.sty==="case"),sty=STY?(OPEN._sty==="sa"?"sa":"case"):"";
   const its=STY?ALL.filter(o=>o.sty===sty):ALL,byKey={};its.forEach(o=>{byKey[o.key]=o;});
-  const SU=((W.SUMM||{})[type]||[]).filter(x=>!STY||!x.style||x.style===sty),nm=hsTopicNames(type),nameOf=t=>{const s=SU.find(x=>x.tag===t);if(s&&s.title)return s.title;const c=nm&&nm.find(x=>x[0]===t);return c?c[1]:t;};
+  const SU=((W.SUMM||{})[type]||[]).filter(x=>(!STY||!x.style||x.style===sty)&&(!VW||x.vw===vw)),nm=vw==="m"?null:vw==="x"?(W.cfg.meqTypes||[]).map(t=>[t.id,t.name]):hsTopicNames(type),nameOf=t=>{const s=SU.find(x=>x.tag===t);if(s&&s.title)return s.title;const c=nm&&nm.find(x=>x[0]===t);return c?c[1]:t;};
   const unitW=type==="MCQ"?"ข้อ":"ข้อย่อย",caseW=type==="OSCE"?"สถานี":"ข้อ";
   /* topics: every tag used in the bank (+ summary files whose tag has items) */
   const tagN={};its.forEach(o=>(o.tags.length?o.tags:["_none"]).forEach(t=>{tagN[t]=(tagN[t]||0)+1;}));
   let tags=Object.keys(tagN);
   if(nm){const ord=nm.map(x=>x[0]);tags.sort((a,b)=>(a==="_none")-(b==="_none")||((ord.indexOf(a)+1||999)-(ord.indexOf(b)+1||999))||tagN[b]-tagN[a]);}
   else tags.sort((a,b)=>(a==="_none")-(b==="_none")||(a==="Misc")-(b==="Misc")||tagN[b]-tagN[a]||a.localeCompare(b));
-  const secStat=x=>{const subs=[],qs=new Set(),rots=new Set();(x.members||[]).forEach(m=>{const o=byKey[m];if(!o||subs.includes(o))return;subs.push(o);qs.add(o.q.uid);rots.add(o.rot);});
+  const secStat=(x,tag)=>{const subs=[],qs=new Set(),rots=new Set();(x.members||[]).forEach(m=>{const o=byKey[m];if(!o||subs.includes(o)||(VW&&!o.tags.includes(tag)))return;subs.push(o);qs.add(o.q.uid);rots.add(o.rot);});
     const ro=[...rots].sort();return {subs,nc:qs.size,rots:ro,nr:ro.length};};
   const TOP=tags.map(tag=>{const SS=SU.filter(x=>x.tag===tag),S=SS.find(x=>x.style)||SS[0],mine=its.filter(o=>tag==="_none"?!o.tags.length:o.tags.includes(tag));
-    const groups=S?SS.filter(x=>x===S||!x.style&&!S.style).flatMap(x=>x.groups).map(g=>({title:g.title,sections:g.sections.map(x=>({x,z:secStat(x)})).filter(e=>e.z.subs.length)})).filter(g=>g.sections.length):[];
+    const groups=S?SS.filter(x=>x===S||!x.style&&!S.style).flatMap(x=>x.groups).map(g=>({title:g.title,sections:g.sections.map(x0=>{const x=hsSec(x0);return {x,z:secStat(x,tag)};}).filter(e=>e.z.subs.length)})).filter(g=>g.sections.length):[];
     const inSec=new Set();groups.forEach(g=>g.sections.forEach(e=>e.z.subs.forEach(o=>inSec.add(o))));
     const left=mine.filter(o=>!inSec.has(o));
     if(left.length){const x={id:"new-"+tag.replace(/\W+/g,"_"),title:S?"ข้อที่เพิ่มเข้ามาใหม่ (Claude ยังไม่ได้สรุป)":"ข้อทั้งหมดในหัวข้อนี้ (Claude ยังไม่ได้สรุป)",auto:1,members:left.map(o=>o.key)};
-      groups.push({title:S?"🆕 ข้อใหม่ที่ยังไม่ได้สรุป":"ข้อที่เคยออก",sections:[{x,z:secStat(x)}]});}
+      groups.push({title:S?"🆕 ข้อใหม่ที่ยังไม่ได้สรุป":"ข้อที่เคยออก",sections:[{x,z:secStat(x,tag)}]});}
     return {tag,title:tag==="_none"?"อื่น ๆ (ยังไม่ติดแท็ก)":nameOf(tag),intro:S&&S.intro,mine,groups};}).filter(t=>t.mine.length);
   const all=[];TOP.forEach(t=>t.groups.forEach(g=>g.sections.forEach(e=>{if(!e.x.auto)all.push({t,g,x:e.x,z:e.z});})));
   const top=[];[...all].sort((a,b)=>b.z.nr-a.z.nr||b.z.subs.length-a.z.subs.length).forEach(o=>{if(top.length>=15)return;const A=new Set(o.x.members||[]);
@@ -152,6 +151,7 @@ function rHySum(type){HS_CUR=type;HS_RET=null;
   h+=`<div class="sum-head"><div class="tl-h">สรุปแนวข้อสอบ ${TN} จากคลังทั้งหมด</div><p class="hint">รวบรวมทุกเรื่องที่เคยออกใน ${nQ} ${caseW}${type==="MCQ"?"":` ${its.length} ข้อย่อย`} จาก ${nR} rotation (เฉพาะข้อสอบเก่าใน Service round) แยกตาม ${TOP.length} หัวข้อ → กลุ่ม → เรื่อง${nSec?` (${nSec} เรื่อง)`:""} · rotation = ชุดข้อสอบ (รุ่น + rotation) ที่เรื่องนั้นเคยออก · สถานะข้อเป็นของ Phase ${ph()} · แตะเลขข้อเพื่อไปทำข้อนั้น</p>
     <p class="hint slegend">สถานะข้อ: <span class="ref s-todo"><span class="si">○</span>ยังไม่ทำ</span> <span class="ref s-ok"><span class="si">✓</span>${type==="MCQ"?"ถูก":"ได้เต็ม"}</span>${type==="MCQ"?"":` <span class="ref s-half"><span class="si">◐</span>บางส่วน</span>`} <span class="ref s-no"><span class="si">✗</span>${type==="MCQ"?"ผิด":"ไม่ได้"}</span>${type==="MCQ"?"":` <span class="ref s-done"><span class="si">●</span>ยังไม่ให้คะแนน</span>`}</p>
     ${STY?`<div class="chips hssty">${HS_STY.map(([k,n])=>`<button class="chip" type="button" data-hssty="${k}" aria-pressed="${sty===k}">${n} <span class="cnt">${ALL.filter(o=>o.sty===k).length} ข้อย่อย</span></button>`).join("")}</div>`:""}
+    ${VW?`<div class="tl-h">แยกตาม</div><div class="chips hssty">${HS_VW.map(([k,n])=>`<button class="chip" type="button" data-hsvw="${k}" aria-pressed="${vw===k}">${n}</button>`).join("")}</div>`:""}
     <div class="sum-tools"><button class="chip" type="button" id="hsOpenAll">เปิดทั้งหมด</button><button class="chip" type="button" id="hsCloseAll">ปิดทั้งหมด</button></div></div>`;
   h+=hsStatsHtml(type,its,TOP,OPEN);
   if(top.length)h+=`<details class="sumt sumtop" data-k="top" ${OPEN.top!==false?"open":""}><summary><span class="st-name">🔥 เรื่องที่ออกบ่อยที่สุด</span><span class="st-meta">top ${top.length}</span></summary><ol class="toplist">${top.map(o=>{const L=HS_LV(o.z.nr);return `<li><button class="link toplink" type="button" data-hsjump="${esc(o.t.tag+"::"+o.x.id)}">${esc(o.x.title)}</button> <span class="ttag">${esc(o.t.title)}</span> <span class="lv ${L[0]}">${L[1]}</span> <span class="nums">${o.z.nr} rotation · ${o.z.subs.length} ${unitW}</span> ${hsProgTxt(hsProg(type,o.z.subs))}</li>`;}).join("")}</ol></details>`;
@@ -168,11 +168,13 @@ function rHySum(type){HS_CUR=type;HS_RET=null;
         const hS=h;h=`<div class="sums-b">`;
         h+=`<p class="trend">📈 เคยออก ${z.nr} rotation: ${esc(z.rots.join(", "))}${x.trend?` — ${x.trend}`:""}</p>`;
         if(x.asked&&x.asked.length)h+=`<div class="sb-h">แนวคำถามที่เคยออก</div><ul>${x.asked.map(a=>`<li>${a}</li>`).join("")}</ul>`;
-        if(x.flow&&x.flow.length)h+=`<div class="sb-h">${type==="OSCE"?"ในสถานีต้องทำ / ตอบอะไรตามลำดับ":"เคสดำเนินไปอย่างไร (ข้อมูลที่ให้ → ถามอะไร)"}</div><ol class="flow">${x.flow.map(a=>`<li>${a}</li>`).join("")}</ol>`;
+        if(x.flow&&x.flow.length)h+=`<div class="sb-h">${type==="OSCE"?"ในสถานีต้องทำ / ตอบอะไรตามลำดับ":VW?"ตอบอะไรตามลำดับ":"เคสดำเนินไปอย่างไร (ข้อมูลที่ให้ → ถามอะไร)"}</div><ol class="flow">${x.flow.map(a=>`<li>${a}</li>`).join("")}</ol>`;
         if(x.pattern&&x.pattern.length)h+=`<div class="sb-h">${type==="MCQ"?"Pattern การตอบ / high yield":"ต้องตอบอะไร (pattern ที่ได้คะแนน)"}</div><ul class="pat">${x.pattern.map(a=>`<li>${a}</li>`).join("")}</ul>`;
         if(x.kw&&x.kw.length)h+=`<div class="sb-h">คำสำคัญที่ต้องมีในคำตอบ</div><div class="hskw">${x.kw.map(a=>`<span>${a}</span>`).join("")}</div>`;
         if(x.ddx&&x.ddx.length)h+=`<div class="sb-h">DDx / โรคที่ต้องแยก</div><ul>${x.ddx.map(a=>`<li>${a}</li>`).join("")}</ul>`;
         if(x.pearls&&x.pearls.length)h+=`<div class="sb-h warn">ระวัง / กับดัก</div><ul class="pearl">${x.pearls.map(a=>`<li>${a}</li>`).join("")}</ul>`;
+        (x.alt||[]).forEach(a=>{const li=(t,L,c)=>L&&L.length?`<div class="sb-h${c==="pearl"?" warn":""}">${t}</div><ul${c?` class="${c}"`:""}>${L.map(y=>`<li>${y}</li>`).join("")}</ul>`:"";
+          h+=`<details class="hsalt"><summary>📎 เรื่องเดียวกัน สรุปอีกชุด: ${esc(a.title)}</summary>${a.trend?`<p class="trend">${a.trend}</p>`:""}${a.flow?`<div class="sb-h">ตอบอะไรตามลำดับ</div><ol class="flow">${a.flow.map(y=>`<li>${y}</li>`).join("")}</ol>`:""}${li("ต้องตอบอะไร (pattern ที่ได้คะแนน)",a.pattern,"pat")}${li("DDx / โรคที่ต้องแยก",a.ddx,"")}${li("ระวัง / กับดัก",a.pearls,"pearl")}</details>`;});
         if(x.auto)h+=`<p class="hint" style="margin:6px 0 0">ข้อเหล่านี้เข้าคลังแล้ว แต่ Claude ยังไม่ได้ใส่ในสรุป — ขอให้ Claude อัปเดตสรุป High-yield ได้</p>`;
         h+=`<div class="sb-h">ข้อที่เคยออก (แตะเพื่อไปทำ) ${hsProgTxt(hsProg(type,z.subs))}</div>${hsSetBtns(type,t.tag+"::"+x.id,x.title,z.subs)}<div class="refs">${z.subs.map(o=>hsRef(type,o)).join("")}</div>`;
         h+=`</div>`;h=hS+hsLz(OPEN[k],h)+`</details>`;});
@@ -193,5 +195,6 @@ function rHySum(type){HS_CUR=type;HS_RET=null;
   hsBindIn(document.querySelector(".hysum"));
   $("hsOpenAll").onclick=()=>{let ds;do{ds=[...document.querySelectorAll(".hysum details[data-k]")].filter(d=>!d.open);ds.forEach(d=>{d.open=true;hsFill(d);OPEN[d.dataset.k]=true;});}while(ds.length);keep();};
   $("hsCloseAll").onclick=()=>{document.querySelectorAll(".hysum details[data-k]").forEach(d=>{if(d.dataset.k==="top")return;d.open=false;OPEN[d.dataset.k]=false;});keep();};
+  document.querySelectorAll("[data-hsvw]").forEach(b=>b.onclick=()=>{OPEN._vw=b.dataset.hsvw;keep();rHySum(type);scrollTo(0,0);});
   document.querySelectorAll("[data-hssty]").forEach(b=>b.onclick=()=>{OPEN._sty=b.dataset.hssty;keep();rHySum(type);scrollTo(0,0);});
 }

@@ -1309,6 +1309,10 @@ details.ospic .row2{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margi
 .dlrow .dlv{font-size:13.5px}.dlrow .dlv b{font-family:var(--num)}
 .dlbar{flex-basis:100%;order:3;height:5px;border-radius:3px;background:var(--rule);overflow:hidden}.dlbar i{display:block;height:100%;background:var(--form);border-radius:3px}
 .dldet{margin-top:8px;font-size:13.5px;display:flex;flex-direction:column;gap:3px}
+/* High-yield: เรื่องเดียวกันที่มีสรุปอีกชุด (พับไว้) */
+.hysum .hsalt{margin:10px 0 0;border:1px dashed var(--rule);border-radius:10px;padding:6px 10px}
+.hysum .hsalt>summary{cursor:pointer;font-family:var(--num);font-size:13.5px;color:var(--muted)}
+.hysum .hsalt[open]>summary{margin-bottom:6px}
 </style>
 <style>
 /* โพยหมอ theme for the old-exam engine (NL & Compre banks) — only colours/fonts change; every feature stays the engine's own.
@@ -1420,7 +1424,7 @@ body{background-image:radial-gradient(rgba(122,92,62,.045) 1px,transparent 1.2px
 <script>
 const IMGS={};const WARDS={};
 const CONFIG={"title": "คลังข้อสอบเก่า Compre · โพยหมอ", "brand": "AC Compre", "sub": "คลังข้อสอบเก่า", "storageKey": "poy-bank-compre-v1", "setLabel": "ปี", "roLabel": "สถาบัน", "chipStrip": "", "files": {}, "siteUrl": "https://bankypp.github.io/doc-script/bank/compre/", "siteName": "คลังข้อสอบเก่า Compre", "firebase": {"apiKey": "AIzaSyDIzd81Qw7shAOj3uiGU1T8tm90HXtF4yg", "authDomain": "ac-mdcu.firebaseapp.com", "projectId": "ac-mdcu", "storageBucket": "ac-mdcu.firebasestorage.app", "messagingSenderId": "537236830552", "appId": "1:537236830552:web:40d77940f7adf0fecd8d2d", "measurementId": "G-BYB1HZMHK6"}, "fbPath": ["poymor", "{uid}", "bank", "compre"], "sharedPrefix": "poy_compre_", "homeBrand": "AC {short} MDCU79 by BankyPP", "quizBrand": "AC {short} {type}", "artifactUrl": "", "subjects": [{"id": "compre", "name": "Comprehensive (Compre)", "wards": ["c1", "c2", "c3"]}], "gate": {"on": true, "salt": "06faf800614125fd", "h": "ed660d4b3559b47d9f0a826217ba1f983dcece43cd22b7e6a5f4413fdfc5d26b", "r": 0}, "inst": {"id": "compre", "name": "Compre", "th": "Compre", "en": "Comprehensive examination", "enShort": "Compre", "stu": "นิสิต/นักศึกษาแพทย์"}, "poy": {"exams": {"c1": "#/nl/x/c1", "c2": "#/nl/x/c2", "c3": "#/nl/x/c3"}, "others": {"inst": "nl", "before": true, "wards": [{"id": "nl1", "ids": ["nl1", "nl2"], "name": "NL", "short": "NL", "sub": "Part 1 · Part 2", "noExam": ["MEQ"]}]}}, "wards": [{"id": "c1", "name": "Compre 1", "short": "Compre 1", "sub": "MDCU", "brand": "AC Compre 1 MCQ", "dir": "data_c1", "scope": "Comprehensive 1 (จุฬาฯ เท่านั้น — ศิริราชไม่มี) ใช้ blueprint NL1 เก่า", "dates": [{"part": "MCQ", "at": "2026-03-16"}], "meqTopics": [], "osceTopics": [], "noExam": ["MEQ"]}, {"id": "c2", "name": "Compre 2", "short": "Compre 2", "sub": "", "brand": "AC Compre 2 MCQ", "dir": "data_c2", "scope": "Comprehensive 2 — ยังไม่มีประกาศ", "dates": [], "meqTopics": [], "osceTopics": [], "noExam": ["MEQ"]}, {"id": "c3", "name": "Compre 3", "short": "Compre 3", "sub": "", "brand": "AC Compre 3 MCQ", "dir": "data_c3", "scope": "Comprehensive 3 — ยังไม่มีประกาศ", "dates": [], "meqTopics": [], "osceTopics": [], "noExam": ["MEQ"]}]};
-const BUILD="17/12/2026 17:26";
+const BUILD="17/12/2026 23:59";
 WARDS["c1"]={QB:[],HY:null};
 WARDS["c1"].MQ=[];
 WARDS["c1"].OS=[];
@@ -1457,6 +1461,14 @@ var MQT=null,MQTi=null,MQsaveT=null;var MQAI={busy:{},err:{}};
 function mqKind(wid){wid=wid||ward;const P=wid&&st.w&&st.w[wid];return P&&P.type==="OSCE"?"OSCE":"MEQ";}
 const mqKN=()=>mqKind();
 const mqIsOS=()=>mqKind()==="OSCE";
+/* ข้อเขียนตอบที่ย้ายมาจาก OSCE (ไม่มีอาจารย์, q.mst — tools/osce2meq.js, ผู้ใช้สั่ง 17 ธ.ค. 2026, Subspe Sx): อยู่แท็บ MEQ แต่หน้าตา/คะแนน checklist แบบสถานี */
+const mqStn=q=>mqIsOS()||!!(q&&q.mst);
+const mqSa=q=>!!(q&&(q.sa||q.mst));
+/* ความคืบหน้าที่เคยทำไว้ตอนข้อยังอยู่แท็บ OSCE → คัดมาไว้ใน MEQ (ที่ใหม่กว่าชนะ; ของเดิมใน P.osce คงไว้ให้ประวัติ Morning / Legendary เก่า) */
+var MQ_MIG={};
+function mqMigr(wid,L){const P=st.w&&st.w[wid];if(!P||MQ_MIG[wid]===P||!P.osce)return;MQ_MIG[wid]=P;if(!L.some(q=>q.mst))return;const o=P.osce,m=mqInitP(P,"MEQ");
+  L.forEach(q=>{if(!q.mst)return;const u=q.uid;["a1","a2"].forEach(a=>{const x=o[a]&&o[a][u],y=m[a][u];if(x&&(!y||(x.ts||0)>(y.ts||0)))m[a][u]=JSON.parse(JSON.stringify(x));});
+    const s=o.star&&o.star[u],t=m.star[u];if(s&&(!t||(s[1]||0)>(t[1]||0)))m.star[u]=s.slice();});}
 function mqL(wid,kind){wid=wid||ward;const W=WARDS[wid];if(!W)return [];kind=kind||mqKind(wid);const OS=kind==="OSCE",L=OS?(W.OS||(W.OS=[])):(W.MQ||(W.MQ=[]));
   if(!L._ok){L._ok=1;const seen={};L.forEach((q,n)=>{if(!Array.isArray(q.parts)||!q.parts.length)q.parts=[{subs:q.subs||[]}];q.subs=[];
     q.parts.forEach((p,pi)=>{p.i=pi;p.subs=p.subs||[];p.subs.forEach((s,k)=>{s._p=pi;s._k=k;s._i=q.subs.length;if(OS&&!(s.tags||[]).length&&q.topic)s.tags=[q.topic];q.subs.push(s);});});
@@ -1464,7 +1476,8 @@ function mqL(wid,kind){wid=wid||ward;const W=WARDS[wid];if(!W)return [];kind=kin
     /* files are loaded meq_b1, b2, b3 … — keep each set together in the order its first file appears (ไฟล์ดำ p1–5, p6–15 …, then short ans …) */
     const so0=[...new Set(L.map(q=>q.set))],so=so0.slice().sort((a,b)=>(typeof yrNum==="function"?yrNum(b)-yrNum(a):0)||so0.indexOf(a)-so0.indexOf(b));   /* newest year first like MCQ (P’Pugun/Prac, 79, 78 …) — user 14 Nov 2026; same year keeps file order */
     const rk=r=>{r=String(r||"");return /^RoX/.test(r)?"~"+r:r;};   /* within a year: rotation A → B → C → D → X (like MCQ), then file order */
-    L.sort((a,b)=>so.indexOf(a.set)-so.indexOf(b.set)||(rk(a.ro)<rk(b.ro)?-1:rk(a.ro)>rk(b.ro)?1:0)||a.n-b.n);L.forEach((q,i)=>{q.n=i;});}
+    L.sort((a,b)=>so.indexOf(a.set)-so.indexOf(b.set)||(rk(a.ro)<rk(b.ro)?-1:rk(a.ro)>rk(b.ro)?1:0)||a.n-b.n);L.forEach((q,i)=>{q.n=i;if(q.mst)q.subs.forEach(s=>{s._st=1;s._xt=q.xt;});});}
+  if(!OS&&W.cfg&&W.cfg.osceToMEQ)mqMigr(wid,L);
   return L;}
 function mqInitP(P,kind){const K=(kind||(P&&P.type==="OSCE"?"OSCE":"MEQ"))==="OSCE"?"osce":"meq";const m=P[K]=P[K]||{};m.a1=m.a1||{};m.a2=m.a2||{};m.star=m.star||{};m.v=m.v||{};const v=m.v;
   v.set=v.set||"all";v.sec=v.sec||"all";v.status=v.status||"all";v.style=v.style||"all";v.tags=Array.isArray(v.tags)?v.tags:[];v.gl=Array.isArray(v.gl)?v.gl:[];v.tg=v.tg&&Array.isArray(v.tg.tags)?v.tg:tgNorm(v.tg);
@@ -1486,15 +1499,15 @@ function osAIMap(){const P=P_();if(!P)return {};const H=P.osHist||[],k=ward+"|"+
     m[q.uid]={q,rec:x,run:rs.id};});});
   OSAIC={k,m};return m;}
 function mqTouch(q){const r=mqRec(q);if(r)r.ts=now();}
-function mqSave(q){if(q)mqTouch(q);clearTimeout(MQsaveT);save();}
-function mqVset(o){const v=mqS().v;Object.assign(v,o);v.ts=now();}
+function mqSave(q){if(q)mqTouch(q);if(q&&q.mst&&mqIsOS())MQ_MIG={};clearTimeout(MQsaveT);save();}
+function mqVset(o){const v=mqS().v;Object.assign(v,o);if(o&&o.tg&&o.tg.on===false&&v.xf)v.xf.service=[];v.ts=now();}
 const MQ_STY=[["all","ทุกแบบ"],["case","Case (สไตล์ 1)"],["sa","Short answer (สไตล์ 2)"]];
-function mqStyOk(q,sty){sty=sty||mqS().v.style;if(mqIsOS())return sty==="all"||!["ex","noex"].includes(sty)||(sty==="ex"?!!q.ex:!q.ex);return sty==="all"||(sty==="sa"?!!q.sa:!q.sa);}
+function mqStyOk(q,sty){sty=sty||mqS().v.style;if(mqIsOS())return sty==="all"||!["ex","noex"].includes(sty)||(sty==="ex"?!!q.ex:!q.ex);return sty==="all"||(sty==="sa"?mqSa(q):!mqSa(q));}
 const OS_STY=[["all","ทุกข้อ"],["noex","ไม่มีอาจารย์"],["ex","มีอาจารย์"]];
 const mqSTY=()=>mqIsOS()?OS_STY:MQ_STY;
 function mqNum(q){return String(q.num||q.orig||q.n+1).replace(/^ข้อ\s*/,"");}   /* q.num = display-only number (e.g. Subspe OSCE "SA 5"); orig stays the key */
 function mqTitle(q){return q.title||plain(q.gray||"").replace(/^\d+(\.\d+)?\.?\s*/,"")||plain(q.stem).slice(0,70);}
-function mqGL(q,pi){if(mqIsOS())return "ทุกข้อย่อย";const S=q.parts[pi].subs;if(!S.length)return "Part";const a=S[0]._i+1,b=S[S.length-1]._i+1;return a===b?"Part "+a:"Part "+a+"–"+b;}
+function mqGL(q,pi){if(mqStn(q))return "ทุกข้อย่อย";const S=q.parts[pi].subs;if(!S.length)return "Part";const a=S[0]._i+1,b=S[S.length-1]._i+1;return a===b?"Part "+a:"Part "+a+"–"+b;}
 function mqReo(r,i){return !!(r&&r.reo&&r.reo[i]);}
 function mqPs(q,r){r=r||mqRec(q);if(!r)return 0;let p=r.ps||0;while(p<q.parts.length&&q.parts[p].subs.every(s=>r.sd&&r.sd[s._i]&&!mqReo(r,s._i)))p++;return p;}
 function mqSubDone(q,s,r){r=r||mqRec(q);if(!r||mqReo(r,s._i))return false;return s._p<(r.ps||0)||!!(r.sd&&r.sd[s._i]);}
@@ -1503,7 +1516,7 @@ function mqAnyDone(q){const r=mqRec(q);return !!r&&q.subs.some(s=>mqSubDone(q,s,
 function mqMk(s){return +s.marks||1;}
 /* score of one sub as 0–1: MEQ = self grade 2/1/0 · OSCE = share of checklist points ticked (OSCE key = ต้องมีคำนี้ / ต้องได้ n จาก m) unless the grade was picked by hand */
 function mqFrac(s,r){const i=s._i,g=r&&r.g&&r.g[i];if(g===undefined||g===null)return null;
-  if(mqIsOS()&&!(r.gm&&r.gm[i])&&(s.points||[]).length){const c=mqTicks(s,r);if(c.length){if(mqCritMiss(s,c).length)return 0;const sc=mqPtsScore(s,c);if(sc.tot)return mqPtsFrac(s,c);}}return g/2;}
+  if((mqIsOS()||s._st)&&!(r.gm&&r.gm[i])&&(s.points||[]).length){const c=mqTicks(s,r);if(c.length){if(mqCritMiss(s,c).length)return 0;const sc=mqPtsScore(s,c);if(sc.tot)return mqPtsFrac(s,c);}}return g/2;}
 function mqScoreOf(subs,r){let tot=0,got=0,graded=0,full=0;subs.forEach(s=>{const m=mqMk(s);tot+=m;const f=mqFrac(s,r);if(f!==null){graded++;got+=m*f;if(f>=1)full++;}});
   return {tot,got,graded,full,n:subs.length,all:graded===subs.length,perfect:full===subs.length};}
 function mqScore(q){const r=mqRec(q);if(!r||!mqCaseDone(q,r))return null;return mqScoreOf(q.subs,r);}
@@ -1538,12 +1551,24 @@ const mqTN=k=>(mqTopics().find(x=>x[0]===k)||[k,k])[1];
 const mqQTags=q=>[...new Set(q.subs.flatMap(s=>s.tags||[]))];
 /* Tags for the Ward staff / Advisor filters — AI stations / cases without per-part Tags fall back to their topic */
 const mqQTagsX=q=>{const t=mqQTags(q);return t.length?t:q.topic?[q.topic]:[];};
+/* แบบข้อ (แท็กชุดที่ 2 ของ MEQ: Imaging, Spot Diagnosis, … แบบหัวข้อ OSCE) — config meqTypes + q.xt · มีเฉพาะวอร์ดที่ MEQ เป็นข้อสั้นจากสถานี (วอร์ด long case ไม่มี) · ผู้ใช้สั่ง 17 ธ.ค. 2026
+   v.xf[round] = แบบข้อที่เลือก (ว่าง = ทุกแบบ) ใช้ร่วมกับ Tag เรื่อง medical (ต้องผ่านทั้งสอง) */
+function mqXT(){if(mqIsOS())return [];const T=((W_().cfg||{}).meqTypes||[]).map(t=>[t.id,t.name]);if(!T.length)return [];const have=new Set();mqL().forEach(q=>(q.xt||[]).forEach(t=>have.add(t)));return T.filter(t=>have.has(t[0]));}
+const mqXN=k=>(((W_().cfg||{}).meqTypes||[]).find(t=>t.id===k)||{name:k}).name;
+const mqXSel=rk=>{const v=mqS().v;v.xf=v.xf||{};return Array.isArray(v.xf[rk])?v.xf[rk]:(v.xf[rk]=[]);};
+const mqXOk=(q,rk)=>{if(mqIsOS())return true;const S=mqXSel(rk);return !S.length||(q.xt||[]).some(t=>S.includes(t));};
+function mqXBar(rk,base){const T=mqXT();if(!T.length)return "";const S=mqXSel(rk),c={};base.forEach(q=>(q.xt||[]).forEach(t=>{c[t]=(c[t]||0)+1;}));
+  return `<div class="tl-h">แบบข้อ (หัวข้อแบบ OSCE) <span class="hint">เลือกได้หลายแบบ · ไม่เลือก = ทุกแบบ</span></div><div class="chips"><button class="chip" type="button" data-mxt="" aria-pressed="${!S.length}">${S.length?`ทุกแบบ (เลือก ${S.length})`:"ทุกแบบ"}</button>${T.map(([k,n])=>`<button class="chip" type="button" data-mxt="${esc(k)}" aria-pressed="${S.includes(k)}">${esc(n)}<span class="cnt">${c[k]||0}</span></button>`).join("")}</div>`;}
+/* ป้าย Tag บนหน้าโจทย์ MEQ เหมือน MCQ (ก่อนและหลังตอบ): เคสหลาย Part โชว์เฉพาะของ Part ที่เปิดแล้ว · เคส Morning round ไม่โชว์จนกว่าจะทำครบ (ไม่ใบ้ระบบ) */
+function mqTagRow(q){if(mqIsOS()||(mqTM()&&!q.mst)||(q.mday&&!mqCaseDone(q)))return "";const ps=mqPs(q),T=[...new Set(q.subs.filter(s=>s._p<=ps).flatMap(s=>s.tags||[]))],X=q.xt||[];if(!T.length&&!X.length)return "";
+  return `<div class="ttags">${T.length?`<span class="tl">เรื่อง</span>${T.map(t=>`<span class="tt">${esc(mqTN(t))}</span>`).join("")}`:""}${X.length?`<span class="tl">แบบข้อ</span>${X.map(t=>`<span class="tt">${esc(mqXN(t))}</span>`).join("")}`:""}</div>`;}
 const mqRTg=rk=>{const v=mqS().v;return rk==="staff"?v.tgs:rk==="advisor"?v.tga:rk==="service"?v.tg:null;};
 /* Tag list for a panel: the ward's topics first (with their names), then any other Tag the questions carry */
 const mqTgAll=qs=>{const T=mqTopics(),have=new Set();qs.forEach(q=>mqQTagsX(q).forEach(t=>have.add(t)));return tgSort(T.filter(([k])=>have.has(k)).concat([...have].filter(k=>!T.some(x=>x[0]===k)).map(k=>[k,k])));};
 /* ---- topic context (Unit round): only Parts tagged with a chosen topic ---- */
 const mqTM=()=>mqS().v.ctx==="topic";
-const mqTmatch=s=>(s.tags||[]).some(t=>mqS().v.tags.includes(t));
+const mqTmatch=s=>{const v=mqS().v,X=(v.xf&&v.xf.unit)||[];if(!v.tags.length&&!X.length)return false;return (!v.tags.length||(s.tags||[]).some(t=>v.tags.includes(t)))&&(!X.length||(s._xt||[]).some(t=>X.includes(t)));};
+const mqTAny=()=>{const v=mqS().v;return v.tags.length>0||((v.xf&&v.xf.unit)||[]).length>0;};
 const mqTsubs=(q,pi)=>q.parts[pi].subs.filter(mqTmatch);
 function mqTDone(q,pi){const r=mqRec(q);return !!r&&mqTsubs(q,pi).every(s=>mqSubDone(q,s,r));}
 function mqTParts(q){return q.parts.filter(p=>p.subs.some(mqTmatch)).map(p=>p.i);}
@@ -1630,7 +1655,7 @@ ${s.key?"เฉลยในไฟล์: "+plain(s.key).slice(0,1100)+"\n":""}�
 """
 ${String(r.t[s._i]).slice(0,3000)}
 """
-`;});if(mqIsOS()&&q.topic&&typeof osRefFor==="function"){const R=osRefFor(q.topic,osSubOf(q));if(R.length)t+="\n=== แหล่งอ้างอิงของคณะ (ใช้เทียบได้ แต่ถ้าขัดกับ guideline/ตำรา ให้ยึดแหล่งที่เชื่อถือกว่า) ===\n"+R.map(x=>x.title+"\n"+x.text).join("\n\n")+"\n";}return t;}
+`;});if(mqStn(q)&&q.topic&&typeof osRefFor==="function"){const R=osRefFor(q.topic,osSubOf(q));if(R.length)t+="\n=== แหล่งอ้างอิงของคณะ (ใช้เทียบได้ แต่ถ้าขัดกับ guideline/ตำรา ให้ยึดแหล่งที่เชื่อถือกว่า) ===\n"+R.map(x=>x.title+"\n"+x.text).join("\n\n")+"\n";}return t;}
 function mqPtsText(s){return (s.lim?`[ข้อนี้กำหนดให้ตอบ ${s.lim} อย่าง — นับเฉพาะ ${s.lim} อย่างแรกที่ผู้สอบตอบ เกินมาไม่นับ] ; `:"")+(s.points||[]).map(p=>typeof p==="string"?plain(p):`${plain(p.label||"")} — ตอบ ${p.need||1} อย่างจาก: ${p.any.map(plain).join(" | ")}`).join(" ; ");}
 async function mqAiRun(q,pi,force){const k=q.uid+"#"+pi;if(MQAI.busy[k])return;const r=mqRec(q);if(!r)return;
   const subs=(mqTM()?mqTsubs(q,pi):q.parts[pi].subs).filter(s=>!mqReo(r,s._i)&&mqSubDone(q,s,r)&&((r.t&&r.t[s._i])||"").trim()&&(force||!(r.ai&&r.ai[s._i])));
@@ -1666,7 +1691,10 @@ const MQ_ROUNDS=[
 ];
 const MQ_RN=k=>k==="hyset"?(mqS().v.hyt||"High-yield · ทำโจทย์รายเรื่อง"):k==="mhday"?"Morning round (ย้อนดู)":(MQ_ROUNDS.find(r=>r.k===k)||{n:"MEQ"}).n;
 /* the round boxes of the MEQ / OSCE tab (OSCE: Legendary round is open — site/osce.js) */
-function mqRounds(type){if(type!=="OSCE")return MQ_ROUNDS.map(r=>r.k==="legend"?Object.assign({},r,{note:"ปิดไว้ก่อน — ยังไม่เปิดใน MEQ"}):r.k==="morning"&&!mornMQOn()?Object.assign({},r,{soon:1,off:1,note:"ปิดไว้ — รูปแบบ Morning round MEQ ของวอร์ดนี้ยังไม่ได้กำหนด"}):r);
+const MQ_SAD={grand:"สุ่มจากข้อสอบเก่า MEQ ทั้งคลังทีละข้อ ไม่สนปีหรือหัวข้อ",service:"เลือกปีและ rotation · เลือกเรื่อง medical (Tag) และแบบข้อ (Imaging, Spot Diagnosis …) ได้ · ข้อย่อยขึ้นพร้อมกัน พิมพ์ตอบแล้วดูเฉลยแบบ checklist + คะแนน",
+  staff:"ทวนข้อ MEQ ที่ทำแล้วแต่ยังมีข้อย่อยที่ไม่ได้เต็ม",unit:"ทำ MEQ ตามหัวข้อ — เลือกตามเรื่อง medical หรือตามแบบข้อ หรือทั้งสองอย่าง"};   /* วอร์ดที่ MEQ เป็นข้อสั้นทั้งหมด (Subspe Sx) */
+function mqRounds(type){if(type!=="OSCE"&&mSetOn("MEQ")&&!mqRounds._in){mqRounds._in=1;try{return mqRounds(type).map(r=>MQ_SAD[r.k]?Object.assign({},r,{d:MQ_SAD[r.k]}):r);}finally{mqRounds._in=0;}}
+  if(type!=="OSCE")return MQ_ROUNDS.map(r=>r.k==="legend"?Object.assign({},r,{note:"ปิดไว้ก่อน — ยังไม่เปิดใน MEQ"}):r.k==="morning"&&mSetOn("MEQ")?Object.assign({},r,{d:"วันละ 3 ข้อ สุ่มจากข้อสอบเก่า MEQ (ข้อที่เคยทำแล้วมาก่อน) · ไม่ซ้ำตลอดทั้งวอร์ด · ชุดใหม่ทุกวัน 07:30"}):r.k==="morning"&&!mornMQOn()?Object.assign({},r,{soon:1,off:1,note:"ปิดไว้ — รูปแบบ Morning round MEQ ของวอร์ดนี้ยังไม่ได้กำหนด"}):r);
   return MQ_ROUNDS.map(r=>{const o=Object.assign({},r);
     if(r.k==="legend"){o.soon=0;o.off=0;o.d="จำลองสอบจริง จำนวนข้อและเวลาเท่าสอบจริงของวอร์ด · IRL (มีผู้คุมจริง) หรือ SIM (พิมพ์ตอบ) · เลือกหัวข้อ วิธีเรียงข้อ ข้อพัก · เพิ่มโจทย์ใหม่จาก AI ได้ · หมดเวลาเปลี่ยนข้อเอง";}
     else if(r.k==="grand")o.d="สุ่มจากข้อสอบเก่า (AC) ทั้งคลังทีละข้อ ไม่สนปีหรือหัวข้อ · ไม่จับเวลา";
@@ -1699,23 +1727,23 @@ const mqSecs=L=>{const a=[...new Set(L.map(mqSecG).filter(Boolean))];return a.so
 const mqSecOk=q=>{const v=mqS().v;return !v.sec||v.sec==="all"||v.sec.split("|").includes(mqSecG(q));};
 function mqList(rk){const v=mqS().v,L=mqL(),setOk=q=>v.set==="all"||v.set.split("|").includes(mqSK(q));rk=rk||v.r;
   if(rk==="hyset")return (v.hyl||[]).map(mqFindU).filter(Boolean);   /* High-yield: โจทย์ของเรื่องนั้น (site/hysum.js, 10 Dec 2026) */
-  if(rk==="staff")return mqStaffL().filter(q=>mqStyOk(q)&&tgPass(mqQTagsX(q),v.tgs));
-  if(rk==="advisor")return mqAdvL().filter(q=>mqStyOk(q)&&tgPass(mqQTagsX(q),v.tga));
+  if(rk==="staff")return mqStaffL().filter(q=>mqStyOk(q)&&mqXOk(q,rk)&&tgPass(mqQTagsX(q),v.tgs));
+  if(rk==="advisor")return mqAdvL().filter(q=>mqStyOk(q)&&mqXOk(q,rk)&&tgPass(mqQTagsX(q),v.tga));
   if(rk==="morning")return mornXList(v.mday);
   if(rk==="mhday")return mhDayList(v.mhday);
   if(rk==="spc")return osSpcList();
   if(rk==="unit"&&mqIsOS())return osUnitList(v);
-  if(rk==="unit")return v.tags.length?L.filter(q=>setOk(q)&&mqSecOk(q)&&mqStyOk(q)&&mqTPass(q,v.status)):[];
+  if(rk==="unit")return mqTAny()?L.filter(q=>setOk(q)&&mqSecOk(q)&&mqStyOk(q)&&mqTPass(q,v.status)):[];
   if(rk==="grand")return v.gl.map(u=>L.find(q=>q.uid===u)).filter(Boolean);
-  return L.filter(q=>setOk(q)&&mqSecOk(q)&&mqStyOk(q)&&mqPass(q,v.status)&&(rk!=="service"||tgPass(mqQTags(q),v.tg)));}
+  return L.filter(q=>setOk(q)&&mqSecOk(q)&&mqStyOk(q)&&mqPass(q,v.status)&&(rk!=="service"||(mqXOk(q,rk)&&tgPass(mqQTags(q),v.tg))));}
 /* ---- ward home (MEQ tab) ---- */
 function mqHomeHTML(type){type=type||"MEQ";const P=P_(),p=ph(),L=mqL(ward,type),W=W_(),done=L.filter(q=>mqCaseDone(q)),scs=done.map(mqScoreC).filter(s=>s&&s.all);
-  const avg=scs.length?Math.round(scs.reduce((a,s)=>a+s.got/s.tot,0)/scs.length*100):null,nC=L.filter(q=>!q.sa).length,nS=L.length-nC,sl=mqStaffL().length;
+  const avg=scs.length?Math.round(scs.reduce((a,s)=>a+s.got/s.tot,0)/scs.length*100):null,nC=L.filter(q=>!mqSa(q)).length,nS=L.length-nC,sl=mqStaffL().length;
   let h=type==="OSCE"?osHomeTop(L):"";
   const hyGo=!L.length&&((W&&W.cfg&&W.cfg.hyGo)||{})[type];   /* MEQ ที่สอบรวมกับ OSCE (Subspe Sx, 21 พ.ย. 2026) → ชี้ไปแท็บ OSCE */
   if(hyGo)h+=`<div class="card"><h3>${type} สอบรวมกับ ${hyGo}</h3><span class="rd" style="margin:0">ข้อสอบเก่าพาร์ท ${type} ของวอร์ดนี้อยู่ในแท็บ ${hyGo} (พาร์ท Short Answers) — ฝึกและดูสรุป High-yield ที่แท็บ ${hyGo}</span><div class="tools" style="margin-top:8px"><button class="tool" type="button" data-type="${hyGo}">ไปแท็บ ${hyGo} →</button><button class="tool" data-go="mqhy">📘 สรุป High-yield ${type}</button></div></div>`;
   else if(!L.length)h+=`<div class="card"><h3>ยังไม่มีข้อสอบ ${type} ในคลัง</h3><span class="rd" style="margin:0">ส่งไฟล์ข้อสอบเก่า ${type} (PDF/รูป/เอกสาร) ให้ Claude แล้วให้เพิ่มเข้าเว็บ ปุ่ม round ด้านล่างจะใช้ได้เมื่อมีข้อสอบ (Round I/O, Teaching และ Long case ใช้ได้เลย)</span></div>`;
-  h+=`<p class="statline">คลังมี <b>${L.length}</b> ข้อ${type==="OSCE"&&L.length?` (ไม่มีอาจารย์ ${L.filter(q=>!q.ex).length} · มีอาจารย์ ${L.filter(q=>q.ex).length})`:""} · ข้อสอบเก่า <b>${L.length}</b> ข้อ${type==="MEQ"&&L.length?` (case ${nC} · short answer ${nS})`:""} · Phase ${p} ทำแล้ว <b>${done.length}</b> ข้อ · คะแนนเฉลี่ย <b>${avg==null?"–":avg+"%"}</b></p>`;
+  h+=`<p class="statline">คลังมี <b>${L.length}</b> ข้อ${type==="OSCE"&&L.length?` (ไม่มีอาจารย์ ${L.filter(q=>!q.ex).length} · มีอาจารย์ ${L.filter(q=>q.ex).length})`:""} · ข้อสอบเก่า <b>${L.length}</b> ข้อ${type==="MEQ"&&L.length?` ${nC?`(case ${nC} · short answer ${nS})`:`(short answer ทั้งหมด)`}`:""} · Phase ${p} ทำแล้ว <b>${done.length}</b> ข้อ · คะแนนเฉลี่ย <b>${avg==null?"–":avg+"%"}</b></p>`;
   const v=mqS().v,cq=v.u&&L.find(q=>q.uid===v.u);
   if(cq&&!mqCaseDone(cq)&&mqAnyDone(cq)&&!rsHidden(P,"mq"+type,v.vt))h+=rsBox("mq"+type,`<button class="resume" id="mqResume"><span>ทำต่อ: <b>${type} ข้อ ${esc(mqNum(cq))}</b><span class="rd">${esc(cq.set)} · ${esc(mqTitle(cq))}</span></span><span class="go">→</span></button>`);
   if(p===2&&L.length){h+=`<div class="card${p2Fold(type)?" p2fold":""}">${p2Head(type,`ทบทวน ${type} ก่อนสอบ`)}<span class="rd">สรุปจากข้อสอบ ${type} เก่าเท่านั้น และทวนเฉพาะข้อที่ยังไม่ได้เต็ม</span><div class="tools">
@@ -1728,7 +1756,7 @@ function mqHomeHTML(type){type=type||"MEQ";const P=P_(),p=ph(),L=mqL(ward,type),
     <div class="chips"><button class="chip" type="button" data-mqask="1" aria-pressed="${v.ask!==false}">ถามทุกครั้งหลังส่งคำตอบ</button><button class="chip" type="button" data-mqask="0" aria-pressed="${v.ask===false}">ไม่ต้องถาม (ใช้คำสำคัญอย่างเดียว)</button></div>
     <button class="btn" type="button" id="mqAllCl" style="margin-top:8px" ${need?"":"disabled"}>ส่งข้อที่ยังไม่ได้ให้ Claude ตรวจ (${need} ข้อ)</button></div>`;}
   if(HAS_CLAUDE()&&L.length)h+=`<button class="resume" id="mqInGo"><span><b>📋 ตรวจคำตอบ MEQ / OSCE จากเว็บ</b><span class="rd">วางรหัสที่คัดลอกจากเว็บ แล้วให้ Claude ประเมิน</span></span><span class="go">→</span></button>`;
-  const cnt=k=>{const t=k==="service"?`มี <b>${L.length}</b> ข้อ · ${L.reduce((a,q)=>a+q.subs.length,0)} ${type==="OSCE"?"ข้อย่อย":"Part"}`:k==="staff"?`มีข้อให้ทวน <b>${sl}</b> ข้อ`:k==="advisor"?`อ่านเฉลยได้ <b>${L.filter(mqAnyDone).length+(type==="OSCE"?Object.keys(osAIMap()).filter(u=>!L.some(q=>q.uid===u)).length:0)}</b> ข้อ`:k==="unit"?`มี <b>${mqTopics().length}</b> หัวข้อ`:"";return t?`<span class="rcnt">${t}</span>`:"";};
+  const cnt=k=>{const t=k==="service"?`มี <b>${L.length}</b> ข้อ · ${L.reduce((a,q)=>a+q.subs.length,0)} ${type==="OSCE"||L.every(q=>q.mst)?"ข้อย่อย":"Part"}`:k==="staff"?`มีข้อให้ทวน <b>${sl}</b> ข้อ`:k==="advisor"?`อ่านเฉลยได้ <b>${L.filter(mqAnyDone).length+(type==="OSCE"?Object.keys(osAIMap()).filter(u=>!L.some(q=>q.uid===u)).length:0)}</b> ข้อ`:k==="unit"?`มี <b>${mqTopics().length}</b> หัวข้อ${mqXT().length?` · ${mqXT().length} แบบข้อ`:""}`:"";return t?`<span class="rcnt">${t}</span>`:"";};
   const RS=mqRounds(type),osRun=type==="OSCE"&&typeof osRunCur==="function"&&osRunCur();
   const mfx=RS.some(r=>r.k==="morning"&&!r.soon)?mornXFx(type):[],MG=mfx.length||RS.some(r=>r.k==="morning"&&!r.soon)?mornGame():null;
   h+=`<div class="rounds">${RS.map((r,i)=>`<button class="round${r.k==="morning"&&!r.soon?mfx.map(c=>" "+c).join(""):""}" data-mqround="${r.k}" aria-disabled="${!!r.soon}"${r.k==="morning"&&mfx.includes("maura")?` style="${auraVars(mDay())}"`:""}>${r.soon?`<span class="soon">${r.off?"ปิดไว้":"เร็ว ๆ นี้"}</span>`:r.k==="staff"&&sl?`<span class="badge">${sl}</span>`:r.k==="legend"&&osRun?`<span class="badge">กำลังสอบ</span>`:""}<span class="rn">${String(i+1).padStart(2,"0")}</span><b>${r.k==="io"?ioDot(ioAnyNew()):""}${r.n}${r.k==="morning"&&!r.soon&&MG?mGameHTML(MG):""}</b><span class="rd">${r.soon?(r.note||"รายละเอียดจะเพิ่มภายหลัง"):r.d}</span>${(r.k==="legend"||r.k==="quality")&&type==="OSCE"?osLegCnt(r.k):r.k==="unit"&&type==="OSCE"?osUnitCnt():r.k==="morning"&&!r.soon?mornXBox(type):L.length?cnt(r.k):""}</button>`).join("")}</div>`;
@@ -1754,40 +1782,40 @@ function mqSearchText(q){const r=mqRec(q),ps=mqPs(q,r);let t=[q.title,q.stem,q.g
   return t;}
 /* one row of the MEQ answer list: case number + a chip per Part with a bubble per sub (shared by the list page and the answer-sheet overlay; cur = {u,pi} highlights where you are) */
 function mqRowHTML(q,rk,cur){const v=mqS().v,tm=rk==="unit",r=mqRec(q)||null,sc=mqScore(q),isC=cur&&cur.u===q.uid;
-      const gs=tm?q.parts.filter(p=>p.subs.some(s=>(s.tags||[]).some(t=>v.tags.includes(t)))).map(p=>p.i):q.parts.map(p=>p.i),ps=mqPs(q,r);
+      const gs=tm?q.parts.filter(p=>p.subs.some(mqTmatch)).map(p=>p.i):q.parts.map(p=>p.i),ps=mqPs(q,r);
       const chips=q.sa?`<button class="pchip${isC?" cur":""}" type="button" data-mgo="${esc(q.uid)}" data-p="0"><span class="pl">${mqCaseDone(q)?"✓ ":""}ตอบ</span><span class="bs">${mqBubbles(q,q.subs,r)}</span>${r&&r.time?`<span class="ptm">${mqFmt(r.time)}</span>`:""}</button>`
-        :gs.map(pi=>{const S=tm?q.parts[pi].subs.filter(s=>(s.tags||[]).some(t=>v.tags.includes(t))):q.parts[pi].subs,lock=!tm&&pi>ps;
+        :gs.map(pi=>{const S=tm?q.parts[pi].subs.filter(mqTmatch):q.parts[pi].subs,lock=!tm&&pi>ps;
           return `<button class="pchip${lock?" lock":""}${isC&&cur.pi===pi?" cur":""}" type="button" data-mgo="${esc(q.uid)}" data-p="${pi}" ${lock?'aria-disabled="true"':""}><span class="pl">${lock?"🔒 ":pi<ps?"✓ ":""}${mqGL(q,pi)}</span><span class="bs">${mqBubbles(q,S,r)}</span>${r&&r.pt&&r.pt[pi]?`<span class="ptm">${mqFmt(r.pt[pi])}</span>`:""}</button>`;}).join("");
-      return `<div class="crow${isC?" cur":""}"><button class="cn" type="button" data-mgo="${esc(q.uid)}"><span class="cl">ข้อ</span>${esc(mqNum(q))}</button><div style="min-width:0"><div class="cq">${esc(mqTitle(q))}</div><div class="cparts">${chips}</div></div><div class="cmeta">${esc(q.set)}${q.ro?" · "+esc(q.ro):""}${q.sec?" · "+esc(q.sec):""} · ${mqIsOS()?esc(mqTN(q.topic||"")||"OSCE")+(q.ex?" · มีอาจารย์":""):q.sa?"short answer":"case"}${sc&&sc.all?` · <b style="color:${mqPct(Math.round(sc.got/sc.tot*100))}">${+sc.got.toFixed(1)}/${sc.tot}</b>`:""}${mqStar(q)?' · <span class="st">★</span>':""}${noted(q.uid)?' · <span class="st">📝</span>':""}</div></div>`;}
+      return `<div class="crow${isC?" cur":""}"><button class="cn" type="button" data-mgo="${esc(q.uid)}"><span class="cl">ข้อ</span>${esc(mqNum(q))}</button><div style="min-width:0"><div class="cq">${esc(mqTitle(q))}</div><div class="cparts">${chips}</div></div><div class="cmeta">${esc(q.set)}${q.ro?" · "+esc(q.ro):""}${q.sec?" · "+esc(q.sec):""} · ${mqIsOS()?esc(mqTN(q.topic||"")||"OSCE")+(q.ex?" · มีอาจารย์":""):q.mst?esc((q.xt||[]).map(mqXN).join(", ")):q.sa?"short answer":"case"}${sc&&sc.all?` · <b style="color:${mqPct(Math.round(sc.got/sc.tot*100))}">${+sc.got.toFixed(1)}/${sc.tot}</b>`:""}${mqStar(q)?' · <span class="st">★</span>':""}${noted(q.uid)?' · <span class="st">📝</span>':""}</div></div>`;}
 function mqRList(){const v=mqS().v,rk=v.r||"service",L=mqL(),T=mqTopics();
   let h=`<div class="mqv"><div class="whead"><h1 class="h2">${esc(MQ_RN(rk))} · ${mqKN()}</h1><a href="#/${esc(ward)}">กลับหน้าวอร์ด</a></div><p class="sub" style="margin:0 0 10px">${esc((mqRounds(mqKN()).find(r=>r.k===rk)||{}).d||"")}</p>`;
   if(rk==="unit"&&mqIsOS()){h+=osUnitPicker(v)+`</div>`;$("main").innerHTML=h;osUnitWire(v);return;}
   else if(rk==="morning"||rk==="spc"){}
   else if(rk==="unit"){const cnt={};L.forEach(q=>q.subs.forEach(s=>(s.tags||[]).forEach(t=>{cnt[t]=(cnt[t]||0)+1;})));
-    h+=`<div class="tl-h">เลือกหัวข้อ (เลือกได้หลายหัวข้อ)</div><div class="chips tchips">${T.length?saBtn("[data-mtag]")+T.map(([k,n])=>`<button class="chip" type="button" data-mtag="${esc(k)}" aria-pressed="${v.tags.includes(k)}">${esc(n)}<span class="cnt">${cnt[k]||0}</span></button>`).join(""):`<span class="hint">ยังไม่ได้ติดหัวข้อให้ข้อ ${mqKN()} ในวอร์ดนี้</span>`}</div>`;}
+    h+=`<div class="tl-h">เลือกหัวข้อ${mqXT().length?" medical":""} (เลือกได้หลายหัวข้อ)</div><div class="chips tchips">${T.length?saBtn("[data-mtag]")+T.map(([k,n])=>`<button class="chip" type="button" data-mtag="${esc(k)}" aria-pressed="${v.tags.includes(k)}">${esc(n)}<span class="cnt">${cnt[k]||0}</span></button>`).join(""):`<span class="hint">ยังไม่ได้ติดหัวข้อให้ข้อ ${mqKN()} ในวอร์ดนี้</span>`}</div>`+mqXBar("unit",L);}
   const OSU=rk==="unit"&&mqIsOS();
-  if(!OSU)h+=`<div class="tl-h">${mqIsOS()?"ประเภทข้อ":"แบบข้อสอบ"}</div><div class="chips">${mqSTY().map(([k,n])=>`<button class="chip" type="button" data-msty="${k}" aria-pressed="${v.style===k}">${n}</button>`).join("")}</div>`;
+  if(!OSU&&!(!mqIsOS()&&L.length&&L.every(q=>q.mst)))h+=`<div class="tl-h">${mqIsOS()?"ประเภทข้อ":"แบบข้อสอบ"}</div><div class="chips">${mqSTY().map(([k,n])=>`<button class="chip" type="button" data-msty="${k}" aria-pressed="${v.style===k}">${n}</button>`).join("")}</div>`;
   if(rk==="advisor"){const AI=mqIsOS()?Object.values(osAIMap()).map(x=>x.q):[],sets=[...new Set(L.concat(AI).filter(mqAnyDone).map(mqSK))],sel=(v.aset||"all")==="all"?[]:v.aset.split("|");
     h+=`<div class="tl-h">เรียง</div><div class="chips">${[["recent","ทำล่าสุดอยู่บน"],["score","คะแนนน้อยสุดก่อน"]].map(([k,n])=>`<button class="chip" type="button" data-maord="${k}" aria-pressed="${(v.aord||"recent")===k}">${n}</button>`).join("")}</div>`;
     if(sets.length)h+=`<div class="tl-h">ชุดข้อสอบ / Ro <span class="hint">เลือกได้หลายชุด · ไม่เลือก = ทุกชุด · แตะชื่อปีเพื่อเลือกทุก Ro ในปีนั้น · แถบสี/ตัวเลข = ทำแล้ว/ทั้งหมด</span></div><div class="chips"><button class="chip" type="button" data-maset="all" aria-pressed="${!sel.length}">${sel.length?`ทุกชุด (เลือก ${sel.length})`:"ทุกชุด"}</button></div>`+yrGroupHTML(sets,(k=>{const q=L.concat(typeof osAIMap==="function"&&mqIsOS()?Object.values(osAIMap()).map(x=>x.q):[]).find(x=>mqSK(x)===k);return q&&q.set&&k!=="AI"?q.set:"";}),(k,n)=>{const qs=L.concat(AI).filter(q=>mqSK(q)===k),g=pcChip(qs.filter(mqAnyDone).length,qs.length);return `<button class="chip${g.c}" type="button" data-maset="${esc(k)}" aria-pressed="${sel.includes(k)}"${g.s}>${esc(k==="AI"?"โจทย์ AI จาก Legendary":n)}<span class="cnt">${g.t}</span></button>`;});
     h+=`<div class="chips">${[["all","ทั้งหมด"],["notfull","ยังไม่ได้เต็ม"],["full","ได้เต็ม"],["star","★ ติดดาว"],["note","📝 มีโน้ต"]].map(([k,n])=>`<button class="chip" type="button" data-mast="${k}" aria-pressed="${(v.ast||"all")===k}">${n}</button>`).join("")}</div>`;}
-  if(rk==="staff"||rk==="advisor"){const g=mqRTg(rk),base=(rk==="staff"?mqStaffL():mqAdvL()).filter(q=>mqStyOk(q)),allT=mqTgAll(base);g.tags=g.tags.filter(t=>allT.some(a=>a[0]===t));
-    if(allT.length){const cnt={};base.forEach(q=>mqQTagsX(q).forEach(t=>{cnt[t]=(cnt[t]||0)+1;}));h+=`<div id="tgWrap">${tgPanel(allT,g,cnt,base.filter(q=>tgPass(mqQTagsX(q),g)).length)}</div>`;}}
+  if(rk==="staff"||rk==="advisor"){const g=mqRTg(rk),base=(rk==="staff"?mqStaffL():mqAdvL()).filter(q=>mqStyOk(q)),allT=mqTgAll(base),bx=base.filter(q=>mqXOk(q,rk));h+=mqXBar(rk,base);g.tags=g.tags.filter(t=>allT.some(a=>a[0]===t));
+    if(allT.length){const cnt={};bx.forEach(q=>mqQTagsX(q).forEach(t=>{cnt[t]=(cnt[t]||0)+1;}));h+=`<div id="tgWrap">${tgPanel(allT,g,cnt,bx.filter(q=>tgPass(mqQTagsX(q),g)).length)}</div>`;}}
   if(rk==="service"||(rk==="unit"&&!mqIsOS())){const sets=[...new Set(L.map(mqSK))],sel=v.set==="all"?[]:v.set.split("|");
     h+=`<div class="tl-h">ชุดข้อสอบ <span class="hint">เลือกได้หลายชุด · ไม่เลือก = ทุกชุด · แตะชื่อปีเพื่อเลือกทุก Ro ในปีนั้น · แถบสี/ตัวเลข = ทำแล้ว/ทั้งหมด ใน Phase ${ph()}</span></div><div class="chips"><button class="chip" type="button" data-mset="all" aria-pressed="${v.set==="all"}">${v.set==="all"?"ทุกชุด":`ทุกชุด (เลือก ${sel.length})`}</button></div>`+yrGroupHTML(sets,(k=>{const q=L.concat(typeof osAIMap==="function"&&mqIsOS()?Object.values(osAIMap()).map(x=>x.q):[]).find(x=>mqSK(x)===k);return q&&q.set&&k!=="AI"?q.set:"";}),(k,n)=>{const qs=L.filter(q=>mqSK(q)===k),g=pcChip(qs.filter(q=>mqCaseDone(q)).length,qs.length);return `<button class="chip${g.c}" type="button" data-mset="${esc(k)}" aria-pressed="${sel.includes(k)}"${g.s}>${esc(n)}<span class="cnt">${g.t}</span></button>`;});
     /* พาร์ทตามไฟล์ (MEQ / Long case / Recall …) of the selected sets — pick some to see only those; none = every part in file order */
     {const inS=L.filter(q=>v.set==="all"||sel.includes(mqSK(q))),secs=mqSecs(inS),ss=v.sec==="all"?[]:v.sec.split("|").filter(x=>secs.includes(x));
       if(secs.length)h+=`<div class="tl-h">พาร์ทในไฟล์ <span class="hint">ไม่เลือก = ทุกพาร์ท เรียงตามไฟล์</span></div><div class="chips scroll">${[["all",v.sec==="all"?"ทุกพาร์ท":`ทุกพาร์ท (เลือก ${ss.length})`]].concat(secs.map(x=>[x,x])).map(([k,n])=>`<button class="chip" type="button" data-msec="${esc(k)}" aria-pressed="${k==="all"?v.sec==="all":ss.includes(k)}">${esc(n)}<span class="cnt">${k==="all"?"":inS.filter(q=>mqSecG(q)===k).length}</span></button>`).join("")}</div>`;}
-    if(rk==="service"&&T.length){const secOk=q=>(v.set==="all"||sel.includes(mqSK(q)))&&mqSecOk(q)&&mqStyOk(q),cnt={};L.filter(secOk).forEach(q=>mqQTags(q).forEach(t=>{cnt[t]=(cnt[t]||0)+1;}));v.tg.tags=v.tg.tags.filter(t=>T.some(a=>a[0]===t));h+=`<div id="tgWrap">${tgPanel(tgSort(T),v.tg,cnt,mqList("service").length)}</div>`;}
+    if(rk==="service"&&T.length){const secOk=q=>(v.set==="all"||sel.includes(mqSK(q)))&&mqSecOk(q)&&mqStyOk(q),cnt={};h+=mqXBar("service",L.filter(secOk));L.filter(q=>secOk(q)&&mqXOk(q,"service")).forEach(q=>mqQTags(q).forEach(t=>{cnt[t]=(cnt[t]||0)+1;}));v.tg.tags=v.tg.tags.filter(t=>T.some(a=>a[0]===t));h+=`<div id="tgWrap">${tgPanel(tgSort(T),v.tg,cnt,mqList("service").length)}</div>`;}
     h+=`<div class="chips">${[["all","ทั้งหมด"],["todo","ยังไม่ทำ"],["notfull","ยังไม่ได้เต็ม"],["star","★ ติดดาว"],["note","📝 มีโน้ต"]].map(([k,n])=>`<button class="chip" type="button" data-mst="${k}" aria-pressed="${v.status===k}">${n}</button>`).join("")}</div>`;}
   if(!OSU)h+=`<div class="ssearch"><input type="search" id="mqQ" placeholder="🔍 ค้นหาคำ / หัวข้อ" autocomplete="off" value="${esc(mqQ)}" aria-label="ค้นหาข้อ"><span id="mqQn"></span></div>`;
   const Q0=mqList(rk),QT=srchTerms(mqQ),Q=QT.length?Q0.filter(q=>srchHit(mqSearchText(q),QT)):Q0;
   if(OSU&&!Q.length){}
-  else if(rk==="unit"&&!mqIsOS()&&!v.tags.length)h+=`<div class="empty">เลือกหัวข้ออย่างน้อย 1 หัวข้อ — Part ที่ติดหัวข้อนั้นจะแสดงที่นี่</div>`;
+  else if(rk==="unit"&&!mqIsOS()&&!mqTAny())h+=`<div class="empty">เลือกหัวข้ออย่างน้อย 1 หัวข้อ — ${mqXT().length?"ข้อ":"Part"} ที่ติดหัวข้อนั้นจะแสดงที่นี่</div>`;
   else if(!Q.length&&QT.length)h+=`<div class="empty">ไม่พบข้อที่มีคำว่า “${esc(mqQ.trim())}”</div>`;
-  else if(!Q.length)h+=`<div class="empty">${rk==="staff"?"ยังไม่มีข้อที่ต้องทวน — ทุก Part ที่ทำแล้วได้เต็ม":rk==="advisor"?`ยังไม่ได้ทำข้อ ${mqKN()} ใน Phase นี้`:"ไม่มีข้อในเงื่อนไขที่เลือก"}</div>`;
+  else if(!Q.length)h+=`<div class="empty">${rk==="staff"?"ยังไม่มีข้อที่ต้องทวน — ทุก"+(mSetOn("MEQ")||mqIsOS()?"ข้อย่อย":" Part ")+"ที่ทำแล้วได้เต็ม":rk==="advisor"?`ยังไม่ได้ทำข้อ ${mqKN()} ใน Phase นี้`:"ไม่มีข้อในเงื่อนไขที่เลือก"}</div>`;
   else{if(rk==="service"){const nx=mqNextTodo(Q0);h+=nx?rsPage("pg:mqnext"+mqKind(),v.vt,`<button class="resume" type="button" id="mqNext" style="margin:0 0 10px"><span>▶ ไปข้อแรกที่ยังไม่ได้ทำ: <b>${mqKN()} ข้อ ${esc(mqNum(nx))}</b><span class="rd">${esc(nx.set)}${nx.ro?" · "+esc(nx.ro):""} · ${esc(mqTitle(nx))}</span></span><span class="go">→</span></button>`):`<p class="hint" style="margin:0 0 10px">✓ ทำครบทุกข้อในชุดที่เลือกแล้ว (Phase ${ph()})</p>`;}
-    h+=`<div class="tsum">${OSU?`${Q.length} สถานีในรอบนี้ · แตะเพื่อไปสถานีนั้น`:`${Q.length} ข้อ · แตะเลขข้อหรือ Part เพื่อเริ่มทำ`}</div><div class="trows">`+Q.map(q=>mqRowHTML(q,rk)).join("")+`</div>`;}
+    h+=`<div class="tsum">${OSU?`${Q.length} สถานีในรอบนี้ · แตะเพื่อไปสถานีนั้น`:`${Q.length} ข้อ · ${Q.every(q=>q.mst)?"แตะเลขข้อเพื่อเริ่มทำ":"แตะเลขข้อหรือ Part เพื่อเริ่มทำ"}`}</div><div class="trows">`+Q.map(q=>mqRowHTML(q,rk)).join("")+`</div>`;}
   h+=`</div>`;$("main").innerHTML=h;
   {const nb=$("mqNext");if(nb)nb.onclick=()=>{const nx=mqNextTodo(Q0);if(nx)mqOpen(nx.uid,undefined,"service");};}
   {const qi=$("mqQ"),qn=$("mqQn");if(qn)qn.textContent=QT.length?`พบ ${Q.length}/${Q0.length} ข้อ`:"";
@@ -1795,6 +1823,7 @@ function mqRList(){const v=mqS().v,rk=v.r||"service",L=mqL(),T=mqTopics();
   {const tw=$("tgWrap"),g=mqRTg(rk);if(tw&&g)tgWire(tw,g,()=>{mqVset({});save();mqRList();});}
   if(OSU)osUnitWire(v);
   document.querySelectorAll("[data-mtag]").forEach(b=>b.onclick=()=>{const k=b.dataset.mtag,a=v.tags;const i=a.indexOf(k);if(i>=0)a.splice(i,1);else a.push(k);mqVset({});save();mqRList();});
+  document.querySelectorAll("[data-mxt]").forEach(b=>b.onclick=()=>{const k=b.dataset.mxt,S=mqXSel(rk);if(!k)S.length=0;else{const i=S.indexOf(k);if(i>=0)S.splice(i,1);else S.push(k);}mqVset({});save();mqRList();});
   document.querySelectorAll("[data-msty]").forEach(b=>b.onclick=()=>{mqVset({style:b.dataset.msty});save();mqRList();});
   document.querySelectorAll("[data-mset]").forEach(b=>b.onclick=()=>{const k=b.dataset.mset;let sel=v.set==="all"?[]:v.set.split("|");if(k==="all")sel=[];else if(sel.includes(k))sel=sel.filter(x=>x!==k);else sel.push(k);mqVset({set:sel.length?sel.join("|"):"all"});save();mqRList();});
   document.querySelectorAll("[data-mst]").forEach(b=>b.onclick=()=>{mqVset({status:b.dataset.mst});save();mqRList();});
@@ -1813,6 +1842,7 @@ function mqSheet(){const v=mqS().v,rk=v.r||"service",L=mqL(),c=mqCur(),cur=c?{u:
     const inS=L.filter(q=>v.set==="all"||sel.includes(mqSK(q))),secs=mqSecs(inS),ss=v.sec==="all"?[]:v.sec.split("|").filter(x=>secs.includes(x));
     if(cc&&secs.length){cc.innerHTML=[["all",ss.length?`ทุกพาร์ท (เลือก ${ss.length})`:"ทุกพาร์ท"]].concat(secs.map(x=>[x,x])).map(([k,n])=>`<button class="chip" type="button" data-smp="${esc(k)}" aria-pressed="${k==="all"?!ss.length:ss.includes(k)}">${esc(n)}<span class="cnt">${k==="all"?"":inS.filter(q=>mqSecG(q)===k).length}</span></button>`).join("");cc.hidden=false;}
     stc.innerHTML=[["all","ทั้งหมด"],["todo","ยังไม่ทำ"],["notfull","ยังไม่ได้เต็ม"],["star","★ ติดดาว"],["note","📝 มีโน้ต"]].map(([k,n])=>`<button class="chip" type="button" data-smt="${k}" aria-pressed="${v.status===k}">${n}</button>`).join("");}
+  if(["service","unit","staff","advisor"].includes(rk)&&mqXT().length&&mqXSel(rk).length){stc.insertAdjacentHTML("beforeend",`<button class="chip" type="button" id="mqXClr" aria-pressed="true">แบบข้อ: ${mqXSel(rk).map(k=>esc(mqXN(k))).join(", ")} ✕</button>`);}
   let Q0=rk==="grand"?v.gl.map(u=>L.find(x=>x.uid===u)).filter(Boolean):mqList(rk);
   /* every other round's answer sheet gets the Service sheet's pickers too — sets, parts, status (user 18 Nov 2026, ทวทว); filters the sheet only, kept per round */
   if(!SV&&Q0.length){const F=(v.shf||(v.shf={}))[rk]||(v.shf[rk]={set:"all",sec:"all",status:"all"}),SK=q=>mqSK(q)||"อื่นๆ (โจทย์ AI)",sets=[...new Set(Q0.map(SK))];
@@ -1825,6 +1855,7 @@ function mqSheet(){const v=mqS().v,rk=v.r||"service",L=mqL(),c=mqCur(),cur=c?{u:
     if(cc)cc.querySelectorAll("[data-smp2]").forEach(b=>b.onclick=()=>{F.sec=tg(ss.length?ss.join("|"):"all",b.dataset.smp2);save();mqSheet();});
     stc.querySelectorAll("[data-smt2]").forEach(b=>b.onclick=()=>{F.status=b.dataset.smt2;save();mqSheet();});
     Q0=inS.filter(q=>(!ss.length||ss.includes(mqSecG(q)))&&mqPass(q,F.status||"all"));}
+  {const b=$("mqXClr");if(b)b.onclick=()=>{mqXSel(rk).length=0;mqVset({});save();mqSheet();};}
   const T=srchTerms(sheetQ),Q=T.length?Q0.filter(q=>srchHit(mqSearchText(q),T)):Q0;sheetQPaint(Q.length,Q0.length);
   {const D=Q0.filter(q=>mqCaseDone(q)),S=D.map(mqScore).filter(x=>x&&x.tot),full=S.filter(x=>x.perfect).length,avg=S.length?Math.round(S.reduce((a,x)=>a+x.got/x.tot,0)/S.length*100):null;
     $("sDone").textContent=`${D.length}/${Q0.length}`;$("sRight").textContent=full;$("sPct").textContent=avg===null?"–":avg+"%";}
@@ -1839,7 +1870,7 @@ function mqSheet(){const v=mqS().v,rk=v.r||"service",L=mqL(),c=mqCur(),cur=c?{u:
   if(typeof paintSync==="function")paintSync();}
 /* Service round: always the FIRST case not yet finished in the chosen sets/parts, in list order, wherever you were last (user 14 Nov 2026, every ward, every site); opens at its first Part not yet sent */
 function mqNextTodo(Q){if(!Q||!Q.length)return null;return Q.find(q=>!mqCaseDone(q))||null;}
-function mqOpen(u,pi,rk){const v=mqS().v;rk=rk||v.r||"service";const q=mqFindU(u);if(!q)return;if(rk==="morning"){const d=mornDayOf(u,v.mday);if(d){v.mday=d;if(mqIsOS())osMornFresh(q,d);}}
+function mqOpen(u,pi,rk){const v=mqS().v;rk=rk||v.r||"service";const q=mqFindU(u);if(!q)return;if(rk==="morning"){const d=mornDayOf(u,v.mday);if(d){v.mday=d;if(mSetOn(mqKind()))osMornFresh(q,d);}}
   mqVset({u,r:rk,ctx:rk==="unit"&&!mqIsOS()?"topic":"set"});if(pi===undefined||!mqViewable(q,pi))pi=mqDefPart(q);v.pi=pi;save();if(view==="mq"){mqTStop();mqView();scrollTo(0,0);}else go(ward+"/mq");}
 function mqGrandNext(fromHome){const v=mqS().v,L=mqL();if(!L.length){toast("ยังไม่มีข้อ MEQ");return;}const cur=v.r==="grand"?v.u:null;
   let pool=L.filter(q=>!mqCaseDone(q)&&q.uid!==cur);if(!pool.length)pool=L.filter(q=>q.uid!==cur);if(!pool.length)pool=L;
@@ -1848,7 +1879,7 @@ function mqStep(d){const c=mqCur();if(!c)return;const {q,pi}=c,v=mqS().v;
   if(mqTM()){const TP=mqTParts(q),k=TP.indexOf(pi);if(d>0&&k>=0&&k<TP.length-1)return mqOpen(q.uid,TP[k+1],"unit");if(d<0&&k>0)return mqOpen(q.uid,TP[k-1],"unit");}
   else{if(d>0&&pi<q.parts.length-1&&pi<mqPs(q))return mqOpen(q.uid,pi+1,v.r);if(d<0&&pi>0)return mqOpen(q.uid,pi-1,v.r);}
   /* 15 Dec 2026 (ทวทว): after going back, ถัดไป walks forward through the questions already drawn — a new random one only from the last */
-  if(v.r==="grand"){const i=v.gl.indexOf(q.uid);if(d>0)return i>=0&&i<v.gl.length-1?mqOpen(v.gl[i+1],undefined,"grand"):mqGrandNext(false);if(i>0)return mqOpen(v.gl[i-1],undefined,"grand");return;}
+  if(v.r==="grand"){const i=v.gl.indexOf(q.uid);if(d>0)return i>=0&&i<v.gl.length-1?mqOpen(v.gl[i+1],undefined,"grand"):mqGrandNext(false);if(i>0)return mqOpen(v.gl[i-1],undefined,"grand");toast("ข้อแรกของรอบนี้แล้ว");return;}
   if(v.r==="spc"&&d>0){const Q=mqList();if(Q.indexOf(q)===Q.length-1)return osSpcNext();}
   const Q=mqList(),i=Q.indexOf(q);let t;if(i>=0)t=Q[i+d];else t=d>0?Q.find(x=>x.n>q.n):[...Q].reverse().find(x=>x.n<q.n);
   if(!t){toast(d>0?"ข้อสุดท้ายในรายการแล้ว":"ข้อแรกในรายการแล้ว");return;}mqOpen(t.uid,d<0&&!mqTM()?mqDefPart(t):undefined,v.r);}
@@ -1857,34 +1888,34 @@ function mqView(){const c=mqCur();if(!c){go(ward);return;}const {q}=c;mqVisTouch
   rsVisit(P_(),v,["mq"+mqKind(),"pg:mqnext"+mqKind()]);
   const part=q.parts[pi],pDone=mqPDone(q,pi),SUBS=tm?mqTsubs(q,pi):part.subs,TP=tm?mqTParts(q):null,ans=mqAnswering(),gl=mqGL(q,pi);
   const Q=v.r==="grand"?v.gl.map(u=>mqL().find(x=>x.uid===u)).filter(Boolean):mqList(),k=Q.indexOf(q);
-  let h=`<div class="mqv"><div class="mtbar"><a class="back" href="#/${esc(ward)}${v.r==="grand"||v.r==="morning"?"":v.r==="mhday"?"/mhist":v.r==="spc"?"/osspc":v.r==="hyset"||(typeof hsRetTo==="function"&&hsRetTo(P_().type))?"/mqhy":"/mqr"}">← ${v.r==="grand"||v.r==="morning"?"หน้าวอร์ด":v.r==="mhday"?"ประวัติรายวัน":v.r==="spc"?"Specialty round":v.r==="hyset"||(typeof hsRetTo==="function"&&hsRetTo(P_().type))?"สรุป High-yield":"รายการข้อ"}</a><span class="tsel">${esc(MQ_RN(v.r))}${(()=>{const d=v.r==="morning"?(typeof q.mday==="string"&&/^\d{4}-/.test(q.mday)?q.mday:v.mday||mDay()):v.r==="mhday"?v.mhday:"";return d?" · ชุดวัน "+esc(dayTH(d)):"";})()}${tm?" · หัวข้อ: "+esc(v.tags.map(mqTN).join(", ")):""}</span><span class="tcnt">${k>=0?`${k+1}/${Q.length}`:""}</span></div>`;
-  const qN=mqNum(q);h+=`<div class="qhead"><div class="qnum${qN.length>4?" long":""}"><small>${q.mday?"เคสประจำวัน":"ข้อ"}</small>${esc(qN)}</div><div class="fields">${q.mday?"":`<span class="field"><b>${esc(CFG.setLabel||"ชุด")}</b>${esc(q.set)}</span>`}${q.ro?`<span class="field"><b>${esc(CFG.roLabel||"Ro")}</b>${esc(q.ro)}</span>`:""}<span class="field case-tag"><b>${mqKN()}</b>${mqIsOS()?`${esc(mqTN(q.topic||"")||"")} · ${q.proc?"หัตถการ (มีอาจารย์)":q.ex?"มีอาจารย์":"ไม่มีอาจารย์"} · ${q.subs.length} ข้อย่อย`:q.sa?"short answer":`case · ${q.subs.length} Part`}</span></div>`;
-  h+=`<div class="qtools">${(!mqCaseDone(q)||ans)&&!mqIsOS()?`<span class="timer" id="mqTimer"></span>`:""}${ans&&!mqIsOS()?`<button class="tbtn${mqPaused()?" on":""}" id="mqPause" type="button">${mqPaused()?"▶ เดินต่อ":"⏸ หยุดเวลา"}</button><button class="tbtn" id="mqTRes" type="button">↺ เริ่มจับเวลาใหม่</button>`:""}<button class="starbtn" id="mqStar" aria-pressed="${mqStar(q)}" title="ติดดาวไว้ทบทวน">${mqStar(q)?"★":"☆"}</button></div></div>`;
+  let h=`<div class="mqv"><div class="mtbar"><a class="back" href="#/${esc(ward)}${v.r==="grand"||v.r==="morning"?"":v.r==="mhday"?"/mhist":v.r==="spc"?"/osspc":v.r==="hyset"||(typeof hsRetTo==="function"&&hsRetTo(P_().type))?"/mqhy":"/mqr"}">← ${v.r==="grand"||v.r==="morning"?"หน้าวอร์ด":v.r==="mhday"?"ประวัติรายวัน":v.r==="spc"?"Specialty round":v.r==="hyset"||(typeof hsRetTo==="function"&&hsRetTo(P_().type))?"สรุป High-yield":"รายการข้อ"}</a><span class="tsel">${esc(MQ_RN(v.r))}${(()=>{const d=v.r==="morning"?(typeof q.mday==="string"&&/^\d{4}-/.test(q.mday)?q.mday:v.mday||mDay()):v.r==="mhday"?v.mhday:"";return d?" · ชุดวัน "+esc(dayTH(d)):"";})()}${tm?" · หัวข้อ: "+esc(v.tags.map(mqTN).concat(((v.xf||{}).unit||[]).map(mqXN)).join(", ")):""}</span><span class="tcnt">${k>=0?`${k+1}/${Q.length}`:""}</span></div>`;
+  const qN=mqNum(q);h+=`<div class="qhead"><div class="qnum${qN.length>4?" long":""}"><small>${q.mday?"เคสประจำวัน":"ข้อ"}</small>${esc(qN)}</div><div class="fields">${q.mday?"":`<span class="field"><b>${esc(CFG.setLabel||"ชุด")}</b>${esc(q.set)}</span>`}${q.ro?`<span class="field"><b>${esc(CFG.roLabel||"Ro")}</b>${esc(q.ro)}</span>`:""}<span class="field case-tag"><b>${mqKN()}</b>${mqIsOS()?`${esc(mqTN(q.topic||"")||"")} · ${q.proc?"หัตถการ (มีอาจารย์)":q.ex?"มีอาจารย์":"ไม่มีอาจารย์"} · ${q.subs.length} ข้อย่อย`:q.mst?`short answer · ${q.subs.length} ข้อย่อย`:q.sa?"short answer":`case · ${q.subs.length} Part`}</span></div>`;
+  h+=`<div class="qtools">${(!mqCaseDone(q)||ans)&&!mqIsOS()?`<span class="timer" id="mqTimer"></span>`:""}${ans&&!mqIsOS()?`<button class="tbtn${mqPaused()?" on":""}" id="mqPause" type="button">${mqPaused()?"▶ เดินต่อ":"⏸ หยุดเวลา"}</button><button class="tbtn" id="mqTRes" type="button">↺ เริ่มจับเวลาใหม่</button>`:""}<button class="starbtn" id="mqStar" aria-pressed="${mqStar(q)}" title="ติดดาวไว้ทบทวน">${mqStar(q)?"★":"☆"}</button></div></div>`+mqTagRow(q);
   if(tm){if(TP.length>1)h+=`<div class="psteps">${TP.map(j=>{const d=mqTDone(q,j);return `<button class="pstep ${d?"done":"open"}${j===pi?" on":""}" data-mpart="${j}">${d?"✓ ":""}${mqGL(q,j)}</button>`;}).join("")}</div>`;}
   else if(NP>1)h+=`<div class="psteps">${q.parts.map((p,j)=>{const lock=j>ps;return `<button class="pstep ${j<ps?"done":j===ps?"open":"lock"}${j===pi?" on":""}" data-mpart="${j}" ${lock?'disabled title="ส่งคำตอบ Part ก่อนหน้าก่อน"':""}>${lock?"🔒 ":j<ps?"✓ ":""}${mqGL(q,j)}</button>`;}).join("")}</div>`;
   if(mqCaseDone(q))h+=myNoteTop(q);   /* 📝 my after-answer note above the question — only once the whole case has been answered (user 28 Oct 2026) */
-  if(!q.sa){h+=`<section class="case${pi>0?" old":""}"><div class="case-lab">${q.mday?"เคสประจำวัน":"ข้อ"} ${esc(mqNum(q))}${pi>0?' <span class="oldtag">ข้อมูลเดิม</span>':""}</div><div class="stem">${q.stem}</div>${mqIsOS()?osPicBlock(q,false):mqImgs(q.img,q.imgNote)}${q.gray?grayBox(q.gray,q.uid+"|c","",mqKind()):""}</section>`;
+  if(!q.sa){h+=`<section class="case${pi>0?" old":""}"><div class="case-lab">${q.mday?"เคสประจำวัน":"ข้อ"} ${esc(mqNum(q))}${pi>0?' <span class="oldtag">ข้อมูลเดิม</span>':""}</div><div class="stem">${q.stem}</div>${mqStn(q)?osPicBlock(q,false):mqImgs(q.img,q.imgNote)}${q.gray?grayBox(q.gray,q.uid+"|c","",mqKind()):""}</section>`;
     const prev=q.parts.slice(0,pi).filter(p=>p.info||p.img);
     if(prev.length)h+=`<details class="prev old" open><summary>ข้อมูลเพิ่มเติมจาก Part ก่อนหน้า <span class="oldtag">ข้อมูลเดิม</span></summary>${prev.map(p=>`<div class="pinfo"><span class="pn">${esc(mqGL(q,p.i).replace("Part ","P"))}</span><div>${p.info?`<div>${p.info}</div>`:""}${p.info&&(p.igray||p.gray)?grayBox(p.igray||p.gray,q.uid+"|i"+p.i,"",mqKind()):""}${mqImgs(p.img,p.imgNote)}</div></div>`).join("")}</details>`;}
   const pm=SUBS.reduce((a,s)=>a+mqMk(s),0);
-  h+=`<section class="part"><div class="part-h"><span class="pnum">${q.sa?"คำถาม":mqIsOS()?"ข้อย่อย":esc(gl)}</span><span class="mk">${pm} คะแนน</span>${pDone&&!mqReoIds(q,pi).length&&r.pt&&r.pt[pi]?`<span class="ptime">⏱ ใช้เวลา ${mqFmt(r.pt[pi])}</span>`:""}</div>`;
+  h+=`<section class="part"><div class="part-h"><span class="pnum">${q.sa?"คำถาม":mqStn(q)?"ข้อย่อย":esc(gl)}</span><span class="mk">${pm} คะแนน</span>${pDone&&!mqReoIds(q,pi).length&&r.pt&&r.pt[pi]?`<span class="ptime">⏱ ใช้เวลา ${mqFmt(r.pt[pi])}</span>`:""}</div>`;
   /* Thai wording from the AC file sits under the English text it translates, like the case box: igray under the new information, sub gray under each Part's question (an old-style part.gray goes under the info, or under the first question) */
   const pg=part.igray||(part.info?part.gray:"");
   if(part.info)h+=`<div class="pinfo-cur"><span class="newtag">ข้อมูลใหม่</span>${part.info}${pg?grayBox(pg,q.uid+"|i"+pi,"",mqKind()):""}</div>`;
   h+=mqImgs(part.img,part.imgNote);
-  SUBS.forEach(s=>{const i=s._i,sn=q.sa||mqIsOS()?"":"Part "+(i+1),t=(r.t&&r.t[i])||"";
+  SUBS.forEach(s=>{const i=s._i,sn=q.sa||mqStn(q)?"":"Part "+(i+1),t=(r.t&&r.t[i])||"";
     h+=`<div class="subq" id="mqs${i}"><div class="sh">${sn?`<span class="sn">${sn}</span>`:""}<div class="sq">${q.sa?q.stem:s.q}</div><span class="mk">${mqMk(s)} คะแนน</span></div>`;
-    if(tm&&(s.tags||[]).length)h+=`<div class="ttags">${s.tags.map(x=>`<span class="ttag${v.tags.includes(x)?" on":""}">${esc(mqTN(x))}</span>`).join("")}</div>`;
+    if(tm&&!q.mst&&(s.tags||[]).length)h+=`<div class="ttags">${s.tags.map(x=>`<span class="ttag${v.tags.includes(x)?" on":""}">${esc(mqTN(x))}</span>`).join("")}</div>`;
     h+=mqImgs(s.img,s.imgNote);{const sg=q.sa?q.gray:(s.gray||(!part.info&&part.gray&&s===SUBS[0]?part.gray:""));if(sg)h+=grayBox(sg,q.uid+"|s"+i,"sgray",mqKind());}
     if(!mqSubDone(q,s,r)){h+=`<textarea class="ans" id="mqa${i}" data-i="${i}" rows="3" placeholder="พิมพ์คำตอบ${sn?" "+sn:""} (ไม่บังคับ)">${esc(t)}</textarea>`;
       if(mqReo(r,i))h+=`<div class="actions sact"><button class="btn primary" type="button" data-mssub="${i}">ส่งคำตอบ & ดูเฉลย${sn?" "+sn:""}</button><span class="hint">กำลังทำข้อนี้ใหม่</span></div>`;}
     else h+=mqDoneSub(q,pi,s,r,t);
     h+=`</div>`;});
-  if(!pDone)h+=`<div class="actions"><button class="btn primary" id="mqSubmit" type="button">ส่งคำตอบ & ดูเฉลย${q.sa?"":" "+esc(gl)}</button><span class="hint">พิมพ์หรือไม่พิมพ์ก็ได้ · ${mqIsOS()?"Enter = ส่งทั้งหมด (Shift+Enter ขึ้นบรรทัดใหม่)":"Ctrl/⌘+Enter"}${!tm&&pi<NP-1?` · ส่งแล้วจึงเปิด ${esc(mqGL(q,pi+1))}`:""}</span></div>`;
+  if(!pDone)h+=`<div class="actions"><button class="btn primary" id="mqSubmit" type="button">ส่งคำตอบ & ดูเฉลย${q.sa?"":" "+esc(gl)}</button><span class="hint">พิมพ์หรือไม่พิมพ์ก็ได้ · ${mqStn(q)?"Enter = ส่งทั้งหมด (Shift+Enter ขึ้นบรรทัดใหม่)":"Ctrl/⌘+Enter"}${!tm&&pi<NP-1?` · ส่งแล้วจึงเปิด ${esc(mqGL(q,pi+1))}`:""}</span><span class="hint oskeys">⌨ ← → เปลี่ยน${mqIsOS()?"สถานี":"ข้อ"}</span></div>`;
   else{const sc=mqScoreOf(SUBS,r);h+=`<div class="pverdict">`;
-    if(sc.all){const p=Math.round(sc.got/sc.tot*100);h+=`<span class="pscore" style="color:${mqPct(p)}">${q.sa?"ได้":esc(gl)+":"} ${+sc.got.toFixed(1)}/${sc.tot} คะแนน</span>`;}else h+=`<span class="hint">ให้คะแนนตัวเองแล้ว ${sc.graded}/${sc.n} Part</span>`;
+    if(sc.all){const p=Math.round(sc.got/sc.tot*100);h+=`<span class="pscore" style="color:${mqPct(p)}">${q.sa?"ได้":esc(gl)+":"} ${+sc.got.toFixed(1)}/${sc.tot} คะแนน</span>`;}else h+=`<span class="hint">ให้คะแนนตัวเองแล้ว ${sc.graded}/${sc.n} ${mqStn(q)?"ข้อย่อย":"Part"}</span>`;
     const RI=mqReoIds(q,pi);if(RI.length>1)h+=`<button class="btn primary" id="mqSubReo" type="button">ส่งคำตอบข้อที่ทำใหม่ทั้งหมด (${RI.length})</button>`;
-    if(mqIsOS()&&!RI.length)h+=`<span class="hint oskeys">⌨ ← → เปลี่ยนสถานี</span>`;
+    if(!RI.length)h+=`<span class="hint oskeys">⌨ ← → เปลี่ยน${mqIsOS()?"สถานี":"ข้อ"}</span>`;
     h+=`<button class="link predo" id="mqRedoPart" type="button">↺ ทำ${q.sa?"ข้อนี้":" "+esc(gl)} ใหม่</button>`;
     const typed=SUBS.filter(x=>!mqReo(r,x._i)&&((r.t&&r.t[x._i])||"").trim());if(typed.length&&mqAiAvail()){const kk=q.uid+"#"+pi;h+=MQAI.busy[kk]?`<span class="hint">⏳ AI กำลังอ่านคำตอบ…</span>`:`<button class="link ailink" id="mqAi" type="button">🤖 ${typed.every(x=>r.ai&&r.ai[x._i])?"ให้ AI ประเมินใหม่":"ให้ AI ประเมินคำตอบ"}</button>`;}
     if(mqClOK()&&typed.length)h+=`<button class="link ailink" id="mqToCl" type="button">🤖 ให้ Claude ตรวจ (เปิดใน Claude ↗)</button>`;
@@ -1896,7 +1927,7 @@ function mqView(){const c=mqCur();if(!c){go(ward);return;}const {q}=c;mqVisTouch
   h+=`</section></div>`;
   {const done=Q.filter(x=>mqCaseDone(x)).length;$("pos").textContent=k>=0?`${k+1} / ${Q.length}`:"";$("count").textContent=`${done}/${Q.length}`;$("prog").style.width=(Q.length?done/Q.length*100:0)+"%";
     $("prev").textContent="ก่อนหน้า";$("next").textContent=v.r==="grand"?(k>=0&&k<Q.length-1?"ถัดไป":"สุ่มข้อถัดไป"):v.r==="spc"&&k===Q.length-1?"สร้างสถานีถัดไป":"ถัดไป";$("prev").disabled=false;$("next").disabled=false;$("next").classList.toggle("primary",pDone);$("next").classList.toggle("ghost",!pDone);}
-  $("main").innerHTML=h;mqBindView(q,pi);if(mqIsOS())osPicWire(q,()=>{const c2=mqCur();if(c2&&c2.q.uid===q.uid)mqView();});mqTStart();mqTPaint();
+  $("main").innerHTML=h;mqBindView(q,pi);if(mqStn(q))osPicWire(q,()=>{const c2=mqCur();if(c2&&c2.q.uid===q.uid)mqView();});mqTStart();mqTPaint();
   if(pDone&&mqAiAvail()&&HAS_CLAUDE()){const kk=q.uid+"#"+pi;if(!MQAI.auto)MQAI.auto={};if(!MQAI.auto[kk]&&SUBS.some(x=>!mqReo(r,x._i)&&((r.t&&r.t[x._i])||"").trim()&&!(r.ai&&r.ai[x._i]))){MQAI.auto[kk]=1;setTimeout(()=>mqAiRun(q,pi,false),0);}}}
 function mqDoneSub(q,pi,s,r,t){const i=s._i,typed=!!t.trim(),ai=(r.ai&&r.ai[i])||null,kk=q.uid+"#"+pi,sg=mqSug(s,r);let h="";
   h+=`<div class="mmine-lab">คำตอบของฉัน <span>· ส่งแล้ว</span></div><textarea class="ans ro" readonly rows="3" placeholder="— ไม่ได้พิมพ์คำตอบ —">${esc(t)}</textarea><div class="sbody">`;
@@ -1920,7 +1951,7 @@ function mqDoneSub(q,pi,s,r,t){const i=s._i,typed=!!t.trim(),ai=(r.ai&&r.ai[i])|
     const vv=Array.isArray(c[j])?c[j]:[],need=p.need||1;
     return hd+`<li class="pgrp"><div class="pgl">${p.label?p.label+" ":""}<span class="alt">${s.lim?`โจทย์ให้ตอบ ${s.lim} อย่าง — นับเฉพาะ ${s.lim} อย่างแรกที่ตอบ ถูก ${need} อย่างจากนี้ได้เต็ม`:need===1?"เลือกอย่างใดอย่างหนึ่งก็ถูก":`ตอบ ${need} อย่างจากนี้ก็ได้เต็ม`}</span>${ct}</div><ul>${p.any.map((a,m)=>`<li><label><input type="checkbox" data-ms="${i}" data-mp="${j}" data-mk="${m}" ${vv[m]?"checked":""}><span>${a}</span></label></li>`).join("")}</ul></li>`;}).join("")}</ul>`;
     if(c.length)h+=mqCritWarn(s,c);
-    if(mqIsOS()){const f=mqFrac(s,r),sc=mqPtsScore(s,c.length?c:[]);h+=`<div class="oschk">Checklist ได้ <b>${sc.got}/${sc.tot}</b> ประเด็น${f!==null?` · ข้อย่อยนี้ได้ <b>${+(mqMk(s)*f).toFixed(1)}/${mqMk(s)}</b> คะแนน${r.gm&&r.gm[i]?" (เลือกคะแนนเอง)":""}`:""}</div>`;}}
+    if(mqStn(q)){const f=mqFrac(s,r),sc=mqPtsScore(s,c.length?c:[]);h+=`<div class="oschk">Checklist ได้ <b>${sc.got}/${sc.tot}</b> ประเด็น${f!==null?` · ข้อย่อยนี้ได้ <b>${+(mqMk(s)*f).toFixed(1)}/${mqMk(s)}</b> คะแนน${r.gm&&r.gm[i]?" (เลือกคะแนนเอง)":""}`:""}</div>`;}}
   h+=`</div>`+mqKeyWarn(s);
   const KL=[].concat(s.kimg||[]).filter(x=>IMGS[x]);
   if(s.key||KL.length)h+=`<div class="filekey"><span class="lab">เฉลยในไฟล์ (ของรุ่นพี่)</span>${s.key?`<div class="fk">${s.key}</div>`:""}${KL.length?`<div class="kimg">${KL.map(x=>imgHTML(x,"เฉลยจากไฟล์",1)).join("")}</div>`:""}</div>`;
@@ -1941,7 +1972,7 @@ function mqExplain(q,r){const tm=mqTM(),S=tm?q.subs.filter(s=>mqTmatch(s)&&mqSub
   const sec=(t,b,cls)=>b?`<div class="sec ${cls||""}"><h3>${t}</h3>${b}</div>`:"";
   h+=sec("ประเด็นสำคัญของข้อนี้",q.interp?`<p>${q.interp}</p>`:"");
   h+=sec("แนวคิด / ลำดับการคิดทั้งเคส",q.approach?`<div>${mqRich(q.approach)}</div>`:"");
-  h+=sec("ข้อความในไฟล์ (recall)",mqIsOS()&&q.gray?`<div class="box">${esc(q.gray)}</div>`:"","notes");
+  h+=sec("ข้อความในไฟล์ (recall)",mqStn(q)&&q.gray?`<div class="box">${esc(q.gray)}</div>`:"","notes");
   h+=sec("บทผู้ป่วยจำลอง / ผลตรวจที่ผู้คุมบอก",q.sp?`<div class="box">${q.sp}</div>`:"","notes");
   h+=sec("ระวังกับดัก",q.trap?`<div class="box">${q.trap}</div>`:"","trap");
   h+=sec("สรุปความรู้จากข้อนี้",(q.summary||[]).length?`<ul>${q.summary.map(s=>`<li>${s}</li>`).join("")}</ul>`:"");
@@ -1967,7 +1998,7 @@ function mqSubmitReo(q,pi,ids){if(!ids.length)return;mqTStop();const x=mqEns(q);
 async function mqRedoSub(q,pi,i){if(!await uiAsk("ทำข้อนี้ใหม่? คำตอบ ติ๊ก และคะแนนของข้อนี้จะถูกล้าง (ข้ออื่นไม่เปลี่ยน)"))return;mqTStop();const x=mqEns(q);mqVisRedo(q,x,i);mqClearSub(x,i);x.reo=x.reo||{};x.reo[i]=1;x.sub=0;mqSave(q);mqView();
   const ta=$("mqa"+i);if(ta){ta.scrollIntoView({block:"center"});ta.focus({preventScroll:true});}}
 /* OSCE: redoing the station (ทุกข้อย่อย) = the whole station from scratch — score, summary and every key hidden again, like a new attempt (user 15 Dec 2026) */
-async function mqRedoPart(q,pi){if(mqIsOS())return mqRedoCase(q);if(!await uiAsk("ทำส่วนนี้ใหม่ทั้งหน้า? คำตอบ ติ๊ก คะแนน และเวลาของส่วนนี้จะถูกล้าง (ส่วนอื่นไม่เปลี่ยน)"))return;mqTStop();const x=mqEns(q);if(x.pz)delete x.pz[pi];x.reo=x.reo||{};
+async function mqRedoPart(q,pi){if(mqStn(q))return mqRedoCase(q);if(!await uiAsk("ทำส่วนนี้ใหม่ทั้งหน้า? คำตอบ ติ๊ก คะแนน และเวลาของส่วนนี้จะถูกล้าง (ส่วนอื่นไม่เปลี่ยน)"))return;mqTStop();const x=mqEns(q);if(x.pz)delete x.pz[pi];x.reo=x.reo||{};
   (mqTM()?mqTsubs(q,pi):q.parts[pi].subs).forEach(s=>{const was=mqSubDone(q,s,x);if(was)mqVisRedo(q,x,s._i);mqClearSub(x,s._i);if(was)x.reo[s._i]=1;});x.sub=0;x.pt=x.pt||{};x.time=Math.max(0,(x.time||0)-(x.pt[pi]||0));x.pt[pi]=0;mqSave(q);mqView();scrollTo(0,0);}
 async function mqRedoCase(q){if(!await uiAsk(mqTM()?"ล้างคำตอบและคะแนนของ Part ที่ตรงหัวข้อที่เลือกในข้อนี้ เพื่อทำใหม่?":"ล้างคำตอบ คะแนน และเวลาของข้อนี้ทั้งข้อ เพื่อทำใหม่?"))return;mqTStop();const A=mqA();
   if(mqTM()){const x=mqEns(q);x.reo=x.reo||{};q.subs.filter(mqTmatch).forEach(s=>{const was=mqSubDone(q,s,x);if(was)mqVisRedo(q,x,s._i);mqClearSub(x,s._i);if(x.sd)delete x.sd[s._i];if(was&&s._p<(x.ps||0))x.reo[s._i]=1;});x.sub=0;x.ts=now();}
@@ -1997,19 +2028,18 @@ function mqBindView(q,pi){const r=()=>mqRec(q)||{};
     if(x.g[i]===v&&x.gm[i]){delete x.g[i];delete x.gm[i];const k=x.kg&&x.kg[i];if(k&&!(x.ai&&x.ai[i]))x.g[i]=k.grade;else if(x.ai&&x.ai[i]&&x.ai[i].grade!=null)x.g[i]=x.ai[i].grade;}else{x.g[i]=v;x.gm[i]=1;}mqSave(q);mqRe();});}
 /* คีย์บอร์ดหน้าข้อ MEQ / OSCE — Ctrl/⌘+Enter = ส่งคำตอบ (ทุกชนิด)
    OSCE เพิ่ม (ผู้ใช้สั่ง 10 ธ.ค. 2026, ทวทว): Enter เฉย ๆ = ส่งคำตอบทั้งหมดที่มีของสถานีนั้นไปเลย (Shift+Enter = ขึ้นบรรทัดใหม่)
-   ← / → = สถานีก่อนหน้า / ถัดไป เหมือนปุ่มล่างและเหมือน MCQ — ใช้ได้เฉพาะเมื่อสถานีนั้นส่งแล้ว (หรือกดส่งเปล่า = ข้าม) และเห็นเฉลยแล้ว ไม่มีข้อที่กำลังทำใหม่ค้าง
-   และไม่ทำงานตอนพิมพ์อยู่ในช่องข้อความ/โน้ต หรือมีหน้าต่างเปิดทับ */
-function osKeyNavOK(){const c=mqCur();if(!c)return false;return mqPDone(c.q,c.pi)&&!mqReoIds(c.q,c.pi).length;}
+   ← / → = ข้อก่อนหน้า / ถัดไป เหมือนปุ่มล่างและเหมือน MCQ — ใช้ได้ตลอดทั้ง MEQ และ OSCE ทุก round แม้ยังไม่ส่งคำตอบ (ปลดล็อก 17 ธ.ค. 2026, ทวทว; เดิมต้องส่งก่อน → Grand round กดแล้วค้างที่ข้อใหม่)
+   ไม่ทำงานเฉพาะตอนพิมพ์อยู่ในช่องข้อความ/โน้ต หรือมีหน้าต่างเปิดทับ */
 document.addEventListener("keydown",e=>{try{if(view!=="mq")return;
   const sub=()=>{const b=$("mqSubmit")||$("mqSubReo")||document.querySelector("[data-mssub]");if(b){e.preventDefault();b.click();}};
   if(e.key==="Enter"&&(e.ctrlKey||e.metaKey)){sub();return;}
-  if(!mqIsOS()||e.altKey||e.ctrlKey||e.metaKey||e.isComposing)return;
+  const kq=(mqCur()||{}).q;if(!kq||e.altKey||e.ctrlKey||e.metaKey||e.isComposing)return;
   const tg=e.target||{},tn=tg.tagName,ed=tn==="INPUT"||tn==="TEXTAREA"||tn==="SELECT"||tg.isContentEditable;
   const dl=document.querySelector(".mqdlg:not([hidden])"),askNo=dl&&dl.querySelector("#mqNo");
   if(askNo&&(e.key==="Escape"||e.key==="ArrowRight"||e.key==="ArrowLeft")){askNo.click();if(e.key==="Escape")return;}   /* หน้าต่าง "ส่งให้ Claude ตรวจไหม?" หลังส่ง: Esc / ← → = ไม่ส่ง (แล้ว ← → ไปสถานีต่อ) */
   else if(($("overlay")&&$("overlay").classList.contains("open"))||dl)return;
-  if(e.key==="Enter"&&!e.shiftKey){if(tn==="BUTTON"||tn==="A"||tn==="SUMMARY"||(ed&&!(tn==="TEXTAREA"&&tg.classList.contains("ans"))))return;sub();return;}
-  if((e.key==="ArrowRight"||e.key==="ArrowLeft")&&!e.shiftKey&&!ed&&osKeyNavOK()){const b=$(e.key==="ArrowRight"?"next":"prev");if(b&&!b.disabled&&!$("nav").hidden){e.preventDefault();b.click();}}
+  if(e.key==="Enter"&&!e.shiftKey){if(!mqStn(kq))return;if(tn==="BUTTON"||tn==="A"||tn==="SUMMARY"||(ed&&!(tn==="TEXTAREA"&&tg.classList.contains("ans"))))return;sub();return;}
+  if((e.key==="ArrowRight"||e.key==="ArrowLeft")&&!e.shiftKey&&!ed&&!e.repeat){const b=$(e.key==="ArrowRight"?"next":"prev");if(b&&!$("nav").hidden){e.preventDefault();if(b.disabled)toast(e.key==="ArrowRight"?"ข้อสุดท้ายแล้ว":"ข้อแรกของรอบนี้แล้ว");else b.click();}}
 }catch(x){}});
 /* ---- Phase 2: high-yield toggles from MEQ old exams only ---- */
 function mqHY(){rHySum(mqKN());}   /* site/hysum.js */
@@ -2129,7 +2159,9 @@ function osNorm(q){if(q._n)return q;q._n=1;if(!Array.isArray(q.parts)||!q.parts.
   q.parts.forEach((p,pi)=>{p.i=pi;p.subs=p.subs||[];p.subs.forEach((s,k)=>{s._p=pi;s._k=k;s._i=q.subs.length;if(!(s.tags||[]).length&&q.topic)s.tags=[q.topic];q.subs.push(s);});});return q;}
 function osSt(run,u){if(!u)return null;if(run.gen&&run.gen[u]){const g=osNorm(run.gen[u]);if(!g.uid)g.uid=u;return g;}
   if(/^OSU\|/.test(u))return osUnitAll().find(q=>q.uid===u)||null;   /* Unit round stations and the viewer's Specialty stations (file group of Legendary, 22 Nov 2026) */
-  return mqL(ward,"OSCE").find(q=>q.uid===u)||osSpcQ(u)||null;}
+  return mqL(ward,"OSCE").find(q=>q.uid===u)||osSpcQ(u)||mqMoved(u);}
+/* สถานีที่ย้ายไปแท็บ MEQ แล้ว (17 ธ.ค. 2026) — ยังเปิดได้จากชุด Morning / Legendary OSCE เก่าที่เคยมีสถานีนั้น */
+const mqMoved=u=>/^OS\|/.test(u||"")&&W_().cfg.osceToMEQ?mqL(ward,"MEQ").find(q=>q.uid===u)||null:null;
 const osSlotType=(run,sl)=>{if(sl.k==="rest")return "rest";const q=osSt(run,sl.u);const t=q?{ex:!!q.ex,proc:!!q.proc}:osTopicEx(sl.topic);return t.proc?"proc":t.ex?"ex":"noex";};
 const OS_TI={noex:"📝",ex:"👨‍⚕️",proc:"🩺",rest:"☕"},OS_TT={noex:"ไม่มีอาจารย์",ex:"มีอาจารย์",proc:"หัตถการ (มีอาจารย์ ไม่มีข้อพักตามหลัง)",rest:"ข้อพัก"};
 const osA=()=>mqInitP(P_(),"OSCE")["a"+ph()];
@@ -2225,7 +2257,7 @@ function osBuild(cfg){const P=P_(),mix=cfg.mix!=="old",aiOK=mix&&osAiOK(),auto=!
 /* real exam count/time — set here when the ward has none yet (same place as the Admit · ICU · Discharge page) */
 function osSetReal(n,min){const id=W_().cfg.id,o=wOv(id);st.wcfg=st.wcfg||{};st.wcfg[id]=Object.assign({},o||{},{examOS:{n:Math.round(n),min:Math.round(min*2)/2},ts:now()});delete st.wcfg[id].reset;save();}
 /* ---- Legendary setup page (#/<ward>/osl) ---- */
-function osSetup(){const P=P_(),E=osExamCfg(),L=mqL(ward,"OSCE"),T=osTopics(),v=P.osSet=Object.assign({mode:"irl",rest:OS_REST,order:"block",topics:[],mix:"mix"},P.osSet||{});if(v.mix!=="old")v.mix="mix";
+function osSetup(){const P=P_(),E=osExamCfg(),L=mqL(ward,"OSCE"),T=osTopics(),v=P.osSet=Object.assign({mode:"irl",rest:OS_REST,order:"block",topics:[],mix:"mix"},P.osSet||{});v.topics=(v.topics||[]).filter(k=>T.some(t=>t.id===k));if(v.mix!=="old")v.mix="mix";
   if(osPrep())return osPrepView();
   const n=E?E.n:0;
   let h=`<div class="mqv osv"><div class="whead"><h1 class="h2">Legendary round · OSCE</h1><a href="#/${esc(ward)}">กลับหน้าวอร์ด</a></div>
@@ -2541,6 +2573,8 @@ function mqNormX(q,OS){if(q._nx)return q;q._nx=1;if(!Array.isArray(q.parts)||!q.
   q.parts.forEach((p,pi)=>{p.i=pi;p.subs=p.subs||[];p.subs.forEach((s,k)=>{s._p=pi;s._k=k;s._i=q.subs.length;if(OS&&!(s.tags||[]).length&&q.topic)s.tags=[q.topic];q.subs.push(s);});});
   if(q.n===undefined)q.n=0;return q;}
 const xClone=o=>JSON.parse(JSON.stringify(o));
+/* Morning round แบบ "ชุด 3 ข้อต่อวัน" = OSCE ทุกวอร์ด + MEQ ของวอร์ดที่ MEQ เป็นข้อสั้น (config mornSA, Subspe Sx — ผู้ใช้สั่ง 17 ธ.ค. 2026) · MEQ แบบเคส (mornMEQ) ยังเป็นเคสเดียวต่อวันเหมือนเดิม */
+function mSetOn(k,wid){if(k==="OSCE")return true;const W=WARDS[wid||ward];return k==="MEQ"&&!!(W&&W.cfg&&W.cfg.mornSA);}
 function mornMQOn(wid){const W=WARDS[wid||ward];return !!(W&&W.cfg&&W.cfg.mornMEQ);}
 function mornMQAll(){const W=W_();return (W&&W.MORN||[]).map(c=>{const u="MORN|"+c.day;if(!XQ[u]){const q=mqNormX(Object.assign(xClone(c),{uid:u,set:"Morning round",ro:"",orig:dayTH(c.day),file:"Morning",page:"",title:"เคส Morning round · "+dayTH(c.day)}),false);delete q.day;q.mday=c.day;XQ[u]=q;}return XQ[u];});}
 function osUnitAll(){const W=W_(),cnt={};return (W&&W.OSU||[]).map(c=>{const t=c.topic||"";cnt[t]=(cnt[t]||0)+1;const u="OSU|"+t+"|"+(c.id||cnt[t]);
@@ -2552,7 +2586,7 @@ function osSpcQ(u){const S=osSpcS(),raw=S.B[u];if(!raw)return null;const k="S"+u
 function mornMQWait(){const d=mDay(),W=W_(),nx=(W&&W.MORN||[]).filter(c=>c.day>d).sort((a,b)=>a.day<b.day?-1:1)[0];if(!nx)return "ยังไม่มีเคสใหม่ — รอเติมเคส";
   const [y,m,dd]=nx.day.split("-").map(Number),wd=["วันอาทิตย์","วันจันทร์","วันอังคาร","วันพุธ","วันพฤหัสบดี","วันศุกร์","วันเสาร์"][new Date(y,m-1,dd).getDay()];
   return `รอ${wd} ${dd} ${TH_MO[m-1]} 07:30 ${nx.no?`เริ่มเคสที่ ${nx.no}`:"— เคสถัดไป"}`;}
-function mqXFind(u){if(!u)return null;if(mqIsOS()){if(/^OSU\|/.test(u))return osUnitAll().find(q=>q.uid===u)||null;return osSpcQ(u);}
+function mqXFind(u){if(!u)return null;if(mqIsOS()){if(/^OSU\|/.test(u))return osUnitAll().find(q=>q.uid===u)||null;return osSpcQ(u)||mqMoved(u);}
   if(/^MORN\|/.test(u))return mornMQAll().find(q=>q.uid===u&&q.mday<=mDay())||null;return null;}
 function mqXAll(){if(mqIsOS())return osUnitAll().concat(osSpcS().list.map(osSpcQ).filter(Boolean));return mornMQAll().filter(q=>q.mday<=mDay());}
 const mqXAny=()=>mqXAll().length>0;
@@ -2563,14 +2597,15 @@ const xTouched=(q,kind)=>xRecs(q,kind).some(r=>q.subs.some(s=>mqSubDone(q,s,r)))
 /* ---- Morning round (MEQ / OSCE) ---- */
 const OS_MORN_N=3,OS_MORN_AC=1;
 let osMornOut=false;
-function osMorn(make){const m=mqInitP(P_(),"OSCE"),d=mDay();m.mornH=m.mornH||{};let x=m.morn;
+function osMorn(make,K){K=K||mqKind();const m=mqInitP(P_(),K),d=mDay();m.mornH=m.mornH||{};let x=m.morn;
   if(x&&x.day&&x.day!==d){m.mornH[x.day]=x;x=m.morn=null;save();}
   if(x||!make)return x;
   const used=new Set();Object.values(m.mornH).forEach(h=>(h.list||[]).forEach(u=>used.add(u)));
+  if(K==="MEQ"){const o=mqInitP(P_(),"OSCE");Object.values(o.mornH||{}).concat(o.morn||[]).forEach(h=>(h.list||[]).forEach(u=>used.add(u)));}   /* ข้อที่เคยออกใน Morning OSCE ก่อนย้ายมา MEQ ไม่ออกซ้ำ */
   /* exactly like Morning MCQ (user 14 Nov 2026): old stations already done first, then old stations not done yet · Unit stations not met yet first, then ones met before ·
      1 AC + 2 Unit, a short side topped up from the other — always 3 a day while the ward still has stations never used in Morning */
-  const fresh=q=>!used.has(q.uid),A=mqL(ward,"OSCE").filter(fresh),U=osUnitAll().filter(fresh),
-    ac=shuffle(A.filter(q=>xTouched(q,"OSCE"))).concat(shuffle(A.filter(q=>!xTouched(q,"OSCE")))),un=shuffle(U.filter(q=>!xRecs(q,"OSCE").length)).concat(shuffle(U.filter(q=>xRecs(q,"OSCE").length)));
+  const fresh=q=>!used.has(q.uid),A=mqL(ward,K).filter(fresh),U=K==="OSCE"?osUnitAll().filter(fresh):[],
+    ac=shuffle(A.filter(q=>xTouched(q,K))).concat(shuffle(A.filter(q=>!xTouched(q,K)))),un=shuffle(U.filter(q=>!xRecs(q,"OSCE").length)).concat(shuffle(U.filter(q=>xRecs(q,"OSCE").length)));
   let a=ac.slice(0,OS_MORN_AC),u=un.slice(0,OS_MORN_N-OS_MORN_AC);
   if(u.length<OS_MORN_N-OS_MORN_AC)a=ac.slice(0,OS_MORN_N-u.length);else if(a.length<OS_MORN_AC)u=un.slice(0,OS_MORN_N-a.length);
   const list=shuffle(a.concat(u)).map(q=>q.uid);
@@ -2581,29 +2616,29 @@ function mqKindDo(k,fn){const P=P_(),o=P.type;P.type=k;try{return fn();}finally{
 function mornXState(d){const out={},P=P_(),W=W_();if(!W)return out;
   const pc=(q,r)=>{const s=mqScoreOf(q.subs,r);return s.all&&s.tot?s.got/s.tot:null;},best=a=>{const v=a.filter(x=>x!=null);return v.length?Math.max(...v):null;};
   if((W.MORN||[]).some(c=>c.day===d)){const q=mornMQAll().find(x=>x.mday===d);if(q){const R=xRecs(q,"MEQ").filter(r=>mqCaseDone(q,r));out.meq={done:R.length>0,pct:best(R.map(r=>pc(q,r)))};}}
-  const m=P.osce,x=m&&(m.morn&&m.morn.day===d?m.morn:(m.mornH||{})[d]);
-  if(x&&(x.list||[]).length){const qs=mqKindDo("OSCE",()=>x.list.map(u=>mqFindU(u)).filter(Boolean)),dn=qs.filter(q=>osMDone(q,x));
+  [["OSCE","osce","os"],["MEQ","meq","meq"]].forEach(([K,pk,ok])=>{if(!mSetOn(K))return;const m=P[pk],x=m&&(m.morn&&m.morn.day===d?m.morn:(m.mornH||{})[d]);
+  if(x&&(x.list||[]).length){const qs=mqKindDo(K,()=>x.list.map(u=>mqFindU(u)).filter(Boolean)),dn=qs.filter(q=>osMDone(q,x));
     const ps=dn.map(q=>osMPct(q,x));
-    out.os={done:qs.length>0&&dn.length>=qs.length,n:dn.length,tot:qs.length,pct:dn.length>=qs.length&&ps.every(v=>v!=null)?ps.reduce((a,b)=>a+b,0)/ps.length:null};}
+    out[ok]={done:qs.length>0&&dn.length>=qs.length,n:dn.length,tot:qs.length,pct:dn.length>=qs.length&&ps.every(v=>v!=null)?ps.reduce((a,b)=>a+b,0)/ps.length:null};}});
   return out;}
 /* Morning box colours for MEQ / OSCE (per exam type): green = today's case / set done, red = not yet · gold edge = done on time · aura = ≥80% */
 function mornXFx(type){const s=mornXState(mDay())[type==="OSCE"?"os":"meq"];if(!s)return [];const c=[s.done?"mgood":"mwarn"];if(s.done)c.push("mgold");if(s.done&&s.pct!=null&&s.pct>=MX_GOOD)c.push("maura");return c;}
 /* d = the day of the set being worked on (default today) — a set opened before 07:30 keeps its own list after the day turns (bug 26 Nov 2026: started 07:28 → after 07:30 the station showed 0/0, ← greyed, "ข้อสุดท้าย")
    answers given after the day ended still go into that set, like Morning MCQ, but do not count as ทันวัน */
-function osMSet(d){const m=mqInitP(P_(),"OSCE");if(!d||d===mDay())return osMorn(false);return m.morn&&m.morn.day===d?m.morn:(m.mornH||{})[d]||null;}
-function mornXList(d){d=d||mDay();if(mqIsOS()){const x=osMSet(d);return x?x.list.map(u=>mqFindU(u)).filter(Boolean):[];}const q=mqXFind("MORN|"+d);return q?[q]:[];}
-function mornDayOf(u,pref){const t=mDay();if(mqIsOS()){const has=d=>{const x=osMSet(d);return !!x&&(x.list||[]).includes(u);};return has(t)?t:pref&&has(pref)?pref:null;}
+function osMSet(d,K){K=K||mqKind();const m=mqInitP(P_(),K);if(!d||d===mDay())return osMorn(false,K);return m.morn&&m.morn.day===d?m.morn:(m.mornH||{})[d]||null;}
+function mornXList(d){d=d||mDay();if(mSetOn(mqKind())){const x=osMSet(d);return x?x.list.map(u=>mqFindU(u)).filter(Boolean):[];}const q=mqXFind("MORN|"+d);return q?[q]:[];}
+function mornDayOf(u,pref){const t=mDay();if(mSetOn(mqKind())){const has=d=>{const x=osMSet(d);return !!x&&(x.list||[]).includes(u);};return has(t)?t:pref&&has(pref)?pref:null;}
   const m=/^MORN\|(.+)$/.exec(u||"");return m?m[1]:null;}
-function mornXBox(type){let clock=`<span class="mclock">${type==="OSCE"?"ชุดใหม่":"เคสใหม่"}ใน <b id="mClock">${hms(mNext()-now())}</b></span>`;let t;
-  if(type==="OSCE"){const x=osMorn(false);
-    if(!x){const can=mqL(ward,"OSCE").length||osUnitAll().length;t=can?"🎁 ยังไม่ได้เปิดกล่องวันนี้":"🎁 ยังไม่มีสถานีให้เปิดกล่อง — รอข้อสอบเก่า OSCE / สถานี Unit round";}
-    else{const L=mornXList(),dn=L.filter(q=>osMDone(q,x)).length;t=!dn&&!L.some(q=>osMTouched(q,x))?"เปิดกล่องแล้ว ยังไม่ได้ทำ — ทำด้วยนะ":dn<L.length?`วันนี้ทำไป ${dn}/${L.length} สถานี`:`✓ ครบ ${dn}/${L.length} สถานีแล้ว`;}}
+function mornXBox(type){const SET=mSetOn(type),UN=type==="MEQ"?"ข้อ":"สถานี";let clock=`<span class="mclock">${SET?"ชุดใหม่":"เคสใหม่"}ใน <b id="mClock">${hms(mNext()-now())}</b></span>`;let t;
+  if(SET){const x=osMorn(false,type);
+    if(!x){const can=mqL(ward,type).length||(type==="OSCE"&&osUnitAll().length);t=can?"🎁 ยังไม่ได้เปิดกล่องวันนี้":"🎁 ยังไม่มีสถานีให้เปิดกล่อง — รอข้อสอบเก่า OSCE / สถานี Unit round";}
+    else{const L=mornXList(),dn=L.filter(q=>osMDone(q,x)).length;t=!dn&&!L.some(q=>osMTouched(q,x))?"เปิดกล่องแล้ว ยังไม่ได้ทำ — ทำด้วยนะ":dn<L.length?`วันนี้ทำไป ${dn}/${L.length} ${UN}`:`✓ ครบ ${dn}/${L.length} ${UN}แล้ว`;}}
   else{const P=P_(),m=mqInitP(P,"MEQ"),d=mDay(),q=mqXFind("MORN|"+d),op=m.mopen&&m.mopen[d];
     if(!q)clock="";/* waiting for a later case: the wait text already gives the day + 07:30, the countdown would point at tomorrow */
     t=!q?mornMQWait():!op?"🎁 ยังไม่ได้เปิดกล่องวันนี้":xDone(q,"MEQ")?"✓ ทำเคสวันนี้ครบแล้ว":xTouched(q,"MEQ")?"ทำไปบางส่วน — ทำต่อให้ครบนะ":"เปิดกล่องแล้ว ยังไม่ได้ทำ — ทำด้วยนะ";}
   return `<span class="mtodo${/^✓/.test(t)?" ok":""}">${t}</span>${clock}<span class="mhist" data-mhist="1">📅 ประวัติรายวัน →</span>`;}
 function mornXStart(type){
-  if(type==="OSCE"){const x=osMorn(true);if(!x){toast(osMornOut?"Morning round ออกครบทุกสถานีในวอร์ดนี้แล้ว — ไม่มีสถานีใหม่ที่ยังไม่เคยออก":"ยังไม่มีสถานีให้ทำ — รอข้อสอบเก่า OSCE / สถานี Unit round");return;}
+  if(mSetOn(type)){const x=osMorn(true,type);if(!x){toast(type==="MEQ"?(osMornOut?"Morning round ออกครบทุกข้อในวอร์ดนี้แล้ว":"ยังไม่มีข้อ MEQ ให้ทำ"):osMornOut?"Morning round ออกครบทุกสถานีในวอร์ดนี้แล้ว — ไม่มีสถานีใหม่ที่ยังไม่เคยออก":"ยังไม่มีสถานีให้ทำ — รอข้อสอบเก่า OSCE / สถานี Unit round");return;}
     const L=mornXList(),q=L.find(z=>!osMDone(z,x))||L[0];if(!q){toast("ไม่พบสถานีของวันนี้");return;}return mqOpen(q.uid,undefined,"morning");}
   const m=mqInitP(P_(),"MEQ"),d=mDay(),q=mqXFind("MORN|"+d);if(!q){toast(mornMQWait());return;}
   m.mopen=m.mopen||{};m.mopen[d]=1;Object.keys(m.mopen).sort().slice(0,-60).forEach(k=>delete m.mopen[k]);save();mqOpen(q.uid,undefined,"morning");}
@@ -2611,20 +2646,23 @@ function mornXStart(type){
    The set draws old stations already done first, so a station's lifetime record cannot say whether it was done this morning:
    done / touched / score = a record submitted (at) or changed (ts) after the set was made (x.ts) · opening a Morning station whose record is older than the set
    starts it fresh (same as "ทำข้อนี้ใหม่" for the whole station, no question asked) so the old answers and key are not shown before answering */
-const osMRecs=(q,x)=>xRecs(q,"OSCE").filter(r=>((r.at||r.ts||0)>=((x&&x.ts)||0)));
+const osMAll=q=>xRecs(q,"OSCE").concat(xRecs(q,"MEQ"));   /* ข้อที่ย้ายจาก OSCE ไป MEQ มีบันทึกได้ทั้งสองที่ */
+const osMRecs=(q,x)=>osMAll(q).filter(r=>((r.at||r.ts||0)>=((x&&x.ts)||0)));
 const osMDone=(q,x)=>osMRecs(q,x).some(r=>mqCaseDone(q,r));
-const osMTouched=(q,x)=>xRecs(q,"OSCE").some(r=>(r.ts||0)>=((x&&x.ts)||0)&&q.subs.some(s=>mqSubDone(q,s,r)));
+const osMTouched=(q,x)=>osMAll(q).some(r=>(r.ts||0)>=((x&&x.ts)||0)&&q.subs.some(s=>mqSubDone(q,s,r)));
 function osMPct(q,x){const v=osMRecs(q,x).filter(r=>mqCaseDone(q,r)).map(r=>{const s=mqScoreOf(q.subs,r);return s.all&&s.tot?s.got/s.tot:null;}).filter(v=>v!=null);return v.length?Math.max(...v):null;}
 function osMornFresh(q,d){const x=osMSet(d);if(!x||!(x.list||[]).includes(q.uid))return;const A=mqA(),o=A[q.uid];if(!o||(o.ts||0)>=(x.ts||0))return;
   if(!q.subs.some(s=>mqSubDone(q,s,o))&&!Object.keys(o.t||{}).length)return;
   A[q.uid]={t:{},g:{},gm:{},c:{},cs:{},ps:0,sd:{},ts:now()};}
 /* the day's results kept inside the set (x.res {uid:{p,t}}) while that day is still running — the daily history shows them as "ทันวัน" (called from mornXMark on every save) */
-function osMornSnap(){const P=P_(),m=P&&P.osce,x=m&&m.morn;if(!x||x.day!==mDay()||!(x.list||[]).length)return;
-  mqKindDo("OSCE",()=>x.list.forEach(u=>{const q=mqFindU(u);if(!q||!osMDone(q,x))return;const p=osMPct(q,x),pp=p==null?null:+p.toFixed(3);x.res=x.res||{};const o=x.res[u];
+function osMornSnap(){["OSCE","MEQ"].forEach(K=>{if(mSetOn(K))osMornSnap1(K);});}
+function osMornSnap1(K){const P=P_(),m=P&&P[K==="OSCE"?"osce":"meq"],x=m&&m.morn;if(!x||x.day!==mDay()||!(x.list||[]).length)return;
+  mqKindDo(K,()=>x.list.forEach(u=>{const q=mqFindU(u);if(!q||!osMDone(q,x))return;const p=osMPct(q,x),pp=p==null?null:+p.toFixed(3);x.res=x.res||{};const o=x.res[u];
     if(!o)x.res[u]={p:pp,t:now()};else if(pp!=null&&(o.p==null||pp>o.p))o.p=pp;}));}
 /* account sync of the Morning OSCE sets (P.osce.morn + mornH) and of the opened Morning MEQ boxes (P.meq.mopen) — before 26 Nov 2026 each device kept its own set
    one set per day on every device: same list → answers joined · different lists → the one with more stations done for it, then the one made first */
-function osMornMerge(l,r){const a=mqInitP(l,"OSCE"),c=(r&&r.osce)||{};const D={};
+function osMornMerge(l,r){osMornMerge1(l,r,"OSCE","osce");osMornMerge1(l,r,"MEQ","meq");}
+function osMornMerge1(l,r,K,pk){const a=mqInitP(l,K),c=(r&&r[pk])||{};const D={};
   const prog=x=>(x.list||[]).filter(u=>[a.a1[u],a.a2[u]].some(z=>z&&(z.at||z.ts||0)>=(x.ts||0)&&(z.sub||z.ps))).length+Object.keys(x.res||{}).length;
   const pick=(x,y)=>{if(!x)return y;if(!y)return x;
     if((x.list||[]).join()===(y.list||[]).join()){const res=Object.assign({},y.res||{});for(const u in x.res||{}){const i=x.res[u],j=res[u];res[u]=!j?i:{p:i.p==null?j.p:j.p==null?i.p:Math.max(i.p,j.p),t:Math.min(i.t||9e15,j.t||9e15)};}
@@ -2633,27 +2671,27 @@ function osMornMerge(l,r){const a=mqInitP(l,"OSCE"),c=(r&&r.osce)||{};const D={}
   [a.mornH,c.mornH].forEach(H=>{for(const d in H||{}){const x=H[d];if(x&&x.day)D[x.day]=pick(D[x.day],x);}});
   [a.morn,c.morn].forEach(x=>{if(x&&x.day)D[x.day]=pick(D[x.day],x);});
   const ks=Object.keys(D).sort();if(ks.length){const last=ks[ks.length-1];a.morn=D[last];a.mornH={};ks.slice(0,-1).forEach(d=>{a.mornH[d]=D[d];});}
-  const am=mqInitP(l,"MEQ"),cm=(r&&r.meq)||{};if(cm.mopen)am.mopen=Object.assign({},cm.mopen,am.mopen||{});}
+  if(K!=="MEQ")return;const am=a,cm=(r&&r.meq)||{};if(cm.mopen)am.mopen=Object.assign({},cm.mopen,am.mopen||{});}
 /* ---- Morning round daily history of MEQ / OSCE (user 26 Nov 2026, ทวทว: "มันเป็นฟีเจอร์ก็ให้มีทุกที่") ----
    #/<ward>/mhist shows the exam type of the tab it was opened from (P.type); chips switch MCQ · MEQ · OSCE · tapping a station / case of an earlier day
    opens it in round "mhday" (its own list, back to the history) — today's set opens in the Morning round itself */
-function mhTypes(){const o=["MCQ"];if(mornMQOn())o.push("MEQ");if(mqL(ward,"OSCE").length||osUnitAll().length)o.push("OSCE");return o;}
+function mhTypes(){const o=["MCQ"];if(mornMQOn()||(mSetOn("MEQ")&&mqL(ward,"MEQ").length))o.push("MEQ");if(mqL(ward,"OSCE").length||osUnitAll().length)o.push("OSCE");return o;}
 function mhTypeBar(t){const T=mhTypes();return T.length<2?"":`<div class="tabs" role="tablist" style="margin:0 0 12px">${T.map(k=>`<button class="tab" role="tab" type="button" aria-selected="${k===t}" data-mht="${k}">Morning ${k}</button>`).join("")}</div>`;}
 function mhTypeWire(){document.querySelectorAll("[data-mht]").forEach(b=>b.onclick=()=>{P_().type=b.dataset.mht;save();mhNoJump=true;rMHist();});}
-function mhOSSets(){const m=mqInitP(P_(),"OSCE");osMorn(false);const o=Object.assign({},m.mornH||{});if(m.morn&&m.morn.day)o[m.morn.day]=m.morn;return o;}
-function mhDayList(d){if(mqIsOS()){const x=mhOSSets()[d];return x?(x.list||[]).map(u=>mqFindU(u)).filter(Boolean):[];}const q=mqXFind("MORN|"+d);return q?[q]:[];}
-function mhOpen(d,u){const today=mDay();if(d===today&&(mqIsOS()?(osMorn(false)||{}).day===d:true)){if(!mqIsOS()){const m=mqInitP(P_(),"MEQ");m.mopen=m.mopen||{};m.mopen[d]=1;}return mqOpen(u,undefined,"morning");}
+function mhOSSets(K){K=K||mqKind();const m=mqInitP(P_(),K);osMorn(false,K);const o=Object.assign({},m.mornH||{});if(m.morn&&m.morn.day)o[m.morn.day]=m.morn;return o;}
+function mhDayList(d){if(mSetOn(mqKind())){const x=mhOSSets()[d];return x?(x.list||[]).map(u=>mqFindU(u)).filter(Boolean):[];}const q=mqXFind("MORN|"+d);return q?[q]:[];}
+function mhOpen(d,u){const today=mDay();const SET=mSetOn(mqKind());if(d===today&&(SET?(osMorn(false)||{}).day===d:true)){if(!SET){const m=mqInitP(P_(),"MEQ");m.mopen=m.mopen||{};m.mopen[d]=1;}return mqOpen(u,undefined,"morning");}
   mqVset({mhday:d});mqOpen(u,undefined,"mhday");}
-function rMHistX(type){const OS=type==="OSCE",P=P_(),W=W_(),today=mDay(),rot=wRot(W.cfg),MG=mornGame(),X=P.mornX||{},pc=v=>v==null?"–":Math.round(v*100)+"%";
+function rMHistX(type){const OS=mSetOn(type),UN=type==="MEQ"?"ข้อ":"สถานี",P=P_(),W=W_(),today=mDay(),rot=wRot(W.cfg),MG=mornGame(),X=P.mornX||{},pc=v=>v==null?"–":Math.round(v*100)+"%";
   P.type=type;
-  const SETS=OS?mhOSSets():{},CASES={};if(!OS)(W.MORN||[]).forEach(c=>{CASES[c.day]=c;});
+  const SETS=OS?mhOSSets(type):{},CASES={};if(!OS)(W.MORN||[]).forEach(c=>{CASES[c.day]=c;});
   const keys=Object.keys(OS?SETS:CASES).sort(),first=keys.find(k=>k<=today)||today;
   const start=rot.start||first,end=rot.end||(!OS&&keys.length&&keys[keys.length-1]>today?keys[keys.length-1]:today);
   const days=[];for(let d=start;d<=end&&days.length<400;d=addDay(d,1))days.push(d);keys.forEach(k=>{if(!days.includes(k))days.push(k);});days.sort();
   let full=0,part=0,late=0,miss=0,nDone=0,sumP=0,nP=0;
   const rows=days.map(d=>{const fut=d>today;
     if(OS){const x=SETS[d];if(!x||fut)return {d,fut,st:fut?"future":d===today?"today0":"miss"};
-      const qs=mqKindDo("OSCE",()=>(x.list||[]).map(u=>mqFindU(u)).filter(Boolean)),res=x.res||{};
+      const qs=mqKindDo(type,()=>(x.list||[]).map(u=>mqFindU(u)).filter(Boolean)),res=x.res||{};
       const it=qs.map(q=>{const r=res[q.uid],on=d===today?osMDone(q,x):!!r,p=r&&r.p!=null?r.p:d===today&&on?osMPct(q,x):null;
         return {q,on,p,lateDone:!on&&osMDone(q,x),touch:!on&&osMTouched(q,x)};});
       const n=it.length,on=it.filter(i=>i.on).length,lt=it.filter(i=>i.lateDone).length,ps=it.filter(i=>i.on&&i.p!=null).map(i=>i.p),avg=ps.length?ps.reduce((a,b)=>a+b,0)/ps.length:null;
@@ -2666,22 +2704,22 @@ function rMHistX(type){const OS=type==="OSCE",P=P_(),W=W_(),today=mDay(),rot=wRo
     return {d,q,c,onT,dn,tc,p,st};});
   rows.forEach(r=>{if(r.d>today)return;if(r.st==="full")full++;else if(r.st==="part")part++;else if(r.st==="late")late++;else if(r.st==="miss")miss++;
     if(OS&&r.it){nDone+=r.on;r.it.forEach(i=>{if(i.on&&i.p!=null){sumP+=i.p;nP++;}});}else if(!OS&&r.q&&(r.onT||r.dn)){nDone++;if(r.p!=null){sumP+=r.p;nP++;}}});
-  const UNIT=OS?"สถานี":"เคส";
-  let h=mhTypeBar(type)+`<h1 class="h2">ประวัติ Morning round ${type}</h1><p class="sub">ทุกวันของวอร์ดนี้${rot.start?` (${dayTH(rot.start)} – ${dayTH(rot.end||end)})`:""} · วันนับตั้งแต่ 07:30 ถึง 07:29 ของวันถัดไป · ${OS?"วันละ 3 สถานี · แตะวันที่เพื่อดูสถานีของวันนั้น แล้วแตะสถานีเพื่อเปิดดูคำตอบ/เฉลย":"วันละ 1 เคส · แตะวันที่แล้วแตะเคสเพื่อเปิดดูคำตอบ/เฉลย"} · "ทันวัน" = ทำเสร็จภายในวันนั้น · เรียงจากวันแรกลงมา เปิดหน้ามาจะเลื่อนไปที่วันนี้ให้</p>`;
+  const UNIT=OS?UN:"เคส";
+  let h=mhTypeBar(type)+`<h1 class="h2">ประวัติ Morning round ${type}</h1><p class="sub">ทุกวันของวอร์ดนี้${rot.start?` (${dayTH(rot.start)} – ${dayTH(rot.end||end)})`:""} · วันนับตั้งแต่ 07:30 ถึง 07:29 ของวันถัดไป · ${OS?`วันละ 3 ${UN} · แตะวันที่เพื่อดู${UN}ของวันนั้น แล้วแตะ${UN}เพื่อเปิดดูคำตอบ/เฉลย`:"วันละ 1 เคส · แตะวันที่แล้วแตะเคสเพื่อเปิดดูคำตอบ/เฉลย"} · "ทันวัน" = ทำเสร็จภายในวันนั้น · เรียงจากวันแรกลงมา เปิดหน้ามาจะเลื่อนไปที่วันนี้ให้</p>`;
   h+=`<div class="card mhsum"><div><b>${full}</b><span>${OS?"วันที่ทำครบทันวัน":"เคสที่ทำครบทันวัน"}</span></div><div><b>${OS?part:late}</b><span>${OS?"ทำไม่ครบ":"ทำภายหลัง"}</span></div><div><b class="${miss?"bad":""}">${miss}</b><span>ไม่ได้ทำ</span></div><div><b>${nDone}</b><span>${UNIT}ที่ทำทันวัน</span></div><div><b>${nP?Math.round(sumP/nP*100)+"%":"–"}</b><span>คะแนนเฉลี่ย</span></div><div><b>🔥 ${MG.fire}</b><span>ไฟติดกัน (ใช้ร่วม MCQ · MEQ · OSCE)</span></div><div><b>🏅 ${MG.medals}</b><span>วันที่ได้เหรียญ</span></div></div>`;
   h+=`<p class="hint" style="margin:6px 0 10px">ผ่านมาแล้ว ${rows.filter(r=>r.d<=today).length} จาก ${rows.length} วัน${HAS_CLAUDE()?" · ประวัตินี้เก็บแยกในเว็บกับใน Claude (เข้าสู่ระบบในเว็บเพื่อรวมหลายเครื่อง)":""}</p><div class="mhlist">`;
   rows.forEach(r=>{const d=r.d,isT=d===today;
     const lab=r.st==="future"?`<span class="mhs fut">ยังไม่ถึง</span>`:r.st==="none"?`<span class="mhs fut">ไม่มีเคสวันนี้</span>`:r.st==="miss"?`<span class="mhs miss">${OS&&!r.x?"ไม่ได้เปิดกล่อง":"ไม่ได้ทำ"}</span>`
       :r.st==="today0"?`<span class="mhs part">🎁 ยังไม่ได้เปิดกล่องวันนี้</span>`
-      :OS?(r.st==="today"?`<span class="mhs part">${r.on?`วันนี้ทำไป ${r.on}/${r.n} สถานี`:"เปิดกล่องแล้ว ยังไม่ได้ทำ"}</span>`:r.st==="part"?`<span class="mhs part">ทันวัน ${r.on}/${r.n}${r.lt?` · ทำภายหลัง ${r.lt}`:""}</span>`:`<span class="mhs ok">ครบ ${r.on}/${r.n} ทันวัน</span>`)
+      :OS?(r.st==="today"?`<span class="mhs part">${r.on?`วันนี้ทำไป ${r.on}/${r.n} ${UN}`:"เปิดกล่องแล้ว ยังไม่ได้ทำ"}</span>`:r.st==="part"?`<span class="mhs part">ทันวัน ${r.on}/${r.n}${r.lt?` · ทำภายหลัง ${r.lt}`:""}</span>`:`<span class="mhs ok">ครบ ${r.on}/${r.n} ทันวัน</span>`)
       :(r.st==="today"?`<span class="mhs part">${r.tc?"ทำไปบางส่วน — ทำต่อให้ครบนะ":(mqInitP(P,"MEQ").mopen||{})[d]?"เปิดกล่องแล้ว ยังไม่ได้ทำ":"🎁 ยังไม่ได้เปิดกล่องวันนี้"}</span>`:r.st==="late"?`<span class="mhs part">ทำภายหลัง (ไม่ทันวัน)</span>`:r.st==="part"?`<span class="mhs part">ทำค้างไว้</span>`:`<span class="mhs ok">✓ ทำครบทันวัน</span>`);
-    const sc=OS?(r.it&&r.on?`<span class="mhr">คะแนนเฉลี่ย <b>${pc(r.avg)}</b> (${r.on} สถานีที่ทำทันวัน)</span>`:""):(r.q&&r.dn?`<span class="mhr">คะแนน <b>${pc(r.p)}</b>${r.onT?"":" (ทำภายหลัง)"}</span>`:"");
+    const sc=OS?(r.it&&r.on?`<span class="mhr">คะแนนเฉลี่ย <b>${pc(r.avg)}</b> (${r.on} ${UN}ที่ทำทันวัน)</span>`:""):(r.q&&r.dn?`<span class="mhr">คะแนน <b>${pc(r.p)}</b>${r.onT?"":" (ทำภายหลัง)"}</span>`:"");
     const head=`<span class="mhd${isT?" now":""}">${dayTH(d)}</span>${mhFire(d,today,MG)}${lab}${sc}`;
     const fx=d>today||r.st==="none"||r.st==="today0"?[]:OS?(()=>{if(!r.it)return isT?[]:["mred"];const c=[r.on>=r.n&&r.n?"mgood":"mred"];if(r.on>=r.n&&r.n)c.push("mgold");if(r.on>=r.n&&r.avg!=null&&r.avg>=MX_GOOD)c.push("maura");return c;})()
       :(()=>{const c=[r.onT||(isT&&r.dn)?"mgood":"mred"];if(r.onT)c.push("mgold");if(r.onT&&r.p!=null&&r.p>=MX_GOOD)c.push("maura");return c;})();
     const id=(isT?' id="mhToday"':"")+(fx.length?` data-fx="${fx.join(" ")}"`:"")+(fx.includes("maura")?` style="${auraVars(d)}"`:"");const fxc=fx.length?" "+fx.join(" "):"";
     const items=OS?(r.it||[]).map(i=>{const q=i.q,res=i.on?`<span class="mhx ok">✓ ทันวัน · ${pc(i.p)}</span>`:i.lateDone?`<span class="mhx no">ทำภายหลัง</span>`:i.touch?`<span class="mhx no">ทำค้าง</span>`:`<span class="mhx na">ไม่ได้ทำ</span>`;
-        const src=/^OSU\|/.test(q.uid)?`Unit · ${esc(q.ro||"")}`:`AC ${esc(q.set)} ${esc(q.ro||"")} · ข้อ ${esc(mqNum(q))} · ${esc(osTN(q.topic||""))}`;
+        const src=/^OSU\|/.test(q.uid)?`Unit · ${esc(q.ro||"")}`:`AC ${esc(q.set)} ${esc(q.ro||"")} · ข้อ ${esc(mqNum(q))} · ${esc(type==="MEQ"?mqXN(q.topic||""):osTN(q.topic||""))}`;
         return `<li><button class="mhopen" type="button" data-mxd="${esc(d)}" data-mxu="${esc(q.uid)}"><span class="mhsrc">${src}</span><span class="mhst">${esc(plain(q.stem||"").slice(0,110))}${plain(q.stem||"").length>110?"…":""}</span>${res}</button></li>`;})
       :(r.q?[(()=>{const q=r.q,res=r.onT?`<span class="mhx ok">✓ ทันวัน · ${pc(r.p)}</span>`:r.dn?`<span class="mhx no">ทำภายหลัง · ${pc(r.p)}</span>`:r.tc?`<span class="mhx no">ทำค้าง</span>`:`<span class="mhx na">ไม่ได้ทำ</span>`;
         return `<li><button class="mhopen" type="button" data-mxd="${esc(d)}" data-mxu="${esc(q.uid)}"><span class="mhsrc">${r.c&&r.c.no?`เคสที่ ${esc(r.c.no)}`:"เคสประจำวัน"} · ${q.parts.length} Part</span><span class="mhst">${esc(plain(q.stem||"").slice(0,110))}${plain(q.stem||"").length>110?"…":""}</span>${res}</button></li>`;})()]:[]);
@@ -2980,12 +3018,12 @@ function hsRot(q){return (String(q.set||"")+" "+String(q.ro||"")).trim();}
 function hsShortRot(q){return hsRot(q).replace(/^(MDCU|SI)(\d+)/,"$2").replace(/\bRo/,"");}
 /* base key set|ro|orig; shared by two questions → "@p<page>", further tie "~n" (same as tools/sumlib.js) */
 function hsKeys(L){const c={};L.forEach(q=>{const b=q.set+"|"+(q.ro||"")+"|"+q.orig;c[b]=(c[b]||0)+1;});
-  const m=new Map(),seen={};L.forEach(q=>{let b=q.set+"|"+(q.ro||"")+"|"+q.orig;if(c[b]>1)b+="@p"+q.page;if(seen[b])b+="~"+(++seen[b]);else seen[b]=1;m.set(q,b);});return m;}
+  const m=new Map(),seen={};L.forEach(q=>{if(q.hk){m.set(q,q.hk);return;}let b=q.set+"|"+(q.ro||"")+"|"+q.orig;if(c[b]>1)b+="@p"+q.page;if(seen[b])b+="~"+(++seen[b]);else seen[b]=1;m.set(q,b);});return m;}
 /* every Service-round item of a type: {key, q, s, tags, rot} */
 function hsItems(type){const W=W_();if(!W)return [];
   if(type==="MCQ"){const K=hsKeys([...W.QB].sort((a,b)=>a.rid-b.rid));return W.QB.map(q=>{let t=qTags(q);if(!t.length){const tp=topicOf(W,q);t=tp&&tp!=="Others"?[tp]:[];}return {key:K.get(q),q,s:null,tags:t,rot:hsRot(q),sty:""};});}
   const L=mqL(ward,type),out=[],K=hsKeys(L);
-  L.forEach(q=>q.subs.forEach(s=>{let t=(s.tags||[]).slice();if(!t.length&&q.topic)t=[q.topic];out.push({key:K.get(q)+"#"+(s._i+1),q,s,tags:t,rot:hsRot(q),sty:q.sa?"sa":"case"});}));
+  L.forEach(q=>q.subs.forEach(s=>{let t=(s.tags||[]).slice();if(!t.length&&q.topic)t=[q.topic];out.push({key:K.get(q)+"#"+(s._i+1),q,s,tags:t,xt:q.xt||null,rot:hsRot(q),sty:mqSa(q)?"sa":"case"});}));
   return out;}
 function hsTopicNames(type){const W=W_();if(type==="MCQ")return null;const T=((type==="OSCE"?W.cfg.osceTopics:W.cfg.meqTopics)||[]).map(t=>Array.isArray(t)?t:[t.id,t.name]);return T;}
 function hsStatus(type,it){const P=P_(),p=ph();
@@ -3010,7 +3048,7 @@ function hsSaveY(){const P=P_();if(!P)return;P.hyY=P.hyY||{};P.hyY[HS_CUR]=Math.
 function hsRestoreY(){const P=P_(),y=P&&(P.hyY||{})[HS_CUR];if(y==null)return false;window.scrollTo(0,y);requestAnimationFrame(()=>window.scrollTo(0,y));return true;}
 function hsRetTo(type){return HS_RET&&HS_RET.w===ward&&HS_RET.t===type;}
 function hsSetUids(type,subs,only){const out=[];subs.forEach(o=>{if(only&&hsStatus(type,o)==="ok")return;if(!out.includes(o.q.uid))out.push(o.q.uid);});return out;}
-function hsSetBtns(type,id,title,subs){HS_SETS[id]={title,subs};const W=type==="OSCE"?"สถานี":type==="MCQ"?"ข้อ":"เคส",nA=hsSetUids(type,subs).length,nT=hsSetUids(type,subs,1).length;
+function hsSetBtns(type,id,title,subs){HS_SETS[id]={title,subs};const W=type==="OSCE"?"สถานี":type==="MCQ"||subs.some(o=>o.q.mst)?"ข้อ":"เคส",nA=hsSetUids(type,subs).length,nT=hsSetUids(type,subs,1).length;
   if(!nA)return "";
   return `<div class="hsset"><button class="tool hsgo" type="button" data-hsset="${esc(id)}">▶ ทำโจทย์เซตนี้ <span class="n">${nA} ${W}</span></button>${nT&&nT<nA?`<button class="chip" type="button" data-hsset="${esc(id)}" data-hsonly="1">เฉพาะที่ยังไม่ทำ / ไม่แม่น · ${nT}</button>`:""}</div>`;}
 function hsStartSet(type,id,only){const S=HS_SETS[id];if(!S)return;const L=hsSetUids(type,S.subs,only);if(!L.length){toast("ไม่มีข้อที่เข้าเงื่อนไข");return;}
@@ -3018,9 +3056,12 @@ function hsStartSet(type,id,only){const S=HS_SETS[id];if(!S)return;const L=hsSet
   HS_RET={w:ward,t:type};
   if(type==="MCQ")return startSess("hy",t,L,{hyType:type});
   const P=P_();P.type=type;mqVset({r:"hyset",hyl:L,hyt:t});mqOpen(L[0],undefined,"hyset");}
+/* สรุป MEQ ที่มาจากสรุป OSCE (tools/osce2meq.js, 17 ธ.ค. 2026): groups อ้าง id → เนื้อหาอยู่ที่ W.SUMM.MEQS · 2 มุมมอง vw "x" แบบข้อ (หัวข้อแบบ OSCE) / "m" เรื่อง medical */
+const hsSec=x=>typeof x==="string"?(((W_().SUMM||{}).MEQS||{})[x]||{id:x,title:x,members:[]}):x;
+const HS_VW=[["x","หัวข้อแบบ OSCE"],["m","ตามเรื่อง medical"]];
 /* how many Service-round items are not yet in any summary section (shown on the Phase 2 button) */
 function hsPendingN(type){const W=W_();if(!W)return 0;const its=hsItems(type);if(!its.length)return 0;const S=(W.SUMM||{})[type]||[],m=new Set();
-  S.forEach(t=>t.groups.forEach(g=>g.sections.forEach(x=>(x.members||[]).forEach(k=>m.add(k)))));return its.filter(o=>!m.has(o.key)).length;}
+  S.forEach(t=>t.groups.forEach(g=>g.sections.forEach(x0=>{const x=hsSec(x0);(x.members||[]).forEach(k=>m.add(k));})));return its.filter(o=>!m.has(o.key)).length;}
 const HS_STY=[["case","Case"],["sa","Short answer"]];
 /* 📊 ตารางสถิติ (ผู้ใช้สั่ง 9 พ.ย. 2026 — ทุกวอร์ด ทุกเว็บ): หัวข้อใหญ่ → หัวข้อเล็ก/หัตถการย่อย (OSCE) → เรื่องย่อย
    นับจำนวนข้อ/สถานี (ไม่ซ้ำ) + % ของข้อสอบเก่าทั้งหมด + คอลัมน์ปี (ปีใหม่สุดซ้ายสุด) กดหัวปีเพื่อแตกเป็นราย Ro · แถวเปิดปิดได้ */
@@ -3080,30 +3121,26 @@ function hsStatsBind(type,OPEN,keep){const SO=OPEN._st;if(!SO)return;const re=()
     $("stRoNone").onclick=()=>{SO.y={};re();};}}
 function rHySum(type){HS_CUR=type;HS_RET=null;
   const W=W_(),P=P_();
-  /* วอร์ดที่ MEQ สอบรวมกับ OSCE (config ward.hyGo={MEQ:"OSCE"}, ผู้ใช้สั่ง 21 พ.ย. 2026 Subspe Sx): สรุป MEQ = ป้ายให้ไปดูสรุป OSCE */
-  const GO=type==="MEQ"&&W.cfg&&W.cfg.hyGo&&W.cfg.hyGo.MEQ;
-  if(GO){$("main").innerHTML=`<div class="mqv hysum"><div class="whead"><h1 class="h2">สรุป High-yield · MEQ</h1><a href="#/${esc(ward)}">กลับหน้าวอร์ด</a></div>
-    <div class="empty">MEQ ของวอร์ดนี้<b>สอบรวมกับ OSCE</b> (วันเวลาเดียวกัน) — ข้อสอบเก่าพาร์ท MEQ อยู่ในแท็บ OSCE (พาร์ท Short Answers) จึงสรุปรวมไว้ใน <b>สรุป High-yield OSCE</b><br><br><button class="tool" type="button" id="hsGoOs">📘 ไปดูสรุป High-yield OSCE</button></div></div>`;
-    $("hsGoOs").onclick=()=>{P.type=GO;save();go(ward+"/mqhy");};return;}
-  const ALL=hsItems(type);
+  const AL0=hsItems(type);
   P.hyOpen=P.hyOpen||{};const OPEN=P.hyOpen[type]=P.hyOpen[type]||{};
+  const VW=((W.SUMM||{})[type]||[]).some(x=>x.vw),vw=VW?(OPEN._vw==="m"?"m":"x"):"",ALL=vw==="x"?AL0.map(o=>Object.assign({},o,{tags:o.xt||o.tags})):AL0;
   const STY=type==="MEQ"&&ALL.some(o=>o.sty==="sa")&&ALL.some(o=>o.sty==="case"),sty=STY?(OPEN._sty==="sa"?"sa":"case"):"";
   const its=STY?ALL.filter(o=>o.sty===sty):ALL,byKey={};its.forEach(o=>{byKey[o.key]=o;});
-  const SU=((W.SUMM||{})[type]||[]).filter(x=>!STY||!x.style||x.style===sty),nm=hsTopicNames(type),nameOf=t=>{const s=SU.find(x=>x.tag===t);if(s&&s.title)return s.title;const c=nm&&nm.find(x=>x[0]===t);return c?c[1]:t;};
+  const SU=((W.SUMM||{})[type]||[]).filter(x=>(!STY||!x.style||x.style===sty)&&(!VW||x.vw===vw)),nm=vw==="m"?null:vw==="x"?(W.cfg.meqTypes||[]).map(t=>[t.id,t.name]):hsTopicNames(type),nameOf=t=>{const s=SU.find(x=>x.tag===t);if(s&&s.title)return s.title;const c=nm&&nm.find(x=>x[0]===t);return c?c[1]:t;};
   const unitW=type==="MCQ"?"ข้อ":"ข้อย่อย",caseW=type==="OSCE"?"สถานี":"ข้อ";
   /* topics: every tag used in the bank (+ summary files whose tag has items) */
   const tagN={};its.forEach(o=>(o.tags.length?o.tags:["_none"]).forEach(t=>{tagN[t]=(tagN[t]||0)+1;}));
   let tags=Object.keys(tagN);
   if(nm){const ord=nm.map(x=>x[0]);tags.sort((a,b)=>(a==="_none")-(b==="_none")||((ord.indexOf(a)+1||999)-(ord.indexOf(b)+1||999))||tagN[b]-tagN[a]);}
   else tags.sort((a,b)=>(a==="_none")-(b==="_none")||(a==="Misc")-(b==="Misc")||tagN[b]-tagN[a]||a.localeCompare(b));
-  const secStat=x=>{const subs=[],qs=new Set(),rots=new Set();(x.members||[]).forEach(m=>{const o=byKey[m];if(!o||subs.includes(o))return;subs.push(o);qs.add(o.q.uid);rots.add(o.rot);});
+  const secStat=(x,tag)=>{const subs=[],qs=new Set(),rots=new Set();(x.members||[]).forEach(m=>{const o=byKey[m];if(!o||subs.includes(o)||(VW&&!o.tags.includes(tag)))return;subs.push(o);qs.add(o.q.uid);rots.add(o.rot);});
     const ro=[...rots].sort();return {subs,nc:qs.size,rots:ro,nr:ro.length};};
   const TOP=tags.map(tag=>{const SS=SU.filter(x=>x.tag===tag),S=SS.find(x=>x.style)||SS[0],mine=its.filter(o=>tag==="_none"?!o.tags.length:o.tags.includes(tag));
-    const groups=S?SS.filter(x=>x===S||!x.style&&!S.style).flatMap(x=>x.groups).map(g=>({title:g.title,sections:g.sections.map(x=>({x,z:secStat(x)})).filter(e=>e.z.subs.length)})).filter(g=>g.sections.length):[];
+    const groups=S?SS.filter(x=>x===S||!x.style&&!S.style).flatMap(x=>x.groups).map(g=>({title:g.title,sections:g.sections.map(x0=>{const x=hsSec(x0);return {x,z:secStat(x,tag)};}).filter(e=>e.z.subs.length)})).filter(g=>g.sections.length):[];
     const inSec=new Set();groups.forEach(g=>g.sections.forEach(e=>e.z.subs.forEach(o=>inSec.add(o))));
     const left=mine.filter(o=>!inSec.has(o));
     if(left.length){const x={id:"new-"+tag.replace(/\W+/g,"_"),title:S?"ข้อที่เพิ่มเข้ามาใหม่ (Claude ยังไม่ได้สรุป)":"ข้อทั้งหมดในหัวข้อนี้ (Claude ยังไม่ได้สรุป)",auto:1,members:left.map(o=>o.key)};
-      groups.push({title:S?"🆕 ข้อใหม่ที่ยังไม่ได้สรุป":"ข้อที่เคยออก",sections:[{x,z:secStat(x)}]});}
+      groups.push({title:S?"🆕 ข้อใหม่ที่ยังไม่ได้สรุป":"ข้อที่เคยออก",sections:[{x,z:secStat(x,tag)}]});}
     return {tag,title:tag==="_none"?"อื่น ๆ (ยังไม่ติดแท็ก)":nameOf(tag),intro:S&&S.intro,mine,groups};}).filter(t=>t.mine.length);
   const all=[];TOP.forEach(t=>t.groups.forEach(g=>g.sections.forEach(e=>{if(!e.x.auto)all.push({t,g,x:e.x,z:e.z});})));
   const top=[];[...all].sort((a,b)=>b.z.nr-a.z.nr||b.z.subs.length-a.z.subs.length).forEach(o=>{if(top.length>=15)return;const A=new Set(o.x.members||[]);
@@ -3116,6 +3153,7 @@ function rHySum(type){HS_CUR=type;HS_RET=null;
   h+=`<div class="sum-head"><div class="tl-h">สรุปแนวข้อสอบ ${TN} จากคลังทั้งหมด</div><p class="hint">รวบรวมทุกเรื่องที่เคยออกใน ${nQ} ${caseW}${type==="MCQ"?"":` ${its.length} ข้อย่อย`} จาก ${nR} rotation (เฉพาะข้อสอบเก่าใน Service round) แยกตาม ${TOP.length} หัวข้อ → กลุ่ม → เรื่อง${nSec?` (${nSec} เรื่อง)`:""} · rotation = ชุดข้อสอบ (รุ่น + rotation) ที่เรื่องนั้นเคยออก · สถานะข้อเป็นของ Phase ${ph()} · แตะเลขข้อเพื่อไปทำข้อนั้น</p>
     <p class="hint slegend">สถานะข้อ: <span class="ref s-todo"><span class="si">○</span>ยังไม่ทำ</span> <span class="ref s-ok"><span class="si">✓</span>${type==="MCQ"?"ถูก":"ได้เต็ม"}</span>${type==="MCQ"?"":` <span class="ref s-half"><span class="si">◐</span>บางส่วน</span>`} <span class="ref s-no"><span class="si">✗</span>${type==="MCQ"?"ผิด":"ไม่ได้"}</span>${type==="MCQ"?"":` <span class="ref s-done"><span class="si">●</span>ยังไม่ให้คะแนน</span>`}</p>
     ${STY?`<div class="chips hssty">${HS_STY.map(([k,n])=>`<button class="chip" type="button" data-hssty="${k}" aria-pressed="${sty===k}">${n} <span class="cnt">${ALL.filter(o=>o.sty===k).length} ข้อย่อย</span></button>`).join("")}</div>`:""}
+    ${VW?`<div class="tl-h">แยกตาม</div><div class="chips hssty">${HS_VW.map(([k,n])=>`<button class="chip" type="button" data-hsvw="${k}" aria-pressed="${vw===k}">${n}</button>`).join("")}</div>`:""}
     <div class="sum-tools"><button class="chip" type="button" id="hsOpenAll">เปิดทั้งหมด</button><button class="chip" type="button" id="hsCloseAll">ปิดทั้งหมด</button></div></div>`;
   h+=hsStatsHtml(type,its,TOP,OPEN);
   if(top.length)h+=`<details class="sumt sumtop" data-k="top" ${OPEN.top!==false?"open":""}><summary><span class="st-name">🔥 เรื่องที่ออกบ่อยที่สุด</span><span class="st-meta">top ${top.length}</span></summary><ol class="toplist">${top.map(o=>{const L=HS_LV(o.z.nr);return `<li><button class="link toplink" type="button" data-hsjump="${esc(o.t.tag+"::"+o.x.id)}">${esc(o.x.title)}</button> <span class="ttag">${esc(o.t.title)}</span> <span class="lv ${L[0]}">${L[1]}</span> <span class="nums">${o.z.nr} rotation · ${o.z.subs.length} ${unitW}</span> ${hsProgTxt(hsProg(type,o.z.subs))}</li>`;}).join("")}</ol></details>`;
@@ -3132,11 +3170,13 @@ function rHySum(type){HS_CUR=type;HS_RET=null;
         const hS=h;h=`<div class="sums-b">`;
         h+=`<p class="trend">📈 เคยออก ${z.nr} rotation: ${esc(z.rots.join(", "))}${x.trend?` — ${x.trend}`:""}</p>`;
         if(x.asked&&x.asked.length)h+=`<div class="sb-h">แนวคำถามที่เคยออก</div><ul>${x.asked.map(a=>`<li>${a}</li>`).join("")}</ul>`;
-        if(x.flow&&x.flow.length)h+=`<div class="sb-h">${type==="OSCE"?"ในสถานีต้องทำ / ตอบอะไรตามลำดับ":"เคสดำเนินไปอย่างไร (ข้อมูลที่ให้ → ถามอะไร)"}</div><ol class="flow">${x.flow.map(a=>`<li>${a}</li>`).join("")}</ol>`;
+        if(x.flow&&x.flow.length)h+=`<div class="sb-h">${type==="OSCE"?"ในสถานีต้องทำ / ตอบอะไรตามลำดับ":VW?"ตอบอะไรตามลำดับ":"เคสดำเนินไปอย่างไร (ข้อมูลที่ให้ → ถามอะไร)"}</div><ol class="flow">${x.flow.map(a=>`<li>${a}</li>`).join("")}</ol>`;
         if(x.pattern&&x.pattern.length)h+=`<div class="sb-h">${type==="MCQ"?"Pattern การตอบ / high yield":"ต้องตอบอะไร (pattern ที่ได้คะแนน)"}</div><ul class="pat">${x.pattern.map(a=>`<li>${a}</li>`).join("")}</ul>`;
         if(x.kw&&x.kw.length)h+=`<div class="sb-h">คำสำคัญที่ต้องมีในคำตอบ</div><div class="hskw">${x.kw.map(a=>`<span>${a}</span>`).join("")}</div>`;
         if(x.ddx&&x.ddx.length)h+=`<div class="sb-h">DDx / โรคที่ต้องแยก</div><ul>${x.ddx.map(a=>`<li>${a}</li>`).join("")}</ul>`;
         if(x.pearls&&x.pearls.length)h+=`<div class="sb-h warn">ระวัง / กับดัก</div><ul class="pearl">${x.pearls.map(a=>`<li>${a}</li>`).join("")}</ul>`;
+        (x.alt||[]).forEach(a=>{const li=(t,L,c)=>L&&L.length?`<div class="sb-h${c==="pearl"?" warn":""}">${t}</div><ul${c?` class="${c}"`:""}>${L.map(y=>`<li>${y}</li>`).join("")}</ul>`:"";
+          h+=`<details class="hsalt"><summary>📎 เรื่องเดียวกัน สรุปอีกชุด: ${esc(a.title)}</summary>${a.trend?`<p class="trend">${a.trend}</p>`:""}${a.flow?`<div class="sb-h">ตอบอะไรตามลำดับ</div><ol class="flow">${a.flow.map(y=>`<li>${y}</li>`).join("")}</ol>`:""}${li("ต้องตอบอะไร (pattern ที่ได้คะแนน)",a.pattern,"pat")}${li("DDx / โรคที่ต้องแยก",a.ddx,"")}${li("ระวัง / กับดัก",a.pearls,"pearl")}</details>`;});
         if(x.auto)h+=`<p class="hint" style="margin:6px 0 0">ข้อเหล่านี้เข้าคลังแล้ว แต่ Claude ยังไม่ได้ใส่ในสรุป — ขอให้ Claude อัปเดตสรุป High-yield ได้</p>`;
         h+=`<div class="sb-h">ข้อที่เคยออก (แตะเพื่อไปทำ) ${hsProgTxt(hsProg(type,z.subs))}</div>${hsSetBtns(type,t.tag+"::"+x.id,x.title,z.subs)}<div class="refs">${z.subs.map(o=>hsRef(type,o)).join("")}</div>`;
         h+=`</div>`;h=hS+hsLz(OPEN[k],h)+`</details>`;});
@@ -3157,6 +3197,7 @@ function rHySum(type){HS_CUR=type;HS_RET=null;
   hsBindIn(document.querySelector(".hysum"));
   $("hsOpenAll").onclick=()=>{let ds;do{ds=[...document.querySelectorAll(".hysum details[data-k]")].filter(d=>!d.open);ds.forEach(d=>{d.open=true;hsFill(d);OPEN[d.dataset.k]=true;});}while(ds.length);keep();};
   $("hsCloseAll").onclick=()=>{document.querySelectorAll(".hysum details[data-k]").forEach(d=>{if(d.dataset.k==="top")return;d.open=false;OPEN[d.dataset.k]=false;});keep();};
+  document.querySelectorAll("[data-hsvw]").forEach(b=>b.onclick=()=>{OPEN._vw=b.dataset.hsvw;keep();rHySum(type);scrollTo(0,0);});
   document.querySelectorAll("[data-hssty]").forEach(b=>b.onclick=()=>{OPEN._sty=b.dataset.hssty;keep();rHySum(type);scrollTo(0,0);});
 }
 
@@ -4661,7 +4702,7 @@ function dayAct(wid){wid=wid||ward;const P=PWof(st,wid),D={};
   const UA=(P.unit||{}).att||{};for(const u in UA)(UA[u]||[]).forEach(x=>addM("unit",u,x));
   ["adm","spc","lai"].forEach(kd=>bankItems(kd,wid).forEach(it=>{const q=it.q;if(!q||!q.uid)return;
     (kd==="lai"||it.a==null?[]:[[it.a,it.c||it.ts||0]]).concat(it.h||[]).forEach(x=>addM(kd,q.uid,x));}));
-  ["MEQ","OSCE"].forEach(K=>{const OS=K==="OSCE",m=mqInitP(P,K);[m.a1,m.a2].forEach(A=>{for(const u in A||{}){const r=A[u];if(!r||!r.sub||!r.at||r.at>=DLOG_T0)continue;const e=E(mDay(r.at));
+  ["MEQ","OSCE"].forEach(K=>{const OS=K==="OSCE",m=mqInitP(P,K);[m.a1,m.a2].forEach(A=>{for(const u in A||{}){const r=A[u];if(!r||!r.sub||!r.at||r.at>=DLOG_T0||(!OS&&/^OS\|/.test(u)))continue;const e=E(mDay(r.at));
     if(OS)e.os[H7(u)]=1;else for(let i=0;i<Math.max(1,r.ps||0);i++)e.meq[H7(u)+"#"+i]=1;}});});
   (P.osHist||[]).forEach(rs=>{const t=rs&&(rs.end||rs.ts);if(!t||!Array.isArray(rs.seq)||typeof osOrder!=="function")return;let O;try{O=osOrder(rs);}catch(e){return;}const lim=rs.reached||O.length;
     rs.seq.forEach((sl,ix)=>{if(sl&&sl.k==="st"&&sl.u&&O.indexOf(ix)<lim)E(mDay(t)).os[H7(sl.u)]=1;});});
@@ -4670,16 +4711,18 @@ function dayAct(wid){wid=wid||ward;const P=PWof(st,wid),D={};
   return D;}
 /* exam types this ward really has (MEQ examined together with OSCE = shown under OSCE only) */
 const dlTypes=w=>["MCQ","MEQ","OSCE"].filter(t=>!((w.noExam||[]).includes(t))&&!((w.hyGo||{})[t]));
+/* วอร์ดที่ MEQ เป็นข้อสั้นทั้งหมด (config mornSA, Subspe Sx) นับเป็นข้อ ไม่ใช่ Part */
+const dlSA=()=>!!(W_()&&W_().cfg&&W_().cfg.mornSA);
 function dlParts(e,T,big){const b=x=>big?`<b>${x}</b>`:x,o=[];e=e||{nq:0,np:0,nc:0,ns:0};
-  if(T.includes("MCQ"))o.push(`MCQ ${b(e.nq)} ข้อ`);if(T.includes("MEQ"))o.push(`MEQ ${b(e.np)} Part${e.nc?` (${e.nc} เคส)`:""}`);if(T.includes("OSCE"))o.push(`OSCE ${b(e.ns)} สถานี`);return o;}
+  if(T.includes("MCQ"))o.push(`MCQ ${b(e.nq)} ข้อ`);if(T.includes("MEQ"))o.push(dlSA()?`MEQ ${b(e.nc)} ข้อ`:`MEQ ${b(e.np)} Part${e.nc?` (${e.nc} เคส)`:""}`);if(T.includes("OSCE"))o.push(`OSCE ${b(e.ns)} สถานี`);return o;}
 function dlHomeCard(){const w=W_().cfg,T=dlTypes(w);if(!T.length)return "";const e=dayAct()[mDay()];
   return `<a class="dltoday" href="#/${esc(ward)}/dhist"><span class="k">วันนี้ทำไป</span><span class="v">${dlParts(e,T,1).join('<i>·</i>')}</span><span class="go">📅 ประวัติรายวัน →</span><span class="hint">นับตั้งแต่ 07:30 · ทุก round ทั้ง 2 Phase</span></a>`;}
 function rDHist(){const W=W_(),w=W.cfg,T=dlTypes(w),D=dayAct(),today=mDay(),ks=Object.keys(D).filter(d=>{const e=D[d];return e.nq||e.np||e.ns;}).sort();
   const first=ks.length?ks[0]:today,days=[];for(let d=today;d>=first&&days.length<800;d=addDay(d,-1))days.push(d);
   const act=ks.filter(d=>d<=today),sum=k=>act.reduce((a,d)=>a+(D[d][k]||0),0),tq=sum("nq"),tn=sum("n"),tp=sum("np"),ts=sum("ns");
   const tot=e=>(e.nq||0)+(e.np||0)+(e.ns||0),best=act.reduce((b,d)=>!b||tot(D[d])>tot(D[b])?d:b,null),mx=Math.max(1,...act.map(d=>tot(D[d])));
-  let h=`<h1 class="h2">ประวัติรายวัน · ทำไปกี่ข้อ</h1><p class="sub">วอร์ด ${esc(w.name)} · วันนับตั้งแต่ 07:30 ถึง 07:29 ของวันถัดไป (เวลาในเครื่อง เหมือน Morning round) · นับทุก round ทั้ง Phase 1 และ 2 · ข้อเดียวกันทำซ้ำในวันเดียวกันนับ 1 ข้อ${T.includes("MEQ")?" · MEQ นับเป็น Part ที่ส่ง":""}${T.includes("OSCE")?" · OSCE นับเป็นสถานี":""}</p>`;
-  h+=`<div class="card mhsum"><div><b>${act.length}</b><span>วันที่ทำ</span></div>${T.includes("MCQ")?`<div><b>${tq}</b><span>MCQ รวม (ข้อ)</span></div><div><b>${act.length?Math.round(tq/act.length):0}</b><span>MCQ เฉลี่ย/วันที่ทำ</span></div>`:""}${T.includes("MEQ")?`<div><b>${tp}</b><span>MEQ รวม (Part)</span></div>`:""}${T.includes("OSCE")?`<div><b>${ts}</b><span>OSCE รวม (สถานี)</span></div>`:""}<div><b>${best?dayTH(best).replace(/^\S+ /,""):"–"}</b><span>วันที่ทำมากที่สุด</span></div></div>`;
+  let h=`<h1 class="h2">ประวัติรายวัน · ทำไปกี่ข้อ</h1><p class="sub">วอร์ด ${esc(w.name)} · วันนับตั้งแต่ 07:30 ถึง 07:29 ของวันถัดไป (เวลาในเครื่อง เหมือน Morning round) · นับทุก round ทั้ง Phase 1 และ 2 · ข้อเดียวกันทำซ้ำในวันเดียวกันนับ 1 ข้อ${T.includes("MEQ")&&!dlSA()?" · MEQ นับเป็น Part ที่ส่ง":""}${T.includes("OSCE")?" · OSCE นับเป็นสถานี":""}</p>`;
+  h+=`<div class="card mhsum"><div><b>${act.length}</b><span>วันที่ทำ</span></div>${T.includes("MCQ")?`<div><b>${tq}</b><span>MCQ รวม (ข้อ)</span></div><div><b>${act.length?Math.round(tq/act.length):0}</b><span>MCQ เฉลี่ย/วันที่ทำ</span></div>`:""}${T.includes("MEQ")?`<div><b>${tp}</b><span>MEQ รวม (${dlSA()?"ข้อ":"Part"})</span></div>`:""}${T.includes("OSCE")?`<div><b>${ts}</b><span>OSCE รวม (สถานี)</span></div>`:""}<div><b>${best?dayTH(best).replace(/^\S+ /,""):"–"}</b><span>วันที่ทำมากที่สุด</span></div></div>`;
   if(T.includes("MCQ")&&tn>tq)h+=`<p class="hint" style="margin:4px 2px 10px">MCQ ตอบทั้งหมด ${tn} ครั้ง (รวมข้อที่ทำซ้ำในวันเดียวกัน)</p>`;
   if(T.includes("MEQ")||T.includes("OSCE"))h+=`<p class="hint" style="margin:4px 2px 10px">MEQ / OSCE ก่อน 16 ธ.ค. 69 07:30 นับจากเวลาที่ส่งครบทั้งเคส/สถานี (เว็บเพิ่งเริ่มจดเวลาส่งราย Part วันนี้)</p>`;
   const byM={};days.forEach(d=>{(byM[d.slice(0,7)]=byM[d.slice(0,7)]||[]).push(d);});
@@ -4691,7 +4734,7 @@ function rDHist(){const W=W_(),w=W.cfg,T=dlTypes(w),D=dayAct(),today=mDay(),ks=O
       const bar=`<span class="dlbar"><i style="width:${Math.max(4,Math.round(n/mx*100))}%"></i></span>`;
       const src={},rt={ok:0,n:0};Object.values(e.mcq).forEach(r=>{src[r.src]=(src[r.src]||0)+1;const q=qAny(r.u);if(q&&typeof q.ans==="number"&&r.a!=null&&r.a>=0){rt.n++;if(r.a===q.ans)rt.ok++;}});
       const det=[];if(e.nq){det.push(`<div><b>MCQ ${e.nq} ข้อ</b>${e.n>e.nq?` <span class="hint">(ตอบ ${e.n} ครั้ง)</span>`:""}${rt.n?` · คำตอบแรกของวันถูก ${rt.ok}/${rt.n} (${Math.round(rt.ok/rt.n*100)}%)`:""}</div><div class="hint">${Object.keys(DL_SRC).filter(k=>src[k]).map(k=>`${DL_SRC[k]} ${src[k]}`).join(" · ")}</div>`);}
-      if(e.np&&T.includes("MEQ"))det.push(`<div><b>MEQ ${e.np} Part</b> จาก ${e.nc} เคส</div>`);if(e.ns&&T.includes("OSCE"))det.push(`<div><b>OSCE ${e.ns} สถานี</b></div>`);
+      if(e.np&&T.includes("MEQ"))det.push(`<div><b>MEQ ${dlSA()?`${e.nc} ข้อ</b>`:`${e.np} Part</b> จาก ${e.nc} เคส`}</div>`);if(e.ns&&T.includes("OSCE"))det.push(`<div><b>OSCE ${e.ns} สถานี</b></div>`);
       h+=`<details class="mhrow dlrow"${d===today?" open":""}><summary>${lab}<span class="dlv">${dlParts(e,T,1).join(" · ")}</span>${bar}</summary><div class="dldet">${det.join("")}</div></details>`;});
     h+=`</div></details>`;});
   h+=`</div>`;
@@ -6808,6 +6851,7 @@ const bankCol=()=>fb.fs.collection(fb.db,...FBP(),"bank");
 function newer(dst,src){for(const k in src||{}){const s=src[k],d=dst[k];const ts=x=>x?((Array.isArray(x)?x[1]:x.ts)||0):-1;if(!d||ts(s)>ts(d))dst[k]=s;}}
 function mergeSt(a,b){
   if(!b||!b.w)return;
+  if(typeof MQ_MIG!=="undefined")MQ_MIG={};   /* ข้อ OSCE ที่ย้ายไป MEQ: คัดความคืบหน้าจากเครื่องอื่นมาอีกรอบ */
   for(const id in b.w){const r=PWof(b,id),l=PWof(a,id);
     [1,2].forEach(p=>{
       for(const u in r.att[p]){const m=new Map();(l.att[p][u]||[]).concat(r.att[p][u]).forEach(x=>m.set(x[1]+":"+x[0],x));l.att[p][u]=[...m.values()].sort((x,y)=>x[1]-y[1]);}

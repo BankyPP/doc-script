@@ -131,6 +131,9 @@ for w in cfg.get('wards',[]):
     for f in sorted(glob.glob(os.path.join(d,'sum_*.js'))):     # สรุป High-yield Phase 2: sum_<mcq|meq|osce>_<slug>.js → SUMM.push({tag,title,intro,groups})
         T=os.path.basename(f).split('_')[1].upper()
         if T in ('MCQ','MEQ','OSCE'): js.append('(function(SUMM){\n'+open(f,encoding='utf-8').read()+'\n})(WARDS['+wid+'].SUMM.'+T+');')
+    if w.get('osceToMEQ'):   # ข้อ OSCE ที่ไม่มีอาจารย์ → แท็บ MEQ + สรุป High-yield MEQ 2 มุมมอง (17 ธ.ค. 2026) — tools/osce2meq.js + <dir>/meq_tags.js
+        mt=os.path.join(d,'meq_tags.js')
+        js.append('(function(W){const MT={};\n'+(open(mt,encoding='utf-8').read() if os.path.exists(mt) else '')+'\nMT.HY=[];\n'+'\n'.join(open(f,encoding='utf-8').read() for f in sorted(glob.glob(os.path.join(d,'meq_hy_*.js'))))+'\n'+open('tools/osce2meq.js',encoding='utf-8').read()+'\nosce2meq(W,'+json.dumps({'meqTypes':w.get('meqTypes',[])},ensure_ascii=False)+',MT);\n})(WARDS['+wid+']);')
     hy=os.path.join(d,'highyield.js')
     if os.path.exists(hy): js.append('(function(W){\n'+open(hy,encoding='utf-8').read()+'\n})(WARDS['+wid+']);')
     if SPLIT and not PACK and NODE:

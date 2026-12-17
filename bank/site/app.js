@@ -625,7 +625,7 @@ function dayAct(wid){wid=wid||ward;const P=PWof(st,wid),D={};
   const UA=(P.unit||{}).att||{};for(const u in UA)(UA[u]||[]).forEach(x=>addM("unit",u,x));
   ["adm","spc","lai"].forEach(kd=>bankItems(kd,wid).forEach(it=>{const q=it.q;if(!q||!q.uid)return;
     (kd==="lai"||it.a==null?[]:[[it.a,it.c||it.ts||0]]).concat(it.h||[]).forEach(x=>addM(kd,q.uid,x));}));
-  ["MEQ","OSCE"].forEach(K=>{const OS=K==="OSCE",m=mqInitP(P,K);[m.a1,m.a2].forEach(A=>{for(const u in A||{}){const r=A[u];if(!r||!r.sub||!r.at||r.at>=DLOG_T0)continue;const e=E(mDay(r.at));
+  ["MEQ","OSCE"].forEach(K=>{const OS=K==="OSCE",m=mqInitP(P,K);[m.a1,m.a2].forEach(A=>{for(const u in A||{}){const r=A[u];if(!r||!r.sub||!r.at||r.at>=DLOG_T0||(!OS&&/^OS\|/.test(u)))continue;const e=E(mDay(r.at));
     if(OS)e.os[H7(u)]=1;else for(let i=0;i<Math.max(1,r.ps||0);i++)e.meq[H7(u)+"#"+i]=1;}});});
   (P.osHist||[]).forEach(rs=>{const t=rs&&(rs.end||rs.ts);if(!t||!Array.isArray(rs.seq)||typeof osOrder!=="function")return;let O;try{O=osOrder(rs);}catch(e){return;}const lim=rs.reached||O.length;
     rs.seq.forEach((sl,ix)=>{if(sl&&sl.k==="st"&&sl.u&&O.indexOf(ix)<lim)E(mDay(t)).os[H7(sl.u)]=1;});});
@@ -634,16 +634,18 @@ function dayAct(wid){wid=wid||ward;const P=PWof(st,wid),D={};
   return D;}
 /* exam types this ward really has (MEQ examined together with OSCE = shown under OSCE only) */
 const dlTypes=w=>["MCQ","MEQ","OSCE"].filter(t=>!((w.noExam||[]).includes(t))&&!((w.hyGo||{})[t]));
+/* วอร์ดที่ MEQ เป็นข้อสั้นทั้งหมด (config mornSA, Subspe Sx) นับเป็นข้อ ไม่ใช่ Part */
+const dlSA=()=>!!(W_()&&W_().cfg&&W_().cfg.mornSA);
 function dlParts(e,T,big){const b=x=>big?`<b>${x}</b>`:x,o=[];e=e||{nq:0,np:0,nc:0,ns:0};
-  if(T.includes("MCQ"))o.push(`MCQ ${b(e.nq)} ข้อ`);if(T.includes("MEQ"))o.push(`MEQ ${b(e.np)} Part${e.nc?` (${e.nc} เคส)`:""}`);if(T.includes("OSCE"))o.push(`OSCE ${b(e.ns)} สถานี`);return o;}
+  if(T.includes("MCQ"))o.push(`MCQ ${b(e.nq)} ข้อ`);if(T.includes("MEQ"))o.push(dlSA()?`MEQ ${b(e.nc)} ข้อ`:`MEQ ${b(e.np)} Part${e.nc?` (${e.nc} เคส)`:""}`);if(T.includes("OSCE"))o.push(`OSCE ${b(e.ns)} สถานี`);return o;}
 function dlHomeCard(){const w=W_().cfg,T=dlTypes(w);if(!T.length)return "";const e=dayAct()[mDay()];
   return `<a class="dltoday" href="#/${esc(ward)}/dhist"><span class="k">วันนี้ทำไป</span><span class="v">${dlParts(e,T,1).join('<i>·</i>')}</span><span class="go">📅 ประวัติรายวัน →</span><span class="hint">นับตั้งแต่ 07:30 · ทุก round ทั้ง 2 Phase</span></a>`;}
 function rDHist(){const W=W_(),w=W.cfg,T=dlTypes(w),D=dayAct(),today=mDay(),ks=Object.keys(D).filter(d=>{const e=D[d];return e.nq||e.np||e.ns;}).sort();
   const first=ks.length?ks[0]:today,days=[];for(let d=today;d>=first&&days.length<800;d=addDay(d,-1))days.push(d);
   const act=ks.filter(d=>d<=today),sum=k=>act.reduce((a,d)=>a+(D[d][k]||0),0),tq=sum("nq"),tn=sum("n"),tp=sum("np"),ts=sum("ns");
   const tot=e=>(e.nq||0)+(e.np||0)+(e.ns||0),best=act.reduce((b,d)=>!b||tot(D[d])>tot(D[b])?d:b,null),mx=Math.max(1,...act.map(d=>tot(D[d])));
-  let h=`<h1 class="h2">ประวัติรายวัน · ทำไปกี่ข้อ</h1><p class="sub">วอร์ด ${esc(w.name)} · วันนับตั้งแต่ 07:30 ถึง 07:29 ของวันถัดไป (เวลาในเครื่อง เหมือน Morning round) · นับทุก round ทั้ง Phase 1 และ 2 · ข้อเดียวกันทำซ้ำในวันเดียวกันนับ 1 ข้อ${T.includes("MEQ")?" · MEQ นับเป็น Part ที่ส่ง":""}${T.includes("OSCE")?" · OSCE นับเป็นสถานี":""}</p>`;
-  h+=`<div class="card mhsum"><div><b>${act.length}</b><span>วันที่ทำ</span></div>${T.includes("MCQ")?`<div><b>${tq}</b><span>MCQ รวม (ข้อ)</span></div><div><b>${act.length?Math.round(tq/act.length):0}</b><span>MCQ เฉลี่ย/วันที่ทำ</span></div>`:""}${T.includes("MEQ")?`<div><b>${tp}</b><span>MEQ รวม (Part)</span></div>`:""}${T.includes("OSCE")?`<div><b>${ts}</b><span>OSCE รวม (สถานี)</span></div>`:""}<div><b>${best?dayTH(best).replace(/^\S+ /,""):"–"}</b><span>วันที่ทำมากที่สุด</span></div></div>`;
+  let h=`<h1 class="h2">ประวัติรายวัน · ทำไปกี่ข้อ</h1><p class="sub">วอร์ด ${esc(w.name)} · วันนับตั้งแต่ 07:30 ถึง 07:29 ของวันถัดไป (เวลาในเครื่อง เหมือน Morning round) · นับทุก round ทั้ง Phase 1 และ 2 · ข้อเดียวกันทำซ้ำในวันเดียวกันนับ 1 ข้อ${T.includes("MEQ")&&!dlSA()?" · MEQ นับเป็น Part ที่ส่ง":""}${T.includes("OSCE")?" · OSCE นับเป็นสถานี":""}</p>`;
+  h+=`<div class="card mhsum"><div><b>${act.length}</b><span>วันที่ทำ</span></div>${T.includes("MCQ")?`<div><b>${tq}</b><span>MCQ รวม (ข้อ)</span></div><div><b>${act.length?Math.round(tq/act.length):0}</b><span>MCQ เฉลี่ย/วันที่ทำ</span></div>`:""}${T.includes("MEQ")?`<div><b>${tp}</b><span>MEQ รวม (${dlSA()?"ข้อ":"Part"})</span></div>`:""}${T.includes("OSCE")?`<div><b>${ts}</b><span>OSCE รวม (สถานี)</span></div>`:""}<div><b>${best?dayTH(best).replace(/^\S+ /,""):"–"}</b><span>วันที่ทำมากที่สุด</span></div></div>`;
   if(T.includes("MCQ")&&tn>tq)h+=`<p class="hint" style="margin:4px 2px 10px">MCQ ตอบทั้งหมด ${tn} ครั้ง (รวมข้อที่ทำซ้ำในวันเดียวกัน)</p>`;
   if(T.includes("MEQ")||T.includes("OSCE"))h+=`<p class="hint" style="margin:4px 2px 10px">MEQ / OSCE ก่อน 16 ธ.ค. 69 07:30 นับจากเวลาที่ส่งครบทั้งเคส/สถานี (เว็บเพิ่งเริ่มจดเวลาส่งราย Part วันนี้)</p>`;
   const byM={};days.forEach(d=>{(byM[d.slice(0,7)]=byM[d.slice(0,7)]||[]).push(d);});
@@ -655,7 +657,7 @@ function rDHist(){const W=W_(),w=W.cfg,T=dlTypes(w),D=dayAct(),today=mDay(),ks=O
       const bar=`<span class="dlbar"><i style="width:${Math.max(4,Math.round(n/mx*100))}%"></i></span>`;
       const src={},rt={ok:0,n:0};Object.values(e.mcq).forEach(r=>{src[r.src]=(src[r.src]||0)+1;const q=qAny(r.u);if(q&&typeof q.ans==="number"&&r.a!=null&&r.a>=0){rt.n++;if(r.a===q.ans)rt.ok++;}});
       const det=[];if(e.nq){det.push(`<div><b>MCQ ${e.nq} ข้อ</b>${e.n>e.nq?` <span class="hint">(ตอบ ${e.n} ครั้ง)</span>`:""}${rt.n?` · คำตอบแรกของวันถูก ${rt.ok}/${rt.n} (${Math.round(rt.ok/rt.n*100)}%)`:""}</div><div class="hint">${Object.keys(DL_SRC).filter(k=>src[k]).map(k=>`${DL_SRC[k]} ${src[k]}`).join(" · ")}</div>`);}
-      if(e.np&&T.includes("MEQ"))det.push(`<div><b>MEQ ${e.np} Part</b> จาก ${e.nc} เคส</div>`);if(e.ns&&T.includes("OSCE"))det.push(`<div><b>OSCE ${e.ns} สถานี</b></div>`);
+      if(e.np&&T.includes("MEQ"))det.push(`<div><b>MEQ ${dlSA()?`${e.nc} ข้อ</b>`:`${e.np} Part</b> จาก ${e.nc} เคส`}</div>`);if(e.ns&&T.includes("OSCE"))det.push(`<div><b>OSCE ${e.ns} สถานี</b></div>`);
       h+=`<details class="mhrow dlrow"${d===today?" open":""}><summary>${lab}<span class="dlv">${dlParts(e,T,1).join(" · ")}</span>${bar}</summary><div class="dldet">${det.join("")}</div></details>`;});
     h+=`</div></details>`;});
   h+=`</div>`;
@@ -2772,6 +2774,7 @@ const bankCol=()=>fb.fs.collection(fb.db,...FBP(),"bank");
 function newer(dst,src){for(const k in src||{}){const s=src[k],d=dst[k];const ts=x=>x?((Array.isArray(x)?x[1]:x.ts)||0):-1;if(!d||ts(s)>ts(d))dst[k]=s;}}
 function mergeSt(a,b){
   if(!b||!b.w)return;
+  if(typeof MQ_MIG!=="undefined")MQ_MIG={};   /* ข้อ OSCE ที่ย้ายไป MEQ: คัดความคืบหน้าจากเครื่องอื่นมาอีกรอบ */
   for(const id in b.w){const r=PWof(b,id),l=PWof(a,id);
     [1,2].forEach(p=>{
       for(const u in r.att[p]){const m=new Map();(l.att[p][u]||[]).concat(r.att[p][u]).forEach(x=>m.set(x[1]+":"+x[0],x));l.att[p][u]=[...m.values()].sort((x,y)=>x[1]-y[1]);}
