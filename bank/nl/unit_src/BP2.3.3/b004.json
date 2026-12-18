@@ -1,0 +1,438 @@
+[
+ {
+  "n": 31,
+  "stem": "A 26-year-old man has had persistent fever up to 40 °C for 12 days despite broad-spectrum antibiotics. He had infectious mononucleosis confirmed by a positive EBV viral capsid antigen IgM 3 weeks ago. He has hepatosplenomegaly with the spleen 6 cm below the costal margin. Hemoglobin is 7.8 g/dL, absolute neutrophil count 700/mm³, and platelet count 42,000/mm³. Serum ferritin is 18,600 ng/mL, fasting triglycerides 410 mg/dL, fibrinogen 110 mg/dL, AST 340 U/L, and ALT 290 U/L. Blood cultures are negative. Bone marrow aspiration shows macrophages engulfing red cells, neutrophils, and platelets, without blasts or lymphoma cells. Which of the following is the most likely diagnosis?",
+  "opts": [
+   "Acute myeloid leukemia",
+   "Septic shock with DIC",
+   "Hemophagocytic lymphohistiocytosis",
+   "Severe acquired aplastic anemia",
+   "Adult-onset Still disease"
+  ],
+  "ans": 2,
+  "interp": "<b>ไข้สูงต่อเนื่อง 12 วันไม่ตอบสนองยาปฏิชีวนะ + เพิ่งติดเชื้อ EBV + ม้ามโตมาก + cytopenia สามสาย + ferritin 18,600 + triglyceride 410 สูง + fibrinogen 110 ต่ำ + ไขกระดูกพบ hemophagocytosis ไม่มี blast/lymphoma + เพาะเชื้อลบ</b> → <b>hemophagocytic lymphohistiocytosis (HLH) ที่กระตุ้นโดย EBV</b> (เข้าเกณฑ์ HLH-2004 ≥ 5 ข้อ)",
+  "why": "<b>ภูมิคุ้มกัน (ปี 2):</b> ปกติ cytotoxic T cell และ NK cell ใช้ <b>perforin/granzyme</b> ฆ่าเซลล์ที่ติดเชื้อแล้ว 'ปิดสวิตช์' การอักเสบ · ใน HLH การฆ่าบกพร่อง (familial: PRF1 UNC13D STX11 · secondary: EBV มะเร็ง autoimmune → MAS) → T cell/macrophage ถูกกระตุ้นต่อเนื่อง → <b>cytokine storm</b> (IFN-γ TNF IL-6 IL-18) → macrophage กินเม็ดเลือด (hemophagocytosis) · ferritin สูงมาก (มัก &gt; 10,000) · TNF ยับยั้ง lipoprotein lipase → <b>TG สูง</b> · macrophage หลั่ง plasminogen activator → <b>fibrinogen ต่ำ</b> · <b>เกณฑ์ HLH-2004 (≥ 5 ใน 8):</b> ไข้ ≥ 38.5 · ม้ามโต · cytopenia ≥ 2 สาย · TG ≥ 265 mg/dL และ/หรือ fibrinogen ≤ 150 mg/dL · hemophagocytosis · NK activity ต่ำ/ไม่มี · ferritin ≥ 500 · soluble CD25 ≥ 2,400 U/mL · คะแนน HScore ช่วยในผู้ใหญ่ · <b>ดูแล:</b> หาตัวกระตุ้น (EBV lymphoma autoimmune) · รักษา: dexamethasone ± etoposide (HLH-94) ± emapalumab/ruxolitinib · EBV-HLH พิจารณา rituximab · familial → HSCT",
+  "wrong": {
+   "A": "ไขกระดูกไม่มี blast และพบ hemophagocytosis ร่วมกับ ferritin 18,600 TG 410 · จะถูกถ้าผู้ป่วยอีกรายชายอายุ 26 ปี ไข้ เลือดออกตามไรฟัน pancytopenia ไขกระดูกมี myeloblast 45% Auer rods — acute myeloid leukemia",
+   "B": "เพาะเชื้อในเลือดลบ ไม่ได้ระบุความดันต่ำ และ TG 410 ferritin 18,600 ม้ามโต 6 ซม. ไขกระดูกพบ hemophagocytosis · จะถูกถ้าผู้ป่วยอีกรายชายปอดอักเสบ ความดัน 78/40 ต้องใช้ norepinephrine lactate 5.2 เกล็ดเลือดต่ำ PT ยาว D-dimer สูง เพาะเชื้อขึ้น Klebsiella — septic shock with DIC",
+   "D": "ม้ามโต 6 ซม. ferritin 18,600 TG 410 และไขกระดูกพบ macrophage กินเม็ดเลือด · จะถูกถ้าผู้ป่วยอีกรายชายอายุ 26 ปี ซีด เลือดออก pancytopenia (ANC 300 เกล็ดเลือด 12,000 reticulocyte ต่ำ) ม้ามไม่โต ไขกระดูก cellularity 10% ไม่มีเซลล์ผิดปกติ — severe acquired aplastic anemia",
+   "E": "เพิ่งติดเชื้อ EBV และมี cytopenia สามสาย fibrinogen 110 ไขกระดูกพบ hemophagocytosis · จะถูกถ้าผู้ป่วยอีกรายหญิงอายุ 26 ปี ไข้สูงวันละครั้ง ผื่นสีปลาแซลมอนตอนไข้ ปวดข้อ เจ็บคอ WBC 22,000 neutrophil เด่น ferritin 4,200 — adult-onset Still disease"
+  },
+  "trap": "เห็นไข้ไม่ลง cytopenia แล้วเปลี่ยนยาปฏิชีวนะไปเรื่อย ๆ — <b>ไข้ + ม้ามโต + cytopenia + ferritin สูงมาก + TG สูง/fibrinogen ต่ำ → นึกถึง HLH (HLH-2004/HScore) → หาตัวกระตุ้นและรักษาเร็ว</b>",
+  "summary": [
+   "CTL/NK ฆ่าเซลล์ไม่ได้ → T cell/macrophage ถูกกระตุ้นต่อเนื่อง → cytokine storm",
+   "Familial (PRF1 UNC13D) · secondary: EBV มะเร็ง autoimmune (MAS)",
+   "Ferritin สูงมาก · TG สูง (TNF ยับยั้ง LPL) · fibrinogen ต่ำ",
+   "HLH-2004 ≥ 5 ใน 8 · HScore ในผู้ใหญ่",
+   "รักษา: dexamethasone ± etoposide · emapalumab/ruxolitinib · EBV → rituximab",
+   "Familial → HSCT"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ C ความมั่นใจสูง",
+  "mnemonic": "<b>'HLH = High ferritin, Low fibrinogen, High triglycerides — macrophages Eat everything'</b>",
+  "guide": "Henter JI, et al. HLH-2004: Diagnostic and therapeutic guidelines for hemophagocytic lymphohistiocytosis. Pediatr Blood Cancer 2007;48(2):124–131 · La Rosée P, et al. Recommendations for the management of hemophagocytic lymphohistiocytosis in adults. Blood 2019;133(23):2465–2477",
+  "variants": [
+   "เด็กอายุ 4 เดือน ไข้ ม้ามโต pancytopenia ferritin 9,000 พ่อแม่เป็นญาติกัน พบ PRF1 mutation → familial HLH เตรียม HSCT",
+   "เด็กเป็น systemic JIA ไข้ไม่ลง เกล็ดเลือดลดลงเร็ว ferritin พุ่ง fibrinogen ตก → macrophage activation syndrome",
+   "ชายอายุ 60 ปี ไข้ ม้ามโต ferritin 25,000 TG สูง CT พบต่อมน้ำเหลืองโตทั่วตัว → หา lymphoma ที่กระตุ้น HLH"
+  ],
+  "src": "Unit 2.3.3 Blood & immune · Hemophagocytic lymphohistiocytosis (EBV-triggered) · Diagnosis · ปี 2 (ภูมิคุ้มกัน cytotoxic T/NK) · ปี 4–5 (Med)",
+  "tags": [
+   "2.3.3 Blood & immune",
+   "2.3.1 Infectious & parasitic",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 32,
+  "stem": "A 19-year-old woman has had fatigue, jaundice, and easy bruising for 2 weeks. Hemoglobin is 6.9 g/dL, reticulocyte count 14%, LDH 690 U/L, indirect bilirubin 3.4 mg/dL, and haptoglobin undetectable. Platelet count is 14,000/mm³, and white-cell count is 5,800/mm³. The smear shows many spherocytes and few large platelets, without schistocytes. The direct antiglobulin test is positive for IgG. PT, aPTT, fibrinogen, and creatinine are normal. Antinuclear antibody and HIV tests are negative, and she takes no medications. Two years ago she was treated with prednisolone for an episode of isolated immune thrombocytopenia. Which of the following is the most likely diagnosis?",
+  "opts": [
+   "Thrombotic thrombocytopenic purpura",
+   "Disseminated intravascular coagulation",
+   "Hereditary spherocytosis with hypersplenism",
+   "Hemolytic uremic syndrome",
+   "Evans syndrome"
+  ],
+  "ans": 4,
+  "interp": "<b>hemolysis (retic 14 LDH สูง haptoglobin ตรวจไม่พบ indirect bilirubin สูง) + spherocytes + DAT บวก IgG (warm AIHA) + เกล็ดเลือด 14,000 smear เกล็ดเลือดใหญ่ ไม่มี schistocytes + PT aPTT fibrinogen creatinine ปกติ + เคยเป็น ITP 2 ปีก่อน + ANA ลบ HIV ลบ ไม่ใช้ยา</b> → <b>Evans syndrome</b> (warm AIHA + ITP ทั้งพร้อมกันหรือต่างเวลา)",
+  "why": "<b>ภูมิคุ้มกัน (ปี 2):</b> Evans syndrome = ภาวะภูมิต้านตนเองต่อ <b>เม็ดเลือดมากกว่าหนึ่งสาย</b> (type II hypersensitivity: IgG จับแอนติเจนบนเม็ดเลือดแดงและ GPIIb/IIIa บนเกล็ดเลือด → ถูกทำลายในม้าม) · บางรายมี neutropenia ร่วม · เกิดพร้อมกันหรือห่างกันหลายปี · <b>ต้องหาสาเหตุรอง</b> (พบบ่อยกว่า AIHA/ITP เดี่ยว): <b>SLE</b> antiphospholipid · primary immunodeficiency (<b>CVID</b> · ALPS · CTLA4/LRBA ในเด็ก/วัยรุ่น) · lymphoproliferative (CLL lymphoma) · HIV HCV · <b>แยกจาก TMA</b>: TTP/HUS มี schistocytes DAT ลบ · DIC มี PT/aPTT ยาว fibrinogen ต่ำ · <b>รักษา:</b> prednisolone 1 มก./กก. ± IVIG (เกล็ดเลือดต่ำมาก) · กลับเป็นซ้ำบ่อย → rituximab ยากดภูมิ (MMF sirolimus) · ตัดม้ามได้ผลน้อยกว่า ITP เดี่ยว",
+  "wrong": {
+   "A": "DAT บวก IgG smear มี spherocytes ไม่มี schistocytes และ creatinine ปกติ · จะถูกถ้าผู้ป่วยอีกรายหญิงอายุ 19 ปี ซีด เกล็ดเลือด 12,000 สับสน smear มี schistocytes จำนวนมาก DAT ลบ ADAMTS13 &lt; 10% — thrombotic thrombocytopenic purpura",
+   "B": "PT aPTT fibrinogen ปกติ และ DAT บวก IgG · จะถูกถ้าผู้ป่วยอีกรายหญิงหลังคลอดรกลอกตัว เลือดออกจากแผลเจาะ PT aPTT ยาว fibrinogen 80 D-dimer สูง เกล็ดเลือดต่ำ — disseminated intravascular coagulation",
+   "C": "DAT บวก IgG และเกล็ดเลือด 14,000 smear เกล็ดเลือดใหญ่ และเคยเป็น ITP · จะถูกถ้าผู้ป่วยอีกรายวัยรุ่นตัวเหลืองตั้งแต่เด็ก แม่ตัดม้าม ม้ามโตมาก spherocytes DAT ลบ EMA binding ลดลง เกล็ดเลือด 110,000 — hereditary spherocytosis with hypersplenism",
+   "D": "creatinine ปกติ smear ไม่มี schistocytes DAT บวก IgG · จะถูกถ้าผู้ป่วยอีกรายเด็กอายุ 4 ปี ถ่ายเป็นเลือด 5 วันก่อน ปัสสาวะออกน้อย creatinine 3.2 schistocytes เกล็ดเลือดต่ำ DAT ลบ อุจจาระพบ E. coli O157:H7 — hemolytic uremic syndrome"
+  },
+  "trap": "เห็น hemolysis ร่วมเกล็ดเลือดต่ำแล้วคิดแต่ TTP — <b>hemolysis + เกล็ดเลือดต่ำ: ดู smear และ DAT · schistocytes + DAT ลบ = TMA · spherocytes + DAT บวก + เกล็ดเลือดต่ำจาก ITP = Evans → หา SLE/CVID/ALPS/lymphoma</b>",
+  "summary": [
+   "Evans = autoimmune ต่อเม็ดเลือด ≥ 2 สาย (warm AIHA + ITP ± neutropenia)",
+   "เกิดพร้อมกันหรือห่างกันเป็นปี",
+   "หาสาเหตุรอง: SLE APS CVID ALPS CTLA4/LRBA CLL/lymphoma HIV HCV",
+   "แยก TMA: schistocytes + DAT ลบ · แยก DIC: PT/aPTT ยาว fibrinogen ต่ำ",
+   "รักษา: prednisolone ± IVIG · ซ้ำ → rituximab MMF sirolimus",
+   "ตัดม้ามได้ผลน้อยกว่า ITP เดี่ยว"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ E ความมั่นใจสูง",
+  "mnemonic": "<b>'Evans = Every cell line can be Eaten (RBC + platelets) — search for SLE/CVID'</b>",
+  "guide": "Jäger U, et al. Diagnosis and treatment of autoimmune hemolytic anemia in adults: Recommendations from the First International Consensus Meeting. Blood Rev 2020;41:100648 · Fattizzo B, Michel M, et al. Evans syndrome in adults: an observational multicenter study. Blood Adv 2021;5(24):5468–5478",
+  "variants": [
+   "เด็กชาย Evans syndrome ต่อมน้ำเหลืองโตเรื้อรัง ม้ามโต double-negative T cell สูง → autoimmune lymphoproliferative syndrome (FAS)",
+   "หญิงอายุ 30 ปี Evans syndrome ปอดอักเสบซ้ำ IgG IgA ต่ำ → CVID ให้ IVIG ทดแทน",
+   "ชายอายุ 70 ปี AIHA และเกล็ดเลือดต่ำ lymphocyte 28,000 smudge cells → CLL"
+  ],
+  "src": "Unit 2.3.3 Blood & immune · Evans syndrome · Diagnosis · ปี 2 (ภูมิคุ้มกัน type II) · ปี 4–5 (Med)",
+  "tags": [
+   "2.3.3 Blood & immune",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 33,
+  "stem": "A 45-year-old man is scheduled for elective laparoscopic inguinal hernia repair. He has had a tonsillectomy, two dental extractions, and an appendectomy without excessive bleeding. He has no easy bruising, nosebleeds, or bleeding into joints or muscles, and no family history of bleeding. He takes no antiplatelet drugs, anticoagulants, or supplements. He has no liver disease, and physical examination is normal. A structured bleeding history is negative. Which of the following is the most appropriate preoperative hemostatic testing?",
+  "opts": [
+   "No coagulation tests",
+   "PT and aPTT",
+   "Platelet function analyzer (PFA-100)",
+   "Bleeding time",
+   "Von Willebrand factor panel"
+  ],
+  "ans": 0,
+  "interp": "<b>ผ่าตัดไส้เลื่อนแบบนัด + เคยผ่าตัด/ถอนฟันหลายครั้งโดยเลือดไม่ออกมาก + ไม่มีประวัติเลือดออกง่ายหรือในครอบครัว + ไม่ใช้ยาต้านเกล็ดเลือด/anticoagulant/อาหารเสริม + ไม่มีโรคตับ + ตรวจร่างกายปกติ + structured bleeding history ลบ</b> → <b>ไม่ต้องตรวจการแข็งตัวของเลือดก่อนผ่าตัด</b>",
+  "why": "<b>สรีรวิทยา/ระบาดวิทยาของการตรวจ (ปี 1–3):</b> PT/aPTT ถูกออกแบบมาเพื่อวินิจฉัยความผิดปกติของ coagulation factor ไม่ได้ออกแบบเพื่อ<b>ทำนาย</b>เลือดออกระหว่างผ่าตัด · ในผู้ที่ประวัติปกติ (pretest probability ต่ำ) ผลผิดปกติส่วนใหญ่เป็น<b>ผลบวกลวง</b> (ค่าอ้างอิงคือ mean ± 2SD → 5% ของคนปกติอยู่นอกช่วง (2.5% สูงกว่าขีดบน), lupus anticoagulant, factor XII deficiency ที่ไม่เลือดออก, ปัญหาการเก็บตัวอย่าง) → เลื่อนผ่าตัด ตรวจเพิ่มโดยไม่จำเป็น · และ<b>ผลปกติไม่ตัด</b>โรคเลือดออกที่สำคัญได้ (mild VWD platelet function disorder FXIII deficiency) · <b>BSH guideline (Chee 2008):</b> ไม่แนะนำการตรวจ coagulation screen ก่อนผ่าตัดทุกราย ให้ใช้<b>ประวัติเลือดออกที่เป็นโครงสร้าง</b> (ผ่าตัด ถอนฟัน คลอด ประจำเดือน ยา ครอบครัว) และตรวจร่างกาย · ตรวจเมื่อประวัติบวก มีโรคตับ ใช้ anticoagulant หรือผ่าตัดที่เสี่ยงสูงบางชนิด (เช่น บางสถาบันตรวจก่อนผ่าตัดสมอง) · ISTH-BAT ใช้คัดกรองประวัติ · bleeding time ไม่ใช้แล้ว",
+  "wrong": {
+   "B": "structured bleeding history ลบ ไม่มีโรคตับ ไม่ใช้ anticoagulant · จะถูกถ้าผู้ป่วยอีกรายชายอายุ 45 ปี จะผ่าตัดไส้เลื่อน เคยเลือดออกนานหลังถอนฟันจนต้องกลับไปเย็บซ้ำ และมีน้าชายเป็นโรคเลือดออกง่าย",
+   "C": "ไม่เคยเลือดออกมากหลังผ่าตัด/ถอนฟัน ไม่ใช้ยาต้านเกล็ดเลือด และ bleeding history ลบ · ไม่มีสถานการณ์ใดที่ PFA-100 เป็นการตรวจก่อนผ่าตัดที่เหมาะที่สุด เพราะไวต่ำต่อ mild VWD และ platelet function disorder ผลปกติไม่ตัดโรค และไม่ทำนายเลือดออกระหว่างผ่าตัด — ผู้ที่ประวัติเลือดออกจากเยื่อบุชัดควรตรวจ VWF panel และ platelet aggregation โดยตรง",
+   "D": "ไม่มีอาการเลือดออก · ไม่มีสถานการณ์ใดที่ bleeding time เป็นการตรวจก่อนผ่าตัดที่เหมาะที่สุด เพราะทำซ้ำไม่ได้ ขึ้นกับผู้ทำ ไม่ทำนายเลือดออกระหว่างผ่าตัด และเลิกใช้แล้ว",
+   "E": "ไม่มีประวัติเลือดออกจากเยื่อบุ ไม่มีประวัติครอบครัว และ bleeding history ลบ · จะถูกถ้าผู้ป่วยอีกรายหญิงอายุ 20 ปี ประจำเดือนมากตั้งแต่ menarche เลือดกำเดานาน แม่มีประจำเดือนมาก ISTH-BAT score 7 จะถอนฟันคุด"
+  },
+  "trap": "สั่ง PT/aPTT ก่อนผ่าตัดทุกคนแล้วเลื่อนผ่าตัดเมื่อ aPTT ยาวเล็กน้อย — <b>ก่อนผ่าตัด: ซักประวัติเลือดออกแบบโครงสร้าง + ตรวจร่างกาย · ประวัติลบ ไม่มีโรคตับ/ยา → ไม่ต้องตรวจ coagulation</b>",
+  "summary": [
+   "PT/aPTT วินิจฉัย factor deficiency ไม่ได้ทำนายเลือดออกระหว่างผ่าตัด",
+   "Pretest probability ต่ำ → ผลผิดปกติส่วนใหญ่เป็นบวกลวง",
+   "ผลปกติไม่ตัด mild VWD platelet disorder FXIII deficiency",
+   "BSH: ไม่ตรวจ coagulation screen ทุกราย · ใช้ structured bleeding history",
+   "ตรวจเมื่อ: ประวัติบวก โรคตับ anticoagulant ผ่าตัดเสี่ยงสูงบางชนิด",
+   "Bleeding time เลิกใช้แล้ว"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ A ความมั่นใจสูง",
+  "mnemonic": "<b>'History beats Hemostatic screens — a clean bleeding history needs No tests'</b>",
+  "guide": "Chee YL, Crawford JC, Watson HG, Greaves M. Guidelines on the assessment of bleeding risk prior to surgery or invasive procedures. British Committee for Standards in Haematology. Br J Haematol 2008;140(5):496–504 · National Institute for Health and Care Excellence. Routine preoperative tests for elective surgery (NG45). NICE 2016",
+  "variants": [
+   "ผู้ป่วยไม่มีประวัติเลือดออก aPTT ยาวเล็กน้อยโดยบังเอิญ mixing study แก้ได้ FXII ต่ำ → factor XII deficiency ไม่เสี่ยงเลือดออก ผ่าตัดได้",
+   "ผู้ป่วยตับแข็ง Child-Pugh B จะเจาะ paracentesis → ไม่ต้องแก้ INR ก่อนทำ",
+   "หญิงมีประวัติเลือดออกมากหลังคลอดและถอนฟัน จะผ่าตัดมดลูก → ตรวจ CBC PT aPTT fibrinogen และ VWF ก่อน"
+  ],
+  "src": "Unit 2.3.3 Blood & immune · Preoperative bleeding risk — bleeding history instead of routine coagulation screening · Laboratory · ปี 1–3 (การแปลผลการตรวจ) · ปี 4–5 (Surgery)",
+  "tags": [
+   "2.3.3 Blood & immune",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 34,
+  "stem": "A 19-year-old man is recovering from meningococcal meningitis caused by Neisseria meningitidis serogroup Y. At age 15 he had meningococcemia caused by serogroup B. He received the routine national childhood vaccines. He has no history of pneumonia, otitis, abscesses, chronic diarrhea, or unusual viral infections. His older brother died of meningococcal sepsis at age 17. HIV testing is negative, and complete blood count, serum immunoglobulin levels, and splenic size on ultrasonography are normal. Which of the following is the most appropriate test to identify his underlying immune defect?",
+  "opts": [
+   "Dihydrorhodamine flow cytometry",
+   "Lymphocyte subset (CD3/CD19/NK) counts",
+   "Total hemolytic complement activity (CH50)",
+   "Antibody response to tetanus vaccine",
+   "Serum IgG subclasses"
+  ],
+  "ans": 2,
+  "interp": "<b>ติดเชื้อ Neisseria meningitidis รุนแรงซ้ำ 2 ครั้ง (ครั้งหลังเป็น serogroup Y ซึ่งพบบ่อยในผู้ขาด complement) + พี่ชายตายจาก meningococcal sepsis + ไม่มีติดเชื้อชนิดอื่น + CBC Ig ม้ามปกติ HIV ลบ</b> → สงสัย <b>terminal complement (C5–C9) deficiency</b> → ตรวจคัดกรอง <b>CH50</b> (ร่วมกับ AH50 สำหรับ alternative pathway)",
+  "why": "<b>ภูมิคุ้มกัน (ปี 2):</b> complement 3 เส้นทาง (classical lectin alternative) → C3 convertase → C5 convertase → <b>membrane attack complex (C5b–C9)</b> เจาะรูผนัง · <b>Neisseria</b> (ผนังบาง มี lipooligosaccharide) ถูกฆ่าด้วย MAC เป็นหลัก → ขาด C5–C9 หรือ <b>properdin</b> (X-linked, alternative pathway) → <b>ติดเชื้อ Neisseria ซ้ำ</b> มักอายุวัยรุ่น serogroup ไม่ธรรมดา · ขาด C1q/C2/C4 (classical) → SLE-like · ขาด C3 → ติดเชื้อแคปซูลรุนแรง (pneumococcus) · <b>CH50</b> วัด classical + terminal (ขาดตัวใดตัวหนึ่ง → ใกล้ 0) · <b>AH50</b> วัด alternative + terminal · CH50 ต่ำ AH50 ปกติ → classical · AH50 ต่ำ CH50 ปกติ → properdin/factor B/D · ทั้งสองต่ำ → C3 หรือ C5–C9 · <b>หมายเหตุ:</b> ผู้ที่ได้ <b>eculizumab/ravulizumab</b> (ยับยั้ง C5) ก็เสี่ยงแบบเดียวกัน · <b>ดูแล:</b> วัคซีน MenACWY + MenB (กระตุ้นซ้ำ) ± ยาปฏิชีวนะป้องกัน · คัดกรองพี่น้อง",
+  "wrong": {
+   "A": "ติดเชื้อเฉพาะ Neisseria ไม่มีฝีหนอง · จะถูกถ้าผู้ป่วยอีกรายเด็กชายฝีตับจาก S. aureus ต่อมน้ำเหลืองมีหนองจาก Serratia Aspergillus ปอด Ig ปกติ",
+   "B": "ไม่มีติดเชื้อไวรัสผิดปกติหรือท้องเสียเรื้อรัง และติดเชื้อเฉพาะ Neisseria · จะถูกถ้าผู้ป่วยอีกรายทารกอายุ 4 เดือน ท้องเสียเรื้อรัง โตช้า ฝ้าขาวในปาก ปอดอักเสบจาก Pneumocystis lymphocyte 600",
+   "D": "serum immunoglobulin ปกติ และติดเชื้อเฉพาะ Neisseria ไม่มีปอดอักเสบ/หูน้ำหนวกซ้ำ · จะถูกถ้าผู้ป่วยอีกรายหญิงอายุ 25 ปี ไซนัสอักเสบและปอดอักเสบซ้ำ IgG ต่ำเล็กน้อย ต้องการประเมินว่าสร้างแอนติบอดีต่อ protein antigen ได้หรือไม่",
+   "E": "ติดเชื้อเฉพาะ Neisseria ไม่มีปอดอักเสบ หูน้ำหนวก และ Ig ปกติ · จะถูกถ้าผู้ป่วยอีกรายเด็กอายุ 6 ปี หูน้ำหนวกและไซนัสอักเสบซ้ำ total IgG ปกติ ไม่ตอบสนองต่อวัคซีน polysaccharide ต้องการหา subclass deficiency"
+  },
+  "trap": "ตรวจแค่ CBC/Ig แล้วสรุปว่าภูมิคุ้มกันปกติในผู้ที่เป็น meningococcal ซ้ำ — <b>Neisseria ซ้ำ/serogroup แปลก/ครอบครัว → CH50 (+ AH50) หา C5–C9/properdin deficiency → วัคซีน MenACWY + MenB</b>",
+  "summary": [
+   "MAC (C5b–C9) สำคัญต่อการฆ่า Neisseria",
+   "ขาด C5–C9/properdin → Neisseria ซ้ำ · ขาด C1q/C2/C4 → SLE-like · ขาด C3 → แคปซูลรุนแรง",
+   "CH50: classical + terminal · AH50: alternative + terminal",
+   "CH50 ต่ำ AH50 ปกติ → classical · AH50 ต่ำ → properdin/B/D · ทั้งคู่ต่ำ → C3/C5–C9",
+   "ยา eculizumab/ravulizumab → เสี่ยง Neisseria เหมือนกัน",
+   "ดูแล: MenACWY + MenB กระตุ้นซ้ำ ± ยาปฏิชีวนะป้องกัน คัดกรองพี่น้อง"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ C ความมั่นใจสูง",
+  "mnemonic": "<b>'Neisseria Needs the MAC to die — No MAC (C5–9) → recurrent Neisseria → check CH50'</b>",
+  "guide": "Tangye SG, et al. Human Inborn Errors of Immunity: 2022 Update on the Classification from the IUIS Expert Committee. J Clin Immunol 2022;42(7):1473–1507 · Bonilla FA, et al. Practice parameter for the diagnosis and management of primary immunodeficiency. J Allergy Clin Immunol 2015;136(5):1186–1205",
+  "variants": [
+   "หญิงอายุ 30 ปี ผื่นที่หน้า ปวดข้อ ไตอักเสบ CH50 ตรวจไม่พบ C2 ต่ำมาก → C2 deficiency ร่วม SLE-like",
+   "ผู้ป่วย PNH ได้ ravulizumab ไข้สูง ผื่นจ้ำเลือด → meningococcemia แม้ได้วัคซีนแล้ว ให้ยาปฏิชีวนะทันที",
+   "เด็กชายติดเชื้อ meningococcus รุนแรง AH50 ต่ำ CH50 ปกติ → properdin deficiency (X-linked)"
+  ],
+  "src": "Unit 2.3.3 Blood & immune · Terminal complement deficiency — CH50 screening · Laboratory · ปี 2 (ภูมิคุ้มกัน complement) · ปี 4–5 (Med)",
+  "tags": [
+   "2.3.3 Blood & immune",
+   "2.3.1 Infectious & parasitic",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 35,
+  "stem": "A 34-year-old woman has had dark urine on waking, fatigue, and abdominal pain for 8 months, and 3 months ago she had a portal vein thrombosis that was treated with warfarin. Hemoglobin is 7.6 g/dL, reticulocyte count 8%, LDH 2,400 U/L, and haptoglobin undetectable. The direct antiglobulin test is negative. Flow cytometry shows a GPI-deficient clone in 82% of granulocytes. Platelet count is 145,000/mm³, and bone marrow cellularity is normal. She needs red-cell transfusions every 4 weeks. Which of the following is the most appropriate treatment plan?",
+  "opts": [
+   "Prednisolone 1 mg/kg daily with a slow taper",
+   "Splenectomy",
+   "Oral iron and folic acid alone",
+   "Meningococcal vaccines, then complement inhibitor",
+   "Increase warfarin to a target INR of 4"
+  ],
+  "ans": 3,
+  "interp": "<b>PNH (clone GPI-deficient 82% ใน granulocyte) ที่มี hemolysis มาก (LDH 2,400 ต้องให้เลือดทุก 4 สัปดาห์) + มีลิ่มเลือดที่ portal vein + ไขกระดูก cellularity ปกติ</b> → <b>complement inhibitor</b> (C5 inhibitor: ravulizumab/eculizumab หรือ proximal inhibitor) หลัง<b>ให้วัคซีน meningococcal</b> (MenACWY + MenB)",
+  "why": "<b>ภูมิคุ้มกัน (ปี 2):</b> PIGA mutation ใน stem cell → ไม่มี GPI anchor → ขาด <b>CD55 (DAF) และ CD59 (MIRL)</b> → complement ทำลายเม็ดเลือดแดง (intravascular) · Hb อิสระจับ <b>NO</b> → กล้ามเนื้อเรียบหดตัว (ปวดท้อง กลืนลำบาก ED) และเกล็ดเลือดถูกกระตุ้น → <b>ลิ่มเลือดตำแหน่งแปลก</b> (Budd–Chiari portal mesenteric cerebral) = สาเหตุตายหลัก · <b>ข้อบ่งชี้รักษา:</b> hemolysis มีอาการ/ต้องให้เลือด หรือมีลิ่มเลือด · <b>C5 inhibitor</b> (eculizumab ทุก 2 สัปดาห์, ravulizumab ทุก 8 สัปดาห์) ลด hemolysis ลิ่มเลือด และอัตราตาย · <b>proximal inhibitor</b> (iptacopan กิน, pegcetacoplan) คุม extravascular hemolysis ด้วย · ยาทุกตัวเพิ่มความเสี่ยง <b>Neisseria</b> (proximal เสี่ยงเชื้อแคปซูลอื่นด้วย → เพิ่มวัคซีน pneumococcal และ Hib) → <b>วัคซีน MenACWY + MenB อย่างน้อย 2 สัปดาห์ก่อน</b> (ถ้าต้องเริ่มเร็วกว่านั้น → ยาปฏิชีวนะป้องกันจนครบ 2 สัปดาห์หลังวัคซีน) · ลิ่มเลือด → anticoagulation ต่อร่วม · HSCT เฉพาะ PNH ร่วม bone marrow failure รุนแรงหรือดื้อยา",
+  "wrong": {
+   "A": "DAT ลบ และ hemolysis เกิดจาก complement บนเซลล์ที่ขาด GPI · จะถูกถ้าผู้ป่วยอีกรายหญิงอายุ 34 ปี hemolysis spherocytes DAT บวก IgG ไม่เคยรักษา",
+   "B": "hemolysis เป็นแบบ intravascular (dark urine LDH 2,400 haptoglobin ตรวจไม่พบ) และมี portal vein thrombosis · จะถูกถ้าผู้ป่วยอีกรายเป็น hereditary spherocytosis รุนแรงต้องรับเลือดบ่อย อายุ 12 ปี ได้วัคซีนครบแล้ว",
+   "C": "ต้องรับเลือดทุก 4 สัปดาห์ LDH 2,400 และมีลิ่มเลือด · ไม่มีสถานการณ์ใดที่เหล็กและ folic acid เดี่ยวเป็นการรักษาที่เหมาะที่สุดของ PNH ที่มี hemolysis ต้องรับเลือดและมีลิ่มเลือด เพราะไม่ได้หยุดการทำลายเม็ดเลือดหรือป้องกันลิ่มเลือดซ้ำ",
+   "E": "ปัญหาหลักคือ complement ทำลายเม็ดเลือดแดงและกระตุ้นลิ่มเลือด · ไม่มีสถานการณ์ใดที่การเพิ่ม warfarin ให้ INR 4 เดี่ยวเป็นการรักษาที่เหมาะที่สุดของ PNH ที่ต้องรับเลือดและมีลิ่มเลือด เพราะไม่หยุด hemolysis และเพิ่มเลือดออก (ลิ่มเลือดซ้ำได้ถ้าไม่คุม complement)"
+  },
+  "trap": "ให้ complement inhibitor โดยไม่ได้ให้วัคซีน meningococcal หรือรักษา PNH ด้วย steroid เหมือน AIHA — <b>PNH มีอาการ/ลิ่มเลือด → MenACWY + MenB (≥ 2 สัปดาห์ก่อน หรือยาปฏิชีวนะคลุม) → C5/proximal complement inhibitor</b>",
+  "summary": [
+   "PIGA → ไม่มี GPI → ขาด CD55/CD59 → complement ทำลาย RBC",
+   "Hb อิสระจับ NO → ปวดท้อง กลืนลำบาก + ลิ่มเลือดตำแหน่งแปลก (ตายหลัก)",
+   "รักษาเมื่อ: hemolysis มีอาการ/ต้องรับเลือด หรือมีลิ่มเลือด",
+   "C5 inhibitor (eculizumab ravulizumab) · proximal (iptacopan pegcetacoplan)",
+   "วัคซีน MenACWY + MenB ≥ 2 สัปดาห์ก่อน (หรือยาปฏิชีวนะคลุม)",
+   "ลิ่มเลือด → anticoagulation ต่อร่วม · HSCT ใน BMF รุนแรง"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ D ความมั่นใจสูง",
+  "mnemonic": "<b>'PNH: Protect from Neisseria first, then Prevent complement (block C5)'</b>",
+  "guide": "Brodsky RA. Paroxysmal nocturnal hemoglobinuria. Blood 2014;124(18):2804–2811 · Kulasekararaj A, et al. Guidelines for the diagnosis and management of adult aplastic anaemia: A British Society for Haematology Guideline. Br J Haematol 2024;204(3):784–804 (PNH clone) · Centers for Disease Control and Prevention. Recommended Adult Immunization Schedule, United States, 2026 (complement inhibitor use)",
+  "variants": [
+   "ผู้ป่วย PNH ได้ eculizumab มา 1 ปี Hb ยังต่ำ LDH ปกติ retic สูง DAT บวก C3d → extravascular hemolysis เปลี่ยนเป็น proximal inhibitor",
+   "ผู้ป่วย aplastic anemia มี PNH clone 3% ไม่มี hemolysis → ติดตาม flow cytometry ไม่ต้องให้ complement inhibitor",
+   "หญิง PNH ตั้งครรภ์ → ให้ eculizumab ต่อร่วมกับ LMWH เพราะเสี่ยงลิ่มเลือดสูง"
+  ],
+  "src": "Unit 2.3.3 Blood & immune · Paroxysmal nocturnal hemoglobinuria — complement inhibition with meningococcal vaccination · Treatment · ปี 2 (ภูมิคุ้มกัน complement) · ปี 4–5 (Med)",
+  "tags": [
+   "2.3.3 Blood & immune",
+   "2.3.1 Infectious & parasitic",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 36,
+  "stem": "A 28-year-old woman with von Willebrand disease type 1 (baseline VWF antigen 0.32 IU/mL, VWF activity 0.30 IU/mL, factor VIII 0.40 IU/mL) needs extraction of two impacted wisdom teeth next week. A desmopressin trial 1 year ago raised her VWF activity to 1.10 IU/mL at 1 hour and 0.80 IU/mL at 4 hours. She has no cardiovascular disease, seizures, or pregnancy, and her serum sodium is normal. Which of the following is the most appropriate hemostatic plan for the procedure?",
+  "opts": [
+   "Fresh frozen plasma before surgery",
+   "Desmopressin plus tranexamic acid",
+   "Platelet transfusion before surgery",
+   "Cryoprecipitate before surgery",
+   "No hemostatic treatment"
+  ],
+  "ans": 1,
+  "interp": "<b>VWD type 1 (VWF:Ag 0.32 activity 0.30) + เคยทดสอบ desmopressin แล้วตอบสนองดี (activity ขึ้นเป็น 1.10 ที่ 1 ชม. และยังคง 0.80 ที่ 4 ชม.) + ถอนฟันคุด (หัตถการเล็กในช่องปากที่มี fibrinolysis สูง) + ไม่มีข้อห้าม desmopressin</b> → <b>desmopressin ก่อนหัตถการ + tranexamic acid</b>",
+  "why": "<b>สรีรวิทยา (ปี 1–2):</b> VWF สร้างและเก็บใน <b>Weibel–Palade bodies</b> ของ endothelium · <b>desmopressin</b> (DDAVP) กระตุ้น <b>V2 receptor</b> ที่ endothelium → ปล่อย VWF และ FVIII ที่เก็บไว้ (เพิ่ม 2–5 เท่า) · ใช้ได้ใน type 1 ที่ทดสอบแล้วตอบสนอง และ mild hemophilia A · ไม่ได้ผลใน type 3 ไม่แนะนำใน 2B (เกล็ดเลือดต่ำลง) · ซ้ำบ่อย → <b>tachyphylaxis</b> · ผลข้างเคียง: <b>hyponatremia</b> (จำกัดน้ำ 24 ชม.) หน้าแดง ความดันเปลี่ยน ระวังโรคหัวใจ เด็ก &lt; 2 ปี · <b>tranexamic acid</b> ยับยั้ง plasminogen → ลดการสลายลิ่มในช่องปาก (น้ำลายมี fibrinolysis สูง) ทั้งกินและบ้วนปาก · <b>ASH/ISTH/NHF/WFH 2021 VWD:</b> หัตถการเล็ก/ถอนฟัน → เพิ่ม VWF activity ≥ 0.50 IU/mL ร่วม TXA · ไม่ตอบสนอง desmopressin → VWF concentrate · ไม่ใช้ FFP/cryo ถ้ามี concentrate",
+  "wrong": {
+   "A": "ทดสอบแล้วตอบสนองต่อ desmopressin ดี · ไม่มีสถานการณ์ใดที่ FFP เป็นการเตรียมถอนฟันที่เหมาะที่สุดใน VWD type 1 ที่ตอบสนองต่อ desmopressin เพราะ VWF ใน FFP น้อย ต้องให้ปริมาณมาก เสี่ยงน้ำเกินและการติดเชื้อ",
+   "C": "ปัญหาคือ VWF ต่ำ ไม่ได้ระบุว่าเกล็ดเลือดต่ำ · จะถูกถ้าผู้ป่วยอีกรายเกล็ดเลือด 20,000 จากเคมีบำบัด จะถอนฟันที่ติดเชื้อ",
+   "D": "ทดสอบแล้วตอบสนองต่อ desmopressin ดี · จะถูกถ้าผู้ป่วยอีกรายเป็น VWD type 3 ไม่ตอบสนองต่อ desmopressin ต้องผ่าตัดฉุกเฉิน และโรงพยาบาลไม่มี VWF concentrate",
+   "E": "VWF activity 0.30 และจะถอนฟันคุดสองซี่ · จะถูกถ้าผู้ป่วยอีกรายหญิงเคยตรวจ VWF:Ag 0.62 activity 0.58 ไม่มีอาการเลือดออก จะขูดหินปูน"
+  },
+  "trap": "ให้ FFP/cryo ใน VWD ที่ตอบสนองต่อ desmopressin หรือให้ desmopressin โดยไม่จำกัดน้ำ — <b>VWD type 1 ที่ทดสอบแล้วตอบสนอง → desmopressin + TXA สำหรับถอนฟัน · จำกัดน้ำ ระวัง Na ต่ำ · ไม่ตอบสนอง → VWF concentrate</b>",
+  "summary": [
+   "VWF เก็บใน Weibel–Palade bodies",
+   "Desmopressin → V2 receptor → ปล่อย VWF + FVIII (2–5 เท่า)",
+   "ใช้ใน VWD type 1 ที่ทดสอบแล้วตอบสนอง · mild hemophilia A",
+   "ไม่ได้ผล type 3 · เลี่ยง 2B · tachyphylaxis · Na ต่ำ (จำกัดน้ำ)",
+   "TXA ยับยั้ง fibrinolysis ในช่องปาก",
+   "ไม่ตอบสนอง → VWF concentrate · ไม่ใช้ FFP/cryo ถ้ามี concentrate"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ B ความมั่นใจสูง",
+  "mnemonic": "<b>'DDAVP Drops VWF out of Weibel–Palade — plus TXA for the mouth'</b>",
+  "guide": "Connell NT, et al. ASH ISTH NHF WFH 2021 guidelines on the management of von Willebrand disease. Blood Adv 2021;5(1):301–325 · Srivastava A, et al. WFH Guidelines for the Management of Hemophilia, 3rd ed. Haemophilia 2020;26(Suppl 6):1–158",
+  "variants": [
+   "ผู้ป่วย VWD type 1 ได้ desmopressin 3 วันติดกันหลังผ่าตัด เลือดเริ่มออกซึมอีก VWF activity ไม่ขึ้นแล้ว → tachyphylaxis เปลี่ยนเป็น VWF concentrate",
+   "ผู้ป่วยได้ desmopressin ก่อนผ่าตัดแล้วดื่มน้ำมาก ชัก Na 118 → hyponatremia จาก desmopressin",
+   "หญิง VWD type 1 ประจำเดือนมาก ไม่ต้องการตั้งครรภ์ → levonorgestrel IUD หรือฮอร์โมนรวม/TXA"
+  ],
+  "src": "Unit 2.3.3 Blood & immune · Von Willebrand disease type 1 — desmopressin for dental procedure · Treatment · ปี 1–2 (สรีรวิทยา VWF/V2 receptor) · ปี 4–5 (Med/Dental)",
+  "tags": [
+   "2.3.3 Blood & immune",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 37,
+  "stem": "A 66-year-old man with chronic lymphocytic leukemia finished six cycles of fludarabine, cyclophosphamide, and rituximab 8 months ago. He now has symptomatic anemia after a febrile illness, with hemoglobin 6.8 g/dL, and red-cell transfusion is ordered. He has no history of transfusion reactions and normal IgA levels. All red cells supplied by the hospital blood bank are leukocyte-reduced. Which of the following red-cell products is most appropriate for him?",
+  "opts": [
+   "Irradiated red cells",
+   "Washed red cells",
+   "Red cells donated by his son",
+   "Fresh whole blood",
+   "IgA-deficient red cells"
+  ],
+  "ans": 0,
+  "interp": "<b>เคยได้ fludarabine (purine analogue) ใน 8 เดือนก่อน + ต้องให้เลือด + leukocyte reduction อย่างเดียวไม่พอป้องกัน TA-GVHD</b> → ให้ <b>irradiated red cells</b> (และเลือดเซลล์ทุกชนิดที่จะได้ต่อไปควร irradiate ตลอด)",
+  "why": "<b>ภูมิคุ้มกัน (ปี 2):</b> <b>transfusion-associated GVHD</b>: T lymphocyte ที่มีชีวิตในเลือดผู้บริจาค<b>ไม่ถูกผู้รับกำจัด</b> (ผู้รับภูมิคุ้มกันต่ำ หรือผู้บริจาคมี HLA haplotype ที่ผู้รับมีอยู่แล้ว เช่น <b>ญาติสายตรง</b>) → T cell ผู้บริจาคแบ่งตัวโจมตีผิวหนัง ตับ ลำไส้ และ<b>ไขกระดูก</b> (ต่างจาก GVHD หลังปลูกถ่ายที่ไขกระดูกเป็นของผู้บริจาค) → pancytopenia ตาย &gt; 90% ใน 2–4 สัปดาห์ · <b>ป้องกัน: gamma/X-ray irradiation 25 Gy</b> ทำลาย DNA ของ lymphocyte (leukodepletion ลด แต่ไม่พอ) · <b>BSH 2020 ข้อบ่งชี้:</b> ได้ <b>purine analogue</b> (fludarabine cladribine pentostatin) หรือ bendamustine alemtuzumab · <b>Hodgkin lymphoma</b> · HSCT (allogeneic/autologous) · T cell immunodeficiency แต่กำเนิด (เช่น DiGeorge SCID) · เลือดจาก<b>ญาติ</b> หรือ HLA-matched platelets · granulocyte · intrauterine transfusion/exchange ในทารก · ระยะเวลา: purine analogue/Hodgkin → <b>ตลอดไป</b> · ใช้กับเลือดเซลล์ (RBC platelets granulocytes) ไม่ต้องกับ FFP/cryo",
+  "wrong": {
+   "B": "ไม่มีประวัติปฏิกิริยาจากการให้เลือด และ IgA ปกติ · จะถูกถ้าผู้ป่วยอีกรายเคยมีลมพิษและไข้รุนแรงซ้ำทุกครั้งที่ให้เลือดแม้ให้ antihistamine ก่อน",
+   "C": "เคยได้ fludarabine · จะถูกถ้าผู้ป่วยอีกรายมี alloantibody ต่อแอนติเจนความถี่สูง หาเลือดที่เข้ากันได้จากคลังเลือดไม่ได้ และมีเพียงลูกชายที่ตรวจแล้วเลือดเข้ากันได้ (ต้อง irradiate ก่อนให้ เพราะ HLA ที่ใกล้กันเพิ่มความเสี่ยง TA-GVHD)",
+   "D": "ต้องการเพียงแก้ซีดและเคยได้ fludarabine · ไม่มีสถานการณ์ใดที่ fresh whole blood เป็นผลิตภัณฑ์ที่เหมาะที่สุดสำหรับผู้ป่วยซีดเรื้อรังที่ระบบไหลเวียนคงที่ เพราะมี lymphocyte มีชีวิตมากที่สุด เสี่ยง TA-GVHD และ volume overload",
+   "E": "IgA ปกติ และไม่มีประวัติปฏิกิริยาจากการให้เลือด · จะถูกถ้าผู้ป่วยอีกรายมี IgA ตรวจไม่พบ มี anti-IgA antibody และเคย anaphylaxis จากการให้เลือด"
+  },
+  "trap": "คิดว่าเลือดที่กรองเม็ดเลือดขาวแล้วป้องกัน TA-GVHD ได้ หรือให้เลือดญาติโดยไม่ irradiate — <b>purine analogue/Hodgkin/HSCT/T-cell immunodeficiency/เลือดญาติ → irradiated cellular components (purine analogue และ Hodgkin ให้ตลอดไป)</b>",
+  "summary": [
+   "TA-GVHD: T cell ผู้บริจาคไม่ถูกกำจัด → โจมตีผิว ตับ ลำไส้ ไขกระดูก",
+   "ตาย &gt; 90% · leukodepletion ไม่พอ",
+   "ป้องกัน: irradiation 25 Gy",
+   "ข้อบ่งชี้: purine analogue bendamustine alemtuzumab Hodgkin HSCT T-cell immunodeficiency เลือดญาติ HLA-matched platelets granulocyte IUT",
+   "Purine analogue/Hodgkin → ตลอดไป",
+   "เฉพาะเลือดเซลล์ ไม่ต้อง FFP/cryo"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ A ความมั่นใจสูง",
+  "mnemonic": "<b>'Irradiate when the host can't Reject: Purine analogues, Hodgkin, HSCT, relatives' blood'</b>",
+  "guide": "Foukaneli T, et al. Guidelines on the use of irradiated blood components. British Society for Haematology. Br J Haematol 2020;191(5):704–724",
+  "variants": [
+   "ทารกที่ได้รับเลือดในครรภ์ (intrauterine transfusion) แล้วต้องเปลี่ยนถ่ายเลือดหลังคลอด → ให้เลือด irradiated",
+   "ผู้ป่วยได้เลือดจากพ่อที่ไม่ได้ irradiate 10 วันต่อมาไข้ ผื่น ท้องเสีย ตับอักเสบ pancytopenia → transfusion-associated GVHD",
+   "ผู้ป่วยรักษา Hodgkin lymphoma หายมา 10 ปี ต้องผ่าตัดใหญ่ → ยังต้องใช้เลือด irradiated"
+  ],
+  "src": "Unit 2.3.3 Blood & immune · Irradiated blood components — prevention of transfusion-associated GVHD · Treatment/prevention · ปี 2 (ภูมิคุ้มกัน T cell/HLA) · ปี 4–5 (Med)",
+  "tags": [
+   "2.3.3 Blood & immune",
+   "2.3.2 Neoplasm",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 38,
+  "stem": "A 32-year-old woman has had itchy wheals on her trunk and limbs almost every day for 4 months, each lasting less than 24 hours and fading without bruising or pigmentation. She sometimes has lip swelling, without breathing difficulty. There are no identifiable triggers, and she has no fever, joint pain, or weight loss. She takes no NSAIDs or ACE inhibitors. CBC and CRP are normal. She has taken cetirizine 10 mg once daily for 4 weeks with only partial relief, and her urticaria activity score remains high. Which of the following is the most appropriate next step in management?",
+  "opts": [
+   "Prednisolone 40 mg daily for 4 weeks",
+   "Allergy skin prick testing to foods",
+   "Switch to chlorpheniramine three times daily",
+   "Strict elimination diet",
+   "Up-dose cetirizine up to fourfold"
+  ],
+  "ans": 4,
+  "interp": "<b>ผื่นลมพิษเกือบทุกวันนาน 4 เดือน (&gt; 6 สัปดาห์) แต่ละผื่นอยู่ &lt; 24 ชม. หายไม่ทิ้งรอยช้ำ + บวมที่ปากบ้าง ไม่มีตัวกระตุ้น ไม่มีไข้/ปวดข้อ CBC CRP ปกติ</b> = <b>chronic spontaneous urticaria</b> + ใช้ second-generation antihistamine ขนาดมาตรฐาน 4 สัปดาห์แล้วคุมไม่ได้ → <b>เพิ่มขนาด cetirizine ได้ถึง 4 เท่า</b>",
+  "why": "<b>ภูมิคุ้มกัน (ปี 2):</b> <b>mast cell</b> ในผิวหนังถูกกระตุ้นโดยไม่ต้องมีสิ่งแพ้ภายนอก — ส่วนใหญ่เป็นกลไก <b>autoimmune</b>: type I autoallergy (<b>IgE ต่อ autoantigen</b> เช่น TPO, IL-24) และ type IIb (<b>IgG ต่อ IgE หรือ FcεRI</b>) → ปล่อย <b>histamine</b> → ผื่นนูนคัน (dermis) ± angioedema (ชั้นลึก) · ผื่นแต่ละจุด &lt; 24 ชม. ไม่ทิ้งรอย (ถ้า &gt; 24 ชม. เจ็บ ทิ้งรอยช้ำ → urticarial vasculitis) · ไม่ต้องตรวจภูมิแพ้อาหาร/อาหารไม่ใช่สาเหตุ · <b>แนวทางสากล (EAACI/GA²LEN/EuroGuiDerm/APAAACI 2022 และ update 2026; AAAAI/ACAAI 2026):</b> (1) second-generation H1 ขนาดมาตรฐาน → (2) ไม่คุมใน 2–4 สัปดาห์ <b>เพิ่มได้ถึง 4 เท่า</b> → (3) ยังไม่คุม → <b>omalizumab</b> (หรือ dupilumab, remibrutinib ตามแนวทางใหม่) → (4) ciclosporin · steroid ระบบใช้เพียงระยะสั้น (≤ 10 วัน) สำหรับกำเริบรุนแรง · first-generation (chlorpheniramine) ง่วง กดสติ ไม่แนะนำ",
+  "wrong": {
+   "A": "ยังไม่ได้เพิ่มขนาด antihistamine และไม่มีอาการรุนแรงที่หายใจลำบาก · ไม่มีสถานการณ์ใดที่ prednisolone 40 มก. นาน 4 สัปดาห์เป็นการรักษาที่เหมาะสมของ chronic spontaneous urticaria เพราะผลข้างเคียงสะสม ลมพิษกลับเมื่อหยุดยา แนวทางให้ steroid ระยะสั้นไม่เกินราว 10 วันเท่านั้น",
+   "B": "ไม่มีตัวกระตุ้นที่ระบุได้ และผื่นเกิดเกือบทุกวันนาน 4 เดือน · จะถูกถ้าผู้ป่วยอีกรายเกิดลมพิษ ปากบวม ภายใน 20 นาทีหลังกินกุ้งทุกครั้ง และต้องการยืนยันชนิดอาหาร",
+   "C": "เพิ่งใช้ cetirizine ขนาดมาตรฐาน · ไม่มีสถานการณ์ใดที่การเปลี่ยนเป็น chlorpheniramine สามเวลาเป็นขั้นต่อไปที่เหมาะที่สุดใน chronic spontaneous urticaria เพราะ first-generation antihistamine ง่วง กดการทำงานของสมอง และไม่ได้ผลดีกว่า second-generation ที่เพิ่มขนาด",
+   "D": "ไม่มีตัวกระตุ้นที่ระบุได้ · ไม่มีสถานการณ์ใดที่การงดอาหารเคร่งครัดเป็นขั้นต่อไปที่เหมาะที่สุดของ chronic spontaneous urticaria ที่ไม่มีตัวกระตุ้น เพราะอาหารแทบไม่เคยเป็นสาเหตุ และทำให้ขาดสารอาหาร"
+  },
+  "trap": "ให้ steroid ระยะยาวหรือส่งตรวจภูมิแพ้อาหารในลมพิษเรื้อรัง — <b>CSU: second-gen H1 → เพิ่มถึง 4 เท่า → omalizumab (dupilumab/remibrutinib) → ciclosporin · steroid เฉพาะกำเริบระยะสั้น</b>",
+  "summary": [
+   "CSU = ลมพิษ ± angioedema &gt; 6 สัปดาห์ ไม่มีตัวกระตุ้น",
+   "กลไก autoimmune: IgE ต่อ autoantigen (type I) · IgG ต่อ IgE/FcεRI (type IIb)",
+   "ผื่น &lt; 24 ชม. ไม่ทิ้งรอย · &gt; 24 ชม. ทิ้งรอย → urticarial vasculitis",
+   "ขั้น 1 second-gen ขนาดปกติ → ขั้น 2 เพิ่มถึง 4 เท่า",
+   "ขั้น 3 omalizumab (dupilumab remibrutinib) → ขั้น 4 ciclosporin",
+   "ไม่ตรวจภูมิแพ้อาหาร · steroid ≤ ~10 วันสำหรับกำเริบ"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ E ความมั่นใจสูง",
+  "mnemonic": "<b>'CSU ladder: Cetirizine ×1 → ×4 → Omalizumab → Ciclosporin'</b>",
+  "guide": "Zuberbier T, et al. The international EAACI/GA²LEN/EuroGuiDerm/APAAACI guideline for the definition, classification, diagnosis, and management of urticaria. Allergy 2022;77(3):734–766 (update 2026 คงขั้นเพิ่ม 4 เท่า และเพิ่ม dupilumab/remibrutinib)",
+  "variants": [
+   "ผู้ป่วย CSU ได้ cetirizine 4 เท่านาน 4 สัปดาห์ยังมีผื่นทุกวัน → เพิ่ม omalizumab",
+   "ผู้ป่วยลมพิษเรื้อรังที่ผื่นอยู่ 3 วัน เจ็บแสบ ทิ้งรอยช้ำ ESR สูง C3 ต่ำ → urticarial vasculitis ตัดชิ้นเนื้อ",
+   "ผู้ป่วยปากบวมซ้ำโดยไม่มีลมพิษ กิน enalapril → ACE inhibitor angioedema (bradykinin) หยุดยา"
+  ],
+  "src": "Unit 2.3.3 Blood & immune · Chronic spontaneous urticaria — antihistamine up-dosing · Treatment · ปี 2 (ภูมิคุ้มกัน mast cell/autoimmunity) · ปี 4–5 (Med)",
+  "tags": [
+   "2.3.3 Blood & immune",
+   "2.3.12 Skin & subcutaneous",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 39,
+  "stem": "A 62-year-old man taking aspirin 81 mg daily for secondary prevention after a myocardial infarction 3 years ago is scheduled for transurethral resection of the prostate, a procedure in which the urologist asks that aspirin be stopped. The anesthesiologist explains that aspirin should be stopped about 7 days before surgery, whereas ibuprofen taken for knee pain needs to be stopped only 1 day before. Which of the following best explains why aspirin must be stopped so much earlier than ibuprofen?",
+  "opts": [
+   "Aspirin has a plasma half-life of several days",
+   "Platelets cannot make new cyclooxygenase after it is acetylated",
+   "Aspirin irreversibly blocks the platelet P2Y12 ADP receptor",
+   "Aspirin depletes vitamin K–dependent clotting factors",
+   "Aspirin destroys platelets in the spleen"
+  ],
+  "ans": 1,
+  "interp": "<b>aspirin ต้องหยุด ~7 วัน แต่ ibuprofen หยุด 1 วัน</b> → เพราะ aspirin <b>acetylate COX-1 แบบถาวร (irreversible)</b> และ <b>เกล็ดเลือดไม่มีนิวเคลียส สร้าง COX ใหม่ไม่ได้</b> → ผลอยู่ตลอดอายุเกล็ดเลือด (~7–10 วัน) จนกว่าเกล็ดเลือดใหม่จากไขกระดูกจะมาแทน",
+  "why": "<b>เภสัชวิทยา (ปี 2–3):</b> COX-1 ในเกล็ดเลือดเปลี่ยน arachidonic acid → PGH₂ → <b>thromboxane A₂</b> (กระตุ้นเกล็ดเลือด หลอดเลือดหดตัว) · <b>aspirin</b> ย้ายหมู่ acetyl ไปที่ serine-529 ของ COX-1 → ยับยั้งถาวร · ครึ่งชีวิตของ aspirin ในเลือดเพียง ~15–20 นาที แต่ผลอยู่นานเพราะเกล็ดเลือด (anucleate) สร้างเอนไซม์ใหม่ไม่ได้ · เกล็ดเลือดใหม่ ~10% ต่อวัน → หยุด 5–7 วันก็พอให้ hemostasis กลับมา · ส่วน endothelium มีนิวเคลียส สร้าง COX-2/prostacyclin ใหม่ได้ → aspirin ขนาดต่ำจึงเอียงไปทางต้านลิ่มเลือด · <b>NSAIDs อื่น</b> (ibuprofen naproxen) ยับยั้ง COX แบบ<b>ย้อนกลับได้</b> ผลหมดตามครึ่งชีวิตยา · ibuprofen กินก่อน aspirin แย่งจับ COX-1 ลดผลของ aspirin · <b>periop:</b> aspirin เพื่อ secondary prevention ส่วนใหญ่ให้ต่อ ยกเว้นผ่าตัดที่เลือดออกในที่ปิดหรือเสี่ยงสูง (TURP, neurosurgery, ตา posterior chamber) → หยุด 7 วัน",
+  "wrong": {
+   "A": "aspirin หยุด 7 วันแต่ปัญหาคือผลต่อเกล็ดเลือด · ไม่มีสถานการณ์ใดที่ครึ่งชีวิตในพลาสมาหลายวันเป็นคำอธิบายที่ถูกต้องของ aspirin เพราะ aspirin ถูกเปลี่ยนเป็น salicylate ภายในราว 15–20 นาที ผลที่นานมาจากการยับยั้งเอนไซม์ถาวรในเกล็ดเลือดที่ไม่มีนิวเคลียส",
+   "C": "ยาที่ใช้คือ aspirin · ไม่มีสถานการณ์ใดที่การจับ P2Y12 แบบถาวรอธิบายฤทธิ์ของ aspirin เพราะ aspirin ไม่ได้ออกฤทธิ์ที่ P2Y12 (การจับ P2Y12 แบบถาวรเป็นกลไกของ clopidogrel/prasugrel ซึ่งต้องหยุด 5–7 วันด้วยเหตุผลคล้ายกัน)",
+   "D": "ยาที่ใช้คือ aspirin ที่ออกฤทธิ์ต่อเกล็ดเลือด · ไม่มีสถานการณ์ใดที่การลด vitamin K–dependent factor อธิบายการหยุด aspirin ขนาดต่ำก่อนผ่าตัด เพราะ aspirin ขนาดที่ใช้รักษาไม่ลด factor เหล่านี้ (PT ยาวพบเฉพาะพิษ salicylate ขนาดสูง) — การลด factor เป็นกลไกของ warfarin",
+   "E": "ยาที่ใช้คือ aspirin 81 มก. และคำถามคือทำไมต้องหยุดนานกว่า ibuprofen · ไม่มีสถานการณ์ใดที่การทำลายเกล็ดเลือดในม้ามเป็นกลไกของ aspirin เพราะ aspirin ไม่ได้ลดจำนวนเกล็ดเลือด แต่ยับยั้งการทำงานของเกล็ดเลือดที่มีอยู่"
+  },
+  "trap": "หยุด aspirin 1 วันก่อนผ่าตัดเหมือน NSAIDs อื่น หรือหยุด aspirin ในทุกการผ่าตัดโดยไม่ชั่งความเสี่ยงลิ่มเลือด — <b>aspirin = irreversible COX-1 + เกล็ดเลือดไม่มีนิวเคลียส → ผลอยู่ ~7–10 วัน · NSAIDs อื่น reversible</b>",
+  "summary": [
+   "COX-1 เกล็ดเลือด → thromboxane A₂",
+   "Aspirin acetylate COX-1 ถาวร (serine-529)",
+   "เกล็ดเลือดไม่มีนิวเคลียส → สร้าง COX ใหม่ไม่ได้ → ผลอยู่ตลอดอายุเกล็ดเลือด",
+   "เกล็ดเลือดใหม่ ~10%/วัน → หยุด 5–7 วัน",
+   "NSAIDs อื่น reversible · ibuprofen ก่อน aspirin แย่งจับ COX-1",
+   "Periop: secondary prevention ส่วนใหญ่ให้ต่อ · หยุดเมื่อผ่าตัดเสี่ยงเลือดออกสูง/ที่ปิด"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ B ความมั่นใจสูง",
+  "mnemonic": "<b>'Aspirin = Acetylates Always (irreversible) — Anucleate platelets can't replace COX'</b>",
+  "guide": "Katzung BG, Vanderah TW (eds). Basic and Clinical Pharmacology, 16th ed. McGraw Hill 2024 · Douketis JD, et al. Perioperative Management of Antithrombotic Therapy: An American College of Chest Physicians Clinical Practice Guideline. Chest 2022;162(5):e207–e243",
+  "variants": [
+   "ผู้ป่วยกิน ibuprofen ก่อน aspirin ทุกเช้า → ibuprofen แย่งจับ COX-1 ลดผลต้านเกล็ดเลือดของ aspirin ให้กิน aspirin ก่อน",
+   "ผู้ป่วยใส่ขดลวดเคลือบยา 1 เดือนต้องผ่าตัดไม่เร่งด่วน → เลื่อนผ่าตัดจนครบ DAPT ตามกำหนด",
+   "ผู้ป่วยกิน aspirin เลือดออกในสมองต้องผ่าตัดด่วน → พิจารณาให้เกล็ดเลือดเฉพาะเมื่อจะผ่าตัด"
+  ],
+  "src": "Unit 2.3.3 Blood & immune · Aspirin — irreversible COX-1 inhibition in anucleate platelets · Pathophysiology/pharmacology · ปี 2–3 (เภสัชวิทยา) · ปี 4–5 (Surgery)",
+  "tags": [
+   "2.3.3 Blood & immune",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 40,
+  "stem": "A 30-year-old man with severe hemophilia A and his wife, who has normal factor VIII activity, no bleeding history, and no family history of bleeding disorders, are planning their first pregnancy. They ask about the risk to their future children. Which of the following best describes the expected risk for their children?",
+  "opts": [
+   "Half of their sons will have hemophilia",
+   "All of their children will have hemophilia",
+   "One in four of their children will have hemophilia",
+   "All daughters will be carriers; sons will be unaffected",
+   "Half of their daughters will be carriers"
+  ],
+  "ans": 3,
+  "interp": "<b>พ่อเป็น hemophilia A (X-linked recessive) + แม่ไม่ใช่พาหะ</b> → พ่อส่ง <b>X ที่มียีนผิดปกติ</b>ให้<b>ลูกสาวทุกคน</b> → ลูกสาวทุกคนเป็น <b>obligate carrier</b> · พ่อส่ง <b>Y</b> ให้ลูกชาย → <b>ลูกชายไม่เป็นโรค</b> (ไม่มีการถ่ายทอดจากพ่อสู่ลูกชายใน X-linked)",
+  "why": "<b>พันธุศาสตร์ (ปี 1):</b> hemophilia A (F8) และ B (F9) อยู่บน <b>X chromosome</b> · X-linked recessive: ผู้ชายมี X เดียว (hemizygous) → มียีนผิดปกติก็เป็นโรค · ผู้หญิง heterozygous = carrier · <b>ผลจากการจับคู่:</b> พ่อเป็นโรค × แม่ปกติ → ลูกสาว 100% carrier ลูกชาย 0% เป็นโรค · แม่ carrier × พ่อปกติ → ลูกชาย 50% เป็นโรค ลูกสาว 50% carrier · <b>carrier ไม่ได้ปลอดภัยเสมอ</b>: ราว 20–30% มี FVIII &lt; 0.40 IU/mL (lyonization ไม่สมดุล) → เลือดออกมากได้ · <b>ISTH 2021:</b> FVIII &lt; 0.40 = hemophilia ในผู้หญิง (mild ถ้า 0.05–0.40) · ≥ 0.40 แต่มีเลือดออก = symptomatic carrier → ควรตรวจ FVIII ลูกสาว (ก่อนผ่าตัด/ประจำเดือนแรก) · ~30% ของ hemophilia เป็น <b>de novo mutation</b> (ไม่มีประวัติครอบครัว) · <b>การวางแผน:</b> genetic counseling ตรวจยีน F8 (intron 22 inversion พบ ~45% ของ severe A) prenatal diagnosis/PGT ในรุ่นลูกสาวที่เป็น carrier · <b>คลอดลูกที่อาจเป็นโรค:</b> หลีกเลี่ยง vacuum/forceps/fetal scalp electrode",
+  "wrong": {
+   "A": "แม่มี FVIII ปกติ ไม่มีประวัติครอบครัว (ไม่ใช่พาหะ) และพ่อส่ง Y ให้ลูกชาย · จะถูกถ้าผู้ป่วยอีกรายหญิงที่พ่อเป็น hemophilia A (obligate carrier) แต่งงานกับชายปกติ แล้วถามความเสี่ยงของลูกชาย",
+   "B": "แม่ไม่ใช่พาหะ และเป็นโรค X-linked recessive · ไม่มีสถานการณ์ใดที่ลูกทุกคนเป็น hemophilia เมื่อพ่อเป็นโรคและแม่ไม่ใช่พาหะ เพราะลูกชายได้ Y จากพ่อและ X ปกติจากแม่ ส่วนลูกสาวได้ X ปกติจากแม่หนึ่งตัว",
+   "C": "เป็นโรค X-linked ไม่ใช่ autosomal recessive และแม่ไม่ใช่พาหะ · จะถูกถ้าผู้ป่วยอีกรายหญิงพาหะ hemophilia A แต่งงานกับชายปกติ แล้วถามโอกาสที่ลูกแต่ละคน (ยังไม่ทราบเพศ) จะเป็น hemophilia (ลูกชาย 1/2 × เป็นโรค 1/2 = 1 ใน 4)",
+   "E": "พ่อมี X เพียงตัวเดียวซึ่งมียีนผิดปกติ และส่งให้ลูกสาวทุกคน · จะถูกถ้าผู้ป่วยอีกรายหญิงที่เป็นพาหะ hemophilia A แต่งงานกับชายปกติ แล้วถามความเสี่ยงที่ลูกสาวจะเป็นพาหะ"
+  },
+  "trap": "ตอบว่าลูกชายของพ่อที่เป็น hemophilia มีโอกาสเป็นโรค หรือคิดว่าลูกสาวที่เป็น carrier ไม่ต้องตรวจ FVIII — <b>X-linked: พ่อเป็นโรค → ลูกสาวทุกคน carrier ลูกชายไม่เป็น · carrier บางคน FVIII ต่ำเลือดออกได้ → ตรวจ FVIII</b>",
+  "summary": [
+   "F8/F9 อยู่บน X chromosome (X-linked recessive)",
+   "พ่อเป็นโรค × แม่ปกติ → ลูกสาว 100% carrier ลูกชาย 0%",
+   "แม่ carrier × พ่อปกติ → ลูกชาย 50% เป็นโรค ลูกสาว 50% carrier",
+   "Carrier ~20–30% FVIII ต่ำ (lyonization) → เลือดออกได้ ตรวจ FVIII",
+   "~30% de novo · intron 22 inversion ~45% ของ severe A",
+   "Genetic counseling · prenatal/PGT · คลอดเลี่ยง vacuum/forceps"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ D ความมั่นใจสูง",
+  "mnemonic": "<b>'X-linked dad: Daughters Definitely carriers, sons Spared (he gives them his Y)'</b>",
+  "guide": "Srivastava A, et al. WFH Guidelines for the Management of Hemophilia, 3rd edition. Haemophilia 2020;26(Suppl 6):1–158 (Chapter: carriers and genetic assessment) · Thompson &amp; Thompson Genetics and Genomics in Medicine, 9th ed. Elsevier 2023",
+  "variants": [
+   "ลูกสาวของชาย hemophilia A จะผ่าตัดทอนซิล → ตรวจ FVIII ก่อน (อาจเป็น symptomatic carrier)",
+   "หญิงพาหะ hemophilia A ตั้งครรภ์ลูกชาย → หลีกเลี่ยง vacuum/forceps และตรวจ FVIII ทารกจากสายสะดือ",
+   "เด็กชาย severe hemophilia A ไม่มีประวัติครอบครัว → อาจเป็น de novo mutation ตรวจยีนแม่เพื่อดูว่าเป็นพาหะหรือไม่"
+  ],
+  "src": "Unit 2.3.3 Blood & immune · Hemophilia A — X-linked inheritance risk counseling · Prognosis/risk · ปี 1 (พันธุศาสตร์) · ปี 4–5 (Peds/OB)",
+  "tags": [
+   "2.3.3 Blood & immune",
+   "2.3.17 Congenital & chromosomal",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ }
+]
