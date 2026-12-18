@@ -4,7 +4,7 @@ import json,sys,re,glob,collections
 code,fn,start=sys.argv[1],sys.argv[2],int(sys.argv[3])
 R='/home/claude/doc-script/bank/nl/unit_src/BP'+code+'/'
 d=json.load(open(sys.argv[4]))
-out=[];T1={'2.2':'2.2 Emergency','2.3.1':'2.3.1 Infectious & parasitic','2.3.9':'2.3.9 Circulatory','2.3.10':'2.3.10 Respiratory','2.3.6':'2.3.6 Nervous system','2.3.11':'2.3.11 Digestive','2.3.14':'2.3.14 Genitourinary','2.3.15':'2.3.15 Pregnancy, childbirth & puerperium','2.3.4':'2.3.4 Endocrine, nutrition & metabolic','2.3.3':'2.3.3 Blood & immune','2.3.5':'2.3.5 Mental & behavioral'}
+out=[];T1={'2.3.13':'2.3.13 Musculoskeletal & connective tissue','2.3.18':'2.3.18 Injury & poisoning','2.3.19':'2.3.19 External causes','1.1':'1.1 Health system & promotion','1.8':'1.8 Medical ethics & law','2.3.16':'2.3.16 Perinatal period','2.1':'2.1 Key symptoms & problems','2.3.2':'2.3.2 Neoplasm','2.3.7':'2.3.7 Eye & adnexa','2.3.8':'2.3.8 Ear & mastoid','2.3.12':'2.3.12 Skin & subcutaneous','2.3.17':'2.3.17 Congenital & chromosomal','1.2':'1.2 Epidemiology & community health','1.3':'1.3 Health assessment across life stages','1.4':'1.4 Family health','1.5':'1.5 Check-up, screening & certificates','1.6':'1.6 Medicolegal examination & reports','1.7':'1.7 Autopsy & forensic','2.2':'2.2 Emergency','2.3.1':'2.3.1 Infectious & parasitic','2.3.9':'2.3.9 Circulatory','2.3.10':'2.3.10 Respiratory','2.3.6':'2.3.6 Nervous system','2.3.11':'2.3.11 Digestive','2.3.14':'2.3.14 Genitourinary','2.3.15':'2.3.15 Pregnancy, childbirth & puerperium','2.3.4':'2.3.4 Endocrine, nutrition & metabolic','2.3.3':'2.3.3 Blood & immune','2.3.5':'2.3.5 Mental & behavioral'}
 old=set()
 for f in glob.glob(R+'b*.json'):
     if f.endswith(fn):continue
