@@ -1,0 +1,443 @@
+[
+ {
+  "n": 61,
+  "stem": "A 12-year-old girl has had frequent nosebleeds and gum bleeding since early childhood and heavy menstrual bleeding since menarche. Her parents are first cousins. She was previously treated with prednisolone for presumed immune thrombocytopenia without any change in her platelet count. Platelet count is 62,000/mm³, and the smear shows many giant platelets, some as large as red cells. Mean platelet volume is 15 fL. PT, aPTT, and von Willebrand factor antigen and activity are normal. Platelet aggregation is normal with ADP, collagen, and epinephrine but absent with ristocetin, and it is not corrected by adding normal plasma. Which of the following is the most likely diagnosis?",
+  "opts": [
+   "Immune thrombocytopenia",
+   "Von Willebrand disease type 2B",
+   "Glanzmann thrombasthenia",
+   "Wiskott–Aldrich syndrome",
+   "Bernard–Soulier syndrome"
+  ],
+  "ans": 4,
+  "interp": "<b>เลือดออกจากเยื่อบุตั้งแต่เด็ก + พ่อแม่เป็นญาติกัน (autosomal recessive) + เกล็ดเลือดต่ำปานกลาง (62,000) ไม่ตอบสนอง steroid + <b>เกล็ดเลือดยักษ์</b> (MPV 15) + VWF ปกติ + aggregation ปกติกับ ADP collagen epinephrine แต่ <b>ไม่ตอบสนองต่อ ristocetin และไม่แก้ด้วย normal plasma</b></b> → <b>Bernard–Soulier syndrome</b> (ขาด GPIb-IX-V)",
+  "why": "<b>สรีรวิทยา (ปี 1–2):</b> <b>GPIb-IX-V</b> บนเกล็ดเลือดจับ <b>VWF</b> ที่ subendothelium (adhesion ภายใต้แรงเฉือนสูง) · GPIbα ยึดกับ cytoskeleton (filamin) ด้วย → ขาดแล้วเกล็ดเลือด<b>ใหญ่</b>และจำนวนลดลง · ristocetin ทำให้ VWF จับ GPIb → ใช้ทดสอบ · <b>แยกโรคด้วย ristocetin:</b> BSS ไม่ตอบสนองและ<b>ไม่แก้ด้วย normal plasma</b> (ปัญหาที่เกล็ดเลือด) · VWD ไม่ตอบสนองแต่<b>แก้ได้</b>เมื่อเติม VWF/plasma · VWD 2B/platelet-type VWD ตอบสนองมากเกินที่ ristocetin ขนาดต่ำ · <b>ยืนยัน:</b> flow cytometry <b>CD42b/CD42a ลดลง</b> · <b>หลุมพราง:</b> ถูกวินิจฉัยผิดเป็น ITP → ได้ steroid/IVIG/ตัดม้ามโดยไม่จำเป็น (ดู smear ขนาดเกล็ดเลือดเสมอ) · <b>ดูแล:</b> TXA ฮอร์โมนคุมประจำเดือน desmopressin ในบางราย เลือดออกรุนแรง → platelet transfusion (HLA-matched ระวัง alloimmunization) หรือ rFVIIa · เลี่ยง aspirin/NSAIDs",
+  "wrong": {
+   "A": "ไม่ตอบสนองต่อ prednisolone เลย พ่อแม่เป็นญาติกัน และ aggregation ไม่ตอบสนองต่อ ristocetin ที่ไม่แก้ด้วย plasma · จะถูกถ้าผู้ป่วยอีกรายเด็กหญิงอายุ 12 ปี จ้ำเลือดหลังไข้หวัด 2 สัปดาห์ เกล็ดเลือด 15,000 ไม่เคยเลือดออกมาก่อน smear เกล็ดเลือดขนาดปกติถึงใหญ่เล็กน้อย — immune thrombocytopenia",
+   "B": "VWF antigen และ activity ปกติ และไม่ตอบสนองต่อ ristocetin (ไม่ใช่ตอบสนองมากเกิน) · จะถูกถ้าผู้ป่วยอีกรายหญิงเลือดออกจากเยื่อบุ เกล็ดเลือดต่ำเล็กน้อย VWF:activity/antigen ratio ต่ำ aggregation ตอบสนองต่อ ristocetin ขนาดต่ำมากผิดปกติ — von Willebrand disease type 2B",
+   "C": "เกล็ดเลือด 62,000 และยักษ์ aggregation ปกติกับ ADP collagen epinephrine · จะถูกถ้าผู้ป่วยอีกรายเด็กหญิงเลือดออกจากเยื่อบุ เกล็ดเลือดจำนวนและขนาดปกติ aggregation ไม่ตอบสนองทุก agonist ยกเว้น ristocetin — Glanzmann thrombasthenia",
+   "D": "เป็นเด็กหญิง เกล็ดเลือดยักษ์ (MPV 15) ไม่มี eczema หรือติดเชื้อซ้ำ · จะถูกถ้าผู้ป่วยอีกรายเด็กชายมี eczema ติดเชื้อซ้ำ เกล็ดเลือดต่ำขนาดเล็ก MPV 5 — Wiskott–Aldrich syndrome"
+  },
+  "trap": "วินิจฉัย ITP ทุกรายที่เกล็ดเลือดต่ำแล้วให้ steroid/ตัดม้าม — <b>ดูขนาดเกล็ดเลือดบน smear · เกล็ดเลือดยักษ์ + เลือดออกตั้งแต่เด็ก + ristocetin ไม่ตอบสนองและไม่แก้ด้วย plasma = Bernard–Soulier → flow CD42b</b>",
+  "summary": [
+   "GPIb-IX-V จับ VWF (adhesion) · ยึด cytoskeleton",
+   "ขาด → เกล็ดเลือดยักษ์ จำนวนลด เลือดออกเยื่อบุ",
+   "Ristocetin ไม่ตอบสนอง + ไม่แก้ด้วย plasma (VWD แก้ได้)",
+   "ยืนยัน: flow cytometry CD42b/CD42a",
+   "หลุมพราง: วินิจฉัยผิดเป็น ITP",
+   "TXA ฮอร์โมน · รุนแรง: platelet transfusion/rFVIIa · เลี่ยง NSAIDs"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ E ความมั่นใจสูง",
+  "mnemonic": "<b>'Bernard–Soulier = Big platelets, Bad ristocetin, Binding to VWF lost (GPIb)'</b>",
+  "guide": "Harrison's Principles of Internal Medicine, 22nd ed. McGraw Hill 2025 · Guyton and Hall Textbook of Medical Physiology, 14th ed. Hall JE, Hall ME. Elsevier 2021",
+  "variants": [
+   "ผู้ป่วยเกล็ดเลือดยักษ์ ristocetin ตอบสนองมากเกินที่ขนาดต่ำ VWF ผู้ป่วยปกติแต่ปัญหาอยู่ที่ GPIb → platelet-type (pseudo) VWD",
+   "ผู้ป่วย BSS ได้รับเกล็ดเลือดหลายครั้งแล้วไม่ได้ผล → alloantibody ต่อ GPIb ใช้ rFVIIa",
+   "ผู้ป่วยเกล็ดเลือดยักษ์ ต่ำเล็กน้อย หูตึง โปรตีนในปัสสาวะ neutrophil มี inclusion → MYH9-related disorder"
+  ],
+  "src": "Unit 2.3.3 Blood & immune · Bernard–Soulier syndrome · Diagnosis · ปี 1–2 (สรีรวิทยา platelet adhesion) · ปี 4–5 (Peds)",
+  "tags": [
+   "2.3.3 Blood & immune",
+   "2.3.17 Congenital & chromosomal",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 62,
+  "stem": "A 2-year-old previously healthy girl is brought because of increasing pallor over 2 weeks. She had a mild viral illness 6 weeks ago. She is active, with no jaundice, bruising, bone pain, lymphadenopathy, or hepatosplenomegaly, and she has no physical anomalies. Hemoglobin is 5.8 g/dL, MCV 82 fL, reticulocyte count 0.1%, white-cell count 7,200/mm³ with a normal differential, and platelet count 410,000/mm³. Bilirubin and LDH are normal, and the direct antiglobulin test is negative. Fetal hemoglobin and red-cell adenosine deaminase are normal for age. Bone marrow aspiration shows absent red-cell precursors with normal myeloid cells and megakaryocytes and no blasts. Which of the following is the most likely diagnosis?",
+  "opts": [
+   "Transient erythroblastopenia of childhood",
+   "Diamond–Blackfan anemia",
+   "Acute lymphoblastic leukemia",
+   "Iron deficiency anemia",
+   "Aplastic crisis in hereditary spherocytosis"
+  ],
+  "ans": 0,
+  "interp": "<b>เด็กอายุ 2 ปีที่เคยปกติ ซีดค่อยเป็นค่อยไป 2 สัปดาห์ หลังติดเชื้อไวรัส 6 สัปดาห์ + normocytic (MCV 82) <b>retic 0.1%</b> + WBC เกล็ดเลือดปกติ + ไม่มี hemolysis (bilirubin LDH ปกติ DAT ลบ) + ไม่มีความพิการ + HbF และ eADA ปกติ + ไขกระดูกไม่มี erythroid precursor เท่านั้น</b> → <b>transient erythroblastopenia of childhood (TEC)</b>",
+  "why": "<b>ภูมิคุ้มกัน/สรีรวิทยา (ปี 1–2):</b> TEC = การกดการสร้างเม็ดเลือดแดง<b>ชั่วคราว</b> (น่าจะเป็น immune-mediated หลังติดเชื้อไวรัส) ในเด็ก <b>1–4 ปี</b> · เม็ดเลือดแดงอายุ ~120 วัน → ซีดค่อยเป็นค่อยไป เด็กปรับตัวได้ ไม่ค่อยมีอาการ · <b>ฟื้นเองใน 1–2 เดือน</b> (retic กลับมาก่อน) · <b>แยกจาก Diamond–Blackfan anemia (DBA):</b> DBA เริ่ม &lt; 1 ปี (มัก &lt; 3 เดือน) <b>macrocytic</b> HbF สูง <b>eADA สูง</b> ความพิการ (นิ้วโป้ง หน้า หัวใจ) ส่วนใหญ่ไม่หายเอง (remission ราว 20%; ribosomal protein gene เช่น RPS19) · แยกจาก <b>parvovirus B19 aplastic crisis</b>: เกิดใน hemolytic disease เดิม (มี hemolysis ร่วม) ซีดเร็ว · แยก leukemia: เม็ดเลือดอื่นปกติ ไม่มีตับม้ามโต ไม่มี blast · <b>ดูแล:</b> สังเกตอาการ ติดตาม Hb/retic · ให้เลือดเฉพาะเมื่อมีอาการหัวใจล้มเหลว/Hb ต่ำมาก · <b>steroid ไม่จำเป็น</b>",
+  "wrong": {
+   "B": "อายุ 2 ปี เคยปกติ MCV 82 HbF และ eADA ปกติ ไม่มีความพิการ · จะถูกถ้าผู้ป่วยอีกรายทารกอายุ 2 เดือน ซีดมาก MCV 106 HbF สูง eADA สูง นิ้วโป้งสามข้อ — Diamond–Blackfan anemia",
+   "C": "WBC differential ปกติ เกล็ดเลือด 410,000 ไม่มีตับม้ามโต ปวดกระดูก และไขกระดูกไม่มี blast · จะถูกถ้าผู้ป่วยอีกรายเด็กอายุ 4 ปี ซีด จ้ำเลือด ปวดกระดูก ตับม้ามโต เกล็ดเลือด 20,000 ไขกระดูกมี lymphoblast 80% — acute lymphoblastic leukemia",
+   "D": "MCV 82 normocytic และไขกระดูกไม่มี erythroid precursor · จะถูกถ้าผู้ป่วยอีกรายเด็กอายุ 2 ปี ดื่มนมวัววันละ 1.5 ลิตร MCV 58 RDW สูง ferritin 3 — iron deficiency anemia",
+   "E": "bilirubin LDH ปกติ DAT ลบ ไม่มีประวัติ hemolysis หรือม้ามโต · จะถูกถ้าผู้ป่วยอีกรายเด็กที่เป็น hereditary spherocytosis ม้ามโต ไข้ ผื่นแก้มแดง Hb ลดจาก 9 เป็น 4 ใน 1 สัปดาห์ retic 0.2% — aplastic crisis in hereditary spherocytosis"
+  },
+  "trap": "ให้ steroid หรือเจาะไขกระดูกซ้ำหลายครั้งในเด็ก TEC หรือสับสนกับ DBA — <b>เด็ก 1–4 ปี หลังไวรัส + normocytic retic ต่ำมาก + สายอื่นปกติ + HbF/eADA ปกติ = TEC → ฟื้นเองใน 1–2 เดือน</b>",
+  "summary": [
+   "TEC: กดการสร้าง RBC ชั่วคราวหลังไวรัส อายุ 1–4 ปี",
+   "Normocytic retic ต่ำมาก WBC/เกล็ดเลือดปกติ ไม่มี hemolysis",
+   "ฟื้นเองใน 1–2 เดือน (retic กลับก่อน)",
+   "DBA: &lt; 1 ปี macrocytic HbF/eADA สูง ความพิการ RPS19",
+   "Parvovirus aplastic crisis: ใน hemolytic disease เดิม",
+   "ดูแล: สังเกตอาการ ให้เลือดเมื่อจำเป็น ไม่ต้อง steroid"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ A ความมั่นใจสูง",
+  "mnemonic": "<b>'TEC = Temporary Erythroid Collapse — Toddler, recovers in 1–2 months'</b>",
+  "guide": "Kliegman RM, et al. Nelson Textbook of Pediatrics, 22nd ed. Elsevier 2024 · Vlachos A, et al. Diagnosing and treating Diamond Blackfan anaemia: results of an international clinical consensus conference. Br J Haematol 2008;142(6):859–876",
+  "variants": [
+   "เด็ก TEC ติดตาม 3 สัปดาห์ retic ขึ้นเป็น 8% Hb เริ่มขึ้น → ระยะฟื้นตัว อย่าสับสนกับ hemolysis",
+   "ทารก DBA ได้ prednisolone แล้ว Hb ขึ้น → steroid-responsive DBA ใช้ขนาดต่ำสุดที่คุมได้",
+   "เด็กที่ได้ยาต้านชักกลุ่ม phenytoin ซีด retic ต่ำ ไขกระดูกไม่มี erythroid → drug-induced pure red cell aplasia"
+  ],
+  "src": "Unit 2.3.3 Blood & immune · Transient erythroblastopenia of childhood · Diagnosis · ปี 1–2 (สรีรวิทยา erythropoiesis) · ปี 4–5 (Peds)",
+  "tags": [
+   "2.3.3 Blood & immune",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 63,
+  "stem": "A 30-year-old man from Narathiwat is found on a routine blood smear to have many oval red cells, some with one or two transverse bars or slits across the center. He feels well and has no history of anemia, jaundice, or gallstones. His mother has the same smear findings. Hemoglobin is 14.2 g/dL, MCV 88 fL, reticulocyte count 1.2%, and bilirubin, LDH, and haptoglobin are normal. Ferritin and hemoglobin analysis are normal. His red cells are rigid and resist osmotic lysis, and genetic testing shows a 27-base-pair deletion in the band 3 gene (SLC4A1). Which of the following is the most likely diagnosis?",
+  "opts": [
+   "Hereditary spherocytosis",
+   "Iron deficiency with pencil cells",
+   "Southeast Asian ovalocytosis",
+   "Hereditary pyropoikilocytosis",
+   "β-Thalassemia trait"
+  ],
+  "ans": 2,
+  "interp": "<b>ชายจากนราธิวาส (ภาคใต้/มาเลย์) + smear มีเม็ดเลือดแดงรูปไข่ที่มี<b>ร่องตามขวาง 1–2 ร่อง (stomatocytic ovalocytes)</b> + ไม่มีอาการ ไม่มี hemolysis (Hb retic bilirubin LDH haptoglobin ปกติ) + แม่เป็นเหมือนกัน (autosomal dominant) + เม็ดเลือดแดงแข็งและทนต่อ osmotic lysis + <b>band 3 (SLC4A1) 27-bp deletion</b></b> → <b>Southeast Asian ovalocytosis (SAO)</b>",
+  "why": "<b>สรีรวิทยา/พันธุศาสตร์ (ปี 1):</b> band 3 (anion exchanger 1) เป็นโปรตีนเยื่อหุ้มเม็ดเลือดแดงหลัก แลก Cl⁻/HCO₃⁻ และยึดเยื่อกับ cytoskeleton (ankyrin) · SAO: <b>27-bp deletion (codons 400–408)</b> ใน SLC4A1 แบบ heterozygous → band 3 จับกลุ่มแน่น <b>เยื่อแข็งมาก</b> · พบใน<b>ภาคใต้ของไทย มาเลเซีย อินโดนีเซีย ฟิลิปปินส์ ปาปัวนิวกินี</b> (พบได้ถึง 5–25% ในบางพื้นที่) · <b>ป้องกันมาลาเรียรุนแรง</b> (P. falciparum cerebral malaria) จึงถูกคัดเลือกในพื้นที่มาลาเรีย · ผู้ใหญ่ส่วนใหญ่<b>ไม่มีอาการ ไม่มี hemolysis</b> · ทารกแรกเกิดอาจตัวเหลือง/hemolysis ชั่วคราว · homozygous พบน้อยมาก (เดิมเชื่อว่าตายในครรภ์ แต่มีรายงานรอดชีวิต ซีดรุนแรงต้องรับเลือด + dRTA) · dRTA พบเมื่อ SAO ร่วมกับ SLC4A1 mutation อีกตำแหน่ง (compound heterozygous) หรือ homozygous — heterozygous SAO เดี่ยว ๆ ไม่มี dRTA · <b>ไม่ต้องรักษา</b> ไม่ต้องตัดม้าม · ความสำคัญ: ไม่ให้วินิจฉัยผิดเป็น HS/thalassemia",
+  "wrong": {
+   "A": "ไม่มี hemolysis smear เป็นรูปไข่มีร่อง ไม่ใช่ spherocytes และเม็ดเลือดแดงทนต่อ osmotic lysis · จะถูกถ้าผู้ป่วยอีกรายชายอายุ 30 ปี ตัวเหลืองเป็นพัก ๆ นิ่วถุงน้ำดี ม้ามโต spherocytes MCHC สูง EMA binding ลดลง — hereditary spherocytosis",
+   "B": "ferritin ปกติ MCV 88 และ Hb 14.2 · จะถูกถ้าผู้ป่วยอีกรายหญิงประจำเดือนมาก Hb 9.0 MCV 68 ferritin 4 smear มี pencil cells — iron deficiency with pencil cells",
+   "D": "ไม่มี hemolysis และ MCV 88 · จะถูกถ้าผู้ป่วยอีกรายทารกซีดตัวเหลืองรุนแรง MCV 55 smear มีเศษเม็ดเลือดแดงรูปร่างแปลกและ microspherocytes เม็ดเลือดแดงแตกที่ 45–46 °C — hereditary pyropoikilocytosis",
+   "E": "MCV 88 และ Hb analysis ปกติ · จะถูกถ้าผู้ป่วยอีกรายชายอายุ 30 ปี ไม่มีอาการ MCV 64 RBC 6.1 ล้าน ferritin ปกติ HbA2 5.5% — β-thalassemia trait"
+  },
+  "trap": "วินิจฉัยผิดว่าเป็น hereditary spherocytosis/elliptocytosis แล้วส่งตัดม้าม — <b>ภาคใต้ + oval cells มีร่องตามขวาง + ไม่มี hemolysis + autosomal dominant = SAO (band 3 27-bp deletion) → ไม่ต้องรักษา · ป้องกันมาลาเรียรุนแรง</b>",
+  "summary": [
+   "Band 3 (SLC4A1): แลก Cl⁻/HCO₃⁻ + ยึดเยื่อกับ cytoskeleton",
+   "SAO: 27-bp deletion heterozygous → เยื่อแข็ง · stomatocytic ovalocytes",
+   "ภาคใต้ไทย มาเลเซีย อินโดนีเซีย ฟิลิปปินส์ PNG",
+   "ป้องกัน cerebral malaria (P. falciparum)",
+   "ผู้ใหญ่ไม่มี hemolysis · ทารกอาจเหลือง · homozygous พบน้อยมาก ซีดรุนแรง",
+   "ไม่ต้องรักษา · dRTA เมื่อมี SLC4A1 mutation ร่วม (compound heterozygous)"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ C ความมั่นใจสูง",
+  "mnemonic": "<b>'SAO = Stiff, Ovoid, Slit cells — Southern Thailand, Safe from severe malaria'</b>",
+  "guide": "Harrison's Principles of Internal Medicine, 22nd ed. McGraw Hill 2025 · Gallagher PG. Abnormalities of the erythrocyte membrane. Pediatr Clin North Am 2013;60(6):1349–1362",
+  "variants": [
+   "ทารกแรกเกิดจากภาคใต้ตัวเหลืองมากในสัปดาห์แรก smear มี stomatocytic ovalocytes พ่อเป็น SAO → neonatal hemolysis จาก SAO ส่องไฟ",
+   "ผู้ป่วย SAO ที่มี SLC4A1 mutation อีกตำแหน่งร่วม (compound heterozygous) มีกรดในเลือด HCO₃⁻ ต่ำ ปัสสาวะ pH &gt; 5.5 นิ่วไต → distal renal tubular acidosis จาก band 3",
+   "ชายภาคใต้ติดเชื้อ P. falciparum แต่ไม่เกิด cerebral malaria → SAO ช่วยป้องกัน"
+  ],
+  "src": "Unit 2.3.3 Blood & immune · Southeast Asian ovalocytosis · Diagnosis · ปี 1 (สรีรวิทยาเยื่อหุ้มเม็ดเลือดแดง) · ปี 4–5 (Med) · บริบทไทยภาคใต้",
+  "tags": [
+   "2.3.3 Blood & immune",
+   "2.3.17 Congenital & chromosomal",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 64,
+  "stem": "A 38-year-old woman weighing 152 kg (BMI 56 kg/m²) has an acute pulmonary embolism without hemodynamic compromise. She has been treated for 3 days with enoxaparin 1 mg/kg (150 mg) subcutaneously every 12 hours. Creatinine clearance is 95 mL/min, and she is not pregnant. She cannot take direct oral anticoagulants because she is receiving rifampicin for tuberculosis, and warfarin is planned to start next week after discussion with the TB team. Platelet count is stable at 260,000/mm³. Which of the following is the most appropriate test to guide her enoxaparin dosing?",
+  "opts": [
+   "aPTT 6 hours after the dose",
+   "PT/INR",
+   "Thrombin time",
+   "Peak anti-Xa level at 4 hours",
+   "D-dimer every 2 days"
+  ],
+  "ans": 3,
+  "interp": "<b>ผู้ป่วยอ้วนมาก (152 กก. BMI 56) ใช้ enoxaparin ขนาดตามน้ำหนัก + ไม่สามารถใช้ DOAC (rifampicin) + ต้องใช้ LMWH นานกว่าปกติ</b> → ขนาดยาตามน้ำหนักในน้ำหนักสุดขั้วอาจไม่เหมาะ → ตรวจ <b>peak anti-Xa level ~4 ชม. หลังฉีด</b> (หลังได้ยา 3–4 โด๊ส) เพื่อปรับขนาด",
+  "why": "<b>เภสัชวิทยา (ปี 2–3):</b> LMWH จับ <b>antithrombin</b> ด้วย pentasaccharide → เร่งการยับยั้ง <b>FXa</b> มากกว่า thrombin (สายสั้นเกินกว่าจะจับทั้ง AT และ thrombin) → <b>anti-Xa:anti-IIa ~3–4:1</b> · aPTT จึงไวต่ำต่อ LMWH · กระจายในน้ำเลือด (ไม่ค่อยเข้าไขมัน) และขับทางไต → <b>ผู้ป่วยที่ต้องพิจารณาตรวจ anti-Xa:</b> อ้วนมาก (&gt; 150 กก. หรือ BMI &gt; 40–50) น้ำหนักน้อยมาก <b>ไตเสื่อม</b> (CrCl &lt; 30) <b>ตั้งครรภ์</b> เด็ก เลือดออก/ลิ่มเลือดซ้ำขณะใช้ยา · เจาะ <b>peak 4 ชม. หลังฉีด</b> หลังได้ยาคงที่ (dose ที่ 3–4) · เป้า (ให้วันละ 2 ครั้ง) ~0.6–1.0 IU/mL · anti-Xa ยังใช้ติดตาม UFH (0.3–0.7) แทน aPTT ได้ · protamine กลับฤทธิ์ LMWH ได้บางส่วน (~60%) · <b>ASH 2018 (Witt):</b> ผู้ป่วยอ้วนให้ขนาดตามน้ำหนักจริง ไม่ตั้งเพดาน และแนะนำ (conditional) ไม่ใช้ anti-Xa ปรับขนาดทั้งในผู้ป่วยอ้วนและไตเสื่อม เพราะหลักฐานว่าระดับ anti-Xa สัมพันธ์กับผลลัพธ์มีน้อย · แต่ในทางปฏิบัติหลายสถาบันยังตรวจ peak anti-Xa ในน้ำหนักสุดขั้ว (&gt; 150 กก.) ที่ต้องใช้ LMWH นาน · ไตเสื่อมรุนแรงให้ลดขนาดเป็นวันละครั้งหรือใช้ UFH",
+  "wrong": {
+   "A": "ยาคือ enoxaparin · ไม่มีสถานการณ์ใดที่ aPTT เป็นการตรวจที่เหมาะที่สุดสำหรับปรับขนาด enoxaparin เพราะ LMWH ยับยั้ง thrombin น้อย aPTT จึงไวต่ำและไม่สัมพันธ์กับระดับยา (aPTT ใช้กับ UFH)",
+   "B": "ยาคือ enoxaparin · ไม่มีสถานการณ์ใดที่ PT/INR ใช้ปรับขนาด enoxaparin เพราะ LMWH แทบไม่มีผลต่อ PT (PT/INR ใช้ติดตาม warfarin)",
+   "C": "enoxaparin ออกฤทธิ์หลักที่ FXa · ไม่มีสถานการณ์ใดที่ thrombin time เป็นการตรวจที่เหมาะสำหรับปรับขนาด enoxaparin เพราะ LMWH ยับยั้ง thrombin น้อย thrombin time จึงไวต่ำและไม่สัมพันธ์กับระดับยา",
+   "E": "ต้องการปรับขนาด enoxaparin · ไม่มีสถานการณ์ใดที่ D-dimer ทุก 2 วันเป็นการตรวจที่เหมาะสำหรับปรับขนาด LMWH เพราะ D-dimer ไม่สะท้อนระดับยาและลดลงช้าตามการสลายลิ่ม"
+  },
+  "trap": "ใช้ aPTT ติดตาม LMWH หรือไม่ปรับขนาดในผู้ป่วยอ้วนมาก/ไตเสื่อม/ตั้งครรภ์ — <b>LMWH ออกฤทธิ์ anti-Xa · ถ้าจะตรวจ (เช่นน้ำหนักสุดขั้ว ลิ้นหัวใจเทียมขณะตั้งครรภ์) → peak anti-Xa 4 ชม. หลังฉีด (dose ที่ 3–4) เป้า ~0.6–1.0 (BID)</b>",
+  "summary": [
+   "LMWH + antithrombin → ยับยั้ง FXa &gt; thrombin (3–4:1)",
+   "aPTT ไวต่ำต่อ LMWH",
+   "พิจารณาตรวจ anti-Xa (ไม่ทำเป็นประจำ): น้ำหนักสุดขั้ว เด็ก ลิ้นหัวใจเทียมขณะตั้งครรภ์ เลือดออก/ลิ่มซ้ำ",
+   "Peak 4 ชม. หลังฉีด หลัง dose ที่ 3–4 · เป้า BID ~0.6–1.0 IU/mL",
+   "UFH: aPTT หรือ anti-Xa 0.3–0.7",
+   "Protamine กลับฤทธิ์ LMWH ได้บางส่วน"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ D ความมั่นใจสูง",
+  "mnemonic": "<b>'LMWH: Look at anti-Xa when Large, Light, Low kidney, or Laboring (pregnant)'</b>",
+  "guide": "Ortel TL, et al. American Society of Hematology 2020 guidelines for management of venous thromboembolism: treatment of deep vein thrombosis and pulmonary embolism. Blood Adv 2020;4(19):4693–4738 · Witt DM, et al. American Society of Hematology 2018 guidelines for management of venous thromboembolism: optimal management of anticoagulation therapy. Blood Adv 2018;2(22):3257–3291",
+  "variants": [
+   "หญิงตั้งครรภ์ใส่ลิ้นหัวใจเทียมชนิดโลหะได้ enoxaparin → ตรวจ anti-Xa เป็นระยะเพื่อปรับขนาด",
+   "ผู้ป่วย CrCl 20 ได้ enoxaparin ขนาดเต็มแล้วเลือดออก → ระดับ anti-Xa สูงจากการขับยาลดลง ลดขนาดหรือเปลี่ยนเป็น UFH",
+   "ผู้ป่วย UFH ที่ aPTT ไม่ขึ้นแม้ขนาดสูง (heparin resistance) → ตรวจ anti-Xa และ antithrombin"
+  ],
+  "src": "Unit 2.3.3 Blood & immune · Anti-factor Xa monitoring of LMWH in extreme obesity · Laboratory · ปี 2–3 (เภสัชวิทยา anticoagulant) · ปี 4–5 (Med)",
+  "tags": [
+   "2.3.3 Blood & immune",
+   "2.3.9 Circulatory",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 65,
+  "stem": "A 4-year-old boy is brought 2 days after his grandmother placed naphthalene mothballs among his clothes. He has dark cola-colored urine, pallor, and lethargy. Heart rate is 168/min, respiratory rate 40/min, and capillary refill 3 seconds, with a gallop rhythm. Hemoglobin is 4.6 g/dL, reticulocyte count 3%, and the smear shows bite cells, blister cells, and ghost cells. Creatinine is 0.4 mg/dL, and potassium is 4.2 mEq/L. A G6PD screening test was positive for deficiency at birth. He has had no previous transfusions. Which of the following is the most appropriate immediate management?",
+  "opts": [
+   "Oral folic acid and observation",
+   "Red-cell transfusion",
+   "Methylene blue",
+   "Oral prednisolone",
+   "Splenectomy"
+  ],
+  "ans": 1,
+  "interp": "<b>G6PD deficiency + สัมผัส <b>naphthalene (ลูกเหม็น)</b> → acute intravascular hemolysis (ปัสสาวะสีโคล่า bite/blister/ghost cells) + <b>Hb 4.6 พร้อมอาการหัวใจทำงานหนัก</b> (ชีพจร 168 หายใจเร็ว CRT 3 วินาที gallop) + retic ยังไม่ขึ้น (3%)</b> → <b>ให้เลือด (packed red cells) ทันที</b> + เอาสารกระตุ้นออก ดื่มน้ำเพียงพอเพื่อป้องกันไตวาย",
+  "why": "<b>ชีวเคมี (ปี 1–2):</b> G6PD ต่ำ → NADPH ไม่พอ → glutathione ไม่ถูก reduce → oxidant (naphthalene ถั่วปากอ้า ยา primaquine dapsone rasburicase ติดเชื้อ) ทำให้ Hb ตกตะกอน (<b>Heinz bodies</b>) → ม้ามตัดออก (<b>bite cells</b>) + เยื่อเสียหาย → hemolysis ทั้ง intra- และ extravascular · <b>อาการ:</b> ปัสสาวะสีโคล่า (hemoglobinuria) ซีดเร็ว ตัวเหลือง · <b>Hb ต่ำมากขณะ retic ยังไม่ขึ้น + อาการหัวใจ</b> → เสี่ยงหัวใจล้มเหลว/ตาย · <b>ดูแล:</b> เอาสารกระตุ้นออก (ทิ้งลูกเหม็น ซักเสื้อผ้า) · <b>ให้เลือด</b>เมื่อ Hb &lt; 7 หรือ Hb 7–9 ร่วมกับ hemoglobinuria ต่อเนื่อง หรือมีอาการ (ในรายนี้ให้ช้า ๆ แบ่งให้เพราะหัวใจทำงานหนัก) · สารน้ำ/ดื่มน้ำเพื่อป้องกัน AKI จาก hemoglobin · ติดตาม Hb ปัสสาวะ ไต · ส่วนใหญ่ hemolysis หยุดเองเพราะเหลือเซลล์อ่อนที่มี G6PD สูง · <b>ห้าม methylene blue</b> (ต้องใช้ NADPH ทำงาน → ไม่ได้ผลและเพิ่ม hemolysis) · ให้ความรู้: หลีกเลี่ยงลูกเหม็น ถั่วปากอ้า ยา oxidant · บัตรประจำตัว",
+  "wrong": {
+   "A": "Hb 4.6 พร้อมชีพจร 168 หายใจเร็ว gallop และ retic ยังไม่ขึ้น · จะถูกถ้าผู้ป่วยอีกรายเด็ก G6PD deficiency ปัสสาวะใสแล้ว Hb 8.4 retic 12% ไม่มีอาการหัวใจ",
+   "C": "เป็น G6PD deficiency ที่มี hemolysis ไม่มีข้อมูล methemoglobin · จะถูกถ้าผู้ป่วยอีกรายเด็ก G6PD ปกติ ได้ dapsone แล้วตัวเขียว SpO₂ 85% ไม่ขึ้นด้วยออกซิเจน methemoglobin 35%",
+   "D": "hemolysis เกิดจาก oxidant ไม่ใช่ภูมิคุ้มกัน (ไม่ได้ระบุ DAT บวก มี bite/blister cells) · จะถูกถ้าผู้ป่วยอีกรายเด็กซีดเหลือง spherocytes DAT บวก IgG ไม่มีอาการหัวใจล้มเหลว",
+   "E": "hemolysis เฉียบพลันจากสาร oxidant เป็นแบบ intravascular ร่วมด้วยและหยุดเองเมื่อเอาตัวกระตุ้นออก การตัดม้ามไม่ช่วย · จะถูกถ้าผู้ป่วยอีกรายเด็กอายุ 10 ปี ตกจากที่สูง ปวดท้องซ้ายบน ความดันต่ำไม่ตอบสนองต่อสารน้ำและเลือด FAST พบเลือดในช่องท้องจากม้ามแตก — splenectomy"
+  },
+  "trap": "สังเกตอาการเด็ก G6PD ที่ Hb ต่ำมากและมีอาการหัวใจ หรือให้ methylene blue — <b>G6PD acute hemolysis: เอาตัวกระตุ้นออก + น้ำพอ + ให้เลือดเมื่อ Hb &lt; 7 หรือ 7–9 กับ hemoglobinuria ต่อเนื่อง หรือมีอาการ · ห้าม methylene blue</b>",
+  "summary": [
+   "G6PD ต่ำ → NADPH/GSH ไม่พอ → Heinz bodies → bite/blister cells",
+   "Oxidant: naphthalene ถั่วปากอ้า primaquine dapsone rasburicase ติดเชื้อ",
+   "ปัสสาวะสีโคล่า (intravascular) · retic ขึ้นหลัง 3–5 วัน",
+   "ให้เลือด: Hb &lt; 7 หรือ 7–9 + hemoglobinuria ต่อเนื่อง หรือมีอาการหัวใจ",
+   "สารน้ำป้องกัน AKI · hemolysis หยุดเองเมื่อเหลือเซลล์อ่อน",
+   "ห้าม methylene blue · ให้ความรู้หลีกเลี่ยง"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ B ความมั่นใจสูง",
+  "mnemonic": "<b>'G6PD crisis: Get rid of the trigger, Give fluids, Give blood — never methylene blue'</b>",
+  "guide": "Luzzatto L, Ally M, Notaro R. Glucose-6-phosphate dehydrogenase deficiency. Blood 2020;136(11):1225–1240 · Kliegman RM, et al. Nelson Textbook of Pediatrics, 22nd ed. Elsevier 2024",
+  "variants": [
+   "เด็ก G6PD ได้ยาลดไข้และติดเชื้อทางเดินหายใจ ซีดเล็กน้อย Hb 9 ปัสสาวะสีปกติ → สังเกตอาการ รักษาการติดเชื้อ",
+   "ผู้ใหญ่ G6PD hemolysis ปัสสาวะออกน้อย creatinine สูงขึ้น → AKI จาก hemoglobin ให้สารน้ำ ± ฟอกไต",
+   "ผู้ป่วย tumor lysis จะได้ rasburicase → ตรวจ G6PD ก่อน ถ้าขาดใช้ allopurinol แทน"
+  ],
+  "src": "Unit 2.3.3 Blood & immune · G6PD deficiency acute hemolysis (naphthalene) — transfusion · Treatment · ปี 1–2 (ชีวเคมี) · ปี 4–5 (Peds)",
+  "tags": [
+   "2.3.3 Blood & immune",
+   "2.3.19 External causes",
+   "2.3.17 Congenital & chromosomal",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 66,
+  "stem": "A 32-year-old woman has had four episodes of radiologically confirmed pneumonia and recurrent sinusitis over 3 years, with early bronchiectasis on chest CT. Serum IgG is 290 mg/dL, IgA is 12 mg/dL, and IgM is 20 mg/dL, all low. CD19+ B cells are present in normal numbers, with reduced switched memory B cells. She has no detectable antibody response to tetanus or pneumococcal polysaccharide vaccines. HIV testing, urine protein, and serum albumin are normal, and she takes no immunosuppressive drugs. Which of the following is the most appropriate long-term treatment?",
+  "opts": [
+   "Pneumococcal revaccination only",
+   "Hematopoietic stem cell transplantation",
+   "Fresh frozen plasma every month",
+   "Daily oral prednisolone",
+   "Immunoglobulin replacement therapy"
+  ],
+  "ans": 4,
+  "interp": "<b>ปอดอักเสบ/ไซนัสอักเสบซ้ำ + bronchiectasis + IgG 290 IgA IgM ต่ำ + B cell จำนวนปกติแต่ switched memory B cell ต่ำ + <b>ไม่ตอบสนองต่อวัคซีน</b> + ตัดสาเหตุรอง (HIV โปรตีนรั่ว ยากดภูมิ) แล้ว</b> = <b>common variable immunodeficiency (CVID)</b> → <b>immunoglobulin replacement (IVIG/SCIG) ตลอดชีวิต</b>",
+  "why": "<b>ภูมิคุ้มกัน (ปี 2):</b> CVID: B cell มีแต่<b>เจริญเป็น plasma cell/memory B ไม่ได้</b> → IgG ต่ำ + IgA และ/หรือ IgM ต่ำ + ตอบสนองวัคซีนไม่ดี · อายุเริ่ม 20–40 ปี · ติดเชื้อแบคทีเรียมีแคปซูล → bronchiectasis · Giardia · <b>ภาวะร่วม:</b> autoimmune (ITP AIHA) granulomatous-lymphocytic interstitial lung disease enteropathy <b>lymphoma</b> มะเร็งกระเพาะ · <b>ต้องตัด secondary hypogammaglobulinemia</b>: ยา (rituximab steroid antiepileptic) โปรตีนรั่ว (nephrotic protein-losing enteropathy) CLL/myeloma · <b>รักษา:</b> <b>IVIG 0.4–0.6 g/kg ทุก 3–4 สัปดาห์ หรือ SCIG รายสัปดาห์</b> ปรับให้ trough IgG สูงพอจนติดเชื้อลดลง (มักเป้า &gt; 700–800 mg/dL; bronchiectasis อาจสูงกว่า) · ยาปฏิชีวนะเร็ว กายภาพทรวงอก · ห้ามวัคซีนเชื้อเป็นบางชนิด · ติดตามปอด CT และมะเร็ง · วัคซีนเพิ่มไม่แก้ปัญหาเพราะร่างกายสร้างแอนติบอดีไม่ได้",
+  "wrong": {
+   "A": "ไม่ตอบสนองต่อวัคซีนเดิม และมี bronchiectasis (สร้างแอนติบอดีไม่ได้ วัคซีนซ้ำจึงไม่ช่วย) · จะถูกถ้าผู้ป่วยอีกรายเด็กอายุ 6 ปี IgG IgA IgM และ IgG subclass ปกติ ตอบสนองต่อ tetanus ปกติแต่ไม่ตอบสนองต่อ pneumococcal polysaccharide ติดเชื้อทางเดินหายใจไม่รุนแรงไม่กี่ครั้ง — specific antibody deficiency ชนิดไม่รุนแรง ฉีด pneumococcal conjugate vaccine",
+   "B": "B cell มีจำนวนปกติ อายุ 32 ปี ไม่มีภาวะแทรกซ้อนรุนแรงที่ดื้อต่อการรักษา · จะถูกถ้าผู้ป่วยอีกรายทารกอายุ 3 เดือน T cell เกือบไม่มี TREC ตรวจไม่พบ ติด Pneumocystis",
+   "C": "ต้องการทดแทน IgG ระยะยาว (IgG ใน FFP น้อยเกิน ต้องให้ปริมาณมาก เสี่ยงน้ำเกิน การติดเชื้อ และปฏิกิริยา) · จะถูกถ้าผู้ป่วยอีกรายหญิงอายุ 20 ปี congenital TTP (ADAMTS13 activity &lt; 10% ไม่มี inhibitor ยีน ADAMTS13 กลายพันธุ์ทั้งสองอัลลีล) เกล็ดเลือดต่ำและ hemolysis กลับเป็นซ้ำทุกราว 4–5 สัปดาห์ ไม่มี recombinant ADAMTS13 — ให้ FFP ป้องกันเป็นระยะ",
+   "D": "ปัญหาคือขาดแอนติบอดี ไม่มีข้อมูลภาวะ autoimmune หรือ granulomatous disease ที่ต้องกดภูมิ · จะถูกถ้าผู้ป่วยอีกรายเป็น CVID ได้ IVIG สม่ำเสมอ ต่อมาหายใจลำบาก CT พบ granulomatous-lymphocytic interstitial lung disease"
+  },
+  "trap": "ฉีดวัคซีนซ้ำในผู้ป่วยที่สร้างแอนติบอดีไม่ได้ หรือลืมตัดสาเหตุรองของ IgG ต่ำ — <b>CVID: IgG ต่ำ + IgA/IgM ต่ำ + ไม่ตอบสนองวัคซีน + ตัดสาเหตุรอง → IVIG/SCIG ตลอดชีวิต (trough สูงพอจนติดเชื้อลด)</b>",
+  "summary": [
+   "B cell มีแต่ไม่เจริญเป็น plasma/memory B",
+   "IgG ต่ำ + IgA/IgM ต่ำ + ตอบสนองวัคซีนไม่ดี · อายุ 20–40 ปี",
+   "ติดเชื้อแคปซูล → bronchiectasis · Giardia",
+   "ร่วม: autoimmune GLILD enteropathy lymphoma มะเร็งกระเพาะ",
+   "ตัดสาเหตุรอง: ยา โปรตีนรั่ว CLL/myeloma",
+   "IVIG 0.4–0.6 g/kg ทุก 3–4 สัปดาห์ หรือ SCIG · trough &gt; 700–800"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ E ความมั่นใจสูง",
+  "mnemonic": "<b>'CVID = Can't Vary Ig (no class/plasma cells) → Very regular IVIG'</b>",
+  "guide": "Bonilla FA, et al. International Consensus Document (ICON): Common Variable Immunodeficiency Disorders. J Allergy Clin Immunol Pract 2016;4(1):38–59 · Tangye SG, et al. Human Inborn Errors of Immunity: 2022 Update on the Classification from the IUIS Expert Committee. J Clin Immunol 2022;42(7):1473–1507",
+  "variants": [
+   "ผู้ป่วย CVID ได้ IVIG แล้วปวดศีรษะ คอแข็ง ไข้ 1 วันต่อมา น้ำไขสันหลังเซลล์สูง เพาะเชื้อลบ → aseptic meningitis จาก IVIG",
+   "ผู้ป่วย IgG ต่ำหลังได้ rituximab รักษา lymphoma ติดเชื้อบ่อย → secondary hypogammaglobulinemia พิจารณา IVIG",
+   "ผู้ป่วย CVID ต่อมน้ำเหลืองโตเรื้อรัง น้ำหนักลด → ตัดชิ้นเนื้อหา lymphoma"
+  ],
+  "src": "Unit 2.3.3 Blood & immune · Common variable immunodeficiency — immunoglobulin replacement · Treatment · ปี 2 (ภูมิคุ้มกัน B cell) · ปี 4–5 (Med)",
+  "tags": [
+   "2.3.3 Blood & immune",
+   "2.3.10 Respiratory",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 67,
+  "stem": "A 4-year-old boy was diagnosed with X-linked chronic granulomatous disease after a Staphylococcus aureus liver abscess, confirmed by an absent dihydrorhodamine response and a CYBB mutation. The abscess has been drained and treated, and he is now well. His growth is normal, and he has no current infection. He has no HLA-matched sibling, and his parents want to start ongoing care now while a donor search is considered. Which of the following is the most appropriate long-term infection prevention?",
+  "opts": [
+   "TMP-SMX plus itraconazole daily",
+   "Monthly intravenous immunoglobulin alone",
+   "Penicillin V daily alone",
+   "Live BCG vaccine to boost immunity",
+   "Granulocyte transfusions every month"
+  ],
+  "ans": 0,
+  "interp": "<b>X-linked CGD ที่ยืนยันแล้ว (DHR ไม่ตอบสนอง + CYBB) หายจากฝีตับแล้ว ไม่มีติดเชื้อตอนนี้ + ยังไม่มีผู้บริจาค</b> → <b>ป้องกันการติดเชื้อตลอดชีวิตด้วย TMP-SMX (ต้านแบคทีเรีย) + itraconazole (ต้านเชื้อรา)</b> ± interferon-γ · พิจารณา HSCT เมื่อมีผู้บริจาค",
+  "why": "<b>ภูมิคุ้มกัน (ปี 2):</b> CGD: NADPH oxidase บกพร่อง → phagocyte สร้าง superoxide/H₂O₂ ไม่ได้ → ฆ่าเชื้อ <b>catalase-positive</b> (S. aureus Serratia Burkholderia Nocardia) และ <b>Aspergillus</b> ไม่ได้ · <b>การป้องกันมาตรฐาน:</b> (1) <b>TMP-SMX</b> วันละครั้ง — ลดการติดเชื้อแบคทีเรีย ~50% โดยไม่ลดเชื้อรา (2) <b>itraconazole</b> (หรือ posaconazole) วันละครั้ง — ลดการติดเชื้อรา (3) <b>interferon-γ</b> ฉีดใต้ผิวหนังสัปดาห์ละ 3 ครั้ง (บางศูนย์) · หลีกเลี่ยง: ปุ๋ยหมัก ใบไม้ผุ ตัดหญ้า ฝุ่นก่อสร้าง (สปอร์เชื้อรา) · <b>ห้ามวัคซีน BCG</b> (เชื้อเป็นแบคทีเรีย) — วัคซีนเชื้อเป็นไวรัสให้ได้ · ไข้ → ตรวจหาฝี/ติดเชื้อเชิงรุก · <b>หายขาด: HSCT</b> (ผลดีขึ้นมาก แม้ใช้ matched unrelated donor) · ยีนบำบัดในงานวิจัย · IVIG ไม่ช่วยเพราะ antibody ปกติ",
+  "wrong": {
+   "B": "Ig ปกติ ปัญหาอยู่ที่ phagocyte ฆ่าเชื้อไม่ได้ · จะถูกถ้าผู้ป่วยอีกรายเด็กชายติดเชื้อแบคทีเรียมีแคปซูลซ้ำ Ig ทุกชนิดต่ำมาก CD19 B cell เกือบไม่มี",
+   "C": "เชื้อก่อโรคใน CGD คือ catalase-positive และ Aspergillus ไม่ใช่ pneumococcus · จะถูกถ้าผู้ป่วยอีกรายเด็กอายุ 4 ปี เป็น sickle cell disease หรือไม่มีม้าม ต้องป้องกัน pneumococcus",
+   "D": "เป็น CGD ซึ่งเชื้อ mycobacteria จากวัคซีนก่อโรครุนแรงได้ (phagocyte ฆ่า BCG ไม่ได้ เกิด BCG-itis/disseminated BCG) · จะถูกถ้าผู้ป่วยอีกรายทารกแรกเกิดครบกำหนดสุขภาพดีในประเทศไทย ไม่มีประวัติครอบครัวภูมิคุ้มกันบกพร่อง มารดา HIV ลบ — ให้ BCG ป้องกันวัณโรครุนแรง",
+   "E": "ไม่มีการติดเชื้อตอนนี้ และต้องการป้องกันระยะยาว · ไม่มีสถานการณ์ใดที่ granulocyte transfusion ทุกเดือนเป็นการป้องกันระยะยาวที่เหมาะสมใน CGD เพราะ neutrophil อยู่ได้ไม่กี่ชั่วโมง เสี่ยง alloimmunization และใช้เฉพาะติดเชื้อรุนแรงที่ดื้อต่อการรักษา"
+  },
+  "trap": "ให้ IVIG หรือฉีด BCG ในผู้ป่วย CGD — <b>CGD: TMP-SMX + itraconazole ตลอดชีวิต ± IFN-γ · เลี่ยงปุ๋ยหมัก/ใบไม้ผุ · ห้าม BCG · หายขาด HSCT</b>",
+  "summary": [
+   "NADPH oxidase บกพร่อง → ฆ่า catalase-positive + Aspergillus ไม่ได้",
+   "TMP-SMX: ลดแบคทีเรีย ~50%",
+   "Itraconazole/posaconazole: ลดเชื้อรา",
+   "IFN-γ SC สัปดาห์ละ 3 ครั้ง (บางศูนย์)",
+   "เลี่ยงปุ๋ยหมัก ใบไม้ผุ ตัดหญ้า · ห้าม BCG",
+   "หายขาด: HSCT · IVIG ไม่ช่วย (antibody ปกติ)"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ A ความมั่นใจสูง",
+  "mnemonic": "<b>'CGD prophylaxis: Cotrimoxazole + itraConazole (Catalase bugs and fungi) ± gamma interferon'</b>",
+  "guide": "Tangye SG, et al. Human Inborn Errors of Immunity: 2022 Update on the Classification from the IUIS Expert Committee. J Clin Immunol 2022;42(7):1473–1507 · Gallin JI, et al. Itraconazole to prevent fungal infections in chronic granulomatous disease. N Engl J Med 2003;348(24):2416–2422",
+  "variants": [
+   "เด็ก CGD ช่วยพ่อทำปุ๋ยหมัก 2 สัปดาห์ต่อมาไข้ หอบ CT ปอดเป็นก้อนหลายก้อน → Aspergillus (mulch pneumonitis) ให้ voriconazole",
+   "ผู้ป่วย CGD ปวดท้อง ถ่ายเป็นเลือด ลำไส้อักเสบคล้าย Crohn → CGD colitis (granuloma) รักษาด้วย steroid อย่างระมัดระวัง",
+   "เด็ก CGD มี matched unrelated donor → HSCT"
+  ],
+  "src": "Unit 2.3.3 Blood & immune · Chronic granulomatous disease — antimicrobial prophylaxis · Treatment · ปี 2 (ภูมิคุ้มกัน phagocyte) · ปี 4–5 (Peds)",
+  "tags": [
+   "2.3.3 Blood & immune",
+   "2.3.1 Infectious & parasitic",
+   "2.3.17 Congenital & chromosomal",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 68,
+  "stem": "A 9-year-old girl was found to have hereditary spherocytosis after her father's diagnosis. She is active and growing along the 50th percentile, with no fatigue, exercise limitation, or transfusion history. Hemoglobin is 11.6 g/dL, reticulocyte count 5%, and bilirubin 1.8 mg/dL. The spleen is palpable 1 cm below the costal margin. Abdominal ultrasonography shows no gallstones. Her parents ask whether she needs surgery. Which of the following is the most appropriate management?",
+  "opts": [
+   "Total splenectomy now",
+   "Cholecystectomy now",
+   "Folic acid and follow-up without splenectomy",
+   "Regular monthly red-cell transfusions",
+   "Daily oral prednisolone"
+  ],
+  "ans": 2,
+  "interp": "<b>hereditary spherocytosis <b>ระดับไม่รุนแรง (mild)</b>: Hb 11.6 (&gt; 11) retic 5% (&lt; 6%) bilirubin 1.8 + เติบโตปกติ ไม่มีอาการ ไม่เคยรับเลือด + ม้ามโตเล็กน้อย + ไม่มีนิ่ว</b> → <b>folic acid + ติดตาม (ไม่ตัดม้าม)</b>",
+  "why": "<b>สรีรวิทยา (ปี 1–2):</b> HS: ข้อบกพร่องของ spectrin ankyrin band 3 protein 4.2 → เยื่อหลุดเป็นถุง → spherocyte ผ่าน cord ของม้ามไม่ได้ → ถูกทำลายใน<b>ม้าม</b> · การตัดม้ามจึงหยุด hemolysis ได้เกือบหมด แต่ spherocytes ยังอยู่ · <b>BSH 2011 แบ่งความรุนแรง:</b> mild (Hb 11–15 retic 3–6% bilirubin 17–34 µmol/L) · moderate (Hb 8–12 retic &gt; 6%) · severe (Hb 6–8 retic &gt; 10% ต้องรับเลือด) · <b>ตัดม้าม:</b> severe แนะนำ · moderate พิจารณาตามอาการ (เหนื่อย โตช้า) · <b>mild ไม่แนะนำ</b> (เสี่ยง OPSI ลิ่มเลือด pulmonary hypertension มากกว่าประโยชน์) · ถ้าตัดให้รอ<b>อายุ ≥ 6 ปี</b> (บางรายพิจารณา partial splenectomy) + วัคซีนก่อน · <b>ดูแลทั่วไป:</b> folic acid (hemolysis ต่อเนื่องใช้ folate มาก) — mild อาจไม่จำเป็นถ้ากินอาหารดี · ติดตาม Hb ระหว่างติดเชื้อ (<b>parvovirus B19 → aplastic crisis</b>) · อัลตราซาวนด์หา<b>นิ่วถุงน้ำดี</b>เป็นระยะ (cholecystectomy เมื่อมีอาการ)",
+  "wrong": {
+   "A": "Hb 11.6 retic 5% ไม่มีอาการ เติบโตปกติ = mild HS · จะถูกถ้าผู้ป่วยอีกรายเด็กอายุ 9 ปี HS Hb 7.5 retic 14% ต้องรับเลือดบ่อย เหนื่อยง่าย โตช้า ได้วัคซีนครบแล้ว",
+   "B": "อัลตราซาวนด์ไม่พบนิ่วถุงน้ำดี · จะถูกถ้าผู้ป่วยอีกรายวัยรุ่น HS ระดับไม่รุนแรง (Hb 12.5 retic 4%) ปวดท้องขวาบนหลังอาหารซ้ำ อัลตราซาวนด์พบนิ่วถุงน้ำดีหลายก้อน",
+   "D": "Hb 11.6 ไม่มีอาการ และไม่เคยรับเลือด · จะถูกถ้าผู้ป่วยอีกรายทารกอายุ 4 เดือน HS รุนแรง Hb 6.0 กินนมได้น้อย โตช้า",
+   "E": "HS เป็นความผิดปกติของเยื่อหุ้มเม็ดเลือดแดงแต่กำเนิด ไม่ใช่ภูมิคุ้มกัน hemolysis ไม่ได้เกิดจากแอนติบอดี steroid ไม่ช่วย · จะถูกถ้าผู้ป่วยอีกรายเด็กอายุ 9 ปี ซีดเหลืองเฉียบพลัน ไม่มีประวัติครอบครัว smear มี spherocytes DAT บวก IgG — warm autoimmune hemolytic anemia"
+  },
+  "trap": "ตัดม้ามเด็ก HS ทุกราย หรือตัดก่อนอายุ 6 ปีโดยไม่จำเป็น — <b>HS: แบ่งความรุนแรง · mild → folic acid + ติดตาม (parvovirus, นิ่ว) · severe → ตัดม้ามหลังอายุ 6 ปี + วัคซีน · moderate → ตามอาการ</b>",
+  "summary": [
+   "Spectrin ankyrin band 3 protein 4.2 บกพร่อง → spherocyte ถูกทำลายในม้าม",
+   "Mild: Hb 11–15 retic 3–6% · moderate: Hb 8–12 retic &gt; 6% · severe: Hb 6–8 ต้องรับเลือด",
+   "ตัดม้าม: severe แนะนำ · moderate ตามอาการ · mild ไม่แนะนำ",
+   "ตัดม้ามหลังอายุ ≥ 6 ปี (partial ได้) + วัคซีนก่อน",
+   "Folic acid · ระวัง parvovirus B19 aplastic crisis",
+   "อัลตราซาวนด์นิ่วถุงน้ำดีเป็นระยะ"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ C ความมั่นใจสูง",
+  "mnemonic": "<b>'Mild HS: Monitor, (folic) Medication, no Major surgery'</b>",
+  "guide": "Bolton-Maggs PHB, Langer JC, Iolascon A, Tittensor P, King MJ. Guidelines for the diagnosis and management of hereditary spherocytosis – 2011 update. Br J Haematol 2012;156(1):37–49",
+  "variants": [
+   "เด็ก HS ไข้ ผื่นแก้มแดง ซีดลงมาก retic 0.2% → parvovirus B19 aplastic crisis ให้เลือด",
+   "เด็ก HS moderate ที่ต้องผ่าตัดนิ่วถุงน้ำดี → พิจารณาตัดม้ามพร้อมกัน (หลังวัคซีน)",
+   "เด็ก HS severe อายุ 3 ปี ต้องรับเลือดบ่อย → ให้เลือดต่อจนอายุ ≥ 6 ปีแล้วตัดม้าม (หรือ partial ถ้าจำเป็นต้องทำเร็ว)"
+  ],
+  "src": "Unit 2.3.3 Blood & immune · Hereditary spherocytosis (mild) — folic acid without splenectomy · Treatment · ปี 1–2 (สรีรวิทยาเยื่อหุ้ม RBC) · ปี 4–5 (Peds)",
+  "tags": [
+   "2.3.3 Blood & immune",
+   "2.3.17 Congenital & chromosomal",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 69,
+  "stem": "A 5-year-old boy with β⁰-thalassemia/hemoglobin E disease has hemoglobin 6.5 g/dL, hepatosplenomegaly, frontal bossing, and a reticulocyte count of only 3% despite marked erythroid hyperplasia in the bone marrow. Many erythroblasts in the marrow contain inclusions and undergo apoptosis before reaching the circulation. Serum ferritin is elevated although he has received few transfusions, and serum hepcidin is low. Which of the following best explains why so many erythroid precursors die in his bone marrow?",
+  "opts": [
+   "Antibodies against erythroid precursors",
+   "Lack of erythropoietin",
+   "Deficiency of folate",
+   "Precipitation of unpaired α-globin chains",
+   "Excess γ-globin forming HbF"
+  ],
+  "ans": 3,
+  "interp": "<b>β⁰-thal/HbE: สร้าง β-chain ได้น้อย + ไขกระดูกขยายมากแต่ retic ต่ำ (3%) + erythroblast มี inclusion และตายก่อนออกสู่กระแสเลือด</b> = <b>ineffective erythropoiesis</b> → กลไก: <b>α-globin chain ที่เกินไม่มีคู่ ตกตะกอน</b> ใน erythroblast → oxidative damage → apoptosis",
+  "why": "<b>ชีวเคมี/พยาธิ (ปี 1–2):</b> ปกติ α:non-α = 1:1 · β-thal → β ไม่พอ → <b>α-chain ส่วนเกิน (unpaired)</b> ไม่ละลาย (ต่างจาก β4/γ4 ใน α-thal ที่ยังละลายได้บ้าง) → ตกตะกอนในเซลล์ตั้งแต่ระยะ erythroblast → hemichrome ปล่อยเหล็ก/อนุมูลอิสระ → ทำลายเยื่อ → <b>apoptosis ในไขกระดูก (ineffective erythropoiesis)</b> + เซลล์ที่รอดถูกทำลายในม้าม (hemolysis) · ผลตามมา: ซีด → EPO สูง → <b>ไขกระดูกขยาย</b> (กระดูกหน้าผิดรูป กระดูกบาง) extramedullary hematopoiesis (ตับม้ามโต) · erythroblast หลั่ง <b>erythroferrone (ERFE)</b> → กด <b>hepcidin</b> → ดูดซึมเหล็กมาก → เหล็กเกินแม้รับเลือดน้อย · ความรุนแรงลดลงถ้า α-chain เกินน้อยลง: <b>co-inherit α-thal</b> หรือ <b>HbF สูง</b> (γ จับ α ส่วนเกิน) → เหตุผลที่ HbF inducer (hydroxyurea) และ gene therapy ช่วยได้ · luspatercept (ligand trap ของ TGF-β superfamily) ลด ineffective erythropoiesis",
+  "wrong": {
+   "A": "ไม่มีข้อมูลภูมิคุ้มกัน และไขกระดูกพบ inclusion ใน erythroblast จาก β⁰-thal/HbE · จะถูกถ้าผู้ป่วยอีกรายชายอายุ 60 ปี มี thymoma ซีดมาก retic เกือบศูนย์ ไขกระดูกไม่มี erythroid precursor — antibodies against erythroid precursors (pure red cell aplasia)",
+   "B": "ไขกระดูกมี erythroid hyperplasia ชัด (ถูกกระตุ้นด้วย EPO) · จะถูกถ้าผู้ป่วยอีกรายเป็น CKD eGFR 15 ซีด normocytic retic ต่ำ ไขกระดูกไม่มี erythroid hyperplasia — lack of erythropoietin",
+   "C": "เป็น β⁰-thal/HbE ที่ erythroblast มี inclusion ตกตะกอน · จะถูกถ้าผู้ป่วยอีกรายชายดื่มสุรา MCV 116 hypersegmented neutrophils folate ต่ำ ไขกระดูก megaloblastic",
+   "E": "HbF ที่เพิ่มขึ้นช่วยจับ α ส่วนเกินจึงลดความรุนแรง · ไม่มีสถานการณ์ใดที่ γ-globin เกินจนเป็น HbF ทำให้ erythroblast ตายใน β-thalassemia เพราะ γ จับคู่กับ α ส่วนเกินเป็น HbF ที่ละลายได้ ช่วยลด ineffective erythropoiesis"
+  },
+  "trap": "คิดว่าซีดใน β-thal เกิดจาก hemolysis ในม้ามอย่างเดียว หรือเหล็กเกินเกิดจากการรับเลือดเท่านั้น — <b>β-thal: α-chain ส่วนเกินตกตะกอน → erythroblast ตายในไขกระดูก (ineffective erythropoiesis) → ERFE กด hepcidin → ดูดซึมเหล็กมาก</b>",
+  "summary": [
+   "β-thal: α-chain ส่วนเกินไม่มีคู่ ไม่ละลาย → ตกตะกอนใน erythroblast",
+   "Hemichrome อนุมูลอิสระ → apoptosis ในไขกระดูก (ineffective erythropoiesis)",
+   "ไขกระดูกขยาย กระดูกผิดรูป EMH ตับม้ามโต",
+   "ERFE กด hepcidin → ดูดซึมเหล็กมาก",
+   "Co-inherit α-thal หรือ HbF สูง → อาการเบาลง",
+   "Hydroxyurea (HbF) luspatercept gene therapy"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ D ความมั่นใจสูง",
+  "mnemonic": "<b>'β-thal: Alone α chains Aggregate → Apoptosis in the marrow'</b>",
+  "guide": "Taher AT, Musallam KM, Cappellini MD. β-Thalassemias. N Engl J Med 2021;384(8):727–743 · Musallam KM, et al. TIF Guidelines for the Management of Transfusion-Dependent β-Thalassemia. HemaSphere 2025;9(3):e70095",
+  "variants": [
+   "ผู้ป่วย β⁰-thal homozygous ที่ co-inherit α-thal-2 สองยีน อาการน้อยกว่าที่คาด → α-chain ส่วนเกินลดลง",
+   "ผู้ป่วย HbE/β-thal ได้ hydroxyurea แล้ว HbF เพิ่ม Hb ขึ้น → γ จับ α ส่วนเกิน",
+   "ผู้ป่วย β-thal intermedia ไม่รับเลือด ferritin สูงขึ้นเรื่อย ๆ → hepcidin ต่ำจาก ERFE ดูดซึมเหล็กมาก"
+  ],
+  "src": "Unit 2.3.3 Blood & immune · β-Thalassemia — ineffective erythropoiesis from unpaired α-globin · Pathophysiology · ปี 1–2 (ชีวเคมี globin) · ปี 4–5 (Peds)",
+  "tags": [
+   "2.3.3 Blood & immune",
+   "2.3.17 Congenital & chromosomal",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 70,
+  "stem": "A 58-year-old man with acute pulmonary embolism is started on an intravenous infusion of unfractionated heparin. The resident asks why unfractionated heparin prolongs the aPTT and inhibits thrombin strongly, whereas enoxaparin mainly inhibits factor Xa and only weakly inhibits thrombin. Which of the following best explains this difference?",
+  "opts": [
+   "Heparin directly binds thrombin without any cofactor",
+   "Long heparin chains bridge antithrombin to thrombin",
+   "Enoxaparin inhibits vitamin K epoxide reductase",
+   "Heparin blocks platelet P2Y12 receptors",
+   "Enoxaparin activates plasminogen to dissolve fibrin"
+  ],
+  "ans": 1,
+  "interp": "<b>UFH ยับยั้ง thrombin แรง (aPTT ยาว) แต่ enoxaparin (LMWH) ยับยั้ง FXa เป็นหลัก</b> → เพราะการยับยั้ง thrombin ต้องใช้<b>สาย heparin ยาว (≥ 18 saccharides)</b> ที่จับทั้ง antithrombin และ thrombin เป็นสะพาน (ternary complex) ส่วน FXa ยับยั้งได้เพียง pentasaccharide ทำให้ AT เปลี่ยนรูป",
+  "why": "<b>เภสัชวิทยา (ปี 2):</b> heparin มี <b>pentasaccharide</b> ที่จับ <b>antithrombin (AT)</b> → AT เปลี่ยนรูป ยับยั้ง FXa เร็วขึ้น ~1,000 เท่า · การยับยั้ง <b>thrombin (IIa)</b> ต้องให้ heparin จับ<b>ทั้ง AT และ thrombin พร้อมกัน</b> (template/bridging) → ต้องสายยาว ≥ 18 saccharide (MW &gt; 5,400) · <b>UFH</b> (MW ~15,000): anti-Xa:anti-IIa ≈ 1:1 → aPTT ยาว · <b>LMWH</b> (MW ~4,500–5,000): ส่วนใหญ่สั้น → anti-Xa:anti-IIa ≈ 2–4:1 · <b>fondaparinux</b> (pentasaccharide ล้วน): anti-Xa อย่างเดียว · ผลทางคลินิก: UFH ติดตามด้วย aPTT/anti-Xa กลับฤทธิ์ด้วย <b>protamine ได้หมด</b> ครึ่งชีวิตสั้น (ดีในผู้ที่อาจต้องหยุดเร็ว ไตเสื่อมรุนแรง) · LMWH กลับได้บางส่วน fondaparinux กลับไม่ได้ · <b>HIT</b>: สายยาวจับ PF4 ได้ดีกว่า → UFH เสี่ยง HIT มากกว่า LMWH · AT deficiency → heparin resistance",
+  "wrong": {
+   "A": "enoxaparin และ UFH ต้องอาศัย antithrombin เป็น cofactor · ไม่มีสถานการณ์ใดที่ heparin ยับยั้ง thrombin โดยตรงโดยไม่มี cofactor เพราะ heparin ไม่มีฤทธิ์ต้านการแข็งตัวของตัวเอง ต้องผ่าน antithrombin (หรือ heparin cofactor II ที่ความเข้มข้นสูง) (ยาที่จับ thrombin ตรงคือ argatroban bivalirudin dabigatran)",
+   "C": "เป็นคำถามเปรียบเทียบ UFH กับ enoxaparin ซึ่งออกฤทธิ์ผ่าน antithrombin · ไม่มีสถานการณ์ใดที่ enoxaparin ยับยั้ง vitamin K epoxide reductase เพราะเป็นกลไกของ warfarin",
+   "D": "heparin ไม่ได้ออกฤทธิ์ที่เกล็ดเลือด และคำถามเกี่ยวกับ thrombin/FXa · ไม่มีสถานการณ์ใดที่ heparin ยับยั้ง P2Y12 เพราะเป็นกลไกของ clopidogrel prasugrel ticagrelor",
+   "E": "enoxaparin เป็น anticoagulant ไม่ใช่ fibrinolytic · ไม่มีสถานการณ์ใดที่ enoxaparin กระตุ้น plasminogen เพราะเป็นกลไกของ alteplase/tenecteplase ส่วน LMWH ป้องกันลิ่มใหม่ไม่ได้ละลายลิ่มเดิม"
+  },
+  "trap": "คิดว่า heparin ละลายลิ่มเลือด หรือ LMWH ติดตามด้วย aPTT — <b>heparin ทำงานผ่าน antithrombin: pentasaccharide → anti-Xa · สายยาว ≥ 18 → bridge thrombin · UFH 1:1 (aPTT) · LMWH 2–4:1 · fondaparinux Xa ล้วน</b>",
+  "summary": [
+   "Pentasaccharide จับ AT → AT เปลี่ยนรูปยับยั้ง FXa",
+   "ยับยั้ง thrombin ต้องสายยาว ≥ 18 saccharide (bridging AT–thrombin)",
+   "UFH anti-Xa:IIa ≈ 1:1 → aPTT ยาว · LMWH 2–4:1 · fondaparinux Xa ล้วน",
+   "Protamine: UFH ได้หมด · LMWH บางส่วน · fondaparinux ไม่ได้",
+   "UFH ครึ่งชีวิตสั้น ไม่ขึ้นกับไต (ดีในไตเสื่อมรุนแรง)",
+   "สายยาวจับ PF4 → UFH เสี่ยง HIT มากกว่า · AT deficiency → heparin resistance"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ B ความมั่นใจสูง",
+  "mnemonic": "<b>'Heparin Hands antithrombin to its Targets — Long chains to Thrombin, Short chains only to Xa'</b>",
+  "guide": "Katzung BG, Vanderah TW (eds). Basic and Clinical Pharmacology, 16th ed. McGraw Hill 2024 · Garcia DA, Baglin TP, Weitz JI, Samama MM. Parenteral anticoagulants: Antithrombotic Therapy and Prevention of Thrombosis, 9th ed: ACCP Evidence-Based Clinical Practice Guidelines. Chest 2012;141(2 Suppl):e24S–e43S",
+  "variants": [
+   "ผู้ป่วยได้ UFH ขนาดสูงแต่ aPTT ไม่ยาว antithrombin ต่ำ → heparin resistance ให้ antithrombin concentrate หรือติดตามด้วย anti-Xa",
+   "ผู้ป่วยได้ enoxaparin เลือดออกมาก → protamine กลับฤทธิ์ได้บางส่วน",
+   "ผู้ป่วย HIT ต้องใช้ยาต้านลิ่ม → argatroban (direct thrombin inhibitor) ไม่ผ่าน AT"
+  ],
+  "src": "Unit 2.3.3 Blood & immune · Heparin mechanism — antithrombin bridging, UFH vs LMWH · Pathophysiology/pharmacology · ปี 2 (เภสัชวิทยา) · ปี 4–5 (Med)",
+  "tags": [
+   "2.3.3 Blood & immune",
+   "2.3.9 Circulatory",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ }
+]
