@@ -1424,7 +1424,7 @@ body{background-image:radial-gradient(rgba(122,92,62,.045) 1px,transparent 1.2px
 <script>
 const IMGS={};const WARDS={};
 const CONFIG={"title": "คลังข้อสอบเก่า Compre · โพยหมอ", "brand": "AC Compre", "sub": "คลังข้อสอบเก่า", "storageKey": "poy-bank-compre-v1", "setLabel": "ปี", "roLabel": "สถาบัน", "chipStrip": "", "files": {}, "siteUrl": "https://bankypp.github.io/doc-script/bank/compre/", "siteName": "คลังข้อสอบเก่า Compre", "firebase": {"apiKey": "AIzaSyDIzd81Qw7shAOj3uiGU1T8tm90HXtF4yg", "authDomain": "ac-mdcu.firebaseapp.com", "projectId": "ac-mdcu", "storageBucket": "ac-mdcu.firebasestorage.app", "messagingSenderId": "537236830552", "appId": "1:537236830552:web:40d77940f7adf0fecd8d2d", "measurementId": "G-BYB1HZMHK6"}, "fbPath": ["poymor", "{uid}", "bank", "compre"], "sharedPrefix": "poy_compre_", "homeBrand": "AC {short} MDCU79 by BankyPP", "quizBrand": "AC {short} {type}", "artifactUrl": "", "subjects": [{"id": "compre", "name": "Comprehensive (Compre)", "wards": ["c1", "c2", "c3"]}], "gate": {"on": true, "salt": "06faf800614125fd", "h": "ed660d4b3559b47d9f0a826217ba1f983dcece43cd22b7e6a5f4413fdfc5d26b", "r": 0}, "inst": {"id": "compre", "name": "Compre", "th": "Compre", "en": "Comprehensive examination", "enShort": "Compre", "stu": "นิสิต/นักศึกษาแพทย์"}, "poy": {"exams": {"c1": "#/nl/x/c1", "c2": "#/nl/x/c2", "c3": "#/nl/x/c3"}, "others": {"inst": "nl", "before": true, "wards": [{"id": "nl1", "ids": ["nl1", "nl2"], "name": "NL", "short": "NL", "sub": "Part 1 · Part 2", "noExam": ["MEQ"]}]}}, "wards": [{"id": "c1", "name": "Compre 1", "short": "Compre 1", "sub": "MDCU", "brand": "AC Compre 1 MCQ", "dir": "data_c1", "scope": "Comprehensive 1 (จุฬาฯ เท่านั้น — ศิริราชไม่มี) ใช้ blueprint NL1 เก่า", "dates": [{"part": "MCQ", "at": "2026-03-16"}], "meqTopics": [], "osceTopics": [], "noExam": ["MEQ"]}, {"id": "c2", "name": "Compre 2", "short": "Compre 2", "sub": "", "brand": "AC Compre 2 MCQ", "dir": "data_c2", "scope": "Comprehensive 2 — ยังไม่มีประกาศ", "dates": [], "meqTopics": [], "osceTopics": [], "noExam": ["MEQ"]}, {"id": "c3", "name": "Compre 3", "short": "Compre 3", "sub": "", "brand": "AC Compre 3 MCQ", "dir": "data_c3", "scope": "Comprehensive 3 — ยังไม่มีประกาศ", "dates": [], "meqTopics": [], "osceTopics": [], "noExam": ["MEQ"]}]};
-const BUILD="19/12/2026 19:14";
+const BUILD="19/12/2026 19:22";
 WARDS["c1"]={QB:[],HY:null};
 WARDS["c1"].MQ=[];
 WARDS["c1"].OS=[];
@@ -4209,8 +4209,41 @@ function initWard(w){
   /* Round I/O: every code (L / R / T / N) always listed by number ascending within its kind — L02 < L07.1 < L10 < L99.03 · R00 < R00.A < R00.C < R01 (letter sub-codes, 16 Nov 2026) · R01 < R22 · T01 < T03 (also orders "รวมตามเรื่อง" and Specialty-round lists) */
   ioSortW(W);
   W.byLec={};
-  W.UNIT.forEach(Lc=>{W.byLec[Lc.id]=Lc;Lc.QB.forEach((q,i)=>{q.unit=Lc.id;q.n=q.n||i+1;q.id="U"+q.n;q.set=Lc.short||Lc.title;q.ro="Unit";q.uid="U|"+Lc.id+"|"+q.n;W.byU[q.uid]=q;});});
+  W.UNIT.forEach(Lc=>{W.byLec[Lc.id]=Lc;Lc.QB.forEach((q,i)=>{q.unit=Lc.id;q.n=q.n||i+1;q.id="U"+q.n;q.set=Lc.short||Lc.title;q.ro="Unit";q.uid="U|"+Lc.id+"|"+q.n;W.byU[q.uid]=q;});
+    /* question numbers follow the slides (user 19 Dec 2026, every chapter): Lc.ord = questions in slide/topic order, shown as U1, U2, … in that order ·
+       q.n / q.uid stay the file's own number, so progress, notes and history are untouched (QB order is kept too — the _x answer file matches by position) */
+    Lc.ord=uOrdOf(Lc);Lc.ord.forEach((q,k)=>{q.id="U"+(k+1);});});
 }
+/* Lc.slideOrd = [n,…] written from the chapter's coverage plan (tools/unit_plan_ord.py: plan points in order = slide topics) wins; otherwise from q.src */
+function uOrdOf(Lc){const Q=Lc.QB;if(Array.isArray(Lc.slideOrd)&&Lc.slideOrd.length){const byN={};Q.forEach(q=>{byN[q.n]=q;});const o=[],got=new Set();
+    Lc.slideOrd.forEach(n=>{const q=byN[n];if(q&&!got.has(q)){got.add(q);o.push(q);}});
+    Q.forEach((q,i)=>{if(!got.has(q)){const prev=i?o.indexOf(Q[i-1]):-1;o.splice(prev+1,0,q);got.add(q);}});return o;}
+  return uSlideOrd(Q).map(i=>Q[i]);}
+/*UORD>*/
+/* slide order of a Unit chapter from each question's q.src ("L28 … · หน้า 4, 5 · …", "ไฟล์ A หน้า 1·3 + ไฟล์ B หน้า 2", "สไลด์หน้า 2 + ชีท อ.พรเทพ หน้า 3") ·
+   reference file = the slides (no label / "สไลด์" / ไฟล์ A), else the most-cited file · pages of other files are placed on the slides' page scale through
+   questions that cite both · key = earliest page cited · same key → the file's own order · no page → stays right after the question before it */
+function uPages(src){const s=String(src||"").replace(/\([^()]*\)/g," "),out=[];
+  for(const seg of s.split(/\s+·\s+/)){if(!/หน้า\s*\d/.test(seg))continue;
+    for(const ch of seg.split(/\s*\+\s*/)){const m=/^(.*?)หน้า\s*(.*)$/.exec(ch);if(!m)continue;
+      const f=m[1].replace(/^\s*ไฟล์\s*/,"").replace(/^\s*(สไลด์|slides?)\s*$/i,"").trim(),ps=[];
+      m[2].replace(/(\d+)(?:\s*·\s*(\d+))?/g,(_,a,b)=>{ps.push(+a+(b?+b/10:0));return _;});if(ps.length)out.push({f,p:ps});}
+    break;}
+  return out;}
+function uSlideOrd(QB){const P=QB.map(q=>uPages(q.src)),cnt={};P.forEach(a=>new Set(a.map(x=>x.f)).forEach(f=>{cnt[f]=(cnt[f]||0)+1;}));
+  const fs=Object.keys(cnt);if(!fs.length)return QB.map((q,i)=>i);
+  const ref=""in cnt?"":"A"in cnt?"A":fs.sort((a,b)=>cnt[b]-cnt[a])[0];
+  const rMin=a=>{const v=[].concat(...a.filter(x=>x.f===ref).map(x=>x.p));return v.length?Math.min(...v):null;};
+  const co={},med=v=>{v=[...v].sort((a,b)=>a-b);return v[(v.length-1)>>1];};
+  P.forEach(a=>{const r=rMin(a);if(r==null)return;a.forEach(x=>{if(x.f!==ref)x.p.forEach(p=>{const c=co[x.f]=co[x.f]||{};(c[p]=c[p]||[]).push(r);});});});
+  const mapP=(f,p)=>{const c=co[f];if(!c)return null;if(c[p])return med(c[p]);let lo=null,hi=null;
+    Object.keys(c).map(Number).sort((a,b)=>a-b).forEach(k=>{if(k<p)lo=k;else if(k>p&&hi==null)hi=k;});
+    if(lo!=null&&hi!=null){const a=med(c[lo]),b=med(c[hi]);return a+(b-a)*(p-lo)/(hi-lo);}return lo!=null||hi!=null?med(c[lo!=null?lo:hi]):null;};
+  let last=0;const key=P.map(a=>{let k=rMin(a);if(k==null){const v=[];a.forEach(x=>x.p.forEach(p=>{const m=mapP(x.f,p);if(m!=null)v.push(m);}));
+      if(v.length)k=Math.min(...v);else if(a.length)k=1e4+Math.min(...[].concat(...a.map(x=>x.p)));}
+    return k==null?last:(last=k);});
+  return QB.map((q,i)=>i).sort((i,j)=>key[i]-key[j]||i-j);}
+/*<UORD*/
 WL.forEach(w=>{if(wLoaded(w.id))initWard(w);else WARDS[w.id]={QB:[],cfg:w};});
 /* fetch files (progress via ctl.cb(0..1), replaceable while loading) */
 function wFetch(key,files,cb){
@@ -4575,7 +4608,7 @@ const ROUNDS=[
   {k:"staff",n:"Ward staff round",d:"ทวนข้อที่เคยทำแล้ว แต่ยังทำถูกติดกันไม่ถึง 2 ครั้ง · เลือกได้ว่าเฉพาะข้อสอบเก่า หรือรวมโจทย์จาก Unit, Admission และ Legendary ด้วย"},
   {k:"teach",n:"Teaching round",d:"ใบเหลือง · CTA · Flashcard · Oral"},
   {k:"advisor",n:"Advisor round",d:"อ่านเฉลยข้อที่เคยทำแล้วแบบเร็ว ๆ ไม่ต้องตอบ ทั้งข้อสอบเก่าและโจทย์จาก round อื่น (Unit · Admission · Specialty · AI ของ Legendary) พร้อมคำแนะนำเฉพาะช้อยที่เคยเลือก และรายงานว่าผิดเรื่องไหนมากสุด"},
-  {k:"unit",n:"Unit round",d:"โจทย์ใหม่แบบ case-based จาก lecture แต่ละบท สุ่มใหม่ทุกครั้งที่เข้า"},
+  {k:"unit",n:"Unit round",d:"โจทย์ใหม่แบบ case-based จาก lecture แต่ละบท สุ่มใหม่ทุกครั้งที่เข้า หรือติ๊กทำเรียงข้อตามเรื่องในสไลด์"},
   {k:"quality",n:"Quality round",d:"Speedrun ข้อสอบเก่า จับเวลาเป็นเซต · เลือกปีที่จะทำ หรือสุ่มจากทั้งคลัง ตั้งค่าเองได้ทั้งหมด"},
   {k:"admission",n:"Admission round",d:"เคสใหม่ที่ AI สร้างให้ทีละข้อ เนื้อหาเหมาะกับชั้นปีในวอร์ดนี้ · เก็บทุกข้อไว้ในคลังของคุณ"},
   {k:"specialty",n:"Specialty round",d:"โจทย์ใหม่ที่ AI สร้างทีละข้อแบบ Admission round แต่เนื้อหาเฉพาะไฟล์ของวอร์ดนี้ · เลือกเรื่อง / R / T / N เอง หรือสุ่มทั้งหมด"},
@@ -4672,7 +4705,7 @@ function rMHist(){{const T=P_().type||"MCQ";if(T!=="MCQ"&&mhTypes().includes(T))
     h+=`<details class="mhrow${fxc}"${id}${r.d===today?" open":""}><summary>${head}</summary>`;
     r.L.forEach((x,li)=>{const S=r.S[li];if(r.L.length>1)h+=`<div class="hint">${x.p===1?"ชุดหลัก":"ชุดเดิมของ Phase 2 (ก่อนรวม 2 Phase เป็นชุดเดียว)"}</div>`;
       h+=`<ol class="mhq">${S.list.map((u,i)=>{const q=W.byU[u],a=x.ans[u],res=a===undefined?`<span class="mhx na">ไม่ได้ตอบ</span>`:a<0?`<span class="mhx no">หมดเวลา</span>`:a===q.ans?`<span class="mhx ok">✓ ${L[a]}</span>`:`<span class="mhx no">✗ ${L[a]} · เฉลย ${L[q.ans]}</span>`;
-        const src=q.unit?`Unit · ${esc((W.byLec[q.unit]||{}).short||q.set)} ข้อ ${q.n}`:`AC ${esc(q.set)} ${esc(q.ro)} · ข้อ ${q.id}`;
+        const src=q.unit?`Unit · ${esc((W.byLec[q.unit]||{}).short||q.set)} ข้อ ${q.id}`:`AC ${esc(q.set)} ${esc(q.ro)} · ข้อ ${q.id}`;
         return `<li><button class="mhopen" type="button" data-md="${esc(r.d)}" data-mp="${x.p}" data-mi="${i}"><span class="mhsrc">${src}</span><span class="mhst">${esc(plain(q.stem).slice(0,110))}${plain(q.stem).length>110?"…":""}</span>${res}</button></li>`;}).join("")}</ol>`;});
     h+=`</details>`;});
   h+=`</div>`;
@@ -4758,7 +4791,7 @@ function staffPools(){const P=P_(),p=ph(),W=W_(),o={ac:[],unit:[],adm:[],spc:[],
   return o;}
 const staffAll=()=>!!st.staffAll;
 const staffList=all=>{const o=staffPools();return (all==null?staffAll():all)?o.ac.concat(o.unit,o.adm,o.spc,o.lai):o.ac;};
-/* Tag filter of Ward staff / Advisor round — same panel and Minimum / Maximum modes as the Service round (user 17 Nov 2026, ทวทว) · kept in st (not per phase) */
+/* Tag filter of Ward staff / Advisor round — same panel and Bare / Relative / Restricted / Absolute modes as the Service round (user 17 Nov 2026, ทวทว) · kept in st (not per phase) */
 const tgOf=q=>q&&q.lai?(Array.isArray(q.tags)&&q.tags.length?q.tags:guessTags(W_(),(q.topic||"")+" "+(q.stem||""))):qTags(q);
 const tgAllOf=qs=>{const s=new Set();qs.forEach(q=>tgOf(q).forEach(t=>s.add(t)));return tgSort([...s].map(t=>[t,t]));};
 const staffTg=()=>(st.staffTg=tgNorm(st.staffTg));
@@ -4926,20 +4959,25 @@ function rStaff(){
 }
 
 /* ---------------- Service round: pick by Tag (every exam type, ward and site) ----------------
-   g={on,tags:[id…],mode:"min"|"max"} · Minimum = the question has at least one chosen Tag · Maximum = the question has no Tag outside the chosen ones · ticked with nothing chosen = no filter */
+   g={on,tags:[id…],mode:"bare"|"rel"|"res"|"abs"} (user 19 Dec 2026, replaces Minimum / Maximum; old "min" → bare, old "max" → res)
+   Bare (default) = has at least one chosen Tag · Relative = has every chosen Tag (other Tags allowed)
+   Restricted = has at least one chosen Tag and no Tag outside the chosen ones · Absolute = has every chosen Tag and no other Tag
+   ticked with nothing chosen = no filter */
+const TG_MODES=[["bare","Bare","มี Tag ใด Tag หนึ่งที่เลือกก็ได้ มี Tag อื่นปนได้"],["rel","Relative","ต้องมีครบทุก Tag ที่เลือก มี Tag อื่นปนได้"],["res","Restricted","มี Tag ที่เลือกอย่างน้อย 1 อัน ห้ามมี Tag อื่นปน"],["abs","Absolute","ต้องมีครบทุก Tag ที่เลือก ห้ามมี Tag อื่นปน"]];
+function tgM(m){return m==="min"?"bare":m==="max"?"res":TG_MODES.some(x=>x[0]===m)?m:"bare";}
+function tgMName(m){m=tgM(m);return TG_MODES.find(x=>x[0]===m)[1];}
 const TG_COL=["#C62828","#00796B","#6A1B9A","#B45309","#1565C0","#AD1457","#2E7D32","#3949AB","#C2410C","#00838F","#7B1FA2","#6B7A00","#BE185D","#0277BD","#1B6E4B","#8E24AA","#A1401F","#4F5BD5"];
 function tgSort(a){return a.slice().sort((x,y)=>String(x[1]).localeCompare(String(y[1]),"en",{sensitivity:"base",numeric:true}));}
-function tgNorm(g,all){g=g&&typeof g==="object"?g:{};const T=Array.isArray(g.tags)?g.tags:[];return {on:!!g.on,tags:all?T.filter(t=>all.some(a=>a[0]===t)):T,mode:g.mode==="max"?"max":"min"};}
+function tgNorm(g,all){g=g&&typeof g==="object"?g:{};const T=Array.isArray(g.tags)?g.tags:[];return {on:!!g.on,tags:all?T.filter(t=>all.some(a=>a[0]===t)):T,mode:tgM(g.mode)};}
 function tgActive(g){return !!(g&&g.on&&g.tags&&g.tags.length);}
-function tgPass(t,g){if(!tgActive(g))return true;return g.mode==="max"?t.length>0&&t.every(x=>g.tags.includes(x)):t.some(x=>g.tags.includes(x));}
+function tgPass(t,g){if(!tgActive(g))return true;const m=tgM(g.mode),hasAll=()=>g.tags.every(x=>t.includes(x)),only=()=>t.length>0&&t.every(x=>g.tags.includes(x));
+  return m==="rel"?hasAll():m==="res"?only():m==="abs"?hasAll()&&only():t.some(x=>g.tags.includes(x));}
 function tgColor(all,id){const i=all.findIndex(a=>a[0]===id);return TG_COL[(i<0?0:i)%TG_COL.length];}
 function tgPanel(all,g,cnt,n){
   let h=`<div class="tgbox"><label class="tgon"><input type="checkbox" id="tgOn"${g.on?" checked":""}><span class="tgt"><b>เลือกหัวข้อด้วย</b><span class="hint">ติ้กเพื่อทำเฉพาะบางหัวข้อตาม Tag · ไม่ติ้ก = ทุกหัวข้อ</span></span></label>`;
   if(g.on){
     h+=`<div class="chips" style="margin:2px 0 6px">${saBtn(".tgs [data-tg]")}</div><div class="tgs">${all.map(([k,t])=>{const c=cnt[k]||0;return `<button class="tg${c?"":" zero"}" type="button" data-tg="${esc(k)}" aria-pressed="${g.tags.includes(k)}" style="--tg:${tgColor(all,k)}">${esc(t)}<span class="n">${c}</span></button>`;}).join("")}</div>`;
-    h+=`<div class="tgmh">Mode</div><div class="tgms">
-      <button class="tgm" type="button" data-tgm="min" aria-pressed="${g.mode!=="max"}"><b>Minimum</b><span>มี Tag ที่เลือกอย่างน้อย 1 อัน มี Tag อื่นปนได้</span></button>
-      <button class="tgm" type="button" data-tgm="max" aria-pressed="${g.mode==="max"}"><b>Maximum</b><span>มีได้แค่ Tag ที่เลือก ห้ามมี Tag อื่นปน</span></button></div>`;
+    const gm=tgM(g.mode);h+=`<div class="tgmh">Mode</div><div class="tgms">${TG_MODES.map(([k,t,d])=>`<button class="tgm" type="button" data-tgm="${k}" aria-pressed="${gm===k}"><b>${t}</b><span>${d}</span></button>`).join("")}</div>`;
     h+=`<div class="tgfoot"><span>${g.tags.length?`เลือก ${g.tags.length} Tag · ตรงเงื่อนไข <b>${n}</b> ข้อ`:`ยังไม่ได้เลือก Tag = ทุกข้อ (<b>${n}</b> ข้อ)`}</span>${g.tags.length?`<span class="spacer"></span><button class="link" type="button" id="tgClr">ล้าง Tag</button>`:""}</div>`;}
   return h+`</div>`;}
 function tgWire(root,g,after){
@@ -4951,7 +4989,7 @@ function tgWire(root,g,after){
 /* the line in the answer sheet: which Tag filter is on, with edit / remove */
 function tgLine(all,g,onOff,onEdit){const el=$("tgLine");if(!el)return;if(!tgActive(g)){el.hidden=true;el.innerHTML="";return;}
   const nm=k=>(all.find(a=>a[0]===k)||[k,k])[1];
-  el.innerHTML=`<span class="tgl-h">${g.mode==="max"?"Maximum":"Minimum"}</span>${tgSort(g.tags.map(k=>[k,nm(k)])).map(([k,t])=>`<span class="tg sm" style="--tg:${tgColor(all,k)}">${esc(t)}</span>`).join("")}<button class="link" type="button" id="tgLEdit">แก้</button><button class="link" type="button" id="tgLOff">เอาออก</button>`;
+  el.innerHTML=`<span class="tgl-h">${tgMName(g.mode)}</span>${tgSort(g.tags.map(k=>[k,nm(k)])).map(([k,t])=>`<span class="tg sm" style="--tg:${tgColor(all,k)}">${esc(t)}</span>`).join("")}<button class="link" type="button" id="tgLEdit">แก้</button><button class="link" type="button" id="tgLOff">เอาออก</button>`;
   el.hidden=false;$("tgLEdit").onclick=onEdit;$("tgLOff").onclick=onOff;}
 function tgAllQ(W){if(!W._tgAll){const s=new Set();W.QB.forEach(q=>qTags(q).forEach(t=>s.add(t)));W._tgAll=tgSort([...s].map(t=>[t,t]));}return W._tgAll;}
 
@@ -5515,23 +5553,32 @@ function nPickWire(id,cb){document.querySelectorAll(`[data-np-${id}]`).forEach(b
   const i=$("np-"+id);if(!i)return;const ok=()=>{if(i._d)return;const x=Math.round(+i.value);if(x>=1){i._d=1;setTimeout(()=>cb(Math.min(999,x)),0);}};i.addEventListener("change",ok);i.addEventListener("keydown",e=>{if(e.key==="Enter"){e.preventDefault();ok();}});}
 function rUnit(){
   const W=W_(),P=P_(),Ls=W.UNIT;
-  let h=`<h1 class="h2">Unit round</h1><p class="sub">โจทย์ใหม่แบบ case-based ที่สร้างจาก lecture แต่ละบท ครอบคลุมทุกจุดในสไลด์ เก็บไว้ในคลังแล้ว ทำได้ทั้งในเว็บและใน Claude ไม่ต้องสร้างใหม่ · สุ่มใหม่ทุกครั้งที่เริ่ม (เจอข้อซ้ำได้ ถ้าไม่ติ๊ก "เฉพาะข้อที่ยังไม่เคยทำ") ใช้ร่วมกันทั้งสอง Phase</p>`;
+  let h=`<h1 class="h2">Unit round</h1><p class="sub">โจทย์ใหม่แบบ case-based ที่สร้างจาก lecture แต่ละบท ครอบคลุมทุกจุดในสไลด์ เก็บไว้ในคลังแล้ว ทำได้ทั้งในเว็บและใน Claude ไม่ต้องสร้างใหม่ · สุ่มใหม่ทุกครั้งที่เริ่ม (เจอข้อซ้ำได้ ถ้าไม่ติ๊ก "เฉพาะข้อที่ยังไม่เคยทำ") หรือติ๊ก "เรียงข้อตามเรื่องในสไลด์" เพื่อทำทุกข้อตามลำดับ U1, U2, … · ใช้ร่วมกันทั้งสอง Phase</p>`;
   if(!Ls.length){h+=`<div class="card"><h3>ยังไม่มีโจทย์ Unit round ในวอร์ดนี้</h3><span class="rd" style="margin:0">ส่งไฟล์ lecture ให้ Claude แล้วจะสร้างโจทย์ case-based ภาษาอังกฤษให้บทละประมาณ 200 ข้อ ครอบคลุมทุกเรื่องในสไลด์</span></div>`;$("main").innerHTML=h;return;}
   let n=Math.max(1,Math.round(+st.unitN||10));
-  h+=nPickHTML("un",n,"ข้อ");
-  const all=[].concat(...Ls.map(Lc=>Lc.QB)),seen=a=>a.filter(q=>uAtts(P,q.uid).length).length;
+  /* โหมด (user 19 Dec 2026, ทวทว): สุ่มแบบเดิม หรือ ติ๊ก "เรียงข้อตามเรื่องในสไลด์" = ทำทุกข้อของบทที่เลือกตามลำดับ U1, U2, … (ไม่ต้องเลือกจำนวนข้อ) */
+  const ordM=!!st.unitOrd;
+  h+=`<label class="chk" style="margin:0 0 10px"><input type="checkbox" id="uOrd" ${ordM?"checked":""}><span>เรียงข้อตามเรื่องในสไลด์ <span class="hint">(ติ๊ก = ทำทุกข้อของบทที่เลือกเรียง U1, U2, … ตามสไลด์ ไม่ต้องเลือกจำนวนข้อ · ไม่ติ๊ก = สุ่มตามจำนวนข้อเหมือนเดิม)</span></span></label>`;
+  if(!ordM)h+=nPickHTML("un",n,"ข้อ");
+  const seen=a=>a.filter(q=>uAtts(P,q.uid).length).length;
   const sel=new Set((st.unitSel||[]).filter(id=>W.byLec[id]));
   h+=`<div class="yh" style="font-family:var(--num);font-weight:700;margin:14px 0 6px">บท <span class="hint" style="font-weight:400">เลือกได้หลายบท · ไม่เลือกเลย = สุ่มรวมทุกบท · ตัวเลข = เคยเจอแล้ว/ทั้งหมด</span></div><div class="chips" style="margin:0 0 6px">${saBtn("[data-lec]")}</div>`;
-  h+=`<div class="stack" style="margin-top:0">`+Ls.map(Lc=>`<button class="resume qprog${Lc.nolec?" nolec":""}" data-lec="${esc(Lc.id)}" aria-pressed="${sel.has(Lc.id)}"><span><b>${esc(Lc.title)}</b><span class="rd">${Lc.QB.length?`เคยเจอแล้ว ${seen(Lc.QB)}/${Lc.QB.length} ข้อ`:Lc.nolec?"ยังไม่มีไฟล์ lecture — มีแค่หัวข้อบทไว้ก่อน":"ยังไม่มีโจทย์ — มีแค่หัวข้อบทไว้ก่อน"}</span></span><span class="go">${sel.has(Lc.id)?"✓":""}</span></button>`).join("")+`</div>`;
-  const fresh=!!st.unitFresh,base=sel.size?[].concat(...Ls.filter(Lc=>sel.has(Lc.id)).map(Lc=>Lc.QB)):all,pool=fresh?base.filter(q=>!uAtts(P,q.uid).length):base;
-  h+=`<label class="chk"><input type="checkbox" id="uFresh" ${fresh?"checked":""}><span>เฉพาะข้อที่ยังไม่เคยทำ <span class="hint">(ไม่ติ๊ก = สุ่มรวมทั้งข้อที่เคยทำและยังไม่เคยทำ)</span></span></label>`;
-  h+=`<p class="statline" style="margin-top:10px">${sel.size?`จาก ${sel.size} บทที่เลือก`:"สุ่มรวมทุกบท"} · มีโจทย์ ${base.length} ข้อ (เคยเจอแล้ว ${seen(base)}${fresh?` · ยังไม่เคยทำ <b>${pool.length}</b>`:""})</p><div class="row2"><button class="btn ghost" id="uClr" type="button" ${sel.size?"":"disabled"}>ล้างที่เลือก</button><span class="spacer"></span><button class="btn primary" id="uGo" type="button" ${pool.length?"":"disabled"}>${pool.length?`เริ่มทำ ${Math.min(n,pool.length)} ข้อ`:fresh&&base.length?"ทำครบทุกข้อแล้ว":"เริ่มทำ 0 ข้อ"}</button></div>`;
+  h+=`<div class="stack" style="margin-top:0">`+Ls.map(Lc=>`<button class="resume qprog${Lc.nolec?" nolec":""}" data-lec="${esc(Lc.id)}" aria-pressed="${sel.has(Lc.id)}"><span><b>${esc(Lc.title)}</b><span class="rd">${Lc.QB.length?`เคยเจอแล้ว ${seen(Lc.QB)}/${Lc.QB.length} ข้อ`:Lc.nolec?(Lc.nolecNote||"ยังไม่มีไฟล์ lecture — มีแค่หัวข้อบทไว้ก่อน"):"ยังไม่มีโจทย์ — มีแค่หัวข้อบทไว้ก่อน"}</span></span><span class="go">${sel.has(Lc.id)?"✓":""}</span></button>`).join("")+`</div>`;
+  const fresh=!!st.unitFresh,base=[].concat(...Ls.filter(Lc=>!sel.size||sel.has(Lc.id)).map(Lc=>ordM?Lc.ord||Lc.QB:Lc.QB)),pool=fresh?base.filter(q=>!uAtts(P,q.uid).length):base;
+  /* เรียงข้อ + เฉพาะข้อที่ยังไม่เคยทำ (user 19 Dec 2026): ขึ้นทุกข้อของบทที่เลือก (ทั้งที่ทำแล้วและยังไม่ทำ) เริ่มที่ข้อแรกที่ยังไม่เคยทำ ·
+     ข้อที่ทำแล้วโชว์คำตอบล่าสุดไว้ (ไม่นับเป็นการตอบใหม่ — กด "ทำใหม่" ถ้าจะตอบอีกครั้ง) */
+  const ordF=ordM&&fresh,f0=ordF?base.indexOf(pool[0]):-1;
+  h+=`<label class="chk"><input type="checkbox" id="uFresh" ${fresh?"checked":""}><span>เฉพาะข้อที่ยังไม่เคยทำ <span class="hint">${ordM?"(ติ๊ก = ขึ้นทุกข้อตามลำดับ แต่เริ่มที่ข้อแรกที่ยังไม่เคยทำ ข้อที่ทำแล้วโชว์คำตอบเดิมไว้ · ไม่ติ๊ก = เริ่มที่ข้อแรกของบท)":"(ไม่ติ๊ก = สุ่มรวมทั้งข้อที่เคยทำและยังไม่เคยทำ)"}</span></span></label>`;
+  h+=`<p class="statline" style="margin-top:10px">${sel.size?`จาก ${sel.size} บทที่เลือก`:"สุ่มรวมทุกบท"} · มีโจทย์ ${base.length} ข้อ (เคยเจอแล้ว ${seen(base)}${fresh?` · ยังไม่เคยทำ <b>${pool.length}</b>`:""})</p><div class="row2"><button class="btn ghost" id="uClr" type="button" ${sel.size?"":"disabled"}>ล้างที่เลือก</button><span class="spacer"></span><button class="btn primary" id="uGo" type="button" ${pool.length?"":"disabled"}>${pool.length?ordF?`เริ่มที่ ${esc(pool[0].id)}${sel.size===1?"":" "+esc((W.byLec[pool[0].unit]||{}).short||"")} · เปิดทั้งหมด ${base.length} ข้อ`:`เริ่มทำ ${ordM?pool.length:Math.min(n,pool.length)} ข้อ${ordM?" (เรียงตามสไลด์)":""}`:fresh&&base.length?"ทำครบทุกข้อแล้ว":"เริ่มทำ 0 ข้อ"}</button></div>`;
   $("main").innerHTML=h;
-  nPickWire("un",x=>{st.unitN=x;persist();rUnit();});
+  if(!ordM)nPickWire("un",x=>{st.unitN=x;persist();rUnit();});
+  $("uOrd").onchange=e=>{st.unitOrd=e.target.checked;persist();rUnit();};
   document.querySelectorAll("[data-lec]").forEach(b=>b.onclick=()=>{const id=b.dataset.lec;if(sel.has(id))sel.delete(id);else sel.add(id);st.unitSel=[...sel];persist();rUnit();});
   $("uClr").onclick=()=>{st.unitSel=[];persist();rUnit();};
   $("uFresh").onchange=e=>{st.unitFresh=e.target.checked;persist();rUnit();};
-  $("uGo").onclick=()=>{const t=sel.size===1?W.byLec[[...sel][0]].title:sel.size?sel.size+" บท":"ทุกบท";startSess("unit","Unit round · "+t,shuffle(pool).slice(0,n).map(q=>q.uid));};
+  $("uGo").onclick=()=>{const t=sel.size===1?W.byLec[[...sel][0]].title:sel.size?sel.size+" บท":"ทุกบท";if(ordF){const ans={};base.forEach(q=>{const a=uAtts(P,q.uid);if(a.length)ans[q.uid]=a[a.length-1][0];});
+    startSess("unit","Unit round · "+t+" · เรียงตามสไลด์",base.map(q=>q.uid),{ans,cur:f0});return;}
+  startSess("unit","Unit round · "+t+(ordM?" · เรียงตามสไลด์":""),(ordM?pool:shuffle(pool).slice(0,n)).map(q=>q.uid));};
 }
 
 /* ---------------- sounds: synthesized with Web Audio (no files) ---------------- */
@@ -5949,7 +5996,7 @@ function rAdvisor(){
   /* Tag filter like the Service round — Tags of every question in the chosen sources (user 17 Nov 2026, ทวทว) */
   const tgQs=[],tgSeen=new Set();a.src.forEach(kd=>advSrcQs(kd,a.lec).forEach(q=>{if(tgSeen.has(q.uid))return;if(kd==="ac"&&sel.size&&!sel.has(setKey(q)))return;tgSeen.add(q.uid);tgQs.push(q);}));
   const allT=tgAllOf(tgQs);a.tg.tags=a.tg.tags.filter(t=>allT.some(x=>x[0]===t));
-  if(allT.length){const cnt={},tg0=a.tg,on0=tg0.on;a.tg={on:false,tags:[],mode:"min"};const base=advPool(a);a.tg=tg0;base.forEach(([q])=>tgOf(q).forEach(t=>{cnt[t]=(cnt[t]||0)+1;}));
+  if(allT.length){const cnt={},tg0=a.tg,on0=tg0.on;a.tg={on:false,tags:[],mode:"bare"};const base=advPool(a);a.tg=tg0;base.forEach(([q])=>tgOf(q).forEach(t=>{cnt[t]=(cnt[t]||0)+1;}));
     h+=`<div id="tgWrap">${tgPanel(allT,a.tg,cnt,on0?advPool(a).length:base.length)}</div>`;}
   h+=`<div class="lbl">ลำดับ</div>${chips("aO",ADVO,a.ord)}`;
   h+=`<div class="lbl">จำนวนข้อ</div>${chips("aN",[[10,"10 ข้อ"],[20,"20 ข้อ"],[40,"40 ข้อ"],[0,"ทั้งหมด"]],a.n)}`;
