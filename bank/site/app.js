@@ -886,7 +886,7 @@ function rStaff(){
    Bare (default) = has at least one chosen Tag · Relative = has every chosen Tag (other Tags allowed)
    Restricted = has at least one chosen Tag and no Tag outside the chosen ones · Absolute = has every chosen Tag and no other Tag
    ticked with nothing chosen = no filter */
-const TG_MODES=[["bare","Bare","มีอย่างน้อยบาง tag"],["rel","Relative","มีอย่างน้อยทุก tag"],["res","Restricted","มีแค่บาง tag ที่เลือก"],["abs","Absolute","มีแค่ทุก tag ที่เลือก"]];
+const TG_MODES=[["bare","Bare","มีอย่างน้อยบาง tag ที่เลือก"],["rel","Relative","มีอย่างน้อยทุก tag ที่เลือก"],["res","Restricted","มีแค่บาง tag ที่เลือก"],["abs","Absolute","มีแค่ทุก tag ที่เลือก"]];
 function tgM(m){return m==="min"?"bare":m==="max"?"res":TG_MODES.some(x=>x[0]===m)?m:"bare";}
 function tgMName(m){m=tgM(m);return TG_MODES.find(x=>x[0]===m)[1];}
 const TG_COL=["#C62828","#00796B","#6A1B9A","#B45309","#1565C0","#AD1457","#2E7D32","#3949AB","#C2410C","#00838F","#7B1FA2","#6B7A00","#BE185D","#0277BD","#1B6E4B","#8E24AA","#A1401F","#4F5BD5"];
