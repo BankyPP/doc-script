@@ -1,0 +1,449 @@
+[
+ {
+  "n": 51,
+  "stem": "A 3,400-g boy is born at term to parents who are first cousins. He feeds well for the first 3 days. On day 5 he is brought because he has become sleepy and feeds poorly, and he has episodes of arching his back alternating with leg movements that look like pedaling. His diapers have an odd sweet smell, like burnt sugar. Temperature is 36.8°C. He is lethargic, with tone that alternates between stiff and floppy. He is not jaundiced, and the liver is not enlarged. Blood glucose is 52 mg/dL; arterial pH is 7.31, bicarbonate 18 mmol/L, and anion gap 18 mmol/L; plasma ammonia is 70 µmol/L (reference for newborns, below 110); and ketones are large on a dipstick. Cerebrospinal fluid has 3 white cells/µL with normal glucose and protein. Which of the following is the most likely diagnosis?",
+  "opts": [
+   "Maple syrup urine disease",
+   "Urea cycle defect",
+   "Galactosemia",
+   "Neonatal bacterial meningitis",
+   "Methylmalonic acidemia"
+  ],
+  "ans": 0,
+  "interp": "ทารกปกติดี 3 วันแรก → <b>วันที่ 5 ซึม ดูดนมไม่ดี แอ่นหลังสลับขาปั่นจักรยาน กล้ามเนื้อสลับเกร็ง/อ่อน</b> + <b>กลิ่นหวานเหมือนน้ำตาลไหม้</b> + <b>คีโตนมาก</b> กรดเล็กน้อย ammonia ไม่สูง CSF ปกติ พ่อแม่เป็นญาติ → <b>maple syrup urine disease (MSUD)</b>",
+  "why": "ชีวเคมีและโรคพันธุกรรมเมแทบอลิก (ปี 1–5): MSUD เกิดจากการขาด <b>branched-chain α-ketoacid dehydrogenase</b> (ใช้ thiamine เป็น cofactor) → สะสม <b>leucine, isoleucine, valine</b> และ ketoacid ของมัน · ถ่ายทอดแบบ autosomal recessive · ทารกปกติตอนเกิด อาการเริ่ม<b>วันที่ 4–7</b> หลังได้โปรตีนจากนม: ดูดนมไม่ดี ซึม <b>สลับเกร็งกับอ่อน แอ่นหลัง ขาเคลื่อนไหวเหมือนปั่นจักรยาน</b> → โคม่า สมองบวม · <b>กลิ่นหวานแบบ maple syrup/น้ำตาลไหม้</b> ในปัสสาวะ เหงื่อ และขี้หู · <b>คีโตนในปัสสาวะของทารกแรกเกิดเป็นสัญญาณผิดปกติเสมอ</b> · ammonia มักปกติหรือสูงเล็กน้อย ภาวะกรดไม่รุนแรง · leucine เป็นพิษต่อสมองมากที่สุด · ยืนยันด้วย <b>plasma amino acid</b>: leucine สูงและพบ <b>alloisoleucine</b> (จำเพาะ) · รักษาฉุกเฉิน: หยุดโปรตีนชั่วคราว ให้พลังงานสูง (glucose ± insulin) เริ่มอาหารสูตรไม่มี branched-chain amino acid โดยเสริม isoleucine และ valine · leucine สูงมากหรือสมองบวม → dialysis · ระยะยาว: จำกัด BCAA ตลอดชีวิต บางรายตอบสนองต่อ thiamine · ปลูกถ่ายตับทำให้ไม่ต้องจำกัดอาหารเข้มงวด",
+  "wrong": {
+   "B": "plasma ammonia is 70 µmol/L (reference for newborns, below 110) · จะถูกถ้าผู้ป่วยอีกรายเป็นทารกวันที่ 3 ที่ซึม หายใจเร็ว blood gas เป็น respiratory alkalosis ไม่มีคีโตน และ ammonia 850 µmol/L — Urea cycle defect",
+   "C": "He is not jaundiced, and the liver is not enlarged · จะถูกถ้าผู้ป่วยอีกรายเป็นทารกวันที่ 5 ที่อาเจียนหลังเริ่มนมแม่ ตัวเหลือง ตับโต เลือดออกง่าย และเพาะเชื้อในเลือดขึ้น E. coli — Galactosemia",
+   "D": "Cerebrospinal fluid has 3 white cells/µL with normal glucose and protein · จะถูกถ้าผู้ป่วยอีกรายเป็นทารกวันที่ 5 ที่มีไข้ ซึม กระหม่อมโป่ง และน้ำไขสันหลังมีเม็ดเลือดขาว 1,200 เซลล์ ส่วนใหญ่เป็น neutrophil น้ำตาลต่ำ — Neonatal bacterial meningitis",
+   "E": "His diapers have an odd sweet smell, like burnt sugar · จะถูกถ้าผู้ป่วยอีกรายเป็นทารกวันที่ 4 ที่ซึม อาเจียน ภาวะกรดรุนแรง pH 7.05 anion gap 30 ammonia สูง เม็ดเลือดขาวกับเกล็ดเลือดต่ำ และกรด methylmalonic ในปัสสาวะสูงมาก — Methylmalonic acidemia"
+  },
+  "trap": "เห็นทารกซึมดูดนมไม่ดีในวันที่ 5 แล้วตอบติดเชื้อ — <b>น้ำไขสันหลังปกติ กลิ่นหวานน้ำตาลไหม้ ท่าปั่นจักรยาน และคีโตนมาก ชี้ไปที่ branched-chain amino acid สะสม</b>",
+  "summary": [
+   "MSUD: ขาด BCKD (cofactor thiamine) → leucine isoleucine valine สะสม",
+   "อาการวันที่ 4–7: ซึม ดูดไม่ดี สลับเกร็ง/อ่อน ท่าปั่นจักรยาน",
+   "กลิ่น maple syrup/น้ำตาลไหม้ · คีโตนในทารกแรกเกิด = ผิดปกติ",
+   "ammonia ปกติหรือสูงเล็กน้อย · กรดไม่รุนแรง",
+   "ยืนยัน: plasma amino acid · alloisoleucine",
+   "รักษา: หยุดโปรตีน พลังงานสูง สูตรไม่มี BCAA · dialysis ถ้ารุนแรง"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ A ความมั่นใจสูง",
+  "mnemonic": "<b>'Burnt-sugar diapers and a pedaling baby — branched chains are piling up'</b>",
+  "guide": "Strauss KA, Puffenberger EG, Carson VJ. Maple syrup urine disease. In: GeneReviews. Seattle: University of Washington (updated 2020) · Frazier DM, Allgeier C, Homer C, et al. Nutrition management guideline for maple syrup urine disease: an evidence- and consensus-based approach. Mol Genet Metab 2014;112:210–7",
+  "variants": [
+   "ทารกที่ผลคัดกรองแรกเกิดพบ isovalerylcarnitine (C5) สูง และมีกลิ่นเหมือนเท้าเหงื่อออก → isovaleric acidemia",
+   "ทารกอายุ 4 เดือนที่น้ำตาลต่ำเมื่อห่างมื้อนม ตับโตมาก แก้มป่อง lactate uric acid และ triglyceride สูง → glycogen storage disease type I",
+   "ทารกที่ชักดื้อยาและสะอึกตั้งแต่วันแรก EEG แบบ burst-suppression และ glycine ในน้ำไขสันหลังสูง → nonketotic hyperglycinemia"
+  ],
+  "src": "Unit 2.3.16 Perinatal period · Maple syrup urine disease · Diagnosis · Strauss GeneReviews 2020; Frazier Mol Genet Metab 2014 · ปี 1–3 (ชีวเคมี พันธุศาสตร์) · ปี 4–6 (Pediatrics)",
+  "tags": [
+   "2.3.16 Perinatal period",
+   "2.3.4 Endocrine, nutrition & metabolic",
+   "2.3.17 Congenital & chromosomal",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 52,
+  "stem": "A 3,300-g boy born at 39 weeks after an uneventful pregnancy, with no prenatal ultrasound after 12 weeks, goes home at 36 hours after passing a pulse-oximetry check with saturations of 96% in the right hand and 95% in the foot. On day 3 he is brought back because he has stopped feeding and is breathing fast. He is gray and cool, with capillary refill of 5 seconds. Pulses are weak in both arms and both legs. Blood pressure is 52/30 mm Hg in the right arm and 50/29 mm Hg in the right leg. Respiratory rate is 76/min, pulse is 190/min, and oxygen saturation is 86% in both the hand and the foot. There is a single loud S2 without a murmur, and the liver is 4 cm below the costal margin. Arterial lactate is 9 mmol/L, glucose is 82 mg/dL, and chest radiography shows cardiomegaly with increased pulmonary vascular markings. Which of the following is the most likely diagnosis?",
+  "opts": [
+   "Critical coarctation of the aorta",
+   "Transposition of the great arteries",
+   "Hypoplastic left heart syndrome",
+   "Obstructed total anomalous pulmonary venous return",
+   "Bacterial sepsis"
+  ],
+  "ans": 2,
+  "interp": "ทารกปกติ คัดกรอง pulse oximetry ผ่าน จำหน่ายแล้ว → <b>วันที่ 3 (ช่วง ductus ปิด) ช็อก ชีพจรเบาทั้งแขนและขา ความดันแขนขาเท่ากัน</b> SpO₂ ต่ำเล็กน้อยเท่ากันมือเท้า <b>S2 เดี่ยวดัง</b> หัวใจโต ปอดคั่ง ตับโต lactate สูง → การไหลเวียนไปร่างกายที่พึ่ง ductus = <b>hypoplastic left heart syndrome (HLHS)</b>",
+  "why": "หัวใจพิการแต่กำเนิด (ปี 3–5): HLHS = ventricle ซ้าย mitral valve และ aortic valve เล็กหรือตีบตัน ascending aorta เล็ก · เลือดไปร่างกาย<b>ทั้งหมดต้องผ่าน ductus arteriosus</b> (RV → pulmonary artery → ductus → aorta และไหลย้อนไปเลี้ยงหลอดเลือดหัวใจและสมอง) ส่วนเลือดจากปอดต้องผ่าน atrial septum มาทางขวา · หลังคลอด ductus ปิดในวันที่ 2–3 → <b>ช็อกทั้งตัว ชีพจรเบาทุกแขนขา</b> (ต่างจาก coarctation ที่แขนขวาแรงกว่าขา) · เลือดผสมกันสมบูรณ์ SpO₂ จึงต่ำเล็กน้อยเท่ากันมือเท้า และ<b>อาจผ่านการคัดกรอง pulse oximetry</b> · S2 เดี่ยว (aortic valve เล็ก) มักไม่มี murmur ชัด · หัวใจโต ปอดคั่ง ตับโต lactate สูง · ยืนยันด้วย echocardiography · ดูแลเบื้องต้น: PGE₁ เปิด ductus แก้ภาวะกรด และเลี่ยงออกซิเจนความเข้มข้นสูง (ทำให้เลือดไปปอดมากเกินจนร่างกายขาดเลือด) · รักษาด้วยการผ่าตัดหลายขั้น (Norwood → Glenn → Fontan) หรือ hybrid หรือปลูกถ่ายหัวใจ",
+  "wrong": {
+   "A": "Blood pressure is 52/30 mm Hg in the right arm and 50/29 mm Hg in the right leg · จะถูกถ้าผู้ป่วยอีกรายเป็นทารกอายุ 8 วันที่ช็อก ชีพจรแขนขวาแรงแต่ขาคลำแทบไม่ได้ และความดันแขนขวา 78/44 ขา 46/28 mm Hg — Critical coarctation of the aorta",
+   "B": "passing a pulse-oximetry check with saturations of 96% in the right hand and 95% in the foot · จะถูกถ้าผู้ป่วยอีกรายเป็นทารกที่เขียวมากตั้งแต่ชั่วโมงแรก SpO₂ 65% ให้ออกซิเจนแล้วไม่ดีขึ้น และภาพรังสีเงาหัวใจรูปไข่และ mediastinum ส่วนบนแคบ (egg on a string) — Transposition of the great arteries",
+   "D": "chest radiography shows cardiomegaly · จะถูกถ้าผู้ป่วยอีกรายเป็นทารกที่เขียวและหอบมากตั้งแต่วันแรก ภาพรังสีหัวใจเล็กและปอดฝ้าเป็นลายร่างแหคล้ายปอดบวมน้ำ — Obstructed total anomalous pulmonary venous return",
+   "E": "cardiomegaly with increased pulmonary vascular markings · จะถูกถ้าผู้ป่วยอีกรายเป็นทารกอายุ 2 วันที่แม่มีไข้ระหว่างคลอดและถุงน้ำคร่ำแตกนาน 30 ชม. แล้วซึม ตัวลาย ความดันต่ำ โดยหัวใจไม่โตและตับไม่โต — Bacterial sepsis"
+  },
+  "trap": "เห็นทารกช็อก lactate สูงในวันที่ 3 แล้วตอบติดเชื้อ — <b>หัวใจโต ปอดคั่ง ตับโต S2 เดี่ยว และอาการเริ่มพร้อม ductus ปิด ชี้ไปที่หัวใจที่พึ่ง ductus</b>",
+  "summary": [
+   "HLHS: LV mitral aortic เล็ก → เลือดไปร่างกายผ่าน ductus",
+   "ductus ปิดวันที่ 2–3 → ช็อก ชีพจรเบาทุกแขนขา",
+   "SpO₂ ต่ำเล็กน้อยเท่ากันมือเท้า → อาจผ่านการคัดกรอง",
+   "S2 เดี่ยว หัวใจโต ปอดคั่ง ตับโต lactate สูง",
+   "coarctation: แขนขวาแรง ขาเบา ความดันต่างกัน",
+   "ดูแล: PGE₁ เลี่ยง O₂ สูง · ผ่าตัด Norwood → Glenn → Fontan"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ C ความมั่นใจสูง",
+  "mnemonic": "<b>'All four pulses fade on day 3 — the left side is too small'</b>",
+  "guide": "Feinstein JA, Benson DW, Dubin AM, et al. Hypoplastic left heart syndrome: current considerations and expectations. J Am Coll Cardiol 2012;59(1 Suppl):S1–42 · Oster ME, Aucott SW, Glidewell J, et al. Lessons learned from newborn screening for critical congenital heart defects. Pediatrics 2016;137(5):e20154573",
+  "variants": [
+   "ทารกอายุ 6 สัปดาห์ที่หอบเหนื่อยและเหงื่อออกขณะดูดนม น้ำหนักไม่ขึ้น และมี holosystolic murmur ที่ขอบซ้ายล่างของกระดูกอก → VSD ขนาดใหญ่เมื่อความต้านทานหลอดเลือดปอดลดลง ให้ยาขับปัสสาวะและเพิ่มพลังงาน",
+   "ทารกอายุ 2 สัปดาห์ที่ชีพจร 280/นาที QRS แคบ จังหวะสม่ำเสมอ ไม่เห็น P → supraventricular tachycardia ประคบน้ำแข็งที่หน้าแล้วให้ adenosine",
+   "เด็กที่มีหน้าตาแบบ elfin แคลเซียมสูง และ supravalvular aortic stenosis → Williams syndrome (7q11.23 deletion)"
+  ],
+  "src": "Unit 2.3.16 Perinatal period · Hypoplastic left heart syndrome · Diagnosis · Feinstein JACC 2012; Oster Pediatrics 2016 · ปี 3–5 (สรีรวิทยาหัวใจ กุมารเวชศาสตร์ ทารกแรกเกิด) · ปี 4–6 (Pediatrics)",
+  "tags": [
+   "2.3.16 Perinatal period",
+   "2.3.9 Circulatory",
+   "2.3.17 Congenital & chromosomal",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 53,
+  "stem": "A 3,250-g boy born at 39 weeks' gestation by vaginal delivery is exclusively breastfed and is due for discharge at 40 hours of age. He feeds 9 times a day, has 4 wet diapers a day, and his weight is 6% below birth weight. His mother's blood group is A, Rh positive, with a negative antibody screen. He has no bruising or cephalohematoma and is alert and active. Jaundice reaches his abdomen. A transcutaneous reading taken today is 15.2 mg/dL, and the phototherapy threshold for his gestational age and hour of life, with no neurotoxicity risk factors, is 17.1 mg/dL. Which of the following is the most appropriate next step?",
+  "opts": [
+   "Start phototherapy now",
+   "Discharge with a visit in 2 days",
+   "Repeat the transcutaneous reading in 12 hours",
+   "Direct antiglobulin test on his blood",
+   "Total serum bilirubin now"
+  ],
+  "ans": 4,
+  "interp": "TcB <b>15.2 mg/dL (≥ 15)</b> และ<b>ห่างจากเกณฑ์ส่องไฟเพียง 1.9 mg/dL (ไม่เกิน 3)</b> → ต้อง<b>เจาะ total serum bilirubin ยืนยัน</b>ก่อนตัดสินใจส่องไฟหรือจำหน่าย",
+  "why": "การประเมินตัวเหลือง (ปี 4–5, AAP 2022): TcB เป็นการคัดกรองที่ดี ลดการเจาะเลือด แต่<b>ค่าที่ใช้ตัดสินการส่องไฟ escalation of care และ exchange transfusion คือ TSB</b> · <b>ต้องวัด TSB เมื่อ TcB เกินหรือห่างจากเกณฑ์ส่องไฟไม่เกิน 3 mg/dL หรือ TcB ≥ 15 mg/dL</b> เพราะ TcB คลาดเคลื่อนมากขึ้นเมื่อค่าสูง · ไม่ใช้ TcB ระหว่างส่องไฟ (แสงทำให้ผิวซีดลง ค่าต่ำกว่าจริง) · เกณฑ์ส่องไฟขึ้นกับ<b>อายุครรภ์ ชั่วโมงอายุ และปัจจัยเสี่ยงต่อพิษของบิลิรูบิน</b> (อายุครรภ์ &lt; 38 สัปดาห์ albumin &lt; 3.0 g/dL โรคเม็ดเลือดแดงแตก เช่น G6PD ติดเชื้อ อาการไม่คงที่ใน 24 ชม.) · ทารกทุกคนควรได้วัดบิลิรูบิน (TcB หรือ TSB) อย่างน้อย 1 ครั้งก่อนจำหน่าย และนัดติดตามตามระยะห่างจากเกณฑ์ · ตรวจ blood group และ DAT ของทารกเมื่อแม่ antibody screen บวกหรือไม่ทราบผล",
+  "wrong": {
+   "A": "A transcutaneous reading taken today is 15.2 mg/dL · จะถูกถ้าผู้ป่วยอีกรายเป็นทารก 39 สัปดาห์อายุ 40 ชม. ที่ total serum bilirubin 18.0 mg/dL เกินเกณฑ์ส่องไฟ 17.1 mg/dL — Start phototherapy now",
+   "B": "is 17.1 mg/dL · จะถูกถ้าผู้ป่วยอีกรายเป็นทารก 39 สัปดาห์อายุ 40 ชม. ที่ total serum bilirubin 9.0 mg/dL ซึ่งต่ำกว่าเกณฑ์ส่องไฟ 17.1 mg/dL อยู่ 8.1 mg/dL กินดีและน้ำหนักลดไม่มาก — Discharge with a visit in 2 days",
+   "C": "taken today is 15.2 mg/dL · จะถูกถ้าผู้ป่วยอีกรายเป็นทารก 39 สัปดาห์อายุ 30 ชม. ที่ยังไม่จำหน่าย ไม่มีปัจจัยเสี่ยงต่อพิษบิลิรูบิน และ TcB 10.0 mg/dL ซึ่งต่ำกว่าเกณฑ์ส่องไฟ 3.2 mg/dL — Repeat the transcutaneous reading in 12 hours",
+   "D": "His mother's blood group is A, Rh positive, with a negative antibody screen · จะถูกถ้าผู้ป่วยอีกรายเป็นทารกที่แม่ Rh(D) ลบ และ antibody screen ของแม่บวก anti-D — Direct antiglobulin test on his blood"
+  },
+  "trap": "เห็นค่า TcB ยังต่ำกว่าเกณฑ์ 17.1 แล้วให้กลับบ้าน — <b>TcB ≥ 15 และห่างเกณฑ์ไม่ถึง 3 ต้องเจาะ TSB ยืนยันก่อน</b>",
+  "summary": [
+   "TSB = ค่าที่ใช้ตัดสินส่องไฟ escalation และ exchange",
+   "วัด TSB เมื่อ TcB เกินหรือห่างเกณฑ์ ≤ 3 mg/dL หรือ TcB ≥ 15",
+   "ไม่ใช้ TcB ระหว่างส่องไฟ",
+   "เกณฑ์ตามอายุครรภ์ + ชั่วโมงอายุ + ปัจจัยเสี่ยงพิษบิลิรูบิน",
+   "วัดบิลิรูบินทุกคนก่อนจำหน่าย · นัดตามระยะห่างจากเกณฑ์",
+   "DAT เมื่อ antibody screen ของแม่บวกหรือไม่ทราบ"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ E ความมั่นใจสูง",
+  "mnemonic": "<b>'TcB within three, or fifteen and over — draw the blood'</b>",
+  "guide": "Kemper AR, Newman TB, Slaughter JL, et al. Clinical practice guideline revision: management of hyperbilirubinemia in the newborn infant 35 or more weeks of gestation. Pediatrics 2022;150(3):e2022058859",
+  "variants": [
+   "ทารกที่ตัวเหลืองชัดตั้งแต่อายุ 18 ชม. → วัด TcB หรือ TSB ทันที ไม่รอการตรวจตามรอบปกติ",
+   "ทารกที่ TSB เพิ่มขึ้น ≥ 0.3 mg/dL ต่อชม. ใน 24 ชม.แรก → สงสัยเม็ดเลือดแดงแตก ตรวจ CBC reticulocyte และ smear",
+   "ทารกที่ได้ส่องไฟตั้งแต่ก่อนอายุ 48 ชม. แล้วหยุดได้ → ตรวจ TSB ซ้ำ 6–12 ชม.หลังหยุดเพื่อหา rebound"
+  ],
+  "src": "Unit 2.3.16 Perinatal period · Transcutaneous bilirubin near threshold → total serum bilirubin · Laboratory · AAP 2022 (Kemper) · ปี 4–5 (กุมารเวชศาสตร์ ทารกแรกเกิด) · ปี 4–6 (Pediatrics)",
+  "tags": [
+   "2.3.16 Perinatal period",
+   "2.3.3 Blood & immune",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 54,
+  "stem": "A 2,700-g boy is born at 40 weeks' gestation. His mother noticed that he moved much less than her first child during the pregnancy. At birth he is very floppy, with a weak cry, and he cannot suck well enough to feed, so he is fed by nasogastric tube. He has a narrow forehead, almond-shaped eyes, a thin upper lip, small hands and feet, a small scrotum, and testes that cannot be felt. Tendon reflexes are present but reduced, and there are no tongue fasciculations. Serum creatine kinase is normal, and a karyotype from the delivery hospital is 46,XY. His mother is healthy, takes no medications, and has normal facial strength and normal release of her grip. Which of the following is the most appropriate test to confirm the suspected diagnosis?",
+  "opts": [
+   "Survival motor neuron 1 gene testing",
+   "DNA methylation analysis at 15q11–q13",
+   "Muscle biopsy with histochemistry",
+   "Testing his mother for myotonic dystrophy",
+   "Acetylcholine receptor antibody in the infant"
+  ],
+  "ans": 1,
+  "interp": "ทารก<b>ตัวอ่อนมาก</b>ตั้งแต่ในครรภ์ (ดิ้นน้อย) ดูดไม่ได้ต้องใส่สาย + <b>หน้าผากแคบ ตารูปอัลมอนด์ ริมฝีปากบนบาง มือเท้าเล็ก ถุงอัณฑะเล็ก อัณฑะไม่ลง</b> + reflex ยังมี CK ปกติ karyotype ปกติ → สงสัย <b>Prader–Willi syndrome</b> → ยืนยันด้วย <b>DNA methylation analysis ที่ 15q11–q13</b>",
+  "why": "พันธุศาสตร์ (ปี 1–5): Prader–Willi เกิดจาก<b>ยีนที่ 15q11–q13 ฝั่งพ่อไม่แสดงออก</b> (ยีนฝั่งแม่ในบริเวณนี้ถูกปิดด้วย genomic imprinting อยู่แล้ว) · กลไก: <b>paternal deletion ~65–75%</b>, <b>maternal uniparental disomy ~20–30%</b>, imprinting defect ~1–3% · <b>DNA methylation analysis</b> (เช่น MS-MLPA) ตรวจพบได้ &gt; 99% ทุกกลไก จึงเป็นการตรวจยืนยันลำดับแรก แล้วจึงแยกกลไก (FISH หรือ microarray หา deletion, ตรวจ UPD) เพื่อให้คำปรึกษาความเสี่ยงซ้ำ · FISH หรือ microarray อย่างเดียวพลาด UPD และ imprinting defect · karyotype ธรรมดามักปกติ · ทารก: ตัวอ่อนรุนแรง ร้องเบา ดูดอ่อนจนต้องใส่สาย hypogonadism (อัณฑะไม่ลง ถุงอัณฑะเล็ก) · ต่อมาช่วง 2–4 ปีเริ่มกินไม่หยุด อ้วน ตัวเตี้ย พัฒนาการช้า · รักษา: growth hormone เริ่มได้ตั้งแต่วัยทารก ช่วยกล้ามเนื้อและองค์ประกอบร่างกาย ร่วมกับควบคุมอาหารเข้มงวดและดูแลแบบสหวิชาชีพ",
+  "wrong": {
+   "A": "Tendon reflexes are present but reduced, and there are no tongue fasciculations · จะถูกถ้าผู้ป่วยอีกรายเป็นทารกที่อ่อนแรงแต่ตาตื่นตัวดี reflex หายหมด ลิ้นสั่นพลิ้ว และหายใจด้วยท้อง — Survival motor neuron 1 gene testing",
+   "C": "a narrow forehead, almond-shaped eyes, a thin upper lip, small hands and feet · จะถูกถ้าผู้ป่วยอีกรายเป็นทารกที่ตัวอ่อน หน้าและกล้ามเนื้อแขนขาอ่อนแรง ไม่มีลักษณะหน้าตาผิดปกติ ตรวจพันธุกรรมแล้วไม่พบสาเหตุ และสงสัย congenital myopathy — Muscle biopsy with histochemistry",
+   "D": "has normal facial strength and normal release of her grip · จะถูกถ้าผู้ป่วยอีกรายเป็นทารกที่ตัวอ่อน ดูดไม่ได้ ปากรูปเต็นท์ เท้าปุก และแม่หน้าอ่อนแรง กำมือแล้วคลายช้า — Testing his mother for myotonic dystrophy",
+   "E": "His mother is healthy · จะถูกถ้าผู้ป่วยอีกรายเป็นทารกที่แม่เป็น myasthenia gravis แล้วทารกดูดอ่อน หน้าไม่มีแรง และร้องเบาในวันแรกหลังคลอด — Acetylcholine receptor antibody in the infant"
+  },
+  "trap": "เห็นทารกตัวอ่อนแล้วตอบ SMA — <b>reflex ยังมี ไม่มีลิ้นสั่นพลิ้ว แต่มีลักษณะหน้าตาและอวัยวะเพศเล็ก ชี้ไปที่ imprinting ของ 15q</b>",
+  "summary": [
+   "PWS: ยีนฝั่งพ่อที่ 15q11–q13 ไม่แสดงออก",
+   "กลไก: paternal deletion ~70% · maternal UPD ~25% · imprinting defect",
+   "ยืนยันลำดับแรก: DNA methylation (&gt; 99%)",
+   "FISH/microarray พลาด UPD และ imprinting · karyotype มักปกติ",
+   "ทารก: ตัวอ่อน ดูดไม่ได้ ใส่สาย · hypogonadism",
+   "ต่อมา: กินไม่หยุด อ้วน · growth hormone เริ่มเร็ว"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ B ความมั่นใจสูง",
+  "mnemonic": "<b>'Floppy, almond eyes, small hands — methylation first'</b>",
+  "guide": "Cassidy SB, Schwartz S, Miller JL, Driscoll DJ. Prader-Willi syndrome. Genet Med 2012;14:10–26 · Deal CL, Tony M, Höybye C, et al. Growth Hormone Research Society workshop summary: consensus guidelines for recombinant human growth hormone therapy in Prader-Willi syndrome. J Clin Endocrinol Metab 2013;98:E1072–87",
+  "variants": [
+   "ทารกที่ต่อมามีชักบ่อย หัวเราะง่ายผิดปกติ เดินเซ และพูดไม่ได้ → Angelman syndrome (ยีน UBE3A ฝั่งแม่ไม่ทำงาน)",
+   "ทารกที่ตัวอ่อน กระหม่อมกว้างมาก ตับโต มีซีสต์ที่ไต และ very long chain fatty acid สูง → Zellweger spectrum disorder",
+   "ทารกที่ร้องเสียงแหลมคล้ายแมว หน้ากลม ตาห่าง และศีรษะเล็ก → cri-du-chat syndrome (5p deletion) ตรวจ microarray"
+  ],
+  "src": "Unit 2.3.16 Perinatal period · Prader–Willi syndrome → DNA methylation analysis · Laboratory · Cassidy Genet Med 2012; Deal JCEM 2013 · ปี 1–3 (พันธุศาสตร์) · ปี 4–6 (Pediatrics)",
+  "tags": [
+   "2.3.16 Perinatal period",
+   "2.3.17 Congenital & chromosomal",
+   "2.3.6 Nervous system",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 55,
+  "stem": "A 7-week-old girl born at 34 weeks' gestation is brought because of a red mark on her right upper eyelid. It was a faint pink patch at 2 weeks of age but has grown quickly over the past month into a raised, bright red, soft lump 2.5 cm across that now droops the lid so that it covers half of the pupil. There are no other skin lesions, and there is no large patterned lesion on the face. She is feeding well and growing. Pulse is 140/min, blood pressure is normal for age, and blood glucose is normal. Her lungs are clear, and her heart sounds are normal. Which of the following is the most appropriate management?",
+  "opts": [
+   "Observation until it shrinks on its own",
+   "Topical timolol gel twice daily",
+   "Surgical excision now",
+   "Oral propranolol",
+   "Oral prednisolone"
+  ],
+  "ans": 3,
+  "interp": "hemangioma <b>ระยะโตเร็ว</b> (เริ่มเห็นที่ 2 สัปดาห์ โตเร็วใน 1 เดือน) ที่<b>หนังตาบนจนบังรูม่านตาครึ่งหนึ่ง</b> = เสี่ยงตาขี้เกียจถาวร (amblyopia) → infantile hemangioma ความเสี่ยงสูง ต้องรักษาด้วยยากิน → <b>oral propranolol</b>",
+  "why": "ผิวหนังเด็ก (ปี 4–5, AAP 2019): infantile hemangioma มักไม่ชัดตอนเกิด เริ่มเป็นปื้นจางในสัปดาห์แรก ๆ <b>โตเร็วที่สุดช่วง 1–3 เดือน</b> (ส่วนใหญ่ถึงราว 80% ของขนาดสุดท้ายเมื่อ 3 เดือน) แล้วค่อย ๆ ยุบ · <b>ความเสี่ยงสูงที่ต้องรักษาเร็ว:</b> บังหรือกดตา (amblyopia, astigmatism), บริเวณเคราหรือทางเดินหายใจ, ทำให้ใบหน้าเสียรูป (จมูก ริมฝีปาก ก้อนใหญ่ที่หน้า), เป็นแผล, ปื้นใหญ่แบบ segmental ที่หน้า (PHACE) หรือ lumbosacral (LUMBAR), จำนวน ≥ 5 ก้อน (ตรวจตับ) · <b>ยาแรก: oral propranolol 2–3 mg/kg/วัน</b> ให้พร้อมหรือหลังนม (ลดน้ำตาลต่ำ) นานอย่างน้อย 6 เดือน · ระวังในหลอดลมตีบ หัวใจเต้นช้า ความดันต่ำ · ทารกอายุแก้ไขยังน้อยหรือมีโรคร่วม พิจารณาเริ่มยาในโรงพยาบาลและติดตามชีพจร ความดัน น้ำตาล · <b>ส่งต่อผู้เชี่ยวชาญตั้งแต่อายุราว 1 เดือน</b> เพราะช่วงรักษาที่ได้ผลสั้น · timolol ทาใช้กับก้อนเล็ก บาง ชนิดตื้น · steroid กินเป็นทางเลือกเมื่อใช้ β-blocker ไม่ได้ · laser และผ่าตัดใช้กับแผลหรือรอยที่เหลือหลังยุบ",
+  "wrong": {
+   "A": "now droops the lid so that it covers half of the pupil · จะถูกถ้าผู้ป่วยอีกรายเป็นทารกอายุ 5 เดือนที่มีก้อนแดงนูนเล็ก 1 ซม. ที่ต้นแขน ไม่โตขึ้นแล้ว ไม่มีแผล และไม่อยู่ใกล้ตา จมูก ปาก หรืออวัยวะเพศ — Observation until it shrinks on its own",
+   "B": "a raised, bright red, soft lump 2.5 cm across · จะถูกถ้าผู้ป่วยอีกรายเป็นทารกที่มีปื้นแดงแบนบางขนาด 1 ซม. ชนิดตื้นที่แก้ม ไม่บดบังการมองเห็น — Topical timolol gel twice daily",
+   "C": "A 7-week-old girl · จะถูกถ้าผู้ป่วยอีกรายเป็นเด็กอายุ 4 ปีที่ก้อนยุบแล้วแต่เหลือผิวหย่อนและเนื้อไขมันนูนที่หนังตา — Surgical excision now",
+   "E": "Her lungs are clear, and her heart sounds are normal · จะถูกถ้าผู้ป่วยอีกรายเป็นทารกที่มีก้อนบังตาและต้องรักษาด้วยยากิน แต่หลอดลมตีบหายใจมีเสียงวี้ดซ้ำจนใช้ propranolol ไม่ได้ — Oral prednisolone"
+  },
+  "trap": "รอให้ยุบเองเพราะ hemangioma ส่วนใหญ่หายเอง — <b>ก้อนที่บังรูม่านตาในระยะโตเร็วทำให้ตาขี้เกียจถาวรได้ ต้องเริ่มยาทันที</b>",
+  "summary": [
+   "IH: เห็นช่วงสัปดาห์แรก ๆ · โตเร็ว 1–3 เดือน · แล้วยุบช้า ๆ",
+   "ความเสี่ยงสูง: บังตา ทางเดินหายใจ หน้าเสียรูป แผล PHACE/LUMBAR ≥ 5 ก้อน",
+   "ยาแรก: propranolol กิน 2–3 mg/kg/วัน กับนม ≥ 6 เดือน",
+   "ระวัง: หลอดลมตีบ หัวใจช้า ความดันต่ำ น้ำตาลต่ำ",
+   "timolol ทา: ก้อนเล็ก บาง ตื้น",
+   "ส่งต่อเร็วตั้งแต่ราว 1 เดือน"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ D ความมั่นใจสูง",
+  "mnemonic": "<b>'Eyelid hemangioma growing fast — propranolol before amblyopia'</b>",
+  "guide": "Krowchuk DP, Frieden IJ, Mancini AJ, et al. Clinical practice guideline for the management of infantile hemangiomas. Pediatrics 2019;143(1):e20183475",
+  "variants": [
+   "ทารกที่มีก้อนหลอดเลือดขนาดใหญ่ตั้งแต่แรกเกิดแล้วยุบเร็วภายในขวบปีแรก และ GLUT1 ลบ → rapidly involuting congenital hemangioma",
+   "ทารกที่มีก้อนสีม่วงแข็งโตเร็ว เกล็ดเลือด 12,000 และ fibrinogen ต่ำ → Kasabach–Merritt phenomenon จาก kaposiform hemangioendothelioma ให้ sirolimus",
+   "เด็กที่มีก้อนนุ่มสีม่วงอมฟ้าโตขึ้นเวลาก้มหรือร้อง ไม่ยุบเอง → venous malformation ตรวจ MRI"
+  ],
+  "src": "Unit 2.3.16 Perinatal period · High-risk infantile hemangioma → oral propranolol · Treatment · AAP 2019 (Krowchuk) · ปี 4–5 (กุมารเวชศาสตร์ ผิวหนัง) · ปี 4–6 (Pediatrics)",
+  "tags": [
+   "2.3.16 Perinatal period",
+   "2.3.12 Skin & subcutaneous",
+   "2.3.7 Eye & adnexa",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 56,
+  "stem": "A 10-day-old boy is brought because both eyes have been red and swollen with a watery discharge that became thick and yellow over the past 3 days. He was born at home, and his mother had no prenatal care. He did not receive any eye prophylaxis. He feeds well, breathes comfortably, and has no fever. A Gram stain of the eye discharge shows many neutrophils and no organisms, and a nucleic acid amplification test of a swab from the conjunctiva is positive for Chlamydia trachomatis and negative for Neisseria gonorrhoeae. Which of the following is the most appropriate treatment?",
+  "opts": [
+   "Oral erythromycin for 14 days",
+   "Erythromycin eye ointment alone",
+   "A single dose of intramuscular ceftriaxone",
+   "Admission for 7 days of intravenous cefotaxime",
+   "Topical tobramycin drops for 7 days"
+  ],
+  "ans": 0,
+  "interp": "ตาอักเสบมีหนอง<b>วันที่ 5–14</b> คลอดที่บ้าน แม่ไม่ได้ฝากครรภ์ ไม่ได้ยาป้องกันตา <b>NAAT บวก Chlamydia</b> ลบ gonorrhea ทารกแข็งแรง → <b>ยากินทั้งระบบ: erythromycin 14 วัน</b> (ทางเลือก azithromycin 3 วัน)",
+  "why": "ติดเชื้อในทารกแรกเกิด (ปี 4–5, CDC 2021): ophthalmia neonatorum จาก <b>Chlamydia trachomatis</b> มักเริ่ม<b>วันที่ 5–12</b> (gonococcus เร็วกว่า วันที่ 2–5 และรุนแรงกว่า) · ยืนยันด้วย NAAT จากเยื่อบุตา · <b>ต้องให้ยาทางระบบ</b>: <b>erythromycin base หรือ ethylsuccinate 50 mg/kg/วัน แบ่ง 4 ครั้ง นาน 14 วัน</b> หรือทางเลือก <b>azithromycin 20 mg/kg/วัน วันละครั้ง 3 วัน</b> · ยาทาตาอย่างเดียวไม่พอ เพราะเชื้ออยู่ในโพรงจมูกและคอด้วย การให้ยากินช่วยป้องกันปอดอักเสบ · ได้ผลราว 80% อาจต้องให้ซ้ำ จึงนัดติดตาม · <b>macrolide ในทารกอายุ &lt; 6 สัปดาห์เพิ่มความเสี่ยง infantile hypertrophic pyloric stenosis</b> → บอกผู้ปกครองให้สังเกตอาเจียนพุ่ง · ยาป้ายตาป้องกันหลังคลอด<b>ป้องกัน chlamydial conjunctivitis ได้ไม่ดี</b> · <b>รักษาแม่และคู่นอน</b> และตรวจโรคติดต่อทางเพศสัมพันธ์อื่น (gonorrhea syphilis HIV)",
+  "wrong": {
+   "B": "positive for Chlamydia trachomatis · จะถูกถ้าผู้ป่วยอีกรายเป็นทารกอายุ 2 สัปดาห์ที่ตาแดงมีขี้ตาเหลืองเล็กน้อยข้างเดียว แข็งแรงดี ย้อมพบ gram-positive cocci เป็นกลุ่ม และ NAAT ของ Chlamydia และ gonorrhea ลบ — Erythromycin eye ointment alone",
+   "C": "negative for Neisseria gonorrhoeae · จะถูกถ้าผู้ป่วยอีกรายเป็นทารกอายุ 3 วันที่ตาบวมมาก หนองไหลพรั่งพรู และย้อมพบ gram-negative diplococci ในเม็ดเลือดขาว — A single dose of intramuscular ceftriaxone",
+   "D": "has no fever · จะถูกถ้าผู้ป่วยอีกรายเป็นทารกที่มีหนองตาจาก gonococcus ร่วมกับไข้ ซึม และข้ออักเสบหลายข้อ — Admission for 7 days of intravenous cefotaxime",
+   "E": "is positive for Chlamydia trachomatis · จะถูกถ้าผู้ป่วยอีกรายเป็นเด็กอายุ 2 ปีที่ตาแดงมีขี้ตาเหลืองข้างเดียว แข็งแรงดี และไม่ดีขึ้นหลังเช็ดทำความสะอาด 3 วัน — Topical tobramycin drops for 7 days"
+  },
+  "trap": "ให้ยาหยอดหรือป้ายตาเพราะเป็นโรคที่ตา — <b>Chlamydia ในทารกต้องใช้ยากินทั้งระบบ</b>",
+  "summary": [
+   "Chlamydia conjunctivitis: วันที่ 5–12 · gonococcus วันที่ 2–5 รุนแรงกว่า",
+   "ยืนยัน: NAAT จากเยื่อบุตา",
+   "รักษา: erythromycin กิน 50 mg/kg/วัน 14 วัน · ทางเลือก azithromycin 20 mg/kg/วัน 3 วัน",
+   "ยาทาตาอย่างเดียวไม่พอ",
+   "macrolide ในทารก &lt; 6 สัปดาห์: ระวัง pyloric stenosis",
+   "รักษาแม่และคู่นอน + ตรวจ STI อื่น"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ A ความมั่นใจสูง",
+  "mnemonic": "<b>'Day-ten sticky eyes from chlamydia — treat by mouth'</b>",
+  "guide": "Workowski KA, Bachmann LH, Chan PA, et al. Sexually transmitted infections treatment guidelines, 2021. MMWR Recomm Rep 2021;70(4):1–187",
+  "variants": [
+   "ทารกอายุ 1 วันที่ตาแดงเล็กน้อยหลังได้ยาป้องกันตา ไม่มีหนอง → chemical conjunctivitis หายเองใน 1–2 วัน",
+   "หญิงตั้งครรภ์อายุ 22 ปีในการฝากครรภ์ครั้งแรก → คัดกรอง Chlamydia ด้วย NAAT และตรวจซ้ำในไตรมาสสามถ้ายังมีความเสี่ยง",
+   "เด็กที่ตาแดงคันมาก น้ำตาไหลทั้งสองข้างตามฤดูกาล และมีน้ำมูกใส → allergic conjunctivitis ให้ยาหยอดต้านฮิสตามีนหรือ mast cell stabilizer"
+  ],
+  "src": "Unit 2.3.16 Perinatal period · Neonatal chlamydial conjunctivitis → oral erythromycin · Treatment · CDC STI 2021 · ปี 4–5 (กุมารเวชศาสตร์ ทารกแรกเกิด) · ปี 4–6 (Pediatrics)",
+  "tags": [
+   "2.3.16 Perinatal period",
+   "2.3.1 Infectious & parasitic",
+   "2.3.7 Eye & adnexa",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 57,
+  "stem": "A 7-day-old girl born at term to a first-time mother is exclusively breastfed. She is brought because she has been sleepy and has had only one wet diaper in the past 24 hours. Her weight is 2,780 g, which is 14% below her birth weight of 3,230 g. She is lethargic but rousable, with a doughy feel to the skin. Pulse is 156/min, blood pressure is 70/42 mm Hg, and capillary refill is 2 seconds. Serum sodium is 162 mmol/L, potassium 4.6 mmol/L, urea 42 mg/dL, creatinine 0.9 mg/dL, and glucose 64 mg/dL. Which of the following is the most appropriate plan for her fluids?",
+  "opts": [
+   "Furosemide to remove the excess sodium",
+   "Slow correction spread over at least 48 hours",
+   "A 20 mL/kg bolus of 0.9% saline first",
+   "Desmopressin to reduce urine output",
+   "Hemodialysis today"
+  ],
+  "ans": 1,
+  "interp": "ทารกนมแม่วันที่ 7 แม่ท้องแรก <b>น้ำหนักลด 14%</b> ปัสสาวะน้อย ผิวเหนียวแบบ doughy <b>Na 162</b> urea และ creatinine สูง แต่<b>ไม่ช็อก</b> → hypernatremic dehydration จากได้นมไม่พอ → ให้สารน้ำและ<b>ลด Na ช้า ๆ ตลอดอย่างน้อย 48 ชม.</b> (≤ 0.5 mmol/L ต่อชม.)",
+  "why": "สารน้ำและเกลือแร่ในทารก (ปี 4–5): hypernatremic dehydration ในทารกนมแม่เกิดจาก<b>ได้น้ำนมไม่พอ</b> (ขาดน้ำมากกว่าขาดเกลือ) พบบ่อยในแม่ท้องแรก และทารกที่น้ำหนักลดมากในสัปดาห์แรก มักมาวันที่ 6–10 · น้ำถูกดึงจากในเซลล์มาคงปริมาตรในหลอดเลือด จึง<b>ดูขาดน้ำน้อยกว่าจริง</b> ผิวเหนียวแบบ doughy · สมองปรับตัวโดยสร้าง osmolyte ในเซลล์ภายใน 24–48 ชม. → ถ้าลด Na เร็ว น้ำจะเข้าเซลล์สมอง → <b>สมองบวม ชัก</b> (ภาวะแทรกซ้อนส่วนใหญ่เกิดระหว่างแก้ไขที่เร็วเกิน) · หลัก: ถ้าช็อกให้ isotonic bolus ก่อน · จากนั้น<b>แก้ช้า ๆ อย่างน้อย 48 ชม. ให้ Na ลด ≤ 0.5 mmol/L ต่อชม. (ราว 10–12 mmol/L ต่อวัน)</b> ตรวจ Na ทุก 4–6 ชม. ถ้าลดเร็วเกินให้ลดอัตราหรือเพิ่มเกลือในสารน้ำ · ตรวจน้ำตาลและแคลเซียม · Na &gt; 160 เป็นปัจจัยเสี่ยงต่อภาวะแทรกซ้อน · ให้นมแม่ต่อ ร่วมกับนมที่บีบหรือนมเสริมตามจำเป็น และช่วยแม่เรื่องการให้นม · ป้องกัน: ชั่งน้ำหนักซ้ำที่ 72–96 ชม. ในทารกกลุ่มเสี่ยง",
+  "wrong": {
+   "A": "which is 14% below her birth weight of 3,230 g · จะถูกถ้าผู้ป่วยอีกรายเป็นทารกที่ได้ sodium bicarbonate ปริมาณมากระหว่างกู้ชีพจน Na 158 บวมทั้งตัวและน้ำหนักเพิ่มขึ้น — Furosemide to remove the excess sodium",
+   "C": "capillary refill is 2 seconds · จะถูกถ้าผู้ป่วยอีกรายเป็นทารกที่ Na 165 ร่วมกับช็อก ชีพจรเบา capillary refill 5 วินาที และความดันต่ำ — A 20 mL/kg bolus of 0.9% saline first",
+   "D": "has had only one wet diaper in the past 24 hours · จะถูกถ้าผู้ป่วยอีกรายเป็นทารกหลังผ่าตัดสมองที่ปัสสาวะออกมากเป็นน้ำใส urine osmolality ต่ำแม้ Na 158 — Desmopressin to reduce urine output",
+   "E": "Serum sodium is 162 mmol/L · จะถูกถ้าผู้ป่วยอีกรายเป็นทารกที่ได้เกลือเกินจน Na 195 และไตวายไม่มีปัสสาวะแม้ให้สารน้ำแล้ว — Hemodialysis today"
+  },
+  "trap": "รีบแก้ Na ให้ปกติเร็ว ๆ เพราะค่าสูงถึง 162 — <b>ภาวะนี้เกิดมาหลายวัน สมองปรับตัวแล้ว การลด Na เร็วทำให้สมองบวมและชัก</b>",
+  "summary": [
+   "นมแม่ไม่พอ → ขาดน้ำมากกว่าเกลือ · แม่ท้องแรก น้ำหนักลด &gt; 10%",
+   "ดูขาดน้ำน้อยกว่าจริง · ผิว doughy",
+   "ช็อก → isotonic bolus ก่อน",
+   "แก้ช้า ≥ 48 ชม. · Na ลด ≤ 0.5 mmol/L ต่อชม. (10–12 ต่อวัน)",
+   "ตรวจ Na ทุก 4–6 ชม. · ลดเร็ว → สมองบวม ชัก",
+   "ให้นมแม่ต่อ + ช่วยการให้นม · ชั่งซ้ำที่ 72–96 ชม."
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ B ความมั่นใจสูง",
+  "mnemonic": "<b>'Salty and dry for days — fix it slowly over two days'</b>",
+  "guide": "Lavagno C, Camozzi P, Renzi S, et al. Breastfeeding-associated hypernatremia: a systematic review of the literature. J Hum Lact 2016;32:67–74 · Royal Children's Hospital Melbourne. Clinical Practice Guideline: Hypernatraemia",
+  "variants": [
+   "ทารกที่ท้องเสียรุนแรงจน Na 122 และชัก → ให้ 3% saline 2–3 mL/kg เพื่อหยุดชัก แล้วแก้ต่ออย่างช้า",
+   "ทารกเกิดก่อนกำหนด 25 สัปดาห์ใต้เครื่องให้ความอบอุ่นแบบเปิดที่ Na ขึ้นเป็น 152 ใน 2 วันแรก → สูญเสียน้ำทางผิวมาก เพิ่มสารน้ำและใช้ตู้อบความชื้นสูง",
+   "ทารกอายุ 3 เดือนที่ได้นมผงชงเข้มข้นเพราะใส่น้ำน้อยจน Na 155 → สอนการชงนมให้ถูกสัดส่วน"
+  ],
+  "src": "Unit 2.3.16 Perinatal period · Breastfeeding-associated hypernatremic dehydration → slow correction · Treatment · Lavagno J Hum Lact 2016; RCH guideline · ปี 4–5 (กุมารเวชศาสตร์ ทารกแรกเกิด) · ปี 4–6 (Pediatrics)",
+  "tags": [
+   "2.3.16 Perinatal period",
+   "2.3.4 Endocrine, nutrition & metabolic",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 58,
+  "stem": "A 3,000-g boy born at term has no anal opening on his first examination. At 24 hours of age his abdomen is mildly distended, and the perineum is flat, with no meconium, bulge, or opening visible anywhere on the skin despite careful inspection. Meconium-stained particles are seen in his urine. He is otherwise well. Ultrasonography of the kidneys and spine and echocardiography are normal. Which of the following is the most appropriate next step?",
+  "opts": [
+   "Primary perineal anoplasty today",
+   "Gastric decompression and another 48 hours of waiting",
+   "Oral feeding, with repair at 1 to 3 months",
+   "Contrast enema and suction rectal biopsy",
+   "Diverting colostomy, with repair later"
+  ],
+  "ans": 4,
+  "interp": "ทารกชายไม่มีรูทวาร <b>ครบ 24 ชม.แล้วไม่มีขี้เทาหรือรูเปิดที่ฝีเย็บ ก้นแบน</b> แต่<b>มีขี้เทาในปัสสาวะ</b> = rectourinary (rectourethral) fistula → <b>ทำ colostomy ก่อน</b> แล้วผ่าตัดแก้ (PSARP) ภายหลัง",
+  "why": "ศัลยศาสตร์ทารก (ปี 4–5, Levitt–Peña): anorectal malformation พบราว 1 ใน 5,000 · ตรวจหาความผิดปกติร่วม (กระดูกสันหลังและไขสันหลัง หัวใจ หลอดอาหาร ไต แขนขา) · <b>รอ 24 ชม.ก่อนตัดสินใจ</b> เพราะต้องใช้แรงดันในลำไส้ดันขี้เทาออกทางรูเปิด และภาพรังสีก่อน 24 ชม.ทำให้ดูเหมือนลำไส้อยู่สูงกว่าจริง · <b>ชายที่มีขี้เทาที่ผิวฝีเย็บ</b> (perineal fistula, bucket handle, แถบขี้เทาใต้ผิวตามแนวกลาง) → ผ่าตัดแก้ทางฝีเย็บได้เลยโดยไม่ต้อง colostomy · <b>ก้นแบน ไม่มีรูที่ฝีเย็บ หรือมีขี้เทาในปัสสาวะ</b> (rectourethral หรือ rectovesical fistula) → <b>divided sigmoid colostomy</b> แล้วทำ high-pressure distal colostogram และผ่าตัด PSARP ภายหลัง · ชายที่ครบ 24 ชม.แล้วยังไม่มีหลักฐานของ fistula → ถ่าย cross-table lateral ท่าคว่ำ ถ้าลมในลำไส้ตรงอยู่ต่ำกว่า coccyx อาจผ่าตัดแก้ครั้งเดียวได้ · <b>หญิง</b>ที่มี perineal หรือ vestibular fistula ขนาดพอ มักกินนมได้และนัดผ่าตัดภายหลัง",
+  "wrong": {
+   "A": "with no meconium, bulge, or opening visible anywhere on the skin · จะถูกถ้าผู้ป่วยอีกรายเป็นทารกชายที่ไม่มีรูทวารปกติ แต่มีขี้เทาออกจากรูเล็กที่ผิวฝีเย็บด้านหน้าตำแหน่งทวาร — Primary perineal anoplasty today",
+   "B": "Meconium-stained particles are seen in his urine · ไม่มีสถานการณ์ใดที่ทารก anorectal malformation ซึ่งครบ 24 ชม.แล้วควรรอต่ออีก 48 ชม. เพราะเมื่อครบ 24 ชม. แรงดันในลำไส้มากพอจะดันขี้เทาออกทาง fistula และภาพรังสีบอกระดับได้แล้ว การรอต่อไม่ได้ข้อมูลเพิ่ม แต่เพิ่มท้องอืด สำลัก และลำไส้ทะลุ",
+   "C": "the perineum is flat · จะถูกถ้าผู้ป่วยอีกรายเป็นทารกหญิงที่ขี้เทาออกจากรูที่ vestibule ด้านหลังช่องคลอด ขนาดพอให้ถ่ายได้ดี และท้องไม่อืด — Oral feeding, with repair at 1 to 3 months",
+   "D": "has no anal opening on his first examination · จะถูกถ้าผู้ป่วยอีกรายเป็นทารกที่มีรูทวารปกติแต่ไม่ถ่ายขี้เทาใน 48 ชม. ท้องอืด และนิ้วล้วงแล้วขี้เทาพุ่งออกมา — Contrast enema and suction rectal biopsy"
+  },
+  "trap": "รีบผ่าตัดเปิดรูทวารทางฝีเย็บเพราะไม่มีรูทวาร — <b>ขี้เทาในปัสสาวะแปลว่าลำไส้ตรงต่อกับทางเดินปัสสาวะและอยู่สูง ต้องทำ colostomy ก่อน</b>",
+  "summary": [
+   "ARM ~1/5,000 · หาความผิดปกติร่วมหลายระบบ",
+   "รอ 24 ชม.ก่อนตัดสินใจ (ขี้เทาต้องใช้แรงดัน)",
+   "ชายมีขี้เทาที่ฝีเย็บ → แก้ทางฝีเย็บได้เลย",
+   "ก้นแบน/ขี้เทาในปัสสาวะ → divided sigmoid colostomy → PSARP ภายหลัง",
+   "24 ชม.ยังไม่มีหลักฐาน fistula → cross-table lateral ท่าคว่ำ",
+   "หญิง perineal/vestibular fistula ขนาดพอ → ผ่าตัดภายหลัง"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ E ความมั่นใจสูง",
+  "mnemonic": "<b>'Meconium in the urine — stoma first, repair later'</b>",
+  "guide": "Levitt MA, Peña A. Anorectal malformations. Orphanet J Rare Dis 2007;2:33 · Wood RJ, Levitt MA. Anorectal malformations. Clin Colon Rectal Surg 2018;31:61–70",
+  "variants": [
+   "ทารกที่ผ่าตัด PSARP ได้ 2 สัปดาห์ → เริ่มขยายรูทวารด้วย Hegar dilator ทุกวันตามขนาดที่กำหนด เพื่อป้องกันตีบ",
+   "เด็กอายุ 4 ปีที่เคยผ่าตัดแก้ ARM แล้วกลั้นอุจจาระไม่ได้ → bowel management program สวนล้างลำไส้วันละครั้ง",
+   "ทารกที่มีก้อนใหญ่ยื่นจากบริเวณก้นกบตั้งแต่เกิด → sacrococcygeal teratoma ผ่าตัดเอาออกพร้อม coccyx และติดตาม AFP"
+  ],
+  "src": "Unit 2.3.16 Perinatal period · Anorectal malformation with rectourinary fistula → colostomy · Treatment · Levitt–Peña Orphanet 2007; Wood Clin Colon Rectal Surg 2018 · ปี 4–5 (ศัลยศาสตร์ทารก) · ปี 4–6 (Pediatric surgery)",
+  "tags": [
+   "2.3.16 Perinatal period",
+   "2.3.17 Congenital & chromosomal",
+   "2.3.11 Digestive",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 59,
+  "stem": "A boy born at 28 weeks' gestation, weighing 1,050 g, is now 7 weeks old and still in the neonatal unit. He is feeding well on fortified breast milk and gaining weight, and he has had no infections. Many blood samples were drawn during his first 2 weeks. His hemoglobin has fallen from 16.0 g/dL at birth to 8.1 g/dL. The reticulocyte count is 1.2%, mean corpuscular volume is 92 fL, ferritin is 180 ng/mL, and the direct antiglobulin test is negative. A blood smear shows normal red cell shapes with no fragments, and bilirubin is normal. Which of the following best explains his low reticulocyte count?",
+  "opts": [
+   "Iron deficiency from small iron stores laid down before birth",
+   "Immune destruction of his red cells by maternal antibody",
+   "Liver-made erythropoietin, which responds weakly to hypoxia",
+   "Folate deficiency from a diet low in folate",
+   "Hemolysis from vitamin E deficiency in the red cell membrane"
+  ],
+  "ans": 2,
+  "interp": "ทารก 28 สัปดาห์ อายุ 7 สัปดาห์ <b>Hb ลดเหลือ 8.1</b> แต่<b>reticulocyte ต่ำ</b> MCV ปกติ ferritin ปกติ DAT ลบ ไม่มีเม็ดเลือดแตก → <b>anemia of prematurity</b>: ไขกระดูกไม่ตอบสนองเพราะ <b>erythropoietin ส่วนใหญ่ยังสร้างจากตับ ซึ่งตอบสนองต่อภาวะขาดออกซิเจนน้อย</b>",
+  "why": "สรีรวิทยาเม็ดเลือดของทารก (ปี 2–5): หลังคลอดออกซิเจนในเลือดสูงขึ้น → erythropoietin ถูกกด → Hb ลดลงตามธรรมชาติ ในทารกครบกำหนดต่ำสุดราว 11 g/dL ที่ 8–12 สัปดาห์ · <b>ทารกเกิดก่อนกำหนด</b>ลดเร็วและลึกกว่า (7–8 g/dL ที่ 4–8 สัปดาห์) = <b>anemia of prematurity</b> จาก (1) <b>erythropoietin ตอบสนองต่อภาวะซีดน้อย</b> เพราะแหล่งสร้างหลักยังเป็น<b>ตับ</b> ซึ่งรับรู้ภาวะขาดออกซิเจนได้น้อยกว่าไต (เปลี่ยนไปสร้างที่ไตเป็นหลักราวครบกำหนด) และ erythropoietin ถูกกำจัดเร็ว (2) เม็ดเลือดแดงอายุสั้น (3) ร่างกายโตเร็ว ปริมาตรเลือดเพิ่ม (4) <b>เจาะเลือดบ่อย</b> · ลักษณะ: normocytic reticulocyte ต่ำเมื่อเทียบกับความซีด ferritin ไม่ต่ำ · ดูแล: ลดการเจาะเลือด ชะลอการหนีบสายสะดือ เสริมเหล็กเมื่อเริ่มกินได้ และให้เลือดตามเกณฑ์ Hb แบบจำกัด (TOP trial: เกณฑ์สูงไม่ลดการเสียชีวิตหรือพัฒนาการช้า) · erythropoietin ลดการให้เลือดได้เพียงเล็กน้อย",
+  "wrong": {
+   "A": "ferritin is 180 ng/mL · จะถูกถ้าผู้ป่วยอีกรายเป็นทารกเกิดก่อนกำหนดอายุ 4 เดือนที่กินนมแม่โดยไม่ได้เสริมเหล็ก Hb 8.5 reticulocyte ต่ำ MCV 70 และ ferritin 6 ng/mL — Iron deficiency from small iron stores laid down before birth",
+   "B": "the direct antiglobulin test is negative · จะถูกถ้าผู้ป่วยอีกรายเป็นทารกที่แม่มี anti-Kell แล้วทารกซีดมากแต่ตัวเหลืองไม่มาก DAT บวก และ reticulocyte ต่ำ เพราะแอนติบอดีทำลายเซลล์ตั้งต้นของเม็ดเลือดแดงในไขกระดูก — Immune destruction of his red cells by maternal antibody",
+   "D": "mean corpuscular volume is 92 fL · จะถูกถ้าผู้ป่วยอีกรายเป็นทารกอายุ 5 เดือนที่กินนมแพะอย่างเดียว ซีด reticulocyte ต่ำ MCV 112 neutrophil หลายแฉก และ folate ในเลือดต่ำ — Folate deficiency from a diet low in folate",
+   "E": "A blood smear shows normal red cell shapes with no fragments · ไม่มีสถานการณ์ใดที่เม็ดเลือดแดงแตกจากขาดวิตามินอีจะอธิบาย reticulocyte ต่ำได้ เพราะเม็ดเลือดแดงแตกกระตุ้นไขกระดูกจน reticulocyte สูง (ภาวะนี้พบในทารกเกิดก่อนกำหนดที่ได้นมไขมันไม่อิ่มตัวสูงร่วมกับเหล็ก: ซีด reticulocyte สูง เกล็ดเลือดสูง ขาบวม)"
+  },
+  "trap": "เห็นทารกเกิดก่อนกำหนดซีดแล้วตอบขาดเหล็ก — <b>ferritin ปกติ MCV ปกติ และอายุ 7 สัปดาห์ยังเร็วไปสำหรับขาดเหล็ก ปัญหาคือ erythropoietin ไม่ตอบสนอง</b>",
+  "summary": [
+   "ครบกำหนด: Hb ต่ำสุด ~11 g/dL ที่ 8–12 สัปดาห์",
+   "ก่อนกำหนด: 7–8 g/dL ที่ 4–8 สัปดาห์ = anemia of prematurity",
+   "กลไกหลัก: EPO สร้างจากตับ ตอบสนองต่อขาด O₂ น้อย",
+   "ร่วม: RBC อายุสั้น โตเร็ว เจาะเลือดบ่อย",
+   "normocytic · retic ต่ำ · ferritin และ DAT ปกติ",
+   "ดูแล: ลดเจาะเลือด เสริมเหล็ก ให้เลือดตามเกณฑ์จำกัด"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ C ความมั่นใจสูง",
+  "mnemonic": "<b>'The preemie liver makes the EPO — and barely notices anemia'</b>",
+  "guide": "Strauss RG. Anaemia of prematurity: pathophysiology and treatment. Blood Rev 2010;24:221–5 · Kirpalani H, Bell EF, Hintz SR, et al. Higher or lower hemoglobin transfusion thresholds for preterm infants. N Engl J Med 2020;383:2639–51",
+  "variants": [
+   "ทารกอายุ 2 เดือนที่ซีดมาก reticulocyte ต่ำมาก เม็ดเลือดขาวและเกล็ดเลือดปกติ MCV สูง และนิ้วโป้งผิดรูป → Diamond–Blackfan anemia",
+   "ทารกอายุ 3 เดือนที่ซีด ตัวเหลือง ม้ามโต smear พบ spherocyte และพ่อเคยตัดม้าม → hereditary spherocytosis",
+   "ทารกอายุ 4 เดือนที่กินนมแม่อย่างเดียวจากแม่ที่กินมังสวิรัติเคร่งครัดโดยไม่เสริม B12 ซีด MCV สูง และพัฒนาการถดถอย → ขาดวิตามิน B12 ให้ B12 แก่ทารกและแม่"
+  ],
+  "src": "Unit 2.3.16 Perinatal period · Anemia of prematurity · Pathophysiology · Strauss Blood Rev 2010; Kirpalani NEJM 2020 · ปี 2–3 (สรีรวิทยาเม็ดเลือด) · ปี 4–6 (Pediatrics)",
+  "tags": [
+   "2.3.16 Perinatal period",
+   "2.3.3 Blood & immune",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 60,
+  "stem": "A 7-week-old girl born at term has had a rash for 2 weeks. It began a few days after a beach trip and consists of ring-shaped red patches with fine scale around both eyes, on the forehead, and on the scalp. She is feeding well and growing. Her mother, who has had dry eyes and a dry mouth for several years, has now tested positive for anti-Ro/SSA antibodies. The infant's anti-Ro/SSA test is also positive. Her electrocardiogram shows a rate of 140/min with a normal PR interval, and her platelet count and liver tests are normal. The parents ask what to expect. Which of the following best describes the most likely course of her skin findings?",
+  "opts": [
+   "Repeated flares with each sun exposure for years",
+   "Systemic lupus developing during childhood",
+   "Clearing only after long-term oral hydroxychloroquine",
+   "Fading by about 6 to 8 months of age",
+   "Permanent scarring at every site affected"
+  ],
+  "ans": 3,
+  "interp": "ผื่นวงแหวนแดงมีขุยรอบตา หน้าผาก หนังศีรษะหลังโดนแดด + <b>แม่และทารก anti-Ro/SSA บวก</b> ECG เกล็ดเลือด ตับปกติ → <b>neonatal lupus erythematosus ชนิดผิวหนัง</b> จากแอนติบอดีของแม่ → ผื่น<b>จางหายเองเมื่อแอนติบอดีแม่ถูกกำจัดหมด ราว 6–8 เดือน</b>",
+  "why": "ภูมิคุ้มกันวิทยาและทารกแรกเกิด (ปี 3–5): neonatal lupus เกิดจาก <b>anti-Ro/SSA (± anti-La/SSB) IgG ของแม่ผ่านรก</b> · แม่ราวครึ่งหนึ่งไม่มีอาการหรือยังไม่ได้วินิจฉัย (บางรายมี Sjögren หรือ SLE แฝงอยู่) · <b>ผิวหนัง:</b> ผื่นวงแหวนหรือวงรีแดงมีขุยละเอียด ชอบหน้า รอบตา (ลักษณะสวมหน้ากาก) และหนังศีรษะ มักขึ้นในสัปดาห์แรก ๆ ถึงไม่กี่เดือนหลังคลอด กระตุ้นด้วยแสงแดดหรือการส่องไฟ · <b>ผื่นจางหายเองราว 6–8 เดือน</b> ตามการหมดไปของ IgG ของแม่ ส่วนน้อยเหลือรอยด่างหรือเส้นเลือดฝอย แต่ไม่ใช่แผลเป็นลึก · อื่น ๆ (ชั่วคราว): เกล็ดเลือดต่ำ ตับอักเสบ · <b>congenital heart block</b> สำคัญที่สุด ส่วนใหญ่เกิดในครรภ์ช่วง 18–24 สัปดาห์และถาวร → ทารกที่สงสัยต้องตรวจ ECG ทุกราย · ทารกส่วนใหญ่ไม่เป็น SLE ในวัยเด็ก (ความเสี่ยงโรคภูมิต้านตนเองภายหลังสูงขึ้นเล็กน้อย) · ดูแล: เลี่ยงแดด ทากันแดด ใช้ steroid ทาอ่อน ๆ ได้ ไม่ต้องใช้ยากินทั้งระบบ · ครรภ์ถัดไปของแม่เสี่ยงซ้ำ → hydroxychloroquine ระหว่างตั้งครรภ์ลดความเสี่ยง heart block",
+  "wrong": {
+   "A": "The infant's anti-Ro/SSA test is also positive · จะถูกถ้าผู้ป่วยอีกรายเป็นหญิงอายุ 30 ปีที่มีผื่นวงแหวนแดงขอบมีขุยที่แขนและลำตัวส่วนบนบริเวณที่โดนแดด anti-Ro/SSA บวก และวินิจฉัยเป็น subacute cutaneous lupus — Repeated flares with each sun exposure for years",
+   "B": "has now tested positive for anti-Ro/SSA antibodies · จะถูกถ้าผู้ป่วยอีกรายเป็นเด็กหญิงอายุ 13 ปีที่เพิ่งเริ่มมีผื่นที่แก้มทั้งสองข้าง ข้ออักเสบ แผลในปาก โปรตีนรั่วในปัสสาวะ และ anti-dsDNA บวก — Systemic lupus developing during childhood",
+   "C": "her platelet count and liver tests are normal · จะถูกถ้าผู้ป่วยอีกรายเป็นผู้ใหญ่ที่เป็น cutaneous lupus ซึ่งผื่นไม่ดีขึ้นแม้ใช้ยาทาและทากันแดดสม่ำเสมอ — Clearing only after long-term oral hydroxychloroquine",
+   "E": "ring-shaped red patches with fine scale · จะถูกถ้าผู้ป่วยอีกรายเป็นผู้ใหญ่ที่มีปื้นหนาสีแดงคล้ำที่หน้าและหนังศีรษะ สะเก็ดอุดรูขุมขน และชิ้นเนื้อเข้าได้กับ discoid lupus — Permanent scarring at every site affected"
+  },
+  "trap": "เห็นทารก anti-Ro บวกแล้วคิดว่าเป็น lupus ของทารกเองที่ต้องรักษาระยะยาว — <b>แอนติบอดีมาจากแม่ ผื่นจะจางหายเมื่อแอนติบอดีหมดไป</b>",
+  "summary": [
+   "NLE: anti-Ro/SSA IgG ของแม่ผ่านรก · แม่มักไม่มีอาการ",
+   "ผิว: วงแหวนแดงมีขุย รอบตา หน้าผาก หนังศีรษะ · กระตุ้นด้วยแสง",
+   "ผื่นจางเองราว 6–8 เดือน · อาจเหลือรอยด่างหรือเส้นเลือดฝอย",
+   "ตรวจ ECG ทุกราย · heart block ส่วนใหญ่เกิดในครรภ์และถาวร",
+   "เกล็ดเลือดต่ำ ตับอักเสบ เป็นชั่วคราว",
+   "ครรภ์ถัดไป: hydroxychloroquine ลดเสี่ยง heart block"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ D ความมั่นใจสูง",
+  "mnemonic": "<b>'Mom's antibodies, baby's mask-like rash — gone when the IgG is gone'</b>",
+  "guide": "Vanoni F, Lava SAG, Fossali EF, et al. Neonatal systemic lupus erythematosus syndrome: a comprehensive review. Clin Rev Allergy Immunol 2017;53:469–76 · Izmirly P, Kim M, Friedman DM, et al. Hydroxychloroquine to prevent recurrent congenital heart block in fetuses of anti-SSA/Ro-positive mothers. J Am Coll Cardiol 2020;76:292–302",
+  "variants": [
+   "ทารกที่มีผื่นแดงขอบนูนวงเดียวที่แก้ม ขุยขยายออกด้านนอก และบ้านเลี้ยงแมว → tinea faciei ขูดตรวจ KOH และทายาต้านเชื้อรา",
+   "ทารกที่มีแผ่นนูนสีเหลืองส้มไม่มีขนที่หนังศีรษะตั้งแต่เกิด → nevus sebaceus เฝ้าดู พิจารณาตัดออกเมื่อโต",
+   "เด็กอายุ 8 ปีที่มีผื่นม่วงแดงที่หนังตาบนและตุ่มแดงบนข้อนิ้วมือ ร่วมกับลุกจากพื้นลำบาก → juvenile dermatomyositis ตรวจ CK"
+  ],
+  "src": "Unit 2.3.16 Perinatal period · Neonatal lupus erythematosus (cutaneous) · Prognosis · Vanoni Clin Rev Allergy Immunol 2017; Izmirly JACC 2020 · ปี 3–5 (ภูมิคุ้มกันวิทยา) · ปี 4–6 (Pediatrics)",
+  "tags": [
+   "2.3.16 Perinatal period",
+   "2.3.12 Skin & subcutaneous",
+   "2.3.3 Blood & immune",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ }
+]
