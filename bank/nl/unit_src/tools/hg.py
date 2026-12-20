@@ -1,5 +1,5 @@
 import json
-Q=[];SRC='Unit 1.6 Medicolegal examination & reports · ';T0='1.6 Medicolegal examination & reports'
+Q=[];SRC='Unit 1.7 Autopsy & forensic · ';T0='1.7 Autopsy & forensic'
 def q(stem,opts,ans,interp,why,wrong,trap,summ,mnem,guide,var,src,tags=(),op='ความมั่นใจสูง'):
     assert len(opts)==5 and len(wrong)==4 and ans not in wrong,stem[:40]
     Q.append(dict(stem=stem,opts=opts,ans=ans,interp=interp,why=why,wrong=wrong,trap=trap,summary=summ,opinion=f'เห็นด้วยกับคำตอบ {ans} {op}',mnemonic=f"<b>'{mnem}'</b>",guide=guide,variants=var,src=SRC+src,tags=[T0,*tags]))
