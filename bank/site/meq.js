@@ -380,6 +380,24 @@ function mqRList(){const v=mqS().v,rk=v.r||"service",L=mqL(),T=mqTopics();
   document.querySelectorAll("[data-maset]").forEach(b=>b.onclick=()=>{const k=b.dataset.maset;let sel=(v.aset||"all")==="all"?[]:v.aset.split("|");if(k==="all")sel=[];else if(sel.includes(k))sel=sel.filter(x=>x!==k);else sel.push(k);mqVset({aset:sel.length?sel.join("|"):"all"});save();mqRList();});
   document.querySelectorAll("[data-msec]").forEach(b=>b.onclick=()=>{const k=b.dataset.msec;let sel=v.sec==="all"?[]:v.sec.split("|");if(k==="all")sel=[];else if(sel.includes(k))sel=sel.filter(x=>x!==k);else sel.push(k);mqVset({sec:sel.length?sel.join("|"):"all"});save();mqRList();});
   document.querySelectorAll("[data-mgo]").forEach(b=>b.onclick=()=>{if(b.getAttribute("aria-disabled")==="true"){toast("ส่งคำตอบ Part ก่อนหน้าก่อน");return;}mqOpen(b.dataset.mgo,b.dataset.p===undefined?undefined:+b.dataset.p,rk);});}
+/* "ล้างกระดาษคำตอบ" / "ทำข้อที่ยังไม่ได้เต็มใหม่" of the Service round sheet, MEQ and OSCE apart, same as MCQ (user 22 Dec 2026, ทวทว).
+   pool = chosen sets / parts / types / Tags of this tab in this Phase — the status chips and the search box do not limit it. The counted grades stay in rec.cg, so Ward staff round still knows them;
+   the answer given next counts (this is not a "ทำใหม่" of the current visit). */
+function mqSvcPool(){const v=mqS().v;return mqL().filter(q=>(v.set==="all"||v.set.split("|").includes(mqSK(q)))&&mqSecOk(q)&&mqStyOk(q)&&mqXOk(q,"service")&&tgPass(mqQTags(q),v.tg));}
+/* questions of today's Morning set answered in it: never cleared from the sheet — the day's result (🔥 / 🏅) reads the same record */
+function mqMornKeep(){const x=mSetOn(mqKind())?osMSet(mDay()):null;return q=>!!x&&(x.list||[]).includes(q.uid)&&((mqA()[q.uid]||{}).ts||0)>=(x.ts||0)&&mqAnyDone(q);}
+const mqKeepNote=n=>n?` · ข้อของ Morning round วันนี้ ${n} ข้อจะไม่ถูกล้าง (ผลของวันนี้จะได้ไม่หาย)`:"";
+const mqHasAns=q=>{const r=mqA()[q.uid];return !!r&&(mqAnyDone(q)||Object.values(r.t||{}).some(t=>String(t||"").trim()));};
+const mqNotFull=q=>{const r=mqA()[q.uid];return !!r&&q.subs.some(s=>{if(!mqSubDone(q,s,r))return false;const f=mqFrac(s,r);return f!==null&&f<1;});};
+function mqClearL(L,status){mqTStop();const A=mqA(),t=now();L.forEach(q=>{const o=A[q.uid];if(!o)return;const cg=Object.assign({},o.cg||{});
+    q.subs.forEach(s=>{const i=s._i;if(mqSubDone(q,s,o)&&!(i in cg))cg[i]={g:o.g&&o.g[i],gm:o.gm&&o.gm[i],c:o.c&&o.c[i],cs:o.cs&&o.cs[i]};});
+    A[q.uid]={t:{},g:{},gm:{},c:{},cs:{},ps:0,sd:{},ts:t};if(Object.keys(cg).length)A[q.uid].cg=cg;});
+  mqVisLeave();mqVset({status});const c=mqCur();if(c)mqS().v.pi=mqDefPart(c.q);save();if(view==="mq")mqView();mqSheet();}
+function mqSheetTools(){const f=$("sheetFoot"),k=mqKN();f.insertAdjacentHTML("beforeend",`<button class="link" id="mqRedoNF">ทำข้อที่ยังไม่ได้เต็มใหม่</button><button class="link" id="mqReset">ล้างกระดาษคำตอบ</button>`);
+  $("mqRedoNF").onclick=async()=>{const K=mqMornKeep(),a=mqSvcPool().filter(mqNotFull),w=a.filter(q=>!K(q)),kn=mqKeepNote(a.length-w.length);if(!w.length){uiAlert("ยังไม่มีข้อที่ได้คะแนนไม่เต็มในชุดนี้"+kn);return;}
+    if(await uiAsk(`เปิดข้อ ${k} ที่ยังไม่ได้เต็ม ${w.length} ข้อให้ทำใหม่ทั้งข้อ?\n\nคำตอบที่พิมพ์ไว้ของข้อเหล่านี้จะถูกลบ (ข้อที่ได้เต็มไม่เปลี่ยน · คะแนนเดิมยังเก็บไว้ใช้กับ Ward staff round)${kn}`,{ok:"ทำใหม่"})){mqClearL(w,"todo");toast(`เปิด ${w.length} ข้อให้ทำใหม่แล้ว`);}};
+  $("mqReset").onclick=async()=>{const K=mqMornKeep(),pool=mqSvcPool(),a=pool.filter(mqHasAns),w=a.filter(q=>!K(q)),kn=mqKeepNote(a.length-w.length);if(!w.length){uiAlert(`ยังไม่มีข้อ ${k} ที่ทำแล้วในชุดนี้`+kn);return;}
+    if(await uiAsk(`ล้างกระดาษคำตอบ ${k} Phase ${ph()} ของชุดที่เลือก แล้วเริ่มทำใหม่?\n\nล้าง ${w.length} ข้อที่ทำแล้ว (จาก ${pool.length} ข้อในชุดที่เลือก) · คำตอบที่พิมพ์ไว้จะถูกลบ เอากลับมาไม่ได้ · คะแนนเดิมยังเก็บไว้ใช้กับ Ward staff round · โน้ตและ ★ ไม่หาย${kn}`,{ok:"ล้าง"})){mqClearL(w,"all");toast(`ล้างกระดาษคำตอบ ${k} แล้ว ${w.length} ข้อ`);}};}
 /* answer-sheet overlay on the MEQ question page (header button "กระดาษคำตอบ"), like Prevent Med: sets, parts, status, search, every case with its Part chips */
 function mqSheet(){const v=mqS().v,rk=v.r||"service",L=mqL(),c=mqCur(),cur=c?{u:c.q.uid,pi:c.pi}:null,SV=rk==="service"||rk==="unit";
   statLabels(["ทำแล้ว","ได้เต็ม","คะแนนเฉลี่ย"]);$("sheetTitle").textContent=`กระดาษคำตอบ · ${MQ_RN(rk)} · ${mqKN()}`;
@@ -409,6 +427,7 @@ function mqSheet(){const v=mqS().v,rk=v.r||"service",L=mqL(),c=mqCur(),cur=c?{u:
     $("sDone").textContent=`${D.length}/${Q0.length}`;$("sRight").textContent=full;$("sPct").textContent=avg===null?"–":avg+"%";}
   $("rows").innerHTML=Q.length?`<div class="mqv"><div class="trows mqrows">`+Q.map(q=>mqRowHTML(q,rk,cur)).join("")+`</div></div>`:`<div class="empty">${T.length?`ไม่พบข้อที่มีคำว่า “${esc(sheetQ.trim())}”`:rk==="grand"?"ยังไม่ได้สุ่มข้อในรอบนี้":"ไม่มีข้อในเงื่อนไขที่เลือก"}</div>`;
   $("sheetFoot").innerHTML=`<span class="hint">แตะเลขข้อเพื่อไปที่ข้อ · แตะ Part เพื่อเปิด Part นั้น (🔒 = ต้องส่ง Part ก่อนหน้าก่อน) · วงกลม = ข้อย่อย: เขียว ได้เต็ม · เหลือง บางส่วน · แดง ไม่ได้ · ทึบ ส่งแล้วยังไม่ให้คะแนน · ★ ติดดาว · 📝 มีโน้ต${SV?" · แตะชุด/พาร์ทเลือกได้หลายอัน":""}</span><span class="spacer"></span><span class="hint" id="syncNote" style="flex-basis:100%"></span>`;
+  if(rk==="service")mqSheetTools();
   const tog=(cur,k)=>{let a=cur==="all"?[]:cur.split("|");if(k==="all")a=[];else if(a.includes(k))a=a.filter(x=>x!==k);else a.push(k);return a.length?a.join("|"):"all";};
   if(typeof chipRowKeep==="function"){chipRowKeep(sc,"set");if(cc&&!cc.hidden)chipRowKeep(cc,"ch");}
   sc.querySelectorAll("[data-sms]").forEach(b=>b.onclick=()=>{mqVset({set:tog(v.set,b.dataset.sms)});save();mqSheet();});
