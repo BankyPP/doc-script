@@ -528,7 +528,7 @@ const ROUNDS=[
   {k:"service",n:"Service round",d:"เลือกปีและ rotation ที่อยากทำ ทำแบบกระดาษคำตอบ"},
   {k:"morning",n:"Morning round",d:"วันละ 15 ข้อ: ข้อสอบเก่าที่เคยทำแล้ว 5 ข้อ + โจทย์ Unit round 10 ข้อ ชุดใหม่ทุกวัน 07:30 · ชุดเดียวกันทั้ง 2 Phase"},
   {k:"legend",n:"Legendary round",d:"จำลองสอบจริง จำนวนข้อและเวลาเท่าสอบจริงของวอร์ด ทำรวดเดียว ส่งแล้วได้เกรด · มีโจทย์ใหม่ที่ AI สร้างเฉพาะชุดนั้นปนอยู่บางข้อ"},
-  {k:"staff",n:"Ward staff round",d:"ทวนข้อที่เคยทำแล้ว แต่ยังทำถูกติดกันไม่ถึง 2 ครั้ง · เลือกทวนเฉพาะข้อที่ผิด ข้อที่ถูก 1 ครั้ง หรือทั้งคู่ · เลือกได้ว่าเฉพาะข้อสอบเก่า หรือรวมโจทย์จาก Unit, Admission และ Legendary ด้วย"},
+  {k:"staff",n:"Ward staff round",d:"ทวนข้อที่เคยทำแล้ว แต่ยังทำถูกติดกันไม่ถึง 2 ครั้ง · เลือกทวนเฉพาะข้อที่ผิด ข้อที่เคยถูก ≥1 ครั้ง หรือทั้งคู่ · เลือกได้ว่าเฉพาะข้อสอบเก่า หรือรวมโจทย์จาก Unit, Admission และ Legendary ด้วย"},
   {k:"teach",n:"Teaching round",d:"ใบเหลือง · CTA · Flashcard · Oral"},
   {k:"advisor",n:"Advisor round",d:"อ่านเฉลยข้อที่เคยทำแล้วแบบเร็ว ๆ ไม่ต้องตอบ ทั้งข้อสอบเก่าและโจทย์จาก round อื่น (Unit · Admission · Specialty · AI ของ Legendary) พร้อมคำแนะนำเฉพาะช้อยที่เคยเลือก และรายงานว่าผิดเรื่องไหนมากสุด"},
   {k:"unit",n:"Unit round",d:"โจทย์ใหม่แบบ case-based จาก lecture แต่ละบท สุ่มใหม่ทุกครั้งที่เข้า หรือติ๊กทำเรียงข้อตามเรื่องในสไลด์"},
@@ -714,10 +714,11 @@ function staffPools(){const P=P_(),p=ph(),W=W_(),o={ac:[],unit:[],adm:[],spc:[],
   return o;}
 const staffAll=()=>!!st.staffAll;
 const staffList=all=>{const o=staffPools();return (all==null?staffAll():all)?o.ac.concat(o.unit,o.adm,o.spc,o.lai):o.ac;};
-/* Ward staff round, which questions: "wrong" = latest answer wrong · "one" = right once in a row so far · "all" (default) = both + the ⚑ / 📌 ones already right twice or not answered yet (user 22 Dec 2026, ทวทว) */
-const STAFFK={all:"ทั้งคู่",wrong:"ข้อที่ผิด",one:"ข้อที่ถูก 1 ครั้ง"};
+/* Ward staff round, which questions: "wrong" = latest answer wrong · "one" = latest answer right (once, or twice and more but still kept with 📌 / ⚑ — counted in the yellow note) · "all" (default) = both + ⚑ / 📌 ones not answered yet (user 22 Dec 2026, ทวทว) */
+const STAFFK={all:"ทั้งคู่",wrong:"ข้อที่ผิด",one:"เคยถูก ≥1 ครั้ง"};
 const staffK=()=>STAFFK[st.staffK]?st.staffK:"all";
-const staffKOf=(P,q)=>{const a=qAttsOf(P,q),n=a.length?stk(a,q):9;return n===0?"wrong":n===1?"one":"etc";};
+const staffKOf=(P,q)=>{const a=qAttsOf(P,q),n=a.length?stk(a,q):-1;return n===0?"wrong":n>0?"one":"etc";};
+const staffDone2=(P,q)=>stk(qAttsOf(P,q),q)>=2;   /* right twice+ already, here only because of 📌 / ⚑ */
 const staffPick=(l,k)=>{if(k===undefined)k=staffK();if(!k||k==="all")return l;const P=P_();return l.filter(u=>{const q=qAny(u);return !!q&&staffKOf(P,q)===k;});};
 /* Tag filter of Ward staff / Advisor round — same panel and Bare / Relative / Restricted / Absolute modes as the Service round (user 17 Nov 2026, ทวทว) · kept in st (not per phase) */
 const tgOf=q=>q&&q.lai?(Array.isArray(q.tags)&&q.tags.length?q.tags:guessTags(W_(),(q.topic||"")+" "+(q.stem||""))):qTags(q);
@@ -871,10 +872,12 @@ function rStaff(){
   h+=opt(1,"รวมโจทย์ที่ไม่ใช่ข้อสอบเก่าด้วย",`ข้อสอบเก่า ${o.ac.length} · Unit round ${o.unit.length} · Admission round ${o.adm.length} · Specialty round ${o.spc.length} · โจทย์ AI จาก Legendary round ${o.lai.length} — เงื่อนไขเดียวกัน (โจทย์ที่ไม่ใช่ข้อสอบเก่านับรวมทั้ง 2 Phase)`,o.ac.length+o.unit.length+o.adm.length+o.spc.length+o.lai.length);
   h+=`</div>`;
   {const c={wrong:0,one:0,etc:0};fq.forEach(q=>c[staffKOf(P,q)]++);
+   const d2=fq.filter(q=>staffDone2(P,q)),d2k=d2.filter(q=>kept(P,q.uid)).length,d2f=d2.filter(q=>flagged(P,q.uid)).length,d2t=[d2k?`📌 ยังอยากเก็บไว้ ${d2k}`:"",d2f?`⚑ ไม่มั่นใจ ${d2f}`:""].filter(Boolean).join(" · ");
    const ko=(v,d,n)=>`<button class="resume qprog" data-sk="${v}" aria-pressed="${k0===v}"><span><b>${STAFFK[v]}</b><span class="rd">${d}</span></span><span class="go">${k0===v?"✓":""}<span class="hint" style="display:block;font-size:13px">${n} ข้อ</span></span></button>`;
-   h+=`<div class="lbl">ทวนข้อไหน</div><div class="stack" style="margin-top:0">`+ko("wrong","คำตอบล่าสุดผิด",c.wrong)+ko("one","คำตอบล่าสุดถูก แต่ยังถูกติดกันแค่ครั้งเดียว",c.one)+ko("all",`ข้อที่ผิด ${c.wrong} · ข้อที่ถูก 1 ครั้ง ${c.one}${c.etc?` · ข้ออื่นที่ติด ⚑ หรือ 📌 ไว้ ${c.etc}`:""}`,fq.length)+`</div>`;}
+   h+=`<div class="lbl">ทวนข้อไหน</div><div class="stack" style="margin-top:0">`+ko("wrong","คำตอบล่าสุดผิด",c.wrong)+ko("one",`คำตอบล่าสุดถูก — ถูกติดกัน 1 ครั้ง ${c.one-d2.length} ข้อ${d2.length?` · ถูก 2 ครั้งขึ้นไปแล้วแต่ยังเก็บไว้ ${d2.length} ข้อ`:""}`,c.one)+ko("all",`ข้อที่ผิด ${c.wrong} · เคยถูก ≥1 ครั้ง ${c.one}${c.etc?` · ยังไม่เคยทำแต่ติด ⚑ หรือ 📌 ไว้ ${c.etc}`:""}`,fq.length)+`</div>`;
+   if(k0!=="wrong"&&d2.length)h+=`<div class="stfwarn" id="saWarn">⚠ มี <b>${d2.length} ข้อที่ถูก 2 ครั้งขึ้นไปแล้ว</b>รวมอยู่ด้วย เพราะยังเก็บไว้ (${d2t}) — ไม่อยากทวนแล้วให้เอา 📌 / ⚑ ออกที่ข้อนั้น</div>`;}
   {const nf=[].concat(o.ac,all?o.unit.concat(o.adm,o.spc,o.lai):[]),f=nf.filter(u=>flagged(P,u)).length,k=nf.filter(u=>kept(P,u)).length;
-   h+=`<p class="hint">นับเฉพาะคำตอบล่าสุด — ต้องถูกติดกัน 2 ครั้งล่าสุดถึงจะพ้น ตอบผิดเมื่อไหร่นับใหม่ (ทำจาก round ไหนก็นับ) · ข้อที่ติด ⚑ ไม่มั่นใจ และข้อที่กด 📌 เก็บไว้ จะอยู่ใน round นี้เสมอจนกว่าจะเอาออก (ถ้าถูกครบ 2 ครั้งแล้วหรือยังไม่เคยทำ จะขึ้นเมื่อเลือก “ทั้งคู่”)${f+k?` (ตอนนี้ ⚑ ${f} ข้อ · 📌 ${k} ข้อ)`:""}</p>`;}
+   h+=`<p class="hint">นับเฉพาะคำตอบล่าสุด — ต้องถูกติดกัน 2 ครั้งล่าสุดถึงจะพ้น ตอบผิดเมื่อไหร่นับใหม่ (ทำจาก round ไหนก็นับ) · ข้อที่ติด ⚑ ไม่มั่นใจ และข้อที่กด 📌 เก็บไว้ จะอยู่ใน round นี้เสมอจนกว่าจะเอาออก (ข้อที่ยังไม่เคยทำ จะขึ้นเมื่อเลือก “ทั้งคู่”)${f+k?` (ตอนนี้ ⚑ ${f} ข้อ · 📌 ${k} ข้อ)`:""}</p>`;}
   h+=`<p class="hint">โจทย์ใหม่ที่ AI สร้างใน Legendary round จะไม่ไปโผล่ใน round อื่นเลย นอกจากที่นี่ (เมื่อเลือก “รวมโจทย์ที่ไม่ใช่ข้อสอบเก่าด้วย”)</p>`;
   if(allT.length)h+=`<div id="tgWrap"></div>`;
   h+=`<p class="statline" id="saN" style="margin-top:14px"></p>`;
@@ -882,7 +885,7 @@ function rStaff(){
   $("main").innerHTML=h;
   const paint=()=>{const m=bq.filter(q=>tgPass(tgOf(q),g)).length,el=$("tgWrap");
     if(el){const cnt={};bq.forEach(q=>tgOf(q).forEach(t=>{cnt[t]=(cnt[t]||0)+1;}));g.tags=g.tags.filter(t=>allT.some(a=>a[0]===t));el.innerHTML=tgPanel(allT,g,cnt,m);tgWire(el,g,()=>{save();paint();});}
-    $("saN").innerHTML=m?`มีข้อให้ทวน <b>${m}</b> ข้อ${tgActive(g)?` (ตาม Tag ที่เลือก จาก ${bq.length} ข้อ)`:""}`:bq.length?"ไม่มีข้อที่ตรงกับ Tag ที่เลือก":fq.length?`ตอนนี้ไม่มี${STAFFK[k0]}ให้ทวน`:Object.keys(P.att[p]).length||o.unit.length+o.adm.length+o.spc.length+o.lai.length?"ไม่มีข้อที่ต้องทวน — ทุกข้อที่ทำแล้วถูกติดกัน 2 ครั้งแล้ว":"ยังไม่มีข้อที่เคยทำใน Phase นี้";
+    $("saN").innerHTML=m?`มีข้อให้ทวน <b>${m}</b> ข้อ${tgActive(g)?` (ตาม Tag ที่เลือก จาก ${bq.length} ข้อ)`:""}`:bq.length?"ไม่มีข้อที่ตรงกับ Tag ที่เลือก":fq.length?`ตอนนี้ไม่มีข้อในกลุ่ม “${STAFFK[k0]}”`:Object.keys(P.att[p]).length||o.unit.length+o.adm.length+o.spc.length+o.lai.length?"ไม่มีข้อที่ต้องทวน — ทุกข้อที่ทำแล้วถูกติดกัน 2 ครั้งแล้ว":"ยังไม่มีข้อที่เคยทำใน Phase นี้";
     $("saGo").disabled=!m;};
   paint();
   document.querySelectorAll("[data-sa]").forEach(b=>b.onclick=()=>{st.staffAll=b.dataset.sa==="1";save();rStaff();});
@@ -2646,9 +2649,9 @@ function sheet(){
   $("sheetFoot").innerHTML=`<span class="hint">เส้นเขียวรอบวง = เฉลย · ⚑ = ไม่มั่นใจ · 📝 = มีโน้ต · แตะเลือกได้หลายชุด</span><span class="spacer"></span><span class="hint" id="syncNote" style="flex-basis:100%"></span>
    <button class="link" id="redoWrong">ทำข้อที่ผิดใหม่</button><button class="link" id="backup">ส่งลิงก์ความคืบหน้า</button><button class="link" id="restore">นำเข้า</button><button class="link" id="reset">ล้างกระดาษคำตอบ</button>`;
   $("redoWrong").onclick=async()=>{const w=pool.filter(q=>{const a=lockedAns(P,p,q.uid);return a!==undefined&&a!==q.ans;});if(!w.length){uiAlert("ยังไม่มีข้อที่ตอบผิดในชุดนี้");return;}
-    if(await uiAsk(`เปิดข้อที่ตอบผิด ${w.length} ข้อให้ทำใหม่? (ข้อที่ถูกยังอยู่ ประวัติการตอบยังเก็บไว้)`)){const t=now();w.forEach(q=>{P.open[p][q.uid]=t;});sv.status="todo";save();sheet();rQuiz();}};
+    if(await uiAsk(`เปิดข้อที่ตอบผิด ${w.length} ข้อให้ทำใหม่? (ข้อที่ถูกยังอยู่ ประวัติการตอบยังเก็บไว้)`)){const t=now();w.forEach(q=>{P.open[p][q.uid]=t;});sv.status="todo";save();sheet();rQuiz();toast(`เปิดข้อที่ผิด ${w.length} ข้อให้ทำใหม่แล้ว`);}};
   $("backup").onclick=exportLink;$("restore").onclick=importPrompt;
-  $("reset").onclick=async()=>{if(await uiAsk(`ล้างกระดาษคำตอบ Phase ${p} ของชุดที่เลือก แล้วเริ่มทำใหม่? (ประวัติการตอบยังเก็บไว้ใช้กับ Ward staff round)`)){const t=now();pool.forEach(q=>{P.open[p][q.uid]=t;});sv.status="all";pick=null;save();sheet();rQuiz();}};
+  $("reset").onclick=async()=>{if(await uiAsk(`ล้างกระดาษคำตอบ Phase ${p} ของชุดที่เลือก แล้วเริ่มทำใหม่?\n\nล้าง ${done.length} ข้อที่ทำแล้ว (จาก ${pool.length} ข้อในชุดที่เลือก) · ประวัติการตอบยังเก็บไว้ใช้กับ Ward staff round`,{ok:"ล้าง"})){const t=now();pool.forEach(q=>{P.open[p][q.uid]=t;});sv.status="all";pick=null;save();sheet();rQuiz();toast(`ล้างกระดาษคำตอบแล้ว ${done.length} ข้อ`);}};
   paintSync();
 }
 /* ---------------- search inside the answer sheet: every word typed must appear (any order, any case) — question, choices, recall text, topic/tags; plus the explanation once the question has been answered ---------------- */
@@ -2731,7 +2734,7 @@ async function exportLink(){try{await loadAll();}catch(e){uiAlert("โหลด�
 /* older single-phase links: #p=[ward.]<hash7+answer>… (also made by the artifact in Claude) */
 function decodeP(w,p){const W=WARDS[w];if(!W)return {};const m={};W.QB.forEach(q=>{m[H7(q.uid)]=q.uid;});const o={};p=String(p).replace(/[^0-9a-z]/g,"");for(let i=0;i+8<=p.length;i+=8){const u=m[p.slice(i,i+7)],v=+p[i+7];if(u&&v>=0&&v<5)o[u]=v;}return o;}
 function applyImport(w,o){const P=PWof(st,w),p=ph(),t=now();let n=0;Object.keys(o).forEach(u=>{const a=lastA(P,p,u);if(!a||a[0]!==o[u]){(P.att[p][u]=P.att[p][u]||[]).push([o[u],t]);n++;}});save();return n;}
-const askMode=n=>uiAsk(`นำเข้าความคืบหน้า ${n} ข้อ (ทุกวอร์ด ทุก Phase)\n\nกด OK = รวมกับของเครื่องนี้ (ข้อไหนทำในเครื่องนี้มากกว่า จะเก็บของเครื่องนี้ไว้)\nกด Cancel = ไม่นำเข้า`);
+const askMode=n=>uiAsk(`นำเข้าความคืบหน้า ${n} ข้อ (ทุกวอร์ด ทุก Phase)\n\nตกลง = รวมกับของเครื่องนี้ (ข้อไหนทำในเครื่องนี้มากกว่า จะเก็บของเครื่องนี้ไว้)\nยกเลิก = ไม่นำเข้า`);
 function afterImport(){toast("นำเข้าเรียบร้อย");route();}
 async function importText(c){
   try{await loadAll();}catch(e){uiAlert("โหลดข้อสอบไม่ครบ ตรวจอินเทอร์เน็ตแล้วลองใหม่");return;}
@@ -2770,7 +2773,7 @@ let fb=null,fbFail=false,pushT=null,inkT=null;const inkDirty=new Set();let sync=
 let cl=null;
 const HAS_CLAUDE=()=>!!(window.claude&&typeof window.claude.use==="function");
 /* confirm / prompt / alert: the Claude page runs in a sandbox where the browser's own pop-ups are blocked (they return at once with "Cancel"),
-   so inside Claude these show an in-page dialog instead; the website keeps the browser's own. All return a Promise. */
+   so these show an in-page dialog. 22 Dec 2026: the website uses it too — iPhone browsers can silently block confirm()/prompt() ("ไม่อนุญาตให้หน้านี้แสดงกล่องอีก"), then a button seemed dead. Never call confirm/alert/prompt directly. All return a Promise. */
 function uiDlg(msg,o){o=o||{};return new Promise(ok=>{const d=document.createElement("div");d.className="mqdlg uidlg";d.setAttribute("role","dialog");
   d.innerHTML=`<div class="mqdlg-box"><p class="uimsg"></p>${o.input!==undefined?(o.ro?`<textarea class="uiin" rows="4" readonly></textarea>`:`<input class="uiin" type="text">`):""}<div class="dlg-act">${o.cancel!==null?`<button class="btn ghost" data-u="0" type="button"></button>`:""}<button class="btn primary" data-u="1" type="button"></button></div></div>`;
   d.querySelector(".uimsg").textContent=msg;const inp=d.querySelector(".uiin");if(inp){inp.value=o.input||"";}
@@ -2779,9 +2782,9 @@ function uiDlg(msg,o){o=o||{};return new Promise(ok=>{const d=document.createEle
   if(b0)b0.onclick=()=>done(o.input!==undefined?null:false);b1.onclick=()=>done(o.input!==undefined?(o.ro?true:inp.value):true);
   d.addEventListener("click",e=>{if(e.target===d&&o.cancel!==null)done(o.input!==undefined?null:false);});document.addEventListener("keydown",kd,true);
   document.body.appendChild(d);setTimeout(()=>{if(inp){inp.focus();inp.select();}else b1.focus();},30);});}
-const uiAsk=(m,o)=>HAS_CLAUDE()?uiDlg(m,o):Promise.resolve(confirm(m));
-const uiInput=(m,v)=>HAS_CLAUDE()?uiDlg(m,{input:v||""}):Promise.resolve(prompt(m,v||""));
-const uiAlert=m=>HAS_CLAUDE()?uiDlg(m,{cancel:null}):Promise.resolve(alert(m));
+const uiAsk=(m,o)=>uiDlg(m,o);
+const uiInput=(m,v)=>uiDlg(m,{input:v||""});
+const uiAlert=m=>uiDlg(m,{cancel:null});
 /* open the website in a new tab: inside Claude a click that happens after an await is not allowed to open a tab,
    so there it shows a dialog with a real link to tap (plus copy); on the website it opens straight away */
 function openOut(url){
@@ -2794,7 +2797,7 @@ function openOut(url){
   d.querySelector("a").addEventListener("click",()=>setTimeout(()=>d.remove(),300));d.querySelector("[data-ox]").onclick=()=>d.remove();
   d.querySelector("[data-oc]").onclick=async()=>{try{await navigator.clipboard.writeText(url);toast("คัดลอกลิงก์แล้ว — ไปวางในเบราว์เซอร์");}catch(e){ta.hidden=false;ta.focus();ta.select();try{document.execCommand("copy");toast("คัดลอกลิงก์แล้ว");}catch(x){toast("กดค้างที่ลิงก์แล้วเลือกคัดลอก");}}};}
 /* a link the reader copies by hand when the clipboard is not allowed */
-const uiCopy=(m,t)=>HAS_CLAUDE()?uiDlg(m,{input:t,ro:true,cancel:null,ok:"ปิด"}):Promise.resolve(prompt(m,t));
+const uiCopy=(m,t)=>uiDlg(m,{input:t,ro:true,cancel:null,ok:"ปิด"});
 const fbOn=()=>!!(CFG.firebase&&CFG.firebase.apiKey)&&!HAS_CLAUDE();   /* inside Claude the Claude account is the sync, Firebase sign-in is for the GitHub site only */
 function paintAcct(){const b=$("acctBtn");b.hidden=view==="signin";
   if(cl){b.classList.add("on");b.textContent="☁️";b.title=b.ariaLabel="บันทึกในบัญชี Claude";}
@@ -2978,7 +2981,7 @@ function rSignin0(){
     <div class="stack"><button class="btn primary" id="back">กลับไปทำข้อสอบ</button><button class="btn ghost" id="out">ออกจากระบบ</button></div>`;
     $("main").innerHTML=h;$("back").onclick=()=>go(st.lastWard&&WARDS[st.lastWard]?st.lastWard:"");
     const tb=$("trustBtn");if(tb)tb.onclick=()=>{markTrusted();toast("ยืนยันเครื่องนี้แล้ว ไม่ต้องใส่รหัสเว็บ "+INST.name+" อีก");rSignin();};
-    $("out").onclick=async()=>{const wipe=confirm("ออกจากระบบ\n\nกด OK = ลบความคืบหน้าออกจากเครื่องนี้ด้วย (แนะนำถ้าเป็นเครื่องคนอื่น — ข้อมูลยังอยู่ในบัญชี)\nกด Cancel = เก็บไว้ในเครื่องนี้");await pushNow();await flushInk();await fb.au.signOut(fb.auth);if(wipe){st={w:{},phase:1,t:0,migrated:1};ink={};persist();try{localStorage.setItem(IKEY,"{}");}catch(e){}}go("");};
+    $("out").onclick=async()=>{const wipe=await uiAsk("ออกจากระบบ\n\nลบออก = ลบความคืบหน้าออกจากเครื่องนี้ด้วย (แนะนำถ้าเป็นเครื่องคนอื่น — ข้อมูลยังอยู่ในบัญชี)\nเก็บไว้ = เก็บไว้ในเครื่องนี้",{ok:"ลบออก",cancel:"เก็บไว้"});await pushNow();await flushInk();await fb.au.signOut(fb.auth);if(wipe){st={w:{},phase:1,t:0,migrated:1};ink={};persist();try{localStorage.setItem(IKEY,"{}");}catch(e){}}go("");};
     return;}
   h+=`<p class="sub">ไม่บังคับ — เข้าสู่ระบบเพื่อบันทึกความคืบหน้าในบัญชี แล้วใช้ได้หลายเครื่อง ความคืบหน้าที่ทำไว้ในเครื่องนี้จะรวมเข้าบัญชีให้</p>
   <button class="btn primary gbtn" id="gIn">เข้าสู่ระบบด้วย Google</button>

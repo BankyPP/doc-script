@@ -268,11 +268,11 @@ function mqTPass(q,f){const ps=mqTParts(q);if(!ps.length)return false;if(f==="to
   if(f==="notfull"){const r=mqCnt(mqRec(q));return ps.some(pi=>mqTDone(q,pi)&&mqTsubs(q,pi).some(s=>!(r&&r.g&&r.g[s._i]===2)));}if(f==="star")return mqStar(q);if(f==="note")return noted(q.uid);return true;}
 const mqSK=q=>q.ro?q.set+" "+q.ro:q.set;   /* chip key of a MEQ set (rotation kept apart) */
 /* พาร์ทในไฟล์ รวมชื่อเดียวกันทุกปี: "Part 1: MEQ" / "Part I: MEQ" / "MEQ OB" → MEQ · Recall / Short answer → Recall · Long case */
-const mqSecG=q=>{const s=String(q.sec||"").replace(/^Part\s+[\dIVX]+\s*[:.\-–]\s*/i,"").trim();if(!s)return "";if(/^OS\|/.test(q.uid||""))return s;   /* OSCE: keep the file section name as is (e.g. Subspe "Short Answers", 20 Nov 2026) */
+const mqSecG=q=>{if(q.mst)return "";/* ข้อที่ย้ายมาจาก OSCE (Subspe Sx) เป็นข้อเขียนตอบทั้งหมด → ไม่แสดงแถวพาร์ทในไฟล์ (ผู้ใช้สั่ง 22 ธ.ค. 2026) */const s=String(q.sec||"").replace(/^Part\s+[\dIVX]+\s*[:.\-–]\s*/i,"").trim();if(!s)return "";if(/^OS\|/.test(q.uid||""))return s;   /* OSCE: keep the file section name as is (e.g. Subspe "Short Answers", 20 Nov 2026) */
   if(/long\s*case/i.test(s))return "Long case";if(/recall|short\s*answer/i.test(s))return "Recall / Short answer";if(/^MEQ\b/i.test(s))return "MEQ";return s;};
 const MQ_SECO=["MEQ","Recall / Short answer","Long case"];
 const mqSecs=L=>{const a=[...new Set(L.map(mqSecG).filter(Boolean))];return a.sort((x,y)=>{const i=MQ_SECO.indexOf(x),j=MQ_SECO.indexOf(y);return (i<0?99:i)-(j<0?99:j);});};
-const mqSecOk=q=>{const v=mqS().v;return !v.sec||v.sec==="all"||v.sec.split("|").includes(mqSecG(q));};
+const mqSecOk=q=>{const v=mqS().v;return !!q.mst||!v.sec||v.sec==="all"||v.sec.split("|").includes(mqSecG(q));};
 function mqList(rk){const v=mqS().v,L=mqL(),setOk=q=>v.set==="all"||v.set.split("|").includes(mqSK(q));rk=rk||v.r;
   if(rk==="hyset")return (v.hyl||[]).map(mqFindU).filter(Boolean);   /* High-yield: โจทย์ของเรื่องนั้น (site/hysum.js, 10 Dec 2026) */
   if(rk==="staff")return mqStaffL().filter(q=>mqStyOk(q)&&mqXOk(q,rk)&&tgPass(mqQTagsX(q),v.tgs));

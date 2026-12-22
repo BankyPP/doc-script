@@ -1133,3 +1133,8 @@ details.ospic .row2{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margi
 .hysum .hsalt{margin:10px 0 0;border:1px dashed var(--rule);border-radius:10px;padding:6px 10px}
 .hysum .hsalt>summary{cursor:pointer;font-family:var(--num);font-size:13.5px;color:var(--muted)}
 .hysum .hsalt[open]>summary{margin-bottom:6px}
+/* คำยาวที่ไม่มีช่องว่าง (เช่น ชื่อไฟล์ Key_79C_MCQ_…pdf) ต้องตัดบรรทัด ไม่ดันหน้ากว้างเกินจอ — ไม่งั้นมือถือซูมออกแล้วขวาเหลือช่องว่าง (ผู้ใช้แจ้ง 22 ธ.ค. 2026) */
+body{overflow-wrap:break-word}
+#main .exp,#main .mqv{overflow-wrap:anywhere}#main :is(.exp,.mqv) :is(table,button,.chip,.btn){overflow-wrap:break-word}
+#main :is(.exp,.mqv) table:not([class]){display:block;max-width:100%;overflow-x:auto;-webkit-overflow-scrolling:touch}
+.stfwarn{margin:10px 0 0;padding:8px 12px;border:1px solid var(--warn);border-radius:8px;background:var(--warn-soft);font-size:14px;line-height:1.55}
