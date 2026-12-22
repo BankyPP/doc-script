@@ -528,7 +528,7 @@ const ROUNDS=[
   {k:"service",n:"Service round",d:"เลือกปีและ rotation ที่อยากทำ ทำแบบกระดาษคำตอบ"},
   {k:"morning",n:"Morning round",d:"วันละ 15 ข้อ: ข้อสอบเก่าที่เคยทำแล้ว 5 ข้อ + โจทย์ Unit round 10 ข้อ ชุดใหม่ทุกวัน 07:30 · ชุดเดียวกันทั้ง 2 Phase"},
   {k:"legend",n:"Legendary round",d:"จำลองสอบจริง จำนวนข้อและเวลาเท่าสอบจริงของวอร์ด ทำรวดเดียว ส่งแล้วได้เกรด · มีโจทย์ใหม่ที่ AI สร้างเฉพาะชุดนั้นปนอยู่บางข้อ"},
-  {k:"staff",n:"Ward staff round",d:"ทวนข้อที่เคยทำแล้ว แต่ยังทำถูกติดกันไม่ถึง 2 ครั้ง · เลือกได้ว่าเฉพาะข้อสอบเก่า หรือรวมโจทย์จาก Unit, Admission และ Legendary ด้วย"},
+  {k:"staff",n:"Ward staff round",d:"ทวนข้อที่เคยทำแล้ว แต่ยังทำถูกติดกันไม่ถึง 2 ครั้ง · เลือกทวนเฉพาะข้อที่ผิด ข้อที่ถูก 1 ครั้ง หรือทั้งคู่ · เลือกได้ว่าเฉพาะข้อสอบเก่า หรือรวมโจทย์จาก Unit, Admission และ Legendary ด้วย"},
   {k:"teach",n:"Teaching round",d:"ใบเหลือง · CTA · Flashcard · Oral"},
   {k:"advisor",n:"Advisor round",d:"อ่านเฉลยข้อที่เคยทำแล้วแบบเร็ว ๆ ไม่ต้องตอบ ทั้งข้อสอบเก่าและโจทย์จาก round อื่น (Unit · Admission · Specialty · AI ของ Legendary) พร้อมคำแนะนำเฉพาะช้อยที่เคยเลือก และรายงานว่าผิดเรื่องไหนมากสุด"},
   {k:"unit",n:"Unit round",d:"โจทย์ใหม่แบบ case-based จาก lecture แต่ละบท สุ่มใหม่ทุกครั้งที่เข้า หรือติ๊กทำเรียงข้อตามเรื่องในสไลด์"},
@@ -714,15 +714,20 @@ function staffPools(){const P=P_(),p=ph(),W=W_(),o={ac:[],unit:[],adm:[],spc:[],
   return o;}
 const staffAll=()=>!!st.staffAll;
 const staffList=all=>{const o=staffPools();return (all==null?staffAll():all)?o.ac.concat(o.unit,o.adm,o.spc,o.lai):o.ac;};
+/* Ward staff round, which questions: "wrong" = latest answer wrong · "one" = right once in a row so far · "all" (default) = both + the ⚑ / 📌 ones already right twice or not answered yet (user 22 Dec 2026, ทวทว) */
+const STAFFK={all:"ทั้งคู่",wrong:"ข้อที่ผิด",one:"ข้อที่ถูก 1 ครั้ง"};
+const staffK=()=>STAFFK[st.staffK]?st.staffK:"all";
+const staffKOf=(P,q)=>{const a=qAttsOf(P,q),n=a.length?stk(a,q):9;return n===0?"wrong":n===1?"one":"etc";};
+const staffPick=(l,k)=>{if(k===undefined)k=staffK();if(!k||k==="all")return l;const P=P_();return l.filter(u=>{const q=qAny(u);return !!q&&staffKOf(P,q)===k;});};
 /* Tag filter of Ward staff / Advisor round — same panel and Bare / Relative / Restricted / Absolute modes as the Service round (user 17 Nov 2026, ทวทว) · kept in st (not per phase) */
 const tgOf=q=>q&&q.lai?(Array.isArray(q.tags)&&q.tags.length?q.tags:guessTags(W_(),(q.topic||"")+" "+(q.stem||""))):qTags(q);
 const tgAllOf=qs=>{const s=new Set();qs.forEach(q=>tgOf(q).forEach(t=>s.add(t)));return tgSort([...s].map(t=>[t,t]));};
 const staffTg=()=>(st.staffTg=tgNorm(st.staffTg));
-const staffListTg=all=>{const g=staffTg();return staffList(all).filter(u=>{const q=qAny(u);return !q||tgPass(tgOf(q),g);});};
+const staffListTg=all=>{const g=staffTg();return staffPick(staffList(all)).filter(u=>{const q=qAny(u);return !q||tgPass(tgOf(q),g);});};
 /* the Tag line in the answer sheet of a Ward staff / Advisor session: แก้ = back to the setup page · เอาออก = rebuild the list without the Tag filter, staying on the same question */
 function sessTgLine(s){if(!s.tg||!tgActive(s.tg))return;const qs=s.list.map(u=>qAny(u)).filter(Boolean),all=tgAllOf(qs).concat(s.tg.tags.filter(t=>!qs.some(q=>tgOf(q).includes(t))).map(t=>[t,t]));
   tgLine(all,s.tg,()=>{const cu=s.list[s.cur],g=s.kind==="advisor"?advS().tg:staffTg();g.on=false;
-      const l=s.kind==="advisor"?advList(advS()):staffList(s.all);s.tg=null;{const keep=new Set(s.list);s.list=s.list.concat(l.filter(u=>!keep.has(u)));}const i=s.list.indexOf(cu);s.cur=i<0?0:i;save();sheet();rQuiz();},
+      const l=s.kind==="advisor"?advList(advS()):staffPick(staffList(s.all),s.sk||"all");s.tg=null;{const keep=new Set(s.list);s.list=s.list.concat(l.filter(u=>!keep.has(u)));}const i=s.list.indexOf(cu);s.cur=i<0?0:i;save();sheet();rQuiz();},
     ()=>{closeS(true);go(ward+"/"+(s.kind==="advisor"?"advisor":"staff"));});}
 /* กล่อง "ทบทวนก่อนสอบ" (Phase 2) ของ MCQ / MEQ / OSCE พับ/กางได้ — ค่าเริ่มต้นกางไว้, จำแยกตามแท็บ, ซิงก์ข้ามเครื่องผ่าน st (ผู้ใช้สั่ง 17 พ.ย. 2026, ทวทว) */
 const p2Fold=k=>!!(st.p2fold&&st.p2fold[k]);
@@ -858,15 +863,18 @@ function rLaunch(){
 
 /* ---------------- Ward staff round: choose where the questions come from ---------------- */
 function rStaff(){
-  const P=P_(),p=ph(),o=staffPools(),all=staffAll(),g=staffTg(),base=staffList(),bq=base.map(u=>qAny(u)).filter(Boolean),allT=tgAllOf(bq);
+  const P=P_(),p=ph(),o=staffPools(),all=staffAll(),g=staffTg(),k0=staffK(),full=staffList(),fq=full.map(u=>qAny(u)).filter(Boolean),bq=k0==="all"?fq:fq.filter(q=>staffKOf(P,q)===k0),allT=tgAllOf(fq);
   const opt=(v,t,d,c)=>`<button class="resume qprog" data-sa="${v}" aria-pressed="${all===!!v}"><span><b>${t}</b><span class="rd">${d}</span></span><span class="go">${all===!!v?"✓":""}<span class="hint" style="display:block;font-size:13px">${c} ข้อ</span></span></button>`;
   let h=`<h1 class="h2">Ward staff round</h1><p class="sub">ทวนข้อที่เคยทำแล้ว แต่ยังทำถูกติดกันไม่ถึง 2 ครั้ง (ข้อที่ผิดครั้งล่าสุด หรือเพิ่งถูกครั้งเดียวหลังจากเคยผิด) — ทำถูกติดกัน 2 ครั้งเมื่อไหร่ ข้อนั้นจะออกจาก round นี้เอง</p>`;
   h+=`<div class="lbl">ข้อมาจาก</div><div class="stack" style="margin-top:0">`;
   h+=opt(0,"ข้อสอบเก่าเท่านั้น",`ข้อสอบเก่า (AC) ทุกปีในคลัง ที่ทำมาแล้วใน Phase ${p} จาก round ไหนก็ได้ (Service, Grand, Morning, Quality, Legendary ฯลฯ)`,o.ac.length);
   h+=opt(1,"รวมโจทย์ที่ไม่ใช่ข้อสอบเก่าด้วย",`ข้อสอบเก่า ${o.ac.length} · Unit round ${o.unit.length} · Admission round ${o.adm.length} · Specialty round ${o.spc.length} · โจทย์ AI จาก Legendary round ${o.lai.length} — เงื่อนไขเดียวกัน (โจทย์ที่ไม่ใช่ข้อสอบเก่านับรวมทั้ง 2 Phase)`,o.ac.length+o.unit.length+o.adm.length+o.spc.length+o.lai.length);
   h+=`</div>`;
+  {const c={wrong:0,one:0,etc:0};fq.forEach(q=>c[staffKOf(P,q)]++);
+   const ko=(v,d,n)=>`<button class="resume qprog" data-sk="${v}" aria-pressed="${k0===v}"><span><b>${STAFFK[v]}</b><span class="rd">${d}</span></span><span class="go">${k0===v?"✓":""}<span class="hint" style="display:block;font-size:13px">${n} ข้อ</span></span></button>`;
+   h+=`<div class="lbl">ทวนข้อไหน</div><div class="stack" style="margin-top:0">`+ko("wrong","คำตอบล่าสุดผิด",c.wrong)+ko("one","คำตอบล่าสุดถูก แต่ยังถูกติดกันแค่ครั้งเดียว",c.one)+ko("all",`ข้อที่ผิด ${c.wrong} · ข้อที่ถูก 1 ครั้ง ${c.one}${c.etc?` · ข้ออื่นที่ติด ⚑ หรือ 📌 ไว้ ${c.etc}`:""}`,fq.length)+`</div>`;}
   {const nf=[].concat(o.ac,all?o.unit.concat(o.adm,o.spc,o.lai):[]),f=nf.filter(u=>flagged(P,u)).length,k=nf.filter(u=>kept(P,u)).length;
-   h+=`<p class="hint">นับเฉพาะคำตอบล่าสุด — ต้องถูกติดกัน 2 ครั้งล่าสุดถึงจะพ้น ตอบผิดเมื่อไหร่นับใหม่ (ทำจาก round ไหนก็นับ) · ข้อที่ติด ⚑ ไม่มั่นใจ และข้อที่กด 📌 เก็บไว้ จะอยู่ใน round นี้เสมอจนกว่าจะเอาออก${f+k?` (ตอนนี้ ⚑ ${f} ข้อ · 📌 ${k} ข้อ)`:""}</p>`;}
+   h+=`<p class="hint">นับเฉพาะคำตอบล่าสุด — ต้องถูกติดกัน 2 ครั้งล่าสุดถึงจะพ้น ตอบผิดเมื่อไหร่นับใหม่ (ทำจาก round ไหนก็นับ) · ข้อที่ติด ⚑ ไม่มั่นใจ และข้อที่กด 📌 เก็บไว้ จะอยู่ใน round นี้เสมอจนกว่าจะเอาออก (ถ้าถูกครบ 2 ครั้งแล้วหรือยังไม่เคยทำ จะขึ้นเมื่อเลือก “ทั้งคู่”)${f+k?` (ตอนนี้ ⚑ ${f} ข้อ · 📌 ${k} ข้อ)`:""}</p>`;}
   h+=`<p class="hint">โจทย์ใหม่ที่ AI สร้างใน Legendary round จะไม่ไปโผล่ใน round อื่นเลย นอกจากที่นี่ (เมื่อเลือก “รวมโจทย์ที่ไม่ใช่ข้อสอบเก่าด้วย”)</p>`;
   if(allT.length)h+=`<div id="tgWrap"></div>`;
   h+=`<p class="statline" id="saN" style="margin-top:14px"></p>`;
@@ -874,11 +882,12 @@ function rStaff(){
   $("main").innerHTML=h;
   const paint=()=>{const m=bq.filter(q=>tgPass(tgOf(q),g)).length,el=$("tgWrap");
     if(el){const cnt={};bq.forEach(q=>tgOf(q).forEach(t=>{cnt[t]=(cnt[t]||0)+1;}));g.tags=g.tags.filter(t=>allT.some(a=>a[0]===t));el.innerHTML=tgPanel(allT,g,cnt,m);tgWire(el,g,()=>{save();paint();});}
-    $("saN").innerHTML=m?`มีข้อให้ทวน <b>${m}</b> ข้อ${tgActive(g)?` (ตาม Tag ที่เลือก จาก ${bq.length} ข้อ)`:""}`:bq.length?"ไม่มีข้อที่ตรงกับ Tag ที่เลือก":Object.keys(P.att[p]).length||o.unit.length+o.adm.length+o.spc.length+o.lai.length?"ไม่มีข้อที่ต้องทวน — ทุกข้อที่ทำแล้วถูกติดกัน 2 ครั้งแล้ว":"ยังไม่มีข้อที่เคยทำใน Phase นี้";
+    $("saN").innerHTML=m?`มีข้อให้ทวน <b>${m}</b> ข้อ${tgActive(g)?` (ตาม Tag ที่เลือก จาก ${bq.length} ข้อ)`:""}`:bq.length?"ไม่มีข้อที่ตรงกับ Tag ที่เลือก":fq.length?`ตอนนี้ไม่มี${STAFFK[k0]}ให้ทวน`:Object.keys(P.att[p]).length||o.unit.length+o.adm.length+o.spc.length+o.lai.length?"ไม่มีข้อที่ต้องทวน — ทุกข้อที่ทำแล้วถูกติดกัน 2 ครั้งแล้ว":"ยังไม่มีข้อที่เคยทำใน Phase นี้";
     $("saGo").disabled=!m;};
   paint();
   document.querySelectorAll("[data-sa]").forEach(b=>b.onclick=()=>{st.staffAll=b.dataset.sa==="1";save();rStaff();});
-  $("saGo").onclick=()=>{const l=staffListTg();if(!l.length){toast("ไม่มีข้อที่เข้าเงื่อนไข");return;}startSess("staff",(all?"Ward staff round · รวมทุกแหล่ง":"Ward staff round")+(tgActive(g)?" · เลือก Tag":""),l,{all,tg:tgActive(g)?JSON.parse(JSON.stringify(g)):null});};
+  document.querySelectorAll("[data-sk]").forEach(b=>b.onclick=()=>{st.staffK=b.dataset.sk;save();rStaff();});
+  $("saGo").onclick=()=>{const l=staffListTg();if(!l.length){toast("ไม่มีข้อที่เข้าเงื่อนไข");return;}startSess("staff",(all?"Ward staff round · รวมทุกแหล่ง":"Ward staff round")+(k0==="all"?"":" · "+STAFFK[k0])+(tgActive(g)?" · เลือก Tag":""),l,{all,sk:k0,tg:tgActive(g)?JSON.parse(JSON.stringify(g)):null});};
 }
 
 /* ---------------- Service round: pick by Tag (every exam type, ward and site) ----------------
@@ -2852,8 +2861,8 @@ function mergeSt(a,b){
     if((b.t||0)>(a.t||0)){l.svc=r.svc;l.type=r.type;l.pick=r.pick;}
     if(r.sess&&(!l.sess||(r.sess.ts||0)>(l.sess.ts||0)))l.sess=r.sess;
   }
-  if((b.t||0)>(a.t||0)){a.phase=b.phase===2?2:1;a.noteMode=b.noteMode||a.noteMode;if(b.qp)a.qp=b.qp;["staffAll","legAI","clStart","lastWard","grayOpen"].forEach(k=>{if(b[k]!==undefined&&b[k]!=="")a[k]=b[k];});}
-  ["staffAll","legAI","clStart","lastWard","grayOpen"].forEach(k=>{if(a[k]===undefined&&b[k]!==undefined)a[k]=b[k];});
+  if((b.t||0)>(a.t||0)){a.phase=b.phase===2?2:1;a.noteMode=b.noteMode||a.noteMode;if(b.qp)a.qp=b.qp;["staffAll","staffK","legAI","clStart","lastWard","grayOpen"].forEach(k=>{if(b[k]!==undefined&&b[k]!=="")a[k]=b[k];});}
+  ["staffAll","staffK","legAI","clStart","lastWard","grayOpen"].forEach(k=>{if(a[k]===undefined&&b[k]!==undefined)a[k]=b[k];});
   if(b.wcfg){a.wcfg=a.wcfg||{};for(const k in b.wcfg){const x=b.wcfg[k];if(x&&(!a.wcfg[k]||(x.ts||0)>(a.wcfg[k].ts||0)))a.wcfg[k]=x;}}
   if(b.grades){a.grades=a.grades||{};for(const k in b.grades){const x=b.grades[k];if(x&&(!a.grades[k]||(x.ts||0)>(a.grades[k].ts||0)))a.grades[k]=x;}}
   if(!a.qp&&b.qp)a.qp=b.qp;
@@ -2904,7 +2913,7 @@ async function clPull(){
   const snap=await cl.db.collection(cl.col).limit(1000).get();
   const r={w:{},t:0},rts={};let old=null;
   snap.docs.forEach(d=>{const id=d.id,x=d.data()||{};try{
-    if(id==="meta"){const m=JSON.parse(x.d||"{}");r.phase=m.phase;r.noteMode=m.noteMode;if(m.qp)r.qp=m.qp;if(m.lastRoute){r.lastRoute=m.lastRoute;r.lastRouteT=m.lastRouteT||0;}["staffAll","legAI","clStart","lastWard","grayOpen"].forEach(k=>{if(m[k]!==undefined&&m[k]!=="")r[k]=m[k];});if(m.grades)r.grades=m.grades;if(m.wcfg)r.wcfg=m.wcfg;r.t=Math.max(r.t,x.t||0);}
+    if(id==="meta"){const m=JSON.parse(x.d||"{}");r.phase=m.phase;r.noteMode=m.noteMode;if(m.qp)r.qp=m.qp;if(m.lastRoute){r.lastRoute=m.lastRoute;r.lastRouteT=m.lastRouteT||0;}["staffAll","staffK","legAI","clStart","lastWard","grayOpen"].forEach(k=>{if(m[k]!==undefined&&m[k]!=="")r[k]=m[k];});if(m.grades)r.grades=m.grades;if(m.wcfg)r.wcfg=m.wcfg;r.t=Math.max(r.t,x.t||0);}
     else if(id==="progress"&&Array.isArray(x.a))old=x;   /* progress saved by the earlier single-page artifact */
     else if(id.startsWith("w_")){r.w[id.slice(2)]=JSON.parse(x.d||"{}");r.t=Math.max(r.t,x.t||0);}
     else if(id.startsWith("ink_")&&x.k){const v=JSON.parse(x.d);rts[x.k]=v.ts||0;if(!ink[x.k]||(v.ts||0)>(ink[x.k].ts||0))ink[x.k]=v;}
@@ -2926,7 +2935,7 @@ async function clBank(){if(!cl)return;clearTimeout(bankT);const ks=[...bankDirty
 let clBusy=false,clAgain=false;
 async function clPush(){if(!cl)return;clearTimeout(pushT);if(clBusy){clAgain=true;return;}clBusy=true;sync="saving";paintSync();
   try{const t=st.t||now();
-    await cl.db.doc(cl.col+"/meta").set({d:JSON.stringify({phase:st.phase,noteMode:st.noteMode||"",lastWard:st.lastWard||"",qp:st.qp||null,lastRoute:st.lastRoute||"",lastRouteT:st.lastRouteT||0,staffAll:st.staffAll,legAI:st.legAI,grayOpen:st.grayOpen,clStart:st.clStart,grades:st.grades||{},wcfg:st.wcfg||{}}),t});
+    await cl.db.doc(cl.col+"/meta").set({d:JSON.stringify({phase:st.phase,noteMode:st.noteMode||"",lastWard:st.lastWard||"",qp:st.qp||null,lastRoute:st.lastRoute||"",lastRouteT:st.lastRouteT||0,staffAll:st.staffAll,staffK:st.staffK||"",legAI:st.legAI,grayOpen:st.grayOpen,clStart:st.clStart,grades:st.grades||{},wcfg:st.wcfg||{}}),t});
     for(const id in st.w)await cl.db.doc(cl.col+"/w_"+id).set({d:JSON.stringify(st.w[id]),t});
     sync="cloud";}catch(e){console.warn(e);sync="error";}
   clBusy=false;paintSync();if(clAgain){clAgain=false;clPush();}}
