@@ -1797,6 +1797,12 @@
       else if (b[0] === 'p') tx.push((b[3] ? '- ' : '') + htmlText(b[1]));
       else if (b[0] === 'tbl') b[1].forEach(function (r) { tx.push(r.map(function (c) { return htmlText(c[0].replace(/<\/div><div/g, '</div> / <div').replace(/<span class="gpck"[^>]*><\/span>/g, '☐ ')); }).join(' | ')); });
       else if (b[0] === 'img' && b[4]) tx.push('[รูป] ' + b[4].replace(/\n/g, ' '));
+      else if (b[0] === 'flow') { var f = b[1], NM = {}; f.nodes.forEach(function (n) { NM[n.id] = n; }); tx.push('## Algorithm: ' + f.title);
+        f.nodes.forEach(function (n) { if (n.d) tx.push('[' + htmlText(n.t) + '] ' + htmlText(n.d)); });
+        f.edges.forEach(function (e) { tx.push(htmlText(NM[e.f].t) + (e.l ? ' —[' + e.l + ']→ ' : ' → ') + htmlText(NM[e.t].t)); });
+        f.nodes.forEach(function (n) { (n.go || []).forEach(function (g) { if (NM[g]) tx.push(htmlText(n.t) + ' ⇒ ไปที่ ' + htmlText(NM[g].t)); }); }); }
+      else if (b[0] === 'side') tx.push(htmlText(b[1]) + ': ' + htmlText(b[2]));
+      else if (b[0] === 'chart') tx.push('[กราฟ] ' + b[1].title + ': ' + htmlText(b[1].caption));
     });
     return tx.join('\n');
   }
@@ -1826,15 +1832,66 @@
       var th = b[2] && i === 0;
       return '<tr>' + r.map(function (c) { return '<' + (th ? 'th' : 'td') + (c[1] > 1 ? ' colspan="' + c[1] + '"' : '') + '>' + c[0] + '</' + (th ? 'th' : 'td') + '>'; }).join('') + '</tr>';
     }).join('') + '</table></div>';
+    if (b[0] === 'flow') return flowShell(b[1]);
+    if (b[0] === 'side') return '<details class="gpside" open><summary>' + b[1] + '</summary><div class="gpsidei">' + b[2] + '</div></details>';
+    if (b[0] === 'chart') return gpChartShell(b[1]);
     if (b[0] === 'img') return '<figure class="pmfig gpfig" data-alt="' + esc(b[4] || '') + '" style="--w:' + Math.min(1, b[5] || 1).toFixed(2) + '"><a href="gp/img/' + b[1] + '" target="_blank" rel="noopener" title="เปิดภาพเต็ม"><img src="gp/img/' + b[1] + '?v=' + GP.v + '" width="' + b[2] + '" height="' + b[3] + '" loading="lazy" alt="' + esc((b[4] || 'รูปจาก ' + GP_NAME).slice(0, 300)) + '"></a></figure>';
     return '';
+  }
+  /* กราฟกดดูได้ (เช่น Pharmacokinetics of insulin) — เส้นถอดจากสีในรูปต้นฉบับ (tools/gp/digitize_insulin.py) · กดชื่อ/เส้นเพื่อเลือก กดซ้ำเพื่อซ่อน-แสดง · แตะกราฟดูว่าชนิดไหนยังออกฤทธิ์ ณ เวลานั้น */
+  function gpChartShell(c) {
+    return '<div class="gpchart" data-chart="' + esc(c.id) + '"><div class="fhd"><div class="fti"><span class="label">กราฟ · จากรูปในเล่ม ' + bkChips(['gp']) + '</span><b class="k">' + esc(c.title) + '</b><small>เส้นถอดจากรูปต้นฉบับ · กดชื่อยาเพื่อไฮไลต์ กดซ้ำเพื่อซ่อน/แสดง · แตะบนกราฟเพื่อดูเวลา</small></div>' +
+      '<div class="ftools"><button type="button" class="fbtn" data-a="img" aria-pressed="false">รูปต้นฉบับ</button></div></div>' +
+      '<div class="gpleg">' + c.series.map(function (x) { return '<button type="button" class="chip" data-k="' + x.k + '" aria-pressed="true"><span class="sw" style="background:' + x.c + '"></span>' + esc(x.n) + '</button>'; }).join('') + '</div>' +
+      '<div class="gpcv"></div><div class="finfo" aria-live="polite"><p class="muted">กดชื่อยาหรือเส้นกราฟเพื่อดู onset / peak / duration</p></div>' +
+      '<p class="gpcap">' + c.caption + '</p><figure class="forig" hidden><img src="gp/img/' + c.img + '" alt="รูปต้นฉบับ: ' + esc(c.title) + '" loading="lazy"></figure></div>';
+  }
+  function gpChartMount(box, c) {
+    if (!c || box._m) return; box._m = true;
+    var W = 640, H = 300, L = 40, R = 12, T = 12, B = 38, X = function (h) { return L + h / 26 * (W - L - R); }, Y = function (v) { return H - B - v / 0.7 * (H - T - B); };
+    var on = {}, sel = null, cv = box.querySelector('.gpcv'), info = box.querySelector('.finfo');
+    c.series.forEach(function (x) { on[x.k] = true; });
+    function path(p) { return p.map(function (q, i) { return (i ? 'L' : 'M') + X(q[0]).toFixed(1) + ' ' + Y(q[1]).toFixed(1); }).join(' '); }
+    function lvl(p, h) { for (var i = 1; i < p.length; i++) if (p[i][0] >= h) { var a = p[i - 1], b = p[i], t = b[0] > a[0] ? (h - a[0]) / (b[0] - a[0]) : 0; return a[1] + (b[1] - a[1]) * t; } return 0; }
+    function draw(hx) {
+      var g = '<svg viewBox="0 0 ' + W + ' ' + H + '" role="img" aria-label="' + esc(c.title) + '"><g class="ax"><line x1="' + L + '" y1="' + (H - B) + '" x2="' + (W - R) + '" y2="' + (H - B) + '"/><line x1="' + L + '" y1="' + T + '" x2="' + L + '" y2="' + (H - B) + '"/>';
+      for (var h = 0; h <= 25; h += 5) g += '<line x1="' + X(h) + '" y1="' + (H - B) + '" x2="' + X(h) + '" y2="' + (H - B + 5) + '"/><text x="' + X(h) + '" y="' + (H - B + 18) + '" text-anchor="middle">' + h + '</text>';
+      g += '<text x="' + ((L + W - R) / 2) + '" y="' + (H - 4) + '" text-anchor="middle">Time (hours)</text><text transform="translate(12 ' + ((T + H - B) / 2) + ') rotate(-90)" text-anchor="middle">Insulin level</text></g>';
+      c.series.forEach(function (x) {
+        if (!on[x.k]) return;
+        var dim = sel && sel !== x.k;
+        g += '<path class="gpln" data-k="' + x.k + '" d="' + path(x.p) + '" stroke="' + x.c + '" style="opacity:' + (dim ? .2 : 1) + ';stroke-width:' + (sel === x.k ? 4 : 2.6) + '"/><path class="gphit" data-k="' + x.k + '" d="' + path(x.p) + '"/>';
+      });
+      if (hx != null) g += '<line class="gpcur" x1="' + X(hx) + '" y1="' + T + '" x2="' + X(hx) + '" y2="' + (H - B) + '"/>';
+      cv.innerHTML = g + '</svg>';
+    }
+    function show(k) {
+      sel = k; draw(); var x = c.series.filter(function (s) { return s.k === k; })[0];
+      box.querySelectorAll('.gpleg .chip').forEach(function (b) { b.classList.toggle('on', b.getAttribute('data-k') === k); });
+      info.innerHTML = x ? '<div class="fih"><span class="sw" style="background:' + x.c + ';width:12px;height:12px;border-radius:50%;display:inline-block"></span><b>' + esc(x.n) + '</b></div><div class="fid">' + esc(x.info) + '</div>' : '<p class="muted">กดชื่อยาหรือเส้นกราฟเพื่อดู onset / peak / duration</p>';
+    }
+    box.querySelector('.gpleg').addEventListener('click', function (e) {
+      var b = e.target.closest('[data-k]'); if (!b) return; var k = b.getAttribute('data-k');
+      if (sel === k) { on[k] = !on[k]; b.setAttribute('aria-pressed', String(on[k])); b.classList.remove('on'); sel = null; draw(); info.innerHTML = '<p class="muted">' + (on[k] ? 'แสดง ' : 'ซ่อน ') + esc(b.textContent) + ' แล้ว — กดอีกครั้งเพื่อเลือก</p>'; return; }
+      if (!on[k]) { on[k] = true; b.setAttribute('aria-pressed', 'true'); }
+      show(k);
+    });
+    cv.addEventListener('click', function (e) {
+      var hp = e.target.closest('.gphit'); if (hp) { show(hp.getAttribute('data-k')); return; }
+      var sv = cv.querySelector('svg'), r = sv.getBoundingClientRect(), h = ((e.clientX - r.left) / r.width * W - L) / (W - L - R) * 26;
+      if (h < 0 || h > 26) return;
+      draw(h);
+      info.innerHTML = '<div class="fih"><b>ที่ ' + h.toFixed(1) + ' ชั่วโมง</b></div><div class="fid"><ul>' + c.series.filter(function (x) { return on[x.k]; }).map(function (x) { var v = lvl(x.p, h); return '<li><span class="sw" style="background:' + x.c + ';width:10px;height:10px;border-radius:50%;display:inline-block"></span> ' + esc(x.n) + ': ' + (v > 0.005 ? 'ยังมีระดับในเลือด' : 'ไม่มีระดับในเลือดตามกราฟ') + '</li>'; }).join('') + '</ul><p class="note">อ่านจากเส้นที่ถอดจากรูป — ใช้ดูภาพรวม ตัวเลข onset / peak / duration ดูจากคำอธิบายใต้รูป</p></div>';
+    });
+    box.querySelector('[data-a="img"]').addEventListener('click', function (e) { var fg = box.querySelector('.forig'), o = fg.hidden; fg.hidden = !o; e.currentTarget.setAttribute('aria-pressed', String(o)); });
+    draw();
   }
   function gpPage(r) { return r.args[1] ? gpTopicPage(r, r.args[1]) : gpHub(r); }
   function gpLede() { return esc(GP.book.title || GP_NAME) + ' · ' + esc(GP.book.by || '') + ' ' + GP_TAG; }
   function gpHub(r) {
     remember({ href: '#/kb/gp', title: GP_NAME, crumb: 'Medical Soil', c: '#2F7466' });
-    var qq = (r.q.get('q') || '').trim(), all = gpAll(), och = r.q.get('ch') || '', ni = 0, nt = 0;
-    all.forEach(function (x) { ni += x.t.i || 0; nt += x.t.tb || 0; });
+    var qq = (r.q.get('q') || '').trim(), all = gpAll(), och = r.q.get('ch') || '', ni = 0, nt = 0, nf = 0;
+    all.forEach(function (x) { ni += x.t.i || 0; nt += x.t.tb || 0; nf += x.t.f || 0; });
     var body = GP.chapters.map(function (c) {
       return '<details class="pmch" id="gpch-' + c.id + '" style="--c:' + c.c + '"' + (och === c.id || (!och && c.id !== 'intro') ? ' open' : '') + '><summary><span class="sw" style="background:' + c.c + '"></span><span class="k">' + esc(c.t) + '</span><span class="muted">' + esc(c.th) + ' · ' + c.topics.length + ' เรื่อง</span></summary>' +
         (c.note ? '<p class="gpnote">' + c.note + '</p>' : '') + '<div class="pmtl">' +
@@ -1842,7 +1899,7 @@
     }).join('');
     return {
       title: GP_NAME, html: clinicHead('gp', '<a href="#/kb">Medical Soil</a><span class="muted"> › </span><span>' + GP_NAME + '</span>', GP_NAME,
-        gpLede() + '<br><span class="muted" style="font-size:15px">เนื้อหาครบทั้งเล่ม จัดเป็นหน้าเว็บอ่านบนมือถือ · ฉบับ last updated ' + esc(GP.book.upd || '') + ' (<a href="' + esc(GP.book.url || '#') + '" target="_blank" rel="noopener">ฉบับล่าสุดของผู้เขียน ↗</a>) · ' + all.length + ' เรื่อง · ' + nt + ' ตาราง · ' + ni + ' รูป (รูป algorithm กดดูภาพเต็ม)</span>') +
+        gpLede() + '<br><span class="muted" style="font-size:15px">เนื้อหาครบทั้งเล่ม จัดเป็นหน้าเว็บอ่านบนมือถือ · ฉบับ last updated ' + esc(GP.book.upd || '') + ' (<a href="' + esc(GP.book.url || '#') + '" target="_blank" rel="noopener">ฉบับล่าสุดของผู้เขียน ↗</a>) · ' + all.length + ' เรื่อง · ' + nt + ' ตาราง · ' + nf + ' algorithm/กราฟกดโต้ตอบได้ (กด "รูปต้นฉบับ" เทียบรูปในเล่ม) · ' + ni + ' รูป</span>') +
         '<section class="wrap" style="padding-bottom:80px;display:flex;flex-direction:column;gap:18px">' +
         '<div class="sxbar"><form class="search sxsearch" id="gpsf" role="search"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#5A6258" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg><label class="sr" for="gpq">ค้นทั้งเล่ม</label><input id="gpq" type="search" placeholder="ค้นทั้งเล่ม เช่น Centor, ICD-10 J02, NE (4:250), DKA" value="' + esc(qq) + '" autocomplete="off"></form>' +
         '<button type="button" class="chip" data-gpall="1">เปิดทุกบท</button><button type="button" class="chip" data-gpall="0">ปิดทุกบท</button></div>' +
@@ -1909,7 +1966,14 @@
         '<a class="chip" href="#/exam?src=' + encodeURIComponent('v:' + id) + '">ออกข้อสอบจากเรื่องนี้</a></div>' + jump +
         '<article class="sheet doc pmdoc gpdoc">' + secs + '</article>' + nav + '</section>',
       after: function () {
-        var root = document.querySelector('.gpdoc'), inp = document.getElementById('gpf'), cnt = document.getElementById('gpfn'), t2 = null;
+        var root = document.querySelector('.gpdoc'), inp = document.getElementById('gpf'), cnt = document.getElementById('gpfn'), t2 = null, FMG = {}, CHG = {};
+        T.b.forEach(function (b) { if (b[0] === 'flow') FMG[b[1].id] = b[1]; else if (b[0] === 'chart') CHG[b[1].id] = b[1]; });
+        function mountIn(el) {
+          el.querySelectorAll('.fbox').forEach(function (fb) { if (fb.offsetParent !== null) flowMount(fb, FMG[fb.getAttribute('data-f')]); });
+          el.querySelectorAll('.gpchart').forEach(function (cb) { if (cb.offsetParent !== null) gpChartMount(cb, CHG[cb.getAttribute('data-chart')]); });
+        }
+        root.querySelectorAll('details.pmsec').forEach(function (d) { d.addEventListener('toggle', function () { if (d.open) mountIn(d); }); });
+        mountIn(root);
         document.querySelectorAll('[data-all]').forEach(function (b) { b.addEventListener('click', function () { var on = b.getAttribute('data-all') === '1'; root.querySelectorAll('details.pmsec').forEach(function (d) { d.open = on; }); }); });
         document.querySelectorAll('.pmjump [data-go]').forEach(function (a) { a.addEventListener('click', function (e) { e.preventDefault(); var el = document.getElementById(a.getAttribute('data-go')); if (el) { el.open = true; el.scrollIntoView({ behavior: 'smooth' }); } }); });
         var to = r.q.get('to'), tel = to && document.getElementById(to); if (tel && tel.tagName === 'DETAILS') tel.open = true;
@@ -1930,6 +1994,7 @@
             if (v.length >= 2 && any && sec.tagName === 'DETAILS') sec.open = true;
           });
           cnt.textContent = v.length >= 2 ? (n ? n + ' บรรทัด/ตาราง/รูปที่ตรง' : 'ไม่พบในเรื่องนี้') : '';
+          mountIn(root);
           if (window.CSS && CSS.highlights && window.Highlight) {
             CSS.highlights.delete('pmhit');
             if (v.length >= 2) {
@@ -1962,7 +2027,7 @@
   var SY_SRC = '<span class="src si">ศิริราช</span>';
   function syBookLine() { return esc(SY.book.title || '') + ' · ' + esc(SY.book.by || '') + ' · ' + esc(SY.book.ed || ''); }
   /* ที่มาของเนื้อหา — ตำราศิริราช (si) · เล่มเหลือง (yb) · เพิ่มโดย Claude (ai) — ป้ายติดทุกหัวข้อ/กล่อง/algorithm */
-  var BK = { si: 'ตำราศิริราช', yb: 'เล่มเหลือง', bb: 'Blackbook', tn: 'เอกสารคำสอน อ.พญ.ภัณฑิลา', ts: 'เอกสารคำสอน อ.สุชาย', ai: 'เพิ่มโดย Claude' }, SY_DS = ['si'];
+  var BK = { si: 'ตำราศิริราช', yb: 'เล่มเหลือง', bb: 'Blackbook', tn: 'เอกสารคำสอน อ.พญ.ภัณฑิลา', ts: 'เอกสารคำสอน อ.สุชาย', ai: 'เพิ่มโดย Claude', gp: 'Team Side GP' }, SY_DS = ['si'];
   function bkChips(a) { return '<span class="bks">' + (a || []).map(function (k) { return BK[k] ? '<span class="bk ' + k + '" data-bk="' + k + '" role="button" tabindex="0" title="กรองตามที่มา: ' + BK[k] + '">' + BK[k] + '</span>' : ''; }).join('') + '</span>'; }
   function syBks(c) { var b = c.b || { si: { no: c.no } }, a = []; if (b.si) a.push('si'); if (b.yb) a.push('yb'); if (b.bb) a.push('bb'); if (b.tn) a.push('tn'); if (b.ts) a.push('ts'); if (b.ai) a.push('ai'); return a; }
   /* แท็กสถาบัน: เล่มเหลือง = approach จากทั้งสองสถาบัน → "จุฬาฯ + ศิริราช" · ตำราศิริราช → "ศิริราช" · Blackbook (U of Calgary) → "International" · เอกสารคำสอน อ.พญ.ภัณฑิลา และ อ.สุชาย (Dysnatremia) → "ศิริราช" */
@@ -2293,7 +2358,7 @@
       (f.img ? '<button type="button" class="fbtn" data-a="img" aria-pressed="false">รูปต้นฉบับ</button>' : '') +
       '<button type="button" class="fbtn" data-a="full" aria-label="เต็มจอ" aria-pressed="false"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg></button></div></div>' +
       '<div class="fcan"><div class="fsize"><div class="fstage"></div></div></div><div class="fwalk" hidden></div><div class="finfo" aria-live="polite"><p class="muted">กดกล่องเพื่อไฮไลต์เส้นทางและดูรายละเอียด</p></div>' +
-      (f.img ? '<figure class="forig" hidden><img src="symp/img/' + f.img + '" alt="รูปต้นฉบับ: ' + esc(f.title) + '" loading="lazy"></figure>' : '') + '</div>';
+      (f.img ? '<figure class="forig" hidden><img src="' + (f.imgp || 'symp/img/') + f.img + '" alt="รูปต้นฉบับ: ' + esc(f.title) + '" loading="lazy"></figure>' : '') + '</div>';
   }
 
   function flowLayout(N, E) {
@@ -2432,7 +2497,8 @@
       var n = NM[id];
       info.innerHTML = '<div class="fih"><span class="fk k-' + (n.k || 'act') + '">' + FK[n.k || 'act'] + '</span><b>' + n.t + '</b></div>' + (n.d ? '<div class="fid">' + n.d + '</div>' : '') +
         (IN[id].length ? '<div class="fopt"><span class="label">มาจาก</span>' + IN[id].map(function (e) { return '<button type="button" class="chip" data-to="' + esc(e.f) + '">← ' + strip(NM[e.f].t) + (e.l ? ' <small>(' + esc(e.l) + ')</small>' : '') + '</button>'; }).join('') + '</div>' : '') +
-        (OUT[id].length ? '<div class="fopt"><span class="label">ไปต่อ</span>' + OUT[id].map(function (e) { return '<button type="button" class="chip" data-to="' + esc(e.t) + '">' + (e.l ? '<b>' + esc(e.l) + '</b> → ' : '→ ') + strip(NM[e.t].t) + '</button>'; }).join('') + '</div>' : '<p class="note">ปลายทางของเส้นนี้</p>') +
+        (n.go ? '<div class="fopt"><span class="label">ไปที่</span>' + n.go.map(function (g) { return NM[g] ? '<button type="button" class="chip" data-to="' + esc(g) + '">↪ ' + strip(NM[g].t) + '</button>' : ''; }).join('') + '</div>' : '') +
+        (OUT[id].length ? '<div class="fopt"><span class="label">ไปต่อ</span>' + OUT[id].map(function (e) { return '<button type="button" class="chip" data-to="' + esc(e.t) + '">' + (e.l ? '<b>' + esc(e.l) + '</b> → ' : '→ ') + strip(NM[e.t].t) + '</button>'; }).join('') + '</div>' : n.go ? '' : '<p class="note">ปลายทางของเส้นนี้</p>') +
         '<button type="button" class="chip" data-to="">ล้างการเลือก</button>';
       if (scroll) { var el = stage.querySelector('.fn[data-id="' + cssq(id) + '"]'); if (el) { var p = lay.nodes[id]; can.scrollTo({ left: Math.max(0, (p.cx) * scale - can.clientWidth / 2), behavior: 'smooth' }); } }
     }
@@ -2449,7 +2515,8 @@
       var cur = NM[trail[trail.length - 1]], opts = OUT[cur.id];
       walk.innerHTML = '<ol class="ftrail">' + trail.map(function (id, i) { return '<li><button type="button" data-back="' + i + '"' + (i === trail.length - 1 ? ' aria-current="step"' : '') + '>' + strip(NM[id].t) + '</button></li>'; }).join('') + '</ol>' +
         '<div class="fcard k-' + (cur.k || 'act') + '"><span class="fk k-' + (cur.k || 'act') + '">' + FK[cur.k || 'act'] + '</span><p class="fct">' + cur.t + '</p>' + (cur.d ? '<div class="fid">' + cur.d + '</div>' : '') + '</div>' +
-        (opts.length ? '<div class="fopts">' + opts.map(function (e) { return '<button type="button" class="fchoice" data-w="' + esc(e.t) + '">' + (e.l ? '<b>' + esc(e.l) + '</b>' : '<b>ต่อไป</b>') + '<span>' + NM[e.t].t + '</span></button>'; }).join('') + '</div>' : '<p class="note">จบเส้นทาง</p>') +
+        (opts.length ? '<div class="fopts">' + opts.map(function (e) { return '<button type="button" class="fchoice" data-w="' + esc(e.t) + '">' + (e.l ? '<b>' + esc(e.l) + '</b>' : '<b>ต่อไป</b>') + '<span>' + NM[e.t].t + '</span></button>'; }).join('') + '</div>'
+          : cur.go ? '<div class="fopts">' + cur.go.map(function (g) { return NM[g] ? '<button type="button" class="fchoice" data-w="' + esc(g) + '"><b>ไปที่</b><span>' + NM[g].t + '</span></button>' : ''; }).join('') + '</div>' : '<p class="note">จบเส้นทาง</p>') +
         '<div class="filters" style="margin-top:6px">' + (trail.length > 1 ? '<button type="button" class="chip" data-back="' + (trail.length - 2) + '">← ย้อนกลับ</button>' : '') + '<button type="button" class="chip" data-reset="1">เริ่มใหม่</button></div>';
     }
     walk.addEventListener('click', function (e) {

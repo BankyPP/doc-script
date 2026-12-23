@@ -11,6 +11,9 @@ import fitz, json, os, re, sys, html, io, time, subprocess, tempfile
 from PIL import Image
 
 PDF, DOCS = sys.argv[1], sys.argv[2]
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from flows import FLOWS, INSULIN_CHART          # แผนภาพ interactive ที่พิมพ์จากรูป (แทนรูปในเนื้อหา · รูปต้นฉบับยังกดดูได้)
+from digitize_insulin import digitize
 OUT = os.path.join(DOCS, 'gp'); IMG = os.path.join(OUT, 'img')
 os.makedirs(IMG, exist_ok=True)
 d = fitz.open(PDF)
@@ -259,7 +262,17 @@ for pi in range(2, 107):
         tid = t['id']; blocks = B[tid]
         PG[tid][0] = min(PG[tid][0], pi); PG[tid][1] = max(PG[tid][1], pi)
         if kind == 'img':
-            blocks.append(['img'] + pay); last[tid] = None; continue
+            fn = pay[0]
+            if fn in FLOWS:
+                blocks.append(['flow', FLOWS[fn]['flow']])
+                for sh, sx in FLOWS[fn]['side']: blocks.append(['side', sh, sx])
+            elif fn == INSULIN_CHART['img']:
+                ch = dict(INSULIN_CHART); pts = digitize(os.path.join(IMG, fn))
+                ch['series'] = [dict(x, p=pts[x['k']]) for x in INSULIN_CHART['series']]
+                blocks.append(['chart', ch])
+            else:
+                blocks.append(['img'] + pay)
+            last[tid] = None; continue
         if kind == 'tbl':
             blocks.append(['tbl', pay['rows'], 1 if pay['head'] else 0]); last[tid] = None; continue
         r = pay
@@ -297,7 +310,7 @@ for pi in range(2, 107):
 
 # ---------- เขียนไฟล์ ----------
 def plain(h):
-    h = h.replace('<span class="gap"></span>', '  ').replace('<span class="gpck" aria-hidden="true"></span>', '☐ ').replace('</div><div', '</div>\n<div')
+    h = h.replace('<li>', '<li> • ').replace('</p><p>', '</p> <p>').replace('<br>', ' · ').replace('<span class="gap"></span>', '  ').replace('<span class="gpck" aria-hidden="true"></span>', '☐ ').replace('</div><div', '</div>\n<div')
     return html.unescape(re.sub(r'<[^>]+>', '', h))
 
 
@@ -309,7 +322,7 @@ for k, (cid, ct, cth, cc) in CHAP.items():
     if nb: chs[cid]['note'] = ' '.join(nb)
 for t in topics:
     bl = B[t['id']]
-    si = 0; rows = [{'c': t['id'], 's': 0, 'h': '', 'x': []}]; heads = []; ni = 0; nt = 0
+    si = 0; rows = [{'c': t['id'], 's': 0, 'h': '', 'x': []}]; heads = []; ni = 0; nt = 0; nf = 0
     for b in bl:
         if b[0] == 'h2': si += 1; hh = plain(b[1]).strip(); heads.append(hh); rows.append({'c': t['id'], 's': si, 'h': hh, 'x': []}); continue
         cur = rows[-1]
@@ -320,10 +333,17 @@ for t in topics:
         elif b[0] == 'img':
             ni += 1
             if b[4]: cur['x'].append('[รูป] ' + b[4].replace('\n', ' '))
+        elif b[0] == 'flow':
+            nf += 1; f = b[1]
+            cur['x'].append('[Algorithm] ' + f['title'])
+            for n in f['nodes']: cur['x'].append(plain(n['t']).strip() + (' — ' + plain(n['d']).strip() if n.get('d') else ''))
+        elif b[0] == 'side': cur['x'].append(plain(b[1]).strip() + ': ' + plain(b[2]).strip())
+        elif b[0] == 'chart':
+            nf += 1; cur['x'].append('[กราฟ] ' + b[1]['title'] + ' ' + plain(b[1]['caption']))
     for r in rows: r['x'] = '\n'.join(r['x'])
     search.extend(r for r in rows if r['h'] or r['x'])
     json.dump({'id': t['id'], 'ch': t['ch'], 't': t['t'], 'p': PG[t['id']], 'b': bl, 'v': v}, open(os.path.join(OUT, t['id'] + '.json'), 'w'), ensure_ascii=False, separators=(',', ':'))
-    chs[t['ch']]['topics'].append({'id': t['id'], 't': t['t'], 'p': PG[t['id']], 'h': heads, 'i': ni, 'tb': nt, 'sub': t['sub']})
+    chs[t['ch']]['topics'].append({'id': t['id'], 't': t['t'], 'p': PG[t['id']], 'h': heads, 'i': ni, 'tb': nt, 'f': nf, 'sub': t['sub']})
 json.dump(search, open(os.path.join(OUT, 'search.json'), 'w'), ensure_ascii=False, separators=(',', ':'))
 data = {'v': v, 'book': {'title': 'Team Side™ – Common Survival Guide For GP', 'short': 'Survival Guide GP', 'by': 'Saxsax 205 · ศิริราช รุ่น 126',
                          'upd': '29/5/23 1:00 PM', 'url': 'https://bit.ly/TeamSideGP', 'pages': len(d)},

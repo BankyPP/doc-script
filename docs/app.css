@@ -1189,3 +1189,27 @@ a.spo{text-decoration:none}
 .pmtl a.gpsub{padding-left:34px}
 .pmtl a.gpsub b{font-size:15px}
 .gptbl table.c2{table-layout:fixed}
+/* Survival Guide GP — algorithm/กราฟ interactive (23 ธ.ค. 2026) */
+.bk.gp{color:#14653A;border-color:#A9CDB6;background:#E6F2EA}
+.gpdoc .fbox,.gpdoc .gpchart{margin:12px 0}
+.gpside{margin:8px 0;border:1px solid var(--rule);border-radius:8px;background:#FBFBF8}
+.gpside>summary{cursor:pointer;font-family:'Kanit',sans-serif;font-weight:500;font-size:15px;padding:8px 12px;background:#EEF0EC;border-radius:8px}
+.gpsidei{padding:6px 14px 10px;font-size:15px;line-height:1.5}
+.gpsidei p{margin:4px 0}.gpsidei ul,.gpsidei ol{margin:4px 0;padding-left:1.3em}
+.gpmini{border-collapse:collapse;margin:6px 0;font-size:14px}
+.gpmini th,.gpmini td{border:1px solid #9AA39A;padding:3px 10px;text-align:left}
+.gpmini th{background:#EEF3EE;font-family:'Kanit',sans-serif;font-weight:500}
+.gpchart{border:1px solid var(--rule);border-radius:12px;background:var(--paper,#fff);padding:12px}
+.gpleg{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0}
+.gpleg .chip{display:inline-flex;align-items:center;gap:6px;font-size:13px}
+.gpleg .chip[aria-pressed="false"]{opacity:.45;text-decoration:line-through}
+.gpleg .chip .sw{width:12px;height:12px;border-radius:50%;display:inline-block}
+.gpcv svg{width:100%;height:auto;display:block;cursor:crosshair}
+.gpcv .ax line{stroke:#333;stroke-width:1.6}.gpcv .ax text{font-family:"Sarabun",sans-serif;font-size:20px;fill:#333}
+.gpcv .gpln{fill:none;stroke-linejoin:round;stroke-linecap:round}
+.gpcv .gphit{fill:none;stroke:transparent;stroke-width:16;cursor:pointer}
+.gpcv .gpcur{stroke:#C9952E;stroke-width:1.5;stroke-dasharray:4 3}
+.gpcap{font-size:14px;line-height:1.5;color:var(--ink-2,#444);margin:8px 0 0}
+.gpchart .forig img{max-width:100%;height:auto;border:1px solid var(--rule);border-radius:6px;margin-top:8px}
+.gpdoc .fn small{color:inherit;opacity:.85}
+.gpdoc .fn.k-start{border-radius:14px}
