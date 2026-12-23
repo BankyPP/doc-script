@@ -1848,15 +1848,15 @@
   }
   function gpChartMount(box, c) {
     if (!c || box._m) return; box._m = true;
-    var W = 640, H = 300, L = 40, R = 12, T = 12, B = 38, X = function (h) { return L + h / 26 * (W - L - R); }, Y = function (v) { return H - B - v / 0.7 * (H - T - B); };
+    var W = 640, H = 340, L = 56, R = 14, T = 12, B = 52, X = function (h) { return L + h / 26 * (W - L - R); }, Y = function (v) { return H - B - v / 0.7 * (H - T - B); };
     var on = {}, sel = null, cv = box.querySelector('.gpcv'), info = box.querySelector('.finfo');
     c.series.forEach(function (x) { on[x.k] = true; });
     function path(p) { return p.map(function (q, i) { return (i ? 'L' : 'M') + X(q[0]).toFixed(1) + ' ' + Y(q[1]).toFixed(1); }).join(' '); }
     function lvl(p, h) { for (var i = 1; i < p.length; i++) if (p[i][0] >= h) { var a = p[i - 1], b = p[i], t = b[0] > a[0] ? (h - a[0]) / (b[0] - a[0]) : 0; return a[1] + (b[1] - a[1]) * t; } return 0; }
     function draw(hx) {
       var g = '<svg viewBox="0 0 ' + W + ' ' + H + '" role="img" aria-label="' + esc(c.title) + '"><g class="ax"><line x1="' + L + '" y1="' + (H - B) + '" x2="' + (W - R) + '" y2="' + (H - B) + '"/><line x1="' + L + '" y1="' + T + '" x2="' + L + '" y2="' + (H - B) + '"/>';
-      for (var h = 0; h <= 25; h += 5) g += '<line x1="' + X(h) + '" y1="' + (H - B) + '" x2="' + X(h) + '" y2="' + (H - B + 5) + '"/><text x="' + X(h) + '" y="' + (H - B + 18) + '" text-anchor="middle">' + h + '</text>';
-      g += '<text x="' + ((L + W - R) / 2) + '" y="' + (H - 4) + '" text-anchor="middle">Time (hours)</text><text transform="translate(12 ' + ((T + H - B) / 2) + ') rotate(-90)" text-anchor="middle">Insulin level</text></g>';
+      for (var h = 0; h <= 25; h += 5) g += '<line x1="' + X(h) + '" y1="' + (H - B) + '" x2="' + X(h) + '" y2="' + (H - B + 5) + '"/><text x="' + X(h) + '" y="' + (H - B + 26) + '" text-anchor="middle">' + h + '</text>';
+      g += '<text x="' + ((L + W - R) / 2) + '" y="' + (H - 4) + '" text-anchor="middle">Time (hours)</text><text transform="translate(20 ' + ((T + H - B) / 2) + ') rotate(-90)" text-anchor="middle">Insulin level</text></g>';
       c.series.forEach(function (x) {
         if (!on[x.k]) return;
         var dim = sel && sel !== x.k;
