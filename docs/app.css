@@ -1170,3 +1170,22 @@ a.spo{text-decoration:none}
 .tleg{margin:6px 0 4px;font-size:14px}
 .tleg>summary{cursor:pointer;font-family:'Kanit',sans-serif;font-weight:500;color:var(--ink-2)}
 .tleg .si-legend{margin-top:6px}
+/* ---------- Survival Guide GP (#/kb/gp) — ใช้คลาสของ Pocket Medicine + ส่วนที่ต่าง ---------- */
+.gpdoc .pmp{padding-left:calc(var(--i,0)*1.25em)}
+.gpdoc .pmp.b{padding-left:calc(var(--i,0)*1.25em);text-indent:-1em}
+.gpdoc .pmp.b:before{content:'–';width:1em;font-weight:400;color:#14653A}
+.gpdoc .r{color:#C0392B}
+.gpdoc a{color:#1155CC}
+.gpdoc .gap{width:1.6em}
+.gptbl{margin:10px 0;max-width:100%;overflow-x:auto;-webkit-overflow-scrolling:touch}
+.gptbl table{border-collapse:collapse;width:100%;min-width:min(100%,560px);font-size:15px;line-height:1.45;background:#fff}
+.gptbl th,.gptbl td{border:1px solid #9AA39A;padding:6px 8px;vertical-align:top;text-align:left}
+.gptbl th{font-family:'Kanit',sans-serif;font-weight:500;background:#EEF3EE;color:#14653A}
+.gptbl th b{font-weight:inherit}
+.gptbl .ln{padding-left:calc(var(--i,0)*0.6em)}
+.gptbl .ln+.ln{margin-top:2px}
+.gpck{display:inline-block;width:.85em;height:.85em;border:1.5px solid #5A6258;border-radius:2px;margin-right:.4em;vertical-align:-.08em}
+.gpnote{margin:0;padding:0 14px 10px;font-size:14px;color:var(--muted,#6b7068)}
+.pmtl a.gpsub{padding-left:34px}
+.pmtl a.gpsub b{font-size:15px}
+.gptbl table.c2{table-layout:fixed}

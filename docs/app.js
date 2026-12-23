@@ -1396,7 +1396,7 @@
      ที่เก็บหลัก = แท็บตาม system ใน Doc โพยหมอ (ไม่ว่าจะเรียนตอนปีไหน)
      วอร์ด = ป้าย/มุมมอง (#/kb/ward/<id>) ไม่ใช่ที่เก็บ · Clinical skills + Symptomatology = ทักษะที่ข้าม system
      ========================================================= */
-  var KB_SUB = { symp: 1, skills: 1, ward: 1, approach: 1, x: 1, pm: 1 };
+  var KB_SUB = { symp: 1, skills: 1, ward: 1, approach: 1, x: 1, pm: 1, gp: 1 };
   /* กลุ่ม "<วอร์ด> Exclusive" — บทที่ไม่เข้า system ไหน เป็นโลกของมันเอง ติดป้ายวอร์ดอย่างเดียว
      บทที่ clone มาจากติว NL (nl: <id> ใน data/nl.js) ใช้ data-ann เดียวกับต้นฉบับ → แก้/โน้ตที่ไหนก็ตรงกันทั้งสองที่ */
   var KB_EXCL = [
@@ -1454,6 +1454,7 @@
     if (a === 'approach') return approachPage(r);
     if (a === 'x') return exclPage(r);
     if (a === 'pm') return pmPage(r);
+    if (a === 'gp') return gpPage(r);
     if (a) {
       if (G.st !== 'ready') return { title: 'Medical Soil', html: clinicHead('', '', 'Medical Soil', '') + gWaiting('') };
       var n = G.by[a];
@@ -1779,8 +1780,177 @@
       }
     };
   }
+  /* =========================================================
+     Survival Guide GP (#/kb/gp) — Team Side™ – Common Survival Guide For GP (Saxsax 205 · ศิริราช รุ่น 126) ทั้งเล่ม reflow เป็นหน้าเว็บ · แท็ก ศิริราช
+     ข้อมูล: data/gp.js (สารบัญ) + gp/<id>.json (เนื้อหาแต่ละเรื่อง) + gp/img (รูปจากเล่ม) + gp/search.json (ค้นทั้งเล่ม)
+     สร้างด้วย tools/gp/extract.py · บล็อก: ['h2',html] ['p',html,ระดับเยื้อง,bullet] ['tbl',[[[cell html,colspan]]],แถวหัว] ['img',ไฟล์,w,h,ข้อความ OCR,สัดส่วนความกว้าง]
+     ส่วน (section) ที่ 0 = ก่อนหัวข้อ h2 แรก · k = h2 ตัวที่ k → id="gp-s<k>" · โน้ต/แก้เนื้อหาเก็บที่ key gp:<เรื่อง>:<ส่วน> · ห้องสอบ src=v:<เรื่อง>
+     หน้าเว็บใช้คลาสเดียวกับ Pocket Medicine (pmdoc/pmsec/pmb/pmp…) + gpdoc สำหรับส่วนที่ต่าง (ตาราง order sheet, ช่องติ๊ก, ขีดหน้ารายการ)
+     ========================================================= */
+  var GP = window.POY_GP || { v: 1, chapters: [], book: {} }, GPD = {}, GPS = { d: null, L: false, E: '' };
+  var GP_TAG = '<span class="src si">ศิริราช</span>';
+  var GP_NAME = 'Survival Guide GP';
+  function gpText(x, T) {
+    var tx = ['## ' + (GP.book.title || GP_NAME) + ' › ' + x.c.t + ' › ' + x.t.t];
+    T.b.forEach(function (b) {
+      if (b[0] === 'h2') tx.push('## ' + htmlText(b[1]));
+      else if (b[0] === 'p') tx.push((b[3] ? '- ' : '') + htmlText(b[1]));
+      else if (b[0] === 'tbl') b[1].forEach(function (r) { tx.push(r.map(function (c) { return htmlText(c[0].replace(/<\/div><div/g, '</div> / <div').replace(/<span class="gpck"[^>]*><\/span>/g, '☐ ')); }).join(' | ')); });
+      else if (b[0] === 'img' && b[4]) tx.push('[รูป] ' + b[4].replace(/\n/g, ' '));
+    });
+    return tx.join('\n');
+  }
+  function gpAll() { var a = []; GP.chapters.forEach(function (c) { c.topics.forEach(function (t) { a.push({ c: c, t: t }); }); }); return a; }
+  function gpFind(id) { return gpAll().filter(function (x) { return x.t.id === id; })[0] || null; }
+  function gpLoad(id) {
+    var s = GPD[id] || (GPD[id] = {});
+    if (s.d || s.L || s.E) return s.d || null;
+    s.L = true;
+    fetch('gp/' + id + '.json?v=' + GP.v).then(function (r) { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); })
+      .then(function (j) { s.d = j; }).catch(function (e) { s.E = e.message || String(e); }).then(function () {
+        s.L = false; var r = route(); if (r.name === 'kb' && r.args[0] === 'gp' && r.args[1] === id) render(true);
+      });
+    return null;
+  }
+  function gpSearchLoad(cb) {
+    if (GPS.d) return cb();
+    (GPS.q = GPS.q || []).push(cb);
+    if (GPS.L) return;
+    GPS.L = true;
+    fetch('gp/search.json?v=' + GP.v).then(function (r) { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); })
+      .then(function (j) { GPS.d = j; }).catch(function (e) { GPS.E = e.message || String(e); }).then(function () { GPS.L = false; var q = GPS.q; GPS.q = []; q.forEach(function (f) { try { f(); } catch (e) { } }); });
+  }
+  function gpBlock(b) {
+    if (b[0] === 'p') return '<p class="pmp' + (b[3] ? ' b' : '') + '"' + (b[2] ? ' style="--i:' + b[2] + '"' : '') + '>' + b[1] + '</p>';
+    if (b[0] === 'tbl') return '<div class="gptbl"><table' + (b[1][0] && b[1][0].length === 2 ? ' class="c2"' : '') + '>' + b[1].map(function (r, i) {
+      var th = b[2] && i === 0;
+      return '<tr>' + r.map(function (c) { return '<' + (th ? 'th' : 'td') + (c[1] > 1 ? ' colspan="' + c[1] + '"' : '') + '>' + c[0] + '</' + (th ? 'th' : 'td') + '>'; }).join('') + '</tr>';
+    }).join('') + '</table></div>';
+    if (b[0] === 'img') return '<figure class="pmfig gpfig" data-alt="' + esc(b[4] || '') + '" style="--w:' + Math.min(1, b[5] || 1).toFixed(2) + '"><a href="gp/img/' + b[1] + '" target="_blank" rel="noopener" title="เปิดภาพเต็ม"><img src="gp/img/' + b[1] + '?v=' + GP.v + '" width="' + b[2] + '" height="' + b[3] + '" loading="lazy" alt="' + esc((b[4] || 'รูปจาก ' + GP_NAME).slice(0, 300)) + '"></a></figure>';
+    return '';
+  }
+  function gpPage(r) { return r.args[1] ? gpTopicPage(r, r.args[1]) : gpHub(r); }
+  function gpLede() { return esc(GP.book.title || GP_NAME) + ' · ' + esc(GP.book.by || '') + ' ' + GP_TAG; }
+  function gpHub(r) {
+    remember({ href: '#/kb/gp', title: GP_NAME, crumb: 'Medical Soil', c: '#2F7466' });
+    var qq = (r.q.get('q') || '').trim(), all = gpAll(), och = r.q.get('ch') || '', ni = 0, nt = 0;
+    all.forEach(function (x) { ni += x.t.i || 0; nt += x.t.tb || 0; });
+    var body = GP.chapters.map(function (c) {
+      return '<details class="pmch" id="gpch-' + c.id + '" style="--c:' + c.c + '"' + (och === c.id || (!och && c.id !== 'intro') ? ' open' : '') + '><summary><span class="sw" style="background:' + c.c + '"></span><span class="k">' + esc(c.t) + '</span><span class="muted">' + esc(c.th) + ' · ' + c.topics.length + ' เรื่อง</span></summary>' +
+        (c.note ? '<p class="gpnote">' + c.note + '</p>' : '') + '<div class="pmtl">' +
+        c.topics.map(function (t) { return '<a href="#/kb/gp/' + t.id + '"' + (t.sub ? ' class="gpsub"' : '') + '><b>' + esc(t.t) + '</b>' + (t.h.length ? '<small>' + esc(t.h.slice(0, 8).join(' · ') + (t.h.length > 8 ? ' …' : '')) + '</small>' : '') + '</a>'; }).join('') + '</div></details>';
+    }).join('');
+    return {
+      title: GP_NAME, html: clinicHead('gp', '<a href="#/kb">Medical Soil</a><span class="muted"> › </span><span>' + GP_NAME + '</span>', GP_NAME,
+        gpLede() + '<br><span class="muted" style="font-size:15px">เนื้อหาครบทั้งเล่ม จัดเป็นหน้าเว็บอ่านบนมือถือ · ฉบับ last updated ' + esc(GP.book.upd || '') + ' (<a href="' + esc(GP.book.url || '#') + '" target="_blank" rel="noopener">ฉบับล่าสุดของผู้เขียน ↗</a>) · ' + all.length + ' เรื่อง · ' + nt + ' ตาราง · ' + ni + ' รูป (รูป algorithm กดดูภาพเต็ม)</span>') +
+        '<section class="wrap" style="padding-bottom:80px;display:flex;flex-direction:column;gap:18px">' +
+        '<div class="sxbar"><form class="search sxsearch" id="gpsf" role="search"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#5A6258" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg><label class="sr" for="gpq">ค้นทั้งเล่ม</label><input id="gpq" type="search" placeholder="ค้นทั้งเล่ม เช่น Centor, ICD-10 J02, NE (4:250), DKA" value="' + esc(qq) + '" autocomplete="off"></form>' +
+        '<button type="button" class="chip" data-gpall="1">เปิดทุกบท</button><button type="button" class="chip" data-gpall="0">ปิดทุกบท</button></div>' +
+        '<div id="gpres" class="sxres" hidden></div><div class="pmchs">' + body + '</div></section>',
+      after: function () {
+        var inp = document.getElementById('gpq'), res = document.getElementById('gpres'), t = null;
+        document.querySelectorAll('[data-gpall]').forEach(function (b) { b.addEventListener('click', function () { var on = b.getAttribute('data-gpall') === '1'; document.querySelectorAll('.pmch').forEach(function (d) { d.open = on; }); }); });
+        function words(v) { return v.toLowerCase().split(/\s+/).filter(Boolean); }
+        function hl(s, ws) {
+          s = String(s || ''); var sl = s.toLowerCase(), m = [];
+          ws.forEach(function (w) { var i = 0; while ((i = sl.indexOf(w, i)) >= 0) { m.push([i, i + w.length]); i += w.length; } });
+          m.sort(function (x, y) { return x[0] - y[0]; });
+          var o = '', p = 0; m.forEach(function (q) { if (q[0] < p) return; o += esc(s.slice(p, q[0])) + '<mark>' + esc(s.slice(q[0], q[1])) + '</mark>'; p = q[1]; });
+          return o + esc(s.slice(p));
+        }
+        function run() {
+          if (!document.body.contains(res)) return;
+          var v = inp.value.trim(); setQuery(route(), { q: v });
+          if (v.length < 2) { res.hidden = true; res.innerHTML = ''; return; }
+          res.hidden = false;
+          if (!GPS.d) { res.innerHTML = '<p class="muted">' + (GPS.E ? 'โหลดดัชนีค้นหาไม่ได้: ' + esc(GPS.E) : 'กำลังโหลดดัชนีทั้งเล่ม…') + '</p>'; if (!GPS.E) gpSearchLoad(run); return; }
+          var ws = words(v), R = [];
+          all.forEach(function (x) { var s = x.t.t + ' ' + x.c.t; if (ws.every(function (w) { return s.toLowerCase().indexOf(w) >= 0; })) R.push([0, '<a href="#/kb/gp/' + x.t.id + '"><span class="pn">เรื่อง</span><span><b>' + hl(x.t.t, ws) + '</b><small>' + esc(x.c.t) + '</small></span></a>']); });
+          GPS.d.forEach(function (row) {
+            var x = gpFind(row.c); if (!x) return;
+            var lines = row.x.split('\n'), hits = lines.filter(function (l) { var s = l.toLowerCase(); return ws.some(function (w) { return s.indexOf(w) >= 0; }); });
+            var whole = (row.h + '\n' + row.x).toLowerCase();
+            if (!ws.every(function (w) { return whole.indexOf(w) >= 0; })) return;
+            var best = hits.filter(function (l) { var s = l.toLowerCase(); return ws.every(function (w) { return s.indexOf(w) >= 0; }); });
+            var sn = (best.length ? best : hits).slice(0, 2).map(function (l) { return l.length > 220 ? l.slice(0, 220) + '…' : l; });
+            R.push([best.length ? 1 : 2, '<a href="#/kb/gp/' + row.c + '?to=gp-s' + row.s + '&q=' + encodeURIComponent(v) + '"><span class="pn">' + (x.c.id === 'er' ? 'ER' : x.c.id === 'opd' ? 'OPD' : '·') + '</span><span><b>' + esc(x.t.t) + (row.h ? ' › ' + hl(row.h, ws) : '') + '</b>' + sn.map(function (l) { return '<small>' + hl(l, ws) + '</small>'; }).join('') + '</span></a>']);
+          });
+          R.sort(function (a, b) { return a[0] - b[0]; });
+          res.innerHTML = R.length ? '<p class="muted" style="font-size:14px">' + R.length + ' ผล</p>' + R.slice(0, 80).map(function (q) { return q[1]; }).join('') : '<p class="muted">ไม่พบ “' + esc(v) + '”</p>';
+        }
+        inp.addEventListener('input', function () { clearTimeout(t); t = setTimeout(run, 180); });
+        document.getElementById('gpsf').addEventListener('submit', function (e) { e.preventDefault(); run(); });
+        if (qq) run();
+        var oc = och && document.getElementById('gpch-' + och); if (oc) setTimeout(function () { oc.scrollIntoView({ block: 'start' }); }, 30);
+      }
+    };
+  }
+  function gpTopicPage(r, id) {
+    var x = gpFind(id);
+    if (!x) return { title: 'ไม่พบเรื่อง', html: clinicHead('gp', '', 'ไม่พบเรื่องนี้', '<a href="#/kb/gp">กลับไปสารบัญ ' + GP_NAME + '</a>') };
+    var c = x.c, t = x.t, all = gpAll(), ix = all.map(function (y) { return y.t.id; }).indexOf(id), pv = all[ix - 1], nx = all[ix + 1];
+    remember({ href: '#/kb/gp/' + id, title: t.t, crumb: 'Medical Soil › ' + GP_NAME + ' › ' + c.t, c: c.c });
+    var crumb = '<a href="#/kb">Medical Soil</a><span class="muted"> › </span><a href="#/kb/gp">' + GP_NAME + '</a><span class="muted"> › </span><a href="#/kb/gp?ch=' + c.id + '">' + esc(c.t) + '</a>';
+    var head = clinicHead('gp', crumb, esc(t.t), '<span class="pill"><span class="sw" style="background:' + c.c + '"></span>' + esc(c.t) + '</span> ' + GP_TAG + ' <span class="muted" style="font-size:14px">Team Side™ · หน้า ' + (t.p[0] + 1) + (t.p[1] > t.p[0] ? '–' + (t.p[1] + 1) : '') + ' ในไฟล์</span>');
+    var nav = '<div class="pmnav">' + (pv ? '<a class="chip" href="#/kb/gp/' + pv.t.id + '">← ' + esc(pv.t.t) + '</a>' : '<span></span>') + (nx ? '<a class="chip" href="#/kb/gp/' + nx.t.id + '">' + esc(nx.t.t) + ' →</a>' : '') + '</div>';
+    var T = gpLoad(id), s = GPD[id];
+    if (!T) return { title: t.t, html: head + '<section class="wrap" style="padding-bottom:80px"><p class="muted">' + (s && s.E ? 'โหลดไม่ได้: ' + esc(s.E) : 'กำลังโหลด…') + '</p></section>' };
+    var S = pmSecs(T), qq = (r.q.get('q') || '').trim();
+    var jump = S.length > 2 ? '<details class="pmjump"><summary>ในเรื่องนี้ · ' + (S.length - 1) + ' หัวข้อ</summary><div>' + S.map(function (sec, k) { return sec.h ? '<a class="chip" href="#/kb/gp/' + id + '?to=gp-s' + k + '" data-go="gp-s' + k + '">' + esc(htmlText(sec.h)) + '</a>' : ''; }).join('') + '</div></details>' : '';
+    var secs = S.map(function (sec, k) {
+      if (!sec.h && !sec.b.length) return '';
+      var inner = '<div class="pmb" data-ann="gp:' + id + ':' + k + '">' + sec.b.map(gpBlock).join('') + '</div>';
+      return sec.h ? '<details class="pmsec" id="gp-s' + k + '" open><summary><h2>' + sec.h + '</h2></summary>' + inner + '</details>' : '<div class="pmsec" id="gp-s' + k + '">' + inner + '</div>';
+    }).join('');
+    return {
+      title: t.t, html: head + '<section class="wrap" style="padding-bottom:80px;display:flex;flex-direction:column;gap:14px">' +
+        '<div class="sxtools"><form class="search sxsearch pmfind" id="gpff" role="search"><label class="sr" for="gpf">ค้นในเรื่องนี้</label><input id="gpf" type="search" placeholder="ค้นในเรื่องนี้ — แสดงเฉพาะบรรทัดที่ตรง" value="' + esc(qq) + '" autocomplete="off"></form><span id="gpfn" class="muted" style="font-size:14px"></span>' +
+        (S.length > 2 ? '<button type="button" class="chip" data-all="1">เปิดทั้งหมด</button><button type="button" class="chip" data-all="0">ปิดทั้งหมด</button>' : '') +
+        '<a class="chip" href="#/exam?src=' + encodeURIComponent('v:' + id) + '">ออกข้อสอบจากเรื่องนี้</a></div>' + jump +
+        '<article class="sheet doc pmdoc gpdoc">' + secs + '</article>' + nav + '</section>',
+      after: function () {
+        var root = document.querySelector('.gpdoc'), inp = document.getElementById('gpf'), cnt = document.getElementById('gpfn'), t2 = null;
+        document.querySelectorAll('[data-all]').forEach(function (b) { b.addEventListener('click', function () { var on = b.getAttribute('data-all') === '1'; root.querySelectorAll('details.pmsec').forEach(function (d) { d.open = on; }); }); });
+        document.querySelectorAll('.pmjump [data-go]').forEach(function (a) { a.addEventListener('click', function (e) { e.preventDefault(); var el = document.getElementById(a.getAttribute('data-go')); if (el) { el.open = true; el.scrollIntoView({ behavior: 'smooth' }); } }); });
+        var to = r.q.get('to'), tel = to && document.getElementById(to); if (tel && tel.tagName === 'DETAILS') tel.open = true;
+        if (tel && !qq) setTimeout(function () { tel.scrollIntoView({ block: 'start' }); }, 30);
+        function filt() {
+          var v = inp.value.trim().toLowerCase(), ws = v.split(/\s+/).filter(Boolean), n = 0, rng = [];
+          setQuery(route(), { q: inp.value.trim() });
+          root.querySelectorAll('.pmsec').forEach(function (sec) {
+            var any = false, kids = [].slice.call(sec.querySelectorAll('.pmb > *'));
+            kids.forEach(function (el) {
+              if (v.length < 2) { el.classList.remove('pmhide'); return; }
+              var txt = (el.textContent + ' ' + (el.getAttribute('data-alt') || '')).toLowerCase(), ok = ws.every(function (w) { return txt.indexOf(w) >= 0; });
+              el.classList.toggle('pmhide', !ok); if (ok) { n++; any = true; }
+            });
+            var h2 = sec.querySelector('summary'), h2ok = h2 && ws.length && ws.every(function (w) { return h2.textContent.toLowerCase().indexOf(w) >= 0; });
+            if (h2ok && v.length >= 2) { kids.forEach(function (el) { el.classList.remove('pmhide'); }); any = true; }
+            sec.classList.toggle('pmhide', v.length >= 2 && !any);
+            if (v.length >= 2 && any && sec.tagName === 'DETAILS') sec.open = true;
+          });
+          cnt.textContent = v.length >= 2 ? (n ? n + ' บรรทัด/ตาราง/รูปที่ตรง' : 'ไม่พบในเรื่องนี้') : '';
+          if (window.CSS && CSS.highlights && window.Highlight) {
+            CSS.highlights.delete('pmhit');
+            if (v.length >= 2) {
+              var tw = document.createTreeWalker(root, NodeFilter.SHOW_TEXT);
+              while (tw.nextNode()) {
+                var nd = tw.currentNode, s = nd.nodeValue.toLowerCase();
+                if (nd.parentElement.closest('.pmhide')) continue;
+                ws.forEach(function (w) { var i = 0; while ((i = s.indexOf(w, i)) >= 0) { var g = new Range(); g.setStart(nd, i); g.setEnd(nd, i + w.length); rng.push(g); i += w.length; } });
+              }
+              if (rng.length) { var hlt = new Highlight(); rng.forEach(function (g) { hlt.add(g); }); CSS.highlights.set('pmhit', hlt); }
+            }
+          }
+        }
+        inp.addEventListener('input', function () { clearTimeout(t2); t2 = setTimeout(filt, 160); });
+        document.getElementById('gpff').addEventListener('submit', function (e) { e.preventDefault(); filt(); var f = root.querySelector('.pmb > :not(.pmhide)'); if (f) f.scrollIntoView({ behavior: 'smooth', block: 'center' }); });
+        if (qq) { filt(); var f0 = tel && tel.querySelector('.pmb > :not(.pmhide)'); if (f0) setTimeout(function () { f0.scrollIntoView({ block: 'center' }); }, 30); }
+      }
+    };
+  }
   function clinicTabs(cur) {
-    return '<div class="subtabs" aria-label="มุมมองของ Medical Soil">' + [['', 'ตาม system'], ['ward', 'ตามวอร์ด'], ['skills', 'Clinical skills'], ['symp', 'Symptomatology & Approach'], ['pm', 'Pocket Medicine']].map(function (x) {
+    return '<div class="subtabs" aria-label="มุมมองของ Medical Soil">' + [['', 'ตาม system'], ['ward', 'ตามวอร์ด'], ['skills', 'Clinical skills'], ['symp', 'Symptomatology & Approach'], ['pm', 'Pocket Medicine'], ['gp', 'Survival Guide GP']].map(function (x) {
       return '<a class="chip' + (x[0] === cur ? ' on" aria-current="page' : '') + '" href="#/kb' + (x[0] ? '/' + x[0] : '') + '">' + x[1] + '</a>';
     }).join('') + '</div>';
   }
@@ -2327,7 +2497,7 @@
   var CNT_PRESET = [1, 5, 10, 20], CNT_MAX = 100;
   function cntOf(v) { var n = Math.floor(+v); return n >= 1 && n <= CNT_MAX ? n : 0; }
   /* ---------- ห้องสอบ: เลือกแหล่งทีละขั้น (แหล่ง → หมวด → หัวข้อย่อย… ลึกเท่าที่อยาก) ----------
-     ค่าเดิมยังเป็น src แบบเดิม: all · s:<ระบบ> · d:<โรค> · g:<แท็บ> · y:<บท> · c:<approach> · p:<เรื่อง Pocket Medicine> */
+     ค่าเดิมยังเป็น src แบบเดิม: all · s:<ระบบ> · d:<โรค> · g:<แท็บ> · y:<บท> · c:<approach> · p:<เรื่อง Pocket Medicine> · v:<เรื่อง Survival Guide GP> */
   var SP = { path: [], q: '' };
   function spNodeOk(n) { return gFull(n) || (n.kids.length && gCount(n)[0]); }
   function spLevel(path) {
@@ -2339,6 +2509,7 @@
       if (CLI.approaches.length) o.opts.push({ go: 'ap', label: 'Approach ตามอาการนำ', sub: CLI.approaches.length + ' เรื่อง' });
       if ((NLD.notes || []).length) o.opts.push({ go: 'nl', label: 'ติว NL & Compre', sub: 'สรุปเนื้อหา ' + NLD.notes.length + ' เรื่อง · เลือกสาขา แล้วเลือกเรื่อง' });
       if (PM.chapters.length) o.opts.push({ go: 'pm', label: 'Pocket Medicine', sub: PM.chapters.length + ' บท · เลือกบท แล้วเลือกเรื่อง' });
+      if (GP.chapters.length) o.opts.push({ go: 'gp', label: 'Survival Guide GP (Team Side™)', sub: GP.chapters.length + ' บท · เลือกบท แล้วเลือกเรื่อง' });
       if ((window.POY_TOPICS || []).length) o.opts.push({ go: 'tp', label: 'Random Topic Summary', sub: 'ไปหน้าฝึกของหัวข้อ (AI ออกทีละข้อ เลือกหัวข้อย่อยได้)' });
       return o;
     }
@@ -2400,6 +2571,17 @@
       o.opts = PM.chapters.map(function (c) { return { go: 'pmc:' + c.id, label: c.t, sub: c.th + ' · ' + c.topics.length + ' เรื่อง', c: c.c }; });
       return o;
     }
+    if (last === 'gp') {
+      o.title = 'Survival Guide GP';
+      o.opts = GP.chapters.map(function (c) { return { go: 'gpc:' + c.id, label: c.t, sub: c.th + ' · ' + c.topics.length + ' เรื่อง', c: c.c }; });
+      return o;
+    }
+    if (last.indexOf('gpc:') === 0) {
+      var gc = GP.chapters.filter(function (c) { return c.id === last.slice(4); })[0];
+      o.title = gc ? gc.t : last.slice(4);
+      o.opts = gc ? gc.topics.map(function (t) { return { val: 'v:' + t.id, label: t.t, sub: t.h.slice(0, 4).join(' · ') }; }) : [];
+      return o;
+    }
     if (last.indexOf('pmc:') === 0) {
       var pc = PM.chapters.filter(function (c) { return c.id === last.slice(4); })[0];
       o.title = pc ? pc.t : last.slice(4);
@@ -2426,6 +2608,7 @@
     if (src.indexOf('y:') === 0) { var c = syCh(k); return c ? ['sy', 'grp:' + c.g] : ['sy']; }
     if (src.indexOf('c:') === 0) return ['ap'];
     if (src.indexOf('p:') === 0) { var px = pmFind(k); return px ? ['pm', 'pmc:' + px.c.id] : ['pm']; }
+    if (src.indexOf('v:') === 0) { var gx = gpFind(k); return gx ? ['gp', 'gpc:' + gx.c.id] : ['gp']; }
     if (src.indexOf('n:') === 0) { var nx = NLD.notes.filter(function (x) { return x.id === k; })[0]; return nx ? ['nl', 'nlg:' + spNlGroup(nx)] : ['nl']; }
     return [];
   }
@@ -2438,11 +2621,12 @@
     if (src.indexOf('y:') === 0) { var c = syCh(k); return c ? 'Symptomatology › ' + c.th + ' (' + syRef(c) + ')' : k; }
     if (src.indexOf('c:') === 0) { var a = CLI.approaches.filter(function (x) { return x.id === k; })[0]; return a ? 'Approach › ' + a.title : k; }
     if (src.indexOf('p:') === 0) { var px = pmFind(k); return px ? 'Pocket Medicine › ' + px.c.t + ' › ' + px.t.t : k; }
+    if (src.indexOf('v:') === 0) { var gx = gpFind(k); return gx ? 'Survival Guide GP › ' + gx.c.t + ' › ' + gx.t.t : k; }
     if (src.indexOf('n:') === 0) { var nx = NLD.notes.filter(function (x) { return x.id === k; })[0]; return nx ? 'ติว NL & Compre › ' + nx.title : k; }
     return src;
   }
   function spCrumb(x) {
-    if (x === 'mai') return '1000 MAI'; if (x === 'kb') return 'Medical Soil'; if (x === 'sy') return 'Symptomatology'; if (x === 'ap') return 'Approach'; if (x === 'nl') return 'NL & Compre'; if (x === 'tp') return 'Random Topic Summary'; if (x === 'pm') return 'Pocket Medicine';
+    if (x === 'mai') return '1000 MAI'; if (x === 'kb') return 'Medical Soil'; if (x === 'sy') return 'Symptomatology'; if (x === 'ap') return 'Approach'; if (x === 'nl') return 'NL & Compre'; if (x === 'tp') return 'Random Topic Summary'; if (x === 'pm') return 'Pocket Medicine'; if (x === 'gp') return 'Survival Guide GP';
     return spLevel([x]).title;
   }
   function spPaint() {
@@ -2494,6 +2678,7 @@
     });
     o += '<optgroup label="Medical Soil · Approach ตามอาการนำ">' + CLI.approaches.map(function (a) { return '<option value="c:' + a.id + '">' + esc('Approach › ' + a.title) + '</option>'; }).join('') + '</optgroup>';
     PM.chapters.forEach(function (c) { o += '<optgroup label="Pocket Medicine · ' + esc(c.t) + '">' + c.topics.map(function (t) { return '<option value="p:' + t.id + '">' + esc('Pocket Medicine › ' + t.t) + '</option>'; }).join('') + '</optgroup>'; });
+    GP.chapters.forEach(function (c) { o += '<optgroup label="Survival Guide GP · ' + esc(c.t) + '">' + c.topics.map(function (t) { return '<option value="v:' + t.id + '">' + esc('Survival Guide GP › ' + t.t) + '</option>'; }).join('') + '</optgroup>'; });
     if (SY.chapters.length) o += '<optgroup label="Symptomatology &amp; Approach (ตำราศิริราช + เล่มเหลือง + Blackbook)">' + SY.chapters.map(function (c) { return '<option value="y:' + c.id + '">' + esc(c.th + ' · ' + c.en + ' (' + syRef(c) + ')') + '</option>'; }).join('') + '</optgroup>';
     if (sel) o = o.replace('value="' + esc(sel) + '"', 'value="' + esc(sel) + '" selected');
     return o;
@@ -2503,6 +2688,7 @@
     v = v || '';
     if (v.indexOf('y:') === 0 && syCh(v.slice(2))) syLoad(syCh(v.slice(2)));
     if (v.indexOf('p:') === 0 && pmFind(v.slice(2))) pmLoad(v.slice(2));
+    if (v.indexOf('v:') === 0 && gpFind(v.slice(2))) gpLoad(v.slice(2));
   }
   function htmlText(h) { var div = document.createElement('div'); div.innerHTML = h; return div.textContent.replace(/\s+\n/g, '\n').replace(/[ \t]+/g, ' ').trim(); }
   function diseaseText(d) { return '## ' + d.name + (d.th ? ' (' + d.th + ')' : '') + ' — ระบบ ' + d.sys.name + '\n' + d.fields.filter(function (f) { return f.value; }).map(function (f) { return f.label + ': ' + f.value; }).join('\n'); }
@@ -2526,6 +2712,9 @@
     } else if (src.indexOf('p:') === 0) {
       var px = pmFind(src.slice(2)), pd = px && pmLoad(px.t.id);
       if (pd) { label = 'Pocket Medicine 8e › ' + px.c.t + ' › ' + px.t.t; text = pmText(px, pd); }
+    } else if (src.indexOf('v:') === 0) {
+      var gx = gpFind(src.slice(2)), gd = gx && gpLoad(gx.t.id);
+      if (gd) { label = 'Team Side™ – Common Survival Guide For GP › ' + gx.c.t + ' › ' + gx.t.t; text = gpText(gx, gd); }
     } else if (src.indexOf('y:') === 0) {
       var yc = syCh(src.slice(2)), yd = yc && syLoad(yc);
       if (yd) {
@@ -2661,7 +2850,7 @@
           var srcVal = document.getElementById('src').value;
           if (engine === 'claude') {
             o.src = gatherSource(srcVal, o.n, 4500);
-            if (!o.src.text) { st.textContent = /^[yp]:/.test(srcVal) ? 'กำลังโหลดเนื้อหาบทนี้ — รอสักครู่แล้วกดอีกครั้ง' : 'ไม่มีเนื้อหาในแหล่งที่เลือก'; return; }
+            if (!o.src.text) { st.textContent = /^[ypv]:/.test(srcVal) ? 'กำลังโหลดเนื้อหาบทนี้ — รอสักครู่แล้วกดอีกครั้ง' : 'ไม่มีเนื้อหาในแหล่งที่เลือก'; return; }
             var p = buildPrompt(o, true);
             try { navigator.clipboard.writeText(p); } catch (err) { }
             window.open('https://claude.ai/new?q=' + encodeURIComponent(p), '_blank', 'noopener');
@@ -2673,7 +2862,7 @@
           LS.set('apikey', k);
           var mdl = document.getElementById('model').value;
           o.src = gatherSource(srcVal, o.n, 40000);
-          if (!o.src.text) { st.textContent = /^[yp]:/.test(srcVal) ? 'กำลังโหลดเนื้อหาบทนี้ — รอสักครู่แล้วกดอีกครั้ง' : 'ไม่มีเนื้อหาในแหล่งที่เลือก'; return; }
+          if (!o.src.text) { st.textContent = /^[ypv]:/.test(srcVal) ? 'กำลังโหลดเนื้อหาบทนี้ — รอสักครู่แล้วกดอีกครั้ง' : 'ไม่มีเนื้อหาในแหล่งที่เลือก'; return; }
           var btn = document.getElementById('go'); btn.disabled = true;
           st.innerHTML = '<span class="spin" aria-hidden="true"></span> กำลังให้ AI ออกข้อสอบ ' + o.n + ' ข้อ…';
           fetch('https://api.anthropic.com/v1/messages', {
@@ -4209,7 +4398,7 @@
 
   /* =========================================================
      ค้นทั้งเว็บ (#/search?q=) — ช่องค้นบนสุด
-     ค้นใน: Medical Soil (ทุกแท็บ รวมฉบับที่แก้ในเว็บ) · Symptomatology · Pocket Medicine · 1000 MAI · ติว NL (สรุป, blueprint, บอร์ด) ·
+     ค้นใน: Medical Soil (ทุกแท็บ รวมฉบับที่แก้ในเว็บ) · Symptomatology · Pocket Medicine · Survival Guide GP · 1000 MAI · ติว NL (สรุป, blueprint, บอร์ด) ·
             ข้อสอบเก่า NL/Compre · Random Topic Summary · Approach · โน้ตของฉัน
      เรียงตามความเกี่ยวข้อง: ชื่อเรื่อง > แท็ก > เนื้อหา (นับจำนวนครั้ง) + ครบทุกคำ + ตรงทั้งวลี
      คำที่เกี่ยวข้อง: แท็กสถาบัน (จุฬา = MDCU …) · สะกดใกล้เคียง · AI (ถ้าใส่ API key ไว้) ขยายเป็นคำที่เกี่ยวข้องทางการแพทย์
@@ -4253,6 +4442,7 @@
     var i = k.indexOf(':'), p = k.slice(0, i), r = k.slice(i + 1), n, x;
     if (p === 'g' && (n = G.by[r])) return { label: 'Medical Soil › ' + gPath(n).map(function (y) { return y.title; }).join(' › '), href: gHref(n), c: gLook(n).c };
     if (p === 'y' && (x = syCh(r))) return { label: 'Symptomatology › ' + x.th, href: '#/kb/symp/' + x.id, c: syGroup(x).c };
+    if (p === 'gp') { var gq = r.split(':'); x = gpFind(gq[0]); return { label: 'Medical Soil › Survival Guide GP › ' + (x ? x.t.t : gq[0]), href: '#/kb/gp/' + gq[0] + (gq[1] ? '?to=gp-s' + gq[1] : ''), c: x ? x.c.c : '#2F7466' }; }
     if (p === 'pm') { var pq = r.split(':'); x = pmFind(pq[0]); return { label: 'Medical Soil › Pocket Medicine › ' + (x ? x.t.t : pq[0]), href: '#/kb/pm/' + pq[0] + (pq[1] ? '?to=pm-s' + pq[1] : ''), c: x ? x.c.c : '#355A3A' }; }
     if (p === 'd' && (x = findDisease(r))) return { label: '1000 MAI › ' + x.name, href: dHref(x), c: x.sys.c };
     if (p === 'n') { x = (NLD.notes || []).filter(function (y) { return y.id === r; })[0]; return { label: 'ติว NL › สรุปเนื้อหา › ' + (x ? x.title : r), href: '#/nl/notes/' + encodeURIComponent(r), c: '#4A5560' }; }
@@ -4299,6 +4489,10 @@
       var p = pmFind(x.c); if (!p) return;
       L.push({ type: 'content', title: x.h ? p.t.t + ' › ' + x.h : p.t.t, path: 'Medical Soil › Pocket Medicine › ' + p.c.t, text: x.x, c: p.c.c, tags: ['Pocket Medicine', 'International', p.c.t, p.t.t], href: '#/kb/pm/' + x.c + '?to=pm-s' + x.s });
     });
+    (GPS.d || []).forEach(function (x) {
+      var p = gpFind(x.c); if (!p) return;
+      L.push({ type: 'content', title: x.h ? p.t.t + ' › ' + x.h : p.t.t, path: 'Medical Soil › Survival Guide GP › ' + p.c.t, text: x.x, c: p.c.c, tags: ['Survival Guide GP', 'Team Side', 'GP', 'ศิริราช', 'SI', p.c.t, p.t.t], href: '#/kb/gp/' + x.c + '?to=gp-s' + x.s });
+    });
     D.list.forEach(function (d) {
       var e = shPeek('d:' + d.id);
       L.push({ type: 'disease', title: d.name, path: '1000 MAI' + (d.no ? ' · No. ' + d.no : ''), c: d.sys.c,
@@ -4342,6 +4536,7 @@
     gLoad(); if (G.st !== 'ready' && G.st !== 'err') wait.push('สรุปจาก Doc');
     if (!SYS_SEARCH.d && !SYS_SEARCH.E) { wait.push('Symptomatology'); sySearchLoad(srchKick); }
     if (!PMS.d && !PMS.E) { wait.push('Pocket Medicine'); pmSearchLoad(srchKick); }
+    if (!GPS.d && !GPS.E) { wait.push('Survival Guide GP'); gpSearchLoad(srchKick); }
     (window.POY_TOPICS || []).forEach(function (t) { var s = TD[t.id] || {}; if (!s.data && !s.dataE) { tLoad(t, 'data'); wait.push(t.title); } });
     if (!SRCH.bank && !SRCH.bankL) {
       SRCH.bankL = true;
