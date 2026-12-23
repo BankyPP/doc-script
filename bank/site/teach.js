@@ -11,8 +11,14 @@ function tchDef(tool){if(tool==="cta")return [];const D=(typeof TCH_DEF!=="undef
 function tchGet(tool){const o=bank["tch|all|"+tool];if(o&&(Array.isArray(o.rows)||Array.isArray(o.procs))){const rows=(o.rows||[]).map(r=>Object.assign({},r)),gone=(o.gone||[]).slice();
     /* rows added to the default table later (nu) also reach tables saved before, unless deleted here */
     if(tool!=="cta")tchDef(tool).forEach((d,i,D)=>{const src=((typeof TCH_DEF!=="undefined"&&TCH_DEF[tool])||[]).find(x=>x.id===d.id)||{};if(!src.nu||gone.includes(d.id)||rows.some(r=>r.id===d.id))return;const prev=D[i-1],j=prev?rows.findIndex(r=>r.id===prev.id):-1;rows.splice(j>=0?j+1:rows.length,0,d);});
-    return {rows,procs:JSON.parse(JSON.stringify(o.procs||[])),gone};}
-  return {rows:tchDef(tool),procs:[],gone:[]};}
+    return tCtaSeed(tool,{rows,procs:JSON.parse(JSON.stringify(o.procs||[])),gone});}
+  return tCtaSeed(tool,{rows:tchDef(tool),procs:[],gone:[]});}
+/* CTA procedures that come with a ward (site/teach_data.js CTA_DEF, by site + ward): added to every account's CTA unless it already has that id (edited copy) or deleted it (id in gone) */
+const tCtaDefs=()=>(typeof CTA_DEF==="undefined"?[]:CTA_DEF).filter(d=>(d.inst||"mdcu")===INST.id);
+function tCtaSeed(tool,o){if(tool!=="cta")return o;
+  tCtaDefs().forEach(d=>{if(o.gone.includes(d.id)||o.procs.some(p=>p.id===d.id))return;o.procs.push({id:d.id,name:d.name,ward:d.ward,src:d.src||"",def:1,rows:d.rows.map(r=>({id:r.id,c:r.c,k:r.k||"",w:""}))});});
+  if(typeof CTA_GUIDE!=="undefined")o.procs.forEach(p=>{const G=CTA_GUIDE[p.id];if(G&&G.skip)p.rows=(p.rows||[]).filter(r=>!G.skip.includes(r.id));});
+  return o;}
 function tchPut(tool,o){bankPut("tch|all|"+tool,{rows:o.rows,procs:o.procs||[],gone:o.gone||[]});}
 /* the user's own checklist from a Google file (TCH_MINE, e.g. "[AI] HISTORY"), shown under each matching heading */
 /* editable on the web (the file is an [AI] file): the user's edit is kept per account in bank "tmine|<tool>|<rowId>" {h};
@@ -142,7 +148,7 @@ function rTeach(){
 function tSeg(){return (location.hash||"").replace(/^#\/?/,"").split("/").slice(2).map(x=>{try{return decodeURIComponent(x);}catch(e){return x;}});}
 function rTch(){if(tSeg()[0]==="flash")return rFlash();const a=tSeg(),tool=TK[a[0]]?a[0]:"hx";if(TV.prac&&TV.prac.tool!==tool)TV.prac=null;
   let cp=null;
-  if(tool==="cta"){const O0=tchGet("cta");if(!a[1])return tCtaList(O0);cp=O0.procs.find(p=>p.id===a[1]);if(!cp){go(ward+"/tch/cta");return;}TV.ctaP=cp.id;}
+  if(tool==="cta"){const O0=tchGet("cta");if(!a[1])return tCtaList(O0);cp=O0.procs.find(p=>p.id===a[1]);if(!cp){go(ward+"/tch/cta");return;}TV.ctaP=cp.id;return t3Page(O0,cp);}
   const tabs=tool==="cta"?[["full","เนื้อหา"],["key","Keyword"],["mine","Wording ของฉัน"],["prac","ฝึก"]]:[["full","ฉบับเต็ม"],["key","Key concept"],["prac","ฝึก"]];
   const tab=TV.tab[tool]&&tabs.some(t=>t[0]===TV.tab[tool])?TV.tab[tool]:"full";
   let h=cp?`<div class="tchv"><a class="ioback" href="#/${esc(ward)}/tch/cta">← CTA</a><div class="whead"><h1 class="h2">${TK.cta.ico} ${esc(cp.name)}</h1></div>`
@@ -267,8 +273,8 @@ const tCtaVis=(p,w)=>!p.ward||p.ward===(w||ward);
 function tCtaList(O){const IX=O.procs.map((p,i)=>tCtaVis(p)?i:-1).filter(i=>i>=0),PR=IX.map(i=>O.procs[i]);TV.prac=null;
   let h=`<div class="tchv"><div class="whead"><h1 class="h2">${TK.cta.ico} CTA</h1><a href="#/${esc(ward)}/teach">Teaching round</a></div>
     <p class="sub" style="margin:0 0 12px">หัตถการของบัญชีนี้ในวอร์ดนี้ (หัตถการที่เพิ่มในวอร์ดไหนขึ้นเฉพาะวอร์ดนั้น) · แตะเพื่อเปิด · ☰ กดค้างแล้วลากขึ้น-ลงเพื่อจัดลำดับ (บันทึกเอง)</p>`;
-  h+=PR.length?`<div class="ctalist">${PR.map((p,i)=>{const R=p.rows||[],n=R.filter(r=>tTxt(r.c)).length,nk=R.filter(r=>tKws(r.k).length).length;
-      return `<div class="trow ctarow" data-i="${i}"><span class="tgrip" data-grip title="กดค้างแล้วลากขึ้น-ลงเพื่อย้าย" aria-label="ลากเพื่อย้าย">☰</span><a class="iorow" href="${tCtaHref(p.id)}"><span class="iocode">${i+1}</span><span class="iot"><b>${esc(p.name)}</b><span class="rd">${n} ช่อง · keyword ${nk}/${R.length}${p.src?` · ${esc(p.src)}`:""}</span></span><span class="go">→</span></a></div>`;}).join("")}</div>`
+  h+=PR.length?`<div class="ctalist">${PR.map((p,i)=>{const R=t3Prac(p),n=R.filter(r=>tTxt(r.c)).length,nk=R.filter(r=>tKws(r.k).length).length;
+      return `<div class="trow ctarow" data-i="${i}"><span class="tgrip" data-grip title="กดค้างแล้วลากขึ้น-ลงเพื่อย้าย" aria-label="ลากเพื่อย้าย">☰</span><a class="iorow" href="${tCtaHref(p.id)}"><span class="iocode">${i+1}</span><span class="iot"><b>${esc(p.name)}</b><span class="rd">${n} ข้อ · keyword ${nk}/${R.length}${p.src?` · ${esc(p.src)}`:""}</span></span><span class="go">→</span></a></div>`;}).join("")}</div>`
     :`<div class="empty">ยังไม่มีหัตถการ — กด “📄 ใส่ไฟล์ CTA” ให้เว็บเติมเนื้อหาตามไฟล์ทุกคำ หรือ “+ เพิ่มหัตถการ” แล้วพิมพ์เอง</div>`;
   h+=`<div class="stack" style="margin-top:12px"><button class="btn primary" id="tcImp" type="button">📄 ใส่ไฟล์ CTA</button><button class="btn" id="cpAdd" type="button">+ เพิ่มหัตถการ</button></div></div>`;
   $("main").innerHTML=h;tCtaBind(O,null);$("tcImp").onclick=()=>tCtaImport(O,null);
@@ -277,7 +283,7 @@ function tCta(O,tab,cur){let h="";
   if(tab==="prac"){TV.ctaP=cur.id;h+=`<div id="tPrac"></div>`;$("tBody").innerHTML=h;
     if(TV.prac&&(TV.prac.tool!=="cta"||TV.prac.proc!==cur.id))TV.prac=null;
     if(TV.prac&&!TV.prac.res)return tPracRun("cta");if(TV.prac&&TV.prac.res)return tPracRes("cta");
-    return tPracCta(cur,cur.rows.map((r,i)=>({id:r.id,h:"ช่องที่ "+(i+1),c:r.c,k:r.k})));}
+    return tPracCta(cur,t3Prac(cur));}
   h+=`<div class="row2" style="margin:8px 0"><span class="spacer"></span>${tab==="full"?`<button class="link" id="tcImp" type="button">📄 ใส่ไฟล์</button>`:""}${tab==="full"&&HAS_CLAUDE()&&CFG.siteUrl?`<button class="link" id="tcWeb" type="button">🌐 ส่ง CTA ไปเว็บ</button>`:""}<button class="link" id="cpRen" type="button">เปลี่ยนชื่อ</button><button class="link" id="cpDel" type="button">ลบหัตถการ</button></div>`;
   h+=tab==="full"?`<p class="hint">${cur.src?`จากไฟล์ ${esc(cur.src)} · `:""}เนื้อหาตามไฟล์ทุกคำ (ลายมือในไฟล์ = <span class="hw">สีน้ำเงิน</span>) · แตะช่องเพื่อแก้ · บันทึกเอง · ☰ ลากขึ้น-ลงเพื่อย้าย · × ลบช่อง</p>`:tab==="key"?`<p class="hint">Keyword ที่ต้องมี “เป๊ะ ๆ” จึงได้คะแนน — 1 คำต่อบรรทัด (หรือคั่นด้วย , ) · คำในวงเล็บ = ใช้แทนคำข้างหน้าได้ เช่น <b>ล้างมือ (hand hygiene)</b></p>`:`<p class="hint">เขียนสิ่งที่ตัวเองจะพูดจริง — จะโชว์ให้ทวนตอนเฉลยในแท็บฝึก</p>`;
   h+=`<div class="ttable cta ${tab}">${cur.rows.map((r,i)=>`<div class="trow" data-i="${i}">${tab==="full"?`<div class="tc" contenteditable="true" data-f="c">${tSan(r.c)}</div><div class="tact"><span class="tgrip" data-grip title="กดค้างแล้วลากขึ้น-ลงเพื่อย้าย" aria-label="ลากเพื่อย้าย">☰</span><button class="tdel" type="button" data-del="${i}" title="ลบช่องนี้" aria-label="ลบช่องนี้">×</button></div>`
@@ -288,10 +294,378 @@ function tCta(O,tab,cur){let h="";
   document.querySelectorAll("[data-del]").forEach(b=>b.onclick=async()=>{if(!await uiAsk("ลบช่องนี้?"))return;cur.rows.splice(+b.dataset.del,1);tchPut("cta",O);rTch();});
   {const b=$("tAdd");if(b)b.onclick=()=>{cur.rows.push({id:tId(),c:"",k:"",w:""});tchPut("cta",O);rTch();};}
   {const b=$("cpRen");if(b)b.onclick=async()=>{const n=await uiInput("ชื่อหัตถการ",cur.name);if(n&&n.trim()){cur.name=n.trim();tchPut("cta",O);rTch();}};}
-  {const b=$("cpDel");if(b)b.onclick=async()=>{if(!await uiAsk(`ลบหัตถการ “${cur.name}” ทั้งหมด?`))return;O.procs=O.procs.filter(p=>p!==cur);tFileDel(cur.id);TV.ctaP="";TV.prac=null;tchPut("cta",O);go(ward+"/tch/cta");};}}
+  {const b=$("cpDel");if(b)b.onclick=async()=>{if(!await uiAsk(`ลบหัตถการ “${cur.name}” ทั้งหมด?`))return;O.procs=O.procs.filter(p=>p!==cur);if(!O.gone.includes(cur.id))O.gone.push(cur.id);tFileDel(cur.id);TV.ctaP="";TV.prac=null;tchPut("cta",O);go(ward+"/tch/cta");};}}
+/* ---------- CTA in "checklist 3 style" (user 23 Dec 2026: every CTA, ทวทว) ----------
+   CTA_GUIDE[id] = hand-written steps + sub-boxes; a procedure without one (the user's own files, older ones) is laid out from its own text: all-bold cell = black heading, first line of a cell = item, its other lines = sub-boxes, handwriting-only / underlined heading lines = plain lines without a box.
+   same look and ticking as the "Checklist ตรวจร่างกาย" artifact, with the CTA tabs (เนื้อหา · Keyword · Wording ของฉัน · ฝึก) on top.
+   Text, keywords and wording = the procedure's own rows (tch|all|cta) · ticks, notes, folded sections, order = bank "tchk|<procedure id>" {m,nt,h,o2,f,ord,co} (syncs with the account).
+   "✏️" opens the older editable table (edit / move / add / delete cells, import a file, rename, delete). */
+const T3_CSS=`*{box-sizing:border-box}
+h1,h2,h3,.head{font-family:var(--f-head);text-wrap:balance}
+button,input,textarea{font:inherit;color:inherit}
+button{cursor:pointer}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.wrap{max-width:860px;margin:0 auto;padding:0 16px}
+header.top{position:sticky;top:var(--k3top,0px);z-index:20;background:var(--paper);border-bottom:1px solid var(--line)}
+.top .wrap{padding-top:8px;padding-bottom:6px;display:grid;gap:6px}
+.titlerow{display:flex;align-items:flex-end;justify-content:space-between;gap:12px}
+.titlerow h1{margin:0;font-weight:600;font-size:18px;line-height:1.2}
+.titlerow .sub{font-size:12px;color:var(--muted)}
+.pct{font-family:var(--f-head);font-weight:700;font-size:26px;line-height:1;font-variant-numeric:tabular-nums;color:var(--accent);text-align:right;display:flex;align-items:baseline;gap:6px}
+.pct.full{color:var(--done)}
+.pct small{font-family:var(--f-body);font-weight:400;font-size:12px;color:var(--muted)}
+.track{height:6px;border-radius:99px;background:var(--line);overflow:hidden}
+.track i{display:block;height:100%;width:0;background:var(--accent);border-radius:99px;transition:width .3s}
+.track i.full{background:var(--done)}
+.ctrls{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.seg{display:inline-flex;border:1px solid var(--line);border-radius:10px;overflow:hidden;background:var(--card)}
+.seg button{border:0;background:none;padding:3px 10px;font-family:var(--f-head);font-size:13px;color:var(--muted)}
+.seg button{white-space:nowrap}
+.seg.flt{overflow-x:auto;scrollbar-width:none;min-width:0;flex:0 1 auto}
+.seg.flt::-webkit-scrollbar{display:none}
+#expandAll{flex:none}
+.seg button[aria-pressed="true"]{background:var(--ink);color:var(--paper)}
+.btn{border:1px solid var(--line);background:var(--card);border-radius:8px;padding:3px 10px;font-family:var(--f-head);font-size:13px}
+.btn.ghost{background:none}
+.btn.danger{color:var(--warn)}
+.spacer{flex:1}
+main.wrap{max-width:1100px;padding:8px 8px 24px}
+.prep{background:var(--card);border:1px solid var(--line);border-radius:8px;margin-bottom:8px;font-size:13px}
+.prep summary{list-style:none;padding:6px 10px;font-family:var(--f-head);font-weight:500;display:flex;justify-content:space-between;align-items:center}
+.prep summary svg{width:14px;height:14px}
+.prep summary::-webkit-details-marker{display:none}
+.prep ol{margin:0;padding:0 10px 8px 28px}
+.cols{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:6px;align-items:start}
+.col{background:var(--card);border:1px solid var(--ink);min-width:0}
+.groupname{font-family:var(--f-head);font-weight:500;font-size:12.5px;line-height:1.3;background:var(--bar);color:var(--bar-ink);padding:4px 6px;border-top:1px solid var(--line)}
+.sechead{width:100%;border:0;border-top:1px solid var(--line);background:var(--bar);color:var(--bar-ink);display:grid;grid-template-columns:minmax(0,1fr) auto 12px;gap:4px;align-items:center;padding:4px 6px;text-align:left;position:relative}
+.col>.sec:first-child .sechead,.col>.groupname:first-child,.col>.posdiv:first-child{border-top:0}
+.groupname{display:flex;align-items:center;justify-content:space-between;gap:4px}
+.sechead{grid-template-columns:minmax(0,1fr) auto auto 12px}
+.pos{display:inline-flex;align-items:center;gap:2px;font-family:var(--f-head);font-weight:500;font-size:10.5px;line-height:1;padding:2px 5px 2px 3px;border-radius:99px;background:var(--card);white-space:nowrap}
+.pos svg{width:16px;height:16px}
+.pos.sit{color:var(--sit)}.pos.lie{color:var(--lie)}.pos.any{color:var(--any)}
+.pos .bh::before{content:" · "}
+@media (max-width:420px){.pos .pl{display:none}.pos .bh::before{content:""}.pos .bh{font-size:10px}.pos{padding:2px 4px 2px 3px}}
+.posdiv{display:flex;align-items:center;gap:4px;padding:3px 6px;font-family:var(--f-head);font-weight:600;font-size:12px;border-top:1px solid var(--line);background:var(--paper)}
+.posdiv svg{width:16px;height:16px}
+.posdiv.sit{color:var(--sit)}.posdiv.lie{color:var(--lie)}.posdiv.any{color:var(--any)}
+.ordbar{display:flex;align-items:center;gap:6px;min-width:0}
+.ordbar .lbl{font-family:var(--f-head);font-size:12.5px;color:var(--muted);flex:none}
+.ordseg{overflow-x:auto;scrollbar-width:none;flex:0 1 auto;min-width:0}
+.ordseg::-webkit-scrollbar{display:none}
+.ordseg button{white-space:nowrap}
+.books{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none;border-bottom:2px solid var(--line);margin:0 -2px}
+.books::-webkit-scrollbar{display:none}
+.books button{flex:none;border:0;background:none;padding:4px 12px 5px;font-family:var(--f-head);font-weight:500;font-size:14px;color:var(--muted);border-bottom:3px solid transparent;margin-bottom:-2px;white-space:nowrap}
+.books button[aria-selected="true"]{color:var(--ink);border-bottom-color:var(--accent)}
+.pos.lith{color:var(--lie)}.posdiv.lith{color:var(--lie)}
+.scorect{color:var(--accent);font-weight:700}
+.box.pts{background:var(--paper);border:1px solid var(--line)}
+.box.pts p{margin:0}
+.coed{background:var(--card);border:1px solid var(--line);border-radius:8px;margin-bottom:8px;font-size:13px}
+.coed summary{list-style:none;padding:6px 10px;font-family:var(--f-head);font-weight:500;display:flex;justify-content:space-between;align-items:center}
+.coed summary::-webkit-details-marker{display:none}
+.coed summary svg{width:14px;height:14px}
+.coed ol{list-style:none;margin:0;padding:0 8px 8px}
+.coed li{display:grid;grid-template-columns:22px minmax(0,1fr) auto 34px 34px;gap:6px;align-items:center;border-top:1px solid var(--line);padding:3px 0}
+.coed li .n{font-family:var(--f-head);font-size:13px}
+.coed li .i{font-family:var(--f-head);color:var(--muted);font-size:12px;text-align:center}
+.coed button{height:28px;border:1px solid var(--line);border-radius:6px;background:var(--paper);font-size:13px}
+.coed button:disabled{opacity:.35}
+.sec.child .sechead{background:var(--sub);color:var(--sub-ink)}
+.sechead .nm{font-family:var(--f-head);font-weight:500;font-size:12.5px;line-height:1.3}
+.sechead .ct{font-family:var(--f-head);font-size:10.5px;font-variant-numeric:tabular-nums;padding:0 5px;border-radius:99px;background:rgba(255,255,255,.18)}
+.sec.child .sechead .ct{background:var(--card)}
+.sechead .ct.full{background:var(--done);color:#fff}
+.sechead>svg{width:12px;height:12px;transition:transform .2s}
+.sec.open .sechead>svg{transform:rotate(180deg)}
+.sechead .mini{position:absolute;left:0;bottom:0;height:2px;background:var(--done);width:0;transition:width .3s}
+.rows{display:none}
+.sec.open .rows{display:block}
+.row{display:grid;grid-template-columns:24px minmax(0,1fr);align-items:stretch;border-top:1px solid var(--line);min-height:28px}
+.chk{border:0;border-right:1px solid var(--line);background:none;display:grid;place-items:center;padding:0}
+.chk span{width:15px;height:15px;border:1.5px solid var(--muted);border-radius:3px;display:grid;place-items:center;transition:background .15s,border-color .15s}
+.chk svg{width:11px;height:11px;opacity:0;color:#fff}
+.row.done .chk span{background:var(--done);border-color:var(--done)}
+.row.done .chk .ck{opacity:1}
+.chk .ex{display:none;font-family:var(--f-head);font-weight:700;font-size:11px;line-height:1;color:var(--forgot-ink)}
+.row.forgot{background:var(--forgot-soft)}
+.row.forgot .chk span{background:var(--forgot);border-color:var(--forgot)}
+.row.forgot .chk .ex{display:block}
+.row.forgot .chk svg{display:none}
+.chk .xx{display:none}
+.row.wrong{background:var(--wrong-soft)}
+.row.wrong .chk span{background:var(--wrong);border-color:var(--wrong)}
+.row.wrong .chk .ck{display:none}
+.row.wrong .chk .xx{display:block;opacity:1}
+.rname{border:0;background:none;text-align:left;padding:4px 5px;display:flex;flex-direction:column;justify-content:center;min-width:0}
+.rname .t{font-size:12.5px;line-height:1.3;overflow-wrap:anywhere}
+.rname .note{font-size:10.5px;line-height:1.3;color:var(--accent)}
+.row.done .rname .t{color:var(--muted)}
+.row:hover .rname .t{color:var(--accent)}
+.wrongct{color:var(--wrong);font-weight:700}
+.forgotct{color:var(--warn);font-weight:700}
+.empty{display:none;padding:4px 6px;color:var(--muted);font-size:11px;border-top:1px solid var(--line)}
+.foot{color:var(--muted);font-size:11.5px;text-align:center;padding:12px 0}
+@media (min-width:700px){
+  .cols{gap:10px}
+  .sechead .nm,.groupname{font-size:14px}
+  .rname .t{font-size:14px}
+  .row{min-height:32px;grid-template-columns:30px minmax(0,1fr)}
+  .chk span{width:17px;height:17px}
+}
+.ov{position:fixed;inset:0;background:rgba(10,12,15,.5);z-index:50;display:none;align-items:flex-end;justify-content:center}
+.ov.show{display:flex}
+.sheet{background:var(--card);width:100%;max-width:760px;max-height:92%;border-radius:18px 18px 0 0;display:flex;flex-direction:column;overflow:hidden;animation:up .22s ease-out}
+@keyframes up{from{transform:translateY(30px);opacity:.4}to{transform:none;opacity:1}}
+@media (min-width:800px){.ov{align-items:center}.sheet{border-radius:18px;max-height:88%}}
+.sh-head{padding:14px 16px 10px;border-bottom:1px solid var(--line);display:grid;gap:10px}
+.sh-top{display:flex;gap:10px;align-items:flex-start}
+.sh-top .ey{font-family:var(--f-head);font-size:12.5px;color:var(--muted);letter-spacing:.02em}
+.sh-top h2{margin:2px 0 0;font-size:22px;font-weight:600;line-height:1.25}
+.x{margin-left:auto;flex:none;width:38px;height:38px;border-radius:50%;border:1px solid var(--line);background:var(--card);display:grid;place-items:center}
+.x svg{width:18px;height:18px}
+.sh-acts{display:flex;gap:8px;flex-wrap:wrap}
+.markbtn{flex:1;min-width:180px;border:2px solid var(--done);background:var(--card);color:var(--done);border-radius:12px;padding:8px 12px;font-family:var(--f-head);font-weight:500;display:flex;gap:8px;align-items:center;justify-content:center}
+.markbtn.on{background:var(--done);color:#fff}
+.markbtn svg{width:18px;height:18px}
+.forgotbtn{border:2px solid var(--forgot);background:var(--card);color:var(--ink);border-radius:12px;padding:8px 12px;font-family:var(--f-head);font-weight:500;display:flex;gap:6px;align-items:center}
+.forgotbtn b{display:grid;place-items:center;width:18px;height:18px;border-radius:4px;background:var(--forgot);color:var(--forgot-ink);font-size:13px}
+.forgotbtn.on{background:var(--forgot);color:var(--forgot-ink)}
+.forgotbtn.on b{background:var(--forgot-ink);color:var(--forgot)}
+.wrongbtn{border:2px solid var(--wrong);background:var(--card);color:var(--ink);border-radius:12px;padding:8px 12px;font-family:var(--f-head);font-weight:500;display:flex;gap:6px;align-items:center}
+.wrongbtn b{display:grid;place-items:center;width:18px;height:18px;border-radius:4px;background:var(--wrong);color:#fff;font-size:12px}
+.wrongbtn.on{background:var(--wrong);color:#fff}
+.wrongbtn.on b{background:#fff;color:var(--wrong)}
+@media (max-width:420px){.sh-acts{gap:6px}.markbtn{min-width:0;flex:1 1 100%}.forgotbtn,.wrongbtn{flex:1;justify-content:center;padding:6px 8px}}
+.sh-body{overflow:auto;padding:14px 16px 18px;display:grid;gap:14px;-webkit-overflow-scrolling:touch}
+.box{border-radius:12px;padding:10px 14px}
+.box h3{margin:0 0 6px;font-size:14px;font-weight:600;letter-spacing:.02em}
+.box.say{background:var(--accent-soft)}
+.box.say h3{color:var(--accent)}
+.box.say p{margin:0}
+.steps h3{font-size:16px;font-weight:600;margin:0 0 6px}
+.steps ol{margin:0;padding:0;list-style:none;counter-reset:s;display:grid;gap:8px}
+.steps li{counter-increment:s;display:grid;grid-template-columns:30px 1fr;gap:8px;line-height:1.55;max-width:68ch}
+.steps li::before{content:counter(s);font-family:var(--f-head);font-weight:600;font-size:14px;width:26px;height:26px;border-radius:50%;background:var(--ink);color:var(--paper);display:grid;place-items:center;margin-top:1px}
+.box.find{background:var(--done-soft)}
+.box.find h3{color:var(--done)}
+.box.tip{background:var(--warn-soft)}
+.box.tip h3{color:var(--warn)}
+.box ul{margin:0;padding-left:18px}
+.box li{margin:2px 0}
+.notes label{display:block;font-family:var(--f-head);font-size:14px;font-weight:500;margin-bottom:4px}
+.notes textarea{width:100%;min-height:70px;border:1px solid var(--line);border-radius:10px;background:var(--paper);padding:8px 10px;font-size:15px;resize:vertical}
+.sh-foot{display:flex;gap:8px;padding:10px 16px calc(10px + env(safe-area-inset-bottom));border-top:1px solid var(--line)}
+.sh-foot button{flex:1;border:1px solid var(--line);background:var(--card);border-radius:12px;padding:10px;font-family:var(--f-head);font-size:15px}
+.sh-foot .pos{flex:none;align-self:center;font-size:13px;color:var(--muted);font-variant-numeric:tabular-nums;min-width:56px;text-align:center}
+.dlg{background:var(--card);border-radius:16px;padding:18px;max-width:360px;width:calc(100% - 32px);margin:auto;display:grid;gap:12px}
+.dlg h2{margin:0;font-size:19px;font-weight:600}
+.dlg p{margin:0;color:var(--muted)}
+.dlg .r{display:flex;gap:8px;justify-content:flex-end}
+.ov.center{align-items:center}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+@media (max-width:420px){.titlerow h1{font-size:16px}.pct{font-size:22px}.ctrls{flex-wrap:nowrap;gap:5px}.seg button{padding:3px 7px;font-size:12.5px}.btn{padding:3px 7px;font-size:12.5px;white-space:nowrap}}
+.f-todo .it.d1,.f-done .it:not(.d1),.f-forgot .it:not(.h2),.f-wrong .it:not(.h3){display:none}
+:host{display:block;background:var(--paper);color:var(--ink);font-family:var(--f-body);font-size:16px;line-height:1.55;-webkit-text-size-adjust:100%}
+[hidden]{display:none!important}
+.books button{flex:1 0 auto;padding-left:8px;padding-right:8px}
+.rname .t b,.rname .t strong{font-weight:700}
+.ed{border-top:1px dashed var(--line);padding:4px 6px 6px;min-height:30px;font-size:13.5px;line-height:1.45;outline:0;overflow-wrap:anywhere}
+.ed:focus{background:var(--accent-soft)}
+.ed:empty::before{content:attr(data-ph);color:var(--muted)}
+.cell{min-width:0}
+.cell .rname{width:100%}
+.hint{margin:0 0 8px;font-size:12.5px;color:var(--muted)}
+.wide .cols{grid-template-columns:minmax(0,1fr)}
+@media (min-width:600px){.wide .cell{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,3fr)}.wide .ed{border-top:0;border-left:1px solid var(--line)}}
+.wide .ed{font-size:15px;min-height:38px;padding:6px 8px}
+.wide .rname .t{font-size:13.5px}
+.su{width:100%;border:0;border-top:1px dotted var(--line);background:none;text-align:left;padding:0 0 0 14px;min-height:24px;grid-template-columns:22px minmax(0,1fr)}
+.su .chk{border-right:0}
+.su .chk span{width:13px;height:13px;border-radius:50%}
+.su .chk svg{width:9px;height:9px}
+.su .t{font-size:12px;line-height:1.3;padding:3px 5px 3px 2px;overflow-wrap:anywhere;align-self:center}
+.su.done .t{color:var(--muted)}
+.plus{font-style:normal;font-weight:700;color:var(--accent);margin-right:2px;font-size:10px}
+.it>.row:first-child .rname .t{font-weight:500}
+.hd{display:grid;grid-template-columns:24px minmax(0,1fr);background:var(--bar);border-top:1px solid var(--line)}
+.col>.sec:first-child .hd{border-top:0}
+.hd .sechead{border-top:0}
+.hc{border-right-color:rgba(255,255,255,.22);min-height:30px}
+.hc span{border-color:#aab3bd}
+.hc.done span{background:var(--done);border-color:var(--done)}.hc.done .ck{opacity:1}
+.hc.forgot span{background:var(--forgot);border-color:var(--forgot)}.hc.forgot .ex{display:block}.hc.forgot svg{display:none}
+.hc.wrong span{background:var(--wrong);border-color:var(--wrong)}.hc.wrong .ck{display:none}.hc.wrong .xx{display:block;opacity:1}
+@media (min-width:700px){.hd{grid-template-columns:30px minmax(0,1fr)}}
+@media (max-width:480px){.hd .sechead{gap:3px;padding:4px 4px 4px 5px}.hd .sechead .nm{font-size:11.5px;overflow-wrap:normal}.hd .sechead .ct{padding:0 3px}.hd .pos{padding:1px 2px}.hd .pos svg{width:14px;height:14px}.sechead{grid-template-columns:minmax(0,1fr) auto auto 10px}}
+.nosub .su{display:none}
+#sbt[aria-pressed="true"]{background:var(--accent-soft);color:var(--accent)}
+.subs h3{font-size:16px;font-weight:600;margin:0 0 4px}
+.subs{border:1px solid var(--line);border-radius:12px;padding:8px 12px}
+.subs .su{min-height:34px;padding-left:0;grid-template-columns:28px minmax(0,1fr)}
+.subs .su .chk span{width:18px;height:18px}.subs .su .chk svg{width:12px;height:12px}
+.subs .su .t{font-size:14.5px}
+@media (min-width:700px){.su .t{font-size:13px}.su .chk span{width:15px;height:15px}.su .chk svg{width:10px;height:10px}}
+.sheet{max-height:min(92%,calc(100% - env(safe-area-inset-top,0px) - 12px))}
+.sh-top h2 b{font-weight:600}
+.sl{padding:3px 6px 3px 16px;border-top:1px dotted var(--line);font-size:12px;line-height:1.35;color:var(--muted);overflow-wrap:anywhere}
+.subs .sl{padding-left:2px;font-size:14px}
+.gx{padding:4px 6px;font-size:12px;line-height:1.4;background:var(--accent-soft);overflow-wrap:anywhere}
+.groupname.gt{background:var(--accent);color:#fff;font-weight:600}
+.pic{background:#fff;border:1px solid var(--line);border-radius:12px;padding:10px;text-align:center}.pic svg{max-width:100%;height:auto}
+.hw{color:var(--hw)}.hw.r,.red{color:var(--hwr)}.hw.p{color:var(--hwp)}b.must{color:var(--must);font-weight:700}
+u.pen{text-decoration-color:var(--hw);text-decoration-thickness:1.5px}mark{background:#FFF176;color:#1a1a1a;border-radius:2px}mark.pk{background:#F8BBD0}mark.bl{background:#BBDEFB}`;
+const t3G=p=>(typeof CTA_GUIDE!=="undefined"&&CTA_GUIDE[p.id])||{auto:1,prep:[],foot:"",pos:{},i:{}};
+const t3Dec=h=>tTxt(String(h||"").replace(/<br\s*\/?>/gi," ")).replace(/&amp;/g,"&").replace(/&lt;/g,"<").replace(/&gt;/g,">").replace(/\s+/g," ").trim();
+/* a cell → its lines (tags left open at a line break are closed and opened again on the next line) */
+function t3Lines(h){const out=[];let cur="",st=[];const cut=()=>{out.push(cur+st.slice().reverse().map(t=>`</${t.n}>`).join(""));cur=st.map(t=>t.h).join("");};
+  tSan(h).split(/(<[^>]+>)/).forEach(x=>{const m=x.match(/^<\s*(\/?)\s*([a-z0-9]+)/i);if(!m){cur+=x;return;}const n=m[2].toLowerCase();
+    if(/^(br|div|p|li|ul|ol|tr|table|tbody)$/.test(n)){cut();return;}if(/^(img|hr|input)$/.test(n)){cur+=x;return;}
+    if(m[1]){const k=st.map(t=>t.n).lastIndexOf(n);if(k>=0){st.slice(k).reverse().forEach(t=>cur+=`</${t.n}>`);const re=st.slice(k+1);st=st.slice(0,k).concat(re);cur+=re.map(t=>t.h).join("");}return;}
+    st.push({n,h:x});cur+=x;});cut();
+  return out.filter(l=>t3Dec(l));}
+const t3NoHw=h=>{const d=document.createElement("template");d.innerHTML=h;d.content.querySelectorAll(".hw").forEach(e=>e.remove());return d.innerHTML;};
+const t3Bold=h=>{const d=document.createElement("template");d.innerHTML=t3NoHw(h);if(!t3Dec(d.innerHTML)||d.content.querySelector(".must"))return false;d.content.querySelectorAll("b,strong").forEach(e=>e.remove());return !d.content.textContent.trim();};
+/* rows → sections: ☐ or "| full | part | 0" = an item, an all-bold cell = a heading, the form's title and column heads are left out */
+function t3Parse(cur){return t3Doc(cur).S;}
+function t3Doc(cur){const G=t3G(cur),S=[],T=[],foot=[];let s=null,g=null;
+  (cur.rows||[]).forEach(r=>{const t=t3Dec(r.c);if(!t||/^หัวข้อการประเมิน/.test(t))return;
+    const m=t.match(/\|\s*(\d+)\s*\|\s*(\d+)\s*\|\s*\d+\s*$/),box=t.includes("☐");
+    const L=G.auto?t3Lines(r.c):[];
+    if(G.auto&&!m&&!box){const tt=L.findIndex(l=>/clinical task assessment/i.test(t3Dec(t3NoHw(l))));
+      if(tt>=0){const nm=L.filter((l,i)=>i>tt&&t3Dec(t3NoHw(l))&&/<(b|strong)\b/i.test(l));g={t:nm.map(l=>t3Dec(t3NoHw(l))).join(" "),x:L.filter((l,i)=>i!==tt&&(!nm.includes(l)||t3Dec(t3NoHw(l))!==t3Dec(l)))};T.push(g);s=null;return;}
+      if(/^(นิสิตต้องปฏิบัติทุก|สรุปผลการประเมิน|อาจารย์ผู้ประเมิน)/.test(t)){foot.push(t.replace(/\.{4,}/g,"…"));return;}}
+    const hd=G.auto?L.length<=3&&!/^[\d•☆(-]/.test(t3Dec(t3NoHw(r.c)))&&t3Bold(r.c):!tTxt(String(r.c).replace(/<(b|strong)\b[^>]*>[\s\S]*?<\/\1>/gi,"").replace(/<br\s*\/?>/gi,""));
+    if(!m&&!box&&hd){const hw=t3Dec(t3NoHw(r.c));s={id:r.id,t:G.auto?hw:t,x:G.auto&&hw!==t?tSan(r.c):"",pos:G.pos[r.id]||"",items:[],g};S.push(s);return;}
+    if(!s){s={id:"s0"+(T.length>1?"_"+r.id:""),t:G.auto&&g&&g.t||"ทั่วไป",pos:"",items:[],g};S.push(s);}
+    const clean=x=>x.replace(/☐\s*/g,"").replace(/\s*\|\s*\d+\s*\|\s*\d+\s*\|\s*\d+\s*/,"").trim();
+    const it={id:r.id,r,h:clean(tSan(r.c)),n:clean(t),pts:m?[+m[1],+m[2]]:null,g:G.i[r.id]||{},sec:s};
+    if(G.auto&&L.length>1){let k=L.findIndex(l=>t3Dec(t3NoHw(l)));if(k<0)k=0;it.h1=clean(L[k]);it.n=clean(t3Dec(L[k]));
+      it.u=L.map((l,i)=>i===k?null:{h:clean(l),lab:!t3Dec(t3NoHw(l))||/^[\d.\s]*<u>[^<]*<\/u>\s*$/.test(l.trim())}).filter(Boolean);}
+    else it.u=(it.g.u||[]).map(t=>({h:esc(t.replace(/^\+/,"")),x:t[0]==="+"}));
+    s.items.push(it);});
+  return {S:S.filter(x=>x.items.length),T,foot};}
+/* practice: the items only, each named by its section (never by its answer) */
+function t3Prac(cur){let n=0;const D=t3Doc(cur);return D.S.flatMap(s=>s.items.map(it=>({id:it.id,h:"ข้อ "+(++n)+" · "+(D.T.length>1&&s.g&&s.g.t!==s.t?s.g.t+" · ":"")+s.t.replace(/\s*\(\d+\)\s*$/,""),c:it.r.c,k:it.r.k})));}
+const T3I={sit:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><circle cx="10" cy="4.3" r="2.5" fill="currentColor" stroke="none"/><path d="M10 8.5V13.5H16V20.5" stroke-width="3"/><path d="M5 6.5V21M5 16H13.5M13.5 16V21" stroke-width="1.8"/></svg>',
+  lith:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><circle cx="4.5" cy="11" r="2.5" fill="currentColor" stroke="none"/><path d="M8 12.5H13L16.5 7L20 11" stroke-width="2.8"/><path d="M2 15.5H17M2 15.5V20M17 15.5V20" stroke-width="1.8"/></svg>',
+  lie:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><circle cx="6.5" cy="9.5" r="2.5" fill="currentColor" stroke="none"/><path d="M10 11.5H20.5" stroke-width="3"/><path d="M2.5 7.5V19M2.5 14.5H21.5M21.5 14.5V19" stroke-width="1.8"/></svg>',
+  x:'<svg class="xx" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round"><path d="M7 7l10 10M17 7L7 17"/></svg>',
+  ck:'<svg class="ck" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>',
+  dn:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg>'};
+T3I.any=T3I.sit+T3I.lie;
+const T3P={lith:"Lithotomy",sit:"นั่ง",lie:"นอน",any:"นั่ง/นอน"};
+let t3Close=null,t3Wait=null;
+/* ticks are saved half a second after the last tap, and at once when the page is left */
+function t3Flush(){if(!t3Wait)return;const w=t3Wait;t3Wait=null;clearTimeout(w.t);bankPut(w.k,w.v);}
+function t3Leave(){if(t3Close)t3Close();t3Flush();}
+window.addEventListener("hashchange",t3Leave);window.addEventListener("pagehide",t3Flush);document.addEventListener("visibilitychange",()=>{if(document.visibilityState==="hidden")t3Flush();},true);
+function t3Page(O,cur){t3Leave();
+  const G=t3G(cur),DOC=t3Doc(cur),KEY="tchk|"+cur.id,TABS=[["full","เนื้อหา"],["key","Keyword"],["mine","Wording ของฉัน"],["prac","ฝึก"]];
+  let tab=TABS.some(t=>t[0]===TV.tab.cta)?TV.tab.cta:"full";const edit=tab==="full"&&(TV.ed3===cur.id||!DOC.S.length);
+  const B=bank[KEY]||{},S={c:Object.assign({},B.m),n:Object.assign({},B.nt),h:Object.assign({},B.h),o2:Object.assign({},B.o2),f:B.f||"all",ord:B.ord||"form",co:(B.co||[]).slice()};
+  const save=()=>{if(t3Wait)clearTimeout(t3Wait.t);t3Wait={k:KEY,v:{m:S.c,nt:S.n,h:S.h,o2:S.o2,f:S.f,ord:S.ord,co:S.co,c:B.c},t:setTimeout(t3Flush,500)};};
+  const SEC=DOC.S,ALL=SEC.flatMap(s=>s.items),BY={},SB={};ALL.forEach(i=>BY[i.id]=i);SEC.forEach(s=>SB[s.id]=s);
+  const mx=ALL.reduce((a,i)=>a+(i.pts?i.pts[0]:0),0),st3=id=>S.c[id]||0,line=id=>BY[id].u.map((u,i)=>({k:id+"_"+i,h:u.h,x:u.x,lab:u.lab})),subs=id=>line(id).filter(u=>!u.lab),open=k=>S.o2[k]!==0;
+  $("main").innerHTML=`<div class="tchv"><a class="ioback" href="${tCtaHref()}">← CTA</a><div class="k3host" id="k3"></div>${tab==="prac"||edit?`<div class="${tab==="prac"?"k3wrap":""}" id="tBody"></div>`:""}</div>`;
+  const host=$("k3"),R=host.attachShadow({mode:"open"}),q=x=>R.querySelector(x),qa=x=>[...R.querySelectorAll(x)],plain=tab==="prac"||edit;
+  {const b=document.querySelector(".bar");host.style.setProperty("--k3top",(b?b.offsetHeight:0)+"px");}
+  const seg=(n,a,cur_)=>a.map(([k,t])=>`<button type="button" data-${n}="${k}" aria-pressed="${k===cur_}">${t}</button>`).join("");
+  const chip=p=>p?`<span class="pos ${p}" title="ท่า ${T3P[p]}">${T3I[p]}<span class="pl">${T3P[p]}</span></span>`:"<span></span>";
+  R.innerHTML=`<style>${T3_CSS}</style><header class="top"><div class="wrap">
+    <div class="books" role="tablist" aria-label="แท็บ CTA">${TABS.map(([k,n])=>`<button type="button" role="tab" data-tab="${k}" aria-selected="${k===tab}">${n}</button>`).join("")}</div>
+    <div class="titlerow"><div><h1>${esc(cur.name)}</h1>${plain?"":`<div class="sub" id="cnt"></div>`}</div>${plain?"":`<div class="pct" id="pct"></div>`}</div>
+    ${edit?`<div class="ctrls"><span class="spacer"></span><button type="button" class="btn" data-ed="0">✓ เสร็จ กลับไป checklist</button></div>`:""}
+    ${plain?"":`<div class="track" aria-hidden="true"><i id="pbar"></i></div>
+    <div class="ctrls"><div class="seg flt" role="group" aria-label="ตัวกรอง">${seg("f",[["all","ทั้งหมด"],["todo","ยังไม่ตรวจ"],["done","ตรวจแล้ว"],["forgot","ลืม"],["wrong","ผิด"]],S.f)}</div><span class="spacer"></span><button type="button" class="btn danger" id="rs">รีเซ็ต</button></div>
+    <div class="ordbar"><span class="lbl">เรียง</span><div class="seg ordseg" role="group" aria-label="การเรียงหมวด">${seg("ord",[["form","ตามฟอร์ม"],["custom","กำหนดเอง"]],S.ord)}</div><span class="spacer"></span>${tab==="full"?`<button type="button" class="btn ghost" id="sbt" title="แสดง/ซ่อนช่องย่อยทั้งหมด">ช่องย่อย</button><button type="button" class="btn ghost" data-ed="1" title="แก้เนื้อหา" aria-label="แก้เนื้อหา">✏️</button>`:""}<button type="button" class="btn ghost" id="fold"></button></div>`}
+  </div></header>${plain?"":`<main class="wrap" id="m"></main>
+  <div class="ov" id="ov" aria-hidden="true"><div class="sheet" role="dialog" aria-modal="true" aria-labelledby="shT"><div class="sh-head"><div class="sh-top"><div><div class="ey" id="shE"></div><h2 id="shT"></h2></div><button type="button" class="x" id="shX" aria-label="ปิด"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div>
+    <div class="sh-acts"><button type="button" class="markbtn" data-mk="1">${T3I.ck.replace(' class="ck"',"")}<span></span></button><button type="button" class="forgotbtn" data-mk="2"><b>!</b><span></span></button><button type="button" class="wrongbtn" data-mk="3"><b>✕</b><span></span></button></div></div>
+    <div class="sh-body" id="shB"></div><div class="sh-foot"><button type="button" data-st="-1">‹ ก่อนหน้า</button><span class="pos" id="shP"></span><button type="button" data-st="1">ถัดไป ›</button></div></div></div>`}`;
+  let dirty=0;const keep=()=>{if(dirty){dirty=0;clearTimeout(tSaveLater._t);tchPut("cta",O);}};
+  qa("[data-tab]").forEach(b=>b.onclick=()=>{keep();TV.tab.cta=b.dataset.tab;TV.ed3="";t3Flush();rTch();});
+  qa("[data-ed]").forEach(b=>b.onclick=()=>{TV.ed3=b.dataset.ed==="1"?cur.id:"";t3Flush();rTch();});
+  if(plain)return tCta(O,tab,cur);
+  TV.prac=null;
+  const cls=id=>"row"+["", " done"," forgot"," wrong"][st3(id)],aria=id=>["false","true","mixed","false"][st3(id)];
+  const order=()=>{if(S.ord!=="custom")return SEC;const co=S.co.filter(k=>SB[k]);SEC.forEach(s=>{if(!co.includes(s.id))co.push(s.id);});S.co=co;return co.map(k=>SB[k]);};
+  const cls1=k=>"row su"+["", " done"," forgot"," wrong"][st3(k)];
+  const itc=id=>{const V=[st3(id)].concat(subs(id).map(u=>st3(u.k)));return "it"+(st3(id)===1?" d1":"")+(V.includes(2)?" h2":"")+(V.includes(3)?" h3":"");};
+  const subHTML=id=>line(id).map(u=>u.lab?`<div class="sl">${u.h}</div>`:`<button type="button" class="${cls1(u.k)}" data-sub="${esc(u.k)}" data-p="${esc(id)}" role="checkbox" aria-checked="${aria(u.k)}"><span class="chk"><span>${T3I.ck}<b class="ex">!</b>${T3I.x}</span></span><span class="t">${u.x?'<i class="plus" title="เสริม ไม่ได้เขียนในฟอร์ม">＋</i>':""}${u.h}</span></button>`).join("");
+  /* an item from its sub-boxes (kit/checklist-3-style.md): all ✓ = ✓ · any ✕ = ✕ · any ! = ! · else empty */
+  const roll=V=>V.includes(3)?3:V.includes(2)?2:V.length&&V.every(x=>x===1)?1:0,allOk=k=>SB[k].items.every(i=>st3(i.id)===1);
+  /* a black heading has its own tick (S.h): tapping it changes nothing under it (user 23 Dec 2026, 09:55); it shows ✓ by itself once every item inside is ✓ */
+  const hst=k=>S.h[k]||(allOk(k)?1:0);
+  const hcls=k=>"chk hc"+["", " done"," forgot"," wrong"][hst(k)],haria=k=>["false","true","mixed","false"][hst(k)];
+  const seqAll=()=>order().flatMap(s=>s.items);
+  const noteT=id=>{const v=(S.n[id]||"").trim(),U=subs(id);return (U.length?`ย่อย ${U.filter(u=>st3(u.k)===1).length}/${U.length}${v?" · ":""}`:"")+(v?"โน้ต: "+(v.length>60?v.slice(0,60)+"…":v):"");};
+  const mcls=()=>"wrap"+(tab==="full"?"":" wide")+(S.o2._sub===0?" nosub":"")+(S.f==="all"?"":" f-"+S.f);
+  function draw(){const U=order(),wt=x=>x.items.reduce((n,i)=>n+1.6+subs(i.id).length,1),half=U.reduce((n,x)=>n+wt(x),0)/2,C=[[],[]];let acc=0,col=0;
+    U.forEach(s=>{if(tab==="full"&&!col&&acc>0&&acc+wt(s)/2>half)col=1;C[col].push(s);acc+=wt(s);});
+    let h=tab==="key"?`<p class="hint">Keyword ที่ต้องมี “เป๊ะ ๆ” จึงได้คะแนนในแท็บฝึก — 1 คำต่อบรรทัด (หรือคั่นด้วย , ) · คำในวงเล็บ = ใช้แทนคำข้างหน้าได้ · แตะช่องเพื่อแก้ บันทึกเอง</p>`
+      :tab==="mine"?`<p class="hint">เขียนสิ่งที่ตัวเองจะพูดจริง — จะโชว์ให้ทวนตอนเฉลยในแท็บฝึก · บันทึกเอง</p>`
+      :!G.prep.length?"":`<details class="prep"><summary>${G.act?"ก่อนเริ่มทำหัตถการทุกครั้ง":"ก่อนเริ่มตรวจทุกครั้ง"} <span>${T3I.dn}</span></summary><ol>${G.prep.map(x=>`<li>${esc(x)}</li>`).join("")}</ol></details>`;
+    if(S.ord==="custom")h+=`<details class="coed"${S.o2._co===0?"":" open"}><summary>แก้ลำดับหมวด (เรียงจากบนลงล่าง ซ้ายแล้วขวา) <span>${T3I.dn}</span></summary><ol>${U.map((s,i)=>`<li><span class="i">${i+1}</span><span class="n">${esc(s.t)}</span>${chip(s.pos)}<button type="button" data-mv="${esc(s.id)}" data-d="-1" aria-label="เลื่อน ${esc(s.t)} ขึ้น"${i?"":" disabled"}>▲</button><button type="button" data-mv="${esc(s.id)}" data-d="1" aria-label="เลื่อน ${esc(s.t)} ลง"${i<U.length-1?"":" disabled"}>▼</button></li>`).join("")}</ol></details>`;
+    const gF=new Map();U.forEach(s=>{if(s.g&&!gF.has(s.g))gF.set(s.g,s);});
+    h+=`<div class="cols">${C.filter(L=>L.length).map(L=>`<div class="col">${L.map(s=>`${s===gF.get(s.g)&&(DOC.T.length>1||s.g.x.length)?`<div class="groupname gt">${esc(s.g.t)}</div>${s.g.x.length?`<div class="gx">${s.g.x.join("<br>")}</div>`:""}`:""}<section class="sec${open(s.id)?" open":""}" data-s="${esc(s.id)}"><div class="hd"><button type="button" class="${hcls(s.id)}" data-hc="${esc(s.id)}" role="checkbox" aria-checked="${haria(s.id)}" aria-label="หัวข้อ ${esc(s.t)}"><span>${T3I.ck}<b class="ex">!</b>${T3I.x}</span></button><button type="button" class="sechead" data-sec="${esc(s.id)}" aria-expanded="${open(s.id)}"><span class="nm">${esc(s.t)}</span>${chip(s.pos)}<span class="ct"></span>${T3I.dn}<span class="mini"></span></button></div><div class="rows">${s.x?`<div class="sl">${s.x}</div>`:""}${s.items.map(it=>
+      `<div class="${itc(it.id)}" data-it="${esc(it.id)}"><div class="${cls(it.id)}" data-r="${esc(it.id)}"><button type="button" class="chk" data-chk="${esc(it.id)}" role="checkbox" aria-checked="${aria(it.id)}" aria-label="${esc(it.n)} (แตะ 1 ครั้ง = ตรวจแล้ว, 2 ครั้ง = ลืมทำ, 3 ครั้ง = ทำผิด/ทำไม่เป็น)"><span>${T3I.ck}<b class="ex">!</b>${T3I.x}</span></button><div class="cell"><button type="button" class="rname" data-open="${esc(it.id)}"><span class="t">${tab==="full"&&it.h1||it.h}</span>${tab==="full"?`<span class="note">${esc(noteT(it.id))}</span>`:""}</button>${tab==="full"?"":`<div class="ed" contenteditable="true" data-e="${esc(it.id)}" data-ph="${tab==="key"?"keyword…":"wording ของฉัน…"}">${tSan(tab==="key"?it.r.k:it.r.w)}</div>`}</div></div>${tab==="full"?subHTML(it.id):""}</div>`).join("")}<div class="empty"></div></div></section>`).join("")}</div>`).join("")}</div><div class="foot">${esc(G.auto?[cur.src?"ตามไฟล์ "+cur.src:""].concat([...new Set(DOC.foot)]).filter(Boolean).join(" · "):G.foot)}</div>`;
+    q("#m").innerHTML=h;q("#m").className=mcls();prog();}
+  function prog(){const n=v=>ALL.filter(i=>st3(i.id)===v).length,d=n(1),f=n(2),w=n(3),p=ALL.length?Math.round(d/ALL.length*100):0,sc=ALL.reduce((a,i)=>a+(!i.pts?0:st3(i.id)===1?i.pts[0]:st3(i.id)===3?i.pts[1]:0),0);
+    q("#pct").innerHTML=p+"%<small>เสร็จแล้ว</small>";q("#pct").classList.toggle("full",p===100);q("#pbar").style.width=p+"%";q("#pbar").classList.toggle("full",p===100);
+    q("#cnt").innerHTML=`ตรวจแล้ว ${d} / ${ALL.length}${f?` · <span class="forgotct">ลืม ${f}</span>`:""}${w?` · <span class="wrongct">ผิด ${w}</span>`:""}${mx?` · <span class="scorect">คะแนน ${sc}/${mx}</span>`:""}`;
+    qa("[data-s]").forEach(el=>{const I=SB[el.dataset.s].items,k=v=>I.filter(i=>st3(i.id)===v).length,a=k(1),ct=el.querySelector(".ct"),em=el.querySelector(".empty");ct.textContent=a+"/"+I.length;{const hb=el.querySelector("[data-hc]");hb.className=hcls(el.dataset.s);hb.setAttribute("aria-checked",haria(el.dataset.s));}ct.classList.toggle("full",a===I.length);el.querySelector(".mini").style.width=a/I.length*100+"%";
+      em.style.display={todo:I.length-a,done:a,forgot:I.filter(i=>itc(i.id).includes("h2")).length,wrong:I.filter(i=>itc(i.id).includes("h3")).length}[S.f]===0?"block":"none";em.textContent=S.f==="todo"?"ครบแล้ว":"ไม่มี";});
+    q("#fold").textContent=SEC.every(s=>open(s.id))?"ย่อ":"ขยาย";}
+  /* tapping an item sets its sub-boxes to the same state; tapping a sub-box works the item out by roll() */
+  const put=(k,v)=>{if(v)S.c[k]=v;else delete S.c[k];};
+  function paint(id){qa("[data-it]").forEach(x=>{if(x.dataset.it===id)x.className=itc(id);});qa("[data-r]").forEach(x=>{if(x.dataset.r===id){x.className=cls(id);x.querySelector(".chk").setAttribute("aria-checked",aria(id));const e=x.querySelector(".note");if(e)e.textContent=noteT(id);}});
+    qa("[data-sub]").forEach(x=>{if(x.dataset.p===id){x.className=cls1(x.dataset.sub);x.setAttribute("aria-checked",aria(x.dataset.sub));}});if(allOk(BY[id].sec.id))delete S.h[BY[id].sec.id];prog();if(at===id)mark();}
+  const setI=(id,v)=>{put(id,v);subs(id).forEach(u=>put(u.k,v));};
+  function set(id,v){setI(id,v);save();paint(id);}
+  function tap(id){set(id,(st3(id)+1)%4);}
+  function tapH(k){const v=(hst(k)+1)%4;if(v)S.h[k]=v;else delete S.h[k];save();prog();}
+  function setSub(id,k){put(k,(st3(k)+1)%4);put(id,roll(subs(id).map(u=>st3(u.k))));save();paint(id);}
+  function fold(k,o){S.o2[k]=o?1:0;const el=qa("[data-s]").find(x=>x.dataset.s===k);el.classList.toggle("open",o);el.querySelector(".sechead").setAttribute("aria-expanded",o);}
+  /* bottom sheet */
+  let at=null,ovf="";
+  const keys=e=>{if(e.key==="Escape")shut();const f=R.activeElement;if(f&&/TEXTAREA|INPUT/.test(f.tagName))return;if(e.key==="ArrowRight")step(1);if(e.key==="ArrowLeft")step(-1);};
+  function mark(){const s=st3(at);[[1,"ทำเครื่องหมายว่าตรวจแล้ว","ตรวจแล้ว (แตะเพื่อเอาออก)"],[2,"ลืมทำ","ลืมทำ (แตะเพื่อเอาออก)"],[3,"ทำผิด/ทำไม่เป็น","ทำผิด/ทำไม่เป็น (แตะเพื่อเอาออก)"]].forEach(([v,a,b])=>{const e=q(`[data-mk="${v}"]`);e.classList.toggle("on",s===v);e.setAttribute("aria-pressed",s===v);e.querySelector("span").textContent=s===v?b:a;});}
+  function show3(id){const it=BY[id],g=it.g,A=seqAll(),i=A.indexOf(it);
+    q("#shE").textContent=it.sec.t;q("#shT").innerHTML=it.h1||it.h;
+    q("#shB").innerHTML=(g.p?`<div class="box say"><h3>บอกผู้ป่วย</h3><p>${esc(g.p)}</p></div>`:"")+(line(id).length?`<div class="subs"><h3>รายการย่อย</h3>${subHTML(id)}</div>`:"")+((g.s||[]).length?`<div class="steps"><h3>${G.act?"ขั้นตอนการทำ":"ขั้นตอนการตรวจ"}</h3><ol>${g.s.map(x=>`<li>${esc(x)}</li>`).join("")}</ol></div>`:"")+(g.im&&CTA_IMG[g.im]?`<div class="pic">${CTA_IMG[g.im]}</div>`:"")
+      +((g.f||[]).length?`<div class="box find"><h3>${G.act?"ข้อควรรู้":"ปกติ / ผิดปกติ"}</h3><ul>${g.f.map(x=>`<li>${esc(x)}</li>`).join("")}</ul></div>`:"")+(it.pts?`<div class="box pts"><h3>คะแนน</h3><p>สมบูรณ์ ${it.pts[0]} · ไม่สมบูรณ์ ${it.pts[1]} · ไม่ปฏิบัติ 0</p></div>`:"")
+      +(g.t?`<div class="box tip"><h3>Tip</h3><p style="margin:0">${esc(g.t)}</p></div>`:"")+`<div class="notes"><label for="nta">คำแนะนำ / โน้ตของฉัน</label><textarea id="nta" placeholder="เช่น คำแนะนำจากอาจารย์"></textarea></div>`;
+    q("#shB").scrollTop=0;const ta=q("#nta");ta.value=S.n[id]||"";ta.oninput=()=>{if(ta.value.trim())S.n[id]=ta.value;else delete S.n[id];save();const r=qa("[data-r]").find(x=>x.dataset.r===id),e=r&&r.querySelector(".note");if(e)e.textContent=noteT(id);};
+    q("#shP").textContent=(i+1)+" / "+A.length;q('[data-st="-1"]').disabled=!i;q('[data-st="1"]').disabled=i===A.length-1;
+    if(at==null){ovf=document.body.style.overflow;document.body.style.overflow="hidden";q("#ov").classList.add("show");q("#ov").setAttribute("aria-hidden","false");document.addEventListener("keydown",keys);t3Close=shut;}
+    at=id;mark();if(!open(it.sec.id)){fold(it.sec.id,true);save();prog();}}
+  function shut(){if(at==null)return;at=null;t3Close=null;document.removeEventListener("keydown",keys);document.body.style.overflow=ovf;const o=q("#ov");o.classList.remove("show");o.setAttribute("aria-hidden","true");}
+  function step(d){const A=seqAll(),i=A.indexOf(BY[at])+d;if(at!=null&&A[i])show3(A[i].id);}
+  q("#m").addEventListener("click",async e=>{const b=e.target.closest("button");if(!b)return;const D=b.dataset;
+    if(D.hc)return tapH(D.hc);
+    if(D.chk)return tap(D.chk);
+    if(D.sub)return setSub(D.p,D.sub);
+    if(D.open)return show3(D.open);
+    if(D.sec){fold(D.sec,!open(D.sec));save();prog();return;}
+    if(D.mv){const co=order().map(s=>s.id),i=co.indexOf(D.mv),j=i+ +D.d;if(j<0||j>=co.length)return;co.splice(j,0,co.splice(i,1)[0]);S.co=co;save();draw();}});
+  q("#m").addEventListener("toggle",e=>{if(e.target.classList.contains("coed")){S.o2._co=e.target.open?1:0;save();}},true);
+  q("#m").addEventListener("input",e=>{const id=e.target.dataset&&e.target.dataset.e;if(!id)return;BY[id].r[tab==="key"?"k":"w"]=tSan(e.target.innerHTML);dirty=1;tSaveLater("cta",O);});
+  qa("[data-f]").forEach(b=>b.onclick=()=>{S.f=b.dataset.f;save();qa("[data-f]").forEach(x=>x.setAttribute("aria-pressed",x===b));q("#m").className=mcls();prog();});
+  qa("[data-ord]").forEach(b=>b.onclick=()=>{S.ord=b.dataset.ord;save();qa("[data-ord]").forEach(x=>x.setAttribute("aria-pressed",x===b));draw();});
+  q("#fold").onclick=()=>{const o=!SEC.every(s=>open(s.id));SEC.forEach(s=>fold(s.id,o));save();prog();};
+  {const b=q("#sbt"),pt=()=>b.setAttribute("aria-pressed",S.o2._sub!==0);if(b){pt();b.onclick=()=>{S.o2._sub=S.o2._sub===0?1:0;save();pt();q("#m").className=mcls();};}}
+  q("#rs").onclick=async()=>{if(!await uiAsk("ล้างเครื่องหมายทั้งหมด? (โน้ตที่เขียนไว้ยังอยู่)"))return;S.c={};S.h={};save();draw();toast("ล้างเครื่องหมายแล้ว");};
+  qa("[data-mk]").forEach(b=>b.onclick=()=>{const v=+b.dataset.mk;set(at,st3(at)===v?0:v);});
+  qa("[data-st]").forEach(b=>b.onclick=()=>step(+b.dataset.st));
+  q("#shB").addEventListener("click",e=>{const b=e.target.closest("[data-sub]");if(b)setSub(b.dataset.p,b.dataset.sub);});
+  q("#shX").onclick=shut;q("#ov").onclick=e=>{if(e.target===q("#ov"))shut();};
+  draw();}
 function tCtaLabel(r){const t=String(r.c||"").replace(/<[^>]+>/g," ").replace(/\s+/g," ").trim();return t.length>70?t.slice(0,70)+"…":t||"(ช่องว่าง)";}
 function tCtaBind(O){const b=$("cpAdd");if(!b)return;
-  b.onclick=async()=>{const n=await uiInput("ชื่อหัตถการ (เช่น NG tube insertion)");if(!n||!n.trim())return;const p={id:tId(),name:n.trim(),ward,rows:[{id:tId(),c:"",k:"",w:""}]};O.procs.push(p);TV.ctaP=p.id;TV.tab.cta="full";tchPut("cta",O);go(ward+"/tch/cta/"+encodeURIComponent(p.id));};}
+  b.onclick=async()=>{const n=await uiInput("ชื่อหัตถการ (เช่น NG tube insertion)");if(!n||!n.trim())return;const p={id:tId(),name:n.trim(),ward,rows:[{id:tId(),c:"",k:"",w:""}]};O.procs.push(p);TV.ctaP=p.id;TV.tab.cta="full";TV.ed3=p.id;tchPut("cta",O);go(ward+"/tch/cta/"+encodeURIComponent(p.id));};}
 function tPracCta(cur,R){const box=tT();
   const nk=R.filter(r=>tKws(r.k).length).length;
   box.innerHTML=(`<div class="card"><h3>ฝึก ${esc(cur.name)}</h3><span class="rd">พิมพ์ตอบทุกช่อง (หรือสุ่ม 1 ช่อง) แล้วตรวจว่ามี keyword ครบเป๊ะ ๆ ตาม tab Keyword ไหม — ไม่ใช้ AI · มี keyword แล้ว ${nk}/${R.length} ช่อง</span>
@@ -515,9 +889,11 @@ function tCtaImport(O,cur){const ai=tAI(),dlg=document.createElement("div");dlg.
       if(w==="new"){const n=($("tcName").value||"").trim()||nm||"หัตถการใหม่";p={id:tId(),name:n,ward,rows:R,src:fs.map(f=>f.name).join(", ")};O.procs.push(p);}
       else{p=cur;if(w==="rep"){if(!await uiAsk(`แทนที่เนื้อหาทั้งหมดของ “${cur.name}”?`))return;p.rows=R;}else p.rows=p.rows.filter(r=>String(r.c||"").replace(/<[^>]+>/g,"").trim()||r.k||r.w).concat(R);p.src=fs.map(f=>f.name).join(", ");}
       if(res.pages.length){const old=w==="app"?((await tFileGet(p.id))||[]):[];await tFileSave(p.id,old.concat(res.pages));}
-      TV.ctaP=p.id;TV.tab.cta="full";TV.prac=null;tchPut("cta",O);close();go(ward+"/tch/cta/"+encodeURIComponent(p.id));toast("ใส่เนื้อหาแล้ว — ตรวจทานกับไฟล์ต้นฉบับได้ที่ “ดูไฟล์ต้นฉบับ”");};};}
+      TV.ctaP=p.id;TV.tab.cta="full";TV.ed3="";TV.prac=null;tchPut("cta",O);close();go(ward+"/tch/cta/"+encodeURIComponent(p.id));toast("ใส่เนื้อหาแล้ว — ตรวจทานกับไฟล์ต้นฉบับได้ที่ “ดูไฟล์ต้นฉบับ”");};};}
 /* original pages (this browser only) under the content table */
-async function tCtaOrig(pid){const box=$("tcOrig");if(!box)return;const P=await tFileGet(pid);if(!P||!P.length){box.hidden=true;return;}
+async function tCtaOrig(pid){const box=$("tcOrig");if(!box)return;const P=await tFileGet(pid);
+  if(!P||!P.length){const D=tCtaDefs().find(d=>d.id===pid),K=((D&&D.img)||[]).filter(k=>IMGS[k]);if(!K.length){box.hidden=true;return;}
+    box.hidden=false;box.innerHTML=`<details><summary>📄 ดูไฟล์ต้นฉบับ (${K.length} หน้า${D.src?" · "+esc(D.src):""})</summary><div class="tcpages">${K.map((k,i)=>imgHTML(k,"หน้า "+(i+1),true)).join("")}</div></details>`;return;}
   box.hidden=false;box.innerHTML=`<details><summary>📄 ดูไฟล์ต้นฉบับ (${P.length} หน้า · เก็บในเครื่องนี้)</summary><div class="tcpages">${P.map((b,i)=>`<img alt="หน้า ${i+1}" data-pi="${i}">`).join("")}</div><button class="link" id="tcODel" type="button">ลบไฟล์ต้นฉบับจากเครื่องนี้</button></details>`;
   box.querySelectorAll("img[data-pi]").forEach(im=>{im.src=URL.createObjectURL(P[+im.dataset.pi]);});
   $("tcODel").onclick=async()=>{if(!await uiAsk("ลบรูปไฟล์ต้นฉบับจากเครื่องนี้? (เนื้อหาในตารางยังอยู่)"))return;await tFileDel(pid);box.hidden=true;};}
