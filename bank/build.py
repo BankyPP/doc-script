@@ -56,6 +56,9 @@ def build(inst):
     css = open(os.path.join(HERE, 'poy.css'), encoding='utf-8').read(); js = open(os.path.join(HERE, 'poy.js'), encoding='utf-8').read()
     h = h.replace('</head>', '<style>\n' + css + '</style>\n<meta name="theme-color" content="#F3EFE5">\n</head>', 1)
     i = h.rindex('</body>'); h = h[:i] + '<script>\n' + js + '</script>\n' + h[i:]
+    # //decor (24 Dec 2026): festival trim — bank/decor.html replaces the block that comes with the engine's body.html; delete the file = no trim
+    h = re.sub(r'<!-- decor:begin.*?<!-- decor:end -->\n?', '', h, flags=re.S); dp = os.path.join(HERE, 'decor.html')
+    if os.path.exists(dp): i = h.rindex('</body>'); h = h[:i] + open(dp, encoding='utf-8').read() + h[i:]
     open(p, 'w', encoding='utf-8').write(h)
     print(inst, '→', p, len(h.encode()), 'bytes ·', buf.getvalue().strip().split(',', 1)[-1].strip())
 
