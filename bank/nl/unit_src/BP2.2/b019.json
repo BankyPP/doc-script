@@ -1,0 +1,449 @@
+[
+{
+"n": 181,
+"stem": "A 54-year-old man with type 2 diabetes is brought to the emergency department because of 2 days of nausea, vomiting, abdominal pain, and rapid breathing. Three days ago he underwent laparoscopic cholecystectomy and has eaten very little since. His medications are metformin and empagliflozin, both of which he continued; he does not drink alcohol. Blood pressure is 112/70 mmHg, pulse 112/min, and respiratory rate 30/min with deep breathing. Laboratory studies show plasma glucose 168 mg/dL, sodium 136 mEq/L, chloride 104 mEq/L, bicarbonate 8 mEq/L, BUN 18 mg/dL, creatinine 1.1 mg/dL, lactate 1.6 mmol/L, and serum β-hydroxybutyrate 5.8 mmol/L. Measured serum osmolality is 292 mOsm/kg. Arterial blood gas shows pH 7.18 and PaCO₂ 22 mmHg. What is the most likely diagnosis?",
+"opts": [
+"Starvation ketosis",
+"Alcoholic ketoacidosis",
+"Euglycemic diabetic ketoacidosis",
+"Metformin-associated lactic acidosis",
+"Methanol poisoning"
+],
+"ans": 2,
+"interp": "เบาหวานชนิดที่ 2 ใช้ <b>SGLT2 inhibitor (empagliflozin)</b> หลังผ่าตัดและกินได้น้อย · หายใจหอบลึก · <b>น้ำตาลแค่ 168 mg/dL</b> แต่ <b>β-OHB 5.8 mmol/L</b> pH 7.18 HCO₃⁻ 8 AG 24 · lactate และ osmolal gap ปกติ → <b>euglycemic DKA</b> จาก SGLT2i",
+"why": "SGLT2 inhibitor ขับกลูโคสทิ้งทางปัสสาวะ น้ำตาลในเลือดจึงไม่สูงมาก → ร่างกายหลั่ง insulin น้อยลงและ glucagon สูงขึ้น (อัตราส่วน insulin/glucagon ต่ำ) → <b>lipolysis และการสร้าง ketone ที่ตับเพิ่มขึ้น</b> ยายังเพิ่มการดูดกลับ ketone ที่ไต (สรีรวิทยา/เภสัช ปี 2–3) · ปัจจัยกระตุ้นที่พบบ่อย: <b>ผ่าตัด อดอาหาร/กินน้อย อาเจียน เจ็บป่วยเฉียบพลัน ลดขนาด insulin ดื่มสุรา</b> · ตรวจตัวเลขในโจทย์: AG = 136 − (104 + 8) = 24 (สูง) · Winter: PaCO₂ คาด = 1.5 × 8 + 8 = 20 ± 2 → 22 = ชดเชยทางหายใจเหมาะสม · osmolality คำนวณ = 2(136) + 168/18 + 18/2.8 ≈ 288 → gap ≈ 4 (ปกติ ตัด toxic alcohol) · lactate 1.6 (ตัด lactic acidosis) · มีเบาหวาน + ketone ≥ 3.0 + acidosis → DKA แม้น้ำตาลต่ำกว่า 250 · การรักษา: สารน้ำ + <b>insulin IV คู่กับ dextrose ตั้งแต่ต้น</b> (น้ำตาลไม่สูง แต่ต้องให้ insulin ต่อจน ketoacidosis หาย) ทดแทน K · <b>หยุด SGLT2i</b> และไม่เริ่มใหม่จนหายป่วยและกินได้ · ป้องกัน: หยุดยาก่อนผ่าตัดตามกำหนด (FDA: canagliflozin/dapagliflozin/empagliflozin ≥ 3 วัน ertugliflozin ≥ 4 วัน) · (ADA/EASD/JBDS/AACE/DTS consensus 2024: <b>วินิจฉัย DKA เมื่อน้ำตาล ≥ 200 mg/dL หรือมีประวัติเบาหวาน ร่วมกับ β-OHB ≥ 3.0 mmol/L และ pH &lt; 7.3 หรือ HCO₃⁻ &lt; 18 mmol/L</b>)",
+"wrong": {
+"A": "starvation ketosis เกิดจากอดอาหาร ketone มักขึ้นเล็กน้อยถึงปานกลาง HCO₃⁻ ไม่ต่ำกว่า 18 และ pH มักปกติ — ไม่ทำให้ HCO₃⁻ 8 แบบในโจทย์ (แต่การกินน้อยเป็นตัวกระตุ้น euglycemic DKA ในคนใช้ SGLT2i) · จะถูกถ้าผู้ป่วยอีกรายไม่มีเบาหวาน ไม่ได้ใช้ SGLT2i อดอาหารลดน้ำหนัก 3 วัน ketone ในปัสสาวะ 2+ β-OHB 1.4 mmol/L HCO₃⁻ 21 pH 7.37 — starvation ketosis",
+"B": "alcoholic ketoacidosis เกิดในคนดื่มสุราเรื้อรังหลังดื่มหนักแล้วหยุดดื่มเพราะอาเจียน/ปวดท้อง น้ำตาลปกติหรือต่ำ β-OHB สูง มักมี metabolic alkalosis จากอาเจียนร่วม · ในโจทย์ไม่ดื่มสุราและใช้ SGLT2i · จะถูกถ้าผู้ป่วยอีกรายไม่มีเบาหวาน ดื่มสุราหนักทุกวันมา 10 ปี หยุดดื่มเพราะปวดท้องอาเจียน 2 วัน น้ำตาล 74 mg/dL β-OHB 4.6 mmol/L lactate และ osmolal gap ปกติ — alcoholic ketoacidosis",
+"D": "metformin-associated lactic acidosis ต้องมี <b>lactate สูง (มักมากกว่า 5 mmol/L)</b> มักร่วมกับไตวายเฉียบพลันหรือช็อก · ในโจทย์ lactate 1.6 creatinine ปกติ และ ketone สูง · จะถูกถ้าผู้ป่วยอีกรายกิน metformin อาเจียนท้องเสียจนไตวาย creatinine 5.2 mg/dL lactate 14 mmol/L pH 6.95 β-OHB 0.4 mmol/L — metformin-associated lactic acidosis",
+"E": "พิษ methanol ให้ high AG acidosis พร้อม <b>osmolal gap สูง</b>ในช่วงแรก และตามัว/มองเห็นเหมือนหิมะหลังดื่ม 12–24 ชม. ketone ไม่สูง · ในโจทย์ osmolal gap ≈ 4 β-OHB สูง และไม่ดื่มสุรา · จะถูกถ้าผู้ป่วยอีกรายดื่มสุราเถื่อนกับเพื่อน 1 วันต่อมาตามัว หายใจหอบ HCO₃⁻ 6 AG 30 osmolal gap 38 ketone ต่ำ — methanol poisoning"
+},
+"trap": "น้ำตาลไม่สูงจึงตัด DKA ทิ้ง — <b>SGLT2i + ป่วย/ผ่าตัด/กินน้อย + high AG acidosis = ตรวจ ketone เสมอ</b> · เกณฑ์ 2024 ใช้ 'มีประวัติเบาหวาน' แทนน้ำตาลสูงได้",
+"summary": [
+"Euglycemic DKA: ketoacidosis ที่น้ำตาลต่ำกว่า 250 mg/dL — พบมากในผู้ใช้ SGLT2i (พบได้ในครรภ์ อดอาหาร ได้ insulin ก่อนมา)",
+"เกณฑ์ 2024: D = น้ำตาล ≥ 200 หรือมีประวัติเบาหวาน · K = β-OHB ≥ 3.0 (หรือ ketone ปัสสาวะ ≥ 2+) · A = pH &lt; 7.3 และ/หรือ HCO₃⁻ &lt; 18",
+"กลไก: insulin/glucagon ต่ำ → lipolysis + ketogenesis · SGLT2i เพิ่มการดูดกลับ ketone ที่ไต",
+"ตัวกระตุ้น: ผ่าตัด อดอาหาร อาเจียน ติดเชื้อ ลด insulin ดื่มสุรา",
+"รักษา: สารน้ำ + insulin IV คู่กับ dextrose ตั้งแต่ต้น + K · หยุด SGLT2i · ให้ insulin ต่อจน ketoacidosis หาย",
+"แยกโรค: lactate (MALA) · osmolal gap (toxic alcohol) · ประวัติสุรา (AKA) · HCO₃⁻ ≥ 18 และ ketone ไม่สูงมาก (starvation)"
+],
+"opinion": "เห็นด้วยกับคำตอบ C ความมั่นใจสูง — ใช้ SGLT2i หลังผ่าตัด กินน้อย ketone 5.8 mmol/L pH 7.18 น้ำตาล 168 lactate และ osmolal gap ปกติ ครบเกณฑ์ DKA 2024 · ถ้า lactate สูงมากร่วมกับไตวาย จะเปลี่ยนเป็น MALA",
+"mnemonic": "<b>'SGLT2i + Sick + Starved = Sweet-less DKA → Sugar + insulin + Stop the drug'</b>",
+"guide": "Umpierrez GE, Davis GM, ElSayed NA, et al. Hyperglycemic crises in adults with diabetes: a consensus report — ADA/EASD/JBDS/AACE/DTS (Diabetes Care 2024;47:1257–1275); US FDA Drug Safety Communication: revised labels recommend stopping SGLT2 inhibitors before scheduled surgery (March 2020)",
+"variants": [
+"หญิงตั้งครรภ์ 32 สัปดาห์ เบาหวานชนิดที่ 1 อาเจียน 1 วัน น้ำตาล 190 mg/dL pH 7.15 β-OHB 4.8 → DKA ในครรภ์ (euglycemic ได้บ่อย): รักษาแบบ DKA ให้ dextrose ร่วม และติดตามทารก",
+"ผู้ป่วยเบาหวานชนิดที่ 1 ที่แพทย์เพิ่มยา SGLT2i แล้วลดขนาด insulin ลงมาก 1 สัปดาห์ต่อมาคลื่นไส้ หายใจหอบ น้ำตาล 190 mg/dL → ตรวจ β-OHB และ blood gas ทันที (เสี่ยง euglycemic DKA สูงสุดในกลุ่มนี้)",
+"ผู้ป่วย DKA หายแล้ว (β-OHB &lt; 0.6 pH ≥ 7.3) กินได้ → ฉีด basal insulin ใต้ผิวหนังก่อนหยุด insulin หยด 1–2 ชม. ไม่ใช่หยุดหยดทันที"
+],
+"src": "Unit 2.2 Emergency · Euglycemic DKA (SGLT2 inhibitor) · Diagnosis · ปี 4–5 (Med / Endocrine) + สรีรวิทยา/เภสัช ปี 2–3",
+"tags": [
+"2.2 Emergency",
+"2.3.4 Endocrine, nutrition & metabolic",
+"2 Organ-system disorders",
+"2.3 Diseases by system"
+]
+},
+{
+"n": 182,
+"stem": "A 74-year-old woman slips on a wet bathroom floor and strikes the back of her head on the tiled wall. She arrives at the emergency department 2 hours later. She did not lose consciousness, has no amnesia, has not vomited, and reports only a mild occipital headache. She takes apixaban for atrial fibrillation; her last dose was this morning. Blood pressure is 146/84 mmHg, and pulse is 78/min and irregular. Glasgow Coma Scale score is 15. There is a small occipital scalp hematoma without a palpable skull defect, and there are no signs of basal skull fracture. Neurologic examination is normal, and she has no neck pain or midline cervical tenderness. Which of the following is the most appropriate next step?",
+"opts": [
+"Noncontrast CT scan of the head",
+"Plain radiographs of the skull",
+"Discharge home with written head-injury advice",
+"Measure the INR before deciding on imaging",
+"MRI of the brain within 24 hours"
+],
+"ans": 0,
+"interp": "อายุ 74 ปี <b>ใช้ apixaban</b> ล้มศีรษะกระแทก GCS 15 ไม่หมดสติ ไม่มีความจำเสื่อม ไม่อาเจียน ไม่มี neuro deficit → ข้อบ่งชี้ CT ที่เหลือคือ<b>ยาต้านการแข็งตัวของเลือด</b> → ถามการตรวจขั้นต่อไป",
+"why": "ยาต้านการแข็งตัวเพิ่มโอกาสเลือดออกในกะโหลก (ICH) หลัง head injury เล็กน้อยแม้ GCS 15 และไม่มีอาการ เพราะเลือดจาก bridging vein ไม่หยุดเอง (ผู้สูงอายุสมองฝ่อ หลอดเลือดถูกยืด) และ<b>อาการอาจปรากฏช้า</b> · NICE NG232 (2023) ขยายกลุ่มจาก warfarin ไปถึง<b>ยาต้านการแข็งตัวทุกชนิด (vitamin K antagonist, DOAC, heparin, LMWH) และยาต้านเกล็ดเลือดที่ไม่ใช่ aspirin เดี่ยว</b> · CT ศีรษะไม่ฉีดสีเป็นการตรวจมาตรฐาน หาเลือดออกได้เร็ว · ถ้าพบเลือดออก → หยุดยาและให้ยาต้านฤทธิ์ (apixaban/rivaroxaban → 4F-PCC เมื่อไม่มี andexanet alfa ซึ่งถูกถอนจากตลาดสหรัฐฯ ธ.ค. 2025 · dabigatran → idarucizumab · warfarin → vitamin K + 4F-PCC) · ถ้า CT ปกติและอาการคงที่ ให้คำแนะนำ head injury และมีผู้ดูแลเฝ้าอาการ (delayed ICH พบน้อย) · Canadian CT Head Rule ใช้ไม่ได้ในผู้ใช้ยาต้านการแข็งตัว (เป็นเกณฑ์คัดออกของการศึกษา) · (NICE NG232 2023: <b>ผู้บาดเจ็บศีรษะที่ไม่มีข้อบ่งชี้อื่นแต่ใช้ยาต้านการแข็งตัว ให้พิจารณาทำ CT ศีรษะภายใน 8 ชั่วโมงหลังบาดเจ็บ</b>)",
+"wrong": {
+"B": "ภาพรังสีกะโหลกเห็นแค่รอยร้าวของกระดูก ไม่เห็นเลือดในกะโหลก — ผลปกติไม่ได้ตัด ICH ส่วน CT เห็นทั้งกระดูกและเนื้อสมอง · ไม่มีสถานการณ์ใดที่ใช้ภาพรังสีกะโหลกแทน CT เพื่อประเมินเลือดออกในสมองหลังบาดเจ็บศีรษะในผู้ใหญ่ เพราะภาพรังสีไม่เห็นเนื้อสมองและเลือด",
+"C": "การให้กลับบ้านพร้อมคำแนะนำเหมาะกับ head injury เล็กน้อยที่ไม่มีข้อบ่งชี้ CT เลย · ในโจทย์ใช้ apixaban · จะถูกถ้าผู้ป่วยอีกรายอายุ 35 ปี ไม่ได้ใช้ยาต้านการแข็งตัวหรือยาต้านเกล็ดเลือด ศีรษะกระแทกประตู ไม่หมดสติ ไม่มีความจำเสื่อม ไม่อาเจียน GCS 15 ตรวจระบบประสาทปกติ และมีญาติอยู่ด้วยที่บ้าน — ให้กลับบ้านพร้อมคำแนะนำเป็นลายลักษณ์อักษร",
+"D": "INR สะท้อนฤทธิ์ warfarin ไม่บอกระดับ apixaban และข้อบ่งชี้ CT ไม่ขึ้นกับค่าเลือด การรอผลทำให้ CT ช้า · ไม่มีสถานการณ์ใดที่ต้องรอ INR ก่อนตัดสินใจทำ CT ในผู้บาดเจ็บศีรษะที่ใช้ยาต้านการแข็งตัว เพราะการใช้ยาเองเป็นข้อบ่งชี้ (INR ใช้วางแผนให้ยาต้านฤทธิ์ warfarin หลังพบเลือดออก)",
+"E": "MRI ไวต่อ diffuse axonal injury และรอยช้ำเล็ก ๆ แต่ใช้เวลานาน ไม่เหมาะเป็นการตรวจแรกในห้องฉุกเฉิน · จะถูกถ้าผู้ป่วยอีกรายบาดเจ็บศีรษะรุนแรงจากรถชนเมื่อ 3 วันก่อน CT ปกติตั้งแต่แรกแต่ยังซึม GCS 9 โดยไม่มีสาเหตุอื่นอธิบาย — MRI สมองเพื่อหา diffuse axonal injury"
+},
+"trap": "GCS 15 ไม่หมดสติ ไม่อาเจียน ดูเหมือนกลับบ้านได้ — <b>ยาต้านการแข็งตัว (รวม DOAC) เองเป็นข้อบ่งชี้ CT ศีรษะ</b> และ Canadian CT Head ใช้ไม่ได้ในกลุ่มนี้",
+"summary": [
+"NICE NG232 (2023): ใช้ยาต้านการแข็งตัวทุกชนิด (VKA, DOAC, heparin, LMWH) หรือยาต้านเกล็ดเลือดที่ไม่ใช่ aspirin เดี่ยว → พิจารณา CT ภายใน 8 ชม. แม้ไม่มีข้อบ่งชี้อื่น",
+"ข้อบ่งชี้ CT ภายใน 1 ชม. (ผู้ใหญ่): GCS &lt; 13 ตอนแรก หรือ &lt; 15 ที่ 2 ชม. · สงสัยกะโหลกแตกเปิด/ยุบ หรือฐานกะโหลกแตก · ชักหลังบาดเจ็บ · neuro deficit · อาเจียนมากกว่า 1 ครั้ง",
+"Canadian CT Head ใช้เฉพาะ minor head injury ที่หมดสติ/ความจำเสื่อม/สับสน และไม่ใช้ในผู้ใช้ยาต้านการแข็งตัว",
+"ยาต้านฤทธิ์เมื่อพบเลือดออก: warfarin → vitamin K + 4F-PCC · Xa inhibitor → 4F-PCC (andexanet ถอนจากตลาดสหรัฐฯ ธ.ค. 2025) · dabigatran → idarucizumab",
+"INR ใช้ประเมิน warfarin เท่านั้น ไม่สะท้อนฤทธิ์ DOAC",
+"CT ปกติ อาการคงที่ → กลับบ้านพร้อมคำแนะนำและผู้เฝ้าดู · กลับมาทันทีถ้าปวดหัวมากขึ้น อาเจียน ซึม"
+],
+"opinion": "เห็นด้วยกับคำตอบ A ความมั่นใจสูง — การใช้ DOAC เป็นข้อบ่งชี้ CT ตาม NICE 2023 แม้ถ้อยคำเป็น 'พิจารณา' · ถ้าใช้ aspirin เดี่ยวและไม่มีข้อบ่งชี้อื่น จะเปลี่ยนเป็นให้กลับบ้านพร้อมคำแนะนำได้",
+"mnemonic": "<b>'Thin blood + Thump on the head = Think CT'</b>",
+"guide": "National Institute for Health and Care Excellence. Head injury: assessment and early management (NICE guideline NG232, May 2023, updated October 2023); Stiell IG, et al. The Canadian CT Head Rule for patients with minor head injury (Lancet 2001;357:1391–1396)",
+"variants": [
+"ผู้ป่วยใช้ warfarin INR 3.1 ล้มศีรษะกระแทก CT พบ subdural hematoma 6 mm → vitamin K 10 mg IV + 4F-PCC ทันที ไม่รอ INR ซ้ำ",
+"ผู้ป่วยใช้ apixaban ล้มกระแทกศีรษะ หมดสติชั่วครู่ และอาเจียน 2 ครั้ง → CT ศีรษะภายใน 1 ชม. (มีข้อบ่งชี้ CT ด่วนอยู่แล้ว)",
+"ผู้สูงอายุ 80 ปีใช้ rivaroxaban ล้มเมื่อ 2 สัปดาห์ก่อน ตอนนี้สับสนและปวดหัวมากขึ้น → นึกถึง chronic subdural hematoma: CT ศีรษะ"
+],
+"src": "Unit 2.2 Emergency · Head injury on anticoagulant · Lab/Investigation · ปี 4–5 (Sx / Neuro / EM)",
+"tags": [
+"2.2 Emergency",
+"2.3.18 Injury & poisoning",
+"2.3.6 Nervous system",
+"2 Organ-system disorders",
+"2.3 Diseases by system"
+]
+},
+{
+"n": 183,
+"stem": "A 31-year-old woman, gravida 3, para 3, delivers a 3,400-g infant vaginally after an uncomplicated labor. Oxytocin 10 IU was given intramuscularly with delivery of the anterior shoulder, and controlled cord traction has been attempted twice. Forty minutes after the birth, the placenta has not been delivered and shows no sign of separation. Estimated blood loss is now 750 mL and continuing. Blood pressure is 104/66 mmHg, and pulse is 108/min. The uterine fundus is at the level of the umbilicus, and the cord is intact. An oxytocin infusion has been started, intravenous tranexamic acid has been given, and blood has been sent for cross-match. Which of the following is the most appropriate next step?",
+"opts": [
+"Give intramuscular ergometrine",
+"Observe for another 60 minutes",
+"Give sublingual misoprostol 800 µg",
+"Perform an emergency hysterectomy",
+"Perform manual removal of the placenta"
+],
+"ans": 4,
+"interp": "active management แล้ว รก<b>ไม่คลอดเกิน 30 นาที</b> (40 นาที) = <b>retained placenta</b> ร่วมกับ<b>เลือดออก 750 mL และยังออกต่อ</b> ชีพจรเร็ว → เริ่ม PPH bundle แล้ว ถามขั้นต่อไป → <b>ล้วงรก (manual removal) ภายใต้ยาระงับความรู้สึก</b>",
+"why": "รกที่ค้างอาจเป็นแบบ <b>ติดแน่น (adherent)</b> เพราะกล้ามเนื้อมดลูกบริเวณที่รกเกาะหดตัวไม่ดี · <b>ติดค้าง (trapped)</b> ลอกแล้วแต่ปากมดลูกหดปิด · หรือ <b>รกเกาะลึก (placenta accreta spectrum)</b> · รกที่ลอกบางส่วนขวางไม่ให้มดลูกหดรัดหลอดเลือดที่ placental bed เลือดจึงออกต่อเนื่อง (สรีรวิทยา ปี 1–2: กล้ามเนื้อมดลูกทำหน้าที่เป็น 'living ligature') · นิยาม: รกไม่คลอดใน <b>30 นาทีหลัง active management</b> หรือ 60 นาทีหลัง physiological management · เมื่อมี PPH ให้ใช้ bundle เดียวกับ PPH ทุกสาเหตุ (oxytocin หยด TXA IV สารน้ำ ตรวจหาสาเหตุ ตามทีม) แต่สาเหตุยังอยู่ → ต้อง<b>เอารกออก</b>: ล้วงรกในห้องผ่าตัดภายใต้ regional หรือ general anesthesia ให้ <b>antibiotic ป้องกัน</b> (เช่น ampicillin หรือ cephalosporin รุ่นที่ 1) ตามด้วย oxytocin และตรวจรกให้ครบ · ถ้าล้วงแล้วไม่มีระนาบแยก ให้นึกถึง accreta หยุดดึง และเตรียม hysterectomy · <b>ergometrine และ prostaglandin E ให้เลี่ยง</b>ขณะรกยังค้าง เพราะทำให้มดลูกหดเกร็งและปากมดลูกปิด · (WHO consolidated PPH guideline 2025: <b>ให้ยากระตุ้นการหดตัวของมดลูกในรกค้างหลังคลอดทางช่องคลอดเฉพาะเมื่อมี PPH และแนะนำ antibiotic ป้องกันเป็นประจำเมื่อล้วงรก</b>)",
+"wrong": {
+"A": "ergometrine ทำให้มดลูกหดเกร็งต่อเนื่อง (tetanic) และปากมดลูกปิด รกจึงออกยากขึ้น WHO ไม่แนะนำในรกค้าง และห้ามในความดันสูง/โรคหัวใจ · จะถูกถ้าผู้ป่วยอีกรายรกคลอดครบแล้ว มดลูกนุ่มปวกเปียก เลือดออก 900 mL แม้ได้ oxytocin หยดและนวดมดลูก ความดัน 112/70 ไม่มี preeclampsia หรือโรคหัวใจ — ergometrine IM",
+"B": "การรอต่อทำได้เฉพาะเมื่อไม่มีเลือดออกและสัญญาณชีพปกติ · ในโจทย์เสียเลือด 750 mL และยังออก ชีพจร 108 · จะถูกถ้าผู้ป่วยอีกรายเลือก physiological third stage (ไม่ได้ oxytocin) เพิ่งคลอดได้ไม่กี่นาที ไม่มีเลือดออก สัญญาณชีพปกติ — รอได้ราว 60 นาทีก่อนจะเรียกว่ารกค้าง",
+"C": "misoprostol ไม่ช่วยให้รกที่ค้างคลอดออกมา และในโจทย์ได้ oxytocin หยดอยู่แล้ว · จะถูกถ้าผู้ป่วยอีกรายคลอดที่สถานพยาบาลที่ไม่มี oxytocin รกคลอดครบแล้ว มดลูกหดตัวไม่ดี เลือดออก 600 mL — misoprostol 800 µg อมใต้ลิ้น",
+"D": "ตัดมดลูกเป็นทางสุดท้ายเมื่อหยุดเลือดวิธีอื่นไม่ได้หรือรกเกาะลึกแล้วเลือดออกรุนแรง · ในโจทย์ยังไม่ได้ลองล้วงรก · จะถูกถ้าผู้ป่วยอีกรายเคยผ่าคลอด 3 ครั้ง ล้วงรกในห้องผ่าตัดแล้วไม่พบระนาบแยก รกติดแน่นทั้งแผ่น เสียเลือด 3,000 mL ความดันตกแม้ให้เลือดตาม massive transfusion protocol — hysterectomy"
+},
+"trap": "ให้ยากระตุ้นมดลูกซ้ำแล้วรอ — <b>รกค้าง + เลือดออก = ต้องเอารกออก (ล้วงรก) เพราะสาเหตุยังอยู่</b> และ<b>เลี่ยง ergometrine</b> ขณะรกยังค้าง",
+"summary": [
+"รกค้าง: ไม่คลอดใน 30 นาที (active management) / 60 นาที (physiological)",
+"กลไก: adherent · trapped (ปากมดลูกปิด) · placenta accreta spectrum",
+"มี PPH → bundle เหมือน PPH ทุกสาเหตุ + ล้วงรกในห้องผ่าตัดภายใต้ยาระงับความรู้สึก",
+"ล้วงรก: antibiotic ป้องกัน (ampicillin/cefazolin) · oxytocin หลังล้วง · ตรวจรกให้ครบ",
+"ไม่มี PPH: ไม่ให้ยากระตุ้นมดลูกเป็นประจำ (WHO 2025) · เลี่ยง ergometrine/prostaglandin E ขณะรกค้าง",
+"ล้วงแล้วไม่มีระนาบแยก → นึกถึง accreta: หยุดดึง เตรียมเลือดและ hysterectomy"
+],
+"opinion": "เห็นด้วยกับคำตอบ E ความมั่นใจสูง — รกค้างเกิน 30 นาทีหลัง active management และมี PPH ต่อเนื่อง ตาม WHO 2025 ต้องเอารกออกร่วมกับ bundle · ถ้าไม่มีเลือดออกและสัญญาณชีพปกติ ยังไม่เร่งด่วนแต่ควรเตรียมล้วงรกในห้องผ่าตัด",
+"mnemonic": "<b>'Placenta stuck + Bleeding = Put a hand in — No Ergo'</b>",
+"guide": "World Health Organization (with FIGO and ICM). Consolidated guidelines for the prevention, diagnosis and treatment of postpartum haemorrhage (2025); WHO recommendations for the prevention and treatment of postpartum haemorrhage (2012) — retained placenta",
+"variants": [
+"หลังล้วงรกครบแล้วมดลูกยังนุ่ม เลือดออกต่อ → นวดมดลูก + oxytocin และทบทวน 4T (tone, trauma, tissue, thrombin)",
+"หลังคลอด 10 วัน มีไข้ น้ำคาวปลาเหม็น เลือดออกมาก อัลตราซาวด์พบเนื้อเยื่อค้างในโพรงมดลูก → secondary PPH: antibiotic + เอาเนื้อรกที่ค้างออก (uterine evacuation)",
+"ล้วงรกออกแล้ว ตรวจรกพบ cotyledon หายไปหนึ่งส่วน → สำรวจโพรงมดลูกซ้ำเพื่อเอาส่วนที่ค้างออก"
+],
+"src": "Unit 2.2 Emergency · Retained placenta with PPH · Treatment · ปี 4–5 (OB-GYN) + สรีรวิทยา ปี 1–2",
+"tags": [
+"2.2 Emergency",
+"2.3.15 Pregnancy, childbirth & puerperium",
+"2 Organ-system disorders",
+"2.3 Diseases by system"
+]
+},
+{
+"n": 184,
+"stem": "A 6-year-old boy weighing 20 kg collapses suddenly during a school sports day. A teacher starts CPR, and paramedics bring him to the emergency department. On arrival, the monitor shows ventricular fibrillation, and a first shock of 40 J is delivered with a manual biphasic defibrillator, followed immediately by 2 minutes of high-quality chest compressions with bag-mask ventilation at 15:2. An intraosseous needle is placed in the left tibia. At the next rhythm check, ventricular fibrillation persists. What energy should be used for the next shock?",
+"opts": [
+"Shock at 20 J",
+"Shock at 80 J",
+"Shock at 40 J",
+"Shock at 10 J",
+"Shock at 360 J"
+],
+"ans": 1,
+"interp": "เด็ก 20 kg <b>VF ยังอยู่หลังช็อกครั้งแรก</b> 40 J (= 2 J/kg) → ถามพลังงานช็อก<b>ครั้งที่ 2</b> = <b>4 J/kg = 80 J</b>",
+"why": "หัวใจหยุดเต้นในเด็กส่วนใหญ่มาจากหายใจล้มเหลวหรือช็อกจนเป็น bradycardia → asystole/PEA · VF พบน้อยกว่า แต่เมื่อเจอ shockable rhythm การช็อกเร็วสำคัญที่สุด · กระแสไฟต้องผ่านกล้ามเนื้อหัวใจมากพอให้เซลล์ส่วนใหญ่ depolarize พร้อมกัน (critical mass) จึงหยุดวงจร re-entry ได้ (สรีรวิทยา ปี 1) · ขนาดคิดตามน้ำหนัก · <b>ERC 2025 ใช้ 4 J/kg ตั้งแต่ครั้งแรกและทุกครั้ง</b> (ไม่เกินขนาดผู้ใหญ่) ถ้า VF ดื้อตั้งแต่ครั้งที่ 5 เพิ่มทีละขั้นได้ถึง 8 J/kg (สูงสุด 360 J) · ILCOR 2025 ให้ครั้งแรก 2–4 J/kg · ไม่ว่าทีมใช้แนวทางใด <b>ครั้งที่ 2 = 4 J/kg</b> → 20 kg × 4 = 80 J · หลังช็อกเริ่มกดหน้าอกทันที 2 นาทีโดยไม่คลำชีพจร · adrenaline 0.01 mg/kg IO ทุก 3–5 นาที (AHA เริ่มหลังช็อกครั้งที่ 2 · ERC หลังครั้งที่ 3) · amiodarone 5 mg/kg หรือ lidocaine 1 mg/kg เมื่อ VF ดื้อ · มองหาสาเหตุ เช่น long QT, cardiomyopathy, commotio cordis · (AHA/AAP 2025 PALS algorithm: <b>ช็อกครั้งแรก 2 J/kg ครั้งที่สอง 4 J/kg ครั้งต่อไป ≥ 4 J/kg สูงสุด 10 J/kg หรือขนาดผู้ใหญ่</b>)",
+"wrong": {
+"A": "20 J = 1 J/kg ต่ำกว่าขนาดที่ทุกแนวทางแนะนำสำหรับเด็ก 20 kg · จะถูกถ้าผู้ป่วยอีกรายเป็นทารก 10 kg ที่เป็น VF และกำลังจะได้ช็อกครั้งแรกโดยทีมใช้แนวทาง AHA (2 J/kg) — 20 J",
+"C": "40 J = 2 J/kg คือขนาด<b>ครั้งแรก</b>ของ AHA · VF ยังอยู่หลังช็อกแรกต้องเพิ่มเป็น 4 J/kg · จะถูกถ้าผู้ป่วยอีกรายเป็นเด็ก 20 kg VF ที่ยังไม่เคยได้ช็อก และทีมใช้ AHA PALS — 40 J",
+"D": "10 J = 0.5 J/kg คือขนาดเริ่มต้นของ <b>synchronized cardioversion</b> ใน tachyarrhythmia ที่ยังมีชีพจร ไม่ใช่ defibrillation · จะถูกถ้าผู้ป่วยอีกรายเป็นเด็ก 20 kg SVT อัตรา 260 ครั้ง/นาที มีชีพจรแต่ perfusion แย่และซึม ยังไม่มีเส้นเลือดให้ adenosine — synchronized cardioversion 10 J",
+"E": "360 J = 18 J/kg เกินขนาดสูงสุดในเด็ก (10 J/kg ตาม AHA, 8 J/kg ตาม ERC) เป็นขนาดของเครื่อง monophasic ในผู้ใหญ่ · จะถูกถ้าผู้ป่วยอีกรายเป็นผู้ใหญ่ VF ที่ใช้เครื่อง monophasic — 360 J"
+},
+"trap": "ใช้ 2 J/kg ซ้ำเหมือนครั้งแรก หรือคิดเป็นขนาดผู้ใหญ่ — <b>ครั้งที่ 2 = 4 J/kg ทั้ง AHA และ ERC</b> (ERC ใช้ 4 J/kg ตั้งแต่ครั้งแรก) · 0.5–1 J/kg เป็นของ synchronized cardioversion",
+"summary": [
+"AHA 2025: 2 → 4 → ≥ 4 J/kg (สูงสุด 10 J/kg หรือขนาดผู้ใหญ่)",
+"ERC 2025: 4 J/kg ทุกครั้ง · VF ดื้อตั้งแต่ครั้งที่ 5 เพิ่มได้ถึง 8 J/kg (สูงสุด 360 J)",
+"Synchronized cardioversion (มีชีพจร): 0.5–1 J/kg แล้วเพิ่มเป็น 2 J/kg",
+"ช็อกแล้วกดหน้าอกต่อทันที 2 นาทีไม่คลำชีพจร · CPR 15:2 (สองคน ก่อนวัยรุ่น)",
+"adrenaline 0.01 mg/kg IV/IO (สูงสุด 1 mg) ทุก 3–5 นาที · amiodarone 5 mg/kg หรือ lidocaine 1 mg/kg เมื่อ VF ดื้อ",
+"VF ในเด็ก: นึกถึง long QT, cardiomyopathy, commotio cordis, ยา/สารพิษ, hyperkalemia"
+],
+"opinion": "เห็นด้วยกับคำตอบ B ความมั่นใจสูง — AHA 2025 ให้ครั้งที่ 2 เป็น 4 J/kg และ ERC 2025 ใช้ 4 J/kg ทุกครั้ง จึงได้ 80 J ไม่ว่าใช้แนวทางใด · ถ้าทีมใช้ ERC ตั้งแต่แรก ช็อกครั้งแรกจะเป็น 80 J",
+"mnemonic": "<b>'2 then 4, never more than 10 (AHA) — Europe goes 4 from the start'</b>",
+"guide": "Pediatric Advanced Life Support: 2025 American Heart Association and American Academy of Pediatrics Guidelines for Cardiopulmonary Resuscitation and Emergency Cardiovascular Care (Circulation 2025;152(16 suppl 2)); Djakow J, et al. European Resuscitation Council Guidelines 2025 Paediatric Life Support (Resuscitation 2025;215 Suppl 1:110767)",
+"variants": [
+"เด็ก 15 kg asystole ระหว่าง CPR → adrenaline 0.15 mg IO ทันทีที่ได้เส้น ทุก 3–5 นาที ไม่ช็อก",
+"เด็ก 30 kg VF ดื้อหลังช็อก 3 ครั้ง → amiodarone 150 mg (5 mg/kg) IO หรือ lidocaine 30 mg",
+"เด็กอายุ 4 ปีหมดสติในที่สาธารณะ มีแค่ AED ที่ไม่มี pediatric attenuator → ใช้ AED ขนาดผู้ใหญ่ได้เลย ดีกว่าไม่ช็อก"
+],
+"src": "Unit 2.2 Emergency · Pediatric VF defibrillation dose · Treatment · ปี 4–5 (Ped / EM) + สรีรวิทยา ปี 1",
+"tags": [
+"2.2 Emergency",
+"2.3.9 Circulatory",
+"2 Organ-system disorders",
+"2.3 Diseases by system"
+]
+},
+{
+"n": 185,
+"stem": "A 28-year-old man is brought to the emergency department 40 minutes after a motorcycle collision. The primary survey is unremarkable, and he is hemodynamically stable. There is a 3-cm laceration over the anteromedial left shin with bone visible at its base; there is no gross contamination or extensive soft-tissue loss. The foot is warm, with palpable pulses and intact sensation. Radiographs show a displaced transverse fracture of the tibial shaft. He completed a primary tetanus series in childhood and received a booster 3 years ago. He has no drug allergies. The wound has been photographed and covered with a saline-moistened dressing, and the leg has been splinted. Which of the following is the most appropriate next step?",
+"opts": [
+"Close the wound primarily in the emergency department",
+"Withhold antibiotics until tissue cultures are obtained",
+"Start oral cephalexin and arrange outpatient follow-up",
+"Give intravenous cefazolin now",
+"Give tetanus immune globulin and a toxoid booster"
+],
+"ans": 3,
+"interp": "tibia หัก<b>แบบเปิด</b> แผล 3 cm ไม่ปนเปื้อนมาก = Gustilo–Anderson type II · ชีพจรปลายเท้าดี · วัคซีนบาดทะยักกระตุ้นเมื่อ 3 ปีก่อน → ถามขั้นต่อไป → <b>ยาปฏิชีวนะทางหลอดเลือดดำ (cefazolin) ทันที</b> ภายใน 1 ชม. หลังบาดเจ็บ",
+"why": "แผลที่เปิดถึงกระดูกทำให้เชื้อจากผิวหนังและสิ่งแวดล้อมเข้าถึงก้อนเลือดและเนื้อเยื่อตาย ซึ่งเป็นแหล่งเพาะเชื้อ — <b>fracture-related infection</b> เพิ่มขึ้นตามเวลาที่ได้ยาช้า (โดยเฉพาะ type III) · Gustilo–Anderson: I แผลสั้นกว่า 1 cm สะอาด · II 1–10 cm เนื้อเยื่อเสียหายปานกลาง · III ยาวกว่า 10 cm หรือพลังงานสูง/ปนเปื้อนมาก (IIIA ปิดได้ · IIIB ต้องย้ายเนื้อเยื่อปิด · IIIC ต้องซ่อมหลอดเลือด) · ยา: <b>ครอบคลุมแกรมบวกด้วย cefazolin 2 g IV</b> (3 g ถ้าน้ำหนัก ≥ 120 kg) ใน type I–II · type III เพิ่มยาครอบคลุมแกรมลบ (เช่น ceftriaxone หรือ gentamicin) · ปนดิน/ฟาร์ม พิจารณาเพิ่ม penicillin สำหรับ clostridia · หยุดยา 24 ชม. หลังปิดแผล (type III ไม่เกิน 72 ชม.) · ร่วมกับถ่ายรูปแผล ปิดด้วยผ้าชุบน้ำเกลือ ดามกระดูก ตรวจสถานะ tetanus · ล้างและตัดเนื้อตาย (debridement) ในห้องผ่าตัด: ทันทีถ้าปนเปื้อนมาก ภายใน 12 ชม. ถ้าพลังงานสูง และภายใน 24 ชม. สำหรับกรณีอื่น · ไม่ต้องเพาะเชื้อจากแผลก่อน debridement เพราะไม่ทำนายการติดเชื้อ · (BOAST Open fractures 2017: <b>ให้ยาปฏิชีวนะทางหลอดเลือดดำโดยเร็วที่สุด และควรภายใน 1 ชั่วโมงหลังบาดเจ็บ</b>)",
+"wrong": {
+"A": "การเย็บปิดแผลทันทีในห้องฉุกเฉินขังเชื้อและเนื้อตายไว้ใน open fracture ซึ่งต้อง debridement ในห้องผ่าตัดก่อน · จะถูกถ้าผู้ป่วยอีกรายมีแผลฉีกขาดสะอาดยาว 3 cm ที่หน้าแข้งจากของมีคมเมื่อ 2 ชม.ก่อน ภาพรังสีไม่มีกระดูกหัก ไม่มีสิ่งแปลกปลอม และได้วัคซีนบาดทะยักครบ — ล้างแผลแล้วเย็บปิดในห้องฉุกเฉิน",
+"B": "การเพาะเชื้อจากแผลก่อน debridement ไม่ทำนายเชื้อที่ทำให้ติดเชื้อภายหลัง และการรอทำให้ได้ยาช้า · จะถูกถ้าผู้ป่วยอีกรายมี fracture-related infection เรื้อรังหลังใส่โลหะดาม tibia 6 เดือน มีหนองซึมจาก sinus tract สัญญาณชีพปกติ ไม่มี sepsis และนัดผ่าตัด debridement พรุ่งนี้ — งดยาปฏิชีวนะจนเก็บชิ้นเนื้อลึกหลายชิ้นในห้องผ่าตัด",
+"C": "ยากินและนัดผู้ป่วยนอกไม่พอสำหรับ open fracture ของกระดูกยาว ซึ่งต้องได้ยาฉีดและ debridement ในห้องผ่าตัด · ไม่มีสถานการณ์ใดที่ open fracture ของ tibia จัดการเป็นผู้ป่วยนอกด้วยยากินอย่างเดียว เพราะระดับยาในเนื้อเยื่อไม่พอและแผลต้องได้ debridement",
+"E": "TIG + toxoid ใช้กับแผลเสี่ยงบาดทะยักในคนที่ได้วัคซีนไม่ครบ 3 เข็มหรือไม่ทราบประวัติ · ในโจทย์ได้ครบและกระตุ้นเมื่อ 3 ปีก่อน (ไม่ถึง 5 ปี) จึงไม่ต้องให้ · จะถูกถ้าผู้ป่วยอีกรายมี open fracture ปนดินจากนาข้าว ไม่เคยได้วัคซีนบาดทะยัก และได้ cefazolin กับ gentamicin ทางหลอดเลือดดำแล้วตั้งแต่บนรถพยาบาล — TIG 250 IU IM ร่วมกับ toxoid คนละตำแหน่ง"
+},
+"trap": "มัวรอห้องผ่าตัด รอเพาะเชื้อ หรือเลือกเย็บปิด — <b>open fracture = ยาปฏิชีวนะ IV ทันที (ภายใน 1 ชม.) + ดามกระดูก ปิดแผลด้วยผ้าชุบน้ำเกลือ + debridement ในห้องผ่าตัด</b> · tetanus ตามประวัติวัคซีน",
+"summary": [
+"Gustilo–Anderson: I &lt; 1 cm · II 1–10 cm · III ยาวกว่า 10 cm/พลังงานสูง/ปนเปื้อนมาก (IIIA ปิดได้ · IIIB ต้อง flap · IIIC ต้องซ่อมหลอดเลือด)",
+"ยา: cefazolin 2 g IV ทุกชนิด · type III เพิ่มแกรมลบ · ปนดินเพิ่ม penicillin · ให้เร็วที่สุด ภายใน 1 ชม.",
+"ระยะเวลายา: 24 ชม. หลังปิดแผล (type III ไม่เกิน 72 ชม.)",
+"ED: ห้ามเลือด ถ่ายรูปแผล ปิดผ้าชุบน้ำเกลือ ดาม ตรวจชีพจรปลาย · ไม่เย็บปิดในห้องฉุกเฉิน",
+"Debridement: ทันที (ปนเปื้อนมาก/หลอดเลือดเสีย) · 12 ชม. (พลังงานสูง) · 24 ชม. (อื่น ๆ)",
+"Tetanus: ครบ 3 เข็ม + กระตุ้นไม่ถึง 5 ปี → ไม่ต้อง · ไม่ครบ/ไม่ทราบ → toxoid + TIG"
+],
+"opinion": "เห็นด้วยกับคำตอบ D ความมั่นใจสูง — open fracture type II ต้องได้ cefazolin IV เร็วที่สุดตาม BOAST 2017 และแนวทางของ ACS · วัคซีนครบและกระตุ้นใน 5 ปีจึงไม่ต้องให้ TIG · ถ้าแผลยาวกว่า 10 cm หรือปนดิน จะเพิ่มยาแกรมลบ/penicillin",
+"mnemonic": "<b>'Bone you can see → Cefazolin in the first hour, Clean it in the OR'</b>",
+"guide": "British Orthopaedic Association / BAPRAS. BOAST — Open fractures (2017); American College of Surgeons. ACS TQIP Best Practices in the Management of Orthopaedic Trauma (2015); Joint ACS COT/OTA/ACEP/NAEMSP/NAEMT Position Statement: Prehospital Antibiotic Administration for Suspected Open Fractures (Prehosp Emerg Care 2024;28:1063–1067)",
+"variants": [
+"open fracture ของ tibia แผล 14 cm กล้ามเนื้อฉีก ปนดินโคลนจากไร่ → cefazolin + gentamicin (หรือ ceftriaxone) + penicillin และ debridement ทันที",
+"ผู้ป่วยแพ้ penicillin แบบ anaphylaxis มี open fracture type II → clindamycin IV แทน cefazolin",
+"open fracture ของ tibia หลังดามแล้วเท้าเย็นซีด คลำชีพจรไม่ได้ → type IIIC: ประเมินหลอดเลือดและซ่อมหลอดเลือดร่วมกับ debridement ทันที"
+],
+"src": "Unit 2.2 Emergency · Open fracture · Treatment · ปี 4–5 (Ortho / Sx / EM)",
+"tags": [
+"2.2 Emergency",
+"2.3.18 Injury & poisoning",
+"2.3.13 Musculoskeletal & connective tissue",
+"2 Organ-system disorders",
+"2.3 Diseases by system"
+]
+},
+{
+"n": 186,
+"stem": "A 24-year-old woman at 10 weeks' gestation is brought to a district hospital in a forested area near the Thai–Myanmar border with 4 days of fever, chills, and headache and, since this morning, increasing drowsiness. Temperature is 39.6 °C, blood pressure 100/62 mmHg, pulse 118/min, and respiratory rate 24/min. She is jaundiced; she opens her eyes to pain, utters inappropriate words, and localizes painful stimuli (Glasgow Coma Scale score 10). There is no neck stiffness. A thin blood smear shows ring forms of Plasmodium falciparum with a parasite count of 280,000/µL. Capillary glucose is 86 mg/dL, hemoglobin 8.9 g/dL, total bilirubin 4.2 mg/dL, and creatinine 1.4 mg/dL. The hospital stocks all standard antimalarial drugs. Which of the following is the most appropriate antimalarial treatment?",
+"opts": [
+"Intravenous artesunate",
+"Intravenous quinine",
+"Oral artemether–lumefantrine",
+"Oral chloroquine plus primaquine",
+"Rectal artesunate before referral"
+],
+"ans": 0,
+"interp": "ตั้งครรภ์<b>ไตรมาสแรก (10 สัปดาห์)</b> ติด falciparum + <b>GCS 10</b> (impaired consciousness) + ดีซ่าน bilirubin 4.2 ร่วมกับ parasite มากกว่า 100,000/µL = <b>severe malaria</b> → ถามยา → <b>IV artesunate</b> ทุกไตรมาส",
+"why": "P. falciparum ทำให้เม็ดเลือดแดงที่ติดเชื้อมี PfEMP1 ยื่นที่ผิว เกาะผนังหลอดเลือดเล็ก (<b>cytoadherence/sequestration</b>) ในสมอง ไต ปอด และรก → ขาดเลือดเฉพาะที่ (พยาธิวิทยา ปี 2–3) · หญิงตั้งครรภ์ภูมิคุ้มกันลดลงและ parasite ไปสะสมที่รก (VAR2CSA จับ chondroitin sulfate A) → เป็น severe malaria ง่าย น้ำตาลต่ำบ่อย แท้งหรือทารกตายในครรภ์ · เกณฑ์ WHO ในโจทย์: GCS ต่ำกว่า 11 ในผู้ใหญ่ และ bilirubin มากกว่า 3 mg/dL ร่วมกับ parasite มากกว่า 100,000/µL · <b>artesunate ฆ่า parasite ได้หลายระยะรวมถึงระยะวงแหวนอายุน้อย</b>ก่อนไป sequester จึงลดการตายได้ชัดกว่า quinine (SEAQUAMAT ในผู้ใหญ่เอเชีย · AQUAMAT ในเด็กแอฟริกา) · ข้อมูลการใช้ในไตรมาสแรกไม่พบความพิการแต่กำเนิดเพิ่ม และ<b>ชีวิตแม่สำคัญกว่าความเสี่ยงทางทฤษฎีต่อทารก</b> · ขนาด 2.4 mg/kg IV ที่ 0, 12, 24 ชม. แล้ววันละครั้ง (เด็ก &lt; 20 kg ใช้ 3 mg/kg) อย่างน้อย 24 ชม. จนกินได้ แล้วต่อด้วย ACT ครบ 3 วัน (ไตรมาสแรกใช้ artemether–lumefantrine) · เฝ้าระวังน้ำตาลต่ำ และ delayed hemolysis 1–3 สัปดาห์หลัง artesunate · (WHO Guidelines for malaria: <b>รักษา severe malaria ในผู้ใหญ่และเด็ก รวมถึงหญิงตั้งครรภ์ทุกไตรมาสและหญิงให้นมบุตร ด้วย artesunate ทางหลอดเลือดดำหรือกล้ามเนื้ออย่างน้อย 24 ชั่วโมงจนกินยาได้</b>)",
+"wrong": {
+"B": "quinine IV ได้ผลด้อยกว่า artesunate (อัตราตายสูงกว่า) ทำให้ insulin หลั่งจน<b>น้ำตาลต่ำ</b> (โดยเฉพาะหญิงตั้งครรภ์) และ QT ยาว · ใช้เมื่อไม่มี artesunate และ artemether · จะถูกถ้าผู้ป่วยอีกรายเป็น severe falciparum malaria ที่โรงพยาบาลซึ่งไม่มี artesunate และ artemether ในคลังยา และส่งต่อไม่ได้ทันที — quinine IV",
+"C": "artemether–lumefantrine เป็นยากินสำหรับ <b>uncomplicated</b> falciparum · WHO 2022 ให้ใช้ในไตรมาสแรกได้ (แทน quinine + clindamycin เดิม) และใช้ต่อหลัง artesunate IV เมื่อกินได้ · จะถูกถ้าผู้ป่วยอีกรายตั้งครรภ์ 10 สัปดาห์ ติด falciparum ไม่มีเกณฑ์รุนแรง รู้สึกตัวดี กินได้ parasite 8,000/µL — artemether–lumefantrine 3 วัน",
+"D": "chloroquine + primaquine เป็นการรักษา <b>P. vivax</b> (chloroquine ฆ่าระยะในเลือด primaquine ฆ่า hypnozoite ในตับ) · falciparum ในภูมิภาคนี้ดื้อ chloroquine และ<b>primaquine ห้ามในหญิงตั้งครรภ์</b> (ทารกอาจขาด G6PD) · จะถูกถ้าผู้ป่วยอีกรายเป็นชายที่ตรวจแล้วไม่ขาด G6PD ติดเชื้อ P. vivax ไม่มีเกณฑ์รุนแรง — chloroquine 3 วัน + primaquine 14 วัน",
+"E": "rectal artesunate ใช้<b>ก่อนส่งต่อ</b>ในเด็กอายุต่ำกว่า 6 ปี เมื่อให้ยาฉีดไม่ได้ · ในโจทย์เป็นผู้ใหญ่ที่โรงพยาบาลมียาฉีดครบ · จะถูกถ้าผู้ป่วยอีกรายเป็นเด็กอายุ 3 ปี ไข้ ชัก ซึม ที่สถานีอนามัยในป่าซึ่งให้ยาฉีดไม่ได้และต้องเดินทางไปโรงพยาบาล 6 ชม. — rectal artesunate แล้วส่งต่อทันที"
+},
+"trap": "กลัว artemisinin ในไตรมาสแรกจึงเลือก quinine (คำแนะนำเก่าก่อน WHO 2015) — <b>severe malaria ทุกไตรมาส = IV artesunate</b> · artemether–lumefantrine เป็นยาของ uncomplicated",
+"summary": [
+"Severe malaria (WHO): GCS &lt; 11 · ชักมากกว่า 2 ครั้งใน 24 ชม. · ช็อก · น้ำตาล &lt; 40 mg/dL · Hb &lt; 7 g/dL (+ parasite > 10,000/µL) · creatinine > 3 mg/dL · ดีซ่าน + parasite > 100,000/µL · pulmonary edema · เลือดออก · parasitemia > 10%",
+"IV/IM artesunate 2.4 mg/kg ที่ 0, 12, 24 ชม. แล้ววันละครั้ง (เด็ก &lt; 20 kg 3 mg/kg) ≥ 24 ชม. → ACT ครบ 3 วัน",
+"หญิงตั้งครรภ์: severe ทุกไตรมาส → artesunate · uncomplicated ไตรมาสแรก → artemether–lumefantrine (WHO 2022)",
+"ไม่มี artesunate → artemether IM ก่อน quinine · quinine: ระวังน้ำตาลต่ำและ QT ยาว",
+"เฝ้าระวัง: น้ำตาลต่ำ (ตรวจบ่อยในครรภ์) · post-artesunate delayed hemolysis 1–3 สัปดาห์",
+"primaquine ห้ามในหญิงตั้งครรภ์ ทารกอายุต่ำกว่า 1 เดือน หญิงให้นมทารกอายุต่ำกว่า 1 เดือน และผู้ขาด G6PD รุนแรง (WHO 2024 ลดจาก 6 เดือนเป็น 1 เดือน)"
+],
+"opinion": "เห็นด้วยกับคำตอบ A ความมั่นใจสูง — WHO แนะนำ artesunate สำหรับ severe malaria ในหญิงตั้งครรภ์ทุกไตรมาสตั้งแต่ปี 2015 · ถ้าไม่มีเกณฑ์รุนแรง จะใช้ artemether–lumefantrine ทางปากได้แม้ในไตรมาสแรก",
+"mnemonic": "<b>'Severe = Shoot artesunate — any trimester, any age'</b>",
+"guide": "World Health Organization. WHO guidelines for malaria (consolidated living guideline) — Treating severe malaria; Dondorp AM, et al. Artesunate versus quinine in the treatment of severe falciparum malaria in African children — AQUAMAT (Lancet 2010;376:1647–1657); SEAQUAMAT group. Artesunate versus quinine for treatment of severe falciparum malaria (Lancet 2005;366:717–725)",
+"variants": [
+"ผู้ป่วย severe malaria ได้ artesunate IV ครบ 2 สัปดาห์ต่อมาซีด เหลือง LDH สูง haptoglobin ต่ำ ไม่พบเชื้อในเลือด → post-artesunate delayed hemolysis: ประคับประคอง ± ให้เลือด",
+"หญิงตั้งครรภ์ 28 สัปดาห์เป็น severe malaria ระหว่างให้ยามีเหงื่อออกและสับสนมากขึ้น → ตรวจน้ำตาลปลายนิ้วทันที (น้ำตาลต่ำพบบ่อย) แล้วให้ dextrose",
+"หญิงตั้งครรภ์ติด P. vivax → รักษาด้วย chloroquine (หรือ ACT) และให้ chloroquine ป้องกันรายสัปดาห์จนคลอด · primaquine ให้หลังคลอดเมื่อตรวจ G6PD ปกติ และถ้าให้นมต้องรอให้ทารกอายุอย่างน้อย 1 เดือน"
+],
+"src": "Unit 2.2 Emergency · Severe malaria in pregnancy · Treatment · ปี 4–5 (Med / ID / OB) + พยาธิวิทยา ปี 2–3",
+"tags": [
+"2.2 Emergency",
+"2.3.1 Infectious & parasitic",
+"2.3.15 Pregnancy, childbirth & puerperium",
+"2 Organ-system disorders",
+"2.3 Diseases by system"
+]
+},
+{
+"n": 187,
+"stem": "A 45-year-old man with a body mass index of 38 kg/m² undergoes rapid sequence induction in the emergency department for hypoxemic respiratory failure due to pneumonia. After induction with ketamine and rocuronium, four attempts at tracheal intubation with a videolaryngoscope and bougie fail, the last by the most experienced airway operator present. Three insertions of second-generation supraglottic airway devices of two different sizes do not achieve ventilation, and two-person facemask ventilation with oropharyngeal and nasopharyngeal airways also fails. SpO₂ has fallen from 92% to 68% and continues to fall, and the heart rate is 48/min. The cricothyroid membrane cannot be palpated. Which of the following is the most appropriate next step?",
+"opts": [
+"Make another attempt at intubation with a bougie",
+"Insert a supraglottic airway device of another type",
+"Perform scalpel cricothyroidotomy",
+"Perform needle cricothyroidotomy with jet ventilation",
+"Reverse rocuronium with sugammadex and await breathing"
+],
+"ans": 2,
+"interp": "ใส่ท่อไม่ได้ (Plan A ครบ 3 + 1 ครั้งโดยผู้เชี่ยวชาญ) · SAD ไม่ได้ (Plan B ครบ 3 ครั้ง) · facemask ไม่ได้ (Plan C) · SpO₂ ลดต่อเนื่องและหัวใจช้า = <b>CICO</b> → Plan D <b>scalpel cricothyroidotomy (eFONA)</b> ทันที",
+"why": "เมื่อให้ออกซิเจนไม่ได้ ทุกนาทีที่เสียไปทำให้สมองและหัวใจขาดออกซิเจน (หัวใจเต้นช้า = ใกล้หยุดเต้น) · DAS 2025 คงลำดับ <b>Plan A ใส่ท่อ → Plan B SAD → Plan C facemask → Plan D eFONA</b> และจำกัดจำนวนครั้งที่พยายาม เพราะการพยายามซ้ำทำให้บวมและเลือดออก · เมื่อ Plan B และ C ล้มเหลว = <b>ประกาศ CICO</b> ให้แน่ใจว่าคลายกล้ามเนื้อเต็มที่ ให้ O₂ 100% ทางบนต่อ แล้วเปิดทางเดินหายใจที่คอทันที · เทคนิค <b>scalpel–bougie–tube</b>: ใบมีด No.10 · bougie · ท่อ cuffed 6.0 mm · <b>คลำ cricothyroid membrane ไม่ได้ (เช่น อ้วน) → กรีดผิวหนังแนวตั้งกลางคอ 8–10 cm</b> แหวกด้วยนิ้วหา membrane แล้วแทงขวาง (stab) หมุนใบมีด สอด bougie สวมท่อ ยืนยันด้วย capnography · ใช้ transverse stab ตรง ๆ เมื่อคลำ membrane ได้หรือ mark ด้วย ultrasound ไว้ก่อน · กายวิภาค (ปี 1): cricothyroid membrane อยู่ระหว่าง thyroid กับ cricoid cartilage ตื้นและมีหลอดเลือดน้อย · (DAS 2025: <b>ในสถานการณ์ใส่ท่อไม่ได้และให้ออกซิเจนไม่ได้ ให้ทำ emergency front-of-neck airway โดยไม่ชักช้า</b>)",
+"wrong": {
+"A": "DAS จำกัด Plan A ไว้ 3 ครั้ง + 1 ครั้งโดยผู้ที่มีประสบการณ์มากกว่า · ในโจทย์ครบ 4 ครั้งแล้วและให้ออกซิเจนไม่ได้ การพยายามต่อทำให้บวมและเสียเวลา · จะถูกถ้าผู้ป่วยอีกรายใส่ท่อไม่สำเร็จ 3 ครั้งโดยแพทย์ประจำบ้าน ระหว่างนั้น facemask ventilation ได้ดี SpO₂ 96% คงที่ และผู้เชี่ยวชาญด้าน airway เพิ่งมาถึง — ให้ผู้เชี่ยวชาญใส่ท่ออีกครั้งด้วย bougie",
+"B": "Plan B จำกัด 3 ครั้ง (เปลี่ยนขนาด/ชนิดได้) ในโจทย์ครบแล้วและ facemask ก็ไม่ได้ · จะถูกถ้าผู้ป่วยอีกรายใส่ท่อไม่สำเร็จครบ 4 ครั้ง ใส่ SAD ครั้งแรกแล้วลมรั่วมาก แต่ facemask ventilation ยังพยุง SpO₂ ไว้ที่ 90% — ใส่ SAD ชนิดอื่น (ครั้งที่ 2)",
+"D": "needle cricothyroidotomy กับ jet ventilation ล้มเหลวบ่อย สายพับหรือหลุด เกิด barotrauma และ subcutaneous emphysema และระบายลมออกได้ไม่ดี DAS จึงแนะนำ scalpel ในผู้ใหญ่ · จะถูกถ้าผู้ป่วยอีกรายเป็นเด็กอายุ 4 ปี เกิด CICO หลังดมยา และไม่มีศัลยแพทย์หู คอ จมูก อยู่ — cannula (needle) cricothyroidotomy ตามแนวทางเด็ก APA/DAS",
+"E": "sugammadex คืนฤทธิ์ rocuronium ได้ แต่<b>ไม่แก้ทางเดินหายใจที่อุดกั้น</b> (บวม อ้วน เนื้อเยื่ออ่อนปิด) และผู้ป่วยหายใจล้มเหลวจากปอดอักเสบอยู่แล้ว การรอจะทำให้หัวใจหยุดเต้น · จะถูกถ้าผู้ป่วยอีกรายมาผ่าตัดแบบนัดล่วงหน้า ใส่ท่อไม่ได้แต่ facemask ventilation ทำได้ SpO₂ 97% คงที่ และไม่จำเป็นต้องผ่าตัดเร่งด่วน — ให้ sugammadex แล้วรอให้หายใจเองและปลุกผู้ป่วย"
+},
+"trap": "พยายามใส่ท่อหรือ SAD ต่อ หรือรอยาคลายกล้ามเนื้อหมดฤทธิ์ — <b>CICO = eFONA ทันที</b> · คลำ membrane ไม่ได้ → กรีดผิวหนังแนวตั้งก่อน",
+"summary": [
+"DAS 2025: Plan A ใส่ท่อ (3 + 1) → B SAD (3) → C facemask → D eFONA",
+"CICO: ประกาศชัด · คลายกล้ามเนื้อเต็มที่ · O₂ 100% ทางบนต่อ · เปิดคอทันที",
+"eFONA: scalpel No.10 + bougie + ท่อ cuffed 6.0 · ยืนยันด้วย capnography",
+"คลำ membrane ได้/mark ด้วย ultrasound → transverse stab · คลำไม่ได้ → กรีดแนวตั้ง 8–10 cm แหวกด้วยนิ้ว",
+"ประเมินคอและ mark cricothyroid membrane ก่อน induction ในผู้ที่คาดว่าใส่ท่อยาก",
+"Plan C สำเร็จ → พิจารณาปลุกผู้ป่วย (sugammadex ถ้าใช้ rocuronium) ถ้าไม่เร่งด่วน"
+],
+"opinion": "เห็นด้วยกับคำตอบ C ความมั่นใจสูง — ครบ Plan A–C และออกซิเจนลดต่อเนื่อง = CICO ตาม DAS 2025 ต้องทำ eFONA ด้วย scalpel ทันที · ถ้า facemask ยังพยุงออกซิเจนได้ จะพิจารณาปลุกผู้ป่วยหรือวิธีอื่นแทน",
+"mnemonic": "<b>'Can't Intubate, Can't Oxygenate → Cut: Stab, Twist, Bougie, Tube'</b>",
+"guide": "Ahmad I, El-Boghdadly K, Iliff H, et al. Difficult Airway Society 2025 guidelines for management of unanticipated difficult tracheal intubation in adults (Br J Anaesth 2026;136(1):283–307); Higgs A, et al. Guidelines for the management of tracheal intubation in critically ill adults — DAS/ICS/FICM/RCoA (Br J Anaesth 2018;120:323–352)",
+"variants": [
+"ผู้ป่วยอ้วนที่ประเมินว่าใส่ท่อยาก → ก่อน induction คลำหรือใช้ ultrasound mark cricothyroid membrane และให้ออกซิเจนล่วงหน้าด้วย HFNO/NIV",
+"หลังทำ scalpel cricothyroidotomy ใส่ท่อแล้วไม่มีคลื่น capnography → ท่ออาจอยู่นอกหลอดลม: ประเมินและแก้ตำแหน่งทันที",
+"หญิงตั้งครรภ์ผ่าคลอดฉุกเฉิน ใส่ท่อไม่ได้แต่ SAD ระบายอากาศได้ดี ทารกมีภาวะเครียดรุนแรง → ผ่าคลอดต่อภายใต้ SAD ตามแนวทาง OAA/DAS"
+],
+"src": "Unit 2.2 Emergency · CICO / emergency front-of-neck airway · Treatment · ปี 4–5 (Anes / EM) + กายวิภาค ปี 1",
+"tags": [
+"2.2 Emergency",
+"2.3.10 Respiratory",
+"2 Organ-system disorders",
+"2.3 Diseases by system"
+]
+},
+{
+"n": 188,
+"stem": "A 48-year-old man with long-standing heavy alcohol use is brought to the emergency department by his sister because of 3 days of confusion and unsteady walking. He has eaten little for 2 weeks after a bout of vomiting. Blood pressure is 118/72 mmHg, pulse 96/min, and temperature 36.4 °C. He is disoriented to time and place and inattentive. There is horizontal nystagmus with bilateral lateral rectus weakness, and he cannot stand without support because of a wide-based ataxic gait. Tremor and sweating are absent. Capillary glucose is 92 mg/dL, and serum sodium is 136 mEq/L. A noncontrast CT scan of the head shows no acute abnormality. Which of the following is the most appropriate next step?",
+"opts": [
+"Infuse 50% dextrose",
+"Give oral thiamine 100 mg daily",
+"Give intravenous lorazepam",
+"Give intravenous naloxone",
+"Give intravenous thiamine 500 mg"
+],
+"ans": 4,
+"interp": "ดื่มสุราหนัก กินน้อย อาเจียน + <b>สับสน + ophthalmoplegia/nystagmus + ataxia</b> (triad ครบ) น้ำตาลปกติ ไม่มีอาการ withdrawal → <b>Wernicke encephalopathy</b> → ให้ <b>thiamine ขนาดสูงทางหลอดเลือดดำ</b>ทันที",
+"why": "thiamine (vitamin B1) เป็น coenzyme ของ <b>pyruvate dehydrogenase, α-ketoglutarate dehydrogenase และ transketolase</b> (ชีวเคมี ปี 1) — ขาดแล้วเซลล์ประสาทที่ใช้กลูโคสสูงสร้าง ATP ไม่ได้ เกิด lactate สะสม บวม และตาย ที่ <b>mammillary bodies, thalamus ด้านใน, periaqueductal gray</b> · สาเหตุ: สุรา (กินน้อย ดูดซึมลด เก็บที่ตับน้อย) อาเจียนนาน หลังผ่าตัดลดน้ำหนัก hyperemesis gravidarum · triad ครบพบไม่ถึงหนึ่งในสาม จึงวินิจฉัยทางคลินิก (Caine criteria: ขาดอาหาร · ตาผิดปกติ · cerebellar dysfunction · สับสน/ความจำเสื่อม ≥ 2 ข้อ) ไม่ต้องรอระดับ thiamine หรือ MRI · <b>ยากินดูดซึมไม่พอ</b> ต้องให้ทางหลอดเลือดดำขนาดสูง (แนวทาง Royal College of Physicians สหราชอาณาจักร ใช้ราว 500 mg วันละ 3 ครั้ง 2–3 วัน แล้วลดขนาด) · ทดแทน <b>magnesium</b> (cofactor ของ transketolase) · ไม่ให้ dextrose ล่วงหน้านานโดยไม่มี thiamine (กลูโคสเพิ่มความต้องการ thiamine) แต่ถ้าน้ำตาลต่ำให้กลูโคสได้ทันทีพร้อม thiamine · ไม่รักษา → Korsakoff syndrome (เรียนรู้เรื่องใหม่ไม่ได้ แต่งเรื่อง) หรือเสียชีวิต · (EFNS 2010: <b>ให้ thiamine ทางหลอดเลือดดำ 200 mg วันละ 3 ครั้ง ก่อนให้คาร์โบไฮเดรตใด ๆ ในผู้ที่สงสัย Wernicke encephalopathy</b>)",
+"wrong": {
+"A": "50% dextrose ใช้แก้น้ำตาลต่ำ · ในโจทย์น้ำตาล 92 mg/dL และการให้กลูโคสโดยไม่มี thiamine อาจทำให้ Wernicke แย่ลง · จะถูกถ้าผู้ป่วยอีกรายเป็นเบาหวานใช้ insulin ไม่ดื่มสุรา กินได้ปกติ ซึมลง เหงื่อออก น้ำตาลปลายนิ้ว 36 mg/dL — 50% dextrose IV ทันที",
+"B": "thiamine กิน 100 mg ดูดซึมจากลำไส้ได้จำกัด (โดยเฉพาะคนดื่มสุรา) ไม่พอรักษาอาการทางสมองที่เกิดแล้ว ใช้ป้องกันในคนดื่มหนักที่ยังไม่มีอาการ · จะถูกถ้าผู้ป่วยอีกรายดื่มสุราหนัก ขาดอาหารเล็กน้อย ไม่มีอาการทางตา เดินเซ หรือสับสน และมารักษาแบบผู้ป่วยนอกเพื่อลดการดื่ม — thiamine กิน",
+"C": "lorazepam รักษา alcohol withdrawal (มือสั่น เหงื่อออก ชีพจรเร็ว กระสับกระส่าย ประสาทหลอน) · ในโจทย์ไม่มีอาการ withdrawal และ benzodiazepine ไม่แก้การขาด thiamine · จะถูกถ้าผู้ป่วยอีกรายหยุดดื่ม 36 ชม. มือสั่น เหงื่อออก ชีพจร 124 กระสับกระส่าย ตรวจตาและการเดินปกติ และได้ thiamine IV แล้ว — lorazepam IV",
+"D": "naloxone ใช้กับพิษ opioid ที่หายใจช้าและรูม่านตาเล็ก · ในโจทย์หายใจปกติและไม่มีประวัติใช้ยา · จะถูกถ้าผู้ป่วยอีกรายซึม หายใจ 6 ครั้ง/นาที รูม่านตาเล็กเท่าหัวเข็ม มีรอยเข็มที่แขน — naloxone IV"
+},
+"trap": "เห็นคนดื่มสุราสับสนแล้วคิดว่า withdrawal หรือรีบให้ dextrose — <b>ตาผิดปกติ + เดินเซ + สับสน = Wernicke → thiamine IV ขนาดสูงก่อนกลูโคส</b>",
+"summary": [
+"Triad: สับสน + ophthalmoplegia/nystagmus + ataxia — ครบไม่ถึงหนึ่งในสาม ใช้ Caine criteria (≥ 2 ใน 4)",
+"กลไก: B1 = coenzyme ของ PDH, α-KGDH, transketolase → รอยโรค mammillary bodies, medial thalamus, periaqueductal gray",
+"รักษา: thiamine IV ขนาดสูง (EFNS ≥ 200 mg วันละ 3 ครั้ง · RCP ราว 500 mg วันละ 3 ครั้ง) ทันทีไม่รอผลตรวจ + ทดแทน Mg",
+"ให้ thiamine ก่อนกลูโคสเมื่อทำได้ · แต่น้ำตาลต่ำให้กลูโคสทันทีพร้อม thiamine",
+"กลุ่มเสี่ยงอื่น: hyperemesis gravidarum, หลังผ่าตัดลดน้ำหนัก, refeeding, มะเร็ง, ฟอกไต",
+"ไม่รักษา → Korsakoff syndrome · MRI: T2/FLAIR สูงที่ medial thalamus/mammillary bodies"
+],
+"opinion": "เห็นด้วยกับคำตอบ E ความมั่นใจสูง — triad ครบในผู้ดื่มสุราขาดอาหาร น้ำตาลปกติ ไม่มี withdrawal ตาม EFNS 2010 ต้องให้ thiamine IV ทันที · ถ้าน้ำตาลต่ำจะให้กลูโคสพร้อม thiamine",
+"mnemonic": "<b>'Wernicke = Wobbly, Wandering eyes, Woozy → Whack in thiamine IV'</b>",
+"guide": "Galvin R, Bråthen G, Ivashynka A, et al. EFNS guidelines for diagnosis, therapy and prevention of Wernicke encephalopathy (Eur J Neurol 2010;17:1408–1418); Thomson AD, et al. The Royal College of Physicians report on alcohol: guidelines for managing Wernicke's encephalopathy in the accident and emergency department (Alcohol Alcohol 2002;37:513–521)",
+"variants": [
+"หญิงตั้งครรภ์ 12 สัปดาห์ อาเจียนรุนแรง 3 สัปดาห์ ได้ dextrose หยด แล้วสับสน ตากระตุก เดินเซ → Wernicke จาก hyperemesis: thiamine IV",
+"ผู้ป่วยหลังผ่าตัดลดน้ำหนัก 2 เดือน อาเจียนบ่อย แล้วเห็นภาพซ้อนและเดินเซ → thiamine IV",
+"ผู้ป่วยขาดอาหารรุนแรง เริ่มให้อาหาร 3 วันต่อมา phosphate 0.9 mg/dL หัวใจล้มเหลว → refeeding syndrome: ให้ thiamine ก่อนเริ่มอาหาร และทดแทน phosphate K Mg"
+],
+"src": "Unit 2.2 Emergency · Wernicke encephalopathy · Treatment · ปี 4–5 (Med / Neuro / Psych) + ชีวเคมี ปี 1",
+"tags": [
+"2.2 Emergency",
+"2.3.6 Nervous system",
+"2.3.4 Endocrine, nutrition & metabolic",
+"2.3.5 Mental & behavioral",
+"2 Organ-system disorders",
+"2.3 Diseases by system"
+]
+},
+{
+"n": 189,
+"stem": "A 42-year-old man presents to the emergency department with 2 days of worsening low back pain radiating down both legs, worse on the left, that began after he lifted a heavy box. Since this morning he has had numbness around the anus and genitals, and he has had no urge to void and has been unable to pass urine. He has no fever, weight loss, history of cancer, or injection drug use. Temperature is 36.9 °C. There is weakness of left ankle plantar flexion (4/5) and of great-toe extension bilaterally, reduced pinprick sensation over the perineum and buttocks, and absent ankle reflexes bilaterally with flexor plantar responses. Anal sphincter tone is reduced. A bladder scan shows 850 mL of urine. Which of the following is the most likely diagnosis?",
+"opts": [
+"Lumbar radiculopathy from disc herniation",
+"Cauda equina syndrome",
+"Conus medullaris syndrome",
+"Spinal epidural abscess",
+"Guillain–Barré syndrome"
+],
+"ans": 1,
+"interp": "ปวดหลังร้าวลงขา<b>ทั้งสองข้าง (ซ้ายมากกว่า)</b> + <b>ชาบริเวณก้น/ฝีเย็บ (saddle)</b> + <b>ปัสสาวะคั่งโดยไม่ปวด (850 mL)</b> + หูรูดหลวม + reflex ข้อเท้าหาย plantar ปกติ (LMN) ไม่มีไข้ → <b>cauda equina syndrome</b> (CES-R)",
+"why": "cauda equina คือรากประสาท L2–S5 ในถุง dura ใต้ปลายไขสันหลัง (conus อยู่ราว L1–L2) (กายวิภาค ปี 1) · ถูกกดเฉียบพลันส่วนใหญ่จาก<b>หมอนรองกระดูกเคลื่อนชิ้นใหญ่ตรงกลางที่ L4–5 หรือ L5–S1</b> · รากประสาท S2–S4 คุมกระเพาะปัสสาวะ ลำไส้ตรง และความรู้สึกรอบฝีเย็บ → ปัสสาวะคั่งไม่ปวด ชาก้น หูรูดหลวม · เป็นรอยโรค <b>lower motor neuron</b>: อ่อนแรงตามรากประสาทแบบไม่สมมาตร reflex ลดหรือหาย plantar flexor · แบ่งตามกระเพาะปัสสาวะ: CES-S (สงสัย) · CES-I (incomplete: ความรู้สึกปัสสาวะเปลี่ยนแต่ยังคุมได้) · <b>CES-R (retention: ปัสสาวะคั่งไม่ปวด ล้น)</b> พยากรณ์แย่กว่า · ต้อง <b>MRI กระดูกสันหลังส่วนเอวฉุกเฉิน</b> และผ่าตัด decompression เร่งด่วน (ผลดีที่สุดถ้าผ่าตัดก่อนกลายเป็น CES-R) · (GIRFT National Suspected CES Pathway 2023: <b>ผู้ที่มีอาการเตือน CES ต้องได้ MRI ฉุกเฉินโดยเร็วที่สุด และไม่เกิน 4 ชั่วโมงหลังส่งตรวจ</b>)",
+"wrong": {
+"A": "disc herniation ธรรมดาทำให้ปวดร้าวตาม dermatome ข้างเดียว อ่อนแรง/reflex ลดของรากเดียว <b>ไม่มีชาฝีเย็บหรือปัสสาวะคั่ง</b> · จะถูกถ้าผู้ป่วยอีกรายปวดหลังร้าวลงขาซ้ายด้านข้างถึงหลังเท้า ยกขาตรงข้างซ้ายได้ 40° นิ้วโป้งเท้าซ้ายกระดกอ่อนแรง ความรู้สึกฝีเย็บ การปัสสาวะ และหูรูดปกติ — lumbar radiculopathy L5 จาก disc herniation",
+"C": "conus medullaris syndrome เกิดที่ปลายไขสันหลัง (ระดับ T12–L1) เริ่ม<b>ทันทีและสมมาตร</b> การขับถ่ายผิดปกติเกิดเร็วและเด่น ปวดร้าวน้อย และอาจมีอาการ UMN ปน เช่น Babinski บวก · จะถูกถ้าผู้ป่วยอีกรายตกจากที่สูง กระดูก L1 แตกยุบ ชาฝีเย็บสมมาตร ปัสสาวะคั่งทันที ปวดหลังเล็กน้อยไม่ร้าวลงขา ขาอ่อนแรงเล็กน้อยทั้งสองข้าง Babinski บวก — conus medullaris syndrome",
+"D": "spinal epidural abscess ให้ปวดหลังกดเจ็บ <b>มีไข้</b> แล้วตามด้วยอาการทางระบบประสาท พบในเบาหวาน ฉีดยาเสพติด หรือแบคทีเรียในเลือด · ในโจทย์ไม่มีไข้หรือปัจจัยเสี่ยง และเริ่มหลังยกของ · จะถูกถ้าผู้ป่วยอีกรายฉีดยาเสพติด ไข้ 39 °C ปวดหลังกดเจ็บมาก 1 สัปดาห์ ESR 105 mm/ชม. แล้วขาอ่อนแรงและปัสสาวะคั่ง — spinal epidural abscess",
+"E": "Guillain–Barré syndrome ให้อ่อนแรง<b>ขึ้นจากปลายขาแบบสมมาตร</b> reflex หายทั้งตัว ชาปลายมือปลายเท้าเล็กน้อย ไม่มีชาฝีเย็บ และกระเพาะปัสสาวะผิดปกติไม่เด่นในช่วงแรก · จะถูกถ้าผู้ป่วยอีกรายท้องเสีย 2 สัปดาห์ก่อน แล้วขาอ่อนแรงลามขึ้นแขนทั้งสองข้างแบบสมมาตร reflex หายทั้งหมด ความรู้สึกฝีเย็บปกติ CSF โปรตีนสูงเซลล์ปกติ — Guillain–Barré syndrome"
+},
+"trap": "คิดว่าเป็นแค่ disc herniation ปวดหลังร้าวลงขาแล้วนัดผู้ป่วยนอก — <b>ร้าวสองข้าง + ชาฝีเย็บ + ปัสสาวะคั่งไม่ปวด = CES → MRI ฉุกเฉินภายใน 4 ชม.</b> · LMN ไม่สมมาตร ปวดเด่น = cauda · สมมาตร sphincter เสียเร็ว ปวดน้อย = conus",
+"summary": [
+"CES: รากประสาท L2–S5 ถูกกด — มักจาก central disc ที่ L4–5/L5–S1",
+"Red flags: ร้าวลงขาสองข้าง · saddle anesthesia · ปัสสาวะผิดปกติ/คั่ง · หูรูดหลวม · สมรรถภาพทางเพศเปลี่ยน",
+"CES-S / CES-I (ยังคุมได้) / CES-R (คั่งไม่ปวด ล้น) — พยากรณ์ดีที่สุดถ้าผ่าตัดก่อน CES-R",
+"Cauda (LMN ไม่สมมาตร ปวดเด่น) vs conus (สมมาตร sphincter เสียเร็ว ปวดน้อย อาจมี UMN)",
+"MRI lumbar ฉุกเฉินภายใน 4 ชม. หลังส่งตรวจ (GIRFT 2023) → decompression เร่งด่วน",
+"Post-void residual และการตรวจทวารช่วยคัดกรอง แต่ผลปกติไม่ตัด CES"
+],
+"opinion": "เห็นด้วยกับคำตอบ B ความมั่นใจสูง — ปวดร้าวสองข้าง ชาฝีเย็บ ปัสสาวะคั่งไม่ปวด หูรูดหลวม reflex หายแบบ LMN ตรงกับ CES-R · ถ้ามีไข้และปัจจัยเสี่ยงติดเชื้อ ต้องนึกถึง epidural abscess ก่อน",
+"mnemonic": "<b>'Saddle + Sciatica both sides + Silent bladder = Scan the Spine Stat'</b>",
+"guide": "Getting It Right First Time (GIRFT), NHS England. National Suspected Cauda Equina Syndrome Pathway (February 2023); Royal College of Radiologists / Clinical Imaging Board. MRI provision for cauda equina syndrome (February 2023)",
+"variants": [
+"ผู้ป่วยปวดหลังร้าวลงขาสองข้าง เริ่มรู้สึกปัสสาวะไม่สุดแต่ยังกลั้นได้ ชาก้นเล็กน้อย → CES-I: MRI ฉุกเฉินและผ่าตัดเร่งด่วนก่อนกลายเป็น CES-R",
+"MRI ผู้ป่วย CES พบหมอนรองกระดูก L4–5 เคลื่อนตรงกลางกดเต็มช่อง → ผ่าตัด discectomy/decompression ฉุกเฉิน ไม่รอเช้าวันรุ่งขึ้น",
+"ผู้ป่วยปวดหลังเฉียบพลันหลังยกของ ไม่ร้าวลงขา ไม่มี red flag → ยาแก้ปวดและให้เคลื่อนไหวตามปกติ ไม่ต้องถ่ายภาพ"
+],
+"src": "Unit 2.2 Emergency · Cauda equina syndrome · Diagnosis · ปี 4–5 (Ortho / Neuro / EM) + กายวิภาค ปี 1",
+"tags": [
+"2.2 Emergency",
+"2.3.6 Nervous system",
+"2.3.13 Musculoskeletal & connective tissue",
+"2 Organ-system disorders",
+"2.3 Diseases by system"
+]
+},
+{
+"n": 190,
+"stem": "A 67-year-old woman is admitted with 5 days of watery diarrhea and generalized weakness. She takes furosemide 40 mg daily for heart failure with reduced ejection fraction and has taken omeprazole 20 mg daily for 4 years. On admission her serum potassium was 2.6 mEq/L; over the past 24 hours she has received a total of 120 mEq of potassium chloride intravenously and orally, but repeat potassium is 2.7 mEq/L. She now reports muscle cramps and perioral tingling. Blood pressure is 118/70 mmHg, and pulse is 92/min and irregular. Serum sodium is 137 mEq/L, bicarbonate 24 mEq/L, creatinine 0.9 mg/dL, albumin-corrected calcium 7.9 mg/dL, and magnesium 0.9 mg/dL (reference range, 1.7–2.4). An ECG shows sinus rhythm with frequent premature ventricular complexes, prominent U waves, and a QTc of 510 ms. Which of the following is the most appropriate next step?",
+"opts": [
+"Give intravenous calcium gluconate",
+"Add oral spironolactone",
+"Start an insulin and dextrose infusion",
+"Give intravenous magnesium sulfate",
+"Switch omeprazole to famotidine"
+],
+"ans": 3,
+"interp": "hypokalemia <b>ดื้อต่อการทดแทน K</b> (ได้ 120 mEq แล้ว K ไม่ขึ้น) ร่วมกับ <b>Mg 0.9 mg/dL</b> (≈ 0.37 mmol/L) จากยาขับปัสสาวะ + PPI ระยะยาว + ท้องเสีย · มี Ca ต่ำ ตะคริว ชารอบปาก PVC และ QTc 510 → ต้อง<b>ให้ MgSO₄ IV</b> ก่อน K และ Ca จึงจะขึ้น",
+"why": "Mg ภายในเซลล์ปกติ<b>บล็อกช่อง ROMK</b> ที่ thick ascending limb และ collecting duct · เมื่อ Mg ต่ำ การบล็อกหายไป → <b>K รั่วออกทางปัสสาวะต่อเนื่อง</b> ทดแทน K เท่าไรก็ไม่ขึ้น (สรีรวิทยาไต ปี 2) · Mg ต่ำยังลดการหลั่ง PTH และทำให้อวัยวะดื้อ PTH → <b>Ca ต่ำ</b>ที่แก้ด้วย Ca อย่างเดียวไม่ได้ · K ต่ำ Mg ต่ำ และ Ca ต่ำ ทำให้ QT ยาวและเสี่ยง <b>torsades de pointes</b> · สาเหตุในโจทย์: loop diuretic (ลดการดูดกลับ Mg ที่ thick ascending limb) · <b>PPI ระยะยาว</b> (ลดการดูดซึม Mg ที่ลำไส้ผ่าน TRPM6/7) · ท้องเสีย (เสีย Mg และ K ทางอุจจาระ) · การรักษา: <b>MgSO₄ 2 g (8 mmol) IV ใน 10–15 นาที</b> เมื่อมีอาการหรือ ECG ผิดปกติ แล้วหยดต่อ (เช่น 4–6 g ใน 12–24 ชม.) ลดขนาดเมื่อไตเสื่อม ติดตามระดับ Mg K Ca และ reflex แล้วทดแทน K ต่อตามปกติ · <b>หน่วย: Mg 1 mmol/L = 2.43 mg/dL</b> (0.9 mg/dL ≈ 0.37 mmol/L — ต่ำรุนแรง) · (Huang and Kuo, J Am Soc Nephrol 2007: <b>ภาวะขาด magnesium ทำให้ K ต่ำดื้อต่อการรักษาจากการเสีย K ทางไต จึงต้องแก้ magnesium ร่วมด้วย</b>)",
+"wrong": {
+"A": "calcium gluconate IV ใช้แก้ Ca ต่ำที่มีอาการรุนแรง (tetany ชัก laryngospasm) · Ca ต่ำในโจทย์เป็นผลจาก Mg ต่ำ ซึ่งจะไม่หายจนกว่าแก้ Mg · จะถูกถ้าผู้ป่วยอีกรายเพิ่งผ่าตัดต่อมไทรอยด์ทั้งหมด มือจีบเกร็ง (carpopedal spasm) Chvostek sign บวก Ca 6.6 mg/dL Mg 2.0 mg/dL — calcium gluconate IV",
+"B": "spironolactone ลดการเสีย K ทางไตในระยะยาวและเป็นยาหลักของ HFrEF แต่ไม่แก้ Mg ต่ำและออกฤทธิ์ช้า · จะถูกถ้าผู้ป่วยอีกรายเป็น HFrEF LVEF 30% ที่ได้ยาขับปัสสาวะ ACE inhibitor และ beta-blocker แล้ว K 3.8 mEq/L Mg ปกติ eGFR 70 และยังไม่ได้ MRA — เพิ่ม spironolactone",
+"C": "insulin + dextrose ดัน K เข้าเซลล์ ใช้ใน<b>hyperkalemia</b> จะทำให้ K ในโจทย์ต่ำลงอีก · จะถูกถ้าผู้ป่วยอีกรายมี K 7.2 mEq/L ECG T สูงแหลม QRS กว้าง และได้ calcium gluconate IV แล้ว — insulin + dextrose IV",
+"E": "เปลี่ยน PPI เป็น H2 blocker ช่วยป้องกัน Mg ต่ำซ้ำในระยะยาว แต่ไม่แก้ภาวะเฉียบพลันที่มีหัวใจเต้นผิดจังหวะและ QT ยาว · จะถูกถ้าผู้ป่วยอีกรายมี Mg ต่ำจาก omeprazole ที่ได้ MgSO₄ IV จนระดับ Mg K และ Ca ปกติแล้ว และกำลังวางแผนจำหน่ายโดยยังต้องใช้ยาลดกรด — เปลี่ยนเป็น famotidine"
+},
+"trap": "เห็น K ต่ำแล้วเพิ่ม KCl ต่อ หรือเห็นชารอบปากแล้วให้ Ca — <b>hypokalemia/hypocalcemia ที่ดื้อการรักษา = ตรวจและแก้ Mg ก่อน</b> · ระวังหน่วย mg/dL กับ mmol/L",
+"summary": [
+"Mg ต่ำ → ROMK ไม่ถูกบล็อก → K รั่วทางไต → hypokalemia ดื้อการรักษา",
+"Mg ต่ำ → PTH หลั่งน้อยและอวัยวะดื้อ PTH → Ca ต่ำที่แก้ด้วย Ca อย่างเดียวไม่ได้",
+"สาเหตุ: loop/thiazide · PPI ระยะยาว · ท้องเสีย · สุรา · aminoglycoside/cisplatin/amphotericin B",
+"มีอาการหรือ ECG ผิดปกติ: MgSO₄ 2 g IV ใน 10–15 นาที แล้วหยดต่อ · ไตเสื่อมลดขนาด",
+"หน่วย: 1 mmol/L = 2.43 mg/dL · ต่ำรุนแรงเมื่อน้อยกว่า 0.5 mmol/L (≈ 1.2 mg/dL)",
+"Gitelman (K ต่ำ Mg ต่ำ Ca ในปัสสาวะต่ำ) vs Bartter (Ca ในปัสสาวะสูง) — แยกจากการขับ Ca"
+],
+"opinion": "เห็นด้วยกับคำตอบ D ความมั่นใจสูง — hypokalemia ดื้อการรักษาร่วมกับ Mg 0.9 mg/dL Ca ต่ำ และ QTc 510 ต้องแก้ Mg ทางหลอดเลือดดำก่อน · ถ้า Mg ปกติ จะหาสาเหตุอื่นของ K ต่ำดื้อ เช่น เสียทางไตจาก aldosterone สูง",
+"mnemonic": "<b>'K won't stay up? Mg first — Magnesium Keeps K in'</b>",
+"guide": "Huang CL, Kuo E. Mechanism of hypokalemia in magnesium deficiency (J Am Soc Nephrol 2007;18:2649–2652); Harrison's Principles of Internal Medicine 22nd ed. (2025) — Fluid and electrolyte disturbances; Disorders of calcium and magnesium",
+"variants": [
+"ผู้ป่วยติดสุรา K 2.9 Ca 7.4 Mg 0.8 mg/dL มือจีบเกร็ง → MgSO₄ IV ก่อน แล้ว K และ Ca จะขึ้นตาม",
+"ผู้ป่วยได้ cisplatin ครบ 3 รอบ Mg 1.1 mg/dL ไม่มีอาการ ECG ปกติ → ทดแทน Mg และติดตามระดับเป็นระยะ",
+"ผู้ป่วยได้ MgSO₄ หยดเร็วเกินไป แล้ว reflex หายและหายใจช้า → หยุดยา ให้ calcium gluconate IV"
+],
+"src": "Unit 2.2 Emergency · Refractory hypokalemia with hypomagnesemia · Treatment · ปี 4–5 (Med / Nephro) + สรีรวิทยาไต ปี 2",
+"tags": [
+"2.2 Emergency",
+"2.3.4 Endocrine, nutrition & metabolic",
+"2.3.9 Circulatory",
+"2 Organ-system disorders",
+"2.3 Diseases by system"
+]
+}
+]

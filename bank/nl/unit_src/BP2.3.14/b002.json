@@ -1,0 +1,451 @@
+[
+ {
+  "n": 11,
+  "stem": "A 54-year-old man has had swelling of both legs for 2 months. He feels well otherwise and takes no medicines. He has no rash, joint pain, or weight loss. Blood pressure is 138/86 mm Hg. He has pitting edema to the knees. Urinalysis shows 4+ protein and no red cell casts. Urine protein is 8.2 g/day, serum albumin is 2.3 g/dL, and serum creatinine is 0.9 mg/dL. Serum C3 and C4 are normal. Tests for hepatitis B, hepatitis C, HIV, and syphilis are negative, and hemoglobin A1c is 5.4%. Kidney biopsy shows thickened capillary walls in every glomerulus without extra cells. Silver stain shows spikes on the outer side of the basement membrane. Immunofluorescence shows granular IgG along the capillary walls. Which of the following is the most likely diagnosis?",
+  "opts": [
+   "Focal segmental glomerulosclerosis",
+   "Minimal change disease",
+   "Membranous nephropathy",
+   "AL amyloidosis",
+   "Diabetic nephropathy"
+  ],
+  "ans": 2,
+  "interp": "<b>nephrotic ในผู้ใหญ่ + ผนัง capillary หนาทั่ว ไม่มีเซลล์เพิ่ม + spike จาก silver stain + granular IgG</b> → <b>membranous nephropathy</b>",
+  "why": "<b>กลไก (ปี 3):</b> autoantibody (ส่วนใหญ่ต่อ <b>PLA2R</b> บน podocyte, รองลงมา THSD7A) → immune complex <b>subepithelial</b> → complement ทำร้าย podocyte → GBM งอกแทรกเป็น <b>spike</b> · <table><tr><th></th><th>LM</th><th>IF</th><th>EM</th></tr><tr><td><b>Membranous</b></td><td>ผนังหนา, spike</td><td><b>granular IgG, C3</b></td><td><b>subepithelial</b></td></tr><tr><td>MCD</td><td>ปกติ</td><td>ลบ</td><td>foot process หาย</td></tr><tr><td>FSGS</td><td>แข็งบางส่วนของบาง glomeruli</td><td>ลบ (± IgM)</td><td>foot process หาย</td></tr><tr><td>Amyloid</td><td>Congo red เขียวแอปเปิล</td><td>light chain เด่น</td><td>fibril 8–12 nm</td></tr></table> · <b>anti-PLA2R บวก ~70% ของชนิดปฐมภูมิ</b>; บวก + ไตดี → ไม่ต้องเจาะไตก็วินิจฉัยได้ (KDIGO 2021) · <b>หาเหตุทุติยภูมิ:</b> <b>HBV</b>, lupus class V, มะเร็งก้อน (คัดกรองตามอายุ), NSAID, syphilis · <b>รักษา:</b> ทุกคน: ACEI/ARB, statin, ลดเกลือ, diuretic; <b>เสี่ยงต่ำ/ปานกลางเฝ้า ~6 เดือนได้ (หายเองราว 1 ใน 3)</b>; ปานกลาง–สูง → <b>rituximab</b> หรือ CNI ± rituximab; สูงมาก/ไตแย่เร็ว → cyclophosphamide + steroid · <b>ภาวะแทรก: renal vein thrombosis บ่อยที่สุดในกลุ่ม nephrotic</b>",
+  "wrong": {
+   "A": "ผนังหนาทุก glomerulus และ IF มี IgG granular · จะถูกถ้าผู้ป่วยอีกรายอ้วน BMI 42 โปรตีน 5 g/วัน ชิ้นเนื้อมี sclerosis เฉพาะบางส่วนของบาง glomeruli IF ลบ — focal segmental glomerulosclerosis",
+   "B": "กล้องธรรมดาผิดปกติและ IF บวก · จะถูกถ้าผู้ป่วยอีกรายบวมเร็วใน 5 วัน โปรตีน 11 g/วัน กล้องธรรมดาปกติ IF ลบ EM foot process หายทั่ว — minimal change disease",
+   "D": "IF เป็น IgG แบบ granular และมี spike ด้านนอก GBM · จะถูกถ้าผู้ป่วยอีกรายอายุ 66 ลิ้นโต หัวใจหนา หน้ามืดตอนลุก ชิ้นเนื้อติด Congo red lambda เด่น — AL amyloidosis",
+   "E": "HbA1c 5.4% และ spike + granular IgG ไม่ใช่ภาพไตจากเบาหวาน · จะถูกถ้าผู้ป่วยอีกรายเบาหวาน 16 ปี มี retinopathy ไตโต ชิ้นเนื้อมี mesangial nodule IF ไม่มี granular IgG — diabetic nephropathy"
+  },
+  "trap": "เห็น IF granular แล้วตอบ PSGN — <b>PSGN เป็น nephritic C3 ต่ำ เซลล์เพิ่ม; membranous = ผนังหนา ไม่มีเซลล์เพิ่ม C3 ปกติ</b>",
+  "summary": [
+   "spike + granular IgG",
+   "subepithelial deposit",
+   "anti-PLA2R ~70%",
+   "หา HBV/SLE/มะเร็ง",
+   "ACEI + statin ทุกคน",
+   "rituximab เสี่ยงสูง",
+   "ระวัง RVT"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ C ความมั่นใจสูง",
+  "mnemonic": "<b>'Membranous = Many spikes, Mature adult'</b>",
+  "guide": "KDIGO 2021 Clinical Practice Guideline for the Management of Glomerular Diseases (Kidney Int 2021;100(4S):S1–276)",
+  "variants": [
+   "anti-PLA2R 12 → 140 ใน 6 เดือน albumin 1.9 → ภูมิยังทำงาน ไม่รอต่อ เริ่ม rituximab",
+   "HBsAg บวก HBV DNA สูง → ให้ entecavir หรือ tenofovir alafenamide ก่อน ไม่เริ่มด้วยยากดภูมิ",
+   "albumin 1.8 เสี่ยงเลือดออกต่ำ ยังไม่มีลิ่ม → พิจารณา anticoagulant ป้องกัน"
+  ],
+  "src": "Unit 2.3.14 Genitourinary · Membranous nephropathy · Diagnosis · ปี 4–5 (Med Nephro) + พยาธิ ปี 3",
+  "tags": [
+   "2.3.14 Genitourinary",
+   "2.3.3 Blood & immune",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 12,
+  "stem": "A 24-year-old woman has had irregular periods since her teens, with only 5 periods in the past year. She has had acne for 6 years and shaves dark hair from her chin and lower abdomen every week. These changes have come on slowly. She takes no medicines and is not trying to become pregnant. BMI is 29 kg/m², and blood pressure is 122/76 mm Hg. She has coarse hair on the chin, chest, and lower abdomen and dark, velvety skin at the back of the neck. She has no purple striae or muscle weakness, and the clitoris is of normal size. A pregnancy test is negative. Thyrotropin, prolactin, and morning 17-hydroxyprogesterone are normal. Total testosterone is 72 ng/dL (normal, 8–60). Which of the following is the most likely diagnosis?",
+  "opts": [
+   "Polycystic ovary syndrome",
+   "Androgen-secreting ovarian tumor",
+   "Nonclassic congenital adrenal hyperplasia",
+   "Primary ovarian insufficiency",
+   "Cushing syndrome"
+  ],
+  "ans": 0,
+  "interp": "<b>ประจำเดือนห่าง (5 ครั้ง/ปี) + hyperandrogenism ค่อยเป็นค่อยไป + ตัดโรคอื่นแล้ว</b> → <b>polycystic ovary syndrome (PCOS)</b> — ชื่อใหม่ปี 2026: <b>PMOS (polyendocrine metabolic ovarian syndrome)</b>",
+  "why": "<b>กลไก (ปี 3):</b> GnRH pulse เร็ว → <b>LH สูงกว่า FSH</b> → theca สร้าง androgen; <b>insulin สูง</b> เสริม theca และกด SHBG → free testosterone ↑ → follicle หยุดโต ไม่ตกไข่ → ขาด progesterone → <b>endometrium หนา</b> · <b>เกณฑ์ (International guideline 2023): 2 ใน 3 + ตัดโรคอื่น</b> — (1) ไข่ไม่ตก (รอบ > 35 วัน หรือ &lt; 8 ครั้ง/ปี) (2) hyperandrogenism ทางคลินิก/เลือด (3) PCOM จาก ultrasound <b>หรือ AMH สูง</b>; <b>มี 1 + 2 ครบแล้วไม่ต้องทำ ultrasound</b>; วัยรุ่นต้องมีทั้ง 1 + 2 และห้ามใช้ ultrasound/AMH · <table><tr><th>ตัดออกด้วย</th><th>โรค</th></tr><tr><td>hCG, TSH, prolactin</td><td>ครรภ์ ไทรอยด์ prolactinoma</td></tr><tr><td>17-OHP เช้า</td><td>nonclassic CAH</td></tr><tr><td>testosterone > 150–200 หรือเป็นเร็ว</td><td>เนื้องอก</td></tr></table> · <b>ตรวจต่อ: OGTT 75 g</b>, ไขมัน, BP, ซึมเศร้า, OSA · <b>รักษา:</b> ปรับพฤติกรรม; <b>รอบ/ขน/สิว → COC</b> (ขนไม่ดีขึ้นใน 6 เดือน เติม spironolactone + คุมกำเนิด); <b>metabolic → metformin</b>; <b>อยากมีบุตร → letrozole</b> (ดีกว่า clomiphene)",
+  "wrong": {
+   "B": "ค่อยเป็นหลายปี testosterone 72 ไม่มี virilization · จะถูกถ้าผู้ป่วยอีกรายขนขึ้น เสียงห้าว ผมบางใน 4 เดือน clitoris โต testosterone 310 ก้อนรังไข่ 4 ซม. — androgen-secreting ovarian tumor",
+   "C": "17-OHP เช้าปกติ · จะถูกถ้าผู้ป่วยอีกรายขนดกและรอบห่างเหมือนกัน แต่ 17-OHP เช้า 620 ng/dL หลัง ACTH ขึ้น 2,400 — nonclassic congenital adrenal hyperplasia",
+   "D": "มีสัญญาณ androgen สูง · จะถูกถ้าผู้ป่วยอีกรายอายุ 31 ประจำเดือนขาด 8 เดือน ร้อนวูบวาบ FSH 64 ซ้ำสองครั้ง estradiol ต่ำ — primary ovarian insufficiency",
+   "E": "ไม่มี striae ม่วงหรือกล้ามเนื้ออ่อนแรง · จะถูกถ้าผู้ป่วยอีกรายรอบห่าง หน้ากลม striae ม่วงกว้าง ลุกเก้าอี้ยาก ช้ำง่าย cortisol หลัง dexamethasone 1 มก. ไม่ลด — Cushing syndrome"
+  },
+  "trap": "ต้องเห็นถุงน้ำใน ultrasound ก่อนจึงวินิจฉัยได้ — <b>รอบผิดปกติ + hyperandrogenism ครบ 2 ข้อก็พอ</b>",
+  "summary": [
+   "2 ใน 3 + ตัดโรคอื่น",
+   "LH/insulin → androgen",
+   "AMH แทน US ได้ (ผู้ใหญ่)",
+   "เร็ว + เสียงห้าว = เนื้องอก",
+   "COC คุมรอบ/ขน",
+   "letrozole ให้ไข่ตก",
+   "OGTT 75 g"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ A ความมั่นใจสูง",
+  "mnemonic": "<b>'PCOS: Periods few, Chin hair, Others excluded, Sugar check'</b>",
+  "guide": "International Evidence-based Guideline for PCOS 2023 (Teede HJ, et al. J Clin Endocrinol Metab 2023;108:2447–69); ชื่อใหม่ PMOS: Teede HJ, et al. Lancet 2026;407:2329–39",
+  "variants": [
+   "ตั้งครรภ์ 8 สัปดาห์ ยังไม่เคยตรวจน้ำตาล → OGTT 75 g ก่อน 20 สัปดาห์ ปกติก็ตรวจซ้ำ 24–28 สัปดาห์",
+   "ประจำเดือนขาด 5 เดือน hCG ลบ ไม่อยากกิน COC → progestin เป็นรอบหรือ LNG-IUS ป้องกัน endometrial hyperplasia",
+   "migraine with aura อยากคุมรอบ → เลี่ยง estrogen ใช้ progestin-only"
+  ],
+  "src": "Unit 2.3.14 Genitourinary · Polycystic ovary syndrome (PMOS) · Diagnosis · ปี 4–5 (OB-GYN)",
+  "tags": [
+   "2.3.14 Genitourinary",
+   "2.3.4 Endocrine, nutrition & metabolic",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 13,
+  "stem": "A 62-year-old woman has had light vaginal bleeding on 3 days in the past 2 weeks. Her last menstrual period was 11 years ago. She has no pain. She has type 2 diabetes and hypertension, and she has never been pregnant. She has never taken hormones or tamoxifen. BMI is 35 kg/m², and vital signs are normal. The vulva, vagina, and cervix look normal, and the uterus is of normal size. A cervical cytology and human papillomavirus test 8 months ago was negative. Transvaginal ultrasound shows an endometrial thickness of 11 mm and normal ovaries. Which of the following is the most appropriate next step?",
+  "opts": [
+   "Repeat transvaginal ultrasound in 3 months",
+   "Cervical cytology",
+   "Serum CA-125 level",
+   "Vaginal estrogen cream",
+   "Office endometrial biopsy"
+  ],
+  "ans": 4,
+  "interp": "<b>เลือดออกหลังหมดประจำเดือน + อ้วน เบาหวาน ไม่เคยคลอด + endometrium 11 มม.</b> → <b>endometrial biopsy</b> (สงสัย endometrial cancer จนกว่าจะพิสูจน์)",
+  "why": "<b>กลไก (ปี 3):</b> ไขมันเปลี่ยน androgen → estrogen (aromatase) โดยไม่มี progesterone ต้าน → hyperplasia → <b>endometrioid carcinoma (PTEN, MSI)</b> · <b>เหตุของ postmenopausal bleeding:</b> atrophy บ่อยสุด; polyp; hyperplasia; <b>มะเร็ง ~5–10%</b> แต่ <b>~90% ของ endometrial cancer มาด้วยเลือดออก</b> · <b>ใหม่ (ACOG เม.ย. 2026): ส่วนใหญ่ให้ทำทั้ง TVS และ endometrial sampling</b> ตั้งแต่แรก — เดิมถือว่า ≤ 4 มม.ไม่ต้องตัดชิ้นเนื้อ แต่พลาดมะเร็ง ~5–12% (ตำราเก่า/หลายประเทศยังใช้เกณฑ์ 4 มม.) · <table><tr><th>ผลชิ้นเนื้อ</th><th>ทำต่อ</th></tr><tr><td>ได้เนื้อไม่พอ/ปกติแต่ยังออก</td><td><b>hysteroscopy + ขูดเก็บชิ้นเนื้อ</b></td></tr><tr><td>hyperplasia ไม่มี atypia</td><td><b>LNG-IUS</b> + ตรวจซ้ำ 6 เดือน</td></tr><tr><td>atypia (EIN)</td><td><b>ตัดมดลูก</b></td></tr><tr><td>มะเร็ง</td><td>ตัดมดลูก + รังไข่ + sentinel node + ตรวจ MMR/p53/POLE</td></tr></table> · <b>เสี่ยง:</b> อ้วน, PCOS, estrogen เดี่ยว, tamoxifen, <b>Lynch</b>; COC/LNG-IUS ป้องกัน",
+  "wrong": {
+   "A": "เลือดออกหลังหมดประจำเดือนและหนา 11 มม. รอไม่ได้ · จะถูกถ้าผู้ป่วยอีกรายอายุ 36 ยังมีประจำเดือน hCG ลบ ปวดท้องน้อยทุเลาแล้ว พบถุงรังไข่ 6 ซม.มีเลือดเก่าเป็นร่างแหข้างใน ไม่มี flow — repeat transvaginal ultrasound in 3 months",
+   "B": "ผลตรวจ 8 เดือนก่อนลบ และ cytology ไม่ใช่การตรวจหาเหตุจากโพรงมดลูก · จะถูกถ้าผู้ป่วยอีกรายอายุ 45 ไม่มีอาการ ไม่เคยคัดกรองปากมดลูก ที่นั่นไม่มี HPV test ปากมดลูกดูปกติ — cervical cytology",
+   "C": "รังไข่ปกติ ไม่มีก้อน · จะถูกถ้าผู้ป่วยอีกรายอายุ 64 แน่นท้อง อิ่มเร็ว พบก้อนรังไข่ 9 ซม.มีส่วนเนื้อ ต้องประเมินความเสี่ยงก่อนส่งต่อ — serum CA-125 level",
+   "D": "endometrium หนา ช่องคลอดปกติ และยังไม่ได้ตัดมะเร็งออก · จะถูกถ้าผู้ป่วยอีกรายเลือดซึมหลังร่วมเพศ ช่องคลอดบางซีด แห้ง ปากมดลูกปกติ HPV เพิ่งตรวจลบ ตรวจชิ้นเนื้อ endometrium แล้วเป็น atrophy — vaginal estrogen cream"
+  },
+  "trap": "เลือดออกนิดเดียวหยุดเองแล้ว = atrophy — <b>หลังหมดประจำเดือนแม้ครั้งเดียวต้องตรวจโพรงมดลูก</b>",
+  "summary": [
+   "แม้ออกครั้งเดียวก็ตรวจ",
+   "ACOG 2026: TVS + biopsy",
+   "unopposed estrogen",
+   "เนื้อไม่พอ → hysteroscopy",
+   "ไม่มี atypia → LNG-IUS",
+   "atypia → ตัดมดลูก",
+   "Pap ไม่ใช่คำตอบ"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ E ความมั่นใจสูง",
+  "mnemonic": "<b>'Postmenopausal bleed = Pipelle'</b>",
+  "guide": "ACOG Clinical Practice Update: Evaluation of Postmenopausal Bleeding (เม.ย. 2026)",
+  "variants": [
+   "กิน tamoxifen 4 ปี เลือดออก endometrium หนา 9 มม. → ต้องได้ชิ้นเนื้อเหมือนกัน (มัก hysteroscopy เพราะ polyp บ่อย)",
+   "ปากมดลูกมีก้อนเปื่อยเลือดออกง่าย → ตัดชิ้นเนื้อจากก้อนทันที ไม่รอผล cytology",
+   "อายุ 33 PCOS อยากมีบุตร ชิ้นเนื้อเป็น EIN → progestin (LNG-IUS) + ชิ้นเนื้อซ้ำทุก 3–6 เดือน"
+  ],
+  "src": "Unit 2.3.14 Genitourinary · Postmenopausal bleeding · Lab/Investigation · ปี 4–5 (OB-GYN)",
+  "tags": [
+   "2.3.14 Genitourinary",
+   "2.3.2 Neoplasm",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 14,
+  "stem": "A 61-year-old man comes to discuss a blood test. His prostate-specific antigen (PSA) level was 6.4 ng/mL 8 weeks ago and is 6.9 ng/mL today. Three years ago it was 2.8 ng/mL. He has had no fever, burning, or trouble passing urine, and he has not had a catheter or recent bladder procedure. He takes no medicines and is otherwise healthy. His father had prostate cancer at age 68. On rectal examination, the prostate is slightly enlarged, smooth, and not tender. Urinalysis is normal. He wants to know whether he has cancer and would accept treatment if needed. Which of the following is the most appropriate next step?",
+  "opts": [
+   "Bone scan",
+   "MRI of the prostate",
+   "No further PSA testing",
+   "Systematic prostate biopsy without imaging",
+   "Finasteride and a repeat PSA in 6 months"
+  ],
+  "ans": 1,
+  "interp": "<b>PSA สูงยืนยันซ้ำ 2 ครั้งและไต่ขึ้นจาก 2.8 + อายุ 61 แข็งแรง + ไม่มีการติดเชื้อ</b> → <b>MRI ต่อมลูกหมากก่อน</b> แล้วจึงเลือกตัดชิ้นเนื้อแบบเล็งเป้า",
+  "why": "<b>ทำไมสำคัญ:</b> MRI ก่อน biopsy <b>เจอมะเร็งที่มีนัยสำคัญ (ISUP ≥ 2) มากขึ้น เจอมะเร็งที่ไม่ต้องรักษาน้อยลง</b> และเลี่ยง biopsy ได้บางส่วน (PRECISION) · <b>PSA ขึ้นจาก:</b> มะเร็ง, BPH, <b>prostatitis/UTI</b>, ปัสสาวะไม่ออก, สวนปัสสาวะ/ส่องกล้อง → <b>ตรวจซ้ำก่อนเสมอ</b>; <b>5-ARI ลด PSA ~50% → คูณ 2</b> · <table><tr><th>ผล MRI</th><th>ทำต่อ</th></tr><tr><td>PI-RADS 1–2</td><td>ดู PSA density: ต่ำ (&lt; 0.15; EAU ใช้ &lt; 0.20) และไม่มีเสี่ยงอื่น → เฝ้า PSA; สูงกว่านี้ → พิจารณา systematic biopsy</td></tr><tr><td>PI-RADS 3</td><td>ตัดสินตาม PSA density/เสี่ยง</td></tr><tr><td><b>PI-RADS 4–5</b></td><td><b>targeted biopsy</b> ± รอบรอยโรค/systematic (ทาง perineum ติดเชื้อน้อยกว่า)</td></tr></table> · <b>รักษาตามเสี่ยง:</b> ต่ำ (ISUP 1, PSA &lt; 10, T1–2a) → <b>active surveillance</b>; ปานกลาง/สูง → ผ่า หรือฉายแสง ± ADT; แพร่ → ADT + ARPI ± docetaxel · <b>คัดกรอง:</b> ตัดสินใจร่วม 50–69 ปี (เสี่ยงสูง/BRCA2 เริ่ม 40–45) · <b>กายวิภาค (ปี 2):</b> มะเร็ง = <b>peripheral zone</b>; BPH = transition zone",
+  "wrong": {
+   "A": "ยังไม่มีชิ้นเนื้อยืนยันมะเร็ง และ PSA แค่ 6.9 · จะถูกถ้าผู้ป่วยอีกรายชิ้นเนื้อเป็น ISUP 4 PSA 38 ต้องหาการแพร่ก่อนเลือกการรักษา และเข้าไม่ถึง PSMA PET — bone scan",
+   "C": "แข็งแรงและพร้อมรักษา · จะถูกถ้าผู้ป่วยอีกรายอายุ 84 หัวใจวาย NYHA III ติดเตียงบางส่วน PSA 5.1 ไม่มีอาการ ไม่ต้องการรักษามะเร็ง — no further PSA testing",
+   "D": "ข้าม MRI = พลาดรอยโรคที่ควรเล็งเป้า และเจอมะเร็งที่ไม่ต้องรักษามากขึ้น · จะถูกถ้าผู้ป่วยอีกราย PSA 24 ต่อมมีก้อนแข็งข้างซ้าย ใส่เครื่องกระตุ้นหัวใจรุ่นที่เข้า MRI ไม่ได้ — systematic prostate biopsy without imaging",
+   "E": "PSA ขึ้นยังไม่รู้เหตุ ยานี้ทำให้ PSA ลดและตีความยาก · จะถูกถ้าผู้ป่วยอีกรายต่อมโต 75 mL ปัสสาวะไม่พุ่งรบกวนมาก MRI และ targeted biopsy ไม่พบมะเร็ง — finasteride and a repeat PSA in 6 months"
+  },
+  "trap": "ต่อมเรียบไม่มีก้อน = ไม่ใช่มะเร็ง — <b>มะเร็งระยะต้นส่วนใหญ่คลำไม่พบ ใช้ PSA ซ้ำ + MRI</b>",
+  "summary": [
+   "PSA ซ้ำก่อน",
+   "MRI ก่อน biopsy",
+   "PI-RADS 4–5 → targeted",
+   "PSA density ตัดที่ 0.15–0.20",
+   "5-ARI → PSA × 2",
+   "เสี่ยงต่ำ = เฝ้า",
+   "peripheral zone"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ B ความมั่นใจสูง",
+  "mnemonic": "<b>'PSA up twice → Picture before Prick'</b>",
+  "guide": "European Association of Urology (EAU) Guidelines on Prostate Cancer (2026); AUA/SUO Early Detection of Prostate Cancer (2023, amended 2026)",
+  "variants": [
+   "ไข้หนาวสั่น แสบขัด ต่อมกดเจ็บมาก PSA 28 → acute prostatitis: รักษาก่อน ตรวจ PSA ซ้ำหลัง 6–8 สัปดาห์",
+   "เฝ้า ISUP 1 อยู่ ชิ้นเนื้อซ้ำขึ้นเป็น ISUP 3 → หยุดเฝ้า เสนอผ่าตัดหรือฉายแสง",
+   "ปวดหลัง ขาอ่อนแรง PSA 640 → สงสัย cord compression: MRI ไขสันหลังฉุกเฉิน + dexamethasone"
+  ],
+  "src": "Unit 2.3.14 Genitourinary · Elevated PSA · Lab/Investigation · ปี 4–5 (Uro)",
+  "tags": [
+   "2.3.14 Genitourinary",
+   "2.3.2 Neoplasm",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 15,
+  "stem": "A 31-year-old woman was admitted 2 days ago with fever, vomiting, and right flank pain. She has received intravenous ceftriaxone since then. She has now had no fever for 24 hours, eats normally, and has only mild flank soreness. She is not pregnant and has no drug allergies or other illnesses. Blood pressure is 114/70 mm Hg, and pulse is 78/min. Ultrasound shows no stone, swelling of the collecting system, or abscess. Serum creatinine is 0.8 mg/dL. Blood cultures show no growth. Urine culture grows <i>Escherichia coli</i> that is susceptible to ceftriaxone, ciprofloxacin, nitrofurantoin, and fosfomycin but resistant to ampicillin and trimethoprim–sulfamethoxazole. Which of the following is the most appropriate treatment now?",
+  "opts": [
+   "Nitrofurantoin by mouth for 5 days",
+   "Trimethoprim–sulfamethoxazole by mouth for 7 days",
+   "Intravenous ceftriaxone for 14 days",
+   "Ciprofloxacin by mouth to complete 7 days in all",
+   "A single dose of fosfomycin by mouth"
+  ],
+  "ans": 3,
+  "interp": "<b>pyelonephritis ไข้ลงแล้ว กินได้ เชื้อไวต่อ ciprofloxacin ไม่มีนิ่ว/ฝี</b> → <b>เปลี่ยนเป็นยากินที่เข้าเนื้อไต รวม 7 วัน</b>",
+  "why": "<b>หลัก (IDSA 2025):</b> cUTI = ติดเชื้อเลยกระเพาะปัสสาวะ (มีไข้ ปวดสีข้าง) → <b>ดีขึ้น + กินได้ + มียากินที่ไว + ไม่มีการอุดตัน → เปลี่ยนเป็นยากิน</b>; <b>รวม 5–7 วันสำหรับ fluoroquinolone, 7 วันสำหรับกลุ่มอื่น</b> นับจากวันแรกที่ได้ยาที่ฆ่าเชื้อได้; ใช้ได้แม้มี Gram-negative bacteremia ที่ตอบสนองดี · <table><tr><th>ยา</th><th>เข้าเนื้อไต</th><th>ใช้กับ</th></tr><tr><td><b>FQ, TMP-SMX</b></td><td>ดี</td><td>pyelonephritis ถ้าไว</td></tr><tr><td>cefixime/cefpodoxime/cephalexin</td><td>พอใช้</td><td>ทางเลือก ขนาดเหมาะสม</td></tr><tr><td><b>nitrofurantoin, fosfomycin</b></td><td><b>ไม่พอ</b></td><td><b>cystitis เท่านั้น</b></td></tr></table> · <b>ไทย: <i>E. coli</i> ดื้อ FQ สูง → ไม่เริ่ม ciprofloxacin แบบเดาสุ่ม</b> เริ่ม ceftriaxone แล้วปรับตามเพาะเชื้อ · <b>นอน รพ.:</b> อาเจียน, sepsis, ครรภ์, อุดตัน · <b>ภาพเมื่อ:</b> ไข้ไม่ลง 48–72 ชม., สงสัยนิ่ว, DM, GFR ตก · เชื้อ: <b>P fimbriae</b> (ปี 3) เกาะ urothelium ขึ้นไปถึงไต · <b>เตือน FQ:</b> เอ็นขาด, QT, aortic aneurysm, น้ำตาลต่ำ",
+  "wrong": {
+   "A": "ยานี้ระดับในเนื้อไตต่ำ · จะถูกถ้าผู้ป่วยอีกรายแสบขัด 2 วัน ไม่มีไข้ ไม่ปวดสีข้าง E. coli ไวต่อ nitrofurantoin แต่ดื้อ fosfomycin ไตปกติ — nitrofurantoin by mouth for 5 days",
+   "B": "เชื้อดื้อ · จะถูกถ้าผู้ป่วยอีกรายไข้ลงและกินได้แล้ว E. coli ไวต่อ trimethoprim–sulfamethoxazole แต่ดื้อ ciprofloxacin ไม่แพ้ sulfa — trimethoprim–sulfamethoxazole by mouth for 7 days",
+   "C": "ไม่มีฝีและเชื้อไวต่อยากิน · จะถูกถ้าผู้ป่วยอีกรายมีฝีในไต 2.5 ซม. เชื้อดื้อยากินทุกตัวแต่ไวต่อ ceftriaxone — intravenous ceftriaxone for 14 days",
+   "E": "ยานี้ครั้งเดียวใช้ได้แค่ cystitis · จะถูกถ้าผู้ป่วยอีกรายแสบขัดไม่มีไข้ ไม่ปวดสีข้าง eGFR 25 เชื้อ ESBL ดื้อยากินอื่นแต่ไวต่อ fosfomycin — a single dose of fosfomycin by mouth"
+  },
+  "trap": "เพาะเชื้อไวต่อ nitrofurantoin = ใช้ได้ — <b>ไวในจานไม่พอ ต้องเข้าเนื้อไตด้วย</b>",
+  "summary": [
+   "ดีขึ้น + กินได้ → ยากิน",
+   "FQ 5–7 วัน อื่น 7 วัน",
+   "นับจากวันแรกที่ยาได้ผล",
+   "nitrofurantoin/fosfomycin = cystitis",
+   "ไทย FQ ดื้อ รอผลเพาะเชื้อ",
+   "48–72 ชม.ไข้ไม่ลง → CT"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ D ความมั่นใจสูง",
+  "mnemonic": "<b>'Pyelo: Seven days, Switch Soon'</b>",
+  "guide": "IDSA 2025 Clinical Practice Guideline on Complicated Urinary Tract Infections (เผยแพร่ ก.ค. 2025)",
+  "variants": [
+   "เพาะเชื้อในเลือดขึ้น <i>E. coli</i> ตัวเดียวกัน แต่ไข้ลงและกินได้แล้ว → ยังเปลี่ยนเป็นยากินและจบที่ 7 วันได้ ไม่ต้อง 14 วัน",
+   "ครรภ์ 22 สัปดาห์ ไข้ ปวดสีข้าง → นอน รพ. ceftriaxone IV เลี่ยง FQ แล้วให้ยาป้องกันจนคลอด",
+   "ไข้ 39.5 BP 84/50 นิ่วอุด ureter ไตบวมน้ำ → ระบายด้วย stent/PCN ฉุกเฉินก่อน เอานิ่วออกทีหลัง"
+  ],
+  "src": "Unit 2.3.14 Genitourinary · Acute pyelonephritis step-down · Treatment · ปี 4–5 (Med ID/Uro)",
+  "tags": [
+   "2.3.14 Genitourinary",
+   "2.3.1 Infectious & parasitic",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 16,
+  "stem": "A 67-year-old man has had a weak urine stream, hesitancy, and dribbling for 2 years. He wakes twice each night to pass urine and is bothered enough to want treatment. He has had no blood in the urine, infection, or inability to urinate. He has no other illnesses and takes no medicines. Blood pressure is 136/82 mm Hg lying down and 132/82 mm Hg standing. The prostate is smooth, mildly enlarged, and not tender. The International Prostate Symptom Score is 17 of 35. Urinalysis and serum creatinine are normal, PSA is 1.1 ng/mL, prostate volume is 28 mL, and 45 mL of urine remains after voiding. Which of the following is the most appropriate treatment?",
+  "opts": [
+   "Tamsulosin",
+   "Finasteride",
+   "Oxybutynin",
+   "Desmopressin",
+   "Transurethral resection of the prostate"
+  ],
+  "ans": 0,
+  "interp": "<b>LUTS จาก BPH ปานกลาง (IPSS 17) รบกวนชีวิต + ต่อมเล็ก 28 mL + ไม่มีภาวะแทรก</b> → <b>α₁-blocker (tamsulosin)</b>",
+  "why": "<b>กลไก (ปี 3):</b> <b>α₁A-receptor</b> ที่คอกระเพาะปัสสาวะและกล้ามเนื้อเรียบต่อมลูกหมาก → ปิดแล้วคลาย → <b>ดีขึ้นใน 1–2 สัปดาห์</b> (ไม่ลดขนาดต่อม) · <table><tr><th>ยา</th><th>เหมาะกับ</th><th>ระวัง</th></tr><tr><td><b>α-blocker</b></td><td>ยาแรกเกือบทุกคน</td><td>หน้ามืด, หลั่งย้อน, <b>IFIS ก่อนผ่าต้อกระจก</b></td></tr><tr><td><b>5-ARI</b></td><td><b>ต่อม > 30 mL หรือ PSA > 1.5</b>; 6 เดือนจึงเห็นผล; ลดปัสสาวะไม่ออก/ผ่าตัด</td><td>เพศสัมพันธ์, <b>PSA ลดครึ่ง</b></td></tr><tr><td>tadalafil 5 มก.</td><td>มี ED ร่วม</td><td>ห้ามคู่ nitrate</td></tr><tr><td>β₃-agonist/antimuscarinic</td><td>กลั้นไม่อยู่เด่น</td><td>antimuscarinic: PVR สูงห้าม</td></tr></table> · <b>IPSS:</b> 0–7 น้อย, 8–19 ปานกลาง, 20–35 มาก; <b>น้อย/ไม่รบกวน → เฝ้า + ปรับน้ำดื่ม</b> · <b>ผ่าตัดเมื่อ (ต้องจำ):</b> ปัสสาวะไม่ออกซ้ำ, <b>ไตเสียจากอุด</b>, UTI ซ้ำ, นิ่วกระเพาะปัสสาวะ, hematuria จากต่อม, ยาไม่ได้ผล → TURP / HoLEP (ต่อมใหญ่) · <b>ตรวจพื้นฐาน:</b> ประวัติ, DRE, UA, ± PSA, PVR",
+  "wrong": {
+   "B": "ต่อมแค่ 28 mL PSA 1.1 ได้ผลน้อยและช้า · จะถูกถ้าผู้ป่วยอีกรายต่อม 70 mL PSA 3.8 หน้ามืดตอนลุกจนใช้ α-blocker ไม่ได้ อยากลดโอกาสปัสสาวะไม่ออก — finasteride",
+   "C": "อาการเป็นฝั่งปัสสาวะไม่พุ่ง ไม่ใช่กลั้นไม่อยู่ · จะถูกถ้าผู้ป่วยอีกรายปวดปัสสาวะรีบ 12 ครั้ง/วัน ปัสสาวะพุ่งดี ต่อมไม่โต PVR 10 mL เข้าไม่ถึง mirabegron — oxybutynin",
+   "D": "อาการหลักคือปัสสาวะไม่พุ่ง รอนาน หยด ไม่ใช่ปัสสาวะมากเฉพาะกลางคืน · จะถูกถ้าผู้ป่วยอีกรายอายุ 60 มีปัญหาแค่ตื่นคืนละ 4 ครั้ง ปัสสาวะกลางคืน 45% ของทั้งวัน ไตและหัวใจดี Na 141 — desmopressin",
+   "E": "ยังไม่เคยใช้ยา ไม่มีภาวะแทรก · จะถูกถ้าผู้ป่วยอีกราย BPH กินยาครบแล้วยังปัสสาวะไม่ออก 3 ครั้ง ไตบวมน้ำสองข้าง creatinine 2.4 ต่อม 55 mL — transurethral resection of the prostate"
+  },
+  "trap": "ต่อมลูกหมากโต = ให้ finasteride ให้ต่อมเล็กลง — <b>ต่อม ≤ 30 mL PSA ต่ำ ให้ α-blocker; 5-ARI เก็บไว้ต่อมใหญ่</b>",
+  "summary": [
+   "IPSS 8–19 ปานกลาง",
+   "α-blocker เห็นผลเร็ว",
+   "5-ARI ต่อม > 30 mL/PSA > 1.5",
+   "IFIS ก่อนผ่าต้อกระจก",
+   "ไตเสีย/อุดซ้ำ → ผ่า",
+   "น้อย ไม่รบกวน → เฝ้า"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ A ความมั่นใจสูง",
+  "mnemonic": "<b>'Alpha = Acts at once; 5-ARI = Aim at size'</b>",
+  "guide": "AUA Guideline: Management of LUTS Attributed to BPH (2026) Part II: Medical Management (J Urol 2026); EAU Guidelines on Non-neurogenic Male LUTS",
+  "variants": [
+   "ต่อม 62 mL PSA 3.2 IPSS 24 → ให้ α-blocker + 5-ARI คู่กัน (MTOPS/CombAT ลดปัสสาวะไม่ออก)",
+   "นัดผ่าต้อกระจก 2 สัปดาห์หน้า ยังไม่เริ่มยา → เลื่อนเริ่มยาไปหลังผ่า; คนที่เคยกินแล้วต้องบอกจักษุแพทย์ เพราะหยุดยาก็ยังเกิด IFIS ได้",
+   "ปัสสาวะไม่ออก 900 mL หลังกินยาแก้หวัด → ใส่สายสวน หยุดยาแก้หวัด ให้ α-blocker อย่างน้อย 3 วันแล้วลองถอดสาย"
+  ],
+  "src": "Unit 2.3.14 Genitourinary · Benign prostatic hyperplasia · Treatment · ปี 4–5 (Uro)",
+  "tags": [
+   "2.3.14 Genitourinary",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system",
+   "1 Normal & general care"
+  ]
+ },
+ {
+  "n": 17,
+  "stem": "An 8-month-old boy is brought for a checkup because his right testis has never been seen in the scrotum. He was born at term and is growing well. The left testis is in the scrotum and is of normal size. The right side of the scrotum is small and flat. An oval, soft, 1-cm mass is felt in the right groin. It can be moved only to the upper scrotum and slips back at once when released. The penis is normal, and the opening is at the tip. There is no bulge in the groin when he cries. Which of the following is the most appropriate management?",
+  "opts": [
+   "Yearly examination until puberty",
+   "Ultrasound of the groin and scrotum",
+   "Orchiopexy before 18 months of age",
+   "Right orchiectomy",
+   "Karyotype and 17-hydroxyprogesterone level"
+  ],
+  "ans": 2,
+  "interp": "<b>อัณฑะขวาคลำได้ที่ขาหนีบ ดึงไม่ลงถึงก้นถุง อายุ 8 เดือน (เลย 6 เดือนแล้ว)</b> → <b>cryptorchidism: orchiopexy ช่วง 6–18 เดือน</b>",
+  "why": "<b>Embryo (ปี 1):</b> อัณฑะลงจากหลังช่องท้อง 2 ช่วง: ในท้อง (INSL3) → ขาหนีบ–ถุง (androgen, gubernaculum) 28–35 สัปดาห์ · <b>พบ:</b> ครบกำหนด ~3% คลอดก่อนกำหนด ~30%; <b>ลงเองได้ถึง 6 เดือน (อายุแก้) หลังจากนั้นแทบไม่ลง</b> · <b>ผ่าเมื่อไร:</b> AUA <b>ภายใน 18 เดือน</b>, EAU 6–12 เดือน (ช้าสุด 18) เพราะ germ cell เริ่มลดตั้งแต่ปีแรก · <table><tr><th>ตรวจพบ</th><th>ทำ</th></tr><tr><td><b>คลำได้ที่ขาหนีบ</b></td><td><b>orchiopexy ไม่ต้อง US/MRI</b></td></tr><tr><td><b>คลำไม่ได้ข้างเดียว</b></td><td>ตรวจตอนดมยา → <b>diagnostic laparoscopy</b></td></tr><tr><td><b>คลำไม่ได้สองข้าง</b> หรือมี hypospadias</td><td><b>หา DSD/CAH ก่อน</b>: karyotype, 17-OHP, electrolyte</td></tr><tr><td><b>retractile</b> (ดึงลงแล้วอยู่ได้)</td><td>ตรวจทุกปี เพราะอาจกลายเป็นค้างได้</td></tr></table> · <b>ผลเสียถ้าไม่ผ่า:</b> <b>germ cell tumor</b> (เสี่ยงหลายเท่า; ผ่าก่อนวัยรุ่นลดได้แต่ไม่หมด → สอนคลำเอง), มีบุตรยาก, torsion, hernia (patent processus vaginalis) · <b>hormone (hCG/GnRH) ไม่แนะนำให้ใช้ดึงอัณฑะลง</b>",
+  "wrong": {
+   "A": "ปล่อยแล้วหดกลับทันที ถุงแฟบ ไม่ใช่ retractile · จะถูกถ้าผู้ป่วยอีกรายอายุ 5 ปี อัณฑะหายตอนหนาว ดึงลงก้นถุงแล้วอยู่ได้ ถุงเจริญดี — yearly examination until puberty",
+   "B": "คลำอัณฑะได้แล้ว ภาพไม่เปลี่ยนการรักษา · จะถูกถ้าผู้ป่วยอีกรายถุงขวาโตตึงมีน้ำมากจนคลำอัณฑะไม่ได้ ต้องดูว่ามีอัณฑะหรือก้อนซ่อนอยู่ — ultrasound of the groin and scrotum",
+   "D": "คลำอัณฑะได้ 1 ซม. ดึงถึงส่วนบนของถุงได้ จึงเย็บลงถุงได้ · จะถูกถ้าผู้ป่วยอีกรายอายุ 22 อัณฑะขวาค้างในท้อง ฝ่อ 0.8 ซม. ข้างซ้ายปกติ — right orchiectomy",
+   "E": "คลำอัณฑะได้ทั้งสองข้าง อวัยวะเพศปกติ · จะถูกถ้าผู้ป่วยอีกรายแรกเกิด คลำอัณฑะไม่ได้ทั้งสองข้าง รูปัสสาวะเปิดที่โคนองคชาต — karyotype and 17-hydroxyprogesterone level"
+  },
+  "trap": "รอให้ลงเองจนเข้าโรงเรียน — <b>เลย 6 เดือนแทบไม่ลง ส่งผ่าให้เสร็จก่อน 18 เดือน</b>",
+  "summary": [
+   "6 เดือนไม่ลง → ส่งต่อ",
+   "ผ่าก่อน 18 เดือน",
+   "คลำได้ ไม่ต้อง US",
+   "คลำไม่ได้ → laparoscopy",
+   "คลำไม่ได้ทั้งสองข้าง → หา CAH",
+   "เสี่ยง germ cell tumor",
+   "ไม่ใช้ hCG"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ C ความมั่นใจสูง",
+  "mnemonic": "<b>'6 to 18: Send at Six, Stitch by eighteen'</b>",
+  "guide": "AUA Guideline: Evaluation and Treatment of Cryptorchidism (Kolon TF, et al. J Urol 2014;192:337–45); EAU/ESPU Guidelines on Paediatric Urology",
+  "variants": [
+   "คลำไม่ได้ข้างเดียว ส่องกล้องพบหลอดเลือดและ vas ปลายตันในท้อง → vanishing testis: ไม่ต้องหาต่อ",
+   "ร้องกวน ขาหนีบบวมแดง คลำอัณฑะในถุงไม่ได้ → torsion ของอัณฑะค้างหรือ hernia ติดคา: ผ่าฉุกเฉิน",
+   "อายุ 3 เดือน ครบกำหนด คลำได้ที่ขาหนีบ → นัดตรวจซ้ำตอน 6 เดือน ยังไม่ต้องส่งผ่า"
+  ],
+  "src": "Unit 2.3.14 Genitourinary · Cryptorchidism · Treatment · ปี 4–5 (Peds Surg) + embryo ปี 1",
+  "tags": [
+   "2.3.14 Genitourinary",
+   "2.3.17 Congenital & chromosomal",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 18,
+  "stem": "A 59-year-old woman with chronic kidney disease has become more tired over 3 months. She has no chest pain, shortness of breath at rest, or bleeding. She went through menopause 9 years ago, and an upper endoscopy and colonoscopy last month were normal. She is not on dialysis. Her medicines are losartan and dapagliflozin. Blood pressure is 128/76 mm Hg, and pulse is 80/min. She has pale conjunctivae. Hemoglobin is 9.1 g/dL, mean corpuscular volume is 82 µm³, reticulocyte count is low, ferritin is 58 ng/mL, and transferrin saturation is 12%. C-reactive protein, vitamin B12, and folate are normal. Estimated GFR is 24 mL/min/1.73 m². Which of the following is the most appropriate initial treatment of her anemia?",
+  "opts": [
+   "Darbepoetin alfa",
+   "Roxadustat",
+   "Folic acid",
+   "Red blood cell transfusion",
+   "Iron replacement"
+  ],
+  "ans": 4,
+  "interp": "<b>CKD G4 + Hb 9.1 + ferritin 58 และ TSAT 12%</b> → ขาดเหล็กจริง → <b>ให้เหล็กก่อน</b> แล้วค่อยพิจารณา ESA",
+  "why": "<b>กลไก (ปี 3):</b> ซีดใน CKD = <b>EPO ↓ (peritubular fibroblast)</b> + <b>hepcidin ↑</b> ปิด ferroportin → ดูดซึม/ปล่อยเหล็กไม่ได้ + เม็ดเลือดแดงอายุสั้น → normocytic · <table><tr><th>KDIGO 2026 (ไม่ฟอกไต)</th><th>เกณฑ์</th></tr><tr><td><b>เริ่มเหล็ก</b></td><td><b>ferritin &lt; 100 และ TSAT &lt; 40%</b> หรือ <b>ferritin 100–300 และ TSAT &lt; 25%</b></td></tr><tr><td>งดเหล็กเมื่อ</td><td>ferritin > 700 หรือ TSAT ≥ 40%; มีติดเชื้อรุนแรง</td></tr><tr><td><b>เริ่ม ESA</b></td><td>แก้เหตุอื่นหมดแล้ว Hb ≤ 8.5–10 ตามอาการ</td></tr><tr><td>เป้า ESA</td><td><b>ไม่ดัน Hb ถึง ≥ 11.5</b></td></tr></table> · <b>ทาง:</b> กินหรือ IV ได้; กิน 1–3 เดือนไม่ขึ้น/ไม่ไหว → IV; ฟอกเลือดใช้ IV · <b>ESA โดยไม่เติมเหล็ก = ไม่ตอบสนอง</b> และต้องใช้ขนาดสูง → <b>ความดันสูง stroke ลิ่มเลือด</b> (CHOIR, TREAT) · <b>ระวัง ESA:</b> มะเร็ง active, เคย stroke · <b>HIF-PHI (roxadustat)</b> = ทางเลือก ไม่ใช้ในมะเร็ง/เพิ่งมีลิ่มเลือด · <b>หาแหล่งเลือดออกเสมอ</b> เมื่อขาดเหล็กในผู้ใหญ่ · โลหิตให้เมื่อจำเป็น (เสี่ยงสร้าง HLA antibody ก่อนปลูกไต)",
+  "wrong": {
+   "A": "เหล็กยังขาดชัด ESA จะไม่ได้ผล · จะถูกถ้าผู้ป่วยอีกราย CKD G4 Hb 8.6 เหนื่อย ferritin 320 TSAT 31% B12/folate ปกติ ไม่มีมะเร็งหรือ stroke — darbepoetin alfa",
+   "B": "ต้องเติมเหล็กก่อนเช่นกัน · จะถูกถ้าผู้ป่วยอีกราย CKD G5 Hb 8.4 ferritin 280 TSAT 29% แพ้ ESA ไม่มีมะเร็งหรือลิ่มเลือด — roxadustat",
+   "C": "MCV 82 folate ปกติ · จะถูกถ้าผู้ป่วยอีกราย CKD ดื่มเหล้าหนัก กินน้อย Hb 8.9 MCV 114 folate ต่ำ B12 และเหล็กปกติ — folic acid",
+   "D": "สัญญาณชีพดี ไม่เจ็บอก ไม่มีเลือดออก · จะถูกถ้าผู้ป่วยอีกราย CKD Hb 5.9 เจ็บหน้าอกขณะพัก ST depression — red blood cell transfusion"
+  },
+  "trap": "ไตวาย + ซีด = ฉีด EPO — <b>ตรวจ ferritin/TSAT ก่อน ขาดเหล็กให้เหล็กก่อน ESA</b>",
+  "summary": [
+   "ferritin &lt; 100 + TSAT &lt; 40%",
+   "100–300 + TSAT &lt; 25%",
+   "hepcidin ↑ EPO ↓",
+   "ESA เมื่อ Hb ≤ 8.5–10",
+   "ไม่ดัน Hb ≥ 11.5",
+   "หาแหล่งเลือดออก",
+   "เลี่ยงให้เลือดก่อนปลูกไต"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ E ความมั่นใจสูง",
+  "mnemonic": "<b>'Iron before EPO'</b>",
+  "guide": "KDIGO 2026 Clinical Practice Guideline for the Management of Anemia in CKD (Kidney Int 2026;109(1S):S1–99)",
+  "variants": [
+   "ฟอกเลือดประจำ Hb 9.4 ferritin 320 TSAT 24% → ให้ IV iron (เกณฑ์ผู้ฟอกเลือด: ferritin ≤ 500 และ TSAT ≤ 30%)",
+   "ได้ ESA อยู่ Hb ขึ้นเป็น 12.4 BP 172/98 → ลด/หยุด ESA คุมความดัน",
+   "ได้ ESA แล้ว Hb ตกเร็วเหลือ 5 reticulocyte แทบ 0 เกล็ดเลือดปกติ → pure red cell aplasia จาก anti-EPO: หยุด ESA"
+  ],
+  "src": "Unit 2.3.14 Genitourinary · Anemia of chronic kidney disease · Treatment · ปี 4–5 (Med Nephro)",
+  "tags": [
+   "2.3.14 Genitourinary",
+   "2.3.3 Blood & immune",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 19,
+  "stem": "A 36-year-old man is evaluated for high blood pressure found at a work checkup. He has had dull discomfort in both flanks for a year and passed a kidney stone 2 years ago. His mother started dialysis at age 52, and her brother died of a brain hemorrhage at age 45. Blood pressure is 156/98 mm Hg. An irregular mass is felt in each flank. Serum creatinine is 1.2 mg/dL, and urinalysis shows a few red blood cells and no protein. Ultrasound shows both kidneys to be 17 cm long and full of cysts of many sizes, with several cysts in the liver. Which of the following best explains his kidney disease?",
+  "opts": [
+   "Absent nephrin in the podocyte slit diaphragm",
+   "Abnormal α-chains of type IV collagen",
+   "Loss of VHL protein with excess hypoxia-inducible factor",
+   "Defective polycystin with raised cyclic AMP",
+   "Abnormal fibrocystin in the collecting ducts"
+  ],
+  "ans": 3,
+  "interp": "<b>ไตโตสองข้างเต็มไปด้วยถุง + ถุงในตับ + ความดันสูงตั้งแต่หนุ่ม + แม่ฟอกไต ลุงเลือดออกในสมอง</b> → ADPKD → <b>polycystin เสีย (PKD1/PKD2)</b>",
+  "why": "<b>กลไก (ปี 3):</b> <b>PKD1 (chr 16, ~78%, หนักกว่า) / PKD2 (chr 4, เบากว่า)</b> → polycystin-1/2 ที่ <b>primary cilia</b> เสีย → <b>Ca ในเซลล์ ↓ → cAMP ↑</b> → เซลล์แบ่งตัว + <b>หลั่ง Cl/น้ำเข้าถุง (CFTR)</b>; vasopressin V2 เติม cAMP → เหตุที่ <b>tolvaptan (V2 antagonist)</b> และดื่มน้ำมากช่วย · ต้องเสีย allele ที่สองเฉพาะที่ (second hit) → nephron &lt; 5% เป็นถุง · ถุงกดเนื้อไต → RAAS ↑ → <b>ความดันสูงก่อน GFR ตก</b> · <b>นอกไต:</b> <b>ถุงตับ (บ่อยสุด)</b>, <b>intracranial aneurysm ~10%</b>, MVP, diverticula, hernia · <b>วินิจฉัย US (มีญาติ):</b> <table><tr><th>อายุ</th><th>เกณฑ์</th></tr><tr><td>15–39</td><td>≥ 3 ถุงรวมสองข้าง</td></tr><tr><td>40–59</td><td>≥ 2 ถุงต่อข้าง</td></tr><tr><td>≥ 60</td><td>≥ 4 ถุงต่อข้าง</td></tr></table> · <b>รักษา (KDIGO 2025):</b> <b>ACEI/ARB</b>; อายุ &lt; 50 + eGFR > 60 เป้า BP ≤ 110/75 ถ้าทนได้; น้ำ 2–3 L; <b>tolvaptan ถ้าเสี่ยงลุกลามเร็ว (Mayo 1C–1E หรือ eGFR ลด ≥ 3/ปี)</b> ตรวจตับทุกเดือน 18 เดือน · <b>คัดกรอง aneurysm (MRA)</b> เมื่อเคย SAH หรือมีญาติ aneurysm/SAH",
+  "wrong": {
+   "A": "ไม่มีโปรตีนในปัสสาวะ และเป็นผู้ใหญ่ · จะถูกถ้าผู้ป่วยอีกรายแรกเกิด บวม รกโต โปรตีนมหาศาล albumin 0.8 — absent nephrin in the podocyte slit diaphragm",
+   "B": "โรคของ collagen IV ไตไม่โตเป็นถุง และไม่มีถุงตับ · จะถูกถ้าผู้ป่วยอีกรายอายุ 17 hematuria เรื้อรัง หูตึงเสียงสูง lenticonus GBM หนาบางสลับชั้น — abnormal α-chains of type IV collagen",
+   "C": "ไตโตทั่วจากถุง มีถุงตับ และแม่ไตวายตอน 52 เข้ากับ ADPKD มากกว่า · จะถูกถ้าผู้ป่วยอีกรายอายุ 30 มี clear cell RCC หลายก้อนสองข้าง hemangioblastoma ที่ cerebellum และจอตา — loss of VHL protein with excess hypoxia-inducible factor",
+   "E": "เริ่มเป็นตอนผู้ใหญ่ ถ่ายทอดจากแม่ทุกชั่วคน · จะถูกถ้าผู้ป่วยอีกรายทารก ไตโตสว่างทั้งสองข้าง น้ำคร่ำน้อย ปอดเล็ก ตับมี congenital hepatic fibrosis พ่อแม่ปกติ — abnormal fibrocystin in the collecting ducts"
+  },
+  "trap": "ไตเป็นถุง = ถุงจากการอุดตัน — <b>ADPKD = cilia/polycystin เสีย cAMP สูง จึงรักษาด้วย V2 antagonist</b>",
+  "summary": [
+   "PKD1 หนักกว่า PKD2",
+   "cilia → Ca ↓ cAMP ↑",
+   "ถุงตับบ่อยสุดนอกไต",
+   "ญาติ SAH → MRA",
+   "ACEI/ARB",
+   "Mayo 1C–1E → tolvaptan",
+   "ตรวจตับเมื่อกิน tolvaptan"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ D ความมั่นใจสูง",
+  "mnemonic": "<b>'PKD = Polycystin, Kidney big, Dilated brain artery'</b>",
+  "guide": "KDIGO 2025 Clinical Practice Guideline for ADPKD (Kidney Int 2025;107(2S):S1–239)",
+  "variants": [
+   "ปวดหัวรุนแรงทันที คอแข็ง → CT สมองฉุกเฉินหา SAH ไม่ใช่รักษาความดันอย่างเดียว",
+   "ไข้ ปวดเอวจุดเดียว CRP 96 ปัสสาวะปกติ → kidney cyst infection: ใช้ยาที่เข้าถุง เช่น ciprofloxacin 4–6 สัปดาห์",
+   "ลูกชายอายุ 20 ไม่มีอาการ อยากรู้ว่าเป็นไหม → เสี่ยง 50%: ให้คำปรึกษาแล้ว ultrasound; ปกติยังตัดไม่ขาด → MRI หรือตรวจยีน"
+  ],
+  "src": "Unit 2.3.14 Genitourinary · Autosomal dominant polycystic kidney disease · Pathophysiology · ปี 3 + ปี 4–5 (Med Nephro)",
+  "tags": [
+   "2.3.14 Genitourinary",
+   "2.3.17 Congenital & chromosomal",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system",
+   "1 Normal & general care"
+  ]
+ },
+ {
+  "n": 20,
+  "stem": "A 57-year-old man with type 2 diabetes asks how likely he is to need dialysis. He feels well. His father began dialysis at age 80. Blood pressure has been below 130/80 mm Hg at every visit this year. Hemoglobin A1c is 6.9%. Estimated GFR has been 49 to 51 mL/min/1.73 m² for 6 months. The urine albumin-to-creatinine ratio is 980 mg/g, and it was 910 mg/g 4 months ago. Serum potassium is 4.6 mEq/L. Ultrasound shows normal kidneys, each 11 cm long, without cysts or hydronephrosis. Which of the following findings in this man most strongly predicts progression to kidney failure?",
+  "opts": [
+   "Kidney length",
+   "Albumin-to-creatinine ratio",
+   "Blood pressure level",
+   "Family history of dialysis",
+   "Hemoglobin A1c level"
+  ],
+  "ans": 1,
+  "interp": "<b>eGFR ~50 คงที่ แต่ ACR 980 mg/g ซ้ำ 2 ครั้ง (A3)</b> → <b>albuminuria ทำนายไตวายได้แรงที่สุดในตัวเลือก (eGFR ก็เป็นตัวหลัก แต่ไม่มีในช้อย)</b>",
+  "why": "<b>ทำไม (ปี 3):</b> albumin รั่ว = podocyte เสีย + ความดันใน glomerulus สูง (hyperfiltration ของ nephron ที่เหลือ) → tubule ดูดโปรตีน → อักเสบ พังผืด → nephron ตายเพิ่ม · <b>KDIGO 2024: บอกระยะ 3 อย่าง = Cause + GFR (G1–G5) + Albuminuria (A1–A3)</b> <table><tr><th></th><th>A1 &lt; 30</th><th>A2 30–300</th><th>A3 > 300</th></tr><tr><td>G1–2 (≥ 60)</td><td>ต่ำ</td><td>ปานกลาง</td><td>สูง</td></tr><tr><td><b>G3a (45–59)</b></td><td>ปานกลาง</td><td>สูง</td><td><b>สูงมาก</b></td></tr><tr><td>G3b (30–44)</td><td>สูง</td><td>สูงมาก</td><td>สูงมาก</td></tr></table> · <b>KFRE = อายุ + เพศ + eGFR + ACR</b> ให้โอกาสไตวายใน 2 และ 5 ปี: <b>5 ปี ≥ 3–5% → ส่ง nephro</b>; 2 ปี > 10% → ทีมสหสาขา; <b>2 ปี > 40% → เตรียมเส้นฟอก/ปลูกไต</b> · <b>ลด ACR ได้ ≥ 30% = โรคช้าลง</b>: ACEI/ARB เต็มขนาด + SGLT2i + finerenone + GLP-1 RA (เบาหวาน) · <b>CKD = ผิดปกติ ≥ 3 เดือน</b> · ACR สูงยังทำนาย <b>หัวใจและหลอดเลือด</b>ด้วย · ส่งต่อด่วน: eGFR ตก > 5/ปี, ACR > 300 ไม่ลด, hematuria, K สูงดื้อ",
+  "wrong": {
+   "A": "ไตยาว 11 ซม.ปกติ ไม่มีถุง · จะถูกถ้าผู้ป่วยอีกราย ADPKD อายุ 30 eGFR 82 ACR 20 ความดันปกติ ไม่มีญาติฟอกไต ไตยาวข้างละ 20 ซม. — kidney length",
+   "C": "ต่ำกว่าเป้าทุกครั้ง · จะถูกถ้าผู้ป่วยอีกรายไม่มีเบาหวาน eGFR 56 ACR 25 ไตปกติ ไม่มีญาติไตวาย แต่ BP 188/112 มาหลายปีไม่รักษา — blood pressure level",
+   "D": "พ่อเริ่มฟอกตอน 80 ปี ไม่ชี้โรคพันธุกรรม · จะถูกถ้าผู้ป่วยอีกรายอายุ 23 eGFR 88 ACR 10 ความดันและน้ำตาลปกติ แม่ น้า และพี่ชายไตวายก่อนอายุ 40 — family history of dialysis",
+   "E": "6.9% คุมได้ดี · จะถูกถ้าผู้ป่วยอีกรายเบาหวานชนิดที่ 1 อายุ 26 eGFR 110 ACR 12 ความดันปกติ ไม่มีญาติไตวาย แต่ HbA1c 12.4% มาตลอด 8 ปี — hemoglobin A1c level"
+  },
+  "trap": "eGFR คงที่ = ปลอดภัย — <b>ดู ACR คู่เสมอ: eGFR 50 + A3 = เสี่ยงสูงมาก</b>",
+  "summary": [
+   "CGA: Cause GFR Albuminuria",
+   "A3 > 300 mg/g",
+   "G3a + A3 = สูงมาก",
+   "KFRE 4 ตัวแปร",
+   "5 ปี ≥ 3–5% → nephro",
+   "2 ปี > 40% → เตรียมฟอก",
+   "ลด ACR ≥ 30%"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ B ความมั่นใจสูง",
+  "mnemonic": "<b>'Albumin And GFR, Always together'</b>",
+  "guide": "KDIGO 2024 Clinical Practice Guideline for the Evaluation and Management of CKD (Kidney Int 2024;105(4S):S117–314)",
+  "variants": [
+   "ACR 45 ครั้งเดียว ขณะมีไข้และ UTI → ตรวจซ้ำหลังหาย ต้อง 2 ใน 3 ครั้งใน 3–6 เดือน",
+   "เริ่ม ARB + SGLT2i 3 สัปดาห์ eGFR 50 → 41 K 5.0 ไม่ขาดน้ำ → ตกไม่ถึง 30% ยอมรับได้ ใช้ต่อ",
+   "ACR 1,200 แต่ไม่มี retinopathy และมี RBC cast → สงสัยโรคไตอื่นที่ไม่ใช่เบาหวาน: ส่ง nephro พิจารณาเจาะไต"
+  ],
+  "src": "Unit 2.3.14 Genitourinary · CKD progression risk · Prognosis · ปี 4–5 (Med Nephro)",
+  "tags": [
+   "2.3.14 Genitourinary",
+   "2.3.4 Endocrine, nutrition & metabolic",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ }
+]

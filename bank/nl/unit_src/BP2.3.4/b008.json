@@ -1,0 +1,439 @@
+[
+ {
+  "n": 71,
+  "stem": "A 24-year-old woman is referred because of abnormal thyroid tests found during evaluation for mild palpitations. She has had attention-deficit/hyperactivity disorder since childhood. Her pulse is 92/min, and she has a small, smooth, nontender goiter without exophthalmos. Free T4 measured by equilibrium dialysis is 2.6 ng/dL (normal 0.9–1.7), free T3 is 6.4 pg/mL (normal 2.3–4.2), and TSH is 2.8 mIU/L; repeat testing on a different laboratory platform gives the same results. She takes no supplements. Her father has had similar results for years without symptoms. Serum glycoprotein hormone α-subunit and SHBG are normal, TSH rises normally after TRH stimulation, and pituitary MRI is normal. Which of the following is the most likely diagnosis?",
+  "opts": [
+   "Graves disease",
+   "TSH-secreting pituitary adenoma",
+   "Biotin interference with the immunoassay",
+   "Familial dysalbuminemic hyperthyroxinemia",
+   "Resistance to thyroid hormone beta"
+  ],
+  "ans": 4,
+  "interp": "<b>FT4 (equilibrium dialysis) และ FT3 สูง + TSH 2.8 ไม่ถูกกด (inappropriately normal) + ผลเหมือนกันต่างแพลตฟอร์ม ไม่กินอาหารเสริม + พ่อเป็นเหมือนกันไม่มีอาการ + α-subunit SHBG ปกติ TSH ตอบสนองต่อ TRH ปกติ MRI ปกติ</b> → <b>resistance to thyroid hormone β (RTHβ)</b>",
+  "why": "<b>สรีรวิทยา (ปี 1–2):</b> T3 ออกฤทธิ์ผ่าน nuclear receptor สองชนิด · <b>TRβ</b> เด่นที่ต่อมใต้สมอง hypothalamus ตับ (ทำหน้าที่ negative feedback) · <b>TRα</b> เด่นที่หัวใจ กระดูก สมอง · <b>RTHβ:</b> ยีน <b>THRB</b> ผิดปกติ ถ่ายทอดแบบ autosomal dominant (dominant negative) → ต่อมใต้สมองดื้อ feedback → TSH ไม่ถูกกด → ต่อมสร้าง T4/T3 สูงชดเชย · เนื้อเยื่อที่ใช้ TRα (หัวใจ) ได้รับฮอร์โมนสูง → ใจสั่น ชีพจรเร็ว · พบคอพอก สมาธิสั้นได้ · <b>ภาวะ 'FT4 สูง + TSH ไม่ถูกกด':</b> ตัดสิ่งรบกวนการตรวจ (biotin heterophile antibody) ก่อน → แยก <b>RTHβ</b> (ญาติเป็น α-subunit และ SHBG ปกติ TSH ตอบสนอง TRH MRI ปกติ) กับ <b>TSH-secreting adenoma</b> (ไม่มีในญาติ α-subunit/ratio สูง SHBG สูง TSH ไม่ตอบสนอง TRH เห็นก้อน) · ยืนยัน RTHβ ด้วยการตรวจยีน THRB · <b>รักษา:</b> ส่วนใหญ่ไม่ต้องรักษา · มีอาการใจสั่น → β-blocker · <b>ห้าม</b>ใช้ยาต้านไทรอยด์ RAI หรือผ่าตัด เพราะ TSH จะสูงขึ้น คอพอกโต และเนื้อเยื่อขาดฮอร์โมน",
+  "wrong": {
+   "A": "TSH 2.8 ไม่ถูกกด และไม่มีตาโปน · จะถูกถ้าผู้ป่วยอีกรายหญิงอายุ 30 ปี ใจสั่น ตาโปน ต่อมโตกระจาย TSH &lt;0.01 FT4 สูง TRAb บวก",
+   "B": "α-subunit และ SHBG ปกติ TSH ตอบสนองต่อ TRH ปกติ MRI ปกติ และพ่อมีผลคล้ายกันมาหลายปีโดยไม่มีอาการ · จะถูกถ้าผู้ป่วยอีกรายชายอายุ 45 ปี FT4 สูง TSH 4.5 ไม่ถูกกด ไม่มีใครในครอบครัวมีผลแบบเดียวกัน α-subunit/TSH molar ratio สูง SHBG สูง TSH ไม่ตอบสนอง TRH MRI พบก้อน 1.8 ซม. ลานสายตาแคบ",
+   "C": "ไม่กินอาหารเสริม และตรวจซ้ำต่างแพลตฟอร์มได้ผลเหมือนเดิม · จะถูกถ้าผู้ป่วยอีกรายไม่มีอาการ กิน biotin 10 มก./วันบำรุงผม FT4 สูง TSH ต่ำ TRAb บวก ในชุดตรวจ streptavidin–biotin หยุด biotin 3 วันแล้วตรวจใหม่ผลปกติทั้งหมด",
+   "D": "FT4 ที่วัดด้วย equilibrium dialysis สูง 2.6 และ FT3 สูง · จะถูกถ้าผู้ป่วยอีกรายไม่มีอาการ total T4 สูง FT4 จากบางชุดตรวจสูง แต่ FT4 ด้วย equilibrium dialysis ปกติ FT3 ปกติ TSH ปกติ ญาติหลายคนผลเหมือนกัน albumin มีความจับ T4 สูงผิดปกติ"
+  },
+  "trap": "เห็น FT4 สูงแล้วให้ methimazole ทันที หรือส่งผ่าตัดต่อมใต้สมองทุกรายที่ TSH ไม่ถูกกด — <b>FT4 สูง + TSH ไม่ถูกกด: ตัด assay interference → ญาติเป็น + α-subunit/SHBG ปกติ + TRH ตอบสนอง = RTHβ · ไม่มีในญาติ + α-subunit สูง + ก้อน = TSHoma</b>",
+  "summary": [
+   "TRβ: ต่อมใต้สมอง/ตับ (feedback) · TRα: หัวใจ กระดูก สมอง",
+   "RTHβ: THRB autosomal dominant → TSH ไม่ถูกกด FT4/FT3 สูง",
+   "FT4 สูง + TSH ไม่ถูกกด → ตัด biotin/heterophile antibody ก่อน",
+   "RTHβ vs TSHoma: ญาติ α-subunit SHBG TRH test MRI",
+   "รักษา RTHβ: ส่วนใหญ่ไม่ต้อง · β-blocker ถ้าใจสั่น",
+   "ห้ามยาต้านไทรอยด์/RAI/ผ่าตัด"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ E ความมั่นใจสูง",
+  "mnemonic": "<b>'High T4 + Normal TSH: Test the assay, Tell the family history, Then the MRI'</b>",
+  "guide": "Williams Textbook of Endocrinology, 15th ed. Melmed S, Auchus RJ, Goldfine AB, Rosen CJ, Kopp PA (eds). Elsevier 2025 (บท thyroid hormone action/resistance) · Beck-Peccoz P, et al. 2013 European Thyroid Association Guidelines for the Diagnosis and Treatment of Thyrotropin-Secreting Pituitary Tumors. Eur Thyroid J 2013;2(2):76–82",
+  "variants": [
+   "ผู้ป่วยได้ amiodarone FT4 สูงเล็กน้อย TSH ปกติ FT3 ต่ำ-ปกติ ไม่มีอาการ → ผลของยายับยั้ง deiodinase ไม่ใช่โรค",
+   "ผู้ป่วยได้ heparin IV ตรวจได้ FT4 สูงหลอกจาก lipase ปล่อยกรดไขมันแย่งจับโปรตีนในหลอดทดลอง → เจาะตรวจใหม่ก่อนให้ heparin",
+   "เด็กมี TSH ปกติหรือสูงเล็กน้อย FT4 ต่ำ-ปกติ FT3 ปกติค่อนสูง reverse T3 ต่ำมาก ตัวเตี้ย พัฒนาการช้า ท้องผูก ไม่มีคอพอก → resistance to thyroid hormone α (THRA)"
+  ],
+  "src": "Unit 2.3.4 Endocrine, nutrition & metabolic · Resistance to thyroid hormone beta — high FT4 with unsuppressed TSH · Diagnosis · ปี 1–2 (สรีรวิทยา thyroid hormone receptor) · ปี 4–5 (Med)",
+  "tags": [
+   "2.3.4 Endocrine, nutrition & metabolic",
+   "2.3.17 Congenital & chromosomal",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 72,
+  "stem": "A 52-year-old man who has drunk rice whisky daily for 20 years has had recurrent epigastric pain radiating to the back for several years. For 6 months he has had bulky, greasy, foul-smelling stools and a 7-kg weight loss; his BMI is now 18.5 kg/m². Fasting plasma glucose is 186 mg/dL and 192 mg/dL on two occasions, and hemoglobin A1c is 8.0%. CT of the abdomen shows an atrophic pancreas with multiple calcifications and a dilated main pancreatic duct, without a mass. Fecal elastase is low. Glutamic acid decarboxylase antibody is negative. Ferritin is 220 ng/mL with a transferrin saturation of 30%, and his skin is not pigmented. No relatives have diabetes. Which of the following is the most likely diagnosis?",
+  "opts": [
+   "Pancreatogenic (type 3c) diabetes",
+   "Type 2 diabetes mellitus",
+   "Latent autoimmune diabetes in adults",
+   "Maturity-onset diabetes of the young",
+   "Hemochromatosis-related diabetes"
+  ],
+  "ans": 0,
+  "interp": "<b>ดื่มสุรา 20 ปี + ปวดท้องร้าวหลังซ้ำ + ถ่ายเป็นมันลอยน้ำ น้ำหนักลด + fecal elastase ต่ำ + CT ตับอ่อนฝ่อ หินปูนหลายจุด ท่อตับอ่อนขยาย</b> = chronic calcific pancreatitis + exocrine insufficiency <b>+ เบาหวาน (FPG 186/192 A1c 8.0) GAD ลบ BMI 18.5 ไม่มีญาติเป็นเบาหวาน TSAT 30</b> → <b>pancreatogenic (type 3c) diabetes</b>",
+  "why": "<b>พยาธิสรีรวิทยา (ปี 2–3):</b> ตับอ่อนอักเสบเรื้อรัง → พังผืดทำลายทั้ง acinar (exocrine) และ islet → ขาดทั้ง <b>insulin</b> glucagon และ pancreatic polypeptide · <b>ADA 2027 (Sec 2):</b> จัดเป็นเบาหวานจากโรคของตับอ่อนส่วนนอก (exocrine pancreas) · ลักษณะเด่น: มีโรคตับอ่อน (ตับอ่อนอักเสบ ผ่าตัดตับอ่อน มะเร็ง cystic fibrosis hemochromatosis) + exocrine insufficiency (fecal elastase ต่ำ ถ่ายเป็นมัน) + ภาพตับอ่อนผิดปกติ + ไม่มี autoantibody · <b>ข้อควรระวัง:</b> ขาด glucagon → <b>น้ำตาลต่ำง่ายและรุนแรง</b> · การดูดซึมไขมันและวิตามิน A D E K เสีย · <b>รักษา (Hart 2016):</b> pancreatic enzyme replacement ให้ดูดซึมดี metformin ได้ในรายไม่รุนแรง (อาจลดความเสี่ยงมะเร็งตับอ่อน) อินซูลินเมื่อคุมไม่ได้หรือขาดอาหาร หยุดสุราและบุหรี่ · เบาหวานเกิดใหม่ในผู้สูงอายุที่น้ำหนักลดโดยไม่ทราบสาเหตุ → นึกถึงมะเร็งตับอ่อน",
+  "wrong": {
+   "B": "BMI 18.5 น้ำหนักลด ถ่ายเป็นมัน fecal elastase ต่ำ และ CT ตับอ่อนฝ่อมีหินปูน · จะถูกถ้าผู้ป่วยอีกรายชายอายุ 52 ปี BMI 30 รอบเอวเกิน acanthosis nigricans ไขมันสูง พ่อเป็นเบาหวาน FPG 150 และ 160 ตับอ่อนปกติ",
+   "C": "GAD ลบ และ CT ตับอ่อนฝ่อมีหินปูนกับ fecal elastase ต่ำ · จะถูกถ้าผู้ป่วยอีกรายหญิงอายุ 40 ปี BMI 22 คุมน้ำตาลได้ด้วยยากินโดยไม่ต้องใช้อินซูลินนาน 1 ปี แล้วน้ำตาลสูงขึ้นเร็วจนยากินคุมไม่ได้ มี vitiligo GAD บวก C-peptide ต่ำ ตับอ่อนปกติ",
+   "D": "ไม่มีญาติเป็นเบาหวาน อายุ 52 ปี และ CT ตับอ่อนฝ่อมีหินปูน · จะถูกถ้าผู้ป่วยอีกรายหญิงอายุ 22 ปี ไม่อ้วน FPG สูงเล็กน้อยคงที่ 110–130 นานหลายปี แม่และตาเป็นเหมือนกัน GAD ลบ ตับอ่อนปกติ",
+   "E": "ferritin 220 TSAT 30 และผิวไม่คล้ำ · จะถูกถ้าผู้ป่วยอีกรายชายอายุ 50 ปี ผิวคล้ำ ตับโต ปวดข้อนิ้ว TSAT 78 ferritin 2,400 HFE C282Y homozygous เบาหวาน ไม่มีถ่ายเป็นมัน fecal elastase ปกติ CT ตับอ่อนไม่มีหินปูน"
+  },
+  "trap": "ติดป้าย T2D ให้ทุกคนที่เป็นเบาหวานในผู้ใหญ่ หรือเร่งอินซูลินแรงโดยไม่รู้ว่าขาด glucagon — <b>โรคตับอ่อนเรื้อรัง + exocrine insufficiency + เบาหวาน = type 3c → enzyme replacement + ระวังน้ำตาลต่ำ</b>",
+  "summary": [
+   "ตับอ่อนอักเสบเรื้อรัง → ทำลาย acinar + islet → ขาด insulin และ glucagon",
+   "Type 3c: โรคตับอ่อน + exocrine insufficiency + ภาพผิดปกติ + autoantibody ลบ",
+   "ขาด glucagon → น้ำตาลต่ำง่าย",
+   "Pancreatic enzyme replacement + วิตามิน A D E K",
+   "Metformin ในรายไม่รุนแรง · อินซูลินเมื่อจำเป็น · หยุดสุรา/บุหรี่",
+   "เบาหวานใหม่ + น้ำหนักลด ในผู้สูงอายุ → นึกถึงมะเร็งตับอ่อน"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ A ความมั่นใจสูง",
+  "mnemonic": "<b>'Type 3c = 3 C's: Chronic pancreatitis, Calcifications, Can't digest fat'</b>",
+  "guide": "American Diabetes Association Professional Practice Committee. 2. Diagnosis and Classification of Diabetes: Standards of Care in Diabetes—2027. Diabetes Care 2027;50(Suppl 1) · Hart PA, et al. Type 3c (pancreatogenic) diabetes mellitus secondary to chronic pancreatitis and pancreatic cancer. Lancet Gastroenterol Hepatol 2016;1(3):226–237",
+  "variants": [
+   "ผู้ป่วยหลังผ่าตัด total pancreatectomy ได้อินซูลิน น้ำตาลต่ำรุนแรงบ่อยและแกว่งมาก → brittle diabetes จากขาด glucagon ใช้ CGM และลดเป้าความเข้มงวด",
+   "หญิงอายุ 45 ปี 1 ปีหลังตับอ่อนอักเสบเฉียบพลันชนิด necrotizing เกิดเบาหวานใหม่ GAD ลบ → post-pancreatitis diabetes (type 3c) ตับอ่อนอักเสบเฉียบพลันครั้งเดียวก็ทำให้เกิดได้ ควรตรวจคัดกรองน้ำตาลเป็นระยะหลังหาย",
+   "วัยรุ่นเป็น cystic fibrosis น้ำหนักลด ทำงานปอดแย่ลง OGTT 2 ชม. 220 → cystic fibrosis–related diabetes ใช้อินซูลิน"
+  ],
+  "src": "Unit 2.3.4 Endocrine, nutrition & metabolic · Pancreatogenic (type 3c) diabetes from chronic calcific pancreatitis · Diagnosis · ปี 2–3 (พยาธิวิทยาตับอ่อน) · ปี 4–5 (Med)",
+  "tags": [
+   "2.3.4 Endocrine, nutrition & metabolic",
+   "2.3.11 Digestive",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 73,
+  "stem": "A 42-year-old woman has a 2.4-cm nodule in the right thyroid lobe found during a routine examination. She has mild palpitations. Her pulse is 96/min. TSH is 0.08 mIU/L, free T4 is 1.6 ng/dL (normal 0.9–1.7), and free T3 is 4.6 pg/mL (normal 2.3–4.2). Ultrasonography shows a 2.4-cm solid isoechoic nodule with smooth margins and no calcifications; the rest of the gland is normal, and there are no abnormal cervical lymph nodes. She is not pregnant or breastfeeding. Which of the following is the most appropriate next step?",
+  "opts": [
+   "Fine-needle aspiration of the nodule",
+   "Repeat ultrasonography in 6 months",
+   "Radionuclide thyroid scan",
+   "Serum calcitonin measurement",
+   "Right thyroid lobectomy"
+  ],
+  "ans": 2,
+  "interp": "<b>ก้อนไทรอยด์ 2.4 ซม. + TSH 0.08 ต่ำ (FT3 สูงเล็กน้อย)</b> → ก่อน FNA ต้องทำ <b>radionuclide thyroid scan</b> ดูว่าก้อนจับสารรังสี (hot) หรือไม่",
+  "why": "<b>สรีรวิทยา (ปี 1–2):</b> ก้อนที่ทำงานเอง (autonomously functioning) มี TSH receptor/G protein (Gsα) ผิดปกติ → สร้างฮอร์โมนโดยไม่ขึ้นกับ TSH → TSH ถูกกด เนื้อต่อมส่วนที่เหลือจับสารรังสีน้อย · <b>ATA 2015 (R2–R3):</b> ทุกก้อนวัด TSH ก่อน · <b>TSH ต่ำ → radionuclide scan (นิยม ¹²³I)</b> · ก้อน hot (จับสารมากกว่าเนื้อรอบ ๆ) โอกาสเป็นมะเร็งต่ำมาก → <b>ไม่ต้อง FNA</b> ประเมินและรักษา hyperthyroidism (RAI หรือผ่าตัด) · ก้อน iso/cold → ใช้ลักษณะอัลตราซาวนด์และขนาดตัดสิน FNA · TSH ปกติหรือสูง → ไม่ต้อง scan ตัดสิน FNA ตามอัลตราซาวนด์ (เช่น ก้อน hypoechoic ที่มีลักษณะสงสัย ≥ 1 ซม.) · หลีกเลี่ยง scan ขณะตั้งครรภ์หรือให้นม",
+  "wrong": {
+   "A": "TSH 0.08 ต่ำ ยังไม่ได้ทำ scan · จะถูกถ้าผู้ป่วยอีกรายหญิงอายุ 42 ปี TSH 2.1 ก้อน 1.5 ซม. solid hypoechoic ขอบไม่เรียบ มี microcalcification",
+   "B": "ก้อน 2.4 ซม. และ TSH 0.08 ต่ำ ยังไม่ได้ประเมินว่าเป็นก้อนทำงานเอง · จะถูกถ้าผู้ป่วยอีกรายหญิงอายุ 45 ปี TSH ปกติ ก้อน solid hypoechoic ขอบไม่เรียบ ขนาด 0.8 ซม. ไม่มีต่อมน้ำเหลืองผิดปกติ ไม่มีการลุกลามออกนอกต่อม จึงยังไม่ทำ FNA",
+   "D": "ก้อน isoechoic ขอบเรียบ ไม่มี calcification และ TSH 0.08 ต่ำ · จะถูกถ้าผู้ป่วยอีกรายชายอายุ 38 ปี TSH ปกติ ก้อน hypoechoic 1.8 ซม. มี calcification หยาบ FNA ได้ Bethesda V สงสัย medullary carcinoma ท้องเสียเรื้อรัง หน้าแดงเป็นพัก พ่อเสียชีวิตจากมะเร็งต่อมไทรอยด์และเนื้องอกต่อมหมวกไต",
+   "E": "TSH 0.08 ต่ำ ยังไม่ได้ทำ scan และยังไม่มีผลเซลล์วิทยา · จะถูกถ้าผู้ป่วยอีกรายหญิงอายุ 45 ปี TSH ปกติ ก้อนกลีบขวา 2.5 ซม. FNA ได้ Bethesda IV (follicular neoplasm) อัลตราซาวนด์ไม่มีลักษณะสงสัยสูง กลีบซ้ายปกติ ไม่มีต่อมน้ำเหลืองผิดปกติ ไม่มีประวัติรังสีหรือมะเร็งไทรอยด์ในครอบครัว"
+  },
+  "trap": "ทำ FNA ทุกก้อนที่ใหญ่ ≥ 1 ซม. โดยไม่ดู TSH — <b>ก้อนไทรอยด์: TSH ก่อนเสมอ · TSH ต่ำ → scan · hot nodule ไม่ต้อง FNA</b>",
+  "summary": [
+   "ก้อนไทรอยด์ทุกก้อน: วัด TSH + อัลตราซาวนด์",
+   "TSH ต่ำ → radionuclide scan (¹²³I หรือ ⁹⁹ᵐTc)",
+   "Hot nodule: มะเร็งต่ำมาก ไม่ต้อง FNA → รักษา hyperthyroid",
+   "Iso/cold: ตัดสิน FNA ตามลักษณะอัลตราซาวนด์และขนาด",
+   "TSH ปกติ/สูง: ไม่ต้อง scan",
+   "ห้าม scan ขณะตั้งครรภ์ · หลีกเลี่ยงขณะให้นม"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ C ความมั่นใจสูง",
+  "mnemonic": "<b>'Low TSH → Look with a Scan first; Hot = Hold the needle'</b>",
+  "guide": "Haugen BR, et al. 2015 American Thyroid Association Management Guidelines for Adult Patients with Thyroid Nodules and Differentiated Thyroid Cancer. Thyroid 2016;26(1):1–133 (R2–R3) · Ross DS, et al. 2016 ATA Hyperthyroidism Guidelines. Thyroid 2016;26(10):1343–1421",
+  "variants": [
+   "ก้อนที่เป็น hot ใน ⁹⁹ᵐTc scan แต่เป็น cold ใน ¹²³I scan (discordant nodule) → ก้อนจับ pertechnetate ได้แต่ organify ไม่ได้ จึงนิยม ¹²³I",
+   "หญิงก้อน cold 2 ซม. TSH ต่ำ ต่อมที่เหลือจับสารรังสีเพิ่มแบบกระจาย TRAb บวก → Graves ร่วมกับก้อน cold ประเมิน FNA ตามอัลตราซาวนด์",
+   "ก้อนไทรอยด์ 1.5 ซม. พบโดยบังเอิญจาก PET/CT จับ FDG เฉพาะที่ → ความเสี่ยงมะเร็งสูงขึ้น ทำอัลตราซาวนด์และ FNA (ATA 2015)"
+  ],
+  "src": "Unit 2.3.4 Endocrine, nutrition & metabolic · Thyroid nodule with low TSH — radionuclide scan first · Laboratory/imaging · ปี 1–2 (สรีรวิทยา TSH feedback) · ปี 4–5 (Med/Surgery)",
+  "tags": [
+   "2.3.4 Endocrine, nutrition & metabolic",
+   "2.3.2 Neoplasm",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 74,
+  "stem": "A 62-year-old man with type 2 diabetes for 10 years has taken metformin 2,000 mg daily for 9 years. For 6 months he has had numbness and tingling in both feet and unsteadiness when walking in the dark. Examination shows reduced vibration and joint-position sense in the toes and a positive Romberg sign. His A1c is 7.1%. Hemoglobin is 11.8 g/dL with an MCV of 104 fL. He does not drink alcohol and follows a mixed diet. eGFR is 78 mL/min/1.73 m². Which of the following is the most appropriate next diagnostic test?",
+  "opts": [
+   "Nerve conduction study",
+   "Repeat hemoglobin A1c",
+   "10-g monofilament examination",
+   "Serum vitamin B12 level",
+   "MRI of the lumbar spine"
+  ],
+  "ans": 3,
+  "interp": "<b>ใช้ metformin นาน 9 ปี + ชาปลายเท้า เดินเซในที่มืด vibration/proprioception ลด Romberg บวก (dorsal column) + Hb 11.8 MCV 104 (macrocytic) + ไม่ดื่มสุรา</b> → สงสัย <b>vitamin B12 deficiency จาก metformin</b> → ตรวจ <b>serum B12</b> (± methylmalonic acid ถ้าก้ำกึ่ง)",
+  "why": "<b>ชีวเคมี (ปี 1–2):</b> B12 เป็น cofactor ของ <b>methionine synthase</b> (สร้าง DNA → ขาดแล้ว megaloblastic anemia) และ <b>methylmalonyl-CoA mutase</b> (ขาดแล้ว MMA สะสม ไมอีลินผิดปกติ → subacute combined degeneration: dorsal column + corticospinal + peripheral neuropathy) · <b>metformin</b> รบกวนการดูดซึม B12–intrinsic factor complex ที่ ileum (ขึ้นกับแคลเซียม) → ขาด B12 ตามขนาดและระยะเวลาใช้ · <b>ADA 2027 (Sec 9):</b> ผู้ใช้ metformin ระยะยาว <b>ตรวจ B12 เป็นระยะ</b> โดยเฉพาะเมื่อมี peripheral neuropathy หรือโลหิตจาง แล้วเสริม B12 เมื่อขาด · neuropathy ในเบาหวานต้องตัดสาเหตุอื่นที่รักษาได้ (B12 ไทรอยด์ ไต สุรา ยา) · <b>รักษา:</b> B12 ทางปากขนาดสูงหรือฉีด (ถ้ามีอาการทางระบบประสาทชัด เริ่มด้วยฉีด) ใช้ metformin ต่อได้",
+  "wrong": {
+   "A": "Hb 11.8 MCV 104 และใช้ metformin 2,000 มก./วันมา 9 ปี · จะถูกถ้าผู้ป่วยอีกรายเป็นเบาหวาน อ่อนแรงมือข้างเดียว ฝ่ามือชาเฉพาะนิ้วโป้งถึงนางครึ่งนิ้ว กล้ามเนื้อโคนนิ้วโป้งลีบ B12 ปกติ ต้องการยืนยันตำแหน่งเส้นประสาทถูกกด",
+   "B": "มีผล A1c 7.1% อยู่แล้ว · จะถูกถ้าผู้ป่วยอีกรายเป็น T2D ไม่มีอาการใหม่ A1c 7.4 ครั้งล่าสุด 6 เดือนก่อน มาติดตามตามนัด",
+   "C": "ตรวจร่างกายแล้วพบ vibration และ joint-position sense ที่นิ้วเท้าลด และ Romberg บวก · จะถูกถ้าผู้ป่วยอีกรายเป็น T2D ไม่มีอาการชาเท้า มาตรวจเท้าประจำปี",
+   "E": "ชาทั้งสองเท้า vibration และ joint-position sense ที่นิ้วเท้าลด และ MCV 104 · จะถูกถ้าผู้ป่วยอีกรายปวดหลังร้าวลงขาซ้ายตามแนว L5 อ่อนแรงกระดกเท้า ปัสสาวะไม่ออก ชารอบทวารหนัก"
+  },
+  "trap": "เหมาว่าชาปลายเท้าในเบาหวานเป็น diabetic neuropathy ทุกราย — <b>ใช้ metformin นาน + neuropathy/โลหิตจาง (macrocytic) → ตรวจ B12</b>",
+  "summary": [
+   "B12: cofactor ของ methionine synthase และ methylmalonyl-CoA mutase",
+   "ขาด B12: macrocytic anemia + dorsal column/peripheral neuropathy",
+   "Metformin ลดการดูดซึม B12 ที่ ileum ตามขนาดและเวลา",
+   "ADA: ใช้ metformin ระยะยาว → ตรวจ B12 เป็นระยะ โดยเฉพาะมี neuropathy",
+   "ก้ำกึ่ง → methylmalonic acid",
+   "รักษา: B12 ทางปากขนาดสูงหรือฉีด ใช้ metformin ต่อได้"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ D ความมั่นใจสูง",
+  "mnemonic": "<b>'Metformin Many years → Measure B12'</b>",
+  "guide": "American Diabetes Association Professional Practice Committee. 9. Pharmacologic Approaches to Glycemic Treatment: Standards of Care in Diabetes—2027. Diabetes Care 2027;50(Suppl 1):S209–S246 · 12. Retinopathy, Neuropathy, and Foot Care: Standards of Care in Diabetes—2027. Diabetes Care 2027;50(Suppl 1):S296–S310",
+  "variants": [
+   "ผู้ป่วยกิน PPI ต่อเนื่องหลายปีร่วมกับอายุมาก ชาปลายเท้า MCV สูง → B12 ต่ำจาก PPI",
+   "ผู้ป่วยมังสวิรัติเคร่งครัด (vegan) หลายปี ซีด ลิ้นเลี่ยน → B12 ต่ำจากอาหาร",
+   "ผู้ป่วย B12 ต่ำ ได้ folic acid อย่างเดียว ซีดดีขึ้นแต่อาการทางระบบประสาทแย่ลง → ต้องให้ B12"
+  ],
+  "src": "Unit 2.3.4 Endocrine, nutrition & metabolic · Vitamin B12 deficiency from long-term metformin · Laboratory · ปี 1–2 (ชีวเคมี B12) · ปี 4–5 (Med)",
+  "tags": [
+   "2.3.4 Endocrine, nutrition & metabolic",
+   "2.3.6 Nervous system",
+   "2.3.3 Blood & immune",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 75,
+  "stem": "A 22-year-old man with type 1 diabetes is found at home by his roommate sweating, confused, and unable to follow commands or swallow safely after skipping dinner following a long soccer match. His fingerstick glucose is 38 mg/dL. He uses an insulin pen, and no one at home can place an intravenous line. An ambulance has been called and will arrive in about 30 minutes. His prescriptions at home include glucagon nasal powder. Which of the following is the most appropriate immediate treatment by the roommate?",
+  "opts": [
+   "Glucose gel squeezed into the mouth",
+   "Intranasal glucagon 3 mg",
+   "Oral glucose tablets 15 g",
+   "Recovery position and wait for paramedics",
+   "Intramuscular hydrocortisone 100 mg"
+  ],
+  "ans": 1,
+  "interp": "<b>T1D น้ำตาล 38 + สับสน ทำตามสั่งไม่ได้ กลืนไม่ปลอดภัย (level 3 hypoglycemia ต้องมีคนช่วย) + ไม่มีใครให้ IV ได้ + มี glucagon ที่บ้าน</b> → ให้ <b>glucagon</b> ทันที (intranasal 3 มก. หรือ IM/SC)",
+  "why": "<b>สรีรวิทยา (ปี 1–2):</b> glucagon กระตุ้น glucagon receptor ที่ตับ → cAMP → <b>glycogenolysis</b> (และ gluconeogenesis) → น้ำตาลขึ้นใน 10–15 นาที · ได้ผลน้อยเมื่อ glycogen ในตับหมด (อดอาหารนาน สุรา) · <b>ADA 2027 (Sec 6):</b> ระดับ 1 &lt; 70 · ระดับ 2 &lt; 54 · <b>ระดับ 3 = อาการรุนแรง ต้องมีคนช่วย</b> · รู้ตัว กลืนได้ → glucose 15–20 ก. ทางปาก ตรวจซ้ำ 15 นาที · <b>กลืนไม่ได้/ไม่รู้ตัว → glucagon</b> (ไม่ใส่อะไรเข้าปาก เสี่ยงสำลัก) · ในโรงพยาบาลให้ IV dextrose · ทุกคนที่เสี่ยงน้ำตาลต่ำระดับ 2–3 ควรมี glucagon สอนคนใกล้ชิดใช้ · นิยมชนิดไม่ต้องผสม (intranasal 3 มก. ready-to-inject glucagon หรือ dasiglucagon) · หลังรู้ตัว กินอาหารที่มีคาร์โบไฮเดรตเพื่อเติม glycogen · ทบทวนสาเหตุ (ออกกำลังกายหนัก งดอาหาร) และปรับอินซูลิน พิจารณา CGM",
+  "wrong": {
+   "A": "สับสน ทำตามสั่งไม่ได้ และกลืนไม่ปลอดภัย · จะถูกถ้าผู้ป่วยอีกรายเป็น T1D น้ำตาล 55 รู้ตัวดี ทำตามสั่งได้ กลืนได้ แต่เคี้ยวไม่ได้เพราะเพิ่งถอนฟัน และไม่มี glucagon",
+   "C": "สับสน ทำตามสั่งไม่ได้ และกลืนไม่ปลอดภัย · จะถูกถ้าผู้ป่วยอีกรายเป็น T1D ใจสั่น เหงื่อออก น้ำตาล 62 รู้ตัวดี กลืนได้ปกติ",
+   "D": "น้ำตาล 38 และรถพยาบาลจะมาอีก 30 นาที โดยมี glucagon ที่บ้าน · จะถูกถ้าผู้ป่วยอีกรายเป็น T1D พบหมดสติที่บ้าน น้ำตาล 35 ที่บ้านไม่มี glucagon ไม่มีใครให้ IV ได้ และเรียกรถพยาบาลแล้ว",
+   "E": "เป็น T1D เหงื่อออก สับสน น้ำตาล 38 หลังงดมื้อเย็นหลังเตะฟุตบอลนาน · จะถูกถ้าผู้ป่วยอีกรายเป็น Addison disease ได้ hydrocortisone อาเจียนหลายครั้ง อ่อนเพลียมาก ความดันต่ำ น้ำตาล 90 อยู่บ้านห่างโรงพยาบาล และมียาฉีดฉุกเฉินที่บ้าน"
+  },
+  "trap": "ป้อนน้ำหวานหรือเจลน้ำตาลให้คนที่กลืนไม่ได้ — <b>น้ำตาลต่ำ: กลืนได้ → glucose ทางปาก · กลืนไม่ได้/ไม่รู้ตัว → glucagon (นอก รพ.) หรือ IV dextrose (ใน รพ.)</b>",
+  "summary": [
+   "ระดับ 1 &lt; 70 · ระดับ 2 &lt; 54 · ระดับ 3 ต้องมีคนช่วย",
+   "กลืนได้: glucose 15–20 ก. ตรวจซ้ำ 15 นาที (กฎ 15-15)",
+   "กลืนไม่ได้ นอก รพ. → glucagon (intranasal 3 มก. หรือ IM/SC)",
+   "ใน รพ. → IV dextrose",
+   "Glucagon → glycogenolysis ได้ผลน้อยเมื่อ glycogen หมด (สุรา อดอาหาร)",
+   "ทุกคนที่เสี่ยงระดับ 2–3 ควรมี glucagon และสอนคนใกล้ชิด"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ B ความมั่นใจสูง",
+  "mnemonic": "<b>'Can't Swallow → Can't Sip → Call Glucagon'</b>",
+  "guide": "American Diabetes Association Professional Practice Committee. 6. Glycemic Goals, Hypoglycemia, and Hyperglycemic Crises: Standards of Care in Diabetes—2027. Diabetes Care 2027;50(Suppl 1) · Guyton and Hall Textbook of Medical Physiology, 14th ed. Hall JE, Hall ME. Elsevier 2021",
+  "variants": [
+   "ผู้ป่วยได้ glucagon แล้วรู้ตัวดีขึ้นใน 15 นาที แต่คลื่นไส้อาเจียน → เป็นผลข้างเคียงที่พบบ่อยของ glucagon จัดท่าตะแคงกันสำลัก",
+   "ผู้ป่วย T2D ใช้ glipizide น้ำตาลต่ำซ้ำหลังได้ dextrose → sulfonylurea-induced hypoglycemia ให้ octreotide และรับไว้สังเกตอาการ",
+   "ผู้ป่วย T1D มีน้ำตาลต่ำโดยไม่มีอาการเตือนบ่อย → hypoglycemia unawareness ใช้ CGM ที่มีสัญญาณเตือน"
+  ],
+  "src": "Unit 2.3.4 Endocrine, nutrition & metabolic · Level 3 hypoglycemia at home — glucagon · Treatment · ปี 1–2 (สรีรวิทยา glucagon) · ปี 4–5 (Med/Emergency)",
+  "tags": [
+   "2.3.4 Endocrine, nutrition & metabolic",
+   "2.2 Emergency",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 76,
+  "stem": "A 49-year-old woman with type 2 diabetes for 3 years takes metformin 2,000 mg daily. Her BMI is 36 kg/m², and she has knee osteoarthritis and obstructive sleep apnea. Her hemoglobin A1c is 8.2%, eGFR is 85 mL/min/1.73 m², and the urine albumin-to-creatinine ratio is 12 mg/g. She has no history of coronary disease, heart failure, pancreatitis, or gallbladder disease, and no personal or family history of medullary thyroid carcinoma. She would like to lose weight and is willing to take a weekly injection. Which of the following is the most appropriate addition to metformin?",
+  "opts": [
+   "Glipizide",
+   "Pioglitazone",
+   "Bedtime NPH insulin",
+   "Phentermine",
+   "Tirzepatide"
+  ],
+  "ans": 4,
+  "interp": "<b>T2D A1c 8.2 บน metformin เต็มขนาด + BMI 36 มีโรคร่วมจากอ้วน (ข้อเข่าเสื่อม OSA) + ต้องการลดน้ำหนัก ยอมฉีดสัปดาห์ละครั้ง + ไม่มีประวัติ pancreatitis/MTC</b> → ยาที่ลดทั้งน้ำตาลและน้ำหนักได้มาก = <b>tirzepatide</b> (dual GIP/GLP-1 RA)",
+  "why": "<b>สรีรวิทยา (ปี 1–2):</b> incretin (GLP-1 GIP) หลั่งจากลำไส้หลังกินอาหาร → กระตุ้นอินซูลินตามระดับน้ำตาล · GLP-1 กด glucagon ทำให้กระเพาะว่างช้า และออกฤทธิ์ที่ hypothalamus ลดความอยากอาหาร · <b>tirzepatide</b> กระตุ้นทั้ง GIP และ GLP-1 receptor → ลด A1c ประมาณ 2% และน้ำหนักราว 10–15% ในผู้ป่วยเบาหวาน (ถึง ~20% ในคนอ้วนที่ไม่เป็นเบาหวาน) · <b>ADA 2027 (Sec 8–9):</b> T2D ที่มีน้ำหนักเกิน/อ้วน → เลือกยาที่ช่วยทั้งน้ำตาลและน้ำหนัก เป็นยาประสิทธิภาพสูงสำหรับน้ำหนัก: <b>GLP-1 RA (semaglutide) หรือ dual GIP/GLP-1 RA (tirzepatide)</b> · เป้าลดน้ำหนักเริ่มต้น 5–7% (ประโยชน์มากขึ้นเมื่อลดได้มากกว่า) · ผลข้างเคียง: คลื่นไส้ อาเจียน ท้องเสีย (ค่อย ๆ เพิ่มขนาด) นิ่วถุงน้ำดี ตับอ่อนอักเสบ (พบน้อย) · ข้อห้าม: MTC/MEN2 ในตัวเองหรือครอบครัว · tirzepatide ลด OSA รุนแรงในคนอ้วนได้ด้วย",
+  "wrong": {
+   "A": "BMI 36 และต้องการลดน้ำหนัก · จะถูกถ้าผู้ป่วยอีกรายชายอายุ 60 ปี BMI 23 A1c 8.0 บน metformin สิทธิ์เบิกครอบคลุมเฉพาะ metformin และ sulfonylurea ไม่ยอมฉีดยา อยู่กับครอบครัวที่ดูแลเรื่องอาหารสม่ำเสมอ",
+   "B": "BMI 36 ต้องการลดน้ำหนัก · จะถูกถ้าผู้ป่วยอีกรายชายอายุ 55 ปี BMI 26 A1c 7.9 บน metformin มี MASH ยืนยันด้วยชิ้นเนื้อ fibrosis F2 ไม่มีหัวใจล้มเหลว ไม่มีกระดูกพรุน สิทธิ์เบิกไม่ครอบคลุมยาฉีด",
+   "C": "A1c 8.2% BMI 36 ต้องการลดน้ำหนัก และยอมฉีดยาสัปดาห์ละครั้ง · จะถูกถ้าผู้ป่วยอีกรายเป็น T2D A1c 11.5 น้ำหนักลด ปัสสาวะมาก กระหายน้ำ glucose 340 สิทธิ์เบิกครอบคลุมเฉพาะ human insulin",
+   "D": "A1c 8.2% บน metformin 2,000 มก./วัน · จะถูกถ้าผู้ป่วยอีกรายหญิงอายุ 35 ปี T2D A1c 6.6 บน metformin BMI 32 ต้องการลดน้ำหนัก พ่อเป็น medullary thyroid carcinoma ความดันปกติ ไม่มีโรคหัวใจ ไม่มีต้อหิน ไม่ได้ตั้งครรภ์หรือให้นม"
+  },
+  "trap": "เพิ่ม sulfonylurea หรืออินซูลินในคนอ้วนที่อยากลดน้ำหนัก — <b>T2D + อ้วน → GLP-1 RA หรือ GIP/GLP-1 RA (ลดทั้ง A1c และน้ำหนัก) · ห้ามใน MTC/MEN2</b>",
+  "summary": [
+   "Incretin: อินซูลินตามระดับน้ำตาล กด glucagon กระเพาะว่างช้า อิ่มเร็ว",
+   "Tirzepatide: GIP + GLP-1 · ลด A1c ~2% น้ำหนัก ~10–15% ใน T2D",
+   "T2D + อ้วน → เลือกยาที่ลดน้ำหนักได้มาก (semaglutide/tirzepatide)",
+   "เป้าลดน้ำหนักเริ่มต้น 5–7% (ADA 2027)",
+   "ผลข้างเคียง: ทางเดินอาหาร นิ่วถุงน้ำดี ตับอ่อนอักเสบ",
+   "ห้าม: MTC/MEN2 ในตัวเองหรือครอบครัว"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ E ความมั่นใจสูง",
+  "mnemonic": "<b>'Twin incretin (GIP + GLP-1) = Trim weight + Trim A1c'</b>",
+  "guide": "American Diabetes Association Professional Practice Committee. 8. Obesity and Weight Management for the Prevention and Treatment of Diabetes: Standards of Care in Diabetes—2027 · 9. Pharmacologic Approaches to Glycemic Treatment: Standards of Care in Diabetes—2027. Diabetes Care 2027;50(Suppl 1):S209–S246",
+  "variants": [
+   "ผู้ป่วยใช้ glipizide หรืออินซูลินอยู่แล้วเริ่ม tirzepatide → ลดขนาด sulfonylurea/อินซูลินลงเพื่อป้องกันน้ำตาลต่ำ",
+   "หญิงใช้ tirzepatide และกินยาเม็ดคุมกำเนิด → เปลี่ยนหรือเสริมวิธีคุมกำเนิดชนิดอื่นช่วงเริ่มยาและเพิ่มขนาด เพราะยาลดการดูดซึมยาเม็ด",
+   "ผู้ป่วย BMI 42 T2D ใช้ยาเต็มที่แล้วน้ำหนักไม่ลด → metabolic surgery"
+  ],
+  "src": "Unit 2.3.4 Endocrine, nutrition & metabolic · Type 2 diabetes with obesity — dual GIP/GLP-1 receptor agonist · Treatment · ปี 1–2 (สรีรวิทยา incretin) · ปี 4–5 (Med)",
+  "tags": [
+   "2.3.4 Endocrine, nutrition & metabolic",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 77,
+  "stem": "A 46-year-old woman has had palpitations, heat intolerance, and a 3-kg weight loss for 3 months. She has a 3-cm firm, nontender nodule in the left thyroid lobe and no exophthalmos. TSH is &lt;0.01 mIU/L and free T4 is 2.1 ng/dL (normal 0.9–1.7). TSH-receptor antibody is negative. A ¹²³I scan shows intense uptake in the left nodule with suppressed uptake in the rest of the gland. She is not pregnant, does not plan pregnancy in the next year, and has no compressive symptoms. She declines surgery. She has been started on propranolol. Which of the following is the most appropriate definitive treatment?",
+  "opts": [
+   "Radioactive iodine therapy",
+   "Total thyroidectomy",
+   "Lifelong propylthiouracil",
+   "Observation; repeat TSH in 1 year",
+   "Daily potassium iodide"
+  ],
+  "ans": 0,
+  "interp": "<b>ก้อน 3 ซม. + thyrotoxicosis (TSH &lt;0.01 FT4 2.1) + TRAb ลบ + ¹²³I scan ก้อน hot เนื้อที่เหลือถูกกด</b> = <b>toxic adenoma</b> + ไม่ตั้งครรภ์ ไม่มีอาการกดเบียด ไม่ต้องการผ่าตัด → <b>radioactive iodine</b>",
+  "why": "<b>สรีรวิทยา/ชีววิทยาโมเลกุล (ปี 1–2):</b> toxic adenoma ส่วนใหญ่เกิดจาก somatic mutation ของ <b>TSH receptor</b> (หรือ Gsα) ที่ทำงานตลอดเวลา → สร้างฮอร์โมนเอง → TSH ถูกกด เนื้อต่อมปกติหยุดทำงาน · <b>RAI</b> ถูกจับเฉพาะก้อนที่ทำงาน เนื้อต่อมปกติที่ถูกกดได้รังสีน้อย → หลังรักษาส่วนใหญ่ euthyroid (hypothyroid พบได้บางส่วน) · <b>ATA 2016:</b> toxic adenoma → <b>RAI หรือ ipsilateral lobectomy</b> · methimazole ระยะยาวเป็นทางเลือกในผู้สูงอายุหรือมีโรคร่วมที่เสี่ยงรักษาแบบอื่น (ก้อนไม่หาย หยุดยาแล้วกลับเป็นซ้ำเกือบทุกราย) · ให้ β-blocker คุมอาการ · ก่อน RAI ตรวจการตั้งครรภ์ และไม่ตั้งครรภ์อย่างน้อย 6 เดือนหลัง RAI · หลังรักษาติดตาม TFT · radiofrequency ablation เป็นทางเลือกใหม่ในบางศูนย์",
+  "wrong": {
+   "B": "¹²³I scan จับเฉพาะก้อนซ้าย เนื้อที่เหลือถูกกด และปฏิเสธการผ่าตัด · จะถูกถ้าผู้ป่วยอีกรายหญิงอายุ 50 ปี Graves ร่วมกับก้อน cold 2 ซม. FNA ได้ Bethesda VI (papillary carcinoma) ยินยอมผ่าตัด",
+   "C": "ไม่ได้ตั้งครรภ์และไม่วางแผนตั้งครรภ์ใน 1 ปี · ไม่มีสถานการณ์ใดที่ PTU ตลอดชีวิตเป็นการรักษาให้หายขาดที่เหมาะที่สุด เพราะยาต้านไทรอยด์ไม่ได้ทำลายเนื้อต่อมที่สร้างฮอร์โมนเกิน หยุดยาแล้วกลับเป็นซ้ำ และ PTU เสี่ยงตับวายรุนแรง",
+   "D": "ใจสั่น ขี้ร้อน น้ำหนักลด 3 กก. และ FT4 2.1 · จะถูกถ้าผู้ป่วยอีกรายหญิงอายุ 40 ปี ไม่มีอาการ ก้อน hot 1.5 ซม. TSH 0.25 FT4 FT3 ปกติ ไม่มีโรคหัวใจหรือกระดูกพรุน",
+   "E": "¹²³I scan ก้อนซ้ายจับสารมาก เนื้อที่เหลือถูกกด และ FT4 2.1 · ไม่มีสถานการณ์ใดที่ potassium iodide ทุกวันเป็นการรักษาให้หายขาดของ toxic adenoma เพราะไอโอดีนเป็นวัตถุดิบให้ก้อนที่ทำงานเองสร้างฮอร์โมนเพิ่ม (Jod-Basedow)"
+  },
+  "trap": "ผ่าตัดทั้งต่อม หรือใช้ PTU ระยะยาว — <b>toxic adenoma → RAI หรือ lobectomy ข้างเดียว · ยาระยะยาวใช้ methimazole ในรายเลือกเฉพาะ</b>",
+  "summary": [
+   "Toxic adenoma: TSHR/Gsα somatic mutation → ทำงานเอง",
+   "¹²³I scan: ก้อน hot เนื้อที่เหลือถูกกด",
+   "รักษาหายขาด: RAI หรือ ipsilateral lobectomy",
+   "RAI: เนื้อปกติที่ถูกกดได้รังสีน้อย → มัก euthyroid หลังรักษา",
+   "MMI ระยะยาว: ผู้สูงอายุ/โรคร่วมมาก · หยุดแล้วกลับเป็นซ้ำ",
+   "ไม่ตั้งครรภ์อย่างน้อย 6 เดือนหลัง RAI"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ A ความมั่นใจสูง",
+  "mnemonic": "<b>'Hot nodule → Hit it with I-131 or Half the gland (lobectomy)'</b>",
+  "guide": "Ross DS, et al. 2016 American Thyroid Association Guidelines for Diagnosis and Management of Hyperthyroidism and Other Causes of Thyrotoxicosis. Thyroid 2016;26(10):1343–1421 · Williams Textbook of Endocrinology, 15th ed. Melmed S, Auchus RJ, Goldfine AB, Rosen CJ, Kopp PA (eds). Elsevier 2025",
+  "variants": [
+   "หญิง toxic multinodular goiter ใหญ่ กดหลอดลม หายใจลำบากเวลานอนราบ → total/near-total thyroidectomy",
+   "ผู้ป่วยได้ RAI สำหรับ toxic adenoma 2 เดือนต่อมา TSH ยังต่ำ FT4 ลดลง → ติดตามต่อ ผลเต็มที่ใช้เวลา 3–6 เดือน",
+   "ชายอายุ 35 ปี toxic adenoma ก้อน 5 ซม. ต้องการหายเร็วและยอมผ่าตัด → ipsilateral lobectomy เพราะก้อนใหญ่ต้องใช้ RAI ขนาดสูงและตอบสนองช้า"
+  ],
+  "src": "Unit 2.3.4 Endocrine, nutrition & metabolic · Toxic adenoma — definitive therapy · Treatment · ปี 1–2 (ชีววิทยาโมเลกุล TSH receptor) · ปี 4–5 (Med)",
+  "tags": [
+   "2.3.4 Endocrine, nutrition & metabolic",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 78,
+  "stem": "A 66-year-old man with type 2 diabetes treated at home with metformin and glipizide is admitted to the general medical ward with leg cellulitis and receives intravenous antibiotics. He is eating full meals. For the past 2 days he has received only sliding-scale regular insulin before meals, and his glucose values have been 230–290 mg/dL. His hemoglobin A1c is 9.0%. He is hemodynamically stable, and creatinine is 1.0 mg/dL. Which of the following is the most appropriate glucose management?",
+  "opts": [
+   "Continue sliding-scale regular insulin alone",
+   "Restart home glipizide and metformin",
+   "Basal insulin plus prandial and correction insulin",
+   "Continuous intravenous insulin infusion",
+   "Intensify insulin to a glucose goal of 80–110 mg/dL"
+  ],
+  "ans": 2,
+  "interp": "<b>ผู้ป่วยใน ward ทั่วไป (ไม่วิกฤต) กินอาหารได้ + ได้ sliding scale อย่างเดียว 2 วัน น้ำตาล 230–290 + A1c 9.0</b> → <b>basal insulin + prandial + correction (basal-bolus)</b> เป้าน้ำตาล 100–180 mg/dL",
+  "why": "<b>สรีรวิทยา (ปี 1–2):</b> ภาวะเจ็บป่วย ติดเชื้อ → cortisol catecholamine cytokine สูง → ดื้ออินซูลิน ตับสร้าง glucose มาก · sliding scale ให้อินซูลินหลังน้ำตาลสูงแล้ว (reactive) ไม่มี basal ครอบคลุมช่วงอดอาหาร → น้ำตาลแกว่ง · <b>ADA 2027 (Sec 16):</b> ผู้ป่วยไม่วิกฤตที่กินได้ → <b>basal + prandial + correction</b> · ไม่วิกฤตที่กินได้น้อย/งดอาหาร → basal + correction · <b>ไม่แนะนำ sliding scale อย่างเดียว</b> ต่อเนื่อง · เป้าน้ำตาลส่วนใหญ่ <b>100–180 mg/dL</b> (วิกฤต 140–180) · <b>IV insulin infusion</b> ใช้ในผู้ป่วยวิกฤต ICU หรือ DKA/HHS · ยากิน (sulfonylurea metformin) ใช้ใน รพ. จำกัด (น้ำตาลต่ำ สารทึบรังสี ไตเปลี่ยนแปลง) · ขนาดเริ่ม: รวมประมาณ 0.3–0.5 U/kg/วัน ครึ่ง basal ครึ่ง prandial (ลดในผู้สูงอายุ/ไตเสื่อม) · A1c 9.0 → วางแผนยาตอนกลับบ้านให้เข้มขึ้น",
+  "wrong": {
+   "A": "น้ำตาล 230–290 ตลอด 2 วันที่ใช้ sliding scale อย่างเดียว · จะถูกถ้าผู้ป่วยอีกรายเป็น T2D คุมด้วยอาหารอย่างเดียว A1c 6.4 นอน รพ. ด้วยปอดอักเสบไม่รุนแรง กินอาหารได้ครบ ได้ correction insulin มา 2 วัน น้ำตาล 140–175",
+   "B": "ใช้ metformin และ glipizide อยู่เดิมแต่ A1c 9.0% และน้ำตาล 230–290 · จะถูกถ้าผู้ป่วยอีกรายเป็น T2D ใช้ metformin และ glipizide ที่บ้าน A1c 6.9 ถูกงดยาเดิมตอนรับไว้สังเกตอาการสั้น ๆ กินอาหารครบทุกมื้อ น้ำตาล 130–170 creatinine ปกติคงที่ ไม่มีแผนตรวจที่ใช้สารทึบรังสีหรือผ่าตัด เตรียมกลับบ้าน",
+   "D": "อยู่ ward อายุรกรรมทั่วไป hemodynamically stable และกินอาหารได้ครบมื้อ · จะถูกถ้าผู้ป่วยอีกรายเป็น septic shock ใน ICU ใส่ท่อช่วยหายใจ ได้ norepinephrine น้ำตาล 280–320 ต่อเนื่อง",
+   "E": "อายุ 66 ปี อยู่ ward ทั่วไป · ไม่มีสถานการณ์ใดที่เป้าน้ำตาล 80–110 mg/dL เหมาะกับผู้ป่วยใน รพ. ที่ไม่ได้ตั้งครรภ์ เพราะการคุมน้ำตาลเข้มงวดมากเพิ่มน้ำตาลต่ำรุนแรงและอัตราตาย (NICE-SUGAR)"
+  },
+  "trap": "สั่ง sliding scale แล้วปล่อยไว้ทั้งที่น้ำตาลสูงทุกวัน — <b>ward ทั่วไปกินได้ → basal + prandial + correction · เป้า 100–180 · ICU → IV insulin เป้า 140–180</b>",
+  "summary": [
+   "เจ็บป่วย → ฮอร์โมนเครียด → ดื้ออินซูลิน",
+   "ไม่ใช้ sliding scale อย่างเดียวต่อเนื่อง",
+   "กินได้: basal + prandial + correction · กินไม่ได้: basal + correction",
+   "เป้าส่วนใหญ่ 100–180 · ICU 140–180",
+   "วิกฤต/DKA/HHS → IV insulin infusion",
+   "เริ่ม ~0.3–0.5 U/kg/วัน ครึ่ง basal ครึ่ง prandial"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ C ความมั่นใจสูง",
+  "mnemonic": "<b>'Basal for the Background, Bolus for the Bites, Correction for the Climbs'</b>",
+  "guide": "American Diabetes Association Professional Practice Committee. 16. Diabetes Care in the Hospital: Standards of Care in Diabetes—2027. Diabetes Care 2027;50(Suppl 1) · NICE-SUGAR Study Investigators. Intensive versus Conventional Glucose Control in Critically Ill Patients. N Engl J Med 2009;360(13):1283–1297",
+  "variants": [
+   "ผู้ป่วย basal-bolus ใน รพ. ต้องงดอาหารเพื่อผ่าตัดพรุ่งนี้ → ลด basal ลง 20–25% งด prandial ให้ correction",
+   "ผู้ป่วยได้อาหารทางสายต่อเนื่อง 24 ชม. → basal ร่วมกับอินซูลินตามสูตรอาหารต่อเนื่อง ถ้าหยุดอาหารกะทันหันให้ dextrose",
+   "ผู้ป่วยได้ prednisolone ขนาดสูงตอนเช้าใน รพ. น้ำตาลบ่ายสูง → NPH ตอนเช้าตามขนาดสเตียรอยด์"
+  ],
+  "src": "Unit 2.3.4 Endocrine, nutrition & metabolic · Inpatient hyperglycemia on the general ward · Treatment · ปี 1–2 (สรีรวิทยาฮอร์โมนเครียด) · ปี 4–5 (Med)",
+  "tags": [
+   "2.3.4 Endocrine, nutrition & metabolic",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 79,
+  "stem": "A 38-year-old woman has had fatigue, polyuria, and a dry cough for 3 months. Chest radiography shows bilateral hilar lymphadenopathy, and biopsy of a mediastinal lymph node shows noncaseating granulomas without organisms. Serum calcium is 12.2 mg/dL, phosphate 4.0 mg/dL, intact PTH 8 pg/mL (low), PTH-related protein undetectable, 25-hydroxyvitamin D 24 ng/mL, and 1,25-dihydroxyvitamin D 92 pg/mL (normal 20–79). She takes no supplements. Bone scan is normal. Which of the following best explains her hypercalcemia?",
+  "opts": [
+   "Ectopic PTH secretion by tumor cells",
+   "PTH-related protein secreted by a tumor",
+   "Osteolytic bone metastases",
+   "Calcitriol made by granuloma macrophages",
+   "Excess intake of vitamin D supplements"
+  ],
+  "ans": 3,
+  "interp": "<b>sarcoidosis (bilateral hilar lymphadenopathy + noncaseating granuloma) + Ca 12.2 + PTH 8 ต่ำ + PTHrP ตรวจไม่พบ + 25(OH)D 24 ไม่สูง + <b>1,25(OH)₂D 92 สูง</b> + ฟอสเฟตปกติสูง + bone scan ปกติ ไม่กินอาหารเสริม</b> → <b>1α-hydroxylase นอกไตใน macrophage ของ granuloma</b> (calcitriol-mediated hypercalcemia)",
+  "why": "<b>สรีรวิทยา (ปี 1–2):</b> ปกติ 1α-hydroxylase (CYP27B1) ที่ไต ถูกกระตุ้นด้วย PTH และฟอสเฟตต่ำ ถูกยับยั้งด้วย Ca สูง FGF23 และ 1,25D เอง (feedback) · <b>macrophage ใน granuloma</b> (sarcoidosis TB lymphoma บางชนิด) มี 1α-hydroxylase ที่ถูกกระตุ้นด้วย <b>IFN-γ</b> และ<b>ไม่อยู่ภายใต้ feedback</b> ของ PTH/Ca → สร้าง 1,25D ไม่หยุด → ดูดซึม Ca และฟอสเฟตจากลำไส้เพิ่ม + สลายกระดูก → Ca สูง PTH ถูกกด · hypercalciuria พบบ่อยกว่า hypercalcemia (นิ่ว nephrocalcinosis) · แสงแดดและวิตามินดีทำให้แย่ลง · <b>รักษา:</b> glucocorticoid (ยับยั้ง 1α-hydroxylase ของ macrophage และการอักเสบ) ลดแคลเซียม/วิตามินดีเสริม หลีกเลี่ยงแดดจัด · ทางเลือก: hydroxychloroquine ketoconazole · ES 2023 (hypercalcemia of malignancy): ภาวะที่เกิดจาก calcitriol เช่น lymphoma ให้ glucocorticoid เป็นการรักษาแรก ใช้หลักเดียวกันใน sarcoidosis",
+  "wrong": {
+   "A": "PTH 8 ต่ำ · จะถูกถ้าผู้ป่วยอีกรายมีมะเร็งรังไข่ Ca 13.0 PTH สูง PTHrP ตรวจไม่พบ ต่อมพาราไทรอยด์ทั้งสี่ปกติจากการผ่าตัดสำรวจ ก้อนมะเร็งย้อม PTH บวก",
+   "B": "PTHrP ตรวจไม่พบ · จะถูกถ้าผู้ป่วยอีกรายชายมี squamous cell carcinoma ของปอด Ca 14.5 PTH ต่ำ PTHrP สูง 1,25D ต่ำ-ปกติ",
+   "C": "bone scan ปกติ และ 1,25D สูง 92 · จะถูกถ้าผู้ป่วยอีกรายหญิงมะเร็งเต้านมแพร่กระจาย ปวดกระดูกหลายตำแหน่ง Ca 12.8 PTH ต่ำ PTHrP ปกติ 1,25D ต่ำ bone scan พบรอยโรคหลายตำแหน่ง",
+   "E": "ไม่กินอาหารเสริม และ 25(OH)D 24 ng/mL ไม่สูง · จะถูกถ้าผู้ป่วยอีกรายกินวิตามินดี 50,000 IU ทุกวันนาน 6 เดือน Ca 13.2 PTH ต่ำ 25(OH)D 210 ng/mL"
+  },
+  "trap": "คิดว่า Ca สูง + PTH ต่ำในคนที่มีก้อนต่อมน้ำเหลืองเป็นมะเร็งหลั่ง PTHrP เสมอ — <b>PTH ต่ำ + PTHrP ไม่พบ + 25D ปกติ + 1,25D สูง = granuloma/lymphoma สร้าง 1,25D → steroid</b>",
+  "summary": [
+   "1α-hydroxylase ที่ไต: PTH ↑ ฟอสเฟตต่ำ ↑ · Ca สูง FGF23 1,25D ↓",
+   "Macrophage ใน granuloma: 1α-hydroxylase กระตุ้นด้วย IFN-γ ไม่ถูก feedback",
+   "Sarcoid/TB/lymphoma: Ca สูง PTH ต่ำ 25D ปกติ 1,25D สูง",
+   "Hypercalciuria พบบ่อยกว่า hypercalcemia",
+   "แสงแดด วิตามินดี ทำให้แย่ลง",
+   "รักษา: glucocorticoid · ลดวิตามินดี/แคลเซียมเสริม"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ D ความมั่นใจสูง",
+  "mnemonic": "<b>'Granuloma = Generates its own calcitriol (1,25D) — Give glucocorticoid'</b>",
+  "guide": "El-Hajj Fuleihan G, et al. Treatment of Hypercalcemia of Malignancy in Adults: An Endocrine Society Clinical Practice Guideline. J Clin Endocrinol Metab 2023;108(3):507–528 (calcitriol-mediated → glucocorticoid) · Guyton and Hall Textbook of Medical Physiology, 14th ed. Hall JE, Hall ME. Elsevier 2021 · Williams Textbook of Endocrinology, 15th ed. Elsevier 2025",
+  "variants": [
+   "ผู้ป่วย sarcoidosis ใจสั่น เป็นลม ECG พบ complete heart block → cardiac sarcoidosis ตรวจ cardiac MRI หรือ FDG-PET",
+   "ผู้ป่วย sarcoidosis ไอเรื้อรัง ตาแดงปวดตา มัวลง → uveitis ส่งจักษุแพทย์",
+   "ผู้ป่วย sarcoidosis Ca ปกติ ปัสสาวะมาก กระหายน้ำ ปัสสาวะเจือจาง ตอบสนองต่อ desmopressin → central DI จาก neurosarcoidosis ทำ MRI สมองส่วน hypothalamus และต่อมใต้สมอง"
+  ],
+  "src": "Unit 2.3.4 Endocrine, nutrition & metabolic · Calcitriol-mediated hypercalcemia in sarcoidosis · Pathophysiology · ปี 1–2 (สรีรวิทยา vitamin D) · ปี 4–5 (Med)",
+  "tags": [
+   "2.3.4 Endocrine, nutrition & metabolic",
+   "2.3.10 Respiratory",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 80,
+  "stem": "A 41-year-old woman developed fever, a painful and tender thyroid gland, and palpitations 3 weeks after an upper respiratory infection. ESR was 85 mm/h, TSH &lt;0.01 mIU/L, free T4 2.9 ng/dL, TSH-receptor antibody negative, and the 24-hour radioactive iodine uptake 1%. She was treated with naproxen and propranolol, and her neck pain and palpitations are improving 2 weeks later. She asks what is most likely to happen to her thyroid function over the next year. Which of the following is the most likely long-term outcome?",
+  "opts": [
+   "Permanent hypothyroidism requiring levothyroxine",
+   "Return to normal thyroid function",
+   "Progression to Graves hyperthyroidism",
+   "Development of thyroid lymphoma",
+   "Recurrent painful episodes every few months"
+  ],
+  "ans": 1,
+  "interp": "<b>ไข้ ต่อมเจ็บ หลังติดเชื้อทางเดินหายใจส่วนบน 3 สัปดาห์ + ESR 85 + thyrotoxicosis + TRAb ลบ + RAIU 1%</b> = <b>subacute granulomatous thyroiditis</b> → ส่วนใหญ่ (ราว 85–95%) <b>ฮอร์โมนกลับปกติถาวร</b> ภายในไม่กี่เดือน",
+  "why": "<b>พยาธิวิทยา (ปี 2):</b> น่าจะเกิดจากไวรัส (สัมพันธ์ HLA-B35) → follicle ถูกทำลาย มี granuloma และ giant cell → ฮอร์โมนที่เก็บไว้รั่วออก (thyrotoxic 3–6 สัปดาห์) → ต่อมยังซ่อมไม่เสร็จ ฮอร์โมนหมด (hypothyroid ชั่วคราว 2–8 สัปดาห์ บางรายไม่มีระยะนี้) → <b>กลับปกติ</b> · hypothyroidism ถาวรพบเพียงส่วนน้อย (ประมาณ 5–15% ในการศึกษา cohort) · กลับเป็นซ้ำพบน้อย (1–4%) · <b>รักษา:</b> NSAIDs/aspirin สำหรับปวด · ปวดมากหรือไม่ตอบสนอง → prednisone 40 มก./วัน ค่อย ๆ ลด · β-blocker สำหรับอาการ · <b>ไม่ใช้ยาต้านไทรอยด์</b> (ต่อมไม่ได้สร้างเพิ่ม) · ระยะ hypothyroid มีอาการ → levothyroxine ชั่วคราว แล้วลองหยุด · ติดตาม TFT ทุก 2–8 สัปดาห์จนปกติ",
+  "wrong": {
+   "A": "ไข้ ต่อมเจ็บหลังติดเชื้อทางเดินหายใจส่วนบน 3 สัปดาห์ ESR 85 RAIU 1% และปวดคอกับใจสั่นกำลังดีขึ้น · จะถูกถ้าผู้ป่วยอีกรายหญิงอายุ 50 ปี ต่อมโตแข็งเป็นปุ่ม anti-TPO สูงมาก TSH 18 FT4 ต่ำ อัลตราซาวนด์เนื้อต่อม hypoechoic ทั่ว ๆ",
+   "C": "TRAb ลบ และ RAIU 1% · จะถูกถ้าผู้ป่วยอีกรายหญิงอายุ 28 ปี เพิ่งหายจาก postpartum thyroiditis TFT กลับปกติ แต่ TRAb ที่ตรวจติดตามบวกและสูงขึ้นเรื่อย ๆ และเริ่มมีตาโปนเล็กน้อย",
+   "D": "ไข้ ต่อมเจ็บ ESR 85 หลังติดเชื้อทางเดินหายใจส่วนบน และอาการกำลังดีขึ้น · ไม่มีสถานการณ์ใดที่การเกิด thyroid lymphoma เป็นผลระยะยาวที่น่าจะเกิดที่สุดภายใน 1 ปี เพราะแม้ Hashimoto จะเพิ่มความเสี่ยง แต่ thyroid lymphoma ยังพบน้อยมาก",
+   "E": "ปวดคอและใจสั่นดีขึ้นใน 2 สัปดาห์ด้วย naproxen และ propranolol · จะถูกถ้าผู้ป่วยอีกรายต่อมไทรอยด์เจ็บเป็นซ้ำทุก 2–3 เดือนตลอด 1 ปีที่ผ่านมา ESR สูงทุกครั้ง ดีขึ้นด้วย prednisone แล้วกลับเป็นใหม่หลังหยุดยา TFT ช่วงสงบปกติ ปฏิเสธผ่าตัด"
+  },
+  "trap": "ให้ methimazole ในระยะ thyrotoxic หรือบอกผู้ป่วยว่าต้องกิน levothyroxine ตลอดชีวิต — <b>subacute thyroiditis: thyrotoxic → hypothyroid ชั่วคราว → ส่วนใหญ่กลับปกติ · hypo ถาวร 5–15%</b>",
+  "summary": [
+   "ต่อมเจ็บ ไข้ ESR สูง หลังไวรัส · RAIU ต่ำ Tg สูง",
+   "ระยะ: thyrotoxic (ฮอร์โมนรั่ว) → hypothyroid ชั่วคราว → ปกติ",
+   "ส่วนใหญ่ (~85–95%) กลับปกติ · hypo ถาวร ~5–15%",
+   "กลับเป็นซ้ำพบน้อย",
+   "รักษา: NSAIDs → prednisone ถ้าปวดมาก · β-blocker",
+   "ไม่ใช้ยาต้านไทรอยด์ · LT4 ชั่วคราวถ้า hypo มีอาการ"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ B ความมั่นใจสูง",
+  "mnemonic": "<b>'Subacute = Sore, Short-lived, mostly Self-restoring'</b>",
+  "guide": "Ross DS, et al. 2016 American Thyroid Association Guidelines for Diagnosis and Management of Hyperthyroidism and Other Causes of Thyrotoxicosis. Thyroid 2016;26(10):1343–1421 (ส่วน subacute thyroiditis) · Williams Textbook of Endocrinology, 15th ed. Melmed S, Auchus RJ, Goldfine AB, Rosen CJ, Kopp PA (eds). Elsevier 2025",
+  "variants": [
+   "ผู้ป่วยมะเร็งได้ pembrolizumab 6 สัปดาห์ ใจสั่น ต่อมไม่เจ็บ TSH ต่ำ TRAb ลบ → painless thyroiditis จาก immune checkpoint inhibitor ให้ β-blocker ต่อมามัก hypothyroid ถาวร ต้องใช้ levothyroxine",
+   "ผู้ป่วยเจ็บคอ ไข้ ต่อมไทรอยด์บวมแดงร้อน กดเจ็บข้างเดียว มีหนองจากอัลตราซาวนด์ TFT ปกติ → acute suppurative thyroiditis ตรวจหา piriform sinus fistula",
+   "ผู้ป่วยปวดคอทันทีหลังยกของ คลำได้ก้อนไทรอยด์โตเร็วข้างเดียว → เลือดออกในก้อน (hemorrhage into nodule) อัลตราซาวนด์"
+  ],
+  "src": "Unit 2.3.4 Endocrine, nutrition & metabolic · Subacute granulomatous thyroiditis — long-term thyroid outcome · Prognosis · ปี 2 (พยาธิวิทยา) · ปี 4–5 (Med)",
+  "tags": [
+   "2.3.4 Endocrine, nutrition & metabolic",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ }
+]

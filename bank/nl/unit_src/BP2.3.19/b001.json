@@ -1,0 +1,470 @@
+[
+ {
+  "n": 1,
+  "stem": "A 62-year-old man with stage 4 chronic kidney disease from diabetic nephropathy, not yet on dialysis, is brought to the emergency department because of hiccups that have not stopped for 14 hours, repeated vomiting, and increasing confusion. Two hours before arrival he had a generalized seizure. The evening before the symptoms began, he drank about 500 mL of juice freshly squeezed from star fruit grown in his garden. He has taken gabapentin 100 mg at bedtime at the same dose for 2 years. Temperature is 37.0°C and blood pressure is 142/84 mmHg. He is agitated and disoriented, without focal neurological deficit or asterixis. Serum creatinine is 3.4 mg/dL and BUN 52 mg/dL, both unchanged from his clinic visit 2 weeks ago; sodium is 137 mmol/L, calcium 9.2 mg/dL, and glucose 128 mg/dL. CT scan of the brain is normal. Which of the following is the most likely cause of his presentation?",
+  "opts": [
+   "Caramboxin neurotoxicity",
+   "Uremic encephalopathy",
+   "Hypertensive encephalopathy",
+   "Gabapentin accumulation",
+   "Hypocalcemic seizures"
+  ],
+  "ans": 0,
+  "interp": "ไตเรื้อรังระยะ 4 ยังไม่ฟอกเลือด + <b>ดื่มน้ำมะเฟืองคั้นสดราว 500 mL เมื่อเย็นวันก่อน</b> + <b>สะอึกไม่หยุด 14 ชั่วโมง</b> อาเจียน สับสน กระสับกระส่าย และชัก + creatinine และ BUN เท่าเดิมเมื่อเทียบกับ 2 สัปดาห์ก่อน ไม่มี asterixis + ความดัน แคลเซียม โซเดียม น้ำตาล ปกติ + CT สมองปกติ = <b>พิษจากมะเฟือง (caramboxin neurotoxicity) ในผู้ป่วยไตเรื้อรัง</b>",
+  "why": "เภสัชวิทยาและสรีรวิทยาไต (ปี 2–3): มะเฟือง (star fruit, Averrhoa carambola) มีสารพิษสองกลุ่ม คือ <b>caramboxin</b> ซึ่งเป็นสารคล้ายกรดอะมิโนที่กระตุ้นตัวรับกลูตาเมต (glutamatergic agonist) ในสมอง และ<b>ออกซาเลต</b> · คนไตปกติขับ caramboxin ออกทางไตได้จึงไม่มีอาการ แต่ในผู้ป่วยไตเรื้อรังหรือฟอกเลือด สารนี้สะสมและผ่านเข้าสมองทำให้เซลล์ประสาทถูกกระตุ้นมากเกิน · อาการเริ่มภายในไม่กี่ชั่วโมงหลังกิน <b>อาการที่พบบ่อยและมาก่อนคือสะอึกไม่หยุด</b> ตามด้วยอาเจียน ชาและอ่อนแรง นอนไม่หลับ สับสน กระสับกระส่าย จนถึงชัก ชักต่อเนื่อง และหมดสติ ซึ่งมีอัตราตายสูง · ออกซาเลตเองทำให้เกิดไตวายเฉียบพลันจากผลึก (oxalate nephropathy) ได้แม้ในคนไตปกติที่ดื่มน้ำมะเฟืองเปรี้ยวปริมาณมากตอนท้องว่าง · การวินิจฉัยอาศัยประวัติการกินร่วมกับอาการทางสมองที่หาสาเหตุอื่นไม่ได้ เพราะไม่มีการตรวจระดับสารในเลือดที่ใช้ทั่วไป · การรักษาที่ได้ผลที่สุดคือ<b>ฟอกเลือดด้วยเครื่องไตเทียม (hemodialysis) โดยเร็วและทำซ้ำทุกวัน</b> หรือฟอกต่อเนื่องในรายรุนแรง ส่วนล้างไตทางช่องท้องได้ผลน้อยกว่า ยากันชักควบคุมชักได้ไม่ดีหากไม่ขจัดสารพิษ · การป้องกันคือ<b>แนะนำผู้ป่วยไตเรื้อรังทุกรายให้งดมะเฟืองทั้งผลและน้ำคั้น</b> · <b>หลักการ: ผู้ป่วยไตเรื้อรังที่สะอึกไม่หยุด สับสน หรือชักหลังกินมะเฟือง คือพิษจาก caramboxin ที่ไตขับไม่ได้ และรักษาด้วยการฟอกเลือดโดยเร็ว</b>",
+  "wrong": {
+   "B": "serum creatinine is 3.4 mg/dL and BUN 52 mg/dL, both unchanged from his clinic visit 2 weeks ago, without asterixis · จะถูกถ้าผู้ป่วยอีกรายมี BUN สูงขึ้นมากจากเดิม ซึมลงทีละน้อยหลายวัน มี asterixis และไม่ได้กินอาหารหรือยาใหม่ — Uremic encephalopathy",
+   "C": "blood pressure is 142/84 mmHg · จะถูกถ้าผู้ป่วยอีกรายมีความดันสูงมาก เช่น 230/130 mmHg ร่วมกับปวดศีรษะ ตามัว และ MRI เห็นสมองบวมบริเวณท้ายทอย — Hypertensive encephalopathy",
+   "D": "he has taken gabapentin 100 mg at bedtime at the same dose for 2 years · จะถูกถ้าผู้ป่วยอีกรายเพิ่งได้รับการเพิ่มขนาด gabapentin โดยไม่ปรับตามการทำงานของไต แล้วมีอาการง่วงซึม เดินเซ และกล้ามเนื้อกระตุก — Gabapentin accumulation",
+   "E": "calcium 9.2 mg/dL · จะถูกถ้าผู้ป่วยอีกรายมีแคลเซียมในเลือดต่ำมาก มือจีบเกร็ง ชาริมฝีปาก และ QT ยาว ก่อนชัก — Hypocalcemic seizures"
+  },
+  "trap": "เห็นผู้ป่วยไตเรื้อรังสับสนแล้วสรุปว่าเป็นของเสียคั่งจากไต — <b>ถ้าค่าไตเท่าเดิมแต่มีสะอึกไม่หยุดหลังกินมะเฟือง ต้องคิดถึงพิษ caramboxin และส่งฟอกเลือดทันที</b>",
+  "summary": [
+   "มะเฟืองมี caramboxin (กระตุ้นตัวรับกลูตาเมต) และออกซาเลต",
+   "ไตเรื้อรัง/ฟอกเลือด → ขับ caramboxin ไม่ได้ → สะสมในสมอง",
+   "อาการเริ่มภายในไม่กี่ชั่วโมง: สะอึกไม่หยุด (มาก่อน) → อาเจียน สับสน กระสับกระส่าย → ชัก หมดสติ",
+   "ออกซาเลต → ไตวายเฉียบพลันจากผลึก แม้ไตปกติถ้าดื่มน้ำมะเฟืองมากตอนท้องว่าง",
+   "รักษา: hemodialysis โดยเร็ว ทำทุกวัน หรือฟอกต่อเนื่องในรายรุนแรง",
+   "ล้างไตทางช่องท้องได้ผลน้อยกว่า · ยากันชักอย่างเดียวไม่พอ",
+   "ป้องกัน: ผู้ป่วยไตเรื้อรังทุกรายงดมะเฟืองทั้งผลและน้ำคั้น"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ A ความมั่นใจสูง",
+  "mnemonic": "<b>'Kidneys out plus star fruit in: hiccups first, seizures next, dialysis now'</b>",
+  "guide": "หลักการพื้นฐานของพิษมะเฟือง (caramboxin สะสมในผู้ป่วยไตเรื้อรัง → สะอึก สับสน ชัก และรักษาด้วยการฟอกเลือดโดยเร็ว)",
+  "variants": [
+   "ผู้ป่วยฟอกเลือดสัปดาห์ละ 3 ครั้งกินมะเฟือง 3 ผลแล้วสะอึกและสับสน → เพิ่มการฟอกเลือดเป็นทุกวันจนอาการหาย",
+   "คนไตปกติดื่มน้ำมะเฟืองเปรี้ยวปริมาณมากตอนท้องว่างแล้วปวดเอวและปัสสาวะออกน้อย → ไตวายเฉียบพลันจากผลึกออกซาเลต",
+   "ผู้ป่วยไตเรื้อรังที่มีเพียงสะอึกหลังกินมะเฟือง → ยังต้องรับไว้สังเกตอาการและพร้อมฟอกเลือด เพราะอาการลุกลามได้เร็ว",
+   "การให้คำแนะนำผู้ป่วยไตเรื้อรังรายใหม่ → ระบุให้งดมะเฟืองทั้งผลและน้ำคั้นในรายการอาหารต้องห้าม"
+  ],
+  "src": "Unit 2.3.19 External causes · Star fruit (carambola) intoxication · Diagnosis · J Bras Nefrol 2015;37(2):241-7 (star fruit toxicity review) · ปี 2–3 (เภสัชวิทยา สรีรวิทยาไต) · ปี 4–6 (Medicine/Nephrology)",
+  "tags": [
+   "2.3.19 External causes",
+   "2.3.6 Nervous system",
+   "2.3.14 Genitourinary",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 2,
+  "stem": "A 19-year-old man comes to the emergency department because of 10 days of dry cough, shortness of breath, pleuritic chest pain, fever, nausea, and diarrhea. For the past 3 months he has inhaled aerosol from cannabis oil cartridges bought from a friend, using a battery-powered device several times a day. He does not smoke cigarettes and has no pets. Temperature is 38.4°C, respiratory rate 28/min, and oxygen saturation 89% on room air. White cell count is 13,200/µL with 84% neutrophils and 1% eosinophils; hemoglobin is 14.5 g/dL. CT scan of the chest shows bilateral ground-glass opacities with sparing of the area just beneath the pleura. PCR for influenza, SARS-CoV-2, and a respiratory viral panel is negative, as are Mycoplasma PCR, urinary Legionella and pneumococcal antigens, and blood cultures. HIV antibody test is negative. Bronchoalveolar lavage fluid is not bloody, contains 2% eosinophils, shows lipid-laden macrophages, and is negative for Pneumocystis. Which of the following is the most likely diagnosis?",
+  "opts": [
+   "Atypical community-acquired pneumonia from Mycoplasma pneumoniae",
+   "Acute eosinophilic pneumonia",
+   "E-cigarette or vaping product use-associated lung injury",
+   "Pneumocystis jirovecii pneumonia",
+   "Diffuse alveolar hemorrhage from pulmonary capillaritis"
+  ],
+  "ans": 2,
+  "interp": "<b>สูดไอระเหยจากตลับน้ำมันกัญชาด้วยอุปกรณ์ใช้แบตเตอรี่วันละหลายครั้งนาน 3 เดือน</b> + ไอแห้ง หอบ เจ็บหน้าอก ไข้ ร่วมกับ<b>คลื่นไส้และท้องเสีย</b> + ออกซิเจนต่ำ + CT เห็น<b>ฝ้าขาวแบบกระจกฝ้าสองข้างที่เว้นบริเวณใต้เยื่อหุ้มปอด</b> + ตรวจหาเชื้อทุกอย่างได้ผลลบ + BAL ไม่มีเลือด eosinophil ไม่สูง และไม่พบ Pneumocystis = <b>EVALI</b>",
+  "why": "พยาธิวิทยาปอดและระบาดวิทยา (ปี 2–3): EVALI (e-cigarette or vaping product use-associated lung injury) คือการบาดเจ็บของปอดจากการสูดไอระเหยของบุหรี่ไฟฟ้า ระบาดในสหรัฐอเมริกาปี 2019 ผู้ป่วยส่วนใหญ่เป็นวัยรุ่นและผู้ใหญ่ตอนต้นที่ใช้<b>ผลิตภัณฑ์ที่มี THC จากแหล่งที่ไม่เป็นทางการ</b> และพบ<b>วิตามินอีอะซิเตต (vitamin E acetate)</b> ซึ่งใช้เป็นสารผสมเจือจางน้ำมันกัญชาในน้ำล้างหลอดลมของผู้ป่วยจำนวนมาก จึงเชื่อว่าเป็นสาเหตุสำคัญ · อาการมีทั้งทางเดินหายใจ (ไอ หอบ เจ็บหน้าอก) <b>ทางเดินอาหาร (คลื่นไส้ อาเจียน ปวดท้อง ท้องเสีย)</b> และอาการทั่วไป (ไข้ อ่อนเพลีย) จึงถูกวินิจฉัยผิดเป็นปอดอักเสบติดเชื้อบ่อย · <b>เกณฑ์ผู้ป่วยยืนยันของ CDC</b>: ใช้บุหรี่ไฟฟ้าหรือ dabbing ภายใน 90 วันก่อนเริ่มอาการ + ฝ้าในปอดจากภาพรังสีทรวงอกหรือ ground-glass จาก CT + ตรวจหาเชื้อที่เหมาะสมแล้วได้ผลลบ + ไม่มีการวินิจฉัยอื่นที่อธิบายได้ · CT มักเป็นฝ้าสองข้างที่เว้นใต้เยื่อหุ้มปอด ส่วน lipid-laden macrophages ใน BAL พบบ่อยแต่ไม่จำเพาะ · การรักษาคือ<b>หยุดใช้บุหรี่ไฟฟ้า</b> ให้ออกซิเจนและรักษาประคับประคอง ให้ยาต้านจุลชีพครอบคลุมปอดอักเสบระหว่างรอผลเชื้อ และพิจารณาสเตียรอยด์ซึ่งผู้ป่วยหลายรายตอบสนองดี · <b>หลักการ: EVALI เป็นการวินิจฉัยโดยแยกโรคอื่นออก — ต้องมีประวัติใช้บุหรี่ไฟฟ้าภายใน 90 วัน ฝ้าในปอด และตรวจหาเชื้อแล้วไม่พบ</b>",
+  "wrong": {
+   "A": "PCR for influenza, SARS-CoV-2, and a respiratory viral panel is negative, as are Mycoplasma PCR, urinary Legionella and pneumococcal antigens · จะถูกถ้าผู้ป่วยอีกรายไม่ได้ใช้บุหรี่ไฟฟ้า ไอมีเสมหะ และตรวจ PCR พบ Mycoplasma pneumoniae — Atypical community-acquired pneumonia from Mycoplasma pneumoniae",
+   "B": "white cell count with 1% eosinophils and bronchoalveolar lavage fluid contains 2% eosinophils · จะถูกถ้าผู้ป่วยอีกรายเพิ่งเริ่มสูบบุหรี่ไม่กี่สัปดาห์แล้วหอบเฉียบพลันและน้ำล้างหลอดลมมี eosinophil มากกว่าร้อยละ 25 — Acute eosinophilic pneumonia",
+   "D": "HIV antibody test is negative and the lavage fluid is negative for Pneumocystis · จะถูกถ้าผู้ป่วยอีกรายติดเชื้อ HIV ที่ CD4 ต่ำกว่า 200 เซลล์/µL และย้อมน้ำล้างหลอดลมพบ Pneumocystis jirovecii — Pneumocystis jirovecii pneumonia",
+   "E": "bronchoalveolar lavage fluid is not bloody and hemoglobin is 14.5 g/dL · จะถูกถ้าผู้ป่วยอีกรายมีโรคหลอดเลือดอักเสบ ไอเป็นเลือด ฮีโมโกลบินลดลง และน้ำล้างหลอดลมแดงขึ้นทุกครั้งที่ล้างซ้ำ — Diffuse alveolar hemorrhage from pulmonary capillaritis"
+  },
+  "trap": "ให้ยาปฏิชีวนะเพราะคิดว่าเป็นปอดอักเสบติดเชื้อโดยไม่ถามประวัติบุหรี่ไฟฟ้า — <b>วัยรุ่นที่มีอาการปอดร่วมกับอาการทางเดินอาหารและเชื้อผลลบ ต้องถามการใช้บุหรี่ไฟฟ้าภายใน 90 วันเสมอ</b>",
+  "summary": [
+   "EVALI: บาดเจ็บของปอดจากบุหรี่ไฟฟ้า ระบาดปี 2019",
+   "สัมพันธ์กับผลิตภัณฑ์ THC จากแหล่งไม่เป็นทางการ และวิตามินอีอะซิเตต",
+   "อาการ: ทางเดินหายใจ + ทางเดินอาหาร + ไข้",
+   "เกณฑ์ CDC: ใช้ภายใน 90 วัน + ฝ้าในปอด + ตรวจหาเชื้อผลลบ + ไม่มีการวินิจฉัยอื่น",
+   "CT: ground-glass สองข้าง มักเว้นใต้เยื่อหุ้มปอด · BAL lipid-laden macrophages ไม่จำเพาะ",
+   "รักษา: หยุดใช้ + ออกซิเจน + ยาต้านจุลชีพระหว่างรอผล ± สเตียรอยด์"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ C ความมั่นใจสูง",
+  "mnemonic": "<b>'Vape within 90 days, lungs ground-glass, gut upset, germs absent'</b>",
+  "guide": "หลักการพื้นฐานของ EVALI (การบาดเจ็บปอดจากบุหรี่ไฟฟ้า วินิจฉัยตามเกณฑ์ CDC โดยแยกการติดเชื้อและโรคอื่นออก)",
+  "variants": [
+   "วัยรุ่นใช้บุหรี่ไฟฟ้าแล้วหอบ แต่ PCR พบไข้หวัดใหญ่ → ยังไม่เข้าเกณฑ์ EVALI ต้องรักษาไข้หวัดใหญ่และประเมินซ้ำ",
+   "ผู้ป่วย EVALI ที่ออกซิเจนต่ำแม้ให้ออกซิเจนและเชื้อผลลบทั้งหมด → พิจารณาสเตียรอยด์ร่วมกับการหยุดใช้",
+   "ผู้ป่วย EVALI ที่อาการดีขึ้นและจะกลับบ้าน → นัดติดตามภายใน 48 ชั่วโมงหลังจำหน่ายและให้คำปรึกษาเลิกบุหรี่ไฟฟ้า",
+   "ผู้ป่วยหอบหลังสูบบุหรี่มวนแรกในชีวิตไม่นานและ BAL eosinophil สูง → acute eosinophilic pneumonia ไม่ใช่ EVALI"
+  ],
+  "src": "Unit 2.3.19 External causes · EVALI · Diagnosis · CDC 2019 EVALI surveillance case definition · ปี 2–3 (พยาธิวิทยาปอด) · ปี 4–6 (Medicine/Pulmonology)",
+  "tags": [
+   "2.3.19 External causes",
+   "2.3.10 Respiratory",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 3,
+  "stem": "A 4-month-old boy is brought to the clinic because his mother noticed a lump in his left armpit 3 weeks ago. He received the routine tuberculosis vaccine intradermally into the left upper arm at birth, and the injection site healed with a small scar. He feeds well, is gaining weight along the 50th percentile, and has had no fever. Examination shows a single, firm, non-tender, mobile left axillary lymph node about 2 cm across. The overlying skin is normal in color, and there is no fluctuation. No other lymph nodes are enlarged, and there is no hepatosplenomegaly. Complete blood count is normal. Which of the following is the most likely diagnosis?",
+  "opts": [
+   "Suppurative BCG lymphadenitis",
+   "Disseminated BCG disease",
+   "Acute staphylococcal lymphadenitis",
+   "Non-Hodgkin lymphoma",
+   "Non-suppurative BCG lymphadenitis"
+  ],
+  "ans": 4,
+  "interp": "<b>ได้วัคซีนป้องกันวัณโรคเข้าผิวหนังที่ต้นแขนซ้ายตั้งแต่แรกเกิด</b> + อายุ 4 เดือน + <b>ต่อมน้ำเหลืองรักแร้ข้างเดียวกันโต 2 ซม. ก้อนเดียว แข็ง ไม่เจ็บ เคลื่อนได้</b> + <b>ผิวหนังสีปกติ ไม่มีถุงหนอง (no fluctuation)</b> + ไม่มีไข้ น้ำหนักขึ้นดี ไม่มีตับม้ามโต CBC ปกติ = <b>ต่อมน้ำเหลืองอักเสบจากวัคซีนบีซีจีชนิดไม่เป็นหนอง</b>",
+  "why": "จุลชีววิทยาและภูมิคุ้มกันวิทยา (ปี 2): วัคซีนบีซีจีคือเชื้อ Mycobacterium bovis ที่ทำให้อ่อนฤทธิ์ หลังฉีดเข้าผิวหนัง เชื้อจะถูกพาไปยังต่อมน้ำเหลืองที่รับน้ำเหลืองจากบริเวณที่ฉีด จึงทำให้<b>ต่อมน้ำเหลืองรักแร้ข้างเดียวกับที่ฉีด</b> (หรือเหนือไหปลาร้า/คอข้างเดียวกัน) โตได้ มักเกิดภายในไม่กี่เดือนหลังฉีด แต่อาจเกิดช้ากว่านั้นได้ · แบ่งเป็น 2 แบบซึ่งการรักษาต่างกัน: <b>ชนิดไม่เป็นหนอง</b> — ก้อนแข็ง ไม่เจ็บ ผิวหนังปกติ ส่วนใหญ่ยุบเองภายในหลายเดือน <b>รักษาด้วยการสังเกตอาการ</b> ยาปฏิชีวนะ (เช่น erythromycin) และยาต้านวัณโรคไม่ช่วยให้หายเร็วขึ้นหรือป้องกันการเป็นหนอง · <b>ชนิดเป็นหนอง</b> — ก้อนนุ่ม มีถุงหนอง ผิวหนังบางแดงม่วง รักษาด้วย<b>การเจาะดูดหนองด้วยเข็ม</b> (ทำซ้ำได้) เพื่อป้องกันแตกเป็นโพรงหนองเรื้อรัง และผ่าตัดเอาออกเมื่อเจาะดูดไม่ได้ผลหรือเป็นหลายช่อง · ถ้ามีไข้ น้ำหนักไม่ขึ้น ตับม้ามโต หรือรอยโรคหลายตำแหน่ง ต้องคิดถึง<b>เชื้อบีซีจีกระจายทั่วร่างกาย</b>ซึ่งพบในเด็กภูมิคุ้มกันบกพร่อง (เช่น SCID, CGD, HIV) และต้องให้ยาต้านวัณโรค โดยจำไว้ว่า M. bovis ดื้อต่อ pyrazinamide โดยธรรมชาติ · <b>หลักการ: ต่อมน้ำเหลืองโตข้างเดียวกับที่ฉีดบีซีจีในทารกที่แข็งแรง ถ้าไม่เป็นหนองให้สังเกตอาการ ถ้าเป็นหนองให้เจาะดูด</b>",
+  "wrong": {
+   "A": "the overlying skin is normal in color, and there is no fluctuation · จะถูกถ้าผู้ป่วยอีกรายมีต่อมน้ำเหลืองรักแร้ข้างที่ฉีดบีซีจีที่นุ่ม คลำได้ถุงหนอง และผิวหนังเหนือก้อนบางและสีแดงม่วง — Suppurative BCG lymphadenitis",
+   "B": "he feeds well, is gaining weight along the 50th percentile, has had no fever, no other lymph nodes are enlarged, and there is no hepatosplenomegaly · จะถูกถ้าผู้ป่วยอีกรายมีไข้เรื้อรัง น้ำหนักไม่ขึ้น ตับม้ามโต และต่อมน้ำเหลืองโตหลายตำแหน่งหลังฉีดบีซีจี — Disseminated BCG disease",
+   "C": "a firm, non-tender node with no fever and overlying skin normal in color · จะถูกถ้าผู้ป่วยอีกรายมีไข้ ต่อมน้ำเหลืองโตเร็วภายในไม่กี่วัน กดเจ็บมาก และผิวหนังเหนือก้อนแดงร้อน — Acute staphylococcal lymphadenitis",
+   "D": "a single mobile node in the axilla on the side of the vaccination, no other lymph nodes enlarged, and a normal complete blood count · จะถูกถ้าผู้ป่วยอีกรายมีต่อมน้ำเหลืองหลายกลุ่มโตเร็ว ติดกันเป็นก้อน มีไข้ น้ำหนักลด และตรวจชิ้นเนื้อพบเซลล์มะเร็ง — Non-Hodgkin lymphoma"
+  },
+  "trap": "ให้ยาปฏิชีวนะหรือยาต้านวัณโรคเพราะกลัวก้อนเป็นหนอง — <b>ชนิดไม่เป็นหนองให้สังเกตอาการเท่านั้น เพราะยาไม่ช่วยให้ยุบเร็วขึ้นหรือป้องกันการเป็นหนอง</b>",
+  "summary": [
+   "ต่อมน้ำเหลืองข้างเดียวกับที่ฉีดบีซีจี (รักแร้ เหนือไหปลาร้า คอ)",
+   "ไม่เป็นหนอง: แข็ง ไม่เจ็บ ผิวปกติ → สังเกตอาการ ยุบเองในหลายเดือน",
+   "ยาปฏิชีวนะ/ยาต้านวัณโรค ไม่ช่วยในชนิดไม่เป็นหนอง",
+   "เป็นหนอง: นุ่ม มีถุงหนอง ผิวบางแดงม่วง → เจาะดูดด้วยเข็ม (ซ้ำได้)",
+   "ผ่าตัดเอาออก: เจาะดูดไม่ได้ผล หรือเป็นหลายช่อง",
+   "กระจายทั่วร่างกาย: ไข้ น้ำหนักไม่ขึ้น ตับม้ามโต → หาภาวะภูมิคุ้มกันบกพร่อง + ยาต้านวัณโรค",
+   "M. bovis ดื้อ pyrazinamide โดยธรรมชาติ"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ E ความมั่นใจสูง",
+  "mnemonic": "<b>'Same side as the shot: firm means watch, fluctuant means needle'</b>",
+  "guide": "หลักการพื้นฐานของต่อมน้ำเหลืองอักเสบจากบีซีจี (แยกชนิดไม่เป็นหนองที่สังเกตอาการ ชนิดเป็นหนองที่เจาะดูด และชนิดกระจายที่ต้องหาภาวะภูมิคุ้มกันบกพร่อง)",
+  "variants": [
+   "ทารกที่ต่อมน้ำเหลืองรักแร้ข้างที่ฉีดบีซีจีกลายเป็นนุ่มและมีถุงหนอง → เจาะดูดหนองด้วยเข็ม",
+   "ต่อมน้ำเหลืองเป็นหนองที่เจาะดูดซ้ำแล้วยังโป่งและเป็นหลายช่อง → ผ่าตัดเอาต่อมออก",
+   "ทารกที่มีแผลฉีดบีซีจีไม่หาย ไข้เรื้อรัง ตับม้ามโต และติดเชื้อรุนแรงซ้ำ → สงสัย SCID หรือ CGD ตรวจภูมิคุ้มกันและให้ยาต้านวัณโรค",
+   "มารดาถามว่าต้องให้ยากินหรือไม่สำหรับก้อนแข็งไม่เจ็บข้างที่ฉีด → ไม่ต้อง ให้นัดติดตามขนาดก้อนและดูอาการเป็นหนอง"
+  ],
+  "src": "Unit 2.3.19 External causes · BCG lymphadenitis (adverse effect of vaccine) · Diagnosis · WHO BCG vaccine position paper 2018 / pediatric infectious disease references · ปี 2 (จุลชีววิทยา ภูมิคุ้มกันวิทยา) · ปี 4–6 (Pediatrics)",
+  "tags": [
+   "2.3.19 External causes",
+   "2.3.1 Infectious & parasitic",
+   "2.3.3 Blood & immune",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 4,
+  "stem": "A 42-year-old shipyard welder has worked for 8 years welding steel inside ship hulls with poor ventilation. Over the past year he has developed slowness of movement, soft monotonous speech, small handwriting, irritability, and frequent falls. When walking he rises on his toes with his elbows flexed and has difficulty walking backward. Tremor is minimal. A trial of levodopa for 2 months gave no improvement. He has no hypertension, diabetes, or liver disease, and he does not smoke. Liver function tests, serum calcium, and parathyroid hormone are normal, and slit-lamp examination of the eyes is normal. Which of the following investigation findings is most likely?",
+  "opts": [
+   "Markedly reduced putaminal uptake on dopamine transporter SPECT",
+   "Symmetric T1 hyperintensity of the globus pallidus on brain MRI",
+   "Low serum ceruloplasmin with high 24-hour urine copper",
+   "Multiple lacunar infarcts in the basal ganglia on brain MRI",
+   "Dense symmetric basal ganglia calcification on CT scan"
+  ],
+  "ans": 1,
+  "interp": "<b>ช่างเชื่อมเหล็กในตัวเรือที่อากาศถ่ายเทไม่ดีนาน 8 ปี</b> (สูดควันเชื่อมที่มีแมงกานีส) + กลุ่มอาการพาร์กินสัน (ช้า พูดเสียงเบาเรียบ ลายมือเล็ก) + <b>เดินเขย่งปลายเท้าศอกงอ (cock walk) เดินถอยหลังลำบาก หกล้มบ่อย</b> + อารมณ์หงุดหงิด + สั่นน้อย + <b>ไม่ตอบสนองต่อ levodopa</b> = <b>พิษแมงกานีส (manganism)</b> → MRI เห็น<b>สัญญาณสูงใน T1 ที่ globus pallidus ทั้งสองข้าง</b>",
+  "why": "เคมีและประสาทกายวิภาค (ปี 1–2): แมงกานีสในควันเชื่อมและฝุ่นเหมืองแร่เข้าสู่ร่างกายทางการหายใจ ส่วนหนึ่งผ่านเส้นประสาทรับกลิ่นและกระแสเลือดเข้าสมองโดยตรง และ<b>สะสมมากที่ globus pallidus</b> · แมงกานีสเป็นสาร<b>พาราแมกเนติก</b>ที่ทำให้ T1 relaxation สั้นลง จึงเห็นเป็น<b>สัญญาณสูงใน T1 ที่ globus pallidus ทั้งสองข้างอย่างสมมาตร</b> ขณะที่ T2 มักปกติ ภาพนี้สะท้อนการสัมผัสในช่วงที่ผ่านมาและจางลงหลังหยุดสัมผัสหลายเดือน แม้อาการจะยังคงอยู่ · ความเสียหายเกิดที่ globus pallidus ซึ่งอยู่<b>หลัง</b>ตำแหน่งที่ levodopa ออกฤทธิ์ ส่วนเซลล์ประสาทโดปามีนใน substantia nigra ค่อนข้างปกติ จึง<b>ไม่ตอบสนองต่อ levodopa</b> และ<b>การตรวจ dopamine transporter SPECT มักปกติหรือลดลงเพียงเล็กน้อย</b> ต่างจากโรคพาร์กินสัน · ลักษณะทางคลินิกที่ช่วยแยกคือ อาการเกิดสองข้างเท่ากัน สั่นน้อย เดินเขย่งปลายเท้าศอกงอ ทรงตัวไม่ดีและล้มเร็ว ร่วมกับอาการทางจิตอารมณ์ระยะแรก · ระดับแมงกานีสในเลือดสะท้อนการสัมผัสล่าสุดได้ไม่ดีนัก จึงใช้ร่วมกับประวัติการทำงานและภาพ MRI · การจัดการสำคัญที่สุดคือ<b>ให้หยุดสัมผัส</b> ร่วมกับปรับการระบายอากาศ ใช้อุปกรณ์ป้องกันทางเดินหายใจ และเฝ้าระวังเพื่อนร่วมงาน ส่วนยาขับโลหะลดระดับในเลือดได้แต่ผลต่ออาการจำกัด · <b>หลักการ: ช่างเชื่อมที่มีพาร์กินสันไม่ตอบสนอง levodopa ร่วมกับเดินเขย่งปลายเท้า ให้นึกถึงแมงกานีส และ MRI จะเห็น T1 สัญญาณสูงที่ globus pallidus</b>",
+  "wrong": {
+   "A": "a trial of levodopa for 2 months gave no improvement and he works as a welder inside ship hulls · จะถูกถ้าผู้ป่วยอีกรายมีอาการสั่นขณะพักข้างเดียวที่ค่อย ๆ ลามไปอีกข้าง ตอบสนองต่อ levodopa ดี และไม่มีประวัติสัมผัสโลหะ — Markedly reduced putaminal uptake on dopamine transporter SPECT",
+   "C": "liver function tests are normal and slit-lamp examination of the eyes is normal · จะถูกถ้าผู้ป่วยอีกรายเป็นวัยรุ่นที่มีอาการสั่น พูดไม่ชัด ค่าตับผิดปกติ และพบวงสีน้ำตาลที่ขอบกระจกตา — Low serum ceruloplasmin with high 24-hour urine copper",
+   "D": "he has no hypertension or diabetes and does not smoke · จะถูกถ้าผู้ป่วยอีกรายเป็นผู้สูงอายุที่มีความดันโลหิตสูงและเบาหวานนาน มีอาการเดินก้าวสั้นเป็นหลักที่ขามากกว่าแขน — Multiple lacunar infarcts in the basal ganglia on brain MRI",
+   "E": "serum calcium and parathyroid hormone are normal · จะถูกถ้าผู้ป่วยอีกรายมีแคลเซียมในเลือดต่ำและ parathyroid hormone ต่ำ ร่วมกับชักและกลุ่มอาการพาร์กินสัน — Dense symmetric basal ganglia calcification on CT scan"
+  },
+  "trap": "ส่งตรวจ dopamine transporter SPECT แล้วคิดว่าผลจะผิดปกติเหมือนโรคพาร์กินสัน — <b>manganism ทำลาย globus pallidus หลังจุดที่ levodopa ออกฤทธิ์ DaT SPECT มักปกติ และ levodopa ไม่ได้ผล</b>",
+  "summary": [
+   "แหล่งสัมผัส: ควันเชื่อมเหล็ก เหมืองแร่ โรงหลอม อากาศถ่ายเทไม่ดี",
+   "แมงกานีสสะสมที่ globus pallidus",
+   "MRI: T1 สัญญาณสูงที่ globus pallidus สองข้างสมมาตร (พาราแมกเนติก) จางลงหลังหยุดสัมผัส",
+   "อาการ: พาร์กินสันสองข้าง สั่นน้อย เดินเขย่งปลายเท้าศอกงอ ล้มเร็ว อารมณ์เปลี่ยน",
+   "levodopa ไม่ได้ผล · DaT SPECT มักปกติ",
+   "จัดการ: หยุดสัมผัส ระบายอากาศ อุปกรณ์ป้องกันทางเดินหายใจ เฝ้าระวังเพื่อนร่วมงาน"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ B ความมั่นใจสูง",
+  "mnemonic": "<b>'Welder walks on tiptoes: bright pallidum on T1, levodopa does nothing'</b>",
+  "guide": "หลักการพื้นฐานของพิษแมงกานีสจากการทำงาน (สะสมที่ globus pallidus → T1 สัญญาณสูง พาร์กินสันที่ไม่ตอบสนอง levodopa)",
+  "variants": [
+   "ผู้ป่วยตับแข็งที่ไม่มีประวัติทำงานเชื่อม MRI เห็น T1 สัญญาณสูงที่ globus pallidus เช่นกัน → เกิดจากตับขับแมงกานีสไม่ได้",
+   "ผู้ป่วยได้สารอาหารทางหลอดเลือดดำระยะยาวที่มีแมงกานีสผสม แล้วเกิดพาร์กินสันและ MRI แบบเดียวกัน → ลดหรือหยุดแมงกานีสในสูตรอาหาร",
+   "ช่างเชื่อมที่หยุดงานมาแล้ว 1 ปีแต่อาการยังคงอยู่ MRI ปกติ → ภาพ T1 จางได้หลังหยุดสัมผัส แม้ความเสียหายคงอยู่",
+   "สถานประกอบการที่พบช่างเชื่อมมีอาการ → ประเมินสิ่งแวดล้อมการทำงานและตรวจคัดกรองเพื่อนร่วมงานทั้งแผนก"
+  ],
+  "src": "Unit 2.3.19 External causes · Manganism (occupational manganese exposure) · Lab/Imaging · Occupational neurology references (MRI T1 pallidal hyperintensity) · ปี 1–2 (เคมี ประสาทกายวิภาค) · ปี 4–6 (Medicine/Neurology, เวชศาสตร์ป้องกัน)",
+  "tags": [
+   "2.3.19 External causes",
+   "2.3.6 Nervous system",
+   "1.1 Health system & promotion",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system",
+   "1 Normal & general care"
+  ]
+ },
+ {
+  "n": 5,
+  "stem": "At a 13-month well-child visit, the parents of a healthy boy ask how he should ride in the family car. He weighs 10 kg and is 76 cm long. He currently rides rear-facing in the back seat in a convertible car seat whose label allows rear-facing use up to 18 kg or 100 cm. His father wants to turn the seat to face forward because the boy has passed his first birthday, and because his feet now touch the vehicle seat back and his legs bend at the knees. Which of the following is the most appropriate advice?",
+  "opts": [
+   "Turn the seat forward-facing now because he is older than 1 year and heavier than 9 kg",
+   "Keep the seat rear-facing only until his second birthday, then turn it forward-facing",
+   "Move him to a booster seat with the vehicle lap-and-shoulder belt in the back seat",
+   "Keep the seat rear-facing until he reaches the rear-facing weight or height limit of the seat",
+   "Keep the seat rear-facing but move it to the front passenger seat so the parents can watch him"
+  ],
+  "ans": 3,
+  "interp": "เด็กอายุ 13 เดือน น้ำหนัก 10 กก. ยาว 76 ซม. + <b>เบาะนั่งปรับได้สองทิศ ฉลากระบุให้นั่งหันหลังได้ถึง 18 กก. หรือ 100 ซม.</b> (ยังห่างจากขีดจำกัดมาก) + พ่ออยากหันไปข้างหน้าเพราะ<b>อายุเกิน 1 ปี</b>และ<b>เท้าแตะพนักเบาะรถ ขางอ</b> = ให้<b>นั่งหันหลังต่อจนถึงขีดจำกัดน้ำหนักหรือความสูงของเบาะ</b> (AAP 2018)",
+  "why": "ชีวกลศาสตร์ของการบาดเจ็บ (ปี 1–2): เด็กเล็กมีศีรษะใหญ่และหนักเมื่อเทียบกับลำตัว กระดูกสันหลังส่วนคอยังไม่แข็งแรง เอ็นยึดหลวม และ vertebral body ยังเป็นกระดูกอ่อนบางส่วน · ในการชนด้านหน้าซึ่งพบบ่อยและรุนแรงที่สุด <b>เบาะหันหลังจะรับแรงกระจายไปทั่วหลัง คอ และศีรษะ</b> ศีรษะไม่สะบัดไปข้างหน้า ขณะที่เบาะหันหน้า สายรัดยึดลำตัวไว้แต่ศีรษะสะบัดไปข้างหน้าอย่างแรง เสี่ยงต่อการบาดเจ็บของไขสันหลังส่วนคอและสมอง · <b>AAP 2018</b> จึงแนะนำให้ทารกและเด็กเล็ก<b>นั่งเบาะหันหลังให้นานที่สุดเท่าที่ทำได้ จนถึงขีดจำกัดน้ำหนักหรือความสูงสูงสุดที่ผู้ผลิตเบาะกำหนดสำหรับการนั่งหันหลัง</b> โดยยกเลิกการใช้อายุ 2 ปีเป็นเกณฑ์ (คำแนะนำปี 2011) เพราะเบาะนั่งปรับได้ส่วนใหญ่รองรับการนั่งหันหลังได้จนเด็กอายุเกิน 2 ปี · <b>เท้าแตะพนักเบาะรถและขางอเป็นท่าที่ปลอดภัย</b> ไม่ใช่เหตุผลให้เปลี่ยนทิศ · ลำดับต่อไป: เบาะหันหน้าพร้อมสายรัด 5 จุดจนถึงขีดจำกัดของเบาะ → เบาะเสริม (booster) จนเข็มขัดนิรภัยของรถพาดได้ถูกตำแหน่ง (มักเมื่อสูงประมาณ 145 ซม. และอายุ 8–12 ปี) → เข็มขัดนิรภัยของรถ · <b>เด็กอายุต่ำกว่า 13 ปีควรนั่งเบาะหลังเสมอ</b> และห้ามวางเบาะหันหลังหน้าถุงลมนิรภัยที่ทำงานอยู่ · <b>หลักการ: เกณฑ์เปลี่ยนทิศเบาะคือขีดจำกัดน้ำหนักหรือความสูงของเบาะ ไม่ใช่อายุหรือความยาวขา</b>",
+  "wrong": {
+   "A": "the seat label allows rear-facing use up to 18 kg or 100 cm, and he weighs only 10 kg and is 76 cm long · ไม่มีสถานการณ์ใดที่การมีอายุเกิน 1 ปีและน้ำหนักเกิน 9 กก. เป็นเกณฑ์ให้หันเบาะไปข้างหน้า เพราะ AAP 2018 ใช้ขีดจำกัดของเบาะเป็นเกณฑ์ — Turn the seat forward-facing now because he is older than 1 year and heavier than 9 kg",
+   "B": "the seat label allows rear-facing use up to 18 kg or 100 cm · ไม่มีสถานการณ์ใดที่วันเกิดครบ 2 ปีเป็นเกณฑ์ให้หันเบาะไปข้างหน้า เพราะ AAP 2018 ยกเลิกเกณฑ์อายุ และให้นั่งหันหลังจนถึงขีดจำกัดของเบาะ — Keep the seat rear-facing only until his second birthday, then turn it forward-facing",
+   "C": "he is 13 months old, weighs 10 kg, and is 76 cm long · จะถูกถ้าผู้ป่วยอีกรายเป็นเด็กอายุ 6 ปีที่โตเกินขีดจำกัดของเบาะหันหน้าพร้อมสายรัดแล้ว แต่เข็มขัดนิรภัยของรถยังพาดผ่านคอและท้อง — Move him to a booster seat with the vehicle lap-and-shoulder belt in the back seat",
+   "E": "he currently rides rear-facing in the back seat at 13 months of age · ไม่มีสถานการณ์ใดที่ควรย้ายเบาะหันหลังไปไว้ที่นั่งหน้าซึ่งมีถุงลมนิรภัยที่ทำงานอยู่ เพราะถุงลมพองออกกระแทกพนักเบาะและศีรษะเด็กได้ — Keep the seat rear-facing but move it to the front passenger seat so the parents can watch him"
+  },
+  "trap": "ใช้อายุ 1 ปีหรือ 2 ปี หรือขาที่ยาวจนแตะพนักเบาะเป็นเหตุผลในการหันเบาะไปข้างหน้า — <b>ให้นั่งหันหลังจนถึงขีดจำกัดน้ำหนักหรือความสูงของเบาะ ขางอปลอดภัย</b>",
+  "summary": [
+   "เบาะหันหลังกระจายแรงชนด้านหน้าไปทั่วหลัง คอ ศีรษะ",
+   "AAP 2018: นั่งหันหลังนานที่สุดจนถึงขีดจำกัดน้ำหนัก/ความสูงของเบาะ (ไม่ใช้อายุ 2 ปีเป็นเกณฑ์แล้ว)",
+   "เท้าแตะพนักเบาะรถ ขางอ = ปลอดภัย",
+   "ลำดับ: หันหลัง → หันหน้าพร้อมสายรัด 5 จุด → booster → เข็มขัดนิรภัยรถ",
+   "booster จนเข็มขัดพาดถูกตำแหน่ง (มักสูงประมาณ 145 ซม. อายุ 8–12 ปี)",
+   "อายุต่ำกว่า 13 ปีนั่งเบาะหลัง · ห้ามเบาะหันหลังหน้าถุงลมนิรภัย"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ D ความมั่นใจสูง",
+  "mnemonic": "<b>'Rear-face to the label's limit, not to the birthday'</b>",
+  "guide": "หลักการพื้นฐานของเบาะนิรภัยสำหรับเด็ก (นั่งหันหลังจนถึงขีดจำกัดของเบาะ เพราะกระจายแรงชนและปกป้องคอ)",
+  "variants": [
+   "เด็กอายุ 3 ปีที่น้ำหนักเกินขีดจำกัดการนั่งหันหลังของเบาะแล้ว → เปลี่ยนเป็นเบาะหันหน้าพร้อมสายรัด 5 จุดที่เบาะหลัง",
+   "เด็กอายุ 7 ปีที่เข็มขัดนิรภัยรถพาดผ่านคอ → ใช้เบาะเสริม (booster) ต่อจนเข็มขัดพาดผ่านไหล่และสะโพกได้ถูกตำแหน่ง",
+   "เด็กอายุ 10 ปีขอนั่งเบาะหน้า → แนะนำให้นั่งเบาะหลังจนอายุ 13 ปี",
+   "ทารกแรกเกิดกลับบ้านจากโรงพยาบาล → ใช้เบาะหันหลังที่เบาะหลังตั้งแต่การเดินทางครั้งแรก"
+  ],
+  "src": "Unit 2.3.19 External causes · Child passenger safety · Treatment/Prevention · AAP Policy Statement 2018 (Child Passenger Safety, Pediatrics 2018;142:e20182460) · ปี 1–2 (ชีวกลศาสตร์การบาดเจ็บ) · ปี 4–6 (Pediatrics, เวชศาสตร์ป้องกัน)",
+  "tags": [
+   "2.3.19 External causes",
+   "1.1 Health system & promotion",
+   "1 Normal & general care",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 6,
+  "stem": "A couple with a 2-year-old daughter and a 4-year-old son are moving into a house with an in-ground swimming pool in the backyard. The back door of the house opens directly onto the pool deck. Neither child can swim yet. They ask which single measure would most effectively reduce the risk that one of their children drowns at home. Which of the following is the most appropriate recommendation?",
+  "opts": [
+   "Install an alarm that detects disturbance of the pool water surface",
+   "Install a fence at least 1.2 m high surrounding all four sides of the pool, separating it from the house, with a self-closing, self-latching gate",
+   "Install a fence on three sides of the pool, using the back wall of the house as the fourth side, and put an alarm on the back door",
+   "Have both children wear inflatable arm floats whenever they play in the backyard",
+   "Enroll both children in swimming lessons before using the pool"
+  ],
+  "ans": 1,
+  "interp": "บ้านมี<b>สระว่ายน้ำในสวนหลังบ้าน</b> + <b>ประตูหลังบ้านเปิดออกสู่ขอบสระโดยตรง</b> + เด็กอายุ 2 และ 4 ปีที่ยังว่ายน้ำไม่เป็น + ถาม<b>มาตรการเดียวที่ลดความเสี่ยงจมน้ำได้มากที่สุด</b> = <b>รั้วล้อมสระทั้ง 4 ด้านสูงอย่างน้อย 1.2 เมตร แยกสระออกจากตัวบ้าน พร้อมประตูที่ปิดและล็อกเอง</b> (AAP 2019)",
+  "why": "ระบาดวิทยาการบาดเจ็บ (ปี 3): การจมน้ำเป็นสาเหตุการตายจากการบาดเจ็บอันดับหนึ่งในเด็กอายุ 1–4 ปี ในสหรัฐอเมริกา เด็กวัยนี้ส่วนใหญ่จมน้ำใน<b>สระว่ายน้ำที่บ้าน</b> (ในไทยส่วนใหญ่เป็นแหล่งน้ำธรรมชาติ)และมักเกิดใน<b>ช่วงที่ไม่ใช่เวลาว่ายน้ำ</b> เช่น เด็กเดินออกจากบ้านไปที่สระโดยผู้ใหญ่ไม่ทันเห็น การจมน้ำเกิดเร็วและเงียบ · ตามหลักการป้องกันการบาดเจ็บ มาตรการที่<b>ไม่ต้องพึ่งพฤติกรรมของคนในแต่ละครั้ง (passive)</b> ได้ผลดีกว่ามาตรการที่ต้องทำทุกครั้ง · <b>รั้วล้อมสระทั้ง 4 ด้าน (isolation fence)</b> ที่กั้นสระออกจากทั้งตัวบ้านและสวน เป็นมาตรการเดี่ยวที่มีหลักฐานดีที่สุด ลดการจมน้ำในสระของเด็กเล็กได้มากกว่าครึ่ง · ลักษณะรั้วตาม AAP: สูงอย่างน้อย 4 ฟุต (1.2 เมตร) ปีนยาก ไม่มีที่เหยียบหรือที่จับ ช่องระหว่างซี่ไม่เกิน 4 นิ้ว (10 ซม.) <b>ประตูปิดเองและล็อกเอง</b> สลักอยู่สูงพ้นมือเด็ก และไม่มีเฟอร์นิเจอร์วางใกล้รั้ว · รั้ว 3 ด้านที่ใช้ผนังบ้านเป็นด้านที่สี่ป้องกันได้น้อยกว่ามาก เพราะเด็กเดินออกจากบ้านตรงไปที่สระได้ · มาตรการอื่นเป็นชั้นป้องกันเสริม (layers of protection) ไม่ใช่สิ่งทดแทนรั้ว ได้แก่ ผู้ใหญ่เฝ้าดูใกล้ชิดในระยะเอื้อมถึงขณะเด็กอยู่ในน้ำ สัญญาณเตือนที่ประตูและที่สระ ฝาปิดสระ การเรียนว่ายน้ำตั้งแต่อายุ 1 ปีเมื่อพร้อม เสื้อชูชีพที่ได้มาตรฐาน และผู้ดูแลที่ทำ CPR เป็น · ห่วงยางแขนและของเล่นเป่าลมไม่ใช่อุปกรณ์ช่วยชีวิต · <b>หลักการ: มาตรการเดี่ยวที่ลดการจมน้ำในสระบ้านของเด็กเล็กได้มากที่สุดคือรั้วล้อมสระ 4 ด้านพร้อมประตูปิดและล็อกเอง</b>",
+  "wrong": {
+   "A": "they ask which single measure would most effectively reduce the risk · ไม่มีสถานการณ์ใดที่สัญญาณเตือนน้ำในสระเป็นมาตรการเดี่ยวที่ดีที่สุด เพราะดังเมื่อเด็กตกลงไปแล้ว จึงเป็นเพียงชั้นป้องกันเสริมของรั้ว — Install an alarm that detects disturbance of the pool water surface",
+   "C": "the back door of the house opens directly onto the pool deck · ไม่มีสถานการณ์ใดที่รั้ว 3 ด้านซึ่งใช้ผนังบ้านเป็นด้านที่สี่ป้องกันได้เท่ารั้ว 4 ด้าน เพราะเด็กเดินออกจากบ้านตรงไปที่สระได้ — Install a fence on three sides of the pool, using the back wall of the house as the fourth side, and put an alarm on the back door",
+   "D": "neither child can swim yet and the pool is in the backyard · ไม่มีสถานการณ์ใดที่ห่วงยางแขนเป่าลมป้องกันการจมน้ำได้ เพราะหลุด รั่ว และไม่ใช่อุปกรณ์ช่วยชีวิตที่ได้มาตรฐาน — Have both children wear inflatable arm floats whenever they play in the backyard",
+   "E": "the back door of the house opens directly onto the pool deck and neither child can swim yet · จะถูกถ้าผู้ป่วยอีกรายเป็นครอบครัวที่ติดตั้งรั้วล้อมสระ 4 ด้านพร้อมประตูปิดและล็อกเองแล้ว ลูกทั้งสองคนอายุ 4 และ 6 ปียังว่ายน้ำไม่เป็น และถามว่ามาตรการใดจะลดความเสี่ยงจมน้ำที่บ้านได้มากที่สุดในตอนนี้ — Enroll both children in swimming lessons before using the pool"
+  },
+  "trap": "เลือกเรียนว่ายน้ำหรือสัญญาณเตือนเป็นมาตรการหลัก — <b>เป็นชั้นป้องกันเสริมเท่านั้น มาตรการเดี่ยวที่ดีที่สุดคือรั้ว 4 ด้านที่แยกสระออกจากตัวบ้าน</b>",
+  "summary": [
+   "จมน้ำ = สาเหตุตายจากการบาดเจ็บอันดับหนึ่งในเด็ก 1–4 ปี ส่วนใหญ่ในสระที่บ้าน ช่วงไม่ใช่เวลาว่ายน้ำ",
+   "มาตรการ passive ได้ผลกว่ามาตรการที่ต้องทำทุกครั้ง",
+   "รั้ว 4 ด้านแยกสระจากบ้าน: ลดการจมน้ำในสระได้มากกว่าครึ่ง",
+   "สูง ≥1.2 ม. ปีนยาก ช่องซี่ ≤10 ซม. ประตูปิดเองและล็อกเอง สลักสูงพ้นมือเด็ก",
+   "รั้ว 3 ด้าน (ใช้ผนังบ้าน) ป้องกันได้น้อยกว่ามาก",
+   "ชั้นเสริม: เฝ้าดูในระยะเอื้อม สัญญาณเตือน ฝาปิด เรียนว่ายน้ำ เสื้อชูชีพ CPR",
+   "ห่วงยางแขนไม่ใช่อุปกรณ์ช่วยชีวิต"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ B ความมั่นใจสูง",
+  "mnemonic": "<b>'Four sides, four feet, gate shuts and latches itself'</b>",
+  "guide": "หลักการพื้นฐานของการป้องกันการจมน้ำในเด็กเล็ก (รั้วล้อมสระ 4 ด้านเป็นมาตรการ passive ที่ได้ผลที่สุด ส่วนมาตรการอื่นเป็นชั้นเสริม)",
+  "variants": [
+   "ครอบครัวมีทารกอายุ 8 เดือนและอ่างอาบน้ำ → ไม่ทิ้งเด็กไว้ลำพังในอ่างแม้ชั่วครู่ และเทน้ำในถังหรือกะละมังทิ้งทุกครั้ง",
+   "วัยรุ่นชายจะไปเล่นน้ำในแม่น้ำกับเพื่อน → ใส่เสื้อชูชีพ ไม่ดื่มแอลกอฮอล์ และไม่ประเมินความสามารถว่ายน้ำของตัวเองสูงเกิน",
+   "ครอบครัวมีสระเป่าลมขนาดเล็กในสนาม → เทน้ำออกและคว่ำสระทุกครั้งหลังใช้",
+   "ผู้ดูแลเด็กที่บ้านมีสระ → เรียน CPR และมีผู้ใหญ่ที่ทำหน้าที่เฝ้าดูน้ำโดยไม่ทำอย่างอื่นระหว่างเด็กว่ายน้ำ"
+  ],
+  "src": "Unit 2.3.19 External causes · Drowning prevention · Treatment/Prevention · AAP Policy Statement 2019 (Prevention of Drowning, Pediatrics 2019) · ปี 3 (ระบาดวิทยาการบาดเจ็บ) · ปี 4–6 (Pediatrics, เวชศาสตร์ป้องกัน)",
+  "tags": [
+   "2.3.19 External causes",
+   "1.1 Health system & promotion",
+   "1 Normal & general care",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 7,
+  "stem": "A 15-year-old girl comes to the clinic for her first dose of human papillomavirus vaccine. She is healthy and has no allergies. She says she fainted 2 years ago while standing in line after having blood drawn at school, and she is nervous about the injection. She has never had a reaction to a vaccine. Her vital signs are normal. Which of the following is the most appropriate measure to prevent harm related to this vaccination?",
+  "opts": [
+   "Give oral diphenhydramine 1 hour before the injection",
+   "Postpone the vaccine until she no longer feels nervous about injections",
+   "Give the injection while she stands and have her walk around right afterward to keep her blood moving",
+   "Give intramuscular atropine together with the vaccine",
+   "Give the injection while she is seated or lying down and observe her for 15 minutes afterward"
+  ],
+  "ans": 4,
+  "interp": "วัยรุ่นหญิงอายุ 15 ปีมาฉีดวัคซีน HPV + <b>เคยเป็นลมหลังเจาะเลือดขณะยืน</b> + <b>กังวลเรื่องการฉีดยา</b> + ไม่เคยแพ้วัคซีน ไม่มีโรคประจำตัว = เสี่ยง<b>เป็นลมจากปฏิกิริยา vasovagal หลังฉีดวัคซีน</b> และบาดเจ็บจากการล้ม → <b>ฉีดในท่านั่งหรือนอน และสังเกตอาการ 15 นาทีหลังฉีด</b> (ACIP)",
+  "why": "สรีรวิทยาระบบประสาทอัตโนมัติ (ปี 1–2): การเป็นลมหลังฉีดวัคซีนเป็น<b>ปฏิกิริยา vasovagal (vasodepressor)</b> ที่เกิดจากความกลัวและความเจ็บ ไม่ใช่ผลของตัววัคซีน กระตุ้น vagus ทำให้หัวใจเต้นช้าและหลอดเลือดขยาย ความดันลดลง สมองขาดเลือดชั่วคราว · <b>พบบ่อยที่สุดในวัยรุ่นและผู้ใหญ่ตอนต้น</b> ส่วนใหญ่เกิดภายใน 15 นาทีหลังฉีด และอันตรายสำคัญคือ<b>การบาดเจ็บจากการล้ม</b> โดยเฉพาะศีรษะกระแทก · ACIP แนะนำให้ผู้ให้วัคซีนป้องกันการบาดเจ็บโดย<b>ให้วัยรุ่นและผู้ใหญ่นั่งหรือนอนขณะฉีด</b> และ<b>พิจารณาสังเกตอาการ 15 นาทีหลังฉีด</b> (นั่งหรือนอน) โดยเฉพาะในวัยรุ่น · ถ้ามีอาการนำ เช่น อ่อนแรง เวียนศีรษะ เหงื่อออก ซีด ให้นอนราบยกขาสูงหรือนั่งก้มศีรษะลงระหว่างเข่า คลายเสื้อผ้า และสังเกตจนอาการหายสนิท · การเคยเป็นลมไม่ใช่ข้อห้ามของวัคซีน และไม่ควรเลื่อนวัคซีนออกไปโดยไม่จำเป็น · ต้อง<b>แยกจาก anaphylaxis</b> ซึ่งมีผื่นลมพิษ บวม หายใจลำบาก หัวใจเต้นเร็ว และต้องให้ epinephrine เข้ากล้ามเนื้อทันที ขณะที่ vasovagal มักมีหัวใจเต้นช้าและผิวซีดเย็น · <b>หลักการ: ป้องกันการบาดเจ็บจากการเป็นลมหลังฉีดวัคซีนด้วยการฉีดในท่านั่งหรือนอนและสังเกตอาการ 15 นาที โดยไม่ต้องเลื่อนวัคซีนหรือให้ยาล่วงหน้า</b>",
+  "wrong": {
+   "A": "she has no allergies and has never had a reaction to a vaccine · ไม่มีสถานการณ์ใดที่ให้ diphenhydramine ก่อนฉีดเพื่อป้องกันการเป็นลม เพราะการเป็นลมเกิดจากปฏิกิริยา vasovagal ไม่ใช่การแพ้ — Give oral diphenhydramine 1 hour before the injection",
+   "B": "she is healthy, her vital signs are normal, and she has never had a reaction to a vaccine · ไม่มีสถานการณ์ใดที่ความกังวลเรื่องการฉีดยาเป็นเหตุให้เลื่อนวัคซีน เพราะการเป็นลมป้องกันการบาดเจ็บได้ด้วยท่าฉีดและการสังเกตอาการ — Postpone the vaccine until she no longer feels nervous about injections",
+   "C": "she fainted while standing in line after having blood drawn · ไม่มีสถานการณ์ใดที่การยืนหรือเดินทันทีหลังฉีดป้องกันการเป็นลมได้ เพราะท่ายืนลดเลือดไหลกลับและเพิ่มการล้ม — Give the injection while she stands and have her walk around right afterward to keep her blood moving",
+   "D": "her vital signs are normal before the injection · ไม่มีสถานการณ์ใดที่ให้ atropine ร่วมกับวัคซีนเป็นมาตรการป้องกันการเป็นลม เพราะการป้องกันที่ได้ผลคือท่าฉีดและการสังเกตอาการ ไม่ใช่ยา — Give intramuscular atropine together with the vaccine"
+  },
+  "trap": "เลื่อนวัคซีนหรือให้ยาแก้แพ้ล่วงหน้าในวัยรุ่นที่เคยเป็นลม — <b>การเป็นลมไม่ใช่ข้อห้าม ให้ฉีดท่านั่งหรือนอนและสังเกตอาการ 15 นาที</b>",
+  "summary": [
+   "เป็นลมหลังฉีดวัคซีน = ปฏิกิริยา vasovagal จากความกลัวและความเจ็บ",
+   "พบบ่อยในวัยรุ่นและผู้ใหญ่ตอนต้น ส่วนใหญ่ภายใน 15 นาที",
+   "อันตรายหลัก: บาดเจ็บจากการล้ม (ศีรษะกระแทก)",
+   "ACIP: ฉีดท่านั่งหรือนอน + พิจารณาสังเกตอาการ 15 นาที",
+   "มีอาการนำ → นอนราบยกขา/นั่งก้มศีรษะ สังเกตจนหาย",
+   "ไม่ใช่ข้อห้ามของวัคซีน · แยกจาก anaphylaxis (ลมพิษ หายใจลำบาก → epinephrine IM)"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ E ความมั่นใจสูง",
+  "mnemonic": "<b>'Sit them down, watch fifteen: a faint should never become a fall'</b>",
+  "guide": "หลักการพื้นฐานของการป้องกันการบาดเจ็บจากการเป็นลมหลังฉีดวัคซีน (vasovagal พบบ่อยในวัยรุ่น ป้องกันด้วยท่าฉีดและการสังเกตอาการ 15 นาที)",
+  "variants": [
+   "วัยรุ่นซีด เหงื่อออก และหัวใจเต้นช้าทันทีหลังฉีดวัคซีน โดยไม่มีผื่นหรือหายใจลำบาก → นอนราบยกขาสูงและสังเกตจนอาการหาย",
+   "ผู้ป่วยมีผื่นลมพิษทั่วตัว ปากบวม และหายใจมีเสียงวี้ดภายใน 10 นาทีหลังฉีดวัคซีน → epinephrine เข้ากล้ามเนื้อต้นขาทันที",
+   "ผู้ป่วยเคยมีปฏิกิริยาแพ้รุนแรงต่อวัคซีนชนิดเดียวกันเข็มก่อน → ห้ามฉีดวัคซีนนั้นซ้ำ",
+   "การจัดคลินิกฉีดวัคซีนในโรงเรียน → จัดเก้าอี้ให้นั่งขณะฉีดและพื้นที่นั่งพักสังเกตอาการหลังฉีด"
+  ],
+  "src": "Unit 2.3.19 External causes · Syncope after vaccination (adverse effect, fall prevention) · Treatment/Prevention · CDC/ACIP General Best Practice Guidelines for Immunization: Preventing and Managing Adverse Reactions · ปี 1–2 (สรีรวิทยาระบบประสาทอัตโนมัติ) · ปี 4–6 (Pediatrics, เวชศาสตร์ป้องกัน)",
+  "tags": [
+   "2.3.19 External causes",
+   "1.1 Health system & promotion",
+   "2.3.9 Circulatory",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system",
+   "1 Normal & general care"
+  ]
+ },
+ {
+  "n": 8,
+  "stem": "A 24-year-old man is in the intensive care unit on day 3 after a severe traumatic brain injury. To control raised intracranial pressure, he has been sedated with a continuous propofol infusion at 5 mg/kg/h since admission, and he also receives norepinephrine. He has received little nutrition. Over the past 6 hours his heart rate has fallen from 92 to 48/min despite a stable intracranial pressure, and his urine has turned dark brown. Temperature is 37.4°C. ECG shows new right bundle branch block with coved ST elevation in V1 and V2. Arterial pH is 7.16 with an anion gap of 24 mmol/L and lactate of 8.2 mmol/L; potassium is 6.2 mmol/L, creatine kinase 28,000 U/L, and triglycerides 920 mg/dL. Which of the following is the most appropriate next step in management?",
+  "opts": [
+   "Stop the propofol and change to a different sedative",
+   "Increase the propofol rate to deepen sedation for intracranial pressure control",
+   "Give dantrolene and continue the propofol at the same rate",
+   "Give sodium bicarbonate and continue the propofol at the same rate",
+   "Place a temporary transvenous pacemaker and continue the propofol"
+  ],
+  "ans": 0,
+  "interp": "ได้ <b>propofol ต่อเนื่อง 5 mg/kg/h นาน 3 วัน</b> + ปัจจัยเสี่ยง (บาดเจ็บสมองรุนแรง ได้ catecholamine ได้อาหารน้อย) + <b>หัวใจเต้นช้าลง</b> + <b>ECG เป็น RBBB และ ST ยกแบบ coved ใน V1–V2 (คล้าย Brugada)</b> + <b>metabolic acidosis ที่ anion gap สูงและ lactate สูง</b> + <b>กล้ามเนื้อสลาย (CK สูงมาก ปัสสาวะสีน้ำตาลเข้ม) โพแทสเซียมสูง</b> + ไตรกลีเซอไรด์สูง + ไม่มีไข้ = <b>propofol infusion syndrome</b> → <b>หยุด propofol ทันทีและเปลี่ยนยาสงบประสาท</b>",
+  "why": "ชีวเคมีและเภสัชวิทยา (ปี 2): propofol ในขนาดสูงและให้นานรบกวน<b>การทำงานของไมโทคอนเดรีย</b> — ยับยั้งการนำกรดไขมันเข้าไมโทคอนเดรียและยับยั้งห่วงโซ่การหายใจ ทำให้เซลล์กล้ามเนื้อหัวใจและกล้ามเนื้อลายขาดพลังงาน กรดไขมันอิสระสะสม เกิด<b>กรดแลกติกคั่ง กล้ามเนื้อลายและกล้ามเนื้อหัวใจสลาย หัวใจเต้นผิดจังหวะ และหัวใจล้มเหลว</b> · ปัจจัยเสี่ยง: <b>ขนาดมากกว่าประมาณ 4 mg/kg/h นานกว่า 48 ชั่วโมง</b> (แต่เกิดในขนาดต่ำกว่าได้) บาดเจ็บสมองรุนแรง ได้ catecholamine หรือสเตียรอยด์ ได้คาร์โบไฮเดรตไม่พอ และเด็ก · อาการและผลตรวจ: metabolic acidosis ที่อธิบายไม่ได้ซึ่งมักเป็นสัญญาณแรก rhabdomyolysis โพแทสเซียมสูง ไตวายเฉียบพลัน ไตรกลีเซอไรด์สูง ตับโต และการเปลี่ยนแปลงของ ECG เช่น <b>ST ยกแบบ Brugada</b> หัวใจเต้นช้า จนถึงหัวใจหยุดเต้น · <b>การรักษาที่สำคัญที่สุดคือหยุด propofol ทันที</b>และเปลี่ยนเป็นยาสงบประสาทอื่น ร่วมกับรักษาประคับประคอง: แก้โพแทสเซียมสูง พยุงระบบไหลเวียน ใส่เครื่องกระตุ้นหัวใจชั่วคราวหากหัวใจเต้นช้าไม่ตอบสนอง <b>ฟอกเลือดหรือ CRRT</b> เพื่อแก้กรดและขจัดสาร และ ECMO ในรายที่หัวใจล้มเหลวรุนแรง · การป้องกันคือจำกัดขนาดและระยะเวลา ให้คาร์โบไฮเดรตเพียงพอ และเฝ้าดู pH lactate CK และไตรกลีเซอไรด์ระหว่างให้ยานาน · <b>หลักการ: กรดคั่ง กล้ามเนื้อสลาย และ ECG ผิดปกติระหว่างให้ propofol ขนาดสูงนาน คือ propofol infusion syndrome ต้องหยุดยาทันทีเพราะการรักษาอื่นไม่ได้ผลถ้ายังให้ยาต่อ</b>",
+  "wrong": {
+   "B": "heart rate has fallen to 48/min with stable intracranial pressure, pH 7.16, and creatine kinase 28,000 U/L during a propofol infusion at 5 mg/kg/h · ไม่มีสถานการณ์ใดที่ควรเพิ่ม propofol เมื่อมี metabolic acidosis กล้ามเนื้อสลาย และ ECG ผิดปกติระหว่างให้ยาขนาดสูงนาน เพราะยาเองเป็นสาเหตุของกลุ่มอาการนี้ — Increase the propofol rate to deepen sedation for intracranial pressure control",
+   "C": "temperature is 37.4°C · จะถูกถ้าผู้ป่วยอีกรายเพิ่งได้ยาดมสลบชนิดระเหยหรือ succinylcholine แล้วมีไข้สูงขึ้นอย่างรวดเร็ว กล้ามเนื้อแข็งเกร็ง และ CO2 ในลมหายใจออกสูงขึ้น — Give dantrolene and continue the propofol at the same rate",
+   "D": "the acidosis, bradycardia, and creatine kinase 28,000 U/L developed during a propofol infusion at 5 mg/kg/h for 3 days · ไม่มีสถานการณ์ใดที่ควรให้ propofol ต่อเมื่อเกิดกลุ่มอาการนี้ เพราะไบคาร์บอเนตแก้ค่า pH ชั่วคราวแต่ไม่หยุดกลไกที่ไมโทคอนเดรีย — Give sodium bicarbonate and continue the propofol at the same rate",
+   "E": "bradycardia with acidosis and creatine kinase 28,000 U/L developed during a propofol infusion at 5 mg/kg/h for 3 days · ไม่มีสถานการณ์ใดที่ควรให้ propofol ต่อเมื่อเกิดกลุ่มอาการนี้ เพราะเครื่องกระตุ้นหัวใจแก้เพียงหัวใจเต้นช้าแต่ไม่หยุดการทำลายเซลล์ — Place a temporary transvenous pacemaker and continue the propofol"
+  },
+  "trap": "รักษากรดคั่งหรือหัวใจเต้นช้าโดยยังให้ propofol ต่อเพื่อคุมความดันในกะโหลก — <b>ต้องหยุด propofol ทันที แล้วจึงรักษาประคับประคองและฟอกเลือด</b>",
+  "summary": [
+   "กลไก: propofol ขนาดสูงนาน → ไมโทคอนเดรียทำงานผิดปกติ → เซลล์กล้ามเนื้อขาดพลังงาน",
+   "ปัจจัยเสี่ยง: มากกว่าประมาณ 4 mg/kg/h นานกว่า 48 ชม. · บาดเจ็บสมอง · catecholamine/สเตียรอยด์ · คาร์โบไฮเดรตไม่พอ · เด็ก",
+   "อาการ: metabolic acidosis (มักมาก่อน) · rhabdomyolysis · K สูง · ไตวาย · TG สูง · ตับโต",
+   "หัวใจ: ST ยกแบบ Brugada · หัวใจเต้นช้า → หัวใจล้มเหลว หยุดเต้น",
+   "รักษา: หยุด propofol ทันที + เปลี่ยนยาสงบประสาท",
+   "ประคับประคอง: แก้ K · พยุงไหลเวียน · pacing · ฟอกเลือด/CRRT · ECMO",
+   "ป้องกัน: จำกัดขนาด/ระยะเวลา ให้คาร์โบไฮเดรตพอ เฝ้าดู pH lactate CK TG"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ A ความมั่นใจสูง",
+  "mnemonic": "<b>'Long high propofol: acid, broken muscle, Brugada ECG — turn it off'</b>",
+  "guide": "หลักการพื้นฐานของ propofol infusion syndrome (ผลไม่พึงประสงค์จากยาในการรักษา: ไมโทคอนเดรียผิดปกติ → กรดคั่ง กล้ามเนื้อสลาย หัวใจผิดปกติ และรักษาด้วยการหยุดยา)",
+  "variants": [
+   "ผู้ป่วยได้ propofol ขนาดสูงนาน 2 วันแล้ว lactate และ CK เริ่มสูงโดยยังไม่มีอาการทางหัวใจ → หยุด propofol และเปลี่ยนยาสงบประสาทตั้งแต่สัญญาณแรก",
+   "ผู้ป่วย propofol infusion syndrome ที่กรดคั่งรุนแรงและโพแทสเซียมสูงไม่ลดลงหลังหยุดยา → ฟอกเลือดหรือ CRRT",
+   "ผู้ป่วยหัวใจล้มเหลวและช็อกรุนแรงจาก propofol infusion syndrome ที่ไม่ตอบสนองต่อยา → ECMO",
+   "ผู้ป่วย ICU ที่จำเป็นต้องได้ propofol ต่อเนื่องหลายวัน → จำกัดขนาด ให้คาร์โบไฮเดรตเพียงพอ และตรวจ pH lactate CK ไตรกลีเซอไรด์เป็นระยะ"
+  ],
+  "src": "Unit 2.3.19 External causes · Propofol infusion syndrome (adverse effect of drug in therapeutic use) · Treatment · Crit Care 2015;19:398 (structured review of 153 cases); Crit Care Res Pract 2015;260385 (PRIS in adults) · ปี 2 (ชีวเคมี เภสัชวิทยา) · ปี 4–6 (Anesthesiology/Critical care)",
+  "tags": [
+   "2.3.19 External causes",
+   "2.2 Emergency",
+   "2.3.9 Circulatory",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 9,
+  "stem": "A 24-year-old man is brought to the emergency department from an outdoor music festival because of agitation and confusion. Friends say he used methamphetamine several hours earlier. He takes no regular medications and has never received antipsychotic drugs or general anesthesia. He is restless, diaphoretic, and pulling at his clothes. Temperature is 41.2°C, pulse 152/min, and blood pressure 176/104 mmHg. His pupils are dilated, his skin is hot and wet, and his hands and feet feel cool. There is no rash. Muscle tone is normal without rigidity or clonus. Creatine kinase is 9,800 U/L. Which of the following mechanisms contributes most to his hyperthermia?",
+  "opts": [
+   "Prostaglandin E2 acting on the hypothalamus to raise the temperature set point",
+   "Blockade of muscarinic receptors on sweat glands preventing evaporative heat loss",
+   "Inherited ryanodine receptor defect causing uncontrolled calcium release in muscle",
+   "Increased muscle heat production with heat loss limited by peripheral vasoconstriction",
+   "Blockade of hypothalamic dopamine D2 receptors disturbing temperature regulation"
+  ],
+  "ans": 3,
+  "interp": "ใช้ methamphetamine + กระสับกระส่าย สับสน + <b>ไข้สูงมาก 41.2°C</b> ชีพจรเร็ว ความดันสูง รูม่านตาขยาย = กลุ่มอาการ sympathomimetic + <b>เหงื่อออกมาก ผิวร้อนเปียก</b> + <b>มือเท้าเย็น (หลอดเลือดส่วนปลายหดตัว)</b> + กล้ามเนื้อทำงานมากจนสลาย (CK 9,800) + ไม่มีกล้ามเนื้อแข็งเกร็ง ไม่เคยได้ยาต้านโรคจิตหรือยาดมสลบ = ความร้อนสูงจาก<b>สารสื่อประสาทกลุ่ม monoamine ที่มากเกินไปทำให้กล้ามเนื้อสร้างความร้อนมากขึ้น ขณะที่หลอดเลือดส่วนปลายหดตัวจึงระบายความร้อนได้น้อย</b>",
+  "why": "สรีรวิทยาการควบคุมอุณหภูมิ (ปี 1): อุณหภูมิกายขึ้นกับสมดุลระหว่างการสร้างความร้อน (เมแทบอลิซึมและการทำงานของกล้ามเนื้อ) กับการระบายความร้อน (หลอดเลือดผิวหนังขยายและเหงื่อ) · methamphetamine ทำให้มีการหลั่ง<b>โดปามีน นอร์เอพิเนฟริน และซีโรโทนิน</b>มากและยับยั้งการเก็บกลับ ผลคือ (1) <b>กล้ามเนื้อทำงานมากจากการกระสับกระส่ายและการเคลื่อนไหวต่อเนื่อง</b>และเมแทบอลิซึมเพิ่ม → สร้างความร้อนมาก (2) <b>หลอดเลือดส่วนปลายหดตัวจากการกระตุ้น alpha-adrenergic</b> → ระบายความร้อนทางผิวหนังได้น้อย แม้เหงื่อจะออกมาก และ (3) ศูนย์ควบคุมอุณหภูมิในสมองทำงานผิดปกติ · สภาพแวดล้อมร้อน ฝูงชนแออัด การเต้นต่อเนื่อง และการขาดน้ำทำให้รุนแรงขึ้น · ความร้อนสูงเป็นตัวทำนายการเสียชีวิตที่สำคัญ ทำให้เกิดกล้ามเนื้อลายสลาย ไตวาย DIC และสมองบาดเจ็บ · <b>ไม่ใช่ไข้จาก PGE2</b> จึง<b>ยาลดไข้ไม่ได้ผล</b> การรักษาคือ<b>ทำให้สงบด้วย benzodiazepine</b> (ลดการสร้างความร้อนจากกล้ามเนื้อ) ร่วมกับ<b>ลดอุณหภูมิอย่างรวดเร็ว</b> เช่น แช่น้ำเย็นหรือพ่นละอองน้ำร่วมกับเป่าลม ให้สารน้ำ และใส่ท่อช่วยหายใจพร้อมยาหย่อนกล้ามเนื้อชนิด non-depolarizing ในรายที่คุมไม่ได้ · ลักษณะที่ช่วยแยกจากกลุ่มอาการอื่น: anticholinergic ผิวแห้งไม่มีเหงื่อ · serotonin syndrome มี clonus และ hyperreflexia · NMS กล้ามเนื้อแข็งแบบ lead-pipe หลังได้ยาต้านโดปามีน · malignant hyperthermia หลังได้ยาดมสลบชนิดระเหยหรือ succinylcholine · <b>หลักการ: ความร้อนสูงจากยากระตุ้น sympathetic เกิดจากสร้างความร้อนมากและระบายความร้อนไม่ได้ ไม่ใช่การเลื่อนจุดตั้งอุณหภูมิ ยาลดไข้จึงไม่ช่วย</b>",
+  "wrong": {
+   "A": "used methamphetamine several hours earlier, restless and agitated with creatine kinase 9,800 U/L · จะถูกถ้าผู้ป่วยอีกรายไม่ได้ใช้สารเสพติด มีไข้ 39.5°C หนาวสั่น ไอมีเสมหะ และภาพรังสีทรวงอกพบปอดอักเสบ — Prostaglandin E2 acting on the hypothalamus to raise the temperature set point",
+   "B": "he is diaphoretic and his skin is hot and wet · จะถูกถ้าผู้ป่วยอีกรายได้ยาที่มีฤทธิ์ต้าน muscarinic เกินขนาด แล้วมีผิวแดงร้อนแต่แห้ง ปัสสาวะคั่ง และลำไส้ไม่เคลื่อนไหว — Blockade of muscarinic receptors on sweat glands preventing evaporative heat loss",
+   "C": "he has never received general anesthesia and muscle tone is normal without rigidity · จะถูกถ้าผู้ป่วยอีกรายเพิ่งได้ยาดมสลบชนิดระเหยแล้วมีกล้ามเนื้อแข็งเกร็ง CO2 ในลมหายใจออกสูงขึ้น และอุณหภูมิสูงขึ้นเร็วในห้องผ่าตัด โดยมีญาติเคยเกิดอาการแบบเดียวกันขณะดมยาสลบ — Inherited ryanodine receptor defect causing uncontrolled calcium release in muscle",
+   "E": "he has never received antipsychotic drugs and muscle tone is normal without rigidity · จะถูกถ้าผู้ป่วยอีกรายเพิ่งได้ haloperidol แล้วมีไข้สูง กล้ามเนื้อแข็งแบบ lead-pipe และระดับความรู้สึกตัวลดลง โดยอาการค่อย ๆ เกิดในหลายวัน — Blockade of hypothalamic dopamine D2 receptors disturbing temperature regulation"
+  },
+  "trap": "ให้ยาลดไข้เพราะคิดว่าเป็นไข้ — <b>ความร้อนสูงจาก methamphetamine เกิดจากสร้างความร้อนมากและระบายไม่ได้ ยาลดไข้ไม่ได้ผล ต้องให้ benzodiazepine และลดอุณหภูมิอย่างรวดเร็ว</b>",
+  "summary": [
+   "methamphetamine → หลั่งโดปามีน นอร์เอพิเนฟริน ซีโรโทนินมาก",
+   "สร้างความร้อนมาก: กล้ามเนื้อทำงานมาก กระสับกระส่าย เมแทบอลิซึมเพิ่ม",
+   "ระบายความร้อนน้อย: หลอดเลือดส่วนปลายหดตัว (alpha-adrenergic) แม้เหงื่อออก",
+   "ศูนย์ควบคุมอุณหภูมิทำงานผิดปกติ · สิ่งแวดล้อมร้อน แออัด ขาดน้ำ ทำให้แย่ลง",
+   "ไม่ใช่ไข้จาก PGE2 → ยาลดไข้ไม่ได้ผล",
+   "รักษา: benzodiazepine + ลดอุณหภูมิเร็ว (แช่น้ำเย็น/พ่นละอองน้ำเป่าลม) + สารน้ำ ± ใส่ท่อและ non-depolarizing NMB",
+   "แยก: anticholinergic ผิวแห้ง · serotonin syndrome clonus · NMS lead-pipe · MH หลังยาดมสลบ"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ D ความมั่นใจสูง",
+  "mnemonic": "<b>'Stimulant heat: muscles burn it in, tight vessels lock it in'</b>",
+  "guide": "หลักการพื้นฐานของความร้อนสูงจากยากระตุ้น sympathetic (สร้างความร้อนจากกล้ามเนื้อมากและระบายไม่ได้จากหลอดเลือดหดตัว ไม่ใช่การเลื่อนจุดตั้งอุณหภูมิ)",
+  "variants": [
+   "ผู้ป่วยใช้ methamphetamine แล้วอุณหภูมิ 41°C กระสับกระส่ายมาก → benzodiazepine ทางหลอดเลือดดำร่วมกับแช่น้ำเย็นทันที",
+   "ผู้ป่วยใช้ยากระตุ้นแล้วกระสับกระส่ายไม่ตอบสนองต่อ benzodiazepine และอุณหภูมิยังสูงขึ้น → ใส่ท่อช่วยหายใจพร้อมยาหย่อนกล้ามเนื้อชนิด non-depolarizing",
+   "ผู้ป่วยกินยาต้านซึมเศร้ากลุ่ม SSRI ร่วมกับ tramadol แล้วมีไข้ เหงื่อออก clonus และ hyperreflexia → serotonin syndrome",
+   "ผู้ป่วยใช้ methamphetamine แล้วปัสสาวะสีน้ำตาลเข้มและ CK สูงมาก → ให้สารน้ำมากพอและติดตามการทำงานของไตและโพแทสเซียม"
+  ],
+  "src": "Unit 2.3.19 External causes · Methamphetamine-induced hyperthermia · Pathophysiology · Pharmacol Ther 2014;144(1):28-40 (methamphetamine toxicity and hyperthermia review) · ปี 1 (สรีรวิทยาการควบคุมอุณหภูมิ) · ปี 4–6 (Emergency medicine/Toxicology)",
+  "tags": [
+   "2.3.19 External causes",
+   "2.2 Emergency",
+   "2.3.5 Mental & behavioral",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 10,
+  "stem": "A 30-year-old woman has worked for 2 years in a small shoe factory, where she spreads glue on shoe soles for 10 hours a day in a closed room without exhaust ventilation. Over the past 4 months she has developed numbness and tingling that began in her feet and then spread to her hands, followed by weakness of her ankles and fingers. Several coworkers have similar symptoms. She has no history of pesticide exposure, takes no medications, and eats a varied diet; HIV test is negative. Examination shows symmetric glove-and-stocking sensory loss, bilateral foot drop, weak intrinsic hand muscles, and absent ankle reflexes. Her skin and nails are normal. Nerve conduction studies show reduced sensory and motor amplitudes with mildly slowed velocities, and cerebrospinal fluid protein is normal. A sural nerve biopsy shows focal giant axonal swellings. Which of the following best explains her nerve damage?",
+  "opts": [
+   "Phosphorylation and aging of neuropathy target esterase by an organophosphate",
+   "Binding of sulfhydryl groups that inhibits pyruvate dehydrogenase in nerve cells",
+   "A gamma-diketone metabolite forming pyrrole adducts that cross-link axonal neurofilaments",
+   "Antibodies against peripheral nerve myelin causing multifocal segmental demyelination",
+   "Deficiency of thiamine impairing axonal energy metabolism"
+  ],
+  "ans": 2,
+  "interp": "<b>ทาบกาวพื้นรองเท้าในห้องปิดไม่มีระบบดูดอากาศวันละ 10 ชั่วโมงนาน 2 ปี</b> (สูดตัวทำละลาย n-hexane) + <b>เพื่อนร่วมงานหลายคนมีอาการเหมือนกัน</b> + ปลายประสาทเสื่อมแบบสมมาตรเริ่มที่เท้าลามมามือ ชาแบบถุงมือถุงเท้า เท้าตก + การตรวจไฟฟ้าเป็นแบบ<b>แอกซอนเสื่อม</b> (amplitude ลด ความเร็วช้าเล็กน้อย) + <b>ชิ้นเนื้อเส้นประสาทพบแอกซอนบวมโตเป็นจุด (giant axonal swellings)</b> = <b>n-hexane neuropathy</b> จาก<b>สาร gamma-diketone (2,5-hexanedione) จับกับ lysine ของ neurofilament เป็น pyrrole adduct แล้วเชื่อมขวาง</b>",
+  "why": "ชีวเคมีและพยาธิวิทยาเส้นประสาท (ปี 2): n-hexane เป็นตัวทำละลายในกาว ทินเนอร์ และอุตสาหกรรมรองเท้า การพิมพ์ เฟอร์นิเจอร์ เข้าสู่ร่างกายทางการหายใจเป็นหลัก ตับเปลี่ยน n-hexane ผ่าน cytochrome P450 เป็น 2-hexanol และ 2,5-hexanediol แล้วเป็น <b>2,5-hexanedione ซึ่งเป็น gamma-diketone ที่เป็นพิษจริง</b> (methyl n-butyl ketone ให้สารตัวเดียวกัน) · 2,5-hexanedione ทำปฏิกิริยากับ<b>หมู่อะมิโนของ lysine ในโปรตีนโครงร่างแอกซอนโดยเฉพาะ neurofilament เกิดเป็น 2,5-dimethylpyrrole adduct</b> ซึ่งต่อมาเกิดการเชื่อมขวางของโปรตีน → neurofilament จับกันเป็นก้อนอุดที่ตำแหน่งแอกซอนแคบ เช่น ใกล้ node of Ranvier → <b>แอกซอนบวมโตเป็นจุดซึ่งเต็มไปด้วย neurofilament ขนาด 10 nm</b> การขนส่งสารในแอกซอนถูกขัดขวาง ส่วนปลายของแอกซอนที่ยาวที่สุดเสื่อมก่อน (<b>dying-back, central-peripheral distal axonopathy</b>) จึงเริ่มที่เท้าแล้วลามมามือ ปลอกไมอีลินเหนือแอกซอนที่บวมบางลงจึงพบความเร็วการนำกระแสช้าลงได้ · methyl ethyl ketone ที่ผสมในกาวเสริมพิษของ n-hexane · การวินิจฉัยใช้ประวัติอาชีพ เพื่อนร่วมงานมีอาการคล้ายกัน และตรวจ 2,5-hexanedione ในปัสสาวะเพื่อเฝ้าระวังการสัมผัส · การรักษาหลักคือ<b>หยุดสัมผัส</b> ปรับระบบระบายอากาศ ใช้ตัวทำละลายทดแทน และตรวจคัดกรองคนงานทั้งโรงงาน อาการอาจแย่ลงต่อได้หลายสัปดาห์หลังหยุดสัมผัส (coasting) ก่อนค่อย ๆ ฟื้นในหลายเดือน · <b>หลักการ: n-hexane ถูกเปลี่ยนเป็น 2,5-hexanedione ซึ่งจับ lysine ของ neurofilament เป็น pyrrole adduct → แอกซอนบวมและเสื่อมจากปลายเข้ามา</b>",
+  "wrong": {
+   "A": "she has no history of pesticide exposure and spreads glue on shoe soles · จะถูกถ้าผู้ป่วยอีกรายเคยได้รับสารกำจัดแมลงกลุ่มออร์กาโนฟอสเฟตบางชนิดแล้วมีอาการ cholinergic ก่อน ตามด้วยขาอ่อนแรงและเกร็งใน 2–3 สัปดาห์ — Phosphorylation and aging of neuropathy target esterase by an organophosphate",
+   "B": "her skin and nails are normal · จะถูกถ้าผู้ป่วยอีกรายดื่มน้ำบ่อที่ปนเปื้อนสารหนูนานหลายปีแล้วมีชาปลายมือปลายเท้าแบบถุงมือถุงเท้า ร่วมกับผิวหนังหนาที่ฝ่ามือฝ่าเท้า สีผิวเป็นจุดด่าง และเส้นขาวขวางเล็บ — Binding of sulfhydryl groups that inhibits pyruvate dehydrogenase in nerve cells",
+   "D": "nerve conduction studies show reduced amplitudes with only mildly slowed velocities, cerebrospinal fluid protein is normal, and several coworkers have similar symptoms · จะถูกถ้าผู้ป่วยอีกรายมีอ่อนแรงทั้งต้นแขนต้นขาและปลายแขนขาเป็นมากกว่า 2 เดือน ความเร็วการนำกระแสช้ามาก และโปรตีนในน้ำไขสันหลังสูง — Antibodies against peripheral nerve myelin causing multifocal segmental demyelination",
+   "E": "she eats a varied diet and several coworkers who share her workplace have similar symptoms · จะถูกถ้าผู้ป่วยอีกรายดื่มสุราหนักและกินอาหารน้อยนานหลายเดือน แล้วมีชาปลายเท้า เดินเซ และกล้ามเนื้อน่องกดเจ็บ — Deficiency of thiamine impairing axonal energy metabolism"
+  },
+  "trap": "คิดว่าเป็นโรคปลายประสาทอักเสบจากภูมิคุ้มกันโดยไม่ถามอาชีพ — <b>ปลายประสาทเสื่อมแบบสมมาตรในคนงานกาวรองเท้าที่เพื่อนร่วมงานป่วยเหมือนกัน ต้องคิดถึง n-hexane</b>",
+  "summary": [
+   "แหล่งสัมผัส: กาว ทินเนอร์ อุตสาหกรรมรองเท้า การพิมพ์ เฟอร์นิเจอร์ (ทางการหายใจ)",
+   "ตับ (CYP450): n-hexane → 2-hexanol → 2,5-hexanediol → 2,5-hexanedione (gamma-diketone)",
+   "2,5-hexanedione + lysine ของ neurofilament → pyrrole adduct → เชื่อมขวาง",
+   "neurofilament จับเป็นก้อน → giant axonal swellings → dying-back axonopathy",
+   "methyl ethyl ketone เสริมพิษ · methyl n-butyl ketone ให้ 2,5-hexanedione เช่นกัน",
+   "เฝ้าระวัง: 2,5-hexanedione ในปัสสาวะ",
+   "รักษา: หยุดสัมผัส ระบายอากาศ สารทดแทน ตรวจคัดกรองคนงาน · อาจแย่ลงต่อหลังหยุด (coasting)"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ C ความมั่นใจสูง",
+  "mnemonic": "<b>'Hexane to hexanedione, lysine to pyrrole, filaments clump, long axons die back'</b>",
+  "guide": "หลักการพื้นฐานของ n-hexane neuropathy (gamma-diketone จับ lysine ของ neurofilament เป็น pyrrole adduct → แอกซอนบวมและเสื่อมจากปลาย)",
+  "variants": [
+   "วัยรุ่นสูดดมกาวเพื่อความมึนเมาเป็นประจำแล้วมีอ่อนแรงปลายแขนขาเป็นหลัก → n-hexane neuropathy จากการสูดดมโดยตั้งใจ",
+   "คนงานโรงพิมพ์หลายคนชาปลายมือปลายเท้า → ตรวจ 2,5-hexanedione ในปัสสาวะของคนงานทั้งแผนกและประเมินการระบายอากาศ",
+   "ผู้ป่วยที่หยุดงานมา 3 สัปดาห์แต่อาการชาอ่อนแรงยังมากขึ้น → อาการแย่ลงต่อหลังหยุดสัมผัสได้ (coasting) ไม่ใช่หลักฐานว่าสาเหตุอื่น",
+   "โรงงานที่ใช้กาวผสม methyl ethyl ketone กับ n-hexane → พิษต่อเส้นประสาทรุนแรงขึ้น ควรเปลี่ยนเป็นตัวทำละลายที่ไม่มี n-hexane"
+  ],
+  "src": "Unit 2.3.19 External causes · n-Hexane neuropathy (occupational solvent exposure) · Pathophysiology · J Neurol Neurosurg Psychiatry 1993;56:538-42 (n-hexane neuropathy in offset printers); 2,5-hexanedione pyrrole adduct literature · ปี 2 (ชีวเคมี พยาธิวิทยาเส้นประสาท) · ปี 4–6 (Medicine/Neurology, อาชีวเวชศาสตร์)",
+  "tags": [
+   "2.3.19 External causes",
+   "2.3.6 Nervous system",
+   "1.1 Health system & promotion",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system",
+   "1 Normal & general care"
+  ]
+ }
+]

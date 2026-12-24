@@ -1,0 +1,463 @@
+[
+ {
+  "n": 371,
+  "stem": "A 61-year-old man with long-standing hypertension comes to the emergency department because of sudden tearing chest pain that spread to his back 3 hours ago. On arrival, blood pressure is 176/58 mmHg in the right arm and 138/54 mmHg in the left. A soft early diastolic murmur is heard at the left sternal border. ECG shows left ventricular hypertrophy without ST-segment changes. CT angiography shows an intimal flap extending from the aortic root to the descending thoracic aorta and no pericardial effusion. After intravenous morphine and esmolol, his pain is better, blood pressure is 114/56 mmHg, and pulse is 58/min. Which of the following is the most appropriate next step in management?",
+  "opts": [
+   "Emergency surgical repair",
+   "Thoracic endovascular stent graft",
+   "Continued medical therapy alone",
+   "Heparin and coronary angiography",
+   "Elective surgery in 2 weeks"
+  ],
+  "ans": 0,
+  "interp": "CT เห็น flap ตั้งแต่ <b>aortic root/ascending</b> = <b>Stanford type A dissection</b> + เริ่มมี aortic regurgitation (pulse pressure กว้าง diastolic murmur) · คุมความดันและชีพจรได้เป้าแล้ว → <b>ผ่าตัดเปลี่ยน ascending aorta ฉุกเฉิน</b> ยาเป็นแค่สะพาน",
+  "why": "ชั้น media เสื่อม (ความดันสูงเรื้อรัง, Marfan) intima ฉีก เลือดเซาะไปตามทาง (พยาธิวิทยา ปี 3) · <b>type A = เกี่ยว ascending ไม่ว่ารอยฉีกอยู่ไหน</b> → ตายจาก 1) แตกเข้า pericardium (tamponade) 2) AR เฉียบพลัน 3) เซาะเข้า coronary (มัก RCA) 4) stroke · อัตราตายโดยไม่ผ่า <b>~1–2% ต่อชั่วโมง</b>ใน 48 ชม.แรก · <b>anti-impulse therapy:</b> β-blocker ก่อน (HR &lt; 60) แล้วค่อยเพิ่ม vasodilator ให้ SBP 100–120 — ให้ nicardipine/nitroprusside เดี่ยวทำให้ชีพจรและ dP/dt พุ่ง · AR เฉียบพลันที่รุนแรง ระวัง β-blocker เพราะหัวใจต้องเร็วชดเชย · <b>type B:</b> ไม่ซับซ้อน → ยา; ซับซ้อน (แตก อวัยวะขาดเลือด ปวด/ความดันคุมไม่ได้ ขยายเร็ว) → TEVAR · ห้ามยาต้านการแข็งตัว/ละลายลิ่มเลือด · วัดความดันแขนข้างที่<b>สูงกว่า</b>เป็นเกณฑ์ · (ACC/AHA 2022: <b>acute type A ให้ปรึกษาและผ่าตัดฉุกเฉินเพราะเสี่ยงต่อภาวะแทรกซ้อนถึงชีวิต</b>)",
+  "wrong": {
+   "B": "stent graft ใช้กับ descending ยังไม่ใช่มาตรฐานใน ascending · จะถูกถ้าผู้ป่วยอีกราย type B ปวดท้อง lactate 5 CT เห็น true lumen ถูกกด superior mesenteric artery ขาดเลือด — thoracic endovascular stent graft",
+   "C": "ยาอย่างเดียวอัตราตายสูงใน type A · จะถูกถ้าผู้ป่วยอีกรายรอยฉีกหลัง left subclavian หายปวด ความดันคุมได้ ไม่มีอวัยวะขาดเลือด — continued medical therapy alone",
+   "D": "heparin ทำให้แตก/tamponade และ ECG ไม่มี ST ยก · จะถูกถ้าผู้ป่วยอีกรายเจ็บอกบีบ troponin สูง ST กด V3–V6 ความดันสองแขนเท่ากัน CT aorta ปกติ — heparin and coronary angiography",
+   "E": "รอ 2 สัปดาห์ส่วนใหญ่เสียชีวิตก่อน · จะถูกถ้าผู้ป่วยอีกรายไม่มีอาการ ascending aortic aneurysm 5.6 cm พบโดยบังเอิญ — elective surgery"
+  },
+  "trap": "ปวดดีขึ้น ความดันลงแล้วจึงรับไว้รักษาด้วยยา — <b>type A: อาการดีไม่ได้แปลว่าปลอดภัย ต้องผ่าตัดคืนนั้น</b>",
+  "summary": [
+   "A = Ascending = ผ่าตัด · B = Beyond subclavian = ยา/TEVAR",
+   "HR &lt; 60 แล้ว SBP 100–120",
+   "β-blocker ก่อน vasodilator",
+   "ADD-RS 0–1 + D-dimer &lt; 500 ตัดออกได้",
+   "หมดสติ/ความดันตก → echo หา tamponade",
+   "tamponade ใน type A: ผ่าตัดเลย เจาะน้อย ๆ เฉพาะจะตาย",
+   "คัดกรองญาติสายตรง"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ A ความมั่นใจสูง — ยังไม่มี tamponade/stroke จึงเป็นช่วงที่ผ่าตัดได้ผลดีที่สุด",
+  "mnemonic": "<b>'A = Ascending = Act now (OR)'</b>",
+  "guide": "Isselbacher EM, et al. 2022 ACC/AHA Guideline for the Diagnosis and Management of Aortic Disease (Circulation 2022;146:e334–e482)",
+  "variants": [
+   "type A ความดัน 70/50 คอโป่ง echo น้ำรอบหัวใจ → เข้าห้องผ่าตัดทันที ดูดน้ำเล็กน้อยเฉพาะเพื่อพยุงชีพ",
+   "CT เห็น crescent หนาไม่ติดสีที่ ascending ไม่มี flap → intramural hematoma type A: ผ่าตัดเร็วเช่นกัน",
+   "Marfan อายุ 24 aortic root 5.0 cm ไม่มีอาการ → ผ่าตัดป้องกันแบบวางแผน"
+  ],
+  "src": "Unit 2.2 Emergency · Acute type A aortic dissection → emergency surgery · Treatment · ปี 4–5 (Sx CVT / Med Cardio) + พยาธิวิทยา ปี 3",
+  "tags": [
+   "2.2 Emergency",
+   "2.3.9 Circulatory",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 372,
+  "stem": "A 26-year-old man injures his left knee in a motorcycle crash. At the scene the lower leg was grossly displaced in relation to the thigh, and a medic straightened it. On arrival 1 hour later, the knee is swollen and markedly unstable in several directions. Blood pressure is 128/76 mmHg. The foot is warm, capillary refill is 2 seconds, and the dorsalis pedis and posterior tibial pulses are palpable and equal to those on the right. He cannot dorsiflex the ankle. Compartments are soft. Radiographs show a reduced joint without fracture. Which of the following is the most appropriate next study?",
+  "opts": [
+   "Magnetic resonance imaging of the knee",
+   "Immediate catheter angiography",
+   "Stress radiographs of the knee",
+   "Ankle–brachial pressure index",
+   "Compartment pressure measurement"
+  ],
+  "ans": 3,
+  "interp": "ขาเคยผิดรูปแล้วถูกดึงเข้าที่ + เข่าหลวมหลายทิศ = <b>knee dislocation ที่ reduce แล้ว</b> → เสี่ยง <b>popliteal artery บาดเจ็บ</b> แม้คลำชีพจรได้ · ไม่มี hard sign → วัด <b>ankle–brachial index (ABI)</b>: ≥ 0.9 เฝ้าตรวจซ้ำ; &lt; 0.9 → CT angiography",
+  "why": "popliteal artery ถูก<b>ตรึงสองจุด</b>: adductor hiatus ด้านบน และ soleal arch ด้านล่าง (กายวิภาค ปี 1) → เข่าเคลื่อนดึงให้ intima ฉีก ราว 5–20% · <b>ชีพจรคลำได้ไม่ตัดออก</b> เพราะ collateral และ intimal flap ที่อุดทีหลัง · ขาดเลือด > 6–8 ชม. เสี่ยงตัดขาสูง · <b>แนวทาง:</b> hard signs (ไม่มีชีพจรหลัง reduce, เลือดพุ่ง, hematoma ขยาย, thrill/bruit) → ผ่าตัดทันที (± on-table angiogram); ไม่มี → <b>ABI</b> (&lt; 0.9 ไวและจำเพาะสูงมากสำหรับบาดเจ็บที่ต้องผ่าตัด) · ABI ปกติ: ตรวจชีพจร/ABI ซ้ำ 24–48 ชม. ไม่ต้องทำ angiogram ทุกราย · กระดกข้อเท้าไม่ได้ = <b>common peroneal nerve</b> (~25%) พันรอบ fibular neck · เข่าเคลื่อนครึ่งหนึ่งเข้าที่เองก่อนถึงโรงพยาบาล → เอ็นฉีก ≥ 2 เส้นให้คิดถึงเสมอ · ตรึงด้วย splint งอ 15–20° · (WTA: <b>ไม่มี hard sign ใช้ ABI คัดกรอง ค่าต่ำกว่า 0.9 ทำ CT angiography</b>)",
+  "wrong": {
+   "A": "จำเป็นภายหลังเพื่อดูเอ็น แต่ไม่ตอบเรื่องหลอดเลือดที่เร่งด่วน · จะถูกถ้าผู้ป่วยอีกรายเล่นฟุตบอลเข่าบิด ได้ยินเสียงป๊อป บวมใน 2 ชม. Lachman บวก ABI 1.05 — MRI of the knee",
+   "B": "รุกล้ำ ไม่จำเป็นเมื่อชีพจรเท่ากันและยังไม่ได้วัด ABI · จะถูกถ้าผู้ป่วยอีกรายถูกยิงลูกปรายหลายจุดที่ขา ABI 0.6 CT มีเศษโลหะบังอ่านไม่ได้ — catheter angiography",
+   "C": "ฝืนข้อในระยะเฉียบพลันอันตราย ไม่ตอบคำถามหลอดเลือด · จะถูกถ้าผู้ป่วยอีกราย 6 สัปดาห์หลังบาดเจ็บ เข่าหลวมด้านนอกเวลาเดิน วางแผนซ่อม posterolateral corner — stress radiographs",
+   "E": "กล้ามเนื้อนุ่ม ไม่ปวดรุนแรง · จะถูกถ้าผู้ป่วยอีกรายกระดูกหน้าแข้งหัก ใส่ท่อดมยาอยู่ น่องตึงมาก ประเมินอาการไม่ได้ — compartment pressure measurement"
+  },
+  "trap": "คลำชีพจรได้แล้วส่ง MRI หรือให้กลับบ้าน — <b>เข่าเคลื่อนที่ไม่มี hard sign = วัด ABI ทุกราย</b>",
+  "summary": [
+   "knee dislocation ≠ patella dislocation",
+   "hard signs → OR · ABI &lt; 0.9 → CTA · ≥ 0.9 → เฝ้า 24–48 ชม.",
+   "ABI = SBP ข้อเท้า ÷ SBP แขนที่สูงกว่า",
+   "เส้นประสาท: common peroneal → foot drop",
+   "ขาดเลือดต้องแก้ใน 6 ชม. + พิจารณา fasciotomy",
+   "เฝ้า compartment syndrome หลังเปิดหลอดเลือด",
+   "เอ็น: ACL + PCL ± collateral → ซ่อมแบบนัด"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ D ความมั่นใจสูง — ไม่มี hard sign และทำได้ที่เตียงใน 5 นาที · บางศูนย์ทำ CTA ทุกราย แต่ ABI ช่วยเลือกรายได้ปลอดภัยถ้าตรวจซ้ำสม่ำเสมอ",
+  "mnemonic": "<b>'Dislocated knee: Pulse is not Proof — ABI &lt; 0.9 → CTA'</b>",
+  "guide": "Feliciano DV, et al. Evaluation and management of peripheral vascular injury. Part 1. Western Trauma Association/critical decisions in trauma (J Trauma 2011;70:1551–6); Rockwood and Green's Fractures in Adults, 9th ed., บท Knee Dislocations",
+  "variants": [
+   "reduce แล้วเท้าซีดเย็น ไม่มีชีพจร → ห้องผ่าตัดทันที ไม่รอ CTA",
+   "ABI 0.98 อีก 8 ชม.ต่อมา 0.78 → CTA: intimal flap ที่อุดภายหลัง",
+   "เด็ก 6 ขวบ supracondylar humerus หัก มือชมพูแต่ไม่มี radial pulse → closed reduction + pinning แล้วประเมินซ้ำ"
+  ],
+  "src": "Unit 2.2 Emergency · Reduced knee dislocation with palpable pulses → ankle–brachial index · Lab/Investigation · ปี 4–5 (Ortho / Sx Vascular) + กายวิภาค ปี 1",
+  "tags": [
+   "2.2 Emergency",
+   "2.3.18 Injury & poisoning",
+   "2.3.13 Musculoskeletal & connective tissue",
+   "2.3.19 External causes",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 373,
+  "stem": "A 45-year-old farmer from central Thailand is brought to the emergency department 14 hours after being bitten on the foot by a thick-bodied brown snake with rows of dark oval spots while harvesting rice. He has had bleeding from the gums and has not passed urine since the previous evening. Temperature is 37.2°C, pulse 112/min, and blood pressure 92/58 mmHg. There are two fang marks on the right foot with only mild swelling and no blisters or necrosis. There are conjunctival hemorrhages; eyelid and limb strength are normal. A 20-minute whole blood clotting test shows no clot. Platelet count is 38,000/mm³, fibrinogen is below 50 mg/dL, and the smear shows schistocytes. Creatinine is 4.1 mg/dL. Which of the following snakes is the most likely cause?",
+  "opts": [
+   "Malayan pit viper",
+   "White-lipped green pit viper",
+   "Russell's viper",
+   "Monocled cobra",
+   "Malayan krait"
+  ],
+  "ans": 2,
+  "interp": "ชาวนาภาคกลาง งูตัวอ้วนสีน้ำตาลมี<b>ลายวงรีเรียงเป็นแถว</b> + <b>บวมเฉพาะที่น้อย แต่ DIC รุนแรง (เลือดไม่แข็ง fibrinogen ต่ำ schistocyte) + ไตวาย</b> + ช็อก → <b>งูแมวเซา (Russell's viper, <i>Daboia siamensis</i>)</b> → เซรุ่มเฉพาะทันที + ดูแลไต",
+  "why": "พิษมีตัวกระตุ้น <b>factor X (RVV-X) และ factor V</b> โดยตรง → thrombin มาก → <b>consumptive coagulopathy + microthrombi</b> (โลหิตวิทยา ปี 3) ในไต ต่อมใต้สมอง → AKI จาก ATN/cortical necrosis และ <b>Sheehan-like hypopituitarism</b> · เพิ่มการรั่วของหลอดเลือด: conjunctival edema, ช็อก · <b>แยกงูพิษต่อเลือดของไทย:</b> แมวเซา = DIC + ไต บวมน้อย; กะปะ = บวมมาก พุพอง เนื้อตาย เลือดออก (thrombin-like ไม่มี DIC จริง ไตปกติ) ภาคใต้ สวนยาง; เขียวหางไหม้ = บวมมาก เลือดออกน้อยกว่า พบในเมือง · <b>เซรุ่มงูแมวเซา</b> 30–50 mL (3–5 ขวด) IV เมื่อ 20WBCT/VCT ไม่แข็ง เกล็ดเลือด &lt; 50,000 INR > 1.2 เลือดออก หรือ AKI; ตรวจซ้ำทุก 6 ชม. ให้ซ้ำถ้ายังไม่แข็ง · FFP/เกล็ดเลือดก่อนเซรุ่มถูกพิษใช้หมด · เซรุ่มไม่ย้อน AKI ที่เกิดแล้ว → ฟอกไตตามข้อบ่งชี้ · (กรมการแพทย์/สภากาชาดไทย และ WHO SEARO 2016: <b>ใช้ 20WBCT/VCT เป็นตัวตัดสินให้และให้ซ้ำของเซรุ่มงูพิษต่อเลือด</b>)",
+  "wrong": {
+   "A": "กะปะบวมมาก ตุ่มเลือด เนื้อตาย ไตปกติ · จะถูกถ้าผู้ป่วยอีกรายกรีดยางภาคใต้ งูลายสามเหลี่ยมสีน้ำตาล เท้าบวมถึงเข่า ตุ่มน้ำเลือด 20WBCT ไม่แข็ง Cr 0.9 — Malayan pit viper",
+   "B": "เขียวหางไหม้บวมปวดมาก มักไม่มี DIC หรือไตวาย · จะถูกถ้าผู้ป่วยอีกรายอยู่กรุงเทพฯ งูสีเขียวหางแดงกัดมือ บวมถึงข้อศอก VCT 25 นาที Cr ปกติ — green pit viper",
+   "D": "งูเห่าทำให้หนังตาตก หายใจล้มเหลว เนื้อตายเฉพาะที่ เลือดแข็งปกติ · จะถูกถ้าผู้ป่วยอีกรายงูแผ่แม่เบี้ยกัด 4 ชม. หนังตาตก กลืนลำบาก รอบแผลเริ่มคล้ำ 20WBCT แข็ง — monocled cobra",
+   "E": "งูสามเหลี่ยม/ทับสมิงคลาอ่อนแรงโดยแผลแทบไม่มี ไม่มีเลือดออก · จะถูกถ้าผู้ป่วยอีกรายถูกกัดขณะนอนบนพื้นกลางคืน แผลไม่บวม เช้ามาหนังตาตก หายใจแผ่ว — Malayan krait"
+  },
+  "trap": "แผลไม่บวมแล้วคิดว่าพิษไม่เข้า — <b>แมวเซาบวมน้อยแต่อันตรายที่เลือดและไต ต้องตรวจ 20WBCT + Cr ทุกราย</b>",
+  "summary": [
+   "แมวเซา: DIC + AKI + บวมน้อย",
+   "กะปะ: บวม/ตุ่มน้ำ/เนื้อตาย เลือดไม่แข็ง",
+   "เขียวหางไหม้: บวม เลือดออกน้อย ในเมือง",
+   "เห่า/จงอาง: neuro + เนื้อตาย · สามเหลี่ยม/ทับสมิงคลา: neuro ล้วน",
+   "ทะเล: rhabdo + hyperK + อ่อนแรง",
+   "เซรุ่มต้องตรงชนิด/รวมระบบเลือด ตรวจซ้ำทุก 6 ชม.",
+   "ระยะยาว: hypopituitarism"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ C ความมั่นใจสูง — ลักษณะงู พื้นที่ DIC และไตวายไปทางเดียวกัน · ถ้าไม่เห็นงู ให้ใช้เซรุ่มรวมระบบเลือด",
+  "mnemonic": "<b>'แมวเซา = ไต + DIC' · 'กะปะ = ตุ่มพอง' · 'Russell → Renal'</b>",
+  "guide": "WHO Regional Office for South-East Asia. Guidelines for the management of snakebites, 2nd ed. (2016); สถานเสาวภา สภากาชาดไทย แนวทางการดูแลผู้ป่วยถูกงูพิษกัด",
+  "variants": [
+   "ได้เซรุ่มแมวเซา 30 mL 6 ชม.ต่อมา 20WBCT ยังไม่แข็ง → ให้เซรุ่มซ้ำ",
+   "3 เดือนหลังถูกแมวเซากัด อ่อนเพลีย ผมร่วง Na 124 cortisol เช้าต่ำ → hypopituitarism",
+   "ดำน้ำถูกงูหางแบนกัด 2 ชม. ปวดกล้ามเนื้อ ปัสสาวะดำ K 6.9 → งูทะเล: รักษา hyperK + rhabdo ประคับประคอง"
+  ],
+  "src": "Unit 2.2 Emergency · Russell's viper envenoming with DIC and acute kidney injury · Diagnosis · ปี 4–5 (Med Toxicology / Hemato) + โลหิตวิทยา ปี 3",
+  "tags": [
+   "2.2 Emergency",
+   "2.3.18 Injury & poisoning",
+   "2.3.3 Blood & immune",
+   "2.3.14 Genitourinary",
+   "2.3.19 External causes",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 374,
+  "stem": "A 3-year-old boy is brought to the emergency department 2 hours after swallowing a mouthful of liquid drain cleaner containing sodium hydroxide. He vomited once and is drooling and refusing to drink. Temperature is 37.1°C, pulse 128/min, respiratory rate 26/min, and oxygen saturation 98% on room air. His voice is normal, and there is no stridor. There are whitish patches on the lips, tongue, and soft palate. The abdomen is soft. Chest and abdominal radiographs show no free air. He is kept fasting, and intravenous fluid is started. Which of the following is the most appropriate next step in management?",
+  "opts": [
+   "Gastric lavage through a nasogastric tube",
+   "Upper endoscopy within 24 hours",
+   "Activated charcoal by mouth",
+   "Dilute vinegar by mouth",
+   "Discharge if the mouth lesions fade"
+  ],
+  "ans": 1,
+  "interp": "เด็กกลืน<b>ด่างเข้มข้น</b> + น้ำลายไหล ไม่ยอมกิน อาเจียน แผลในปาก = เสี่ยง<b>หลอดอาหารไหม้รุนแรง</b> · ทางเดินหายใจดี ไม่มีลมรั่ว → <b>ส่องกล้องใน 24 ชม. (ส่วนใหญ่ 12–24 ชม.)</b> เพื่อแบ่งระดับและวางแผนให้อาหาร/ติดตามตีบ",
+  "why": "<b>ด่าง → liquefactive necrosis</b> (saponify ไขมัน ละลายโปรตีน) ทะลุลึกเร็ว มักโดนหลอดอาหาร; <b>กรด → coagulative necrosis</b> สะเก็ดกันไว้ มักโดนกระเพาะส่วน antrum (พยาธิวิทยา ปี 3) · แผลในปาก<b>ไม่สัมพันธ์</b>กับหลอดอาหาร: ไม่มีแผลก็ไหม้ได้ · ส่องกล้องเร็วเกิน (&lt; 6 ชม.) อาจประเมินต่ำไป ช้าเกิน 48 ชม.–2 สัปดาห์ผนังบางเสี่ยงทะลุ · <b>Zargar:</b> 0–1 กินได้กลับบ้าน; 2a สังเกต; 2b–3 ตีบ 70–100% → งดอาหาร/ใส่สายให้อาหาร<b>ภายใต้การมองเห็น</b> นัดขยาย · <b>ห้าม:</b> ทำให้อาเจียน, lavage, ใส่ NG แบบมองไม่เห็น, charcoal (บังกล้อง ไม่จับ), ทำให้เป็นกลาง (คายความร้อน) · ไม่มีอาการเลยและกินได้ → สังเกตแล้วกลับบ้านได้ · ผู้ใหญ่: WSES 2019 ใช้ <b>CT ฉีดสี 3–6 ชม.</b>เลือกรายผ่าตัดแทน/ก่อนกล้อง · steroid ไม่ให้เป็นประจำ (ระดับ 1, 2a, 3 ไม่มีประโยชน์; 2b อาจให้ขนาดสูง 3 วันเพื่อลดการตีบ) · (ESPGHAN/ESGE: <b>เด็กกลืนสารกัดกร่อนที่มีอาการ ให้ส่องกล้องภายใน 24 ชม.</b>)",
+  "wrong": {
+   "A": "ดันสารกลับขึ้นมาไหม้ซ้ำ และสายอาจทะลุผนัง · จะถูกถ้าผู้ป่วยอีกรายกลืนยาฆ่าแมลง organophosphate ชนิดน้ำ 30 นาทีก่อน ซึม ใส่ท่อช่วยหายใจแล้ว — gastric lavage through a nasogastric tube",
+   "C": "charcoal ไม่จับด่าง บังการส่องกล้อง และเสี่ยงสำลัก · จะถูกถ้าเด็กอีกรายกิน carbamazepine หลายเม็ด 45 นาทีก่อน ตื่นดี — activated charcoal",
+   "D": "ปฏิกิริยากรด–ด่างคายความร้อน ไหม้เพิ่ม · ไม่มีสถานการณ์ใดที่ให้กินน้ำส้มสายชูรักษาสารพิษ เพราะเพิ่มความร้อนและกระตุ้นอาเจียน (ใช้ราดผิวหนังเมื่อถูกแมงกะพรุนกล่องเท่านั้น)",
+   "E": "แผลในปากหายไม่บอกสภาพหลอดอาหาร · จะถูกถ้าเด็กอีกรายเลียน้ำยาล้างจานเจือจาง ริมฝีปากแดงเล็กน้อยแล้วจางไป ไม่มีน้ำลายไหล กินน้ำได้ปกติหลังสังเกตอาการ — discharge"
+  },
+  "trap": "ล้างท้องหรือให้กินของเปรี้ยวแก้ด่าง — <b>สารกัดกร่อน: ไม่ขึ้นทางเดิม ไม่ทำให้เป็นกลาง ส่องกล้องดู</b>",
+  "summary": [
+   "ด่าง = liquefactive หลอดอาหาร · กรด = coagulative กระเพาะ",
+   "อาการ ≥ 2 ใน น้ำลายไหล อาเจียน stridor → ไหม้รุนแรง",
+   "airway ก่อน: stridor/เสียงแหบ → ใส่ท่อเร็ว",
+   "ลมรั่ว/peritonitis → ผ่าตัด",
+   "กล้อง 12–24 ชม. แบ่ง Zargar",
+   "ตีบ: 3–8 สัปดาห์ → balloon dilation",
+   "ระยะยาว: squamous cell carcinoma"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ B ความมั่นใจสูง — เด็กมีอาการชัด · ต้องถามยี่ห้อ/pH และแยกว่าเป็นอุบัติเหตุหรือถูกละเลย",
+  "mnemonic": "<b>'No Vomit, No Neutralize, No NG blind, No charcoal → Scope in 24'</b>",
+  "guide": "Thomson M, et al. Paediatric Gastrointestinal Endoscopy: ESPGHAN and ESGE Guidelines (J Pediatr Gastroenterol Nutr 2017;64:133–53); Chirica M, et al. Caustic ingestion (WSES guidelines, World J Emerg Surg 2019;14:26)",
+  "variants": [
+   "กลืนด่าง 5 วันก่อน ไข้ เจ็บอก CT มีลมใน mediastinum → หลอดอาหารทะลุ: ไม่ถ่าง ปรึกษาศัลยกรรมด่วน",
+   "ส่องกล้อง Zargar 2b รอบวง 4 สัปดาห์ต่อมากลืนข้าวลำบาก → esophageal stricture: balloon dilation",
+   "ผู้ใหญ่กินกรดล้างห้องน้ำ 200 mL ฆ่าตัวตาย ท้องแข็ง CT ผนังกระเพาะไม่ติดสี → ผ่าตัดฉุกเฉิน"
+  ],
+  "src": "Unit 2.2 Emergency · Symptomatic alkali ingestion in a child → endoscopy within 24 hours · Treatment · ปี 4–5 (Ped GI / Sx) + พยาธิวิทยา ปี 3",
+  "tags": [
+   "2.2 Emergency",
+   "2.3.18 Injury & poisoning",
+   "2.3.11 Digestive",
+   "2.3.19 External causes",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 375,
+  "stem": "A 49-year-old woman is admitted after a sudden severe headache with vomiting. CT shows diffuse subarachnoid hemorrhage, and angiography shows a 6-mm anterior communicating artery aneurysm, which is successfully coiled 10 hours after onset. She is now awake with a Glasgow Coma Scale score of 15 and mild neck stiffness; there is no focal deficit. Blood pressure is 142/82 mmHg, pulse is 78/min, and serum sodium is 138 mEq/L. Repeat CT shows no hydrocephalus. Which of the following should be started to improve her neurologic outcome?",
+  "opts": [
+   "Intravenous tranexamic acid",
+   "Phenytoin for 3 months",
+   "Continuous magnesium infusion",
+   "Prophylactic hypervolemia",
+   "Oral nimodipine"
+  ],
+  "ans": 4,
+  "interp": "aneurysmal SAH อุด aneurysm แล้วใน 10 ชม. ตื่นดี → อันตรายต่อไปคือ <b>delayed cerebral ischemia (DCI) วันที่ 4–14</b> → <b>nimodipine 60 mg กินทุก 4 ชม. 21 วัน</b> เป็นยาที่พิสูจน์ว่าทำให้ผลลัพธ์ทางระบบประสาทดีขึ้น",
+  "why": "oxyhemoglobin ในช่องใต้ arachnoid → หลอดเลือดหด + microthrombi + cortical spreading depolarization → สมองขาดเลือด (พยาธิสรีรวิทยา ปี 3) · nimodipine เป็น <b>dihydropyridine ที่ละลายไขมัน ผ่านเข้าสมอง</b> ลด DCI และความพิการ แม้<b>ไม่ได้ลด vasospasm ที่เห็นบนภาพ</b>ชัด → น่าจะปกป้องเซลล์ประสาท · <b>ให้ทางปาก/NG เท่านั้น</b> (ฉีดสูตรกินเข้าเส้น = เสียชีวิต) ความดันตกให้แบ่งเป็น 30 mg ทุก 2 ชม. · คง <b>euvolemia</b>: hypervolemia ไม่ป้องกัน DCI และเพิ่มน้ำท่วมปอด · TXA สั้น ๆ ไม่ทำให้ผลลัพธ์ดีขึ้นและไม่ให้เป็นประจำ · ยากันชัก: phenytoin ทำให้แย่ลง; ให้ระยะสั้นเฉพาะรายเสี่ยง (MCA aneurysm, ICH, hydrocephalus) · เฝ้า: <b>Na (cerebral salt wasting/SIADH)</b> ห้ามจำกัดน้ำ, hydrocephalus, neurogenic pulmonary edema, Takotsubo · มี DCI → เพิ่มความดัน (หลังอุด aneurysm แล้ว) ± รักษาผ่านสาย · (AHA/ASA 2023: <b>เริ่ม enteral nimodipine เร็วเพื่อป้องกัน DCI และทำให้ผลลัพธ์ดีขึ้น</b>)",
+  "wrong": {
+   "A": "aneurysm ถูกอุดแล้ว และ ULTRA trial ไม่พบประโยชน์ · จะถูกถ้าผู้ป่วยอีกรายรถชน 1 ชม. ช็อก FAST บวก — IV tranexamic acid",
+   "B": "phenytoin สัมพันธ์กับผลลัพธ์ทาง cognitive แย่ลง และไม่มีชัก · จะถูกถ้าผู้ป่วยอีกรายหลัง SAH มีชักครั้งที่ 2 ในสัปดาห์ที่ 3 เลือกยาอื่นไม่ได้ — phenytoin พร้อมติดตามระดับยา",
+   "C": "RCT (MASH-2) ไม่พบประโยชน์ · จะถูกถ้าผู้ป่วยอีกรายตั้งครรภ์ 35 สัปดาห์ ความดัน 172/114 ชักเกร็งกระตุก — magnesium infusion",
+   "D": "เพิ่มภาวะแทรกซ้อนปอดและหัวใจโดยไม่ลด DCI · ไม่มีสถานการณ์ใดใน SAH ที่แนะนำ hypervolemia เพื่อป้องกัน เพราะ euvolemia ให้ผลเท่ากันและปลอดภัยกว่า"
+  },
+  "trap": "ใช้ nicardipine หรือ 'triple-H' ป้องกันทุกราย — <b>ป้องกัน DCI = nimodipine กิน 21 วัน + euvolemia</b>",
+  "summary": [
+   "SAH: อุด aneurysm เร็ว ≤ 24 ชม.",
+   "nimodipine 60 mg q4h PO × 21 วัน",
+   "DCI: วันที่ 4–14 สูงสุดราววันที่ 7",
+   "ก่อนอุด: เลี่ยงความดันสูง/แกว่ง หลังอุด: เลี่ยงความดันต่ำ",
+   "Na ต่ำ: ให้ hypertonic/fludrocortisone ไม่จำกัดน้ำ",
+   "ซึม: CT หา hydrocephalus/เลือดออกซ้ำ",
+   "คัดกรองญาติเมื่อ ≥ 2 คนเป็น aneurysm/SAH, ADPKD"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ E ความมั่นใจสูง — เป็นยาเดียวในช้อยที่มี RCT สนับสนุนในโรคนี้",
+  "mnemonic": "<b>'NiMOdipine for the Mind' 60 mg q4h 21 วัน (Nicardipine = ความดัน)</b>",
+  "guide": "Hoh BL, et al. 2023 Guideline for the Management of Patients With Aneurysmal Subarachnoid Hemorrhage (AHA/ASA, Stroke 2023;54:e314–e370)",
+  "variants": [
+   "วันที่ 7 แขนขวาอ่อนแรงใหม่ CT ไม่มีเลือดเพิ่ม → DCI: เพิ่มความดัน + CTA/angiography",
+   "วันที่ 5 Na 124 ปัสสาวะมาก ขาดน้ำ → cerebral salt wasting: hypertonic saline",
+   "ได้ nimodipine แล้วความดัน 88/50 → แบ่ง 30 mg ทุก 2 ชม. + สารน้ำ"
+  ],
+  "src": "Unit 2.2 Emergency · Aneurysmal SAH after securing the aneurysm → oral nimodipine · Treatment · ปี 4–5 (Sx Neuro / Med Neuro) + พยาธิสรีรวิทยา ปี 3",
+  "tags": [
+   "2.2 Emergency",
+   "2.3.6 Nervous system",
+   "2.3.9 Circulatory",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 376,
+  "stem": "A 53-year-old man with alcohol-related cirrhosis and tense ascites is admitted with increasing abdominal girth and drowsiness. Furosemide and spironolactone were stopped on admission 2 days ago, and intravenous albumin 1 g/kg was given on each of the past 2 days. He has taken no nephrotoxic drugs and received no contrast medium. Blood pressure is 94/56 mmHg, pulse is 92/min, and oxygen saturation is 97% on room air; the lungs are clear. Serum creatinine has risen from 0.9 to 3.2 mg/dL in one week. Urinalysis shows no protein, red blood cells, or casts, and urine sodium is 6 mEq/L. Ascitic fluid neutrophil count is 80/mm³, cultures are negative, and renal ultrasonography is normal. ECG is normal. Which of the following is the most appropriate treatment?",
+  "opts": [
+   "Terlipressin plus albumin",
+   "Furosemide infusion",
+   "Low-dose dopamine infusion",
+   "0.9% saline, 3 L daily",
+   "Intravenous methylprednisolone"
+  ],
+  "ans": 0,
+  "interp": "ตับแข็ง + ascites + Cr 0.9 → 3.2 <b>ไม่ดีขึ้นหลังหยุดยาขับปัสสาวะและให้ albumin</b> ไม่ช็อก ไม่มี nephrotoxin ปัสสาวะสะอาด urine Na 6 ไตปกติ ไม่มี SBP → <b>hepatorenal syndrome–AKI (HRS-AKI)</b> → <b>terlipressin + albumin</b> และประเมินปลูกถ่ายตับ",
+  "why": "portal hypertension → NO ขยายหลอดเลือด <b>splanchnic</b> → effective volume ต่ำ → RAAS/sympathetic/ADH สูง → หลอดเลือดไตหด GFR ตก <b>ไตโครงสร้างดี</b> (พยาธิสรีรวิทยา ปี 3) → urine Na ต่ำ ตะกอนปกติ · terlipressin กระตุ้น <b>V₁ หดหลอดเลือด splanchnic</b> ดันเลือดกลับไปไต + albumin 20–40 g/วันคงปริมาตร · ให้ bolus 1 mg ทุก 4–6 ชม. หรือหยด 2 mg/วัน (ผลข้างเคียงน้อยกว่า) เพิ่มถ้า Cr ไม่ลด ≥ 25–30% · <b>ก่อนเริ่ม: SpO₂ ≥ 90% ไม่มีน้ำเกิน ไม่มีโรคหัวใจขาดเลือด</b> (CONFIRM: หายใจล้มเหลวเพิ่ม) · ไม่มี terlipressin → norepinephrine ใน ICU; midodrine + octreotide ด้อยกว่า · <b>ADQI–ICA 2024 ตัดเงื่อนไข 'ต้องให้ albumin 48 ชม.' ออก</b> เหลือประเมิน 24 ชม.หลังให้สารน้ำพอ · หายขาด = <b>ปลูกถ่ายตับ</b>; ฟอกไตเป็นสะพาน · ป้องกัน: albumin ใน SBP และหลังเจาะท้อง > 5 L เลี่ยง NSAID/aminoglycoside · (AASLD 2021/EASL: <b>vasoconstrictor ร่วมกับ albumin เป็นการรักษาแรกของ HRS-AKI โดย terlipressin เป็นตัวเลือกแรก</b>)",
+  "wrong": {
+   "B": "ปริมาตรในหลอดเลือดต่ำอยู่แล้ว ทำให้ไตแย่ · จะถูกถ้าผู้ป่วยอีกรายหัวใจล้มเหลว น้ำท่วมปอด ความดัน 142/88 ปัสสาวะออกน้อยหลังให้ furosemide bolus — furosemide infusion",
+   "C": "ไม่ป้องกันหรือรักษาไตวาย · ไม่มีสถานการณ์ใดที่ใช้ low-dose dopamine (1–3 μg/kg/นาที) รักษาหรือป้องกันไตวาย เพราะการศึกษาไม่พบว่าลดการฟอกไตหรือการตาย (ขนาด 5–20 ใน bradycardia เป็นอีกข้อบ่งชี้)",
+   "D": "Na มากเข้า ascites และได้ขยายปริมาตรด้วย albumin แล้ว · จะถูกถ้าผู้ป่วยอีกรายลำไส้อักเสบ ถ่ายเหลว 3 วัน urine Na 8 Cr 1.9 ความดันตกเมื่อยืน ไม่มีโรคตับ — 0.9% saline",
+   "E": "ไม่มี glomerulonephritis หรือ interstitial nephritis · จะถูกถ้าผู้ป่วยอีกรายได้ PPI 3 สัปดาห์ ผื่น ไข้ ปัสสาวะมี WBC cast ชิ้นเนื้อเป็น acute interstitial nephritis ไม่ดีขึ้นหลังหยุดยา — methylprednisolone"
+  },
+  "trap": "urine Na ต่ำเหมือนขาดน้ำ จึงให้ NSS ต่อเรื่อย ๆ — <b>ให้ albumin แล้วไม่ดีขึ้น และไม่มี ATN/ช็อก/nephrotoxin/อุดกั้น = HRS-AKI ต้องบีบหลอดเลือด ไม่ใช่เติมน้ำ</b>",
+  "summary": [
+   "เกณฑ์: ตับแข็ง+ascites, AKI, ไม่ตอบสนองสารน้ำใน 24 ชม., ไม่มีเหตุอื่นชัด",
+   "แยก: prerenal (ดีขึ้นด้วยสารน้ำ), ATN (cast, FeNa สูง)",
+   "เจาะท้องหา SBP ทุกราย",
+   "terlipressin + albumin 20–40 g/วัน",
+   "ห้าม/ระวัง: SpO₂ &lt; 90, ACLF 3, ขาดเลือดหัวใจ/ปลายมือ",
+   "หยุดเมื่อ Cr ถึงเดิม หรือไม่ตอบสนองขนาดสูงสุด 48 ชม., สูงสุด 14 วัน",
+   "ปลูกถ่ายตับคือการรักษาหายขาด"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ A ความมั่นใจสูง — ตัดเหตุอื่นครบและ SpO₂ ดี · ให้หยุดดื่มสุราและประเมินปลูกถ่ายไปพร้อมกัน",
+  "mnemonic": "<b>'HRS: Hold diuretics – Replace albumin – Squeeze splanchnic'</b>",
+  "guide": "Biggins SW, et al. AASLD Practice Guidance: Ascites, SBP and Hepatorenal Syndrome (Hepatology 2021;74:1014–48); Nadim MK, et al. AKI in patients with cirrhosis: ADQI and ICA joint consensus (J Hepatol 2024;81:163–83)",
+  "variants": [
+   "HRS ได้ terlipressin SpO₂ เหลือ 86% crackles → หยุดยา ลด albumin ให้ furosemide",
+   "ตับแข็ง Cr 3.0 หลังช็อกจากเลือดออก muddy brown casts urine Na 52 → ATN ไม่ใช่ HRS",
+   "SBP Cr 1.4 → ceftriaxone + albumin 1.5 g/kg วันที่ 1 และ 1 g/kg วันที่ 3 ป้องกัน HRS"
+  ],
+  "src": "Unit 2.2 Emergency · Hepatorenal syndrome–AKI → terlipressin plus albumin · Treatment · ปี 4–5 (Med GI / Nephro) + พยาธิสรีรวิทยา ปี 3",
+  "tags": [
+   "2.2 Emergency",
+   "2.3.11 Digestive",
+   "2.3.14 Genitourinary",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 377,
+  "stem": "A 58-year-old man is sent to the emergency department from a health fair because his blood pressure was 218/118 mmHg. He feels well and has no headache, visual symptoms, chest pain, or breathlessness. He stopped his amlodipine and losartan 2 months ago because he ran out. After 30 minutes of quiet rest, blood pressure with a properly sized cuff is 208/114 mmHg in both arms and pulse is 78/min. Neurologic, cardiac, and lung examinations are normal. Funduscopy shows mild arteriolar narrowing without hemorrhages or papilledema. ECG shows left ventricular hypertrophy. Creatinine is 1.0 mg/dL, and urinalysis is normal. Which of the following is the most appropriate management?",
+  "opts": [
+   "Intravenous nicardipine infusion",
+   "Immediate-release nifedipine capsule",
+   "Admission for intravenous labetalol",
+   "Restart oral drugs with early follow-up",
+   "Lifestyle advice alone for 3 months"
+  ],
+  "ans": 3,
+  "interp": "ความดัน 208/114 ซ้ำหลังพัก <b>แต่ไม่มีอาการและไม่มีอวัยวะเป้าหมายเสียหายเฉียบพลัน</b> (ระบบประสาท จอตา หัวใจ ไตปกติ) = <b>severe hypertension ไม่ใช่ emergency</b> สาเหตุคือขาดยา → <b>เริ่มยากินเดิม ให้กลับบ้าน นัดเร็ว (ภายในไม่กี่วัน–1 สัปดาห์)</b>",
+  "why": "ความดันสูงเรื้อรังทำให้ <b>cerebral autoregulation เลื่อนขวา</b> (ปกติคงเลือดเลี้ยงที่ MAP ~50–150) (สรีรวิทยา ปี 2) → ลดเร็วด้วยยาฉีดทำให้ MAP ต่ำกว่าช่วงใหม่ → stroke, MI, AKI · การศึกษาเชิงสังเกตพบว่ารักษาความดันสูงไม่มีอาการด้วยยาฉีดในโรงพยาบาล<b>สัมพันธ์กับผลเสียมากกว่า</b> · <b>ตัดสินด้วย 'อวัยวะ' ไม่ใช่ 'ตัวเลข'</b>: encephalopathy, stroke, ACS, น้ำท่วมปอด, dissection, AKI ใหม่, papilledema/เลือดออกจอตา, eclampsia → ICU ยาฉีด ลด MAP ≤ 25% ในชั่วโมงแรก · ไม่มี → วัดใหม่ให้ถูก (cuff, พัก, ปวด/กังวล/ปัสสาวะค้าง) หาเหตุ: ขาดยา NSAID decongestant steroid · เริ่มยาเดิมหรือยาสองตัว (RAS blocker + CCB/thiazide) เป้า &lt; 130/80 ในสัปดาห์–เดือน · <b>คำ 'hypertensive urgency' เลิกใช้แล้ว</b>ในแนวทางใหม่ · LVH เป็นความเสียหายเรื้อรัง ไม่ใช่เฉียบพลัน · (AHA/ACC 2025: <b>ความดัน > 180/120 ที่ไม่มีอวัยวะเสียหายเฉียบพลัน ให้เริ่ม/ปรับยากินแบบผู้ป่วยนอก ไม่ลดเร็ว</b>)",
+  "wrong": {
+   "A": "ไม่มีอวัยวะเสียหายเฉียบพลัน เสี่ยงลดเร็วเกิน · จะถูกถ้าผู้ป่วยอีกรายความดัน 232/136 ปวดหัว สับสน papilledema Cr 2.4 จากเดิม 1.0 — nicardipine infusion",
+   "B": "ความดันตกคาดเดาไม่ได้ ทำให้ stroke/MI · จะถูกถ้าผู้ป่วยอีกรายตั้งครรภ์ 33 สัปดาห์ ความดัน 168/112 ยังไม่มีเส้นเลือด — immediate-release nifedipine",
+   "C": "นอนโรงพยาบาลไม่ลดเหตุการณ์ และเพิ่มผลเสีย · จะถูกถ้าผู้ป่วยอีกราย acute ischemic stroke ความดัน 206/118 จะให้ tenecteplase — IV labetalol",
+   "E": "เคยได้ยาและ stage 2 ต้องใช้ยาทันที · จะถูกถ้าผู้ป่วยอีกรายอายุ 36 ความดันเฉลี่ยที่บ้าน 134/84 ไม่มีเบาหวาน ไต หรือหัวใจ ความเสี่ยง 10 ปีต่ำ — lifestyle advice ก่อน 3–6 เดือน"
+  },
+  "trap": "ตัวเลข > 200 แล้วรีบฉีดยาหรืออมยาให้ลงก่อนกลับบ้าน — <b>รักษาคน ไม่รักษาตัวเลข: ไม่มีอวัยวะพังใหม่ = ยากิน + นัด</b>",
+  "summary": [
+   "emergency = > 180/120 + อวัยวะเสียหาย<b>เฉียบพลัน</b>",
+   "คัดกรอง: อาการ, neuro, fundus, ECG, Cr, UA",
+   "severe HTN: ยากิน นัด ≤ 1 สัปดาห์–4 สัปดาห์",
+   "ห้าม nifedipine อม/เคี้ยวในผู้ใหญ่ทั่วไป",
+   "สาเหตุบ่อยสุด: ขาดยา",
+   "หา secondary: &lt; 30 ปี, K ต่ำ, ดื้อยา 3 ตัว",
+   "เป้าระยะยาว &lt; 130/80"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ D ความมั่นใจสูง — ตรวจหาอวัยวะเสียหายครบแล้วและรู้สาเหตุ · ไม่จำเป็นต้องรอให้ความดันต่ำกว่าค่าใดก่อนกลับ",
+  "mnemonic": "<b>'No Organ, No IV'</b>",
+  "guide": "Jones DW, et al. 2025 AHA/ACC Guideline for the Prevention, Detection, Evaluation, and Management of High Blood Pressure in Adults; Bress AP, et al. The Management of Elevated Blood Pressure in the Acute Care Setting: AHA Scientific Statement (Hypertension 2024;81:e94–e106)",
+  "variants": [
+   "ความดัน 210/120 ปวดเข่ามากและกลั้นปัสสาวะ ไม่มีอาการอื่น → แก้ปวด/ปัสสาวะแล้ววัดซ้ำ",
+   "ความดัน 216/122 Cr 2.2 (เดิม 0.9) RBC ในปัสสาวะ → hypertensive emergency: รับไว้ ให้ยาฉีด",
+   "อายุ 27 ความดัน 206/118 K 2.9 ไม่ได้กินยา → หา primary aldosteronism/renovascular หลังเริ่มยา"
+  ],
+  "src": "Unit 2.2 Emergency · Severe asymptomatic hypertension without acute organ damage → resume oral therapy · Treatment · ปี 4–5 (Med Cardio / Nephro) + สรีรวิทยา ปี 2",
+  "tags": [
+   "2.2 Emergency",
+   "2.3.9 Circulatory",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 378,
+  "stem": "A 3,200-g girl is born at 40 weeks' gestation by vacuum extraction. She is limp and not breathing after drying and stimulation. Positive-pressure ventilation with a T-piece resuscitator, face mask, and room air is begun at 45 seconds of age. After 30 seconds of ventilation at 40 to 60 breaths per minute, heart rate is 54/min and is not rising. An assistant reports that the chest is not moving with the breaths. Which of the following is the most appropriate next step?",
+  "opts": [
+   "Begin chest compressions at a 3:1 ratio",
+   "Reseat the mask and reposition the head",
+   "Give epinephrine through the umbilical vein",
+   "Give intramuscular naloxone",
+   "Give a 10-mL/kg bolus of 0.9% saline"
+  ],
+  "ans": 1,
+  "interp": "ทารกไม่หายใจ ได้ PPV 30 วินาที HR 54 แต่<b>หน้าอกไม่ขยับ = ยังไม่ได้ช่วยหายใจจริง</b> → ทำ <b>ventilation corrective steps (MR. SOPA)</b> เริ่มจากจัดหน้ากากและท่าศีรษะ ก่อนคิดเรื่องกดหน้าอก",
+  "why": "หัวใจทารกช้าเกือบทั้งหมดจาก <b>hypoxia</b> → เปิดปอดได้ HR ขึ้นเอง (สรีรวิทยาการปรับตัวแรกเกิด ปี 2) · <b>ตัวชี้วัด PPV ได้ผล: HR เพิ่ม > หน้าอกยก</b> · <b>MR. SOPA:</b> <b>M</b>ask ปรับแนบ · <b>R</b>eposition ศีรษะท่า sniffing → ลอง 5 ครั้ง · <b>S</b>uction ปากแล้วจมูก · <b>O</b>pen mouth → ลอง · <b>P</b>ressure เพิ่มทีละ 5–10 cmH₂O (เริ่ม 20–30; สูงสุด ~40 ในครบกำหนด) · <b>A</b>irway ทางเลือก: laryngeal mask หรือ ETT · หลังอกยก ช่วยหายใจ<b>อย่างมีประสิทธิภาพ ≥ 30 วินาที</b> (ควรผ่านท่อ/LMA) แล้ว HR ยัง &lt; 60 จึง<b>กดหน้าอก 3:1 + O₂ 100%</b> → 60 วินาทีแล้วยัง &lt; 60 จึง epinephrine · ทารกแรกเกิดปอดเต็มน้ำ ครั้งแรก ๆ ต้องใช้แรงดันสูงกว่า · ติด ECG 3 lead เพราะ pulse oximeter อ่านช้า · (AHA/AAP 2025: <b>HR ไม่ขึ้นด้วย PPV ทางหน้ากาก ให้ทำขั้นตอนแก้ไขการช่วยหายใจ รวมถึงใช้ laryngeal mask หรือใส่ท่อ ก่อนกดหน้าอก</b>)",
+  "wrong": {
+   "A": "ยังไม่ได้ช่วยหายใจให้ได้ผล กดหน้าอกไปรบกวนการเปิดปอด · จะถูกถ้าทารกอีกรายใส่ท่อแล้ว อกยกดี PPV 30 วินาที HR 48 — chest compressions 3:1",
+   "C": "ต้องผ่าน PPV ได้ผลและกดหน้าอก 60 วินาทีก่อน · จะถูกถ้าทารกอีกรายกดหน้าอก + PPV ผ่านท่อ O₂ 100% ครบ 60 วินาที HR 42 — epinephrine through the umbilical vein",
+   "D": "ไม่แก้ hypoxia และไม่แนะนำในการกู้ชีพแรกเกิด; แม่ติด opioid อาจชักนำให้ทารกถอนยา · จะถูกถ้าผู้ป่วยอีกรายวัยผู้ใหญ่ฉีด heroin หายใจ 4 ครั้ง/นาที pupil เล็ก ไม่มีเส้นเลือด — intramuscular naloxone",
+   "E": "ไม่มีหลักฐานเสียเลือด · จะถูกถ้าทารกอีกรายแม่ vasa previa แตก ทารกซีด HR 50 ไม่ตอบสนองต่อ PPV กดหน้าอก และ epinephrine — 0.9% saline 10 mL/kg"
+  },
+  "trap": "HR &lt; 60 = กดหน้าอกทันที — <b>กดได้ต่อเมื่อช่วยหายใจได้ผลแล้ว 30 วินาที (อกยก) เท่านั้น</b>",
+  "summary": [
+   "HR &lt; 100 → PPV · อกไม่ยก → MR. SOPA",
+   "HR &lt; 60 หลัง PPV <b>ได้ผล</b> → CC 3:1 + O₂ 100%",
+   "PIP 20–30 PEEP ~5 อัตรา 30–60/นาที (AHA/AAP 2025)",
+   "≥ 35 สัปดาห์เริ่ม O₂ 21%",
+   "ยืนยันท่อด้วย CO₂ detector",
+   "LMA ใช้ได้ ≥ 34 สัปดาห์/~2 kg",
+   "การช่วยหายใจ = หัวใจของการกู้ชีพทารก"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ B ความมั่นใจสูง — โจทย์บอกชัดว่าอกไม่ขยับ · ถ้าทำครบแล้วยังไม่ยก ให้ใช้ laryngeal mask/ใส่ท่อทันที",
+  "mnemonic": "<b>MR. SOPA: Mask · Reposition · Suction · Open mouth · Pressure · Airway</b>",
+  "guide": "Part 5: Neonatal Resuscitation — 2025 American Heart Association and American Academy of Pediatrics Guidelines for CPR and ECC; Textbook of Neonatal Resuscitation, 8th ed. (AAP/AHA)",
+  "variants": [
+   "MR. SOPA ครบ อกยก HR เพิ่มเป็น 110 ยังไม่หายใจ → PPV ต่อจนหายใจเอง",
+   "อกไม่ยกแม้ใส่ท่อถูก ท้องแฟบ เสียงปอดซ้ายหาย หัวใจเบี่ยงขวา → congenital diaphragmatic hernia: ใส่ท่อ ไม่ใช้หน้ากาก ใส่ OG",
+   "หายใจเองได้แต่เขียวและดีขึ้นเมื่อร้อง → choanal atresia: ใส่ oral airway"
+  ],
+  "src": "Unit 2.2 Emergency · Ineffective mask ventilation in a newborn → ventilation corrective steps (MR. SOPA) · Treatment · ปี 4–5 (Ped Neonatology) + สรีรวิทยา ปี 2",
+  "tags": [
+   "2.2 Emergency",
+   "2.3.16 Perinatal period",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 379,
+  "stem": "A 21-year-old army recruit collapses near the end of a 10-km run on a humid afternoon and is brought to the base clinic within minutes. He is confused and combative. Rectal temperature is 41.8°C, pulse 158/min, respiratory rate 30/min, blood pressure 98/52 mmHg, and oxygen saturation 97% on room air. His skin is hot and sweaty. Point-of-care glucose is 104 mg/dL and sodium is 139 mEq/L. A large tub, ice, and water are available, and staff can support his head and airway. Transfer to the nearest hospital takes 40 minutes. Which of the following is the most appropriate immediate treatment?",
+  "opts": [
+   "Intravenous paracetamol",
+   "Intravenous dantrolene",
+   "Whole-body cold-water immersion",
+   "Cold intravenous saline alone",
+   "Immediate transfer before cooling"
+  ],
+  "ans": 2,
+  "interp": "ออกกำลังในอากาศร้อนชื้น + <b>อุณหภูมิทวาร 41.8 °C + สับสน</b> น้ำตาลและ Na ปกติ → <b>exertional heat stroke</b> → <b>แช่ทั้งตัวในน้ำเย็นจัด ณ ที่เกิดเหตุทันที</b> จนต่ำกว่า ~39 °C แล้วจึงส่งต่อ ('cool first, transport second')",
+  "why": "ความร้อน > 40.5 °C นานเกิน <b>~30 นาที</b> → โปรตีนเสียสภาพ เยื่อบุลำไส้รั่ว endotoxin → SIRS DIC ตับ ไต กล้ามเนื้อ และ cerebellum (Purkinje) เสียหาย (พยาธิวิทยา ปี 3) → <b>อัตราตายขึ้นกับเวลาที่ร้อน ไม่ใช่อุณหภูมิสูงสุดอย่างเดียว</b> · น้ำนำความร้อนดีกว่าอากาศ ~25 เท่า: แช่น้ำแข็ง 1–5 °C ลด <b>~0.2 °C/นาที</b> เร็วที่สุด กวนน้ำ ประคองศีรษะ · ไม่มีอ่าง → tarp-assisted/ผ้าเย็นทั่วตัวสลับ + พัดลม · หยุดที่ ~38.6–39 °C กัน overshoot · <b>ไข้จาก heat stroke ไม่ได้มาจาก hypothalamic set point</b> → paracetamol/aspirin ไม่ช่วยและทำร้ายตับ/เกล็ดเลือด · <b>ผู้สูงอายุ (classic)</b>: evaporative + convective แทนได้ · เหงื่อยังออกได้ใน exertional ไม่ตัดโรค · วัด<b>อุณหภูมิทวาร</b>เท่านั้น · เฝ้า CK, K, Ca, AST/ALT (ขึ้นสูงสุด 48–72 ชม.), PT, Cr · สั่นมาก → benzodiazepine · (WMS 2024 และ ACSM: <b>exertional heat stroke ให้แช่น้ำเย็นทันที ณ จุดเกิดเหตุก่อนเคลื่อนย้าย</b>)",
+  "wrong": {
+   "A": "set point ไม่เปลี่ยน และตับเสี่ยงอยู่แล้ว · จะถูกถ้าผู้ป่วยอีกรายไข้หวัดใหญ่ 39.2 °C รู้ตัวดี กินยาไม่ได้ — IV paracetamol",
+   "B": "ไม่เพิ่มผลใน heat stroke · จะถูกถ้าผู้ป่วยอีกรายดมยาด้วย sevoflurane + succinylcholine ETCO₂ พุ่ง กล้ามเนื้อแข็ง 40.2 °C — IV dantrolene",
+   "D": "ลดได้ช้าและปริมาณจำกัด ใช้เสริมเท่านั้น · ไม่มีสถานการณ์ใดที่น้ำเกลือเย็นอย่างเดียวเป็นวิธีหลักใน heat stroke เพราะลดได้ช้า ต้องใช้คู่กับการลดความร้อนที่ผิว",
+   "E": "เสียเวลาร้อนเพิ่ม 40 นาที · ไม่มีสถานการณ์ใดใน heat stroke ที่ควรส่งต่อก่อนเริ่มลดความร้อน เพราะแม้ไม่มีอ่างก็เริ่มด้วยผ้าเปียก น้ำแข็ง และพัดลมได้ และทำต่อระหว่างทาง"
+  },
+  "trap": "รีบขึ้นรถส่งโรงพยาบาลแล้วค่อยลดความร้อน หรือรอเพราะยังมีเหงื่อ — <b>แช่น้ำแข็งที่สนามก่อน ส่งทีหลัง</b>",
+  "summary": [
+   "heat stroke = > 40 °C + สมองผิดปกติ",
+   "exertional: หนุ่ม เหงื่อออกได้ rhabdo/DIC มาก · classic: สูงอายุ ผิวแห้ง",
+   "เป้า: &lt; 39 °C ภายใน 30 นาที",
+   "แช่น้ำเย็น > ผ้าเย็น+พัดลม > ประคบซอก",
+   "ตรวจน้ำตาล + Na (แยก EAH)",
+   "ห้าม antipyretic, dantrolene ไม่ช่วย",
+   "กลับฝึก: งดออกกำลัง ≥ 7–21 วัน ไม่มีอาการ ผลเลือดปกติ แล้วค่อยเพิ่ม"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ C ความมั่นใจสูง — อุปกรณ์พร้อมและทางเดินหายใจดูแลได้ ไม่มีเหตุผลที่จะรอ",
+  "mnemonic": "<b>'Cool first, Transport second' ภายใน 30 นาที</b>",
+  "guide": "Eifling KP, et al. Wilderness Medical Society Clinical Practice Guidelines for the Prevention and Treatment of Heat Illness: 2024 Update (Wilderness Environ Med 2024); Roberts WO, et al. ACSM Expert Consensus Statement on Exertional Heat Illness (2021)",
+  "variants": [
+   "นักวิ่งล้มหลังเข้าเส้นชัย 38.9 °C รู้ตัวดี เวียนหัว → exercise-associated collapse: นอนยกขา ดื่มน้ำ",
+   "หลังลดอุณหภูมิ 36 ชม. AST 4,200 INR 2.4 → ตับเสียหายจาก heat stroke: เฝ้า ICU",
+   "นักวิ่งมาราธอนสับสน ชัก 38.2 °C Na 118 → exercise-associated hyponatremia: 3% saline 100 mL bolus"
+  ],
+  "src": "Unit 2.2 Emergency · Exertional heat stroke → on-site cold-water immersion before transport · Treatment · ปี 4–5 (EM / Med) + พยาธิวิทยา ปี 3",
+  "tags": [
+   "2.2 Emergency",
+   "2.3.18 Injury & poisoning",
+   "2.3.19 External causes",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 380,
+  "stem": "A 46-year-old man with alcohol use disorder comes to the emergency department because of abdominal pain and repeated vomiting for 2 days. He drank heavily for a week, then stopped eating and drinking alcohol when the vomiting began. He does not have diabetes. He is alert, with normal vision. Temperature is 37.0°C, pulse 118/min, respiratory rate 28/min, and blood pressure 104/66 mmHg. The abdomen is mildly tender in the epigastrium without guarding. Laboratory studies show glucose 86 mg/dL, sodium 134 mEq/L, chloride 90 mEq/L, creatinine 1.1 mg/dL, lactate 3.1 mmol/L, beta-hydroxybutyrate 10.8 mmol/L, and lipase within normal limits. Ethanol and salicylate are undetectable, and the osmolal gap is 11 mOsm/kg. Arterial pH is 7.24, PaCO2 22 mmHg, and HCO3- 9 mEq/L. Which of the following is the most likely diagnosis?",
+  "opts": [
+   "Euglycemic diabetic ketoacidosis",
+   "Methanol poisoning",
+   "Septic lactic acidosis",
+   "Uremic acidosis",
+   "Alcoholic ketoacidosis"
+  ],
+  "ans": 4,
+  "interp": "ดื่มหนักแล้วหยุดกินหยุดดื่ม + อาเจียน + <b>anion gap = 134 − (90 + 9) = 35</b> + <b>β-hydroxybutyrate 10.8</b> แต่<b>น้ำตาล 86</b> ไม่มีเบาหวาน lactate สูงเล็กน้อย ตาปกติ osmolal gap ไม่สูงมาก รู้ตัวดี → <b>alcoholic ketoacidosis (AKA)</b> → <b>D5NSS + thiamine</b>",
+  "why": "อดอาหาร → glycogen หมด insulin ต่ำ glucagon/catecholamine สูงจากขาดน้ำ → lipolysis · ethanol → acetaldehyde → acetate ใช้ <b>NAD⁺ ได้ NADH มาก</b> (ชีวเคมี ปี 2) → gluconeogenesis หยุด (น้ำตาลปกติ/ต่ำ), pyruvate → lactate, <b>acetoacetate → β-hydroxybutyrate</b> → แถบปัสสาวะ (nitroprusside วัด acetoacetate) อาจ<b>บวกน้อยหรือลบ</b> ต้องวัด BHB · ด่างจากอาเจียนปนได้ (delta–delta สูง) → pH ดูไม่ต่ำตาม AG · รักษา: <b>thiamine 100–200 mg IV ก่อน/พร้อมกลูโคส</b> (กัน Wernicke), <b>D5 in 0.9% NaCl</b> กระตุ้น insulin และเติมปริมาตร, แก้ K, Mg, <b>phosphate</b> (refeeding) — <b>ไม่ต้องให้ insulin</b> และไม่ให้ bicarbonate · ดีขึ้นใน 12–24 ชม.; ไม่ดีขึ้นต้องหาโรคอื่น: ตับอ่อนอักเสบ ปอดอักเสบ toxic alcohol · เฝ้าถอนสุรา · (Harrison's: <b>AKA ตอบสนองเร็วต่อ saline ผสมกลูโคส พร้อมเติม thiamine และเกลือแร่</b>)",
+  "wrong": {
+   "A": "ไม่มีเบาหวาน ไม่ได้กิน SGLT2i · จะถูกถ้าผู้ป่วยอีกรายเบาหวาน type 2 กิน dapagliflozin งดอาหาร 2 วัน น้ำตาล 162 BHB 8 pH 7.14 — euglycemic diabetic ketoacidosis",
+   "B": "methanol ตามัว osmolal gap สูง (ระยะแรก) ketone ไม่สูงขนาดนี้ · จะถูกถ้าผู้ป่วยอีกรายดื่มเหล้าเถื่อน 24 ชม.ก่อน ตามัวเหมือนหิมะ pH 7.02 AG 34 BHB 0.6 — methanol poisoning",
+   "C": "lactate 3.1 อธิบาย AG 35 ไม่ได้ ไม่มีไข้หรือแหล่งติดเชื้อ · จะถูกถ้าผู้ป่วยอีกรายไข้ ปัสสาวะขุ่น ความดัน 78/44 lactate 9 BHB 0.3 — septic lactic acidosis",
+   "D": "Cr 1.1 ปกติ · จะถูกถ้าผู้ป่วยอีกราย CKD 5 ขาดฟอกไต BUN 168 Cr 14 HCO₃⁻ 11 AG 24 — uremic acidosis"
+  },
+  "trap": "ketone สูง + กรด แล้วเปิด insulin แบบ DKA — <b>น้ำตาลปกติ + ดื่มหนักแล้วอด = AKA ให้กลูโคส + thiamine insulin ทำให้น้ำตาลและ K ต่ำอันตราย</b>",
+  "summary": [
+   "AKA: ดื่มหนัก → อาเจียน/อด 1–3 วัน → AG สูง BHB สูง น้ำตาลต่ำ–ปกติ",
+   "แถบ ketone ปัสสาวะลบลวงได้",
+   "osmolal gap เพิ่มได้เล็กน้อย; > 20–25 คิด toxic alcohol",
+   "รักษา: thiamine + D5NSS + K/Mg/PO₄",
+   "ไม่ให้ insulin/bicarbonate",
+   "ถ้าน้ำตาลสูงต้องแยก DKA",
+   "คัดกรอง: ตับอ่อนอักเสบ, GI bleed, ถอนสุรา"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ E ความมั่นใจสูง — BHB อธิบาย AG ได้เกือบทั้งหมด และแยกสาเหตุอื่นด้วยผลตรวจแล้ว · ถ้า osmolal gap สูงหรือสายตาผิดปกติต้องให้ fomepizole/ethanol โดยไม่รอ",
+  "mnemonic": "<b>'AKA: Add Sugar, not Insulin' + Thiamine</b>",
+  "guide": "Harrison's Principles of Internal Medicine, 22nd ed., บท Acidosis and Alkalosis; McGuire LC, et al. Alcoholic ketoacidosis (Emerg Med J 2006;23:417–20)",
+  "variants": [
+   "AKA ได้ D5NSS 12 ชม. PO₄ 0.7 mg/dL อ่อนแรง → refeeding hypophosphatemia: IV phosphate",
+   "AKA pH 7.41 HCO₃⁻ 25 AG 33 อาเจียนมาก → metabolic acidosis ปน metabolic alkalosis",
+   "ได้กลูโคสก่อน thiamine 6 ชม.ต่อมาสับสน ตากลอกผิดปกติ → Wernicke: thiamine 500 mg IV"
+  ],
+  "src": "Unit 2.2 Emergency · Alcoholic ketoacidosis · Diagnosis · ปี 4–5 (Med Endocrine) + ชีวเคมี ปี 2",
+  "tags": [
+   "2.2 Emergency",
+   "2.3.4 Endocrine, nutrition & metabolic",
+   "2.3.18 Injury & poisoning",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ }
+]

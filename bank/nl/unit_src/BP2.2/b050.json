@@ -1,0 +1,461 @@
+[
+ {
+  "n": 491,
+  "stem": "A 2-year-old boy with 3 days of fever and poor feeding is brought to the emergency department because his limbs jerk suddenly and repeatedly when he falls asleep. Several children at his day-care center have had mouth sores. Temperature is 39.4°C, pulse 188/min, respiratory rate 52/min, blood pressure 124/82 mmHg, and oxygen saturation 92% on room air. He is drowsy, and his arms and legs jerk about every 5 minutes. There are small ulcers on the soft palate and a few vesicles on the palms and soles. He is sweating, his hands are cold, and he has truncal unsteadiness when held upright. White blood cell count is 18,200/mm³, and glucose is 214 mg/dL. Cerebrospinal fluid shows 64 white cells/mm³, mostly lymphocytes, with normal glucose. Chest radiograph shows early bilateral perihilar haziness and a normal heart size. Which of the following is the most likely diagnosis?",
+  "opts": [
+   "Enterovirus A71 brainstem encephalitis",
+   "Bacterial sepsis with pneumonia",
+   "Febrile seizures",
+   "Kawasaki disease with myocarditis",
+   "Herpes simplex encephalitis"
+  ],
+  "ans": 0,
+  "interp": "แผลเพดานปาก + ตุ่มน้ำมือเท้า (<b>hand–foot–mouth</b>) ระบาดในศูนย์เด็ก + <b>myoclonic jerk เดินเซ ซึม</b> + <b>ชีพจรเร็วมาก ความดันสูง เหงื่อ มือเย็น น้ำตาลสูง</b> + เริ่มน้ำท่วมปอดหัวใจปกติ → <b>EV-A71 brainstem encephalitis ระยะ autonomic dysregulation/cardiopulmonary failure</b> → PICU ทันที",
+  "why": "EV-A71 เข้า CNS ผ่าน retrograde axonal → ทำลาย <b>medulla/pons (vasomotor center)</b> → catecholamine พุ่ง → หลอดเลือดปอดรั่ว = <b>neurogenic pulmonary edema</b> (ไม่ใช่หัวใจ) ตายใน 12–24 ชม. (พยาธิสรีรวิทยา ปี 3) · <b>ระยะ:</b> 1 HFMD · 2 CNS (myoclonic jerk, ataxia, AFP) · <b>3A ANS dysregulation → 3B น้ำท่วมปอด</b> · 4 ฟื้น/พิการ · <b>สัญญาณอันตราย:</b> ไข้ > 39 หรือ ≥ 3 วัน, myoclonic jerk, ซึม, อาเจียน, HR > 150–170, WBC สูง, น้ำตาลสูง · รักษา: <b>ให้สารน้ำระวังตาม hemodynamic ไม่ bolus มาก, ใส่ท่อเร็ว PEEP สูง, milrinone, IVIG (ใช้ในระยะ 2–3 หลักฐานจำกัด)</b>; ไม่ให้ steroid เป็นประจำ · ตรวจ: PCR จากคอ/อุจจาระ (CSF มักลบ) · coxsackie A16 มักเบา · ป้องกัน: ล้างมือ ปิดห้องเรียน, <b>วัคซีน EV71</b> · แจ้งโรค · (WHO WPRO 2011 และแนวทางกรมควบคุมโรค/ราชวิทยาลัยกุมารฯ: <b>HFMD ที่มี myoclonic jerk ร่วมสัญญาณเตือนให้รับไว้เฝ้าใกล้ชิด</b>)",
+  "wrong": {
+   "B": "sepsis ไม่อธิบายแผลในปาก ตุ่มมือเท้า myoclonic jerk และความดันสูง · จะถูกถ้าเด็กอีกรายไข้ ไอ ความดัน 64/30 CRT 5 CXR lobar consolidation — bacterial sepsis with pneumonia",
+   "C": "febrile seizure เกร็งกระตุกไม่รู้ตัวครั้งเดียว แล้วปกติ · จะถูกถ้าเด็กอีกรายไข้ 39 ชักเกร็งกระตุก 2 นาที ตื่นแล้วเล่นได้ CSF ปกติ — febrile seizures",
+   "D": "KD ไข้ ≥ 5 วัน ตาแดง ปากแดงแตก ไม่มีตุ่มน้ำ · จะถูกถ้าเด็กอีกรายไข้ 7 วัน ตาแดงสองข้าง ลิ้นสตรอว์เบอร์รี EF 35% — Kawasaki disease with myocarditis",
+   "E": "HSV ชักเฉพาะที่ พฤติกรรมเปลี่ยน temporal lobe · จะถูกถ้าเด็กอีกรายไข้ ชักมุมปากซ้าย MRI temporal lobe ผิดปกติ CSF RBC 300 — herpes simplex encephalitis"
+  },
+  "trap": "เห็นสะดุ้งตอนหลับแล้วบอกแม่ว่าปกติ — <b>HFMD + สะดุ้งผวาบ่อย = สัญญาณเข้าก้านสมอง ต้อง admit</b>",
+  "summary": [
+   "สะดุ้งผวา + ซึม + เดินเซ = เข้า CNS",
+   "HR/BP/เหงื่อ/น้ำตาลสูง = 3A",
+   "น้ำท่วมปอดหัวใจปกติ = 3B",
+   "ไม่อัดน้ำ ใส่ท่อเร็ว milrinone",
+   "stool/throat PCR",
+   "IVIG พิจารณา",
+   "วัคซีน EV71 + ล้างมือ"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ A ความมั่นใจสูง — ผื่น + อาการก้านสมอง + autonomic ครบลำดับโรค",
+  "mnemonic": "<b>'HFMD Danger 5J: Jerks, Jelly legs (ataxia), Juicy (sweat), Jumping HR, Juice in lungs'</b>",
+  "guide": "WHO Western Pacific Region. A Guide to Clinical Management and Public Health Response for Hand, Foot and Mouth Disease (2011); กรมการแพทย์/กรมควบคุมโรค แนวทางเวชปฏิบัติโรคติดเชื้อเอนเทอโรไวรัส 71",
+  "variants": [
+   "HFMD วันที่ 2 กินน้ำได้ ไม่สะดุ้ง ไข้ 38 → ดูแลที่บ้าน บอกสัญญาณเตือน",
+   "HFMD แล้วขาซ้ายอ่อนแรงทันที reflex หาย → acute flaccid paralysis: เก็บอุจจาระ 2 ครั้งหา polio/EV",
+   "ใส่ท่อแล้วฟองเลือด EF 30% → VA-ECMO/milrinone ใน PICU"
+  ],
+  "src": "Unit 2.2 Emergency · Enterovirus A71 brainstem encephalitis with autonomic dysregulation · Diagnosis · ปี 4–5 (Ped ID / PICU) + พยาธิสรีรวิทยา ปี 3",
+  "tags": [
+   "2.2 Emergency",
+   "2.3.1 Infectious & parasitic",
+   "2.3.6 Nervous system",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 492,
+  "stem": "A 72-year-old man with long-standing neck stiffness is brought to the emergency department after he tripped on a step and struck his chin, forcing his head backward. He did not lose consciousness. He says that his hands are burning and almost useless, although he can move his legs. Cervical collar is in place. Pulse is 76/min, blood pressure 134/78 mmHg, and oxygen saturation 98% on room air. Strength is 1/5 in the hands, 2/5 in the arms, and 4/5 in the legs. Pain and temperature sensation is reduced over both arms and hands, position sense in the toes is normal, and there is partial sensation around the anus. CT of the cervical spine shows advanced spondylosis with a narrow canal and no fracture. Which of the following is the most likely diagnosis?",
+  "opts": [
+   "Anterior cord syndrome",
+   "Brown-Séquard syndrome",
+   "Bilateral brachial plexus injury",
+   "Central cord syndrome",
+   "Conus medullaris syndrome"
+  ],
+  "ans": 3,
+  "interp": "ผู้สูงอายุมี cervical spondylosis + <b>คอแหงน (hyperextension)</b> ไม่มีกระดูกหัก → <b>แขนอ่อนแรงมากกว่าขา มือหนักสุด</b> ชาปวดแสบแขน position sense ดี sacral sparing → <b>central cord syndrome</b> → ตรึงคอ MRI คุม MAP ปรึกษาผ่าตัด",
+  "why": "ligamentum flavum พับเข้ามา + osteophyte บีบไขสันหลังช่วงกลาง → <b>lateral corticospinal tract ส่วนในคุมมือ/แขน ส่วนนอกคุมขา</b> + spinothalamic ที่ไขว้ตรงกลาง (cape-like) (ประสาทกายวิภาค ปี 1–2) · ลำดับฟื้น: ขา → กระเพาะปัสสาวะ → แขน → นิ้วมือ · พบบ่อยสุดของ incomplete SCI; พยากรณ์ดีกว่าแบบอื่น ยกเว้นสูงอายุ · <b>CT ปกติไม่ตัด SCI</b> (SCIWORA/ในผู้สูงอายุ) → <b>MRI ด่วน</b> · รักษา: ตรึงคอ, <b>MAP 75–80 ถึง 90–95 นาน 3–7 วัน</b>, O₂, ป้องกัน VTE, สวนปัสสาวะ; <b>ผ่าตัดลดกดภายใน 24 ชม.เมื่อทำได้</b> (2024) · methylprednisolone ไม่แนะนำเป็นประจำ (ทางเลือกใน 8 ชม.ตามบางแนวทาง) · เฝ้าหายใจ (C3–5) · (AO Spine/CNS 2024: <b>acute SCI รวมถึง central cord ควรพิจารณาผ่าตัดลดกดภายใน 24 ชม. และคุม MAP</b>)",
+  "wrong": {
+   "A": "anterior cord: อ่อนแรงทั้งตัวใต้ระดับ เสีย pain/temp แต่ position ดี ขาหนักเท่าแขน · จะถูกถ้าผู้ป่วยอีกรายหลังผ่าตัด aorta ขาสองข้างขยับไม่ได้ ไม่รู้เจ็บใต้ T10 position sense ปกติ — anterior cord syndrome",
+   "B": "ครึ่งซีก: อ่อนแรงข้างเดียวกัน ชาเจ็บข้างตรงข้าม · จะถูกถ้าผู้ป่วยอีกรายถูกแทงหลังคอซ้าย แขนขาซ้ายอ่อนแรง ไม่รู้เจ็บซีกขวา — Brown-Séquard syndrome",
+   "C": "ไม่อธิบายขาอ่อนแรงและ sacral sign; DTR หาย · จะถูกถ้าผู้ป่วยอีกรายมอเตอร์ไซค์ล้มไหล่กระแทกสองข้าง แขนสองข้างอ่อนปวกเปียก reflex หาย ขาปกติ — bilateral brachial plexus injury",
+   "E": "เสีย saddle ปัสสาวะค้าง ขา ไม่เกี่ยวแขน · จะถูกถ้าผู้ป่วยอีกราย L1 burst fracture ชารอบทวารสองข้าง ปัสสาวะไม่ออก แขนปกติ — conus medullaris syndrome"
+  },
+  "trap": "CT ไม่หักและขายังขยับ จึงถอด collar ให้กลับ — <b>มืออ่อนแรงใหม่หลังคอแหงน = ไขสันหลังช้ำ ต้อง MRI</b>",
+  "summary": [
+   "แขน > ขา, มือหนักสุด",
+   "สูงอายุ + hyperextension + spondylosis",
+   "CT ปกติได้ → MRI",
+   "MAP target + ตรึง",
+   "decompress ≤ 24 ชม.พิจารณา",
+   "sacral sparing = incomplete",
+   "syringomyelia: แบบเรื้อรังของ central"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ D ความมั่นใจสูง — กลไก อายุ และรูปแบบอ่อนแรงเป็นภาพคลาสสิก",
+  "mnemonic": "<b>'MUD-E': Motor > sensory, Upper > lower, Distal > proximal, Extension injury</b>",
+  "guide": "Fehlings MG, et al. An Update of a Clinical Practice Guideline for the Management of Patients With Acute Spinal Cord Injury: Recommendations on the Role and Timing of Decompressive Surgery (Global Spine J 2024;14(3 Suppl):174S–186S)",
+  "variants": [
+   "MRI: cord edema C4–5 มี disc กดอยู่ → ผ่าตัดลดกดเร็ว ≤ 24 ชม.",
+   "3 ปีหลังบาดเจ็บ ชาเจ็บแบบเสื้อคลุมเพิ่ม มือฝ่อ → posttraumatic syringomyelia: MRI",
+   "นักกีฬาชาแขนขาสองข้างหลังปะทะ หายใน 10 นาที → cervical cord neurapraxia: MRI ก่อนกลับไปเล่น"
+  ],
+  "src": "Unit 2.2 Emergency · Acute central cord syndrome after hyperextension injury · Diagnosis · ปี 4–5 (Sx Neuro / Ortho) + ประสาทกายวิภาค ปี 1",
+  "tags": [
+   "2.2 Emergency",
+   "2.3.18 Injury & poisoning",
+   "2.3.6 Nervous system",
+   "2.3.13 Musculoskeletal & connective tissue",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 493,
+  "stem": "A 41-year-old man comes to the emergency department because of constant left-sided neck and jaw pain for 2 days, which began a few hours after he painted a ceiling. This morning he had clumsiness of his right hand and trouble finding words that lasted 15 minutes and cleared completely. He has no history of hypertension, diabetes, or smoking. Temperature is 36.8°C, pulse 78/min and regular, and blood pressure 132/80 mmHg. The left eyelid droops slightly, and the left pupil is 2 mm, whereas the right is 4 mm; the difference is greater in a dark room. Strength, sensation, and speech are normal now. There is no neck mass or rash. Noncontrast CT of the head, ECG, and glucose are normal. Which of the following is the most appropriate next test?",
+  "opts": [
+   "Edrophonium test",
+   "Electroencephalography",
+   "CT angiography of the head and neck",
+   "Temporal artery biopsy",
+   "Transthoracic echocardiography with bubble study"
+  ],
+  "ans": 2,
+  "interp": "ปวดคอ/กรามซ้ายหลังเงยนาน + <b>Horner ซ้าย (ptosis miosis)</b> + <b>TIA ซีกซ้าย</b> (มือขวา พูด) → <b>left internal carotid artery dissection</b> → <b>CTA ศีรษะและคอ (หรือ MRA + fat-sat T1)</b> ด่วน",
+  "why": "intima ฉีก เลือดเซาะผนัง → ตีบ/ลิ่ม → embolus; <b>postganglionic sympathetic plexus หุ้ม ICA</b> ถูกยืด → <b>partial Horner ไม่มี anhidrosis ที่หน้า</b> (เส้นเหงื่อไปกับ external carotid) (ประสาทกายวิภาค ปี 1–2) · เป็นเหตุได้ถึง ~25% ของ ischemic stroke ในคนอายุ &lt; 50 ปี · เสี่ยง: แหงน/หมุนคอ, จัดกระดูก, fibromuscular dysplasia, Ehlers–Danlos IV, Marfan · CTA: <b>flame-shaped/string sign, crescent, pseudoaneurysm</b> · <b>vertebral dissection:</b> ปวดท้ายทอย + lateral medullary · รักษา: <b>antithrombotic 3–6 เดือน</b> (เลือก antiplatelet หรือ anticoagulant เป็นราย: CADISS ไม่ต่างชัด, TREAT-CAD พิสูจน์ไม่ได้ว่า aspirin ไม่ด้อยกว่า; ตีบมาก/มีลิ่มในหลอดเลือดและเสี่ยงเลือดออกต่ำ → เอนไปทาง anticoagulant); TIA เสี่ยงสูง → เริ่มเร็ว; <b>ไม่ห้าม IV thrombolysis</b> ใน extracranial; LVO → thrombectomy; intracranial dissection ระวัง SAH · stent เฉพาะดื้อยา/ขาดเลือดซ้ำ · (AHA/ASA 2021 secondary prevention และ AHA 2024 statement: <b>สงสัย cervical artery dissection ให้ตรวจภาพหลอดเลือดคอและให้ antithrombotic อย่างน้อย 3 เดือน</b>)",
+  "wrong": {
+   "A": "MG หนังตาตกแต่ pupil ปกติ · จะถูกถ้าผู้ป่วยอีกรายหนังตาตกสลับข้าง เห็นภาพซ้อนมากตอนเย็น pupil เท่ากัน ไม่มีการตรวจ antibody — edrophonium test (ปัจจุบันใช้ ice pack/antibody แทน)",
+   "B": "อาการแบบลบ หายครบ ไม่ใช่ชัก · จะถูกถ้าผู้ป่วยอีกรายมือขวากระตุกเป็นจังหวะ 2 นาทีซ้ำ ๆ ไม่มีปวดคอ CT ปกติ — electroencephalography",
+   "D": "GCA อายุ > 50 ESR สูง · จะถูกถ้าผู้ป่วยอีกรายอายุ 74 ปวดขมับ เจ็บกรามเมื่อเคี้ยว ESR 96 ตามัวชั่วคราว — temporal artery biopsy",
+   "E": "หา PFO เมื่อไม่พบเหตุหลอดเลือด · จะถูกถ้าผู้ป่วยอีกรายอายุ 36 cryptogenic stroke CTA คอและศีรษะปกติ Holter ปกติ — transthoracic echocardiography with bubble study"
+  },
+  "trap": "ปวดคอ = กล้ามเนื้ออักเสบ ให้ยาคลาย — <b>ปวดคอใหม่ + Horner หรืออาการสมอง = dissection จนกว่า CTA ปกติ</b>",
+  "summary": [
+   "ICA: ปวดคอ/หน้า + Horner + MCA TIA",
+   "VA: ปวดท้ายทอย + Wallenberg",
+   "CTA/MRA fat-sat",
+   "antithrombotic 3–6 เดือน",
+   "tPA ได้ถ้าเข้าเกณฑ์ (extracranial)",
+   "หา connective tissue disease ถ้าหลายเส้น",
+   "เลี่ยงจัดกระดูกคอ"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ C ความมั่นใจสูง — สามอาการรวมกันระบุตำแหน่งที่ carotid ซ้ายได้แม้ไม่มีภาพ",
+  "mnemonic": "<b>'Neck pain + Narrow pupil + Neuro spell → aNgiogram'</b>",
+  "guide": "Yaghi S, et al. Treatment and Outcomes of Cervical Artery Dissection in Adults: A Scientific Statement From the American Heart Association (Stroke 2024;55:e91–106); Kleindorfer DO, et al. 2021 AHA/ASA Guideline for the Prevention of Stroke (Stroke 2021;52:e364–467)",
+  "variants": [
+   "CTA: ICA ตีบแบบเปลวไฟ ไม่มี stroke → antithrombotic + ภาพซ้ำ 3–6 เดือน",
+   "หลังจัดกระดูกคอ เวียนหัว กลืนลำบาก ชาหน้าซ้ายตัวขวา → vertebral dissection + lateral medullary infarct",
+   "Horner + ปวดไหล่ร้าวแขน มือฝ่อ สูบบุหรี่ → Pancoast tumor: CT chest"
+  ],
+  "src": "Unit 2.2 Emergency · Suspected carotid artery dissection with Horner syndrome and TIA → CT angiography · Lab/Investigation · ปี 4–5 (Med Neuro) + ประสาทกายวิภาค ปี 1",
+  "tags": [
+   "2.2 Emergency",
+   "2.3.6 Nervous system",
+   "2.3.9 Circulatory",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 494,
+  "stem": "A 29-year-old woman is admitted from the emergency department because of fever and lower abdominal pain for 6 days. She has had a new sexual partner for 3 months. Temperature is 38.9°C, pulse 108/min, and blood pressure 114/70 mmHg. There is lower abdominal tenderness without generalized peritonitis, purulent cervical discharge, cervical motion tenderness, and a tender right adnexal mass. Urine pregnancy test is negative. White blood cell count is 18,900/mm³, and creatinine is normal. Transvaginal ultrasonography shows a thick-walled, complex 9-cm right tubo-ovarian collection. Ceftriaxone, doxycycline, and metronidazole were started intravenously on arrival. She wants to have children in the future. Which of the following is the most appropriate additional step now?",
+  "opts": [
+   "Hysterectomy with removal of both adnexa",
+   "Image-guided drainage of the collection",
+   "Oral antibiotics and discharge",
+   "Hysterosalpingography",
+   "Combined oral contraceptive pills"
+  ],
+  "ans": 1,
+  "interp": "PID + <b>tubo-ovarian abscess (TOA) 9 cm</b> คงที่ ไม่แตก ได้ยา IV ครบแล้ว อยากมีลูก → ก้อน <b>> 7–8 cm โอกาสยาอย่างเดียวล้มเหลวสูง</b> → <b>ระบายโดยภาพนำทาง (transvaginal/ผ่านผิวหนัง) ร่วมยาปฏิชีวนะ</b> ตั้งแต่ต้น",
+  "why": "เชื้อ <i>N. gonorrhoeae/C. trachomatis</i> ทำลายเยื่อบุท่อ → <b>เชื้อหลายชนิด + anaerobe (Bacteroides, Prevotella)</b> ตามขึ้น → หนองในท่อ/รังไข่ (จุลชีววิทยา ปี 3) · ยา: <b>ceftriaxone 1 g IV q24h + doxycycline 100 mg q12h + metronidazole 500 mg q12h</b> → ดีใน 24–48 ชม. → กิน doxy + metro ครบ ≥ 14 วัน (TOA ต้องมี metronidazole/clindamycin) · อัตราล้มเหลวของยาอย่างเดียว: <b>7–9 cm ~35–45%, ≥ 10 cm ~60%</b> → ระบายเร็วลดวันนอน · <b>แตก/ช็อก/peritonitis → ผ่าตัดทันที</b> · ไม่ดีใน 48–72 ชม. → ระบาย/ผ่าตัด · <b>รับไว้ทุก TOA</b> เฝ้า ≥ 24 ชม. · หลังหมดประจำเดือน + TOA → นึก<b>มะเร็ง</b> · ตรวจ HIV, syphilis, รักษาคู่ใน 60 วัน · IUD ไม่ต้องเอาออกทันทีถ้าดีขึ้นใน 48–72 ชม. · ผลระยะยาว: มีบุตรยาก ectopic ปวดเรื้อรัง · (CDC STI 2021: <b>TOA รับไว้โรงพยาบาล ให้ยา IV เฝ้าอย่างน้อย 24 ชม. และใช้ยาที่คลุม anaerobe ต่อ</b>)",
+  "wrong": {
+   "A": "ไม่แตก อยากมีลูก · จะถูกถ้าผู้ป่วยอีกรายอายุ 52 มีบุตรครบ TOA แตกสองข้าง ช็อก หนองทั่วท้อง — hysterectomy with removal of both adnexa",
+   "C": "ฝีใหญ่ ไข้สูง เพิ่งเริ่มยา · จะถูกถ้าผู้ป่วยอีกราย PID เล็กน้อย กินได้ ไม่มีก้อน ไม่ตั้งครรภ์ ได้ ceftriaxone IM แล้ว — oral antibiotics and discharge",
+   "D": "ห้ามขณะติดเชื้อ ทำให้กระจาย · จะถูกถ้าผู้ป่วยอีกรายหายจาก PID 1 ปี พยายามมีบุตรไม่สำเร็จ ไม่มีการอักเสบ — hysterosalpingography",
+   "E": "ไม่รักษาฝี · จะถูกถ้าผู้ป่วยอีกรายปวดประจำเดือนมาก ไม่มีไข้ ไม่มีก้อน ไม่ต้องการบุตรตอนนี้ — combined oral contraceptive pills"
+  },
+  "trap": "ให้ยารอดู 72 ชม.ทุกขนาด — <b>ฝีใหญ่ (~≥ 7–8 cm) พิจารณาระบายตั้งแต่แรก ไม่ต้องรอยาล้มเหลว</b> (เกณฑ์ขนาดต่างกันตามแหล่ง)",
+  "summary": [
+   "PID: CMT/adnexal/uterine tenderness = รักษาได้เลย",
+   "TOA ต้องรับไว้ + anaerobe",
+   "≥ 7–8 cm → พิจารณา drain เร็ว",
+   "แตก → ผ่าตัด",
+   "ยารวม ≥ 14 วัน",
+   "รักษาคู่ 60 วัน ตรวจ HIV/syphilis",
+   "วัยหมดประจำเดือน → มะเร็ง"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ B ความมั่นใจสูง — ขนาดใหญ่ คงที่ และต้องการรักษาภาวะเจริญพันธุ์",
+  "mnemonic": "<b>'TOA: Tiny → IV in hospital · Over 7–8 → Aspirate · torn → Operate'</b>",
+  "guide": "Workowski KA, et al. Sexually Transmitted Infections Treatment Guidelines, 2021 (CDC, MMWR Recomm Rep 2021;70(4))",
+  "variants": [
+   "ระหว่างรอระบาย ปวดท้องทันที ท้องแข็ง ความดัน 80/46 → ruptured TOA: ผ่าตัดฉุกเฉิน",
+   "TOA 4 cm หลังยา IV 36 ชม. ไข้ลง ปวดลด → เปลี่ยนเป็นกิน doxycycline + metronidazole",
+   "PID + ปวดชายโครงขวา เอนไซม์ตับปกติ → Fitz-Hugh–Curtis: ยา PID เดิม"
+  ],
+  "src": "Unit 2.2 Emergency · Large tubo-ovarian abscess → image-guided drainage plus antibiotics · Treatment · ปี 4–5 (OB-GYN) + จุลชีววิทยา ปี 3",
+  "tags": [
+   "2.2 Emergency",
+   "2.3.14 Genitourinary",
+   "2.3.1 Infectious & parasitic",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 495,
+  "stem": "A 35-year-old man comes to the emergency department 3 hours after his erect penis struck his partner's pubic bone during intercourse. He heard a crack, felt sharp pain, and lost the erection at once. Temperature is 36.8°C, pulse 88/min, and blood pressure 128/78 mmHg. The penis is swollen, purple, and bent toward the left; there is a tender, palpable gap on the right side of the shaft. The scrotum and testes are normal. He has passed urine once since the injury without difficulty, the urine was clear, and there is no blood at the meatus. Which of the following is the most appropriate management?",
+  "opts": [
+   "Cold compresses and ibuprofen for 2 weeks",
+   "Intracavernosal phenylephrine",
+   "Percutaneous corporal aspiration",
+   "Testosterone suppression",
+   "Prompt surgical exploration and repair"
+  ],
+  "ans": 4,
+  "interp": "อวัยวะเพศแข็งตัวถูกกระแทก <b>เสียงดัง ปวด แฟบทันที บวมม่วงงอ คลำได้รอยขาด</b> → <b>penile fracture (ฉีกของ tunica albuginea ของ corpus cavernosum)</b> วินิจฉัยทางคลินิก → <b>ผ่าตัดสำรวจและเย็บซ่อมโดยเร็ว</b> (ปัสสาวะปกติ = ท่อปัสสาวะน่าจะไม่ขาด)",
+  "why": "ตอนแข็งตัว tunica albuginea บางจาก ~2 mm เหลือ 0.25–0.5 mm → งอแล้วฉีก มักด้านข้าง/ล่างใกล้โคน (กายวิภาค ปี 1) · เลือดอยู่ใน <b>Buck's fascia → 'eggplant deformity'</b>; Buck's ฉีก → butterfly ที่ฝีเย็บ/ถุงอัณฑะ · <b>ซ่อมเร็วลดงอ, ED, คลำเป็นก้อน</b> เทียบกับรักษาแบบไม่ผ่าตัด · <b>ท่อปัสสาวะบาดเจ็บ ~10–20%</b>: เลือดที่ meatus, ปัสสาวะเลือด/ไม่ออก → retrograde urethrography หรือ cystoscopy ในห้องผ่าตัด · ไม่ชัด → US/MRI แต่ห้ามทำให้ช้า · <b>เลียนแบบ:</b> dorsal vein ฉีก (ไม่มีเสียง ไม่แฟบทันที) · หลังผ่าตัด งดเพศสัมพันธ์ ~4–6 สัปดาห์ · (AUA Urotrauma 2020: <b>อาการเข้าได้กับ penile fracture ให้ผ่าตัดสำรวจและซ่อมทันที และประเมินท่อปัสสาวะเมื่อมีเลือดหรือปัสสาวะไม่ออก</b>)",
+  "wrong": {
+   "A": "เหลืองอและ ED · จะถูกถ้าผู้ป่วยอีกรายถูกลูกบอลกระแทกขณะไม่แข็งตัว ช้ำเล็กน้อย ไม่มีรอยขาด US ปกติ — cold compresses and ibuprofen",
+   "B": "รักษา priapism · จะถูกถ้าผู้ป่วยอีกรายแข็งค้างเจ็บ 5 ชม. corporal gas pH 7.0 หลังดูดเลือดแล้วยังแข็ง — intracavernosal phenylephrine",
+   "C": "ไม่ซ่อมรอยฉีก เสี่ยงติดเชื้อ · จะถูกถ้าผู้ป่วยอีกรายกิน trazodone แข็งค้างเจ็บ 6 ชม. ยังไม่ได้รักษา — percutaneous corporal aspiration",
+   "D": "ไม่เกี่ยวกับการบาดเจ็บ · จะถูกถ้าผู้ป่วยอีกรายมะเร็งต่อมลูกหมากแพร่กระดูก — testosterone suppression"
+  },
+  "trap": "อายหรือบวมจึงให้ประคบแล้วนัด — <b>เสียงดัง + แฟบ + ม่วง = ห้องผ่าตัดวันนี้</b>",
+  "summary": [
+   "tunica albuginea ฉีก",
+   "วินิจฉัยจากประวัติ + ตรวจ",
+   "ผ่าตัดเร็ว ลดงอ/ED",
+   "เลือดที่ meatus → RUG/cystoscopy",
+   "Buck's fascia จำกัดเลือด",
+   "ถามอย่างเป็นส่วนตัว ไม่ตัดสิน",
+   "งดเพศสัมพันธ์ 4–6 สัปดาห์"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ E ความมั่นใจสูง — ภาพคลินิกครบจนไม่ต้องรอภาพถ่าย",
+  "mnemonic": "<b>'Pop, Pain, Purple → Prompt repair'</b>",
+  "guide": "Morey AF, et al. Urotrauma Guideline 2020: AUA Guideline (J Urol 2021;205:30–5)",
+  "variants": [
+   "มีเลือดที่ meatus ปัสสาวะไม่ออก → RUG/cystoscopy แล้วซ่อมท่อปัสสาวะพร้อมกัน",
+   "บวมช้ำ ไม่มีเสียง ยังแข็งได้หลังเหตุการณ์ → US: dorsal vein rupture รักษาประคับประคอง",
+   "ลูกอัณฑะถูกเตะ บวมมาก US tunica ขาด → testicular rupture: ผ่าตัดซ่อม"
+  ],
+  "src": "Unit 2.2 Emergency · Penile fracture → prompt surgical exploration and repair · Treatment · ปี 4–5 (Sx Uro) + กายวิภาค ปี 1",
+  "tags": [
+   "2.2 Emergency",
+   "2.3.18 Injury & poisoning",
+   "2.3.14 Genitourinary",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 496,
+  "stem": "A 58-year-old woman with severe myopia comes to the emergency department this morning because of flashes of light and a shower of black spots in her right eye since yesterday. For the past 3 hours she has also noticed a dark curtain coming up from below. The eye is not painful or red. She had no injury. Visual acuity is 20/25 in both eyes. Pupils are equal and react normally, and intraocular pressure is 14 mmHg. On dilated examination by an ophthalmologist, the superior temporal retina is gray and elevated with a horseshoe-shaped tear, and the macula is still flat and attached. Which of the following is the most appropriate management?",
+  "opts": [
+   "Retinal repair within 24 hours",
+   "Timolol and acetazolamide",
+   "Review in the eye clinic in 1 month",
+   "High-dose oral corticosteroid",
+   "Intravitreal anti-VEGF injection"
+  ],
+  "ans": 0,
+  "interp": "สายตาสั้นมาก + <b>แสงวาบ จุดลอยมาก ม่านดำจากด้านล่าง</b> = จอตาหลุดด้านบน (<b>rhegmatogenous retinal detachment</b>) มีรอยฉีกรูปเกือกม้า <b>macula ยังติด ('macula-on') VA 20/25</b> → <b>ผ่าตัดด่วน ภายใน ~24 ชม.</b> ก่อน macula หลุด",
+  "why": "วุ้นตาเหลวหดตัว (posterior vitreous detachment) ดึงจอตาฉีก → น้ำเข้าใต้จอตา → photoreceptor ห่างจาก <b>RPE/choroid ที่ให้ออกซิเจน</b> → ตาย (กายวิภาค/สรีรวิทยา ปี 1–2) · <b>ภาพกลับหัว:</b> ม่านจากล่าง = หลุดบน → <b>แรงโน้มถ่วงพาน้ำลงสู่ macula เร็ว</b> → ด่วนเป็นพิเศษ · macula-on: สายตาหลังผ่าดีมาก; <b>macula-off</b>: ผ่าใน ~3–7 วัน ผลแย่กว่า · วิธี: <b>pneumatic retinopexy, scleral buckle, vitrectomy</b> · ระหว่างรอ: พักนิ่ง <b>นอนศีรษะให้บริเวณหลุดอยู่ล่าง</b> NPO · รอยฉีกยังไม่หลุด → <b>laser/cryopexy วันนี้</b> · หลังฉีดแก๊ส: <b>ห้ามขึ้นเครื่องบิน/ดมยา N₂O</b> · เสี่ยง: สายตาสั้น, ผ่าต้อกระจก, บาดเจ็บ, ครอบครัว · <b>แยก:</b> vitreous hemorrhage (เบาหวาน), migraine aura, CRAO · แนะนำตาอีกข้าง · (AAO PPP 2024/NICE: <b>แสงวาบ/จุดลอยใหม่ต้องตรวจขยายม่านตาเร็ว และจอตาหลุด macula-on ให้ผ่าตัดเร่งด่วน</b>)",
+  "wrong": {
+   "B": "รักษาต้อหินเฉียบพลัน · จะถูกถ้าผู้ป่วยอีกรายปวดตา คลื่นไส้ ตาแดง กระจกตาขุ่น pupil ค้าง 5 mm IOP 58 — timolol and acetazolamide",
+   "C": "macula จะหลุดในชั่วโมง–วัน · จะถูกถ้าผู้ป่วยอีกรายจุดลอยใหม่ ตรวจขยายม่านตาครบแล้วพบแต่ posterior vitreous detachment ไม่มีรอยฉีก — review in the eye clinic in 1 month",
+   "D": "ไม่ซ่อมรอยฉีก · จะถูกถ้าผู้ป่วยอีกราย Vogt–Koyanagi–Harada จอตาหลุดแบบมีน้ำสองตา ปวดหัว หูอื้อ ไม่มีรอยฉีก — high-dose corticosteroid",
+   "E": "ใช้ใน neovascular AMD/DME · จะถูกถ้าผู้ป่วยอีกรายอายุ 74 เห็นเส้นตรงเป็นคลื่น OCT มี choroidal neovascularization — intravitreal anti-VEGF"
+  },
+  "trap": "VA 20/25 ไม่ปวด จึงนัดสัปดาห์หน้า — <b>ยิ่งสายตายังดียิ่งต้องรีบ: macula-on = เวลาทอง</b>",
+  "summary": [
+   "flashes + floaters + curtain",
+   "ม่านล่าง = หลุดบน = เร็ว",
+   "macula-on → ผ่าตัด ≤ 24 ชม.",
+   "รอยฉีกอย่างเดียว → laser",
+   "แก๊สในตา: ห้ามบิน/N₂O",
+   "RAPD ในหลุดมาก",
+   "สอนตาอีกข้าง"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ A ความมั่นใจสูง — ตำแหน่งด้านบนและ macula ยังติดเป็นเหตุผลเร่งด่วนที่สุดของจอตาหลุด",
+  "mnemonic": "<b>'4F: Flashes, Floaters, Field loss, Falling acuity' — ไปก่อน F ตัวที่สี่</b>",
+  "guide": "American Academy of Ophthalmology Preferred Practice Pattern: Posterior Vitreous Detachment, Retinal Breaks, and Lattice Degeneration (2024)",
+  "variants": [
+   "macula-off มา 2 วัน VA 20/400 → ผ่าตัดใน ~3–7 วัน พยากรณ์ขึ้นกับเวลา",
+   "หลังฉีดแก๊สในตา 5 วัน จะบินกลับบ้าน → ห้าม: แก๊สขยาย ความดันตาพุ่ง",
+   "เบาหวาน จุดลอยแดงทันที มองไม่เห็นจอตา → B-scan US: vitreous hemorrhage/tractional detachment"
+  ],
+  "src": "Unit 2.2 Emergency · Macula-on rhegmatogenous retinal detachment → urgent surgery · Treatment · ปี 4–5 (Eye) + กายวิภาค ปี 1",
+  "tags": [
+   "2.2 Emergency",
+   "2.3.7 Eye & adnexa",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 497,
+  "stem": "A 23-year-old woman at 28 weeks' gestation comes to the emergency department because of regular painful contractions for 5 hours. The pregnancy has been uncomplicated. Temperature is 36.8°C, pulse 88/min, and blood pressure 114/70 mmHg. Contractions occur every 4 minutes. Sterile speculum examination shows intact membranes and no bleeding. The cervix is 3 cm dilated and 80% effaced; an hour ago it was 2 cm. Fetal heart rate tracing is reassuring, and ultrasonography shows a cephalic fetus of appropriate size with normal amniotic fluid. Urinalysis is normal. Betamethasone and group B streptococcus prophylaxis have been given. A hospital with a neonatal intensive care unit has accepted her for transfer. Which of the following is the most appropriate additional treatment?",
+  "opts": [
+   "Nifedipine maintenance for 4 weeks",
+   "Cervical cerclage",
+   "Immediate cesarean delivery",
+   "Magnesium sulfate and nifedipine",
+   "Amoxicillin–clavulanate for 7 days"
+  ],
+  "ans": 3,
+  "interp": "28 สัปดาห์ หดตัวสม่ำเสมอ + ปากมดลูกเปลี่ยน 2 → 3 cm 80% ถุงน้ำดี ไม่มีติดเชื้อ/รกลอก = <b>active preterm labor</b> → <b>tocolysis ระยะสั้น 48 ชม. (nifedipine)</b> เพื่อให้ steroid ออกฤทธิ์และย้ายโรงพยาบาล + <b>MgSO₄ ปกป้องสมองทารก (&lt; 32 สัปดาห์)</b>",
+  "why": "<b>4 อย่างของ preterm labor:</b> steroid (24⁰–33⁶; 34⁰–36⁶ พิจารณา 1 คอร์สถ้าไม่เคยได้; ลด RDS, IVH, NEC, ตาย) · <b>MgSO₄ 4–6 g ใน 20–30 นาที แล้ว 1–2 g/ชม.</b> ลด cerebral palsy เมื่อคาดคลอด &lt; 32 สัปดาห์ · tocolytic ≤ 48 ชม. · GBS prophylaxis + ส่งต่อ in utero · nifedipine ปิด L-type Ca channel (เภสัช ปี 3) 20–30 mg แล้ว 10–20 q4–6h; <b>ร่วม MgSO₄ เฝ้าความดันต่ำ/กล้ามเนื้ออ่อนแรง</b> (ใช้ร่วมได้ในทางปฏิบัติ) · ทางเลือก <b>indomethacin</b> &lt; 32 สัปดาห์ (≤ 48 ชม.; ductus, oligohydramnios) · terbutaline ไม่เกิน 48–72 ชม. ไม่ใช้นาน · <b>ห้ามยับยั้ง:</b> chorioamnionitis, รกลอก, severe preeclampsia, ทารกตาย/พิการรุนแรง, NRFHT · พิษ Mg: reflex หาย 7–10, หายใจหยุด 10–13 mEq/L (ห้ามใน myasthenia gravis) → <b>calcium gluconate 1 g</b> · ทำนาย: cervical length &lt; 20 mm, fFN · ป้องกันครรภ์หน้า: <b>vaginal progesterone</b>, cerclage ถ้าปากมดลูก &lt; 25 mm ก่อน 24 สัปดาห์ + เคยคลอดก่อนกำหนด · (ACOG PB 171: <b>tocolytic ระยะสั้นเพื่อให้ได้ steroid และส่งต่อ; ให้ magnesium เมื่อคาดว่าคลอดก่อน 32 สัปดาห์</b>)",
+  "wrong": {
+   "A": "ให้นานไม่ได้ประโยชน์ · ไม่มีสถานการณ์ใดที่แนะนำ maintenance tocolysis หลายสัปดาห์ เพราะไม่ลดการคลอดก่อนกำหนดหรือผลต่อทารก",
+   "B": "กำลังเจ็บครรภ์ ห้ามเย็บ · จะถูกถ้าผู้ป่วยอีกราย 19 สัปดาห์ ไม่เจ็บครรภ์ ปากมดลูกเปิด 2 cm เห็นถุงน้ำ ไม่มีติดเชื้อ — cervical cerclage",
+   "C": "ไม่มีข้อบ่งชี้ · จะถูกถ้าผู้ป่วยอีกราย 30 สัปดาห์ สายสะดือย้อย FHR 70 — immediate cesarean delivery",
+   "E": "ถุงน้ำดี ยาไม่ยืดครรภ์ และ amox-clav เสี่ยง NEC · จะถูกถ้าผู้ป่วยอีกรายไม่ตั้งครรภ์ แมวกัดมือ บวมแดง — amoxicillin–clavulanate for 7 days"
+  },
+  "trap": "ให้ tocolytic จนกว่าจะหยุดเจ็บ — <b>เป้าคือ 48 ชม. ให้ steroid ทำงานและไปถึง NICU</b>",
+  "summary": [
+   "preterm labor = หดตัว + ปากมดลูกเปลี่ยน",
+   "steroid · Mg &lt; 32 · tocolytic 48 ชม. · GBS",
+   "nifedipine/indomethacin",
+   "ห้าม tocolysis ถ้าติดเชื้อ/รกลอก",
+   "เฝ้า reflex RR ปัสสาวะ",
+   "ย้ายก่อนคลอดดีกว่าหลัง",
+   "ไม่ให้ ATB ถ้าถุงน้ำดี (นอกจาก GBS)"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ D ความมั่นใจสูง — ปากมดลูกเปลี่ยนชัด มีเวลาส่งต่อ และทุกข้อห้ามถูกตัดแล้ว",
+  "mnemonic": "<b>'SMaRT: Steroid, Magnesium, (a)Relax uterus 48 h, Transfer'</b>",
+  "guide": "ACOG Practice Bulletin No. 171: Management of Preterm Labor (Obstet Gynecol 2016;128:e155–64); WHO recommendation on tocolytic therapy for improving preterm birth outcomes (2022)",
+  "variants": [
+   "หดตัวทุก 8 นาที ปากมดลูกปิด ยาว 35 mm → threatened/false labor: เฝ้า ไม่ต้อง tocolysis",
+   "ให้ Mg แล้ว patellar reflex หาย RR 8 → หยุด + calcium gluconate 1 g IV",
+   "34⁺⁵ สัปดาห์ เจ็บครรภ์ เปิด 5 cm ยังไม่เคยได้ steroid → betamethasone ได้ ไม่ tocolysis"
+  ],
+  "src": "Unit 2.2 Emergency · Active preterm labor at 28 weeks → magnesium neuroprotection and 48-hour tocolysis · Treatment · ปี 4–5 (OB-GYN) + เภสัชวิทยา ปี 3",
+  "tags": [
+   "2.2 Emergency",
+   "2.3.15 Pregnancy, childbirth & puerperium",
+   "2.3.16 Perinatal period",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 498,
+  "stem": "A 19-year-old woman is brought to the emergency department after she fainted during a morning assembly. She had been standing in a hot, crowded hall for 40 minutes without breakfast. She felt warm, nauseated, and sweaty, and her vision dimmed before she slid to the floor. Friends say that she was pale and limp for about 15 seconds, had two brief jerks of her arms, and was fully alert at once. She did not bite her tongue or hit her head. She had a similar episode while having blood drawn last year. There is no family history of sudden death. Pulse is 74/min, and blood pressure is 112/70 mmHg lying and 108/68 mmHg standing. Examination is normal. ECG is normal, hemoglobin is 13.1 g/dL, glucose is 92 mg/dL, and urine pregnancy test is negative. Which of the following is the most appropriate management?",
+  "opts": [
+   "CT of the head and neurology referral",
+   "Levetiracetam twice daily",
+   "Admission for 48-hour telemetry",
+   "Implantable loop recorder",
+   "Reassurance and advice on prevention"
+  ],
+  "ans": 4,
+  "interp": "เป็นลมขณะยืนนานในที่ร้อน + <b>อาการนำ (ร้อน คลื่นไส้ เหงื่อ ตามัว)</b> ซีด อ่อนปวกเปียก 15 วินาที <b>ฟื้นทันที</b> เคยเป็นตอนเจาะเลือด + ECG ปกติ ไม่มีสัญญาณเสี่ยง = <b>vasovagal (reflex) syncope</b> → <b>อธิบาย ให้ความมั่นใจ สอนป้องกัน</b> ไม่ต้องตรวจเพิ่ม",
+  "why": "เลือดค้างที่ขา → หัวใจบีบแรงบนห้องล่างว่าง → <b>Bezold–Jarisch reflex</b>: vagal ↑ (ช้า) + sympathetic ↓ (หลอดเลือดขยาย) → ความดันตก (สรีรวิทยา ปี 2) · <b>กระตุกสั้น ๆ &lt; 15 วินาที = convulsive syncope</b> ไม่ใช่ลมชัก; ลมชัก: กัดลิ้นข้าง ตัวเขียว สับสน > 5 นาที เกร็งกระตุกนาน · <b>สิ่งที่ทุกรายต้องมี:</b> ประวัติ ตรวจร่างกาย <b>วัดความดันนอน–ยืน ECG</b> · <b>เสี่ยงสูง → รับไว้:</b> ขณะออกแรง/นอน, ใจสั่นนำ, ไม่มีอาการนำ, โรคหัวใจ, ญาติตายกะทันหัน &lt; 40–50 ปี, ECG ผิดปกติ (QTc ยาว, Brugada, delta, HCM, Mobitz II), Hb ต่ำ, SBP &lt; 90 · CT/EEG/carotid US <b>ไม่ช่วยเมื่อไม่มีอาการระบบประสาท</b> · <b>ป้องกัน:</b> ดื่มน้ำ/เกลือ, เลี่ยงตัวกระตุ้น, นั่ง/นอนยกขาเมื่อเริ่ม, <b>counter-pressure (ไขว้ขา เกร็ง กำมือ)</b>; เป็นบ่อย → midodrine · (ACC/AHA/HRS 2017: <b>vasovagal syncope ที่ไม่มีลักษณะเสี่ยงให้ความรู้และความมั่นใจเป็นการรักษาหลัก</b>)",
+  "wrong": {
+   "A": "ไม่มีบาดเจ็บศีรษะหรืออาการระบบประสาท · จะถูกถ้าผู้ป่วยอีกรายล้มหัวฟาด GCS 14 ปวดหัวมาก แขนซ้ายอ่อนแรง — CT of the head and neurology referral",
+   "B": "ไม่ใช่ลมชัก · จะถูกถ้าผู้ป่วยอีกรายชักเกร็งกระตุก 2 นาที กัดลิ้นข้าง สับสน 20 นาที ครั้งที่ 2 ใน 1 เดือน — levetiracetam",
+   "C": "ไม่มีลักษณะเสี่ยง · จะถูกถ้าผู้ป่วยอีกรายเป็นลมขณะวิ่ง ไม่มีอาการนำ EF 35% ECG LBBB — admission for telemetry",
+   "D": "ใช้เมื่อเป็นซ้ำหาเหตุไม่ได้ · จะถูกถ้าผู้ป่วยอีกรายเป็นลมปีละ 3 ครั้งไม่มีอาการนำ บาดเจ็บ Holter/echo/EPS ปกติ — implantable loop recorder"
+  },
+  "trap": "แขนกระตุกสองครั้ง = ลมชัก — <b>ฟื้นทันที + อาการนำ + ซีด = syncope ที่มีกระตุก</b>",
+  "summary": [
+   "ECG + ความดันนอน–ยืน ทุกราย",
+   "prodrome + trigger = vasovagal",
+   "ออกแรง/นอน/ใจสั่น = หัวใจ",
+   "ไม่ส่ง CT/EEG ถ้าไม่มี neuro",
+   "counter-pressure ไขว้ขา",
+   "น้ำ + เกลือ",
+   "หญิงวัยเจริญพันธุ์: UPT เสมอ"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ E ความมั่นใจสูง — การตรวจที่จำเป็นครบและปกติ การตรวจเพิ่มมีแต่ผลบวกลวง",
+  "mnemonic": "<b>3P ของ vasovagal: Posture, Provoking factor, Prodrome</b>",
+  "guide": "Shen WK, et al. 2017 ACC/AHA/HRS Guideline for the Evaluation and Management of Patients With Syncope (Circulation 2017;136:e60–122); Brignole M, et al. 2018 ESC Guidelines for syncope (Eur Heart J 2018;39:1883–948)",
+  "variants": [
+   "อายุ 17 หมดสติขณะว่ายน้ำ น้าเสียชีวิตอายุ 22 QTc 510 → long QT type 1: nadolol งดว่ายน้ำแข่ง",
+   "อายุ 78 ลุกยืนแล้วเป็นลม ความดัน 138→102 กิน doxazosin → orthostatic: หยุดยา",
+   "vasovagal เดือนละ 3 ครั้งแม้ปรับพฤติกรรม ความดันปกติ → midodrine"
+  ],
+  "src": "Unit 2.2 Emergency · Vasovagal syncope without high-risk features → reassurance and education · Treatment · ปี 4–5 (Med Cardio / EM) + สรีรวิทยา ปี 2",
+  "tags": [
+   "2.2 Emergency",
+   "2.3.9 Circulatory",
+   "2.3.6 Nervous system",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 499,
+  "stem": "A 44-year-old woman with systemic lupus erythematosus is brought to the emergency department because of 4 days of fatigue and 1 day of chest tightness and confusion. She is pale and jaundiced. Temperature is 37.3°C, pulse 132/min, respiratory rate 28/min, and blood pressure 94/52 mmHg. Hemoglobin is 3.8 g/dL, reticulocyte count 14%, platelet count 210,000/mm³, indirect bilirubin 4.6 mg/dL, and LDH 1,240 U/L. Smear shows spherocytes and no schistocytes. Direct antiglobulin test is strongly positive for IgG. ECG shows ST depression. The blood bank reports that all ABO-compatible units are incompatible on crossmatch because of a warm autoantibody; underlying alloantibodies have been excluded. Intravenous methylprednisolone has been given. Which of the following is the most appropriate next step?",
+  "opts": [
+   "Wait for a fully compatible unit",
+   "Transfuse the least incompatible unit",
+   "Emergency splenectomy tonight",
+   "Plasma exchange instead of transfusion",
+   "Iron sucrose and erythropoietin"
+  ],
+  "ans": 1,
+  "interp": "SLE + <b>Hb 3.8 retic สูง LDH สูง spherocyte DAT IgG บวก</b> = <b>warm autoimmune hemolytic anemia</b> + <b>หัวใจ/สมองขาดออกซิเจน</b> · crossmatch ไม่เข้าทุกถุงเพราะ autoantibody ตัด alloantibody แล้ว → <b>ให้ PRC ที่เข้ากันไม่ได้น้อยที่สุดทันที ช้า ๆ เฝ้าใกล้ชิด</b>",
+  "why": "IgG เกาะเม็ดเลือดแดง → macrophage ม้ามกัดเยื่อ → <b>spherocyte → extravascular hemolysis</b> (ภูมิคุ้มกัน/พยาธิ ปี 3) · autoantibody จับ antigen ทั่วไป (Rh) ของทุกคน → <b>ไม่มีถุงไหนเข้ากันได้</b> การรอ = ตาย · เลือดที่ให้ถูกทำลายเท่าเลือดตนเอง แต่พอพาออกซิเจนข้ามวิกฤต · <b>สำคัญ: หา alloantibody (adsorption)</b> เพราะทำให้เกิดปฏิกิริยารุนแรงจริง; ขอ extended phenotype (Rh, K) matched · ให้ <b>ทีละ 1 ถุงหรือครึ่งถุง ช้า</b> เป้าอาการดี/Hb 6–7 ไม่ใช่ปกติ · steroid: prednisolone 1–1.5 mg/kg (ตอบใน 1–3 สัปดาห์) <b>± rituximab เร็ว</b>; IVIG ได้ผลบางส่วนใช้ในรายวิกฤต; folic acid; <b>ป้องกัน VTE</b> (เสี่ยงสูง) · หาเหตุ: SLE, CLL, lymphoma, ยา (methyldopa, ceftriaxone), HIV · <b>cold agglutinin:</b> C3d บวก IgG ลบ → ให้ความอบอุ่น เครื่องอุ่นเลือด ไม่ใช้ steroid · <b>Evans</b> = AIHA + ITP · (First International Consensus 2020: <b>AIHA ที่คุกคามชีวิตไม่ควรชะลอการให้เลือดเพราะ crossmatch ไม่เข้ากันจาก autoantibody</b>)",
+  "wrong": {
+   "A": "ไม่มีถุงที่เข้ากันได้ และรอไม่ได้ · จะถูกถ้าผู้ป่วยอีกราย Hb 7.4 ไม่มีอาการ มี anti-E ธนาคารเลือดกำลังหา E-negative — wait for a fully compatible unit",
+   "C": "เสี่ยงสูงขณะ Hb 3.8 และ steroid เพิ่งเริ่ม · จะถูกถ้าผู้ป่วยอีกราย warm AIHA ดื้อ steroid และ rituximab 3 เดือน ได้วัคซีนครบ Hb 8 — splenectomy แบบนัด",
+   "D": "IgG อยู่นอกหลอดเลือดมาก ได้ผลน้อยและไม่เพิ่ม Hb ทันที · จะถูกถ้าผู้ป่วยอีกราย SLE เกล็ดเลือด 11,000 schistocyte มาก DAT ลบ สงสัย TTP — plasma exchange",
+   "E": "ไขกระดูกทำงานดี ไม่ขาดเหล็ก · จะถูกถ้าผู้ป่วยอีกราย CKD ระยะ 5 Hb 8.4 ferritin 60 retic ต่ำ DAT ลบ — iron sucrose and erythropoietin"
+  },
+  "trap": "ธนาคารเลือดบอก 'incompatible' แล้วไม่กล้าให้ — <b>autoantibody ไม่ใช่ข้อห้าม: Hb ต่ำมีอาการ ให้เลย</b>",
+  "summary": [
+   "warm: IgG, spherocyte, steroid",
+   "cold: C3d, agglutination, อุ่น",
+   "ตัด alloantibody ก่อนถ้ามีเวลา",
+   "ให้น้อย ช้า เฝ้า",
+   "LMWH ป้องกัน VTE",
+   "folate",
+   "ดื้อ → rituximab"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ B ความมั่นใจสูง — มีอวัยวะขาดเลือดและคัดกรอง alloantibody แล้ว ความเสี่ยงของการไม่ให้สูงกว่ามาก",
+  "mnemonic": "<b>'AIHA crisis: Incompatible? Inevitable → Infuse'</b>",
+  "guide": "Jäger U, et al. Diagnosis and treatment of autoimmune hemolytic anemia in adults: Recommendations from the First International Consensus Meeting (Blood Rev 2020;41:100648)",
+  "variants": [
+   "หลังไข้ Mycoplasma 2 สัปดาห์ มือเขียวในที่เย็น DAT C3d + → cold agglutinin: รักษาความอบอุ่น",
+   "warm AIHA วันที่ 10 ขาซ้ายบวม → DVT: anticoagulant แม้ Hb ต่ำ",
+   "ได้ ceftriaxone 20 นาที Hb ตก 9 → 4 ปัสสาวะแดง → drug-induced immune hemolysis: หยุดยา ห้ามใช้ซ้ำ"
+  ],
+  "src": "Unit 2.2 Emergency · Life-threatening warm autoimmune hemolytic anemia → transfuse least incompatible red cells · Treatment · ปี 4–5 (Med Hemato) + ภูมิคุ้มกันวิทยา ปี 3",
+  "tags": [
+   "2.2 Emergency",
+   "2.3.3 Blood & immune",
+   "2.3.13 Musculoskeletal & connective tissue",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 500,
+  "stem": "A 49-year-old man comes to the emergency department because he woke up yesterday with a blocked feeling in his right ear, loud ringing, and almost no hearing on that side. He has had no pain, discharge, fever, vertigo, noise exposure, or head injury, and he takes no medications. Vital signs are normal. Both ear canals are clear, and both tympanic membranes are normal. A vibrating tuning fork placed on the forehead is heard louder in the left ear. In each ear, the fork is heard longer beside the ear than on the mastoid. Facial movement, gait, and cerebellar examination are normal. Audiometry done today confirms a 60-dB loss on the right at all tested frequencies, without an air–bone gap. He has no diabetes or infection. Which of the following is the most appropriate treatment?",
+  "opts": [
+   "Decongestant and review in 4 weeks",
+   "Amoxicillin for 10 days",
+   "High-dose oral corticosteroid",
+   "Wax-softening ear drops",
+   "Acyclovir for 7 days"
+  ],
+  "ans": 2,
+  "interp": "หูดับข้างเดียวใน 24 ชม. เยื่อแก้วหูปกติ <b>Weber ไปข้างดี (ซ้าย) Rinne บวกสองข้าง</b> = sensorineural · audiogram เสีย 60 dB (≥ 30 dB 3 ความถี่ต่อเนื่อง ใน ≤ 72 ชม.) ไม่มีอาการระบบประสาท → <b>idiopathic sudden sensorineural hearing loss</b> → <b>corticosteroid ขนาดสูงเริ่มเร็ว (ภายใน 2 สัปดาห์)</b>",
+  "why": "เชื่อว่าไวรัส/หลอดเลือด <b>labyrinthine artery (end artery จาก AICA)</b>/ภูมิคุ้มกันทำลาย hair cell (กายวิภาค ปี 1) · <b>tuning fork แยกได้ที่ข้างเตียง:</b> SNHL → Weber ไปข้างดี; conductive → Weber ไปข้างเสีย + Rinne ลบ · <b>prednisolone 1 mg/kg (สูงสุด 60) 10–14 วันแล้วลด</b>; เบาหวาน/ห้าม steroid → <b>intratympanic</b>; ฟื้นไม่ครบ → intratympanic salvage ช่วง 2–6 สัปดาห์หลังเริ่มอาการ; HBO เป็นทางเลือกเสริมร่วมกับ steroid · หายเอง ~1/3–2/3 · แย่: เสียมาก, มีเวียนหมุน, สูงอายุ, มาช้า · ทุกราย: <b>MRI internal auditory canal (หรือ ABR ถ้าทำไม่ได้)</b> หา vestibular schwannoma (~3–5%) · <b>ไม่ส่ง CT ศีรษะ/แล็บเหวี่ยงแห</b> · <b>เร่งด่วนสมอง:</b> หูดับ + เวียน + HINTS central/เดินเซ → AICA infarct · นึก: ซิฟิลิส, ยา (aminoglycoside, cisplatin), S. suis meningitis · (AAO-HNS 2019: <b>แยก SNHL จาก CHL ตั้งแต่แรก อาจเสนอ corticosteroid ภายใน 2 สัปดาห์ และไม่ให้ antiviral เป็นประจำ</b>)",
+  "wrong": {
+   "A": "เสียเวลาทอง และไม่ใช่หูชั้นกลาง · จะถูกถ้าผู้ป่วยอีกรายหลังเป็นหวัดและขึ้นเครื่องบิน หูอื้อ มีน้ำหลังแก้วหู Weber ไปข้างอื้อ — decongestant and review in 4 weeks",
+   "B": "ไม่มีติดเชื้อ · จะถูกถ้าผู้ป่วยอีกรายปวดหู ไข้ แก้วหูแดงโป่งมีหนอง — amoxicillin for 10 days",
+   "D": "ช่องหูโล่ง · จะถูกถ้าผู้ป่วยอีกรายขี้หูอุดเต็มช่อง ได้ยินน้อยหลังว่ายน้ำ Rinne ลบ — wax-softening ear drops",
+   "E": "ไม่ได้ประโยชน์ใน SSNHL · จะถูกถ้าผู้ป่วยอีกรายปวดหู ตุ่มน้ำที่ใบหู หน้าเบี้ยวข้างเดียวกัน — acyclovir (+ prednisolone)"
+  },
+  "trap": "แก้วหูปกติ = ท่อยูสเตเชียนอุด ให้ยาลดบวมแล้วนัด 1 เดือน — <b>หูดับกะทันหัน ทำ Weber/Rinne: SNHL = steroid วันนี้</b>",
+  "summary": [
+   "≥ 30 dB, ≥ 3 ความถี่, ≤ 72 ชม.",
+   "Weber ไปข้างดี = SNHL",
+   "steroid ≤ 2 สัปดาห์",
+   "ไม่ antiviral/CT เป็นประจำ",
+   "MRI IAC ทุกราย",
+   "เวียน + เซ → AICA stroke",
+   "เครื่องช่วยฟัง/ติดตาม 6 เดือน"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ C ความมั่นใจสูงปานกลาง — หลักฐานของ steroid ยังจำกัด แต่เป็นทางเลือกมาตรฐานที่ควรเสนอเร็วและไม่มีข้อห้าม",
+  "mnemonic": "<b>'Sudden, Silent ear: Sound goes to the good Side → Steroid Soon'</b>",
+  "guide": "Chandrasekhar SS, et al. Clinical Practice Guideline: Sudden Hearing Loss (Update) (Otolaryngol Head Neck Surg 2019;161(1 Suppl):S1–45)",
+  "variants": [
+   "หูดับขวา + เวียนหมุน หน้าชาขวา เดินเซ → AICA infarct: MRI/CTA stroke pathway",
+   "หลัง prednisolone 2 สัปดาห์ การได้ยินยังเท่าเดิม → intratympanic dexamethasone",
+   "MRI ก้อน 1.5 cm ที่ cerebellopontine angle → vestibular schwannoma"
+  ],
+  "src": "Unit 2.2 Emergency · Idiopathic sudden sensorineural hearing loss → early high-dose corticosteroid · Treatment · ปี 4–5 (ENT) + กายวิภาค ปี 1",
+  "tags": [
+   "2.2 Emergency",
+   "2.3.8 Ear & mastoid",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ }
+]

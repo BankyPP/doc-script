@@ -1,0 +1,462 @@
+[
+ {
+  "n": 461,
+  "stem": "A 64-year-old woman with a mechanical mitral valve is brought to the emergency department because of 2 days of worsening breathlessness. She stopped taking warfarin 3 weeks ago after a nosebleed. She has had no fever. Pulse is 124/min, respiratory rate 34/min, blood pressure 84/52 mmHg, and oxygen saturation 86% on room air, rising to 93% with high-flow oxygen. The closing click of the valve is muffled, and crackles are heard throughout both lungs. INR is 1.1. Blood cultures are drawn. Transesophageal echocardiography shows one immobile valve leaflet, a mean gradient of 19 mmHg, and a 12-mm mobile mass on the atrial side of the prosthesis. Which of the following is the most likely diagnosis?",
+  "opts": [
+   "Prosthetic valve endocarditis",
+   "Obstructive prosthetic valve thrombosis",
+   "Paravalvular leak from dehiscence",
+   "Pannus overgrowth",
+   "Left atrial myxoma"
+  ],
+  "ans": 1,
+  "interp": "ลิ้นโลหะ mitral + <b>หยุด warfarin 3 สัปดาห์ INR 1.1</b> + หอบ ช็อก <b>เสียงคลิกเบาลง</b> + TEE: leaflet ไม่ขยับ gradient 19 (ปกติ ~≤ 5) ก้อนนิ่มเคลื่อนไหว ไม่มีไข้ → <b>obstructive prosthetic valve thrombosis</b> → UFH + <b>ผ่าตัดฉุกเฉิน หรือ thrombolysis ขนาดต่ำให้ช้า</b>",
+  "why": "ลิ้นโลหะกระตุ้น contact pathway; ตำแหน่ง <b>mitral</b> ไหลช้า ความดันต่ำ → เสี่ยงกว่า aortic (สรีรวิทยา/โลหิต ปี 2) → leaflet ติด = mitral stenosis เฉียบพลัน → ปอดบวมน้ำ ช็อก + <b>stroke/embolism</b> · ตรวจ: TTE ดู gradient, <b>TEE</b> ดูลิ่ม, <b>fluoroscopy/CT</b> ดู leaflet ขยับ · แยกจาก <b>pannus</b>: ค่อยเป็น หลายปี INR ดี ก้อนเล็กแข็งสว่าง · รักษา: ซ้ายอุดตัน + อาการ → <b>ผ่าตัดด่วน</b> (NYHA IV, ช็อก, ก้อน > 0.8–1 cm², มีข้อห้าม lysis) หรือ <b>tPA 25 mg ช้า 6–25 ชม.</b> เมื่อผ่าเสี่ยงสูง/ไม่มีศัลยแพทย์ · ลิ้นขวา → lysis ก่อน · ไม่อุด + ก้อนเล็ก → UFH/ปรับ INR · หลังหาย: INR เป้า mitral โลหะ <b>3.0 (2.5–3.5)</b>; <b>ห้าม DOAC ในลิ้นโลหะ</b> (RE-ALIGN, PROACT Xa) · (ACC/AHA VHD 2020: <b>ลิ่มเลือดที่ลิ้นโลหะด้านซ้ายซึ่งมีอาการอุดตัน ให้รักษาเร่งด่วนด้วย thrombolysis ขนาดต่ำให้ช้า หรือผ่าตัด</b>)",
+  "wrong": {
+   "A": "ไม่มีไข้ และเหตุหยุดยาชัด (ยังเก็บ culture ไว้) · จะถูกถ้าผู้ป่วยอีกรายลิ้นเทียม ไข้ 3 สัปดาห์ INR 3.1 culture <i>S. epidermidis</i> 3 ขวด TEE พบ vegetation — prosthetic valve endocarditis",
+   "C": "leak มี regurgitation เสียงฟู่ใหม่ ซีดจากเม็ดเลือดแดงแตก · จะถูกถ้าผู้ป่วยอีกราย LDH สูง schistocyte TEE เห็นกระแสเลือดรั่วรอบขอบลิ้น ลิ้นโยก — paravalvular leak from dehiscence",
+   "D": "เป็นช้า ก้อนติดแน่น · จะถูกถ้าผู้ป่วยอีกรายใส่ลิ้น 14 ปี INR 2.8–3.4 ตลอด เหนื่อยเพิ่มใน 1 ปี CT เห็นเนื้อเยื่อวงแหวนแข็งใต้ลิ้น — pannus overgrowth",
+   "E": "myxoma ติดผนัง septum ไม่ทำ leaflet เทียมติด · จะถูกถ้าผู้ป่วยอีกรายไม่เคยผ่าตัด ไข้ต่ำ น้ำหนักลด tumor plop ก้อนมีก้านที่ fossa ovalis — left atrial myxoma"
+  },
+  "trap": "หอบ ปอดบวมน้ำ ให้ furosemide แล้วรอ — <b>ลิ้นโลหะ + INR ต่ำ + คลิกหาย = ลิ่มอุดลิ้น TEE เดี๋ยวนี้</b>",
+  "summary": [
+   "คลิกหาย/เบา = สัญญาณสำคัญ",
+   "mitral > aortic",
+   "TEE + fluoroscopy",
+   "ผ่าตัด vs low-dose slow tPA โดยทีมหัวใจ",
+   "INR เป้า mitral โลหะ 3.0",
+   "ไม่ DOAC ลิ้นโลหะ",
+   "เก็บ blood culture ทุกราย"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ B ความมั่นใจสูง — เวลาหยุดยาและ TEE ตรง · ช็อกอยู่จึงต้องตัดสินผ่าตัด/lysis ในชั่วโมงนี้",
+  "mnemonic": "<b>'No Click, No Coumadin → Clot'</b>",
+  "guide": "Otto CM, et al. 2020 ACC/AHA Guideline for the Management of Patients With Valvular Heart Disease (Circulation 2021;143:e72–e227)",
+  "variants": [
+   "ลิ้น mitral โลหะ ไม่มีอาการ ลิ่ม 4 mm INR 1.6 leaflet ขยับดี → UFH + ปรับ warfarin ติดตาม TEE",
+   "ลิ้น tricuspid เทียมอุดจากลิ่ม ความดันปกติ → thrombolysis ก่อน",
+   "ลิ้นโลหะ INR 8 ไม่มีเลือดออก → งด warfarin 1–2 วัน ไม่ให้ vitamin K ขนาดสูง"
+  ],
+  "src": "Unit 2.2 Emergency · Mechanical mitral valve thrombosis after stopping warfarin · Diagnosis · ปี 4–5 (Med Cardio / Sx CVT) + โลหิตวิทยา ปี 2",
+  "tags": [
+   "2.2 Emergency",
+   "2.3.9 Circulatory",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 462,
+  "stem": "A 21-year-old woman with asthma is being treated in the emergency department for a severe attack. Despite 2 hours of continuous albuterol with ipratropium, intravenous methylprednisolone, and magnesium sulfate, she is becoming drowsy and can no longer speak. Temperature is 37.0°C, pulse 138/min, respiratory rate 12/min, blood pressure 108/68 mmHg, and oxygen saturation 86% on high-flow oxygen. Almost no breath sounds are heard on either side. Chest radiograph taken 10 minutes ago showed hyperinflation without pneumothorax. Arterial blood gas shows pH 7.14 and PaCO2 78 mmHg. The decision is made to intubate her. Potassium is 3.4 mEq/L. Rocuronium has been prepared. Which of the following is the most appropriate induction agent?",
+  "opts": [
+   "Thiopental",
+   "Morphine",
+   "Midazolam alone",
+   "Haloperidol",
+   "Ketamine"
+  ],
+  "ans": 4,
+  "interp": "หอบหืดรุนแรงใกล้หยุดหายใจ: ซึม RR ช้าลง <b>silent chest PaCO₂ 78</b> → ต้องใส่ท่อ · ยานำสลบที่เหมาะคือ <b>ketamine 1–2 mg/kg IV</b> เพราะ<b>ขยายหลอดลมและพยุงความดัน</b>",
+  "why": "ketamine ยับยั้ง <b>NMDA</b> + เพิ่ม catecholamine → β₂ ขยายหลอดลม, คงความดันและแรงหายใจ (เภสัช ปี 3) ออกฤทธิ์ ~45–60 วินาที; เสมหะเพิ่มได้ · propofol ก็ขยายหลอดลมแต่ความดันตก (ใช้เมื่อความดันดี) · <b>ก่อนใส่ท่อ:</b> preoxygenate, สารน้ำ 10–20 mL/kg (auto-PEEP + positive pressure → ความดันตก), ท่อใหญ่ ≥ 8, ผู้ชำนาญที่สุด · <b>ตั้งเครื่อง = ให้เวลาหายใจออก:</b> RR 6–10, TV 6–8 mL/kg, <b>I:E 1:4–1:5</b>, PEEP 0–5, plateau &lt; 30; ยอม <b>permissive hypercapnia</b> (pH > 7.15–7.2) · หลังใส่ท่อความดันตก → <b>ปลดสายให้ลมออก</b> (air trapping) → ไม่ดี: tension pneumothorax · สัญญาณใกล้หยุด: PaCO₂ <b>ปกติหรือสูง</b>, ซึม, หายใจท้องสลับอก, bradycardia, silent chest · รักษาหอบต่อ: albuterol ผ่านเครื่อง, steroid, sedation ลึก; ดื้อมาก → ยาดมสลบ/ECMO · (GINA 2025: <b>ซึม สับสน หรือ silent chest เป็นสัญญาณคุกคามชีวิต ให้ปรึกษา ICU และเตรียมใส่ท่อ</b>)",
+  "wrong": {
+   "A": "หลั่ง histamine หลอดลมหด ความดันตก · จะถูกถ้าผู้ป่วยอีกราย refractory status epilepticus ไม่มีหอบหืด ความดันสูง ไม่มียาอื่น — thiopental",
+   "B": "หลั่ง histamine กดหายใจ ไม่ใช่ยานำสลบ · จะถูกถ้าผู้ป่วยอีกรายมะเร็งระยะท้าย หายใจเหนื่อย เลือกดูแลแบบประคับประคอง — morphine",
+   "C": "ออกฤทธิ์ช้า ไม่แน่นอน ความดันตก ไม่ขยายหลอดลม · จะถูกถ้าผู้ป่วยอีกรายชักต่อเนื่อง 8 นาที ไม่มีเส้น — midazolam IM",
+   "D": "ไม่ใช่ยานำสลบ · จะถูกถ้าผู้ป่วยอีกรายโรคจิตเฉียบพลันก้าวร้าว QTc ปกติ — haloperidol"
+  },
+  "trap": "PaCO₂ กลับมา 'ปกติ' หรือหายใจช้าลงแล้วคิดว่าดีขึ้น — <b>หอบหืดหนัก + CO₂ ปกติ/สูง = กำลังหมดแรง</b>",
+  "summary": [
+   "ketamine = หลอดลม + ความดัน",
+   "rocuronium 1.2 หรือ succinylcholine",
+   "RR ช้า I:E ยาว ยอม CO₂ สูง",
+   "ความดันตก → ปลดสาย",
+   "silent chest = ใกล้ตาย",
+   "ท่อเบอร์ใหญ่",
+   "รักษาหอบต่อหลังใส่ท่อ"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ E ความมั่นใจสูง — เป็นยาที่แก้ทั้งสองปัญหาพร้อมกัน",
+  "mnemonic": "<b>'Ketamine Keeps airways Kept open' · vent: Slow & Long exhale</b>",
+  "guide": "Global Initiative for Asthma. Global Strategy for Asthma Management and Prevention (GINA 2025 update); Brenner B, Corbridge T, Kazzi A. Intubation and Mechanical Ventilation of the Asthmatic Patient in Respiratory Failure (Proc Am Thorac Soc 2009;6:371–9)",
+  "variants": [
+   "ใส่ท่อแล้ว 5 นาที ความดัน 62/40 ปลดสายแล้วขึ้นเป็น 104/60 → dynamic hyperinflation: ลด RR เพิ่มเวลาหายใจออก",
+   "ปลดสายไม่ดีขึ้น อกขวาไม่มีเสียง → tension pneumothorax",
+   "หอบรุนแรง PaCO₂ 42 พูดได้เป็นคำ → ยังไม่ใส่ท่อ แต่เข้า ICU ให้ magnesium"
+  ],
+  "src": "Unit 2.2 Emergency · Near-fatal asthma requiring intubation → ketamine induction · Treatment · ปี 4–5 (Med Chest / Anesth) + เภสัชวิทยา ปี 3",
+  "tags": [
+   "2.2 Emergency",
+   "2.3.10 Respiratory",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 463,
+  "stem": "A 2-day-old boy, born at term to a mother with type 1 diabetes, is brought to the emergency department after two brief generalized seizures this morning. He went home yesterday, is breastfed, and has been afebrile. During the examination he has another seizure. An intravenous line is in place. Temperature is 36.9°C, pulse 152/min, and respiratory rate 46/min. Between seizures he is jittery. Capillary glucose is 72 mg/dL. Serum sodium is 139 mEq/L, total calcium 5.8 mg/dL, ionized calcium 0.68 mmol/L, magnesium 2.0 mg/dL, and albumin 3.4 g/dL. ECG shows a prolonged QT interval, and cranial ultrasound is normal. Which of the following is the most appropriate immediate treatment?",
+  "opts": [
+   "Phenobarbital 20 mg/kg",
+   "10% dextrose 2 mL/kg",
+   "10% calcium gluconate 2 mL/kg",
+   "Magnesium sulfate 50 mg/kg",
+   "Pyridoxine 100 mg"
+  ],
+  "ans": 2,
+  "interp": "ทารก 2 วัน แม่เบาหวาน ชัก สั่น QT ยาว + <b>iCa 0.68 mmol/L (ต่ำมาก)</b> น้ำตาลและ Mg ปกติ → <b>hypocalcemic seizure</b> → <b>10% calcium gluconate 1–2 mL/kg (100–200 mg/kg) IV ช้า 5–10 นาที พร้อมเฝ้า ECG</b>",
+  "why": "หลังคลอด Ca จากรกหยุดทันที ต่ำสุดที่ 24–48 ชม. + PTH ทารกยังตอบสนองช้า (สรีรวิทยา ปี 2) · <b>early (ใน 48–72 ชม.แรก):</b> แม่เบาหวาน (แม่เสีย Mg → ทารก PTH หลั่งน้อยชั่วคราว), คลอดก่อนกำหนด, ขาดออกซิเจน · <b>late (หลัง 72 ชม. มักปลายสัปดาห์แรก):</b> ฟอสเฟตสูงจากนมวัว, <b>hypoparathyroidism/DiGeorge (22q11)</b>, แม่ขาดวิตามิน D, แม่ hyperparathyroidism (กดต่อมลูก) · Ca ต่ำ → Na channel เปิดง่าย → ชัก jittery laryngospasm QT ยาว · <b>ให้อย่างระวัง:</b> ช้า หยุดถ้าหัวใจช้า, <b>เส้นต้องดี รั่วแล้วเนื้อตาย</b> (ดีกว่า: เส้นกลาง), <b>ไม่ผสม bicarbonate/ceftriaxone</b> · ต่อด้วย maintenance Ca 50–75 mg elemental/kg/วัน · <b>Mg ต่ำ (&lt; 1.5) → แก้ Mg ก่อน/พร้อม</b> มิฉะนั้น Ca ไม่ขึ้น · หาเหตุ: phosphate, PTH, 25-OH D, Ca แม่, CXR ดู thymus, echo · ลำดับชักทารกแรกเกิด: <b>น้ำตาล → Ca/Mg/Na → phenobarbital → pyridoxine</b> + LP/EEG · (Nelson/Cloherty: <b>ชักจาก hypocalcemia ในทารกให้ calcium gluconate IV ช้าโดยเฝ้าหัวใจ</b>)",
+  "wrong": {
+   "A": "ไม่แก้เหตุ ชักไม่หยุดถ้า Ca ยังต่ำ · จะถูกถ้าทารกอีกรายขาดออกซิเจนระหว่างคลอด ชักที่ 12 ชม. น้ำตาล Ca Mg ปกติ — phenobarbital 20 mg/kg",
+   "B": "น้ำตาล 72 ปกติ · จะถูกถ้าทารกอีกราย 3 ชม.หลังคลอด ตัวโต สั่น น้ำตาล 22 mg/dL — 10% dextrose 2 mL/kg",
+   "D": "Mg ปกติ และ Mg เกินจะยิ่งกด · จะถูกถ้าทารกอีกรายได้ Ca แล้ว iCa ไม่ขึ้น Mg 0.9 mg/dL — magnesium sulfate 50 mg/kg",
+   "E": "มีเหตุชัดแล้ว · จะถูกถ้าทารกอีกรายชักตั้งแต่ชั่วโมงแรก ดื้อ phenobarbital และ levetiracetam ตรวจเมตาบอลิกปกติ — pyridoxine 100 mg"
+  },
+  "trap": "ทารกชักให้ phenobarbital ทันที — <b>เจาะน้ำตาล + iCa + Mg ก่อนเสมอ แก้เหตุก่อน; ยังชักต่อจึงให้ phenobarbital ควบคู่</b>",
+  "summary": [
+   "iCa ทารก &lt; 1.0–1.1 mmol/L = ต่ำ",
+   "calcium gluconate 10% 1–2 mL/kg ช้า",
+   "เฝ้า ECG/ระวังรั่ว",
+   "แก้ Mg ก่อนถ้าต่ำ",
+   "late: นึก DiGeorge, วิตามิน D, แม่ PTH สูง",
+   "echo + thymus",
+   "ไม่ผสม ceftriaxone"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ C ความมั่นใจสูง — iCa และ QT ยืนยัน และเหตุอื่นที่ต้องแก้ด่วนถูกตัดแล้ว",
+  "mnemonic": "<b>'Baby shakes: Sugar, Calcium, Mag — before Pheno'</b>",
+  "guide": "Nelson Textbook of Pediatrics, 22nd ed., บท Hypocalcemia และ Neonatal Seizures; Cloherty and Stark's Manual of Neonatal Care, 9th ed.",
+  "variants": [
+   "ทารก 8 วัน ชัก Ca 6.0 phosphate 9.5 หน้าแปลก เสียงฟู่หัวใจ ไม่มีเงา thymus → DiGeorge: Ca + calcitriol ตรวจ 22q11",
+   "iCa 0.95 ไม่มีอาการ อายุ 2 วัน แม่เบาหวาน → ให้นมตามปกติ เจาะ iCa ซ้ำ ยังไม่ต้องให้ Ca",
+   "หลังให้ Ca ผิวหลังมือแดงแข็งซีด → extravasation: หยุด ฉีด hyaluronidase"
+  ],
+  "src": "Unit 2.2 Emergency · Neonatal hypocalcemic seizure → slow IV calcium gluconate · Treatment · ปี 4–5 (Ped Neonate) + สรีรวิทยา ปี 2",
+  "tags": [
+   "2.2 Emergency",
+   "2.3.4 Endocrine, nutrition & metabolic",
+   "2.3.16 Perinatal period",
+   "2.3.6 Nervous system",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 464,
+  "stem": "A 58-year-old woman is admitted through the emergency department because of fever and left lower abdominal pain for 4 days. Temperature is 38.7°C, pulse 104/min, and blood pressure 124/74 mmHg. There is localized tenderness with guarding in the left lower quadrant; the rest of the abdomen is soft. White blood cell count is 17,900/mm³, and creatinine is 0.8 mg/dL. CT shows inflamed sigmoid diverticula and a rim-enhancing 6-cm pelvic collection close to the abdominal wall, with no free air. Ceftriaxone and metronidazole were started 6 hours ago. She is not immunocompromised, takes no anticoagulant, and has normal coagulation tests. Which of the following is the most appropriate additional treatment?",
+  "opts": [
+   "CT-guided percutaneous drainage",
+   "Emergency Hartmann procedure",
+   "Full colonoscopy tomorrow",
+   "Change to oral antibiotics and discharge",
+   "Barium enema"
+  ],
+  "ans": 0,
+  "interp": "diverticulitis + <b>ฝีเชิงกราน 6 cm</b> ไม่มีลมอิสระ ไม่มี peritonitis ทั่วท้อง ความดันดี = <b>Hinchey II</b> → <b>ยาปฏิชีวนะ IV + ระบายผ่านผิวหนังนำทางด้วย CT</b>",
+  "why": "<b>Hinchey:</b> I ฝีรอบลำไส้ · II ฝีเชิงกราน/ไกล · III หนองทั่วท้อง · IV อุจจาระทั่วท้อง · <b>ฝี &lt; 3 cm</b> ยาอย่างเดียว; <b>≥ 3–4 cm (โดยเฉพาะ > 4–5)</b> ระบายผ่านผิวหนัง → เลี่ยงผ่าตัดฉุกเฉินและ colostomy · <b>III–IV/ช็อก</b> → ผ่าตัด: resection + primary anastomosis ± ileostomy ในรายคงที่, Hartmann ในรายไม่คงที่ · ผนังลำไส้อ่อนตรงที่ vasa recta เจาะผ่านกล้ามเนื้อ; sigmoid ความดันสูงสุด (กายวิภาค/พยาธิ ปี 2–3) · เมื่อดี (48–72 ชม.): กินได้ เปลี่ยนยากิน ถอดสายเมื่อ &lt; 10–20 mL/วันและ CT ยุบ · <b>colonoscopy 6–8 สัปดาห์หลังหาย</b> ตัดมะเร็ง (complicated ต้องทำถ้าไม่ได้ทำใน 1 ปี) · ฝีใหญ่/เชิงกราน → ปรึกษาผ่าตัดเลือกเวลา (เป็นซ้ำบ่อย) · <b>uncomplicated ไม่ป่วยหนัก ไม่ต้องยาปฏิชีวนะทุกราย</b> (AGA 2021) · ในคนไทย/เอเชีย diverticulum ข้างขวาพบมาก → แยกไส้ติ่ง · (ASCRS 2020: <b>ฝี > 3 cm ให้พิจารณาระบายผ่านผิวหนังโดยภาพนำทาง ร่วมกับยาปฏิชีวนะ</b>)",
+  "wrong": {
+   "B": "คงที่ ไม่มี peritonitis ทั่วท้อง · จะถูกถ้าผู้ป่วยอีกรายท้องแข็งทั่ว ความดัน 78/40 ได้ norepinephrine พบอุจจาระในท้อง — emergency Hartmann procedure",
+   "C": "ขณะอักเสบเสี่ยงทะลุ · จะถูกถ้าผู้ป่วยอีกรายรักษาฝีหายแล้ว 7 สัปดาห์ ไม่เคยส่องกล้อง — full colonoscopy",
+   "D": "ฝีใหญ่ ไข้สูง เพิ่งได้ยา 6 ชม. · จะถูกถ้าผู้ป่วยอีกราย uncomplicated diverticulitis กินได้ ไข้ลงแล้ว ปวดน้อย มีคนดูแล — oral antibiotics and discharge",
+   "E": "แรงดันทำให้ทะลุ barium รั่วในท้องอันตราย · จะถูกถ้าผู้ป่วยอีกรายท้องผูกเรื้อรัง ส่องลำไส้ใหญ่ไม่ถึง cecum ไม่มี CT colonography ไม่มีการอักเสบ — barium enema"
+  },
+  "trap": "เห็นฝีแล้วส่งผ่าตัดด่วน — <b>ฝีที่เข็มเข้าถึงได้ + ไม่ช็อก = เจาะระบายก่อน ผ่าภายหลังแบบนัด</b>",
+  "summary": [
+   "Hinchey I–II: ยา ± drain",
+   "III–IV: ผ่าตัด",
+   "≥ 3–4 cm drain",
+   "colonoscopy 6–8 สัปดาห์",
+   "ไม่ดีใน 48–72 ชม. → CT ซ้ำ/ผ่าตัด",
+   "fistula: ลมในปัสสาวะ (colovesical)",
+   "ยาคลุม gram ลบ + anaerobe"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ A ความมั่นใจสูง — ขนาดและตำแหน่งใกล้ผนังท้องเหมาะกับการเจาะ และไม่มีข้อห้ามเลือดออก",
+  "mnemonic": "<b>Hinchey 'Near, Far, Pus, Poop' → Pill, Pipe, Surgery, Surgery</b>",
+  "guide": "Hall J, et al. ASCRS Clinical Practice Guidelines for the Treatment of Left-Sided Colonic Diverticulitis (Dis Colon Rectum 2020;63:728–47)",
+  "variants": [
+   "ฝี 2 cm รอบ sigmoid → ยา IV อย่างเดียว ติดตาม",
+   "ใส่สาย 3 วัน ไข้ยังสูง ท้องแข็งขึ้น → ผ่าตัด",
+   "หลังหาย 2 เดือน ปัสสาวะมีลม ติดเชื้อซ้ำ → colovesical fistula: CT แล้วผ่าตัด"
+  ],
+  "src": "Unit 2.2 Emergency · Hinchey II diverticulitis with a 6-cm abscess → percutaneous drainage · Treatment · ปี 4–5 (Sx Colorectal) + พยาธิวิทยา ปี 3",
+  "tags": [
+   "2.2 Emergency",
+   "2.3.11 Digestive",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 465,
+  "stem": "A 19-year-old man is brought to the emergency department from a forest area on the Thai–Myanmar border because of 5 days of fever and 6 hours of unresponsiveness. Temperature is 39.8°C, pulse 128/min, respiratory rate 28/min, and blood pressure 104/60 mmHg. He does not open his eyes, withdraws from pain, and moans. There is no neck stiffness or rash. Glasgow Coma Scale score is 7. Blood smear shows <i>Plasmodium falciparum</i> rings in 9% of red cells. Intravenous artesunate has just been given, and blood cultures have been drawn. Hemoglobin is 9.1 g/dL, creatinine is 1.4 mg/dL, and lactate is 4.2 mmol/L. Oxygen saturation is 97% on room air. Which of the following tests is most important to obtain immediately?",
+  "opts": [
+   "Electroencephalography",
+   "Glucose-6-phosphate dehydrogenase screening",
+   "Stool ova and parasites",
+   "Capillary blood glucose",
+   "Repeat thick smear"
+  ],
+  "ans": 3,
+  "interp": "<b>severe falciparum malaria + โคม (cerebral malaria)</b> parasitemia 9% lactate สูง → ต้องตรวจ <b>capillary glucose ทันที</b> เพราะ <b>hypoglycemia พบบ่อย ทำให้ซึม/ชักเหมือน cerebral malaria และแก้ได้ในนาที</b>",
+  "why": "เหตุของน้ำตาลต่ำ: เชื้อใช้กลูโคสแบบ anaerobic มาก, ตับสร้างกลูโคสลด, glycogen หมด, <b>quinine กระตุ้น β-cell หลั่ง insulin</b> (ชีวเคมี/เภสัช ปี 2–3); เสี่ยงสูงในเด็ก หญิงตั้งครรภ์ · อาการอัตโนมัติ (เหงื่อ ใจสั่น) แยกไม่ออกจากไข้ → <b>ต้องเจาะซ้ำทุก 4 ชม. ขณะไม่รู้ตัว</b> · ต่ำ (&lt; 40 mg/dL WHO; แก้เมื่อ &lt; 54–60) → D50W 25–50 mL (เด็ก D10W 5 mL/kg) แล้ว D10 หยดต่อ · <b>severe malaria (WHO):</b> GCS &lt; 11, ชัก > 2, acidosis, glucose &lt; 40, Hb &lt; 7 (เด็ก &lt; 12 ปี: &lt; 5), Cr > 3, bilirubin > 3 + parasite > 100k, ปอดบวมน้ำ, เลือดออก, ช็อก, <b>parasitemia > 10%</b> · รักษา: <b>artesunate 2.4 mg/kg (เด็ก &lt; 20 kg 3 mg/kg) IV ที่ 0, 12, 24 ชม. แล้ววันละครั้ง</b> (≥ 24 ชม.) → กิน ACT ครบคอร์ส; ไม่ให้ steroid, mannitol · สารน้ำระวังปอดบวมน้ำ · ATB ครอบคลุมถ้าสงสัย sepsis · ติดตาม <b>delayed hemolysis</b> หลัง artesunate 1–4 สัปดาห์ · โคมต้องคิด meningitis → LP เมื่อปลอดภัย · (WHO malaria guidelines 2025: <b>severe malaria ให้ artesunate IV/IM ทันที และเฝ้าน้ำตาลอย่างใกล้ชิด</b>)",
+  "wrong": {
+   "A": "มีประโยชน์ภายหลังเมื่อสงสัย nonconvulsive seizure แต่ไม่เร่งเท่าน้ำตาล · จะถูกถ้าผู้ป่วยอีกรายชักหยุดแล้ว 1 ชม.ยังไม่ตื่น ตากระตุก น้ำตาลปกติ — electroencephalography",
+   "B": "ใช้ก่อน primaquine/tafenoquine ไม่เร่งใน artesunate · จะถูกถ้าผู้ป่วยอีกราย <i>P. vivax</i> ไม่รุนแรง จะให้ primaquine ป้องกันกลับ — G6PD screening",
+   "C": "ไม่เกี่ยวกับโคม · จะถูกถ้าผู้ป่วยอีกรายท้องเสียเรื้อรัง 3 สัปดาห์ หลังเดินป่า ผายลมเหม็น — stool ova and parasites",
+   "E": "เพิ่งให้ยา ยังไม่เปลี่ยนการรักษา · จะถูกถ้าผู้ป่วยอีกรายกลับจากป่าชายแดน ไข้หนาวสั่น รู้ตัวดี น้ำตาลปกติ smear แรก 12 ชม.ก่อนไม่พบเชื้อ — repeat thick smear"
+  },
+  "trap": "พบ falciparum แล้วอธิบายโคมทั้งหมดด้วย cerebral malaria — <b>โคม + มาลาเรีย = เจาะปลายนิ้วก่อน เป็นเหตุที่พบบ่อยและแก้ได้ทันที</b>",
+  "summary": [
+   "glucose ทุกราย ทุก 4 ชม.",
+   "artesunate 2.4 mg/kg 0–12–24",
+   "ไม่ steroid ไม่ mannitol",
+   "D10 ต่อหลัง bolus",
+   "quinine → น้ำตาลต่ำ + QT",
+   "เฝ้า hemolysis 1–4 สัปดาห์",
+   "G6PD ก่อน primaquine ใน vivax"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ D ความมั่นใจสูง — ทุกผู้ป่วยไม่รู้ตัวต้องเจาะน้ำตาลทันที และในมาลาเรียรุนแรงโอกาสพบสูง",
+  "mnemonic": "<b>'Malaria Coma? Check Sugar — parasites eat it, quinine drops it'</b>",
+  "guide": "World Health Organization. WHO guidelines for malaria (2025); กองโรคติดต่อนำโดยแมลง กรมควบคุมโรค แนวทางเวชปฏิบัติในการรักษาผู้ป่วยโรคไข้มาลาเรีย ประเทศไทย",
+  "variants": [
+   "หญิงครรภ์ได้ quinine IV แล้วซึมลง น้ำตาล 32 → hyperinsulinemic hypoglycemia: dextrose + เปลี่ยนเป็น artesunate",
+   "หลัง artesunate 12 วัน Hb ลดจาก 9 เหลือ 5.8 LDH สูง → post-artesunate delayed hemolysis",
+   "หญิงครรภ์ 12 สัปดาห์ severe malaria → IV artesunate เช่นกันทุกไตรมาส"
+  ],
+  "src": "Unit 2.2 Emergency · Cerebral malaria → immediate bedside glucose · Lab/Investigation · ปี 4–5 (Med ID) + ปรสิตวิทยา/ชีวเคมี ปี 2–3",
+  "tags": [
+   "2.2 Emergency",
+   "2.3.1 Infectious & parasitic",
+   "2.3.4 Endocrine, nutrition & metabolic",
+   "2.3.6 Nervous system",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 466,
+  "stem": "A 31-year-old woman who takes methadone for opioid use disorder is brought to the emergency department after being found unresponsive. Her mother says that a week's supply of her methadone tablets is missing. On arrival respiratory rate was 5/min, pupils were pinpoint, and oxygen saturation was 78%. After 0.4 mg of intravenous naloxone she woke up, and respiratory rate rose to 14/min. Now, 50 minutes later, she is drowsy again, with respiratory rate 7/min and oxygen saturation 88% on room air. Bedside glucose is 94 mg/dL, ECG shows a QTc of 450 msec, and acetaminophen level is undetectable. A second 0.4-mg dose of naloxone again restores normal breathing. Which of the following is the most appropriate next step?",
+  "opts": [
+   "Discharge with a naloxone nasal kit",
+   "Naloxone infusion with monitoring",
+   "Oral naltrexone",
+   "Flumazenil infusion",
+   "Hemodialysis"
+  ],
+  "ans": 1,
+  "interp": "กิน <b>methadone เกินขนาด (ออกฤทธิ์นาน half-life 15–55 ชม.)</b> ตอบสนองต่อ naloxone แล้ว <b>กลับมากดหายใจใน 50 นาที</b> (naloxone อยู่ 30–90 นาที) → <b>หยด naloxone ต่อเนื่อง + เฝ้าใน ICU/หน่วยติดตาม ≥ 24 ชม.</b>",
+  "why": "naloxone แย่งจับ μ-receptor ระยะสั้น ขณะยา opioid ออกฤทธิ์นานยังค้าง → <b>re-sedation</b> (เภสัชจลนศาสตร์ ปี 3) · <b>ขนาดหยด: 2/3 ของ bolus ที่ได้ผลต่อชั่วโมง</b> (ในโจทย์ได้ 0.4 → ~0.27 mg/ชม.) ± bolus ครึ่งหนึ่งที่ 15 นาที; ปรับตาม <b>RR ≥ 10–12 ไม่ใช่ให้ตื่นเต็มที่</b> (กันถอนยา อาเจียน ปอดบวมน้ำ) · เริ่ม bolus ในผู้ที่ติดยา: 0.04–0.1 mg เพิ่มทีละขั้น · ต้องเฝ้านาน: <b>methadone, OxyContin/MST, fentanyl patch, buprenorphine</b> · methadone <b>ยืด QT</b> → ECG ซ้ำ แก้ K/Mg · heroin หายใจดี เดินได้ 1 ชม.หลัง naloxone → กลับได้ · เด็กกิน methadone เม็ดเดียวถึงตาย รับไว้ ≥ 24 ชม. · ทางเลือก: ใส่ท่อช่วยหายใจถ้าไม่มีที่เฝ้าหยด · ก่อนกลับ: ประเมินฆ่าตัวตาย, naloxone กลับบ้าน, ต่อ methadone อย่างปลอดภัย · (AHA 2025 opioid: <b>หลังตอบสนอง ให้เฝ้าจนความเสี่ยงกลับมาซ้ำต่ำ; กลับมากดหายใจให้ bolus ซ้ำหรือหยดต่อเนื่อง</b>)",
+  "wrong": {
+   "A": "จะหยุดหายใจที่บ้าน · จะถูกถ้าผู้ป่วยอีกรายสูด heroin ได้ naloxone แล้ว 2 ชม. ตื่นดี RR 16 เดินได้ SpO₂ 98% ไม่มีความคิดฆ่าตัวตาย — discharge with a naloxone nasal kit",
+   "C": "กระตุ้นถอนยารุนแรงนานหลายวัน และไม่ใช่ยาฉุกเฉิน · จะถูกถ้าผู้ป่วยอีกรายหยุด opioid มา 2 สัปดาห์ ไม่มีอาการถอน ต้องการป้องกันกลับไปใช้ — naltrexone",
+   "D": "แก้ benzodiazepine · จะถูกถ้าผู้ป่วยอีกรายได้ midazolam เกินระหว่างส่องกล้อง กลับหลับซ้ำหลังให้ flumazenil ไม่กินยานี้ประจำ — flumazenil (bolus ซ้ำ/หยด)",
+   "E": "methadone ปริมาตรกระจายมาก ฟอกไม่ออก · จะถูกถ้าผู้ป่วยอีกรายกิน lithium เกิน ระดับ 5.2 ซึม ชัก — hemodialysis"
+  },
+  "trap": "ตื่นแล้วปล่อยกลับ/เฝ้า 1 ชม. — <b>ยายาว + naloxone สั้น = หลับซ้ำ ต้องหยดและเฝ้า ≥ 24 ชม.</b>",
+  "summary": [
+   "naloxone 30–90 นาที · methadone 1–2 วัน",
+   "หยด = 2/3 ของ bolus ที่ได้ผล/ชม.",
+   "เป้า RR ไม่ใช่ตื่นเต็มตา",
+   "ECG: QTc",
+   "รับไว้: long-acting, เด็ก, ต้อง bolus ซ้ำ",
+   "ประเมินเจตนา + paracetamol",
+   "take-home naloxone"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ B ความมั่นใจสูง — ต้อง bolus ซ้ำ = ข้อบ่งชี้หยดชัด",
+  "mnemonic": "<b>'Methadone outlasts Naloxone → Drip 2/3, Day in ICU'</b>",
+  "guide": "2025 AHA Guidelines for CPR and ECC — Special Circumstances: Opioid Overdose; Boyer EW. Management of opioid analgesic overdose (N Engl J Med 2012;367:146–55)",
+  "variants": [
+   "หยดอยู่ ตื่นมาก อาเจียน ขนลุก RR 22 → หยุดหยดชั่วคราวจนอาการถอนทุเลา แล้วเริ่มใหม่ราวครึ่งอัตรา",
+   "QTc 560 ในผู้กิน methadone → แก้ K/Mg หลีกเลี่ยง ondansetron เฝ้า torsades",
+   "เด็ก 2 ขวบกิน methadone ของยาย 1 เม็ด ดูปกติที่ 1 ชม. → รับไว้ ≥ 24 ชม."
+  ],
+  "src": "Unit 2.2 Emergency · Methadone overdose with recurrent respiratory depression → naloxone infusion · Treatment · ปี 4–5 (EM / Tox) + เภสัชวิทยา ปี 3",
+  "tags": [
+   "2.2 Emergency",
+   "2.3.18 Injury & poisoning",
+   "2.3.5 Mental & behavioral",
+   "2.3.10 Respiratory",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 467,
+  "stem": "A 29-year-old woman has severe perineal pain and pressure 5 hours after a forceps-assisted vaginal birth. She also feels an urge to push and cannot pass urine. Pulse is 126/min, and blood pressure is 88/54 mmHg. The uterine fundus is firm, 2 cm below the umbilicus, and lochia is scant. There is a tense, purple, 9-cm swelling of the right labium majus that was 4 cm an hour ago; it is very tender, and it bulges into the lower vagina. The episiotomy is intact. Hemoglobin has fallen from 11.4 to 7.6 g/dL. Platelet count and coagulation tests are normal. Intravenous fluids and blood are being given. Which of the following is the most appropriate additional treatment?",
+  "opts": [
+   "Ice packs and oral analgesia",
+   "Oxytocin infusion",
+   "Manual removal of the placenta",
+   "Uterine artery ligation",
+   "Surgical clot evacuation"
+  ],
+  "ans": 4,
+  "interp": "หลังคลอดด้วยคีม ปวดฝีเย็บมาก + ก้อน vulva ตึงม่วง <b>โตจาก 4 เป็น 9 cm ใน 1 ชม.</b> + ช็อก Hb ตก แต่<b>มดลูกแข็ง lochia น้อย</b> → <b>vulvovaginal hematoma กำลังขยาย</b> → <b>เข้าห้องผ่าตัด เปิด ระบายลิ่ม ผูก/เย็บจุดเลือดออก แพ็ก + ให้เลือด</b>",
+  "why": "แขนงของ <b>pudendal artery</b> (inferior rectal, perineal, posterior labial) ฉีก เลือดขังใต้ผิวเหนือ urogenital diaphragm (กายวิภาค ปี 1) → เลือดที่เห็นไม่ตรงกับที่เสีย → <b>ช็อกไม่สมกับ lochia</b> · แหล่งสูงกว่า: <b>paravaginal</b> (vaginal artery) ปวดถ่วงทวาร ไม่เห็นก้อน ต้องตรวจภายใน; <b>retroperitoneal</b> (uterine artery) ช็อกหนัก ปวดหลัง → CT/IR · <b>เลือกวิธี:</b> เล็ก (&lt; ~3–5 cm) ไม่โต คงที่ → น้ำแข็ง แก้ปวด เฝ้า; <b>โตเร็ว/ใหญ่/ช็อก/ปวดมาก</b> → ระบาย; คุมไม่ได้ → embolization · ใส่ <b>สายสวนปัสสาวะ</b> (กดท่อปัสสาวะ), ATB, vaginal packing 12–24 ชม. · 4T ของ PPH: Tone (มดลูกนิ่ม), <b>Trauma (มดลูกแข็ง)</b>, Tissue, Thrombin · ให้ TXA ได้ใน 3 ชม.หลังคลอด · เสี่ยง: คลอดด้วยหัตถการ, ทารกตัวโต, preeclampsia, เส้นเลือดขอด · (ACOG PB 183: <b>hematoma ที่ขยายเร็วหรือสัญญาณชีพไม่คงที่ ให้ระบายและผูกหลอดเลือดหรือ embolization</b>)",
+  "wrong": {
+   "A": "โตเร็วและช็อก · จะถูกถ้าผู้ป่วยอีกรายก้อน 2 cm คงที่ 4 ชม. ปวดพอทน สัญญาณชีพปกติ — ice packs and oral analgesia",
+   "B": "มดลูกแข็งอยู่แล้ว · จะถูกถ้าผู้ป่วยอีกรายมดลูกนิ่มเหนือสะดือ เลือดสดไหลมาก — oxytocin infusion",
+   "C": "ไม่มีหลักฐานรกค้าง · จะถูกถ้าผู้ป่วยอีกรายคลอด 35 นาที รกไม่ลอก เลือดออกมาก — manual removal of the placenta",
+   "D": "แหล่งเลือดต่ำกว่ามดลูก · จะถูกถ้าผู้ป่วยอีกรายผ่าคลอด มดลูกไม่หดตัวแม้ให้ยาครบ ยังเปิดท้องอยู่ — uterine artery ligation"
+  },
+  "trap": "lochia น้อยจึงบอกว่าไม่ตกเลือด — <b>ช็อก + มดลูกแข็ง + ปวดฝีเย็บ/ถ่วงทวาร = hematoma ที่ซ่อน</b>",
+  "summary": [
+   "มดลูกแข็ง = คิด Trauma",
+   "ตรวจ vulva + ภายใน + ทวาร",
+   "เล็ก คงที่ → ประคับประคอง",
+   "โต/ช็อก → ระบาย ผูก แพ็ก",
+   "Foley ทุกราย",
+   "ไม่เห็นก้อนแต่ช็อก → retroperitoneal",
+   "IR เป็นทางเลือก"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ E ความมั่นใจสูง — ขยายเร็วและความดันตก ต้องคุมเลือด ไม่ใช่เฝ้าดู",
+  "mnemonic": "<b>'Firm fundus, Fierce pain, Falling BP → Find the hematoma'</b>",
+  "guide": "ACOG Practice Bulletin No. 183: Postpartum Hemorrhage (Obstet Gynecol 2017;130:e168–86); Williams Obstetrics, 27th ed., บท Obstetrical Hemorrhage",
+  "variants": [
+   "หลังคลอดช็อก ปวดหลัง มดลูกถูกดันไปข้าง ไม่เห็นก้อน → broad ligament/retroperitoneal hematoma: CT/IR/ผ่าตัด",
+   "ระบายแล้วเลือดยังซึม PT ปกติ → pudendal/internal iliac embolization",
+   "เลือดไหลสดตลอด มดลูกแข็ง ไม่มีก้อน → cervical/vaginal laceration: เย็บภายใต้แสงดี"
+  ],
+  "src": "Unit 2.2 Emergency · Expanding postpartum vulvar hematoma with shock → surgical evacuation and hemostasis · Treatment · ปี 4–5 (OB-GYN) + กายวิภาค ปี 1",
+  "tags": [
+   "2.2 Emergency",
+   "2.3.15 Pregnancy, childbirth & puerperium",
+   "2.3.9 Circulatory",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 468,
+  "stem": "A 15-year-old boy is evaluated at a school sports ground after his head hit an opponent's shoulder during a football match. He did not lose consciousness, but he looked dazed, asked the same question several times, and now has a headache and unsteadiness. He says that he feels well enough to play and that his team needs him for the last 20 minutes. Pulse is 88/min, and blood pressure is 116/70 mmHg. Glasgow Coma Scale score is 15. Pupils are equal, there is no neck tenderness or scalp swelling, and strength and sensation are normal. He has not vomited. Which of the following is the most appropriate management now?",
+  "opts": [
+   "Removal from play for the day with observation",
+   "Return to play after 10 minutes of rest",
+   "Return to play if a balance test is passed",
+   "Strict bed rest in a dark room for 2 weeks",
+   "Noncontrast CT of the head for clearance to play"
+  ],
+  "ans": 0,
+  "interp": "กระแทกศีรษะ มึน ถามซ้ำ ปวดหัว เดินเซ GCS 15 ไม่มี red flag = <b>sport-related concussion</b> → <b>ออกจากการแข่งทันที ห้ามกลับลงเล่นวันเดียวกัน</b> มีคนเฝ้า และกลับไปเล่นแบบเป็นขั้น",
+  "why": "แรงเฉือน → ion flux (K⁺ ออก Ca²⁺ เข้า) + glutamate → สมองต้องการพลังงานสูงแต่เลือดไปน้อย = <b>energy crisis</b> (พยาธิสรีรวิทยา ปี 3) → ช่วงนี้กระแทกซ้ำ: อาการนาน เสี่ยงบาดเจ็บอื่น และ <b>second impact syndrome</b> (สมองบวมเฉียบพลันในวัยรุ่น) · <b>'เล่นได้' ของนักกีฬาเชื่อไม่ได้</b>; การทดสอบข้างสนามปกติไม่ตัดโรค · <b>red flag → ER/CT:</b> ปวดคอ เห็นภาพซ้อน อ่อนแรง/ชา ปวดหัวแรงขึ้น ชัก หมดสติ ซึมลง อาเจียนซ้ำ ก้าวร้าว GCS &lt; 15 · CT ใช้กฎ (PECARN/Canadian) ไม่ใช่ใช้ 'อนุญาต' ให้เล่น · <b>พักสัมพัทธ์ 24–48 ชม.</b> ลดหน้าจอ แล้ว<b>ออกแรงเบาเร็ว</b> (ไม่พักในห้องมืดนาน) · <b>return-to-sport 6 ขั้น</b> ขั้นละ ≥ 24 ชม.; เรียนก่อนเล่น; ปะทะเต็มต้องไม่มีอาการและแพทย์อนุญาต (อย่างเร็ว ~1 สัปดาห์ เฉลี่ย ≤ 4 สัปดาห์) · (Amsterdam 2022 consensus: <b>สงสัย concussion ให้นำออกจากการแข่งทันทีและไม่กลับในวันนั้น</b>)",
+  "wrong": {
+   "B": "หายชั่วคราวไม่ได้แปลว่าสมองหาย · จะถูกถ้านักกีฬาอีกรายเป็นตะคริวน่อง ไม่มีการกระแทกศีรษะ ยืดแล้วหาย — return to play after 10 minutes of rest",
+   "C": "การทดสอบปกติไม่ตัด concussion และวินิจฉัยแล้วจากอาการ · จะถูกถ้านักกีฬาอีกรายข้อเท้าแพลงเล็กน้อย ไม่มีกดเจ็บกระดูก ไม่กระแทกศีรษะ ทดสอบทรงตัวขาเดียวและวิ่งซิกแซ็กได้ — return to play if a balance test is passed",
+   "D": "พักนานทำให้อาการยืดเยื้อ ซึมเศร้า · ไม่มีสถานการณ์ใดที่ concussion ควรนอนห้องมืด 2 สัปดาห์ เพราะการศึกษาแบบสุ่มพบว่าการพักเข้มงวดทำให้อาการนานขึ้น",
+   "E": "ไม่มี red flag และ CT ปกติใน concussion ไม่ได้แปลว่าเล่นได้ · จะถูกถ้านักกีฬาอีกราย GCS 14 อาเจียน 3 ครั้ง ปวดหัวแรงขึ้น — noncontrast CT of the head (เพื่อหาเลือดออก)"
+  },
+  "trap": "CT ปกติ/ทดสอบผ่าน จึงให้ลงเล่นต่อ — <b>สงสัย = ออก: 'When in doubt, sit them out'</b>",
+  "summary": [
+   "concussion ไม่ต้องหมดสติ",
+   "ออกวันนั้นเสมอ",
+   "SCAT6/Child SCAT6 ช่วยประเมิน",
+   "พักสัมพัทธ์ 24–48 ชม. แล้วขยับเบา",
+   "6 ขั้น ขั้นละ ≥ 24 ชม.",
+   "red flag → CT",
+   "หลัง 4 สัปดาห์ยังมีอาการ → ทีมสหสาขา"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ A ความมั่นใจสูง — เป็นคำแนะนำเดียวกันทุกสมาคมกีฬา ไม่ขึ้นกับความต้องการของทีม",
+  "mnemonic": "<b>'Recognize – Remove – Rest briefly – Return stepwise'</b>",
+  "guide": "Patricios JS, et al. Consensus statement on concussion in sport: the 6th International Conference on Concussion in Sport–Amsterdam, October 2022 (Br J Sports Med 2023;57:695–711)",
+  "variants": [
+   "ระหว่างเฝ้า ซึมลง อาเจียน 2 ครั้ง pupil ซ้ายโต → epidural hematoma: CT + ศัลยกรรมประสาท",
+   "วันที่ 5 ไม่มีอาการ วิ่งเบาแล้วปวดหัวมาก → ถอยกลับขั้นก่อน 24 ชม.",
+   "กระแทกแล้วปวดกลางคอ ชาสองแขน → ตรึงคอ ไม่เคลื่อนย้ายเอง + CT C-spine"
+  ],
+  "src": "Unit 2.2 Emergency · Sport-related concussion → immediate removal from play · Treatment · ปี 4–5 (EM / Sx Neuro) + พยาธิสรีรวิทยา ปี 3",
+  "tags": [
+   "2.2 Emergency",
+   "2.3.18 Injury & poisoning",
+   "2.3.6 Nervous system",
+   "2.3.19 External causes",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 469,
+  "stem": "A 24-year-old woman is seen in the emergency department after a sudden episode of palpitations, chest tightness, breathlessness, tingling around her mouth, and a feeling that she was about to die. The episode reached its peak within minutes and has almost resolved after 25 minutes. She has had five similar episodes in 2 months, without any warning, and for the past 6 weeks she has avoided buses in case another occurs. She takes no medications, caffeine, alcohol, or drugs. Temperature is 36.8°C, pulse 92/min and regular, respiratory rate 18/min, blood pressure 118/72 mmHg, and oxygen saturation 99% on room air. Examination is normal. ECG, hemoglobin, glucose, thyroid function, and urine pregnancy test are normal. She has no thoughts of self-harm. Which of the following is the most likely diagnosis?",
+  "opts": [
+   "Generalized anxiety disorder",
+   "Paroxysmal supraventricular tachycardia",
+   "Panic disorder",
+   "Pheochromocytoma",
+   "Acute pulmonary embolism"
+  ],
+  "ans": 2,
+  "interp": "<b>panic attack ซ้ำโดยไม่มีสิ่งกระตุ้น (5 ครั้ง)</b> ถึงจุดสูงสุดในนาที + <b>กังวล/หลีกเลี่ยง ≥ 1 เดือน</b> (ไม่ขึ้นรถเมล์ 6 สัปดาห์) + ตรวจและเลือดปกติ ไม่มีสาร → <b>panic disorder</b>",
+  "why": "<b>locus coeruleus (NE) + amygdala</b> ไวเกิน, GABA ลด; หายใจเร็ว → PaCO₂ ต่ำ → iCa ลด → ชารอบปาก มือเกร็ง (สรีรวิทยา ปี 2) · <b>DSM-5-TR:</b> attack ไม่คาดคิดซ้ำ ≥ 4/13 อาการ + ≥ 1 เดือนของกังวลว่าจะเป็นอีก/เปลี่ยนพฤติกรรม · <b>ตัดโรคกายตามความเสี่ยง:</b> ECG, น้ำตาล, TSH, Hb, UPT, สาร; troponin/D-dimer เฉพาะเมื่อสงสัย · <b>red flag ไม่ใช่ panic:</b> เริ่มหลังอายุ 45, หมดสติ, เจ็บขณะออกแรง, SpO₂ ต่ำ, ชีพจร > 150 สม่ำเสมอ · รักษาเฉียบพลัน: อธิบาย หายใจช้า <b>ไม่ใช้ถุงกระดาษ</b> (hypoxia) · ระยะยาว: <b>CBT + SSRI</b> (sertraline เริ่ม 25 mg เพราะไวต่อยา) 4–6 สัปดาห์จึงเห็นผล ต่อ ≥ 12 เดือน; benzodiazepine สั้น ๆ เท่านั้น · คัดกรอง<b>ซึมเศร้า ฆ่าตัวตาย สุรา</b> ทุกราย · agoraphobia วินิจฉัยแยกเมื่อกลัว ≥ 2 สถานการณ์ ≥ 6 เดือน · (NICE CG113: <b>panic disorder ให้ CBT หรือ SSRI และไม่ใช้ benzodiazepine เพราะผลระยะยาวแย่กว่า</b>)",
+  "wrong": {
+   "A": "GAD กังวลหลายเรื่องเกือบทุกวัน ≥ 6 เดือน ไม่เป็นพัก ๆ · จะถูกถ้าผู้ป่วยอีกรายกังวลงาน เงิน ลูก ทุกวันมา 8 เดือน นอนไม่หลับ ตึงคอ ไม่มี attack — generalized anxiety disorder",
+   "B": "PSVT เริ่ม–หยุดทันที ชีพจร 150–250 · จะถูกถ้าผู้ป่วยอีกรายใจสั่นเริ่มและหยุดเหมือนเปิด–ปิดสวิตช์ เบ่งแล้วหาย ECG ขณะเป็น 188/min QRS แคบ — paroxysmal supraventricular tachycardia",
+   "D": "ความดันสูงเป็นพัก ปวดหัว เหงื่อ · จะถูกถ้าผู้ป่วยอีกรายปวดหัว เหงื่อท่วม ใจสั่น ความดัน 214/120 ขณะเป็น plasma metanephrine สูง — pheochromocytoma",
+   "E": "เป็นซ้ำเดิมแล้วหายเอง SpO₂ และชีพจรปกติ · จะถูกถ้าผู้ป่วยอีกรายกินยาคุม หอบทันทีไม่หาย HR 118 SpO₂ 91% ขาบวมข้างเดียว — acute pulmonary embolism"
+  },
+  "trap": "ตรวจปกติแล้วบอก 'ไม่เป็นอะไร' ให้กลับ — <b>panic disorder รักษาหายได้ ต้องบอกชื่อโรค อธิบาย และส่งต่อรักษา</b>",
+  "summary": [
+   "attack ซ้ำไม่คาดคิด + ≥ 1 เดือนกังวล/เลี่ยง",
+   "ECG ทุกรายครั้งแรก",
+   "ไม่ถุงกระดาษ",
+   "CBT ± SSRI เริ่มต่ำ",
+   "เลี่ยง benzo ระยะยาว",
+   "คัดกรองซึมเศร้า/ฆ่าตัวตาย",
+   "PSVT: เริ่ม–หยุดกะทันหัน"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ C ความมั่นใจสูง — เข้าเกณฑ์ครบและตรวจกายตัดเหตุสำคัญแล้ว; ถ้ายังสงสัยจังหวะหัวใจ ติด monitor ขณะมีอาการได้",
+  "mnemonic": "<b>'PANIC: Peaks in minutes, Again & again, No trigger, Imminent doom, Changes behavior ≥ 1 month'</b>",
+  "guide": "NICE CG113: Generalised anxiety disorder and panic disorder in adults: management (ปรับปรุง 2020); DSM-5-TR (2022)",
+  "variants": [
+   "กลัวเฉพาะพูดหน้าชั้น ใจสั่นทุกครั้ง ไม่เป็นที่อื่น → social anxiety disorder (performance only): propranolol/CBT",
+   "เริ่ม sertraline 1 สัปดาห์ กระวนกระวายมากขึ้น → ผลช่วงต้น: ลดขนาด ให้กำลังใจ นัดใกล้",
+   "หญิง 62 ปี attack ครั้งแรกขณะเดินขึ้นบันได → คิด ACS ก่อน panic"
+  ],
+  "src": "Unit 2.2 Emergency · Recurrent unexpected panic attacks with avoidance → panic disorder · Diagnosis · ปี 4–5 (Psych / EM) + สรีรวิทยา ปี 2",
+  "tags": [
+   "2.2 Emergency",
+   "2.3.5 Mental & behavioral",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 470,
+  "stem": "A 74-year-old man is brought to the emergency department after collapsing at home. He has vomited for 3 days and has a 5-day history of colicky abdominal pain, distension, and no passage of stool or gas. He has lost 8 kg in 4 months. After 2 L of lactated Ringer's solution, pulse is 102/min, and blood pressure is 118/68 mmHg. The abdomen is distended and tympanitic but without peritonitis; the rectum is empty. Lactate is 1.6 mmol/L. CT shows an obstructing mass at the splenic flexure, a cecal diameter of 10 cm, no perforation, and several liver metastases in both lobes. Electrolytes are being corrected. Surgical and advanced endoscopy services are available. Which of the following is the most appropriate treatment?",
+  "opts": [
+   "Oral polyethylene glycol preparation",
+   "Neostigmine infusion",
+   "Right hemicolectomy",
+   "Self-expanding metal stent placement",
+   "Endoscopic detorsion with a rectal tube"
+  ],
+  "ans": 3,
+  "interp": "ลำไส้ใหญ่ข้างซ้ายอุดตันสมบูรณ์จาก<b>มะเร็งที่ splenic flexure + metastasis ตับสองกลีบ (ระยะ IV)</b> ไม่มีทะลุ/peritonitis cecum 10 cm → เป้าประคับประคอง เปิดทางเร็ว → <b>self-expanding metal stent (SEMS)</b> โดยผู้ชำนาญ → เริ่มเคมีได้เร็ว เลี่ยง colostomy",
+  "why": "<b>Laplace:</b> cecum เส้นผ่านศูนย์กลางใหญ่สุด ผนังตึงสุด → > 10–12 cm เสี่ยงทะลุ โดยเฉพาะ ileocecal valve ปิดสนิท (<b>closed loop</b>) (สรีรวิทยา ปี 2) · ก้อนซ้ายลำไส้แคบ อุจจาระแข็ง → อุดตัน; ก้อนขวา → ซีด · <b>ทางเลือกอุดตันซ้าย:</b> ระยะ IV/ไม่เหมาะผ่าตัด → SEMS (ดีกว่า colostomy: นอนสั้น เคมีเร็ว); <b>รักษาหายขาดได้</b> → ผ่าตัด (resection ± anastomosis/Hartmann) หรือ SEMS เป็นสะพาน 2 สัปดาห์หลังคุยความเสี่ยงทะลุ/กลับเป็นซ้ำ; ทะลุ/peritonitis → ผ่าตัดทันที ห้าม stent · ไม่ใส่ stent ถ้า<b>อยู่ต่ำ (&lt; 5 cm จากทวาร)</b>; ระวัง bevacizumab หลังใส่ (ทะลุ) · ก่อนทำ: NG ถ้าอาเจียน, น้ำ, แก้ K, enema (ATB เฉพาะเมื่อสงสัยติดเชื้อ/ทะลุ) · ส่ง MMR/MSI, RAS/BRAF · (ESGE 2020: <b>มะเร็งลำไส้อุดตันระยะประคับประคอง แนะนำ SEMS เป็นทางเลือกหลัก; ไม่ใช้เมื่อไม่มีอาการอุดตันหรือมีการทะลุ</b>)",
+  "wrong": {
+   "A": "อุดตันสมบูรณ์ ดื่มแล้วทะลุ · จะถูกถ้าผู้ป่วยอีกรายท้องผูกเรื้อรัง ยังผายลมได้ CT ไม่มีก้อนหรืออุดตัน เพิ่มใยอาหารแล้วไม่ดีขึ้น — oral polyethylene glycol",
+   "B": "อุดตันทางกล บีบแรงแล้วทะลุ · จะถูกถ้าผู้ป่วยอีกรายหลังผ่าตัดสะโพก cecum 11 cm CT ไม่มีก้อน ประคับประคอง 48 ชม.ไม่ดี ไม่มี bradycardia — neostigmine",
+   "C": "ตัดไม่ถึง splenic flexure และระยะ IV เป้าประคับประคอง · จะถูกถ้าผู้ป่วยอีกรายมะเร็ง ascending colon อุดตัน ไม่มี metastasis สัญญาณชีพดี — right hemicolectomy",
+   "E": "แก้ลำไส้บิด ไม่ใช่ก้อน · จะถูกถ้าผู้ป่วยอีกรายสูงอายุ ฟิล์มรูปเมล็ดกาแฟ CT whirl ที่ sigmoid ไม่มี peritonitis — endoscopic detorsion with a rectal tube"
+  },
+  "trap": "เห็น metastasis แล้วไม่ทำอะไร/ผ่าตัดใหญ่ทันที — <b>ต้องเปิดทางก่อนทะลุ และในระยะ IV stent ได้ผลดีกว่า stoma ด้านคุณภาพชีวิต</b>",
+  "summary": [
+   "LBO: มะเร็ง > volvulus > diverticular",
+   "cecum ≥ 12 cm/กดเจ็บ RLQ → ด่วนมาก",
+   "ระยะ IV → SEMS",
+   "curative → resection หรือ bridge",
+   "ทะลุ → ผ่าตัด",
+   "stent ไม่ใช้ rectum ต่ำ",
+   "ตรวจ MSI/RAS ก่อนเคมี"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ D ความมั่นใจสูง — เป้าหมายประคับประคอง คงที่ ไม่มีทะลุ และมีผู้ชำนาญ",
+  "mnemonic": "<b>'Stage IV + Stuck + no Sepsis → Stent'</b>",
+  "guide": "van Hooft JE, et al. Self-expandable metal stents for obstructing colonic and extracolonic cancer: ESGE Guideline – Update 2020 (Endoscopy 2020;52:389–407)",
+  "variants": [
+   "ระยะ IV ก้อน rectum ห่างทวาร 3 cm อุดตัน → diverting colostomy ไม่ใส่ stent",
+   "อายุ 55 แข็งแรง sigmoid อุดตัน ไม่มี metastasis → resection + anastomosis/Hartmann หรือ stent เป็นสะพาน",
+   "ใส่ stent แล้ว 3 วัน ปวดท้องทันที ไข้ → stent perforation: CT + ผ่าตัด"
+  ],
+  "src": "Unit 2.2 Emergency · Malignant left-sided colonic obstruction with metastases → self-expanding metal stent · Treatment · ปี 4–5 (Sx Colorectal) + สรีรวิทยา ปี 2",
+  "tags": [
+   "2.2 Emergency",
+   "2.3.11 Digestive",
+   "2.3.2 Neoplasm",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ }
+]

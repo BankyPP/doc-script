@@ -1,0 +1,455 @@
+[
+ {
+  "n": 111,
+  "stem": "A 73-year-old woman has had a new, dull headache over her right temple for 5 weeks. Her jaw aches after she chews meat for a few minutes, and the ache goes away when she stops. Every morning, her shoulders and hips are stiff for more than an hour, and she has lost 4 kg. Her vision is normal. Temperature is 37.7°C, pulse is 84/min, and blood pressure is 138/78 mmHg in both arms. The right temple is tender, and the artery there is thick and has no pulse. Muscle strength is normal. Hemoglobin is 10.3 g/dL, platelets are 480,000/mm³, erythrocyte sedimentation rate is 96 mm/h, and creatine kinase is normal. Which of the following is the most likely diagnosis?",
+  "opts": [
+   "Trigeminal neuralgia",
+   "Takayasu arteritis",
+   "Polymyositis",
+   "Giant cell arteritis",
+   "Temporomandibular joint disorder"
+  ],
+  "ans": 3,
+  "interp": "> 50 ปี + <b>ปวดหัวใหม่ที่ขมับ, jaw claudication, หลอดเลือด temporal หนาคลำชีพจรไม่ได้, polymyalgia rheumatica, ESR 96</b> → <b>giant cell arteritis (GCA)</b>",
+  "why": "<b>granulomatous inflammation ของ media</b> ของแขนง aorta/external carotid → IL-6, IFN-γ → intima หนา lumen แคบ → ขาดเลือด (พยาธิ ปี 3) · <b>jaw claudication = อาการที่จำเพาะมากที่สุด</b> · <b>อันตราย:</b> ตาบอดถาวรจาก posterior ciliary artery (AION) 10–20% · <b>สงสัย → prednisolone 40–60 mg ทันที (ตามัว → methylprednisolone IV) แล้วตรวจยืนยันโดยเร็ว</b> (อัลตราซาวนด์ภายใน ~72 ชม. เพราะ halo หายเร็ว; biopsy ภายใน ~2 สัปดาห์) · <b>ยืนยัน:</b> <b>อัลตราซาวนด์ temporal/axillary (halo sign)</b> หรือ biopsy ≥ 1 ซม. (skip lesion ทำให้ลบลวงได้) · <b>tocilizumab หรือ upadacitinib</b> ลด steroid และการกำเริบ · <b>ตรวจ aorta:</b> aneurysm ทรวงอกระยะยาว (เสี่ยงสูงขึ้นหลายเท่า) → ติดตามภาพ · ป้องกันกระดูกพรุน แผลกระเพาะ PJP เมื่อเสี่ยง · PMR ~50%: CK ปกติ ตอบสนอง prednisolone 15 mg เร็ว; GCA พบใน PMR ~15–20% · พบน้อยในคนเอเชีย · (ACR/VF 2021: <b>ให้ glucocorticoid ขนาดสูงร่วม tocilizumab ใน GCA</b>; EULAR แนะนำอัลตราซาวนด์ก่อนในศูนย์ชำนาญ)",
+  "wrong": {
+   "A": "เจ็บแปลบเป็นวินาที ไม่มีไข้ · จะถูกถ้าผู้ป่วยอีกรายเจ็บเหมือนไฟช็อตที่แก้มครั้งละไม่กี่วินาทีเมื่อแปรงฟัน ESR 12 — trigeminal neuralgia",
+   "B": "อายุน้อยกว่า 40 ชีพจรแขนหาย · จะถูกถ้าผู้ป่วยอีกรายหญิงอายุ 26 ปวดคอ แขนล้า BP สองแขนต่าง 40 bruit เหนือไหปลาร้า — Takayasu arteritis",
+   "C": "กล้ามเนื้อแรงดี CK ปกติ · จะถูกถ้าผู้ป่วยอีกรายลุกจากเก้าอี้ไม่ได้ กลืนลำบาก CK 6,200 — polymyositis",
+   "E": "ไม่อธิบาย ESR และชีพจรที่หาย · จะถูกถ้าผู้ป่วยอีกรายอายุ 35 ปวดหน้าหู มีเสียงคลิกเมื่ออ้าปาก นอนกัดฟัน ESR 8 — temporomandibular joint disorder"
+  },
+  "trap": "ปวดกรามเวลาเคี้ยว = ข้อต่อขากรรไกร — <b>อายุ > 50 + ESR สูง ต้องคิด GCA ก่อนตาบอด</b>",
+  "summary": [
+   "≥ 50 ปี + ปวดหัวใหม่ + ESR/CRP สูง",
+   "jaw claudication จำเพาะสุด",
+   "steroid ก่อน ตรวจทีหลัง",
+   "halo sign หรือ biopsy",
+   "tocilizumab ลด steroid",
+   "PMR ร่วมครึ่งหนึ่ง",
+   "ติดตาม aortic aneurysm"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ D ความมั่นใจสูง — ควรเริ่ม prednisolone วันนี้",
+  "mnemonic": "<b>'GCA: Grandma, Chewing pain, Amaurosis'</b>",
+  "guide": "Maz M, et al. 2021 ACR/Vasculitis Foundation Guideline for the Management of Giant Cell Arteritis and Takayasu Arteritis (Arthritis Rheumatol 2021;73:1349–65); Ponte C, et al. 2022 ACR/EULAR classification criteria for giant cell arteritis (Ann Rheum Dis 2022;81:1647–53)",
+  "variants": [
+   "ตามัวข้างขวา 2 ชม. ขั้วประสาทตาซีดบวม → methylprednisolone 1 g IV วันนี้ ช่วยตาอีกข้าง",
+   "ได้ prednisolone แล้ว 10 วัน biopsy พบการอักเสบ → ผลยังเชื่อถือได้หลังเริ่มยา",
+   "ลด prednisolone เหลือ 7.5 mg ปวดหัวและ ESR กลับขึ้น → กำเริบ: เพิ่ม steroid + เริ่ม tocilizumab"
+  ],
+  "src": "Unit 2.3.9 Circulatory · Giant cell arteritis with polymyalgia rheumatica · Diagnosis · ปี 4–5 (Med Rheum) + พยาธิวิทยา ปี 3",
+  "tags": [
+   "2.3.9 Circulatory",
+   "2.3.13 Musculoskeletal & connective tissue",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 112,
+  "stem": "A 41-year-old woman has had dizziness for a week and fainted this morning. During the past 6 months, she has had dry cough and red, tender lumps on her shins that went away by themselves, and one of her eyes was treated for uveitis. She has no tick exposure and takes no medicines. Pulse is 36/min, and blood pressure is 112/60 mmHg. ECG shows P waves at 80/min with no fixed relation to a regular, slow QRS rhythm. Chest x-ray shows enlarged lymph nodes at both lung roots. Serum calcium is 11.2 mg/dL, and thyroid function is normal. Echocardiography shows a thin base of the septum and an ejection fraction of 42%. Coronary arteries are normal. Which of the following is the most likely diagnosis?",
+  "opts": [
+   "Lyme carditis",
+   "Cardiac sarcoidosis",
+   "Transthyretin amyloidosis",
+   "Giant cell myocarditis",
+   "Chagas cardiomyopathy"
+  ],
+  "ans": 1,
+  "interp": "อายุ &lt; 60 <b>complete AV block ไม่ทราบเหตุ</b> + <b>ต่อมน้ำเหลืองขั้วปอดสองข้าง, erythema nodosum, uveitis, Ca สูง</b> + basal septum บาง → <b>cardiac sarcoidosis</b>",
+  "why": "<b>noncaseating granuloma</b> แทรกใน basal septum (ทางเดินไฟฟ้า) → AV block; หายเป็นแผลเป็น → VT, EF ลด (พยาธิ ปี 3) · Ca สูงจาก macrophage มี <b>1α-hydroxylase → calcitriol</b> · <b>สงสัยเมื่อ:</b> AV block ขั้นสูงอายุ &lt; 60, VT ไม่ทราบเหตุ, HF + sarcoid นอกหัวใจ · <b>ตรวจ:</b> cardiac MRI (LGE หย่อม), <b>FDG-PET หลังอดคาร์โบไฮเดรต</b> (การอักเสบ ใช้ติดตาม), <b>biopsy ต่อมน้ำเหลือง/ปอดได้ผลดีกว่าหัวใจ</b> (EMB ไว ~25%) · <b>รักษา:</b> prednisolone ± methotrexate/infliximab; <b>AV block → ใส่ ICD แทน pacemaker ธรรมดา</b> เพราะเสี่ยง VT (Class IIa); HF ตามมาตรฐาน · <b>ไทย: ต้องแยกวัณโรคก่อนให้ steroid</b> (AFB/Xpert/culture ชิ้นเนื้อ) · Löfgren: ไข้ erythema nodosum ข้อเท้าอักเสบ hilar node = พยากรณ์ดี · (HRS 2014/AHA 2024: <b>คัดกรองหัวใจใน sarcoidosis ทุกรายด้วยประวัติ ECG และ echo</b>)",
+  "wrong": {
+   "A": "ไม่มีเห็บ ไม่มีผื่นเป้า และไม่อธิบายต่อมขั้วปอด · จะถูกถ้าผู้ป่วยอีกรายกลับจากเดินป่าในสหรัฐฯ ฝั่งตะวันออกเฉียงเหนือ ผื่นวงเป้า 3 สัปดาห์ก่อน PR 320 ms — Lyme carditis",
+   "C": "ผนังต้องหนา อายุมาก · จะถูกถ้าผู้ป่วยอีกรายอายุ 79 ผนัง 17 มม. voltage ต่ำ carpal tunnel สองข้าง PYP บวก ไม่พบ monoclonal protein — transthyretin amyloidosis",
+   "D": "เป็นเร็วและทรุดในไม่กี่สัปดาห์ถึงเดือน ไม่มีโรคนอกหัวใจแบบนี้ · จะถูกถ้าผู้ป่วยอีกรายแข็งแรงมาก่อน HF ทรุดใน 2 สัปดาห์ EF 15% VT ต้องใช้เครื่องพยุง CXR ไม่มีต่อมโต — giant cell myocarditis",
+   "E": "ต้องมาจากละตินอเมริกา · จะถูกถ้าผู้ป่วยอีกรายเกิดในโบลิเวีย RBBB apex โป่ง หลอดอาหารโต — Chagas cardiomyopathy"
+  },
+  "trap": "complete heart block = ใส่ pacemaker จบ — <b>อายุน้อยต้องหาเหตุ โดยเฉพาะ sarcoidosis</b>",
+  "summary": [
+   "AV block &lt; 60 ปี → คิด sarcoid",
+   "hilar node, erythema nodosum, uveitis, Ca สูง",
+   "basal septum บาง",
+   "MRI + FDG-PET",
+   "biopsy ต่อมน้ำเหลืองก่อน",
+   "steroid; AV block/VT/EF ต่ำ → ICD",
+   "ไทย: แยก TB ก่อน"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ B ความมั่นใจสูง",
+  "mnemonic": "<b>'Sarcoid SAD: Septum บาง, AV block, Dysrhythmia'</b>",
+  "guide": "Cheng RK, et al. Diagnosis and Management of Cardiac Sarcoidosis: AHA Scientific Statement (Circulation 2024;149:e1197–216); Birnie DH, et al. HRS Expert Consensus Statement on Arrhythmias Associated With Cardiac Sarcoidosis (Heart Rhythm 2014;11:1305–23)",
+  "variants": [
+   "ชิ้นเนื้อต่อมน้ำเหลืองพบ caseous necrosis AFB บวก → วัณโรค: ยาต้านวัณโรค ไม่ให้ steroid เดี่ยว",
+   "6 เดือนหลังใส่ ICD เครื่องช็อก 3 ครั้งจาก VT → PET หาการอักเสบซ้ำ ปรับยากดภูมิ + amiodarone/ablation",
+   "กิน prednisolone อยู่ Ca 12.1 ปัสสาวะมาก → งด vitamin D/แคลเซียม ให้สารน้ำ"
+  ],
+  "src": "Unit 2.3.9 Circulatory · Cardiac sarcoidosis presenting with complete heart block · Diagnosis · ปี 4–5 (Med Cardio/Chest) + พยาธิวิทยา ปี 3",
+  "tags": [
+   "2.3.9 Circulatory",
+   "2.3.10 Respiratory",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 113,
+  "stem": "A 21-year-old university rower fainted during the last minute of a race. He had felt a very fast heartbeat for a few seconds before he fell. A cousin died suddenly while swimming at age 19. Pulse is 58/min, and blood pressure is 118/70 mmHg. Heart sounds are normal, and no murmur is heard when he stands or squats. ECG shows sinus rhythm, a QTc of 420 ms, inverted T waves in leads V1 through V4, and a small notch just after the QRS complex in V1. A 24-hour recording shows 1,900 ventricular premature beats with a left bundle branch block shape. Echocardiography shows a left ventricle of normal thickness and a wide, poorly contracting right ventricle with a bulging free wall. Which of the following is the most likely diagnosis?",
+  "opts": [
+   "Hypertrophic cardiomyopathy",
+   "Athlete's heart",
+   "Brugada syndrome",
+   "Catecholaminergic polymorphic tachycardia",
+   "Arrhythmogenic right ventricular cardiomyopathy"
+  ],
+  "ans": 4,
+  "interp": "นักกีฬาเป็นลมขณะออกแรง + ญาติเสียชีวิตเฉียบพลัน + <b>T กลับ V1–V4, epsilon wave, PVC แบบ LBBB, RV โตบีบอ่อนโป่งเฉพาะที่</b> → <b>ARVC</b>",
+  "why": "ยีน <b>desmosome (<i>PKP2</i>, <i>DSP</i>, <i>DSG2</i>) AD</b> → เซลล์หลุดจากกันเมื่อถูกยืด (ออกแรงมากยิ่งเร็ว) → ตาย → <b>แทนด้วยไขมันและพังผืด</b> เริ่มที่ RV → reentry VT (พยาธิ ปี 3) · <b>VT/PVC แบบ LBBB</b> เพราะเริ่มจาก RV · <b>Task Force/Padua criteria:</b> ภาพ, ชิ้นเนื้อ, repolarization (T กลับ V1–V3 อายุ > 14), depolarization (epsilon), arrhythmia, ครอบครัว/ยีน · ยืนยันด้วย <b>cardiac MRI</b> + ยีน · <b>T กลับ V1–V3 ปกติได้ในนักกีฬา &lt; 16 ปี และ V1–V4 + J-point ยกแบบโดมในนักกีฬาผิวดำ</b> · <b>รักษา:</b> <b>หยุดกีฬาแข่งขัน/หนักตลอดชีวิต</b>, β-blocker, <b>ICD เมื่อเป็นลมจาก arrhythmia, VT, EF ลดมาก</b>; ablation/flecainide เสริม · ตรวจญาติสายตรง · <b>SCD นักกีฬา &lt; 35 ปี:</b> HCM, coronary anomaly, ARVC, myocarditis, channelopathy; > 35 = CAD · (ESC 2023 cardiomyopathy: <b>เลี่ยงกีฬาแข่งขัน/ออกแรงหนักใน ARVC</b>; ผู้มียีนที่ยังไม่แสดงอาการให้พิจารณาเลี่ยงเป็นรายคน)",
+  "wrong": {
+   "A": "LV หนาปกติ ไม่มี murmur ตามท่า · จะถูกถ้าผู้ป่วยอีกรายเป็นลมขณะวิ่ง septum 25 มม. murmur ดังขึ้นเมื่อยืน T กลับลึก V4–V6 — hypertrophic cardiomyopathy",
+   "B": "นักพายมี RV โตได้ แต่บีบปกติ ไม่โป่งเฉพาะที่ ไม่เป็นลม · จะถูกถ้าผู้ป่วยอีกรายไม่มีอาการ ทุกห้องโตเล็กน้อยเท่ากัน บีบปกติ ECG มีแค่ bradycardia — athlete’s heart",
+   "C": "เกิดขณะพัก/หลับ ST ยก coved · จะถูกถ้าผู้ป่วยอีกรายชายอายุ 36 หมดสติขณะหลับ coved ST ยก V1–V2 หัวใจโครงสร้างปกติ — Brugada syndrome",
+   "D": "หัวใจและ ECG พักต้องปกติ · จะถูกถ้าผู้ป่วยอีกรายอายุ 12 เป็นลมเมื่อตื่นเต้น ECG และ echo ปกติ exercise test พบ bidirectional VT — catecholaminergic polymorphic tachycardia"
+  },
+  "trap": "RV โตในนักกีฬาเป็นเรื่องปกติ — <b>เป็นลม T กลับเลย V2 และ RV โป่งเฉพาะที่ ไม่ปกติ</b>",
+  "summary": [
+   "desmosome, AD",
+   "T กลับ V1–V3/4 + epsilon",
+   "PVC/VT แบบ LBBB",
+   "RV ไขมัน–พังผืด",
+   "หยุดกีฬาหนักตลอดชีวิต",
+   "ICD เมื่อเป็นลม/VT",
+   "ตรวจญาติ + ยีน"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ E ความมั่นใจสูง",
+  "mnemonic": "<b>'ARVC: Adipose แทนที่ RV, VT จาก RV (LBBB), Cousin ตาย'</b>",
+  "guide": "Arbelo E, et al. 2023 ESC Guidelines for the management of cardiomyopathies (Eur Heart J 2023;44:3503–626); Drezner JA, et al. International criteria for ECG interpretation in athletes (Br J Sports Med 2017;51:704–31)",
+  "variants": [
+   "น้องสาวอายุ 17 ยีน PKP2 ตรงกัน ไม่มีอาการ echo ปกติ → งดกีฬาหนัก ตรวจซ้ำทุก 1–2 ปี",
+   "VT 190/min ในห้องฉุกเฉิน BP 84/50 → synchronized cardioversion",
+   "ผมหยิกแข็ง ฝ่ามือฝ่าเท้าหนาตั้งแต่เด็ก + RV ผิดปกติ → Naxos disease (AR, plakoglobin)"
+  ],
+  "src": "Unit 2.3.9 Circulatory · Arrhythmogenic right ventricular cardiomyopathy · Diagnosis · ปี 4–5 (Med Cardio) + พยาธิวิทยา ปี 3",
+  "tags": [
+   "2.3.9 Circulatory",
+   "2.3.17 Congenital & chromosomal",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 114,
+  "stem": "A 69-year-old man has had fever and loss of appetite for 10 days. He had a mechanical aortic valve placed 5 months ago and takes warfarin. Temperature is 38.4°C, pulse is 90/min, and blood pressure is 124/68 mmHg. The valve clicks are crisp, and a soft systolic murmur is heard, as before. There is a small, tender spot on the tip of one finger. White cell count is 13,400/mm³, C-reactive protein is 88 mg/L, creatinine is 1.0 mg/dL, and INR is 2.7. ECG shows a PR interval of 0.18 s. Two of three sets of blood cultures have grown Staphylococcus epidermidis with the same sensitivity pattern. Transthoracic echocardiography is limited by shadows from the valve and shows no vegetation. Antibiotics have been started. Which of the following is the most appropriate next test?",
+  "opts": [
+   "Transesophageal echocardiography",
+   "Repeat transthoracic study in 2 weeks",
+   "CT pulmonary angiography",
+   "Coronary angiography",
+   "No test; the cultures are contaminated"
+  ],
+  "ans": 0,
+  "interp": "<b>ลิ้นโลหะ 5 เดือน + ไข้ + เพาะเลือดขึ้น <i>S. epidermidis</i> แบบเดียวกัน 2 ชุด</b> = สงสัย <b>prosthetic valve endocarditis</b>; TTE ไม่เห็นเพราะเงาโลหะ → <b>TEE</b>",
+  "why": "โลหะสะท้อนคลื่น → เงาบัง vegetation; TEE อยู่หลังหัวใจ ใกล้ ความถี่สูง → <b>ไว ~90% เทียบ TTE ~50% ในลิ้นเทียม</b> และเห็น <b>abscess, dehiscence, paravalvular leak</b> · <b>ทำ TEE เมื่อ:</b> ลิ้นเทียม/อุปกรณ์, TTE ลบแต่สงสัยสูง, TTE บวก (หาแทรกซ้อน), <i>S. aureus</i> bacteremia ส่วนใหญ่ · <b>TEE ลบแต่ยังสงสัย → ทำซ้ำใน 5–7 วัน</b> หรือ <b>cardiac CT, FDG-PET/CT</b> (ESC 2023 เป็นเกณฑ์ major; PET เชื่อถือดีหลังใส่ > 3 เดือน แต่ทำเร็วกว่านั้นได้ระวังแปลผล) · <b>coagulase-negative staph:</b> ชุดเดียว = ปนเปื้อน; <b>≥ 2 ชุดเชื้อเดียวกัน + ลิ้นเทียม = จริง</b>; สร้าง biofilm, ส่วนใหญ่ดื้อ methicillin (จุลชีววิทยา ปี 2) · <b>PVE ต้น (&lt; 1 ปี):</b> staph; ปลาย: เหมือนลิ้นธรรมชาติ · <b>รักษา:</b> <b>vancomycin + rifampicin ≥ 6 สัปดาห์ + gentamicin 2 สัปดาห์</b> (rifampicin เริ่มหลังให้ vancomycin + gentamicin 3–5 วันและเพาะเลือดลบ → <b>INR ตก</b>) · <b>ผ่าตัด:</b> HF, abscess/PR ยาว, dehiscence, เชื้อดื้อ, vegetation ≥ 10 มม. + emboli · (ESC 2023: <b>TEE แนะนำในผู้สงสัย IE ที่มีลิ้นเทียมหรืออุปกรณ์ทุกราย</b>)",
+  "wrong": {
+   "B": "เงาบังเหมือนเดิมและช้า · จะถูกถ้าผู้ป่วยอีกราย acute pericarditis น้ำเยื่อหุ้มหัวใจปานกลาง ไม่มี tamponade ดีขึ้นหลังได้ยา ภาพ TTE ชัด — repeat transthoracic study in 2 weeks",
+   "C": "ไม่มีอาการปอด และลิ้นอยู่ฝั่งซ้าย · จะถูกถ้าผู้ป่วยอีกรายมีสายสวนหลอดเลือดดำ เหนื่อยฉับพลัน เจ็บเวลาหายใจ SpO₂ 88% — CT pulmonary angiography",
+   "D": "เสี่ยง emboli จาก vegetation ที่ aortic valve และไม่ตอบคำถาม · จะถูกถ้าผู้ป่วยอีกรายลิ้นเทียม IE หายแล้ว เจ็บหน้าอกเมื่อออกแรง stress imaging พบขาดเลือดกว้าง — coronary angiography",
+   "E": "ขึ้นเชื้อเดียวกัน ≥ 2 ชุดในผู้มีลิ้นเทียม · จะถูกถ้าผู้ป่วยอีกรายไม่มีวัสดุเทียม ไข้จากไข้หวัดใหญ่ยืนยันแล้ว ขึ้น S. epidermidis ขวดเดียวจาก 6 ขวด — no test; the cultures are contaminated"
+  },
+  "trap": "<i>S. epidermidis</i> = ปนเปื้อน และ TTE ลบ = ไม่ใช่ IE — <b>ในลิ้นเทียมผิดทั้งสองข้อ</b>",
+  "summary": [
+   "ลิ้นเทียม → TEE ทุกราย",
+   "TTE ไวแค่ ~50%",
+   "CoNS ≥ 2 ชุด = จริง",
+   "TEE ลบ → ซ้ำ 5–7 วัน หรือ PET/CT",
+   "vanco + rifampicin + genta",
+   "rifampicin ลด INR",
+   "PR ยาว → abscess → ผ่าตัด"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ A ความมั่นใจสูง",
+  "mnemonic": "<b>'ลิ้นปลอม ส่องหลอดอาหาร'</b>",
+  "guide": "Delgado V, et al. 2023 ESC Guidelines for the management of endocarditis (Eur Heart J 2023;44:3948–4042); Fowler VG, et al. The 2023 Duke-ISCVID Criteria (Clin Infect Dis 2023;77:518–26)",
+  "variants": [
+   "เพิ่ม rifampicin ได้ 1 สัปดาห์ INR 1.4 → เพิ่ม warfarin/คั่นด้วย heparin ตรวจถี่",
+   "อีกรายเพาะเลือดลบทุกชุด เลี้ยงแพะ → ส่ง serology Coxiella/Bartonella ± PCR",
+   "วันที่ 3 พูดไม่ออก CT มี infarct เล็กไม่มีเลือดออก → ห้าม thrombolysis; CTA พบเส้นใหญ่อุด → พิจารณา thrombectomy"
+  ],
+  "src": "Unit 2.3.9 Circulatory · Suspected prosthetic valve endocarditis with negative transthoracic study → transesophageal echocardiography · Investigation · ปี 4–5 (Med Cardio/ID) + จุลชีววิทยา ปี 2",
+  "tags": [
+   "2.3.9 Circulatory",
+   "2.3.1 Infectious & parasitic",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 115,
+  "stem": "A 42-year-old office worker was found to have high blood pressure at a company checkup. Her average home blood pressure during the past 2 weeks is 134/84 mmHg, and clinic readings on two visits are 136/86 and 134/82 mmHg. She feels well and takes no medicines. She eats instant noodles and pickled vegetables daily, drinks no alcohol, and does not exercise. Body mass index is 27 kg/m². Physical examination is normal. Fasting glucose, creatinine, potassium, urine albumin, and ECG are normal. LDL cholesterol is 118 mg/dL. She has no heart, brain, or kidney disease, and her 10-year risk of cardiovascular disease by the PREVENT equation is 2%. According to current American guidelines, which of the following is the most appropriate management?",
+  "opts": [
+   "Losartan and amlodipine in one tablet",
+   "No change; repeat in 2 years",
+   "Lifestyle changes for 3 to 6 months",
+   "Bisoprolol",
+   "Plasma metanephrine testing"
+  ],
+  "ans": 2,
+  "interp": "<b>stage 1 hypertension (130–139/80–89)</b> ยืนยันที่บ้าน <b>ไม่มี CVD/DM/CKD, PREVENT 2% (&lt; 7.5%)</b> → <b>ปรับพฤติกรรม 3–6 เดือน แล้วประเมินซ้ำ</b>",
+  "why": "<b>AHA/ACC 2025:</b> ปกติ &lt; 120/80; elevated 120–129/&lt; 80; <b>stage 1 130–139 หรือ 80–89; stage 2 ≥ 140/90</b> · <b>ให้ยาที่ ≥ 130/80 เมื่อ:</b> มี CVD, เบาหวาน, CKD หรือ <b>PREVENT-CVD ≥ 7.5%</b>; <b>เสี่ยงต่ำ → พฤติกรรม 3–6 เดือน ยัง ≥ 130/80 จึงเริ่มยา</b>; stage 2 → ยาคู่เม็ดเดียวทันที · <b>ผลต่อ SBP:</b> <b>ลดน้ำหนัก ~1 mmHg/กก.; DASH −5 ถึง −11; ลดเกลือ (&lt; 1,500–2,300 mg Na) −5; K จากอาหาร/เกลือทดแทน −4; aerobic 150 นาที/สัปดาห์ −5 ถึง −8; isometric handgrip −5; งดสุรา −4</b> · คนไทยกินโซเดียมเฉลี่ย ~3,600 mg/วัน; บะหมี่ 1 ซอง ~1,500–2,000 mg · เกลือทดแทน (KCl) <b>เลี่ยงใน CKD หรือผู้กิน ACEI/ARB, MRA</b> · <b>ต่างค่าย:</b> ESC 2024 และไทยใช้ hypertension ≥ 140/90; ESC เรียก 120–139/70–89 ว่า elevated · ติดตามด้วย HBPM · (AHA/ACC 2025: <b>ผู้ใหญ่ stage 1 เสี่ยงต่ำ ใช้การปรับพฤติกรรมเป็นขั้นแรก</b>)",
+  "wrong": {
+   "A": "stage 1 เสี่ยงต่ำ ยังไม่ต้องยาคู่ · จะถูกถ้าผู้ป่วยอีกรายอายุ 55 BP ที่บ้าน 158/98 เบาหวาน — losartan and amlodipine in one tablet",
+   "B": "ปล่อยโอกาสป้องกัน · จะถูกถ้าผู้ป่วยอีกรายอายุ 30 BP 112/70 ไม่มีปัจจัยเสี่ยง (ESC: อายุ &lt; 40 ปี BP ปกติ ตรวจซ้ำอย่างน้อยทุก 3 ปี) — no change; repeat in 2 years",
+   "D": "ไม่ใช่ยาตัวแรก · จะถูกถ้าผู้ป่วยอีกราย BP 138/86 มี AF ชีพจร 112 EF 42% ได้ ARB แล้ว — bisoprolol",
+   "E": "ไม่มีอาการเป็นพัก · จะถูกถ้าผู้ป่วยอีกรายปวดหัว เหงื่อแตก ใจสั่นเป็นพัก BP ขึ้น 210/120 — plasma metanephrine testing"
+  },
+  "trap": "≥ 130/80 เป็นความดันสูงแล้ว ต้องให้ยาทุกราย — <b>เสี่ยงต่ำเริ่มที่พฤติกรรมก่อน</b>",
+  "summary": [
+   "stage 1 = 130–139/80–89",
+   "ให้ยาเมื่อ CVD/DM/CKD หรือ PREVENT ≥ 7.5%",
+   "เสี่ยงต่ำ: พฤติกรรม 3–6 เดือน",
+   "stage 2 → ยาคู่",
+   "DASH + ลดเกลือ ได้ผลสุด",
+   "เกลือ K ห้ามใน CKD",
+   "ESC/ไทย: HT ≥ 140/90"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ C ความมั่นใจสูง — แนวทางไทย/ESC ก็ตอบเหมือนกัน",
+  "mnemonic": "<b>'เสี่ยงต่ำ ปรับก่อน 3–6 เดือน'</b>",
+  "guide": "Jones DW, et al. 2025 AHA/ACC High Blood Pressure Guideline (Circulation 2025); 2026 ACC/AHA Multisociety Guideline on the Primary Prevention of Cardiovascular Disease (Circulation/J Am Coll Cardiol 2026)",
+  "variants": [
+   "6 เดือนต่อมาลดได้ 5 กก. BP ที่บ้าน 133/84 → เริ่มยา 1 ตัว (ARB หรือ amlodipine)",
+   "วางแผนมีบุตร ต้องเริ่มยา → nifedipine ER/labetalol ไม่ใช่ ARB",
+   "คลินิก 138/88 แต่ HBPM 118/74 → white-coat hypertension: ไม่ให้ยา ตรวจนอกคลินิกซ้ำทุกปี"
+  ],
+  "src": "Unit 2.3.9 Circulatory · Stage 1 hypertension, low PREVENT risk → lifestyle for 3–6 months · Treatment · ปี 4–5 (Med Cardio / Family Med)",
+  "tags": [
+   "2.3.9 Circulatory",
+   "1.1 Health system & promotion",
+   "1.5 Check-up, screening & certificates",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system",
+   "1 Normal & general care"
+  ]
+ },
+ {
+  "n": 116,
+  "stem": "A 70-year-old woman with heart failure and an ejection fraction of 35% has gained 5 kg in 12 days and is short of breath when she lies flat. She had been stable for 2 years on sacubitril–valsartan, bisoprolol, eplerenone, dapagliflozin, and furosemide, and she still takes all of them. She follows a low-salt diet. Three weeks ago, she hurt her knee and began taking naproxen twice daily, which she bought at a pharmacy. Pulse is 76/min and regular, and blood pressure is 146/82 mmHg. The neck veins are distended, and there are crackles at both bases and pitting edema. Troponin, ECG, hemoglobin, and thyroid function are unchanged. Creatinine is 1.5 mg/dL (1.0 mg/dL last month), and potassium is 5.3 mEq/L. Besides a higher dose of furosemide, which of the following is the most important step?",
+  "opts": [
+   "Stop naproxen",
+   "Stop bisoprolol",
+   "Stop dapagliflozin",
+   "Start digoxin",
+   "Start diltiazem"
+  ],
+  "ans": 0,
+  "interp": "HF กำเริบในผู้กินยาครบ + <b>เริ่ม naproxen 3 สัปดาห์ก่อน</b> → น้ำคั่ง BP ขึ้น Cr และ K ขึ้น → <b>หยุด NSAID</b>",
+  "why": "NSAID กั้น COX → <b>PGE₂/PGI₂ ที่ไตลด</b> → afferent หด GFR ↓, ดูดกลับเกลือ/น้ำ ↑ → <b>ต้านฤทธิ์ยาขับปัสสาวะ</b> · รวมกับ ARNI (efferent คลาย) + diuretic = <b>'triple whammy' → ไตวายเฉียบพลัน</b> + K สูง (MRA) (เภสัช ปี 3) · <b>เพิ่มนอน รพ. จาก HF ~2 เท่า</b> ทั้ง nonselective และ COX-2 · <b>ตัวกระตุ้น HF กำเริบ 'FAILURE':</b> Forgot ยา, Arrhythmia/ซีด, Ischemia/Infection, Lifestyle เกลือ, Upregulation (ไทรอยด์/ครรภ์), Renal, Embolism/ยา · <b>ยาที่ต้องเลี่ยงใน HFrEF:</b> <b>NSAID, diltiazem/verapamil, pioglitazone, saxagliptin/alogliptin, dronedarone, cilostazol, TCA, itraconazole</b>, ยาเม็ดฟู่ (โซเดียมสูง) · <b>แก้ปวดแทน:</b> paracetamol, NSAID ทา, ฉีด steroid เข้าข้อ, กายภาพ · <b>คงยา HF หลัก</b>: β-blocker ไม่หยุดเว้นช็อก; K > 5.5 ลด MRA ครึ่งหนึ่ง, > 6.0 หยุด · ตรวจ Cr/K ซ้ำ 3–7 วัน · (ESC HF 2026: <b>ไม่แนะนำ NSAID ใน HF เพราะเพิ่มการกำเริบและการนอน รพ.</b>)",
+  "wrong": {
+   "B": "ชีพจร/BP ดี หยุดแล้วตายเพิ่ม · จะถูกถ้าผู้ป่วยอีกรายเริ่ม bisoprolol แล้วช็อก BP 78/50 มือเย็น ชีพจร 44 — stop bisoprolol",
+   "C": "ช่วยขับน้ำและลดนอน รพ. · จะถูกถ้าผู้ป่วยอีกรายคลื่นไส้ หอบลึก pH 7.18 ketone สูง glucose 180 — stop dapagliflozin",
+   "D": "ยังมีเหตุที่แก้ได้ · จะถูกถ้าผู้ป่วยอีกราย HFrEF AF ชีพจร 118 ขณะพักทั้งที่ bisoprolol เต็มที่ ไตดี — start digoxin",
+   "E": "กดแรงบีบ ทำ HFrEF แย่ลง · จะถูกถ้าผู้ป่วยอีกราย EF 62% AF ชีพจร 126 BP 138/80 หอบหืด — start diltiazem"
+  },
+  "trap": "HF กำเริบ = ยาไม่พอ ต้องเพิ่มยา — <b>ถามยาที่ซื้อกินเองก่อนเสมอ</b>",
+  "summary": [
+   "NSAID → คั่งน้ำ ไตวาย K สูง",
+   "triple whammy: NSAID + RAASi + diuretic",
+   "เลี่ยง diltiazem, pioglitazone, cilostazol",
+   "ปวดข้อ: paracetamol, ยาทา, ฉีดข้อ",
+   "ไม่หยุด β-blocker เว้นช็อก",
+   "หาตัวกระตุ้นทุกครั้ง"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ A ความมั่นใจสูง",
+  "mnemonic": "<b>'ปวดเข่าเอา NSAID หัวใจวายไตพัง'</b>",
+  "guide": "2026 ESC Guidelines for the management of heart failure (Eur Heart J 2026, doi 10.1093/eurheartj/ehag100); Page RL, et al. Drugs That May Cause or Exacerbate Heart Failure: AHA Scientific Statement (Circulation 2016;134:e32–69)",
+  "variants": [
+   "หยุดแล้ว 5 วัน K 6.2 → หยุด eplerenone ชั่วคราว ตรวจ ECG ให้ potassium binder แล้วเริ่มใหม่เมื่อ K ≤ 5.0",
+   "เข่าบวมแดงร้อน ไข้ → เจาะข้อก่อน อาจเป็น septic arthritis/gout (ใช้ colchicine ลดขนาด ไม่ใช้ NSAID)",
+   "คัดจมูก ซื้อยาผสม pseudoephedrine กิน BP 168/96 → หยุด ใช้ steroid พ่นจมูกแทน"
+  ],
+  "src": "Unit 2.3.9 Circulatory · NSAID-precipitated decompensation of HFrEF → stop the NSAID · Treatment · ปี 4–5 (Med Cardio) + เภสัชวิทยา ปี 3",
+  "tags": [
+   "2.3.9 Circulatory",
+   "2.3.14 Genitourinary",
+   "2.3.18 Injury & poisoning",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 117,
+  "stem": "A 31-year-old woman at 22 weeks' gestation has had swelling of her whole left leg for 2 days. The pregnancy has been normal. She has never had a blood clot and takes only prenatal vitamins. She weighs 64 kg. Pulse is 88/min, blood pressure is 112/68 mmHg, and oxygen saturation is 99%. The left leg is swollen to the groin and slightly warm, and foot pulses are strong. Hemoglobin is 11.2 g/dL, platelets are 224,000/mm³, and creatinine is 0.5 mg/dL. Ultrasonography shows a clot in the left iliac and common femoral veins. Which of the following is the most appropriate treatment?",
+  "opts": [
+   "Warfarin until 6 weeks after birth",
+   "Rivaroxaban until delivery",
+   "Vena cava filter until delivery",
+   "Aspirin until 6 weeks after birth",
+   "Enoxaparin until 6 weeks after birth"
+  ],
+  "ans": 4,
+  "interp": "<b>iliofemoral DVT ในครรภ์ 22 สัปดาห์</b> คงที่ → <b>LMWH ขนาดรักษาตลอดครรภ์ ต่อถึง ≥ 6 สัปดาห์หลังคลอด (รวม ≥ 3 เดือน)</b>",
+  "why": "ครรภ์: factor VII, VIII, fibrinogen ↑ protein S ↓ + มดลูกกด; <b>iliac artery ขวาพาดทับ left common iliac vein (May–Thurner)</b> → <b>ซ้าย ~85%</b> และมักอยู่สูง (สรีรวิทยา ปี 2) · <b>LMWH/UFH โมเลกุลใหญ่ ไม่ผ่านรก</b>; <b>warfarin ผ่านรก</b> → embryopathy 6–12 สัปดาห์ (จมูกแฟบ กระดูกจุด) และเลือดออกในสมองทารกทุกไตรมาส; <b>DOAC ผ่านรกและน้ำนม → ห้าม</b> · <b>enoxaparin 1 mg/kg ทุก 12 ชม.</b> ปรับตามน้ำหนัก · <b>คลอด:</b> หยุด ≥ 24 ชม. ก่อนบล็อกหลัง/ชักนำ; เริ่มใหม่ 4–6 ชม. หลังคลอดช่องคลอด 6–12 ชม. หลังผ่า (ถ้าบล็อกหลัง ขนาดรักษารอ ≥ 24 ชม.); DVT &lt; 2–4 สัปดาห์ก่อนคลอด → UFH/filter ชั่วคราว · <b>หลังคลอดให้นม: warfarin และ LMWH ใช้ได้</b> DOAC ไม่แนะนำ · <b>วินิจฉัย:</b> อัลตราซาวนด์ก่อน ไม่ใช้ D-dimer เดี่ยว; ขาบวมทั้งข้างผลลบ → MRV · ครรภ์ถัดไป: LMWH ป้องกัน · (ASH 2018: <b>LMWH เป็นยาหลักของ VTE ในครรภ์</b>; RCOG 37b: ต่อ ≥ 6 สัปดาห์หลังคลอด รวม ≥ 3 เดือน)",
+  "wrong": {
+   "A": "ผ่านรก · จะถูกถ้าผู้ป่วยอีกราย DVT ตั้งแต่ครรภ์ 24 สัปดาห์ ฉีด enoxaparin มาจนคลอด ตอนนี้หลังคลอดวันที่ 2 ให้นมบุตร ขอเปลี่ยนเป็นยากิน (คาบเกี่ยว LMWH จน INR ≥ 2) — warfarin until 6 weeks after birth",
+   "B": "ผ่านรก ข้อมูลความปลอดภัยไม่พอ · ไม่มีสถานการณ์ใดที่แนะนำ rivaroxaban ระหว่างตั้งครรภ์ เพราะผ่านรก มีพิษในสัตว์ทดลอง และมี LMWH ที่ปลอดภัยกว่า",
+   "C": "ใช้ยากันเลือดแข็งได้ · จะถูกถ้าผู้ป่วยอีกรายครรภ์ 30 สัปดาห์ DVT ต้นขาเมื่อวาน รกเกาะต่ำเลือดออกซ้ำจนต้องให้เลือด ใช้ยากันเลือดแข็งไม่ได้ — vena cava filter until delivery",
+   "D": "รักษา DVT ไม่ได้ · ไม่มีสถานการณ์ใดที่ aspirin เป็นการรักษา iliofemoral DVT เฉียบพลันในครรภ์ เพราะไม่หยุดการขยายของลิ่ม; ในครรภ์ใช้ป้องกัน preeclampsia หรือคู่ heparin ใน antiphospholipid syndrome"
+  },
+  "trap": "DOAC เป็นยาตัวแรกของ DVT ทุกราย — <b>ครรภ์และให้นมห้าม DOAC</b>",
+  "summary": [
+   "ครรภ์ DVT → LMWH",
+   "ถึง ≥ 6 สัปดาห์หลังคลอด รวม ≥ 3 เดือน",
+   "ซ้าย 85% (May–Thurner)",
+   "warfarin/DOAC ผ่านรก",
+   "หยุด ≥ 24 ชม.ก่อนบล็อกหลัง",
+   "ให้นม: warfarin, LMWH ได้",
+   "ครรภ์หน้าป้องกัน"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ E ความมั่นใจสูง",
+  "mnemonic": "<b>'ท้อง = ฉีด (LMWH) · ให้นม = ฉีดหรือ warfarin · DOAC = ไม่'</b>",
+  "guide": "Bates SM, et al. ASH 2018 guidelines for management of venous thromboembolism: VTE in the context of pregnancy (Blood Adv 2018;2:3317–59); RCOG Green-top Guideline No. 37b",
+  "variants": [
+   "เหนื่อยฉับพลัน SpO₂ 90% BP ปกติ → CXR ปกติ: V/Q หรือ CTPA ก็ได้ ให้ LMWH ต่อ",
+   "เจ็บครรภ์คลอดหลังฉีดยา 8 ชม. ขอระงับปวด → ไม่บล็อกหลัง ใช้ opioid IV",
+   "ขาบวมม่วงตึง ชีพจรเท้าหาย → phlegmasia: ปรึกษา catheter-directed therapy"
+  ],
+  "src": "Unit 2.3.9 Circulatory · Iliofemoral DVT in pregnancy → LMWH through 6 weeks postpartum · Treatment · ปี 4–5 (OB / Med) + สรีรวิทยา ปี 2",
+  "tags": [
+   "2.3.9 Circulatory",
+   "2.3.15 Pregnancy, childbirth & puerperium",
+   "2.3.3 Blood & immune",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 118,
+  "stem": "A 78-year-old man is found to have atrial fibrillation during a visit for cough, which has since gone away. He has hypertension and diabetes. He has never had a stroke, bleeding, or a fall. He weighs 57 kg. Pulse is 74/min and irregular, and blood pressure is 132/74 mmHg. There is no murmur, and echocardiography shows no mitral stenosis. Hemoglobin is 13.4 g/dL, platelets are 208,000/mm³, and serum creatinine is 1.3 mg/dL; the estimated creatinine clearance is 38 mL/min. He takes no drug that interacts with anticoagulants. Which of the following is the most appropriate treatment to prevent stroke?",
+  "opts": [
+   "Apixaban 2.5 mg twice daily",
+   "Apixaban 5 mg twice daily",
+   "Aspirin 81 mg daily",
+   "Aspirin plus clopidogrel",
+   "No drug because of his age"
+  ],
+  "ans": 1,
+  "interp": "AF CHA₂DS₂-VA = อายุ ≥ 75 (2) + HT (1) + DM (1) = <b>4</b> → DOAC · เกณฑ์ลดขนาด apixaban: อายุ 78 (&lt; 80), <b>หนัก 57 กก. (≤ 60)</b>, Cr 1.3 (&lt; 1.5) = <b>เข้าแค่ 1 ใน 3</b> → <b>5 mg วันละ 2 ครั้ง</b>",
+  "why": "<b>apixaban ลดเป็น 2.5 mg ต้องครบ ≥ 2 ใน 3: อายุ ≥ 80, น้ำหนัก ≤ 60 กก., creatinine ≥ 1.5 mg/dL</b> · <b>ลดขนาดโดยไม่เข้าเกณฑ์ = stroke/ตายมากขึ้นโดยเลือดออกไม่ลด</b> (เภสัช ปี 3) · <b>ตัวอื่นใช้ CrCl:</b> rivaroxaban 20 → <b>15 mg เมื่อ CrCl 15–49</b> (พร้อมอาหาร); edoxaban 60 → 30 เมื่อ CrCl 15–50, ≤ 60 กก., หรือยา P-gp; dabigatran 150 → <b>110 เมื่อ ≥ 80 ปี/verapamil</b>, ห้าม CrCl &lt; 30 (ยุโรป/ไทย) · apixaban ขับทางไต 27% น้อยสุด → เหมาะกับไตเสื่อม · <b>aspirin ไม่กัน stroke ใน AF และเลือดออกใกล้ DOAC</b> (AVERROES) · อายุมากได้ประโยชน์มากกว่า; เสี่ยงล้มไม่ใช่เหตุห้าม · ให้ที่ <b>CHA₂DS₂-VA ≥ 2; = 1 พิจารณา</b> · ตรวจ Hb Cr อย่างน้อยปีละครั้ง; CrCl &lt; 60 ทุก CrCl/10 เดือน (ในโจทย์ ~4 เดือน) · (ESC AF 2024: <b>ไม่แนะนำลดขนาด DOAC เว้นแต่เข้าเกณฑ์เฉพาะของยา และไม่ใช้ยาต้านเกล็ดเลือดแทน</b>)",
+  "wrong": {
+   "A": "เข้าเกณฑ์เพียงข้อเดียว · จะถูกถ้าผู้ป่วยอีกรายอายุ 83 หนัก 52 กก. Cr 1.1 AF — apixaban 2.5 mg twice daily",
+   "C": "กัน stroke จาก AF ไม่ได้ · จะถูกถ้าผู้ป่วยอีกรายเคย lacunar stroke 1 ปีก่อน จังหวะ sinus ติดตามนานไม่พบ AF — aspirin 81 mg daily",
+   "D": "ด้อยกว่ายากันเลือดแข็ง (ACTIVE W) · จะถูกถ้าผู้ป่วยอีกราย TIA เสี่ยงสูงเมื่อวาน จังหวะ sinus ไม่มีแหล่งลิ่มจากหัวใจ ให้ 21 วัน — aspirin plus clopidogrel",
+   "E": "ไม่มีสถานการณ์ใดที่อายุอย่างเดียวเป็นเหตุให้งดยากันเลือดแข็งใน AF ที่เสี่ยงสูง เพราะ stroke เพิ่มตามอายุและได้ประโยชน์มากขึ้น; งดเมื่อเลือดออกรุนแรงที่แก้ไม่ได้ หรือเลือกรักษาประคับประคอง"
+  },
+  "trap": "แก่ ผอม ไตเสื่อม ให้ขนาดต่ำปลอดภัยกว่า — <b>ต้องนับเกณฑ์ 2 ใน 3; ขนาดต่ำเกิน = stroke</b>",
+  "summary": [
+   "apixaban 2.5: ≥ 2 ใน 3",
+   "80 ปี / 60 กก. / Cr 1.5",
+   "rivaroxaban 15: CrCl 15–49",
+   "dabigatran ห้าม CrCl &lt; 30",
+   "aspirin ไม่ใช้กัน stroke ใน AF",
+   "CHA₂DS₂-VA ≥ 2 ให้",
+   "ตรวจไตตาม CrCl/10 เดือน"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ B ความมั่นใจสูง — CrCl 38 ไม่ใช่เกณฑ์ของ apixaban",
+  "mnemonic": "<b>'80–60–1.5: สองในสามจึงลด'</b>",
+  "guide": "Van Gelder IC, et al. 2024 ESC Guidelines for the management of atrial fibrillation (Eur Heart J 2024;45:3314–414); Granger CB, et al. ARISTOTLE (N Engl J Med 2011;365:981–92)",
+  "variants": [
+   "2 ปีต่อมาอายุ 80 หนัก 56 กก. → ครบ 2 ข้อ ลดเป็น 2.5 mg",
+   "เริ่ม carbamazepine/phenytoin → ระดับ DOAC ตก: เปลี่ยนยากันชักหรือใช้ warfarin",
+   "Cr ขึ้นเป็น 1.6 จากท้องเสีย 2 วัน → แก้ขาดน้ำ ตรวจซ้ำก่อนเปลี่ยนขนาดถาวร"
+  ],
+  "src": "Unit 2.3.9 Circulatory · Atrial fibrillation: apixaban dose-reduction criteria (2 of 3) · Treatment · ปี 4–5 (Med Cardio) + เภสัชวิทยา ปี 3",
+  "tags": [
+   "2.3.9 Circulatory",
+   "2.3.3 Blood & immune",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 119,
+  "stem": "A 45-year-old woman is being treated for a clot in her right popliteal vein. Because of cost, she was given warfarin 10 mg daily from the first day without heparin. On the fourth day, she notices severe pain in her left breast and thigh. The skin there is dark purple with blood-filled blisters and black centers. Temperature is 37.2°C, pulse is 90/min, and blood pressure is 126/74 mmHg. Platelets are 238,000/mm³, and INR is 3.4. A skin biopsy shows clots in the small veins of the skin with little inflammation. Her brother and mother have both had leg clots before the age of 40. Which of the following best explains the skin injury?",
+  "opts": [
+   "Antibodies to platelet factor 4",
+   "Cholesterol crystals in arterioles",
+   "Bacterial toxins in deep tissue",
+   "Early loss of protein C activity",
+   "Excess fibrinolysis by plasmin"
+  ],
+  "ans": 3,
+  "interp": "เริ่ม warfarin ขนาดสูงเดี่ยว วันที่ 4 ผิวตายบริเวณไขมันมาก + ประวัติครอบครัว VTE → <b>warfarin-induced skin necrosis</b> จาก <b>protein C ลดก่อนปัจจัยแข็งตัว</b> (มักมี protein C deficiency)",
+  "why": "warfarin กั้น <b>VKORC1</b> → factor II, VII, IX, X <b>และ protein C, S</b> ไม่มี γ-carboxylation · <b>ครึ่งชีวิต: VII ~6 ชม., protein C ~8 ชม.</b>, IX 24, X 40, <b>II 60–72 ชม.</b> → วันที่ 1–5 <b>protein C หมดก่อน prothrombin</b> → hypercoagulable ชั่วคราว → ลิ่มใน venule ผิว (โลหิตวิทยา/เภสัช ปี 3) · <b>INR ขึ้นเร็วเพราะ VII ต่ำ ไม่ได้แปลว่ากันเลือดแข็งแล้ว</b> · <b>จึงต้องให้ heparin/LMWH คาบเกี่ยว ≥ 5 วัน และจน INR ≥ 2 นาน 24 ชม.</b> โดยทั่วไปเริ่ม ≤ 5 mg (คนไทยมัก ~3 mg) · พบ 0.01–0.1% หญิง วันที่ 3–10 เต้านม ต้นขา ก้น · <b>รักษา:</b> หยุด warfarin, vitamin K, heparin, protein C concentrate/FFP, ดูแลแผล; ต่อไปใช้ <b>DOAC</b> หรือ warfarin เริ่มต่ำภายใต้ heparin · <b>protein C/S ขาด (AD) พบในคนเอเชียมากกว่า factor V Leiden</b> · HIT + warfarin เร็ว → venous limb gangrene กลไกเดียวกัน · (CHEST: <b>ไม่เริ่ม warfarin เดี่ยวใน VTE เฉียบพลัน</b>)",
+  "wrong": {
+   "A": "ไม่ได้ heparin เกล็ดเลือดปกติ · จะถูกถ้าผู้ป่วยอีกรายฉีด heparin ใต้ผิวหนังมา 7 วัน ผิวตายตรงจุดฉีด เกล็ดเลือดเหลือ 82,000 — antibodies to platelet factor 4",
+   "B": "เกิดปลายเท้า หลังหัตถการหลอดเลือด · จะถูกถ้าผู้ป่วยอีกรายอายุ 74 หลังสวนหัวใจ 2 สัปดาห์ นิ้วเท้าม่วง livedo ชีพจรดี Cr ขึ้น — cholesterol crystals in arterioles",
+   "C": "ไม่มีไข้ ไม่มีการอักเสบ · จะถูกถ้าผู้ป่วยอีกรายไข้สูง ช็อก ต้นขาบวมปวดเกินรอยโรค ตุ่มน้ำม่วง ลมใต้ผิว — bacterial toxins in deep tissue",
+   "E": "ทำให้เลือดออก ไม่ใช่ลิ่มใน venule · จะถูกถ้าผู้ป่วยอีกรายเพิ่งได้ alteplase รักษา stroke มีจ้ำเลือดใหญ่ลามรอบรอยเจาะ fibrinogen 70 mg/dL — excess fibrinolysis by plasmin"
+  },
+  "trap": "INR 3.4 แปลว่าเลือดแข็งตัวยาก ผิวม่วงจึงเป็นเลือดออก — <b>ที่จริงคือลิ่ม เพราะ protein C หมดก่อน factor II</b>",
+  "summary": [
+   "protein C ครึ่งชีวิตสั้น → หมดก่อน II",
+   "วันที่ 3–10 บริเวณไขมัน",
+   "LMWH คาบเกี่ยว ≥ 5 วัน + INR ≥ 2 × 24 ชม.",
+   "ไม่เริ่ม 10 mg เดี่ยว",
+   "หยุด + vitamin K + heparin",
+   "ต่อด้วย DOAC",
+   "เอเชีย: protein C/S พบมากกว่า FVL"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ D ความมั่นใจสูง",
+  "mnemonic": "<b>'C ไปก่อน II: Clot ก่อนกัน'</b>",
+  "guide": "Vanderah TW. Katzung’s Basic & Clinical Pharmacology, 16th ed., บท Drugs Used in Disorders of Coagulation; Harrison's Principles of Internal Medicine, 22nd ed., บท Antiplatelet, Anticoagulant, and Fibrinolytic Drugs",
+  "variants": [
+   "ทารกแรกเกิด 12 ชม. ผิวม่วงดำลามเร็ว DIC พ่อแม่เป็นพาหะ → homozygous protein C deficiency: FFP/protein C",
+   "INR 6.8 จาก cotrimoxazole ไม่มีเลือดออก → งด warfarin 1–2 มื้อ เปลี่ยนยาปฏิชีวนะ",
+   "INR ไม่ขึ้นแม้กิน 15 mg/วัน → ถามว่ากินยาครบไหมก่อน แล้วจึงผักใบเขียว สมุนไพร ยาที่เร่งเอนไซม์"
+  ],
+  "src": "Unit 2.3.9 Circulatory · Warfarin-induced skin necrosis (early protein C depletion) · Pathophysiology/Pharmacology · เภสัชวิทยา ปี 3 + โลหิตวิทยา ปี 3",
+  "tags": [
+   "2.3.9 Circulatory",
+   "2.3.3 Blood & immune",
+   "2.3.12 Skin & subcutaneous",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 120,
+  "stem": "A 77-year-old man is seen for a yearly checkup. Twenty-five years ago, his blood pressure was 126/82 mmHg; today, it is 164/68 mmHg on repeated measurements at home and in the clinic. He feels well and takes no medicines. Pulse is 68/min and regular. There is no murmur, and the thyroid gland is not enlarged. Hemoglobin, thyroid-stimulating hormone, creatinine, potassium, and echocardiography, including the aortic valve, are normal. The speed of the pulse wave between the carotid and femoral arteries is 14 m/s (N &lt; 10). Which of the following best explains the pattern of his blood pressure?",
+  "opts": [
+   "Larger stroke volume in a high-output state",
+   "Backward flow through the aortic valve",
+   "Loss of elastic recoil in the aorta",
+   "Excess aldosterone secretion",
+   "Narrowing of one renal artery"
+  ],
+  "ans": 2,
+  "interp": "สูงอายุ <b>SBP สูง DBP ต่ำ (pulse pressure 96)</b> ลิ้นปกติ ไม่มีซีด/ไทรอยด์ + pulse wave velocity สูง → <b>aorta แข็ง เสีย elastic recoil = isolated systolic hypertension</b>",
+  "why": "<b>aorta ปกติ = ถังพักยืดหยุ่น (Windkessel):</b> ขยายรับเลือดตอน systole แล้วหดดันเลือดต่อใน diastole · อายุ → <b>elastin แตก collagen/หินปูนเพิ่ม → compliance (ΔV/ΔP) ↓</b> → SBP พุ่ง; recoil หาย → <b>DBP ตก</b>; คลื่นสะท้อนกลับเร็วถึงใน systole → SBP เพิ่มอีก (สรีรวิทยา ปี 2) · <b>pulse pressure ≈ SV / compliance</b> · หลัง 55–60 ปี SBP ขึ้นต่อ DBP ลดลง → <b>pulse pressure ทำนายเหตุการณ์หัวใจในผู้สูงอายุ</b> · <b>แยก pulse pressure กว้าง:</b> AR, ไทรอยด์เป็นพิษ, ซีด, AV fistula, PDA, ไข้, beriberi · <b>รักษาได้ประโยชน์จริง:</b> SHEP, Syst-Eur, HYVET, STEP → <b>CCB (amlodipine) หรือ thiazide-like</b> ก่อน; ESC 2024 เป้า 120–129 ถ้าทนได้; AHA &lt; 130/80 · เริ่มขนาดต่ำ วัดท่ายืน; <b>ระวัง DBP &lt; 60–65 ใน CAD</b> (coronary ได้เลือดช่วง diastole) · β-blocker ไม่ใช่ตัวแรก · afterload ↑ → LVH, HFpEF · (Guyton: <b>pulse pressure ขึ้นกับ stroke volume และ compliance ของหลอดเลือดแดง</b>)",
+  "wrong": {
+   "A": "Hb และไทรอยด์ปกติ ชีพจร 68 · จะถูกถ้าผู้ป่วยอีกรายหญิงอายุ 30 มือสั่น ชีพจร 120 BP 158/62 TSH &lt; 0.01 — larger stroke volume in a high-output state",
+   "B": "ลิ้นปกติ · จะถูกถ้าผู้ป่วยอีกราย BP 162/48 มี early diastolic murmur LV โต — backward flow through the aortic valve",
+   "D": "มักสูงทั้ง SBP และ DBP และไม่อธิบาย PWV ที่สูง · จะถูกถ้าผู้ป่วยอีกราย BP 172/106 K 2.9 renin ต่ำ — excess aldosterone secretion",
+   "E": "ไม่มี bruit ไม่ใช่ความดันที่คุมไม่อยู่ใหม่ และ DBP มักสูงด้วย · จะถูกถ้าผู้ป่วยอีกรายสูบบุหรี่ BP 188/108 คุมไม่อยู่ใหม่ bruit ข้างสะดือ renin สูง — narrowing of one renal artery"
+  },
+  "trap": "DBP 68 ปกติ ความดันสูงตามวัยไม่ต้องรักษา — <b>SBP สูงอย่างเดียวเพิ่ม stroke/HF และรักษาแล้วลดได้</b>",
+  "summary": [
+   "aorta แข็ง → SBP ↑ DBP ↓",
+   "PP ≈ SV / compliance",
+   "Windkessel หาย",
+   "PWV > 10 m/s = แข็ง",
+   "รักษาด้วย CCB/thiazide",
+   "วัดท่ายืน ระวัง DBP ต่ำใน CAD",
+   "แยก AR, ซีด, ไทรอยด์"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ C ความมั่นใจสูง",
+  "mnemonic": "<b>'ท่อยางกลายเป็นท่อเหล็ก: ดันสูง พักต่ำ'</b>",
+  "guide": "Guyton & Hall Textbook of Medical Physiology, 14th ed., บท Vascular Distensibility and Functions of the Arterial and Venous Systems; McEvoy JW, et al. 2024 ESC Guidelines for elevated blood pressure and hypertension (Eur Heart J 2024;45:3912–4018)",
+  "variants": [
+   "เริ่ม amlodipine 5 + indapamide แล้ว BP 136/54 เจ็บหน้าอก → ECG/troponin ประเมิน CAD ก่อน แล้วค่อยปรับยาความดัน",
+   "คลำ radial ได้แข็งแม้ cuff พองเกิน SBP (Osler maneuver) มีหน้ามืดเมื่อกินยา → pseudohypertension",
+   "อายุ 22 นักวิ่ง BP 142/70 central BP ปกติ → spurious systolic hypertension: ติดตาม ไม่ให้ยา"
+  ],
+  "src": "Unit 2.3.9 Circulatory · Isolated systolic hypertension from loss of aortic compliance · Pathophysiology · สรีรวิทยา ปี 2 + ปี 4–5 (Med Cardio)",
+  "tags": [
+   "2.3.9 Circulatory",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ }
+]

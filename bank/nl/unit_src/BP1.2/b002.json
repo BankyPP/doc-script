@@ -1,0 +1,439 @@
+[
+ {
+  "n": 11,
+  "stem": "After a temple fair dinner served from 6 to 7 p.m. on Saturday, 64 of 150 attendees develop vomiting and abdominal cramps. The first illness begins at 8 p.m. on Saturday, onsets rise to a single sharp peak between 10 and 11 p.m., and the last illness begins at 2 a.m. on Sunday. No illness occurs among household members who did not attend, and no further cases are seen over the next 2 weeks. The district usually records fewer than 2 cases of food poisoning a week. Which of the following best describes the pattern of this event?",
+  "opts": [
+   "Point-source outbreak",
+   "Continuous common-source outbreak",
+   "Propagated outbreak",
+   "Intermittent common-source outbreak",
+   "Endemic occurrence"
+  ],
+  "ans": 0,
+  "interp": "ผู้ป่วยทั้งหมดได้รับสัมผัส<b>ครั้งเดียวพร้อมกัน</b> (อาหารเย็นมื้อเดียว) อาการเริ่ม<b>ภายในช่วงสั้นช่วงเดียว (ราว 1–8 ชั่วโมงหลังกิน) มียอดแหลมยอดเดียว</b> แล้วหยุด ไม่มีผู้ป่วยรุ่นที่สองในครอบครัวที่ไม่ได้ไปร่วมงาน → <b>point-source outbreak</b>",
+  "why": "เส้นโค้งการระบาด (epidemic curve) (ปี 4–5): กราฟแท่งของจำนวนผู้ป่วยตามเวลาเริ่มป่วย ใช้บอกรูปแบบการแพร่ ระยะฟักตัว ช่วงที่น่าจะได้รับสัมผัส และติดตามผลของมาตรการควบคุม · <table><tr><th>รูปแบบ</th><th>ลักษณะกราฟ</th><th>ตัวอย่าง</th></tr><tr><td><b>Point source</b></td><td>ขึ้นชัน ยอดแหลมยอดเดียว ขาลงลาดกว่าขาขึ้น ความกว้างทั้งหมดราวช่วงระยะฟักตัว</td><td>อาหารมื้อเดียวในงานเลี้ยง</td></tr><tr><td>Continuous common source</td><td>ขึ้นแล้วคงเป็นที่ราบ กว้างกว่าระยะฟักตัว จบเมื่อแหล่งถูกกำจัด</td><td>น้ำประปาปนเปื้อนต่อเนื่อง</td></tr><tr><td>Intermittent common source</td><td>หลายยอดไม่สม่ำเสมอ</td><td>แหล่งปนเปื้อนเป็นช่วง ๆ</td></tr><tr><td>Propagated (คนสู่คน)</td><td>ยอดต่อเนื่องหลายรุ่น ห่างกันราวหนึ่งระยะฟักตัว แต่ละรุ่นสูงขึ้น</td><td>หัด ไข้หวัดใหญ่ในโรงเรียน</td></tr></table> · การใช้ประโยชน์: เมื่อทราบเชื้อและเวลาสัมผัส ใช้ระยะฟักตัวสั้นสุดถึงยาวสุดหาว่าเชื้อใดเข้ากันได้ หรือเมื่อทราบเชื้อแต่ไม่ทราบเวลาสัมผัส นับย้อนจากยอดกราฟด้วยระยะฟักตัวเฉลี่ยเพื่อหาช่วงที่น่าจะได้รับสัมผัส · ระยะฟักตัวสั้นไม่กี่ชั่วโมงร่วมกับอาเจียนเด่นชี้ไปที่สารพิษที่สร้างไว้แล้วในอาหาร · <b>หลักการ (CDC Principles of Epidemiology): ในการระบาดแบบแหล่งโรคร่วมจุดเดียว (point source) ผู้ป่วยทั้งหมดเกิดภายในหนึ่งระยะฟักตัว และเส้นโค้งการระบาดมักขึ้นชันแล้วลงลาดกว่า</b>",
+  "wrong": {
+   "B": "the last illness begins at 2 a.m. on Sunday · จะถูกถ้าการระบาดอีกรายมาจากน้ำประปาหมู่บ้านที่ปนเปื้อนต่อเนื่อง ผู้ป่วยเกิดขึ้นทุกวันเป็นที่ราบนานหลายสัปดาห์จนกว่าจะแก้ระบบน้ำ — Continuous common-source outbreak",
+   "C": "No illness occurs among household members who did not attend · จะถูกถ้าการระบาดอีกรายมีผู้ป่วยรุ่นแรกแล้วตามด้วยรุ่นที่สองและสามที่ห่างกันราวหนึ่งระยะฟักตัว เช่น หัดในโรงเรียนที่ติดต่อจากคนสู่คน — Propagated outbreak",
+   "D": "onsets rise to a single sharp peak · จะถูกถ้าการระบาดอีกรายมีหลายยอดไม่สม่ำเสมอ จากบ่อน้ำที่ปนเปื้อนเฉพาะช่วงที่ฝนตกหนักเป็นครั้งคราว — Intermittent common-source outbreak",
+   "E": "The district usually records fewer than 2 cases of food poisoning a week · จะถูกถ้าอีกรายเป็นโรคที่พบในพื้นที่ด้วยจำนวนใกล้เคียงค่าปกติของพื้นที่ทุกสัปดาห์โดยไม่มีการเพิ่มขึ้น — Endemic occurrence"
+  },
+  "trap": "เห็นผู้ป่วยกระจายหลายชั่วโมงจนข้ามวันแล้วคิดว่าเป็นแหล่งโรคต่อเนื่อง — <b>ทั้งหมดอยู่ในช่วงระยะฟักตัวเดียว ยอดเดียว และหยุดสนิท</b>",
+  "summary": [
+   "Epidemic curve = จำนวนผู้ป่วยตามเวลาเริ่มป่วย",
+   "Point source: ขึ้นชัน ยอดเดียว ขาลงลาดกว่า กว้างราวหนึ่งระยะฟักตัว",
+   "Continuous: ที่ราบนาน · Intermittent: หลายยอดไม่สม่ำเสมอ",
+   "Propagated: หลายรุ่นห่างกันราวหนึ่งระยะฟักตัว",
+   "ใช้หาเวลาสัมผัส: นับย้อนจากยอดด้วยระยะฟักตัวเฉลี่ย",
+   "ใช้ติดตามผลของมาตรการควบคุม"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ A ความมั่นใจสูง",
+  "mnemonic": "<b>'One meal, one peak, one incubation'</b>",
+  "guide": "Centers for Disease Control and Prevention. Principles of Epidemiology in Public Health Practice. 3rd ed. Atlanta: CDC; 2012 (Lesson 1, Section 11: Epidemic disease occurrence; Lesson 6: Investigating an outbreak) · Celentano DD, Szklo M, Farag YMK. Gordis Epidemiology. 7th ed. Philadelphia: Elsevier; 2024 (Chapter 2: The dynamics of disease transmission)",
+  "variants": [
+   "ผู้ที่นำเชื้อเข้ามาในกลุ่มเป็นคนแรก ไม่จำเป็นต้องเป็นรายแรกที่ได้รับการวินิจฉัย → primary case",
+   "ผู้ปรุงอาหารไม่มีอาการแต่ตรวจพบเชื้อในอุจจาระและแพร่เชื้อได้ → carrier",
+   "ต้องการทราบว่าผู้ป่วยกระจุกตัวอยู่ใกล้บ่อน้ำสาธารณะแห่งใด → spot map"
+  ],
+  "src": "Unit 1.2 Epidemiology & community health · Epidemic curve — point-source pattern · Diagnosis · CDC Principles of Epidemiology 3rd ed. 2012; Gordis 7th ed. 2024 · ปี 4–5 (เวชศาสตร์ชุมชน ระบาดวิทยา) · ปี 4–6 (Community medicine)",
+  "tags": [
+   "1.2 Epidemiology & community health",
+   "2.3.1 Infectious & parasitic",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system",
+   "1 Normal & general care"
+  ]
+ },
+ {
+  "n": 12,
+  "stem": "A validation study evaluates a new bedside rapid test against a reference standard in 500 symptomatic adults. Of 200 adults with the disease, 160 have a positive rapid test. Of 300 adults without the disease, 270 have a negative rapid test. The clinic wants a single measure of how much a positive result raises the odds of disease that can be applied to patients with different pretest probabilities. Which of the following is the value of this measure for a positive result?",
+  "opts": [
+   "0.22",
+   "0.89",
+   "8",
+   "4",
+   "9"
+  ],
+  "ans": 2,
+  "interp": "Sensitivity = 160 ÷ 200 = 0.8 · Specificity = 270 ÷ 300 = 0.9 · <b>LR+ = sensitivity ÷ (1 − specificity) = 0.8 ÷ 0.1 = 8</b>",
+  "why": "Likelihood ratio (ปี 4–5): คืออัตราส่วนของโอกาสได้ผลนั้นในผู้เป็นโรค ต่อโอกาสได้ผลเดียวกันในผู้ไม่เป็นโรค · <b>LR+ = Se ÷ (1 − Sp)</b> · <b>LR− = (1 − Se) ÷ Sp</b> · เพราะคิดจาก sensitivity และ specificity จึง<b>ไม่ขึ้นกับความชุก</b> นำไปใช้กับผู้ป่วยที่มีโอกาสก่อนตรวจต่างกันได้ ต่างจาก PPV · การใช้: post-test odds = pre-test odds × LR (แปลง probability ↔ odds: odds = p ÷ (1 − p)) หรือใช้ Fagan nomogram · ขนาดคร่าว ๆ: <table><tr><th>LR+</th><th>ผลต่อโอกาสเป็นโรค</th></tr><tr><td>&gt; 10</td><td>เพิ่มมาก มักพอยืนยัน</td></tr><tr><td>5–10</td><td>เพิ่มปานกลาง</td></tr><tr><td>2–5</td><td>เพิ่มเล็กน้อย</td></tr><tr><td>1–2</td><td>เพิ่มน้อยมาก แทบไม่ช่วย</td></tr><tr><td>1</td><td>ไม่เปลี่ยน</td></tr></table> และ LR− &lt; 0.1 ลดโอกาสมาก มักพอตัดโรค · การทดสอบที่ให้ผลหลายระดับคำนวณ LR แยกตามระดับได้ ซึ่งใช้ข้อมูลมากกว่าการตัดเป็นบวก/ลบ · <b>หลักการ (Deeks & Altman, BMJ 2004): likelihood ratio ของผลบวกเท่ากับความไวหารด้วยหนึ่งลบความจำเพาะ และ post-test odds เท่ากับ pre-test odds คูณ likelihood ratio</b>",
+  "wrong": {
+   "A": "how much a positive result raises the odds of disease · ไม่มีสถานการณ์ใดที่ (1 − Se) ÷ Sp ใช้เป็นค่าของผลบวก เพราะนั่นคือ likelihood ratio ของผลลบ — 0.22",
+   "B": "Of 300 adults without the disease, 270 have a negative rapid test · ไม่มีสถานการณ์ใดที่ Se ÷ Sp เป็น likelihood ratio เพราะตัวหารต้องเป็นสัดส่วนผลบวกในผู้ไม่เป็นโรค (1 − Sp) — 0.89",
+   "D": "Of 300 adults without the disease · ไม่มีสถานการณ์ใดที่ Se ÷ (1 − Se) เป็น likelihood ratio ของผลบวก เพราะต้องเทียบกับผู้ไม่เป็นโรค ไม่ใช่ผู้เป็นโรคที่ผลลบ — 4",
+   "E": "Of 200 adults with the disease, 160 have a positive rapid test · ไม่มีสถานการณ์ใดที่ Sp ÷ (1 − Sp) เป็น likelihood ratio ของผลบวก เพราะตัวตั้งต้องเป็นสัดส่วนผลบวกในผู้เป็นโรค (Se) — 9"
+  },
+  "trap": "สลับสูตร LR+ กับ LR− หรือใช้ Se ÷ Sp — <b>LR+ = Se ÷ (1 − Sp): บวกในผู้ป่วย เทียบ บวกในผู้ไม่ป่วย</b>",
+  "summary": [
+   "LR = P(ผลนั้น | เป็นโรค) ÷ P(ผลนั้น | ไม่เป็นโรค)",
+   "LR+ = Se ÷ (1 − Sp) · LR− = (1 − Se) ÷ Sp",
+   "ไม่ขึ้นกับความชุก → ใช้ได้กับผู้ป่วยที่ pretest ต่างกัน",
+   "Post-test odds = pre-test odds × LR (หรือ Fagan nomogram)",
+   "LR+ > 10 ยืนยันได้ดี · LR− &lt; 0.1 ตัดโรคได้ดี · LR 1 ไม่ช่วย"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ C ความมั่นใจสูง",
+  "mnemonic": "<b>'Positive in sick over positive in well'</b>",
+  "guide": "Celentano DD, Szklo M, Farag YMK. Gordis Epidemiology. 7th ed. Philadelphia: Elsevier; 2024 (Chapter 5: Assessing the validity and reliability of diagnostic and screening tests) · Deeks JJ, Altman DG. Diagnostic tests 4: likelihood ratios. BMJ 2004;329:168–9",
+  "variants": [
+   "ต้องการเปรียบเทียบการทดสอบสองชนิดที่ให้ค่าต่อเนื่องในทุกจุดตัดพร้อมกัน → พื้นที่ใต้เส้นโค้ง ROC (AUC)",
+   "ต้องการตัวเลขเดียวสรุปความแรงของการทดสอบ = (TP × TN) ÷ (FP × FN) → diagnostic odds ratio",
+   "รายงานการศึกษาความแม่นยำของการทดสอบวินิจฉัยให้ครบถ้วนตามรายการตรวจสอบมาตรฐาน → STARD 2015"
+  ],
+  "src": "Unit 1.2 Epidemiology & community health · Likelihood ratio for a positive result · Laboratory/Evaluation · Gordis 7th ed. 2024; Deeks BMJ 2004 · ปี 4–5 (เวชศาสตร์ชุมชน ระบาดวิทยา) · ปี 4–6 (Community medicine)",
+  "tags": [
+   "1.2 Epidemiology & community health",
+   "1 Normal & general care"
+  ]
+ },
+ {
+  "n": 13,
+  "stem": "Fifty of 100 guests become ill with fever and diarrhea within 2 days of a village wedding lunch. All 100 guests are interviewed. Among 60 who ate fried rice, 30 became ill, and among 40 who did not, 20 became ill. Among 45 who ate green papaya salad, 28 became ill, and among 55 who did not, 22 became ill. Among 40 who ate raw minced pork salad, 24 became ill, and among 60 who did not, 26 became ill. Among 55 who ate steamed coconut custard, 46 became ill, and among 45 who did not, 4 became ill. Which of the following is the risk ratio for the food most likely responsible?",
+  "opts": [
+   "About 1.0",
+   "About 0.75",
+   "About 0.84",
+   "About 52",
+   "About 9.4"
+  ],
+  "ans": 4,
+  "interp": "อัตราป่วยเฉพาะอาหาร (กิน ÷ ไม่กิน): ข้าวผัด 50% ÷ 50% = <b>1.0</b> · ส้มตำ 62% ÷ 40% ≈ 1.6 · ลาบดิบ 60% ÷ 43% ≈ 1.4 · <b>สังขยา 84% ÷ 9% ≈ 9.4</b> → สังขยามี risk ratio สูงสุดมาก และผู้ป่วย 46 ใน 50 รายกินสังขยา → อาหารต้องสงสัย · <b>RR = (46/55) ÷ (4/45) = 0.836 ÷ 0.089 ≈ 9.4</b>",
+  "why": "การวิเคราะห์อาหารในการสอบสวนอาหารเป็นพิษ (ปี 4–5): เมื่อสัมภาษณ์<b>ผู้ร่วมงานได้ครบทุกคน</b> (กลุ่มประชากรปิดที่รู้ขนาด) ใช้แบบ<b>retrospective cohort</b> · คำนวณ <b>attack rate</b> = ผู้ป่วย ÷ ผู้ได้รับสัมผัส แยกระหว่างผู้กินและไม่กินแต่ละอาหาร แล้วคำนวณ <b>risk ratio</b> = attack rate ในผู้กิน ÷ attack rate ในผู้ไม่กิน · อาหารต้องสงสัยมีลักษณะ: <b>(1)</b> attack rate ในผู้กินสูง <b>(2)</b> attack rate ในผู้ไม่กินต่ำ <b>(3)</b> risk ratio สูงสุด <b>(4)</b> ผู้ป่วยส่วนใหญ่กินอาหารนั้น (อธิบายผู้ป่วยได้เกือบทั้งหมด) · อาหารที่คนกินมากที่สุด (ข้าวผัด) ไม่ใช่ตัวบ่งชี้ ถ้าอัตราป่วยในผู้กินและไม่กินเท่ากัน · เมื่อรายชื่อผู้ได้รับสัมผัสไม่ครบ (เช่น ร้านอาหารที่ลูกค้าไม่ทราบจำนวน) ใช้แบบ case–control และวัดด้วย odds ratio แทน · ยืนยันด้วยการตรวจตัวอย่างอาหาร ผู้ป่วย และผู้ปรุงอาหาร ร่วมกับการสอบสวนวิธีปรุงและเก็บรักษา (สังขยาที่มีไข่และกะทิเก็บที่อุณหภูมิห้องนานเป็นอาหารเสี่ยง) · <b>หลักการ (CDC Principles of Epidemiology): ในการระบาดที่ทราบจำนวนผู้ได้รับสัมผัสทั้งหมด ให้คำนวณ attack rate เฉพาะอาหารและ risk ratio โดยอาหารต้องสงสัยคืออาหารที่อัตราป่วยในผู้กินสูง ในผู้ไม่กินต่ำ และอธิบายผู้ป่วยได้เกือบทั้งหมด</b>",
+  "wrong": {
+   "A": "Among 60 who ate fried rice, 30 became ill, and among 40 who did not, 20 became ill · ไม่มีสถานการณ์ใดที่อาหารซึ่งกินหรือไม่กินก็ป่วยในอัตราเท่ากัน (risk ratio ราว 1.0) เป็นอาหารที่น่าจะเป็นแหล่งโรคที่สุด เพราะไม่มีความสัมพันธ์ระหว่างการกินกับการป่วย — About 1.0",
+   "B": "and among 45 who did not, 4 became ill · ไม่มีสถานการณ์ใดที่ผลต่างของอัตราป่วย (0.84 − 0.09) ใช้เป็น risk ratio เพราะ risk ratio ได้จากการหาร ไม่ใช่การลบ — About 0.75",
+   "C": "Among 55 who ate steamed coconut custard, 46 became ill · ไม่มีสถานการณ์ใดที่ attack rate ในผู้กินเพียงค่าเดียว (46 ÷ 55) ใช้เป็น risk ratio เพราะต้องหารด้วย attack rate ในผู้ไม่กิน — About 0.84",
+   "D": "All 100 guests are interviewed · ไม่มีสถานการณ์ใดที่ (46 × 41) ÷ (9 × 4) เป็น risk ratio เพราะนั่นคือ odds ratio ซึ่งประมาณค่า risk ratio เกินจริงมากเมื่ออัตราป่วยสูง — About 52"
+  },
+  "trap": "เลือกข้าวผัดเพราะคนกินมากที่สุด หรือลาบดิบเพราะดูเสี่ยง — <b>ข้าวผัดกินหรือไม่กินก็ป่วยเท่ากัน · สังขยามีอัตราป่วยในผู้ไม่กินเพียง 9%</b>",
+  "summary": [
+   "รู้ผู้ร่วมงานครบ → retrospective cohort",
+   "Attack rate = ผู้ป่วย ÷ ผู้ได้รับสัมผัส (แยกกิน/ไม่กิน)",
+   "Risk ratio = attack rate ผู้กิน ÷ attack rate ผู้ไม่กิน",
+   "อาหารต้องสงสัย: AR ผู้กินสูง · AR ผู้ไม่กินต่ำ · RR สูงสุด · อธิบายผู้ป่วยส่วนใหญ่",
+   "อาหารที่คนกินมากสุดไม่ใช่ตัวบ่งชี้",
+   "รายชื่อผู้สัมผัสไม่ครบ → case–control + odds ratio"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ E ความมั่นใจสูง",
+  "mnemonic": "<b>'Ate high, skipped low, explains most'</b>",
+  "guide": "Centers for Disease Control and Prevention. Principles of Epidemiology in Public Health Practice. 3rd ed. Atlanta: CDC; 2012 (Lesson 6: Investigating an outbreak — testing hypotheses) · Rasmussen SA, Goodman RA, eds. The CDC Field Epidemiology Manual. New York: Oxford University Press; 2019",
+  "variants": [
+   "ผู้ร่วมงานมีไข้และท้องเสียหลังกินอาหารที่มีไข่ 12–72 ชั่วโมง → นึกถึง Salmonella ที่ไม่ใช่ไทฟอยด์",
+   "ไม่มีอาหารใดอธิบายผู้ป่วยได้ แต่ผู้ป่วยทุกรายดื่มน้ำแข็งจากถังเดียวกัน → ตรวจน้ำแข็งและแหล่งน้ำที่ใช้ทำ",
+   "ทราบอาหารต้องสงสัยแล้ว ต้องการทราบว่าเชื้อจากผู้ป่วยและจากอาหารเป็นสายพันธุ์เดียวกันหรือไม่ → ตรวจลายพิมพ์พันธุกรรมของเชื้อ"
+  ],
+  "src": "Unit 1.2 Epidemiology & community health · Food-specific attack rates and risk ratio · Laboratory/Evaluation · CDC Principles of Epidemiology 3rd ed. 2012; CDC Field Epidemiology Manual 2019 · ปี 4–5 (เวชศาสตร์ชุมชน ระบาดวิทยา) · ปี 4–6 (Community medicine)",
+  "tags": [
+   "1.2 Epidemiology & community health",
+   "2.3.1 Infectious & parasitic",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system",
+   "1 Normal & general care"
+  ]
+ },
+ {
+  "n": 14,
+  "stem": "A health check-up database follows 20,000 adults for 10 years. Those who reported taking a daily multivitamin at baseline had 30% lower all-cause mortality than those who did not. At baseline, multivitamin users were on average 8 years younger, fewer of them smoked, and more of them exercised regularly than non-users. A hospital newsletter wants to report that multivitamins prolong life. Which of the following should be done next with these data?",
+  "opts": [
+   "Report the crude 30% lower mortality as final",
+   "Stratified analysis with a pooled adjusted estimate",
+   "Enlarge the database to narrow the interval",
+   "Compare users with themselves before starting",
+   "Advise daily multivitamins for all clinic adults"
+  ],
+  "ans": 1,
+  "interp": "ผู้กินวิตามินรวมต่างจากผู้ไม่กินใน<b>อายุ การสูบบุหรี่ และการออกกำลังกาย</b> ซึ่งล้วนสัมพันธ์กับทั้งการกินวิตามิน (การได้รับสัมผัส) และอัตราตาย (ผลลัพธ์) โดยไม่ได้อยู่บนทางเดินเชิงเหตุ = <b>ปัจจัยกวน (confounder)</b> → ต้อง<b>วิเคราะห์แยกชั้นตามปัจจัยกวนแล้วรวมเป็นค่าที่ปรับแล้ว</b> (เช่น Mantel–Haenszel หรือ multivariable regression) ก่อนสรุป",
+  "why": "ปัจจัยกวน (confounding) (ปี 4–5): ตัวแปรเป็นปัจจัยกวนเมื่อ <b>(1)</b> สัมพันธ์กับการได้รับสัมผัส <b>(2)</b> เป็นปัจจัยเสี่ยงของผลลัพธ์โดยอิสระ <b>(3)</b> ไม่ใช่ตัวกลางบนทางเดินเชิงเหตุ · การควบคุม: <table><tr><th>ขั้นตอน</th><th>วิธี</th></tr><tr><td>ออกแบบ</td><td>Randomization (คุมได้ทั้งที่วัดได้และวัดไม่ได้) · restriction · matching</td></tr><tr><td>วิเคราะห์</td><td><b>Stratification</b> แล้วรวมด้วย Mantel–Haenszel · multivariable regression · standardization · propensity score</td></tr></table> · การแยกชั้นช่วยแยกแยะ: ถ้าค่าในแต่ละชั้น<b>ใกล้เคียงกันแต่ต่างจากค่าดิบ</b> → confounding ให้รายงานค่าที่ปรับแล้ว · ถ้าค่าในแต่ละชั้น<b>ต่างกันชัด</b> → effect modification ให้รายงานแยกชั้น · การวิเคราะห์ปรับได้เฉพาะปัจจัยที่วัดไว้ ปัจจัยกวนที่ไม่ได้วัด (healthy user: ใส่ใจสุขภาพ ฐานะ) ยังเหลืออยู่ ซึ่งเป็นเหตุผลที่ข้อสรุปเรื่องผลของการรักษาต้องอาศัยการทดลองแบบสุ่ม · การเพิ่มขนาดข้อมูลลดเพียงความคลาดเคลื่อนแบบสุ่ม ไม่ลดอคติ · <b>หลักการ (Gordis Epidemiology): ปัจจัยกวนคือปัจจัยที่สัมพันธ์กับทั้งการได้รับสัมผัสและโรค และควบคุมได้ทั้งในขั้นออกแบบและขั้นวิเคราะห์ เช่น การแยกชั้นและการปรับทางสถิติ</b>",
+  "wrong": {
+   "A": "multivitamin users were on average 8 years younger · จะถูกถ้าการศึกษาอีกรายเป็นการทดลองแบบสุ่มขนาดใหญ่ที่สองกลุ่มมีอายุ การสูบบุหรี่ และการออกกำลังกายที่ฐานใกล้เคียงกัน — Report the crude 30% lower mortality as final",
+   "C": "follows 20,000 adults for 10 years · จะถูกถ้าฐานข้อมูลอีกรายมีสองกลุ่มที่อายุ การสูบบุหรี่ และการออกกำลังกายใกล้เคียงกันแล้ว แต่มีผู้เสียชีวิตน้อยจนช่วงความเชื่อมั่นกว้างคร่อม 1 — Enlarge the database to narrow the interval",
+   "D": "30% lower all-cause mortality · ไม่มีสถานการณ์ใดที่การเปรียบเทียบอัตราตายของผู้ใช้วิตามินกับตนเองก่อนเริ่มกินใช้ประเมินผลต่ออัตราตาย เพราะทุกคนยังมีชีวิตอยู่ก่อนเริ่มกิน — Compare users with themselves before starting",
+   "E": "fewer of them smoked, and more of them exercised regularly · ไม่มีสถานการณ์ใดที่แนะนำวิตามินรวมแก่ผู้ใหญ่ทุกคนเพื่อยืดอายุจากข้อมูลเชิงสังเกตที่ยังไม่ได้ปรับปัจจัยกวน เพราะความสัมพันธ์อาจมาจากความต่างของกลุ่มทั้งหมด — Advise daily multivitamins for all clinic adults"
+  },
+  "trap": "เห็นข้อมูล 20,000 คนนาน 10 ปีแล้วเชื่อค่าดิบ — <b>ขนาดใหญ่ไม่ช่วยเรื่องอคติ ผู้กินวิตามินอายุน้อยกว่า สูบบุหรี่น้อยกว่า และออกกำลังกายมากกว่า</b>",
+  "summary": [
+   "Confounder: สัมพันธ์กับการสัมผัส + เสี่ยงต่อผลลัพธ์ + ไม่อยู่บนทางเดินเชิงเหตุ",
+   "ขั้นออกแบบ: randomization · restriction · matching",
+   "ขั้นวิเคราะห์: stratification + Mantel–Haenszel · regression · standardization",
+   "ค่าแต่ละชั้นใกล้กันแต่ต่างจากค่าดิบ → confounding (รายงานค่าปรับ)",
+   "ปัจจัยกวนที่ไม่ได้วัดยังเหลือ → ต้องใช้ RCT ยืนยัน",
+   "เพิ่มขนาดลดเฉพาะความคลาดเคลื่อนแบบสุ่ม ไม่ลดอคติ"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ B ความมั่นใจสูง",
+  "mnemonic": "<b>'Same in each layer, different overall: confounded'</b>",
+  "guide": "Celentano DD, Szklo M, Farag YMK. Gordis Epidemiology. 7th ed. Philadelphia: Elsevier; 2024 (Chapter 15: More on causal inference: bias, confounding, and interaction)",
+  "variants": [
+   "ผู้ที่เริ่มป่วยหนักเลิกกินวิตามินก่อนเสียชีวิต ทำให้ดูเหมือนวิตามินป้องกันการตาย → reverse causation",
+   "ใช้ความแปรผันของยีนที่กำหนดระดับวิตามินดีตั้งแต่กำเนิดเป็นตัวแทนการได้รับสัมผัส → Mendelian randomization",
+   "เทียบอัตราตายก่อน–หลังนโยบายแจกวิตามินฟรีในจังหวัดหนึ่ง กับจังหวัดที่ไม่มีนโยบายในช่วงเดียวกัน → difference-in-differences"
+  ],
+  "src": "Unit 1.2 Epidemiology & community health · Confounding — stratified analysis with adjusted estimate · Treatment/Management · Gordis 7th ed. 2024 · ปี 4–5 (เวชศาสตร์ชุมชน ระบาดวิทยา) · ปี 4–6 (Community medicine)",
+  "tags": [
+   "1.2 Epidemiology & community health",
+   "1 Normal & general care"
+  ]
+ },
+ {
+  "n": 15,
+  "stem": "A randomized trial assigns 60 adults with heart failure to a nurse-led home visit program or to usual care, 30 in each group. Readmission within 6 months occurs in 10% of the program group and 20% of the usual-care group (P = 0.27; 95% confidence interval for the difference, −28 to +8 percentage points). The investigators conclude that the program has no effect. Which of the following would most likely have allowed a true difference of this size to be shown?",
+  "opts": [
+   "Testing several secondary outcomes as well",
+   "Lowering the significance level to 0.01",
+   "Switching to a per-protocol comparison",
+   "Enrolling a far larger number of patients",
+   "Measuring readmission after 1 week instead"
+  ],
+  "ans": 3,
+  "interp": "ความต่างที่เห็น (10% vs 20%) มีความสำคัญทางคลินิก แต่<b>มีผู้เข้าร่วมเพียง 30 คนต่อกลุ่ม</b> ช่วงความเชื่อมั่นกว้างมาก (−28 ถึง +8) ครอบคลุมทั้งประโยชน์มากและไม่มีผล → การทดลอง<b>มี power ต่ำ</b> เสี่ยง type II error · การไม่พบนัยสำคัญจึง<b>ไม่ใช่หลักฐานว่าไม่มีผล</b> · ต้อง<b>เพิ่มขนาดตัวอย่าง</b> (ต้องการราว 200 คนต่อกลุ่มเพื่อ power 80%)",
+  "why": "ความคลาดเคลื่อนทางสถิติ (ปี 4–5): <table><tr><th></th><th>ความจริง: มีผล</th><th>ความจริง: ไม่มีผล</th></tr><tr><td>สรุปว่ามีผล</td><td>ถูกต้อง (power = 1 − β)</td><td>Type I error (α)</td></tr><tr><td>สรุปว่าไม่มีผล</td><td>Type II error (β)</td><td>ถูกต้อง</td></tr></table> · <b>Power</b> คือโอกาสที่จะตรวจพบผลเมื่อผลนั้นมีอยู่จริง ขึ้นกับ: <b>ขนาดตัวอย่าง</b> (มากขึ้น power เพิ่ม) · ขนาดผลที่ต้องการตรวจพบ (ใหญ่ขึ้นตรวจง่ายขึ้น) · ความแปรปรวนหรืออัตราเหตุการณ์ (เหตุการณ์มากขึ้น power เพิ่ม) · ระดับ α (เข้มขึ้น power ลด) · <b>คำนวณขนาดตัวอย่างล่วงหน้า</b> จากขนาดผลที่มีความสำคัญทางคลินิก α (มัก 0.05) และ power (มัก 80–90%) แล้วบันทึกไว้ในโครงร่าง · การแปลผล: ผลไม่มีนัยสำคัญร่วมกับช่วงความเชื่อมั่นกว้างที่รวมผลทางคลินิกที่สำคัญ = ผล<b>ยังสรุปไม่ได้</b> ไม่ใช่ “ไม่มีผล” · ประมาณขนาดตัวอย่างสำหรับสองสัดส่วน: n ต่อกลุ่ม ≈ (1.96 + 0.84)² × [p₁(1 − p₁) + p₂(1 − p₂)] ÷ (p₁ − p₂)² = 7.84 × 0.25 ÷ 0.01 ≈ 196 · <b>หลักการ (Altman & Bland, BMJ 1995): การไม่พบความแตกต่างอย่างมีนัยสำคัญไม่ใช่หลักฐานว่าไม่มีผล โดยเฉพาะในการทดลองขนาดเล็กที่ช่วงความเชื่อมั่นกว้าง</b>",
+  "wrong": {
+   "A": "95% confidence interval for the difference, −28 to +8 percentage points · ไม่มีสถานการณ์ใดที่การทดสอบผลลัพธ์รองเพิ่มช่วยให้แสดงความแตกต่างของผลลัพธ์หลักได้ เพราะไม่เพิ่มจำนวนผู้ป่วยหรือจำนวนเหตุการณ์ของผลลัพธ์หลัก — Testing several secondary outcomes as well",
+   "B": "P = 0.27 · ไม่มีสถานการณ์ใดที่การลดระดับนัยสำคัญให้เข้มขึ้นช่วยให้ตรวจพบความแตกต่างได้ง่ายขึ้น เพราะ α ที่เข้มขึ้นทำให้ power ลดลง — Lowering the significance level to 0.01",
+   "C": "30 in each group · ไม่มีสถานการณ์ใดที่การเปลี่ยนเป็นวิเคราะห์เฉพาะผู้ทำตามแผนช่วยแก้ power ต่ำจากขนาดตัวอย่างน้อย เพราะยิ่งตัดคนออกและทำลายการสุ่ม — Switching to a per-protocol comparison",
+   "E": "Readmission within 6 months · ไม่มีสถานการณ์ใดที่การวัดผลเร็วขึ้นจน event สะสมน้อยลงช่วยเพิ่มโอกาสตรวจพบความแตกต่าง เพราะจำนวนเหตุการณ์ที่น้อยลงทำให้ power ลดลง — Measuring readmission after 1 week instead"
+  },
+  "trap": "อ่าน P = 0.27 แล้วสรุปว่าโปรแกรมไม่ได้ผล — <b>ช่วงความเชื่อมั่นครอบคลุมการลดการกลับมานอนโรงพยาบาลได้ถึง 28 จุด ผลยังสรุปไม่ได้</b>",
+  "summary": [
+   "Type I = สรุปว่ามีผลทั้งที่ไม่มี (α) · Type II = พลาดผลที่มีจริง (β)",
+   "Power = 1 − β ↑ เมื่อ n ↑ · ขนาดผล ↑ · เหตุการณ์ ↑ · α ผ่อนลง",
+   "คำนวณขนาดตัวอย่างล่วงหน้าจากขนาดผลที่สำคัญทางคลินิก α และ power",
+   "ไม่มีนัยสำคัญ + CI กว้างรวมผลสำคัญ = สรุปไม่ได้ ไม่ใช่ไม่มีผล",
+   "10% vs 20% ที่ power 80% ต้องราว 200 คนต่อกลุ่ม"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ D ความมั่นใจสูง",
+  "mnemonic": "<b>'Absence of evidence isn't evidence of absence'</b>",
+  "guide": "Hopewell S, Chan AW, Collins GS, et al. CONSORT 2025 statement: updated guideline for reporting randomised trials. BMJ 2025;389:e081123 · Altman DG, Bland JM. Absence of evidence is not evidence of absence. BMJ 1995;311:485",
+  "variants": [
+   "ทดสอบผลลัพธ์ 20 อย่างที่ α 0.05 แล้วพบนัยสำคัญ 1 อย่าง → อาจเป็นผลบังเอิญจากการทดสอบหลายครั้ง (multiple comparisons)",
+   "ยาใหม่ลดความดันได้ 1 mmHg อย่างมีนัยสำคัญในผู้เข้าร่วม 50,000 คน → มีนัยสำคัญทางสถิติแต่ไม่มีความสำคัญทางคลินิก",
+   "ต้องการแสดงว่ายาใหม่ไม่ด้อยกว่ายาเดิมเกินขอบที่กำหนด → non-inferiority trial ที่กำหนด margin ล่วงหน้า"
+  ],
+  "src": "Unit 1.2 Epidemiology & community health · Sample size and statistical power · Treatment/Management · CONSORT 2025; Altman & Bland BMJ 1995 · ปี 4–5 (เวชศาสตร์ชุมชน ระบาดวิทยา) · ปี 4–6 (Community medicine)",
+  "tags": [
+   "1.2 Epidemiology & community health",
+   "2.3.9 Circulatory",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system",
+   "1 Normal & general care"
+  ]
+ },
+ {
+  "n": 16,
+  "stem": "Fourth-year medical students and the subdistrict health promoting hospital team complete a household survey of a village of 1,200 residents, covering 96% of households. They identify five issues: uncontrolled blood pressure in 30% of residents treated for hypertension, 6 dengue cases last rainy season, heavy alcohol drinking in 1 of 4 adult men, 18 older adults living alone, and household garbage burning. At the village meeting, residents say that alcohol-related fights worry them most. The team has a small budget and 6 months. Which of the following should the team do next?",
+  "opts": [
+   "Set priorities with the community using agreed criteria",
+   "Start with the issue that has the highest prevalence",
+   "Ask the district office to choose the program",
+   "Repeat the survey with a larger sample",
+   "Begin hypertension home visits right away"
+  ],
+  "ans": 0,
+  "interp": "เก็บข้อมูลครอบคลุม (96% ของครัวเรือน) และ<b>ระบุปัญหาได้ 5 เรื่องแล้ว</b> แต่ทรัพยากรจำกัด (งบน้อย 6 เดือน) และชาวบ้านมีความกังวลของตนเอง → ขั้นถัดไปของการวินิจฉัยชุมชนคือ<b>จัดลำดับความสำคัญของปัญหาร่วมกับชาวบ้านด้วยเกณฑ์ที่ตกลงกัน</b> ก่อนวิเคราะห์สาเหตุและวางแผน",
+  "why": "การวินิจฉัยชุมชน (community diagnosis) (ปี 4–5): ขั้นตอน <b>1)</b> ศึกษาชุมชนและเก็บข้อมูล (ข้อมูลทุติยภูมิ สำรวจครัวเรือน สนทนากลุ่ม) <b>2)</b> วิเคราะห์ข้อมูลและระบุปัญหาสุขภาพ <b>3)</b> <b>จัดลำดับความสำคัญของปัญหา</b> <b>4)</b> วิเคราะห์สาเหตุของปัญหาที่เลือก (เช่น โยงใยสาเหตุ) <b>5)</b> วางแผนแก้ไข/โครงการ <b>6)</b> ดำเนินการ <b>7)</b> ประเมินผล · เกณฑ์จัดลำดับที่ใช้บ่อย: <b>ขนาดของปัญหา</b> (จำนวนคนที่ได้รับผล) · <b>ความรุนแรง</b> (ตาย พิการ ผลทางเศรษฐกิจสังคม) · <b>ความยากง่ายและประสิทธิผลของการแก้ไข</b> (ทรัพยากร เทคโนโลยี เวลา) · <b>ความตระหนักหรือความกังวลของชุมชน</b> · ตัวอย่างวิธี: Hanlon method ((ขนาด + 2 × ความรุนแรง) × ประสิทธิผลของมาตรการ แล้วกรองด้วย PEARL: ความเหมาะสม ความคุ้มค่า การยอมรับ ทรัพยากร และกฎหมาย) · nominal group technique · ให้คะแนนแบบตาราง · <b>การมีส่วนร่วมของชุมชน</b>ตั้งแต่การจัดลำดับทำให้ชุมชนเป็นเจ้าของโครงการและแผนมีโอกาสสำเร็จและยั่งยืนกว่า · ความชุกสูงสุดเพียงเกณฑ์เดียวไม่พอ ต้องชั่งหลายเกณฑ์ · <b>หลักการ (NACCHO Guide to Prioritization Techniques): การจัดลำดับความสำคัญของปัญหาสุขภาพควรใช้เกณฑ์ที่ตกลงร่วมกันอย่างเป็นระบบ และให้ผู้มีส่วนได้ส่วนเสียในชุมชนเข้ามาร่วม</b>",
+  "wrong": {
+   "B": "residents say that alcohol-related fights worry them most · จะถูกถ้าทีมอีกรายจัดลำดับด้วยเกณฑ์หลายด้านร่วมกับชาวบ้านแล้ว และปัญหาที่พบมากที่สุดได้คะแนนสูงสุดทุกเกณฑ์ — Start with the issue that has the highest prevalence",
+   "C": "At the village meeting · ไม่มีสถานการณ์ใดที่การให้หน่วยงานระดับอำเภอเลือกโครงการแทนโดยไม่ให้ชุมชนมีส่วนร่วมเป็นขั้นตอนของการวินิจฉัยชุมชน เพราะหลักของการวินิจฉัยชุมชนคือการมีส่วนร่วมของชุมชน — Ask the district office to choose the program",
+   "D": "covering 96% of households · จะถูกถ้าทีมอีกรายสำรวจได้เพียงส่วนน้อยของครัวเรือนในหมู่บ้านและข้อมูลไม่พอระบุปัญหา — Repeat the survey with a larger sample",
+   "E": "They identify five issues · จะถูกถ้าทีมอีกรายจัดลำดับร่วมกับชาวบ้านแล้วเลือกความดันโลหิตสูงที่คุมไม่ได้เป็นปัญหาลำดับแรก และวางแผนเยี่ยมบ้านเฉพาะผู้ป่วยความดันโลหิตสูง — Begin hypertension home visits right away"
+  },
+  "trap": "เลือกปัญหาที่ความชุกสูงสุดทันที — <b>ยังไม่ได้ชั่งความรุนแรง ความเป็นไปได้ และความกังวลของชาวบ้าน ซึ่งชาวบ้านบอกชัดว่ากังวลเรื่องสุรา</b>",
+  "summary": [
+   "วินิจฉัยชุมชน: เก็บข้อมูล → ระบุปัญหา → จัดลำดับ → วิเคราะห์สาเหตุ → วางแผน → ดำเนินการ → ประเมิน",
+   "เกณฑ์: ขนาด · ความรุนแรง · ความยากง่าย/ประสิทธิผลของการแก้ · ความกังวลของชุมชน",
+   "วิธี: Hanlon · nominal group technique · ให้คะแนนแบบตาราง",
+   "ชุมชนมีส่วนร่วมตั้งแต่จัดลำดับ → เป็นเจ้าของ ยั่งยืน",
+   "ความชุกสูงสุดเกณฑ์เดียวไม่พอ"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ A ความมั่นใจสูง",
+  "mnemonic": "<b>'Count, weigh, then let the village vote'</b>",
+  "guide": "National Association of County and City Health Officials (NACCHO). Guide to Prioritization Techniques. Washington, DC: NACCHO · The Pan American Health Organization-adapted Hanlon method for prioritization of health programs. Rev Panam Salud Publica 2019;43 (PMC6611209)",
+  "variants": [
+   "ทีมวาดแผนที่หมู่บ้านแสดงบ้านผู้สูงอายุที่อยู่ลำพังและร้านขายสุรา → แผนที่ชุมชน (community mapping)",
+   "ทีมเขียนเป้าว่าลดผู้ดื่มหนักจาก 25% เหลือ 15% ใน 6 เดือน → วัตถุประสงค์แบบ SMART",
+   "สำรวจจุดแข็งของหมู่บ้าน เช่น วัด กองทุนหมู่บ้าน และกลุ่มแม่บ้าน ที่จะเป็นแกนของโครงการ → ทุนชุมชน (asset mapping)"
+  ],
+  "src": "Unit 1.2 Epidemiology & community health · Community diagnosis — prioritizing health problems · Treatment/Management · NACCHO prioritization guide; PAHO-adapted Hanlon 2019 · ปี 4–5 (เวชศาสตร์ชุมชน ระบาดวิทยา) · ปี 4–6 (Community medicine)",
+  "tags": [
+   "1.2 Epidemiology & community health",
+   "1 Normal & general care"
+  ]
+ },
+ {
+  "n": 17,
+  "stem": "A provincial health office wants early warning of the start of each influenza season and information on which strains are circulating. Under the routine notifiable disease system, hospitals notify only a small fraction of patients with fever and cough, and almost none are tested. The provincial laboratory can test about 40 respiratory specimens a week, and the office has two staff for this work. Which of the following surveillance approaches is most appropriate?",
+  "opts": [
+   "Testing every patient with fever and cough in all hospitals",
+   "A single household interview survey at the start of each year",
+   "Continuing the routine notification system with no changes",
+   "Active house-to-house searches in every village each week",
+   "Selected clinics with standard case counts and regular swabs"
+  ],
+  "ans": 4,
+  "interp": "ต้องการ<b>สัญญาณเตือนเริ่มฤดูและข้อมูลสายพันธุ์</b> แต่<b>ทรัพยากรจำกัด</b> (ตรวจได้ราว 40 ตัวอย่างต่อสัปดาห์ เจ้าหน้าที่ 2 คน) และระบบรายงานปกติจับได้ไม่ครบและแทบไม่มีการตรวจเชื้อ → <b>เฝ้าระวังแบบเครือข่ายหน่วยเฝ้าระวัง (sentinel surveillance)</b>: เลือกสถานพยาบาลจำนวนหนึ่ง รายงานจำนวนผู้ป่วยตามนิยาม ILI/SARI ทุกสัปดาห์ และเก็บตัวอย่างส่งตรวจตามแผนการสุ่ม",
+  "why": "รูปแบบการเฝ้าระวังทางสาธารณสุข (ปี 4–5): <table><tr><th>แบบ</th><th>ลักษณะ</th><th>ข้อดี/ข้อจำกัด</th></tr><tr><td>Passive (ตั้งรับ)</td><td>สถานพยาบาลรายงานตามกฎหมาย เช่น ระบบรายงานโรคที่ต้องเฝ้าระวัง</td><td>ครอบคลุมกว้าง ถูก แต่รายงานไม่ครบ ล่าช้า คุณภาพไม่สม่ำเสมอ</td></tr><tr><td>Active (เชิงรุก)</td><td>เจ้าหน้าที่ออกค้นหาผู้ป่วยเอง</td><td>ครบถ้วน แต่ใช้ทรัพยากรมาก เหมาะช่วงระบาดหรือโครงการกำจัดโรค</td></tr><tr><td><b>Sentinel</b></td><td>สถานพยาบาลที่คัดเลือกจำนวนจำกัด ใช้นิยามมาตรฐาน รายงานสม่ำเสมอ เก็บตัวอย่างตามแผน</td><td>ข้อมูลคุณภาพสูงพร้อมตัวอย่าง เห็น<b>แนวโน้ม</b>และสายพันธุ์ ใช้ทรัพยากรน้อย แต่ไม่ได้นับผู้ป่วยทั้งหมด</td></tr><tr><td>Event-based</td><td>ข่าว สื่อ รายงานเหตุผิดปกติ</td><td>ไวต่อเหตุการณ์ใหม่ ต้องตรวจสอบข่าว</td></tr></table> · ไข้หวัดใหญ่ใช้การเฝ้าระวังแบบ sentinel ของผู้ป่วยอาการคล้ายไข้หวัดใหญ่ (ILI) ในบริการผู้ป่วยนอก และการติดเชื้อทางเดินหายใจเฉียบพลันรุนแรง (SARI) ในผู้ป่วยใน ข้อมูลส่งต่อเครือข่าย WHO Global Influenza Surveillance and Response System ใช้คัดเลือกสายพันธุ์วัคซีน · นิยาม ILI/SARI ไม่ได้ตั้งใจจับผู้ป่วยทุกราย แต่ให้เห็นแนวโน้มตามเวลาได้สม่ำเสมอ · <b>หลักการ (WHO Global Epidemiological Surveillance Standards for Influenza): การเฝ้าระวังไข้หวัดใหญ่ใช้หน่วยเฝ้าระวัง ILI และ SARI ที่ใช้นิยามมาตรฐานและเก็บตัวอย่างตามแผน เพื่อติดตามแนวโน้มและเชื้อที่ระบาด</b>",
+  "wrong": {
+   "A": "The provincial laboratory can test about 40 respiratory specimens a week · จะถูกถ้าทีมอีกรายต้องควบคุมการระบาดของเชื้อไข้หวัดใหญ่สายพันธุ์ใหม่ที่ยังพบน้อย ในช่วงที่ต้องการแยกผู้ป่วยทุกรายและมีห้องปฏิบัติการรองรับเพิ่ม — Testing every patient with fever and cough in all hospitals",
+   "B": "early warning of the start of each influenza season · จะถูกถ้าทีมอีกรายต้องการประมาณความชุกของพฤติกรรมฉีดวัคซีนไข้หวัดใหญ่ในผู้สูงอายุของจังหวัดเพียงครั้งเดียวต่อปี — A single household interview survey at the start of each year",
+   "C": "hospitals notify only a small fraction of patients with fever and cough, and almost none are tested · จะถูกถ้าการเฝ้าระวังอีกรายเป็นโรคที่อาการชัดและรุนแรงจนผู้ป่วยเกือบทุกรายมาโรงพยาบาล ได้รับการตรวจยืนยัน และถูกรายงานครบถ้วนทันเวลาอยู่แล้ว — Continuing the routine notification system with no changes",
+   "D": "the office has two staff for this work · จะถูกถ้าทีมอีกรายดำเนินโครงการกำจัดโรคที่เหลือผู้ป่วยน้อยมาก (เช่น ช่วงท้ายของการกวาดล้างโปลิโอ) และมีบุคลากรภาคสนามจำนวนมาก — Active house-to-house searches in every village each week"
+  },
+  "trap": "เลือกตรวจทุกคนเพราะคิดว่าข้อมูลยิ่งมากยิ่งดี — <b>ตรวจได้เพียง 40 ตัวอย่างต่อสัปดาห์ และเป้าหมายคือแนวโน้มกับสายพันธุ์ ไม่ใช่การนับทุกราย</b>",
+  "summary": [
+   "Passive: กว้าง ถูก แต่ไม่ครบและช้า",
+   "Active: ครบแต่แพง → ช่วงระบาด/กำจัดโรค",
+   "Sentinel: สถานพยาบาลที่เลือก นิยามมาตรฐาน รายงานสม่ำเสมอ เก็บตัวอย่างตามแผน",
+   "Sentinel ให้แนวโน้มและสายพันธุ์ ไม่ได้นับผู้ป่วยทั้งหมด",
+   "ไข้หวัดใหญ่: ILI (ผู้ป่วยนอก) + SARI (ผู้ป่วยใน) → เครือข่าย WHO GISRS",
+   "Event-based: ข่าวเหตุผิดปกติ ต้องตรวจสอบ"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ E ความมั่นใจสูง",
+  "mnemonic": "<b>'Few sites, fixed rules, every week'</b>",
+  "guide": "World Health Organization. Global Epidemiological Surveillance Standards for Influenza. Geneva: WHO; 2013 · Centers for Disease Control and Prevention. Principles of Epidemiology in Public Health Practice. 3rd ed. Atlanta: CDC; 2012 (Lesson 5: Public health surveillance)",
+  "variants": [
+   "นับผู้ป่วยตามกลุ่มอาการจากเวชระเบียนห้องฉุกเฉินแบบอัตโนมัติ ก่อนมีผลยืนยันการวินิจฉัย → syndromic surveillance",
+   "ต้องการติดตามการระบาดของโควิดในเมืองโดยไม่ต้องตรวจรายบุคคล → ตรวจสารพันธุกรรมไวรัสในน้ำเสีย (wastewater surveillance)",
+   "ประเมินระบบเฝ้าระวังว่าจับผู้ป่วยจริงได้กี่เปอร์เซ็นต์และรายงานทันเวลาหรือไม่ → ประเมินคุณลักษณะของระบบ (sensitivity, timeliness)"
+  ],
+  "src": "Unit 1.2 Epidemiology & community health · Sentinel surveillance (influenza) · Treatment/Management · WHO influenza surveillance standards 2013; CDC Principles of Epidemiology 3rd ed. 2012 · ปี 4–5 (เวชศาสตร์ชุมชน ระบาดวิทยา) · ปี 4–6 (Community medicine)",
+  "tags": [
+   "1.2 Epidemiology & community health",
+   "2.3.10 Respiratory",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system",
+   "1 Normal & general care"
+  ]
+ },
+ {
+  "n": 18,
+  "stem": "A randomized trial compares 12 weeks of supervised yoga classes with an education booklet for adults with chronic low back pain. The main measure is a spinal function score at 12 weeks, scored during a hands-on examination by physiotherapists who also lead the yoga classes. Because the two programs look completely different, participants and their doctors cannot be prevented from knowing which program was given. Which of the following measures would best reduce bias in the main measure?",
+  "opts": [
+   "Masking participants with an identical-looking program",
+   "Training the same physiotherapists more thoroughly",
+   "Independent raters kept blind to allocation",
+   "Analyzing only those who attended most classes",
+   "Switching the main measure to a self-reported score"
+  ],
+  "ans": 2,
+  "interp": "ผู้ประเมินผลลัพธ์หลัก (นักกายภาพบำบัด) <b>เป็นผู้สอนโยคะเองและรู้กลุ่ม</b> ผลลัพธ์เป็นการตรวจที่ต้องใช้วิจารณญาณ → เสี่ยง<b>อคติในการวัดผลลัพธ์ (detection/observer bias)</b> · ปกปิดผู้เข้าร่วมไม่ได้ แต่<b>ปกปิดผู้ประเมินได้</b> → ให้ผู้ประเมินอิสระที่ไม่ทราบกลุ่มเป็นผู้ตรวจ",
+  "why": "การปกปิด (blinding/masking) ในการทดลอง (ปี 4–5): ผู้ที่ควรถูกปกปิดได้แก่ ผู้เข้าร่วม ผู้ให้การรักษา <b>ผู้ประเมินผลลัพธ์</b> และผู้วิเคราะห์ข้อมูล · ในการทดลองสิ่งแทรกแซงที่ไม่ใช่ยา (การผ่าตัด กายภาพ โปรแกรมพฤติกรรม) มักปกปิดผู้เข้าร่วมและผู้ให้การรักษาไม่ได้ แต่<b>ยังปกปิดผู้ประเมินผลลัพธ์ได้เกือบเสมอ</b> · ความสำคัญขึ้นกับชนิดผลลัพธ์: <table><tr><th>ผลลัพธ์</th><th>เสี่ยงอคติจากการรู้กลุ่ม</th></tr><tr><td>วัตถุวิสัย (ตาย ผลแล็บอัตโนมัติ)</td><td>ต่ำ</td></tr><tr><td>ต้องใช้วิจารณญาณของผู้ประเมิน (คะแนนจากการตรวจร่างกาย อ่านภาพ)</td><td><b>สูง</b> → ผู้ประเมินที่ไม่ทราบกลุ่ม</td></tr><tr><td>ผู้ป่วยรายงานเอง (ปวด คุณภาพชีวิต)</td><td>สูงเมื่อผู้ป่วยรู้กลุ่ม</td></tr></table> · Cochrane RoB 2 ประเมินความเสี่ยงอคติในหมวดการวัดผลลัพธ์จากการที่ผู้ประเมินรู้กลุ่มและผลลัพธ์อาจถูกกระทบจากการรู้นั้น · แนวปฏิบัติเพิ่ม: ให้ผู้ประเมินคนละคนกับผู้ให้การรักษา กำชับผู้เข้าร่วมไม่ให้บอกกลุ่ม และให้ผู้ประเมินทายกลุ่มเพื่อตรวจสอบว่าการปกปิดได้ผล · <b>หลักการ (CONSORT 2025): รายงานว่าใครถูกปกปิดหลังจัดกลุ่ม รวมถึงผู้ประเมินผลลัพธ์ และปกปิดอย่างไร</b>",
+  "wrong": {
+   "A": "Because the two programs look completely different · จะถูกถ้าการทดลองอีกรายเปรียบเทียบการฝังเข็มจริงกับการฝังเข็มหลอก (sham) ที่ผู้เข้าร่วมแยกไม่ออก — Masking participants with an identical-looking program",
+   "B": "physiotherapists who also lead the yoga classes · ไม่มีสถานการณ์ใดที่การฝึกผู้ประเมินที่รู้กลุ่มเพิ่มขึ้นแก้อคติจากการรู้กลุ่มได้ เพราะการฝึกลดความคลาดเคลื่อนแบบสุ่มของการวัด ไม่ใช่อคติที่มีทิศทาง — Training the same physiotherapists more thoroughly",
+   "D": "A randomized trial · ไม่มีสถานการณ์ใดที่การวิเคราะห์เฉพาะผู้เข้าชั้นเรียนเป็นส่วนใหญ่ลดอคติในการวัดผลลัพธ์ เพราะเป็นการตัดคนออกหลังสุ่มซึ่งเพิ่ม selection bias — Analyzing only those who attended most classes",
+   "E": "participants and their doctors cannot be prevented from knowing which program was given · จะถูกถ้าการทดลองอีกรายปกปิดผู้เข้าร่วมได้ด้วยยาหลอก และผลลัพธ์ที่สำคัญที่สุดคืออาการที่ผู้เข้าร่วมรับรู้ เช่น ความปวด — Switching the main measure to a self-reported score"
+  },
+  "trap": "คิดว่าปกปิดผู้เข้าร่วมไม่ได้ก็ปกปิดอะไรไม่ได้เลย — <b>ผู้ประเมินผลลัพธ์แยกจากผู้สอนและปกปิดได้เกือบเสมอ</b>",
+  "summary": [
+   "ปกปิดได้หลายระดับ: ผู้เข้าร่วม · ผู้ให้การรักษา · ผู้ประเมินผลลัพธ์ · ผู้วิเคราะห์",
+   "สิ่งแทรกแซงที่ไม่ใช่ยา: ปกปิดผู้เข้าร่วมยาก แต่ปกปิดผู้ประเมินได้",
+   "ผลลัพธ์ที่ใช้วิจารณญาณเสี่ยงอคติสูงสุดเมื่อผู้ประเมินรู้กลุ่ม",
+   "ผู้ประเมินคนละคนกับผู้ให้การรักษา",
+   "ตรวจสอบการปกปิดโดยให้ผู้ประเมินทายกลุ่ม",
+   "CONSORT 2025: รายงานว่าใครถูกปกปิดและอย่างไร"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ C ความมั่นใจสูง",
+  "mnemonic": "<b>'Can't hide the yoga mat? Hide the scorer's list'</b>",
+  "guide": "Hopewell S, Chan AW, Collins GS, et al. CONSORT 2025 statement: updated guideline for reporting randomised trials. BMJ 2025;389:e081123 · Sterne JAC, Savović J, Page MJ, et al. RoB 2: a revised tool for assessing risk of bias in randomised trials. BMJ 2019;366:l4898",
+  "variants": [
+   "ผู้เข้าร่วมกลุ่มควบคุมที่รู้ว่าตนไม่ได้รับโปรแกรมไปออกกำลังกายเองมากขึ้น ทำให้ความต่างระหว่างกลุ่มลดลง → contamination ของกลุ่มควบคุม",
+   "ผู้ที่ปวดมากเลิกมาตามนัดในกลุ่มหนึ่งมากกว่าอีกกลุ่ม → attrition bias",
+   "ผู้วิจัยรายงานเฉพาะผลลัพธ์รองที่มีนัยสำคัญและไม่รายงานผลลัพธ์หลักที่ลงทะเบียนไว้ → selective outcome reporting (ตรวจกับทะเบียนการทดลอง)"
+  ],
+  "src": "Unit 1.2 Epidemiology & community health · Blinded outcome assessment · Treatment/Management · CONSORT 2025; RoB 2 (Sterne BMJ 2019) · ปี 4–5 (เวชศาสตร์ชุมชน ระบาดวิทยา) · ปี 4–6 (Community medicine)",
+  "tags": [
+   "1.2 Epidemiology & community health",
+   "2.3.13 Musculoskeletal & connective tissue",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system",
+   "1 Normal & general care"
+  ]
+ },
+ {
+  "n": 19,
+  "stem": "During annual workplace screening, 240 employees have a single blood pressure reading of 160/100 mmHg or higher. Half are randomly chosen and invited to a lifestyle talk; the other half receive nothing. Four weeks later, blood pressure is re-measured at the same clinic by the same nurse using the same calibrated device. Average systolic pressure has fallen by 12 mmHg among those invited and by 11 mmHg among those not invited, and questionnaires show no change in diet, exercise, or medication in either group. Which of the following best explains the fall seen in the group that received nothing?",
+  "opts": [
+   "Effect of the lifestyle talk",
+   "Regression to the mean",
+   "Placebo effect",
+   "Change in measuring device",
+   "White-coat effect"
+  ],
+  "ans": 1,
+  "interp": "ผู้ถูกเลือกเพราะ<b>วัดครั้งเดียวได้ค่าสูงสุดขั้ว</b> ซึ่งส่วนหนึ่งมาจากความแปรปรวนแบบสุ่มของการวัดครั้งนั้น · เมื่อวัดซ้ำ ค่าจึง<b>เคลื่อนกลับเข้าหาค่าเฉลี่ยที่แท้จริง</b>เอง แม้ไม่มีการเปลี่ยนแปลงใดเลย (กลุ่มที่ไม่ได้อะไรลดลง 11 mmHg) → <b>regression to the mean</b>",
+  "why": "ค่าที่วัดได้แต่ละครั้ง = ค่าจริงของคนนั้น + ความคลาดเคลื่อนแบบสุ่ม (ความดันแปรปรวนตามเวลา อารมณ์ การวัด) · เมื่อ<b>คัดเลือกคนจากค่าที่สุดขั้วของการวัดครั้งเดียว</b> กลุ่มนั้นจะมีคนที่บังเอิญวัดได้สูงกว่าค่าจริงปนอยู่มาก การวัดครั้งถัดไปความคลาดเคลื่อนแบบสุ่มไม่ได้เข้าข้างเดิม ค่าเฉลี่ยของกลุ่มจึงลดลงเข้าหาค่าเฉลี่ยของประชากรเอง · ปรากฏการณ์นี้ยิ่งมากเมื่อ <b>(1)</b> ความน่าเชื่อถือของการวัดต่ำ (แปรปรวนมาก) <b>(2)</b> เกณฑ์คัดเลือกห่างจากค่าเฉลี่ยมาก · ผลต่อการแปลผล: การศึกษาแบบก่อน–หลังที่<b>ไม่มีกลุ่มควบคุม</b>จะเข้าใจผิดว่าการรักษาได้ผล (ในโจทย์ ผลของการบรรยายจริงเหลือเพียงราว 1 mmHg) · การป้องกัน: มีกลุ่มควบคุมที่สุ่ม · วัดหลายครั้งก่อนคัดเข้าหรือใช้ค่าเฉลี่ยหลายครั้ง · ใช้ค่าพื้นฐานที่วัดแยกจากค่าที่ใช้คัดเลือก · ในเวชปฏิบัติ: วินิจฉัยความดันโลหิตสูงจากค่าเฉลี่ยหลายครั้งหลายวัน หรือยืนยันด้วยการวัดนอกสถานพยาบาล · <b>หลักการ (Barnett, Int J Epidemiol 2005): regression to the mean เกิดเมื่อวัดซ้ำในกลุ่มที่ถูกเลือกจากค่าสุดขั้ว และควบคุมได้ดีที่สุดด้วยกลุ่มควบคุมที่สุ่ม</b>",
+  "wrong": {
+   "A": "questionnaires show no change in diet, exercise, or medication in either group · จะถูกถ้าการศึกษาอีกรายพบว่าพนักงานที่ไม่ได้รับเชิญได้รับเอกสารจากเพื่อนร่วมงานที่ไปฟังบรรยาย แล้วลดเกลือและออกกำลังกายมากขึ้นตามแบบสอบถาม — Effect of the lifestyle talk",
+   "C": "the other half receive nothing · ไม่มีสถานการณ์ใดที่ผลของยาหลอกอธิบายการลดลงในกลุ่มที่ไม่ได้รับสิ่งใดเลย เพราะผลของยาหลอกต้องเกิดจากการได้รับสิ่งที่ผู้รับเชื่อว่าเป็นการรักษา — Placebo effect",
+   "D": "using the same calibrated device · จะถูกถ้าการศึกษาอีกรายวัดครั้งแรกด้วยเครื่องที่ไม่ได้สอบเทียบซึ่งอ่านค่าสูงเกินจริง แล้ววัดครั้งหลังด้วยเครื่องใหม่ที่สอบเทียบแล้ว — Change in measuring device",
+   "E": "at the same clinic by the same nurse · จะถูกถ้าการศึกษาอีกรายวัดครั้งแรกในคลินิกโดยแพทย์ แล้ววัดครั้งหลังที่บ้านด้วยเครื่องอัตโนมัติโดยไม่มีบุคลากรอยู่ด้วย ทำให้ค่าลดลงทั้งที่ไม่ได้รับสิ่งใด — White-coat effect"
+  },
+  "trap": "สรุปว่าการบรรยายได้ผลเพราะความดันลด 12 mmHg — <b>กลุ่มที่ไม่ได้อะไรเลยก็ลด 11 mmHg ผลจริงเหลือราว 1 mmHg</b>",
+  "summary": [
+   "คัดคนจากค่าสุดขั้วครั้งเดียว → วัดซ้ำค่าเข้าหาค่าเฉลี่ยเอง",
+   "เพราะค่าที่วัด = ค่าจริง + ความคลาดเคลื่อนแบบสุ่ม",
+   "มากขึ้นเมื่อการวัดแปรปรวนมาก และเกณฑ์ห่างจากค่าเฉลี่ยมาก",
+   "ก่อน–หลังไม่มีกลุ่มควบคุม → เข้าใจผิดว่าการรักษาได้ผล",
+   "ป้องกัน: กลุ่มควบคุมที่สุ่ม · วัดหลายครั้งก่อนคัดเข้า"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ B ความมั่นใจสูง",
+  "mnemonic": "<b>'Extreme today, ordinary tomorrow'</b>",
+  "guide": "Barnett AG, van der Pols JC, Dobson AJ. Regression to the mean: what it is and how to deal with it. Int J Epidemiol 2005;34:215–20 · Celentano DD, Szklo M, Farag YMK. Gordis Epidemiology. 7th ed. Philadelphia: Elsevier; 2024 (Chapter 5: Assessing the validity and reliability of diagnostic and screening tests)",
+  "variants": [
+   "ความดันเฉลี่ยของประชากรทั้งประเทศลดลงทุกปีจากนโยบายลดเกลือ → secular trend",
+   "การวัดความดันซ้ำโดยผู้วัดคนเดิมในวันเดียวกันได้ค่าใกล้เคียงกันมาก → intra-observer reliability สูง",
+   "ผู้วัดบันทึกค่าความดันที่ลงท้ายด้วย 0 บ่อยผิดปกติ → terminal digit preference"
+  ],
+  "src": "Unit 1.2 Epidemiology & community health · Regression to the mean · Pathogenesis/Mechanism · Barnett Int J Epidemiol 2005; Gordis 7th ed. 2024 · ปี 4–5 (เวชศาสตร์ชุมชน ระบาดวิทยา) · ปี 4–6 (Community medicine)",
+  "tags": [
+   "1.2 Epidemiology & community health",
+   "2.3.9 Circulatory",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system",
+   "1 Normal & general care"
+  ]
+ },
+ {
+  "n": 20,
+  "stem": "A 52-year-old woman who eats processed meat such as sausages and ham most days asks how much this raises her risk of colorectal cancer. Data from a large cohort of women aged 50–59 years show a 10-year colorectal cancer incidence of 1.0% among women who rarely eat processed meat, and a relative risk of 1.18 for women who eat it daily, after adjustment for other risk factors. She has no family history and no symptoms. Which of the following best estimates her 10-year risk if she continues her current diet?",
+  "opts": [
+   "About 18%",
+   "About 0.18%",
+   "About 2.2%",
+   "About 1.2%",
+   "About 12%"
+  ],
+  "ans": 3,
+  "interp": "ความเสี่ยงพื้นฐาน 10 ปี 1.0% × RR 1.18 = <b>1.18% ≈ 1.2%</b> · ความเสี่ยงเพิ่มขึ้น<b>สัมพัทธ์ 18%</b> แต่<b>สัมบูรณ์เพียงราว 0.18 จุดร้อยละ</b> (ราว 2 คนต่อ 1,000 คนใน 10 ปี)",
+  "why": "การสื่อสารความเสี่ยง (ปี 4–5): <b>ความเสี่ยงสัมบูรณ์ของผู้สัมผัส = ความเสี่ยงพื้นฐาน × RR</b> (ใช้ได้เมื่อความเสี่ยงพื้นฐานมาจากประชากรที่ใกล้เคียงกัน) · <table><tr><th>ค่า</th><th>ในโจทย์</th></tr><tr><td>Relative risk increase</td><td>(1.18 − 1) = 18%</td></tr><tr><td>ความเสี่ยงสัมบูรณ์ของเธอ</td><td>1.0% × 1.18 ≈ 1.2% ใน 10 ปี</td></tr><tr><td>Absolute risk increase</td><td>≈ 0.18% (ราว 2 ใน 1,000)</td></tr><tr><td>Number needed to harm</td><td>≈ 1 ÷ 0.0018 ≈ 556 คนใน 10 ปี</td></tr></table> · การบอกแต่ “เพิ่ม 18%” ทำให้ผู้ฟังเข้าใจผิดว่าความเสี่ยงสูงมาก · แนวทางการสื่อสารความเสี่ยงที่ดี: ใช้<b>ความเสี่ยงสัมบูรณ์</b>ในรูป<b>ความถี่ธรรมชาติ</b> (ราว 12 ใน 1,000 เทียบกับ 10 ใน 1,000) ระบุช่วงเวลา ใช้ตัวหารเดียวกัน และใช้ภาพ (icon array) · IARC จัดเนื้อสัตว์แปรรูปเป็นสารก่อมะเร็งกลุ่ม 1 (ความเสี่ยงมะเร็งลำไส้ใหญ่เพิ่มราว 18% ต่อ 50 กรัมต่อวัน) ซึ่งบอกความแน่นอนของหลักฐาน ไม่ได้บอกขนาดความเสี่ยงเท่ากับบุหรี่ · <b>หลักการ (Gordis Epidemiology): ความเสี่ยงสัมพัทธ์บอกความแรงของความสัมพันธ์ แต่ผลกระทบต่อบุคคลต้องดูความเสี่ยงสัมบูรณ์ซึ่งขึ้นกับความเสี่ยงพื้นฐาน</b>",
+  "wrong": {
+   "A": "a relative risk of 1.18 · ไม่มีสถานการณ์ใดที่อ่าน RR 1.18 เป็นความเสี่ยงสัมบูรณ์ 18% เพราะ RR เป็นอัตราส่วนเทียบกับความเสี่ยงพื้นฐาน ไม่ใช่โอกาสเกิดโรคโดยตรง — About 18%",
+   "B": "10-year colorectal cancer incidence of 1.0% · ไม่มีสถานการณ์ใดที่ความเสี่ยงส่วนเพิ่ม (1.18% − 1.0%) ใช้แทนความเสี่ยงทั้งหมดของผู้สัมผัส เพราะความเสี่ยงของเธอรวมความเสี่ยงพื้นฐานด้วย — About 0.18%",
+   "C": "1.0% among women who rarely eat processed meat · ไม่มีสถานการณ์ใดที่การบวก RR เข้ากับความเสี่ยงพื้นฐาน (1.0 + 1.18) ให้ความเสี่ยงสัมบูรณ์ เพราะต้องคูณ ไม่ใช่บวก — About 2.2%",
+   "E": "10-year colorectal cancer incidence · ไม่มีสถานการณ์ใดที่คูณผลลัพธ์ซ้ำด้วยจำนวนปี (1.18% × 10) เมื่อตัวเลขที่ให้เป็นความเสี่ยงสะสม 10 ปีอยู่แล้ว เพราะจะนับระยะเวลาซ้ำ — About 12%"
+  },
+  "trap": "ได้ยิน “เสี่ยงเพิ่ม 18%” แล้วตอบ 18% — <b>เป็นการเพิ่มแบบสัมพัทธ์ ความเสี่ยงของเธอคือ 1.0% × 1.18 ≈ 1.2%</b>",
+  "summary": [
+   "ความเสี่ยงสัมบูรณ์ของผู้สัมผัส = ความเสี่ยงพื้นฐาน × RR",
+   "RR 1.18 = เพิ่มสัมพัทธ์ 18% · เพิ่มสัมบูรณ์ ≈ 0.18% ใน 10 ปี",
+   "สื่อสารด้วยความเสี่ยงสัมบูรณ์ ความถี่ธรรมชาติ ช่วงเวลา ตัวหารเดียวกัน",
+   "IARC กลุ่ม 1 = หลักฐานแน่นอน ไม่ใช่ขนาดความเสี่ยงสูง",
+   "ความเสี่ยงพื้นฐานต่ำ → RR เดียวกันมีผลสัมบูรณ์น้อย"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ D ความมั่นใจสูง",
+  "mnemonic": "<b>'Multiply the baseline, don't quote the ratio'</b>",
+  "guide": "Bouvard V, Loomis D, Guyton KZ, et al. Carcinogenicity of consumption of red and processed meat. Lancet Oncol 2015;16:1599–600 · Celentano DD, Szklo M, Farag YMK. Gordis Epidemiology. 7th ed. Philadelphia: Elsevier; 2024 (Chapter 12: Estimating risk)",
+  "variants": [
+   "บอกว่าโอกาสไม่เป็นมะเร็ง 98.8% แทนโอกาสเป็น 1.2% แล้วผู้ป่วยตัดสินใจต่างไป → framing effect",
+   "ข่าวรายงานว่าสารชนิดหนึ่งทำให้เกิดมะเร็งในหนูทดลองที่ได้ขนาดสูงมาก → ยังเป็นหลักฐานระดับสัตว์ทดลอง ไม่ใช่หลักฐานความเสี่ยงในมนุษย์",
+   "ผลการศึกษาเชิงสังเกตหลายชิ้นถูกรวมด้วยวิธีทางสถิติเพื่อหาค่าประมาณรวมของความเสี่ยง → meta-analysis (แสดงด้วย forest plot)"
+  ],
+  "src": "Unit 1.2 Epidemiology & community health · Absolute risk from relative risk · Prognosis · Bouvard Lancet Oncol 2015; Gordis 7th ed. 2024 · ปี 4–5 (เวชศาสตร์ชุมชน ระบาดวิทยา) · ปี 4–6 (Community medicine)",
+  "tags": [
+   "1.2 Epidemiology & community health",
+   "2.3.2 Neoplasm",
+   "2.3.11 Digestive",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system",
+   "1 Normal & general care"
+  ]
+ }
+]

@@ -1,0 +1,456 @@
+[
+ {
+  "n": 331,
+  "stem": "A 64-year-old man with hypertension comes to the emergency department 90 minutes after the onset of crushing substernal chest pain with sweating. The pain persists despite sublingual nitroglycerin. Pulse is 94/min, blood pressure is 138/84 mmHg, and oxygen saturation is 96% on room air. The lungs are clear. ECG shows sinus rhythm, a QRS duration of 148 ms with a broad notched R wave in leads I and V6, and 2-mm ST-segment elevation in leads I, aVL, V5, and V6. No previous ECG is available. The first high-sensitivity troponin T is within the normal range. A catheterization laboratory in this hospital can be ready within 45 minutes. Aspirin is given. Which of the following is the most appropriate next step in management?",
+  "opts": [
+   "Repeat high-sensitivity troponin T in 1 hour",
+   "Weight-based intravenous tenecteplase",
+   "Coronary computed tomography angiography",
+   "Emergency coronary angiography",
+   "Pharmacologic stress echocardiography"
+  ],
+  "ans": 3,
+  "interp": "เจ็บอกต่อเนื่อง 90 นาที + ECG เป็น <b>LBBB (QRS 148 ms, R กว้างมีรอยหยักใน I, V6)</b> + <b>ST ยก 2 mm ใน lead ที่ QRS เป็นบวก (I, aVL, V5, V6) = concordant ST elevation</b> → เข้าเกณฑ์ <b>Sgarbossa 5 คะแนน</b> = หลอดเลือดหัวใจอุดเฉียบพลันเทียบเท่า STEMI → เข้าห้องสวนทันทีเพื่อ primary PCI (พร้อมใน 45 นาที)",
+  "why": "LBBB ปกติ ST–T จะ<b>ชี้ตรงข้าม</b>กับ QRS (discordance) เพราะ repolarization เดินตามลำดับที่ผิดไป (สรีรวิทยาไฟฟ้าหัวใจ ปี 2) → ST ยกในทิศเดียวกับ QRS จึงอธิบายด้วย LBBB ไม่ได้ ต้องคิดถึงการขาดเลือดทั้งผนัง · <b>Sgarbossa (≥ 3 = จำเพาะสูง):</b> ST ยก ≥ 1 mm ทิศเดียวกับ QRS = 5 · ST กด ≥ 1 mm ใน V1–V3 = 3 · ST ยก ≥ 5 mm ตรงข้าม QRS = 2 (เกณฑ์ปรับปรุงของ Smith ใช้อัตราส่วน ST/S ≤ −0.25 แทนข้อสุดท้าย ไวขึ้น) · <b>troponin แรกปกติที่ 90 นาทีไม่ตัดออก</b> เพราะยังไม่ถึงเวลาที่จะขึ้น ห้ามรอผลเลือดเมื่อ ECG บอกว่าหลอดเลือดอุด · LBBB ใหม่อย่างเดียว ไม่มีอาการ ไม่ถือเป็น STEMI · ใช้เกณฑ์เดียวกันกับ ECG ที่กระตุ้นจาก RV pacemaker ได้ · (ESC 2023: <b>อาการขาดเลือดต่อเนื่องร่วมกับ bundle branch block ให้ดูแลแบบเดียวกับ STEMI ไม่ว่าจะรู้ว่า block เก่าหรือใหม่</b>)",
+  "wrong": {
+   "A": "0/1-h algorithm ใช้เมื่อ ECG ไม่มีสัญญาณหลอดเลือดอุด รอแล้วกล้ามเนื้อหัวใจตายเพิ่ม · จะถูกถ้าผู้ป่วยอีกรายเจ็บอก 4 ชม. หายแล้ว ECG ปกติ hs-troponin T แรกอยู่ช่วงสังเกตอาการ — repeat high-sensitivity troponin T in 1 hour",
+   "B": "PCI ทำได้ใน 45 นาที ดีกว่ายาละลายลิ่มเลือด · จะถูกถ้าผู้ป่วยอีกราย anterior STEMI 2 ชม. อยู่โรงพยาบาลชุมชน ส่งต่อถึงห้องสวนใช้เวลา 3 ชม. ไม่มีข้อห้าม — weight-based IV tenecteplase",
+   "C": "CT ใช้ตัดโรคในคนความเสี่ยงต่ำถึงปานกลาง ไม่ใช่ขณะหลอดเลือดอุด · จะถูกถ้าผู้ป่วยอีกรายอายุ 45 เจ็บอกแบบไม่ชัด ECG ปกติ troponin ปกติ 2 ครั้ง ไม่เคยเป็นโรคหัวใจ — coronary CT angiography",
+   "E": "ห้ามทำ stress test ขณะยังเจ็บอก · จะถูกถ้าผู้ป่วยอีกรายเจ็บอกเวลาออกแรงมา 3 เดือน อาการคงที่ เดินสายพานไม่ไหวเพราะข้อเข่าเสื่อม — pharmacologic stress echocardiography"
+  },
+  "trap": "เห็น LBBB แล้วบอกว่าอ่าน ST ไม่ได้ จึงรอ troponin — <b>LBBB อ่าน ST ได้: ST ไปทางเดียวกับ QRS = ผิดปกติเสมอ</b>",
+  "summary": [
+   "เจ็บอกต่อเนื่อง + LBBB + concordant STE = ดูแลแบบ STEMI สวนหัวใจทันที (LBBB ปกติ ST–T ต้องตรงข้าม QRS)",
+   "Sgarbossa: concordant STE 5 · STD V1–V3 3 · discordant STE ≥ 5 mm 2 → ≥ 3 บวก",
+   "Smith: ST/S ≤ −0.25 แทนเกณฑ์ 5 mm",
+   "เทียบเท่า STEMI อื่น: posterior MI, de Winter, hyperacute T",
+   "troponin แรกปกติไม่ตัดหลอดเลือดอุดระยะแรก",
+   "primary PCI ภายใน 120 นาทีจากวินิจฉัย; ในโรงพยาบาลที่มีห้องสวนเป้า ≤ 60 นาที",
+   "LBBB ใหม่แต่ไม่มีอาการ ≠ STEMI"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ D ความมั่นใจสูง — ทั้งอาการต่อเนื่องและ concordant ST elevation หลาย lead · หากคะแนน Sgarbossa ต่ำแต่ยังเจ็บไม่หาย ก็ยังควรปรึกษาสวนหัวใจทันที",
+  "mnemonic": "<b>'Same side = Sick': ST ไปทางเดียวกับ QRS ใน LBBB = หลอดเลือดอุด</b>",
+  "guide": "Byrne RA, et al. 2023 ESC Guidelines for the management of acute coronary syndromes (Eur Heart J 2023); Rao SV, et al. 2025 ACC/AHA/ACEP/NAEMSP/SCAI Guideline for the Management of Patients With Acute Coronary Syndromes; Sgarbossa EB, et al. N Engl J Med 1996;334:481–7",
+  "variants": [
+   "RV pacemaker เจ็บอก ST กด 2 mm ใน V2–V3 ทิศเดียวกับ QRS → ใช้ Sgarbossa ได้เช่นกัน: เข้าห้องสวนทันที",
+   "LBBB, S ลึก 30 mm ใน V2 ST ยก 3 mm ไม่เจ็บอก → discordance ตามสัดส่วน (ST/S −0.1): ไม่ใช่หลอดเลือดอุด",
+   "ST กดเฉียงขึ้นต่อด้วย T สูงแหลมใน V2–V5 เจ็บอกไม่หาย → de Winter: LAD อุด สวนหัวใจทันที"
+  ],
+  "src": "Unit 2.2 Emergency · LBBB with concordant ST elevation (Sgarbossa) → emergency PCI · Treatment · ปี 4–5 (Med Cardio) + สรีรวิทยาไฟฟ้าหัวใจ ปี 2",
+  "tags": [
+   "2.2 Emergency",
+   "2.3.9 Circulatory",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 332,
+  "stem": "A 71-year-old woman was admitted 4 days ago with an anterior ST-elevation myocardial infarction that began 30 hours before arrival; she did not undergo reperfusion therapy. This morning she suddenly becomes breathless and restless. Pulse is 122/min, respiratory rate 28/min, and blood pressure 82/56 mmHg. The extremities are cool. Jugular venous pressure is elevated. There is a new harsh holosystolic murmur, loudest at the lower left sternal border, with a palpable thrill. A few basal crackles are heard. A pulmonary artery catheter shows an oxygen saturation of 54% in the right atrium and 79% in the pulmonary artery; the pulmonary capillary wedge tracing has no large v waves. Which of the following is the most likely diagnosis?",
+  "opts": [
+   "Papillary muscle rupture",
+   "Ventricular septal rupture",
+   "Left ventricular free wall rupture",
+   "Right ventricular infarction",
+   "Left ventricular aneurysm"
+  ],
+  "ans": 1,
+  "interp": "วันที่ 4 หลัง anterior MI ที่ไม่ได้เปิดหลอดเลือด + ช็อกฉับพลัน + <b>holosystolic murmur ใหม่ที่ lower left sternal border มี thrill</b> + <b>O₂ saturation เพิ่มจาก RA 54% เป็น PA 79% (step-up)</b> → เลือดแดงจาก LV ไหลเข้า RV = <b>ventricular septal rupture (VSR)</b> → ประคองด้วยเครื่องพยุงการไหลเวียน (IABP ลด afterload) และปรึกษาผ่าตัดด่วน",
+  "why": "กล้ามเนื้อที่ตายเปื่อยที่สุดราว<b>วันที่ 3–5</b> ช่วง neutrophil/macrophage ย่อยเนื้อตายก่อนมีคอลลาเจนมาแทน (พยาธิวิทยา ปี 3) → ทะลุได้ 3 ที่: ผนังกั้น, papillary muscle, ผนังอิสระ · เสี่ยง: ไม่ได้ reperfusion หรือมาช้า อายุมาก ผู้หญิง MI ครั้งแรก · anterior MI → VSR มักอยู่ส่วนปลาย (apical) รูตรง; inferior MI → ส่วนฐาน (basal) รูซับซ้อน ผลแย่กว่า · ยืนยันที่เตียงด้วย <b>echo + color Doppler</b>; right heart cath เห็น step-up เกิน 7% · Qp:Qs คิดจาก (SaO₂ − SvO₂)/(PvO₂sat − PA sat) · ลด afterload ทำให้เลือดออก aorta มากขึ้น ไหลลัดน้อยลง → IABP หรือ MCS · อัตราตายสูงมากหากรักษาด้วยยาอย่างเดียว ผ่าตัดปะรูหรือปิดด้วยอุปกรณ์ในรายเลือก เวลาที่เหมาะขึ้นกับการไหลเวียน · (AHA 2021: <b>ภาวะแทรกซ้อนเชิงกลหลัง MI ต้องใช้ทีมหัวใจหลายสาขาตัดสินเร็ว และย้ายไปศูนย์ที่ผ่าตัดได้</b>)",
+  "wrong": {
+   "A": "papillary muscle ขาดมักหลัง inferior MI น้ำท่วมปอดรุนแรง murmur เบาที่ apex ไม่มี thrill มี v wave สูง ไม่มี step-up · จะถูกถ้าผู้ป่วยอีกราย inferior MI วันที่ 4 น้ำท่วมปอดฉับพลัน echo เห็นลิ้น mitral สะบัด wedge มี v wave 45 mmHg — papillary muscle rupture",
+   "C": "ผนังอิสระแตกเกิด tamponade/PEA ไม่มี murmur · จะถูกถ้าผู้ป่วยอีกราย MI วันที่ 3 หมดสติ PEA คอโป่ง echo พบเลือดรอบหัวใจ — left ventricular free wall rupture",
+   "D": "RV infarction ความดันต่ำ คอโป่ง ปอดใส มากับ inferior MI ตั้งแต่แรก ไม่มี thrill หรือ step-up · จะถูกถ้าผู้ป่วยอีกราย inferior STEMI ST ยก V4R ความดันตกหลังอม nitrate — right ventricular infarction",
+   "E": "aneurysm เกิดช้าเป็นสัปดาห์ถึงเดือน ST ยกค้าง ลิ่มเลือด VT ไม่ช็อกฉับพลันพร้อม murmur · จะถูกถ้าผู้ป่วยอีกราย 2 เดือนหลัง anterior MI ไม่เจ็บอก ST ยกค้าง V2–V4 echo ปลายหัวใจโป่งออก — left ventricular aneurysm"
+  },
+  "trap": "murmur ใหม่หลัง MI แล้วตอบ papillary muscle rupture ทุกครั้ง — <b>thrill ที่ขอบกระดูกอก + O₂ step-up = VSR; น้ำท่วมปอดหนัก + v wave = papillary muscle</b>",
+  "summary": [
+   "ช่วงเวลา: 3–5 วันหลัง MI (เร็วได้ใน 24 ชม.)",
+   "VSR: murmur ดัง LLSB + thrill ~ครึ่งหนึ่งของราย + step-up",
+   "PMR: posteromedial เพราะเลี้ยงด้วย PDA เส้นเดียว",
+   "free wall: PEA + tamponade",
+   "ยืนยัน: echo Doppler ที่เตียง",
+   "ประคอง: ลด afterload, IABP/MCS → ผ่าตัด",
+   "หลังหลายสัปดาห์: aneurysm, Dressler"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ B ความมั่นใจสูง — step-up ระหว่าง RA กับ PA เป็นหลักฐานโดยตรงของ left-to-right shunt ที่ระดับ ventricle",
+  "mnemonic": "<b>'VSR = Vibration (thrill), Saturation step-up, RV overload'</b>",
+  "guide": "Damluji AA, et al. Mechanical Complications of Acute Myocardial Infarction: A Scientific Statement From the American Heart Association (Circulation 2021;144:e16–e35); Rao SV, et al. 2025 ACC/AHA ACS Guideline",
+  "variants": [
+   "SaO₂ 96% PvO₂ 96% RA 56% PA 81% → Qp:Qs = (96 − 56)/(96 − 81) ≈ 2.7 : shunt ขนาดใหญ่",
+   "inferior MI วันที่ 3 VSR ส่วนฐาน RV บีบแย่ → พยากรณ์แย่กว่า anterior VSR",
+   "3 สัปดาห์หลัง MI ไข้ต่ำ เจ็บอกเวลาหายใจ friction rub ESR สูง → Dressler syndrome: aspirin ขนาดสูง + colchicine"
+  ],
+  "src": "Unit 2.2 Emergency · Post-infarction ventricular septal rupture · Diagnosis · ปี 4–5 (Med Cardio) + พยาธิวิทยา ปี 3",
+  "tags": [
+   "2.2 Emergency",
+   "2.3.9 Circulatory",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 333,
+  "stem": "A 52-year-old man with severe pneumonia undergoes rapid sequence intubation with a cuffed 7.5-mm tube, which is secured at the 27-cm mark at the incisors. His oxygen saturation rises to 98% but falls to 84% ten minutes later. Blood pressure is 126/78 mmHg and pulse is 112/min. Waveform capnography shows a regular square-shaped trace with a value of 38 mmHg. Peak airway pressure on the ventilator has increased. The right side of the chest rises well; the left side moves poorly, with reduced breath sounds and a dull percussion note. The trachea is slightly shifted to the left. A suction catheter passes easily through the tube. Which of the following is the most appropriate immediate action?",
+  "opts": [
+   "Pull the tube back by 3 to 4 cm",
+   "Decompress the left chest with a needle",
+   "Remove the tube and ventilate by face mask",
+   "Increase PEEP to 15 cm H2O",
+   "Administer nebulized salbutamol"
+  ],
+  "ans": 0,
+  "interp": "SpO₂ ตกหลังใส่ท่อ 10 นาที + <b>ท่อลึก 27 cm</b> (ผู้ชายปกติ ~23 cm) + <b>ซ้ายไม่ขยับ เสียงเบา เคาะทึบ trachea เอนไปทางซ้าย = ปอดซ้ายแฟบ</b> + capnography ปกติ (ท่ออยู่ในหลอดลม) + สาย suction ผ่านสะดวก (ไม่อุด) → <b>right mainstem intubation</b> → ถอยท่อ 3–4 cm แล้วฟังปอดซ้ำ ยืนยันด้วย CXR",
+  "why": "right main bronchus <b>กว้าง สั้น และตั้งชันกว่า</b>ซ้าย (มุม ~25° เทียบ ~45°) (กายวิภาค ปี 1) ท่อที่ลึกเกินจึงลงขวา → ปอดซ้ายไม่ได้ลม อากาศถูกดูดซึม (absorption atelectasis เร็วขึ้นเมื่อ FiO₂ 1.0) เกิด shunt · <b>SpO₂ ตกหลังใส่ท่อให้ไล่ DOPE:</b> <b>D</b>isplacement (หลุด/ลึก) · <b>O</b>bstruction (เสมหะ ท่อหัก กัดท่อ) · <b>P</b>neumothorax · <b>E</b>quipment (เครื่อง/สาย) (+ <b>S</b>tacked breath) · ขั้นแรกทุกราย: ปลดเครื่อง บีบถุงด้วย O₂ 100% ดูคลื่น CO₂ ดูความลึก ฟังปอด ลอง suction · แยกจาก tension pneumothorax: trachea เอนไป<b>ฝั่งตรงข้าม</b> เคาะโปร่ง ความดันตก · ความลึกที่ฟัน: หญิง ~21 ชาย ~23 cm; ปลายท่อควรอยู่เหนือ carina 2–5 cm และเลื่อน ~2 cm เมื่อก้ม/เงยคอ · ฟังเสียงสองข้างพลาดได้ → ดูความลึก + CXR/ultrasound lung sliding ร่วมด้วย · (PUMA 2022: <b>คลื่น CO₂ ต่อเนื่องยืนยันว่าท่ออยู่ในทางเดินหายใจ แต่ไม่ได้บอกว่าอยู่ลึกถูกระดับ</b>)",
+  "wrong": {
+   "B": "เคาะทึบ trachea เอนเข้าหาข้างที่เสีย ความดันดี ไม่ใช่ลม · จะถูกถ้าผู้ป่วยอีกรายใส่เครื่องช่วยหายใจอยู่ ความดันตกเหลือ 66/40 อกซ้ายโป่งไม่ขยับ เคาะโปร่ง trachea เอนไปขวา — needle decompression left chest",
+   "C": "คลื่น CO₂ ดี ท่ออยู่ในหลอดลม เอาออกเสียทางเดินหายใจ · จะถูกถ้าผู้ป่วยอีกรายหลังใส่ท่อไม่มีคลื่น capnography เลย ท้องโป่งขึ้นทุกครั้งที่บีบ SpO₂ ลดลง — remove the tube and ventilate by face mask",
+   "D": "PEEP สูงลงปอดขวาข้างเดียว ทำให้ปอดพองเกินและเลือดไปข้างซ้ายที่ไม่มีลมมากขึ้น · จะถูกถ้าผู้ป่วยอีกราย ARDS รุนแรง ท่ออยู่ตำแหน่งดี ฝ้าสองข้าง PaO₂/FiO₂ 90 ขณะ PEEP 8 — increase PEEP to 15",
+   "E": "ไม่มี wheeze และ capnography ไม่เป็นรูปครีบฉลาม · จะถูกถ้าผู้ป่วยอีกรายหอบหืด ใส่ท่อแล้ว wheeze สองข้าง peak pressure สูง plateau ปกติ คลื่น CO₂ ลาดชัน — nebulized salbutamol"
+  },
+  "trap": "SpO₂ ตก + เสียงปอดซ้ายหายหลังใส่ท่อ แล้วแทงเข็มทันที — <b>ดูความลึกท่อก่อน: > 23–25 cm + trachea เอนเข้าหาข้างเงียบ = ท่อลงขวา</b>",
+  "summary": [
+   "DOPE: Displacement, Obstruction, Pneumothorax, Equipment",
+   "ความลึกที่ฟัน: หญิง 21 · ชาย 23 cm",
+   "ปลายท่อเหนือ carina 2–5 cm (CXR คอตรง)",
+   "capnography ยืนยัน 'อยู่ในหลอดลม' ไม่ยืนยัน 'ลึกพอดี'",
+   "ปอดแฟบดึง trachea เข้า · ลม/น้ำดัน trachea ออก",
+   "peak สูง plateau ปกติ = แรงต้าน · สูงทั้งคู่ = compliance ต่ำ/ข้างเดียว"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ A ความมั่นใจสูง — ความลึก 27 cm และ trachea เอนซ้ายไปทางเดียวกัน · ถ้าถอยท่อแล้วเสียงซ้ายยังไม่มา ให้หา mucus plug หรือ pneumothorax ด้วย ultrasound",
+  "mnemonic": "<b>'DOPE' ไล่ตามลำดับ · 'Right is Wide and Straight' ท่อจึงลงขวา</b>",
+  "guide": "Chrimes N, et al. Preventing unrecognised oesophageal intubation: PUMA consensus guideline (Anaesthesia 2022;77:1395–1415); Tintinalli's Emergency Medicine, 9th ed., บท Intubation and Mechanical Ventilation",
+  "variants": [
+   "เด็ก 4 ขวบ ท่อเบอร์ 5 ควรลึกเท่าไร → ~3 เท่าของเบอร์ท่อ = 15 cm ที่ฟัน",
+   "ใส่ท่ออยู่ SpO₂ ตก สาย suction ติดที่ 15 cm peak pressure พุ่ง → ท่ออุด: ดูดเสมหะ/เปลี่ยนท่อ",
+   "เคลื่อนย้ายเตียงแล้วคลื่น capnography หายทันที → ท่อหลุด: ถอดท่อแล้วช่วยหายใจด้วยหน้ากาก"
+  ],
+  "src": "Unit 2.2 Emergency · Right mainstem intubation (post-intubation hypoxia, DOPE) · Treatment · ปี 4–5 (Anesthesia / EM) + กายวิภาค ปี 1",
+  "tags": [
+   "2.2 Emergency",
+   "2.3.10 Respiratory",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 334,
+  "stem": "A 41-year-old man is brought to the emergency department after nearly fainting while climbing stairs. He felt chest tightness and took a relative's sublingual nitroglycerin, after which he became very dizzy. His brother died suddenly at age 30. Pulse is 124/min and regular, blood pressure is 72/44 mmHg, and oxygen saturation is 96% on room air. There is a harsh systolic murmur at the left sternal border; a clinic note from last year states that it became louder during the Valsalva maneuver. Bedside echocardiography shows an interventricular septum 24 mm thick, systolic anterior motion of the mitral valve, a left ventricular outflow gradient of 118 mmHg, and an ejection fraction of 74%. After 1 L of 0.9% saline, blood pressure is 74/46 mmHg; the lungs remain clear. Which of the following is the most appropriate next drug?",
+  "opts": [
+   "Dobutamine",
+   "Epinephrine",
+   "Milrinone",
+   "Furosemide",
+   "Phenylephrine"
+  ],
+  "ans": 4,
+  "interp": "<b>Obstructive HCM</b> (ผนังกั้น 24 mm + SAM + LVOT gradient 118 + murmur ดังขึ้นเมื่อ Valsalva + พี่ชายเสียชีวิตกะทันหัน) ที่ nitroglycerin ลด preload/afterload จนอุดกั้นรุนแรง → ความดัน 74/46 ไม่ตอบสนองต่อสารน้ำ → ให้ <b>phenylephrine (α₁ ล้วน)</b> เพิ่ม afterload โดยไม่เพิ่มแรงบีบ",
+  "why": "LVOT อุดแบบ <b>dynamic</b>: แย่ลงเมื่อ <b>ห้องหัวใจเล็กลง (preload ↓), afterload ↓, บีบแรงขึ้น, หัวใจเต้นเร็ว</b> (สรีรวิทยา ปี 2) → ลิ้น mitral ถูกดูดเข้าหาผนังกั้น (SAM) อุดทางออก + MR · แก้ด้วยทิศตรงข้าม: สารน้ำ + หลอดเลือดหดตัว + ชะลอหัวใจ · <b>phenylephrine</b> bolus 50–100 μg IV แล้วหยด: SVR ↑ ดันผนังกั้นห่างจากลิ้น ชีพจรช้าลงจาก baroreflex · ถ้ายังไม่ดีหรือยังเร็ว เสริม β-blocker ออกฤทธิ์สั้น (esmolol) ขณะความดันถูกพยุงไว้ · <b>inotrope ทุกตัวทำให้อุดมากขึ้น</b> แม้ตัวเลขความดันต่ำจะชวนให้ใช้ · EF 74% บอกว่าปัญหาไม่ใช่แรงบีบ · หลีกเลี่ยงระยะยาว: nitrate, dihydropyridine CCB, ACEi ขนาดสูง, diuretic มาก, digoxin · หลังรอด: β-blocker ชนิดไม่ขยายหลอดเลือด → verapamil/diltiazem (ห้าม verapamil ถ้าความดันต่ำ หอบรุนแรงขณะพัก หรือ gradient ขณะพัก > 100 mmHg) → mavacamten หรือ disopyramide → septal reduction และประเมิน ICD · (AHA/ACC 2024: <b>obstructive HCM ที่ความดันตกเฉียบพลันและไม่ตอบสนองต่อสารน้ำ ให้ phenylephrine หรือ vasoconstrictor อื่นที่ไม่มีฤทธิ์ inotrope</b>)",
+  "wrong": {
+   "A": "β₁ เพิ่มแรงบีบและอัตราเต้น ทำให้ gradient สูงขึ้น ความดันตกอีก · จะถูกถ้าผู้ป่วยอีกราย dilated cardiomyopathy LVEF 18% มือเท้าเย็น ความดัน 88/60 lactate 4 — dobutamine",
+   "B": "β₁ + β₂ ทำให้บีบแรงและหลอดเลือดกล้ามเนื้อขยาย · จะถูกถ้าผู้ป่วยอีกรายกินกุ้งแล้วผื่นทั้งตัว wheeze ความดัน 70/40 — epinephrine",
+   "C": "PDE-3 inhibitor เพิ่มแรงบีบและขยายหลอดเลือด แย่ทั้งสองทาง · จะถูกถ้าผู้ป่วยอีกราย HFrEF กิน β-blocker ขนาดสูง cardiac index 1.6 SVR สูง ความดัน 104/70 — milrinone",
+   "D": "ลด preload ทำให้ LV เล็กลง อุดมากขึ้น และปอดใส · จะถูกถ้าผู้ป่วยอีกราย LVEF 30% ความดัน 138/80 นอนราบไม่ได้ ขาบวม crackles สองข้าง — furosemide"
+  },
+  "trap": "ความดันตก + เจ็บอก แล้วเริ่ม dobutamine/epinephrine — <b>murmur ดังขึ้นเมื่อ Valsalva + ผนังกั้นหนา + EF สูง = บีบแรงเกิน ใช้ยาหดหลอดเลือดล้วน</b>",
+  "summary": [
+   "HOCM แย่ลงเมื่อ: แห้ง ยืน Valsalva nitrate inotrope หัวใจเร็ว",
+   "murmur ดังขึ้นเมื่อ Valsalva/ยืน เบาลงเมื่อ squat (ตรงข้าม AS) · handgrip ใช้แยกจาก MR (MR ดังขึ้น)",
+   "ช็อก: สารน้ำ → phenylephrine ± esmolol",
+   "AF ใหม่ทำให้ทรุดเร็ว → cardioversion",
+   "กินยาเรื้อรัง: β-blocker เป็นตัวแรก",
+   "เสี่ยงตายกะทันหัน: ประวัติครอบครัว, ผนัง ≥ 30 mm, syncope, NSVT, LGE มาก, apical aneurysm, EF &lt; 50%",
+   "คัดกรองญาติสายตรงด้วย ECG + echo"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ E ความมั่นใจสูง — โจทย์ให้สารน้ำแล้ว 1 L ปอดยังใสแต่ความดันไม่ขึ้น จึงถึงขั้น vasoconstrictor · vasopressin เป็นทางเลือกที่ไม่มีฤทธิ์ inotrope เช่นกัน",
+  "mnemonic": "<b>HOCM ช็อก: 'Fill it, Squeeze the vessels, Slow the heart — never Squeeze the heart'</b>",
+  "guide": "Ommen SR, et al. 2024 AHA/ACC/AMSSM/HRS/PACES/SCMR Guideline for the Management of Hypertrophic Cardiomyopathy (Circulation 2024;149:e1239–e1311)",
+  "variants": [
+   "HOCM มาด้วย AF 150/นาที ความดัน 78/50 → synchronized cardioversion ทันที",
+   "หลัง apical MI ได้ dobutamine ความดันยิ่งตก echo พบ SAM จากฐานหัวใจบีบแรง → หยุด dobutamine ให้ phenylephrine/สารน้ำ",
+   "murmur ejection เบาลงเมื่อ Valsalva ชีพจรคอขึ้นช้า อายุ 78 → aortic stenosis ไม่ใช่ HOCM"
+  ],
+  "src": "Unit 2.2 Emergency · Obstructive hypertrophic cardiomyopathy with shock → phenylephrine · Treatment · ปี 4–5 (Med Cardio) + สรีรวิทยา/เภสัชวิทยา ปี 2–3",
+  "tags": [
+   "2.2 Emergency",
+   "2.3.9 Circulatory",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 335,
+  "stem": "A 29-year-old woman at 27 weeks' gestation comes to the emergency department because of sudden shortness of breath and right-sided pleuritic chest pain since this morning. For 3 days her entire left leg has been painful and swollen. Temperature is 37.0°C, pulse 112/min, respiratory rate 24/min, blood pressure 116/72 mmHg, and oxygen saturation 93% on room air. The left calf is 4 cm larger in circumference than the right, with pitting edema to the thigh. Chest radiograph is normal. D-dimer is 1,850 ng/mL FEU. Low-molecular-weight heparin has been started. Which of the following is the most appropriate next study?",
+  "opts": [
+   "Computed tomography pulmonary angiography",
+   "Ventilation–perfusion lung scan",
+   "Compression ultrasonography of the leg veins",
+   "Magnetic resonance pulmonary angiography",
+   "Serial D-dimer measurement"
+  ],
+  "ans": 2,
+  "interp": "ตั้งครรภ์ 27 สัปดาห์ สงสัย PE + <b>มีอาการและอาการแสดงของ DVT ชัด (ขาซ้ายบวม 4 cm)</b> ความดันปกติ → ตรวจ<b>compression ultrasound เส้นเลือดดำที่ขา</b>ก่อน · ถ้าพบลิ่มเลือดส่วนต้น รักษาแบบ VTE ได้เลย <b>ไม่ต้องใช้รังสีทรวงอก</b>",
+  "why": "DVT กับ PE รักษาด้วยยาเดียวกัน → พบ DVT = จบการวินิจฉัย ลดรังสีต่อเต้านมแม่และทารก · ครรภ์: เลือดแข็งตัวง่ายครบ <b>Virchow</b> (factor VII, VIII, X, fibrinogen ↑ protein S ↓ + มดลูกกดเส้นเลือดดำ) ลิ่มเลือดอยู่<b>ขาซ้าย ~80–90%</b> เพราะ left common iliac vein ถูก right common iliac artery กด (กายวิภาค/สรีรวิทยา ปี 1–2) และมักอยู่ระดับ iliofemoral → บวมทั้งขา ปวดหลัง/สะโพก · <b>D-dimer สูงขึ้นตามอายุครรภ์ ค่าสูงไม่วินิจฉัย</b> ใช้ตัดออกใน pregnancy-adapted YEARS: ไม่มีข้อใด + &lt; 1,000 หรือมี ≥ 1 ข้อ + &lt; 500 ng/mL = ไม่ต้องทำ CT · ถ้า ultrasound ปกติ: CXR ปกติ → CTPA ขนาดรังสีต่ำหรือ perfusion scan ก็ได้; CXR ผิดปกติ → CTPA · รังสีต่อทารกจากทั้งสองวิธีต่ำกว่า 50 mGy มาก <b>อย่าปฏิเสธการตรวจที่จำเป็นเพราะตั้งครรภ์</b> · รักษา: LMWH ตามน้ำหนักตลอดครรภ์และอย่างน้อย 6 สัปดาห์หลังคลอด รวมไม่น้อยกว่า 3 เดือน; ห้าม DOAC และเลี่ยง warfarin · (ESC 2025: <b>ใช้ความน่าจะเป็นทางคลินิก D-dimer ที่ปรับตามครรภ์ และ ultrasound เส้นเลือดดำ เพื่อลดการทำ CTPA</b>)",
+  "wrong": {
+   "A": "แม่นยำแต่ไม่จำเป็นถ้า ultrasound พบ DVT · จะถูกถ้าผู้ป่วยอีกรายตั้งครรภ์ 30 สัปดาห์ เหนื่อยทันที SpO₂ 90% ขาไม่บวม CXR มีฝ้าที่ชายปอดขวา D-dimer 2,400 — CT pulmonary angiography",
+   "B": "ใช้ได้เมื่อ CXR ปกติ แต่ยังต้องรับรังสีก่อนตรวจที่ไม่มีรังสี · จะถูกถ้าผู้ป่วยอีกรายตั้งครรภ์ 20 สัปดาห์ แพ้สารทึบรังสีรุนแรง ขาไม่บวม ultrasound ขาปกติ CXR ปกติ ยังสงสัย PE — ventilation–perfusion scan",
+   "D": "ไวต่ำในหลอดเลือดเล็ก ทำได้จำกัด ต้องใช้ gadolinium ซึ่งเลี่ยงในครรภ์ · ไม่มีสถานการณ์ใดในหญิงตั้งครรภ์ที่เลือกตรวจนี้เป็นอันดับแรก เพราะทั้ง ultrasound และ CTPA/perfusion scan ให้คำตอบได้ดีกว่า",
+   "E": "ค่าสูงอยู่แล้วในครรภ์ การตรวจซ้ำไม่เพิ่มข้อมูล · ไม่มีสถานการณ์ใดที่ใช้ติดตาม D-dimer ซ้ำเพื่อวินิจฉัย PE เพราะค่าไม่จำเพาะและขึ้นตามอายุครรภ์"
+  },
+  "trap": "D-dimer 1,850 แล้วสรุปว่าเป็น PE หรือส่ง CT ทันที — <b>ครรภ์ + ขาบวมข้างเดียว = ultrasound ขาก่อน พบแล้วรักษาเลย</b>",
+  "summary": [
+   "VTE ในครรภ์: ขาซ้าย, iliofemoral, เสี่ยงสูงสุดหลังคลอด 6 สัปดาห์",
+   "YEARS: อาการ DVT · ไอเป็นเลือด · PE น่าจะเป็นที่สุด",
+   "D-dimer: 0 ข้อ &lt; 1,000 · ≥ 1 ข้อ &lt; 500",
+   "มีอาการที่ขา → CUS ก่อน",
+   "CUS ปกติ + CXR ปกติ → perfusion scan หรือ CTPA",
+   "รักษา: LMWH ไม่ข้ามรก · หยุด ≥ 24 ชม.ก่อน block หลัง",
+   "ช็อกจาก PE → thrombolysis ได้แม้ตั้งครรภ์"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ C ความมั่นใจสูง — อาการที่ขาชัดและการไหลเวียนคงที่ มีเวลาตรวจที่ไม่ใช้รังสีก่อน · ถ้าบวมถึงต้นขาแต่ ultrasound ส่วน femoral ปกติ ให้ดู iliac vein ต่อ (Doppler หรือ MR venography)",
+  "mnemonic": "<b>'Leg first in pregnancy': Left Leg Large → Look with ultrasound</b>",
+  "guide": "De Backer J, et al. 2025 ESC Guidelines for the management of cardiovascular disease and pregnancy (Eur Heart J 2025); van der Pol LM, et al. Pregnancy-Adapted YEARS Algorithm (N Engl J Med 2019;380:1139–49)",
+  "variants": [
+   "ครรภ์ 24 สัปดาห์ เหนื่อยเล็กน้อย ไม่มีข้อ YEARS D-dimer 780 → ตัด PE ออกได้ ไม่ต้องทำภาพรังสี",
+   "ครรภ์ 32 สัปดาห์ PE ความดัน 70/40 ไม่ตอบสนองต่อ norepinephrine → systemic thrombolysis หรือ catheter/ผ่าตัด โดยทีม",
+   "ได้ LMWH ขนาดรักษา เจ็บครรภ์คลอด → หยุดยา ให้ neuraxial block ได้เมื่อครบ 24 ชม."
+  ],
+  "src": "Unit 2.2 Emergency · Suspected PE in pregnancy with leg swelling → compression ultrasonography · Lab/Investigation · ปี 4–5 (Med / OB-GYN) + กายวิภาค ปี 1",
+  "tags": [
+   "2.2 Emergency",
+   "2.3.9 Circulatory",
+   "2.3.15 Pregnancy, childbirth & puerperium",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 336,
+  "stem": "A 47-year-old woman comes to the emergency department because of severe headache and blurred vision for 2 days. For 10 months she has had tightening of the skin of the hands, forearms, and chest, and fingers that turn white in the cold. She has taken prednisolone 20 mg daily for 6 weeks for joint pain. Two months ago her blood pressure was 112/70 mmHg and serum creatinine was 0.8 mg/dL. Now blood pressure is 212/124 mmHg and pulse is 98/min. Retinal hemorrhages are present; there is no focal neurologic deficit. Hemoglobin is 9.2 g/dL, platelet count 94,000/mm³, and a blood smear shows a few schistocytes. Serum creatinine is 3.6 mg/dL and potassium is 4.7 mEq/L. Urinalysis shows 1+ protein and no red blood cell casts. Which of the following is the most appropriate treatment?",
+  "opts": [
+   "Plasma exchange",
+   "Captopril",
+   "Pulse methylprednisolone",
+   "Hydralazine",
+   "Losartan"
+  ],
+  "ans": 1,
+  "interp": "ผิวหนังแข็งลุกลามเร็ว + Raynaud (diffuse systemic sclerosis) + <b>prednisolone ≥ 15 mg/วัน</b> → ความดันพุ่ง 212/124 + จอตาเลือดออก + Cr 0.8 → 3.6 + MAHA/เกล็ดเลือดต่ำ ปัสสาวะไม่มี RBC cast → <b>scleroderma renal crisis</b> → <b>captopril ทันทีแม้ Cr สูง</b> ปรับขึ้นจนความดันกลับค่าพื้นฐาน",
+  "why": "หลอดเลือด interlobular/arcuate ผนังหนาแบบ <b>onion-skin</b> → ไตขาดเลือด → <b>renin หลั่งมาก → angiotensin II สูง</b> วนให้หลอดเลือดตีบอีก (พยาธิวิทยา/สรีรวิทยา ปี 2–3) → ตัดวงด้วย <b>ACE inhibitor</b> ซึ่งเปลี่ยนอัตรารอดที่ 1 ปีจากต่ำกว่า 20% เป็นเกินครึ่ง · เริ่ม captopril 6.25–12.5 mg ทุก 8 ชม. เพิ่มทุก 4–8 ชม. (ออกฤทธิ์เร็ว ปรับง่าย) เป้าลด SBP ~20 mmHg ต่อวัน จนถึงค่าเดิมใน ~72 ชม. · <b>Cr ขึ้นต่อในช่วงแรกไม่ใช่เหตุหยุดยา</b> ไตอาจฟื้นได้นานถึง 12–18 เดือนหลังฟอก จึงให้ต่อแม้ฟอกไตแล้ว และรอก่อนปลูกถ่าย · ความดันยังสูง → เติม CCB · เสี่ยง: diffuse ใน 4–5 ปีแรก, anti–RNA polymerase III, steroid ≥ 15 mg/วัน, ข้อติดแข็ง · ~10% ความดันปกติ (normotensive SRC พยากรณ์แย่กว่า) · ACEi ป้องกันล่วงหน้าไม่ได้ผลและอาจแย่ลง · (EULAR ปรับปรุง 2023: <b>ให้ ACE inhibitor ทันทีที่วินิจฉัย และผู้ที่ได้ steroid ต้องเฝ้าความดัน</b>)",
+  "wrong": {
+   "A": "MAHA จาก SRC เกิดจากผนังหลอดเลือดและความดัน ไม่ใช่ขาด ADAMTS13 · จะถูกถ้าผู้ป่วยอีกรายสับสน เกล็ดเลือด 9,000 schistocyte มาก Cr 1.1 ความดัน 124/76 ADAMTS13 3% — plasma exchange",
+   "C": "steroid ขนาดสูงเป็นตัวกระตุ้น SRC · จะถูกถ้าผู้ป่วยอีกราย SLE Cr ขึ้นเร็ว ปัสสาวะมี RBC cast ชิ้นเนื้อไตเป็น class IV — pulse methylprednisolone",
+   "D": "ลดความดันได้แต่ไม่ตัด angiotensin II และกระตุ้น renin เพิ่ม · จะถูกถ้าผู้ป่วยอีกรายตั้งครรภ์ 34 สัปดาห์ ความดัน 172/114 เป็นหอบหืด — hydralazine IV",
+   "E": "ARB ได้ผลด้อยกว่า ACEi ใน SRC และใช้แทนกันไม่ได้ · จะถูกถ้าผู้ป่วยอีกรายเบาหวานมี albuminuria ความดัน 148/90 ไอแห้งจาก enalapril — losartan"
+  },
+  "trap": "Cr 3.6 แล้วไม่กล้าให้ ACE inhibitor — <b>scleroderma renal crisis คือข้อยกเว้น: ACEi รักษาโรค ให้ต่อแม้ Cr ขึ้นหรือฟอกไต</b>",
+  "summary": [
+   "SRC: ความดันใหม่ + AKI + ± MAHA ใน diffuse SSc",
+   "ปัจจัย: &lt; 4–5 ปี, RNA pol III, prednisolone ≥ 15 mg/วัน",
+   "ปัสสาวะ: โปรตีนน้อย ไม่มี RBC cast",
+   "รักษา: captopril ปรับเร็ว → ความดันเดิมใน 72 ชม.",
+   "เสริม: CCB · ฟอกไตเมื่อจำเป็น",
+   "เลี่ยง: steroid ขนาดสูง · β-blocker (Raynaud แย่ลง)",
+   "ไตฟื้นช้าได้ → รอ 12–18 เดือนก่อนปลูกถ่ายไต"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ B ความมั่นใจสูง — ประวัติผิวหนังแข็ง + steroid + renal failure ครบชุด · ควรส่ง ADAMTS13 เพื่อยืนยันว่าไม่ใช่ TTP โดยไม่ชะลอ captopril",
+  "mnemonic": "<b>'SRC = Steroid-triggered, Renin-driven, Captopril cures'</b>",
+  "guide": "Del Galdo F, et al. EULAR recommendations for the treatment of systemic sclerosis: 2023 update (Ann Rheum Dis 2025;84:29–40); Denton CP, et al. The 2024 British Society for Rheumatology guideline for management of systemic sclerosis (Rheumatology 2024;63:2956–75)",
+  "variants": [
+   "diffuse SSc เริ่ม prednisolone → ใช้ขนาดต่ำที่สุด ระวังเมื่อเกิน 10 mg/วัน และวัดความดันที่บ้านเป็นประจำ",
+   "SRC ใช้ captopril เต็มขนาดแล้ว ความดันยัง 164/98 → เติม amlodipine ไม่เปลี่ยนไปใช้ ARB",
+   "SSc หอบเหนื่อย DLCO ลด ความดัน pulmonary artery สูง ความดันปกติ Cr ปกติ → สงสัย pulmonary arterial hypertension ยืนยันด้วย right heart catheterization"
+  ],
+  "src": "Unit 2.2 Emergency · Scleroderma renal crisis → captopril · Treatment · ปี 4–5 (Med Rheum / Nephro) + พยาธิวิทยา ปี 3",
+  "tags": [
+   "2.2 Emergency",
+   "2.3.13 Musculoskeletal & connective tissue",
+   "2.3.14 Genitourinary",
+   "2.3.9 Circulatory",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 337,
+  "stem": "A 33-year-old man is evaluated in the emergency department because of progressive shortness of breath, dry cough, and low-grade fever for 3 weeks. He has lost 9 kg in 4 months. Temperature is 38.2°C, pulse 116/min, respiratory rate 34/min, and blood pressure 112/70 mmHg. White plaques are present on the soft palate. Lung auscultation is nearly normal. Arterial blood gas on room air shows pH 7.47, PaCO2 30 mmHg, PaO2 52 mmHg, and HCO3- 21 mEq/L. Chest radiograph shows bilateral perihilar ground-glass opacities. Anti-HIV test is positive, and CD4 count is 34 cells/mm³. Direct immunofluorescence of induced sputum shows cysts; sputum Xpert MTB/RIF is negative. He has no drug allergies, and G6PD activity is normal. Which of the following is the most appropriate drug treatment?",
+  "opts": [
+   "Trimethoprim–sulfamethoxazole alone",
+   "Ceftriaxone plus azithromycin",
+   "Isoniazid, rifampicin, pyrazinamide, and ethambutol",
+   "Primaquine plus clindamycin",
+   "Trimethoprim–sulfamethoxazole plus prednisolone"
+  ],
+  "ans": 4,
+  "interp": "HIV CD4 34 + เหนื่อย 3 สัปดาห์ ฟังปอดแทบปกติ ฝ้า ground-glass สองข้าง พบ cyst = <b>Pneumocystis pneumonia (PCP)</b> · <b>PaO₂ 52 (&lt; 70)</b> และ A–a gradient = 150 − 30/0.8 − 52 ≈ <b>60 (≥ 35)</b> = รุนแรง → <b>TMP-SMX + prednisolone</b>",
+  "why": "<i>P. jirovecii</i> เกาะ type I pneumocyte สารน้ำฟองเต็มถุงลม → diffusion เสีย hypoxemia เด่นเกินกว่าที่ฟังปอดได้ (จุลชีววิทยา/พยาธิ ปี 3) · ยาฆ่าเชื้อทำให้เชื้อแตก การอักเสบรุนแรงขึ้นใน<b>วันที่ 3–5 แรก</b> → steroid ลดการแย่ลงและการตายใน HIV ที่ hypoxemia ปานกลางถึงรุนแรง · <b>เกณฑ์ steroid: PaO₂ &lt; 70 mmHg หรือ A–a ≥ 35 ที่ห้องอากาศ</b> เริ่มพร้อมยาหรือภายใน 72 ชม.: prednisolone 40 mg วันละ 2 ครั้ง 5 วัน → 40 mg วันละครั้ง 5 วัน → 20 mg วันละครั้ง 11 วัน · TMP 15–20 mg/kg/วัน แบ่งทุก 6–8 ชม. <b>21 วัน</b> IV ในรายรุนแรง แล้วป้องกันต่อด้วย TMP-SMX จน CD4 &gt; 200 · เฝ้า K สูง (TMP ปิด ENaC), Cr ขึ้นเทียม, ผื่น, ไขกระดูกกด · เริ่ม ART <b>ภายใน 2 สัปดาห์</b> · แพ้ซัลฟารุนแรง: primaquine + clindamycin (ตรวจ G6PD) หรือ pentamidine IV · ประเมินว่าล้มเหลวเมื่อครบ 4–8 วันแล้วยังแย่ · (NIH/CDC/IDSA พ.ค. 2026: <b>PCP ปานกลางถึงรุนแรงให้ TMP-SMX ร่วมกับ corticosteroid เสริมโดยเร็วที่สุด</b>)",
+  "wrong": {
+   "A": "ขาด steroid ทั้งที่ PaO₂ 52 เสี่ยงหายใจล้มเหลวหลังเริ่มยา · จะถูกถ้าผู้ป่วยอีกราย HIV CD4 120 PCP PaO₂ 82 A–a 22 เดินได้ กินได้ — TMP-SMX alone",
+   "B": "คลุม CAP ไม่คลุม Pneumocystis · จะถูกถ้าผู้ป่วยอีกรายอายุ 60 ไข้ไอเสมหะเหลือง 3 วัน ฝ้ากลีบล่างขวา CURB-65 2 HIV ลบ — ceftriaxone plus azithromycin",
+   "C": "Xpert ลบ ภาพไม่เข้ากับวัณโรค · จะถูกถ้าผู้ป่วยอีกราย HIV ไอ 2 เดือน โพรงกลีบบน Xpert MTB บวก ไม่ดื้อ rifampicin — HRZE",
+   "D": "ใช้แทนเมื่อใช้ซัลฟาไม่ได้ และยังขาด steroid ในรายรุนแรง · จะถูกถ้าผู้ป่วยอีกราย PCP ไม่รุนแรง PaO₂ 78 เคยเป็น Stevens–Johnson จาก TMP-SMX G6PD ปกติ — primaquine plus clindamycin"
+  },
+  "trap": "วินิจฉัย PCP ถูก ให้ TMP-SMX แล้วจบ — <b>ต้องดู ABG ที่ห้องอากาศทุกราย: PaO₂ &lt; 70 = เติม steroid ทันที</b>",
+  "summary": [
+   "สงสัย: CD4 &lt; 200 เหนื่อยค่อยเป็น desaturate เมื่อเดิน LDH/β-D-glucan สูง",
+   "ภาพ: perihilar GGO · pneumatocele → pneumothorax",
+   "วินิจฉัย: BAL/induced sputum DFA หรือ PCR (เพาะไม่ขึ้น)",
+   "TMP-SMX 15–20 mg/kg/วัน (TMP) × 21 วัน",
+   "steroid: PaO₂ &lt; 70 หรือ A–a ≥ 35 ใน 72 ชม.",
+   "ART ภายใน 2 สัปดาห์",
+   "ป้องกัน: CD4 &lt; 200 หรือมี oral candidiasis"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ E ความมั่นใจสูง — ยืนยันเชื้อแล้วและ ABG เข้าเกณฑ์ทั้งสองข้อ · ถ้าไม่ใช่ HIV ประโยชน์ของ steroid ยังไม่แน่ชัด ต้องตัดสินเป็นราย",
+  "mnemonic": "<b>'Seventy–Thirty-five': PaO₂ &lt; 70 หรือ A–a ≥ 35 = Steroid</b>",
+  "guide": "NIH/CDC/HIVMA-IDSA. Guidelines for the Prevention and Treatment of Opportunistic Infections in Adults and Adolescents With HIV — Pneumocystis Pneumonia (ปรับปรุง 27 พ.ค. 2026)",
+  "variants": [
+   "วันที่ 4 ของ TMP-SMX + steroid SpO₂ ลดเล็กน้อย → แย่ลงช่วงต้นพบได้: รักษาต่อ อย่าเพิ่งเปลี่ยนยา",
+   "วันที่ 7 K 6.1 Cr 1.2 ขณะได้ TMP ขนาดสูง → TMP ยับยั้ง ENaC: รักษา hyperK ปรับขนาด/เปลี่ยนยา",
+   "ได้ primaquine SpO₂ 86% PaO₂ 110 เลือดสีช็อกโกแลต → methemoglobinemia"
+  ],
+  "src": "Unit 2.2 Emergency · Severe Pneumocystis pneumonia in HIV → TMP-SMX plus corticosteroid · Treatment · ปี 4–5 (Med ID / Chest) + จุลชีววิทยา ปี 3",
+  "tags": [
+   "2.2 Emergency",
+   "2.3.1 Infectious & parasitic",
+   "2.3.10 Respiratory",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 338,
+  "stem": "A 1,180-g female newborn is delivered vaginally at 29 weeks' gestation. The mother received a complete course of betamethasone. The cord was clamped after 60 seconds. The infant is placed in a plastic wrap under a radiant warmer, and the airway is positioned and cleared. At 2 minutes of age she is breathing on her own, with grunting, nasal flaring, and marked subcostal retractions. Heart rate is 138/min. Preductal oxygen saturation is 62% with 30% oxygen. Which of the following is the most appropriate next step in management?",
+  "opts": [
+   "Endotracheal intubation with surfactant",
+   "Positive-pressure ventilation by face mask",
+   "Continuous positive airway pressure",
+   "Free-flow oxygen by mask alone",
+   "Further drying and stimulation"
+  ],
+  "ans": 2,
+  "interp": "preterm 29 สัปดาห์ <b>หายใจเองได้ HR 138 (> 100)</b> แต่หายใจลำบาก (grunting, อกบุ๋ม) → ปัญหาคือถุงลมแฟบจากขาด surfactant ไม่ใช่ไม่หายใจ → <b>CPAP 5–6 cmH₂O ทางหน้ากาก/จมูก</b> ปรับ O₂ ตามเป้า SpO₂ ตามนาที",
+  "why": "surfactant จาก type II pneumocyte พอราว 35 สัปดาห์ (คัพภวิทยา/สรีรวิทยา ปี 1–2) ก่อนนั้นแรงตึงผิวสูง ถุงลมยุบทุกครั้งที่หายใจออก (Laplace) → grunting คือทารกปิด glottis สร้าง PEEP เอง · CPAP คง FRC ลดงานหายใจ และ<b>ลด BPD หรือตาย</b>เทียบกับใส่ท่อให้ surfactant ทุกราย · <b>ตัวตัดสินขั้นถัดไป:</b> ไม่หายใจ/gasping หรือ HR &lt; 100 → PPV · หายใจเอง HR ≥ 100 แต่ลำบาก → CPAP · หลังจากนั้นถ้า CPAP ล้มเหลว (FiO₂ เกิน ~0.30) → surfactant แบบ less invasive (LISA) · <b>เป้า SpO₂ มือขวา:</b> 2 นาที 65–70 · 3 นาที 70–75 · 5 นาที 80–85 · 10 นาที 85–95% → 62% ที่ 2 นาทีเกือบถึงเป้า การเพิ่ม O₂ อย่างเดียวไม่แก้ถุงลมแฟบ · O₂ เริ่มต้น: ≥ 35 สัปดาห์ 21% · 32–34 สัปดาห์ 21–30% · &lt; 32 สัปดาห์ 30–100% · เลี่ยงตัวเย็น (เป้า 36.5–37.5 °C) · (AHA/AAP 2025: <b>preterm ที่ต้องการพยุงหายใจหลังเกิด ควรใช้ CPAP มากกว่าใส่ท่อช่วยหายใจ</b>)",
+  "wrong": {
+   "A": "หายใจเองได้ ใส่ท่อทันทีเพิ่มบาดเจ็บปอด · จะถูกถ้าทารกอีกราย 26 สัปดาห์ ได้ PPV มีประสิทธิภาพแล้วยังไม่หายใจ ต้องการ FiO₂ 0.6 — endotracheal intubation with surfactant",
+   "B": "PPV ใช้เมื่อไม่หายใจ/gasping หรือ HR &lt; 100 · จะถูกถ้าทารกอีกราย 30 สัปดาห์ อายุ 1 นาที ไม่หายใจ HR 74 หลังเช็ดตัวและเปิดทางเดินหายใจแล้ว — PPV by face mask",
+   "D": "O₂ อย่างเดียวไม่เปิดถุงลม และ O₂ สูงทำให้เกิด oxidative injury · จะถูกถ้าทารกอีกรายครบกำหนด หายใจดีไม่มีอกบุ๋ม แต่ SpO₂ มือขวา 60% ที่ 8 นาที — free-flow oxygen แล้วปรับตาม SpO₂",
+   "E": "ทำขั้นแรกแล้ว และทารกหายใจอยู่ · จะถูกถ้าทารกอีกรายครบกำหนด เพิ่งคลอด 10 วินาที ตัวเปียก หายใจแผ่ว — drying and stimulation"
+  },
+  "trap": "preterm หายใจลำบากแล้วใส่ท่อให้ surfactant ทุกคน — <b>หายใจเองได้ + HR > 100 = CPAP ก่อน</b>",
+  "summary": [
+   "นาทีทอง: อุ่น–เปิดทางเดินหายใจ–กระตุ้น → ดูการหายใจ + HR",
+   "apnea/gasping/HR &lt; 100 → PPV · หายใจลำบาก → CPAP",
+   "preterm ไม่ต้องกู้ชีพ: หนีบสายสะดือ ≥ 60 วินาที",
+   "ห้าม cord milking ที่ &lt; 28 สัปดาห์ (IVH)",
+   "&lt; 32 สัปดาห์: ห่อพลาสติกไม่ต้องเช็ดตัว + หมวก",
+   "SpO₂ 5 นาที 80–85%",
+   "ก่อนคลอด: steroid + MgSO₄ (&lt; 32 สัปดาห์)"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ C ความมั่นใจสูง — แยกด้วยการหายใจและ HR สองอย่างเท่านั้น · ขณะใส่ CPAP ให้เฝ้า HR ถ้าตกต่ำกว่า 100 หรือหยุดหายใจให้เปลี่ยนเป็น PPV ทันที",
+  "mnemonic": "<b>'Breathing but Battling → CPAP · Not Breathing or HR &lt; 100 → Bag'</b>",
+  "guide": "Part 5: Neonatal Resuscitation — 2025 American Heart Association and American Academy of Pediatrics Guidelines for CPR and ECC (Circulation 2025;152(suppl 2):S385–S423)",
+  "variants": [
+   "30 สัปดาห์ หยุดหายใจเป็นพัก ๆ ขณะใช้ CPAP วันที่ 3 ตรวจอื่นปกติ → apnea of prematurity: caffeine citrate",
+   "CPAP อยู่ดี ๆ SpO₂ ตกทันที เสียงปอดขวาเบา ส่องไฟทรวงอกสว่าง → pneumothorax",
+   "29 สัปดาห์ อายุ 5 นาที SpO₂ 96% ขณะได้ O₂ 50% → ลด O₂ ลง เพราะเกินเป้า 80–85%"
+  ],
+  "src": "Unit 2.2 Emergency · Preterm newborn with respiratory distress at birth → CPAP · Treatment · ปี 4–5 (Ped Neonatology) + สรีรวิทยา ปี 2",
+  "tags": [
+   "2.2 Emergency",
+   "2.3.16 Perinatal period",
+   "2.3.10 Respiratory",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 339,
+  "stem": "A 4-year-old boy receives intravenous ketamine for repair of a tongue laceration in the emergency department. During suctioning of blood from the pharynx, he suddenly makes a high-pitched crowing sound. Within seconds there is no audible air movement, although the chest and abdomen move in a seesaw pattern. The capnography trace becomes flat. Pulse is 138/min, and oxygen saturation has fallen from 100% to 93%. The procedure is stopped, and the pharynx is quickly cleared. Which of the following is the most appropriate next step in management?",
+  "opts": [
+   "Nebulized epinephrine",
+   "Back blows and abdominal thrusts",
+   "Needle cricothyroidotomy",
+   "Jaw thrust with 100% oxygen by CPAP",
+   "Intravenous naloxone"
+  ],
+  "ans": 3,
+  "interp": "เด็กได้ ketamine + เลือด/สาย suction กระตุ้นกล่องเสียง → เสียง crowing แล้ว<b>ไม่มีลมเข้า อก–ท้องกระดกสวนทาง capnography แบน</b> = <b>laryngospasm</b> → หยุดกระตุ้น แล้ว <b>jaw thrust (กดจุด Larson) + CPAP ด้วย O₂ 100% ผ่านหน้ากากแนบสนิท</b>",
+  "why": "reflex ป้องกันสำลักเกินขนาด: ปลายประสาท internal branch ของ <b>superior laryngeal nerve</b> (เหนือสายเสียง) → vagus → <b>recurrent laryngeal nerve</b> สั่งกล้ามเนื้อหุบสายเสียงค้าง (กายวิภาค ปี 1) · ketamine คง laryngeal reflex ไว้และเพิ่มน้ำลาย จึงเกิดได้ (~0.3–0.4% ในเด็ก) เสี่ยงมากขึ้นเมื่อมี URI อายุน้อย ทำหัตถการในคอหอย · <b>ลำดับ:</b> 1) หยุดกระตุ้น ดูดเลือด/เสมหะ 2) jaw thrust กดแรงที่ laryngospasm notch หลังติ่งหู + CPAP O₂ 100% (ไม่บีบแรงจนลมเข้ากระเพาะ) 3) ไม่หาย → ทำให้หลับลึกด้วย propofol 0.25–0.5 mg/kg IV ให้ซ้ำได้ 4) SpO₂ ตกต่อ → <b>suxamethonium</b> 0.25–0.5 mg/kg IV เพื่อคลายสายเสียง (1–2 mg/kg เมื่อจะใส่ท่อ · ไม่มีเส้น 4 mg/kg IM) เตรียม atropine ไว้สำหรับหัวใจเต้นช้า · หลังหาย เฝ้า <b>negative-pressure pulmonary edema</b> จากหายใจเข้าแรงต้านกล่องเสียงที่ปิด · แยกจากหยุดหายใจจากยา: ไม่มีการเคลื่อนของอก · (แนวทางวิกฤตวิสัญญีของ Association of Anaesthetists: <b>jaw thrust หยุดสิ่งกระตุ้น แล้ว CPAP ด้วย O₂ 100% ก่อน หากไม่หายจึงเพิ่มความลึกและให้ยาคลายกล้ามเนื้อ</b>)",
+  "wrong": {
+   "A": "แก้ mucosa บวม ไม่ใช่สายเสียงหดเกร็ง และยาพ่นไม่ผ่านเมื่อไม่มีลมเข้า · จะถูกถ้าเด็กอีกราย 2 ขวบ ไอเสียงก้อง stridor ขณะพัก หลังเป็นหวัด 2 วัน — nebulized epinephrine (+ dexamethasone)",
+   "B": "ไม่มีสิ่งแปลกปลอม และเด็กหลับอยู่ · จะถูกถ้าเด็กอีกราย 4 ขวบ กำลังกินไส้กรอกแล้วไอไม่ออก พูดไม่ได้ หน้าเขียว ยังรู้ตัว — back blows and abdominal thrusts",
+   "C": "สงวนไว้เมื่อใส่ท่อและช่วยหายใจด้วยหน้ากากไม่ได้ · จะถูกถ้าเด็กอีกราย 4 ขวบ ใบหน้าบวมจากไฟไหม้ ใส่ท่อ 3 ครั้งไม่ได้ ช่วยหายใจด้วยหน้ากากไม่ได้ SpO₂ 58% — needle cricothyroidotomy",
+   "E": "ketamine ไม่ใช่ opioid และเด็กยังพยายามหายใจแรง · จะถูกถ้าเด็กอีกรายได้ fentanyl IV แล้วหายใจ 4 ครั้ง/นาที อกขยับน้อย pupil เล็ก — IV naloxone"
+  },
+  "trap": "ไม่มีลมเข้าแล้วรีบใส่ท่อหรือเจาะคอ — <b>laryngospasm ส่วนใหญ่หายด้วย jaw thrust + CPAP O₂ 100%</b>",
+  "summary": [
+   "สังเกต: crowing → เงียบ + seesaw breathing + capnography แบน",
+   "ลำดับ: หยุดกระตุ้น → jaw thrust/Larson + CPAP → propofol → suxamethonium",
+   "capnography จับได้ก่อน SpO₂ ตก",
+   "เสี่ยง: URI &lt; 2–4 สัปดาห์, เด็กเล็ก, หัตถการในปาก, ควันบุหรี่",
+   "หลังหาย: เฝ้า negative-pressure pulmonary edema",
+   "suxamethonium ในเด็ก: เตรียม atropine"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ D ความมั่นใจสูง — SpO₂ ยัง 93% มีเวลาทำขั้นแรก · ถ้าไม่ดีขึ้นในเวลาสั้น ๆ หรือ SpO₂ ต่ำกว่า 85% ให้เดินขั้นยาทันที",
+  "mnemonic": "<b>'Stop–Thrust–Push O₂–Propofol–Paralyze'</b>",
+  "guide": "Association of Anaesthetists. Quick Reference Handbook: Laryngospasm and stridor (แนวทาง 3-6); Green SM, et al. Clinical practice guideline for emergency department ketamine dissociative sedation: 2011 update (Ann Emerg Med 2011;57:449–61)",
+  "variants": [
+   "หลังหายจาก laryngospasm 20 นาที ไอเสมหะฟองชมพู SpO₂ 86% → negative-pressure pulmonary edema: CPAP",
+   "เด็กเป็นหวัดมีเสมหะ 3 วัน นัดเย็บแผลไม่เร่งด่วนด้วย ketamine → เลื่อนหรือใช้ยาชาเฉพาะที่ เพราะเสี่ยง laryngospasm เพิ่ม",
+   "ได้ ketamine แล้วเคลิ้ม น้ำลายมาก หายใจดี capnography ปกติ → ดูดน้ำลาย เฝ้าต่อ"
+  ],
+  "src": "Unit 2.2 Emergency · Laryngospasm during pediatric ketamine sedation → jaw thrust + CPAP · Treatment · ปี 4–5 (EM / Anesthesia) + กายวิภาค ปี 1",
+  "tags": [
+   "2.2 Emergency",
+   "2.3.10 Respiratory",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 340,
+  "stem": "A 51-year-old woman is brought to the emergency department because she has been drowsy and confused for 1 day. For 2 years she has snored loudly, fallen asleep during the day, and had ankle swelling. She has never smoked and takes only amlodipine. Height is 156 cm and weight is 117 kg (BMI 48 kg/m²). Respiratory rate is 16/min, and oxygen saturation is 82% on room air. The lungs are clear; there is bilateral leg edema. Strength and reflexes are normal. Arterial blood gas on room air shows pH 7.30, PaCO2 72 mmHg, PaO2 50 mmHg, and HCO3- 34 mEq/L. Chest radiograph shows low lung volumes without infiltrates. Serum TSH is normal. Spirometry obtained last year showed an FEV1/FVC ratio of 0.84. Which of the following is the most likely cause of her respiratory failure?",
+  "opts": [
+   "Obesity hypoventilation syndrome",
+   "Chronic obstructive pulmonary disease",
+   "Chronic thromboembolic pulmonary hypertension",
+   "Myasthenia gravis",
+   "Cardiogenic pulmonary edema"
+  ],
+  "ans": 0,
+  "interp": "BMI 48 + กรน ง่วงกลางวัน + <b>PaCO₂ 72 HCO₃⁻ 34 (คั่งเรื้อรัง ไตชดเชย) pH 7.30 = acute on chronic</b> + ปอดใส ไม่มีหลอดลมอุด (FEV₁/FVC 0.84) กล้ามเนื้อปกติ TSH ปกติ → <b>A–a gradient = 150 − 72/0.8 − 50 = 10 (ปกติ)</b> = hypoventilation ล้วน → <b>obesity hypoventilation syndrome (OHS)</b>",
+  "why": "hypoxemia มี 5 กลไก: hypoventilation และ FiO₂ ต่ำ → <b>A–a ปกติ</b>; V/Q mismatch, shunt, diffusion → A–a กว้าง (สรีรวิทยา ปี 2) · OHS: ไขมันกดผนังอก/กระบังลม งานหายใจสูง + ดื้อ leptin ทำให้ศูนย์หายใจตอบสนองต่อ CO₂ น้อย + OSA ร่วม ~90% → CO₂ คั่งกลางคืนแล้วค้างถึงกลางวัน · <b>นิยาม: BMI ≥ 30 + PaCO₂ กลางวัน > 45 + ตัดสาเหตุอื่น</b> · HCO₃⁻ &lt; 27 ช่วยตัดออกในคนความน่าจะเป็นต่ำ · ภาวะแทรกซ้อน: pulmonary hypertension, cor pulmonale (ขาบวม), polycythemia · <b>มาห้องฉุกเฉินด้วย hypercapnic failure → NIV (bilevel PAP)</b> ควบคุม O₂ เป้า 88–92% เลี่ยงยานอนหลับ/opioid และเลี่ยงขับปัสสาวะมากจน metabolic alkalosis กดการหายใจเพิ่ม · ระยะยาว: PAP + ลดน้ำหนัก 25–30% (มักต้อง bariatric surgery) · (ATS 2019: <b>ผู้ที่นอนโรงพยาบาลด้วยหายใจล้มเหลวและสงสัย OHS ให้เริ่ม NIV และกลับบ้านพร้อม NIV จนได้ตรวจการนอนหลับ</b>)",
+  "wrong": {
+   "B": "ไม่เคยสูบบุหรี่ FEV₁/FVC 0.84 ไม่อุดกั้น · จะถูกถ้าผู้ป่วยอีกรายสูบบุหรี่ 50 pack-years wheeze ลมหายใจออกยาว FEV₁/FVC 0.48 PaCO₂ 70 — COPD",
+   "C": "CTEPH หายใจเร็ว PaCO₂ ต่ำ A–a กว้าง · จะถูกถ้าผู้ป่วยอีกรายเคยเป็น PE ปีก่อน เหนื่อยเรื้อรัง PaCO₂ 31 perfusion scan มีจุดขาดหลายแห่ง — chronic thromboembolic pulmonary hypertension",
+   "D": "กล้ามเนื้อและ reflex ปกติ ไม่มีหนังตาตก · จะถูกถ้าผู้ป่วยอีกรายหนังตาตก กลืนลำบาก เป็นมากตอนเย็น FVC 12 mL/kg PaCO₂ 58 — myasthenia gravis",
+   "E": "ปอดใส ฟิล์มไม่มีน้ำท่วมปอด A–a ปกติ · จะถูกถ้าผู้ป่วยอีกรายความดัน 210/120 นอนราบไม่ได้ crackles ทั้งสองข้าง ฟิล์ม bat-wing — cardiogenic pulmonary edema"
+  },
+  "trap": "CO₂ คั่งเรื้อรัง + ขาบวม แล้วติดป้าย COPD หรือหัวใจวายให้ furosemide — <b>คำนวณ A–a ก่อน: ปกติ = ปอดดี แต่หายใจไม่พอ</b>",
+  "summary": [
+   "OHS = BMI ≥ 30 + PaCO₂ กลางวัน > 45 + ไม่มีสาเหตุอื่น",
+   "~90% มี OSA ร่วม",
+   "A–a ปกติ: hypoventilation (ยา, OHS, NM, ก้านสมอง) หรือที่สูง",
+   "HCO₃⁻ ≥ 27 ในคนอ้วนมาก → เจาะ ABG",
+   "เฉียบพลัน: NIV + O₂ 88–92%",
+   "ระยะยาว: PAP + ลดน้ำหนัก 25–30%",
+   "ตรวจแยก: TSH, spirometry, CK/แรงกล้ามเนื้อ"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ A ความมั่นใจสูง — A–a ปกติและผลตรวจแยกโรคปกติหมด · หลังฟื้นต้องทำ polysomnography เพื่อปรับแรงดันเครื่อง",
+  "mnemonic": "<b>'Big, Blue, Bicarb up, clear Bases = OHS'</b>",
+  "guide": "Mokhlesi B, et al. Evaluation and Management of Obesity Hypoventilation Syndrome: An Official American Thoracic Society Clinical Practice Guideline (Am J Respir Crit Care Med 2019;200:e6–e24)",
+  "variants": [
+   "OHS คงที่ มี severe OSA AHI 62 ไม่มีภาวะหายใจล้มเหลว → เริ่มด้วย CPAP ได้",
+   "BMI 44 ง่วงกลางวัน serum HCO₃⁻ 23 → โอกาส OHS ต่ำ ตรวจหา OSA ต่อ",
+   "OHS ได้ O₂ 10 L/นาที ซึมลง PaCO₂ 98 → ลด O₂ เหลือเป้า 88–92% เริ่ม NIV"
+  ],
+  "src": "Unit 2.2 Emergency · Obesity hypoventilation syndrome, acute-on-chronic hypercapnic failure · Diagnosis · ปี 4–5 (Med Chest) + สรีรวิทยา ปี 2",
+  "tags": [
+   "2.2 Emergency",
+   "2.3.10 Respiratory",
+   "2.3.4 Endocrine, nutrition & metabolic",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ }
+]

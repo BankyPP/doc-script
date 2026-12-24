@@ -1,0 +1,451 @@
+[
+ {
+  "n": 51,
+  "stem": "A 64-year-old man who has smoked for 45 years has had trouble climbing stairs and rising from a low chair for 4 months. His mouth is dry, and he has become constipated. He has mild drooping of both eyelids but no trouble swallowing and no numbness. Hip flexion is weak. The knee reflexes are absent at rest, but they can be elicited after he straightens his knees hard for 10 seconds. Feeling is normal, and creatine kinase is normal. Which of the following is the most likely diagnosis?",
+  "opts": [
+   "Generalized myasthenia gravis",
+   "Lambert–Eaton myasthenic syndrome",
+   "Polymyositis",
+   "Guillain–Barré syndrome",
+   "Foodborne botulism"
+  ],
+  "ans": 1,
+  "interp": "<b>ต้นขาอ่อนแรง + ปากแห้ง/ท้องผูก (autonomic) + reflex หายแล้วกลับมาหลังเกร็ง 10 วินาที</b> ในคนสูบบุหรี่ → <b>Lambert–Eaton myasthenic syndrome (LEMS)</b>",
+  "why": "<b>กลไก (สรีรวิทยา ปี 2):</b> antibody ต่อ <b>P/Q-type voltage-gated Ca²⁺ channel ที่ปลายประสาท (presynaptic)</b> → Ca²⁺ เข้าน้อย → หลั่ง ACh น้อย; เกร็งซ้ำ ๆ Ca²⁺ สะสม → แรงและ reflex ดีขึ้นชั่วครู่ · <table><tr><th></th><th>LEMS</th><th>MG</th></tr><tr><td>จุดเสีย</td><td>presynaptic VGCC</td><td>postsynaptic AChR/MuSK</td></tr><tr><td>เริ่มที่</td><td><b>ขา proximal</b></td><td><b>ตา/bulbar</b></td></tr><tr><td>reflex</td><td><b>ลด/หาย</b></td><td>ปกติ</td></tr><tr><td>autonomic</td><td><b>มี</b></td><td>ไม่มี</td></tr><tr><td>กระตุ้นถี่ (20–50 Hz)/หลังเกร็ง</td><td><b>CMAP เพิ่มมาก (≥ 60–100%)</b></td><td>ไม่เพิ่ม (2–3 Hz ลด > 10%)</td></tr></table> · <b>~50–60% มี small cell lung cancer</b> มักพบภายใน 2 ปี → <b>CT chest ทันที ถ้าลบทำ PET และตรวจซ้ำทุก 3–6 เดือนราว 2 ปี</b>; คะแนน DELTA-P ช่วยประเมินความเสี่ยง · <b>รักษา:</b> รักษามะเร็ง + <b>amifampridine (3,4-DAP ปิด K⁺ channel → depolarize นานขึ้น)</b> ระวังชัก; ไม่พอ → prednisolone/azathioprine, IVIG",
+  "wrong": {
+   "A": "ไม่มี autonomic และ reflex ปกติ · จะถูกถ้าผู้ป่วยอีกรายหนังตาตก เห็นภาพซ้อน เคี้ยวนานแล้วล้า ยกแขนสระผมไม่ไหวตอนเย็น reflex ปกติ ปากไม่แห้ง AChR antibody บวก — generalized myasthenia gravis",
+   "C": "กล้ามเนื้ออักเสบ CK ต้องสูงและ reflex มักยังอยู่ · จะถูกถ้าผู้ป่วยอีกรายต้นแขนต้นขาอ่อนแรง 3 เดือน CK 5,200 reflex ปกติ biopsy พบ CD8 T cell รุก muscle fiber ไม่มีผื่น — polymyositis",
+   "D": "GBS เร็วเป็นวัน–4 สัปดาห์ · จะถูกถ้าผู้ป่วยอีกรายท้องเสียเมื่อ 3 สัปดาห์ก่อน ขาอ่อนแรงลามขึ้นแขนมา 10 วัน reflex หายและไม่กลับหลังเกร็ง CSF โปรตีนสูง เซลล์ปกติ — Guillain–Barré syndrome",
+   "E": "เฉียบพลัน จากบนลงล่าง · จะถูกถ้าผู้ป่วยอีกรายกินหน่อไม้ปี๊บเมื่อวาน เห็นภาพซ้อน กลืนลำบาก pupil โต แล้วแขนขาอ่อน — foodborne botulism"
+  },
+  "trap": "หนังตาตก + อ่อนแรง = MG — <b>ปากแห้ง + reflex หายที่กลับหลังเกร็ง = LEMS หา small cell</b>",
+  "summary": [
+   "VGCC presynaptic",
+   "ขา proximal + autonomic",
+   "reflex กลับหลังเกร็ง",
+   "CMAP ต่ำแล้วเพิ่ม",
+   "~50–60% SCLC",
+   "CT chest ซ้ำ 2 ปี",
+   "amifampridine"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ B ความมั่นใจสูง",
+  "mnemonic": "<b>'LEMS: Legs, Elevates after Exercise, Mouth dry, Small cell'</b>",
+  "guide": "Titulaer MJ, et al. Lambert–Eaton myasthenic syndrome: from clinical characteristics to therapeutic strategies (Lancet Neurol 2011;10:1098–107)",
+  "variants": [
+   "เดินเซ พูดไม่ชัดเพิ่มขึ้นใน 6 สัปดาห์ SOX1 บวก → paraneoplastic cerebellar degeneration ร่วม: เร่งหา SCLC",
+   "หญิงอายุ 34 ไม่สูบบุหรี่ SOX1 ลบ มี thyroiditis → แบบภูมิคุ้มกันไม่ใช่มะเร็ง โอกาส SCLC ต่ำ",
+   "จะดมยาผ่าก้อนปอด → ไวต่อยาคลายกล้ามเนื้อทุกชนิด แจ้งวิสัญญีล่วงหน้า"
+  ],
+  "src": "Unit 2.3.6 Nervous · Lambert–Eaton myasthenic syndrome · Diagnosis · ปี 4–5 (Med Neuro/Onco) + สรีรวิทยา ปี 2",
+  "tags": [
+   "2.3.6 Nervous system",
+   "2.3.2 Neoplasm",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 52,
+  "stem": "A 58-year-old bank manager was dismissed for making rude remarks to customers and taking snacks from their bags. Over 2 years he has lost interest in his family and showed no concern when his wife was in the hospital. He eats a whole box of sweets daily and claps the same rhythm for hours. He has no low mood, no periods of high energy, and no hallucinations. He recalls recent events well, finds his way around the city, and copies a cube correctly, but he does poorly on planning tasks. Gait is normal. MRI shows shrinkage of the front of the brain, more on the right, and the ventricles are not enlarged out of proportion to the shrinkage. Which of the following is the most likely diagnosis?",
+  "opts": [
+   "Alzheimer disease",
+   "Bipolar disorder, manic episode",
+   "Major depressive disorder",
+   "Normal pressure hydrocephalus",
+   "Frontotemporal dementia"
+  ],
+  "ans": 4,
+  "interp": "วัย 50 กว่า <b>disinhibition + ไม่เห็นใจ + กินหวานจัด + ทำซ้ำ ๆ โดยความจำและทิศทางดี + frontal ฝ่อ</b> → <b>behavioral variant frontotemporal dementia (bvFTD)</b>",
+  "why": "<b>เกณฑ์ Rascovsky 2011 (≥ 3 ใน 6):</b> disinhibition · apathy · ไม่เห็นใจผู้อื่น · ทำซ้ำ/compulsive · <b>hyperorality (ชอบหวาน)</b> · executive เสียแต่ memory/visuospatial ยังดี; + ภาพ <b>frontal/anterior temporal ฝ่อ</b> = probable · <b>พยาธิ:</b> FTLD-tau (Pick body) หรือ <b>FTLD-TDP-43</b> · <b>ยีน:</b> <b>C9orf72 (ร่วมกับ ALS)</b>, MAPT, GRN → ถามครอบครัว ตรวจกล้ามเนื้อลีบ/fasciculation · <b>แบบภาษา:</b> semantic variant (ไม่รู้ความหมายคำ), nonfluent · <b>มักถูกวินิจฉัยเป็นจิตเวชนานหลายปี</b> · <b>ดูแล:</b> ปรับสิ่งแวดล้อม คุมเงิน/ขับรถ ดูแลผู้ดูแล; <b>SSRI หรือ trazodone</b> ลดพฤติกรรม; <b>ไม่ใช้ donepezil/memantine</b> (ไม่ได้ผล อาจกระวนกระวายขึ้น); antipsychotic เสี่ยง EPS/ตาย ใช้เท่าที่จำเป็น · <b>ประเด็นกฎหมาย/จริยธรรม:</b> ความสามารถตัดสินใจลดก่อนความจำ",
+  "wrong": {
+   "A": "ความจำเรื่องใหม่ต้องเสียก่อน · จะถูกถ้าผู้ป่วยอีกรายอายุ 74 ถามซ้ำมา 3 ปี หลงทางใกล้บ้าน จัดยาเองไม่ได้ วาดลูกบาศก์ไม่ได้ hippocampus ฝ่อ — Alzheimer disease",
+   "B": "ไม่มีช่วงพลังงานสูง ค่อยเป็นต่อเนื่อง · จะถูกถ้าผู้ป่วยอีกรายอายุ 28 ครึกครื้นพลังล้นเกือบทั้งวันมา 10 วัน นอนคืนละ 2 ชม.ไม่เพลีย พูดเร็วไม่หยุด ใช้เงินเป็นแสนจนเสียงาน ไม่ใช้สารเสพติด — bipolar disorder, manic episode",
+   "C": "ไม่มีอารมณ์เศร้า และไม่อธิบาย disinhibition · จะถูกถ้าผู้ป่วยอีกรายเศร้าทุกวัน 2 เดือน หมดความสนใจ เบื่ออาหาร นอนไม่หลับ อ่อนเพลีย รู้สึกผิด ไม่เคยมีช่วง mania — major depressive disorder",
+   "D": "เดินปกติ ventricle ไม่โตทั่ว · จะถูกถ้าผู้ป่วยอีกรายอายุ 76 เดินเท้าติดพื้น ปัสสาวะราด ventricle โตเกินสัดส่วน sulci — normal pressure hydrocephalus"
+  },
+  "trap": "นิสัยเปลี่ยน = วิกฤตวัยกลางคน/จิตเวช — <b>เปลี่ยนครั้งแรกหลังอายุ 45 + กินหวาน ไม่แคร์ = ถ่ายภาพสมอง</b>",
+  "summary": [
+   "เริ่ม 45–65 ปี",
+   "disinhibition apathy ไม่เห็นใจ",
+   "กินหวาน ทำซ้ำ",
+   "memory/visuospatial ดีช่วงแรก",
+   "frontal/anterior temporal ฝ่อ",
+   "C9orf72 ร่วม ALS",
+   "SSRI/trazodone ไม่ใช้ donepezil"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ E ความมั่นใจสูง",
+  "mnemonic": "<b>'FRONT: Food, Rude, Obsessive, No empathy, Thinking(planning) เสีย'</b>",
+  "guide": "Rascovsky K, et al. Sensitivity of revised diagnostic criteria for bvFTD (Brain 2011;134:2456–77)",
+  "variants": [
+   "ต่อมามือลีบ ลิ้นเต้นพลิ้ว กลืนลำบาก → FTD–ALS: ตรวจ C9orf72 EMG วัดการหายใจ",
+   "ถามว่า 'ช้อนคืออะไร' แม้ใช้ช้อนได้ พูดคล่อง → semantic variant primary progressive aphasia",
+   "ได้ donepezil จากคลินิกแล้วกระวนกระวายมากขึ้น → หยุดยา"
+  ],
+  "src": "Unit 2.3.6 Nervous · Behavioral variant frontotemporal dementia · Diagnosis · ปี 4–5 (Med Neuro/Psych)",
+  "tags": [
+   "2.3.6 Nervous system",
+   "2.3.5 Mental & behavioral",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 53,
+  "stem": "A 27-year-old man had his first convulsion during sleep last night. His roommate describes a cry, stiffening, and then jerking of all four limbs for 2 minutes, with a bitten tongue and 20 minutes of confusion. He has fully recovered. He did not drink alcohol, takes no drugs, and has no fever or past head injury. Examination, glucose, sodium, calcium, ECG, and CT of the head are normal. MRI of the brain has been arranged. Which of the following additional tests is most useful for estimating his risk of another seizure?",
+  "opts": [
+   "Electroencephalography",
+   "Serum prolactin",
+   "Lumbar puncture",
+   "Tilt-table test",
+   "Carotid ultrasonography"
+  ],
+  "ans": 0,
+  "interp": "ชักแบบไม่มีสิ่งกระตุ้นครั้งแรก หายดี ตรวจพื้นฐานปกติ → ประเมินความเสี่ยงชักซ้ำด้วย <b>EEG (+ MRI)</b>",
+  "why": "<b>ความเสี่ยงชักซ้ำ (AAN/AES 2015):</b> รวม <b>~21–45% ใน 2 ปีแรก</b>; เพิ่มเมื่อ <b>EEG มี epileptiform discharge · เคยมีรอยโรคสมอง · ภาพผิดปกติ · ชักขณะหลับ</b> · <b>นิยามลมชัก ILAE 2014:</b> ชัก unprovoked ≥ 2 ครั้งห่าง > 24 ชม. <b>หรือครั้งเดียวแต่เสี่ยงซ้ำ ≥ 60%/10 ปี</b> → EEG/MRI ผิดปกติอาจพอวินิจฉัยและเริ่มยา · <b>เทคนิค:</b> EEG ครั้งแรกจับ epileptiform ได้ราวครึ่งหนึ่งหรือน้อยกว่าของผู้เป็นลมชัก → <b>ทำซ้ำแบบอดนอน</b>; ทำภายใน 24–48 ชม.ยิ่งไว; <b>EEG ปกติไม่ตัดลมชัก และ EEG ผิดปกติโดยไม่มีอาการไม่ใช่ลมชัก</b> · <b>ก่อนหน้านั้นต้องแยก:</b> syncope (ECG), provoked (น้ำตาล Na เหล้า ยา) · <b>เริ่มยาหลังครั้งแรก:</b> ลดชักซ้ำใน 2 ปี (~35%) แต่<b>ไม่เปลี่ยนพยากรณ์ระยะยาว</b> → ตัดสินใจร่วม · <b>แนะนำความปลอดภัย:</b> งดขับรถ ว่ายน้ำคนเดียว ที่สูง",
+  "wrong": {
+   "B": "สูงได้ทั้งชักและ syncope บอกความเสี่ยงซ้ำไม่ได้ · ไม่มีสถานการณ์ใดที่ serum prolactin ใช้ประเมินความเสี่ยงชักซ้ำ เพราะบอกได้อย่างมากแค่ว่าเหตุการณ์ 10–20 นาทีก่อนน่าจะเป็นการชัก",
+   "C": "ไม่มีไข้หรือภูมิบกพร่อง · ไม่มีสถานการณ์ใดที่ lumbar puncture เป็นตัวทำนายชักซ้ำหลัง unprovoked seizure เพราะใช้หาติดเชื้อ/อักเสบ (ไข้ คอแข็ง ภูมิบกพร่อง) ซึ่งเป็น provoked",
+   "D": "ลักษณะไม่ใช่เป็นลม · ไม่มีสถานการณ์ใดที่ tilt-table test ประเมินความเสี่ยงชักซ้ำ เพราะใช้ยืนยัน reflex/orthostatic syncope เมื่อประวัติยังไม่ชัด",
+   "E": "carotid ไม่ทำให้ชักทั้งตัว · ไม่มีสถานการณ์ใดที่ carotid ultrasonography ประเมินความเสี่ยงชักซ้ำ เพราะดูเฉพาะการตีบของหลอดเลือดคอ"
+  },
+  "trap": "CT ปกติ = กลับบ้านไม่ต้องตรวจต่อ — <b>CT ไม่เห็น epileptiform หรือ cortical dysplasia: ต้อง EEG + MRI</b>",
+  "summary": [
+   "แยก syncope/provoked ก่อน",
+   "EEG + MRI ทุกรายผู้ใหญ่",
+   "ซ้ำ ~21–45% ใน 2 ปี",
+   "เสี่ยง: EEG, รอยโรค, ขณะหลับ",
+   "≥ 60%/10 ปี = ลมชัก",
+   "EEG ปกติไม่ตัดลมชัก",
+   "งดขับรถ"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ A ความมั่นใจสูง",
+  "mnemonic": "<b>'4 ตัวเสี่ยง: EEG, Scar, Scan, Sleep'</b>",
+  "guide": "Krumholz A, et al. AAN/AES Guideline: first unprovoked seizure in adults (Neurology 2015;84:1705–13); Fisher RS, et al. ILAE definition of epilepsy (Epilepsia 2014;55:475–82)",
+  "variants": [
+   "EEG พบ left temporal sharp wave MRI พบ hippocampal sclerosis → เสี่ยงซ้ำสูง ถือเป็นลมชัก เริ่มยา",
+   "ชักหลังหยุดเหล้า 24 ชม. EEG และ MRI ปกติ → provoked: รักษา alcohol withdrawal ไม่ให้ยากันชักระยะยาว",
+   "EEG และ MRI ปกติ ถามว่าจะขับรถได้เมื่อไร → งดตามเกณฑ์กฎหมาย/แพทย์ประเมิน แม้ยังไม่ได้เริ่มยา"
+  ],
+  "src": "Unit 2.3.6 Nervous · First unprovoked seizure: electroencephalography · Investigation · ปี 4–5 (Med Neuro/EM)",
+  "tags": [
+   "2.3.6 Nervous system",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 54,
+  "stem": "A 19-year-old college student has had trouble writing for 8 months. His right hand shakes when he reaches out, his speech is slurred, and he drools. He has been irritable and has failed two courses. He takes no medicine and drinks no alcohol. Examination shows a coarse flapping tremor of the outstretched arms, stiffness of both arms, and a fixed smile. There is no weakness or sensory loss. AST is 68 U/L, ALT is 54 U/L, and platelets are 118,000/µL. MRI shows bright signal in both putamina. Which of the following is the most appropriate initial laboratory test?",
+  "opts": [
+   "Antistreptolysin O titer",
+   "Huntingtin gene analysis",
+   "Serum ceruloplasmin",
+   "Spinal fluid oligoclonal bands",
+   "Vitamin B12 level"
+  ],
+  "ans": 2,
+  "interp": "อายุ 19 <b>สั่นแบบ wing-beating + แข็ง + พูดไม่ชัด + จิตเวช + AST/ALT สูง เกล็ดเลือดต่ำ + putamen สว่าง</b> → <b>Wilson disease</b> → <b>ceruloplasmin</b> (คู่กับ KF ring และ 24-h urine copper)",
+  "why": "<b>กลไก (ชีวเคมี ปี 2):</b> <b>ATP7B (13q, AR)</b> เสีย → ใส่ copper ใน ceruloplasmin ไม่ได้และขับทางน้ำดีไม่ได้ → สะสมตับ basal ganglia กระจกตา ไต · <b>ขั้นตรวจ:</b> <b>ceruloplasmin</b> (&lt; 10 mg/dL สนับสนุนมาก; 10–20 ก้ำกึ่ง) · <b>KF ring (~95% เมื่อมีอาการประสาท; โรคตับอย่างเดียว ~50%)</b> · <b>24-h urine copper > 100 μg</b> (เด็กใช้ > 40) · ATP7B · liver copper > 250 μg/g; รวมด้วย <b>Leipzig score ≥ 4</b> · <b>EASL–ERN 2025 เพิ่ม relative exchangeable copper</b> · <b>หลุมพราง:</b> ceruloplasmin เป็น acute-phase และสูงจาก estrogen/ตั้งครรภ์ → ปกติลวง; ต่ำในขาดสารอาหาร nephrotic ตับวาย · <b>รักษาตลอดชีวิต:</b> <b>chelator (trientine หรือ penicillamine + pyridoxine) เริ่มน้อยเพิ่มช้า</b> เพราะ<b>อาการประสาทแย่ลงได้ช่วงแรก</b>; zinc เป็น maintenance/ไม่มีอาการ; เลี่ยงตับ หอย ช็อกโกแลต · <b>ตรวจพี่น้องทุกคน (25%)</b> · ตับวายเฉียบพลัน → ปลูกถ่าย",
+  "wrong": {
+   "A": "หา Sydenham chorea · จะถูกถ้าผู้ป่วยอีกรายอายุ 9 ปี แขนขาขยุกขยิก ร้องไห้ง่าย หลังเจ็บคอ 2 เดือน ตับปกติ — antistreptolysin O titer",
+   "B": "เป็น AD มี chorea ตับปกติ · จะถูกถ้าผู้ป่วยอีกรายอายุ 38 เคลื่อนไหวแบบเต้นรำ แม่และยายมีอาการแบบเดียวกัน MRI พบ caudate ฝ่อ — huntingtin gene analysis",
+   "D": "หา MS · จะถูกถ้าผู้ป่วยอีกรายตามัวปวดครั้งแรก MRI มีรอยโรครอบ ventricle และ juxtacortical ไม่มีจุดใดกินสี ต้องการหลักฐานแทน dissemination in time — spinal fluid oligoclonal bands",
+   "E": "ให้ dorsal column เสีย ไม่ใช่สั่น/แข็ง · จะถูกถ้าผู้ป่วยอีกรายกิน metformin 12 ปี เดินเซเมื่อหลับตา ข้อเท้าไม่รับรู้สั่น MCV 112 — vitamin B12 level"
+  },
+  "trap": "วัยรุ่นหงุดหงิดเรียนตก มือสั่น = วิตกกังวล — <b>movement disorder ครั้งแรกอายุ &lt; 40–50 ตรวจ ceruloplasmin ทุกราย เพราะรักษาได้</b>",
+  "summary": [
+   "ATP7B AR",
+   "ตับ + ประสาท + จิตเวช",
+   "ceruloplasmin + KF + urine Cu",
+   "KF ~95% เมื่อมีอาการประสาท",
+   "estrogen/อักเสบทำปกติลวง",
+   "chelator เริ่มช้า",
+   "ตรวจพี่น้อง"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ C ความมั่นใจสูง",
+  "mnemonic": "<b>'COPPER: Ceruloplasmin ต่ำ, Ocular ring, Psych, Parkinsonism, Eat no liver, Relatives ตรวจ'</b>",
+  "guide": "EASL–ERN Clinical Practice Guidelines on Wilson's disease (J Hepatol 2025); Schilsky ML, et al. AASLD 2022 Practice Guidance, executive summary (Hepatology 2023;77:1428–55)",
+  "variants": [
+   "เริ่ม penicillamine ขนาดเต็มแล้วพูดไม่ได้ใน 3 สัปดาห์ → paradoxical worsening: ลด/เปลี่ยนเป็น trientine",
+   "น้องสาวอายุ 14 ไม่มีอาการ ceruloplasmin 9 → ยืนยันยีน เริ่ม zinc หรือ chelator ก่อนมีอาการ",
+   "หญิงกินยาคุม อาการเข้าได้ ceruloplasmin 24 → ไม่ตัดโรค: 24-h urine copper + KF + ยีน"
+  ],
+  "src": "Unit 2.3.6 Nervous · Neurologic Wilson disease: serum ceruloplasmin · Investigation · ปี 4–5 (Med Neuro/GI) + ชีวเคมี ปี 2",
+  "tags": [
+   "2.3.6 Nervous system",
+   "2.3.4 Endocrine, nutrition & metabolic",
+   "2.3.11 Digestive",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 55,
+  "stem": "A 41-year-old call-center worker has had tingling in his left ring and little fingers for 6 weeks. He leans on his elbows all day and sleeps with his arms bent under his pillow, and he often wakes with the fingers asleep. Feeling is dull over the little finger and the ulnar side of the back of the hand. Finger spread is strong, and there is no muscle wasting. Tapping behind the inner elbow sends a shock to the little finger. His neck moves freely without pain, and elbow motion is full. Nerve conduction studies show mild slowing of the ulnar nerve across the elbow. Which of the following is the most appropriate initial management?",
+  "opts": [
+   "Surgery to free the ulnar nerve",
+   "Wrist splint worn at night",
+   "Hard collar for the neck",
+   "Elbow padding and less bending",
+   "Prednisolone by mouth"
+  ],
+  "ans": 3,
+  "interp": "<b>ชานิ้วนางครึ่งใน–นิ้วก้อย + ชาหลังมือด้านใน + Tinel ที่ศอก ไม่มีอ่อนแรง/ลีบ</b> → <b>ulnar neuropathy at the elbow ระดับน้อย</b> → <b>เลี่ยงงอ/พิงศอก รองศอกตอนนอน</b>",
+  "why": "<b>กายวิภาค (ปี 1):</b> ulnar nerve อ้อมหลัง medial epicondyle เข้า cubital tunnel; <b>งอศอก → ความดันในอุโมงค์เพิ่มหลายเท่า</b> · <b>ชาหลังมือด้านใน = รอยโรคเหนือข้อมือ</b> (dorsal ulnar cutaneous แยก ~5–8 ซม.เหนือข้อมือ) → ถ้าหลังมือไม่ชาให้นึก <b>Guyon canal</b> · <b>แยก C8 radiculopathy:</b> ชาถึงปลายแขนด้านใน + thenar (APB) อ่อน + ปวดคอ · <b>ตรวจแรง:</b> FDI, Froment sign, Wartenberg (นิ้วก้อยกาง); claw ชัดในรอยโรคต่ำ ('ulnar paradox') · <b>รักษา:</b> อาการน้อย–ปานกลาง → <b>ให้ความรู้เรื่องท่า ~3–6 เดือน ดีขึ้นส่วนใหญ่</b>; splint/การยืดเส้นประสาทไม่เพิ่มผลชัดเมื่อเทียบกับคำแนะนำท่า · <b>ผ่าตัด:</b> อ่อนแรง/ลีบ, แย่ลง, ไม่ดีหลังปรับท่า — <b>simple decompression ได้ผลเท่า transposition และแทรกซ้อนน้อยกว่า</b> · steroid ฉีด ไม่มีหลักฐานว่าดีกว่า placebo",
+  "wrong": {
+   "A": "ไม่มีอ่อนแรง เพิ่งเป็น 6 สัปดาห์ · จะถูกถ้าผู้ป่วยอีกรายชา 14 เดือน กล้ามเนื้อระหว่างนิ้วลีบ หยิบกระดาษไม่อยู่ NCS มี axonal loss ที่ศอก — surgery to free the ulnar nerve",
+   "B": "ใช้กับ median nerve · จะถูกถ้าผู้ป่วยอีกรายชานิ้วโป้ง ชี้ กลางตอนกลางคืน 2 เดือน Phalen บวก ไม่มีลีบ — wrist splint worn at night",
+   "C": "คอปกติ · จะถูกถ้าผู้ป่วยอีกรายรถชน CT พบ C2 หักแบบคงที่ไม่เคลื่อน ระบบประสาทปกติ — hard collar for the neck",
+   "E": "ไม่ใช่การอักเสบทั่วร่าง · จะถูกถ้าผู้ป่วยอีกรายกำลังรักษาโรคเรื้อน ผื่นบวมแดงขึ้น ulnar nerve โตเจ็บ นิ้วก้อยชาและอ่อนแรงใหม่ (reversal reaction) — prednisolone by mouth"
+  },
+  "trap": "ชานิ้วก้อย = กระดูกคอทับเส้น — <b>ชาหลังมือด้านใน + Tinel ศอก คอไม่ปวด = ศอก</b>",
+  "summary": [
+   "ulnar ที่ศอกพบรองจาก CTS",
+   "งอศอก = กดเส้นประสาท",
+   "หลังมือชา → เหนือข้อมือ",
+   "Froment, Wartenberg",
+   "น้อย → ปรับท่า",
+   "ลีบ/อ่อนแรง → ผ่า",
+   "simple decompression พอ"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ D ความมั่นใจสูง",
+  "mnemonic": "<b>'Elbow: Extend ตอนนอน, อย่าเท้าศอก'</b>",
+  "guide": "Caliandro P, et al. Treatment for ulnar neuropathy at the elbow (Cochrane Database Syst Rev 2016;11:CD006839)",
+  "variants": [
+   "นักปั่นจักรยาน มืออ่อนแรง ชานิ้วก้อยเฉพาะฝั่งฝ่ามือ หลังมือปกติ → กดที่ Guyon canal: ปรับแฮนด์/ถุงมือ",
+   "ชาลามถึงปลายแขนด้านใน APB อ่อนด้วย ปวดคอ → C8 radiculopathy/lower trunk: MRI คอ และนึก Pancoast ในคนสูบบุหรี่",
+   "เคยกระดูกศอกหักตอนเด็ก ศอกโก่งออก มือลีบช้า ๆ → tardy ulnar palsy"
+  ],
+  "src": "Unit 2.3.6 Nervous · Mild ulnar neuropathy at the elbow → activity change and night padding · Treatment · ปี 4–5 (Neuro/Ortho/Rehab) + กายวิภาค ปี 1",
+  "tags": [
+   "2.3.6 Nervous system",
+   "2.3.13 Musculoskeletal & connective tissue",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 56,
+  "stem": "For 3 years, a 33-year-old woman has had throbbing headaches on one side about twice a month. Each lasts a day, with nausea and dislike of light, and she must leave work and lie down. She has no warning symptoms, and no headaches between attacks. She takes ibuprofen 600 mg as soon as the pain begins, but it gives little relief. She has no heart disease or stroke, uses a copper intrauterine device, and takes no other medicine. Blood pressure is 112/70 mm Hg, and neurological examination is normal. Which of the following is the most appropriate treatment to add?",
+  "opts": [
+   "Propranolol every day",
+   "Sumatriptan at pain onset",
+   "High-flow oxygen by mask",
+   "Tramadol as needed",
+   "Prednisolone for 5 days"
+  ],
+  "ans": 1,
+  "interp": "migraine without aura เดือนละ 2 วัน <b>ไม่พอกับ NSAID ขนาดเต็ม ทำงานไม่ได้ ไม่มีโรคหลอดเลือด</b> → <b>เพิ่ม triptan ตั้งแต่เริ่มปวด (ร่วม NSAID)</b>",
+  "why": "<b>กลไก (เภสัช ปี 3):</b> triptan = <b>5-HT<sub>1B/1D</sub> agonist</b> → หลอดเลือดหด (1B) + ยับยั้งหลั่ง <b>CGRP</b> จาก trigeminal ending (1D) · <b>ACP 2025:</b> NSAID ไม่พอ → <b>เติม triptan (strong)</b>; paracetamol ไม่พอ → เติม triptan; ยังไม่พอจึงนึก gepant, DHE, lasmiditan · <b>เทคนิค:</b> <b>กินเร็วตอนปวดยังน้อย</b>; sumatriptan 50–100 มก. ซ้ำได้หลัง 2 ชม. สูงสุด 200 มก./วัน; อาเจียนมาก → พ่นจมูก/ฉีด; ปวดกลับ → naproxen ร่วม; triptan ตัวแรกไม่ได้ผลลองตัวอื่น · <b>ห้าม triptan:</b> โรคหัวใจขาดเลือด stroke/TIA PAD HT คุมไม่ได้ hemiplegic/brainstem aura; ห่าง ergot 24 ชม. → ใช้ <b>gepant หรือ lasmiditan (งดขับรถ 8 ชม.)</b> แทน · <b>จำกัด triptan &lt; 10 วัน/เดือน NSAID &lt; 15 วัน/เดือน</b> กัน medication-overuse headache · <b>แนวทางไม่ให้ใช้ opioid/butalbital</b> · ป้องกันเมื่อ ≥ 4 วัน/เดือน หรือรบกวนมาก",
+  "wrong": {
+   "A": "ป้องกัน ไม่หยุดปวด; เดือนละ 2 วันและยังไม่ได้ยาหยุดปวดที่เหมาะสม ต้องปรับส่วนนี้ก่อน · จะถูกถ้าผู้ป่วยอีกรายปวดเดือนละ 7 วัน sumatriptan หยุดปวดได้ดีแต่ขาดงานบ่อย ความดัน 138/88 ไม่มีหอบหืด — propranolol every day",
+   "C": "ใช้ใน cluster · จะถูกถ้าผู้ป่วยอีกรายชายอายุ 48 เคยเป็นกล้ามเนื้อหัวใจตาย (ห้าม triptan) ปวดรอบตาซ้ายรุนแรงครั้งละ 45 นาที น้ำตาไหล อยู่นิ่งไม่ได้ ทุกคืนมา 2 สัปดาห์ — high-flow oxygen by mask",
+   "D": "ติดยาและ MOH ไม่ดีกว่า triptan · จะถูกถ้าผู้ป่วยอีกรายเข่าเสื่อมรุนแรงรอผ่าตัดเดือนหน้า ใช้ ibuprofen และ paracetamol เต็มที่แล้วยังปวดเดินไม่ได้ — tramadol as needed",
+   "E": "ไม่ใช่การรักษาทุกครั้งที่ปวด · จะถูกถ้าผู้ป่วยอีกรายหอบหืดกำเริบปานกลาง พ่นยาขยายหลอดลมแล้วดีไม่เต็มที่ — prednisolone for 5 days"
+  },
+  "trap": "ibuprofen ไม่หาย = เพิ่มเป็นยาแรงกลุ่ม opioid — <b>เติม triptan ตั้งแต่เริ่มปวด</b>",
+  "summary": [
+   "NSAID ไม่พอ → เติม triptan",
+   "กินตอนปวดยังน้อย",
+   "5-HT1B/1D ลด CGRP",
+   "ห้ามใน CAD/stroke",
+   "gepant/lasmiditan ถ้าห้าม",
+   "&lt; 10 วัน/เดือน",
+   "ไม่ใช้ opioid"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ B ความมั่นใจสูง",
+  "mnemonic": "<b>'TRIPTAN: Take early, ห้าม Infarct/Peripheral, Ten days max'</b>",
+  "guide": "Qaseem A, et al. ACP Guideline: acute episodic migraine in outpatient settings (Ann Intern Med 2025;178:571–8); Ailani J, et al. AHS Consensus Statement (Headache 2021;61:1021–39)",
+  "variants": [
+   "อายุ 52 เคยใส่ stent ปวดแบบเดียวกัน NSAID ห้าม → rimegepant/ubrogepant",
+   "มาห้องฉุกเฉิน อาเจียน ปวด 20 ชม. → IV prochlorperazine + สารน้ำ หรือ greater occipital nerve block",
+   "กิน sumatriptan แล้วแน่นคอ 10 นาทีหายเอง ECG ปกติ → triptan sensation แต่ต้องทบทวนความเสี่ยงหัวใจ"
+  ],
+  "src": "Unit 2.3.6 Nervous · Acute migraine not relieved by NSAID → triptan · Treatment · ปี 4–5 (Med Neuro/FM) + เภสัช ปี 3",
+  "tags": [
+   "2.3.6 Nervous system",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 57,
+  "stem": "A 51-year-old woman with schizophrenia has been well on risperidone for 11 years. Two earlier attempts to lower the dose or change the drug each led to a relapse and admission. For 9 months she has smacked her lips, pushed out her tongue, and puffed her cheeks without pause. The movements stop when she sleeps. They now make her words hard to understand, and she no longer eats in public. She has no stiffness, tremor, or restlessness. Liver and kidney function, thyroid tests, and QT interval are normal. Which of the following is the most appropriate treatment for her movements?",
+  "opts": [
+   "Valbenazine",
+   "Benztropine",
+   "A higher dose of risperidone",
+   "Levodopa",
+   "Propranolol"
+  ],
+  "ans": 0,
+  "interp": "<b>ปาก–ลิ้น–แก้มขยับเองหลังได้ antipsychotic 11 ปี</b> รบกวนพูด/กิน และ<b>ลด/เปลี่ยนยาไม่ได้</b> → <b>tardive dyskinesia (TD)</b> ปานกลาง–รุนแรง → <b>VMAT2 inhibitor</b>",
+  "why": "<b>กลไก (เภสัช ปี 3):</b> ปิด D2 นาน → receptor เพิ่ม/ไวเกินใน striatum · <b>เสี่ยง:</b> อายุมาก หญิง อารมณ์แปรปรวน เบาหวาน ยารุ่นแรก metoclopramide ขนาดสูง/นาน · <b>แยก EPS ตามเวลา:</b> <table><tr><th>เวลา</th><th>อาการ</th><th>แก้</th></tr><tr><td>ชม.–วัน</td><td>dystonia</td><td>anticholinergic/diphenhydramine</td></tr><tr><td>วัน–สัปดาห์</td><td>akathisia</td><td>ลดขนาด propranolol</td></tr><tr><td>สัปดาห์–เดือน</td><td>parkinsonism</td><td>ลด/เปลี่ยนยา anticholinergic</td></tr><tr><td><b>เดือน–ปี</b></td><td><b>tardive dyskinesia</b></td><td><b>VMAT2 inhibitor</b></td></tr></table> · <b>APA 2020: TD ปานกลาง–รุนแรงหรือทำให้พิการ → VMAT2 inhibitor (1B)</b>; น้อยก็พิจารณาได้ · <b>valbenazine</b> 40 → 80 มก.วันละครั้ง; <b>deutetrabenazine</b> (ห้ามในตับบกพร่อง); ระวังง่วง QT parkinsonism ซึมเศร้า; ไม่มีสองตัวนี้ → tetrabenazine · <b>ขั้นแรกเสมอ: ทบทวนความจำเป็นของ antipsychotic, หยุด anticholinergic ที่ไม่จำเป็น</b> · <b>ติดตาม AIMS ทุก 6–12 เดือน</b>",
+  "wrong": {
+   "B": "anticholinergic ทำ TD แย่ลง · จะถูกถ้าผู้ป่วยอีกรายเริ่ม haloperidol 3 สัปดาห์ ตัวแข็ง เดินซอยเท้า มือสั่นขณะพัก อายุ 25 จำเป็นต้องใช้ยาเดิม — benztropine",
+   "C": "กดอาการชั่วคราวแต่ทำ TD ระยะยาวแย่ · จะถูกถ้าผู้ป่วยอีกรายอายุ 19 เป็น Tourette tic รุนแรง พฤติกรรมบำบัดและ guanfacine ไม่พอ ได้ risperidone 0.5 มก./วันดีขึ้นบางส่วน ไม่มีผลข้างเคียง — a higher dose of risperidone",
+   "D": "กระตุ้นทั้งการขยับและโรคจิต · จะถูกถ้าผู้ป่วยอีกรายอายุ 70 ไม่เคยได้ยาจิตเวช มือสั่นขณะพักข้างเดียว เคลื่อนไหวช้า แข็ง — levodopa",
+   "E": "สำหรับ akathisia · จะถูกถ้าผู้ป่วยอีกรายเริ่ม aripiprazole 5 วัน กระสับกระส่าย นั่งไม่ติด เดินวนตลอด ไม่มีหอบหืด — propranolol"
+  },
+  "trap": "EPS ทุกแบบให้ benztropine — <b>TD ตรงข้าม: anticholinergic แย่ลง ต้อง VMAT2 inhibitor</b>",
+  "summary": [
+   "D2 ไวเกินหลังใช้นาน",
+   "ปาก ลิ้น แก้ม หายตอนหลับ",
+   "ลด/เปลี่ยนยาถ้าทำได้",
+   "VMAT2 inhibitor",
+   "หยุด anticholinergic",
+   "ระวัง QT ง่วง ซึมเศร้า",
+   "AIMS ทุก 6–12 เดือน"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ A ความมั่นใจสูง",
+  "mnemonic": "<b>'TARDIVE: Tongue, Anticholinergic แย่, Reduce ยา, VMAT2'</b>",
+  "guide": "American Psychiatric Association Practice Guideline for the Treatment of Patients With Schizophrenia, 3rd ed. (2020)",
+  "variants": [
+   "ได้ metoclopramide ทุกวัน 2 ปีจาก gastroparesis แล้วปากขยับเอง → หยุด metoclopramide ก่อน",
+   "ลด haloperidol ลงครึ่งแล้วปากขยับมากขึ้น 2 สัปดาห์ → withdrawal dyskinesia: ส่วนหนึ่งดีเองใน 4–8 สัปดาห์",
+   "คอบิดไปหลังตลอดเวลาหลังใช้ยา 6 ปี → tardive dystonia: botulinum toxin"
+  ],
+  "src": "Unit 2.3.6 Nervous · Tardive dyskinesia when the antipsychotic cannot be changed → VMAT2 inhibitor · Treatment · ปี 4–5 (Psych/Neuro) + เภสัช ปี 3",
+  "tags": [
+   "2.3.6 Nervous system",
+   "2.3.5 Mental & behavioral",
+   "2.3.18 Injury & poisoning",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 58,
+  "stem": "A 72-year-old man has burning pain in a band on the left side of his chest. A blistering rash there healed 4 months ago, leaving pale scars, but the pain has stayed. The touch of his shirt is unbearable, and he sleeps 3 hours a night. He has an enlarged prostate and closed-angle glaucoma. He takes tamsulosin. The skin shows no blisters, ECG is normal, and eGFR is 74 mL/min/1.73 m². Paracetamol has not helped. Which of the following is the most appropriate treatment?",
+  "opts": [
+   "Carbamazepine",
+   "Acyclovir",
+   "Gabapentin",
+   "Oral morphine",
+   "Prednisolone"
+  ],
+  "ans": 2,
+  "interp": "ปวดแสบ + <b>allodynia ตาม dermatome เกิน 3 เดือนหลังผื่นงูสวัด</b> → <b>postherpetic neuralgia (PHN)</b>; ต่อมลูกหมากโต + ต้อหินมุมปิด <b>ห้าม TCA</b> → <b>gabapentin</b>",
+  "why": "<b>กลไก (พยาธิ/เภสัช ปี 3):</b> VZV ทำลาย dorsal root ganglion → เส้นประสาทยิงเอง + <b>central sensitization (allodynia)</b>; gabapentinoid จับ <b>α2δ ของ Ca²⁺ channel</b> · <b>NeuPSIG 2025:</b> <b>ขั้น 1: TCA, gabapentinoid, SNRI</b>; <b>ขั้น 2: lidocaine 5% plaster, capsaicin 8%</b>; <b>ขั้น 3: botulinum toxin A, rTMS, opioid</b> · <b>gabapentin:</b> เริ่ม 300 มก.ก่อนนอน (สูงอายุ 100–300) เพิ่มเป็น <b>1,800–3,600 มก./วันแบ่ง 3</b>; <b>ปรับตาม eGFR</b>; ง่วง เดินเซ ขาบวม; <b>ร่วม opioid กดหายใจ</b> · <b>ปวดเฉพาะบริเวณเล็ก ผิวไม่มีแผล:</b> lidocaine plaster เป็นทางเลือก/เสริมที่ปลอดภัยในคนสูงอายุ · <b>ให้ครบขนาด ≥ 2–4 สัปดาห์ก่อนตัดสิน</b> เป้าหมายลดปวด ≥ 30–50% · <b>ป้องกัน:</b> <b>recombinant zoster vaccine 2 เข็ม อายุ ≥ 50</b> (ลด PHN ~90%); antiviral ในระยะเฉียบพลันไม่ได้กัน PHN ชัดเจน",
+  "wrong": {
+   "A": "หลักฐานใน PHN ไม่ชัด · จะถูกถ้าผู้ป่วยอีกรายปวดแปลบแก้มครั้งละวินาทีเมื่อเคี้ยว HLA-B*15:02 ลบ — carbamazepine",
+   "B": "ไม่มีไวรัสแบ่งตัวแล้ว · จะถูกถ้าผู้ป่วยอีกรายตุ่มน้ำใหม่เป็นแถบ ขึ้นเมื่อวาน — acyclovir",
+   "D": "ขั้นท้าย สูงอายุ ต่อมลูกหมากโต เสี่ยงปัสสาวะคั่ง · จะถูกถ้าผู้ป่วยอีกรายมะเร็งแพร่กระดูก ปวด 8/10 ตลอดเวลาแม้ได้ paracetamol และ NSAID เต็มที่ — oral morphine",
+   "E": "ผื่นหายแล้ว steroid ไม่ช่วย PHN · จะถูกถ้าผู้ป่วยอีกรายอายุ 72 ปวดตึงไหล่สะโพกสองข้างตอนเช้า 2 ชม. CRP สูง — prednisolone"
+  },
+  "trap": "ปวดจากงูสวัด = ให้ยาต้านไวรัสอีกรอบ — <b>ผื่นหายแล้ว = ปวดประสาท ต้องยาปวดประสาท และดูโรคร่วมก่อนให้ amitriptyline</b>",
+  "summary": [
+   "ปวด ≥ 3 เดือนหลังผื่น",
+   "allodynia",
+   "TCA/gabapentinoid/SNRI ขั้นแรก",
+   "ต้อหิน + BPH → เลี่ยง TCA",
+   "ปรับตามไต",
+   "lidocaine plaster เฉพาะที่",
+   "วัคซีน ≥ 50 ปี"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ C ความมั่นใจสูง",
+  "mnemonic": "<b>'PHN: Prostate/Pupil มีปัญหา → เลี่ยง TCA ใช้ Neurontin'</b>",
+  "guide": "Soliman N, et al. NeuPSIG: Pharmacotherapy and neuromodulation for neuropathic pain (Lancet Neurol 2025;24:413–28)",
+  "variants": [
+   "eGFR 22 ได้ gabapentin 900 มก.วันละ 3 ครั้ง ซึม กระตุก → พิษสะสม: หยุด/ลด และพิจารณาฟอกเลือดถ้ารุนแรง",
+   "เจ็บเฉพาะบริเวณเท่าฝ่ามือ อายุ 88 เดินเซอยู่แล้ว → lidocaine 5% plaster 12 ชม./วัน",
+   "หายจากงูสวัดแล้ว ถามเรื่องวัคซีน → recombinant zoster vaccine ได้หลังผื่นหาย"
+  ],
+  "src": "Unit 2.3.6 Nervous · Postherpetic neuralgia with contraindications to tricyclics → gabapentin · Treatment · ปี 4–5 (Med Neuro/FM/Anes) + เภสัช ปี 3",
+  "tags": [
+   "2.3.6 Nervous system",
+   "2.3.1 Infectious & parasitic",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 59,
+  "stem": "A 45-year-old man with epilepsy has taken phenytoin 300 mg daily for years, with a level of 13 µg/mL. After a brief seizure, his dose was raised to 400 mg daily. Three weeks later he staggers, sees double, and has jerking movements of his eyes on looking to either side. His level is now 34 µg/mL (therapeutic, 10–20). He takes no other medicine, has not missed or doubled a dose, and has normal albumin, liver enzymes, and creatinine. Which of the following best explains why this small increase in dose caused such a large rise in the level?",
+  "opts": [
+   "The drug is pushed off albumin",
+   "The kidneys clear less of the drug",
+   "The drug speeds up its own breakdown",
+   "The drug builds up slowly in body fat",
+   "The enzymes that break it down are saturated"
+  ],
+  "ans": 4,
+  "interp": "เพิ่มขนาด 33% แต่ระดับเพิ่ม ~2.6 เท่า + nystagmus/ataxia → <b>phenytoin มี saturable (zero-order) metabolism ในช่วงรักษา</b>",
+  "why": "<b>เภสัชจลนศาสตร์ (ปี 3):</b> ยาส่วนใหญ่ first-order = ขจัด<b>สัดส่วน</b>คงที่; phenytoin (CYP2C9/2C19) <b>Km ~4–5 μg/mL ต่ำกว่าระดับรักษา</b> → เอนไซม์เต็ม → ขจัดได้<b>ปริมาณ</b>คงที่ (Michaelis–Menten) → เพิ่มนิดเดียวระดับพุ่ง, half-life ยาวขึ้นตามระดับ, steady state ช้าลง · <b>ยา zero-order ที่ต้องจำ:</b> <b>P</b>henytoin, <b>E</b>thanol, <b>A</b>spirin (ขนาดสูง) · <b>ปรับขนาด:</b> ระดับ ≥ 10 → เพิ่มครั้งละ <b>30–50 มก.</b> แล้วตรวจซ้ำ 2–3 สัปดาห์ · <b>พิษตามระดับ:</b> > 20 nystagmus · > 30 ataxia · > 40 ซึม สับสน · <b>albumin ต่ำ/ไตวาย/valproate → free สูงทั้งที่ total ปกติหรือต่ำ</b>: corrected = total ÷ (0.2 × albumin + 0.1) หรือวัด free level · <b>ผลเรื้อรัง:</b> เหงือกโต ขนดก กระดูกบาง folate ต่ำ neuropathy; <b>HLA-B*15:02, CYP2C9*3 เสี่ยง SJS/TEN</b> · <b>รักษาพิษ:</b> หยุดชั่วคราว เฝ้าล้ม เริ่มใหม่ขนาดต่ำกว่า",
+  "wrong": {
+   "A": "albumin ปกติ ไม่มียาร่วม และการหลุดจาก albumin ทำให้ total ลด · ไม่มีสถานการณ์ใดที่ the drug is pushed off albumin ทำให้ total level พุ่ง เพราะยาที่หลุดถูกขจัดเร็วขึ้น สูงแค่สัดส่วน free",
+   "B": "ขับทางตับเกือบหมด Cr ปกติ · จะถูกถ้าผู้ป่วยอีกรายกิน lithium เพิ่มขนาดเล็กน้อย ช่วงเดียวกันท้องเสียขาดน้ำและกิน ibuprofen Cr ขึ้นจาก 0.9 เป็น 2.4 ระดับเพิ่มเกือบ 3 เท่า มือสั่นหยาบ — the kidneys clear less of the drug",
+   "C": "เร่งการสลายตัวเองทำให้ระดับลด · ไม่มีสถานการณ์ใดที่ the drug speeds up its own breakdown ทำให้ระดับพุ่ง เพราะ autoinduction (เช่น carbamazepine) ทำให้ระดับตกหลัง 3–4 สัปดาห์",
+   "D": "สะสมในไขมันทำให้ขึ้นช้าเป็นเดือน ไม่ทำให้ขนาดเล็กเพิ่มผิดสัดส่วน · ไม่มีสถานการณ์ใดที่ the drug builds up slowly in body fat ทำให้ระดับ steady state เพิ่มเกินสัดส่วนขนาดยา เพราะมีผลต่อเวลา ไม่ใช่อัตราขจัด"
+  },
+  "trap": "เพิ่มขนาด 1/3 ระดับเพิ่ม 1/3 — <b>phenytoin ไม่เป็นเส้นตรง: เพิ่มทีละ 30–50 มก.</b>",
+  "summary": [
+   "zero-order = ปริมาณคงที่",
+   "Km ต่ำกว่าระดับรักษา",
+   "เพิ่มน้อย ระดับพุ่ง",
+   "PEA: Phenytoin Ethanol Aspirin",
+   "nystagmus → ataxia → ซึม",
+   "albumin ต่ำ → วัด free",
+   "เพิ่มครั้งละ 30–50 มก."
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ E ความมั่นใจสูง",
+  "mnemonic": "<b>'PEA กลมเท่ากันทุกเม็ด = ขจัดเท่าเดิมทุกชั่วโมง'</b>",
+  "guide": "Katzung's Basic & Clinical Pharmacology, 16th ed. (บท Antiseizure Medications); Goodman & Gilman's The Pharmacological Basis of Therapeutics, 14th ed. (บท Pharmacokinetics)",
+  "variants": [
+   "albumin 2.0 total phenytoin 9 มีอาการเดินเซ → corrected 18: ไม่เพิ่มยา วัด free level",
+   "เพิ่มยาเม็ดคุมกำเนิดชนิดผสม → phenytoin เหนี่ยวนำเอนไซม์ คุมกำเนิดล้มเหลว: ใช้ห่วงอนามัย",
+   "เริ่ม fluconazole แล้วเดินเซใน 1 สัปดาห์ → ยับยั้ง CYP2C9: ตรวจระดับ ลดขนาด"
+  ],
+  "src": "Unit 2.3.6 Nervous · Saturable (zero-order) metabolism of phenytoin · Pathophysiology · ปี 3 (เภสัช) + ปี 4–5 (Med Neuro)",
+  "tags": [
+   "2.3.6 Nervous system",
+   "2.3.18 Injury & poisoning",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 60,
+  "stem": "A 29-year-old woman was told yesterday that she has relapsing multiple sclerosis after two attacks in 14 months. She asks how likely she is to need a walking aid in the future. Which of the following findings would most strongly suggest a higher risk of long-term disability?",
+  "opts": [
+   "Onset with optic neuritis only",
+   "Onset before the age of 30",
+   "Full recovery after the first attack",
+   "Spinal cord and brainstem lesions at onset",
+   "Female sex"
+  ],
+  "ans": 3,
+  "interp": "ถามตัวทำนาย<b>ความพิการระยะยาวใน MS</b> → <b>รอยโรค infratentorial/ไขสันหลังตั้งแต่แรก</b> = พยากรณ์ไม่ดี",
+  "why": "<b>ตัวทำนายไม่ดี:</b> <table><tr><th>ด้าน</th><th>ไม่ดี</th><th>ดีกว่า</th></tr><tr><td>คน</td><td>ชาย อายุเริ่มมาก สูบบุหรี่ โรคร่วม</td><td>หญิง เริ่มอายุน้อย</td></tr><tr><td>อาการแรก</td><td>motor, cerebellar, sphincter; ฟื้นไม่เต็ม</td><td>optic neuritis/sensory; ฟื้นสนิท</td></tr><tr><td>การดำเนิน</td><td>กำเริบถี่ใน 2–5 ปีแรก; ระยะห่างสั้น; progressive ตั้งแต่แรก</td><td>ห่างนาน</td></tr><tr><td>MRI</td><td><b>รอยโรคไขสันหลัง/infratentorial, T2 มาก (≥ 10), Gd+, สมองฝ่อเร็ว, paramagnetic rim</b></td><td>น้อย supratentorial</td></tr><tr><td>สารน้ำ</td><td>OCB บวก, neurofilament light สูง</td><td>ลบ/ต่ำ</td></tr></table> · <b>กลไก:</b> ไขสันหลัง/brainstem มี tract หนาแน่นในพื้นที่เล็ก reserve น้อย + axonal loss = ความพิการถาวร · <b>ใช้จริง:</b> หลายปัจจัยเสี่ยง → <b>เริ่ม high-efficacy DMT ตั้งแต่แรก</b> · <b>ปรับได้:</b> เลิกบุหรี่ ออกกำลัง คุมความดัน · <b>สื่อสาร:</b> ยุคยาใหม่ ความพิการช้าลงมาก บอกเป็นช่วงความน่าจะเป็น ไม่ใช่คำทำนาย · <b>อายุขัยสั้นลงเฉลี่ยราว 7 ปี</b>",
+  "wrong": {
+   "A": "เริ่มแบบนี้พยากรณ์ดีกว่า · ไม่มีสถานการณ์ใดที่ onset with optic neuritis only บอกความพิการสูงกว่าใน MS เพราะโดยเฉลี่ยพยากรณ์ดีกว่าเริ่มด้วย motor/cerebellar/ไขสันหลัง",
+   "B": "เริ่มอายุน้อยใช้เวลานานกว่าจึงพิการ (แม้อาจถึงจุดนั้นตอนอายุน้อยกว่าคนเริ่มช้า) · ไม่มีสถานการณ์ใดที่ onset before the age of 30 เป็นตัวทำนายพิการเร็วใน MS เพราะอายุเริ่มมาก (> 40) ต่างหากที่สัมพันธ์กับระยะ progressive เร็ว",
+   "C": "ฟื้นสนิทคือสัญญาณดี · ไม่มีสถานการณ์ใดที่ full recovery after the first attack บอกความพิการสูง เพราะการฟื้นไม่เต็มต่างหากที่สะท้อน axonal loss",
+   "E": "หญิงพบบ่อยกว่าแต่พิการช้ากว่า · ไม่มีสถานการณ์ใดที่ female sex เป็นตัวทำนายความพิการสูงกว่าใน MS เพราะเพศชายลุกลามเร็วกว่า"
+  },
+  "trap": "MS พบในหญิงมากกว่า = หญิงพยากรณ์แย่กว่า — <b>อุบัติการณ์กับพยากรณ์คนละเรื่อง</b>",
+  "summary": [
+   "ไม่ดี: ชาย อายุมาก motor/cerebellar",
+   "รอยโรค cord/infratentorial",
+   "T2 มาก Gd+",
+   "กำเริบถี่ช่วงแรก",
+   "optic/sensory ดีกว่า",
+   "เสี่ยงสูง → high-efficacy DMT",
+   "เลิกบุหรี่"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ D ความมั่นใจสูง",
+  "mnemonic": "<b>'MS แย่: Male, Spinal/Stem, Motor, Many lesions, Smoking'</b>",
+  "guide": "Tintoré M, et al. Defining high, medium and low impact prognostic factors for developing MS (Brain 2015;138:1863–74); Brownlee WJ, et al. Early imaging predictors of longer term MS outcomes (Brain 2019;142:2276–87)",
+  "variants": [
+   "2 ปีต่อมาไม่กำเริบแต่เดินแย่ลงช้า ๆ → progression independent of relapse activity: ทบทวน DMT และ rehab",
+   "ถามว่าตั้งครรภ์ทำให้พิการเร็วขึ้นไหม → ไม่; กำเริบลดในไตรมาส 3 เพิ่มช่วง 3 เดือนหลังคลอด วางแผน DMT",
+   "MRI ซ้ำ 1 ปีพบรอยโรคใหม่ 3 จุดทั้งที่ไม่มีอาการ → โรคยัง active: เปลี่ยนเป็น DMT ที่แรงกว่า"
+  ],
+  "src": "Unit 2.3.6 Nervous · Prognostic factors for disability in relapsing multiple sclerosis · Prognosis · ปี 4–5 (Med Neuro)",
+  "tags": [
+   "2.3.6 Nervous system",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ }
+]

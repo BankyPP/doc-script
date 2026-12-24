@@ -1,0 +1,452 @@
+[
+ {
+  "n": 1,
+  "stem": "A 24-year-old man has had cola-colored urine since yesterday. He also has a sore throat and runny nose that began 2 days ago. The same thing happened during a cold a year ago and cleared in 3 days. He has no flank pain, rash, joint pain, or swelling. Blood pressure is 134/86 mm Hg. Urinalysis shows many red blood cells, some of them misshapen, with red cell casts. The urine protein-to-creatinine ratio is 0.9 g/g. Serum creatinine is 1.0 mg/dL. Serum C3 and C4 are normal, and antinuclear antibody and antistreptolysin O are negative. Hearing is normal, and no relative has kidney disease. Which of the following is the most likely diagnosis?",
+  "opts": [
+   "Poststreptococcal glomerulonephritis",
+   "IgA nephropathy",
+   "Lupus nephritis",
+   "Alport syndrome",
+   "Thin basement membrane disease"
+  ],
+  "ans": 1,
+  "interp": "<b>ปัสสาวะสีโคล่าพร้อมหวัด (ภายใน 1–3 วัน) เป็นซ้ำ + glomerular hematuria + C3 ปกติ</b> → <b>IgA nephropathy</b>",
+  "why": "<b>กลไก 4 hit (ปี 3):</b> <b>galactose-deficient IgA1</b> จาก mucosal B cell → autoantibody → immune complex → เกาะ <b>mesangium</b> กระตุ้น complement (alternative/lectin) → mesangial proliferation; <b>IF: IgA เด่น ± C3</b> · <table><tr><th></th><th>IgAN</th><th>PSGN</th></tr><tr><td>ห่างจากเจ็บคอ</td><td><b>1–3 วัน (พร้อมกัน)</b></td><td><b>1–3 สัปดาห์</b> (ผิวหนัง 3–6)</td></tr><tr><td>C3</td><td><b>ปกติ</b></td><td><b>ต่ำ</b> กลับใน 8 สัปดาห์</td></tr><tr><td>เป็นซ้ำ</td><td>บ่อย</td><td>แทบไม่</td></tr><tr><td>EM</td><td>mesangial deposit</td><td>subepithelial hump</td></tr></table> · <b>C3 ต่ำ:</b> PSGN, lupus, C3G/MPGN, IE, cryoglobulin, cholesterol emboli · <b>พบมากสุดในเอเชีย</b>; ~20–40% ถึงไตวายใน 20–30 ปี · <b>เจาะไตเมื่อ proteinuria ≥ 0.5 g/วัน (KDIGO 2025)</b>; ให้คะแนน <b>MEST-C</b>, ประเมินเสี่ยงด้วย International IgAN Prediction Tool · <b>รักษา:</b> <b>เป้า proteinuria &lt; 0.5 (ดีสุด &lt; 0.3) g/วัน, BP ≤ 120/70</b>; ACEI/ARB หรือ sparsentan, SGLT2i, ลดเค็ม &lt; 2 g Na, หยุดบุหรี่ <b>พร้อมกับ</b> ลดการสร้าง IgA ผิดปกติ (targeted-release budesonide; systemic steroid ขนาดลด + ป้องกัน PJP) ในคนเสี่ยงลุกลาม · IgA vasculitis = IgAN + ผื่น ข้อ ท้อง",
+  "wrong": {
+   "A": "ปัสสาวะแดงหลังเริ่มเจ็บคอแค่ 1 วัน C3 ปกติ ASO ลบ · จะถูกถ้าผู้ป่วยอีกรายอายุ 7 ปี เจ็บคอหายแล้ว 2 สัปดาห์ หน้าบวม ปัสสาวะสีโคล่า C3 ต่ำ anti-DNase B สูง — poststreptococcal glomerulonephritis",
+   "C": "ANA ลบ C3/C4 ปกติ · จะถูกถ้าผู้ป่วยอีกรายหญิงอายุ 23 ผื่นแก้ม ปวดข้อ ผมร่วง proteinuria 3 g anti-dsDNA บวก C3 และ C4 ต่ำ — lupus nephritis",
+   "D": "หูปกติ ไม่มีญาติ · จะถูกถ้าผู้ป่วยอีกรายชายอายุ 16 hematuria ตั้งแต่เด็ก หูตึงเสียงสูง น้าชายฟอกไตตอน 30 เลนส์ตาโป่งหน้า — Alport syndrome",
+   "E": "มี proteinuria และ gross hematuria ซ้ำ · จะถูกถ้าผู้ป่วยอีกราย microscopic hematuria คงที่หลายปี โปรตีนปกติ ไตปกติ แม่เป็นเหมือนกันไม่เคยไตวาย — thin basement membrane disease"
+  },
+  "trap": "เจ็บคอ + ปัสสาวะแดง = PSGN — <b>นับวัน: พร้อมกัน = IgA; หลัง 1–3 สัปดาห์ = PSGN</b>",
+  "summary": [
+   "1–3 วันหลังหวัด",
+   "C3 ปกติ",
+   "mesangial IgA",
+   "เจาะไต ≥ 0.5 g/วัน",
+   "เป้า &lt; 0.5 g/วัน",
+   "ACEI/ARB + SGLT2i",
+   "BP ≤ 120/70"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ B ความมั่นใจสูง",
+  "mnemonic": "<b>'IgA = Immediately After'</b>",
+  "guide": "KDIGO 2025 Clinical Practice Guideline for IgA Nephropathy and IgA Vasculitis (Kidney Int 2025;108(4S))",
+  "variants": [
+   "creatinine ขึ้น 1.0 → 4.2 ใน 3 สัปดาห์ crescent 60% → rapidly progressive: methylprednisolone + cyclophosphamide",
+   "โปรตีน 4 g/วัน albumin 2.1 EM foot process หายทั่ว → minimal change ร่วม IgA deposit: รักษาแบบ MCD ด้วย steroid",
+   "โปรตีนยัง 1.3 g/วัน eGFR 70 ทั้งที่ได้ ACEI + SGLT2i แล้ว → เสี่ยงลุกลาม: targeted-release budesonide 9 เดือน"
+  ],
+  "src": "Unit 2.3.14 Genitourinary · IgA nephropathy · Diagnosis · ปี 4–5 (Med Nephro) + พยาธิ ปี 3",
+  "tags": [
+   "2.3.14 Genitourinary",
+   "2.3.3 Blood & immune",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 2,
+  "stem": "A 6-year-old boy is brought because his face has been puffy every morning for 4 days and his urine looks like tea. He is passing less urine than usual. Three weeks ago he had crusted sores on both legs that healed. He has no rash now and no bloody diarrhea. Temperature is 36.8 °C, and blood pressure is 128/84 mm Hg (95th percentile, 112/73). He has swelling around his eyes and mild swelling of his shins. Urinalysis shows 2+ protein, many red blood cells, and red cell casts. Serum creatinine is 0.9 mg/dL (normal, 0.3–0.6), albumin is 3.6 g/dL, platelets are 310,000/µL, C3 is 28 mg/dL (normal, 90–180), and C4 is normal. Anti–DNase B titer is high. Which of the following is the most likely diagnosis?",
+  "opts": [
+   "IgA vasculitis nephritis",
+   "Minimal change disease",
+   "Hemolytic–uremic syndrome",
+   "Lupus nephritis",
+   "Poststreptococcal glomerulonephritis"
+  ],
+  "ans": 4,
+  "interp": "<b>เด็ก 6 ปี แผลพุพอง 3 สัปดาห์ก่อน + nephritic syndrome + C3 ต่ำ C4 ปกติ + anti–DNase B สูง</b> → <b>poststreptococcal glomerulonephritis (PSGN)</b>",
+  "why": "<b>กลไก (ปี 3):</b> nephritogenic group A streptococcus (SPE B, NAPlr) → immune complex ใน glomerulus → <b>alternative pathway → C3 ต่ำ C4 ปกติ</b> → neutrophil เข้า → GFR ตก เก็บ Na/น้ำ → <b>บวม ความดันสูง ปัสสาวะน้อย</b> (renin ต่ำ) · <b>ชิ้นเนื้อ: diffuse endocapillary proliferation, IF starry sky, EM subepithelial hump</b> · <table><tr><th></th><th>หลังคอ</th><th>หลังผิวหนัง</th></tr><tr><td>แฝง</td><td>1–3 สัปดาห์</td><td><b>3–6 สัปดาห์</b></td></tr><tr><td>ตรวจ</td><td>ASO</td><td><b>anti–DNase B</b> (ASO มักไม่ขึ้น)</td></tr></table> · <b>วินิจฉัยทางคลินิก ไม่ต้องเจาะไต</b> ยกเว้น: <b>C3 ต่ำเกิน 8–12 สัปดาห์</b> (→ C3 glomerulopathy), ไตแย่เร็ว/crescent, nephrotic, ไม่มีหลักฐาน strep, อายุไม่เข้า · <b>รักษา:</b> <b>จำกัดเกลือ/น้ำ + furosemide 1 mg/kg</b>; ความดันยังสูง → CCB (เลี่ยง ACEI ช่วง AKI/K สูง); <b>steroid ไม่ช่วย</b>; penicillin กำจัดเชื้อที่เหลือ (ไม่เปลี่ยนโรค ลดการแพร่) · <b>อันตราย:</b> hypertensive encephalopathy (PRES), ปอดบวมน้ำ, K สูง · <b>ฟื้น:</b> ปัสสาวะออกใน 1 สัปดาห์, Cr 3–4 สัปดาห์, C3 6–8 สัปดาห์, microhematuria ถึง 1–2 ปี; <b>เด็ก > 95% หายดี</b> ผู้ใหญ่แย่กว่า",
+  "wrong": {
+   "A": "C3 ต้องปกติ ไม่มีผื่น · จะถูกถ้าผู้ป่วยอีกรายอายุ 6 ปี palpable purpura ที่ขา ปวดท้อง ปวดข้อเท้า hematuria C3 ปกติ — IgA vasculitis nephritis",
+   "B": "มี RBC cast ความดันสูง albumin เกือบปกติ · จะถูกถ้าผู้ป่วยอีกรายอายุ 4 ปี บวมทั้งตัว โปรตีน 4+ ไม่มีเม็ดเลือดแดง albumin 1.5 C3 ปกติ ความดันปกติ — minimal change disease",
+   "C": "เกล็ดเลือดปกติ ไม่ถ่ายเลือด · จะถูกถ้าผู้ป่วยอีกรายถ่ายเป็นเลือด 5 วันก่อน ซีด schistocyte เกล็ดเลือด 41,000 creatinine 3 — hemolytic–uremic syndrome",
+   "D": "C4 ปกติ ไม่มีผื่น และมีหลักฐาน strep ชัด · จะถูกถ้าผู้ป่วยอีกรายหญิงอายุ 14 ผื่นแพ้แสง แผลในปาก ปัสสาวะมี RBC cast โปรตีน 2.4 g/g C3 และ C4 ต่ำทั้งคู่ anti-dsDNA บวก — lupus nephritis"
+  },
+  "trap": "หน้าบวมในเด็ก = nephrotic ให้ prednisolone — <b>ความดันสูง + RBC cast = nephritic: จำกัดเกลือ + furosemide</b>",
+  "summary": [
+   "ผิวหนัง 3–6 สัปดาห์",
+   "C3 ต่ำ C4 ปกติ",
+   "anti–DNase B",
+   "hump ที่ subepithelial",
+   "furosemide + จำกัดเกลือ",
+   "ไม่ใช้ steroid",
+   "C3 กลับใน 8 สัปดาห์"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ E ความมั่นใจสูง",
+  "mnemonic": "<b>'PSGN: Past Strep, C3 Gone, Normal C4'</b>",
+  "guide": "KDIGO 2021 Clinical Practice Guideline for the Management of Glomerular Diseases (Kidney Int 2021;100(4S):S1–276)",
+  "variants": [
+   "ปวดหัว ตามัว ชัก BP 168/112 → hypertensive encephalopathy: nicardipine IV ลดความดันช้า ๆ ไม่ใช่ยากันชักอย่างเดียว",
+   "K 6.8 ECG T แหลม ปัสสาวะแทบไม่ออก → Ca gluconate IV + insulin/glucose แล้วเตรียมฟอกไต",
+   "น้องสาวในบ้านมีแผลพุพองตอนนี้ → รักษาด้วยยาฆ่า strep ตรวจปัสสาวะถ้ามีอาการ"
+  ],
+  "src": "Unit 2.3.14 Genitourinary · Poststreptococcal glomerulonephritis after impetigo · Diagnosis · ปี 4–5 (Peds/Med Nephro)",
+  "tags": [
+   "2.3.14 Genitourinary",
+   "2.3.1 Infectious & parasitic",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 3,
+  "stem": "A 31-year-old woman has had worsening pain with her periods for 4 years. The pain begins 2 days before bleeding, lasts all week, and no longer goes away with ibuprofen. She also has deep pain during intercourse and pain when passing stool during her periods. She has been trying to become pregnant for 2 years. Her periods are regular and normal in amount. The uterus is of normal size, tilted backward, and hard to move, and there are tender nodules behind the cervix. Ultrasound shows a 5-cm cyst in the left ovary with even, low-level echoes like ground glass and no solid parts or blood flow inside it. Which of the following is the most likely diagnosis?",
+  "opts": [
+   "Primary dysmenorrhea",
+   "Adenomyosis",
+   "Endometriosis",
+   "Chronic pelvic inflammatory disease",
+   "Ovarian cancer"
+  ],
+  "ans": 2,
+  "interp": "<b>ปวดประจำเดือนแย่ลงเรื่อย ๆ + deep dyspareunia + dyschezia + มีบุตรยาก + uterosacral nodule + ถุง ground-glass</b> → <b>endometriosis (มี endometrioma)</b>",
+  "why": "<b>กลไก (ปี 3):</b> retrograde menstruation (Sampson) + ภูมิ/ยีน → เนื้อเยื่อ endometrium นอกมดลูก พึ่ง <b>estrogen (aromatase ในรอยโรค)</b> ดื้อ progesterone → อักเสบ พังผืด · <b>ที่:</b> รังไข่ > cul-de-sac > uterosacral; <b>endometrioma = chocolate cyst</b> · <b>วินิจฉัย (ESHRE 2022): อาการ + ตรวจ + TVS/MRI เริ่มรักษาได้เลย</b> — <b>laparoscopy ไม่ใช่ขั้นบังคับแล้ว</b>; CA-125 ไม่ใช้วินิจฉัย · <table><tr><th>เป้า</th><th>รักษา</th></tr><tr><td><b>ปวด ไม่อยากมีบุตรตอนนี้</b></td><td>NSAID + <b>ฮอร์โมน: COC ต่อเนื่อง, progestin (dienogest), LNG-IUS</b> → GnRH agonist/antagonist + add-back</td></tr><tr><td>ไม่ได้ผล/ก้อนใหญ่</td><td>ผ่า: <b>ลอกผนังถุง (cystectomy) ดีกว่าดูด</b> แต่ลด AMH</td></tr><tr><td><b>มีบุตรยาก</b></td><td><b>ห้ามกดฮอร์โมนเพื่อเพิ่มการตั้งครรภ์</b>; ระยะ I–II ผ่าแล้วเพิ่มโอกาส; IUI/IVF ตาม EFI</td></tr></table> · <b>ระวัง:</b> endometrioma โตเร็ว มี solid → clear cell/endometrioid carcinoma · ureter ถูกรัดเงียบ ๆ ใน deep disease → ดูไต · มดลูกคว่ำหลังยึดแน่น + sliding sign ลบ = cul-de-sac ปิด",
+  "wrong": {
+   "A": "primary ต้องไม่มีพยาธิสภาพ แต่ในโจทย์ปวดมากขึ้นทุกปี มีก้อนและถุงรังไข่ · จะถูกถ้าผู้ป่วยอีกรายอายุ 16 ปวดวันแรกของรอบ ตอบ NSAID ดี ตรวจและ ultrasound ปกติ — primary dysmenorrhea",
+   "B": "มดลูกขนาดปกติ เลือดไม่มาก · จะถูกถ้าผู้ป่วยอีกรายอายุ 43 เคยคลอด 3 ครั้ง ประจำเดือนมาก มดลูกโตกลมนุ่มเท่า 10 สัปดาห์ ผนังหนาไม่เท่ากัน มี myometrial cyst — adenomyosis",
+   "D": "ปวดตามรอบ มีก้อนกดเจ็บหลังปากมดลูกและถุง ground-glass ซึ่ง PID ไม่อธิบาย · จะถูกถ้าผู้ป่วยอีกรายเคยเป็น chlamydia ปวดท้องน้อยตลอดไม่ตามรอบ มี hydrosalpinx สองข้าง — chronic pelvic inflammatory disease",
+   "E": "ไม่มี solid/เลือดเลี้ยง · จะถูกถ้าผู้ป่วยอีกรายอายุ 61 ท้องโต ก้อนรังไข่มีเนื้อยื่นเข้าในมีเลือดเลี้ยง ascites CA-125 900 — ovarian cancer"
+  },
+  "trap": "ต้องส่องกล้องก่อนจึงรักษาได้ — <b>ESHRE 2022: อาการ + ภาพพอแล้ว เริ่มรักษาได้</b>",
+  "summary": [
+   "ปวดแย่ลง + 3D",
+   "uterosacral nodule",
+   "ground-glass cyst",
+   "ไม่ต้อง laparoscopy ก่อน",
+   "dienogest/COC/LNG-IUS",
+   "อยากมีบุตร ห้ามกดฮอร์โมน",
+   "solid → มะเร็ง"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ C ความมั่นใจสูง",
+  "mnemonic": "<b>'3D: Dysmenorrhea, Dyspareunia, Dyschezia'</b>",
+  "guide": "Becker CM, et al. ESHRE guideline: endometriosis (Hum Reprod Open 2022;2022:hoac009)",
+  "variants": [
+   "เลือกมีบุตรก่อน AMH 0.6 ถุงสองข้าง 4 ซม. → ปรึกษา IVF ก่อนผ่า เพราะผ่าลด ovarian reserve",
+   "ปวดท้องน้อยเฉียบพลัน ไข้ต่ำ Hb ลดเล็กน้อย ถุงแฟบลง → endometrioma แตก: แก้ปวด/ส่องกล้องล้าง",
+   "ไอเป็นเลือดทุกครั้งที่มีประจำเดือน ปอดรั่วขวาซ้ำ → thoracic endometriosis"
+  ],
+  "src": "Unit 2.3.14 Genitourinary · Endometriosis with endometrioma · Diagnosis · ปี 4–5 (OB-GYN)",
+  "tags": [
+   "2.3.14 Genitourinary",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 4,
+  "stem": "A 63-year-old man had bright red urine for 2 days last week, without pain. It has now stopped. He smoked for 35 years and worked in a fabric dyeing factory. He has no fever or trouble passing urine and takes aspirin 81 mg daily. Examination, including the prostate, is normal. Urinalysis today shows 12 red blood cells per high-power field, all of normal shape, without protein, white cells, or nitrite. Urine culture is negative. Serum creatinine is 0.9 mg/dL, and prostate-specific antigen is 1.1 ng/mL. Which of the following is the most appropriate evaluation?",
+  "opts": [
+   "Cystoscopy and CT urography",
+   "Urine cytology alone",
+   "Repeat urinalysis in 6 months",
+   "Kidney biopsy",
+   "Stopping aspirin and retesting"
+  ],
+  "ans": 0,
+  "interp": "<b>gross hematuria ไม่เจ็บ ในผู้ใหญ่สูบบุหรี่/สัมผัสสีย้อม</b> → สงสัยมะเร็งทางเดินปัสสาวะ → <b>cystoscopy + CT urography</b> แม้หยุดแล้ว",
+  "why": "<b>กฎ: gross hematuria ในผู้ใหญ่ = ตรวจเต็มทุกราย</b> (โอกาสมะเร็ง ~10–25%) · <b>แยกแหล่ง:</b> <table><tr><th></th><th>Glomerular</th><th>Urologic</th></tr><tr><td>RBC</td><td>dysmorphic, RBC cast</td><td><b>รูปปกติ</b> มีลิ่มเลือด</td></tr><tr><td>โปรตีน</td><td>> 0.5 g</td><td>ไม่มี</td></tr><tr><td>สี</td><td>โคล่า</td><td>แดงสด/ลิ่ม</td></tr><tr><td>ไป</td><td>C3, ANA, ± เจาะไต</td><td><b>กล้อง + ภาพ</b></td></tr></table> · <b>Microhematuria (≥ 3 RBC/HPF) แบ่งเสี่ยง (AUA/SUFU):</b> ต่ำ → ตรวจปัสสาวะซ้ำใน 6 เดือน; กลาง (รวมหญิง ≥ 60) → cystoscopy + renal US (หรือ marker เพื่อเลี่ยงกล้อง); <b>สูง (ชาย ≥ 60, บุหรี่ > 30 pack-year, > 25 RBC, เคย gross) → cystoscopy + CT urography</b> · <b>เสี่ยง bladder cancer:</b> <b>บุหรี่ (~50%)</b>, aromatic amine (สีย้อม ยาง หนัง), cyclophosphamide, pioglitazone, ฉายแสง; <b>squamous = Schistosoma haematobium, นิ่ว/สายสวนเรื้อรัง</b> · <b>รักษาย่อ:</b> TURBT บอกระยะ: Ta/T1 → intravesical chemo/<b>BCG (เสี่ยงสูง/CIS)</b>; <b>T2+ → neoadjuvant cisplatin + radical cystectomy</b> หรือ trimodality; แพร่ → <b>enfortumab vedotin + pembrolizumab</b> · eGFR ต่ำ/แพ้สี → MR urography หรือ retrograde pyelography + US",
+  "wrong": {
+   "B": "ไวต่ำใน low grade ใช้เดี่ยวไม่ได้ · จะถูกถ้าผู้ป่วยอีกรายกล้องและ CT urography เพิ่งปกติ แต่ยังมี microhematuria และแสบขัดเรื้อรัง เพาะเชื้อลบ สงสัย carcinoma in situ ที่มองไม่เห็น — urine cytology alone",
+   "C": "เคย gross + เสี่ยงสูง รอไม่ได้ · จะถูกถ้าผู้ป่วยอีกรายหญิงอายุ 32 ไม่สูบบุหรี่ พบ 4 RBC/HPF ครั้งเดียว ไม่เคยเห็นเลือด ไม่มีเหตุ — repeat urinalysis in 6 months",
+   "D": "RBC รูปปกติ ไม่มีโปรตีน · จะถูกถ้าผู้ป่วยอีกราย RBC ผิดรูป มี cast โปรตีน 1.8 g/วัน creatinine เพิ่มช้า C3 ปกติ — kidney biopsy",
+   "E": "ยาต้านเกล็ดเลือดไม่ใช่คำอธิบาย ต้องตรวจเหมือนกัน · ไม่มีสถานการณ์ใดที่ stopping aspirin and retesting ใช้แทนการตรวจ gross hematuria ได้ เพราะยามักเปิดเผยรอยโรคที่มีอยู่"
+  },
+  "trap": "หยุดเองแล้ว + กิน aspirin อยู่ = ไม่ต้องทำอะไร — <b>เห็นเลือดด้วยตาแม้ครั้งเดียวในผู้ใหญ่ = กล้อง + CT urography</b>",
+  "summary": [
+   "gross = ตรวจทุกราย",
+   "RBC รูปปกติ = urologic",
+   "บุหรี่ + สีย้อม",
+   "กล้อง + CTU",
+   "aspirin ไม่ใช่เหตุ",
+   "T2+ = cystectomy",
+   "CIS/เสี่ยงสูง = BCG"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ A ความมั่นใจสูง",
+  "mnemonic": "<b>'แดงไม่เจ็บ = มะเร็งจนกว่าจะส่อง'</b>",
+  "guide": "Barocas DA, et al. AUA/SUFU Guideline on Microhematuria, 2025 amendment (J Urol 2025;213:547–57)",
+  "variants": [
+   "กล้องเห็นก้อน papillary 2 ซม. → TURBT ให้ได้ชั้นกล้ามเนื้อ + intravesical chemotherapy 1 ครั้งหลังผ่า",
+   "กล้องและ CT urography ปกติทั้งคู่ → ตัดสินใจร่วมกันว่าจะตรวจปัสสาวะซ้ำหรือไม่; เห็นเลือดด้วยตาอีก → ตรวจใหม่",
+   "ปัสสาวะแดง แสบขัด เพาะเชื้อขึ้น <i>E. coli</i> → รักษาแล้วตรวจซ้ำ แต่เคยเห็นเลือดด้วยตาในคนเสี่ยงยังต้องส่องกล้อง"
+  ],
+  "src": "Unit 2.3.14 Genitourinary · Painless gross hematuria → cystoscopy and CT urography · Investigation · ปี 4–5 (Uro/Sx)",
+  "tags": [
+   "2.3.14 Genitourinary",
+   "2.3.2 Neoplasm",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 5,
+  "stem": "A 3-year-old boy has had swelling around his eyes for a week, which has now spread to his legs and abdomen. He had a mild cold 2 weeks ago. He is playful and has no fever, abdominal pain, or rash. Blood pressure is normal for his age. He has soft swelling of the legs and scrotum, and shifting dullness. Urinalysis shows 4+ protein without red blood cells. The urine protein-to-creatinine ratio is 7.8 mg/mg, serum albumin is 1.4 g/dL, cholesterol is 412 mg/dL, creatinine is 0.3 mg/dL, and C3 is normal. Tests for hepatitis B and tuberculosis are negative. This is his first illness of this kind. Which of the following is the most appropriate treatment?",
+  "opts": [
+   "Kidney biopsy before any treatment",
+   "Furosemide alone",
+   "Cyclophosphamide",
+   "Oral prednisolone",
+   "Rituximab"
+  ],
+  "ans": 3,
+  "interp": "<b>nephrotic syndrome ครั้งแรกในเด็ก 1–12 ปี ไม่มีลักษณะผิดปกติ</b> → ถือเป็น minimal change disease → <b>oral prednisolone โดยไม่ต้องเจาะไต</b>",
+  "why": "<b>นิยาม:</b> UPCR ≥ 2 mg/mg (2 g/g) + albumin &lt; 3.0 g/dL ± บวม · <b>สูตร (KDIGO 2025): prednisolone 60 mg/m²/วัน (หรือ 2 mg/kg, สูงสุด 60 มก.) 4–6 สัปดาห์ → 40 mg/m² วันเว้นวัน 4–6 สัปดาห์ (รวม 8–12 สัปดาห์ — นานกว่านี้ไม่ลดการกลับซ้ำ)</b> · <table><tr><th>ตอบสนอง</th><th>นิยาม</th><th>ทำ</th></tr><tr><td><b>SSNS ~85–90%</b></td><td>โปรตีนหายใน 4 (ถึง 6) สัปดาห์</td><td>ลดยา</td></tr><tr><td>กลับซ้ำ</td><td>3+ ติดกัน 3 วัน</td><td>pred จนหาย 3 วัน → วันเว้นวัน 4 สัปดาห์</td></tr><tr><td>FRNS/SDNS</td><td>≥ 2 ใน 6 เดือน / กลับขณะลด</td><td>levamisole, MMF, CNI, cyclophosphamide, <b>rituximab</b></td></tr><tr><td><b>SRNS</b></td><td>ไม่หายที่ 6 สัปดาห์</td><td><b>เจาะไต + ตรวจยีน + CNI</b></td></tr></table> · <b>เจาะไตตั้งแต่แรก:</b> อายุ &lt; 1 หรือ > 12 ปี, gross hematuria, ความดันสูง/Cr สูงค้าง, C3 ต่ำ, อาการระบบอื่น · <b>กลไก:</b> ปัจจัยจาก T/B cell (anti-nephrin antibody) → <b>podocyte foot process หาย</b> เสียประจุลบ; LM ปกติ · <b>แทรก:</b> <b>SBP จาก pneumococcus (เสีย IgG)</b>, ลิ่มเลือด, hypovolemia · <b>ดูแล:</b> จำกัดเกลือ, albumin 20% + furosemide เฉพาะบวมมาก/ช็อก, วัคซีน pneumococcal + ไข้หวัดใหญ่ (เชื้อเป็นงดขณะ pred ≥ 2 mg/kg หรือ ≥ 20 มก./วัน)",
+  "wrong": {
+   "A": "ไม่มีข้อบ่งชี้ · จะถูกถ้าผู้ป่วยอีกรายอายุ 14 บวม proteinuria 5 g/g gross hematuria ความดันสูง C3 ต่ำ — kidney biopsy before any treatment",
+   "B": "ไม่รักษาโรค เสี่ยง hypovolemia/ลิ่มเลือด · จะถูกถ้าผู้ป่วยอีกรายอายุ 6 ปี PSGN หน้าบวม BP 130/86 ปอดมีเสียงน้ำ albumin ปกติ — furosemide alone",
+   "C": "พิษมาก สำรอง · จะถูกถ้าผู้ป่วยอีกรายอายุ 8 ปี กลับซ้ำ 4 ครั้ง/ปี ต้องพึ่ง steroid จนตัวเตี้ย โรคสงบอยู่ ยังเข้าไม่ถึงยาอื่น — cyclophosphamide (12 สัปดาห์)",
+   "E": "ไม่ใช่ขั้นแรก · จะถูกถ้าผู้ป่วยอีกรายอายุ 10 ปี steroid-dependent ล้มเหลวทั้ง MMF และ CNI — rituximab"
+  },
+  "trap": "บวมทั้งตัว = เจาะไตก่อน — <b>เด็ก 1–12 ปี แบบตรงไปตรงมา: ให้ prednisolone แล้วดูผล 4–6 สัปดาห์</b>",
+  "summary": [
+   "UPCR ≥ 2 albumin &lt; 3",
+   "60 mg/m² 4–6 สัปดาห์",
+   "40 วันเว้นวัน 4–6 สัปดาห์",
+   "ตอบ ~85–90%",
+   "ไม่หาย 6 สัปดาห์ → เจาะไต",
+   "ระวัง pneumococcus",
+   "วัคซีน"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ D ความมั่นใจสูง",
+  "mnemonic": "<b>'60–40: 60 ทุกวัน, 40 วันเว้นวัน'</b>",
+  "guide": "Executive summary of the KDIGO 2025 Clinical Practice Guideline for the Management of Nephrotic Syndrome in Children (Kidney Int 2025;107:806–8)",
+  "variants": [
+   "วันที่ 3 ไข้ ปวดท้องทั่ว กดเจ็บ → primary peritonitis: เจาะน้ำ แล้ว ceftriaxone ทันที",
+   "ปวดเอว gross hematuria ไตซ้ายโต เกล็ดเลือดสูง → renal vein thrombosis: Doppler + heparin",
+   "เพื่อนที่โรงเรียนเป็นอีสุกอีใส ขณะกิน pred 2 mg/kg ไม่เคยฉีดวัคซีน → VZIG ภายใน 10 วัน"
+  ],
+  "src": "Unit 2.3.14 Genitourinary · First episode of childhood nephrotic syndrome → prednisolone · Treatment · ปี 4–5 (Peds)",
+  "tags": [
+   "2.3.14 Genitourinary",
+   "2.3.3 Blood & immune",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 6,
+  "stem": "A 58-year-old man with type 2 diabetes for 12 years comes for follow-up. He takes metformin and enalapril 20 mg twice daily. He feels well. Blood pressure is 126/74 mm Hg, and body mass index is 27. Estimated glomerular filtration rate is 48 mL/min/1.73 m², down from 56 a year ago. The urine albumin-to-creatinine ratio is 620 mg/g; it was 580 mg/g 4 months ago. Hemoglobin A1c is 6.9%, and serum potassium is 4.6 mmol/L. He has no heart failure and no other medical problems. Which of the following is the most appropriate change to his treatment to protect his kidneys?",
+  "opts": [
+   "Add losartan",
+   "Add dapagliflozin",
+   "Add amlodipine",
+   "Add glipizide",
+   "Replace enalapril with hydralazine"
+  ],
+  "ans": 1,
+  "interp": "<b>diabetic kidney disease A3 eGFR 48 ได้ ACEI เต็มขนาดแล้ว ยังมี albuminuria</b> → <b>เติม SGLT2 inhibitor</b> ไม่ว่า HbA1c เท่าไร",
+  "why": "<b>กลไก (ปี 2–3):</b> เบาหวาน → SGLT2 ดูด Na/glucose มากที่ proximal → Na ถึง macula densa น้อย → <b>afferent ขยาย + Ang II หด efferent → hyperfiltration</b>; <b>SGLT2i คืน tubuloglomerular feedback → หด afferent</b>; ACEI/ARB ขยาย efferent → <b>เสริมกัน ลดแรงดัน glomerulus</b> · <b>4 เสาของ DKD:</b> <table><tr><th>เสา</th><th>เมื่อ</th><th>ระวัง</th></tr><tr><td><b>ACEI/ARB ขนาดสูงสุด</b></td><td>albuminuria</td><td>Cr ขึ้น ≤ 30% ใช้ต่อ</td></tr><tr><td><b>SGLT2i</b></td><td><b>eGFR ≥ 20</b> (ใช้ต่อจนฟอก)</td><td>เชื้อราอวัยวะเพศ, euglycemic DKA, งดวันป่วย/ก่อนผ่า 3–4 วัน</td></tr><tr><td><b>Finerenone</b></td><td>ยัง ACR ≥ 30 และ <b>K ≤ 4.8</b> (เริ่มพร้อม SGLT2i ได้)</td><td>K สูง</td></tr><tr><td><b>Semaglutide (GLP-1 RA)</b></td><td>T2DM + CKD (FLOW)</td><td>GI</td></tr></table> · <b>หลักฐาน:</b> CREDENCE, DAPA-CKD, EMPA-KIDNEY ลดไตวาย/ตายจากหัวใจ ~30–40% · <b>eGFR ตกช่วงแรก 3–5 mL/min = ปกติ ไม่ต้องหยุด</b> · metformin: ลดครึ่งเมื่อ eGFR &lt; 45, หยุด &lt; 30 · statin ทุกราย; BP เป้า SBP (ตัวบน) &lt; 120–130; เค็ม &lt; 2 g Na; โปรตีน 0.8 g/kg · <b>ผลลดน้ำตาลอ่อนเมื่อ eGFR &lt; 45 แต่ผลป้องกันไตยังอยู่</b>",
+  "wrong": {
+   "A": "ACEI + ARB คู่ = K สูง AKI ไม่ได้ประโยชน์ · จะถูกถ้าผู้ป่วยอีกราย albuminuria เท่ากัน ได้ dapagliflozin แล้ว แต่ไม่ได้ยากลุ่ม RAS เลยเพราะเคยไอจาก enalapril — add losartan",
+   "C": "BP 126/74 ต่ำกว่า 130/80 แล้ว และ amlodipine ไม่ลด albuminuria · จะถูกถ้าผู้ป่วยอีกรายได้ ACEI เต็มขนาด + dapagliflozin แล้ว BP ยัง 152/90 K 5.2 — add amlodipine",
+   "D": "HbA1c ถึงเป้า เสี่ยงน้ำตาลต่ำ · จะถูกถ้าผู้ป่วยอีกราย HbA1c 8.9% ความดันถึงเป้า ได้ ACEI เต็มขนาด + dapagliflozin + finerenone แล้ว เข้าไม่ถึง GLP-1 RA ต้องคุมน้ำตาลเพื่อชะลอไตเสื่อม — add glipizide",
+   "E": "เสียการป้องกันไต · จะถูกถ้าผู้ป่วยอีกรายได้ amlodipine เต็มขนาดอยู่แล้ว หลังเริ่ม enalapril 2 สัปดาห์ creatinine 1.3 → 2.6 K 6.0 ภาพพบ renal artery ตีบสองข้าง — replace enalapril with hydralazine"
+  },
+  "trap": "HbA1c 6.9 ดีแล้ว ไม่ต้องเพิ่มยา — <b>SGLT2i ให้เพื่อไต ไม่ใช่เพื่อน้ำตาล</b>",
+  "summary": [
+   "ACEI/ARB เต็มขนาด",
+   "SGLT2i eGFR ≥ 20",
+   "+ finerenone K ≤ 4.8",
+   "+ GLP-1 RA",
+   "ห้าม ACEI + ARB",
+   "eGFR ตกแรกปกติ",
+   "งดวันป่วย"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ B ความมั่นใจสูง",
+  "mnemonic": "<b>'4 เสา: RAS, SGLT2, MRA, GLP-1'</b>",
+  "guide": "KDIGO 2024 Clinical Practice Guideline for the Evaluation and Management of CKD (Kidney Int 2024;105(4S):S117–314); KDIGO 2022 Diabetes in CKD (Kidney Int 2022;102(5S):S1–127)",
+  "variants": [
+   "กิน furosemide 80 มก.อยู่ BP 98/60 หน้ามืด → ลด diuretic แก้ขาดน้ำก่อน แล้วค่อยเริ่ม dapagliflozin",
+   "3 เดือนต่อมา ACR ยัง 340 K 4.5 → เติม finerenone ตรวจ K ที่ 4 สัปดาห์",
+   "อาเจียน กินไม่ได้ 2 วัน glucose 160 หายใจลึก → euglycemic DKA: ตรวจ ketone หยุด dapagliflozin"
+  ],
+  "src": "Unit 2.3.14 Genitourinary · Diabetic kidney disease with persistent albuminuria → add SGLT2 inhibitor · Treatment · ปี 4–5 (Med Nephro/Endo)",
+  "tags": [
+   "2.3.14 Genitourinary",
+   "2.3.4 Endocrine, nutrition & metabolic",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 7,
+  "stem": "A 27-year-old woman has had burning when she passes urine and the need to go every hour since yesterday. She has no fever, chills, flank pain, nausea, or vaginal discharge. She has not had a urinary infection for 3 years and has not been in a hospital or taken antibiotics in the past year. She is not pregnant and has no other illness or drug allergy. Temperature is 36.7 °C. There is mild tenderness above the pubic bone but none over the flanks. A urine dipstick shows leukocyte esterase and nitrite. Creatinine was normal last month. She asks for treatment today. Which of the following is the most appropriate treatment?",
+  "opts": [
+   "Nitrofurantoin for 5 days",
+   "Ciprofloxacin for 7 days",
+   "Amoxicillin for 7 days",
+   "Ceftriaxone intravenously",
+   "Increased water intake alone"
+  ],
+  "ans": 0,
+  "interp": "<b>acute uncomplicated cystitis ในหญิงไม่ตั้งครรภ์</b> → <b>nitrofurantoin 5 วัน</b> (หรือ fosfomycin 3 g ครั้งเดียว) <b>ไม่ต้องรอ/ส่งเพาะเชื้อเป็นประจำ</b>",
+  "why": "<b>วินิจฉัย:</b> dysuria + frequency <b>โดยไม่มีตกขาว → โอกาส > 90%</b> รักษาได้เลย · <b>ส่งเพาะเมื่อ:</b> pyelonephritis, ครรภ์, ชาย, กลับซ้ำ, เพิ่งได้ยา/นอนโรงพยาบาล, ไม่ดีขึ้น 48–72 ชม. · เชื้อ: <b><i>E. coli</i> ~80% (P fimbriae/type 1 pili)</b>, <i>S. saprophyticus</i>, Klebsiella, Proteus · <table><tr><th>ยา</th><th>ขนาด</th><th>จำ</th></tr><tr><td><b>Nitrofurantoin</b></td><td>monohydrate/macrocrystals 100 มก. วันละ 2 (หรือ macrocrystals 50–100 มก. วันละ 4) <b>5 วัน</b></td><td><b>ไม่เข้าเนื้อไต</b>; ห้าม CrCl &lt; 30, G6PD, ใกล้คลอด; ปอดพิษเมื่อใช้ยาว</td></tr><tr><td><b>Fosfomycin</b></td><td>3 g ครั้งเดียว</td><td>คลุม ESBL</td></tr><tr><td>TMP–SMX</td><td>3 วัน</td><td>เฉพาะพื้นที่ดื้อ &lt; 20% <b>(ไทยดื้อ > 40–50%)</b></td></tr><tr><td>Pivmecillinam</td><td>3–5 วัน</td><td></td></tr><tr><td>β-lactam กิน</td><td>5–7 วัน</td><td>ด้อยกว่า</td></tr><tr><td><b>Fluoroquinolone</b></td><td>เก็บไว้</td><td><b>เอ็นฉีก aortic dissection QT ดื้อสูงในไทย</b></td></tr></table> · <b>แยก:</b> ไข้/CVA เจ็บ = pyelonephritis (ceftriaxone/FQ ตามไว 5–7 วัน); ตกขาว = vaginitis/cervicitis; ชาย = คิดถึง prostatitis · <b>Asymptomatic bacteriuria รักษาเฉพาะครรภ์ และก่อนหัตถการ urology ที่เยื่อบุฉีก</b> · กลับซ้ำ (≥ 2 ใน 6 เดือน/≥ 3 ใน 1 ปี): ดื่มน้ำเพิ่ม, vaginal estrogen หลังหมดประจำเดือน, methenamine, ยาป้องกัน",
+  "wrong": {
+   "B": "กว้างเกิน ผลข้างเคียงหนัก · จะถูกถ้าผู้ป่วยอีกรายไข้ 38.6 °C ปวดเอว CVA เจ็บ กินยาได้ เพาะเชื้อขึ้น E. coli ที่ดื้อ amoxicillin แต่ไวต่อยานี้ แพ้ cephalosporin — ciprofloxacin for 7 days",
+   "C": "E. coli ดื้อสูง · จะถูกถ้าผู้ป่วยอีกรายตั้งครรภ์ 24 สัปดาห์ มี G6PD deficiency ปัสสาวะแสบ ไม่มีไข้ เพาะเชื้อขึ้น group B streptococcus — amoxicillin for 7 days",
+   "D": "ไม่มีการติดเชื้อที่ไต · จะถูกถ้าผู้ป่วยอีกรายไข้ 39.4 °C หนาวสั่น อาเจียนกินยาไม่ได้ CVA เจ็บ ไม่มีช็อก — ceftriaxone intravenously",
+   "E": "ไม่กำจัดเชื้อพอเมื่อมีอาการ · จะถูกถ้าผู้ป่วยอีกรายไม่มีอาการตอนนี้ เคย cystitis 4 ครั้งใน 1 ปี ดื่มน้ำวันละ 0.8 L อยากลดการเป็นซ้ำโดยยังไม่ใช้ยา — increased water intake alone"
+  },
+  "trap": "ปัสสาวะแสบ = ciprofloxacin — <b>กระเพาะปัสสาวะล้วน ๆ ใช้ nitrofurantoin/fosfomycin เก็บ quinolone ไว้</b>",
+  "summary": [
+   "dysuria + ถี่ ไม่มีตกขาว",
+   "ไม่ต้องเพาะเชื้อ",
+   "nitrofurantoin 5 วัน",
+   "fosfomycin 3 g × 1",
+   "ห้ามใช้ใน pyelonephritis",
+   "FQ สำรอง",
+   "ABU รักษาเฉพาะครรภ์/ก่อนหัตถการ urology"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ A ความมั่นใจสูง",
+  "mnemonic": "<b>'ล่าง = Nitro/Fosfo, บน = Ceftriaxone'</b>",
+  "guide": "Gupta K, et al. IDSA/ESCMID guidelines for acute uncomplicated cystitis and pyelonephritis in women (Clin Infect Dis 2011;52:e103–20); Nelson Z, et al. WikiGuidelines UTI (JAMA Netw Open 2024;7:e2444495)",
+  "variants": [
+   "วันที่ 3 ยังแสบมาก ไม่มีไข้ → ส่งเพาะเชื้อ เปลี่ยนเป็น fosfomycin ระหว่างรอ",
+   "ตั้งครรภ์ 37 สัปดาห์ อาการเดียวกัน → ส่งเพาะเชื้อ ให้ cephalexin 5–7 วัน แล้วเพาะซ้ำหลังครบยา (ไม่ใช้ nitrofurantoin ใกล้คลอด)",
+   "แสบแต่ nitrite ลบ เพาะเชื้อลบ คู่นอนใหม่ → ตรวจ chlamydia/gonorrhea NAAT"
+  ],
+  "src": "Unit 2.3.14 Genitourinary · Acute uncomplicated cystitis → nitrofurantoin · Treatment · ปี 4–5 (Med ID/FM/OB)",
+  "tags": [
+   "2.3.14 Genitourinary",
+   "2.3.1 Infectious & parasitic",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 8,
+  "stem": "A 38-year-old man had sudden, severe pain in his left flank that spread to his groin this morning. Ketorolac was given 2 hours ago, and he now has only a dull ache. He can drink without vomiting. He has no other illness and has two normal kidneys. Temperature is 36.8 °C. Urinalysis shows many red blood cells and no white blood cells or nitrite. White cell count is 9,200/µL, and creatinine is 0.9 mg/dL. Low-dose CT without contrast shows a 6-mm stone in the lower left ureter and slight widening above it. Which of the following is the most appropriate management?",
+  "opts": [
+   "Percutaneous nephrostomy",
+   "Urgent ureteroscopy today",
+   "Percutaneous nephrolithotomy",
+   "Intravenous fluids at a high rate",
+   "Pain relief, tamsulosin, and follow-up"
+  ],
+  "ans": 4,
+  "interp": "<b>นิ่ว ureter ส่วนล่าง 6 มม. ปวดคุมได้ ไม่มีไข้ ไตปกติ</b> → <b>รอให้หลุดเอง + NSAID + tamsulosin (medical expulsive therapy) + นัดตาม</b>",
+  "why": "<b>โอกาสหลุดเอง:</b> &lt; 5 มม. ~70–90% · <b>5–10 มม. ~45–50%</b>; ส่วนล่างดีกว่าส่วนบน · <b>α-blocker เพิ่มการหลุดชัดเฉพาะนิ่วส่วนล่าง 5–10 มม.</b> (tamsulosin 0.4 มก. ≤ 4 สัปดาห์; off-label; ระวังหน้ามืด, floppy iris) · <b>แก้ปวด: NSAID ตัวแรก</b> (ลด PGE₂ → ลดแรงดันไต) ดีกว่า opioid · <b>ฉุกเฉิน ต้องระบาย (stent/PCN):</b> <table><tr><th>ข้อบ่งชี้</th></tr><tr><td><b>ไข้/sepsis + อุดตัน</b></td></tr><tr><td>ไตข้างเดียว/อุดสองข้าง/AKI/anuria</td></tr><tr><td>ปวดหรืออาเจียนคุมไม่ได้</td></tr></table> · <b>ผ่าตัดแบบนัด:</b> ไม่หลุดใน 4–6 สัปดาห์, > 10 มม. → <b>ureteroscopy</b> หรือ <b>SWL</b> (&lt; 2 ซม. ห้ามครรภ์/เลือดออกง่าย); <b>PCNL: นิ่วไต > 2 ซม./เขากวาง</b> · <b>ภาพ:</b> CT ไม่ฉีดสี low-dose; <b>เด็ก/ครรภ์ → US</b>; <b>ร่อนปัสสาวะเก็บนิ่วส่งวิเคราะห์</b> · <b>ป้องกันซ้ำ (50% ใน 10 ปี):</b> ปัสสาวะ > 2.5 L/วัน, ลดเค็ม ลดเนื้อ, <b>Ca ปกติ 1,000–1,200 มก.</b>; thiazide เมื่อ Ca ในปัสสาวะสูง, citrate เมื่อ citrate ต่ำ/uric acid (ละลายได้ที่ pH 6.5–7), allopurinol · ไทยภาคอีสานนิ่วมาก (ดื่มน้ำน้อย citrate/K ต่ำ)",
+  "wrong": {
+   "A": "ไม่ติดเชื้อ ไม่มีไตวาย · จะถูกถ้าผู้ป่วยอีกรายไข้ 39.5 °C BP 84/48 นิ่วอุด ureter ไตโป่งมีหนอง ใส่ stent ไม่สำเร็จ ได้ยาปฏิชีวนะแล้ว — percutaneous nephrostomy",
+   "B": "ยังไม่ถึงข้อบ่งชี้ · จะถูกถ้าผู้ป่วยอีกรายนิ่ว 8 มม.ส่วนล่าง ให้ยาแก้ปวดครบขนาด 2 วันยังปวดจนทำงานไม่ได้ ไม่มีไข้ ไตปกติ — urgent ureteroscopy today",
+   "C": "ใช้กับนิ่วไตใหญ่ · จะถูกถ้าผู้ป่วยอีกรายนิ่วเขากวาง 3.5 ซม.ในไตขวา ปัสสาวะปลอดเชื้อหลังได้ยา — percutaneous nephrolithotomy",
+   "D": "ไม่ช่วยดันนิ่ว ปวดมากขึ้นได้ · จะถูกถ้าผู้ป่วยอีกรายถูกของหนักทับขา 6 ชม. ปัสสาวะสีโคล่า CK 62,000 ปัสสาวะยังออก — intravenous fluids at a high rate"
+  },
+  "trap": "6 มม. = ต้องผ่าวันนี้ — <b>ส่วนล่าง ≤ 10 มม. ไม่มีไข้ ไตดี: รอได้ 4–6 สัปดาห์</b>",
+  "summary": [
+   "≤ 10 มม. ลองก่อน",
+   "NSAID ตัวแรก",
+   "tamsulosin ส่วนล่าง 5–10 มม.",
+   "ไข้ + อุด = ระบายด่วน",
+   "4–6 สัปดาห์ไม่หลุด → URS/SWL",
+   "> 2 ซม.ในไต → PCNL",
+   "ไม่งดแคลเซียม"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ E ความมั่นใจสูง",
+  "mnemonic": "<b>'ไข้–ไตเดียว–ปวดไม่หยุด = ระบาย; นอกนั้นรอ'</b>",
+  "guide": "European Association of Urology (EAU) Guidelines on Urolithiasis (2026); Pearle MS, et al. Surgical Management of Kidney and Ureteral Stones: AUA Guideline (2026) Part I (J Urol 2026;215:113–23)",
+  "variants": [
+   "หายปวดสนิทแต่ไม่เห็นนิ่วออกมา → ถ่ายภาพซ้ำยืนยัน เพราะอาจอุดเงียบจนไตเสีย",
+   "eGFR 28 ปวดแบบเดียวกัน → เลี่ยง ketorolac ใช้ paracetamol IV/opioid",
+   "นิ่วที่เก็บได้เป็น uric acid urine pH 5.2 → potassium citrate ให้ pH 6.5–7 ไม่ใช่งดแคลเซียม"
+  ],
+  "src": "Unit 2.3.14 Genitourinary · Distal ureteral stone 6 mm → medical expulsive therapy · Treatment · ปี 4–5 (Uro/Sx/ER)",
+  "tags": [
+   "2.3.14 Genitourinary",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 9,
+  "stem": "A 61-year-old woman with chronic kidney disease from hypertension has had itching and aching bones for several months. Estimated glomerular filtration rate is 17 mL/min/1.73 m². Serum phosphate is 6.4 mg/dL, total calcium is 8.1 mg/dL with normal albumin, parathyroid hormone is 520 pg/mL (normal, 15–65), and 25-hydroxyvitamin D is 34 ng/mL. Alkaline phosphatase is high. She takes amlodipine only. An ultrasound of her neck shows slight enlargement of all four parathyroid glands. Which of the following best explains her calcium and parathyroid hormone levels?",
+  "opts": [
+   "A single gland secreting hormone on its own",
+   "Too little sunlight and dietary vitamin D",
+   "Failing kidneys making less active vitamin D",
+   "A mutation that makes tissues ignore the hormone",
+   "A tumor releasing a hormone-like protein"
+  ],
+  "ans": 2,
+  "interp": "<b>CKD G4 + PO₄ สูง Ca ต่ำ PTH สูง แต่ 25-OH vitamin D ปกติ</b> → <b>secondary hyperparathyroidism: ไตสร้าง 1,25-(OH)₂ vitamin D (calcitriol) น้อยลง</b> ร่วมกับเก็บ phosphate",
+  "why": "<b>ลำดับ (ปี 1–2):</b> GFR ลด → PO₄ คั่ง → <b>FGF23 ↑ (เปลี่ยนแรกสุด)</b> → ขับ PO₄ + <b>กด 1α-hydroxylase</b> → <b>calcitriol ↓</b> → ดูดซึม Ca ที่ลำไส้ ↓ + ต่อมพาราไทรอยด์ขาดตัวยับยั้ง → <b>Ca ↓ PTH ↑</b> → สลายกระดูก · <table><tr><th></th><th>Ca</th><th>PO₄</th><th>PTH</th></tr><tr><td>Primary (adenoma)</td><td><b>↑</b></td><td>↓</td><td>↑</td></tr><tr><td><b>Secondary: CKD</b></td><td><b>↓/ปกติ</b></td><td><b>↑</b></td><td>↑↑</td></tr><tr><td>Secondary: ขาด vit D</td><td>↓/ปกติ</td><td><b>↓</b></td><td>↑</td></tr><tr><td>Tertiary (หลังฟอก/ปลูกถ่ายนาน)</td><td><b>↑</b></td><td>↑/ต่าง ๆ</td><td>↑↑↑ autonomous</td></tr><tr><td>Pseudohypoparathyroidism</td><td>↓</td><td>↑</td><td>↑ ไตปกติ</td></tr></table> · <b>กระดูก:</b> osteitis fibrosa cystica (subperiosteal resorption นิ้ว, rugger-jersey), adynamic bone (กด PTH มากไป), osteomalacia; <b>หลอดเลือดแข็งเป็นหินปูน, calciphylaxis</b> · <b>รักษา (KDIGO):</b> คุม PO₄ <b>เข้าใกล้ปกติ</b>: ลดอาหารแปรรูป/น้ำอัดลม + binder (<b>จำกัดชนิด calcium</b>; sevelamer, lanthanum) → แก้ vitamin D 25-OH → <b>calcitriol/analogue เก็บไว้เมื่อ G4–5 PTH สูงรุนแรงและเพิ่มต่อ</b> → ฟอก: PTH 2–9 เท่า ULN, <b>cinacalcet</b>/calcitriol → parathyroidectomy (ระวัง hungry bone)",
+  "wrong": {
+   "A": "Ca ต้องสูง และต่อมโตเดี่ยว · จะถูกถ้าผู้ป่วยอีกราย eGFR 88 Ca 11.6 PO₄ 2.3 PTH 140 ก้อนเดี่ยวหลังไทรอยด์ซ้ายล่าง — a single gland secreting hormone on its own",
+   "B": "25-OH vitamin D ปกติ PO₄ สูง · จะถูกถ้าผู้ป่วยอีกรายคลุมร่างกาย อยู่แต่ในบ้าน ไตปกติ 25-OH vitamin D 6 Ca 8.2 PO₄ 2.0 PTH 180 — too little sunlight and dietary vitamin D",
+   "D": "ไตต้องปกติ · จะถูกถ้าผู้ป่วยอีกรายตัวเตี้ย หน้ากลม นิ้วนางสั้น Ca 6.9 PO₄ 6.2 PTH 310 creatinine ปกติ — a mutation that makes tissues ignore the hormone",
+   "E": "PTH จะถูกกด Ca สูง · จะถูกถ้าผู้ป่วยอีกรายมะเร็งปอดชนิด squamous Ca 14.1 PTH 6 PTHrP สูง — a tumor releasing a hormone-like protein"
+  },
+  "trap": "Ca ต่ำ = ให้ vitamin D ธรรมดา — <b>25-OH ปกติแล้ว ปัญหาอยู่ที่ไตเปลี่ยนเป็นตัวออกฤทธิ์ไม่ได้</b>",
+  "summary": [
+   "FGF23 ขึ้นก่อน",
+   "1α-hydroxylase ↓ → calcitriol ↓ → Ca ↓ PTH ↑",
+   "PO₄ สูง + GFR ต่ำ = CKD",
+   "PO₄ ต่ำ = ขาด vit D",
+   "binder จำกัด Ca",
+   "cinacalcet ในฟอกไต",
+   "tertiary Ca สูง"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ C ความมั่นใจสูง",
+  "mnemonic": "<b>'ไตพัง: P คั่ง D ตก Ca หล่น PTH พุ่ง'</b>",
+  "guide": "KDIGO 2017 Clinical Practice Guideline Update for CKD–Mineral and Bone Disorder (Kidney Int Suppl 2017;7:1–59)",
+  "variants": [
+   "ฟอกไต 9 ปี Ca 11.2 PTH 1,900 ปวดกระดูก cinacalcet ไม่ได้ผล → tertiary: parathyroidectomy",
+   "แผลดำเจ็บมากที่ต้นขา ฟอกไตและกิน warfarin → calciphylaxis: หยุด warfarin, sodium thiosulfate, คุม Ca/PO₄",
+   "หลังผ่า parathyroid 24 ชม. ชารอบปาก Ca 6.4 → hungry bone: Ca gluconate IV + calcitriol ขนาดสูง"
+  ],
+  "src": "Unit 2.3.14 Genitourinary · Secondary hyperparathyroidism in CKD · Pathophysiology · ปี 1–3 + ปี 4–5 (Med Nephro)",
+  "tags": [
+   "2.3.14 Genitourinary",
+   "2.3.4 Endocrine, nutrition & metabolic",
+   "2.3.13 Musculoskeletal & connective tissue",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 10,
+  "stem": "A 49-year-old man with swelling of both legs for 2 months is found to have nephrotic syndrome. Serum albumin is 1.7 g/dL, and urine protein is 11 g in 24 hours. Today he comes with sudden pain in his left flank and red urine. Creatinine has risen from 0.9 to 1.6 mg/dL. Hemoglobin is 13.4 g/dL, platelets are 280,000/µL, and INR is 1.0. He has no cancer, recent surgery, long travel, or family history of clots. Contrast CT shows a swollen left kidney and a clot that fills the left renal vein; nothing is seen pressing on the vein from outside. Which of the following best explains why this clot formed?",
+  "opts": [
+   "An artery pressing on the vein from outside",
+   "An inherited change that resists protein C",
+   "Platelet activation by heparin antibodies",
+   "Loss of antithrombin in the urine",
+   "Overproduction of red blood cells"
+  ],
+  "ans": 3,
+  "interp": "<b>nephrotic syndrome albumin 1.7 + renal vein thrombosis</b> → <b>hypercoagulable จากการเสีย antithrombin ทางปัสสาวะ</b> (ร่วมกับตับเร่งสร้าง fibrinogen)",
+  "why": "<b>กลไก (ปี 2–3):</b> รูรั่วของ glomerulus เสียโปรตีนขนาด ~albumin → <table><tr><th>เสียทางปัสสาวะ</th><th>ผล</th></tr><tr><td><b>Antithrombin, protein S (free)</b></td><td><b>ลิ่มเลือด</b></td></tr><tr><td>Albumin</td><td>บวม, ยาจับโปรตีนเปลี่ยน, Ca รวมต่ำ</td></tr><tr><td>IgG, factor B</td><td>ติดเชื้อ encapsulated (pneumococcus)</td></tr><tr><td>TBG, vitamin D-binding, transferrin</td><td>T₄ รวมต่ำ, vit D ต่ำ, ซีดดื้อเหล็ก</td></tr></table> · <b>ตับชดเชยสร้าง ↑:</b> fibrinogen, factor V, VIII, lipoprotein (ไขมันสูง); เลือดข้นจาก diuretic · <b>เสี่ยงสุด: membranous nephropathy</b> (โดยเฉพาะ <b>albumin &lt; 2.0–2.5 g/dL</b>) ใน 6 เดือนแรก · <b>Renal vein thrombosis:</b> เฉียบพลัน = ปวดเอว hematuria ไตโต Cr ขึ้น; เรื้อรัง = เงียบ มาด้วย PE; ซ้าย → varicocele ซ้ายได้ · <b>รักษา:</b> <b>heparin/LMWH → warfarin (INR 2–3) ≥ 6–12 เดือนและตราบที่ยัง nephrotic</b>; heparin อาจดื้อเพราะ antithrombin ต่ำ; DOAC ข้อมูลจำกัดเมื่อ albumin ต่ำ · <b>ป้องกันใน membranous albumin ต่ำ + เสี่ยงเลือดออกต่ำ (KDIGO 2021)</b> · <b>รักษาต้นเหตุ:</b> anti-PLA2R → เสี่ยงปานกลาง/สูงให้ rituximab; ตรวจมะเร็งตามวัย HBV ANA",
+  "wrong": {
+   "A": "CT ไม่พบการกดทับ และไม่อธิบาย nephrotic · จะถูกถ้าผู้ป่วยอีกรายหญิงอายุ 30 ไตปกติ ขาซ้ายบวมทั้งข้าง ลิ่มที่ left iliac vein ซึ่งถูก right iliac artery ทับ (May–Thurner) — an artery pressing on the vein from outside",
+   "B": "ไม่มีญาติ และมีเหตุชัดกว่า · จะถูกถ้าผู้ป่วยอีกรายอายุ 26 DVT ไม่มีเหตุ พ่อเป็น PE ตอน 35 ไตปกติ factor V Leiden บวก — an inherited change that resists protein C",
+   "C": "เกล็ดเลือด 280,000 ไม่ลด ไม่มีอะไรชี้ HIT · จะถูกถ้าผู้ป่วยอีกรายได้ heparin วันที่ 7 เกล็ดเลือดลด 260,000 → 90,000 เกิด DVT ใหม่ — platelet activation by heparin antibodies",
+   "E": "Hb 13.4 ไม่สูง · จะถูกถ้าผู้ป่วยอีกราย Hb 19.8 คันหลังอาบน้ำอุ่น ม้ามโต JAK2 บวก ลิ่มที่ portal vein — overproduction of red blood cells"
+  },
+  "trap": "ปวดเอว + ปัสสาวะแดง = นิ่ว — <b>ใน nephrotic คิดถึง renal vein thrombosis ก่อน</b>",
+  "summary": [
+   "เสีย antithrombin",
+   "membranous เสี่ยงสุด",
+   "albumin &lt; 2.5",
+   "ปวดเอว hematuria ไตโต",
+   "heparin → warfarin",
+   "heparin อาจดื้อ",
+   "เสีย IgG → pneumococcus"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ D ความมั่นใจสูง",
+  "mnemonic": "<b>'Nephrotic เสีย 3 A: Albumin, Antithrombin, Antibody'</b>",
+  "guide": "KDIGO 2021 Clinical Practice Guideline for the Management of Glomerular Diseases (Kidney Int 2021;100(4S):S1–276)",
+  "variants": [
+   "หายใจเหนื่อยทันที SpO₂ 89% → PE: heparin ทันทีและ CTPA",
+   "โรคสงบ albumin 3.6 หลังกิน warfarin 9 เดือน → หยุดยากันลิ่มได้",
+   "aPTT ไม่ขึ้นแม้เพิ่ม heparin 2 เท่า → ตรวจ anti-Xa: ถึงเป้า = ไม่ต้องเพิ่มยา (factor VIII สูงบัง aPTT); ต่ำด้วย = antithrombin ต่ำ เพิ่มขนาดหรือเปลี่ยนยา"
+  ],
+  "src": "Unit 2.3.14 Genitourinary · Hypercoagulability in nephrotic syndrome · Pathophysiology · ปี 1–3 + ปี 4–5 (Med Nephro/Heme)",
+  "tags": [
+   "2.3.14 Genitourinary",
+   "2.3.3 Blood & immune",
+   "2.3.9 Circulatory",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ }
+]

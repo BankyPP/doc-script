@@ -1,0 +1,459 @@
+[
+ {
+  "n": 341,
+  "stem": "A 45-year-old woman with bacterial pneumonia is intubated for worsening hypoxemia. She is 160 cm tall and weighs 88 kg. Chest radiograph shows bilateral airspace opacities, and echocardiography shows normal left ventricular function. She is deeply sedated on volume-controlled ventilation with tidal volume 520 mL, respiratory rate 16/min, PEEP 10 cm H2O, and FiO2 0.7. Oxygen saturation is 91%. Arterial blood gas shows pH 7.36, PaCO2 42 mmHg, PaO2 63 mmHg, and HCO3- 23 mEq/L. Plateau pressure is 35 cm H2O. Blood pressure is 118/72 mmHg. Which of the following is the most appropriate change in the ventilator settings?",
+  "opts": [
+   "Increase the tidal volume to 620 mL",
+   "Reduce the tidal volume to 320 mL",
+   "Decrease the PEEP to 0 cm H2O",
+   "Increase the FiO2 to 1.0",
+   "Reduce the respiratory rate to 10/min"
+  ],
+  "ans": 1,
+  "interp": "ปอดอักเสบ + ฝ้าสองข้าง + หัวใจปกติ + <b>PaO₂/FiO₂ = 63/0.7 = 90</b> → <b>ARDS รุนแรง</b> · น้ำหนักที่ใช้คือ <b>predicted body weight (PBW)</b> จากส่วนสูง: หญิง 160 cm = 45.5 + 0.91 × (160 − 152.4) ≈ 52 kg → 520 mL = 10 mL/kg และ <b>plateau 35 (> 30)</b> = ปอดถูกยืดเกิน → ลดเหลือ 6 mL/kg PBW ≈ <b>320 mL</b>",
+  "why": "ใน ARDS ถุงลมที่ยังเปิดเหลือน้อย ('<b>baby lung</b>') ลมปริมาณปกติจึงยืดส่วนที่ดีจนบาดเจ็บ (volutrauma/barotrauma) และหลั่งสารอักเสบทั่วตัว (พยาธิสรีรวิทยา ปี 3) · ปอดไม่โตตามน้ำหนักตัว <b>จึงใช้ส่วนสูง ไม่ใช่น้ำหนักจริง</b>: ถ้าใช้ 88 kg จะได้ ~530 mL ซึ่งดูเหมือนถูก · ARMA trial: 6 เทียบ 12 mL/kg PBW ลดอัตราตาย ~9 จุดร้อยละ · <b>ชุดตั้งเครื่อง:</b> TV 4–8 mL/kg PBW (เริ่ม 6), plateau ≤ 30, driving pressure (plateau − PEEP) ≤ 15 (ในโจทย์ 25), RR 20–35 ชดเชย minute ventilation, SpO₂ 88–95% · <b>ยอม CO₂ คั่ง (permissive hypercapnia) pH ≥ 7.20–7.25</b> ยกเว้นความดันในสมองสูง · P/F &lt; 150 หลังปรับเครื่องแล้ว → <b>นอนคว่ำ ≥ 12–16 ชม./วัน</b>, PEEP สูงขึ้น, ยาคลายกล้ามเนื้อช่วงแรก, corticosteroid, VV-ECMO ในรายเลือก · ไม่ทำ recruitment ยาว ๆ และไม่ใช้ HFOV เป็นประจำ · (ATS 2017/2024: <b>ARDS ทุกรายใช้ TV ต่ำตาม PBW และจำกัด plateau pressure</b>)",
+  "wrong": {
+   "A": "ยืดปอดมากขึ้น plateau สูงอีก · จะถูกถ้าผู้ป่วยอีกรายชายสูง 185 cm (PBW 80 kg) ได้ยาเกินขนาด ปอดปกติ TV 400 mL plateau 14 PaCO₂ 68 — increase the tidal volume to 620 mL (~8 mL/kg)",
+   "C": "PEEP กันถุงลมยุบ เอาออกทำให้ shunt และ SpO₂ ตก · จะถูกถ้าผู้ป่วยอีกรายหอบหืดรุนแรง ได้ยาคลายกล้ามเนื้อ ตั้ง PEEP 10 ลมค้างมาก plateau 38 ความดันตก — decrease the PEEP to 0",
+   "D": "SpO₂ 91% อยู่ในเป้าแล้ว O₂ 100% ไม่แก้ plateau และทำให้เกิด absorption atelectasis · จะถูกถ้าผู้ป่วยอีกราย SpO₂ 74% ทันทีระหว่างเคลื่อนย้าย กำลังหาสาเหตุ — increase the FiO₂ to 1.0",
+   "E": "minute ventilation ลด CO₂ คั่ง แต่แรงยืดต่อครั้งเท่าเดิม · จะถูกถ้าผู้ป่วยอีกราย COPD ใส่ท่อ RR 24 ลมหายใจออกไม่หมดก่อนรอบใหม่ auto-PEEP 14 — reduce the respiratory rate to 10"
+  },
+  "trap": "ใช้น้ำหนักจริง 88 kg คิด 6 mL/kg แล้วคิดว่า 520 mL พอดี — <b>ARDS ใช้ PBW จากส่วนสูงเสมอ</b>",
+  "summary": [
+   "PBW: ชาย 50 / หญิง 45.5 + 0.91 × (สูง cm − 152.4)",
+   "TV 6 mL/kg (4–8) · plateau ≤ 30 · driving ≤ 15",
+   "ความรุนแรง P/F: 201–300 · 101–200 · ≤ 100",
+   "เป้า SpO₂ 88–95% · pH ≥ 7.20–7.25",
+   "P/F &lt; 150 → prone ≥ 12–16 ชม.",
+   "conservative fluid หลังพ้นช็อก",
+   "นิยาม 2024 รับ HFNC ≥ 30 L/นาที, SpO₂/FiO₂, ultrasound"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ B ความมั่นใจสูง — plateau 35 เป็นปัญหาที่ต้องแก้ก่อน · หลังลด TV ต้องเพิ่ม RR ราว 24–26/นาที แล้วตรวจ ABG ซ้ำ และวางแผนนอนคว่ำเพราะ P/F 90",
+  "mnemonic": "<b>'6–30–15': TV 6 mL/kg · plateau ≤ 30 · driving ≤ 15 — วัดด้วยไม้ (ส่วนสูง) ไม่ใช่ตาชั่ง</b>",
+  "guide": "Qadir N, et al. An Update on Management of Adult Patients with ARDS: An Official ATS Clinical Practice Guideline (Am J Respir Crit Care Med 2024;209:24–36); Fan E, et al. ATS/ESICM/SCCM Guideline: Mechanical Ventilation in ARDS (2017); Grasselli G, et al. ESICM guidelines on ARDS (Intensive Care Med 2023)",
+  "variants": [
+   "ชายสูง 178 cm หนัก 60 kg เป็น ARDS → PBW 73 kg: TV 6 mL/kg ≈ 440 mL",
+   "ลด TV แล้ว PaCO₂ 60 pH 7.27 → ยอมรับได้ ไม่ต้องเพิ่ม TV",
+   "ARDS + TBI ความดันในสมองสูง → ห้ามปล่อย CO₂ คั่ง เพิ่ม RR คุม PaCO₂ 35–40"
+  ],
+  "src": "Unit 2.2 Emergency · ARDS → lung-protective tidal volume by predicted body weight · Treatment · ปี 4–5 (Med Chest / ICU) + พยาธิสรีรวิทยา ปี 3",
+  "tags": [
+   "2.2 Emergency",
+   "2.3.10 Respiratory",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 342,
+  "stem": "A previously healthy 23-year-old woman is transferred because of shock. Six days ago she developed fever, myalgia, and a sore throat. For 2 days she has had vague chest discomfort and increasing fatigue, and today she fainted. Temperature is 37.4°C, pulse 134/min, blood pressure 78/56 mmHg, and oxygen saturation 92% on room air. The extremities are cold, and jugular venous pressure is elevated. ECG shows sinus tachycardia, low voltage, and diffuse 1-mm ST-segment elevation. High-sensitivity troponin T is 3,200 ng/L, and lactate is 6.1 mmol/L. Echocardiography shows a normal-sized left ventricle with thickened walls, global hypokinesis, an ejection fraction of 17%, and a trace pericardial effusion. Coronary angiography is normal. Which of the following is the most likely diagnosis?",
+  "opts": [
+   "Takotsubo syndrome",
+   "Cardiac tamponade",
+   "Acute uncomplicated pericarditis",
+   "Fulminant myocarditis",
+   "Familial dilated cardiomyopathy"
+  ],
+  "ans": 3,
+  "interp": "อายุน้อย + ไข้หวัดนำ 6 วัน + <b>cardiogenic shock ภายในไม่กี่วัน</b> + troponin สูงมาก + <b>LV ไม่โต ผนังหนา (บวม) บีบแย่ทั่วทั้งห้อง</b> + coronary ปกติ → <b>fulminant myocarditis</b> → ส่งศูนย์ที่มี mechanical circulatory support (VA-ECMO) และ endomyocardial biopsy ทันที",
+  "why": "ไวรัส (enterovirus, parvovirus B19, influenza, SARS-CoV-2, dengue) ทำลาย myocyte ตรงและกระตุ้น T-cell → บวมและบีบไม่ได้ (พยาธิวิทยา ปี 3) · <b>fulminant = ช็อกเร็ว LV จึงยังไม่ทันโต ผนังหนาจากบวม</b> ต่างจาก DCM ที่ห้องโตผนังบาง · ECG: low voltage, ST ยกกระจาย, QRS กว้าง, AV block, VT — QRS กว้างขึ้นบอกว่าจะทรุด · รักษา: ระวังสารน้ำ, inotrope/vasopressor ขนาดต่ำสุดที่พอ, <b>MCS เร็วเป็นสะพานรอฟื้น</b> เพราะหัวใจฟื้นได้มากหากผ่านช่วงแรก · ทำ <b>biopsy</b> หา giant cell (ต้องกดภูมิหลายตัว), eosinophilic, immune checkpoint inhibitor (steroid ขนาดสูง) · รายที่สงสัยสาเหตุจากภูมิและช็อกให้ methylprednisolone IV ได้โดยไม่รอผล · เลี่ยง β-blocker ขณะช็อก และ NSAID ขนาดสูงเมื่อหัวใจบีบแย่ · รายคงที่ยืนยันด้วย cardiac MRI (Lake Louise: T2 + T1/LGE) · งดออกกำลังหนักจนประเมินซ้ำ · (ESC 2025: <b>myocarditis ที่การไหลเวียนไม่คงที่ให้รับไว้ในศูนย์ที่ทำ biopsy และ MCS ได้</b>)",
+  "wrong": {
+   "A": "Takotsubo มักหญิงวัยหมดประจำเดือน มีความเครียดนำ ปลายหัวใจโป่ง ฐานบีบแรง troponin ขึ้นไม่มาก · จะถูกถ้าผู้ป่วยอีกรายหญิง 68 ปี เจ็บอกหลังทราบข่าวสามีเสียชีวิต coronary ปกติ apical ballooning — Takotsubo syndrome",
+   "B": "น้ำเพียงเล็กน้อย ไม่มีห้องขวาถูกกด EF 17% อธิบายช็อกได้ · จะถูกถ้าผู้ป่วยอีกรายมะเร็งปอด คอโป่ง pulsus paradoxus 24 mmHg น้ำรอบหัวใจมาก RV ยุบช่วง diastole EF 60% — cardiac tamponade",
+   "C": "pericarditis อย่างเดียว EF ปกติ troponin ปกติ ไม่ช็อก · จะถูกถ้าผู้ป่วยอีกรายเจ็บอกแปลบเมื่อนอนราบ ดีขึ้นเมื่อโน้มตัว friction rub ST ยกทั่ว PR กด EF 62% — acute pericarditis",
+   "E": "DCM ค่อยเป็น ห้องหัวใจโตผนังบาง · จะถูกถ้าผู้ป่วยอีกรายเหนื่อยมา 8 เดือน พ่อเป็นหัวใจล้มเหลว LVEDD 68 mm EF 25% — familial dilated cardiomyopathy"
+  },
+  "trap": "ไข้หวัดแล้วช็อก คิดว่า septic shock จึงให้สารน้ำหลายลิตร — <b>มือเท้าเย็น + คอโป่ง + troponin สูง = ช็อกจากหัวใจ ทำ echo ก่อนเติมสารน้ำ</b>",
+  "summary": [
+   "นึกถึงเมื่อ: อายุน้อย + อาการไวรัสนำ + หัวใจล้มเหลว/arrhythmia ใหม่",
+   "echo fulminant: LV ขนาดปกติ ผนังหนา EF ต่ำ",
+   "ยืนยัน: MRI (คงที่) · biopsy (ช็อก/AV block/VT)",
+   "giant cell: VT + AV block แย่เร็ว → กดภูมิหลายตัว",
+   "ประคอง: inotrope → VA-ECMO/MCS เร็ว",
+   "ยามะเร็ง checkpoint inhibitor → methylprednisolone 1 g/วัน",
+   "หาสาเหตุไทย: dengue, scrub typhus, lepto, คอตีบ"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ D ความมั่นใจสูง — ผนังหนาแต่ห้องไม่โตร่วมกับเวลาสั้นเป็นตัวแยกจาก DCM · ต้องตัด coronary ก่อนเพราะ ST ยก ซึ่งในโจทย์ทำแล้ว",
+  "mnemonic": "<b>'Flu → Fast shock → Full-size normal, Fat wall' = Fulminant</b>",
+  "guide": "Schulz-Menger J, et al. 2025 ESC Guidelines for the management of myocarditis and pericarditis (Eur Heart J 2025); Kociol RD, et al. Recognition and Initial Management of Fulminant Myocarditis: AHA Scientific Statement (Circulation 2020;141:e69–e92)",
+  "variants": [
+   "myocarditis มี complete heart block + VT ซ้ำ EF ลดใน 2 สัปดาห์ → giant cell myocarditis: biopsy ด่วน",
+   "ได้ pembrolizumab 5 สัปดาห์ หนังตาตก CK สูง troponin สูง → ICI myocarditis: หยุดยา + methylprednisolone",
+   "เจ็บอกหลังเป็นหวัด EF 60% MRI subepicardial LGE ผนังข้าง → myocarditis ไม่ซับซ้อน: พักการออกกำลังหนัก"
+  ],
+  "src": "Unit 2.2 Emergency · Fulminant viral myocarditis with cardiogenic shock · Diagnosis · ปี 4–5 (Med Cardio) + พยาธิวิทยา ปี 3",
+  "tags": [
+   "2.2 Emergency",
+   "2.3.9 Circulatory",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 343,
+  "stem": "A 59-year-old man with end-stage kidney disease develops shaking chills 30 minutes after the start of hemodialysis. He has used a tunneled catheter in the right internal jugular vein for 6 weeks. Temperature is 39.5°C, pulse 126/min, and blood pressure 74/42 mmHg. He is confused. The catheter exit site is red and tender, and pus drains from the tunnel. Lungs are clear, and no other source of infection is found. Dialysis is stopped. Blood cultures from the catheter and a peripheral vein are collected, and vancomycin plus cefepime and 1.5 L of crystalloid are given. Norepinephrine is now required at 0.2 mcg/kg/min through a new femoral line. Which of the following is the most appropriate next step in management?",
+  "opts": [
+   "Remove the dialysis catheter now",
+   "Instill an antibiotic lock solution into the catheter",
+   "Exchange the catheter over a guidewire",
+   "Add micafungin and keep the catheter",
+   "Obtain transesophageal echocardiography first"
+  ],
+  "ans": 0,
+  "interp": "หนาวสั่นขณะฟอกผ่าน tunneled catheter + <b>หนองจาก tunnel</b> + ไม่พบแหล่งอื่น + <b>ความดันต่ำต้องใช้ norepinephrine</b> → <b>catheter-related bloodstream infection (CRBSI) + septic shock</b> · ได้ยาปฏิชีวนะ สารน้ำ และ vasopressor แล้ว ยังขาด <b>source control = ถอดสายทันที</b>",
+  "why": "แบคทีเรียสร้าง <b>biofilm</b> บนผิวสาย ความเข้มข้นยาที่ต้องใช้สูงกว่าเชื้อลอยตัวหลายร้อยเท่า (จุลชีววิทยา ปี 3) → ยาอย่างเดียวไม่กำจัดแหล่ง · <b>ถอดสายทันทีเมื่อ:</b> septic shock/การไหลเวียนไม่คงที่ · หนองที่ tunnel/port · <i>S. aureus</i>, <i>Pseudomonas</i>, เชื้อรา · มี endocarditis/septic emboli · เชื้อยังขึ้นหลังได้ยาที่ถูก > 72 ชม. · รายคงที่ + coagulase-negative staphylococci/gram ลบทั่วไป อาจเก็บสายพร้อม lock หรือเปลี่ยนผ่าน guidewire ได้ · วินิจฉัย: เพาะเชื้อคู่ — เลือดจากสาย<b>ขึ้นก่อนเลือดปลายมือ ≥ 2 ชม.</b> · หลังถอดใช้สายชั่วคราวตำแหน่งใหม่ รอเชื้อลบก่อนใส่ tunneled ใหม่ (เว้น 'line holiday' ถ้าทำได้) · ยา: vancomycin + ยาคลุม gram ลบ แล้วปรับตามเชื้อ; <i>S. aureus</i> ให้ ≥ 4–6 สัปดาห์ถ้ามีภาวะแทรกซ้อน และทำ echo ทุกราย · (SSC 2026: <b>แหล่งติดเชื้อที่แก้ได้ให้ควบคุมโดยเร็ว เหมาะสมที่สุดภายใน 6 ชม. ; สายที่สงสัยเป็นแหล่งให้ถอดทันทีเมื่อมีเส้นอื่นแล้ว</b>)",
+  "wrong": {
+   "B": "lock ใช้คู่กับยา IV ในรายคงที่ที่จะเก็บสาย ไม่ใช่ช็อกหรือมีหนองที่ tunnel · จะถูกถ้าผู้ป่วยอีกรายฟอกไต ไข้หายใน 24 ชม.หลังได้ vancomycin ความดันปกติ เพาะขึ้น <i>S. epidermidis</i> ผิวหนังรอบสายปกติ เส้นอื่นหายาก — antibiotic lock solution",
+   "C": "เส้นเดิมติดเชื้อทั้ง tunnel สายใหม่ปนเชื้อทันที · จะถูกถ้าผู้ป่วยอีกรายฟอกไต bacteremia จาก gram ลบ ไข้ลงแล้วคงที่ 3 วัน ช่องสายสะอาด หลอดเลือดอื่นตันหมด — exchange over a guidewire",
+   "D": "ยังไม่มีหลักฐานเชื้อรา และห้ามเก็บสาย · ไม่มีสถานการณ์ใดที่ใช้วิธีนี้ เพราะเมื่อเป็น candidemia จากสายต้องถอดสายร่วมกับให้ echinocandin",
+   "E": "ทำภายหลังได้ ไม่ควรชะลอ source control ในช็อก · จะถูกถ้าผู้ป่วยอีกรายถอดสายแล้ว <i>S. aureus</i> ยังขึ้นในเลือดวันที่ 5 ไข้ไม่ลง มี murmur ใหม่ การไหลเวียนคงที่ — transesophageal echocardiography"
+  },
+  "trap": "เสียดายสายฟอกไตเพราะเส้นหายาก จึงให้ยาต่อและรอผลเพาะเชื้อ — <b>ช็อก หรือหนองที่ tunnel = ถอดเดี๋ยวนี้</b>",
+  "summary": [
+   "sepsis bundle: เพาะเชื้อ → ยา ≤ 1 ชม. → สารน้ำ → NE → <b>source control</b>",
+   "ถอดสาย: ช็อก, tunnel infection, S. aureus, Pseudomonas, Candida, เชื้อค้าง > 72 ชม.",
+   "DTP ≥ 2 ชม. สนับสนุน CRBSI",
+   "ยาเริ่ม: vancomycin ± antipseudomonal",
+   "S. aureus: echo + เพาะเชื้อซ้ำจนลบ",
+   "Candida: echinocandin + ตรวจตา + 14 วันหลังเชื้อลบ",
+   "ป้องกัน: AVF, hand hygiene, chlorhexidine, ถอดเมื่อไม่ใช้"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ A ความมั่นใจสูง — มีข้อบ่งชี้ถอดสายสองข้อพร้อมกัน (ช็อกและ tunnel infection) และมีเส้นใหม่แล้ว",
+  "mnemonic": "<b>ถอดสายเมื่อ 'SHOCK': Staph aureus/Serious bug · Hypotension · Ooze pus at tunnel · Candida · Keeps growing > 72 h</b>",
+  "guide": "Prescott HC, et al. Surviving Sepsis Campaign: International Guidelines for Management of Sepsis and Septic Shock 2026; Mermel LA, et al. IDSA Guidelines for Intravascular Catheter-Related Infection (Clin Infect Dis 2009;49:1–45); KDOQI Clinical Practice Guideline for Vascular Access: 2019 Update",
+  "variants": [
+   "เพาะเชื้อขึ้น yeast จากสาย TPN → ถอดสาย + echinocandin + ตรวจจอตา",
+   "ถอดสายแล้ว 3 วัน ไข้ยังมี คอขวาบวมตึง → septic thrombophlebitis: ultrasound หลอดเลือดดำ",
+   "เลือดจากสายขึ้นที่ 9 ชม. เลือดปลายมือขึ้นที่ 14 ชม. เชื้อเดียวกัน → DTP 5 ชม. ยืนยัน CRBSI"
+  ],
+  "src": "Unit 2.2 Emergency · Septic shock from tunneled dialysis catheter infection → catheter removal (source control) · Treatment · ปี 4–5 (Med ID / Nephro) + จุลชีววิทยา ปี 3",
+  "tags": [
+   "2.2 Emergency",
+   "2.3.1 Infectious & parasitic",
+   "2.3.14 Genitourinary",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 344,
+  "stem": "A 74-year-old man with benign prostatic hyperplasia is admitted after a urethral catheter drained 1,600 mL of urine. Initial serum creatinine was 7.4 mg/dL, and ultrasonography showed bilateral hydronephrosis. Over the past 8 hours his urine output has been 450 to 550 mL/h without any intravenous fluid. He is now thirsty and feels light-headed on sitting up. Supine blood pressure is 106/64 mmHg and pulse is 102/min; on sitting, blood pressure is 82/52 mmHg. Mucous membranes are dry. Serum sodium is 147 mEq/L, potassium 3.6 mEq/L, and creatinine 5.1 mg/dL. Which of the following is the most appropriate management?",
+  "opts": [
+   "Clamp the urinary catheter intermittently",
+   "Administer intravenous desmopressin",
+   "Replace part of the urine losses intravenously",
+   "Give intravenous fluid in excess of urine output",
+   "Start urgent intermittent hemodialysis"
+  ],
+  "ans": 2,
+  "interp": "หลังใส่สายสวนแก้อุดกั้นสองข้าง ปัสสาวะ ~500 mL/ชม. × 8 ชม. (> 200 mL/ชม. ติดกัน ≥ 2 ชม.) = <b>postobstructive diuresis</b> และเริ่ม<b>ขาดน้ำจริง</b> (ความดันตกเมื่อลุกนั่ง ปากแห้ง Na 147) → ให้ isotonic crystalloid ปริมาณน้อยจนความดันคงที่ แล้วทดแทน<b>บางส่วน (~50–75%)</b> ของปัสสาวะชั่วโมงก่อนหน้าด้วย 0.45% saline ติดตามสัญญาณชีพและ electrolyte ถี่",
+  "why": "กลไก (สรีรวิทยาไต ปี 2): 1) ขับน้ำ เกลือ urea ที่คั่งไว้ = <b>physiologic</b> หยุดเองใน ~24 ชม. 2) tubule เสียหายจากแรงดัน medullary gradient หาย และดื้อ ADH = <b>pathologic</b> ขับต่อแม้แห้งแล้ว · <b>ทดแทนเท่ากับหรือมากกว่าปัสสาวะทำให้ไตขับต่อไม่จบ</b> จึงให้ ~50–75% ของชั่วโมงก่อนหน้า ด้วย 0.45% saline (ปัสสาวะมี Na ~60–80) ร่วมกับดื่มน้ำตามกระหาย; ความดันต่ำให้ isotonic crystalloid ก่อน · ตรวจ Na, K, Mg, Cr ทุก 6–12 ชม. ชั่งน้ำหนัก บันทึก I/O ทุกชั่วโมง · รายคงที่รู้ตัวดี ดื่มน้ำเองได้ ไม่ต้องให้ IV · ระบายรวดเดียวได้ ไม่ต้องหนีบเป็นช่วง (เลือดออกและความดันตกไม่ต่างกันอย่างมีความหมาย) · Cr ลดจาก 7.4 → 5.1 = ไตกำลังฟื้น · (Harrison's และ Halbgewachs 2015: <b>เฝ้าปัสสาวะและทดแทนเฉพาะเมื่อขาดน้ำ ด้วยปริมาณน้อยกว่าที่ออก</b>)",
+  "wrong": {
+   "A": "ไม่ลดปัสสาวะที่ไตสร้าง และทำให้แรงดันย้อนกลับไปไต · ไม่มีสถานการณ์ใดที่หนีบสายเพื่อหยุด diuresis หลังแก้อุดกั้น เพราะไตยังสร้างปัสสาวะและจะอุดกั้นซ้ำ",
+   "B": "tubule ดื้อ ADH ชั่วคราว และเสี่ยงน้ำเกิน · จะถูกถ้าผู้ป่วยอีกรายหลังผ่าตัดต่อมใต้สมอง ปัสสาวะ 500 mL/ชม. osmolality 90 Na 152 — desmopressin",
+   "D": "bolus สั้น ๆ เพื่อแก้ความดันทำได้ แต่การให้เกินปัสสาวะต่อเนื่องทำให้ diuresis ยืดเยื้อ · จะถูกถ้าผู้ป่วยอีกรายกล้ามเนื้อถูกทับ CK 85,000 ความดันต่ำ ต้องเร่งปัสสาวะ 200–300 mL/ชม. — intravenous fluid in excess of urine output",
+   "E": "ไม่มี AEIOU และ Cr กำลังลด · จะถูกถ้าผู้ป่วยอีกรายไตวายจากอุดกั้น ระบายแล้วปัสสาวะ 10 mL/ชม. K 7.2 ECG กว้างหลังได้ยาครบ — urgent hemodialysis"
+  },
+  "trap": "ปัสสาวะออก 500 mL/ชม. แล้วให้ IV ไล่ตามครบทุก mL — <b>ยิ่งให้ยิ่งออก: ทดแทนแค่บางส่วน</b>",
+  "summary": [
+   "นิยาม: > 200 mL/ชม. ≥ 2 ชม. หรือ > 3 L/24 ชม. หลังแก้อุดกั้น",
+   "เสี่ยง: อุดสองข้าง/ไตเดียว Cr สูง บวม หัวใจล้มเหลว",
+   "physiologic หยุดใน 24 ชม. · pathologic > 48 ชม.",
+   "คงที่: ดื่มเอง เฝ้า · แห้ง: IV ~50–75% ของที่ออก",
+   "เฝ้า: Na, K, Mg ทุก 6–12 ชม.",
+   "ระบายเต็มที่ ไม่ต้องหนีบเป็นช่วง",
+   "urine Na/osmolality แยก salt, urea, water diuresis"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ C ความมั่นใจสูง — มีหลักฐานขาดน้ำจึงต้องให้ แต่ต้องน้อยกว่าที่ออก · สัดส่วน 50–75% มาจากความเห็นผู้เชี่ยวชาญมากกว่า RCT จึงปรับตามอาการ",
+  "mnemonic": "<b>'Don't chase the pee — pay back only Part (½–¾)'</b>",
+  "guide": "Harrison's Principles of Internal Medicine, 22nd ed., บท Urinary Tract Obstruction; Halbgewachs C, Domes T. Postobstructive diuresis (Can Fam Physician 2015;61:137–42)",
+  "variants": [
+   "หลังใส่สายปัสสาวะ 300 mL/ชม. ความดัน 144/82 ไม่กระหาย ขาบวม → ขับน้ำที่คั่ง: เฝ้าดู ไม่ให้ IV",
+   "วันที่ 3 ยังออก 6 L/วัน Na 150 K 2.9 → pathologic diuresis: ทดแทนน้ำ + K/Mg ปรึกษาไต",
+   "ใส่สายแล้วปัสสาวะเป็นเลือดจาง ๆ ความดันปกติ → hematuria ex vacuo: หายเอง"
+  ],
+  "src": "Unit 2.2 Emergency · Postobstructive diuresis with volume depletion → partial IV replacement · Treatment · ปี 4–5 (Sx Uro / Med Nephro) + สรีรวิทยาไต ปี 2",
+  "tags": [
+   "2.2 Emergency",
+   "2.3.14 Genitourinary",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 345,
+  "stem": "A 12-week-old boy is brought to the emergency department 1 hour after his mother saw him suddenly turn pale and become limp while lying awake on a mat. He seemed to stop breathing for about 20 seconds, then recovered without any intervention. This has never happened before. He was born at 39 weeks' gestation after an uncomplicated pregnancy, feeds well, and is gaining weight normally. He has had no fever, cough, vomiting, or trauma. There is no family history of sudden death. Vital signs, growth, and a full physical examination, including the skin, are normal. A 12-lead ECG is normal. Which of the following is the most appropriate management?",
+  "opts": [
+   "Hospital admission for cardiorespiratory monitoring",
+   "Blood culture, lumbar puncture, and antibiotics",
+   "Electroencephalography and brain MRI",
+   "A trial of omeprazole for reflux",
+   "Short observation, caregiver education, and follow-up"
+  ],
+  "ans": 4,
+  "interp": "ทารก 12 สัปดาห์ (> 60 วัน) ครบกำหนด เหตุการณ์ครั้งแรก นาน 20 วินาที หายเอง ไม่ได้ CPR โดยบุคลากร ซักประวัติและตรวจร่างกายปกติทั้งหมด → <b>BRUE กลุ่มความเสี่ยงต่ำ</b> → สังเกตสั้น ๆ (1–4 ชม.) อธิบายผู้ปกครอง สอน CPR และนัดติดตามเร็ว (ภายในไม่กี่วัน)",
+  "why": "<b>BRUE</b> = เหตุการณ์ในทารก &lt; 1 ปี สั้น (&lt; 1 นาที มัก 20–30 วินาที) หายสนิท ไม่มีคำอธิบายหลังซักและตรวจ มี ≥ 1: ซีด/เขียว · หายใจผิดปกติ · tone เปลี่ยน · ตอบสนองเปลี่ยน · <b>ความเสี่ยงต่ำต้องครบ:</b> อายุ > 60 วัน · GA ≥ 32 สัปดาห์และ postconceptional ≥ 45 สัปดาห์ · ครั้งแรก · &lt; 1 นาที · ไม่ได้ CPR โดยบุคลากร · ประวัติ/ตรวจร่างกายไม่น่ากังวล · กลุ่มนี้พบโรคร้ายแรงน้อยมาก ตรวจมากพบ false positive และเพิ่มความวิตก · <b>ทำได้ถ้ามีเหตุ:</b> ECG (AAP 2016 อาจทำได้; CPS 2026 ทำเมื่อตรวจผิดปกติหรือประวัติครอบครัวน่ากังวล), pertussis (ระบาด/วัคซีนไม่ครบ), เฝ้า pulse oximetry สั้น ๆ · <b>ไม่ทำ:</b> CBC, เพาะเชื้อ, LP, CXR, EEG, ภาพสมอง, ยาลดกรด, เครื่องเฝ้าที่บ้าน · ต้องมองหา<b>การทารุณกรรม</b>เสมอ: ประวัติเปลี่ยนไปมา รอยช้ำ ศีรษะโต เลือดในปาก · BRUE ไม่ใช่ตัวทำนาย SIDS แต่ใช้โอกาสสอน<b>นอนหงาย ที่นอนแข็ง ไม่นอนร่วมเตียง</b> · (AAP 2016: <b>กลุ่มความเสี่ยงต่ำไม่ต้องรับไว้เพียงเพื่อติดเครื่องเฝ้าระวัง และไม่ตรวจหาการติดเชื้อหรือโรคสมองเป็นประจำ</b>)",
+  "wrong": {
+   "A": "กลุ่มความเสี่ยงต่ำไม่ได้ประโยชน์จากการนอนโรงพยาบาล · จะถูกถ้าทารกอีกรายเกิด 30 สัปดาห์ ขณะนี้อายุ 6 สัปดาห์ เขียวและหยุดหายใจ 2 ครั้งในวันเดียว — hospital admission for cardiorespiratory monitoring",
+   "B": "ไม่มีไข้ ดูดนมดี ตรวจปกติ · จะถูกถ้าทารกอีกรายอายุ 16 วัน ไข้ 38.6°C ซึม ดูดนมน้อย หยุดหายใจ — blood culture, lumbar puncture, and antibiotics",
+   "C": "ไม่มีลักษณะชักหรือความผิดปกติทางระบบประสาท · จะถูกถ้าทารกอีกรายตาเหลือก แขนขวากระตุกเป็นจังหวะ 3 นาที เกิดซ้ำ 4 ครั้ง — EEG and brain MRI",
+   "D": "ไม่มีอาการ reflux และยาลดกรดเพิ่มการติดเชื้อ · จะถูกถ้าทารกอีกรายสำรอกบ่อยมีเลือดปน น้ำหนักไม่ขึ้น ปรับนมแล้วไม่ดี ส่องกล้องพบ erosive esophagitis — omeprazole"
+  },
+  "trap": "พ่อแม่ตกใจมากจึงตรวจครบชุดและรับไว้ — <b>BRUE ความเสี่ยงต่ำ: ซักและตรวจละเอียดคือการตรวจที่ดีที่สุด</b>",
+  "summary": [
+   "BRUE แทนคำว่า ALTE (AAP 2016)",
+   "ไม่ใช่ BRUE ถ้ามีไข้ ไอ สำรอก ชัก หรือหาคำอธิบายได้",
+   "ต่ำ: > 60 วัน · GA ≥ 32 + PCA ≥ 45 สัปดาห์ · ครั้งแรก · &lt; 1 นาที · ไม่มี CPR โดยบุคลากร",
+   "เฝ้าสั้น ๆ 1–4 ชม. · ECG/pertussis เฉพาะเมื่อมีเหตุ",
+   "สูง: ตรวจตามข้อสงสัย พิจารณารับไว้เป็นราย ๆ",
+   "คิดถึง: abuse, pertussis, RSV, arrhythmia, ชัก, metabolic",
+   "สอน CPR + safe sleep"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ E ความมั่นใจสูง — เข้าเกณฑ์ความเสี่ยงต่ำครบทุกข้อ · งานหลังปี 2016 พบว่าเกณฑ์ AAP จัดทารกส่วนใหญ่เป็นเสี่ยงสูงทั้งที่พบโรคร้ายแรงน้อย CPS 2026 จึงให้ประเมินความเสี่ยงเป็นรายบุคคลและตัดสินใจร่วมกับครอบครัว",
+  "mnemonic": "<b>'60–60–1': > 60 วัน · &lt; 60 วินาที · ครั้งที่ 1 = เสี่ยงต่ำ (ถ้าตรวจปกติ)</b>",
+  "guide": "Tieder JS, et al. Brief Resolved Unexplained Events (Formerly Apparent Life-Threatening Events) and Evaluation of Lower-Risk Infants (AAP, Pediatrics 2016;137:e20160590); Canadian Paediatric Society practice point: BRUE in infants (ก.ค. 2026)",
+  "variants": [
+   "ทารก 10 สัปดาห์ ไอเป็นชุดจนเขียว มี apnea แม่ไอเรื้อรัง → pertussis: PCR + azithromycin + รับไว้",
+   "หน้าซีดตัวอ่อน มีรอยช้ำที่ใบหูและ frenulum ฉีก → สงสัยทารุณกรรม: CT สมอง + skeletal survey + ทีมคุ้มครองเด็ก",
+   "หมดสติขณะร้อง QTc 520 ms ลุงเสียชีวิตอายุ 20 → long QT syndrome: รับไว้ ปรึกษากุมารหัวใจ"
+  ],
+  "src": "Unit 2.2 Emergency · Lower-risk brief resolved unexplained event (BRUE) → brief observation and education · Treatment · ปี 4–5 (Ped)",
+  "tags": [
+   "2.2 Emergency",
+   "2.3.16 Perinatal period",
+   "2.3.10 Respiratory",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 346,
+  "stem": "A 26-year-old man who smokes one pack of cigarettes daily comes to the emergency department because of 10 days of cough with bright red blood and 2 days of severe breathlessness. He has passed little, dark urine. He has had no fever, joint pain, rash, or sinus symptoms, and no exposure to floodwater. Pulse is 118/min, respiratory rate 34/min, blood pressure 152/94 mmHg, and oxygen saturation 84% on room air. Crackles are heard bilaterally. Hemoglobin is 7.2 g/dL, platelet count 268,000/mm³, and creatinine 7.1 mg/dL. Urinalysis shows many red blood cells and red blood cell casts. Serum C3 and C4 are normal. Chest CT shows diffuse bilateral ground-glass opacities. Kidney biopsy shows crescents in 80% of glomeruli and linear IgG staining along the capillary walls. Which of the following is the most likely diagnosis?",
+  "opts": [
+   "Granulomatosis with polyangiitis",
+   "Lupus nephritis with alveolar hemorrhage",
+   "Anti–glomerular basement membrane disease",
+   "Severe pulmonary leptospirosis",
+   "Cryoglobulinemic vasculitis"
+  ],
+  "ans": 2,
+  "interp": "ชายหนุ่มสูบบุหรี่ + ไอเป็นเลือด Hb 7.2 ฝ้าทั่วปอด (diffuse alveolar hemorrhage) + ไตวายเร็ว RBC cast (RPGN) = <b>pulmonary–renal syndrome</b> · ชิ้นเนื้อ <b>linear IgG</b> + C3/C4 ปกติ → <b>anti-GBM disease (Goodpasture)</b> → plasma exchange + corticosteroid + cyclophosphamide ทันที",
+  "why": "autoantibody ต่อ <b>α3 chain ของ type IV collagen (NC1)</b> ซึ่งมีทั้งใน GBM และ alveolar basement membrane = type II hypersensitivity (ภูมิคุ้มกัน ปี 2–3) → จับเรียงเป็นเส้นตรง (linear) · <b>บุหรี่/สารระเหย</b>ทำให้ capillary ปอดรั่ว แอนติบอดีเข้าถึง จึงมีเลือดออกในปอดเฉพาะบางราย · แยก RPGN ด้วย IF: <b>linear = anti-GBM · granular = immune complex (SLE, PSGN, IgA, cryo) · pauci-immune = ANCA</b> · ราว 30–40% มี ANCA ร่วม ต้องส่งคู่กันเสมอ · รักษาเร็วเพราะแอนติบอดีทำลายไตในไม่กี่วัน: <b>plasma exchange วันละครั้งจนแอนติบอดีหาย (~14 วัน) + prednisolone + cyclophosphamide 2–3 เดือน</b> ไม่ต้องรอผลชิ้นเนื้อถ้าสงสัยสูง · ข้อยกเว้น: ต้องฟอกไต + crescent 85–100% + ไม่มีเลือดออกปอด มักไม่ได้ประโยชน์ · เลือดออกในปอดใช้ FFP เป็นสารทดแทนส่วนหนึ่งเพื่อไม่ให้ปัจจัยแข็งตัวพร่อง · มักไม่กำเริบ ไม่ต้องกินยาต่อระยะยาว · (KDIGO 2021: <b>เริ่ม cyclophosphamide + glucocorticoid + plasmapheresis โดยไม่ชักช้าเมื่อสงสัย anti-GBM</b>)",
+  "wrong": {
+   "A": "GPA มีโพรงไซนัส หู จมูก ก้อนโพรงในปอด IF ไม่ติด (pauci-immune) · จะถูกถ้าผู้ป่วยอีกรายน้ำมูกปนเลือดเรื้อรัง ดั้งจมูกยุบ ก้อนโพรงในปอด PR3-ANCA บวก ชิ้นเนื้อไต pauci-immune — granulomatosis with polyangiitis",
+   "B": "lupus C3/C4 ต่ำ IF เป็น granular 'full house' · จะถูกถ้าผู้ป่วยอีกรายหญิง 22 ปี ผื่นแก้ม ปวดข้อ C3 ต่ำ anti-dsDNA สูง ไอเป็นเลือด — lupus nephritis with alveolar hemorrhage",
+   "D": "ไม่มีไข้ ไม่สัมผัสน้ำ เกล็ดเลือดปกติ ชิ้นเนื้อเป็น crescent · จะถูกถ้าผู้ป่วยอีกรายทำนา ไข้ ปวดน่อง ตาแดง ตัวเหลือง เกล็ดเลือด 42,000 แล้วไอเป็นเลือด — severe pulmonary leptospirosis",
+   "E": "C4 ต่ำมาก มีจ้ำเลือดที่ขา เกี่ยวกับ HCV · จะถูกถ้าผู้ป่วยอีกราย HCV จ้ำนูนที่ขา ปวดข้อ ชาปลายเท้า C4 3 mg/dL cryocrit บวก — cryoglobulinemic vasculitis"
+  },
+  "trap": "ปอดมีฝ้าสองข้าง + ไตวาย แล้วรักษาเป็นปอดอักเสบ/น้ำเกิน — <b>Hb ตกเร็ว + RBC cast = เลือดออกในปอดจาก vasculitis/anti-GBM ส่ง anti-GBM + ANCA ด่วน</b>",
+  "summary": [
+   "pulmonary–renal: anti-GBM, ANCA, SLE, lepto",
+   "IF: linear / granular / pauci-immune",
+   "complement ปกติ: anti-GBM, ANCA, IgA · ต่ำ: SLE, PSGN, MPGN, cryo",
+   "DAH: BAL เลือดเข้มขึ้นเรื่อย ๆ, DLCO สูง",
+   "รักษา: PLEX + steroid + cyclophosphamide ทันที",
+   "งดสูบบุหรี่",
+   "ปลูกไตหลังแอนติบอดีลบ ≥ 6 เดือน"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ C ความมั่นใจสูง — linear IgG ร่วมกับ crescents เป็นลักษณะจำเพาะ · ควรส่ง ANCA ด้วยเพราะถ้าบวกคู่จะกำเริบได้และต้องให้ยาคงระยะ",
+  "mnemonic": "<b>'GOOD pasture = GBM + Lung, Linear, type II, anti-type IV' · 'เส้นตรง = Goodpasture'</b>",
+  "guide": "KDIGO 2021 Clinical Practice Guideline for the Management of Glomerular Diseases, บท Anti-GBM Glomerulonephritis (Kidney Int 2021;100(4S):S1–S276)",
+  "variants": [
+   "anti-GBM ต้องฟอกไต crescent 100% ไม่มีเลือดออกในปอด → ไม่ให้ PLEX/cyclophosphamide เป็นประจำ",
+   "เบาหวาน 15 ปี IF linear IgG จาง ไม่มี crescent → linear ไม่จำเพาะจากเบาหวาน ไม่ใช่ anti-GBM",
+   "anti-GBM และ MPO-ANCA บวกคู่ → รักษาแบบ anti-GBM แล้วให้ยาคงระยะแบบ ANCA"
+  ],
+  "src": "Unit 2.2 Emergency · Anti-GBM disease with diffuse alveolar hemorrhage and RPGN · Diagnosis · ปี 4–5 (Med Nephro / Chest) + ภูมิคุ้มกันวิทยา ปี 2–3",
+  "tags": [
+   "2.2 Emergency",
+   "2.3.14 Genitourinary",
+   "2.3.10 Respiratory",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 347,
+  "stem": "A 74-year-old man comes to the emergency department because of 1 day of sharp left-sided chest pain that is worse with deep breathing. He has had a mild cough for 3 days. He has had no hemoptysis, leg swelling, recent surgery, immobilization, cancer, or previous thromboembolism. Temperature is 37.3°C, pulse 84/min, respiratory rate 18/min, blood pressure 134/78 mmHg, and oxygen saturation 97% on room air. There is point tenderness over the left fifth rib. The legs are normal. ECG, chest radiograph, and high-sensitivity troponin are normal. The physician judges the probability of pulmonary embolism to be low. D-dimer is 610 ng/mL FEU (laboratory cutoff, 500 ng/mL FEU). Which of the following is the most appropriate next step in the evaluation for pulmonary embolism?",
+  "opts": [
+   "Computed tomography pulmonary angiography",
+   "Ventilation–perfusion lung scan",
+   "Bilateral leg compression ultrasonography",
+   "Repeat D-dimer in 24 hours",
+   "No further testing for pulmonary embolism"
+  ],
+  "ans": 4,
+  "interp": "ความน่าจะเป็นต่ำ (Wells 0) + อายุ 74 → <b>เกณฑ์ D-dimer ปรับตามอายุ = 74 × 10 = 740 ng/mL FEU</b> · ค่า 610 <b>ต่ำกว่าเกณฑ์ของอายุ</b> แม้เกิน 500 ของห้องปฏิบัติการ → <b>ตัด PE ออกได้ ไม่ต้องตรวจต่อ</b> · อาการกดเจ็บที่ซี่โครงเข้ากับ musculoskeletal pain",
+  "why": "D-dimer เกิดจาก plasmin ย่อย <b>cross-linked fibrin</b> (factor XIII เชื่อม) (ชีวเคมี/สรีรวิทยาเลือด ปี 2) และ<b>เพิ่มขึ้นตามอายุ</b> → ใช้ 500 ในผู้สูงอายุได้ผลบวกลวงมาก ส่ง CT เกินจำเป็น · <b>เกณฑ์ปรับอายุ (> 50 ปี): อายุ × 10 ng/mL FEU</b> (หน่วย DDU ใช้ × 5) — ADJUST-PE: พลาดใน 3 เดือนเพียง 0.3% · ทางเลือก: <b>YEARS</b> (ไม่มีข้อใด &lt; 1,000; ≥ 1 ข้อ &lt; 500), PEGeD (ต่ำ &lt; 1,000) · <b>ลำดับ:</b> ประเมินความน่าจะเป็น → ต่ำมาก + PERC ลบครบ = ไม่ต้องเจาะ (ใช้ไม่ได้ในโจทย์เพราะอายุ ≥ 50) → ต่ำ/ปานกลาง: D-dimer → สูง (> 50%): ข้ามไปภาพรังสีเลย <b>D-dimer ลบตัดไม่ได้</b> · CTPA เกินจำเป็น = รังสี contrast และพบลิ่มเลือดเล็กที่ไม่มีความหมายแล้วได้ยาละลายลิ่มเลือดฟรี · (AHA/ACC 2026: <b>ความน่าจะเป็นต่ำหรือปานกลาง + D-dimer ต่ำกว่าเกณฑ์ปรับอายุ ตัด PE ได้โดยไม่ต้องทำภาพ</b>)",
+  "wrong": {
+   "A": "ไม่จำเป็นเมื่อ D-dimer ต่ำกว่าเกณฑ์ปรับอายุ · จะถูกถ้าผู้ป่วยอีกรายหลังผ่าตัดเข่า 10 วัน เหนื่อยทันที HR 118 ขาบวม ความดันปกติ ไตปกติ — CT pulmonary angiography",
+   "B": "เช่นเดียวกับ CT ไม่ต้องใช้ในโจทย์ · จะถูกถ้าผู้ป่วยอีกรายความน่าจะเป็นสูง eGFR 18 ไม่ได้ฟอกไต CXR ปกติ — ventilation–perfusion scan",
+   "C": "ขาปกติ ความน่าจะเป็นต่ำ · จะถูกถ้าผู้ป่วยอีกรายตั้งครรภ์ 30 สัปดาห์ เจ็บอกและขาซ้ายบวม 3 cm — bilateral leg compression ultrasonography",
+   "D": "ค่าไม่เปลี่ยนการตัดสินใจ · ไม่มีสถานการณ์ใดที่ใช้ D-dimer ซ้ำใน 24 ชม.เพื่อวินิจฉัย PE เพราะการตัดสินขึ้นกับความน่าจะเป็นร่วมกับค่าครั้งแรกแล้ว"
+  },
+  "trap": "ห้องปฏิบัติการพิมพ์ 'H' เพราะ 610 > 500 จึงส่ง CT — <b>อายุ > 50 คูณ 10 ก่อน: 74 ปีเกณฑ์ 740</b>",
+  "summary": [
+   "ขั้น: ความน่าจะเป็น → (PERC) → D-dimer → CT",
+   "อายุ > 50: อายุ × 10 (FEU) หรือ × 5 (DDU)",
+   "PERC ใช้เฉพาะต่ำมากและอายุ &lt; 50",
+   "YEARS 3 ข้อ: DVT signs · hemoptysis · PE most likely",
+   "D-dimer สูงลวง: อายุ ครรภ์ มะเร็ง ติดเชื้อ หลังผ่าตัด",
+   "ความน่าจะเป็นสูง → CT เลย + เริ่มยาก่อนได้",
+   "ไตแย่/แพ้ contrast → V/Q"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ E ความมั่นใจสูง — ทั้งคะแนนทางคลินิกและ D-dimer ไปทางเดียวกัน และมีคำอธิบายอื่นชัด · ถ้าความน่าจะเป็นสูงตั้งแต่แรก ค่าเดียวกันนี้ใช้ตัดไม่ได้",
+  "mnemonic": "<b>'Age times Ten' (FEU) · 'Age times Five' (DDU)</b>",
+  "guide": "2026 AHA/ACC/ACCP/ACEP/CHEST/SCAI/SHM/SIR/SVM/SVN Guideline for the Evaluation and Management of Acute Pulmonary Embolism in Adults (Circulation 2026;153:e977–e1051); Righini M, et al. ADJUST-PE (JAMA 2014;311:1117–24)",
+  "variants": [
+   "อายุ 32 HR 78 SpO₂ 99% ไม่กินยาคุม ไม่มีประวัติใด ความน่าจะเป็นต่ำมาก → PERC ลบ: ไม่ต้องเจาะ D-dimer",
+   "อายุ 80 D-dimer 420 ng/mL DDU ความน่าจะเป็นต่ำ → เกณฑ์ DDU = 400: สูงกว่า ต้องทำ CT",
+   "มะเร็งตับอ่อน เหนื่อยทันที HR 124 D-dimer 380 → ความน่าจะเป็นสูง: CTPA แม้ D-dimer ลบ"
+  ],
+  "src": "Unit 2.2 Emergency · Low-probability PE with age-adjusted D-dimer → no further testing · Lab/Investigation · ปี 4–5 (Med) + ชีวเคมี/สรีรวิทยาเลือด ปี 2",
+  "tags": [
+   "2.2 Emergency",
+   "2.3.9 Circulatory",
+   "2.3.10 Respiratory",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 348,
+  "stem": "A 68-year-old woman with hypertension and type 2 diabetes comes to the emergency department because of palpitations that have come and gone for about 2 weeks and have been constant for at least 3 days. She has no chest pain, breathlessness, or syncope. Pulse is 142/min and irregular, blood pressure is 136/80 mmHg, and oxygen saturation is 98% on room air. The lungs are clear, and there is no edema. ECG shows an irregularly irregular narrow-complex rhythm without P waves. Echocardiography shows an ejection fraction of 60% and no valvular disease. TSH, electrolytes, and creatinine are normal. She takes losartan and metformin and has never received an anticoagulant. Her son asks whether she can be shocked back to normal rhythm today. Which of the following is the most appropriate initial treatment?",
+  "opts": [
+   "Immediate synchronized cardioversion",
+   "Diltiazem plus apixaban",
+   "Intravenous amiodarone loading",
+   "Digoxin plus aspirin",
+   "Rapid intravenous adenosine"
+  ],
+  "ans": 1,
+  "interp": "AF เร็ว 142/นาที แต่<b>การไหลเวียนคงที่</b> LVEF 60% · เป็นต่อเนื่อง <b>≥ 3 วันและไม่เคยได้ยาต้านการแข็งตัว</b> → อาจมีลิ่มเลือดใน left atrial appendage → ยังช็อกไฟฟ้าไม่ได้ → <b>คุมอัตราเต้น (diltiazem) + DOAC (apixaban)</b> · CHA₂DS₂-VA = HTN 1 + DM 1 + อายุ 65–74 1 = <b>3</b>",
+  "why": "atrium สั่นไม่บีบ เลือดนิ่งใน appendage → ลิ่มเลือดแดง (Virchow: stasis) · เมื่อกลับเป็น sinus ไม่ว่าด้วยไฟฟ้าหรือยา atrium จะบีบและ<b>ดันลิ่มเลือดออก</b> (และ atrial stunning ทำให้เกิดลิ่มใหม่ได้) → <b>AF > 24 ชม. (ESC 2024) หรือ ≥ 48 ชม./ไม่ทราบเวลา (ACC/AHA 2023): ให้ยาต้านการแข็งตัว ≥ 3 สัปดาห์ก่อน หรือทำ TEE ตัดลิ่มเลือด และให้ต่อ ≥ 4 สัปดาห์หลัง</b> · amiodarone เปลี่ยนจังหวะได้ จึงเสี่ยงเท่ากัน · คุมอัตรา: EF > 40% → β-blocker, diltiazem/verapamil หรือ digoxin; EF ≤ 40% → β-blocker/digoxin ห้าม non-DHP CCB · เป้าแรก &lt; 110/นาทีขณะพัก · DOAC ดีกว่า warfarin ยกเว้น <b>mechanical valve และ mitral stenosis ปานกลาง–รุนแรง</b> · <b>aspirin ไม่ใช่ยาป้องกัน stroke ใน AF</b> · diltiazem ยับยั้ง CYP3A4/P-gp เพิ่มระดับ apixaban ใช้คู่กันได้แต่ระวังเลือดออก โดยเฉพาะขนาด > 120 mg/วัน (เสี่ยงเลือดออกสูงเลือก β-blocker แทน) · (ESC 2024: <b>ไม่แนะนำ cardioversion เร็วโดยไม่มียาต้านการแข็งตัวหรือ TEE ถ้า AF เกิน 24 ชม.</b>)",
+  "wrong": {
+   "A": "ความดันดี ไม่มีอาการรุนแรง และเสี่ยงลิ่มเลือดหลุด · จะถูกถ้าผู้ป่วยอีกราย AF 170/นาที ความดัน 72/44 ซึม น้ำท่วมปอด — immediate synchronized cardioversion",
+   "C": "อาจเปลี่ยนเป็น sinus ทั้งที่ยังไม่ได้ยาต้านการแข็งตัว · จะถูกถ้าผู้ป่วยอีกราย AF มา 6 ชม. ใน ICU LVEF 25% คุมอัตราด้วย digoxin ไม่ได้ ได้ heparin อยู่ — IV amiodarone loading",
+   "D": "digoxin คุมขณะออกแรงไม่ดี และ aspirin ป้องกัน stroke ไม่ได้ · ไม่มีสถานการณ์ใดใน AF ที่เลือกคู่นี้เป็นการรักษา เพราะเมื่อมีข้อบ่งชี้ป้องกัน stroke ต้องใช้ยาต้านการแข็งตัว ไม่ใช่ aspirin",
+   "E": "ใช้กับ SVT ที่วนผ่าน AV node จังหวะสม่ำเสมอ · จะถูกถ้าผู้ป่วยอีกรายใจสั่นทันที 188/นาที สม่ำเสมอ QRS แคบ ทำ modified Valsalva แล้วไม่หาย — rapid IV adenosine"
+  },
+  "trap": "AF คงที่แล้วรีบเปลี่ยนจังหวะตามที่ญาติขอ — <b>เกิน 24 ชม.หรือไม่รู้เวลา = ยาต้านการแข็งตัวก่อน 3 สัปดาห์ หรือ TEE</b>",
+  "summary": [
+   "ไม่คงที่ → cardioversion ทันที + เริ่มยาต้านการแข็งตัว",
+   "คงที่: rate control + ประเมิน CHA₂DS₂-VA",
+   "CHA₂DS₂-VA ≥ 2 แนะนำ OAC · 1 พิจารณา",
+   "EF ดี: β-blocker/diltiazem · EF ต่ำ: β-blocker/digoxin",
+   "ก่อน cardioversion: OAC ≥ 3 สัปดาห์ หรือ TEE · หลัง ≥ 4 สัปดาห์",
+   "warfarin เท่านั้น: mechanical valve, MS ปานกลาง–รุนแรง",
+   "หาเหตุ: thyroid, แอลกอฮอล์, ติดเชื้อ, PE, OSA"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ B ความมั่นใจสูง — ยังเปลี่ยนจังหวะได้ภายหลังแบบนัดหมาย และในรายที่เพิ่งวินิจฉัย การคุมจังหวะเร็ว (ภายใน 1 ปี) มีประโยชน์",
+  "mnemonic": "<b>'3 before, 4 after' — สัปดาห์ของยาต้านการแข็งตัวรอบ cardioversion</b> · CHA₂DS₂-VA ≥ 2 ให้ต่อระยะยาวแม้กลับเป็น sinus แล้ว",
+  "guide": "Van Gelder IC, et al. 2024 ESC Guidelines for the management of atrial fibrillation (Eur Heart J 2024;45:3314–3414); Joglar JA, et al. 2023 ACC/AHA/ACCP/HRS Guideline for the Diagnosis and Management of Atrial Fibrillation",
+  "variants": [
+   "AF เริ่มชัดเจน 5 ชม.ก่อน คงที่ EF ปกติ ไม่มีโรคหัวใจ → เปลี่ยนจังหวะได้ (flecainide/ไฟฟ้า) หรือรอดูให้กลับเองใน 48 ชม.",
+   "TEE พบลิ่มเลือดใน left atrial appendage → งด cardioversion ให้ยาต้านการแข็งตัว ≥ 4 สัปดาห์แล้วตรวจซ้ำ",
+   "AF + mitral valve area 1.0 cm² จาก rheumatic → warfarin INR 2–3 ไม่ใช่ DOAC"
+  ],
+  "src": "Unit 2.2 Emergency · Stable AF of uncertain duration → rate control plus anticoagulation · Treatment · ปี 4–5 (Med Cardio) + เภสัชวิทยา ปี 3",
+  "tags": [
+   "2.2 Emergency",
+   "2.3.9 Circulatory",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 349,
+  "stem": "A 31-year-old man is brought to the emergency department 35 minutes after a high-speed car crash. He is pale and agitated. Pulse is 146/min, blood pressure is 68/40 mmHg, and respiratory rate is 32/min. The abdomen is distended, and FAST shows free fluid in the right upper quadrant and pelvis. There is no head injury. A pelvic binder is in place. He received 1 L of warm crystalloid and tranexamic acid during transport without improvement. The operating room will be ready in 10 minutes. Which of the following is the most appropriate resuscitation until the bleeding is controlled?",
+  "opts": [
+   "Crystalloid boluses until systolic pressure is 110 mmHg",
+   "Packed red blood cells alone",
+   "Norepinephrine infusion alone",
+   "Red cells, plasma, and platelets in a balanced ratio",
+   "Repeated boluses of 3% saline"
+  ],
+  "ans": 3,
+  "interp": "ชีพจร 146 ความดัน 68/40 กระสับกระส่าย FAST บวก ไม่ตอบสนองต่อสารน้ำ 1 L = <b>hemorrhagic shock ระดับรุนแรง กำลังเสียเลือดต่อเนื่อง</b> → เปิด <b>massive transfusion protocol: PRC : FFP : เกล็ดเลือด ใกล้ 1:1:1</b> (หรือ whole blood) ระหว่างเข้าผ่าตัด ยอมให้ SBP 80–90 จนหยุดเลือดได้",
+  "why": "เสียเลือดทั้งหมด จึงต้องคืนทั้งหมด: PRC อย่างเดียวและ crystalloid ทำให้ปัจจัยแข็งตัวและเกล็ดเลือดเจือจาง → <b>lethal triad/diamond: ตัวเย็น กรด เลือดไม่แข็งตัว + Ca ต่ำ</b> (สรีรวิทยา/โลหิตวิทยา ปี 2–3) · <b>damage control resuscitation:</b> 1) หยุดเลือดเร็วที่สุด 2) เลือดครบส่วน 1:1:1 3) จำกัด crystalloid ≤ 1 L 4) permissive hypotension SBP 80–90 (MAP 50–60) เมื่อ<b>ไม่มี</b>บาดเจ็บสมอง 5) TXA 1 g ใน 3 ชม. แล้วหยด 1 g ใน 8 ชม. 6) อุ่นเลือด ให้ Ca 7) ปรับตาม TEG/ROTEM, fibrinogen > 1.5 g/L · PROPPR: 1:1:1 เทียบ 1:1:2 อัตราตาย 24 ชม.ไม่ต่างชัด แต่<b>หยุดเลือดได้มากกว่าและตายจากเสียเลือดใน 24 ชม.น้อยกว่า</b> · ยังไม่รู้หมู่: PRC O (Rh ลบในหญิงวัยเจริญพันธุ์) + plasma AB (หรือ A titer ต่ำ) · ทำนายต้องใช้ MTP: ABC score ≥ 2 (แผลทะลุ, SBP ≤ 90, HR ≥ 120, FAST บวก) — ในโจทย์ = 3 · (ATLS 11/European 2023: <b>เสียเลือดมากให้ส่วนประกอบเลือดสัดส่วนสมดุลตั้งแต่แรกและจำกัด crystalloid</b>)",
+  "wrong": {
+   "A": "เจือจางปัจจัยแข็งตัว ตัวเย็น ดันลิ่มเลือดหลุด · จะถูกถ้าผู้ป่วยอีกราย TBI รุนแรงอย่างเดียว อาเจียนขาดน้ำ ความดัน 92/60 FAST ลบ ไม่มีเลือดออก — crystalloid จนความดันตัวบน ≥ 110",
+   "B": "ไม่มีปัจจัยแข็งตัว เลือดยิ่งไม่แข็งเมื่อให้มาก · จะถูกถ้าผู้ป่วยอีกรายแผลกระเพาะเลือดหยุดแล้ว ความดันปกติ Hb 6.3 INR 1.0 — packed red blood cells alone",
+   "C": "หลอดเลือดหดอยู่แล้ว เลือดไปอวัยวะลดลง · จะถูกถ้าผู้ป่วยอีกรายกระดูกคอ C5 หัก แขนขาอุ่น HR 54 ความดัน 76/42 หาเลือดออกไม่พบและสารน้ำพอแล้ว — norepinephrine",
+   "E": "เพิ่มปริมาตรชั่วคราว ไม่ลดอัตราตายในช็อกจากเสียเลือด · จะถูกถ้าผู้ป่วยอีกราย TBI GCS 6 ม่านตาขยายข้างเดียว ความดัน 94/60 ต้องลดความดันในสมองโดยไม่ขับปัสสาวะ — boluses of 3% saline"
+  },
+  "trap": "ความดัน 68/40 แล้วเปิด NSS เต็มที่จนความดันสวย — <b>เลือดออกต้องคืนเป็นเลือดครบส่วน และความดันพอคลำชีพจร/รู้ตัวได้ก็พอจนหยุดเลือด</b>",
+  "summary": [
+   "MTP trigger: ABC ≥ 2, shock index ≥ 1, ไม่ตอบสนองสารน้ำ 1 L",
+   "1:1:1 (PRC:FFP:plt ในหน่วยเทียบเท่า) หรือ whole blood",
+   "permissive hypotension: ห้ามใน TBI (SBP ≥ 110)",
+   "TXA ≤ 3 ชม.",
+   "Ca ionized > 1.1 · อุ่น > 35 °C · pH > 7.2",
+   "fibrinogen &lt; 1.5 → cryo/fibrinogen concentrate",
+   "หยุดเลือด: ผ่าตัด/angio/binder/REBOA ตามศูนย์"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ D ความมั่นใจสูง — ไม่มีบาดเจ็บศีรษะจึงใช้ permissive hypotension ได้ · หลังหยุดเลือดแล้วให้เปลี่ยนมาให้ตามผลตรวจ ไม่ใช่ตามสัดส่วน",
+  "mnemonic": "<b>'1-1-1, 1 L max, 1 g TXA' — เลือดสมดุล crystalloid ไม่เกิน 1 ลิตร TXA 1 กรัม</b>",
+  "guide": "American College of Surgeons. ATLS Student Course Manual, 11th ed. (2025), บท Shock; Rossaint R, et al. The European guideline on management of major bleeding and coagulopathy following trauma: sixth edition (Crit Care 2023;27:80); Holcomb JB, et al. PROPPR (JAMA 2015;313:471–82)",
+  "variants": [
+   "ช็อกจากเสียเลือด + GCS 7 → เป้า SBP ≥ 110 ไม่ใช้ permissive hypotension",
+   "MTP หน่วยที่ 8 ตัวสั่น QT ยาว iCa 0.82 → CaCl₂ IV",
+   "หญิง 24 ปี ไม่รู้หมู่เลือด ช็อก → PRC O Rh ลบ"
+  ],
+  "src": "Unit 2.2 Emergency · Exsanguinating trauma → balanced blood-component resuscitation (1:1:1) · Treatment · ปี 4–5 (Sx Trauma) + โลหิตวิทยา ปี 3",
+  "tags": [
+   "2.2 Emergency",
+   "2.3.18 Injury & poisoning",
+   "2.3.19 External causes",
+   "2.3.3 Blood & immune",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 350,
+  "stem": "A 26-year-old primigravid woman at 24 weeks' gestation comes to the emergency department because of 8 hours of worsening wheezing and breathlessness. She has had asthma since childhood and stopped her budesonide–formoterol inhaler when she learned she was pregnant because she feared harm to the baby. She can speak only in short phrases. Temperature is 36.9°C, pulse 126/min, respiratory rate 32/min, blood pressure 114/68 mmHg, and oxygen saturation 90% on room air. Diffuse expiratory wheezes are heard. Peak expiratory flow is 42% of her personal best. Fetal heart rate is 150/min. Oxygen is started. Which of the following is the most appropriate additional treatment?",
+  "opts": [
+   "Salbutamol, ipratropium, and prednisolone",
+   "Salbutamol alone, withholding corticosteroid",
+   "Intramuscular epinephrine",
+   "Intravenous aminophylline infusion",
+   "Emergency cesarean delivery"
+  ],
+  "ans": 0,
+  "interp": "หอบหืดกำเริบ<b>รุนแรง</b> (พูดเป็นวลี RR 32 HR 126 SpO₂ 90% PEF 42%) ในครรภ์ 24 สัปดาห์จากหยุด ICS–formoterol → รักษา<b>เหมือนคนไม่ตั้งครรภ์ทุกอย่าง</b>: SABA พ่นซ้ำ + ipratropium + <b>corticosteroid ทั่วร่าง</b> + O₂ เป้า SpO₂ ≥ 95% ในครรภ์ (ผู้ใหญ่ทั่วไป GINA 2026 = 92–95%)",
+  "why": "ทารกอยู่ได้ด้วย O₂ ของแม่: fetal Hb จับ O₂ แน่นแต่ PaO₂ ต่ำอยู่แล้ว เมื่อแม่ SpO₂ ตกหรือ alkalosis ทำให้หลอดเลือดมดลูกหด ทารกขาด O₂ ก่อนแม่จะดูแย่ (สรีรวิทยา ปี 2) → <b>หอบที่คุมไม่ได้อันตรายกว่ายา</b> (preeclampsia, คลอดก่อนกำหนด, น้ำหนักน้อย) · prednisolone ถูกรก (11β-HSD2) เปลี่ยนเป็นรูปไม่ออกฤทธิ์ ถึงทารกเพียง ~10% ใช้ 40–50 mg/วัน 5–7 วัน · ชั่วโมงแรก: salbutamol 4–10 puffs ทุก 20 นาที + ipratropium; ไม่ดีขึ้น → MgSO₄ 2 g IV · <b>ครรภ์ปกติ PaCO₂ 28–32</b> (progesterone กระตุ้นหายใจ) → PaCO₂ 38–40 = ใกล้หายใจล้มเหลว · นอนตะแคงซ้าย 24 สัปดาห์ถึงเกณฑ์ที่ทารกรอดได้ จึงเฝ้า FHR ต่อเนื่องระหว่างรักษา · ตกเลือดหลังคลอดเลี่ยง <b>carboprost (PGF₂α)</b> · หลังพ้นวิกฤต: กลับมาใช้ ICS–formoterol และติดตามทุก 4–6 สัปดาห์ · (GINA 2026: <b>การกำเริบในหญิงตั้งครรภ์ต้องรักษาเต็มที่ด้วย SABA, O₂ และ corticosteroid ทั่วร่างตั้งแต่ต้น</b>)",
+  "wrong": {
+   "B": "ขาด steroid เสี่ยงหอบซ้ำและเข้า ICU · จะถูกถ้าผู้ป่วยอีกราย COPD หอบเพิ่มเล็กน้อย 1 วัน เสมหะไม่เปลี่ยน RR 18 SpO₂ เท่าเดิม (กำเริบระดับเล็กน้อย) — salbutamol alone, withholding corticosteroid",
+   "C": "หอบหืดที่ไม่มี anaphylaxis ไม่ได้ประโยชน์เพิ่ม และ α₁ ทำให้เลือดไปมดลูกลด · จะถูกถ้าผู้ป่วยอีกรายตั้งครรภ์ กินกุ้งแล้วผื่นลมพิษ wheeze ความดัน 78/40 — IM epinephrine",
+   "D": "ช่วงยาแคบ คลื่นไส้ arrhythmia ประสิทธิภาพด้อยกว่า SABA · ไม่มีสถานการณ์ใดที่เลือกเป็นยาเสริมแรกในหอบหืดกำเริบ เพราะ SABA + ipratropium + steroid และ MgSO₄ ได้ผลดีกว่าและปลอดภัยกว่า",
+   "E": "ยังไม่ได้รักษาแม่ และอัตราเต้นหัวใจทารกปกติ (150/นาที) · จะถูกถ้าผู้ป่วยอีกรายตั้งครรภ์ 36 สัปดาห์ รกลอกตัว ทารก bradycardia 70/นาทีต่อเนื่อง ปากมดลูกปิด — emergency cesarean delivery"
+  },
+  "trap": "กลัว steroid ทำร้ายทารกจึงให้ยาพ่นอย่างเดียว — <b>ที่ทำร้ายทารกคือ hypoxia: รักษาเต็มที่เหมือนคนไม่ตั้งครรภ์</b>",
+  "summary": [
+   "หอบหืดในครรภ์: 1/3 ดีขึ้น 1/3 เท่าเดิม 1/3 แย่ลง",
+   "ICS, SABA, LABA, prednisolone ใช้ได้ในครรภ์",
+   "กำเริบ: O₂ ≥ 95% + SABA + ipratropium + steroid → MgSO₄",
+   "PaCO₂ ปกติของครรภ์ 28–32 · HCO₃⁻ 18–21",
+   "สาเหตุกำเริบอันดับต้น: หยุดยาเอง, ไวรัส",
+   "เลี่ยง: carboprost, β-blocker ไม่จำเพาะ, NSAID ในรายแพ้",
+   "ใส่ท่อ: ยาก (บวม) เตรียมท่อเล็กลง"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ A ความมั่นใจสูง — เป็นการกำเริบรุนแรงตามหลายเกณฑ์ · ต้องให้ ICS–formoterol กลับไปใช้ก่อนออกจากโรงพยาบาล ไม่เช่นนั้นจะกำเริบอีก",
+  "mnemonic": "<b>'Treat mum to treat baby' — แม่หายใจได้ ลูกได้ O₂</b>",
+  "guide": "Global Initiative for Asthma. Global Strategy for Asthma Management and Prevention, 2026 update",
+  "variants": [
+   "ครรภ์ 28 สัปดาห์ หอบรุนแรง PaCO₂ 39 pH 7.36 เริ่มซึม → ใกล้หายใจล้มเหลว: เตรียมใส่ท่อ/ICU",
+   "ได้ยาครบชั่วโมงแรก PEF ยัง 45% → MgSO₄ 2 g IV ใน 20 นาที",
+   "หอบหืดคุมดีตลอดครรภ์ เจ็บครรภ์คลอด → ใช้ยาคุมต่อ คลอดทางช่องคลอดได้ตามปกติ"
+  ],
+  "src": "Unit 2.2 Emergency · Severe asthma exacerbation in pregnancy → full standard therapy including corticosteroid · Treatment · ปี 4–5 (Med Chest / OB-GYN) + สรีรวิทยา ปี 2",
+  "tags": [
+   "2.2 Emergency",
+   "2.3.10 Respiratory",
+   "2.3.15 Pregnancy, childbirth & puerperium",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ }
+]

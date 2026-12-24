@@ -1,0 +1,465 @@
+[
+ {
+  "n": 471,
+  "stem": "A 66-year-old man is receiving chemotherapy in the hospital for lymphoma when he suddenly collapses. Staff find him unresponsive, not breathing, and without a pulse. Chest compressions are started within seconds, and bag-mask ventilation is effective. The monitor shows a nearly flat line. The team checks the leads, turns up the gain, and confirms the same finding in a second lead. An intravenous port is accessible, and blood is sent for potassium and gas analysis. The last compression cycle began 20 seconds ago. Which of the following should be given or done next?",
+  "opts": [
+   "Epinephrine 1 mg intravenously",
+   "Defibrillation at 200 J",
+   "Atropine 1 mg intravenously",
+   "Amiodarone 300 mg intravenously",
+   "Transcutaneous pacing"
+  ],
+  "ans": 0,
+  "interp": "หมดชีพจร จอเส้นราบยืนยัน 2 lead เพิ่ม gain แล้ว = <b>asystole (non-shockable)</b> → <b>epinephrine 1 mg IV/IO ให้เร็วที่สุด</b> ซ้ำทุก 3–5 นาที + CPR คุณภาพดี + หาสาเหตุ 4H4T",
+  "why": "α₁ ของ epinephrine หดหลอดเลือด → <b>aortic diastolic pressure สูง → coronary perfusion pressure</b> เพิ่ม → โอกาส ROSC (เภสัช ปี 3) · non-shockable: <b>ยิ่งให้เร็วยิ่งรอด</b> (ทุกนาทีที่ช้าลดการรอด) · <b>shockable:</b> ช็อกก่อน ให้ epinephrine หลังช็อกครั้งที่ 2 (AHA) · ตรวจเส้นราบ: <b>สาย, gain, lead</b> → แยก fine VF · CPR: ลึก 5–6 cm, 100–120/นาที, ปล่อยสุด, หยุด &lt; 10 วินาที, สลับทุก 2 นาที, ETCO₂ · 4H4T ในผู้ป่วยเคมี: <b>K สูงจาก tumor lysis</b>, PE, sepsis, hypovolemia → K สูงให้ calcium/bicarbonate · <b>atropine ตัดออกจาก asystole/PEA ตั้งแต่ 2010</b> · pacing ไม่มีประโยชน์ใน asystole · ETCO₂ &lt; 10 หลัง 20 นาทีใน intubated + เหตุแก้ไม่ได้ → พิจารณายุติ ร่วมข้อมูลอื่น · ทบทวนเป้าหมายการรักษา/DNR · (AHA 2025: <b>หัวใจหยุดเต้นชนิด non-shockable ให้ epinephrine โดยเร็วที่สุดเท่าที่ทำได้</b>)",
+  "wrong": {
+   "B": "asystole ไม่มีไฟฟ้าให้รีเซ็ต ช็อกทำให้ myocardium ช้ำ · จะถูกถ้าผู้ป่วยอีกรายหมดชีพจร จอเป็นคลื่นหยาบไม่สม่ำเสมอ — defibrillation at 200 J",
+   "C": "ไม่ช่วยใน arrest · จะถูกถ้าผู้ป่วยอีกรายมีชีพจร 36/min ซึม ความดัน 76/44 — atropine 1 mg",
+   "D": "ใช้ใน VF/pVT ดื้อช็อก · จะถูกถ้าผู้ป่วยอีกราย VF ช็อก 3 ครั้ง ได้ epinephrine แล้วยัง VF — amiodarone 300 mg",
+   "E": "ไม่มี myocardium ตอบสนอง เสียเวลากดหน้าอก · จะถูกถ้าผู้ป่วยอีกราย complete heart block 28/min มีชีพจร ความดัน 70/40 atropine ไม่ได้ผล — transcutaneous pacing"
+  },
+  "trap": "เส้นราบแล้วช็อก 'เผื่อ' — <b>asystole ไม่ช็อก: กด + epi + หาเหตุ</b>",
+  "summary": [
+   "non-shockable: epi ทันที",
+   "shockable: ช็อก → epi หลังช็อกที่ 2",
+   "เช็กสาย gain lead",
+   "ไม่ atropine ไม่ pacing",
+   "4H4T: K, PE, sepsis ในมะเร็ง",
+   "epi ทุก 3–5 นาที",
+   "สลับคนกดทุก 2 นาที"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ A ความมั่นใจสูง — เส้นเปิดพร้อมและจังหวะยืนยันแล้ว",
+  "mnemonic": "<b>'Flat line → Epi line (ไม่ใช่ shock line)'</b>",
+  "guide": "2025 AHA Guidelines for CPR and ECC — Adult Advanced Life Support (Circulation 2025;152(suppl 2))",
+  "variants": [
+   "ผลด่วน K 8.1 uric acid 16 → calcium chloride/gluconate + bicarbonate ระหว่าง CPR (tumor lysis)",
+   "2 นาทีต่อมาจอเป็น VF → ช็อกทันที",
+   "CPR 25 นาที asystole ตลอด ETCO₂ 6 ไม่มีเหตุแก้ได้ → คุยยุติการกู้ชีพ"
+  ],
+  "src": "Unit 2.2 Emergency · Asystole → early epinephrine, no shock · Treatment · ปี 4–5 (EM / Med) + เภสัชวิทยา ปี 3",
+  "tags": [
+   "2.2 Emergency",
+   "2.3.9 Circulatory",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 472,
+  "stem": "A 13-month-old girl weighing 8 kg is brought to the emergency department because of rapid breathing and fever during a measles outbreak. The upper arms are visibly wasted (mid-upper arm circumference, 10.6 cm), and there is edema of both feet and lower legs. She has had diarrhea for 3 days and is lethargic. Temperature is 35.2°C, pulse 168/min, respiratory rate 44/min, and blood pressure 62/34 mmHg. Hands are cold, and capillary refill is 5 seconds. Capillary glucose was 44 mg/dL; 10% dextrose has been given, and it is now 96 mg/dL. Hemoglobin is 8.4 g/dL. An intravenous line is in place. Antibiotics have been given, and she is being kept warm. Which of the following is the most appropriate fluid therapy?",
+  "opts": [
+   "0.9% saline 60 mL/kg over 15 minutes",
+   "Oral rehydration solution by cup only",
+   "20% albumin with furosemide",
+   "Packed red cells 20 mL/kg immediately",
+   "Ringer lactate–dextrose 15 mL/kg over 1 hour"
+  ],
+  "ans": 4,
+  "interp": "<b>severe acute malnutrition (MUAC 10.6 &lt; 11.5 cm + บวมสองเท้า; น้ำหนัก 8 kg รวมน้ำที่บวม) + ช็อก</b> (มือเย็น CRT 5 ซึม ความดันต่ำ) → ให้สารน้ำ<b>ช้ากว่าเด็กปกติ: 15 mL/kg ใน 1 ชม. (RL + D5 หรือ half-strength Darrow + D5)</b> เฝ้า HR/RR ทุก 5–10 นาที แล้วประเมินซ้ำ",
+  "why": "เด็กขาดสารอาหาร: <b>กล้ามเนื้อหัวใจบาง, Na⁺/K⁺-ATPase ลด → Na ในเซลล์สูง K รวมต่ำ, albumin ต่ำ</b> → bolus เร็วทำให้<b>หัวใจวาย/ปอดบวมน้ำ</b> (สรีรวิทยา/ชีวเคมี ปี 2) · <b>ดีขึ้น</b> (HR, RR ลด) → ซ้ำ 15 mL/kg อีก 1 ชม. แล้วเปลี่ยนเป็น <b>ReSoMal</b> ทาง NG 5–10 mL/kg/ชม. · <b>ไม่ดีขึ้น</b> → ถือเป็น septic shock: maintenance 4 mL/kg/ชม. + <b>เลือดสด/PRC 10 mL/kg ช้าใน 3 ชม.</b> · <b>แย่ลง (RR +5, HR +15/นาที, ตับโต, crackles, JVP สูง)</b> → หยุดทันที · <b>10 ขั้น WHO:</b> น้ำตาลต่ำ, ตัวเย็น, น้ำ, เกลือแร่ (K, Mg; ไม่ให้ธาตุเหล็กช่วงแรก), ติดเชื้อ (ATB ทุกราย), วิตามิน (<b>vitamin A โดยเฉพาะหัด</b>), F-75 น้อยบ่อย → F-100/RUTF, ฟื้นฟู, กระตุ้น, ติดตาม · <b>refeeding</b>: PO₄ K Mg · ไม่ช็อก → ห้ามสารน้ำ IV ใช้ ReSoMal ทางปาก/NG · (WHO: <b>เด็ก SAM ที่ช็อกให้ half-strength Darrow + D5 หรือ RL + D5 15 mL/kg ใน 1 ชม. และเฝ้าอย่างใกล้ชิด</b>)",
+  "wrong": {
+   "A": "เร็วและมากเกิน หัวใจวาย · ไม่มีสถานการณ์ใดที่ให้ 60 mL/kg รวดเดียวใน 15 นาทีตั้งแต่ต้น เพราะแม้เด็กโภชนาการดีก็ให้ทีละ 10–20 mL/kg แล้วประเมินซ้ำ",
+   "B": "ช็อก ซึม ดื่มไม่ได้ · จะถูกถ้าเด็กอีกรายท้องเสีย some dehydration ตื่นดี กระหายน้ำ โภชนาการดี — ORS by cup",
+   "C": "albumin ดึงน้ำเข้าหลอดเลือดเร็ว furosemide ลดปริมาตรในช็อก · จะถูกถ้าเด็กอีกราย nephrotic syndrome บวมมาก หายใจลำบากจาก pleural effusion ใหญ่ ความดันปกติ albumin 1.2 — 20% albumin with furosemide",
+   "D": "Hb 8.4 ยังไม่ถึงเกณฑ์ และ 20 mL/kg เร็วเกิน · จะถูกถ้าเด็กอีกรายช็อกเลือดออกจากม้ามแตก โภชนาการดี Hb 5 — packed red cells 20 mL/kg"
+  },
+  "trap": "เห็นช็อกแล้วอัด 20–60 mL/kg เหมือนเด็กทั่วไป — <b>SAM: 15 mL/kg ใน 1 ชม. เฝ้าทุก 5–10 นาที</b>",
+  "summary": [
+   "SAM: WHZ &lt; −3, MUAC &lt; 11.5 cm, หรือบวมสองเท้า",
+   "ช็อก 15 mL/kg/ชม. ซ้ำ 1 ครั้งถ้าดีขึ้น",
+   "ไม่ดี → เลือด 10 mL/kg ช้า",
+   "ReSoMal ไม่ใช่ ORS ปกติ (ยกเว้น cholera)",
+   "น้ำตาล + อุณหภูมิก่อน",
+   "ไม่ให้ iron ช่วงแรก",
+   "vitamin A ในหัด"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ E ความมั่นใจสูง — เป็นหนึ่งในไม่กี่กรณีที่ช็อกเด็กต้องให้น้ำช้าโดยตั้งใจ",
+  "mnemonic": "<b>'SAM = Slow And Monitored: 15 in 60'</b>",
+  "guide": "WHO. Guideline: Updates on the management of severe acute malnutrition in infants and children (2013) และ WHO guideline on the prevention and management of wasting and nutritional oedema (2023)",
+  "variants": [
+   "หลัง 30 นาที RR 44 → 56 HR 168 → 196 ตับโต → หยุดสารน้ำทันที: overload",
+   "SAM ไม่ช็อก ท้องเสีย → ReSoMal ทาง NG",
+   "เริ่ม F-100 เร็ว วันที่ 3 อ่อนแรง PO₄ 0.9 → refeeding syndrome: ลดพลังงาน ให้ PO₄"
+  ],
+  "src": "Unit 2.2 Emergency · Shock in severe acute malnutrition → cautious isotonic fluid 15 mL/kg over 1 hour · Treatment · ปี 4–5 (Ped Nutrition / PICU) + สรีรวิทยา ปี 2",
+  "tags": [
+   "2.2 Emergency",
+   "2.3.4 Endocrine, nutrition & metabolic",
+   "2.3.1 Infectious & parasitic",
+   "2.3.9 Circulatory",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 473,
+  "stem": "A 75-year-old man is seen in the emergency department because of reduced urine output for 2 days. He was treated here 5 days ago for septic shock with fluids, norepinephrine, and gentamicin, and his infection has resolved. He feels weak but is not breathless. Pulse is 84/min, and blood pressure is 128/74 mmHg. Mucous membranes are moist, neck veins are normal, and there is no edema. Creatinine is 4.1 mg/dL (baseline, 1.0 mg/dL), BUN 48 mg/dL, sodium 138 mEq/L, and potassium 5.0 mEq/L. Renal ultrasonography shows normal-sized kidneys without hydronephrosis. He has not received diuretics. Which of the following sets of urine findings is most likely?",
+  "opts": [
+   "FENa 0.3%, osmolality 620 mOsm/kg, hyaline casts",
+   "FENa 3.8%, osmolality 310 mOsm/kg, granular casts",
+   "FENa 0.5%, red cell casts, proteinuria",
+   "FENa 1.2%, white cell casts, eosinophils",
+   "FENa 0.2%, bland sediment, sodium 8 mEq/L"
+  ],
+  "ans": 1,
+  "interp": "หลังช็อก + gentamicin ไตวายเฉียบพลัน ปริมาตรปกติแล้ว BUN:Cr ≈ 12 ไม่อุดกั้น → <b>acute tubular necrosis (ATN)</b> → ท่อไตดูด Na/ทำปัสสาวะเข้มข้นไม่ได้: <b>FENa > 2%, osmolality ~300, muddy-brown granular cast</b>",
+  "why": "ขาดเลือด/aminoglycoside สะสมใน <b>proximal tubule (S3 + thick ascending limb)</b> → เซลล์ตาย ลอก อุดท่อ → cast สีโคลน (พยาธิวิทยา ปี 3) · <b>FENa = (U<sub>Na</sub> × P<sub>Cr</sub>)/(P<sub>Na</sub> × U<sub>Cr</sub>) × 100</b>: &lt; 1% prerenal, > 2% ATN · ข้อยกเว้น FENa ต่ำทั้งที่ ATN: contrast, rhabdo, hepatorenal; ได้ยาขับปัสสาวะ → ใช้ <b>FEurea &lt; 35%</b> = prerenal · <b>prerenal:</b> BUN:Cr > 20, U osm > 500, hyaline cast · <b>ระยะ ATN:</b> initiation → oliguric (1–3 สัปดาห์) → <b>polyuric</b> (เสีย K, Mg) → ฟื้น · gentamicin: เกิดวันที่ 5–10 มัก <b>non-oliguric</b>, K/Mg ต่ำ · รักษา: หยุดยาพิษ, ปรับขนาดยา, คงปริมาตร ไม่ให้น้ำเกิน, ไม่ให้ furosemide เพื่อ 'ฟื้นไต'; <b>RRT เมื่อ AEIOU</b> ไม่เริ่มเร็วเกิน (STARRT-AKI) · (KDIGO AKI 2012: <b>หาสาเหตุ หยุดยาพิษต่อไต และไม่ใช้ยาขับปัสสาวะรักษา AKI ยกเว้นจัดการน้ำเกิน</b>)",
+  "wrong": {
+   "A": "รูปแบบ prerenal แต่ปริมาตรและความดันปกติแล้ว · จะถูกถ้าผู้ป่วยอีกรายท้องเสีย 2 วัน เยื่อเมือกแห้ง ความดันลดเมื่อลุก BUN/Cr 60/2 ดีขึ้นหลังสารน้ำ — FENa 0.3%, osmolality 620, hyaline casts",
+   "C": "glomerulonephritis · จะถูกถ้าผู้ป่วยอีกรายเด็ก 8 ขวบ เจ็บคอ 2 สัปดาห์ก่อน ปัสสาวะสีโค้ก บวม ความดันสูง C3 ต่ำ — FENa 0.5%, red cell casts, proteinuria",
+   "D": "AIN ไข้ ผื่น หลังยา · จะถูกถ้าผู้ป่วยอีกรายได้ cloxacillin 12 วัน มีไข้ ผื่น Cr ขึ้น — white cell casts (eosinophil ไม่ไวไม่จำเพาะ)",
+   "E": "hepatorenal · จะถูกถ้าผู้ป่วยอีกรายตับแข็งท้องมาน หยุดยาขับแล้ว ให้ albumin แล้ว Cr ไม่ลด — FENa 0.2%, bland sediment"
+  },
+  "trap": "ปัสสาวะน้อย = ขาดน้ำ ให้สารน้ำเพิ่ม — <b>FENa สูง + cast โคลน + ปริมาตรดีแล้ว = ATN น้ำเพิ่มคือปอดบวมน้ำ</b>",
+  "summary": [
+   "prerenal: &lt; 1% · U osm > 500 · BUN:Cr > 20",
+   "ATN: > 2% · ~300 · muddy brown",
+   "diuretic → FEurea",
+   "AIN: WBC cast · GN: RBC cast",
+   "contrast/rhabdo FENa ต่ำได้",
+   "หยุดยาพิษ",
+   "polyuric phase เฝ้า K"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ B ความมั่นใจสูง — มีทั้งขาดเลือดและยาพิษ และการตรวจร่างกายไม่ขาดน้ำ",
+  "mnemonic": "<b>'Dead tubules can't Dry the urine or Draw back Na'</b>",
+  "guide": "KDIGO Clinical Practice Guideline for Acute Kidney Injury (Kidney Int Suppl 2012;2:1–138)",
+  "variants": [
+   "วันที่ 12 ปัสสาวะ 5 L/วัน K 2.8 → polyuric phase: ทดแทนน้ำและ K",
+   "U<sub>Na</sub> 80, U<sub>Cr</sub> 40, P<sub>Na</sub> 140, P<sub>Cr</sub> 4 → FENa 5.7% = ATN",
+   "K 7.0 QRS กว้าง ไม่ตอบสนองยา → dialysis"
+  ],
+  "src": "Unit 2.2 Emergency · Ischemic and aminoglycoside acute tubular necrosis → urine indices · Lab/Investigation · ปี 4–5 (Med Nephro) + พยาธิวิทยา ปี 3",
+  "tags": [
+   "2.2 Emergency",
+   "2.3.14 Genitourinary",
+   "2.3.18 Injury & poisoning",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 474,
+  "stem": "A 9-year-old boy is brought to the emergency department 5 hours after swallowing an unknown number of his grandfather's sustained-release asthma tablets. He has vomited repeatedly and is agitated and tremulous. Temperature is 37.4°C, pulse 178/min, and blood pressure 82/40 mmHg. ECG shows sinus tachycardia with frequent ventricular ectopic beats. Glucose is 212 mg/dL, potassium 2.6 mEq/L, and bicarbonate 16 mEq/L. Serum theophylline is 68 mcg/mL and, on repeat 2 hours later, 94 mcg/mL (therapeutic range, 5–15). During evaluation he has a generalized seizure that stops after intravenous midazolam. Activated charcoal has been given, and potassium and fluids are being replaced. Which of the following is the most appropriate additional treatment?",
+  "opts": [
+   "Intravenous phenytoin",
+   "Intravenous flumazenil",
+   "Urinary alkalinization",
+   "Urgent hemodialysis",
+   "Oral ipecac syrup"
+  ],
+  "ans": 3,
+  "interp": "กิน <b>theophylline</b> ออกฤทธิ์นาน ระดับ<b>ยังขึ้น 68 → 94</b> + <b>ชัก + ectopic + ความดันต่ำ</b> K ต่ำ น้ำตาลสูง กรด → <b>hemodialysis ด่วน</b> (extracorporeal removal)",
+  "why": "ยับยั้ง <b>phosphodiesterase → cAMP</b> + กระตุ้นหลั่ง catecholamine + <b>ต้าน adenosine A₁ → ชัก</b> (เภสัช ปี 3) → หัวใจเร็ว, K เข้าเซลล์, น้ำตาลสูง, β₂ ขยายหลอดเลือด → ความดันต่ำ (pulse pressure กว้าง) · Vd เล็ก (~0.5 L/kg) จับโปรตีน ~50% ตัวเล็ก → <b>ฟอกได้ดี</b> · <b>ข้อบ่งชี้ EXTRIP:</b> acute ระดับ > 100 mg/L, <b>ชัก, arrhythmia อันตราย, ช็อก, ระดับขึ้นทั้งที่รักษาเต็มที่, อาการแย่ลง</b>; chronic: > 60 หรือ > 50 ในเด็ก &lt; 6 เดือน/สูงอายุ · <b>charcoal หลายครั้ง</b> (gut dialysis) และ WBI สำหรับเม็ดออกฤทธิ์นาน · ชัก: <b>benzodiazepine → phenobarbital</b>; <b>phenytoin ไม่ได้ผลและอาจแย่ลง</b> · SVT/ความดันต่ำ: สารน้ำ, phenylephrine/norepi, <b>esmolol</b> ระวังหอบหืด · K ระวังแก้มากเกิน (shift) · ปฏิกิริยา: ciprofloxacin, macrolide, cimetidine เพิ่มระดับ · (EXTRIP 2015: <b>theophylline รุนแรงแนะนำฟอกไตแบบ intermittent hemodialysis</b>)",
+  "wrong": {
+   "A": "ไม่ได้ผลในชักจาก theophylline · จะถูกถ้าผู้ป่วยอีกรายลมชักขาดยา status หยุดด้วย lorazepam ไม่ได้กินยาพิษ — intravenous phenytoin",
+   "B": "ทำให้ชัก · จะถูกถ้าผู้ป่วยอีกรายได้ midazolam มากเกินในการทำฟัน ไม่เคยใช้ประจำ หายใจช้า — flumazenil",
+   "C": "theophylline ไม่ขับเพิ่มด้วยปัสสาวะด่าง · จะถูกถ้าผู้ป่วยอีกรายกินแอสไพริน ระดับ 60 mg/dL หูอื้อ หายใจเร็ว ไตปกติ — urinary alkalinization",
+   "E": "เลิกใช้แล้ว เสี่ยงสำลัก และทำให้ให้ charcoal ไม่ได้ · ไม่มีสถานการณ์ใดที่ใช้ ipecac เพราะไม่ลดการดูดซึมอย่างมีความหมายและไม่แนะนำโดยสมาคมพิษวิทยา"
+  },
+  "trap": "ระดับ 94 ยังไม่ถึง 100 เลยรอ — <b>ชัก/เต้นผิด/ระดับยังขึ้น = ฟอกโดยไม่ต้องรอ 100</b>",
+  "summary": [
+   "theophylline: K ต่ำ น้ำตาลสูง กรด ชัก",
+   "HD: ชัก, arrhythmia, ช็อก, > 100 acute",
+   "MDAC + WBI (SR)",
+   "benzo → phenobarbital ไม่ phenytoin",
+   "esmolol ระวังหอบ",
+   "CYP1A2: cipro เพิ่มระดับ บุหรี่ลด",
+   "เฝ้าระดับทุก 2–4 ชม. จน &lt; 15–20"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ D ความมั่นใจสูง — มีข้อบ่งชี้ฟอกหลายข้อพร้อมกัน",
+  "mnemonic": "<b>ฟอกได้ 'I STUMBLED': Isopropanol, Salicylate, Theophylline, Uremia, Methanol, Barbiturate, Lithium, Ethylene glycol, Depakote</b>",
+  "guide": "Ghannoum M, et al. Extracorporeal treatment for theophylline poisoning: systematic review and recommendations from the EXTRIP workgroup (Clin Toxicol 2015;53:215–29)",
+  "variants": [
+   "COPD กิน theophylline ได้ ciprofloxacin 5 วัน คลื่นไส้ ใจสั่น ระดับ 28 → หยุดยา charcoal เฝ้าดู",
+   "HR 190 ความดัน 68/30 หลังสารน้ำ ไม่มีหอบหืด → esmolol ขนาดต่ำ + phenylephrine",
+   "ระหว่างรอฟอก ชักซ้ำ → phenobarbital + ใส่ท่อ"
+  ],
+  "src": "Unit 2.2 Emergency · Severe theophylline poisoning with seizure and rising level → hemodialysis · Treatment · ปี 4–5 (EM / Tox) + เภสัชวิทยา ปี 3",
+  "tags": [
+   "2.2 Emergency",
+   "2.3.18 Injury & poisoning",
+   "2.3.6 Nervous system",
+   "2.3.9 Circulatory",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 475,
+  "stem": "A 39-year-old woman is brought to the emergency department because of fever, restlessness, and palpitations for 1 day. She had an uncomplicated tooth extraction 3 days ago. Over the past 4 months she has lost 9 kg although she eats well, and she has felt hot all the time. Temperature is 40.2°C, pulse 162/min and irregularly irregular, respiratory rate 28/min, and blood pressure 148/56 mmHg. She is confused, sweating, and mildly jaundiced, and she has had diarrhea six times today. The eyes are prominent with lid lag, and there is a smooth, diffuse goiter with a bruit. Muscles are tremulous but not rigid. The tooth socket looks clean. White blood cell count is 10,200/mm³, and creatine kinase is normal. She takes no medications. Which of the following is the most likely diagnosis?",
+  "opts": [
+   "Neuroleptic malignant syndrome",
+   "Anticholinergic poisoning",
+   "Thyroid storm",
+   "Septic shock from Ludwig angina",
+   "Malignant hyperthermia"
+  ],
+  "ans": 2,
+  "interp": "น้ำหนักลด ขี้ร้อน ตาโปน คอพอกมี bruit (<b>Graves</b>) ไม่เคยรักษา + ตัวกระตุ้น (ถอนฟัน) → <b>ไข้ 40.2 · AF 162 · สับสน · ท้องเสีย ตัวเหลือง</b> → <b>thyroid storm</b> (Burch–Wartofsky ≥ 45) วินิจฉัยทางคลินิก เริ่มรักษาก่อนผล",
+  "why": "hormone อิสระเพิ่มเร็ว + ไวต่อ catecholamine (β-receptor เพิ่ม) → เมแทบอลิซึมพุ่ง, pulse pressure กว้าง (สรีรวิทยา ปี 2) · <b>Burch–Wartofsky:</b> อุณหภูมิ, CNS, GI–ตับ, HR, AF, HF, ตัวกระตุ้น → ≥ 45 storm, 25–44 ใกล้เป็น · <b>ระดับ T4/T3 ไม่แยก storm กับ thyrotoxicosis ธรรมดา</b> · ตัวกระตุ้น: ติดเชื้อ, ผ่าตัด, หยุดยา, contrast, คลอด · <b>ลำดับรักษา:</b> 1) <b>β-blocker</b> (propranolol/esmolol; ระวัง HF) 2) <b>PTU</b> 500–1,000 mg แล้ว 250 q4h (ลด T4→T3) หรือ methimazole 3) <b>iodine (Lugol/SSKI) ≥ 1 ชม.หลัง thionamide</b> 4) <b>hydrocortisone 300 mg แล้ว 100 q8h</b> 5) cholestyramine; ลดไข้ด้วย <b>paracetamol ไม่ใช่ aspirin</b> (แย่งจับ TBG) + หาเชื้อ · ดื้อ → plasmapheresis/ผ่าตัด · ตาย ~10–20% · (ATA 2016: <b>thyroid storm วินิจฉัยจากอาการและรักษาหลายทางใน ICU</b>)",
+  "wrong": {
+   "A": "NMS แข็งแบบท่อตะกั่ว CK สูง ได้ antipsychotic · จะถูกถ้าผู้ป่วยอีกรายเริ่ม haloperidol 5 วัน ไข้ 40 °C แข็งทั้งตัว CK 18,000 — neuroleptic malignant syndrome",
+   "B": "ผิวแห้ง ปัสสาวะไม่ออก ลำไส้เงียบ · จะถูกถ้าผู้ป่วยอีกรายกิน diphenhydramine 30 เม็ด ผิวแดงแห้ง pupil โต ไม่มีเสียงลำไส้ — anticholinergic poisoning",
+   "D": "ช่องคอปกติ ความดันสูง WBC ปกติ · จะถูกถ้าผู้ป่วยอีกรายปวดฟันกราม พื้นปากแข็งยกลิ้น น้ำลายไหล ความดัน 80/44 — septic shock from Ludwig angina",
+   "E": "เกิดหลังยาดมสลบ/succinylcholine แข็ง ETCO₂ สูง · จะถูกถ้าผู้ป่วยอีกรายกำลังดมยา sevoflurane ETCO₂ 72 masseter แข็ง — malignant hyperthermia"
+  },
+  "trap": "ไข้ 40 หลังถอนฟัน = sepsis อย่างเดียว — <b>ไข้ + AF เร็ว + สับสน + ตา/คอพอก = storm; ให้ยาก่อนผล TFT</b>",
+  "summary": [
+   "BWPS ≥ 45",
+   "β-blocker → PTU → (1 ชม.) iodine → steroid",
+   "ไม่ aspirin",
+   "หา trigger + เพาะเชื้อ",
+   "HF จาก HR: esmolol ระวัง",
+   "ตัวเหลือง = พยากรณ์แย่",
+   "หลังพ้น: รักษาถาวร"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ C ความมั่นใจสูง — มีหลักฐาน Graves และอาการหลายระบบ คะแนนเกินเกณฑ์มาก",
+  "mnemonic": "<b>'Block (β) – Block (PTU) – Block (iodine) – Block (steroid)'</b>",
+  "guide": "Ross DS, et al. 2016 American Thyroid Association Guidelines for Diagnosis and Management of Hyperthyroidism (Thyroid 2016;26:1343–421); Satoh T, et al. 2016 JTA/JES Guidelines for the Management of Thyroid Storm",
+  "variants": [
+   "ให้ Lugol ก่อน PTU → ฮอร์โมนสร้างเพิ่มจาก iodine: ต้องให้ thionamide ก่อน",
+   "storm + หัวใจวาย EF 25% ความดัน 88/50 → เลี่ยง propranolol: digoxin/amiodarone, ICU",
+   "หญิงตั้งครรภ์ 8 สัปดาห์ thyrotoxicosis → PTU ไม่ใช่ methimazole"
+  ],
+  "src": "Unit 2.2 Emergency · Thyroid storm in untreated Graves disease · Diagnosis · ปี 4–5 (Med Endo) + สรีรวิทยา ปี 2",
+  "tags": [
+   "2.2 Emergency",
+   "2.3.4 Endocrine, nutrition & metabolic",
+   "2.3.9 Circulatory",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 476,
+  "stem": "A 31-year-old woman at 31 weeks' gestation comes to the emergency department 5 hours after clear fluid began to leak from her vagina. Temperature is 36.8°C, pulse 84/min, and blood pressure 116/70 mmHg. The uterus is soft and nontender, and she has no contractions. Sterile speculum examination shows pooling of fluid that turns nitrazine paper blue and forms ferning; the cervix appears closed. Ultrasonography shows a cephalic singleton of appropriate size and an amniotic fluid index of 4 cm. Fetal heart rate tracing is reactive. White blood cell count is 10,400/mm³. Cultures for group B streptococcus have been collected. She has no drug allergies. Betamethasone has been given. Which of the following is the most appropriate additional treatment?",
+  "opts": [
+   "Induction of labor with oxytocin",
+   "Cervical cerclage",
+   "Ampicillin and azithromycin",
+   "Discharge with pelvic rest",
+   "Nifedipine for 2 weeks"
+  ],
+  "ans": 2,
+  "interp": "น้ำเดินก่อนเจ็บครรภ์ 31 สัปดาห์ (<b>preterm prelabor rupture of membranes, PPROM</b>) ไม่มี chorioamnionitis/รกลอก/ทารกผิดปกติ → <b>expectant management ในโรงพยาบาล + latency antibiotics (ampicillin IV + azithromycin/erythromycin แล้วเปลี่ยนกินครบ 7 วัน)</b> + steroid",
+  "why": "เชื้อ/การอักเสบย่อยเยื่อหุ้ม (MMP) ทั้งเป็นเหตุและผล (พยาธิ ปี 3) → <b>ยาปฏิชีวนะ 7 วันยืดครรภ์ ลดติดเชื้อแม่–ทารก ลด RDS/IVH</b> · สูตร: <b>ampicillin 2 g IV q6h 48 ชม. + azithromycin 1 g กินครั้งเดียว (หรือ erythromycin) → amoxicillin 5 วัน</b> · <b>ห้าม amoxicillin–clavulanate → NEC</b> · steroid 24⁰–33⁶ (และ 34–36⁶ ถ้ายังไม่เคย) · <b>MgSO₄ neuroprotection &lt; 32 สัปดาห์ เมื่อคาดว่าจะคลอด</b> (ยังไม่เจ็บครรภ์ = ยังไม่ให้ แต่เตรียม) · <b>เวลาคลอด:</b> ≥ 34 → คลอดหรือเฝ้าถึง 37 โดยตัดสินร่วม (ACOG 2020); ก่อน 34 → เฝ้า; <b>คลอดทันที:</b> chorioamnionitis (ไข้ ≥ 39 หรือ 38 + WBC/HR ทารกสูง/หนอง), รกลอก, สายสะดือย้อย, NRFHT · <b>ไม่ตรวจภายในด้วยนิ้ว</b> · GBS prophylaxis เมื่อเจ็บครรภ์ · แทรกซ้อน: pulmonary hypoplasia (ก่อน 23), cord prolapse · (ACOG PB 217: <b>PPROM ก่อน 34 สัปดาห์ให้ expectant care พร้อมยาปฏิชีวนะ 7 วันและ corticosteroid</b>)",
+  "wrong": {
+   "A": "ทารก 31 สัปดาห์ยังได้ประโยชน์จากการอยู่ต่อ ไม่มีข้อบ่งชี้คลอด · จะถูกถ้าผู้ป่วยอีกรายน้ำเดินที่ 38 สัปดาห์ ไม่เจ็บครรภ์ — induction of labor with oxytocin",
+   "B": "ถุงน้ำแตกแล้วห้ามเย็บ · จะถูกถ้าผู้ป่วยอีกราย 20 สัปดาห์ เคยคลอดก่อนกำหนดที่ 26 สัปดาห์ ปากมดลูกยาว 18 mm ถุงน้ำดี — cervical cerclage",
+   "D": "เสี่ยงติดเชื้อ สายสะดือย้อย คลอดเร็ว ต้องเฝ้าในโรงพยาบาล · จะถูกถ้าผู้ป่วยอีกราย 31 สัปดาห์ ตกขาวเปียก ไม่มี pooling nitrazine ลบ AFI ปกติ — discharge",
+   "E": "ไม่มีการหดตัว และ tocolysis นานเพิ่มติดเชื้อ · ไม่มีสถานการณ์ใดที่ให้ nifedipine ยับยั้งคลอดนาน 2 สัปดาห์ เพราะ tocolysis ใช้ไม่เกิน ~48 ชม.เพื่อให้ steroid ออกฤทธิ์/ส่งต่อ ให้นานกว่านั้นไม่ช่วยทารก"
+  },
+  "trap": "น้ำเดินแล้วเร่งคลอดทุกราย — <b>ก่อน 34 สัปดาห์ไม่มีติดเชื้อ = ยา + steroid + รอ</b>",
+  "summary": [
+   "pooling, nitrazine, ferning",
+   "ไม่ใช้นิ้วตรวจ",
+   "amp + azithro → amox รวม 7 วัน",
+   "ไม่ใช้ amox-clav (NEC)",
+   "steroid · MgSO₄ &lt; 32 เมื่อใกล้คลอด",
+   "ติดเชื้อ/รกลอก/NRFHT → คลอด",
+   "term PROM → induce"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ C ความมั่นใจสูง — ไม่มีข้อบ่งชี้คลอดและเหลือยาปฏิชีวนะเป็นส่วนที่ขาด",
+  "mnemonic": "<b>PPROM 'SAM': Steroid, Antibiotics 7 days, Magnesium (&lt; 32 near delivery)</b>",
+  "guide": "ACOG Practice Bulletin No. 217: Prelabor Rupture of Membranes (Obstet Gynecol 2020;135:e80–97)",
+  "variants": [
+   "วันที่ 4 ไข้ 38.8 °C FHR 175 มดลูกกดเจ็บ → intraamniotic infection: ampicillin + gentamicin + ชักนำคลอด",
+   "แพ้ penicillin รุนแรง → clindamycin + gentamicin/azithromycin ตามแนวทาง",
+   "24 สัปดาห์ น้ำเดิน เห็นสายสะดือในช่องคลอด FHR 70 → cord prolapse: ดันศีรษะขึ้น + ผ่าคลอด"
+  ],
+  "src": "Unit 2.2 Emergency · Preterm prelabor rupture of membranes at 31 weeks → latency antibiotics · Treatment · ปี 4–5 (OB-GYN)",
+  "tags": [
+   "2.2 Emergency",
+   "2.3.15 Pregnancy, childbirth & puerperium",
+   "2.3.16 Perinatal period",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 477,
+  "stem": "A 45-year-old fisherman is brought to a hospital on the Andaman coast 7 hours after a sea snake bit his ankle while he was emptying a net. The bite was almost painless. He now has aching and stiffness of the neck, trunk, and limbs, and moving any joint is painful. His eyelids have begun to droop. Temperature is 37.0°C, pulse 96/min, respiratory rate 20/min, blood pressure 138/84 mmHg, and oxygen saturation 97% on room air. There are two small puncture marks without swelling. Jaw opening is limited. Urine is dark brown; dipstick is strongly positive for blood, but microscopy shows no red cells. Creatine kinase is 38,000 U/L, potassium 5.9 mEq/L, and 20-minute whole blood clotting test is normal. ECG is normal. Intravenous fluids are running, and the poison center has located all available antivenoms. Which of the following is the most important specific treatment?",
+  "opts": [
+   "Green pit viper antivenom",
+   "Sea snake antivenom",
+   "Neostigmine with atropine alone",
+   "Incision and suction of the bite",
+   "Fresh frozen plasma"
+  ],
+  "ans": 1,
+  "interp": "งูทะเลกัด แผลแทบไม่เจ็บ ไม่บวม → <b>myotoxicity (ปวดตึงกล้ามเนื้อทั่วตัว อ้าปากลำบาก CK 38,000 myoglobinuria K 5.9)</b> + เริ่ม <b>neurotoxicity (หนังตาตก)</b> การแข็งตัวปกติ → <b>sea snake antivenom</b> โดยเร็ว + สารน้ำป้องกันไต + เตรียมช่วยหายใจ",
+  "why": "พิษมี <b>postsynaptic α-neurotoxin + phospholipase A₂ ที่ทำลายกล้ามเนื้อ</b> (เภสัช/สรีรวิทยา ปี 2–3) → ปวดตึงกล้ามเนื้อใน 30 นาที–3.5 ชม., myoglobinuria 3–8 ชม., K สูง 6–12 ชม. → K สูง หัวใจหยุด, AKI; อัมพาตกล้ามเนื้อหายใจ · ปัสสาวะ heme + แต่ไม่มี RBC = <b>myoglobin</b> · <b>งูไทยแยกตามพิษ:</b> เห่า/จงอาง/สามเหลี่ยม = ประสาท (เห่ามีเนื้อตาย) · แมวเซา/กะปะ/เขียวหางไหม้ = เลือด · <b>ทะเล = กล้ามเนื้อ + ประสาท</b> · antivenom ให้เร็วก่อนพิษจับกล้ามเนื้อ; <b>ตัวจำเพาะผลิตในออสเตรเลีย หายากในไทย</b> → โทร 1367 ทันที ระหว่างหา การรักษาหลักคือสารน้ำ แก้ K ฟอกไต และช่วยหายใจ · เตรียม epinephrine สำหรับ anaphylaxis · <b>สารน้ำ NSS</b> ให้ปัสสาวะ 200–300 mL/ชม., แก้ K (calcium, insulin) , dialysis ก็ได้ · เฝ้า RR, NIF/VC, ยกคอ ทุกชั่วโมง → ใส่ท่อเร็ว (<b>เลี่ยง succinylcholine เพราะ K</b>) · ปฐมพยาบาล: ตรึงแขนขา ไม่ขันชะเนาะ ไม่กรีดดูด · ศูนย์พิษวิทยารามาธิบดี 1367 · (WHO SEARO 2016: <b>งูทะเลกัดที่มีอาการทั่วตัวให้ antivenom จำเพาะ รักษา hyperkalemia และ rhabdomyolysis</b>)",
+  "wrong": {
+   "A": "พิษต่อเลือด ไม่ข้ามกับงูทะเล · จะถูกถ้าผู้ป่วยอีกรายถูกงูเขียวหางไหม้กัด มือบวมมาก 20WBCT ไม่แข็งตัว เกล็ดเลือด 18,000 — green pit viper antivenom",
+   "C": "อาจช่วยประสาทบ้าง แต่ไม่หยุดพิษกล้ามเนื้อ · จะถูกถ้าผู้ป่วยอีกรายถูกงูเห่ากัด หนังตาตก ไม่มี antivenom ในโรงพยาบาล กำลังส่งต่อ — neostigmine with atropine ชั่วคราว",
+   "D": "เพิ่มบาดเจ็บ ติดเชื้อ ไม่เอาพิษออก · ไม่มีสถานการณ์ใดที่ควรกรีดและดูดแผลงูกัด เพราะไม่ลดพิษในเลือดและเพิ่มเนื้อตาย/เลือดออก",
+   "E": "การแข็งตัวปกติ · จะถูกถ้าผู้ป่วยอีกรายตับวาย INR 4 เลือดออกไม่หยุด ต้องผ่าตัด — fresh frozen plasma"
+  },
+  "trap": "แผลไม่บวมไม่เจ็บจึงคิดว่า dry bite ให้กลับ — <b>งูทะเล: แผลเงียบ แต่กล้ามเนื้อละลาย ตรวจ CK/K/ปัสสาวะ</b>",
+  "summary": [
+   "ทะเล: ปวดเมื่อย trismus CK สูง ปัสสาวะโค้ก",
+   "antivenom จำเพาะเร็ว",
+   "สารน้ำ + แก้ K",
+   "เฝ้าการหายใจ",
+   "เลี่ยง succinylcholine",
+   "ไม่ขัน ไม่กรีด",
+   "1367 ปรึกษาหาเซรุ่ม"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ B ความมั่นใจสูง — อาการทั่วตัวชัด ให้พร้อมประคับประคองไตและหายใจ",
+  "mnemonic": "<b>'Sea = Stiff muscles, Silent bite, Soda-colored urine (โค้ก)'</b>",
+  "guide": "WHO SEARO. Guidelines for the management of snakebites, 2nd ed. (2016); สมาคมพิษวิทยาคลินิก (ประเทศไทย)/ศูนย์พิษวิทยารามาธิบดี แนวทางการดูแลผู้ป่วยถูกงูพิษกัด",
+  "variants": [
+   "K 7.4 QRS กว้าง → calcium gluconate + insulin–dextrose แล้ว HD",
+   "ถูกงูทะเลกัด 8 ชม. ไม่มีอาการ CK ปกติ → น่าจะ dry bite: สังเกตครบ 24 ชม. ตรวจ CK/K ซ้ำปกติจึงกลับ",
+   "งูแมวเซากัด ปัสสาวะแดงมี RBC 20WBCT ไม่แข็งตัว → Russell viper antivenom + เฝ้าไต"
+  ],
+  "src": "Unit 2.2 Emergency · Sea snake envenomation with rhabdomyolysis → specific antivenom · Treatment · ปี 4–5 (EM / Tox) + เภสัชวิทยา ปี 3",
+  "tags": [
+   "2.2 Emergency",
+   "2.3.18 Injury & poisoning",
+   "2.3.13 Musculoskeletal & connective tissue",
+   "2.3.19 External causes",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 478,
+  "stem": "A 70-year-old woman with septic shock from pneumonia has been in the emergency department for 5 hours. She has received antibiotics and 2.5 L of balanced crystalloid. Norepinephrine is being infused at 0.25 mcg/kg/min, and mean arterial pressure is 67 mmHg. She is confused, her hands and knees are cool and mottled, and capillary refill is 5 seconds. Pulse is 98/min. Bedside echocardiography shows a globally hypokinetic left ventricle with an ejection fraction of 25%, no valve disease, no pericardial effusion, and a full, nonvarying inferior vena cava. An echocardiogram last year was normal. Central venous oxygen saturation is 54%, lactate has risen from 4.1 to 5.6 mmol/L, and hemoglobin is 10.8 g/dL. ECG and troponin show no acute coronary occlusion. Which of the following is the most appropriate next step?",
+  "opts": [
+   "Another 2 L of crystalloid",
+   "Intravenous esmolol",
+   "Transfusion of 2 units of red cells",
+   "Vasopressin with removal of norepinephrine",
+   "Dobutamine added to norepinephrine"
+  ],
+  "ans": 4,
+  "interp": "septic shock ได้น้ำพอ (IVC เต็ม) MAP 67 ถึงเป้าแล้ว แต่<b>ยัง hypoperfusion</b> (CRT 5, ScvO₂ 54%, lactate ขึ้น) + <b>EF ใหม่ 25%</b> → <b>septic cardiomyopathy (output ต่ำ)</b> → <b>เพิ่ม dobutamine ร่วมกับ norepinephrine</b> (หรือเปลี่ยนเป็น epinephrine)",
+  "why": "cytokine, NO, mitochondria เสีย → myocardial depression ชั่วคราว ฟื้นใน 7–10 วัน (พยาธิสรีรวิทยา ปี 3) · ScvO₂ ต่ำ = O₂ extraction สูง เพราะ <b>DO₂ ต่ำ</b> · DO₂ = CO × Hb × SaO₂ × 1.34 → Hb พอ SaO₂ ดี เหลือ <b>CO</b> · dobutamine β₁ (↑contractility) + β₂ (ขยายหลอดเลือด → ต้องมี norepinephrine พยุง) เริ่ม 2.5 ปรับถึง 10–20 μg/kg/นาที; หยุดถ้าหัวใจเร็ว/เต้นผิดและไม่ดีขึ้น · <b>ลำดับช็อก:</b> NE → <b>vasopressin 0.03 U/min</b> เมื่อ NE ~0.25–0.5 → hydrocortisone 200 mg/วัน (ใช้ NE ต่อเนื่องสูง) ; ถ้าปัญหาคือ output → inotrope · ติดตามด้วย <b>CRT ทุก 30 นาที (ANDROMEDA-SHOCK)</b>, lactate, echo ซ้ำ · สาเหตุอื่นของ EF ต่ำ: ACS, myocarditis, Takotsubo · (SSC 2026: <b>septic shock ที่หัวใจบีบตัวไม่ดีและ perfusion ยังแย่แม้น้ำและความดันพอ ให้เพิ่ม dobutamine หรือใช้ epinephrine แทน</b>)",
+  "wrong": {
+   "A": "IVC เต็ม EF ต่ำ → ปอดบวมน้ำ · จะถูกถ้าผู้ป่วยอีกราย sepsis IVC ยุบ stroke volume เพิ่ม 18% เมื่อยกขา LV บีบแรง — สารน้ำเพิ่ม (ทีละ 250–500 mL)",
+   "B": "ลดการบีบตัวที่แย่อยู่ · จะถูกถ้าผู้ป่วยอีกราย thyroid storm HR 170 EF ปกติ ความดันสูง — esmolol",
+   "C": "Hb 10.8 เกินเกณฑ์ · จะถูกถ้าผู้ป่วยอีกราย sepsis Hb 6.4 — red-cell transfusion (ทีละ 1 ถุง)",
+   "D": "MAP ถึงแล้ว ปัญหาคือ output; vasopressin อย่างเดียวเพิ่ม afterload · จะถูกถ้าผู้ป่วยอีกราย EF ปกติ มือเท้าเริ่มเขียว NE 0.6 ต้องลดขนาด catecholamine — vasopressin (เพิ่มเข้าไป แล้วลด NE)"
+  },
+  "trap": "MAP ≥ 65 แล้วถือว่ากู้ชีพสำเร็จ — <b>ตัวเลขดีแต่ CRT 5 + lactate ขึ้น = ดู echo หาหัวใจบีบแย่</b>",
+  "summary": [
+   "NE แรก · vasopressin ที่สอง · steroid",
+   "EF ต่ำ + hypoperfusion → dobutamine",
+   "ScvO₂ &lt; 70 = DO₂ ต่ำ",
+   "CRT เป้า ≤ 3 วินาที",
+   "ไม่อัดน้ำเมื่อ IVC เต็ม",
+   "Hb เป้า ≥ 7",
+   "echo ซ้ำ 7–10 วัน"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ E ความมั่นใจสูง — ทุกค่าบอก output ต่ำโดยปริมาตรและ Hb พอแล้ว",
+  "mnemonic": "<b>'Full tank, OK pressure, Poor pump → Push with Dobutamine'</b>",
+  "guide": "Prescott HC, et al. Surviving Sepsis Campaign: International Guidelines for Management of Sepsis and Septic Shock 2026",
+  "variants": [
+   "เพิ่ม dobutamine แล้ว HR 148 AF CRT เท่าเดิม → หยุด พิจารณา epinephrine ขนาดต่ำ/mechanical support",
+   "NE 0.45 EF ปกติ MAP 60 → vasopressin 0.03 U/min + hydrocortisone",
+   "EF ต่ำ apex โป่ง ฐานบีบแรง มี LVOT obstruction → Takotsubo: ห้าม dobutamine ให้สารน้ำ/phenylephrine"
+  ],
+  "src": "Unit 2.2 Emergency · Septic shock with myocardial dysfunction and persistent hypoperfusion → add dobutamine · Treatment · ปี 4–5 (Med ICU) + สรีรวิทยา ปี 2",
+  "tags": [
+   "2.2 Emergency",
+   "2.3.1 Infectious & parasitic",
+   "2.3.9 Circulatory",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 479,
+  "stem": "A 12-year-old girl is admitted from the emergency department with a fourth day of fever, vomiting, and abdominal pain. Over the past 12 hours she has become drowsy and irritable. Temperature is 37.9°C, pulse 124/min, respiratory rate 26/min, and blood pressure 98/72 mmHg. She is confused, and asterixis is present. The liver is 4 cm below the costal margin and tender, and there are a few petechiae. Hematocrit is 43%, platelet count is 31,000/mm³, and dengue NS1 antigen is positive. AST is 6,800 U/L, ALT 3,900 U/L, INR 2.6, ammonia 148 µmol/L, and glucose 58 mg/dL. Sodium is 136 mEq/L, and CT of the head is normal. Acetaminophen level is undetectable, and tests for viral hepatitis are negative. Which of the following is the most likely cause of her altered mental status?",
+  "opts": [
+   "Acute liver failure",
+   "Intracranial hemorrhage",
+   "Reye syndrome from aspirin",
+   "Hyponatremic encephalopathy",
+   "Japanese encephalitis"
+  ],
+  "ans": 0,
+  "interp": "ไข้วันที่ 4 NS1 บวก เกล็ดเลือดต่ำ + <b>AST/ALT หลายพัน INR 2.6 ammonia สูง น้ำตาลต่ำ asterixis สับสน</b> CT และ Na ปกติ → <b>severe dengue มีตับวายเฉียบพลันและ hepatic encephalopathy</b>",
+  "why": "ไวรัสเข้าเซลล์ตับ/Kupffer + T-cell/cytokine + <b>ขาดเลือดจาก plasma leakage/ช็อก</b> → midzonal ± centrilobular necrosis; <b>AST > ALT</b> (มาจากกล้ามเนื้อด้วย) (พยาธิ ปี 3) · <b>severe dengue (WHO):</b> plasma leak รุนแรง/ช็อก · เลือดออกรุนแรง · <b>อวัยวะล้มเหลว: AST/ALT ≥ 1,000, สมอง, หัวใจ</b> · pulse pressure 26 + Hct 43 = กำลังรั่ว → เฝ้าช็อก · <b>ALF = INR ≥ 1.5 + encephalopathy</b> (เด็ก INR ≥ 2 ไม่ว่าจะมี enceph) · รักษา: <b>สารน้ำพอดี (ลดจากปกติ ~20–30% เพื่อกันสมองบวม), D10/คงน้ำตาล, lactulose ระวัง, vitamin K, PRC/เกล็ดเลือดเมื่อเลือดออก, เลี่ยง paracetamol/ยาตับ, รักษา ICP (ศีรษะสูง 30°, Na 145–150)</b>; NAC หลักฐานจำกัดใน dengue พิจารณาเป็นราย; CRRT, ปลูกถ่ายแทบไม่ทำ · เหตุอื่นของสมองใน dengue: เลือดออก, Na ต่ำ, ช็อกนาน, encephalitis ตรง → ตรวจ CT, Na, น้ำตาล, ammonia ทุกราย · <b>ห้าม aspirin/NSAID</b> · (แนวทางกรมการแพทย์/WHO SEARO 2011: <b>dengue ที่มี hepatic encephalopathy ให้จำกัดสารน้ำ คุมน้ำตาล และลดความดันในกะโหลก</b>)",
+  "wrong": {
+   "B": "CT ปกติ · จะถูกถ้าผู้ป่วยอีกราย dengue เกล็ดเลือด 9,000 ปวดหัวรุนแรงทันที แขนขวาอ่อนแรง CT เห็นเลือด — intracranial hemorrhage",
+   "C": "Reye เกิดหลังไข้หวัดใหญ่/อีสุกอีใส + aspirin bilirubin ปกติ เกล็ดเลือดไม่ต่ำมาก NS1 ลบ · จะถูกถ้าผู้ป่วยอีกรายกำลังหายจาก influenza B ได้ aspirin อาเจียนมาก ซึม — Reye syndrome",
+   "D": "Na 136 · จะถูกถ้าผู้ป่วยอีกราย dengue ดื่มน้ำเปล่ามาก ชัก Na 116 — hyponatremic encephalopathy",
+   "E": "ไม่อธิบายตับวายและ NS1 บวก · จะถูกถ้าผู้ป่วยอีกรายไม่เคยฉีดวัคซีน อยู่ใกล้ฟาร์มหมู ไข้ ชัก หน้าแข็งคล้าย parkinson ตับปกติ JE IgM ใน CSF บวก — Japanese encephalitis"
+  },
+  "trap": "dengue ซึม = ช็อก แล้วอัดสารน้ำ — <b>ตรวจ INR ammonia น้ำตาล Na CT ก่อน: ตับวายต้องจำกัดน้ำ</b>",
+  "summary": [
+   "AST/ALT ≥ 1,000 = severe dengue",
+   "ซึม: น้ำตาล Na ammonia INR CT",
+   "จำกัดน้ำ + D10",
+   "เลี่ยง paracetamol ซ้ำ/NSAID/aspirin",
+   "NAC พิจารณา",
+   "PRC/plt เมื่อเลือดออก ไม่ป้องกัน",
+   "critical phase วันที่ 4–6"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ A ความมั่นใจสูง — แก้น้ำตาล 58 ทันทีด้วย แต่ ammonia/INR บอกว่าเป็นตับวาย ไม่ใช่น้ำตาลต่ำอย่างเดียว",
+  "mnemonic": "<b>'Dengue Drowsy? DIALS: Dextrose, INR, Ammonia, Lytes (Na), Scan'</b>",
+  "guide": "WHO SEARO. Comprehensive Guidelines for Prevention and Control of Dengue and Dengue Haemorrhagic Fever (2011); WHO guidelines for clinical management of arboviral diseases (2025); กรมการแพทย์/ราชวิทยาลัยกุมารแพทย์ฯ แนวทางการวินิจฉัยและรักษาโรคไข้เดงกี",
+  "variants": [
+   "ICU วันที่ 2 pupil โตสองข้าง ความดันสูง หัวใจช้า → ICP สูง: hypertonic saline + ศีรษะสูง",
+   "dengue วันที่ 5 AST 320 INR 1.1 ตื่นดี → ตับอักเสบทั่วไป: เฝ้าดู ไม่ต้อง NAC",
+   "ได้ paracetamol 90 mg/kg/วัน 3 วัน + dengue AST 9,000 → พิษ paracetamol ร่วม: NAC ทันที"
+  ],
+  "src": "Unit 2.2 Emergency · Severe dengue with acute liver failure and hepatic encephalopathy · Diagnosis · ปี 4–5 (Ped ID / Med) + พยาธิวิทยา ปี 3",
+  "tags": [
+   "2.2 Emergency",
+   "2.3.1 Infectious & parasitic",
+   "2.3.11 Digestive",
+   "2.3.6 Nervous system",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 480,
+  "stem": "A 69-year-old man with small cell lung cancer is evaluated in the emergency department because of mild nausea and tiredness for 2 weeks. He is alert and oriented and has had no seizures. Blood pressure is 128/76 mmHg and pulse 76/min, with no postural change. Skin turgor is normal, and there is no edema. Serum sodium is 122 mEq/L, serum osmolality 256 mOsm/kg, urine osmolality 590 mOsm/kg, and urine sodium 68 mEq/L. Glucose, creatinine, potassium, thyroid function, and morning cortisol are normal. A sodium level 3 weeks ago was 124 mEq/L. He takes no diuretics. Which of the following is the most appropriate initial treatment?",
+  "opts": [
+   "0.9% saline at 150 mL/h",
+   "3% saline 150 mL over 10 minutes",
+   "Intravenous conivaptan with hypertonic saline",
+   "Fluid restriction",
+   "Fludrocortisone"
+  ],
+  "ans": 3,
+  "interp": "Na 122 เรื้อรัง (3 สัปดาห์ก่อน 124) อาการเล็กน้อย + osm ต่ำ, <b>urine osm 590 (> 100), urine Na 68 (> 30)</b>, ปริมาตรปกติ ไทรอยด์/cortisol ปกติ → <b>SIADH จาก small cell lung cancer</b> → <b>จำกัดน้ำ &lt; 1 L/วัน</b> + รักษามะเร็ง",
+  "why": "ADH ออกเองไม่ขึ้นกับ osm → aquaporin-2 ที่ collecting duct → ดูดน้ำเปล่า → Na เจือจาง; ปริมาตรเพิ่มเล็กน้อย → ANP → ขับ Na (จึงไม่บวม urine Na สูง) (สรีรวิทยา ปี 2) · <b>ขั้นคิด:</b> osm → urine osm → ปริมาตร → urine Na · <b>เลือกรักษาตามอาการ ไม่ใช่ตัวเลข:</b> ชัก/โคม/อาเจียนรุนแรง → <b>3% saline 100–150 mL bolus</b> ขึ้น 4–6; เล็กน้อย/เรื้อรัง → จำกัดน้ำ แล้ว <b>urea 15–60 g/วัน, salt tablet + loop diuretic, tolvaptan</b> (ไม่เริ่มพร้อมจำกัดน้ำ; ตับ) · ทำนายว่าจำกัดน้ำล้มเหลว: urine osm > 500, (U<sub>Na</sub>+U<sub>K</sub>)/S<sub>Na</sub> > 1 → เตรียมทางเลือกที่สองเร็ว · <b>เพดาน ≤ 8–10 mEq/L ใน 24 ชม. (≤ 8 ในเสี่ยง ODS: K ต่ำ, สุรา, ขาดอาหาร, ตับ)</b> · NSS ใน SIADH ที่ urine osm > 300 → <b>desalination: Na ยิ่งลด</b> · (European guideline 2014: <b>SIADH ที่ไม่มีอาการรุนแรงให้จำกัดน้ำเป็นอันดับแรก</b>)",
+  "wrong": {
+   "A": "urine osm 590 > NSS 308 → ขับเกลือเก็บน้ำ Na ลดลงอีก · จะถูกถ้าผู้ป่วยอีกรายอาเจียนท้องเสีย 5 วัน ความดันลดเมื่อลุก urine Na 8 Na 122 — 0.9% saline",
+   "B": "ไม่มีอาการรุนแรง เสี่ยง ODS · จะถูกถ้าผู้ป่วยอีกรายวิ่งมาราธอนดื่มน้ำมาก ชัก Na 116 — 3% saline 150 mL over 10 minutes",
+   "C": "แก้เร็วเกิน ห้ามใช้ vaptan คู่ hypertonic · ไม่มีสถานการณ์ใดที่ใช้ vaptan พร้อม hypertonic saline เพราะ Na ขึ้นคุมไม่ได้ เสี่ยง osmotic demyelination",
+   "E": "ใช้ใน mineralocorticoid deficiency/cerebral salt wasting · จะถูกถ้าผู้ป่วยอีกราย Addison ได้ hydrocortisone แล้ว ยังความดันต่ำเมื่อลุก K 5.8 Na 126 — fludrocortisone"
+  },
+  "trap": "Na ต่ำให้ NSS ไว้ก่อน — <b>SIADH + NSS = Na ยิ่งต่ำ; ดู urine osm ก่อนเสมอ</b>",
+  "summary": [
+   "SIADH: hypo-osm, U osm > 100, U Na > 30, euvolemic, TSH/cortisol ปกติ",
+   "อาการรุนแรง → 3% bolus",
+   "เรื้อรัง → จำกัดน้ำ → urea/tolvaptan",
+   "≤ 8–10/24 ชม.",
+   "เหตุ: SCLC, CNS, ปอด, SSRI, carbamazepine",
+   "NSS ทำให้แย่ลงได้",
+   "แก้เกิน → DDAVP + D5W"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ D ความมั่นใจสูง — เป็นขั้นแรกมาตรฐาน แต่ urine osm สูงบอกว่าอาจต้องเพิ่ม urea/tolvaptan ใน 24–48 ชม.",
+  "mnemonic": "<b>'SIADH: Soaked Inside → Stop the water'</b>",
+  "guide": "Spasovski G, et al. Clinical practice guideline on diagnosis and treatment of hyponatraemia (Eur J Endocrinol 2014;170:G1–47)",
+  "variants": [
+   "จำกัดน้ำ 3 วัน Na ยัง 122 → เพิ่ม urea หรือ tolvaptan (เฝ้า Na ทุก 6 ชม.)",
+   "ให้ยาแล้ว Na ขึ้น 14 ใน 18 ชม. → D5W + desmopressin ดึงกลับ",
+   "SAH วันที่ 6 Na 126 U Na 140 ปริมาตรขาด ความดันต่ำ → cerebral salt wasting: ให้เกลือ ไม่จำกัดน้ำ"
+  ],
+  "src": "Unit 2.2 Emergency · Chronic mildly symptomatic SIADH from small cell lung cancer → fluid restriction · Treatment · ปี 4–5 (Med Nephro / Endo) + สรีรวิทยา ปี 2",
+  "tags": [
+   "2.2 Emergency",
+   "2.3.4 Endocrine, nutrition & metabolic",
+   "2.3.2 Neoplasm",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ }
+]

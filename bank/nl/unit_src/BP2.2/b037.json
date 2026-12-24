@@ -1,0 +1,461 @@
+[
+ {
+  "n": 361,
+  "stem": "A 28-year-old woman with poorly controlled asthma comes to the emergency department because of palpitations that started suddenly 1 hour ago. She has also been wheezing since last night and has used her reliever inhaler many times. Pulse is 188/min and regular, respiratory rate 26/min, blood pressure 118/74 mmHg, and oxygen saturation 94% on room air. Diffuse expiratory wheezes are heard. ECG shows a regular narrow-complex tachycardia without visible P waves. An echocardiogram 6 months ago was normal, and her baseline ECG showed no delta wave. Two attempts at the modified Valsalva maneuver fail. Which of the following drugs is the most appropriate next treatment?",
+  "opts": [
+   "Adenosine",
+   "Verapamil",
+   "Propranolol",
+   "Amiodarone",
+   "Digoxin"
+  ],
+  "ans": 1,
+  "interp": "SVT สม่ำเสมอ QRS แคบ 188/นาที การไหลเวียนคงที่ Valsalva ไม่สำเร็จ แต่<b>กำลังหลอดลมตีบจากหอบหืด</b> → adenosine และ β-blocker เสี่ยง bronchospasm · LVEF ปกติ ไม่มี delta wave ไม่ได้ β-blocker → <b>verapamil (หรือ diltiazem) IV ช้า ๆ</b>",
+  "why": "AVNRT/AVRT วนผ่าน <b>AV node</b> ซึ่งใช้ Ca²⁺ channel ในการนำไฟฟ้า → non-DHP CCB ตัดวงจรได้ (สรีรวิทยา/เภสัช ปี 2–3) · <b>adenosine</b> กระตุ้น A₁ ที่ node แต่กระตุ้น <b>A₂B/A₁ บน mast cell และหลอดลม → bronchospasm</b> ในคนหอบหืด อาจรุนแรงและนานกว่าครึ่งชีวิตยา (&lt; 10 วินาที) และผู้ที่กิน <b>theophylline</b> ยายังไม่ได้ผลเพราะแย่งตัวรับ · verapamil 2.5–5 mg IV ใน 2 นาที (ซ้ำ 5–10 mg ทุก 15–30 นาที) หรือ diltiazem 0.25 mg/kg ใน 2 นาที · <b>ห้าม non-DHP CCB เมื่อ:</b> LVEF ≤ 40%, ความดันต่ำ, QRS กว้างไม่ทราบชนิด, pre-excited AF, เพิ่งได้ β-blocker IV · SABA ที่พ่นถี่กระตุ้น SVT ได้ แต่ยังต้องรักษาหลอดลมตีบต่อ: ให้เท่าที่จำเป็น เพิ่ม ipratropium + systemic steroid และดู K · ถ้ายาไม่ได้ผลหรือทรุด → synchronized cardioversion · (AHA 2025: <b>หอบหืดเป็นข้อห้ามของ adenosine · IV diltiazem หรือ verapamil ใช้ได้ใน SVT สม่ำเสมอที่การไหลเวียนคงที่</b>)",
+  "wrong": {
+   "A": "เลี่ยงในหลอดลมตีบที่กำลังเป็นอยู่ · จะถูกถ้าผู้ป่วยอีกรายอายุ 30 ไม่มีโรคปอด SVT 190/นาที ความดัน 120/76 modified Valsalva ไม่สำเร็จ — adenosine",
+   "C": "β₂ blockade ทำให้หอบหนัก · จะถูกถ้าผู้ป่วยอีกราย thyroid storm HR 160 LVEF 62% ไม่มีหอบหืด — propranolol",
+   "D": "ออกฤทธิ์ช้า ผลข้างเคียงมาก สำรองไว้เมื่อยากลุ่มแรกไม่ได้ผล · จะถูกถ้าผู้ป่วยอีกราย VT QRS กว้าง 170/นาที ความดัน 116/70 หลัง MI เก่า — amiodarone",
+   "E": "ออกฤทธิ์ช้าหลายชั่วโมง · จะถูกถ้าผู้ป่วยอีกราย permanent AF LVEF 30% ได้ bisoprolol เต็มขนาดที่ทนได้แล้ว ชีพจรขณะพักยัง 118 ความดัน 98/62 — digoxin"
+  },
+  "trap": "SVT = adenosine โดยอัตโนมัติ — <b>wheeze อยู่ = เลี่ยง adenosine และ β-blocker ใช้ verapamil/diltiazem ถ้าหัวใจบีบดี</b>",
+  "summary": [
+   "SVT คงที่: modified Valsalva → adenosine 6–12 mg → CCB/β-blocker → cardioversion",
+   "หอบหืดกำลังตีบ: CCB แทน adenosine",
+   "theophylline/caffeine ต้าน adenosine · dipyridamole เสริมฤทธิ์",
+   "หัวใจปลูกถ่าย/central line: adenosine 1–3 mg",
+   "CCB ห้าม: HFrEF, ความดันต่ำ, WPW + AF, VT",
+   "ป้องกันซ้ำ: catheter ablation หายขาด > 95%",
+   "หญิงตั้งครรภ์: adenosine ใช้ได้"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ B ความมั่นใจสูง — หอบหืดเป็นปัจจุบัน ไม่ใช่แค่ประวัติ · หอบหืดเก่าที่สงบ บางแนวทางใช้ adenosine อย่างระวัง แต่ AHA 2025 จัดหอบหืดเป็นข้อห้าม",
+  "mnemonic": "<b>'Wheeze → Verapamil' (A = Adenosine = Asthma Attack)</b>",
+  "guide": "Part 9: Adult Advanced Life Support — 2025 AHA Guidelines for CPR and ECC (Circulation 2025;152(suppl 2)); Brugada J, et al. 2019 ESC Guidelines for the management of patients with supraventricular tachycardia",
+  "variants": [
+   "SVT 200/นาที ความดัน 70/40 ซึม หอบหืด → synchronized cardioversion ไม่ต้องเลือกยา",
+   "SVT หายหลังยา ECG พบ delta wave → WPW: ส่ง ablation เลี่ยง digoxin/CCB เมื่อเกิด AF",
+   "ได้ verapamil แล้วความดันเหลือ 78/44 หัวใจ 52 → Ca gluconate IV + สารน้ำ"
+  ],
+  "src": "Unit 2.2 Emergency · Stable SVT with active bronchospasm → verapamil · Treatment · ปี 4–5 (Med Cardio) + เภสัชวิทยา ปี 3",
+  "tags": [
+   "2.2 Emergency",
+   "2.3.9 Circulatory",
+   "2.3.10 Respiratory",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 362,
+  "stem": "A 3,000-g term newborn is limp and apneic at birth after a prolonged umbilical cord prolapse. Positive-pressure ventilation is started within the first minute, and the infant is intubated; the chest rises well with each breath. Because the heart rate remains 40/min, chest compressions are coordinated with ventilation using 100% oxygen. After 60 seconds of compressions, the heart rate on the ECG monitor is 44/min. An umbilical venous catheter has just been placed. Epinephrine is available in concentrations of 0.1 mg/mL and 1 mg/mL. Which of the following is the most appropriate dose to give now?",
+  "opts": [
+   "3 mL of 0.1 mg/mL solution intravenously",
+   "0.6 mL of 1 mg/mL solution intravenously",
+   "0.06 mL of 0.1 mg/mL solution intravenously",
+   "0.6 mL of 0.1 mg/mL solution intravenously",
+   "3 mL of 0.1 mg/mL solution by endotracheal tube"
+  ],
+  "ans": 3,
+  "interp": "HR ยัง &lt; 60 แม้ PPV ผ่านท่อได้ผล + กดหน้าอก 60 วินาทีด้วย O₂ 100% → ถึงขั้น <b>epinephrine IV 0.01–0.03 mg/kg</b> · 3 kg × 0.02 = 0.06 mg → ใช้ความเข้มข้น <b>0.1 mg/mL → 0.6 mL</b> (0.1–0.3 mL/kg = 0.3–0.9 mL) แล้ว flush ด้วย NSS 3 mL",
+  "why": "หัวใจทารกช้าเพราะ<b>ขาด O₂</b> จึงแก้ด้วยการช่วยหายใจก่อน; epinephrine ใช้เมื่อกล้ามเนื้อหัวใจขาด ATP จนกดหน้าอกไม่พอ · ฤทธิ์ <b>α₁ เพิ่ม diastolic pressure → coronary perfusion</b> (เภสัช ปี 3) · <b>คิดเป็น mL ให้ชิน:</b> IV/IO 0.1–0.3 mL/kg · ทาง ETT 0.5–1 mL/kg (0.05–0.1 mg/kg) ของ 0.1 mg/mL ระหว่างรอเส้น เพราะดูดซึมไม่แน่นอน · ซ้ำทุก 3–5 นาที ประเมิน HR ทุก 60 วินาที · <b>ห้ามใช้ 1 mg/mL ในทารก IV</b>: ผิด 10 เท่า → ความดันพุ่ง เลือดออกในสมอง · ไม่ตอบสนอง → หา <b>เสียเลือด</b> (รกลอก/vasa previa: NSS หรือ O neg 10 mL/kg ใน 5–10 นาที) และ <b>pneumothorax</b> · หยุดกู้ชีพ: ไม่มีชีพจรราว 20 นาทีให้พิจารณาร่วมกับครอบครัว · รอดแล้ว GA ≥ 36 สัปดาห์มี HIE ปานกลาง–รุนแรง → therapeutic hypothermia ภายใน 6 ชม. · (AHA/AAP 2025: <b>HR ต่ำกว่า 60 หลังช่วยหายใจและกดหน้าอกได้ผล ให้ epinephrine ทางหลอดเลือด 0.01–0.03 mg/kg</b>)",
+  "wrong": {
+   "A": "เท่ากับ 0.3 mg = 0.1 mg/kg สูงเกิน 3–10 เท่าเมื่อให้ IV · จะถูกถ้าเด็กอีกรายหนัก 30 kg หัวใจหยุดเต้นแบบ asystole (0.01 mg/kg = 0.3 mg) — 3 mL of 0.1 mg/mL IV",
+   "B": "0.6 mg = 0.2 mg/kg ผิด 10 เท่า · ไม่มีสถานการณ์ใดที่ฉีด 0.6 mL ของ 1 mg/mL เข้าหลอดเลือดทารก เพราะขนาดนี้ทำให้ความดันสูงวิกฤตและเลือดออกในสมอง",
+   "C": "0.006 mg = 0.002 mg/kg ต่ำเกิน · จะถูกถ้าทารกอีกรายหนัก 600 g HR 40 หลังขั้นตอนครบ (0.01 mg/kg = 0.006 mg) — 0.06 mL of 0.1 mg/mL IV",
+   "E": "มีเส้น UVC แล้ว ทางเส้นได้ผลแน่นอนกว่า · จะถูกถ้าทารกอีกรายหนัก 3 kg HR 42 ใส่ท่อแล้ว ยังใส่สาย UVC ไม่ได้ (0.1 mg/kg = 0.3 mg) — 3 mL of 0.1 mg/mL by endotracheal tube"
+  },
+  "trap": "หยิบหลอด 1 mg/mL หรือใช้ขนาดทาง ETT ฉีดเข้าเส้น — <b>ทารก: 0.1 mg/mL เท่านั้น · IV 0.1–0.3 mL/kg · ETT 0.5–1 mL/kg</b>",
+  "summary": [
+   "ลำดับ: PPV 30 วินาที → MR SOPA → ใส่ท่อ → CC 3:1 → epinephrine",
+   "IV 0.02 mg/kg = 0.2 mL/kg ของ 0.1 mg/mL",
+   "ETT 0.1 mg/kg = 1 mL/kg",
+   "ซ้ำทุก 3–5 นาที",
+   "สงสัยเสียเลือด: 10 mL/kg ช้า 5–10 นาที",
+   "ไม่ใช้ bicarbonate/naloxone เป็นประจำ",
+   "cooling: GA ≥ 36, ≤ 6 ชม."
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ D ความมั่นใจสูง — ทั้งขนาด ความเข้มข้น และช่องทางถูกต้องครบ · สาย UVC ลึก 2–4 cm พอเลือดไหลกลับ ไม่ต้องลึกถึงตับ",
+  "mnemonic": "<b>IV 'point two' (0.2 mL/kg) · Tube 'one' (1 mL/kg) ของ 0.1 mg/mL</b>",
+  "guide": "Part 5: Neonatal Resuscitation — 2025 American Heart Association and American Academy of Pediatrics Guidelines for CPR and ECC (Circulation 2025;152(suppl 2):S385–S423)",
+  "variants": [
+   "หลัง epinephrine 2 ครั้ง HR 48 ซีดมาก แม่รกลอกตัว → NSS/PRC O neg 10 mL/kg",
+   "ใส่ท่อแล้วหน้าอกไม่ยก CO₂ detector ไม่เปลี่ยนสี HR 50 → ท่อผิดตำแหน่ง: แก้ก่อนให้ยา",
+   "อายุ 2 ชม. ซึม tone อ่อน pH สายสะดือ 6.88 GA 39 สัปดาห์ → therapeutic hypothermia 33.5 °C 72 ชม."
+  ],
+  "src": "Unit 2.2 Emergency · Neonatal resuscitation — intravenous epinephrine dose and concentration · Treatment · ปี 4–5 (Ped Neonatology) + เภสัชวิทยา ปี 3",
+  "tags": [
+   "2.2 Emergency",
+   "2.3.16 Perinatal period",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 363,
+  "stem": "A 55-year-old man suddenly collapses in the waiting area of the emergency department. Cardiopulmonary resuscitation is started at once, and the monitor shows ventricular fibrillation. He receives three shocks at the maximum biphasic energy, with 2-minute cycles of high-quality compressions between them, and epinephrine 1 mg intravenously after the second shock. The trachea is intubated, and waveform capnography shows 22 mmHg. At the next rhythm check, the monitor still shows coarse ventricular fibrillation. He has no known kidney disease, and no drug ingestion is suspected. In addition to continued compressions and defibrillation, which of the following drugs should be given?",
+  "opts": [
+   "Amiodarone 300 mg",
+   "Calcium chloride 1 g",
+   "Sodium bicarbonate 50 mEq",
+   "Magnesium sulfate 2 g",
+   "Atropine 1 mg"
+  ],
+  "ans": 0,
+  "interp": "VF ที่ไม่หายหลังช็อก 3 ครั้ง + epinephrine = <b>refractory VF</b> → <b>amiodarone 300 mg IV/IO bolus</b> (ครั้งต่อไป 150 mg) หรือ lidocaine 1–1.5 mg/kg พร้อมกดหน้าอกและช็อกต่อ · ETCO₂ 22 แสดงว่า CPR มีคุณภาพ",
+  "why": "amiodarone ยับยั้ง K⁺, Na⁺, Ca²⁺ channel และ β → ยืด refractory period ทำให้ช็อกครั้งต่อไปมีโอกาสสำเร็จ (เภสัช ปี 3) · ROC-ALPS: amiodarone/lidocaine เพิ่มการรอดถึงโรงพยาบาล โดยเฉพาะราย<b>มีพยานเห็น</b> แต่รอดกลับบ้านพร้อมสมองดีไม่ต่างชัด → คำแนะนำระดับ 'อาจพิจารณา' · <b>สิ่งที่เพิ่มรอดจริง: กดหน้าอกคุณภาพดี + ช็อกเร็ว</b> · ลำดับจังหวะช็อกได้: ช็อก → CPR 2 นาที → ช็อก → epinephrine ทุก 3–5 นาที → ช็อก → amiodarone · เปลี่ยนตำแหน่งแผ่นเป็นหน้า–หลัง (vector change) หรือช็อกสองเครื่องซ้อน: AHA 2025 ยังไม่ชัดว่ามีประโยชน์ · หา H&T โดยเฉพาะ<b>หลอดเลือดหัวใจอุด</b> → พิจารณา ECPR/สวนหัวใจขณะ CPR ในศูนย์ที่พร้อม · <b>Ca, bicarbonate, Mg ไม่ให้เป็นประจำ</b> · (AHA 2025: <b>VF/pVT ที่ดื้อต่อการช็อก อาจให้ amiodarone หรือ lidocaine</b>)",
+  "wrong": {
+   "B": "ใช้เป็นประจำไม่มีประโยชน์ อาจมีโทษ · จะถูกถ้าผู้ป่วยอีกรายฟอกไต ขาดฟอก 2 ครั้ง ECG ก่อนหัวใจหยุดเป็น sine wave K 8.1 — calcium chloride 1 g",
+   "C": "ทำให้ CO₂ ในเซลล์เพิ่มและ Na สูง ไม่ใช้เป็นประจำ · จะถูกถ้าผู้ป่วยอีกรายกิน amitriptyline 40 เม็ด QRS 180 ms แล้วหัวใจหยุดเต้น — sodium bicarbonate 50 mEq",
+   "D": "ใช้กับ torsades ไม่ใช่ VF ทั่วไป · จะถูกถ้าผู้ป่วยอีกรายกิน methadone QTc 600 ms จอเป็น polymorphic VT บิดรอบแกน — magnesium sulfate 2 g",
+   "E": "ถอดออกจากแนวทางหัวใจหยุดเต้นแล้ว ไม่มีผลต่อ VF · จะถูกถ้าผู้ป่วยอีกรายมีชีพจร HR 36 sinus ความดัน 76/40 เวียนหัว — atropine 1 mg"
+  },
+  "trap": "VF ดื้อแล้วให้ยาทุกตัวในรถ — <b>ยาต้าน arrhythmia หลังช็อกครั้งที่ 3 เท่านั้น อย่าหยุดกดหน้าอกเพื่อให้ยา</b>",
+  "summary": [
+   "shockable: ช็อก → CPR 2 นาที วนซ้ำ",
+   "epinephrine 1 mg ทุก 3–5 นาที หลังช็อกครั้งแรก ๆ ไม่สำเร็จ",
+   "amiodarone 300 → 150 mg หรือ lidocaine 1–1.5 → 0.5–0.75 mg/kg",
+   "ETCO₂ > 20 ดี · &lt; 10 ปรับ CPR · พุ่ง ≥ 40 = ROSC",
+   "หยุดกด &lt; 10 วินาที, CCF > 80% เป็นเป้าที่ดี",
+   "H&T: 5H 5T",
+   "ROSC แล้ว: ECG 12 lead, MAP ≥ 65, SpO₂ 90–98%, คุมอุณหภูมิ"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ A ความมั่นใจสูง — ไม่มีข้อบ่งชี้เฉพาะของยาอื่น · lidocaine เทียบเท่าได้หากไม่มี amiodarone",
+  "mnemonic": "<b>'Shock–Shock–Epi–Shock–Amio' : 3 ช็อกแล้ว 300</b>",
+  "guide": "Part 9: Adult Advanced Life Support — 2025 AHA Guidelines for CPR and ECC (Circulation 2025;152(suppl 2)); Kudenchuk PJ, et al. ROC-ALPS (N Engl J Med 2016;374:1711–22)",
+  "variants": [
+   "amiodarone 300 mg แล้วช็อกครั้งที่ 5 ยัง VF → amiodarone 150 mg",
+   "ระหว่าง CPR ETCO₂ เพิ่มจาก 18 เป็น 46 ทันที → น่าจะ ROSC: ตรวจชีพจรเมื่อครบรอบ",
+   "VF จากอุณหภูมิกาย 26 °C → งดยาและจำกัดช็อก อุ่นด้วย ECLS ก่อน"
+  ],
+  "src": "Unit 2.2 Emergency · Refractory ventricular fibrillation → amiodarone · Treatment · ปี 4–5 (EM / Med Cardio) + เภสัชวิทยา ปี 3",
+  "tags": [
+   "2.2 Emergency",
+   "2.3.9 Circulatory",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 364,
+  "stem": "A 44-year-old woman was admitted 12 days ago with partial-thickness and full-thickness burns covering 40% of her body surface. She now has pneumonia with increasing work of breathing and needs emergency intubation. Pulse is 124/min, respiratory rate 38/min, blood pressure 108/64 mmHg, and oxygen saturation 86% with a nonrebreather mask. Mouth opening and neck movement are normal. Serum potassium this morning was 4.4 mEq/L, and creatinine was 0.8 mg/dL. Ketamine will be used for induction. Which of the following should be given immediately after ketamine to facilitate intubation?",
+  "opts": [
+   "Succinylcholine 1.5 mg/kg",
+   "Succinylcholine 0.5 mg/kg",
+   "Cisatracurium 0.1 mg/kg",
+   "Midazolam 0.1 mg/kg",
+   "Rocuronium 1.2 mg/kg"
+  ],
+  "ans": 4,
+  "interp": "ต้อง RSI เร็ว (SpO₂ 86%) ในผู้ป่วย<b>ไฟไหม้ 40% วันที่ 12</b> → เสี่ยง <b>hyperkalemia ถึงตายจาก succinylcholine</b> แม้ K ตอนนี้ 4.4 → ใช้ <b>rocuronium 1.2 mg/kg</b> ออกฤทธิ์ใน ~60 วินาทีใกล้เคียงกัน",
+  "why": "หลังไฟไหม้/ขาดเส้นประสาท/นอนนิ่ง กล้ามเนื้อสร้าง <b>extrajunctional acetylcholine receptor (γ, α7)</b> กระจายทั่วเยื่อหุ้มเซลล์ (สรีรวิทยา/เภสัช ปี 2–3) → succinylcholine กระตุ้นทุกตัวพร้อมกัน K ไหลออก ขึ้นได้ 5–10 mEq/L ใน 2–5 นาที (ปกติขึ้น 0.5–1) · <b>ช่วงเสี่ยง:</b> ไฟไหม้ > 24–48 ชม. จนแผลหายและนานเป็นเดือน; spinal cord injury/stroke > 72 ชม.; crush, immobilize/ICU นาน, GBS; muscular dystrophy อันตรายจากอีกกลไกคือเยื่อหุ้มกล้ามเนื้อเปราะ → rhabdomyolysis · <b>K ก่อนให้ยาปกติไม่ได้ป้องกัน</b> · ข้อห้ามอื่น: malignant hyperthermia, K สูงที่มี ECG เปลี่ยน, ขาด pseudocholinesterase · <b>rocuronium</b> แข่งจับแบบไม่กระตุ้น ออกฤทธิ์ 30–60+ นาที แก้ด้วย <b>sugammadex 16 mg/kg</b> ถ้าต้องแก้ทันที; ต้องให้ยากล่อมประสาทต่อเพราะฤทธิ์นานกว่า ketamine · ผู้ป่วยไฟไหม้ดื้อ non-depolarizing จึงใช้ขนาดเต็มหรือมากกว่า · preoxygenate ด้วย NIV/HFNC ก่อน (NIV ลด hypoxemia ในการใส่ท่อฉุกเฉิน) · (SCCM RSI guideline 2023: <b>ใช้ succinylcholine หรือ rocuronium ได้ ถ้าไม่มีข้อห้ามของ succinylcholine</b>)",
+  "wrong": {
+   "A": "ไฟไหม้วันที่ 12 เสี่ยง K พุ่งและหัวใจหยุดเต้น · จะถูกถ้าผู้ป่วยอีกรายชักไม่หยุด 30 นาที เดิมแข็งแรง K 4.0 ไม่มีโรคกล้ามเนื้อ ต้องการให้ฤทธิ์หมดเร็วเพื่อตรวจระบบประสาท — succinylcholine 1.5 mg/kg",
+   "B": "ขนาดต่ำก็ปล่อย K ได้ และคลายไม่พอใส่ท่อ · ไม่มีสถานการณ์ใดใน RSI ที่เลือกขนาดนี้ เพราะขนาดมาตรฐานคือ 1–1.5 mg/kg (ขนาดต่ำใช้แก้ laryngospasm)",
+   "C": "ออกฤทธิ์ช้า 3–5 นาที ไม่เหมาะ RSI · จะถูกถ้าผู้ป่วยอีกรายผ่าตัดแบบนัด งดอาหารแล้ว ตับและไตวาย — cisatracurium 0.1 mg/kg",
+   "D": "ยากล่อมไม่คลายกล้ามเนื้อ และทำให้ความดันตกเมื่อให้คู่ ketamine · ไม่มีสถานการณ์ใดที่ให้ midazolam ต่อจากยานำสลบเป็นขั้นที่ทำให้ใส่ท่อได้ใน RSI เพราะไม่คลายกล้ามเนื้อ"
+  },
+  "trap": "ดู K 4.4 แล้วคิดว่าใช้ succinylcholine ได้ — <b>ไฟไหม้ > 1–2 วัน ตัวรับเพิ่มแล้ว K จะพุ่งหลังให้ยา ไม่ใช่ก่อน</b>",
+  "summary": [
+   "RSI: preoxygenate → induction → NMBA → ใส่ท่อ → ยืนยัน CO₂",
+   "sux 1–1.5 mg/kg ฤทธิ์ 5–10 นาที · roc 1.2 mg/kg 30–60+ นาที",
+   "ห้าม sux: ไฟไหม้/crush/denervation > 1–3 วัน, MH, dystrophy, hyperK",
+   "ไฟไหม้ 24 ชม.แรกยังใช้ได้",
+   "แก้ roc: sugammadex",
+   "ช็อก: ลด induction ไม่ลด NMBA",
+   "หลังใส่ท่อ: analgesia + sedation ทันที"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ E ความมั่นใจสูง — ข้อห้ามชัดและมีทางเลือกที่เร็วเท่ากัน",
+  "mnemonic": "<b>ห้าม sux 'BURNED': Burns · Upper/lower motor neuron lesion · Rhabdo/crush · Neuromuscular dz · Extended ICU stay · Dystrophy</b>",
+  "guide": "Acquisto NM, et al. SCCM Clinical Practice Guidelines for Rapid Sequence Intubation in the Adult Critically Ill Patient (Crit Care Med 2023;51:1411–30); Miller's Anesthesia, 10th ed., บท Neuromuscular Physiology and Pharmacology",
+  "variants": [
+   "paraplegia จาก T6 มา 3 สัปดาห์ ต้องใส่ท่อ K 4.1 → rocuronium ไม่ใช้ succinylcholine",
+   "ให้ succinylcholine แล้ว 3 นาที QRS กว้าง VT ในเด็กชาย 5 ขวบ → hyperK จาก dystrophy ที่ไม่รู้: Ca + insulin–glucose",
+   "หลัง rocuronium ใส่ท่อไม่ได้ ช่วยหายใจไม่ได้ → front-of-neck airway ทันที ไม่รอ sugammadex"
+  ],
+  "src": "Unit 2.2 Emergency · RSI late after major burns → rocuronium (avoid succinylcholine) · Treatment · ปี 4–5 (Anesthesia / EM) + เภสัชวิทยา ปี 3",
+  "tags": [
+   "2.2 Emergency",
+   "2.3.10 Respiratory",
+   "2.3.18 Injury & poisoning",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 365,
+  "stem": "A 34-year-old man with epilepsy has a generalized seizure and vomits while lying supine in the emergency department. Vomitus is suctioned from his mouth. Three hours later he is fully awake and has a mild cough. Temperature is 37.8°C, pulse 98/min, respiratory rate 22/min, blood pressure 124/76 mmHg, and oxygen saturation 91% on room air, rising to 96% with oxygen at 2 L/min. Crackles are heard at the right lung base. White blood cell count is 13,200/mm³. Chest radiograph shows a new patchy opacity in the right lower lobe. He was well before the seizure and has good dental hygiene. Which of the following is the most appropriate management?",
+  "opts": [
+   "Ceftriaxone plus metronidazole",
+   "Intravenous methylprednisolone",
+   "Supportive care without antibiotics",
+   "Bronchoscopic saline lavage",
+   "Piperacillin–tazobactam"
+  ],
+  "ans": 2,
+  "interp": "เห็นสำลักชัด + อาการและฝ้าปอดเกิด<b>ภายใน 3 ชม.</b> ไข้ต่ำ ต้องการ O₂ น้อย เดิมแข็งแรง → <b>aspiration pneumonitis (chemical)</b> ยังไม่ใช่ปอดอักเสบติดเชื้อ → <b>ให้ O₂ ประคับประคอง ไม่ให้ยาปฏิชีวนะ</b> ประเมินซ้ำที่ 24–48 ชม.",
+  "why": "น้ำย่อย pH &lt; 2.5 ปริมาณ > 0.3 mL/kg ทำลาย epithelium ใน 1–2 ชม. แล้ว neutrophil ตามมาใน 4–6 ชม. (พยาธิวิทยา ปี 3) → ไข้ WBC สูง ฝ้าเหมือนติดเชื้อ แต่<b>น้ำย่อยปลอดเชื้อ</b>เพราะกรด · ส่วนใหญ่ดีขึ้นเองใน 24–48 ชม. บางรายเป็น ARDS · <b>ให้ยาปฏิชีวนะเมื่อ:</b> ไม่ดีขึ้น/แย่ลงหลัง 48 ชม., อาการรุนแรงตั้งแต่ต้น, ลำไส้อุดตันหรือได้ยาลดกรด/อาหารทางสาย (กระเพาะมีเชื้อ), ภูมิต่ำ · <b>aspiration pneumonia</b> ต่างกัน: ไม่เห็นตอนสำลัก ค่อยเป็น กลืนลำบาก ฟันผุ เสมหะเหม็น → ยาแบบ CAP/HAP ทั่วไป · <b>คลุม anaerobe เฉพาะ lung abscess/empyema/เสมหะเหม็น</b> · ตำแหน่ง: นอนหงาย → superior segment ของ lower lobe, posterior segment ของ RUL; นั่ง → basal RLL (right main bronchus ตั้งชัน) · steroid ไม่ช่วย · bronchoscopy เฉพาะเศษอาหารอุด · (ATS/IDSA 2019: <b>ไม่เพิ่มยาคลุม anaerobe ใน aspiration pneumonia เป็นประจำ เว้นแต่สงสัยฝีหรือหนองในเยื่อหุ้มปอด</b>)",
+  "wrong": {
+   "A": "ยังไม่มีการติดเชื้อ และไม่มีเหตุคลุม anaerobe · จะถูกถ้าผู้ป่วยอีกรายติดสุรา ฟันผุ ไข้ 3 สัปดาห์ เสมหะเหม็น โพรงมีระดับน้ำในกลีบล่าง — ceftriaxone plus metronidazole",
+   "B": "ไม่ลดความรุนแรงใน chemical pneumonitis · จะถูกถ้าผู้ป่วยอีกรายหอบหืดกำเริบ wheeze ทั่วปอด PEF 35% อาเจียนกินยาไม่ได้ — IV methylprednisolone",
+   "D": "กรดถูกเจือจางในไม่กี่วินาที การล้างกระจายน้ำย่อยไปส่วนอื่น · ไม่มีสถานการณ์ใดที่ใช้ล้างปอดทางกล้องรักษาการสำลักน้ำย่อย เพราะกรดถูกเจือจางไปแล้ว (กล้องใช้เมื่อต้องเอาเศษอาหารที่อุดออก)",
+   "E": "กว้างเกินโดยไม่มีหลักฐานเชื้อดื้อยา · จะถูกถ้าผู้ป่วยอีกรายใส่เครื่องช่วยหายใจวันที่ 8 ไข้ เสมหะหนอง ฝ้าใหม่ ในหอผู้ป่วยที่พบ Pseudomonas บ่อย — piperacillin–tazobactam"
+  },
+  "trap": "ฝ้าใหม่ + WBC สูง = ให้ยาปฏิชีวนะ — <b>ขึ้นเร็วในไม่กี่ชั่วโมงหลังสำลักที่เห็นกับตา = สารเคมี ไม่ใช่เชื้อ</b>",
+  "summary": [
+   "pneumonitis: ชั่วโมง, เห็นเหตุการณ์, ดีใน 48 ชม.",
+   "pneumonia: วัน, กลืนลำบาก/ฟันผุ, ต้องใช้ยา",
+   "ดูด oropharynx ตะแคง ให้ O₂ ทันที",
+   "เริ่มยาเมื่อไม่ดีขึ้นใน 48 ชม.",
+   "anaerobe เฉพาะ abscess/empyema",
+   "ป้องกัน: หัวสูง 30–45°, ประเมินกลืน, ดูแลช่องปาก",
+   "ส่วนที่โดนบ่อยขึ้นกับท่าขณะสำลัก"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ C ความมั่นใจสูง — อาการน้อยและเวลาสั้นมาก · ต้องนัดประเมินซ้ำชัดเจนเพราะราวหนึ่งในสี่อาจติดเชื้อแบคทีเรียตามมา",
+  "mnemonic": "<b>'Pneumonitis = Acid, Hours, Hold antibiotics · Pneumonia = Bugs, Days, Drugs'</b>",
+  "guide": "Mandell LA, Niederman MS. Aspiration Pneumonia (N Engl J Med 2019;380:651–63); Metlay JP, et al. ATS/IDSA Diagnosis and Treatment of Adults with Community-acquired Pneumonia (2019)",
+  "variants": [
+   "48 ชม.ต่อมา ไข้ 39 °C เสมหะเขียว ฝ้ามากขึ้น → เริ่ม ceftriaxone หรือ amoxicillin–clavulanate",
+   "ลำไส้อุดตัน 4 วัน สำลักน้ำสีอุจจาระขณะใส่ NG SpO₂ 82% → ให้ยาปฏิชีวนะตั้งแต่แรก + ICU",
+   "stroke ไอขณะดื่มน้ำ → งดทางปาก ประเมินกลืนก่อนให้อาหาร"
+  ],
+  "src": "Unit 2.2 Emergency · Aspiration pneumonitis after a seizure → supportive care without antibiotics · Treatment · ปี 4–5 (Med Chest) + พยาธิวิทยา ปี 3",
+  "tags": [
+   "2.2 Emergency",
+   "2.3.10 Respiratory",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 366,
+  "stem": "A 67-year-old man with chronic obstructive pulmonary disease comes to the emergency department because of palpitations and mild breathlessness for 12 hours. Temperature is 36.7°C, respiratory rate 20/min, blood pressure 126/74 mmHg, and oxygen saturation 93% on room air. Pulse is 150/min and does not vary over 20 minutes of monitoring, even after he rests and receives oxygen. ECG shows a regular narrow-complex tachycardia at 150/min. During carotid sinus massage, the ventricular rate falls to 75/min for several seconds, and regular atrial activity at 300/min, best seen in leads II, III, and aVF, continues without interruption; the rate then returns to 150/min. Which of the following is the most likely rhythm?",
+  "opts": [
+   "Sinus tachycardia",
+   "AV nodal reentrant tachycardia",
+   "Multifocal atrial tachycardia",
+   "Atrial fibrillation with rapid response",
+   "Atrial flutter with 2:1 conduction"
+  ],
+  "ans": 4,
+  "interp": "QRS แคบสม่ำเสมอ<b>คงที่ 150/นาทีพอดี</b>ไม่แปรตามการพัก + นวด carotid แล้ว<b>ventricle ช้าลงแต่ atrium ยังเดิน 300/นาที</b> เห็นชัดใน II, III, aVF → <b>atrial flutter 2:1</b>",
+  "why": "วงจร macro-reentry ใน right atrium ผ่าน <b>cavotricuspid isthmus</b> ทวนเข็มนาฬิกา → คลื่นฟันเลื่อยลบใน II, III, aVF 250–350/นาที · AV node มี decremental conduction ปล่อยผ่านครึ่งหนึ่ง → <b>ventricle ~150</b> (สรีรวิทยาไฟฟ้าหัวใจ ปี 2) · <b>vagal/adenosine เป็นเครื่องมือวินิจฉัย:</b> หยุดทันที = AVNRT/AVRT; ช้าลงชั่วคราวแล้วเห็น P = flutter/atrial tachycardia; ค่อย ๆ ช้าแล้วค่อย ๆ เร็ว = sinus · คลื่น flutter ซ่อนใน QRS/T จึงถูกอ่านเป็น sinus tachycardia บ่อย → HR 145–155 คงที่ให้สงสัยเสมอ · รักษา: ไม่คงที่ → synchronized cardioversion (AHA 2025 เริ่ม 200 J ก็ได้); คงที่ → คุมอัตรา (ยากกว่า AF) ในโจทย์ COPD ใช้ diltiazem หรือ β₁-selective · <b>ยาต้านการแข็งตัวตามเกณฑ์เดียวกับ AF</b> · หายขาด: catheter ablation ของ isthmus > 90% · ห้าม class IC เดี่ยว: flutter ช้าลงจนนำ 1:1 → ventricle 200+ · (ACC/AHA 2023: <b>flutter ประเมินและป้องกันลิ่มเลือดเช่นเดียวกับ AF</b>)",
+  "wrong": {
+   "A": "sinus แปรตามการพัก ไข้ และ P หน้า QRS 1:1 · จะถูกถ้าผู้ป่วยอีกรายไข้ 39.4 °C HR 128 ลดเหลือ 104 หลังได้สารน้ำและยาลดไข้ P บวกใน II ทุกจังหวะ — sinus tachycardia",
+   "B": "vagal จะหยุดทันทีหรือไม่เปลี่ยน ไม่เห็น atrium เดินต่อ · จะถูกถ้าผู้ป่วยอีกรายอายุ 27 ใจสั่นทันที 186/นาที pseudo-R′ ใน V1 หายทันทีเมื่อ Valsalva — AV nodal reentrant tachycardia",
+   "C": "MAT ไม่สม่ำเสมอ P ≥ 3 แบบ · จะถูกถ้าผู้ป่วยอีกราย COPD กำเริบ HR 124 ไม่สม่ำเสมอ P รูปต่างกัน 4 แบบ PR ต่างกัน — multifocal atrial tachycardia",
+   "D": "AF ไม่สม่ำเสมอและไม่มี atrial activity เป็นจังหวะ · จะถูกถ้าผู้ป่วยอีกรายชีพจร irregularly irregular 138/นาที ไม่มี P เส้นฐานพลิ้ว — atrial fibrillation"
+  },
+  "trap": "HR 150 สม่ำเสมอใน COPD แล้วเรียก sinus tachycardia จากพ่นยา — <b>150 นิ่ง ๆ ไม่ขยับ = หา flutter wave</b>",
+  "summary": [
+   "flutter: atrium 250–350 · 2:1 → ~150 · 4:1 → ~75",
+   "lead II, III, aVF, V1",
+   "vagal/adenosine เผยคลื่น ไม่ทำให้หาย",
+   "ช็อกไฟฟ้าได้ผลดีมาก",
+   "anticoagulation = AF (CHA₂DS₂-VA)",
+   "ablation CTI เป็นทางเลือกแรกเมื่อเป็นซ้ำ",
+   "MAT: แก้ปอด, Mg, K · verapamil"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ E ความมั่นใจสูง — atrial rate 300 ที่ไม่ถูกรบกวนขณะ AV block เป็นหลักฐานตรง",
+  "mnemonic": "<b>'One-fifty, never shifty → Flutter'</b>",
+  "guide": "Joglar JA, et al. 2023 ACC/AHA/ACCP/HRS Guideline for the Diagnosis and Management of Atrial Fibrillation; Brugada J, et al. 2019 ESC Guidelines for supraventricular tachycardia",
+  "variants": [
+   "flutter 2:1 ได้ flecainide เดี่ยว → HR 220 QRS กว้าง ความดันตก → นำ 1:1: cardioversion ทันที",
+   "flutter คงที่ เป็นมา 5 วัน ต้องการกลับจังหวะ → anticoagulation ≥ 3 สัปดาห์หรือ TEE ก่อน",
+   "หลังผ่าตัดหัวใจ HR 75 สม่ำเสมอ มีคลื่นฟันเลื่อย 4 ลูกต่อ QRS → flutter 4:1"
+  ],
+  "src": "Unit 2.2 Emergency · Atrial flutter with 2:1 AV conduction · Diagnosis · ปี 4–5 (Med Cardio) + สรีรวิทยาไฟฟ้าหัวใจ ปี 2",
+  "tags": [
+   "2.2 Emergency",
+   "2.3.9 Circulatory",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 367,
+  "stem": "A 56-year-old man with chronic hepatitis B and compensated cirrhosis (Child–Pugh class A) is brought to the emergency department because of sudden severe upper abdominal pain and fainting. He has had no trauma or hematemesis. On arrival, pulse is 136/min and blood pressure is 74/46 mmHg. The abdomen is distended and diffusely tender. Hemoglobin is 6.4 g/dL, platelet count 118,000/mm³, and INR 1.2. After transfusion of 4 units of red cells with plasma, blood pressure is 106/66 mmHg and pulse is 104/min. CT shows a 7-cm exophytic arterially enhancing mass in the right lobe of the liver with active contrast extravasation, hemoperitoneum, and a patent portal vein. Which of the following is the most appropriate next step in management?",
+  "opts": [
+   "Emergency liver transplantation",
+   "Transarterial embolization",
+   "Endoscopy with variceal band ligation",
+   "Percutaneous radiofrequency ablation",
+   "Peritoneal drain placement alone"
+  ],
+  "ans": 1,
+  "interp": "ตับแข็งจาก HBV + ปวดท้องฉับพลัน ช็อก เลือดในช่องท้องโดยไม่มีอุบัติเหตุ + ก้อนตับ arterial enhancement มี <b>contrast รั่ว</b> → <b>ruptured hepatocellular carcinoma</b> · ฟื้นความดันได้แล้ว portal vein เปิด ตับยังดี → <b>transarterial embolization (TAE)</b> หยุดเลือด แล้วค่อยวางแผนตัดตับ",
+  "why": "HCC เลี้ยงด้วย <b>hepatic artery ~90%</b> ส่วนเนื้อตับปกติเลี้ยงด้วย portal vein ~70–75% (กายวิภาค/สรีรวิทยา ปี 1–2) → อุดเส้นเลือดแดงของก้อนหยุดเลือดได้โดยตับส่วนดียังมีเลือดเลี้ยง (ต้องดูว่า <b>portal vein ไม่อุด</b>) · ก้อนแตกเพราะโตเร็ว ชิดผิวตับ เนื้อตายและเส้นเลือดดำอุด · ลำดับ: เลือด/ส่วนประกอบเลือด แก้การแข็งตัว → CT multiphase → <b>TAE</b> (สำเร็จ 70–100%) → ประเมินระยะ/หน้าที่ตับใหม่ → <b>staged hepatectomy</b> ในรายเหมาะ · ผ่าตัดด่วน (packing/ตัด) เมื่อไม่คงที่หรือ TAE ไม่ได้/ล้มเหลว · พยากรณ์แย่: bilirubin > 3 mg/dL, Child C, portal vein อุด, ช็อก · ก้อนแตกทำให้กระจายในช่องท้อง (T4 ใน AJCC) · ผู้ชายไทย HBV ≥ 40 ปี/ตับแข็งทุกราย → <b>เฝ้าระวังด้วย ultrasound ± AFP ทุก 6 เดือน</b> · (งานเปรียบเทียบเชิงสังเกต: <b>คุมเลือดก่อน โดยทั่วไปด้วย TAE แล้วรักษามะเร็งเมื่อคงที่</b>)",
+  "wrong": {
+   "A": "แตกแล้วเสี่ยงกระจาย และไม่มีตับวาย · จะถูกถ้าผู้ป่วยอีกรายเดิมไม่มีโรคตับ ตับวายเฉียบพลันจาก hepatitis B encephalopathy ระดับ 3 INR 7 bilirubin 20 เข้าเกณฑ์ King's College — emergency liver transplantation",
+   "C": "ไม่มีอาเจียนเป็นเลือด เลือดอยู่ในช่องท้อง · จะถูกถ้าผู้ป่วยอีกรายตับแข็ง อาเจียนเป็นเลือดสด ได้ octreotide และ ceftriaxone แล้ว ความดันคงที่ — endoscopy with band ligation",
+   "D": "ก้อน 7 cm กำลังเลือดออก ไม่เหมาะกับ ablation · จะถูกถ้าผู้ป่วยอีกราย HCC ก้อนเดียว 1.8 cm ลึก Child A ไม่เหมาะกับการผ่าตัด — radiofrequency ablation",
+   "E": "ไม่หยุดเลือด และลดแรงกดห้ามเลือด · จะถูกถ้าผู้ป่วยอีกรายมะเร็งรังไข่ระยะท้าย ท้องมานซ้ำทุกสัปดาห์ อึดอัดมาก รับการรักษาแบบประคับประคอง — peritoneal drain placement"
+  },
+  "trap": "ตับแข็ง + ช็อก = variceal bleeding — <b>ไม่อาเจียนเลือด ปวดท้องทันที ท้องโป่ง = เลือดในช่องท้อง คิดถึง HCC แตก</b>",
+  "summary": [
+   "ปวดท้องฉับพลัน + ช็อก + ตับแข็ง → FAST/CT",
+   "เจาะท้องได้เลือดไม่แข็งตัว = hemoperitoneum",
+   "TAE ก่อน ถ้าฟื้นความดันได้",
+   "ไม่คงที่/TAE ล้มเหลว → ผ่าตัด packing",
+   "ข้อควรระวัง TAE: portal vein อุด, Child C, bilirubin > 3",
+   "ติดตาม: ตับวาย ติดเชื้อ เลือดออกซ้ำ",
+   "เฝ้าระวัง HBV: US ± AFP ทุก 6 เดือน"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ B ความมั่นใจสูง — Child A และ portal vein เปิดทำให้ TAE ปลอดภัย · หลักฐานเป็นเชิงสังเกต แต่แนวทางไปในทิศเดียวกัน",
+  "mnemonic": "<b>'HCC eats from the Artery → Embolize the Artery'</b>",
+  "guide": "EASL Clinical Practice Guidelines on the management of hepatocellular carcinoma (J Hepatol 2025;82:315–74); Xia F, et al. Research progress of spontaneous ruptured hepatocellular carcinoma: Systematic review and meta-analysis (Front Oncol 2022;12:973857)",
+  "variants": [
+   "หลัง TAE 3 วัน ไข้ 38 °C ปวดท้องขวาบน AST 600 เพาะเชื้อลบ → postembolization syndrome: ประคับประคอง",
+   "หลัง TAE 4 สัปดาห์ Child A ก้อนเดียว ไม่แพร่กระจาย → staged hepatectomy",
+   "หญิง 30 ปี กินยาคุม 10 ปี ก้อนตับแตก ไม่มีตับแข็ง → hepatocellular adenoma: TAE หยุดยาคุม ติดตามขนาด พิจารณาตัดถ้ายัง ≥ 5 cm"
+  ],
+  "src": "Unit 2.2 Emergency · Ruptured hepatocellular carcinoma with hemoperitoneum → transarterial embolization · Treatment · ปี 4–5 (Sx HBP / Med GI) + กายวิภาค ปี 1",
+  "tags": [
+   "2.2 Emergency",
+   "2.3.11 Digestive",
+   "2.3.2 Neoplasm",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 368,
+  "stem": "A 12-day-old boy is brought to the emergency department because of poor feeding, vomiting, and increasing drowsiness for 2 days. He was born at term and weighs 2,900 g; birth weight was 3,300 g. Temperature is 36.4°C, pulse 184/min, respiratory rate 52/min, and blood pressure 46/24 mmHg. He is limp, with sunken eyes. The scrotum is darkly pigmented, and the testes are descended and of normal size. Laboratory studies show sodium 117 mEq/L, potassium 7.6 mEq/L, bicarbonate 13 mEq/L, and glucose 34 mg/dL. He receives calcium gluconate, 10% dextrose, and 20 mL/kg of 0.9% saline, and blood is drawn for hormone studies. Which of the following is the most appropriate next treatment?",
+  "opts": [
+   "Intravenous dexamethasone",
+   "Oral fludrocortisone alone",
+   "Rectal polystyrene resin",
+   "Intravenous hydrocortisone",
+   "Intravenous furosemide"
+  ],
+  "ans": 3,
+  "interp": "ทารกชาย 12 วัน ขาดน้ำ ช็อก <b>Na 117 K 7.6 กรด น้ำตาล 34 + ถุงอัณฑะคล้ำ</b> → <b>salt-wasting adrenal crisis จาก congenital adrenal hyperplasia (21-hydroxylase deficiency)</b> → <b>hydrocortisone IV 50–100 mg/m² (ทารก ~25 mg) ทันที</b> หลังเจาะเลือด ไม่รอผล",
+  "why": "ขาด <b>CYP21A2</b> → สร้าง cortisol และ aldosterone ไม่ได้ ACTH สูง สารตั้งต้นไหลไปเป็น androgen (ชีวเคมี/สรีรวิทยา ปี 2) → ไม่มี aldosterone: เสีย Na เก็บ K; ไม่มี cortisol: น้ำตาลต่ำ หลอดเลือดไม่ตอบสนองต่อ catecholamine; ACTH/MSH → ผิวคล้ำ · <b>เด็กชายอวัยวะเพศดูปกติ จึงมาด้วยช็อกสัปดาห์ที่ 1–3</b> ส่วนเด็กหญิงเห็น virilization ตั้งแต่เกิด · hydrocortisone ขนาด stress มี<b>ฤทธิ์ mineralocorticoid พอ</b> จึงยังไม่ต้อง fludrocortisone จนกินได้ · ให้ต่อ 50–100 mg/m²/วัน แบ่งทุก 6 ชม. · สารน้ำ isotonic 10–20 mL/kg ซ้ำได้ + D10W 2–5 mL/kg · K มักลดเองเมื่อได้สารน้ำ + hydrocortisone · ก่อนให้ยาเก็บ <b>17-OHP</b>, cortisol, ACTH, renin · แยกจาก pyloric stenosis: K ต่ำ ด่าง · ระยะยาว: hydrocortisone 10–15 mg/m²/วัน + fludrocortisone + เกลือ และ<b>เพิ่มขนาด 3 เท่าเมื่อป่วย</b> · คัดกรองทารกแรกเกิดด้วย 17-OHP · (Endocrine Society 2018: <b>สงสัย adrenal crisis ให้ hydrocortisone ฉีดทันทีพร้อมสารน้ำและกลูโคส</b>)",
+  "wrong": {
+   "A": "ไม่มีฤทธิ์ mineralocorticoid และกดการเจริญเติบโต · จะถูกถ้าเด็กอีกรายอายุ 2 ขวบ ไอเสียงก้อง stridor เฉพาะเวลาร้อง — dexamethasone (croup; ให้ IV ถ้ากินไม่ได้)",
+   "B": "ไม่แก้ขาด cortisol และดูดซึมไม่ได้ขณะช็อก · จะถูกถ้าเด็กอีกราย CAH ได้ hydrocortisone กินสม่ำเสมอแล้ว มาตรวจตามนัด renin สูง Na 131 — เพิ่ม oral fludrocortisone",
+   "C": "ช้า เสี่ยงลำไส้ตายในทารก ไม่แก้เหตุ · ไม่มีสถานการณ์ใดในทารกแรกเกิดที่เลือกใช้ เพราะสัมพันธ์กับ NEC และลำไส้อุดตัน",
+   "E": "ขาดน้ำอยู่ จะช็อกหนักขึ้น · จะถูกถ้าเด็กอีกราย K 6.0 จากไตวายเฉียบพลัน น้ำเกิน ยังมีปัสสาวะ ความดันสูง — IV furosemide"
+  },
+  "trap": "ทารกช็อก Na ต่ำ รักษาเป็น sepsis หรือลำไส้อักเสบอย่างเดียว — <b>Na ต่ำ + K สูง + น้ำตาลต่ำในสัปดาห์ที่ 2 = CAH ให้ hydrocortisone เลย</b>",
+  "summary": [
+   "SW-CAH: สัปดาห์ที่ 1–3, Na↓ K↑ glucose↓ acidosis",
+   "ช: อวัยวะเพศปกติ/คล้ำ · ญ: virilized",
+   "stress dose: 50–100 mg/m² (ทารก 25 · เด็กเล็ก 50 · โต 100 mg)",
+   "เก็บ 17-OHP ก่อน แต่ไม่รอผล",
+   "ให้ยาปฏิชีวนะร่วมได้ถ้าแยก sepsis ไม่ออก",
+   "ป่วย: เพิ่มขนาด 2–3 เท่า + เข็มฉุกเฉิน",
+   "11β-OHase: ความดันสูง K ต่ำ ต่างจาก 21-OHase"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ D ความมั่นใจสูง — ผลเลือดและผิวคล้ำชี้ primary adrenal insufficiency · ควรให้ยาปฏิชีวนะคลุม sepsis ระหว่างรอผลเพาะเชื้อด้วย",
+  "mnemonic": "<b>'Two weeks, Too little Na, Too much K → Hydrocortisone today'</b>",
+  "guide": "Speiser PW, et al. Congenital Adrenal Hyperplasia Due to Steroid 21-Hydroxylase Deficiency: An Endocrine Society Clinical Practice Guideline (J Clin Endocrinol Metab 2018;103:4043–88)",
+  "variants": [
+   "ทารก 5 สัปดาห์ อาเจียนพุ่ง K 2.8 HCO₃⁻ 36 Cl 84 → pyloric stenosis ไม่ใช่ CAH",
+   "เด็ก CAH 4 ขวบ ไข้ 39 °C กินได้ → เพิ่ม hydrocortisone 3 เท่า; อาเจียนกินไม่ได้ → ฉีด IM แล้วมาโรงพยาบาล",
+   "ทารกอวัยวะเพศกำกวม คลำอัณฑะไม่ได้ → ตรวจ karyotype + 17-OHP + เกลือแร่ อย่าเพิ่งระบุเพศ"
+  ],
+  "src": "Unit 2.2 Emergency · Salt-wasting congenital adrenal hyperplasia crisis → IV hydrocortisone · Treatment · ปี 4–5 (Ped Endocrine) + ชีวเคมี ปี 2",
+  "tags": [
+   "2.2 Emergency",
+   "2.3.4 Endocrine, nutrition & metabolic",
+   "2.3.17 Congenital & chromosomal",
+   "2.3.16 Perinatal period",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 369,
+  "stem": "A 42-year-old man is brought to the emergency department 2 hours after eating grilled horseshoe crab eggs at a seaside market. Thirty minutes after the meal, his lips and tongue became numb; the numbness spread to his fingers, and he vomited once. He then became unsteady and progressively weak. He is fully awake and communicates by blinking. Temperature is 36.6°C, pulse 58/min, respiratory rate 8/min and shallow, blood pressure 88/52 mmHg, and oxygen saturation 84% on room air. There is flaccid weakness of all limbs with absent reflexes. There is no sweating, salivation, flushing, or rash. A friend who ate less of the same food has only tingling lips. Which of the following is the most likely cause of his condition?",
+  "opts": [
+   "Tetrodotoxin poisoning",
+   "Ciguatera poisoning",
+   "Scombroid poisoning",
+   "Foodborne botulism",
+   "Guillain–Barré syndrome"
+  ],
+  "ans": 0,
+  "interp": "กินไข่แมงดาทะเล → <b>ชารอบปากใน 30 นาที → ชาปลายมือ → อ่อนแรงแบบ flaccid ทั้งตัว หายใจล้มเหลว ใน 2 ชม. แต่รู้ตัวดี</b> ความดันต่ำ หัวใจช้า เพื่อนที่กินด้วยมีอาการ → <b>tetrodotoxin (TTX)</b> → ใส่ท่อช่วยหายใจทันที รักษาประคับประคอง",
+  "why": "TTX อุด <b>voltage-gated Na⁺ channel ด้านนอกเซลล์</b> → ประสาทรับความรู้สึก สั่งการ และ autonomic ไม่ส่ง action potential (สรีรวิทยา ปี 2) → ชาก่อนอ่อนแรง สมองไม่โดน (ผ่าน BBB น้อย) จึงรู้ตัวทั้งที่ขยับไม่ได้ · ในไทยพบจาก<b>แมงดาถ้วย (หางกลม ตัวเล็ก) และปลาปักเป้า</b> ส่วนแมงดาจาน (หางเหลี่ยม) โดยทั่วไปไม่พบพิษ แต่แยกชนิดผิดหรือไข่ปนกันได้ · พิษสร้างโดยแบคทีเรีย <b>ทนความร้อน ปรุงสุกไม่ทำลาย</b> · แบ่งระดับ: 1 ชาปาก · 2 ชาหน้า/แขนขาอ่อนแรงเล็กน้อย · 3 อัมพาต พูดไม่ได้ · 4 หายใจล้มเหลว ความดันตก · <b>ไม่มียาต้านพิษ</b>: ช่วยหายใจจนพิษหมด (~24–48 ชม.) ฟื้นสมบูรณ์ได้, activated charcoal ถ้ามาเร็วและทางเดินหายใจปลอดภัย, สารน้ำ/vasopressor, atropine ถ้าหัวใจช้า · <b>คุยและให้ยานอนหลับ</b>เพราะมักยังรู้ตัวแม้ขยับไม่ได้ · เฝ้าผู้ร่วมกินทุกคน ≥ 6–8 ชม. แม้มีแค่ชาปาก · (กรมควบคุมโรคและศูนย์พิษวิทยารามาธิบดี: <b>รักษาประคับประคองโดยเน้นการหายใจ และแจ้งการระบาด</b>)",
+  "wrong": {
+   "B": "ciguatera จากปลาแนวปะการังใหญ่ ท้องเสียก่อน แล้วร้อน–เย็นสลับกัน ไม่อัมพาตเร็ว · จะถูกถ้าผู้ป่วยอีกรายกินปลาสากใหญ่ 6 ชม.ก่อน ถ่ายเหลว แล้วแตะน้ำเย็นรู้สึกแสบร้อน คันทั้งตัว — ciguatera",
+   "C": "scombroid จาก histamine: หน้าแดง ลมพิษ ปวดหัว ใน 1 ชม. · จะถูกถ้าผู้ป่วยอีกรายกินปลาทูน่าที่เก็บไม่เย็น 20 นาทีต่อมาหน้าแดง ผื่น ใจสั่น รสเผ็ดซ่าในปาก — scombroid",
+   "D": "botulism เริ่ม 12–36 ชม. จากบนลงล่าง ไม่มีชา pupil ขยาย ปากแห้ง · จะถูกถ้าผู้ป่วยอีกรายกินหน่อไม้ปี๊บ 24 ชม.ก่อน เห็นภาพซ้อน กลืนลำบาก แล้วแขนอ่อนแรง ไม่มีชา — foodborne botulism",
+   "E": "GBS ใช้เวลาเป็นวันถึงสัปดาห์ ไม่เกิดพร้อมเพื่อน · จะถูกถ้าผู้ป่วยอีกรายท้องเสีย 2 สัปดาห์ก่อน ขาอ่อนแรงขึ้นใน 5 วัน reflex หาย CSF โปรตีนสูง — Guillain–Barré syndrome"
+  },
+  "trap": "คิดว่าปรุงสุกแล้วปลอดภัย หรือเห็นผู้ป่วยนิ่งแล้วคิดว่าหมดสติ/สมองตาย — <b>TTX ทนความร้อน และผู้ป่วยมักยังรู้ตัวถ้าไม่ขาด O₂ หรือช็อก</b>",
+  "summary": [
+   "ชารอบปากภายในนาที–ชั่วโมงหลังอาหารทะเล = TTX/saxitoxin",
+   "แมงดาถ้วยหางกลมมีพิษ · แมงดาจานหางเหลี่ยม",
+   "Na⁺ channel ถูกอุด: ชา + อ่อนแรง + ความดันต่ำ",
+   "ช่วยหายใจ 24–48 ชม. หายได้สมบูรณ์",
+   "pupil ไม่ตอบสนองได้ → ห้ามสรุปสมองตาย",
+   "เฝ้าผู้ร่วมกิน ≥ 6–8 ชม.",
+   "แยก: botulism, scombroid, ciguatera, งูสามเหลี่ยม/ทับสมิงคลา"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ A ความมั่นใจสูง — เวลาเร็วมากและชานำเป็นลักษณะเด่น · ไม่ต้องรอผลตรวจพิษ",
+  "mnemonic": "<b>'TTX: Tingle → Tetraplegia → Tube, while Totally awake'</b>",
+  "guide": "Goldfrank's Toxicologic Emergencies, 11th ed., บท Food Poisoning; Kanchanapongkul J, Krittayapoositpot P. An epidemic of tetrodotoxin poisoning following ingestion of the horseshoe crab Carcinoscorpius rotundicauda (Southeast Asian J Trop Med Public Health 1995;26:364–7)",
+  "variants": [
+   "ชาปากอย่างเดียว 1 ชม.หลังกินปลาปักเป้า SpO₂ ปกติ → รับเฝ้าดู วัด FVC/การหายใจซ้ำ",
+   "กินไข่แมงดา 45 นาที ชาปาก ตื่นดี กลืนได้ → activated charcoal + รับเฝ้าดูการหายใจ",
+   "กินหอยแมลงภู่ช่วงน้ำแดง ชาปากและแขนขา → saxitoxin (paralytic shellfish poisoning): รักษาแบบเดียวกัน"
+  ],
+  "src": "Unit 2.2 Emergency · Tetrodotoxin poisoning from horseshoe crab eggs · Diagnosis · ปี 4–5 (Med Toxicology) + สรีรวิทยา ปี 2",
+  "tags": [
+   "2.2 Emergency",
+   "2.3.18 Injury & poisoning",
+   "2.3.19 External causes",
+   "2.3.6 Nervous system",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 370,
+  "stem": "A 35-year-old man is brought to the emergency department after a high-speed car crash while intoxicated; he was wearing a lap belt. Pulse is 96/min and blood pressure is 124/76 mmHg. There are suprapubic tenderness and bruising. No blood is seen at the urethral meatus, and the prostate is in a normal position. A urinary catheter passes easily and drains 150 mL of grossly bloody urine. Pelvic radiograph shows fractures of both pubic rami. Contrast-enhanced CT of the abdomen and pelvis shows normal kidneys and a moderate amount of low-attenuation fluid in the pelvis, with no solid-organ injury. Which of the following is the most appropriate next study?",
+  "opts": [
+   "Retrograde urethrography",
+   "Intravenous pyelography",
+   "Retrograde cystography",
+   "Diagnostic cystoscopy",
+   "Renal Doppler ultrasonography"
+  ],
+  "ans": 2,
+  "interp": "กระดูกเชิงกรานหัก + <b>ปัสสาวะเป็นเลือดสดเห็นด้วยตา</b> + น้ำ density ต่ำในเชิงกราน ไม่มีอวัยวะตันฉีก ไตปกติ → สงสัย <b>bladder rupture</b> → <b>retrograde cystography (CT หรือฟิล์ม) ใส่สารทึบรังสี ≥ 300–350 mL ผ่านสายสวน</b>",
+  "why": "กระเพาะปัสสาวะขณะเต็ม (ดื่มสุรา) โดม<b>ด้านบนบางสุดและคลุมด้วย peritoneum</b> → แรงกระแทก/เข็มขัด ทำให้แตกเข้า<b>ช่องท้อง (intraperitoneal)</b>; กระดูกหักทิ่มคอ/ด้านหน้า → <b>extraperitoneal</b> พบบ่อยกว่า (กายวิภาค ปี 1) · CT ธรรมดาที่รอสารทึบลงมา (excretory phase) หรือหนีบสาย<b>กางไม่พอ พลาดได้</b> ต้องเติมย้อนจนตึงแล้วถ่ายหลังระบายด้วย · อ่าน: รอบลำไส้ = intraperitoneal; รูปเปลวไฟ (flame) รอบกระเพาะปัสสาวะ = extraperitoneal · <b>รักษา:</b> intraperitoneal → ผ่าตัดเย็บทุกราย; extraperitoneal ไม่ซับซ้อน → คาสาย 2–3 สัปดาห์แล้ว cystogram ซ้ำ; ผ่าตัดถ้าโดน bladder neck, กระดูกทิ่มค้าง, ฉีกช่องคลอด/ทวารหนัก หรือเปิดผ่าตัดเชิงกรานอยู่แล้ว · น้ำปัสสาวะในช่องท้องดูดกลับ → Cr, K สูง กรด ทั้งที่ไตปกติ (pseudo-renal failure) · (AUA Urotrauma 2020: <b>ปัสสาวะเป็นเลือดสด + กระดูกเชิงกรานหัก ต้องทำ retrograde cystography</b>)",
+  "wrong": {
+   "A": "ไม่มีเลือดที่รูเปิด ใส่สายผ่านสะดวก · จะถูกถ้าผู้ป่วยอีกรายกระดูกเชิงกรานหัก มีเลือดที่ meatus ปัสสาวะไม่ออก ยังไม่ได้ใส่สาย — retrograde urethrography",
+   "B": "แทนที่ด้วย CT แล้ว และไตปกติ · จะถูกถ้าผู้ป่วยอีกรายไม่คงที่ เข้าผ่าตัดช่องท้องด่วน พบ hematoma ที่ไต ต้องยืนยันว่ามีไตอีกข้างก่อนตัดไต — one-shot intravenous pyelography",
+   "D": "เลือดบัง รุกล้ำ ไม่บอกขอบเขตรั่ว · จะถูกถ้าผู้ป่วยอีกรายอายุ 64 สูบบุหรี่ ปัสสาวะเป็นเลือดไม่เจ็บ 2 เดือน CT ไตปกติ — diagnostic cystoscopy",
+   "E": "ไตและหลอดเลือดปกติบน CT · จะถูกถ้าผู้ป่วยอีกรายปลูกถ่ายไตวันที่ 2 ปัสสาวะหยุดทันที — renal Doppler ultrasonography"
+  },
+  "trap": "CT ช่องท้องทำแล้วไม่เห็นรูรั่ว จึงตัดกระเพาะปัสสาวะแตก — <b>ต้องเติมย้อน ≥ 300 mL ให้ตึง ไม่ใช่รอสารทึบไหลลงมา</b>",
+  "summary": [
+   "gross hematuria + pelvic fx = retrograde cystogram เสมอ",
+   "เลือดที่ meatus → RUG ก่อนใส่สาย",
+   "≥ 300–350 mL + ภาพหลังระบาย",
+   "intraperitoneal → ผ่าตัด · extraperitoneal → คาสาย 2–3 สัปดาห์",
+   "free fluid ไม่มี solid organ injury: ลำไส้/mesentery/กระเพาะปัสสาวะ",
+   "BUN/Cr สูงเร็วจากดูดกลับ",
+   "เด็ก: กระเพาะปัสสาวะอยู่ในช่องท้องมากกว่า เสี่ยง intraperitoneal"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ C ความมั่นใจสูง — เข้าข้อบ่งชี้บังคับของ AUA และท่อปัสสาวะน่าจะปกติเพราะใส่สายสะดวก",
+  "mnemonic": "<b>'Intra = In to the OR · Extra = Extra days of Foley'</b>",
+  "guide": "Morey AF, et al. Urotrauma Guideline 2020: AUA Guideline (J Urol 2021;205:30–5); EAU Guidelines on Urological Trauma (2025)",
+  "variants": [
+   "CT cystography เห็นสารทึบรอบขดลำไส้ → intraperitoneal: ผ่าตัดเย็บ",
+   "คลอดเองหลังเมาสุรา 2 วัน ปวดท้อง ปัสสาวะไม่ออก Cr 4.8 K 6.0 ท้องมาน Cr ในน้ำ 22 → กระเพาะปัสสาวะแตกในช่องท้อง",
+   "extraperitoneal รั่วเล็ก คาสาย 14 วัน cystogram ไม่รั่ว → ถอดสาย"
+  ],
+  "src": "Unit 2.2 Emergency · Suspected bladder rupture (pelvic fracture with gross hematuria) → retrograde cystography · Lab/Investigation · ปี 4–5 (Sx Uro / Trauma) + กายวิภาค ปี 1",
+  "tags": [
+   "2.2 Emergency",
+   "2.3.18 Injury & poisoning",
+   "2.3.14 Genitourinary",
+   "2.3.19 External causes",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ }
+]

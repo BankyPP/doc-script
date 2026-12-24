@@ -1,0 +1,455 @@
+[
+ {
+  "n": 71,
+  "stem": "A 36-year-old man has had fever, night sweats, and diarrhea for 6 weeks and has lost 9 kg. HIV infection was diagnosed last week, and he is to begin antiretroviral therapy. Temperature is 38.7°C, pulse 108/min, and blood pressure 104/64 mmHg. He is thin and pale; the liver and spleen are enlarged. Chest x-ray is clear. Hemoglobin is 7.6 g/dL, alkaline phosphatase 520 U/L, alanine aminotransferase 48 U/L, and CD4+ T-cell count 14/mm³. Two blood cultures grow acid-fast bacilli after 12 days. Molecular testing of the isolate is negative for <i>Mycobacterium tuberculosis</i> complex and positive for <i>Mycobacterium avium</i>. Which of the following is the most appropriate antimicrobial regimen?",
+  "opts": [
+   "Isoniazid, rifampin, pyrazinamide, ethambutol",
+   "Azithromycin plus ethambutol",
+   "Azithromycin once weekly",
+   "Isoniazid plus rifapentine",
+   "Trimethoprim–sulfamethoxazole"
+  ],
+  "ans": 1,
+  "interp": "CD4 14 ไข้เรื้อรัง ผอม ตับม้ามโต ซีด <b>ALP สูงเด่น</b> + เลือดขึ้น AFB ที่เป็น <i>M. avium</i> → <b>disseminated MAC</b> → <b>macrolide (azithromycin/clarithromycin) + ethambutol</b> ร่วมกับเริ่ม ART",
+  "why": "MAC อยู่ในน้ำ/ดิน เข้าทางลำไส้ → macrophage ที่ขาด IFN-γ ฆ่าไม่ได้ → กระจายตับ ม้าม ไขกระดูก (จุลชีววิทยา ปี 3) · <b>macrolide คือแกนหลัก (จับ 50S) ethambutol กันดื้อ</b>: ใช้เดี่ยวดื้อเร็ว · azithromycin 500–600 mg/วัน + ethambutol 15 mg/kg/วัน; พิจารณาเพิ่มตัวที่ 3 (rifabutin/amikacin/FQ) เมื่อเชื้อมาก CD4 &lt; 50 (รวมในโจทย์) หรือไม่ได้ ART แต่แกนที่ขาดไม่ได้คือสองตัวแรก · ตรวจความไวต่อ macrolide · นาน <b>≥ 12 เดือน หยุดเมื่อไม่มีอาการและ CD4 > 100 นาน ≥ 6 เดือนบน ART</b> · <b>primary prophylaxis (azithromycin 1,200 mg/สัปดาห์) เลิกแนะนำในผู้ที่เริ่ม ART ทันที</b>; ให้เฉพาะ CD4 &lt; 50 ที่ไม่ได้ ART หรือยังมีไวรัส และต้องแยก MAC แพร่กระจายออกก่อน · คลำต่อมน้ำเหลืองโตเจ็บหลังเริ่ม ART → MAC-IRIS · <b>pyrazinamide ใช้กับ MAC ไม่ได้</b> · (NIH OI guidelines: <b>MAC แพร่กระจายรักษาด้วย macrolide ร่วมกับ ethambutol อย่างน้อยสองตัว</b>)",
+  "wrong": {
+   "A": "สูตรวัณโรค; MAC ดื้อ INH/PZA · จะถูกถ้าผู้ป่วยอีกรายเลือดขึ้น AFB เป็น M. tuberculosis complex ไวต่อ rifampicin — isoniazid, rifampin, pyrazinamide, ethambutol",
+   "C": "ขนาดป้องกัน ตัวเดียว → ดื้อ · จะถูกถ้าผู้ป่วยอีกราย CD4 18 ยังเริ่ม ART ไม่ได้ ไม่มีไข้ เพาะเลือดลบ ต้องการป้องกัน MAC — azithromycin once weekly",
+   "D": "สูตรวัณโรคแฝง · จะถูกถ้าผู้ป่วยอีกราย HIV ไม่มีอาการ ฟิล์มปอดปกติ IGRA บวก — isoniazid plus rifapentine",
+   "E": "ป้องกัน/รักษา PJP และ toxoplasma · จะถูกถ้าผู้ป่วยอีกราย CD4 60 ไอแห้ง หอบเมื่อเดิน ground-glass สองข้าง LDH สูง — trimethoprim–sulfamethoxazole"
+  },
+  "trap": "AFB ในเลือดผู้ป่วยไทย = วัณโรค ให้ HRZE — <b>ดูผลแยกชนิดก่อน; MAC ใช้ macrolide เป็นแกน</b>",
+  "summary": [
+   "CD4 &lt; 50 + ALP สูง + ซีด = นึก MAC",
+   "blood culture AFB",
+   "macrolide + ethambutol",
+   "≥ 12 เดือน + CD4 > 100",
+   "prophylaxis ไม่ให้ถ้าเริ่ม ART เลย",
+   "ต่อมบวมหลัง ART = IRIS",
+   "clarithromycin ตีกับยามากกว่า azithromycin"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ B ความมั่นใจสูง — เชื้อยืนยันแล้วและช้อยอื่นเป็นสูตรของโรคอื่น",
+  "mnemonic": "<b>'MAC = Macrolide And Companion (ethambutol)'</b>",
+  "guide": "NIH/CDC/IDSA. Guidelines for the Prevention and Treatment of Opportunistic Infections in Adults and Adolescents With HIV: Disseminated Mycobacterium avium Complex Disease",
+  "variants": [
+   "3 สัปดาห์หลัง ART ไข้กลับ ต่อมใต้คางโตเจ็บ VL ลด → MAC-IRIS: ให้ ART และยา MAC ต่อ + NSAID ไม่ดีขึ้นใช้ prednisolone",
+   "ตาพร่า เห็นสีเพี้ยนเดือนที่ 3 → พิษ ethambutol: หยุดยา เปลี่ยนเป็น rifabutin",
+   "เชื้อดื้อ clarithromycin → ปรึกษา ID ใช้ moxifloxacin/amikacin ร่วมกับ ethambutol + rifabutin"
+  ],
+  "src": "Unit 2.3.1 Infectious & parasitic · Disseminated Mycobacterium avium complex in HIV → azithromycin plus ethambutol · Treatment · ปี 4–5 (Med ID) + จุลชีววิทยา ปี 3",
+  "tags": [
+   "2.3.1 Infectious & parasitic",
+   "2.3.3 Blood & immune",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 72,
+  "stem": "A 9-day-old boy is evaluated after failing his newborn hearing test twice in the left ear. He was born at 38 weeks' gestation and weighed 2,250 g. His mother had a mild fever with fatigue at 10 weeks' gestation while working at a day care center. Her rubella IgG was positive before pregnancy, and her syphilis and HIV tests in the third trimester were negative. He is feeding well, and vital signs are normal. There are scattered petechiae, and the liver is 3 cm below the right costal margin. Platelet count is 86,000/mm³, and direct bilirubin is 2.6 mg/dL. The lenses are clear, and there is no heart murmur. Which of the following is the most appropriate test to establish the cause?",
+  "opts": [
+   "Rubella IgG in the infant's serum",
+   "Cytomegalovirus IgG in the infant's serum",
+   "Repeat hearing test at 6 months of age",
+   "Cytomegalovirus PCR of the infant's urine",
+   "Connexin 26 gene testing"
+  ],
+  "ans": 3,
+  "interp": "ทารกตัวเล็ก ไม่ผ่านการได้ยิน จุดเลือดออก ตับโต เกล็ดเลือดต่ำ แม่ป่วยไตรมาสแรกขณะดูแลเด็กเล็ก → สงสัย <b>congenital CMV</b> → <b>PCR จากปัสสาวะ (หรือน้ำลาย) ภายในอายุ 21 วัน</b>",
+  "why": "ทารกขับไวรัสปริมาณมากในปัสสาวะ/น้ำลาย → PCR ไวและจำเพาะ > 95% (ไวรัสวิทยา ปี 3) · <b>ต้องเก็บก่อน 21 วัน</b> หลังจากนั้นแยกจากติดตอนคลอด/นมแม่ไม่ได้ (ย้อนตรวจ dried blood spot ได้แต่ไวต่ำ) · น้ำลายบวก → ยืนยันด้วยปัสสาวะ (นมแม่ปนเปื้อน) · <b>IgG ทารก = ของแม่</b>; IgM ไวต่ำ · ประเมินต่อ: CBC ตับ ตา การได้ยิน อัลตราซาวนด์/MRI สมอง (<b>หินปูน periventricular</b>) · <b>รักษาเมื่อมีอาการ: valganciclovir 16 mg/kg วันละ 2 ครั้ง 6 เดือน ควรเริ่มในเดือนแรก</b> (ช้ากว่านั้นถึง ~3 เดือนปรึกษาผู้เชี่ยวชาญ) ติดตาม ANC · CMV = สาเหตุอันดับ 1 ของหูเสียจากการติดเชื้อแต่กำเนิด เสียช้าได้ → ตรวจหูซ้ำถึงวัยเรียน · แยก: toxoplasma หินปูนกระจาย + chorioretinitis; rubella ต้อกระจก + PDA; syphilis จมูก/กระดูก · (AAP Red Book และ ECCI 2024: <b>ยืนยัน congenital CMV ด้วย PCR ปัสสาวะหรือน้ำลายภายใน 3 สัปดาห์แรก</b>)",
+  "wrong": {
+   "A": "แม่มีภูมิก่อนตั้งครรภ์ และ IgG ทารกมาจากแม่ · ไม่มีสถานการณ์ใดที่ rubella IgG ครั้งเดียวในทารกแรกเกิดใช้ยืนยันสาเหตุได้ เพราะแยกแอนติบอดีที่ผ่านรกไม่ได้ ต้องใช้ IgM/PCR หรือ IgG ที่คงอยู่นาน",
+   "B": "ไม่มีสถานการณ์ใดที่ CMV IgG ในทารกแรกเกิดใช้ยืนยัน congenital CMV ได้ เพราะผู้ใหญ่ส่วนใหญ่มี IgG และผ่านรกถึงทารก",
+   "C": "ไม่มีสถานการณ์ใดที่รอตรวจหูซ้ำ 6 เดือนแล้วบอกสาเหตุได้ เพราะไม่ได้หาเหตุ และเลยช่วง 21 วันที่ยืนยันการติดแต่กำเนิดได้ กับช่วงที่ควรเริ่มยา",
+   "E": "ไม่มีจุดเลือดออก/ตับโต · จะถูกถ้าผู้ป่วยอีกรายทารกหูหนวกสองข้าง ตรวจร่างกายปกติ CMV PCR ลบ พี่หูหนวกแต่กำเนิด พ่อแม่ปกติ — connexin 26 gene testing"
+  },
+  "trap": "ส่ง TORCH IgG ทั้งชุด — <b>IgG ทารกสะท้อนแม่ ต้องหาตัวเชื้อ และมีเวลาแค่ 21 วัน</b>",
+  "summary": [
+   "ไม่ผ่านหู → CMV PCR ก่อน 21 วัน",
+   "ปัสสาวะยืนยันน้ำลาย",
+   "IgG ทารก = แม่",
+   "valganciclovir 6 เดือน เฝ้า ANC",
+   "หินปูน periventricular",
+   "ติดตามหูต่อเนื่อง",
+   "แม่: ล้างมือหลังเปลี่ยนผ้าอ้อม"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ D ความมั่นใจสูง — อายุ 9 วันอยู่ในช่วงที่ผลบวกหมายถึงติดแต่กำเนิดจริง",
+  "mnemonic": "<b>'CMV: Calcify Midline (periVentricular), Check urine in 3 weeks'</b>",
+  "guide": "AAP Red Book 2024–2027: Cytomegalovirus Infection; Leruez-Ville M, et al. Consensus recommendation for prenatal, neonatal and postnatal management of congenital CMV infection from ECCI (Lancet Reg Health Eur 2024;40:100892)",
+  "variants": [
+   "อายุ 7 สัปดาห์เพิ่งตรวจ ปัสสาวะ PCR บวก → สรุปไม่ได้ว่าติดแต่กำเนิด: ขอ PCR จาก dried blood spot แรกเกิด",
+   "ได้ valganciclovir 4 สัปดาห์ ANC 420 → หยุดยาชั่วคราวจน ANC > 750 แล้วเริ่มใหม่",
+   "ทารกหินปูนกระจายทั่วสมอง น้ำคั่ง จอตาอักเสบ → congenital toxoplasmosis: pyrimethamine + sulfadiazine + folinic acid"
+  ],
+  "src": "Unit 2.3.1 Infectious & parasitic · Suspected congenital cytomegalovirus → urine PCR within 21 days · Lab/Investigation · ปี 4–5 (Ped) + ไวรัสวิทยา ปี 3",
+  "tags": [
+   "2.3.1 Infectious & parasitic",
+   "2.3.16 Perinatal period",
+   "2.3.8 Ear & mastoid",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 73,
+  "stem": "A 29-year-old man has had a painful rash around his anus and genitals for 5 days. Three days before the rash began, he had fever, headache, and swelling in both groins. He has had sex with several male partners he met while traveling during the past month. Temperature is 38.2°C, and other vital signs are normal. There are 14 firm, deep-seated pustules, 5 to 8 mm in diameter, on the penis, perianal skin, and thighs. They are all at a similar stage, and many have a central depression. Two similar lesions are on the palm. Tender inguinal lymph nodes are enlarged. Rapid plasma reagin is nonreactive, and HIV antigen–antibody test is negative. Which of the following is the most likely diagnosis?",
+  "opts": [
+   "Secondary syphilis",
+   "Varicella",
+   "Genital herpes",
+   "Molluscum contagiosum",
+   "Mpox"
+  ],
+  "ans": 4,
+  "interp": "ไข้ + <b>ต่อมน้ำเหลืองโต</b> นำมาก่อน → ตุ่มหนอง<b>แข็ง ฝังลึก มีรอยบุ๋มกลาง เจ็บ ระยะเดียวกัน</b>ที่อวัยวะเพศ/รอบทวาร/ฝ่ามือ + สัมผัสทางเพศ → <b>mpox</b>",
+  "why": "<i>Orthopoxvirus</i> DNA สองสาย แบ่งตัวใน <b>cytoplasm</b> (Guarnieri body) (ไวรัสวิทยา ปี 3) · ฟัก 3–17 วัน ผื่นเดินจาก macule → papule → vesicle → pustule → สะเก็ด <b>2–4 สัปดาห์</b>; <b>clade IIb และ Ib</b> แพร่ทางเพศสัมผัส/สัมผัสใกล้ชิดได้ clade I โดยรวมรุนแรงกว่า · <b>ต่อมน้ำเหลืองโตแยกจาก varicella/ไข้ทรพิษ</b> · วินิจฉัย: <b>PCR จาก swab ตุ่ม 2–3 จุด</b> (ไม่ต้องเจาะน้ำ) · <b>ตรวจ HIV, syphilis, GC, Chlamydia ร่วมทุกราย</b> (HIV ลบครั้งเดียวหลังเสี่ยง 1 เดือนยังต้องตรวจซ้ำ และเสนอ PrEP) · รักษา: คุมปวด (proctitis: ยาระบาย, gabapentin) ดูแลแผล; <b>tecovirimat ไม่ช่วยให้แผลหายเร็วขึ้นใน STOMP/PALM007</b> พิจารณาเฉพาะรุนแรง/ภูมิต่ำมาก · แยกตัวจนสะเก็ดหลุดและมีผิวใหม่ · วัคซีน MVA-BN ภายใน 4 วัน (ถึง 14 วัน) หลังสัมผัส · CD4 &lt; 200 ตายได้จากเนื้อตายลุกลาม · (WHO 2025: <b>ยืนยันด้วย PCR จากรอยโรค รายไม่รุนแรงรักษาตามอาการ</b>)",
+  "wrong": {
+   "A": "ผื่นไม่เจ็บ ไม่เป็นตุ่มหนองฝังลึก RPR บวกเกือบ 100% · จะถูกถ้าผู้ป่วยอีกรายผื่นราบแดงไม่คันทั้งตัวรวมฝ่ามือ ผมร่วงหย่อม RPR 1:64 — secondary syphilis",
+   "B": "หลายระยะพร้อมกัน ตื้น ลำตัวเด่น ต่อมน้ำเหลืองไม่เด่น · จะถูกถ้าผู้ป่วยอีกรายตุ่มน้ำใสบนฐานแดงที่ลำตัว มีทั้งตุ่ม หนอง สะเก็ดพร้อมกัน คันมาก — varicella",
+   "C": "กลุ่มตุ่มน้ำตื้นแตกเป็นแผล · จะถูกถ้าผู้ป่วยอีกรายตุ่มน้ำเล็กเป็นกลุ่มที่ปลายองคชาต แสบ เป็นซ้ำที่เดิมปีละ 4 ครั้ง — genital herpes",
+   "D": "ไม่มีไข้ ไม่เจ็บ · จะถูกถ้าผู้ป่วยอีกรายตุ่มสีเนื้อเป็นมัน 3 มม. บุ๋มกลาง ไม่เจ็บ ไม่มีไข้ นาน 3 เดือน — molluscum contagiosum"
+  },
+  "trap": "ตุ่มบุ๋มกลาง = molluscum — <b>มีไข้ เจ็บ ต่อมโต ตุ่มหนองแข็ง = mpox</b>",
+  "summary": [
+   "ไข้ + ต่อมโต → ตุ่มหนองฝังลึก",
+   "ระยะเดียวกันในบริเวณเดียว",
+   "PCR swab",
+   "ตรวจ STI/HIV ร่วม",
+   "ประคับประคอง คุมปวด",
+   "tecovirimat ไม่ใช่ประจำ",
+   "แยกตัวจนผิวใหม่ขึ้น"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ E ความมั่นใจสูง — ต่อมโตนำและลักษณะตุ่มแยกได้ครบ",
+  "mnemonic": "<b>'Mpox: Monomorphic, Monstrous nodes, Midline dimple'</b>",
+  "guide": "WHO. Clinical management and infection prevention and control for mpox: living guideline (May 2025); CDC. Clinical Recognition / Caring for Patients with Mpox",
+  "variants": [
+   "ถ่ายเจ็บมาก มีเลือดออกทางทวาร แต่ผื่นน้อย → mpox proctitis: คุมปวด ยาระบาย ตรวจ GC/LGV ร่วม",
+   "HIV CD4 48 แผลเนื้อตายขยายทั่วตัว → รับไว้ เริ่ม ART + ปรึกษาใช้ tecovirimat",
+   "คู่นอนสัมผัสเมื่อ 3 วันก่อน ยังไม่มีอาการ → วัคซีน MVA-BN + เฝ้าอาการ 21 วัน"
+  ],
+  "src": "Unit 2.3.1 Infectious & parasitic · Mpox · Diagnosis · ปี 4–5 (Med ID / Derm) + ไวรัสวิทยา ปี 3",
+  "tags": [
+   "2.3.1 Infectious & parasitic",
+   "2.3.12 Skin & subcutaneous",
+   "2.3.14 Genitourinary",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 74,
+  "stem": "A 3-month-old girl is admitted because of coughing spells for 10 days. During a spell she coughs many times without taking a breath, turns red, and then vomits. Her parents have not had her vaccinated. Her grandmother has had a cough for 3 weeks. Temperature is 37.3°C, pulse 148/min, respirations 40/min, and oxygen saturation 97% while she breathes room air. Between spells she looks well, and the lungs are clear. Leukocyte count is 44,000/mm³ with 80% lymphocytes; the lymphocytes look mature. Hemoglobin and platelet count are normal. Culture of nasopharyngeal secretions grows a small gram-negative coccobacillus. Which of the following best explains the leukocyte count?",
+  "opts": [
+   "Blocked entry of lymphocytes into lymph nodes",
+   "Viral infection of B lymphocytes",
+   "Clonal proliferation of lymphoid precursors",
+   "Release of neutrophils from vessel walls",
+   "Activation of T cells by a superantigen"
+  ],
+  "ans": 0,
+  "interp": "ไอเป็นชุด อาเจียนตาม ไม่ได้วัคซีน ไข้ไม่สูง + lymphocytosis เซลล์แก่ = <b><i>Bordetella pertussis</i></b> → <b>pertussis toxin ปิดสัญญาณ chemokine → lymphocyte ออกจากเลือดเข้าต่อมน้ำเหลืองไม่ได้</b>",
+  "why": "<b>Pertussis toxin (A-B₅) เติม ADP-ribose ให้ Gαi → หยุดการยับยั้ง adenylate cyclase → cAMP สูง</b> และ <b>chemokine receptor (Gi-coupled เช่น CCR7) ส่งสัญญาณไม่ได้</b> → lymphocyte ค้างในเลือด (จุลชีววิทยา/ภูมิคุ้มกัน ปี 3) · ตัวอื่น: <b>tracheal cytotoxin ทำลาย cilia</b> → ไอเรื้อรัง; FHA/pertactin ยึดเกาะ; adenylate cyclase toxin กด phagocyte · <b>เทียบ toxin:</b> cholera/ETEC LT → Gs; pertussis → Gi; diphtheria/Pseudomonas exoA → EF-2 · <b>WBC สูงมากพยากรณ์เลว</b>: เม็ดเลือดขาวอุดหลอดเลือดปอด → pulmonary hypertension → ตาย; พิจารณา leukoreduction · ระยะ catarrhal 1–2 สัปดาห์ (ติดง่ายสุด) → paroxysmal → convalescent · เพาะเชื้อดีสุดใน 2 สัปดาห์แรก PCR ใน 3–4 สัปดาห์แรก · รักษา <b>azithromycin</b> · (Robbins/Nelson: <b>lymphocytosis ใน pertussis เกิดจาก toxin ขัดขวางการเข้าเนื้อเยื่อ ไม่ใช่การสร้างเพิ่มอย่างเดียว</b>)",
+  "wrong": {
+   "B": "EBV ติด B cell แต่ atypical T cell ขึ้น · จะถูกถ้าผู้ป่วยอีกรายอายุ 18 เจ็บคอ ม้ามโต atypical lymphocyte 30% EBV VCA-IgM บวก — viral infection of B lymphocytes",
+   "C": "เซลล์อ่อน ซีด เกล็ดเลือดต่ำ · จะถูกถ้าผู้ป่วยอีกรายอายุ 4 ปี ซีด จ้ำเลือด WBC 60,000 blast 85% TdT บวก — clonal proliferation of lymphoid precursors",
+   "D": "ทำให้ neutrophil สูง ไม่ใช่ lymphocyte · จะถูกถ้าผู้ป่วยอีกรายเริ่ม prednisolone 60 mg เมื่อวาน WBC 17,000 neutrophil 88% ไม่มีไข้ — release of neutrophils from vessel walls",
+   "E": "ไม่มีสถานการณ์ใดที่ superantigen อธิบาย lymphocytosis ในเลือดระดับนี้ได้ เพราะ T cell ที่ถูกกระตุ้นออกไปเนื้อเยื่อและตาย จึงมักพบ lymphopenia ร่วมกับ neutrophilia"
+  },
+  "trap": "lymphocyte 80% WBC 44,000 = leukemia — <b>เซลล์แก่ Hb/เกล็ดเลือดปกติ + ไอเป็นชุด = pertussis</b>",
+  "summary": [
+   "pertussis toxin → Gi",
+   "chemokine receptor เสีย → lymphocytosis",
+   "tracheal cytotoxin → cilia",
+   "WBC สูงมาก = เสี่ยง PH",
+   "azithromycin",
+   "ทารก: apnea แทน whoop",
+   "Tdap แม่ 27–36 สัปดาห์"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ A ความมั่นใจสูง — ตรงกลไกที่ตำราเขียนตรงกัน",
+  "mnemonic": "<b>'Pertussis = Pi-ed (Gi off): เซลล์ขาวหลงทาง เข้าบ้าน (LN) ไม่ได้'</b>",
+  "guide": "Nelson Textbook of Pediatrics, 22nd ed., บท Pertussis; Robbins & Cotran Pathologic Basis of Disease, 10th ed., บท Infectious Diseases; CDC. Pertussis: Clinical Overview",
+  "variants": [
+   "WBC 92,000 หอบ HR 190 ความดันหลอดเลือดปอดสูง → PICU พิจารณา exchange transfusion/leukapheresis",
+   "ยายไอ 3 สัปดาห์ และพี่อายุ 5 ปีในบ้าน → azithromycin ป้องกันทั้งบ้าน + ตรวจวัคซีน",
+   "เด็กโตไอ 6 สัปดาห์ PCR ลบ → เลยช่วง: ส่ง anti-PT IgG"
+  ],
+  "src": "Unit 2.3.1 Infectious & parasitic · Pertussis toxin and lymphocytosis (Gi inactivation) · Pathophysiology · ปี 4–5 (Ped) + จุลชีววิทยา/ภูมิคุ้มกัน ปี 3",
+  "tags": [
+   "2.3.1 Infectious & parasitic",
+   "2.3.10 Respiratory",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 75,
+  "stem": "A 68-year-old woman in a rehabilitation hospital has had 5 to 6 watery stools daily for 3 days with mild cramps. She completed a 10-day course of ceftriaxone for pyelonephritis last week. She has never had a similar illness. Temperature is 37.9°C, pulse 92/min, and blood pressure 126/74 mmHg. There is mild tenderness in the left lower quadrant without distention or guarding. Leukocyte count is 11,600/mm³, creatinine 0.9 mg/dL, and potassium 3.7 mEq/L. Stool tests for glutamate dehydrogenase antigen and for <i>Clostridioides difficile</i> toxins A and B are positive. She is able to swallow tablets. Which of the following is the most appropriate treatment?",
+  "opts": [
+   "Loperamide alone",
+   "Intravenous metronidazole",
+   "Oral vancomycin",
+   "Intravenous vancomycin",
+   "Fecal microbiota transplantation"
+  ],
+  "ans": 2,
+  "interp": "ท้องเสีย ≥ 3 ครั้ง/วันหลัง ceftriaxone + GDH และ toxin บวก WBC &lt; 15,000 Cr &lt; 1.5 → <b>CDI ครั้งแรก ไม่รุนแรง</b> → <b>oral vancomycin 125 mg วันละ 4 ครั้ง 10 วัน</b> (หรือ fidaxomicin ซึ่งกลับซ้ำน้อยกว่าแต่แพงมาก)",
+  "why": "ยาปฏิชีวนะทำลาย flora → spore งอก → <b>toxin A/B เติมกลูโคสให้ Rho GTPase → actin พัง</b> → pseudomembrane (จุลชีววิทยา ปี 3) · <b>vancomycin กินไม่ดูดซึม จึงเข้มข้นในลำไส้; ฉีดไม่ออกสู่ลำไส้ใหญ่ → ใช้ไม่ได้</b> (เภสัช ปี 3) · <b>แบ่งความรุนแรง:</b> รุนแรง WBC ≥ 15,000 หรือ Cr > 1.5; fulminant = ช็อก/ileus/megacolon → <b>vancomycin 500 mg q6h ทางปาก + metronidazole IV ± สวน</b> · metronidazole กินเฉพาะไม่รุนแรงและไม่มียาอื่น · <b>กลับซ้ำครั้งแรก:</b> fidaxomicin หรือ vancomycin tapered-pulse; ≥ 2 ครั้ง → FMT · bezlotoxumab เลิกผลิตแล้ว (2025) · หยุดยาต้นเหตุ/PPI ที่ไม่จำเป็น · <b>ล้างมือด้วยสบู่น้ำ (แอลกอฮอล์ไม่ฆ่า spore)</b> แยกห้อง น้ำยา sporicidal · ไม่ตรวจซ้ำเมื่อหาย · (IDSA/SHEA 2021 เลือก fidaxomicin ก่อน โดย vancomycin เป็นทางเลือกที่ยอมรับ ส่วน ACG 2021 <b>ใช้ได้ทั้งสองตัว กินนาน 10 วัน</b>)",
+  "wrong": {
+   "A": "ไม่ฆ่าเชื้อ · จะถูกถ้าผู้ป่วยอีกรายท้องเสียเป็นน้ำ 1 วันหลังเดินทาง ไม่มีไข้ ไม่มีเลือด ไม่ได้ยาปฏิชีวนะมาก่อน — loperamide alone",
+   "B": "เดี่ยวไม่พอและไม่จำเป็นเมื่อกลืนได้ · ไม่มีสถานการณ์ใดที่ metronidazole IV เดี่ยวเป็นการรักษา CDI ที่ดีที่สุด เพราะระดับยาในลำไส้ต่ำ ใช้เสริม vancomycin ใน fulminant เท่านั้น",
+   "D": "ไม่มีสถานการณ์ใดที่ vancomycin IV รักษา CDI ได้ เพราะแทบไม่ขับเข้าโพรงลำไส้ใหญ่ (ใช้กับ MRSA ในเลือด)",
+   "E": "ใช้เมื่อกลับซ้ำหลายครั้ง · จะถูกถ้าผู้ป่วยอีกราย CDI กลับซ้ำครั้งที่ 3 หลัง fidaxomicin และ vancomycin แบบ taper — fecal microbiota transplantation"
+  },
+  "trap": "vancomycin แรงกว่าถ้าฉีด — <b>CDI ต้องกิน เพราะเชื้ออยู่ในโพรงลำไส้</b>",
+  "summary": [
+   "GDH + toxin บวก + มีอาการ = รักษา",
+   "vancomycin กิน 125 mg × 4 × 10 วัน",
+   "fidaxomicin ลดกลับซ้ำ",
+   "รุนแรง: WBC ≥ 15,000 / Cr > 1.5",
+   "fulminant: 500 mg + metro IV",
+   "สบู่น้ำ ไม่ใช่แอลกอฮอล์",
+   "ไม่ตรวจซ้ำหลังหาย"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ C ความมั่นใจสูง — fidaxomicin ดีกว่าเรื่องกลับซ้ำแต่ไม่มีในช้อย",
+  "mnemonic": "<b>'C. diff: Vanco by Mouth; IV ไปไม่ถึงก้น'</b>",
+  "guide": "Johnson S, et al. IDSA/SHEA 2021 Focused Update Guidelines on Management of CDI in Adults (Clin Infect Dis 2021;73:e1029–44); Kelly CR, et al. ACG Clinical Guidelines: CDI (Am J Gastroenterol 2021;116:1124–47)",
+  "variants": [
+   "WBC 22,000 Cr 2.1 ความดันปกติ ท้องไม่อืด → severe: vancomycin 125 mg ขนาดเดิมหรือ fidaxomicin",
+   "GDH บวก toxin ลบ → ทำ NAAT ตัดสิน และดูอาการจริง",
+   "3 สัปดาห์หลังหายถ่ายเหลวซ้ำ toxin บวก → recurrence ครั้งแรก: fidaxomicin หรือ vancomycin tapered-pulse"
+  ],
+  "src": "Unit 2.3.1 Infectious & parasitic · Initial nonsevere C. difficile infection → oral vancomycin · Treatment · ปี 4–5 (Med ID / GI) + จุลชีววิทยา ปี 3",
+  "tags": [
+   "2.3.1 Infectious & parasitic",
+   "2.3.11 Digestive",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 76,
+  "stem": "A 44-year-old rubber farmer from Trang Province has had fever on and off, fatigue, and a feeling of fullness in the left upper abdomen for 4 months. He has HIV infection and stopped his medicine last year. He has lost 8 kg. Temperature is 38.3°C, pulse 102/min, and blood pressure 106/66 mmHg. He is pale, and the spleen reaches the umbilicus. There are no enlarged lymph nodes. Hemoglobin is 7.8 g/dL, leukocytes 1,900/mm³, platelets 62,000/mm³, albumin 2.4 g/dL, and total globulin 6.1 g/dL. Bone marrow smear shows macrophages packed with oval bodies 2 to 4 µm long, each having a nucleus and a small dark rod beside it. Which of the following is the most likely diagnosis?",
+  "opts": [
+   "Visceral leishmaniasis",
+   "Disseminated histoplasmosis",
+   "Talaromycosis",
+   "Disseminated tuberculosis",
+   "Splenic marginal zone lymphoma"
+  ],
+  "ans": 0,
+  "interp": "ไข้เรื้อรัง <b>ม้ามโตมาก pancytopenia globulin สูง</b> HIV ภาคใต้ + ไขกระดูกพบ macrophage มีตัวรี 2–4 μm ที่มี <b>nucleus + kinetoplast (แท่งเข้ม)</b> = <b>amastigote (Leishman–Donovan body)</b> → <b>visceral leishmaniasis</b>",
+  "why": "<i>Leishmania</i> (ไทย: <i>L. martiniquensis, L. orientalis</i>; ริ้นฝอยทราย/ริ้นน้ำเค็ม) → promastigote ถูก macrophage กิน → <b>amastigote แบ่งตัวใน phagolysosome</b> (ปรสิตวิทยา ปี 3) · ขาด Th1 (HIV) → กระจาย ตับ ม้าม ไขกระดูก; B cell ถูกกระตุ้นทั่วไป → globulin สูง · <b>kinetoplast แยกจาก Histoplasma (ยีสต์มี halo ไม่มีแท่ง) และ Talaromyces (มีผนังกั้นกลาง)</b> · ยืนยัน: PCR ไขกระดูก/เลือด, เพาะ NNN; rK39 ไวต่ำต่อสายพันธุ์ไทย · <b>รักษา: liposomal amphotericin B</b> (WHO 2022 ในผู้ติดเชื้อ HIV เอเชียตะวันออกเฉียงใต้: รวม 30 mg/kg + miltefosine; สายพันธุ์ไทยข้อมูลน้อย ใช้ amphotericin B เป็นหลัก) แล้ว ART; HIV กลับซ้ำบ่อย → secondary prophylaxis จน CD4 สูงกว่า 200–350 ต่อเนื่องบน ART · แบบผิวหนัง: ก้อน/แผลเรื้อรัง · แยก malaria ม้ามโตเรื้อรัง, lymphoma · (WHO: <b>ยืนยัน VL ด้วยการพบเชื้อในเนื้อเยื่อ และใช้ liposomal amphotericin B ในผู้ติดเชื้อ HIV</b>)",
+  "wrong": {
+   "B": "ยีสต์เล็ก 2–4 μm ใน macrophage แต่ไม่มี kinetoplast · จะถูกถ้าผู้ป่วยอีกรายเพาะไขกระดูกได้ราที่มี tuberculate macroconidia แผลในปาก ต่อมหมวกไตโต — disseminated histoplasmosis",
+   "C": "แบ่งตัวด้วยผนังกั้นกลาง ผื่นบุ๋มที่หน้า · จะถูกถ้าผู้ป่วยอีกรายจากเชียงใหม่ ตุ่มบุ๋มกลางที่หน้า เซลล์รูปไส้กรอกมี septum กลาง — talaromycosis",
+   "D": "AFB และ caseating granuloma · จะถูกถ้าผู้ป่วยอีกราย CD4 30 ฟิล์มปอด miliary ไขกระดูกย้อม AFB บวก — disseminated tuberculosis",
+   "E": "lymphocyte มีขน ไม่มีเชื้อ · จะถูกถ้าผู้ป่วยอีกรายอายุ 70 ม้ามโต villous lymphocyte ในเลือด ไขกระดูกพบ B cell โคลนเดียว — splenic marginal zone lymphoma"
+  },
+  "trap": "ตัวเล็กใน macrophage = Histoplasma เสมอ — <b>มองหา kinetoplast ข้าง nucleus</b>",
+  "summary": [
+   "amastigote = nucleus + kinetoplast",
+   "ม้ามโตมาก + pancytopenia + globulin สูง",
+   "ไทย: ภาคใต้ HIV",
+   "liposomal AmB",
+   "HIV → secondary prophylaxis",
+   "Histoplasma: halo",
+   "Talaromyces: septum"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ A ความมั่นใจสูง — kinetoplast จำเพาะ ไม่พบในเชื้อราหรือแบคทีเรีย",
+  "mnemonic": "<b>'Leish has a Leash: nucleus จูงแท่ง kinetoplast'</b>",
+  "guide": "WHO. Guideline for the treatment of visceral leishmaniasis in HIV co-infected patients in East Africa and South-East Asia (2022); NIH/CDC/IDSA. Opportunistic Infections Guidelines: Leishmaniasis; Harrison's Principles of Internal Medicine, 22nd ed., บท Leishmaniasis",
+  "variants": [
+   "รักษาครบ 6 เดือนต่อมาม้ามโตซ้ำ CD4 90 → relapse: L-AmB ซ้ำ + secondary prophylaxis",
+   "ชายแข็งแรง แผลที่หูขอบนูนไม่เจ็บ 3 เดือน ชิ้นเนื้อพบ amastigote → cutaneous leishmaniasis",
+   "ระหว่าง amphotericin K 2.6 Cr 1.9 → ให้ saline + K/Mg ทดแทน เปลี่ยนเป็น liposomal"
+  ],
+  "src": "Unit 2.3.1 Infectious & parasitic · Visceral leishmaniasis in HIV (southern Thailand) · Diagnosis · ปี 4–5 (Med ID / Hemato) + ปรสิตวิทยา ปี 3",
+  "tags": [
+   "2.3.1 Infectious & parasitic",
+   "2.3.3 Blood & immune",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 77,
+  "stem": "A 40-year-old fisherman who grew up on a Mekong River island in southern Laos is admitted after vomiting blood. He does not drink alcohol. Temperature is 36.8°C, pulse 104/min, and blood pressure 102/64 mmHg. He has no jaundice, spider angiomas, or confusion. The spleen is 8 cm below the left costal margin. Endoscopy shows large esophageal varices, which are banded. Albumin is 4.0 g/dL, bilirubin 0.8 mg/dL, and INR 1.0. Ultrasonography shows bright, thickened tissue around the portal vein branches, and blood flow in the hepatic veins is normal. Rectal biopsy shows small round eggs with a tiny knob on one side. Which of the following best explains the esophageal varices?",
+  "opts": [
+   "Regenerative nodules that compress sinusoids",
+   "Fibrosis around eggs in portal venules",
+   "Thrombosis of the hepatic veins",
+   "Adult flukes that obstruct bile ducts",
+   "Toxin-induced necrosis of hepatocytes"
+  ],
+  "ans": 1,
+  "interp": "ลุ่มน้ำโขงลาวใต้ ม้ามโต varices แต่ <b>ตับทำงานปกติ</b> + periportal fibrosis + ไข่กลมมีปุ่มเล็ก = <b><i>Schistosoma mekongi</i></b> → <b>granuloma และพังผืดรอบไข่ใน portal venule → presinusoidal portal hypertension</b>",
+  "why": "cercaria ไชผิวหนังในน้ำ → ตัวแก่อยู่ใน <b>mesenteric vein</b> ไม่แบ่งตัวในคน → ไข่ลอยไปติด portal venule → <b>Th2 (IL-4, IL-13) + eosinophil → granuloma → 'pipestem' fibrosis</b> (ปรสิตวิทยา/พยาธิ ปี 3) · <b>โรคเกิดจากไข่ ไม่ใช่ตัวแก่</b> · แรงดันสูง<b>ก่อน sinusoid</b> → wedged hepatic pressure ปกติ ตับสังเคราะห์ปกติ ascites น้อย ทนเลือดออกได้ดีกว่า cirrhosis · <b>ระดับของ portal HT:</b> prehepatic = portal vein thrombosis; presinusoidal = schistosomiasis, NCPF; sinusoidal = cirrhosis; posthepatic = Budd–Chiari, หัวใจขวา · ชนิดอื่น: <i>S. haematobium</i> → ปัสสาวะเป็นเลือด มะเร็งกระเพาะปัสสาวะ; <i>S. japonicum/mansoni</i> → ตับ · รักษา <b>praziquantel (mekongi 60 mg/kg แบ่ง 1 วัน)</b> + ดูแล varices · Katayama fever = ระยะเฉียบพลัน · (Robbins: <b>พยาธิสภาพของ schistosomiasis มาจากปฏิกิริยา granuloma และพังผืดต่อไข่</b>)",
+  "wrong": {
+   "A": "cirrhosis ต้องมีตับเสื่อม · จะถูกถ้าผู้ป่วยอีกรายดื่มสุรา 20 ปี albumin 2.4 INR 1.8 ตับผิวขรุขระ varices — regenerative nodules that compress sinusoids",
+   "C": "ตับโตเจ็บ ascites เร็ว hepatic vein ไม่มี flow · จะถูกถ้าผู้ป่วยอีกราย polycythemia vera ปวดชายโครงขวา ท้องมานใน 1 สัปดาห์ Doppler ไม่มี flow ใน hepatic vein — thrombosis of the hepatic veins",
+   "D": "Opisthorchis ไม่ทำให้เกิด varices โดยตรง · ไม่มีสถานการณ์ใดที่ตัวแก่ในท่อน้ำดีทำให้เกิด varices ขณะตับยังทำงานปกติ เพราะต้องผ่านท่อน้ำดีอุดตันนานจนตับแข็งก่อน",
+   "E": "เนื้อตับตายเฉียบพลัน enzyme พันขึ้นไป INR ยาว · ไม่มีสถานการณ์ใดที่ตับตายเฉียบพลันจากพิษอธิบาย varices ขนาดใหญ่ได้ เพราะ collateral ต้องใช้เวลาหลายเดือนถึงปี"
+  },
+  "trap": "varices = ตับแข็ง — <b>albumin/INR ปกติ ม้ามโต ให้คิด presinusoidal</b>",
+  "summary": [
+   "ไข่ → granuloma → pipestem fibrosis",
+   "presinusoidal: ตับทำงานปกติ",
+   "Th2 + eosinophil",
+   "mekongi: ไข่กลมปุ่มเล็ก",
+   "haematobium: spine ปลาย ปัสสาวะเลือด",
+   "praziquantel",
+   "ตัวแก่ไม่แบ่งตัวในคน"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ B ความมั่นใจสูง — ไข่ในชิ้นเนื้อกับตับที่ทำงานปกติชี้กลไกตรง",
+  "mnemonic": "<b>'Schisto: Eggs block Entry — ก่อนถึง sinusoid'</b>",
+  "guide": "WHO. WHO guideline on control and elimination of human schistosomiasis (2022); Robbins & Cotran Pathologic Basis of Disease, 10th ed., บท Infectious Diseases; Harrison's Principles of Internal Medicine, 22nd ed., บท Schistosomiasis",
+  "variants": [
+   "5 สัปดาห์หลังว่ายน้ำในแม่น้ำโขง ไข้ ลมพิษ eosinophil 40% → Katayama fever: corticosteroid แล้ว praziquantel",
+   "ชายจากอียิปต์ปัสสาวะเป็นเลือดปลายสาย ไข่มีหนามที่ปลาย → S. haematobium: praziquantel + ส่องกระเพาะปัสสาวะ",
+   "รักษาแล้วม้ามยังโต varices ยังอยู่ → พังผืดไม่หาย: propranolol ร่วมกับรัดยางซ้ำจน varices หมด"
+  ],
+  "src": "Unit 2.3.1 Infectious & parasitic · Hepatosplenic schistosomiasis (S. mekongi), presinusoidal portal hypertension · Pathophysiology · ปี 4–5 (Med GI) + ปรสิตวิทยา/พยาธิ ปี 3",
+  "tags": [
+   "2.3.1 Infectious & parasitic",
+   "2.3.11 Digestive",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 78,
+  "stem": "A 31-year-old man has had a sore on his penis for 10 days. It does not hurt. He has HIV infection treated with tenofovir, lamivudine, and dolutegravir; his CD4+ T-cell count last month was 540/mm³, and the viral load was undetectable. He has had two new sexual partners in the past 2 months. He has no headache, visual change, hearing loss, or weakness. Vital signs are normal. There is a single, firm ulcer with a clean base on the glans and painless enlarged inguinal lymph nodes. Neurologic examination is normal. Rapid plasma reagin is reactive at 1:8, and the treponemal test is reactive; both tests were nonreactive 5 months ago. He has no drug allergies. Which of the following is the most appropriate treatment?",
+  "opts": [
+   "Oral acyclovir for 10 days",
+   "Oral doxycycline for 28 days",
+   "Aqueous penicillin G intravenously for 14 days",
+   "Benzathine penicillin G intramuscularly once",
+   "Benzathine penicillin G weekly for 3 doses"
+  ],
+  "ans": 3,
+  "interp": "แผลเดี่ยวแข็ง ไม่เจ็บ ฐานสะอาด + serology เปลี่ยนเป็นบวกใน 5 เดือน = <b>primary syphilis</b> ไม่มีอาการประสาท/ตา/หู → <b>benzathine penicillin G 2.4 MU IM ครั้งเดียว แม้ติดเชื้อ HIV</b>",
+  "why": "<i>T. pallidum</i> แบ่งตัวช้า (~30 ชม.) จึงต้องมี penicillin ระดับต่ำต่อเนื่อง > 7 วัน → benzathine ปล่อยช้า (จุลชีววิทยา/เภสัช ปี 3) · <b>จำนวนเข็มขึ้นกับระยะ ไม่ใช่ HIV:</b> primary/secondary/early latent (≤ 1 ปี) = 1 เข็ม; <b>late latent/ไม่ทราบเวลา/tertiary = 3 เข็มห่างสัปดาห์</b>; neuro/ocular/otic = penicillin G IV 18–24 MU/วัน 10–14 วัน · RCT (NEJM 2025): 1 เข็มไม่ด้อยกว่า 3 เข็มใน early syphilis ซึ่ง 64% ติดเชื้อ HIV · <b>ติดตาม RPR:</b> ลดลง ≥ 4 เท่า (1:8 → ≤ 1:2) ใน 6–12 เดือน; HIV ตรวจ 3, 6, 9, 12, 24 เดือน · Jarisch–Herxheimer ใน 24 ชม. → paracetamol · คู่นอนใน 90 วัน: รักษาเลยแม้ผลลบ · เจาะ CSF เฉพาะมีอาการหรือรักษาล้มเหลว · (CDC 2021: <b>primary syphilis ในผู้ติดเชื้อ HIV รักษาเหมือนคนไม่ติดเชื้อ ด้วย benzathine penicillin G เข็มเดียว</b>)",
+  "wrong": {
+   "A": "เริมเจ็บ หลายตุ่ม ตื้น · จะถูกถ้าผู้ป่วยอีกรายครั้งแรก ตุ่มน้ำเป็นกลุ่มแตกเป็นแผลเจ็บ ไข้ ต่อมเจ็บ RPR ลบ HSV-2 PCR บวก — oral acyclovir for 10 days",
+   "B": "ทางเลือกของ late latent · จะถูกถ้าผู้ป่วยอีกรายชาย late latent syphilis แพ้ penicillin แบบ anaphylaxis — oral doxycycline for 28 days",
+   "C": "ไม่มีอาการประสาท · จะถูกถ้าผู้ป่วยอีกราย RPR 1:128 ตามัวจาก uveitis — aqueous penicillin G intravenously for 14 days",
+   "E": "สำหรับเกิน 1 ปีหรือไม่ทราบเวลา · จะถูกถ้าผู้ป่วยอีกรายไม่มีอาการ RPR 1:8 treponemal บวก ไม่เคยตรวจมาก่อน — benzathine penicillin G weekly for 3 doses"
+  },
+  "trap": "ติดเชื้อ HIV จึงต้อง 3 เข็ม — <b>นับเข็มตามระยะโรค ผลลบเมื่อ 5 เดือนก่อนยืนยันว่า early</b>",
+  "summary": [
+   "early ≤ 1 ปี = 1 เข็ม",
+   "late/ไม่ทราบ = 3 เข็ม",
+   "ประสาท/ตา/หู = IV",
+   "HIV ไม่เพิ่มเข็ม",
+   "RPR ลด ≥ 4 เท่า",
+   "คู่นอน 90 วันรักษาเลย",
+   "Jarisch–Herxheimer ไม่ใช่แพ้ยา"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ D ความมั่นใจสูง — CDC และ RCT ล่าสุดตรงกัน",
+  "mnemonic": "<b>'1 ปี 1 เข็ม, เกินปี 3 เข็ม, ตา-หู-สมอง ลงเส้น'</b>",
+  "guide": "Workowski KA, et al. STI Treatment Guidelines, 2021 (MMWR Recomm Rep 2021;70(4):1–187) — Syphilis among persons with HIV; Hook EW III, et al. One Dose versus Three Doses of Benzathine Penicillin G in Early Syphilis (N Engl J Med 2025;393:869–78)",
+  "variants": [
+   "6 ชม.หลังฉีด ไข้หนาวสั่น ปวดเมื่อย ไม่มีผื่น/หอบ → Jarisch–Herxheimer: paracetamol ไม่ติดป้ายแพ้ยา",
+   "12 เดือน RPR จาก 1:8 เป็น 1:32 → ติดซ้ำ/ล้มเหลว: ตรวจประสาท พิจารณา CSF และรักษาใหม่",
+   "หญิงตั้งครรภ์ 12 สัปดาห์เป็น primary syphilis แพ้ penicillin แบบ anaphylaxis → desensitize แล้วให้ benzathine penicillin G"
+  ],
+  "src": "Unit 2.3.1 Infectious & parasitic · Primary syphilis in a person with HIV → single-dose benzathine penicillin G · Treatment · ปี 4–5 (Med ID / Uro) + เภสัชวิทยา ปี 3",
+  "tags": [
+   "2.3.1 Infectious & parasitic",
+   "2.3.14 Genitourinary",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 79,
+  "stem": "A 6-week-old boy is brought for follow-up. His mother was found to have HIV infection in labor, and her viral load was 48,000 copies/mL. He was delivered vaginally at 39 weeks' gestation, has been fed only formula, and has received three antiretroviral drugs since birth. He has gained weight well and has no symptoms. Temperature is 36.8°C, pulse 138/min, and respirations 36/min. Examination shows no thrush, enlarged lymph nodes, or hepatosplenomegaly. No blood test for HIV has been done. His mother asks how to find out whether he has the infection. Which of the following is the most appropriate test now?",
+  "opts": [
+   "HIV antigen–antibody combination test",
+   "Western blot for HIV",
+   "CD4+ T-cell percentage",
+   "HIV antibody rapid test on oral fluid",
+   "HIV nucleic acid amplification test"
+  ],
+  "ans": 4,
+  "interp": "ทารก 6 สัปดาห์ แม่ติดเชื้อ HIV ไวรัสสูง → <b>แอนติบอดีของแม่ยังอยู่ ทุกการตรวจแอนติบอดีบวกลวง</b> → ต้องหาไวรัสโดยตรงด้วย <b>HIV NAT (DNA หรือ RNA PCR)</b>",
+  "why": "<b>IgG ผ่านรก</b> (FcRn) คงอยู่ถึง 18 เดือน (บางราย 24) (ภูมิคุ้มกัน ปี 2–3) → &lt; 18 เดือนใช้ NAT · <b>ตารางตรวจ (เสี่ยงสูง):</b> แรกเกิด, 2–3 สัปดาห์ถึง 1 เดือน, 2 เดือน, 4–6 เดือน; เพิ่มที่ 2–6 สัปดาห์หลังหยุดยาป้องกัน · <b>บวก → เจาะซ้ำตัวอย่างใหม่ทันที บวก 2 ครั้ง = ติดเชื้อ → เริ่ม ART ทันทีทุกราย</b> (CHER: ลดตาย ~75%) · <b>ตัดการติดเชื้อ:</b> ลบ ≥ 2 ครั้ง (≥ 1 เดือน และ ≥ 4 เดือน) แล้วยืนยันแอนติบอดีลบที่ 18–24 เดือน · <b>ยาป้องกันทารก:</b> แม่คุมไวรัสได้ → AZT; เสี่ยงสูง (แม่ไม่ได้ ART/VL สูง) → สามตัวนาน 6 สัปดาห์ · <b>TMP-SMX เริ่มอายุ 4–6 สัปดาห์จนตัดการติดเชื้อได้</b> · นมผสมในไทย งดนมแม่ · BCG ให้ตามตารางถ้าไม่มีอาการ · (NIH Perinatal/Pediatric และแนวทาง HIV ไทย: <b>อายุต่ำกว่า 18 เดือนต้องใช้ virologic test</b>)",
+  "wrong": {
+   "A": "บวกจากแอนติบอดีแม่ · จะถูกถ้าผู้ป่วยอีกรายอายุ 24 เดือน แม่ติดเชื้อ ไม่ได้กินนมแม่มา 2 ปี ยังไม่เคยตรวจ — HIV antigen–antibody combination test",
+   "B": "ไม่มีสถานการณ์ใดที่ Western blot เป็นการตรวจที่เหมาะที่สุดในปัจจุบัน เพราะช้า อ่านไม่แน่นอนช่วงต้น และถูกแทนด้วยการแยก HIV-1/2 กับ NAT",
+   "C": "ไม่ใช่การวินิจฉัย ปกติได้ช่วงต้น · ไม่มีสถานการณ์ใดที่ CD4 percentage ใช้บอกว่าติดเชื้อหรือไม่ เพราะใช้ประเมินระยะภูมิคุ้มกันหลังวินิจฉัยแล้ว",
+   "D": "หาแอนติบอดีเช่นกัน · จะถูกถ้าผู้ป่วยอีกรายชายอายุ 25 ต้องการตรวจคัดกรองเองที่บ้าน เสี่ยงครั้งสุดท้ายเมื่อ 6 เดือนก่อน — HIV antibody rapid test on oral fluid"
+  },
+  "trap": "ใช้ชุดตรวจรุ่นที่ 4 ที่ดีที่สุดในผู้ใหญ่ — <b>ในทารกยังวัดแอนติบอดีของแม่</b>",
+  "summary": [
+   "&lt; 18 เดือน = NAT",
+   "บวก 2 ครั้งคนละตัวอย่าง → ART ทันที",
+   "ลบ ≥ 1 และ ≥ 4 เดือน = ตัดได้",
+   "เสี่ยงสูง: ยา 3 ตัว 6 สัปดาห์",
+   "TMP-SMX ตั้งแต่ 4–6 สัปดาห์",
+   "ไทย: นมผสม",
+   "NAT ลบขณะได้ยาป้องกันยังตัดไม่ได้"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ E ความมั่นใจสูง — หลักการไม่เปลี่ยนตามฉบับ guideline",
+  "mnemonic": "<b>'ก่อนขวบครึ่ง หาไวรัส อย่าหาภูมิ'</b>",
+  "guide": "DHHS. Guidelines for the Use of Antiretroviral Agents in Pediatric HIV Infection: Diagnosis of HIV Infection in Infants and Children; กรมควบคุมโรค. แนวทางการตรวจรักษาและป้องกันการติดเชื้อเอชไอวี ประเทศไทย พ.ศ. 2564/2565",
+  "variants": [
+   "NAT ครั้งนี้ลบ เพิ่งหยุดยาป้องกันวันนี้ → นัดตรวจซ้ำอีก 2–6 สัปดาห์ และที่อายุ ≥ 4 เดือน ให้ TMP-SMX ระหว่างรอ",
+   "NAT ลบที่ 1, 2 และ 4 เดือน แต่แอนติบอดีบวกที่ 12 เดือน → ภูมิแม่: ตรวจซ้ำที่ 18–24 เดือน",
+   "อายุ 3 เดือน หอบ SpO₂ 82% ปอดขาวสองข้าง ไม่เคยได้ TMP-SMX → PJP: TMP-SMX ขนาดรักษา + steroid"
+  ],
+  "src": "Unit 2.3.1 Infectious & parasitic · HIV-exposed infant → nucleic acid amplification test · Lab/Investigation · ปี 4–5 (Ped) + ภูมิคุ้มกันวิทยา ปี 2–3",
+  "tags": [
+   "2.3.1 Infectious & parasitic",
+   "2.3.16 Perinatal period",
+   "2.3.3 Blood & immune",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 80,
+  "stem": "An 11-year-old girl has had a sore lump in her right armpit for 2 weeks. A small red bump appeared on the back of her right hand about 4 weeks ago and has almost gone. She plays every day with two kittens the family adopted 2 months ago. She has had no cough, weight loss, or night sweats, and no one at home is ill. Temperature is 37.6°C, and other vital signs are normal. A tender, mobile, 4-cm lymph node is felt in the right axilla; no other nodes are enlarged, and the spleen is not felt. Tuberculin skin test causes no induration, and chest x-ray is normal. Node biopsy shows granulomas with star-shaped areas of necrosis and neutrophils. Which of the following is the most likely diagnosis?",
+  "opts": [
+   "Tuberculous lymphadenitis",
+   "Hodgkin lymphoma",
+   "Cat-scratch disease",
+   "Toxoplasmosis",
+   "Sporotrichosis"
+  ],
+  "ans": 2,
+  "interp": "ลูกแมว → ตุ่มที่มือ → <b>ต่อมน้ำเหลืองข้างเดียวบริเวณที่ระบาย โตเจ็บ 2–3 สัปดาห์ต่อมา</b> + <b>stellate necrotizing granuloma</b> → <b>cat-scratch disease (<i>Bartonella henselae</i>)</b>",
+  "why": "<i>B. henselae</i> = gram-negative เลี้ยงยาก แมวติดผ่าน<b>หมัด</b> ลูกแมวมีเชื้อในเลือดสูง → เข้าทางรอยข่วน (จุลชีววิทยา ปี 3) · คนภูมิปกติ = granuloma มีหนองรูปดาว; <b>HIV CD4 ต่ำ = bacillary angiomatosis</b> (หลอดเลือดงอก, Warthin–Starry บวก) · วินิจฉัย: ประวัติ + <b>IgG ≥ 1:256</b> หรือ PCR ชิ้นเนื้อ · <b>หายเองใน 2–4 เดือน</b>; <b>azithromycin 5 วัน</b> ทำให้ต่อมยุบเร็วขึ้นในเดือนแรก · ต่อมเป็นหนองเจ็บมาก → <b>เจาะดูด ไม่กรีดเปิด (เกิดทางทะลุ)</b> · แบบไม่ตรงแบบ: Parinaud oculoglandular, neuroretinitis (macular star), ตับม้าม microabscess ไข้นาน, encephalopathy, endocarditis เพาะไม่ขึ้น (neuroretinitis ใช้ doxycycline + rifampin; endocarditis ใช้ doxycycline + gentamicin) · ป้องกัน: กำจัดหมัด ล้างแผล · (IDSA SSTI: <b>cat-scratch disease ใช้ azithromycin ได้ และส่วนใหญ่หายเอง</b>)",
+  "wrong": {
+   "A": "ต่อมคอหลายต่อม ติดกัน ไม่ค่อยเจ็บ caseating · จะถูกถ้าผู้ป่วยอีกรายต่อมคอติดกัน 3 เดือน tuberculin 18 มม. พ่อเป็นวัณโรค — tuberculous lymphadenitis",
+   "B": "ต่อมยางแข็งไม่เจ็บ Reed–Sternberg · จะถูกถ้าผู้ป่วยอีกรายอายุ 19 ต่อมเหนือไหปลาร้าไม่เจ็บ mediastinum กว้าง เหงื่อออกกลางคืน — Hodgkin lymphoma",
+   "D": "ต่อมคอสองข้างไม่เจ็บ ไม่มีหนอง · จะถูกถ้าผู้ป่วยอีกรายต่อมคอสองข้างไม่เจ็บ อ่อนเพลีย ชิ้นเนื้อ follicular hyperplasia + epithelioid cell Toxoplasma IgM บวก — toxoplasmosis",
+   "E": "ตุ่มเรียงตามท่อน้ำเหลือง รูปซิการ์ · จะถูกถ้าผู้ป่วยอีกรายถูกแมวข่วน ตุ่มแตกเป็นแผลเรียงขึ้นตามแขน เพาะได้เชื้อราสองรูป — sporotrichosis"
+  },
+  "trap": "แมว = toxoplasmosis — <b>toxo มาจากอุจจาระแมว/เนื้อดิบ ไม่มีต่อมหนองข้างเดียวหลังรอยข่วน</b>",
+  "summary": [
+   "ลูกแมว + หมัด → Bartonella",
+   "ตุ่ม → ต่อมข้างเดียว 1–3 สัปดาห์",
+   "stellate granuloma",
+   "IgG/PCR",
+   "หายเอง ± azithromycin",
+   "หนอง → เจาะดูด",
+   "HIV → bacillary angiomatosis"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ C ความมั่นใจสูง — ลำดับเวลากับพยาธิสภาพเข้ากัน",
+  "mnemonic": "<b>'Cat-scratch = STAR granuloma; kitten = star ของบ้าน'</b>",
+  "guide": "AAP Red Book 2024–2027: Bartonella henselae (Cat-Scratch Disease); Stevens DL, et al. IDSA Practice Guidelines for Skin and Soft Tissue Infections: 2014 Update (Clin Infect Dis 2014;59:e10–52)",
+  "variants": [
+   "ตามัวข้างเดียว จอตามีรูปดาวรอบ macula หลังเล่นกับลูกแมว → neuroretinitis: doxycycline + rifampin",
+   "ไข้ 3 สัปดาห์ ปวดท้อง อัลตราซาวนด์พบจุดเล็กหลายจุดในตับและม้าม เลี้ยงลูกแมว → hepatosplenic form: ส่ง Bartonella serology",
+   "ผู้ใหญ่ HIV CD4 40 ก้อนแดงม่วงคล้าย Kaposi Warthin–Starry บวก → bacillary angiomatosis: doxycycline หรือ erythromycin ≥ 3 เดือน"
+  ],
+  "src": "Unit 2.3.1 Infectious & parasitic · Cat-scratch disease · Diagnosis · ปี 4–5 (Ped / Med ID) + จุลชีววิทยา ปี 3",
+  "tags": [
+   "2.3.1 Infectious & parasitic",
+   "2.3.3 Blood & immune",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ }
+]

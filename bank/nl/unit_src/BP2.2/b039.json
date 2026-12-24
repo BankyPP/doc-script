@@ -1,0 +1,464 @@
+[
+ {
+  "n": 381,
+  "stem": "A 54-year-old woman collapses on the ward 5 days after a craniotomy for removal of a meningioma. She is pale and gasping. Pulse is 136/min, blood pressure is 64/38 mmHg, and oxygen saturation is 82% with high-flow oxygen. The left calf is swollen. Bedside echocardiography shows a markedly dilated, hypokinetic right ventricle and a small, vigorously contracting left ventricle. CT pulmonary angiography during stabilization shows large thrombi in both main pulmonary arteries. Norepinephrine is started, and unfractionated heparin has been approved by the neurosurgeon; her blood pressure is now 78/46 mmHg. The hospital has an interventional team and cardiac surgeons on call. Which of the following is the most appropriate next treatment?",
+  "opts": [
+   "Full-dose intravenous alteplase",
+   "Inferior vena cava filter alone",
+   "Catheter or surgical embolectomy",
+   "Apixaban loading dose",
+   "A 2-L bolus of 0.9% saline"
+  ],
+  "ans": 2,
+  "interp": "PE ใหญ่สองข้าง + ช็อกต้องใช้ norepinephrine + RV ล้มเหลว = <b>high-risk PE (AHA/ACC category E)</b> ต้องเปิดหลอดเลือดทันที แต่<b>ผ่าตัดสมอง 5 วันก่อน = ห้าม systemic thrombolysis</b> → <b>mechanical thrombectomy ทางสายสวน หรือ surgical embolectomy</b>",
+  "why": "ลิ่มอุด > 50% ของ pulmonary bed → RV afterload พุ่ง RV โป่งดันผนังกั้นกดทับ LV (interventricular dependence) → output ตก → coronary ของ RV ขาดเลือด = วงจรตาย (สรีรวิทยา ปี 2) · <b>ข้อห้ามเด็ดขาดของยาละลายลิ่มเลือด:</b> เคยเลือดออกในสมอง, stroke ขาดเลือดใน 3–6 เดือน, <b>เนื้องอก/ผ่าตัดสมองหรือไขสันหลังใน ~3 เดือน</b>, บาดเจ็บศีรษะรุนแรง, เลือดออกอยู่, dissection · สายสวนดูด/ปั่นลิ่มไม่ต้องใช้ยาละลาย · ระหว่างรอ: O₂, <b>norepinephrine</b>, สารน้ำเพียง ≤ 250–500 mL เพราะ RV โป่งอยู่แล้ว, เลี่ยงใส่ท่อ/PPV ถ้าทำได้ (ความดันตกเฉียบพลัน), VA-ECMO เป็นสะพาน · โดยทั่วไป AHA/ACC 2026 เลือก LMWH ก่อน UFH แต่ในโจทย์เพิ่งผ่าตัดสมองจึงใช้ UFH เพราะหยุดและแก้ฤทธิ์ด้วย protamine ได้เร็ว · ปรึกษา <b>PE response team</b> · (AHA/ACC 2026: <b>PE category E พิจารณา systemic lysis, catheter-based therapy หรือ surgical embolectomy ตามความเสี่ยงเลือดออกและความพร้อม</b>)",
+  "wrong": {
+   "A": "เสี่ยงเลือดออกในสมองถึงตายหลัง craniotomy 5 วัน · จะถูกถ้าผู้ป่วยอีกรายไม่มีข้อห้าม เดินทางไกลแล้ว PE ใหญ่ ความดัน 70/40 ต้องใช้ norepinephrine — full-dose IV alteplase",
+   "B": "filter กันลิ่มใหม่ ไม่เปิดลิ่มที่อุดอยู่ · จะถูกถ้าผู้ป่วยอีกราย DVT ต้นขา 3 วัน การไหลเวียนดี มีเลือดออกในสมองใหม่ ให้ anticoagulant ไม่ได้ — inferior vena cava filter alone",
+   "D": "ออกฤทธิ์ช้าเกินในช็อกและแก้ฤทธิ์ยาก · จะถูกถ้าผู้ป่วยอีกราย PE เล็ก ความดัน 126/78 troponin ปกติ PESI ต่ำ ไม่มีข้อห้าม — apixaban loading dose",
+   "E": "RV โป่งอยู่ สารน้ำมากยิ่งกด LV · จะถูกถ้าผู้ป่วยอีกรายลำไส้อักเสบ ถ่ายเหลวมาก IVC แฟบ ความดัน 78/50 หัวใจบีบดี — 2-L bolus of 0.9% saline"
+  },
+  "trap": "PE + ช็อก = alteplase เสมอ — <b>ถามก่อนว่าผ่าตัดสมอง/เลือดออกเมื่อเร็ว ๆ นี้ไหม ถ้าใช่ ดึงลิ่มออกแทนละลาย</b>",
+  "summary": [
+   "ช็อกจาก PE: reperfusion ทันที",
+   "ทางเลือก: systemic lysis · catheter · surgery · ECMO",
+   "ห้าม lysis: ICH เดิม, ผ่าตัด/เนื้องอกสมอง, stroke เร็ว ๆ นี้",
+   "vasopressor แรก: norepinephrine",
+   "สารน้ำ ≤ 500 mL",
+   "เลี่ยงใส่ท่อถ้าทำได้",
+   "หลังรอด: anticoagulant ≥ 3 เดือน ติดตาม CTEPH"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ C ความมั่นใจสูง — มีทีมพร้อมและข้อห้ามชัด · ถ้าหัวใจหยุดเต้นและไม่มีทีม บางกรณีอาจยอมรับความเสี่ยงของยาละลายลิ่มเลือด",
+  "mnemonic": "<b>'Brain surgery? Don't Dissolve — Drag it out'</b>",
+  "guide": "2026 AHA/ACC/ACCP/ACEP/CHEST/SCAI/SHM/SIR/SVM/SVN Guideline for the Evaluation and Management of Acute Pulmonary Embolism in Adults (Circulation 2026;153:e977–e1051)",
+  "variants": [
+   "PE หัวใจหยุดเต้นแบบ PEA ไม่มีข้อห้าม → alteplase 50 mg IV bolus แล้ว CPR ต่อ 60–90 นาที",
+   "PE RV โต troponin สูง ความดัน 118/70 → LMWH + เฝ้าใกล้ชิด ไม่ lysis เต็มขนาด",
+   "หลังดูดลิ่ม ความดัน 112/70 → UFH ต่อ แล้วเปลี่ยนเป็น LMWH/DOAC เมื่อศัลยแพทย์สมองเห็นชอบ"
+  ],
+  "src": "Unit 2.2 Emergency · High-risk PE with contraindication to thrombolysis → mechanical reperfusion · Treatment · ปี 4–5 (Med Cardio / Chest) + สรีรวิทยา ปี 2",
+  "tags": [
+   "2.2 Emergency",
+   "2.3.9 Circulatory",
+   "2.3.10 Respiratory",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 382,
+  "stem": "A 33-year-old man is brought to the emergency department after falling from a ladder. He had a brief loss of consciousness. Glasgow Coma Scale score is 15, and vital signs and neurologic examination are normal. There are bruises around both eyes, and clear fluid drips from his left nostril when he leans forward. CT of the head shows a linear fracture through the cribriform plate without displacement, a small amount of intracranial air, and no hemorrhage. He has no fever or neck stiffness. A test of the nasal fluid for beta-2 transferrin is positive. Which of the following is the most appropriate management?",
+  "opts": [
+   "Prophylactic ceftriaxone for 7 days",
+   "Observation with head elevation",
+   "Nasal packing with antibiotic gauze",
+   "Immediate craniotomy for dural repair",
+   "Nasogastric tube decompression"
+  ],
+  "ans": 1,
+  "interp": "raccoon eyes + น้ำใสไหลจากจมูก β₂-transferrin บวก + ลมในกะโหลก = <b>basilar skull fracture + CSF rhinorrhea</b> รู้ตัวดี ไม่มีเลือดออก ไม่มีไข้ → <b>รับไว้สังเกต นอนหัวสูง 30° เลี่ยงสั่งน้ำมูก/เบ่ง ไม่ให้ยาปฏิชีวนะป้องกัน</b>",
+  "why": "cribriform plate บาง dura ติดแน่น แตกแล้ว dura ฉีกตาม CSF รั่วผ่าน ethmoid (กายวิภาค ปี 1) · <b>รั่วจากอุบัติเหตุหยุดเองส่วนใหญ่ใน 7–10 วัน</b> · ความเสี่ยง meningitis เพิ่มเมื่อรั่วเกิน 7 วัน · <b>ยาป้องกัน: meta-analysis (Cochrane) ไม่ลด meningitis</b> และคัดเชื้อดื้อยา → ใช้วิธีเฝ้าไข้ ปวดหัว คอแข็ง แล้วเจาะ LP + รักษาเร็ว · วัคซีน <b>pneumococcal</b> เมื่อ CSF รั่ว (เชื้อหลัก <i>S. pneumoniae</i>) · <b>ห้ามใส่ของทางจมูก</b>: NG/nasotracheal tube, ห้ามยัดจมูก, ห้าม CPAP/เป่าลม (ลมเข้ากะโหลก) · สัญญาณอื่น: Battle sign, hemotympanum, CSF otorrhea, CN VII/VIII · ยืนยัน CSF: <b>β₂-transferrin</b> จำเพาะสุด (halo sign/กลูโคสไม่จำเพาะ) · ยังรั่วเกิน 7–10 วัน → lumbar drain หรือซ่อมผ่านกล้อง · แนะนำให้ทำ CTA เมื่อแตกผ่าน carotid canal · (Cochrane 2015: <b>หลักฐานไม่สนับสนุนยาปฏิชีวนะป้องกันในกะโหลกฐานแตก ไม่ว่ามี CSF รั่วหรือไม่</b>)",
+  "wrong": {
+   "A": "ไม่ลด meningitis เพิ่มเชื้อดื้อยา · จะถูกถ้าผู้ป่วยอีกราย CSF รั่ววันที่ 5 ไข้ 39 °C คอแข็ง CSF neutrophil สูงพบ S. pneumoniae ไวต่อยา — ceftriaxone (เพื่อรักษา ไม่ใช่ป้องกัน)",
+   "C": "อุดทางระบาย ดันเชื้อกลับเข้าสมอง · จะถูกถ้าผู้ป่วยอีกรายเลือดกำเดาส่วนหน้าไหลไม่หยุดหลังกด 15 นาที ไม่มีประวัติบาดเจ็บศีรษะ — nasal packing",
+   "D": "ส่วนใหญ่หายเอง ไม่มีเลือดออกหรือกระดูกยุบ · จะถูกถ้าผู้ป่วยอีกรายแผลเปิดที่หน้าผาก กระดูกยุบลึก เห็นเนื้อสมองและ dura ฉีก — craniotomy for dural repair",
+   "E": "สายอาจผ่านรอยแตกเข้าสมอง · จะถูกถ้าผู้ป่วยอีกรายลำไส้อุดตัน อาเจียนมาก ท้องอืด ไม่มีบาดเจ็บใบหน้า — nasogastric tube decompression"
+  },
+  "trap": "CSF รั่วแล้วสั่ง ceftriaxone อัตโนมัติ — <b>ไม่ป้องกัน ให้เฝ้าไข้และคอแข็งแทน + วัคซีน pneumococcal</b>",
+  "summary": [
+   "basal skull fx: raccoon eyes, Battle, hemotympanum, CSF รั่ว",
+   "β₂-transferrin ยืนยัน",
+   "หัวสูง 30° ไม่เบ่ง ไม่สั่งน้ำมูก ยาระบาย",
+   "ไม่ให้ ATB ป้องกัน",
+   "ห้าม NG/nasotracheal/ยัดจมูก → ใช้ทางปาก",
+   "รั่ว > 7–10 วัน → ซ่อม",
+   "temporal fx: ตรวจ CN VII + การได้ยิน"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ B ความมั่นใจสูง — รายไม่มีแผลเปิดและไม่มีไข้ · แผลทะลุ (penetrating) เป็นอีกกลุ่มที่พิจารณายาป้องกันระยะสั้น",
+  "mnemonic": "<b>'Leak: Look, Lift (head), Leave the nose alone'</b>",
+  "guide": "Ratilal BO, et al. Antibiotic prophylaxis for preventing meningitis in patients with basilar skull fractures (Cochrane Database Syst Rev 2015;(4):CD004884); American College of Surgeons. ATLS Student Course Manual, 11th ed. (2025), Head Trauma",
+  "variants": [
+   "วันที่ 9 ยังรั่ว ไม่มีไข้ → CT cisternography และซ่อมผ่านกล้อง/ lumbar drain",
+   "เลือดออกหู หน้าเบี้ยวข้างเดียวทันทีหลังบาดเจ็บ → temporal bone fracture: ปรึกษา ENT ประเมิน facial nerve",
+   "CSF รั่ววันที่ 4 ไข้ 38.9 °C ปวดหัว คอแข็ง → ceftriaxone + vancomycin ทันที และ LP เมื่อ CT ไม่มีข้อห้าม"
+  ],
+  "src": "Unit 2.2 Emergency · Basilar skull fracture with CSF leak → conservative care without prophylactic antibiotics · Treatment · ปี 4–5 (Sx Neuro / Trauma) + กายวิภาค ปี 1",
+  "tags": [
+   "2.2 Emergency",
+   "2.3.18 Injury & poisoning",
+   "2.3.6 Nervous system",
+   "2.3.19 External causes",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 383,
+  "stem": "A 48-year-old woman is being prepared for an elective hysterectomy. Two minutes after intravenous cefazolin and 4 minutes after induction with propofol, fentanyl, and rocuronium, her blood pressure falls from 124/76 to 52/30 mmHg. Pulse is 134/min. Oxygen saturation falls to 88%, peak airway pressure rises from 16 to 42 cm H2O, and the capnography trace slopes upward with a value that has dropped to 18 mmHg. The tube is correctly placed, and wheezing is heard over both lungs. Surgical drapes are lifted, and no rash is seen. Surgery has not begun. Blood pressure does not improve with phenylephrine. Which of the following is the most likely diagnosis?",
+  "opts": [
+   "Perioperative anaphylaxis",
+   "Tension pneumothorax",
+   "Massive pulmonary embolism",
+   "Malignant hyperthermia",
+   "Propofol-induced hypotension"
+  ],
+  "ans": 0,
+  "interp": "ไม่กี่นาทีหลัง <b>cefazolin/rocuronium</b> + ความดันพัง 52/30 ไม่ตอบสนองต่อ phenylephrine + <b>bronchospasm</b> (peak pressure 42, wheeze, capnography ลาดชัน) แม้<b>ไม่มีผื่น</b> → <b>perioperative anaphylaxis</b> → หยุดยาต้นเหตุ <b>epinephrine IV ทีละน้อย (10–50 μg) + สารน้ำเร็ว</b>",
+  "why": "mast cell หลั่ง histamine, tryptase, leukotriene, PAF → หลอดเลือดขยาย รั่ว (เสียปริมาตรได้ถึง 35% ใน 10 นาที) หลอดลมหด (ภูมิคุ้มกัน ปี 2) · <b>ผิวหนังไม่แสดงใน 10–20%</b> โดยเฉพาะขณะช็อก เพราะเลือดไม่ไปผิว ผื่นอาจโผล่หลังความดันขึ้น และถูกผ้าคลุมบัง · ต้นเหตุในห้องผ่าตัด: <b>ยาปฏิชีวนะ (β-lactam) และยาคลายกล้ามเนื้อ</b> มากสุด ตามด้วย chlorhexidine, sugammadex, latex, สีย้อม · เกณฑ์ WAO 2020 ข้อ 2: <b>ความดันตก หรือหลอดลมตีบเฉียบพลันหลังได้สารที่รู้หรือน่าจะแพ้ แม้ไม่มีผิวหนัง</b> · ETCO₂ ลดเพราะ output ตก; &lt; 20 mmHg = รุนแรงใกล้หยุดเต้น · รักษาในห้องผ่าตัดที่มีเส้นและ monitor: epinephrine IV bolus 10–20 μg (ระดับ 2), 50–100 μg (ระดับ 3), 1 mg + CPR (ระดับ 4/SBP &lt; 50) + สารน้ำ 20–30 mL/kg · เจาะ <b>tryptase</b> ที่ 1–4 ชม. และ baseline > 24 ชม. แล้วส่ง allergist 4–6 สัปดาห์ · (NAP6 และ RCUK/AAGBI: <b>ความดันตกรุนแรงที่อธิบายไม่ได้หลังเริ่มดมยา ให้คิดถึง anaphylaxis และให้ epinephrine เร็ว</b>)",
+  "wrong": {
+   "B": "เสียงปอดมีทั้งสองข้าง · จะถูกถ้าผู้ป่วยอีกรายใส่ central line แล้ว peak pressure พุ่ง ปอดขวาไม่มีเสียง เคาะโปร่ง trachea เอนซ้าย — tension pneumothorax",
+   "C": "PE ไม่มี wheeze ทั่วปอดและ peak pressure สูงขนาดนี้ · จะถูกถ้าผู้ป่วยอีกรายกระดูกสะโพกหัก นอนมา 4 วัน ETCO₂ ตกทันที SpO₂ 80% ปอดใส peak pressure ปกติ — massive pulmonary embolism",
+   "D": "MH ETCO₂ สูงขึ้น ไข้ กล้ามเนื้อแข็ง · จะถูกถ้าผู้ป่วยอีกรายได้ succinylcholine + sevoflurane ETCO₂ 78 แม้เพิ่มการช่วยหายใจ กรามแข็ง 39.8 °C — malignant hyperthermia",
+   "E": "ความดันตกไม่มาก ตอบสนองต่อ phenylephrine และไม่มี bronchospasm · จะถูกถ้าผู้ป่วยอีกรายสูงอายุกิน ACEi หลัง propofol ความดัน 84/50 ปอดปกติ ดีขึ้นหลัง phenylephrine 100 μg — propofol-induced hypotension"
+  },
+  "trap": "ไม่มีผื่น = ไม่ใช่ anaphylaxis — <b>ความดันพัง + หลอดลมตีบหลังให้ยาไม่กี่นาที เพียงพอแล้ว ไม่ต้องรอผื่น</b>",
+  "summary": [
+   "WAO 2020: ผิวหนัง + ระบบอื่น หรือ ความดันตก/หลอดลมตีบหลังสัมผัสสารที่น่าแพ้",
+   "ไม่มีผื่น 10–20%",
+   "มี monitor: epinephrine IV 10–100 μg; ทั่วไป IM 0.5 mg",
+   "สารน้ำมาก ยกขา",
+   "ดื้อ: หยด epinephrine, vasopressin, glucagon (กิน β-blocker)",
+   "tryptase: > 1.2 × baseline + 2",
+   "ส่งทดสอบก่อนดมยาครั้งหน้า"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ A ความมั่นใจสูง — มีทั้งความดันตกและหลอดลมตีบพร้อมกันหลังยาสองตัวที่แพ้บ่อยที่สุด",
+  "mnemonic": "<b>'No Rash? No Relief — BP + Bronchospasm after a Bolus = Anaphylaxis'</b>",
+  "guide": "Cardona V, et al. World Allergy Organization anaphylaxis guidance 2020 (World Allergy Organ J 2020;13:100472); Harper NJN, et al. NAP6: Anaesthesia, Surgery and Life-Threatening Allergic Reactions (Br J Anaesth 2018;121:159–71)",
+  "variants": [
+   "tryptase 1 ชม. 24 ng/mL, baseline 5 ng/mL → สูงกว่า 1.2 × 5 + 2 = 8: ยืนยัน mast cell activation",
+   "หลังพ่น chlorhexidine ในสายสวนปัสสาวะ 20 นาที ความดันตก → chlorhexidine anaphylaxis",
+   "vancomycin หยดเร็ว หน้าแดงคัน ความดัน 112/70 ไม่มี wheeze → infusion reaction: หยุด/ลดอัตรา + antihistamine"
+  ],
+  "src": "Unit 2.2 Emergency · Perioperative anaphylaxis without skin signs · Diagnosis · ปี 4–5 (Anesthesia / Allergy) + ภูมิคุ้มกันวิทยา ปี 2",
+  "tags": [
+   "2.2 Emergency",
+   "2.3.3 Blood & immune",
+   "2.3.18 Injury & poisoning",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 384,
+  "stem": "A 63-year-old man with septic shock from a perforated colon has had source control and received 35 mL/kg of balanced crystalloid. He is sedated on a ventilator, in atrial fibrillation, with spontaneous respiratory efforts. Norepinephrine is running at 0.3 mcg/kg/min; blood pressure is 92/50 mmHg (mean, 64 mmHg), and pulse is 108/min. Capillary refill time is 5 seconds, and lactate is 4.4 mmol/L. Central venous pressure is 9 mmHg, and bladder pressure is 8 mmHg. Crackles are heard at both lung bases. The team is unsure whether another fluid bolus would help, and a bedside device that measures stroke volume continuously is in place. Which of the following is the most appropriate test to predict whether he will respond to fluid?",
+  "opts": [
+   "Central venous pressure trend",
+   "Pulse pressure variation",
+   "Chest radiograph",
+   "Passive leg raise",
+   "Serum NT-proBNP"
+  ],
+  "ans": 3,
+  "interp": "septic shock ได้สารน้ำพอสมควรแล้ว เริ่มมี crackles แต่ยัง perfusion แย่ → ต้องรู้ก่อนว่า<b>ให้สารน้ำแล้ว stroke volume จะเพิ่มไหม</b> · <b>AF + หายใจเอง</b> ทำให้ PPV ใช้ไม่ได้ → <b>passive leg raise (PLR) ดู stroke volume/cardiac output แบบ real-time</b>",
+  "why": "ยกขาทำให้เลือด ~300 mL ไหลกลับเข้าหัวใจ = 'ทดลองให้สารน้ำที่เอาคืนได้' · ถ้าอยู่ส่วนชันของ <b>Frank–Starling curve</b> stroke volume เพิ่ม <b>≥ 10%</b> ใน 1 นาที = ตอบสนอง (สรีรวิทยา ปี 2); อยู่ส่วนราบ = ให้ต่อมีแต่บวม · <b>วิธีทำ:</b> เริ่มจากหัวสูง 45° แล้วปรับเตียงให้ลำตัวราบ ขายก 45° (ไม่ยกขาเอง ไม่ให้เจ็บ) · ดู <b>cardiac output ไม่ใช่แค่ความดัน/ชีพจร</b> · ใช้ได้แม้ AF หายใจเอง TV ต่ำ; เชื่อไม่ได้เมื่อความดันในช่องท้องสูง ใส่ถุงน่องรัด หรือขาขาด · <b>PPV/SVV</b> (> 13%) ต้อง: sinus, ไม่หายใจเอง, TV ≥ 8 mL/kg, อกปิด · <b>CVP ไม่ทำนายการตอบสนอง</b> · ผู้ป่วยวิกฤตราวครึ่งเดียวที่ตอบสนอง · ตอบสนองไม่ได้แปลว่าต้องให้ ให้เมื่อ perfusion ยังแย่และปอดรับไหว · ไม่ตอบสนอง → เพิ่ม vasopressin/ประเมินหัวใจด้วย echo (dobutamine ถ้าบีบแย่) · (SSC 2026: <b>ใช้ตัวชี้วัดแบบ dynamic และ capillary refill นำการให้สารน้ำหลังช่วงแรก แทนการใช้ค่า static อย่างเดียว</b>)",
+  "wrong": {
+   "A": "ค่า static ขึ้นกับความยืดหยุ่นหัวใจ/ปอด ไม่ทำนายการตอบสนอง · ไม่มีสถานการณ์ใดที่แนวโน้ม CVP ดีกว่าตัววัดแบบ dynamic ในการทำนายว่า stroke volume จะเพิ่ม เพราะความสัมพันธ์กับปริมาตรต่ำมาก",
+   "B": "AF และหายใจเองทำให้ค่าแปรจากจังหวะ ไม่ใช่จากปริมาตร · จะถูกถ้าผู้ป่วยอีกรายดมยาผ่าตัด ได้ยาคลายกล้ามเนื้อ sinus rhythm TV 8 mL/kg มี arterial line — pulse pressure variation",
+   "C": "บอกน้ำในปอดช้าและหยาบ · ไม่มีสถานการณ์ใดที่ใช้ทำนายว่า stroke volume จะเพิ่มหลังให้สารน้ำ เพราะเห็นแค่น้ำในปอดซึ่งเกิดช้ากว่า (ใช้ดูตำแหน่งสายหรือ pneumothorax)",
+   "E": "สูงได้จาก sepsis, AF, ไต ไม่บอกการตอบสนอง · ไม่มีสถานการณ์ใดที่ใช้ตัดสินให้ bolus เพราะเป็นค่าจากแรงยืดหัวใจที่เปลี่ยนช้าและไม่จำเพาะ"
+  },
+  "trap": "CVP 9 ยังไม่ถึง 12 จึงให้สารน้ำต่อ — <b>เลิกใช้ CVP เป็นเป้า: ทดลองยกขาแล้วดู stroke volume</b>",
+  "summary": [
+   "PLR บวก: CO/SV เพิ่ม ≥ 10%",
+   "mini-bolus 100–250 mL เป็นทางเลือก",
+   "PPV/SVV ใช้ไม่ได้: AF, หายใจเอง, TV ต่ำ, อกเปิด",
+   "IVC variation แม่นปานกลาง ต้องมีเงื่อนไข",
+   "เป้า: CRT ≤ 3 วินาที, lactate ลด, ปัสสาวะ",
+   "ไม่ตอบสนอง → vasopressor/inotrope",
+   "หลังพ้นช็อก: เอาน้ำออก (de-resuscitation)"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ D ความมั่นใจสูง — โจทย์ให้เงื่อนไขที่ตัด PPV และมีเครื่องวัด stroke volume พร้อม",
+  "mnemonic": "<b>'Raise the Legs before you Raise the Fluids'</b>",
+  "guide": "Prescott HC, et al. Surviving Sepsis Campaign: International Guidelines for Management of Sepsis and Septic Shock 2026; Monnet X, Teboul JL. Passive leg raising: five rules, not a drop of fluid! (Crit Care 2015;19:18)",
+  "variants": [
+   "PLR แล้ว SV เพิ่ม 2% CRT 5 วินาที echo LVEF 30% → dobutamine ไม่ให้สารน้ำเพิ่ม",
+   "PLR แล้ว SV เพิ่ม 18% SpO₂ 98% FiO₂ 0.3 → crystalloid 250–500 mL แล้วประเมินซ้ำ",
+   "ความดันในช่องท้อง 22 mmHg PLR ลบ → อาจเป็นผลลบลวง: ใช้ mini-fluid challenge"
+  ],
+  "src": "Unit 2.2 Emergency · Fluid responsiveness in septic shock → passive leg raise with stroke-volume monitoring · Lab/Investigation · ปี 4–5 (Med ICU) + สรีรวิทยา ปี 2",
+  "tags": [
+   "2.2 Emergency",
+   "2.3.1 Infectious & parasitic",
+   "2.3.9 Circulatory",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 385,
+  "stem": "A 12-year-old boy with newly diagnosed Burkitt lymphoma becomes weak and nauseated 20 hours after his first dose of chemotherapy. He has been receiving intravenous hydration at 3 L/m²/day and allopurinol. Pulse is 104/min, blood pressure is 118/72 mmHg, and urine output is 0.6 mL/kg/h. Laboratory studies show uric acid 14.8 mg/dL, phosphate 8.2 mg/dL, calcium 7.6 mg/dL, potassium 5.6 mEq/L, and creatinine 1.7 mg/dL (0.5 mg/dL before treatment). ECG is normal. G6PD activity, measured before chemotherapy, is normal. Which of the following is the most appropriate additional drug?",
+  "opts": [
+   "Higher-dose allopurinol",
+   "Sodium bicarbonate infusion",
+   "Intravenous calcium gluconate",
+   "Colchicine",
+   "Rasburicase"
+  ],
+  "ans": 4,
+  "interp": "Burkitt lymphoma หลังเคมี 20 ชม. <b>uric acid 14.8, PO₄ 8.2, Ca 7.6, K 5.6, Cr 0.5 → 1.7</b> แม้ได้สารน้ำและ allopurinol = <b>tumor lysis syndrome (TLS) มีไตวาย</b> → <b>rasburicase</b> ลด uric acid ที่มีอยู่แล้วได้ใน ~4 ชม. · G6PD ปกติจึงให้ได้",
+  "why": "เซลล์ตายปล่อย purine → hypoxanthine → xanthine → uric acid (xanthine oxidase) (ชีวเคมี ปี 2) · <b>allopurinol ยับยั้งการสร้างใหม่เท่านั้น ไม่ลดของเดิม</b> และ xanthine คั่งตกผลึกได้ · <b>rasburicase = urate oxidase</b> เปลี่ยน uric acid → <b>allantoin</b> ละลายน้ำ 5–10 เท่า + H₂O₂ → <b>G6PD deficiency ห้ามใช้</b> (hemolysis, methemoglobinemia) สำคัญในไทย · ขนาด 0.1–0.2 mg/kg/วัน IV 1–5 วัน (มักครั้งเดียวพอ) · เก็บเลือดตรวจ uric acid <b>แช่น้ำแข็ง</b> เพราะเอนไซม์ยังทำงานในหลอด · หยุด allopurinol เมื่อให้ rasburicase · สารน้ำ 2–3 L/m²/วัน ไม่ใส่ K เป้าปัสสาวะ ≥ 100 mL/m²/ชม. · <b>ไม่ทำปัสสาวะให้เป็นด่าง</b>: calcium phosphate ตก · <b>Ca ให้เฉพาะมีอาการ/ECG เปลี่ยน</b> เพราะ Ca × PO₄ สูง · ฟอกไตเมื่อ K ดื้อยา ปัสสาวะไม่ออก PO₄ สูงมาก · (BSH 2015/ASCO: <b>TLS ที่เกิดแล้วให้ rasburicase ถ้าไม่มีข้อห้าม ร่วมกับสารน้ำมาก</b>)",
+  "wrong": {
+   "A": "ไม่ลด uric acid ที่สูงแล้ว และคั่งในไตวาย · จะถูกถ้าผู้ป่วยอีกรายเกาต์กำเริบบ่อย uric acid 8.6 กิน allopurinol 100 mg ไตปกติ HLA-B*58:01 ลบ — higher-dose allopurinol",
+   "B": "calcium phosphate ตกในไต Ca ต่ำลง · จะถูกถ้าผู้ป่วยอีกรายกิน aspirin เกินขนาด ระดับ 62 mg/dL pH 7.38 — sodium bicarbonate infusion",
+   "C": "ไม่มีชัก tetany หรือ ECG เปลี่ยน ให้แล้ว CaPO₄ ตกในเนื้อเยื่อ · จะถูกถ้าผู้ป่วยอีกรายหลังผ่าตัดไทรอยด์ มือจีบ QT ยาว Ca 6.4 PO₄ 4.5 — IV calcium gluconate",
+   "D": "กดการอักเสบจากผลึกในข้อ ไม่ลด uric acid · จะถูกถ้าผู้ป่วยอีกรายปวดนิ้วโป้งเท้า 10 ชม. พบผลึกรูปเข็ม ไตปกติ — colchicine"
+  },
+  "trap": "ให้ allopurinol อยู่แล้วจึงเพิ่มขนาด หรือรีบแก้ Ca ต่ำ — <b>uric acid สูงแล้วต้องทำลายด้วย rasburicase; Ca ให้เฉพาะมีอาการ</b>",
+  "summary": [
+   "TLS: K↑ PO₄↑ uric↑ Ca↓ ใน 12–72 ชม.",
+   "เสี่ยงสูง: Burkitt, ALL WBC > 100,000, LDH สูง",
+   "ป้องกัน: สารน้ำ + allopurinol (กลาง) / rasburicase (สูง)",
+   "ตรวจ G6PD ก่อน rasburicase",
+   "ไม่ alkalinize ไม่ใส่ K ในน้ำเกลือ",
+   "เก็บตัวอย่างแช่น้ำแข็ง",
+   "ฟอกไตเร็วถ้าไม่มีปัสสาวะ"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ E ความมั่นใจสูง — เข้าเกณฑ์ clinical TLS (Cr ≥ 1.5 เท่า) และ G6PD ปกติแล้ว",
+  "mnemonic": "<b>'Allo = prevents · RasBURicase = BURns uric acid (แต่ BURsts G6PD cells)'</b>",
+  "guide": "Jones GL, et al. Guidelines for the management of tumour lysis syndrome in adults and children with haematological malignancies (British Committee for Standards in Haematology, Br J Haematol 2015;169:661–71); Coiffier B, et al. (J Clin Oncol 2008;26:2767–78)",
+  "variants": [
+   "TLS ในเด็กชาย G6PD deficiency uric acid 13 ปัสสาวะไม่ออก → ห้าม rasburicase: hemodialysis",
+   "หลัง rasburicase 6 ชม. SpO₂ 85% เลือดสีน้ำตาล PaO₂ 160 → methemoglobinemia: ถ้า G6PD บกพร่องห้าม methylene blue ให้ ascorbic acid/แลกเปลี่ยนเลือด",
+   "ALL WBC 180,000 ก่อนเริ่มเคมี → rasburicase ป้องกัน + สารน้ำ"
+  ],
+  "src": "Unit 2.2 Emergency · Established tumor lysis syndrome with AKI → rasburicase · Treatment · ปี 4–5 (Ped / Med Hemato) + ชีวเคมี ปี 2",
+  "tags": [
+   "2.2 Emergency",
+   "2.3.2 Neoplasm",
+   "2.3.4 Endocrine, nutrition & metabolic",
+   "2.3.3 Blood & immune",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 386,
+  "stem": "A 47-year-old woman is admitted with epigastric pain and a lipase level 12 times the upper limit of normal. She does not drink alcohol. Ultrasonography shows multiple gallbladder stones and a 5-mm common bile duct. On admission, total bilirubin is 1.6 mg/dL and ALT is 210 U/L. After 48 hours of fluids and oral feeding as tolerated, her pain has resolved, and she is eating a low-fat diet. Temperature is 36.8°C, pulse 78/min, and blood pressure 124/76 mmHg. Bilirubin is now 0.7 mg/dL, creatinine is normal, and there is no organ failure. Which of the following is the most appropriate next step in management?",
+  "opts": [
+   "Discharge and cholecystectomy in 8 weeks",
+   "Laparoscopic cholecystectomy this admission",
+   "Urgent ERCP with sphincterotomy",
+   "Ursodeoxycholic acid for 6 months",
+   "Imipenem for 7 days before discharge"
+  ],
+  "ans": 1,
+  "interp": "<b>gallstone pancreatitis แบบไม่รุนแรง</b> (ไม่มีอวัยวะล้มเหลว หายปวด กินได้ bilirubin กลับปกติ ท่อน้ำดี 5 mm) → <b>ตัดถุงน้ำดีผ่านกล้องในการนอนโรงพยาบาลครั้งเดียวกัน</b> ป้องกันเป็นซ้ำ",
+  "why": "นิ่วเล็กหลุดไปอุด ampulla ชั่วคราว → น้ำดี/น้ำย่อยตับอ่อนคั่ง trypsinogen ถูกกระตุ้นใน acinar cell (พยาธิวิทยา ปี 3) · นิ่วต้นเหตุยังอยู่ในถุงน้ำดี: <b>รอ 4–8 สัปดาห์ กลับมาด้วยเหตุทางเดินน้ำดี ~17–25%</b> (PONCHO trial: 17% เทียบ 5%) และบางครั้งรุนแรงกว่าเดิม · <b>ผ่าเมื่อไร:</b> ไม่รุนแรง → admission เดียวกัน; รุนแรง/เนื้อตาย/น้ำรอบตับอ่อน → รอจนการอักเสบยุบ (มัก ≥ 6–8 สัปดาห์) · <b>ERCP ด่วนเฉพาะ cholangitis ร่วม (ใน 24 ชม.)</b> หรืออุดตันคงอยู่; bilirubin ลดเองแปลว่านิ่วหลุดแล้ว · นิ่วตกค้างสงสัยปานกลาง → MRCP/EUS หรือ IOC · ยาปฏิชีวนะป้องกันไม่ช่วย แม้มีเนื้อตาย · กินอาหารเร็วใน 24–48 ชม. ลดติดเชื้อ · ไม่เหมาะผ่าตัด → ERCP sphincterotomy ลดเป็นซ้ำได้บางส่วน · (ACG 2024: <b>mild gallstone pancreatitis ให้ตัดถุงน้ำดีก่อนกลับบ้าน</b>)",
+  "wrong": {
+   "A": "ช่วงรอมีโอกาสเป็นซ้ำราวหนึ่งในห้า · จะถูกถ้าผู้ป่วยอีกราย gallstone pancreatitis รุนแรง CT มี acute necrotic collection 12 cm อาการเพิ่งดี — cholecystectomy หลังการอักเสบยุบราว 8 สัปดาห์",
+   "C": "ไม่มี cholangitis และ bilirubin ปกติแล้ว · จะถูกถ้าผู้ป่วยอีกรายตับอ่อนอักเสบ ไข้ 39.2 °C หนาวสั่น bilirubin 6.8 ท่อน้ำดี 12 mm มีนิ่ว — urgent ERCP with sphincterotomy",
+   "D": "ละลายได้เฉพาะนิ่ว cholesterol เล็ก ช้า กลับเป็นซ้ำ ไม่ป้องกันตับอ่อนอักเสบทันเวลา · จะถูกถ้าผู้ป่วยอีกรายหลังผ่าตัดลดน้ำหนัก น้ำหนักลดเร็ว ยังไม่มีนิ่ว — ursodeoxycholic acid 6 เดือน (ป้องกันนิ่ว)",
+   "E": "ไม่มีการติดเชื้อ · จะถูกถ้าผู้ป่วยอีกรายตับอ่อนเนื้อตายสัปดาห์ที่ 3 ไข้กลับ CT มีฟองแก๊สในเนื้อตาย — imipenem"
+  },
+  "trap": "หายปวดแล้วนัดผ่าทีหลังเพราะ 'ให้ตับอ่อนพัก' — <b>mild = ผ่าก่อนกลับบ้าน · severe = รอ</b>",
+  "summary": [
+   "ALT > 150 ใน 48 ชม. ทำนายนิ่ว ~95%",
+   "ultrasound ถุงน้ำดีทุกรายที่ตับอ่อนอักเสบครั้งแรก",
+   "mild → lap chole admission เดียวกัน",
+   "ERCP ≤ 24 ชม. เฉพาะ cholangitis",
+   "กินเร็ว ไม่ต้องรอ lipase ปกติ",
+   "ไม่ให้ ATB ป้องกัน",
+   "ไม่พบนิ่ว: TG, Ca, ยา, EUS, อายุ > 40 คิดถึงมะเร็ง"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ B ความมั่นใจสูง — เข้านิยาม mild ครบและไม่มีหลักฐานนิ่วค้างในท่อ",
+  "mnemonic": "<b>'Mild → Same stay · Severe → Some weeks'</b>",
+  "guide": "Tenner S, et al. American College of Gastroenterology Guidelines: Management of Acute Pancreatitis (Am J Gastroenterol 2024;119:419–37); da Costa DW, et al. PONCHO (Lancet 2015;386:1261–8)",
+  "variants": [
+   "วันที่ 2 bilirubin 1.4 → 4.2 ไม่มีไข้ → MRCP/EUS หานิ่วค้างก่อน ERCP",
+   "ตั้งครรภ์ 20 สัปดาห์ gallstone pancreatitis ไม่รุนแรง → lap chole ในไตรมาสสองได้",
+   "TG 2,400 mg/dL ตับอ่อนอักเสบ → insulin infusion ± plasmapheresis ไม่ใช่ผ่าตัดถุงน้ำดี"
+  ],
+  "src": "Unit 2.2 Emergency · Mild gallstone pancreatitis → same-admission cholecystectomy · Treatment · ปี 4–5 (Sx HBP / Med GI) + พยาธิวิทยา ปี 3",
+  "tags": [
+   "2.2 Emergency",
+   "2.3.11 Digestive",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 387,
+  "stem": "An 18-year-old woman is brought to the emergency department 2 hours after swallowing a large number of her mother's propranolol tablets. She is drowsy and had a brief seizure in the ambulance. Temperature is 36.2°C, pulse 38/min, respiratory rate 12/min, blood pressure 68/40 mmHg, and oxygen saturation 95% with oxygen. Pupils are 4 mm and reactive, and the lungs are clear. Blood glucose is 58 mg/dL. ECG shows sinus bradycardia with a PR interval of 240 ms and a QRS duration of 98 ms. She receives intravenous dextrose, 1 L of crystalloid, and two doses of atropine; pulse is 42/min and blood pressure 72/44 mmHg. An epinephrine infusion is being prepared. Which of the following is the most appropriate additional antidote?",
+  "opts": [
+   "Glucagon",
+   "Digoxin-specific antibody",
+   "Physostigmine",
+   "Flumazenil",
+   "Naloxone"
+  ],
+  "ans": 0,
+  "interp": "กิน <b>propranolol</b> เกินขนาด: HR 38, ความดัน 68/40, PR ยาว, ซึม ชัก, <b>น้ำตาลต่ำ</b> ไม่ตอบสนองต่อ atropine และสารน้ำ → <b>glucagon IV</b> (ผ่านตัวรับของตัวเองโดยไม่ใช้ β-receptor) ร่วมกับ epinephrine และเตรียม high-dose insulin",
+  "why": "β-receptor ถูกปิด → cAMP ตก → Ca เข้าเซลล์น้อย หัวใจช้าและบีบอ่อน · <b>glucagon จับ Gs-coupled receptor คนละตัว → เพิ่ม cAMP ข้ามการปิดกั้น</b> (เภสัช/สรีรวิทยา ปี 2–3) · ขนาด 3–10 mg IV ช้า 3–5 นาที (เด็ก 0.05–0.15 mg/kg) แล้วหยด 3–5 mg/ชม. · <b>อาเจียนบ่อย → กัน airway ก่อน</b>; ดื้อเร็ว และใช้ยาในคลังหมดเร็ว → จึงเป็นสะพานไปสู่ <b>high-dose insulin euglycemia (1 U/kg bolus → 1–10 U/kg/ชม.)</b> ซึ่งหลักฐานแข็งที่สุดในช็อก · <b>propranolol พิเศษ:</b> ละลายไขมัน → ชัก/ซึม; ปิด Na channel → QRS กว้าง → NaHCO₃ · sotalol → QT ยาว/torsades · <b>แยกจาก CCB:</b> β-blocker น้ำตาลต่ำ ซึม; CCB น้ำตาลสูง รู้ตัวดี · ดื้อทุกอย่าง → VA-ECMO (AHA 2023 ไม่แนะนำ lipid emulsion ในพิษ β-blocker) · charcoal เมื่อมาเร็วและ airway ปลอดภัย · (AHA 2023 toxicology/2025: <b>พิษ β-blocker ที่คุกคามชีวิตให้ high-dose insulin และ vasopressor; ให้ glucagon bolus ได้อย่างสมเหตุผล</b>)",
+  "wrong": {
+   "B": "ไม่ได้กิน digoxin K และอาการไม่เข้ากัน · จะถูกถ้าผู้ป่วยอีกรายกิน digoxin 40 เม็ด HR 34 K 6.4 คลื่นไส้ PVC — digoxin-specific antibody",
+   "C": "เพิ่ม acetylcholine หัวใจช้าลงอีก · จะถูกถ้าผู้ป่วยอีกรายกินลำโพง สับสน ตัวร้อนแดงแห้ง HR 136 QRS ปกติ — physostigmine",
+   "D": "ไม่มีหลักฐาน benzodiazepine และกระตุ้นชัก · จะถูกถ้าผู้ป่วยอีกรายได้ midazolam ระหว่างส่องกล้อง หยุดหายใจ ไม่เคยใช้ประจำ ไม่มียาอื่น — flumazenil",
+   "E": "pupil 4 mm หายใจ 12 ไม่เข้ากับ opioid ความดันตกจากหัวใจ · จะถูกถ้าผู้ป่วยอีกรายหายใจ 5 ครั้ง/นาที pupil เท่ารูเข็ม มีรอยเข็มฉีด — naloxone"
+  },
+  "trap": "atropine ไม่ได้ผลแล้วให้ซ้ำไปเรื่อย ๆ — <b>β-blocker ปิดประตู ต้องเข้าประตูอื่น: glucagon → insulin ขนาดสูง</b>",
+  "summary": [
+   "β-blocker: ช้า ต่ำ ซึม <b>น้ำตาลต่ำ</b> · CCB: ช้า ต่ำ ตื่น <b>น้ำตาลสูง</b>",
+   "ลำดับ: สารน้ำ/atropine → vasopressor + HIE เริ่มเร็วพร้อมกัน ± glucagon → VA-ECMO",
+   "HIE: 1 U/kg + D50W เฝ้า glucose, K ทุก 30–60 นาที",
+   "propranolol: QRS กว้าง → NaHCO₃ · ชัก → benzodiazepine",
+   "sotalol: Mg + pacing",
+   "glucagon ทำให้อาเจียน",
+   "เฝ้า ≥ 6 ชม. (sustained release 24 ชม.)"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ A ความมั่นใจสูง — เป็นตัวเดียวในช้อยที่แก้กลไกได้ · ในช็อกหนักไม่ควรรอดูผลนาน ให้เริ่ม high-dose insulin พร้อมกัน",
+  "mnemonic": "<b>'β blocked? Go Glucagon — another door to cAMP'</b>",
+  "guide": "Lavonas EJ, et al. 2023 AHA Focused Update on the Management of Patients With Cardiac Arrest or Life-Threatening Toxicity Due to Poisoning (Circulation 2023;148:e149–e184); Goldfrank's Toxicologic Emergencies, 11th ed., บท β-Adrenergic Antagonists",
+  "variants": [
+   "propranolol เกินขนาด QRS 160 ms VT → sodium bicarbonate bolus",
+   "กิน verapamil HR 40 ความดัน 70/40 น้ำตาล 280 รู้ตัวดี → Ca IV + vasopressor + high-dose insulin",
+   "ได้ glucagon แล้วอาเจียนซ้ำ HR 44 ความดัน 70/40 → insulin 1 U/kg + กลูโคส แล้วหยดเพิ่ม"
+  ],
+  "src": "Unit 2.2 Emergency · Propranolol poisoning with shock → glucagon · Treatment · ปี 4–5 (Med Toxicology) + เภสัชวิทยา ปี 3",
+  "tags": [
+   "2.2 Emergency",
+   "2.3.18 Injury & poisoning",
+   "2.3.9 Circulatory",
+   "2.3.19 External causes",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 388,
+  "stem": "A 58-year-old man with generalized myasthenia gravis and antibodies to the acetylcholine receptor is admitted to the intensive care unit with a pneumonia that has been treated for 3 days. Over the past 24 hours he has developed severe ptosis, nasal speech, and difficulty clearing secretions. Forced vital capacity fell from 28 to 13 mL/kg, and he was intubated electively an hour ago. Pyridostigmine has been stopped temporarily. Temperature is 37.4°C, blood pressure is 128/74 mmHg, and oxygenation is good with low ventilator settings. Renal function is normal, and IgA level is normal. Which of the following is the most appropriate treatment to speed his recovery?",
+  "opts": [
+   "Intravenous magnesium sulfate",
+   "Continuous edrophonium infusion",
+   "Emergency thymectomy",
+   "Plasma exchange or immune globulin",
+   "High-dose methylprednisolone alone"
+  ],
+  "ans": 3,
+  "interp": "MG (AChR บวก) + ติดเชื้อกระตุ้น + FVC 13 mL/kg ต้องใส่ท่อ = <b>myasthenic crisis</b> · ทางเดินหายใจปลอดภัยแล้ว → <b>plasma exchange (PLEX) หรือ IVIG</b> เป็นการรักษาที่เห็นผลเร็วใน 2–5 วัน",
+  "why": "IgG ต่อ <b>AChR</b> → กระตุ้น complement ทำลาย postsynaptic fold + เร่งทำลายตัวรับ (type II hypersensitivity) (ภูมิคุ้มกัน ปี 2–3) → <b>PLEX เอาแอนติบอดีออก</b> (5 ครั้งวันเว้นวัน) · <b>IVIG 2 g/kg แบ่ง 2–5 วัน</b> แย่ง FcRn/ยับยั้ง complement · ผลใกล้เคียงกันใน crisis (PLEX อาจเร็วกว่าเล็กน้อย; MuSK ตอบสนอง PLEX ดีกว่า) เลือกตามข้อห้าม: sepsis/ความดันไม่คงที่/เส้นยาก → IVIG; ไตวาย/น้ำเกิน/IgA deficiency/ลิ่มเลือด → PLEX · <b>corticosteroid ทำให้อ่อนแรงแย่ลงชั่วคราวในวันที่ 5–10</b> → เริ่มคู่กับ PLEX/IVIG หรือหลังใส่ท่อ ไม่ใช้เดี่ยว · หยุด pyridostigmine ขณะใส่ท่อ ลดเสมหะ เริ่มใหม่ก่อนถอดท่อ · <b>ยาที่ทำให้แย่:</b> fluoroquinolone, macrolide, aminoglycoside, Mg, β-blocker, checkpoint inhibitor → ทบทวนยาปอดอักเสบ · thymectomy ทำเมื่ออาการคงที่ · (MGFA international consensus 2020: <b>myasthenic crisis รักษาด้วย PLEX หรือ IVIG ในหอวิกฤต</b>)",
+  "wrong": {
+   "A": "Mg ยับยั้งการหลั่ง ACh ทำให้อ่อนแรงหนักขึ้น · จะถูกถ้าผู้ป่วยอีกรายหอบหืดรุนแรง ไม่ดีขึ้นหลังพ่นยาครบชั่วโมง ไม่มีโรคกล้ามเนื้อ — IV magnesium sulfate",
+   "B": "ฤทธิ์สั้น หัวใจช้า เสมหะมาก ไม่แก้แอนติบอดี · ไม่มีสถานการณ์ใดที่หยด edrophonium รักษา crisis เพราะออกฤทธิ์เป็นนาทีและเสี่ยง cholinergic crisis",
+   "C": "ผลดีเห็นเป็นเดือนถึงปี · ไม่มีสถานการณ์ใดใน MG ที่ทำ thymectomy แบบฉุกเฉิน เพราะต้องคุมอาการให้คงที่ก่อน (ทำแบบนัดใน AChR บวกอายุ &lt; 50 หรือมี thymoma)",
+   "E": "ออกฤทธิ์ช้าและแย่ลงชั่วคราว · จะถูกถ้าผู้ป่วยอีกรายเส้นประสาทตาอักเสบ ปวดตา มองไม่ชัดข้างเดียว 3 วัน — high-dose methylprednisolone"
+  },
+  "trap": "เพิ่ม pyridostigmine หรือ steroid ขนาดสูงอย่างเดียวในคนที่หายใจไม่ไหว — <b>crisis = ท่อช่วยหายใจ + PLEX/IVIG</b>",
+  "summary": [
+   "20-30-40: FVC &lt; 20 mL/kg, MIP > −30, MEP &lt; 40 → ICU/ใส่ท่อ",
+   "กระตุ้น: ติดเชื้อ ผ่าตัด ยา คลอด ลดยา",
+   "PLEX ≈ IVIG",
+   "steroid: คู่กัน ไม่เดี่ยว",
+   "หลีกเลี่ยง: FQ, macrolide, aminoglycoside, Mg",
+   "sux ดื้อ · roc ไวมาก",
+   "cholinergic crisis: pupil เล็ก น้ำลายมาก พบน้อย"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ D ความมั่นใจสูง — ไม่มีข้อห้ามทั้งสองวิธี เลือกตามที่โรงพยาบาลพร้อม",
+  "mnemonic": "<b>'Crisis: Tube, Take antibodies out (PLEX) or Tame them (IVIG)'</b>",
+  "guide": "Narayanaswami P, et al. International Consensus Guidance for Management of Myasthenia Gravis: 2020 Update (Neurology 2021;96:114–22)",
+  "variants": [
+   "MG ปอดอักเสบได้ levofloxacin 2 วัน อ่อนแรงมากขึ้น → เปลี่ยนเป็น β-lactam",
+   "MG crisis Cr 3.4 น้ำเกิน → เลือก PLEX",
+   "หลัง PLEX 5 ครั้ง FVC 24 mL/kg ไอแรง → เริ่ม pyridostigmine แล้วลองถอดท่อ"
+  ],
+  "src": "Unit 2.2 Emergency · Myasthenic crisis after intubation → plasma exchange or IVIG · Treatment · ปี 4–5 (Med Neuro) + ภูมิคุ้มกันวิทยา ปี 2",
+  "tags": [
+   "2.2 Emergency",
+   "2.3.6 Nervous system",
+   "2.3.3 Blood & immune",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 389,
+  "stem": "A 60-year-old man with cirrhosis due to alcohol use is brought for emergency care 18 hours after the onset of fever and severe leg pain. Two days ago he ate raw oysters at a seaside restaurant. He has no wound and did not enter the sea. Temperature is 39.6°C, pulse 132/min, respiratory rate 28/min, and blood pressure 76/42 mmHg. Both lower legs are swollen and very tender, with purple patches and several tense blisters filled with dark bloody fluid. White blood cell count is 2,100/mm³, platelet count is 48,000/mm³, and lactate is 7.2 mmol/L. Gram stain of blister fluid shows curved gram-negative rods. Which of the following organisms is the most likely cause?",
+  "opts": [
+   "Streptococcus pyogenes",
+   "Clostridium perfringens",
+   "Vibrio vulnificus",
+   "Pseudomonas aeruginosa",
+   "Aeromonas hydrophila"
+  ],
+  "ans": 2,
+  "interp": "ตับแข็ง + <b>กินหอยนางรมดิบ</b> → 1–2 วันต่อมา septic shock + <b>ตุ่มน้ำเลือด (hemorrhagic bullae) ที่ขาทั้งสองข้าง</b> โดยไม่มีแผล + <b>gram-negative rod โค้ง</b> → <b><i>Vibrio vulnificus</i> primary septicemia</b> → <b>ceftriaxone/ceftazidime + doxycycline ทันที</b> และประเมินผ่าตัด debridement",
+  "why": "เชื้อชอบน้ำทะเลอุ่น เค็มน้อย สะสมในหอยสองฝา · <b>capsule และ siderophore แย่งเหล็ก</b> → โตเร็วมากในคนเหล็กสูง/ตับแข็ง (transferrin อิ่ม, Kupffer cell และ portal shunt กรองเชื้อไม่ได้) (จุลชีววิทยา ปี 3) · เข้าร่างกาย 2 ทาง: <b>กิน → septicemia แล้วลามไปผิวหนังขา</b>; <b>แผลสัมผัสน้ำทะเล → nec fasc</b> · ตาย ~50% และเพิ่มขึ้นทุกชั่วโมงที่ยาช้า · เสี่ยง: โรคตับ, hemochromatosis, <b>thalassemia เหล็กเกิน</b> (ไทย), เบาหวาน, ภูมิต่ำ · ยา: <b>3rd-gen cephalosporin + doxycycline (100 mg ทุก 12 ชม.)</b> หรือ fluoroquinolone; ระหว่างยังไม่รู้เชื้อให้คลุม nec fasc กว้างร่วมด้วย · ผ่าตัดเร็วเมื่อสงสัย nec fasc · ป้องกัน: คนตับแข็ง/เหล็กเกิน<b>ห้ามกินหอยดิบ</b>และเลี่ยงแช่แผลในน้ำทะเล · (CDC 2023: <b>สงสัย <i>V. vulnificus</i> ให้เริ่ม doxycycline คู่กับ cephalosporin รุ่นที่ 3 ทันที ไม่รอผลเพาะเชื้อ</b>)",
+  "wrong": {
+   "A": "เป็น gram-positive cocci เป็นสาย · จะถูกถ้าผู้ป่วยอีกรายเจ็บคอ ขาบวมแดงปวดมาก ช็อก ผื่นแดงทั่ว gram stain เห็น cocci เรียงสาย — Streptococcus pyogenes",
+   "B": "gram-positive rod ตัวใหญ่ มีแก๊สในเนื้อ · จะถูกถ้าผู้ป่วยอีกรายแผลเปิดปนดินหลังรถชน 24 ชม. กรอบแกรบใต้ผิว gram-positive rods ไม่มี WBC — Clostridium perfringens",
+   "D": "rod ตรง มักใน neutropenia เป็น ecthyma gangrenosum · จะถูกถ้าผู้ป่วยอีกรายหลังเคมีบำบัด ANC 40 ไข้ มีแผลดำขอบแดงที่ขาหนีบ — Pseudomonas aeruginosa",
+   "E": "rod ตรง จาก<b>น้ำจืด</b>/ปลิง · จะถูกถ้าผู้ป่วยอีกรายตับแข็ง ถูกปลาตำในบ่อน้ำจืด 1 วันต่อมาขาบวมมีตุ่มน้ำ oxidase บวก — Aeromonas hydrophila"
+  },
+  "trap": "ไม่มีแผลจึงไม่คิดถึง Vibrio หรือให้แค่ cloxacillin แบบ cellulitis — <b>ตับแข็ง + อาหารทะเลดิบ + ตุ่มเลือด = ceftriaxone + doxycycline ใน 1 ชม.</b>",
+  "summary": [
+   "V. vulnificus: ตับแข็ง/เหล็กเกิน + หอยดิบหรือแผลน้ำทะเล",
+   "hemorrhagic bullae + ช็อกเร็วใน 24–48 ชม.",
+   "gram-negative rod โค้ง oxidase + lactose +",
+   "ceftriaxone/ceftazidime + doxycycline",
+   "debridement เร็ว",
+   "Aeromonas = น้ำจืด · Vibrio = น้ำเค็ม",
+   "V. parahaemolyticus = ท้องเสีย · V. cholerae = น้ำซาวข้าว"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ C ความมั่นใจสูง — ประวัติอาหาร โรคตับ ผิวหนัง และ gram stain ตรงกันหมด",
+  "mnemonic": "<b>'Vulnificus hunts the Vulnerable (liver/iron) — Very fast, Violet blisters'</b>",
+  "guide": "Centers for Disease Control and Prevention. Severe Vibrio vulnificus Infections (Health Alert Network 2023; CDCHAN-00497) และ Clinical Overview of Vibriosis; Stevens DL, et al. IDSA Skin and Soft Tissue Infections Guideline (2014)",
+  "variants": [
+   "thalassemia เหล็กเกิน ถูกเปลือกหอยบาดในทะเล 12 ชม. ปวดเกินแผล → V. vulnificus nec fasc: ผ่าตัด + ceftazidime + doxycycline",
+   "กินหอยแครงลวก 12 ชม. ถ่ายเหลวปวดบิด ไม่มีไข้สูง เดิมแข็งแรง → V. parahaemolyticus: สารน้ำประคับประคอง",
+   "thalassemia ได้ deferoxamine ปวดท้องขวาล่าง ไข้ → Yersinia enterocolitica"
+  ],
+  "src": "Unit 2.2 Emergency · Vibrio vulnificus septicemia with hemorrhagic bullae in cirrhosis · Diagnosis · ปี 4–5 (Med ID) + จุลชีววิทยา ปี 3",
+  "tags": [
+   "2.2 Emergency",
+   "2.3.1 Infectious & parasitic",
+   "2.3.12 Skin & subcutaneous",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 390,
+  "stem": "A 31-year-old man is in the intensive care unit 2 days after a severe head injury with fractures of the skull base. He is intubated and sedated. Over the past 12 hours, urine output has been 400 to 500 mL/h. He is receiving 0.45% saline at 100 mL/h and no diuretic or mannitol. Blood pressure is 112/68 mmHg, and pulse is 104/min. Serum sodium has risen from 141 to 158 mEq/L in 12 hours. Serum glucose is 112 mg/dL, serum osmolality is 326 mOsm/kg, and urine osmolality is 92 mOsm/kg. In addition to replacing free water, which of the following is the most appropriate drug treatment?",
+  "opts": [
+   "Hydrochlorothiazide",
+   "Tolvaptan",
+   "Fludrocortisone",
+   "Furosemide",
+   "Desmopressin"
+  ],
+  "ans": 4,
+  "interp": "หลังบาดเจ็บศีรษะ/ฐานกะโหลกแตก ปัสสาวะ ~450 mL/ชม. + Na 158 + serum osm 326 แต่ <b>urine osm 92 (เจือจางทั้งที่เลือดข้น)</b> น้ำตาลปกติ ไม่ได้ยาขับปัสสาวะ → <b>central diabetes insipidus (AVP deficiency)</b> → <b>desmopressin IV/SC 1–2 μg + ทดแทน free water</b>",
+  "why": "stalk/hypothalamus บาดเจ็บ → ไม่มี <b>ADH จาก posterior pituitary</b> → collecting duct ไม่มี aquaporin-2 → เสียน้ำเปล่า (สรีรวิทยา ปี 2) · Na สูงเร็วเพราะผู้ป่วยหลับ ดื่มตามกระหายไม่ได้ · <b>desmopressin</b> จับ V₂ เท่านั้น ไม่หดหลอดเลือด (ต่างจาก vasopressin) ดูผลใน 1–2 ชม.: ปัสสาวะลด urine osm เพิ่ม > 50% → ยืนยัน central; ไม่เพิ่ม → nephrogenic · ให้ซ้ำเมื่อปัสสาวะออกมากอีก (> 200–250 mL/ชม. × 2 ชม.) ไม่ให้ตามเวลาตายตัว กัน Na ต่ำ · free water: D5W หรือทาง NG คำนวณขาดน้ำ = 0.6 × นน. × (Na/140 − 1) · <b>Na ขึ้นเฉียบพลัน (&lt; 48 ชม.) ลดเร็วได้ ~1 mEq/L/ชม.</b>; เรื้อรัง ≤ 10–12/วัน และผู้ป่วยสมองบวมอย่าให้ Na แกว่งต่ำ · <b>triphasic response:</b> DI (วันแรก ๆ) → SIADH จาก ADH รั่ว (วันที่ 5–8) → DI ถาวร · ตรวจ cortisol/thyroid ด้วย เพราะขาด cortisol บัง DI ได้ · (ESE/Endocrine Society AVP-deficiency guideline: <b>หลังผ่าตัดหรือบาดเจ็บ ให้น้ำพอและ desmopressin ทีละครั้งเมื่อ Na เกิน 145 หรือกำลังขึ้น ไม่สั่งต่อเนื่องเป็นประจำ</b>)",
+  "wrong": {
+   "A": "ลดปัสสาวะใน nephrogenic DI ผ่าน volume contraction ไม่ทดแทน ADH · จะถูกถ้าผู้ป่วยอีกรายกิน lithium 12 ปี ปัสสาวะ 8 L/วัน urine osm 140 ไม่เพิ่มหลัง desmopressin — hydrochlorothiazide",
+   "B": "ปิด V₂ ทำให้เสียน้ำหนักขึ้น · จะถูกถ้าผู้ป่วยอีกราย SIADH จากมะเร็งปอด Na 122 ไม่มีอาการรุนแรง จำกัดน้ำไม่ได้ผล urine osm 560 — tolvaptan",
+   "C": "เก็บ Na ใช้ใน cerebral salt wasting · จะถูกถ้าผู้ป่วยอีกราย SAH วันที่ 6 ปัสสาวะมาก Na 126 urine Na 140 ปริมาตรต่ำ — fludrocortisone",
+   "D": "เสียน้ำเพิ่ม · จะถูกถ้าผู้ป่วยอีกราย Na 154 จากได้ NaHCO₃ มาก น้ำเกิน ปอดบวมน้ำ — furosemide + D5W"
+  },
+  "trap": "ปัสสาวะมากแล้วคิดว่าสารน้ำเกิน/ฤทธิ์ mannitol จึงลดน้ำ — <b>Na สูง + urine osm &lt; 300 = DI ขาดน้ำอยู่ ต้องให้น้ำ + desmopressin</b>",
+  "summary": [
+   "polyuria > 3 L/วัน หรือ > 250 mL/ชม. × 2 ชม.",
+   "urine osm &lt; 300 + Na สูง = DI",
+   "osmotic: glucose, mannitol, urea → urine osm > 300",
+   "central: เพิ่ม > 50% หลัง desmopressin",
+   "ชื่อใหม่: AVP-D (central) / AVP-R (nephrogenic)",
+   "triphasic หลังผ่าตัด/บาดเจ็บ",
+   "สมองตายมี DI ได้บ่อย"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ E ความมั่นใจสูง — ปัสสาวะเจือจางขณะเลือดข้นและมีสาเหตุชัด ไม่ต้องทำ water deprivation test ซึ่งอันตราย",
+  "mnemonic": "<b>'DI: Dilute urine, Dry patient, give DDAVP'</b>",
+  "guide": "Harrison's Principles of Internal Medicine, 22nd ed., บท Disorders of the Neurohypophysis; ESE/Endocrine Society Joint Clinical Guideline on Arginine Vasopressin Deficiency; Christ-Crain M, et al. Diabetes insipidus (Nat Rev Dis Primers 2019;5:54)",
+  "variants": [
+   "วันที่ 6 หลังผ่าตัดต่อมใต้สมอง Na 124 urine osm 480 → ระยะที่สองของ triphasic: หยุด desmopressin จำกัดน้ำ",
+   "TBI ได้ mannitol 2 ชม.ก่อน ปัสสาวะ 350 mL/ชม. urine osm 420 → osmotic diuresis",
+   "สมองตาย ปัสสาวะ 500 mL/ชม. Na 160 ความดัน 74/40 → vasopressin หยด (เพิ่มความดันและลดปัสสาวะ) + free water"
+  ],
+  "src": "Unit 2.2 Emergency · Acute central diabetes insipidus after head trauma → desmopressin · Treatment · ปี 4–5 (Med Endocrine / Sx Neuro) + สรีรวิทยา ปี 2",
+  "tags": [
+   "2.2 Emergency",
+   "2.3.4 Endocrine, nutrition & metabolic",
+   "2.3.18 Injury & poisoning",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ }
+]

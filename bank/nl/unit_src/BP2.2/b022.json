@@ -1,0 +1,448 @@
+[
+ {
+  "n": 211,
+  "stem": "A 58-year-old man arrives at a community hospital 2 hours after the onset of crushing chest pain. ECG shows ST-segment elevation in leads V1–V5, maximal at 4 mm in V2. The nearest PCI-capable hospital is 3 hours away by ambulance, so he receives aspirin, clopidogrel, enoxaparin, and full-dose tenecteplase 30 minutes after arrival. Ninety minutes after the fibrinolytic, he still has severe chest pain, and a repeat ECG shows ST-segment elevation of 3.5 mm in V2. Blood pressure is 118/74 mmHg, pulse 96/min, and the lungs are clear. Which of the following is the most appropriate next step?",
+  "opts": [
+   "Give intravenous alteplase",
+   "Transfer immediately for rescue PCI",
+   "Give intravenous furosemide",
+   "Give intravenous metoprolol",
+   "Arrange coronary angiography before discharge"
+  ],
+  "ans": 1,
+  "interp": "STEMI anterior ได้ tenecteplase แล้ว 90 นาที ยังเจ็บหน้าอกมาก และ ST ใน lead ที่ยกสูงสุด (V2) ลดจาก 4 เหลือ 3.5 mm = ลดเพียง 12.5% (<b>&lt; 50%</b>) → <b>failed fibrinolysis</b> → <b>ส่งต่อทันทีเพื่อทำ rescue PCI</b>",
+  "why": "ยาละลายลิ่มเลือดเปิดหลอดเลือดได้ราว 50–60% เทียบกับ primary PCI ที่ได้ TIMI 3 > 90% · ประเมินผลที่ <b>60–90 นาทีหลังให้ยา</b>: ST ใน lead ที่ยกสูงสุดลดลง ≥ 50% + เจ็บลดลง = สำเร็จ · ถ้าลดลง &lt; 50%, ยังเจ็บต่อเนื่อง, ความดัน/จังหวะไม่คงที่ หรือหัวใจล้มเหลว = <b>ล้มเหลว</b> → ทำ <b>rescue PCI ให้เร็วที่สุด</b> ไม่ต้องรอ (การศึกษา REACT: rescue PCI ลดเหตุการณ์รวมได้ดีกว่าให้ยาละลายลิ่มเลือดซ้ำหรือรักษาด้วยยา และการให้ยาซ้ำเพิ่มเลือดออกโดยไม่ได้ประโยชน์) · กลไก (ปี 2–3): ลิ่มเลือดที่อุดนานหรืออุดมเกล็ดเลือดมากละลายยาก จึงต้องเปิดด้วยสายสวน · ถ้ายาได้ผล ก็ยังต้องสวนหัวใจภายใน 2–24 ชม. (pharmaco-invasive) · ระหว่างส่งต่อให้ยาต้านเกล็ดเลือด 2 ตัวและ anticoagulant ต่อ · (ESC 2023 ACS: <b>rescue PCI เมื่อยาละลายลิ่มเลือดล้มเหลว (ST ลด &lt; 50% ใน 60–90 นาที) หรือมีความดัน/จังหวะไม่คงที่ ขาดเลือดแย่ลง หรือเจ็บต่อเนื่อง และสวนหัวใจภายใน 2–24 ชม. หลังยาได้ผล</b>)",
+  "wrong": {
+   "A": "การให้ยาละลายลิ่มเลือดซ้ำหลังล้มเหลวไม่ช่วยเปิดหลอดเลือดเพิ่มแต่เพิ่มเลือดออก (REACT) · จะถูกถ้าผู้ป่วยอีกรายมีอาการ acute ischemic stroke แขนขาซีกขวาอ่อนแรงเริ่ม 2 ชม. NIHSS 10 CT ไม่มีเลือดออก ความดัน 160/90 ไม่มีข้อห้าม — ให้ alteplase ทางหลอดเลือดดำ (หรือ tenecteplase)",
+   "C": "ปอดใส ไม่มีภาวะคั่งน้ำ ปัญหาคือหลอดเลือดยังอุดอยู่ furosemide ไม่ช่วยเปิดหลอดเลือด และอาจทำให้ความดันลด · จะถูกถ้าผู้ป่วยอีกรายหลัง PCI สำเร็จแล้วเหนื่อยมาก นอนราบไม่ได้ crackles ทั้งสองข้าง ความดัน 150/90 SpO₂ 88% — ให้ furosemide ทางหลอดเลือดดำ (ร่วมกับ O₂/nitrate)",
+   "D": "β-blocker ทางหลอดเลือดดำลดการใช้ออกซิเจนได้แต่ไม่แก้หลอดเลือดที่ยังอุด จึงไม่ใช่ขั้นต่อไปที่สำคัญที่สุดเมื่อ reperfusion ล้มเหลว · จะถูกถ้าผู้ป่วยอีกรายเป็น anterior STEMI ระหว่างรอ primary PCI ที่ห้องสวนพร้อมแล้ว ความดัน 150/90 ชีพจร 110 ไม่มีหัวใจล้มเหลว/ช็อก/AV block — ให้ metoprolol ทางหลอดเลือดดำ",
+   "E": "รอสวนก่อนกลับบ้านช้าเกินไปเมื่อยาละลายลิ่มเลือดล้มเหลว กล้ามเนื้อหัวใจตายเพิ่มทุกนาที · จะถูกถ้าผู้ป่วยอีกรายเป็น NSTE-ACS ที่ troponin ไม่สูง (unstable angina) อาการหายแล้วด้วยยา ECG ไม่มี ST เปลี่ยนแปลง ไม่มีหัวใจล้มเหลว หัวใจเต้นผิดจังหวะ หรือลักษณะเสี่ยงสูง/สูงมาก — สวนหัวใจระหว่างนอนโรงพยาบาลก่อนจำหน่าย"
+  },
+  "trap": "เห็น ST ลดลงบ้างจึงคิดว่ายาได้ผลแล้วรอสวนตามนัด — <b>ต้องลด ≥ 50% ใน lead ที่ยกสูงสุด</b> 4 → 3.5 mm ลดเพียง 12.5% และยังเจ็บอยู่ = ล้มเหลว",
+  "summary": [
+   "ประเมินผลยาละลายลิ่มเลือดที่ 60–90 นาที: ST ใน lead ที่ยกสูงสุดลด ≥ 50% + เจ็บลดลง",
+   "ล้มเหลว (ST ลด &lt; 50% / เจ็บต่อ / ความดันหรือจังหวะไม่คงที่ / หัวใจล้มเหลว) → rescue PCI ทันที",
+   "ให้ยาละลายลิ่มเลือดซ้ำไม่ได้ประโยชน์ เพิ่มเลือดออก (REACT)",
+   "ยาได้ผล → ยังต้องสวนหัวใจภายใน 2–24 ชม. (pharmaco-invasive)",
+   "เลือกยาละลายลิ่มเลือดเมื่อ PCI จากการพบแพทย์ครั้งแรกเกิน 120 นาที และอาการ ≤ 12 ชม.",
+   "สัญญาณ reperfusion อื่น: เจ็บหายเร็ว accelerated idioventricular rhythm แต่ใช้ตัดสินเดี่ยว ๆ ไม่ได้"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ B ความมั่นใจสูง — ทั้ง ESC 2023 และ ACC/AHA 2025 แนะนำ rescue PCI เมื่อยาละลายลิ่มเลือดล้มเหลว · ในทางปฏิบัติควรเริ่มประสานส่งต่อตั้งแต่ให้ยา (ทุกรายต้องไปสวนอยู่แล้ว) จึงไม่เสียเวลาเมื่อพบว่าล้มเหลว",
+  "mnemonic": "<b>'60–90 minutes, Half the ST, or go to the Lab'</b> — ไม่ถึงครึ่ง → rescue",
+  "guide": "2023 ESC Guidelines for the management of acute coronary syndromes (Eur Heart J 2023;44:3720–3826); 2025 ACC/AHA/ACEP/NAEMSP/SCAI Guideline for the Management of Patients With Acute Coronary Syndromes (J Am Coll Cardiol 2025;85:2135–2237); REACT trial (N Engl J Med 2005;353:2758–68)",
+  "variants": [
+   "หลังยาละลายลิ่มเลือดได้ผล 12 ชม. เจ็บหน้าอกกลับมาและ ST ยกซ้ำ → reinfarction: สวนหัวใจฉุกเฉิน",
+   "inferior STEMI ได้ streptokinase 1 ชม. แล้วเกิด accelerated idioventricular rhythm อัตรา 80 ความดันปกติ → reperfusion arrhythmia: เฝ้าดู ไม่ต้องให้ยาต้านหัวใจเต้นผิดจังหวะ",
+   "STEMI ได้ยาละลายลิ่มเลือดแล้วซึมลง แขนขาซีกหนึ่งอ่อนแรง → สงสัยเลือดออกในสมอง: หยุด anticoagulant/antiplatelet, CT ด่วน, ให้ cryoprecipitate ± TXA"
+  ],
+  "src": "Unit 2.2 Emergency · STEMI failed fibrinolysis → rescue PCI · Treatment · ปี 4–5 (Med / EM) + เภสัช ปี 2–3",
+  "tags": [
+   "2.2 Emergency",
+   "2.3.9 Circulatory",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 212,
+  "stem": "A 27-year-old woman presents 10 days after a normal vaginal delivery with a headache that has worsened progressively over 5 days. The headache is worse when lying down and when coughing. She vomited twice this morning and then had a seizure that began in the right arm and became generalized. She received epidural analgesia during labor. Blood pressure is 124/78 mmHg, and urine protein is negative. She is drowsy but obeys commands and has mild right-sided weakness. Fundoscopy shows bilateral papilledema. Noncontrast CT of the head shows a left parasagittal frontal hemorrhage with surrounding edema. What is the most likely diagnosis?",
+  "opts": [
+   "Postpartum eclampsia",
+   "Post-dural puncture headache",
+   "Aneurysmal subarachnoid hemorrhage",
+   "Migraine with aura",
+   "Cerebral venous thrombosis"
+  ],
+  "ans": 4,
+  "interp": "หลังคลอด 10 วัน (ภาวะเลือดแข็งตัวง่าย) + <b>ปวดศีรษะค่อย ๆ มากขึ้นหลายวัน แย่ลงเมื่อนอนราบ/ไอ</b> + อาเจียน + <b>papilledema</b> (ความดันในกะโหลกสูง) + <b>ชักเฉพาะที่แล้วลามทั้งตัว</b> + อ่อนแรงครึ่งซีก + CT เลือดออกในเนื้อสมอง<b>ข้าง parasagittal</b> ที่ไม่ตรงเขตหลอดเลือดแดง → <b>cerebral venous thrombosis</b> (superior sagittal sinus)",
+  "why": "หลอดเลือดดำ/sinus อุดตัน → เลือดดำไหลกลับไม่ได้ → ความดันในหลอดเลือดดำและเส้นเลือดฝอยสูง → <b>สมองบวม (vasogenic + cytotoxic) และเลือดออกจาก venous infarction</b> · การดูดซึมน้ำไขสันหลังที่ arachnoid granulation ลดลง → ความดันในกะโหลกสูง (papilledema) · ปัจจัยเสี่ยง: ตั้งครรภ์/หลังคลอด ยาคุมกำเนิด ภาวะ thrombophilia โรคอ้วน การติดเชื้อ (Virchow's triad, ปี 2) · อาการ: ปวดศีรษะ (พบบ่อยที่สุด มักค่อยเป็น) ชัก อาการเฉพาะที่ ซึม · ตำแหน่ง superior sagittal sinus ทำให้เลือดออก parasagittal สองข้างหรือข้างเดียว · วินิจฉัย: <b>MRI + MR venography หรือ CT venography</b> (D-dimer ปกติไม่ตัดออก) · รักษา: <b>anticoagulant (LMWH) แม้มีเลือดออกในสมอง</b> เพราะเลือดออกเกิดจากการอุดตัน · ยากันชัก · ทรุดลงแม้ได้ยา → endovascular therapy/decompressive craniectomy · (AHA 2024 scientific statement: <b>CVT พบมากในหญิงวัยเจริญพันธุ์/ตั้งครรภ์/หลังคลอด วินิจฉัยด้วย MRI/MRV หรือ CT/CTV และรักษาด้วย anticoagulant แม้มีเลือดออกในสมอง</b>)",
+  "wrong": {
+   "A": "eclampsia หลังคลอดเกิดได้ถึง 6 สัปดาห์ แต่ในโจทย์ความดันปกติ ไม่มีโปรตีนในปัสสาวะ และมีเลือดออกในเนื้อสมองข้างเดียวกับ papilledema ซึ่งเข้ากับ CVT มากกว่า · จะถูกถ้าผู้ป่วยอีกรายหลังคลอด 3 วัน ปวดศีรษะ ตามัว ความดัน 170/112 mmHg โปรตีนในปัสสาวะ 3+ แล้วชักเกร็งกระตุกทั้งตัว CT ไม่มีเลือดออก — postpartum eclampsia",
+   "B": "ปวดศีรษะหลังเจาะเยื่อหุ้มไขสันหลังจะ<b>แย่ลงเมื่อลุกนั่ง/ยืนและดีขึ้นเมื่อนอนราบ</b> (ความดันน้ำไขสันหลังต่ำ) ไม่มี papilledema ชัก หรืออ่อนแรง · จะถูกถ้าผู้ป่วยอีกรายหลังได้ epidural แล้วเข็มทะลุ dura 2 วัน ปวดท้ายทอยมากเมื่อลุกนั่ง หายเมื่อนอนราบภายใน 15 นาที ตรวจระบบประสาทปกติ — post-dural puncture headache",
+   "C": "SAH จากหลอดเลือดโป่งพองปวดศีรษะเฉียบพลันรุนแรงสุดในชีวิตภายในไม่กี่วินาที (thunderclap) ไม่ใช่ค่อย ๆ มากขึ้น 5 วัน และ CT เห็นเลือดใน subarachnoid space/basal cisterns · จะถูกถ้าผู้ป่วยอีกรายปวดศีรษะรุนแรงทันทีขณะยกของหนัก คอแข็ง อาเจียน CT พบเลือดใน basal cisterns — aneurysmal SAH",
+   "D": "migraine with aura เป็นซ้ำ ๆ อาการ aura เกิดค่อย ๆ ลามแล้วหายใน 5–60 นาที ไม่มี papilledema หรือเลือดออกในสมอง · จะถูกถ้าผู้ป่วยอีกรายเคยปวดแบบเดียวกันหลายครั้ง เห็นแสงซิกแซกลามช้า ๆ 20 นาทีแล้วหาย ตามด้วยปวดตุบ ๆ ข้างเดียว คลื่นไส้ ตรวจระบบประสาทปกติ — migraine with aura"
+  },
+  "trap": "ผู้ป่วยหลังคลอดชักจึงตอบ eclampsia ทันที หรือเห็นประวัติ epidural จึงตอบ post-dural puncture headache — <b>ความดันปกติ + ปวดแย่ลงเมื่อนอนราบ + papilledema + เลือดออก parasagittal = CVT</b>",
+  "summary": [
+   "กลุ่มเสี่ยง: หญิงตั้งครรภ์/หลังคลอด ยาคุมกำเนิด thrombophilia โรคอ้วน",
+   "อาการ: ปวดศีรษะค่อยเป็น (พบบ่อยสุด) + ความดันในกะโหลกสูง ± ชัก/อาการเฉพาะที่/ซึม",
+   "CT: เลือดออก/infarct ไม่ตรงเขตหลอดเลือดแดง (parasagittal สองข้าง) · empty delta sign",
+   "วินิจฉัย: MRI + MRV หรือ CT venography · D-dimer ปกติไม่ตัดออก",
+   "รักษา: anticoagulant (LMWH) แม้มีเลือดออกในสมอง · ทรุดลง → endovascular/craniectomy",
+   "แยก: PDPH แย่ลงเมื่อลุก · eclampsia ความดันสูง + proteinuria · SAH ปวดทันที"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ E ความมั่นใจสูง — ลักษณะครบ (หลังคลอด ปวดศีรษะค่อยเป็น papilledema ชักเฉพาะที่ เลือดออก parasagittal ความดันปกติ) · ขั้นต่อไปคือ MRI/MRV หรือ CT venography แล้วเริ่ม LMWH",
+  "mnemonic": "<b>'Postpartum + Papilledema + Parasagittal bleed = Clot in the sinus'</b>",
+  "guide": "Saposnik G, et al. Diagnosis and Management of Cerebral Venous Thrombosis: A Scientific Statement From the American Heart Association (Stroke 2024;55:e77–e90); European Stroke Organization guideline for the diagnosis and treatment of cerebral venous thrombosis (2017)",
+  "variants": [
+   "หญิงกินยาคุมกำเนิด ปวดศีรษะ 1 สัปดาห์ CT ปกติ แต่ papilledema → CT ไม่ตัด CVT: ส่ง MRI/MRV",
+   "CVT ได้ LMWH แล้วซึมลงเรื่อย ๆ CT สมองบวมมากจน midline shift → decompressive craniectomy",
+   "CVT หายแล้วจะให้ยาต่อ → warfarin หรือ dabigatran 3–12 เดือน (ห้ามยาคุมที่มี estrogen)"
+  ],
+  "src": "Unit 2.2 Emergency · Cerebral venous thrombosis postpartum · Diagnosis · ปี 4–5 (Med / OB / Neuro) + สรีรวิทยา ปี 2",
+  "tags": [
+   "2.2 Emergency",
+   "2.3.6 Nervous system",
+   "2.3.15 Pregnancy, childbirth & puerperium",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 213,
+  "stem": "A 35-year-old woman presents with 2 episodes of bright red blood mixed with stool since this morning. She has no abdominal pain, takes no medications, and has never been admitted for rectal bleeding. Pulse is 78/min and blood pressure 132/80 mmHg. The abdomen is soft and nontender. Digital rectal examination shows fresh blood without a mass. Hemoglobin is 13.8 g/dL and BUN 12 mg/dL. Her Oakland score is 8, and she lives with her husband, who can bring her back at any time. Which of the following is the most appropriate management?",
+  "opts": [
+   "Discharge with outpatient colonoscopy",
+   "Admit for inpatient colonoscopy",
+   "Perform CT angiography of the abdomen",
+   "Transfuse 1 unit of packed red cells",
+   "Perform urgent upper GI endoscopy"
+  ],
+  "ans": 0,
+  "interp": "เลือดออกทางเดินอาหารส่วนล่าง ความดัน/ชีพจรปกติ (shock index 78/132 ≈ 0.6 <b>&lt; 1 = stable</b>) · <b>Oakland score 8 (≤ 8) = minor bleed</b> · ไม่มีเหตุอื่นต้องนอนโรงพยาบาล → <b>ให้กลับบ้าน นัดตรวจลำไส้ใหญ่แบบผู้ป่วยนอก</b>",
+  "why": "LGIB ส่วนใหญ่หยุดเอง (diverticulum ริดสีดวง ลำไส้ใหญ่อักเสบ เนื้องอก) · ขั้นแรกแบ่ง <b>unstable (shock index > 1)</b> กับ stable · stable ใช้ <b>Oakland score</b> แยก minor (≤ 8) กับ major (> 8) · คะแนนในโจทย์: อายุ &lt; 40 = 0 · หญิง = 0 · ไม่เคยนอนโรงพยาบาลจาก LGIB = 0 · ตรวจทางทวารพบเลือด = 1 · ชีพจร 70–89 = 1 · SBP 130–159 = 2 · Hb 13.8 g/dL = 138 g/L (ช่วง 130–159) = 4 → <b>รวม 8</b> · คะแนน ≤ 8 ทำนายการจำหน่ายได้อย่างปลอดภัย (ไม่เลือดออกซ้ำ ไม่ต้องให้เลือด ไม่ต้องหยุดเลือดด้วยหัตถการ ไม่ readmit ใน 28 วัน) · minor bleed → กลับบ้านและตรวจหาสาเหตุแบบผู้ป่วยนอก (ตรวจลำไส้ใหญ่) · major bleed → รับไว้ ส่องลำไส้ใหญ่ตามคิว · unstable → CTA หาตำแหน่งเลือดออกก่อน แล้ว embolization · (BSG 2019: <b>แบ่ง unstable ด้วย shock index > 1 · stable ใช้ Oakland score · คะแนน ≤ 8 และไม่มีเหตุอื่นให้นอนโรงพยาบาล ให้กลับบ้านและนัดตรวจหาสาเหตุด่วนแบบผู้ป่วยนอก</b>)",
+  "wrong": {
+   "B": "Oakland ≤ 8 เป็น minor bleed การรับไว้ไม่เพิ่มความปลอดภัยแต่เพิ่มค่าใช้จ่ายและเตียง · จะถูกถ้าผู้ป่วยอีกรายอายุ 76 ปี ชาย เคยนอนโรงพยาบาลจากเลือดออกทางทวาร ชีพจร 96 SBP 118 Hb 10.2 g/dL (Oakland > 8) shock index &lt; 1 — รับไว้และส่องกล้องลำไส้ใหญ่ในโรงพยาบาล",
+   "C": "CTA ใช้หาตำแหน่งเลือดออกที่ยังออกอยู่ในผู้ป่วยไม่คงที่ ผู้ป่วยในโจทย์คงที่และเลือดออกน้อย · จะถูกถ้าผู้ป่วยอีกรายถ่ายเป็นเลือดแดงสดปริมาณมาก ชีพจร 124 ความดัน 92/60 (shock index > 1) หลังให้สารน้ำ — CT angiography ก่อนแล้วส่ง embolization",
+   "D": "Hb 13.8 g/dL สูงกว่าเกณฑ์ให้เลือดมาก ให้เลือดโดยไม่จำเป็นเพิ่มความเสี่ยงสารน้ำเกิน/ปฏิกิริยา · จะถูกถ้าผู้ป่วยอีกรายเป็น LGIB ไม่มีโรคหัวใจ Hb 6.4 g/dL ใจสั่น เหนื่อย — ให้ PRC 1 unit แล้วประเมินซ้ำ (เกณฑ์ Hb &lt; 7 g/dL เป้า 7–9)",
+   "E": "BUN ปกติ ความดันปกติ เลือดแดงสดปนอุจจาระไม่ชี้ว่าเลือดออกจากทางเดินอาหารส่วนบน · จะถูกถ้าผู้ป่วยอีกรายถ่ายเป็นเลือดแดงคล้ำปริมาณมาก ช็อก มีประวัติ peptic ulcer กิน NSAID BUN 58 mg/dL — สงสัยเลือดออกส่วนบนที่ออกเร็ว ส่องกระเพาะอาหารด่วน"
+  },
+  "trap": "เห็นเลือดแดงสดทางทวารจึงรับไว้ส่องกล้องทุกราย หรือแปลง Hb ผิดหน่วย (13.8 g/dL = 138 g/L ไม่ใช่ 13.8 g/L ที่ได้ 22 คะแนน) — <b>stable + Oakland ≤ 8 → กลับบ้าน นัดตรวจผู้ป่วยนอก</b>",
+  "summary": [
+   "LGIB ขั้นแรก: shock index > 1 = unstable → CTA → embolization (หรือส่องกล้อง/ผ่าตัด)",
+   "stable → Oakland score: ≤ 8 minor (กลับบ้าน นัดตรวจผู้ป่วยนอก) · > 8 major (รับไว้ ส่องลำไส้ใหญ่)",
+   "Oakland ใช้ อายุ เพศ ประวัตินอน รพ. จาก LGIB ตรวจทวาร ชีพจร SBP Hb (หน่วย g/L)",
+   "ให้เลือดแบบ restrictive: Hb &lt; 7 g/dL (เป้า 7–9) · โรคหัวใจ &lt; 8 g/dL (เป้า 10)",
+   "เลือดออกทางทวาร + ช็อก + BUN สูง → คิดถึงเลือดออกส่วนบน ส่องกระเพาะ",
+   "หยุด/ปรับ antiplatelet-anticoagulant ตามข้อบ่งชี้ทางหัวใจ"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ A ความมั่นใจสูง — ตรงกับขั้นตอน BSG 2019 · ในทางปฏิบัติควรให้คำแนะนำอาการที่ต้องกลับมาทันที (ถ่ายเป็นเลือดมาก หน้ามืด) และนัดตรวจลำไส้ใหญ่ให้เร็ว",
+  "mnemonic": "<b>'Eight is Enough to go home'</b> — Oakland ≤ 8 กลับบ้าน · shock index > 1 ไป CTA",
+  "guide": "Oakland K, et al. Diagnosis and management of acute lower gastrointestinal bleeding: guidelines from the British Society of Gastroenterology (Gut 2019;68:776–789); ACG Clinical Guideline: Management of Patients With Acute Lower Gastrointestinal Bleeding (Am J Gastroenterol 2023)",
+  "variants": [
+   "LGIB shock index 1.3 CTA พบ contrast extravasation ที่ลำไส้ใหญ่ซีกขวา → catheter angiography + embolization ภายใน 60 นาที",
+   "LGIB shock index 1.2 CTA ไม่พบเลือดออก → ส่องกระเพาะหาเลือดออกส่วนบนก่อน",
+   "LGIB ได้ aspirin เพื่อป้องกันทุติยภูมิหลัง MI → ไม่หยุด aspirin"
+  ],
+  "src": "Unit 2.2 Emergency · LGIB Oakland score · Treatment (disposition) · ปี 4–5 (Med / Sx / EM)",
+  "tags": [
+   "2.2 Emergency",
+   "2.3.11 Digestive",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 214,
+  "stem": "A 68-year-old man is admitted with 3 days of fever, productive cough, and new confusion. Respiratory rate is 32/min, blood pressure 104/62 mmHg after 1 L of crystalloid, pulse 112/min, temperature 38.9°C, and SpO₂ 90% on 6 L/min of oxygen by mask. Chest radiograph shows consolidation in both lower lobes. BUN is 32 mg/dL, WBC 3,600/μL, platelets 168,000/μL, and PaO₂/FiO₂ ratio 210. Nasopharyngeal PCR for influenza and SARS-CoV-2 is negative. He has never had MRSA or Pseudomonas isolated and has not received intravenous antibiotics in the past 90 days. He is not on vasopressors. Intravenous ceftriaxone and azithromycin have been started. Which of the following additional therapies is most appropriate?",
+  "opts": [
+   "Oseltamivir",
+   "Vancomycin",
+   "Intravenous immunoglobulin",
+   "Intravenous hydrocortisone",
+   "Inhaled nitric oxide"
+  ],
+  "ans": 3,
+  "interp": "CAP เกณฑ์รอง (minor) ของ ATS/IDSA ครบ 6 ข้อ: RR ≥ 30 · สับสน · BUN ≥ 20 · multilobar · PaO₂/FiO₂ ≤ 250 · WBC &lt; 4,000 → <b>severe CAP</b> (≥ 3 minor) · ไม่ใช่ไข้หวัดใหญ่ ไม่มีปัจจัยเสี่ยง MRSA/Pseudomonas → เสริม <b>hydrocortisone ทางหลอดเลือดดำ</b>",
+  "why": "severe CAP มีการอักเสบทั่วร่างกายมาก (cytokine) และภาวะ critical illness–related corticosteroid insufficiency · corticosteroid ลดการอักเสบในปอด ลดการดำเนินสู่ใส่ท่อช่วยหายใจและช็อก (ปี 2–3: glucocorticoid ยับยั้ง NF-κB ลด IL-6/TNF) · การศึกษา CAPE COD (NEJM 2023): hydrocortisone 200 mg/วัน 4 หรือ 8 วันแล้วลดขนาด ลดการตายที่ 28 วันในผู้ป่วย severe CAP ใน ICU · <b>ไม่แนะนำในไข้หวัดใหญ่</b> (ข้อมูลเชิงสังเกตพบการตายเพิ่มและไวรัสคงอยู่นาน) และระวังในผู้ที่เสี่ยงติดเชื้อรา/ วัณโรค · ยาฆ่าเชื้อ: severe CAP ไม่มีปัจจัยเสี่ยงเชื้อดื้อ = β-lactam + macrolide (หรือ fluoroquinolone) · เกณฑ์ severe: major 1 ข้อ (ช็อกต้องใช้ vasopressor หรือใส่เครื่องช่วยหายใจ) หรือ minor ≥ 3 · (ATS 2025: <b>แนะนำ systemic corticosteroid ในผู้ป่วยนอนโรงพยาบาลที่เป็น severe CAP (ยกเว้นไข้หวัดใหญ่) และไม่ให้ในรายไม่รุนแรง</b>)",
+  "wrong": {
+   "A": "ผล PCR ไข้หวัดใหญ่เป็นลบ ไม่มีข้อบ่งชี้ยาต้านไวรัส · จะถูกถ้าผู้ป่วยอีกรายเป็นปอดอักเสบรุนแรงช่วงระบาดของไข้หวัดใหญ่ PCR influenza A บวก — ให้ oseltamivir ทันทีไม่ว่าเริ่มป่วยมากี่วัน (ไม่ให้ steroid)",
+   "B": "ไม่มีปัจจัยเสี่ยง MRSA (ไม่เคยพบ MRSA ไม่ได้ยาฆ่าเชื้อทางหลอดเลือดดำ 90 วัน) จึงไม่ต้องคลุม MRSA · จะถูกถ้าผู้ป่วยอีกรายเป็น severe CAP และเคยเพาะเชื้อพบ MRSA จากเสมหะเมื่อ 6 เดือนก่อน — เพิ่ม vancomycin (หรือ linezolid)",
+   "C": "IVIG ไม่ใช่การรักษาเสริมของปอดอักเสบ · จะถูกถ้าผู้ป่วยอีกรายเป็นเด็ก 2 ขวบ ไข้ 6 วัน ตาแดงไม่มีขี้ตา ริมฝีปากแดงแตก ผื่น มือเท้าบวมแดง ต่อมน้ำเหลืองคอโต — Kawasaki disease: IVIG 2 g/kg ร่วมกับ aspirin",
+   "E": "inhaled nitric oxide ไม่ลดการตายใน ARDS/ปอดอักเสบผู้ใหญ่ ใช้เป็นการช่วยชั่วคราวเท่านั้น · จะถูกถ้าผู้ป่วยอีกรายเป็นทารกครบกำหนดสำลักขี้เทา ใส่เครื่องช่วยหายใจแล้ว SpO₂ แขนขวาสูงกว่าขามาก echo พบ right-to-left shunt (PPHN) oxygenation index > 25 — inhaled nitric oxide"
+  },
+  "trap": "คิดว่า steroid ใช้เฉพาะเมื่อมี septic shock หรือให้ทุกปอดอักเสบ — <b>severe CAP (major 1 หรือ minor ≥ 3) ให้ steroid · ไม่รุนแรงหรือไข้หวัดใหญ่ไม่ให้</b>",
+  "summary": [
+   "severe CAP: major (ช็อกต้องใช้ vasopressor / ใส่เครื่องช่วยหายใจ) 1 ข้อ หรือ minor ≥ 3",
+   "minor: RR ≥ 30 · P/F ≤ 250 · multilobar · สับสน · BUN ≥ 20 · WBC &lt; 4,000 · plt &lt; 100k · T &lt; 36 · ความดันต่ำต้องให้สารน้ำมาก",
+   "ยา: β-lactam + macrolide · คลุม MRSA/Pseudomonas เมื่อเคยพบเชื้อ/ได้ยา IV ใน 90 วัน",
+   "steroid: severe CAP → hydrocortisone (CAPE COD 200 mg/วัน) · ไม่แนะนำในไข้หวัดใหญ่ · ไม่ให้ในรายไม่รุนแรง",
+   "ไข้หวัดใหญ่ → oseltamivir ทันทีในผู้ป่วยนอนโรงพยาบาล",
+   "ยาฆ่าเชื้อ severe CAP อย่างน้อย 5 วันเมื่ออาการคงที่"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ D ความมั่นใจปานกลางค่อนสูง — ATS 2025 และ SCCM 2024 สนับสนุน แต่ ESCAPe ไม่พบประโยชน์ชัด และ REMAP-CAP มีแนวโน้มเป็นโทษ จึงเป็นคำแนะนำแบบ conditional · ข้อสอบยึด guideline ล่าสุด",
+  "mnemonic": "<b>'Severe CAP gets a Steroid CAPE — but Flu gets none'</b>",
+  "guide": "Jones BE, et al. Diagnosis and Management of Community-acquired Pneumonia: An Official American Thoracic Society Clinical Practice Guideline (Am J Respir Crit Care Med 2025); Chaudhuri D, et al. 2024 Focused Update: Guidelines on Use of Corticosteroids in Sepsis, ARDS, and CAP (Crit Care Med 2024;52:e219–e233); CAPE COD trial (N Engl J Med 2023;388:1931–41)",
+  "variants": [
+   "CAP ไม่รุนแรง (minor 1 ข้อ) นอนหอผู้ป่วยสามัญ → ไม่ให้ steroid",
+   "ปอดอักเสบรุนแรงจาก influenza A ใน ICU → oseltamivir + ยาฆ่าเชื้อ ไม่ให้ steroid",
+   "CAP ใน ICU เคยนอนโรงพยาบาลได้ยา IV 2 เดือนก่อน เพาะเชื้อพบ Pseudomonas → piperacillin-tazobactam/cefepime แทน ceftriaxone"
+  ],
+  "src": "Unit 2.2 Emergency · Severe community-acquired pneumonia → corticosteroid · Treatment · ปี 4–5 (Med / EM) + เภสัช ปี 2–3",
+  "tags": [
+   "2.2 Emergency",
+   "2.3.10 Respiratory",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 215,
+  "stem": "A 45-year-old woman undergoes upper endoscopy after her throat is sprayed repeatedly with a topical anesthetic. Thirty minutes later she becomes dyspneic and dizzy, with gray-blue lips and fingers. Blood pressure is 128/76 mmHg, pulse 108/min, and respiratory rate 24/min. Pulse oximetry reads 85% on room air and remains 85% on 10 L/min of oxygen by non-rebreather mask. The lungs are clear. Arterial blood gas on oxygen shows pH 7.43, PaCO₂ 34 mmHg, PaO₂ 310 mmHg, and HCO₃⁻ 22 mEq/L; the sample is dark chocolate-brown. Which of the following investigations will confirm the diagnosis?",
+  "opts": [
+   "Carboxyhemoglobin level",
+   "Glucose-6-phosphate dehydrogenase assay",
+   "Methemoglobin level by co-oximetry",
+   "CT pulmonary angiography",
+   "Hemoglobin electrophoresis"
+  ],
+  "ans": 2,
+  "interp": "หลังพ่นยาชาเฉพาะที่ (benzocaine) ซ้ำ ๆ → เขียวคล้ำ · <b>SpO₂ ค้างที่ ~85% แม้ให้ O₂</b> แต่ <b>PaO₂ สูงมาก (310)</b> = saturation gap · เลือดสีช็อกโกแลต → <b>methemoglobinemia</b> → ยืนยันด้วย <b>co-oximetry วัดระดับ methemoglobin</b>",
+  "why": "ยาออกซิไดซ์ (benzocaine, dapsone, nitrite, primaquine, aniline) เปลี่ยนเหล็กใน heme จาก <b>Fe²⁺ เป็น Fe³⁺</b> → จับ O₂ ไม่ได้ และทำให้ heme อื่นจับ O₂ แน่นขึ้น (กราฟ O₂ dissociation เลื่อนซ้าย) → เนื้อเยื่อขาด O₂ ทั้งที่ PaO₂ ปกติ (ชีวเคมี ปี 1–2) · ปกติ NADH-cytochrome b5 reductase แก้กลับ · <b>pulse oximeter</b> วัดที่ 2 ความยาวคลื่น MetHb ดูดกลืนแสงทั้งสองเท่ากัน ค่าจึงเข้าหา <b>~85%</b> · <b>ABG คำนวณ SaO₂ จาก PaO₂</b> จึงได้ค่าปกติหลอกตา · ต้องใช้ <b>co-oximetry</b> (วัดหลายความยาวคลื่น) แยก oxyHb, deoxyHb, MetHb, COHb · ตรวจ ABG ในโจทย์: pH = 6.1 + log(22/(0.03 × 34)) = 7.43 ไม่มีกรดด่างผิดปกติ · อาการตามระดับ: 10–20% เขียว · 20–50% เหนื่อย ปวดศีรษะ · > 50% ชัก หัวใจเต้นผิดจังหวะ · รักษา: หยุดสาเหตุ ให้ O₂ · <b>methylene blue 1–2 mg/kg IV</b> เมื่อมีอาการและ MetHb > 20% (หรือ > 30% แม้ไม่มีอาการ) · ห้าม/ไม่ได้ผลใน G6PD deficiency (ต้องใช้ NADPH) → exchange transfusion/hyperbaric O₂ · (Goldfrank's Toxicologic Emergencies: <b>ยืนยัน methemoglobinemia ด้วย co-oximetry เพราะ pulse oximetry และ SaO₂ ที่คำนวณจาก ABG เชื่อถือไม่ได้</b>)",
+  "wrong": {
+   "A": "COHb วัดด้วย co-oximetry เช่นกันแต่ CO ทำให้ผิวแดง ไม่เขียว และไม่ได้มีเลือดสีช็อกโกแลต ประวัติไม่มีการสัมผัสควัน · จะถูกถ้าผู้ป่วยอีกรายเป็นครอบครัวที่นอนในห้องปิดติดเครื่องปั่นไฟ ปวดศีรษะ คลื่นไส้ หลายคนพร้อมกัน SpO₂ 99% — ตรวจระดับ carboxyhemoglobin",
+   "B": "การตรวจ G6PD ไม่ได้วินิจฉัย methemoglobinemia และขณะเม็ดเลือดแดงแตกเฉียบพลันอาจได้ผลปกติลวง (เซลล์อายุมากที่ขาดเอนไซม์แตกไปแล้ว) · จะถูกถ้าผู้ป่วยอีกรายเป็นเด็กชายตัวเหลือง ซีด ปัสสาวะสีโคล่าหลังกินถั่วปากอ้า ฟื้นแล้ว 3 เดือน ต้องการยืนยันสาเหตุ — ตรวจ G6PD assay",
+   "D": "PE ทำให้ PaO₂ ต่ำ แต่ในโจทย์ PaO₂ สูงถึง 310 mmHg ไม่มีภาวะออกซิเจนในเลือดต่ำจริง · จะถูกถ้าผู้ป่วยอีกรายหลังผ่าตัดสะโพก 5 วัน เหนื่อยทันที เจ็บหน้าอกขณะหายใจ ชีพจร 118 PaO₂ 58 mmHg ขาบวมข้างเดียว Wells score สูง ความดันปกติ — CT pulmonary angiography",
+   "E": "hemoglobin electrophoresis ไม่ใช่การยืนยันภาวะเฉียบพลันจากยา · จะถูกถ้าผู้ป่วยอีกรายเขียวคล้ำตั้งแต่เกิด แข็งแรงดี พ่อก็เขียวเหมือนกัน ระดับ MetHb สูงเล็กน้อย กิจกรรม cytochrome b5 reductase ปกติ และไม่ตอบสนองต่อ methylene blue — hemoglobin electrophoresis หา hemoglobin M"
+  },
+  "trap": "เห็น PaO₂ 310 จึงคิดว่า oxygenation ปกติ หรือเชื่อค่า SaO₂ ที่เครื่อง ABG คำนวณ — <b>SpO₂ ค้าง 85% ไม่ขึ้นด้วย O₂ + เลือดช็อกโกแลต = MetHb ต้องวัดด้วย co-oximetry</b>",
+  "summary": [
+   "สาเหตุ: benzocaine/lidocaine spray, dapsone, nitrite/nitrate, primaquine, aniline",
+   "กลไก: Fe²⁺ → Fe³⁺ จับ O₂ ไม่ได้ + กราฟเลื่อนซ้าย",
+   "เบาะแส: SpO₂ ~85% ไม่ขึ้นด้วย O₂ · PaO₂ ปกติ/สูง (saturation gap) · เลือดสีช็อกโกแลต",
+   "ยืนยัน: co-oximetry วัด MetHb % (ABG/pulse oximeter เชื่อไม่ได้)",
+   "รักษา: methylene blue 1–2 mg/kg IV เมื่อมีอาการ + MetHb > 20% หรือ > 30%",
+   "G6PD deficiency: methylene blue ไม่ได้ผล/เกิด hemolysis → exchange transfusion, hyperbaric O₂"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ C ความมั่นใจสูง — saturation gap กับเลือดสีช็อกโกแลตหลังพ่นยาชาเป็นลักษณะคลาสสิก · ถ้ามีอาการมากให้ methylene blue ได้ทันทีหลังเจาะเลือดส่งตรวจ ไม่ต้องรอผล G6PD ในผู้ที่ไม่มีประวัติ",
+  "mnemonic": "<b>'Chocolate blood, Stuck at 85, PaO₂ Fine → Co-ox it, Blue it'</b>",
+  "guide": "Nelson LS, Howland MA, et al. Goldfrank's Toxicologic Emergencies, 11th ed. (2019) — Methemoglobin Inducers; Methylene Blue antidote monograph; Harrison's Principles of Internal Medicine, 22nd ed. (2025)",
+  "variants": [
+   "ผู้ป่วย HIV กิน dapsone ป้องกัน PCP เขียว SpO₂ 88% ไม่ขึ้นด้วย O₂ MetHb 34% → methylene blue IV",
+   "ได้ methylene blue แล้ว MetHb ไม่ลดและมี hemolysis → สงสัย G6PD deficiency: exchange transfusion",
+   "ทารก 3 เดือนดื่มนมผงผสมน้ำบ่อที่มีไนเตรตสูง เขียว → methemoglobinemia จาก nitrate"
+  ],
+  "src": "Unit 2.2 Emergency · Methemoglobinemia (topical anesthetic) · Lab · ปี 4–5 (Med / EM / Tox) + ชีวเคมี ปี 1–2",
+  "tags": [
+   "2.2 Emergency",
+   "2.3.18 Injury & poisoning",
+   "2.3.3 Blood & immune",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 216,
+  "stem": "A male newborn is delivered at 38 weeks to a mother with poorly controlled gestational diabetes treated with insulin. Birth weight is 4,300 g. At 2 hours of age he is jittery, feeds poorly, and has a brief episode of apnea with cyanosis that resolves with stimulation. Temperature is 36.8°C, heart rate 150/min, and respiratory rate 50/min. Capillary glucose is 22 mg/dL, and a plasma glucose sent at the same time is 20 mg/dL. Which of the following is the most appropriate treatment?",
+  "opts": [
+   "Intravenous 10% dextrose 2 mL/kg, then infusion",
+   "Intravenous 50% dextrose 1 mL/kg, then infusion",
+   "Buccal 40% dextrose gel, then breastfeed",
+   "Formula feed 10 mL/kg, then recheck glucose",
+   "Oral diazoxide, then recheck glucose"
+  ],
+  "ans": 0,
+  "interp": "ทารกจากมารดาเบาหวาน ตัวโต (hyperinsulinism ชั่วคราว) · น้ำตาล 20 mg/dL <b>พร้อมอาการ</b> (สั่น ดูดนมไม่ดี หยุดหายใจ เขียว) → <b>symptomatic neonatal hypoglycemia</b> → <b>D10W 2 mL/kg (200 mg/kg) ทางหลอดเลือดดำ แล้วต่อด้วยหยด</b>",
+  "why": "ในครรภ์ glucose จากมารดาที่สูงผ่านรกกระตุ้นเซลล์ β ของทารกให้หลั่งอินซูลินมาก (Pedersen hypothesis, สรีรวิทยา ปี 2) · ตัดสายสะดือแล้ว glucose จากแม่หยุดแต่อินซูลินยังสูง → <b>น้ำตาลต่ำใน 1–2 ชม. แรก</b> · อาการ: สั่น ซึม ดูดนมไม่ดี หยุดหายใจ เขียว ชัก (สมองทารกใช้ glucose เป็นหลัก น้ำตาลต่ำนานทำลายสมองส่วน occipital) · <b>มีอาการ + glucose &lt; 40 mg/dL → glucose ทางหลอดเลือดดำทันที</b>: D10W 2 mL/kg (200 mg/kg) ทางหลอดเลือดดำ แล้วหยดต่อ GIR 5–8 mg/kg/นาที (D10W 80–100 mL/kg/วัน; GIR = % dextrose × mL/kg/วัน ÷ 144 → 10 × 80 ÷ 144 ≈ 5.6) ตรวจน้ำตาลซ้ำใน 30 นาที · ห้ามใช้ dextrose เข้มข้น (D25–D50) ทางหลอดเลือดดำส่วนปลายในทารก: ระคายหลอดเลือด และกระตุ้นอินซูลินพุ่งจนน้ำตาลต่ำซ้ำ (rebound) · ต้องการ GIR > 10–12 mg/kg/นาที หรือนานเกิน 1 สัปดาห์ → หา persistent hyperinsulinism (diazoxide) · (AAP 2011 Postnatal Glucose Homeostasis: <b>ทารกที่มีอาการและ glucose &lt; 40 mg/dL ให้ glucose ทางหลอดเลือดดำ (minibolus D10W 2 mL/kg และ/หรือหยด 5–8 mg/kg/นาที)</b>)",
+  "wrong": {
+   "B": "D50 ทางหลอดเลือดดำในทารกแรกเกิดระคายหลอดเลือดอย่างมากและกระตุ้นอินซูลินพุ่งจนน้ำตาลต่ำซ้ำ · จะถูกถ้าผู้ป่วยอีกรายเป็นวัยรุ่น 15 ปีน้ำหนัก 50 kg เป็นเบาหวานชนิดที่ 1 ฉีดอินซูลินเกิน หมดสติ น้ำตาล 30 mg/dL มีเส้นเลือดใหญ่ที่แขน — D50 1 mL/kg (25 g) ทางหลอดเลือดดำแล้วหยด dextrose ต่อ",
+   "C": "dextrose gel ใช้ในทารกที่ไม่มีอาการ น้ำตาลต่ำเล็กน้อย ทารกในโจทย์มีอาการหยุดหายใจและน้ำตาล 20 mg/dL ต้องให้ทางหลอดเลือดดำ · จะถูกถ้าผู้ป่วยอีกรายเป็นทารกจากมารดาเบาหวานอายุ 2 ชม. ไม่มีอาการ ดูดนมได้ น้ำตาล 38 mg/dL — 40% dextrose gel 0.5 mL/kg ที่กระพุ้งแก้มแล้วให้นมแม่ ตรวจซ้ำ 30 นาที",
+   "D": "การให้นมเพียงอย่างเดียวไม่พอในทารกที่มีอาการและน้ำตาลต่ำมาก ทั้งยังดูดนมไม่ดีและหยุดหายใจ เสี่ยงสำลัก · จะถูกถ้าผู้ป่วยอีกรายเป็นทารกเสี่ยงอายุ 3 ชม. ไม่มีอาการ ดูดนมแรง แม่ไม่มีน้ำนมและยินยอมใช้นมผสม น้ำตาล 30 mg/dL — ให้นมผสม 10 mL/kg แล้วตรวจน้ำตาลซ้ำ",
+   "E": "diazoxide ใช้รักษา hyperinsulinism ที่เป็นต่อเนื่อง ไม่ใช่ภาวะชั่วคราวในวันแรกและออกฤทธิ์ช้า · จะถูกถ้าผู้ป่วยอีกรายเป็นทารกอายุ 10 วัน ยังต้องใช้ GIR 13 mg/kg/นาที ขณะน้ำตาลต่ำมีอินซูลินในเลือดวัดได้ ketone ต่ำ ตอบสนองต่อ glucagon — oral diazoxide แล้วตรวจน้ำตาลติดตาม"
+  },
+  "trap": "เห็นทารกยังดูดนมได้บ้างจึงให้นม/gel ก่อน หรือให้ D50 เหมือนผู้ใหญ่ — <b>มีอาการ + glucose &lt; 40 → D10W 2 mL/kg IV แล้วหยด</b>",
+  "summary": [
+   "ทารกเสี่ยง: แม่เบาหวาน ตัวโต/ตัวเล็ก (SGA) คลอดก่อนกำหนด asphyxia — ตรวจน้ำตาลตั้งแต่ 1–2 ชม.",
+   "มีอาการ (สั่น ซึม หยุดหายใจ ชัก) + glucose &lt; 40 mg/dL → D10W 2 mL/kg IV + หยด GIR 5–8",
+   "ไม่มีอาการ น้ำตาลต่ำเล็กน้อย → ให้นม ± dextrose gel 40% 0.5 mL/kg แล้วตรวจซ้ำ",
+   "GIR = % dextrose × mL/kg/วัน ÷ 144",
+   "ห้าม D25–D50 ทางหลอดเลือดดำส่วนปลายในทารก",
+   "GIR > 10–12 หรือนาน > 1 สัปดาห์ → หา persistent hyperinsulinism (diazoxide)"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ A ความมั่นใจสูง — ทุก guideline (AAP 2011, CPS) ให้ glucose ทางหลอดเลือดดำเมื่อมีอาการ · ถ้าเปิดเส้นไม่ได้ทันที ให้ glucagon IM เป็นการช่วยชั่วคราวระหว่างเปิดเส้น",
+  "mnemonic": "<b>'Two of Ten' — D10W 2 mL/kg · GIR = %D × rate ÷ 144</b>",
+  "guide": "Adamkin DH; AAP Committee on Fetus and Newborn. Postnatal Glucose Homeostasis in Late-Preterm and Term Infants (Pediatrics 2011;127:575–579); Narvey MR, Marks SD. The screening and management of newborns at risk for low blood glucose — Canadian Paediatric Society position statement (2019)",
+  "variants": [
+   "ทารกจากแม่เบาหวานมีอาการชัก น้ำตาล 18 mg/dL แต่เปิดเส้นเลือดไม่ได้ → glucagon IM ระหว่างเปิดเส้น/ใส่สายสะดือ",
+   "ทารกได้ D10W 100 mL/kg/วัน แล้วน้ำตาลยังต่ำ → เพิ่ม GIR ทีละ 2 mg/kg/นาที ถ้า > 12.5% ต้องใช้ central line",
+   "ทารกน้ำตาลต่ำ ตัวเหลือง ไมโครพีนิส midline defect → hypopituitarism"
+  ],
+  "src": "Unit 2.2 Emergency · Neonatal hypoglycemia (infant of diabetic mother) · Treatment · ปี 4–5 (Ped) + สรีรวิทยา ปี 2",
+  "tags": [
+   "2.2 Emergency",
+   "2.3.16 Perinatal period",
+   "2.3.4 Endocrine, nutrition & metabolic",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 217,
+  "stem": "A 24-year-old man is brought to the emergency department by police after shouting at neighbors and smashing their windows. He believes his neighbors are poisoning his food. His family reports no known psychiatric illness and no regular medications. He is pacing, shouting threats, and has tried to punch a nurse. Verbal de-escalation has failed, and he refuses oral medication. Capillary glucose is 102 mg/dL. His skin is moist, pupils are mid-sized, and there is no smell of alcohol or sign of head injury. An ECG cannot be obtained because he will not stay still. Which of the following is the most appropriate pharmacologic management?",
+  "opts": [
+   "Intramuscular haloperidol with promethazine",
+   "Intravenous physostigmine",
+   "Intravenous haloperidol",
+   "Oral olanzapine",
+   "Intramuscular lorazepam"
+  ],
+  "ans": 4,
+  "interp": "อาละวาดรุนแรงเสี่ยงอันตราย พูดคุยไม่ได้ผล ปฏิเสธยากิน · <b>ไม่เคยได้ยาต้านโรคจิต</b> และ<b>ยังไม่ได้ ECG</b> → rapid tranquillisation ด้วย <b>lorazepam ฉีดเข้ากล้ามเนื้อ</b>",
+  "why": "ขั้นตอนจัดการผู้ป่วยก้าวร้าว: หาสาเหตุทางกาย (น้ำตาล ขาดออกซิเจน บาดเจ็บศีรษะ พิษ/ถอนยา) → พูดคุยลดความตึงเครียด → <b>เสนอยากินก่อน</b> → ไม่ได้ผล/ปฏิเสธและเสี่ยงอันตราย → <b>rapid tranquillisation (ฉีดเข้ากล้ามเนื้อ)</b> · ทางเลือกตาม NICE: <b>lorazepam IM เดี่ยว</b> หรือ <b>haloperidol IM + promethazine IM</b> · เลือก <b>lorazepam</b> เมื่อข้อมูลไม่พอ ไม่เคยได้ยาต้านโรคจิต มีโรคหัวใจ/QT ยาว หรือ<b>ยังไม่ได้ ECG</b> (haloperidol ยืด QT → torsades และทำให้เกิด acute dystonia/NMS ในผู้ไม่เคยได้ยา) · กลไก (เภสัช ปี 2–3): benzodiazepine เพิ่มความถี่การเปิด Cl⁻ channel ของ GABA-A · antipsychotic ปิดกั้น D2 · ให้ยาครั้งเดียวแล้วประเมินผลก่อนให้ซ้ำ · หลังฉีดเฝ้าระวังสัญญาณชีพ การหายใจ ระดับความรู้สึกตัว · ผิวชื้น รูม่านตาขนาดกลาง ไม่สนับสนุน anticholinergic toxidrome · ภาวะจิตเวชที่ต้องรับไว้: พ.ร.บ.สุขภาพจิต ม.22 (มีภาวะอันตราย) · (NICE NG10: <b>ใช้ lorazepam IM เดี่ยวหรือ haloperidol IM ร่วมกับ promethazine IM · ข้อมูลไม่พอ/ไม่เคยได้ยาต้านโรคจิต/มีโรคหัวใจหรือยังไม่ได้ ECG ให้ใช้ lorazepam IM</b>)",
+  "wrong": {
+   "A": "haloperidol + promethazine เป็นทางเลือกมาตรฐาน แต่ในโจทย์ไม่เคยได้ยาต้านโรคจิตและยังไม่ได้ ECG จึงควรเลี่ยง · จะถูกถ้าผู้ป่วยอีกรายเป็น schizophrenia ที่เคยได้ haloperidol แล้วสงบดีไม่เกิด dystonia ECG เดือนก่อน QTc ปกติ ไม่มีโรคหัวใจ อาละวาดและปฏิเสธยากิน — haloperidol IM ร่วมกับ promethazine IM",
+   "B": "ผิวชื้น รูม่านตาขนาดกลาง ไม่เข้ากับ anticholinergic toxidrome และไม่มีเส้นเลือดเพราะผู้ป่วยไม่ร่วมมือ · จะถูกถ้าผู้ป่วยอีกรายกินเมล็ดลำโพงแล้วสับสนเพ้อ ผิวร้อนแดงแห้ง รูม่านตาขยาย ปัสสาวะคั่ง ลำไส้ไม่เคลื่อน QRS แคบ มีเส้นเลือดแล้ว — physostigmine ทางหลอดเลือดดำช้า ๆ",
+   "C": "ผู้ป่วยไม่ร่วมมือ เปิดเส้นเลือดไม่ได้อย่างปลอดภัย และ haloperidol IV ยืด QT มากกว่าในผู้ที่ยังไม่ได้ ECG · จะถูกถ้าผู้ป่วยอีกรายเป็นผู้สูงอายุใน ICU เกิด hyperactive delirium ดึงท่อช่วยหายใจ มีเส้นเลือดอยู่แล้ว QTc 430 ms วิธีไม่ใช้ยาไม่ได้ผล — haloperidol ทางหลอดเลือดดำขนาดต่ำ",
+   "D": "ยากินเป็นขั้นแรกเสมอ แต่ผู้ป่วยในโจทย์ปฏิเสธและกำลังทำร้ายผู้อื่น จึงต้องใช้ยาฉีด · จะถูกถ้าผู้ป่วยอีกรายเป็นโรคจิตกระวนกระวาย เดินไปมา พูดเสียงดังแต่ยังพูดคุยได้ ไม่ทำร้ายใคร และยอมรับยากิน — oral olanzapine"
+  },
+  "trap": "ใช้ haloperidol ฉีดเป็นนิสัยทุกราย — <b>ไม่เคยได้ยาต้านโรคจิต/ไม่มี ECG → lorazepam IM</b> · ยากินก่อนเสมอถ้ายอม",
+  "summary": [
+   "ลำดับ: หาสาเหตุทางกาย → de-escalation → ยากิน → rapid tranquillisation (IM)",
+   "NICE: lorazepam IM เดี่ยว หรือ haloperidol IM + promethazine IM",
+   "เลือก lorazepam: ข้อมูลไม่พอ ไม่เคยได้ยาต้านโรคจิต โรคหัวใจ/QT ยาว ไม่มี ECG",
+   "lorazepam ไม่ได้ผล → พิจารณา haloperidol IM + promethazine IM · ได้ผลบางส่วน → ให้ซ้ำหลังประเมิน",
+   "เฝ้าระวังหลังฉีด: สัญญาณชีพ การหายใจ ความรู้สึกตัว dystonia",
+   "anticholinergic delirium (ผิวแห้งร้อน รูม่านตาขยาย) → physostigmine"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ E ความมั่นใจสูง — ตรงกับ NICE NG10 · ในทางปฏิบัติของไทยใช้ haloperidol IM บ่อย แต่ข้อสอบเน้นเงื่อนไขที่ต้องเลี่ยง (ไม่มี ECG/ไม่เคยได้ยา) · midazolam IM เป็นทางเลือก benzodiazepine ที่หลายแห่งใช้แทน lorazepam",
+  "mnemonic": "<b>'No ECG, No history → Lorazepam is Low-risk'</b>",
+  "guide": "NICE guideline NG10: Violence and aggression — short-term management in mental health, health and community settings (2015); พระราชบัญญัติสุขภาพจิต พ.ศ. 2551 (แก้ไขเพิ่มเติม พ.ศ. 2562)",
+  "variants": [
+   "ได้ lorazepam IM แล้ว 30 นาทียังอาละวาดรุนแรง → พิจารณา haloperidol IM ร่วมกับ promethazine IM",
+   "หลังได้ haloperidol IM คอบิดเกร็ง ตาเหลือกขึ้น → acute dystonia: benztropine/diphenhydramine IM",
+   "ผู้ป่วยอาละวาด ไข้ 40 °C กล้ามเนื้อแข็ง CK สูงหลังได้ยาต้านโรคจิต → NMS: หยุดยา ทำให้เย็น dantrolene/bromocriptine"
+  ],
+  "src": "Unit 2.2 Emergency · Acute agitation / rapid tranquillisation · Treatment · ปี 4–5 (Psych / EM) + เภสัช ปี 2–3",
+  "tags": [
+   "2.2 Emergency",
+   "2.3.5 Mental & behavioral",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 218,
+  "stem": "A 52-year-old man with poorly controlled type 2 diabetes presents with 6 days of fever and severe mid-back pain. A carbuncle on his upper back was drained 3 weeks ago. Since yesterday his legs have become weak and he has had difficulty passing urine. Temperature is 38.8°C. There is marked tenderness to percussion over the T8–T9 spinous processes. Power in both legs is 3/5, with decreased sensation below the umbilicus and brisk knee reflexes. The bladder is palpable. WBC is 16,800/μL and CRP 186 mg/L. He has no history of cancer or recent trauma. What is the most likely diagnosis?",
+  "opts": [
+   "Guillain–Barré syndrome",
+   "Metastatic spinal cord compression",
+   "Spinal epidural abscess",
+   "Acute transverse myelitis",
+   "Osteoporotic vertebral fracture"
+  ],
+  "ans": 2,
+  "interp": "เบาหวานคุมไม่ดี + เพิ่งมีฝีผิวหนัง (carbuncle, S. aureus) · <b>ไข้ + ปวดหลังมาก + กดเคาะเจ็บที่กระดูกสันหลังตำแหน่งเดียว</b> + <b>ขาอ่อนแรง sensory level ปัสสาวะคั่ง</b> (spinal cord compression ระดับอก) + WBC/CRP สูง → <b>spinal epidural abscess</b>",
+  "why": "เชื้อ (S. aureus ~2/3) แพร่ทางกระแสเลือดจากฝีผิวหนัง/สายสวน/การฉีดยาเสพติด หรือลามจาก discitis-osteomyelitis/หัตถการที่หลัง → หนองใน epidural space กดไขสันหลังโดยตรงและทำให้หลอดเลือดดำอุดตัน/ขาดเลือด → อัมพาตอาจถาวรภายในไม่กี่ชั่วโมง · ปัจจัยเสี่ยง: เบาหวาน ฉีดยาเสพติด ไตวาย ภูมิคุ้มกันต่ำ หัตถการที่กระดูกสันหลัง · ลำดับอาการ: ปวดหลัง → ปวดร้าวตามเส้นประสาท → อ่อนแรง/ชา/หูรูดเสีย → อัมพาต · triad (ไข้ ปวดหลัง อาการทางประสาท) ครบเพียงส่วนน้อย · ESR/CRP สูงเกือบทุกราย · sensory level ระดับสะดือ (T10) เข้ากับการกดที่ T8–T9 (ระดับชาอยู่ที่หรือต่ำกว่าตำแหน่งที่กด) · reflex ไวเกิน = upper motor neuron (ระยะแรกอาจลดลงแบบ spinal shock) · วินิจฉัย: <b>MRI ทั้งกระดูกสันหลังฉีด gadolinium ด่วน</b> + hemoculture · รักษา: <b>ผ่าตัด decompression ด่วนเมื่อมีอาการทางประสาท</b> + ยาฆ่าเชื้อคลุม S. aureus (vancomycin + ceftriaxone/cefepime) 4–8 สัปดาห์ · (Harrison's 22nd ed. 2025: <b>ไข้ ปวดหลัง กดเจ็บเฉพาะที่ และอาการไขสันหลังถูกกด ต้องสงสัย spinal epidural abscess ทำ MRI ด่วน และผ่าตัดระบายร่วมกับยาฆ่าเชื้อ</b>)",
+  "wrong": {
+   "A": "GBS อ่อนแรงจากส่วนปลายขึ้นมา reflex <b>หายหรือลดลง</b> ไม่มี sensory level ชัด ไม่มีไข้สูงหรือกดเจ็บที่กระดูกสันหลัง และหูรูดมักไม่เสียระยะแรก · จะถูกถ้าผู้ป่วยอีกรายท้องเสีย 2 สัปดาห์ก่อน แล้วขาอ่อนแรงลามขึ้นแขน reflex หายทั้งหมด ไม่มี sensory level ไม่มีไข้ CSF โปรตีนสูงเซลล์ปกติ — Guillain–Barré syndrome",
+   "B": "MSCC ต้องมีมะเร็ง (หรือประวัติ น้ำหนักลด) ปวดหลังตอนกลางคืน และไม่มีไข้สูงร่วมกับ WBC/CRP สูงมากหลังฝีผิวหนัง · จะถูกถ้าผู้ป่วยอีกรายเป็นมะเร็งเต้านมแพร่กระจายไปกระดูก ปวดหลังระดับอกมากขึ้นตอนกลางคืน 2 สัปดาห์ ขาอ่อนแรง sensory level ไม่มีไข้ — metastatic spinal cord compression",
+   "D": "transverse myelitis เกิดหลังติดเชื้อไวรัส/โรคภูมิต้านตนเอง อาการทางไขสันหลังทั้งสองข้างใน 4 ชม.–21 วัน ไม่มีไข้สูงต่อเนื่อง ไม่มีกดเคาะเจ็บเฉพาะที่ และ MRI ไม่พบก้อนกด · จะถูกถ้าผู้ป่วยอีกรายเป็นหญิงอายุ 30 ปี หลังเป็นหวัด 2 สัปดาห์ ชาจากหน้าอกลงไป ขาอ่อนแรง ปัสสาวะคั่ง ไม่มีไข้ MRI พบรอยโรคในไขสันหลังไม่มีการกด CSF เซลล์เพิ่ม — acute transverse myelitis",
+   "E": "กระดูกสันหลังยุบจากกระดูกพรุนพบในผู้สูงอายุ/หญิงวัยหมดประจำเดือนหรือใช้ steroid ไม่ทำให้ไข้ WBC/CRP สูง และน้อยมากที่จะกดไขสันหลัง · จะถูกถ้าผู้ป่วยอีกรายเป็นหญิงอายุ 75 ปีใช้ prednisolone นาน ปวดหลังทันทีหลังยกกระถาง กดเจ็บที่ T12 ไม่มีไข้ ตรวจระบบประสาทปกติ — osteoporotic vertebral compression fracture"
+  },
+  "trap": "เห็นขาอ่อนแรงจึงคิด GBS หรือคิดมะเร็งเพราะอายุมาก — <b>ไข้ + ปวด/กดเจ็บกระดูกสันหลังเฉพาะที่ + เพิ่งมีฝี/เบาหวาน = epidural abscess</b> ต้อง MRI และผ่าตัดด่วน",
+  "summary": [
+   "ปัจจัยเสี่ยง: เบาหวาน ฉีดยาเสพติด ไตวาย ฝีผิวหนัง/bacteremia หัตถการที่หลัง",
+   "เชื้อ: S. aureus (รวม MRSA) มากที่สุด",
+   "อาการ: ปวดหลัง + ไข้ + กดเจ็บเฉพาะที่ → อาการไขสันหลังถูกกด (triad ครบส่วนน้อย)",
+   "ESR/CRP สูงเกือบทุกราย · MRI ทั้งกระดูกสันหลังฉีด gadolinium ด่วน · hemoculture",
+   "รักษา: ผ่าตัด decompression เมื่อมีอาการทางประสาท + vancomycin ± cephalosporin 4–8 สัปดาห์",
+   "แยก: GBS (reflex หาย ไม่มี sensory level) · MSCC (มีมะเร็ง) · TM (ไม่มีก้อนกด)"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ C ความมั่นใจสูง — ไข้ แหล่งติดเชื้อ ปัจจัยเสี่ยง และอาการไขสันหลังถูกกดครบ · ผลการรักษาขึ้นกับระดับอาการก่อนผ่าตัด จึงต้องทำ MRI และปรึกษาศัลยแพทย์ทันทีโดยไม่รอผลเพาะเชื้อ",
+  "mnemonic": "<b>'Fever + Focal spine tenderness + Failing legs = Find the pus (MRI now)'</b>",
+  "guide": "Loscalzo J, Fauci AS, et al. Harrison's Principles of Internal Medicine, 22nd ed. (2025) — Diseases of the Spinal Cord; Darouiche RO. Spinal epidural abscess (N Engl J Med 2006;355:2012–20)",
+  "variants": [
+   "ผู้ฉีดยาเสพติด ไข้ ปวดหลังเอว กดเจ็บ L3 ตรวจระบบประสาทปกติ MRI พบ discitis-osteomyelitis → เจาะชิ้นเนื้อเพาะเชื้อก่อนให้ยาถ้าอาการคงที่",
+   "หลังใส่สาย epidural ระงับปวด 4 วัน ไข้ ปวดหลังที่ตำแหน่งแทง ขาชา → epidural abscess/hematoma: MRI ด่วน",
+   "spinal epidural abscess อัมพาตทั้งสองขานานเกิน 48 ชม. → ผลผ่าตัดฟื้นตัวน้อย แต่ยังต้องระบายควบคุมการติดเชื้อ"
+  ],
+  "src": "Unit 2.2 Emergency · Spinal epidural abscess · Diagnosis · ปี 4–5 (Med / Neuro / Ortho) + กายวิภาค ปี 1",
+  "tags": [
+   "2.2 Emergency",
+   "2.3.6 Nervous system",
+   "2.3.1 Infectious & parasitic",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 219,
+  "stem": "A 36-year-old woman with a 4-cm right adrenal mass is awaiting surgery; her plasma free metanephrines are 8 times the upper limit of normal, and she has not yet started any medication. In the emergency department she receives intravenous metoclopramide for vomiting. Twenty minutes later she develops a severe pounding headache, palpitations, and profuse sweating. Blood pressure is 246/134 mmHg and pulse 128/min in sinus rhythm. She is alert, the neurologic examination is normal, and the lungs are clear. Which of the following is the most appropriate initial antihypertensive treatment?",
+  "opts": [
+   "Intravenous esmolol",
+   "Intravenous phentolamine",
+   "Intravenous labetalol",
+   "Intravenous enalaprilat",
+   "Sublingual nifedipine"
+  ],
+  "ans": 1,
+  "interp": "ก้อนต่อมหมวกไต + metanephrine สูง 8 เท่า (<b>pheochromocytoma</b>) · ได้ <b>metoclopramide</b> (dopamine antagonist กระตุ้นการหลั่ง catecholamine) → ปวดศีรษะ ใจสั่น เหงื่อแตก ความดัน 246/134 = <b>pheochromocytoma crisis</b> → <b>α-blocker ทางหลอดเลือดดำ: phentolamine</b>",
+  "why": "เนื้องอกจาก chromaffin cell ของ adrenal medulla หลั่ง norepinephrine/epinephrine (ชีวเคมี ปี 1: tyrosine → DOPA → dopamine → NE → E) · ตัวกระตุ้นวิกฤต: <b>metoclopramide</b> ยา glucocorticoid ยาสลบ การคลำ/ผ่าตัดก้อน contrast บางชนิด TCA · ความดันสูงจาก <b>α₁ หดหลอดเลือด</b> · รักษาเร่งด่วนด้วย <b>α-blocker</b>: <b>phentolamine</b> 1–5 mg IV bolus ซ้ำได้ทุก 5–10 นาที/หยด (ทางเลือก: nicardipine, nitroprusside) · <b>ห้ามให้ β-blocker ก่อน α-blocker</b> → α ไม่มีฝ่ายต้าน (β₂ ที่ขยายหลอดเลือดถูกปิด) ความดันพุ่งมากขึ้น หัวใจล้มเหลว · ชีพจรเร็วที่ยังเหลือหลังได้ α แล้วจึงเพิ่ม β-blocker · หลังพ้นวิกฤต: α-blocker กิน (doxazosin/phenoxybenzamine) 7–14 วัน + เกลือ/สารน้ำ ก่อนผ่าตัด · ตรวจหา catecholamine cardiomyopathy · (Harrison's 22nd ed. 2025: <b>pheochromocytoma crisis รักษาด้วย α-blocker ทางหลอดเลือดดำ เช่น phentolamine</b> · Endocrine Society 2014: <b>เตรียมผ่าตัดด้วย α-blocker 7–14 วันร่วมกับเกลือและสารน้ำ ให้ β-blocker ได้หลัง α-blocker เท่านั้น และไม่ใช้ labetalol เป็นยาเริ่มต้น</b>)",
+  "wrong": {
+   "A": "β-blocker ก่อน α-blocker ทำให้ α ไม่มีฝ่ายต้าน ความดันสูงขึ้นและหัวใจล้มเหลวได้ · จะถูกถ้าผู้ป่วยอีกรายเป็น acute type B aortic dissection ปวดหลังฉีกขาด ความดัน 190/110 ชีพจร 110 — esmolol ทางหลอดเลือดดำเพื่อลดชีพจรก่อน แล้วจึงให้ยาขยายหลอดเลือด",
+   "C": "labetalol ทางหลอดเลือดดำมีฤทธิ์ β มากกว่า α ราว 7 เท่า อาจทำให้ความดันพุ่งขึ้นใน pheochromocytoma และ Endocrine Society 2014 ระบุว่าไม่ควรใช้เป็นยาเริ่มต้น · จะถูกถ้าผู้ป่วยอีกรายเป็นหญิงตั้งครรภ์ 34 สัปดาห์ preeclampsia ความดัน 168/112 ซ้ำใน 15 นาที ไม่มีหอบหืด — labetalol ทางหลอดเลือดดำ",
+   "D": "ACE inhibitor ไม่ได้แก้การหดหลอดเลือดจาก catecholamine และออกฤทธิ์ไม่ทันในวิกฤต · จะถูกถ้าผู้ป่วยอีกรายเป็น systemic sclerosis ผิวหนังหนาทั่วตัว ความดัน 200/120 creatinine เพิ่มเร็ว มี microangiopathic hemolysis (scleroderma renal crisis) อาเจียนกินยาไม่ได้ — enalaprilat ทางหลอดเลือดดำ",
+   "E": "ไม่มีสถานการณ์ใดที่ nifedipine อมใต้ลิ้นเป็นการรักษาที่เหมาะสมที่สุด เพราะดูดซึมไม่แน่นอน ความดันลดเร็วคาดเดาไม่ได้ จนเกิด stroke หรือกล้ามเนื้อหัวใจขาดเลือด ทุก guideline ไม่แนะนำวิธีนี้ (nifedipine ชนิดออกฤทธิ์เร็วที่ใช้ในภาวะความดันสูงในครรภ์เป็นชนิด<b>กลืน</b> ไม่ใช่อมใต้ลิ้น)"
+  },
+  "trap": "ให้ β-blocker เพราะชีพจร 128 หรือใช้ labetalol ตามความเคยชินกับ hypertensive emergency — <b>pheochromocytoma: α ก่อน β เสมอ</b> (phentolamine)",
+  "summary": [
+   "อาการคลาสสิก: ปวดศีรษะ ใจสั่น เหงื่อแตก + ความดันสูงเป็นพัก ๆ",
+   "ตัวกระตุ้นวิกฤต: metoclopramide glucocorticoid ยาสลบ การคลำก้อน TCA",
+   "วิกฤต: phentolamine IV (ทางเลือก nicardipine, nitroprusside)",
+   "ห้าม β-blocker ก่อน α-blocker (unopposed α) · labetalol ไม่ใช่ยาแรก",
+   "ก่อนผ่าตัด: α-blocker 7–14 วัน + เกลือ/สารน้ำ แล้วจึงเพิ่ม β-blocker ถ้าชีพจรเร็ว",
+   "วินิจฉัย: plasma free/urine fractionated metanephrines → CT/MRI"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ B ความมั่นใจสูง — phentolamine เป็น α-blocker ทางหลอดเลือดดำที่ใช้ในวิกฤตของ pheochromocytoma · ถ้าไม่มี phentolamine ใช้ nicardipine หรือ nitroprusside หยดได้",
+  "mnemonic": "<b>'Alpha before Beta — A before B, like the Alphabet'</b> · Pheo → Phentolamine",
+  "guide": "Lenders JWM, et al. Pheochromocytoma and Paraganglioma: An Endocrine Society Clinical Practice Guideline (J Clin Endocrinol Metab 2014;99:1915–1942); Harrison's Principles of Internal Medicine, 22nd ed. (2025)",
+  "variants": [
+   "pheochromocytoma ระหว่างผ่าตัดคลำก้อน ความดันพุ่ง 260/140 → phentolamine/nitroprusside IV",
+   "หลังผูกหลอดเลือดดำของก้อน ความดันตกมาก → สารน้ำ ± vasopressor (catecholamine ลดทันที)",
+   "ได้ phenoxybenzamine ครบ ชีพจร 120 → เพิ่ม β-blocker ได้"
+  ],
+  "src": "Unit 2.2 Emergency · Pheochromocytoma crisis · Treatment · ปี 4–5 (Med / Endo) + ชีวเคมี/เภสัช ปี 1–3",
+  "tags": [
+   "2.2 Emergency",
+   "2.3.4 Endocrine, nutrition & metabolic",
+   "2.3.2 Neoplasm",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 220,
+  "stem": "A 30-year-old man is brought in after a motorcycle crash with left upper quadrant pain. On arrival, blood pressure is 96/60 mmHg and pulse 118/min. After 1 L of warmed crystalloid and 1 unit of packed red cells, blood pressure is 122/76 mmHg and pulse 94/min, and he remains stable over the next hour. FAST shows fluid in the left upper quadrant. Contrast-enhanced CT shows a grade IV splenic laceration with active contrast extravasation, moderate hemoperitoneum, and no hollow-viscus or other solid-organ injury. There is no peritonitis. The hospital has 24-hour interventional radiology. Which of the following is the most appropriate management?",
+  "opts": [
+   "Emergency laparotomy with splenectomy",
+   "Bed rest with serial hemoglobin only",
+   "Diagnostic peritoneal lavage",
+   "Splenic artery angioembolization",
+   "Repeat CT in 48 hours before deciding"
+  ],
+  "ans": 3,
+  "interp": "ม้ามแตก grade IV จากอุบัติเหตุ <b>ตอบสนองต่อการให้สารน้ำ/เลือดและคงที่</b> ไม่มี peritonitis หรือการบาดเจ็บอวัยวะกลวง · CT พบ <b>contrast extravasation (blush)</b> · มีรังสีร่วมรักษา 24 ชม. → <b>non-operative management ร่วมกับ splenic artery angioembolization</b>",
+  "why": "ม้ามมีหลอดเลือดมาก เป็นอวัยวะที่บาดเจ็บบ่อยที่สุดในการบาดเจ็บช่องท้องแบบไม่ทะลุ · ม้ามมีหน้าที่กรองเชื้อที่มีแคปซูล (S. pneumoniae, H. influenzae, N. meningitidis — ภูมิคุ้มกัน ปี 2) ตัดม้ามเสี่ยง OPSI จึงพยายามเก็บม้าม · หลักการตาม <b>สภาวะการไหลเวียน</b>ไม่ใช่ grade: <b>unstable/non-responder → ผ่าตัด</b> · <b>stable/responder → CT ฉีดสี</b> → NOM · มี <b>contrast blush</b> (เลือดออกจากหลอดเลือดแดงอยู่) → <b>angioembolization เป็นการรักษาแรก ไม่ว่า grade ใด</b> · grade IV–V แม้ไม่มี blush ก็พิจารณา angiography · NOM ต้องมี ICU/หอผู้ป่วยที่เฝ้าดูได้ ห้องผ่าตัดพร้อม 24 ชม. และเจาะ Hb ซ้ำ · หลัง embolization/ตัดม้าม ให้วัคซีน pneumococcus, Hib, meningococcus · (WSES 2017 และ consensus 2022: <b>ผู้ป่วยคงที่ที่มี contrast blush ใน CT ให้ทำ splenic artery embolization เป็นการรักษาแรกไม่ว่า grade ใด และผู้ป่วยไม่คงที่ให้ผ่าตัด</b>)",
+  "wrong": {
+   "A": "ผู้ป่วยคงที่หลังให้สารน้ำ/เลือดและมีรังสีร่วมรักษา การผ่าตัดตัดม้ามเพิ่มความเสี่ยง OPSI โดยไม่จำเป็น · จะถูกถ้าผู้ป่วยอีกรายมอเตอร์ไซค์ล้ม FAST บวกที่ LUQ ความดัน 78/40 ชีพจร 140 ไม่ตอบสนองต่อสารน้ำและเลือด 2 unit — emergency laparotomy (ตัดม้ามถ้าเก็บไม่ได้)",
+   "B": "การเฝ้าดูเพียงอย่างเดียวเหมาะกับ grade ต่ำที่ไม่มีเลือดออกจากหลอดเลือดแดง ในโจทย์มี contrast blush เสี่ยง NOM ล้มเหลว · จะถูกถ้าผู้ป่วยอีกรายเป็นม้ามแตก grade II ไม่มี contrast blush ความดันคงที่ตั้งแต่แรก ไม่มีการบาดเจ็บอื่น — นอนพักเฝ้าดูและเจาะ Hb ซ้ำ",
+   "C": "DPL ใช้หาเลือดในช่องท้องในผู้ป่วยไม่คงที่เมื่อไม่มี/ไม่แน่ใจผล FAST ในโจทย์ทราบตำแหน่งและความรุนแรงจาก CT แล้ว · จะถูกถ้าผู้ป่วยอีกรายบาดเจ็บหลายระบบ ความดันต่ำ ผล FAST ไม่ชัดเจนเพราะอ้วนมากและไม่มี CT ให้ใช้ — diagnostic peritoneal lavage",
+   "E": "การรอ CT ซ้ำขณะยังมีเลือดออกจากหลอดเลือดแดงเสี่ยงเลือดออกมากจนช็อก · จะถูกถ้าผู้ป่วยอีกรายเป็นม้ามแตก grade III ไม่มี blush คงที่ระหว่าง NOM 2 วัน — ตรวจภาพซ้ำที่ 48–72 ชม. เพื่อหา pseudoaneurysm ก่อนตัดสินให้ลุกเดิน/จำหน่าย"
+  },
+  "trap": "เห็น grade IV จึงผ่าตัดตัดม้ามทันที — <b>ตัดสินจากความคงที่ ไม่ใช่ grade</b> · คงที่ + blush → embolization",
+  "summary": [
+   "ไม่คงที่/ไม่ตอบสนองต่อสารน้ำ + FAST บวก → ผ่าตัด",
+   "คงที่/ตอบสนอง → CT ฉีดสี → NOM (ต้องมี ICU/OR/Hb ซ้ำพร้อม)",
+   "contrast blush → splenic artery angioembolization เป็นการรักษาแรก ไม่ว่า grade ใด",
+   "grade IV–V ไม่มี blush → พิจารณา angiography",
+   "NOM grade ≥ III: ตรวจภาพซ้ำ 48–72 ชม. หา pseudoaneurysm",
+   "หลังตัดม้าม/embolization: วัคซีน pneumococcus, Hib, meningococcus"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ D ความมั่นใจสูง — ตรงกับ WSES · ถ้าโรงพยาบาลไม่มีรังสีร่วมรักษา ผู้ป่วยคงที่ที่มี blush ควรส่งต่อหรือผ่าตัดถ้าไม่คงที่ระหว่างรอ",
+  "mnemonic": "<b>'Stable + Blush = Embolize; Unstable = Operate'</b>",
+  "guide": "Coccolini F, et al. Splenic trauma: WSES classification and guidelines for adult and pediatric patients (World J Emerg Surg 2017;12:40); Follow-up strategies for patients with splenic trauma managed non-operatively: the 2022 WSES consensus document (World J Emerg Surg 2022;17:52); ATLS Student Course Manual, 11th ed. (2025)",
+  "variants": [
+   "เด็ก 8 ขวบม้ามแตก grade IV คงที่ ไม่มี blush → NOM ที่ศูนย์รักษาเด็ก (เด็กสำเร็จสูงมาก)",
+   "หลัง embolization 2 วัน ความดันตก Hb ลด 3 g/dL → NOM ล้มเหลว: ผ่าตัด",
+   "ม้ามแตก grade III NOM ครบ → งดกีฬาปะทะ 2–3 เดือน"
+  ],
+  "src": "Unit 2.2 Emergency · Blunt splenic injury → angioembolization · Treatment · ปี 4–5 (Sx / EM) + ภูมิคุ้มกัน ปี 2",
+  "tags": [
+   "2.2 Emergency",
+   "2.3.18 Injury & poisoning",
+   "2.3.19 External causes",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ }
+]

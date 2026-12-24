@@ -1,0 +1,448 @@
+[
+ {
+  "n": 21,
+  "stem": "A 63-year-old woman has had nausea, tiredness, and poor appetite for 10 days. Seven weeks ago she began taking omeprazole for heartburn. She takes no other medicines and no herbal products. She has had no diarrhea, sore throat, burning on urination, or flank pain. Temperature is 37.4 °C, and blood pressure is 128/78 mm Hg. Examination is normal, and there is no rash or swelling. Serum creatinine is 2.9 mg/dL; it was 0.8 mg/dL 3 months ago. Urinalysis shows many white blood cells, white cell casts, a few red blood cells, and 1+ protein. The urine protein-to-creatinine ratio is 0.6 g/g. Urine culture is negative. Serum C3 and C4 are normal. Ultrasound shows kidneys of normal size without hydronephrosis. Which of the following is the most likely cause of her kidney injury?",
+  "opts": [
+   "Acute tubular necrosis",
+   "Acute pyelonephritis",
+   "Poststreptococcal glomerulonephritis",
+   "Multiple myeloma",
+   "Acute interstitial nephritis"
+  ],
+  "ans": 4,
+  "interp": "<b>creatinine ขึ้นหลังเริ่ม omeprazole 7 สัปดาห์ + WBC cast แต่เพาะเชื้อลบ + โปรตีนน้อย</b> → <b>acute interstitial nephritis (AIN) จาก PPI</b>",
+  "why": "<b>กลไก (ปี 3):</b> ยาเป็น hapten → <b>T cell (delayed type IV)</b> เข้า interstitium ± eosinophil → tubule เสีย; <b>glomerulus ปกติ โปรตีนจึงน้อย</b> (ยกเว้น NSAID: AIN + MCD ได้) · <table><tr><th>ตะกอน</th><th>นึกถึง</th></tr><tr><td><b>WBC cast เพาะเชื้อลบ</b></td><td><b>AIN</b></td></tr><tr><td>WBC cast เพาะเชื้อขึ้น</td><td>pyelonephritis</td></tr><tr><td>muddy brown cast</td><td>ATN</td></tr><tr><td>RBC cast</td><td>glomerulonephritis</td></tr><tr><td>ว่าง ๆ</td><td>prerenal, อุดตัน, vascular</td></tr></table> · <b>ยาที่พบบ่อย:</b> β-lactam, sulfa, <b>PPI</b>, NSAID, rifampicin, allopurinol, <b>immune checkpoint inhibitor</b>; เหตุอื่น: Sjögren, sarcoid, TINU, leptospirosis · <b>ไข้ + ผื่น + eosinophilia ครบ 3 พบแค่ ~10%</b>; PPI มักไม่มีเลยและเกิดช้าเป็นสัปดาห์–เดือน · <b>urine eosinophil ไม่แม่น ไม่แนะนำ</b>; <b>ยืนยัน = เจาะไต</b> · <b>รักษา: หยุดยาทันที</b>; ไม่ดีขึ้นใน ~1 สัปดาห์ หรือไตแย่มาก → เจาะไต + <b>prednisolone 1 mg/kg (สูงสุด 60 มก.) แล้วลดใน 4–8 สัปดาห์</b>; ยิ่งเริ่มช้า พังผืดยิ่งมาก",
+  "wrong": {
+   "A": "ไม่มีช็อกหรือยาพิษต่อ tubule และตะกอนเป็น WBC cast · จะถูกถ้าผู้ป่วยอีกรายช็อกจากเสียเลือด 6 ชั่วโมง ปัสสาวะน้อย muddy brown cast FENa 3.4% — acute tubular necrosis",
+   "B": "ไม่ปวดสีข้าง เพาะเชื้อลบ · จะถูกถ้าผู้ป่วยอีกรายไตข้างเดียว ไข้ 39.6 °C หนาวสั่น เคาะสีข้างเจ็บมาก เพาะเชื้อขึ้น <i>E. coli</i> creatinine ขึ้น — acute pyelonephritis",
+   "C": "C3 ปกติ ไม่มี RBC cast ไม่มีเจ็บคอนำ · จะถูกถ้าผู้ป่วยอีกรายเจ็บคอ 2 สัปดาห์ก่อน หน้าบวม ปัสสาวะสีโคล่า RBC cast C3 ต่ำ creatinine ขึ้น — poststreptococcal glomerulonephritis",
+   "D": "ไตแย่หลังเริ่มยาใหม่และมี WBC cast · จะถูกถ้าผู้ป่วยอีกรายปวดหลัง creatinine 3.4 Ca 12.4 Hb 8.6 dipstick โปรตีนแค่ trace แต่ UPCR 5 g/g — multiple myeloma"
+  },
+  "trap": "ไม่มีผื่น ไม่มี eosinophil = ไม่ใช่ AIN — <b>PPI-AIN ส่วนใหญ่ไม่มีทั้งสองอย่าง ดูเวลาเริ่มยา + WBC cast</b>",
+  "summary": [
+   "WBC cast เพาะเชื้อลบ",
+   "PPI สัปดาห์–เดือน",
+   "triad แค่ ~10%",
+   "urine eosinophil ไม่ใช้",
+   "หยุดยาก่อน",
+   "ไม่ดีขึ้น → เจาะไต + steroid"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ E ความมั่นใจสูง",
+  "mnemonic": "<b>'AIN: 5P — Pee (diuretic), Pain (NSAID), Penicillin, PPI, rifamPin'</b>",
+  "guide": "KDIGO 2012 Clinical Practice Guideline for Acute Kidney Injury (Kidney Int Suppl 2012;2:1–138); ตำรา Brenner & Rector's The Kidney — บท interstitial nephritis",
+  "variants": [
+   "ได้ pembrolizumab 4 เดือน creatinine 0.9 → 2.6 WBC cast → หยุดยามะเร็งชั่วคราว ให้ prednisolone ปรึกษา nephro",
+   "กิน ibuprofen 3 เดือน บวม UPCR 9 g/g + creatinine ขึ้น → AIN ร่วม minimal change: หยุด NSAID",
+   "หายแล้ว แต่ยังแสบอก → ใช้ H2 blocker ไม่ให้ PPI ตัวอื่น เพราะแพ้ข้ามกันได้"
+  ],
+  "src": "Unit 2.3.14 Genitourinary · Acute interstitial nephritis · Diagnosis · ปี 4–5 (Med Nephro)",
+  "tags": [
+   "2.3.14 Genitourinary",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 22,
+  "stem": "A 28-year-old man has noticed that his right testis has become larger and heavier over 2 months. He has had no pain, fever, injury, or discharge. He had surgery for an undescended right testis at age 6 years. He has one sexual partner and always uses condoms. Temperature is 36.7 °C. The right testis contains a firm, painless, 3-cm lump that cannot be separated from it. The lump does not let light through and stays the same size when he lies down. The epididymis and left testis feel normal. Urinalysis is normal. Which of the following is the most likely diagnosis?",
+  "opts": [
+   "Hydrocele",
+   "Varicocele",
+   "Germ cell tumor",
+   "Epididymitis",
+   "Spermatocele"
+  ],
+  "ans": 2,
+  "interp": "<b>ชายหนุ่ม + ก้อนแข็งไม่เจ็บในเนื้ออัณฑะ ไม่ผ่านแสง + เคยอัณฑะค้าง</b> → <b>testicular germ cell tumor</b> จนกว่าจะพิสูจน์",
+  "why": "<b>พยาธิ (ปี 3):</b> จาก germ cell neoplasia in situ; <b>isochromosome 12p</b> · <table><tr><th></th><th>Seminoma</th><th>Nonseminoma</th></tr><tr><td>AFP</td><td><b>ปกติเสมอ</b></td><td>yolk sac/embryonal ↑</td></tr><tr><td>hCG</td><td>↑ เล็กน้อยได้</td><td><b>choriocarcinoma ↑ มาก</b></td></tr><tr><td>ฉายแสง/เคมี</td><td>ไวมาก</td><td>ไวเคมี</td></tr></table> · <b>กติกาก้อนอัณฑะ:</b> <b>อยู่ในเนื้ออัณฑะ + ไม่ผ่านแสง = มะเร็งจนกว่าจะพิสูจน์</b> · <b>ลำดับ:</b> ultrasound ถุงอัณฑะ → <b>AFP, hCG, LDH ก่อนผ่า</b> → คุย<b>เก็บอสุจิ</b> → <b>radical inguinal orchiectomy</b> → CT อก/ท้อง · <b>ห้ามเจาะ/ตัดชิ้นเนื้อผ่านถุงอัณฑะ</b> (เปลี่ยนทางน้ำเหลือง) · <b>น้ำเหลืองไป para-aortic</b> (ไม่ใช่ขาหนีบ) เพราะตาม gonadal artery (ปี 1) · <b>รักษาต่อ:</b> seminoma ระยะ I → เฝ้าติดตามเป็นหลัก; แพร่ → <b>BEP</b> · <b>พยากรณ์ดี:</b> รวม 5 ปี ~95% แม้แพร่เสี่ยงต่ำก็ > 90% · <b>เสี่ยง:</b> cryptorchidism, เคยเป็นอีกข้าง, ญาติสายตรง",
+  "wrong": {
+   "A": "ก้อนแข็ง ไม่ผ่านแสง · จะถูกถ้าผู้ป่วยอีกรายถุงอัณฑะโตเรียบนุ่ม ส่องไฟผ่าน คลำตัวอัณฑะไม่ได้ ultrasound เห็นน้ำล้อมอัณฑะปกติ — hydrocele",
+   "B": "ไม่ยุบเมื่อนอน และอยู่ในเนื้ออัณฑะขวา · จะถูกถ้าผู้ป่วยอีกรายหน่วงถุงซ้าย คลำเหมือนถุงไส้เดือน ชัดตอนเบ่ง ยุบเมื่อนอน — varicocele",
+   "D": "ไม่เจ็บ ไม่มีไข้ epididymis ปกติ · จะถูกถ้าผู้ป่วยอีกรายปวดบวมด้านหลังอัณฑะ 3 วัน ไข้ต่ำ แสบขัด ยกถุงแล้วทุเลา NAAT ขึ้น chlamydia — epididymitis",
+   "E": "แยกจากอัณฑะไม่ได้ · จะถูกถ้าผู้ป่วยอีกรายก้อนกลม 1 ซม. ส่องไฟผ่าน อยู่เหนืออัณฑะแยกจากตัวอัณฑะชัด — spermatocele"
+  },
+  "trap": "ผ่าตัดดึงอัณฑะลงแล้ว = หมดเสี่ยงมะเร็ง — <b>ลดลงแต่ไม่หมด โดยเฉพาะผ่าหลังวัยเด็กเล็ก</b>",
+  "summary": [
+   "ก้อนในเนื้ออัณฑะ = มะเร็ง",
+   "US + AFP/hCG/LDH",
+   "inguinal orchiectomy",
+   "ห้ามเจาะผ่านถุง",
+   "เก็บอสุจิก่อน",
+   "AFP สูง ≠ seminoma",
+   "ไป para-aortic"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ C ความมั่นใจสูง",
+  "mnemonic": "<b>'AFP = Absent in Pure seminoma'</b>",
+  "guide": "EAU Guidelines on Testicular Cancer (2026; Eur Urol 2026, doi 10.1016/j.eururo.2026.03.021)",
+  "variants": [
+   "อายุ 71 ก้อนอัณฑะสองข้าง LDH สูง AFP/hCG ปกติ → นึกถึง testicular lymphoma (DLBCL)",
+   "เต้านมโต ความต้องการทางเพศลด ก้อนอัณฑะ 1 ซม. AFP/hCG ปกติ estradiol สูง → นึกถึง Leydig cell tumor",
+   "หอบ ไอเป็นเลือด hCG 210,000 ปื้นในปอดทั่ว → เริ่มเคมีบำบัดทันที ไม่รอผ่าอัณฑะ"
+  ],
+  "src": "Unit 2.3.14 Genitourinary · Testicular germ cell tumor · Diagnosis · ปี 4–5 (Uro) + พยาธิ ปี 3",
+  "tags": [
+   "2.3.14 Genitourinary",
+   "2.3.2 Neoplasm",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 23,
+  "stem": "A 27-year-old woman has had a thin gray vaginal discharge for 10 days. The smell is worse after intercourse. She has no itching, pain, fever, or bleeding between periods. She has been with the same male partner for 2 years and uses an intrauterine device. Vital signs are normal. A thin, even, gray discharge coats the vaginal walls, which are not red. The cervix looks normal, and there is no tenderness on bimanual examination. Vaginal pH is 5.4. Adding potassium hydroxide to the discharge gives off a fishy odor. Microscopy shows many epithelial cells with edges blurred by attached bacteria, few white blood cells, and no moving organisms or hyphae. Which of the following is the most likely diagnosis?",
+  "opts": [
+   "Trichomoniasis",
+   "Bacterial vaginosis",
+   "Vulvovaginal candidiasis",
+   "Chlamydial cervicitis",
+   "Normal vaginal discharge"
+  ],
+  "ans": 1,
+  "interp": "<b>ตกขาวบางสีเทา กลิ่นคาวหลังร่วมเพศ + pH 5.4 + whiff test บวก + clue cell</b> → <b>bacterial vaginosis (BV)</b> ครบ 4/4 ของ Amsel",
+  "why": "<b>กลไก (ปี 3):</b> <b>Lactobacillus (สร้าง lactic acid/H₂O₂) ลดลง</b> → <i>Gardnerella</i> + anaerobe สร้าง biofilm และ amine → pH ขึ้น กลิ่นคาว; <b>ไม่อักเสบ จึงไม่แดง WBC น้อย</b> · <table><tr><th></th><th>BV</th><th>Trich</th><th>Candida</th></tr><tr><td>pH</td><td><b>> 4.5</b></td><td>> 4.5</td><td><b>≤ 4.5</b></td></tr><tr><td>ตกขาว</td><td>เทาบาง</td><td>เขียวเหลืองเป็นฟอง</td><td>ขาวก้อนเหมือนนม</td></tr><tr><td>อาการเด่น</td><td>กลิ่น</td><td>คัน แสบ</td><td>คันมาก</td></tr><tr><td>กล้อง</td><td><b>clue cell</b></td><td>ตัวเคลื่อนไหว</td><td>hyphae (KOH)</td></tr></table> · <b>Amsel ≥ 3 ใน 4:</b> ตกขาวบางสม่ำเสมอ, pH > 4.5, whiff, clue cell > 20% · <b>รักษาเมื่อมีอาการ:</b> <b>metronidazole 500 มก. กินวันละ 2 ครั้ง 7 วัน</b> หรือ metronidazole gel 5 วัน / clindamycin cream 7 วัน; <b>ครรภ์มีอาการก็รักษา</b> · <b>คู่นอน:</b> ครั้งแรกไม่ต้อง; <b>เป็นซ้ำมีอาการ → พิจารณารักษาคู่ชายพร้อมกัน (กิน + ทา) ตาม ACOG 2025</b> · <b>ผล:</b> เสี่ยง PID, STI/HIV, คลอดก่อนกำหนด, ติดเชื้อหลังผ่าตัด",
+  "wrong": {
+   "A": "ไม่เห็นเชื้อเคลื่อนไหว ช่องคลอดไม่แดง · จะถูกถ้าผู้ป่วยอีกรายตกขาวเขียวเหลืองเป็นฟอง คัน ปากมดลูกมีจุดแดง pH 6 เห็น protozoa เคลื่อนไหว — trichomoniasis",
+   "C": "pH สูง ไม่คัน ไม่มี hyphae · จะถูกถ้าผู้ป่วยอีกรายเพิ่งกิน amoxicillin คันมาก ช่องคลอดแดง ตกขาวเป็นก้อน pH 4.0 เห็น hyphae — vulvovaginal candidiasis",
+   "D": "ปากมดลูกปกติ WBC น้อย · จะถูกถ้าผู้ป่วยอีกรายเปลี่ยนคู่นอน เลือดออกหลังร่วมเพศ มูกหนองจากปากมดลูก แตะแล้วเลือดออกง่าย — chlamydial cervicitis",
+   "E": "pH 5.4 มีกลิ่นคาวและ clue cell · จะถูกถ้าผู้ป่วยอีกรายตกขาวใสยืดช่วงกลางรอบ ไม่มีกลิ่น pH 4.0 กล้องเห็น lactobacilli — normal vaginal discharge"
+  },
+  "trap": "pH สูง + กลิ่น = trichomoniasis — <b>ดูกล้อง: clue cell ไม่มีตัวเคลื่อนไหว ไม่แดง = BV</b>",
+  "summary": [
+   "Amsel ≥ 3/4",
+   "clue cell",
+   "pH > 4.5",
+   "Lactobacillus ลด",
+   "ไม่อักเสบ",
+   "metronidazole 7 วัน",
+   "ซ้ำ → รักษาคู่ได้"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ B ความมั่นใจสูง",
+  "mnemonic": "<b>'BV = Basic pH, Very fishy, clue cells'</b>",
+  "guide": "CDC STI Treatment Guidelines 2021 (MMWR Recomm Rep 2021;70(4)); ACOG Clinical Practice Update: Concurrent Sexual Partner Therapy to Prevent BV Recurrence (2025)",
+  "variants": [
+   "เป็นครั้งที่ 4 ในปีนี้ → metronidazole ครบแล้วต่อด้วย metronidazole gel สัปดาห์ละ 2 ครั้งนานกว่า 3 เดือน",
+   "กิน metronidazole แล้วคลื่นไส้มากจนหยุดยา → เปลี่ยนเป็น gel หรือ clindamycin cream (cream ทำให้ถุงยางอนามัยเสื่อมได้)",
+   "ปวดท้องน้อย ไข้ โยกปากมดลูกเจ็บ → PID: ceftriaxone + doxycycline + metronidazole"
+  ],
+  "src": "Unit 2.3.14 Genitourinary · Bacterial vaginosis · Diagnosis · ปี 4–5 (OB-GYN) + จุลชีววิทยา ปี 3",
+  "tags": [
+   "2.3.14 Genitourinary",
+   "2.3.1 Infectious & parasitic",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 24,
+  "stem": "A 26-year-old woman with systemic lupus erythematosus has had swollen ankles for 3 weeks. Her joint pain and rash have been controlled with hydroxychloroquine for 4 years. She takes no other medicines. Temperature is 36.8 °C, and blood pressure is 144/92 mm Hg. She has ankle edema and no rash. Urinalysis shows 3+ protein, red blood cells, and red cell casts. The urine protein-to-creatinine ratio is 1.9 g/g, and it is 2.0 g/g one week later; it was normal last year. Serum creatinine is 0.9 mg/dL. C3 and C4 are low, and anti–double-stranded DNA antibodies have doubled. Platelet count and INR are normal. A pregnancy test is negative, and ultrasound shows normal kidneys. Which of the following is the most appropriate next step in evaluation?",
+  "opts": [
+   "Antinuclear antibody titer",
+   "CT angiography of the renal arteries",
+   "24-hour urine protein collection",
+   "Kidney biopsy",
+   "CT urography"
+  ],
+  "ans": 3,
+  "interp": "<b>SLE + proteinuria ใหม่ ~2 g/g ยืนยันซ้ำ + RBC cast + C3/C4 ต่ำ</b> → <b>kidney biopsy</b> เพื่อบอก class ก่อนเลือกยา",
+  "why": "<b>เจาะไตเมื่อ (KDIGO 2024/ACR 2024):</b> <b>UPCR ≥ 0.5 g/g</b> หรือไตแย่โดยไม่มีเหตุอื่น — creatinine ปกติก็ยังเจาะ เพราะ class ทำนายจากคลินิกไม่ได้ · <table><tr><th>Class (ISN/RPS)</th><th>ลักษณะ</th><th>รักษา</th></tr><tr><td>I–II mesangial</td><td>เบา</td><td>HCQ + ตามอาการ</td></tr><tr><td><b>III/IV proliferative</b></td><td><b>wire loop, full house IF, subendothelial</b></td><td><b>steroid (pulse แล้วลดเร็ว) + MMF + belimumab หรือ CNI</b>; ทางเลือก cyclophosphamide ขนาดต่ำ</td></tr><tr><td><b>V membranous</b></td><td>nephrotic, subepithelial</td><td>โปรตีน nephrotic → MMF-based</td></tr><tr><td>VI</td><td>แข็ง > 90%</td><td>เตรียม RRT/ปลูกไต</td></tr></table> · <b>ทุกคน: hydroxychloroquine ≤ 5 mg/kg/วัน</b> + ตรวจตา, ACEI/ARB, คุม BP, วัคซีน, คุมกำเนิด (MMF/cyclophosphamide ทำให้ทารกพิการ) · <b>เป้า:</b> โปรตีนลด ≥ 25% ที่ 3 เดือน, ≥ 50% ที่ 6 เดือน, &lt; 0.5–0.7 g/g ที่ 12 เดือน · <b>กลไก (ปี 3):</b> anti-dsDNA immune complex → classical pathway → <b>C3 และ C4 ต่ำ</b> · <b>ข้อห้ามเจาะ:</b> เลือดออกง่าย, BP คุมไม่ได้, ไตฝ่อ",
+  "wrong": {
+   "A": "วินิจฉัย SLE แล้ว titer ไม่บอกความรุนแรงของไต · จะถูกถ้าผู้ป่วยอีกรายปวดข้อ ผื่นแก้มแพ้แสง ผมร่วง 2 เดือน ยังไม่เคยตรวจภูมิ UA ปกติ — antinuclear antibody titer",
+   "B": "มี RBC cast และโปรตีนสูง ชี้ glomerulus · จะถูกถ้าผู้ป่วยอีกรายความดัน 178/112 ใช้ยา 3 ตัว มี bruit ที่ท้อง UA ปกติ ไตไม่เท่ากัน — CT angiography of the renal arteries",
+   "C": "UPCR ซ้ำสองครั้งตรงกันแล้ว · จะถูกถ้าผู้ป่วยอีกรายเป็นนักเพาะกาย creatinine ในปัสสาวะสูงผิดปกติ UPCR แกว่ง 0.2–0.9 ต้องรู้ปริมาณจริง — 24-hour urine protein collection",
+   "E": "RBC cast = มาจาก glomerulus · จะถูกถ้าผู้ป่วยอีกรายอายุ 64 สูบบุหรี่ ปัสสาวะแดงมีลิ่มเลือด RBC รูปปกติ ไม่มีโปรตีน ไตดี — CT urography"
+  },
+  "trap": "creatinine ปกติ = ยังไม่ต้องเจาะ — <b>UPCR ≥ 0.5 g/g ใน SLE เจาะได้เลย อย่ารอไตเสีย</b>",
+  "summary": [
+   "UPCR ≥ 0.5 → เจาะ",
+   "class III/IV เร่งรักษา",
+   "wire loop + full house",
+   "steroid + MMF + belimumab/CNI",
+   "HCQ ทุกคน",
+   "C3 + C4 ต่ำ",
+   "คุมกำเนิดขณะได้ MMF"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ D ความมั่นใจสูง",
+  "mnemonic": "<b>'Lupus + Half a gram → Needle the kidney'</b>",
+  "guide": "KDIGO 2024 Clinical Practice Guideline for Lupus Nephritis (Kidney Int 2024;105(1S):S1–69); ACR 2024 Lupus Nephritis Guideline (Arthritis Rheumatol 2025;77:1115–35)",
+  "variants": [
+   "creatinine 0.9 → 3.1 ใน 2 สัปดาห์ RBC cast → สงสัย crescentic GN: methylprednisolone pulse ทันที ไม่รอผลชิ้นเนื้อ",
+   "อยากตั้งครรภ์ โรคสงบ 8 เดือนด้วย MMF → เปลี่ยน MMF เป็น azathioprine ล่วงหน้า ≥ 6 สัปดาห์และดูว่ายังสงบ; หยุด ACEI ทันทีที่รู้ว่าตั้งครรภ์; กิน HCQ ต่อ",
+   "เกล็ดเลือด 60,000 ชิ้นเนื้อมีลิ่มใน glomeruli lupus anticoagulant บวก → antiphospholipid nephropathy: ให้ยากันลิ่ม"
+  ],
+  "src": "Unit 2.3.14 Genitourinary · Lupus nephritis · Lab/Investigation · ปี 4–5 (Med Nephro/Rheum)",
+  "tags": [
+   "2.3.14 Genitourinary",
+   "2.3.3 Blood & immune",
+   "2.3.13 Musculoskeletal & connective tissue",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 25,
+  "stem": "A 45-year-old woman leaks small amounts of urine when she coughs, laughs, or jumps. This has bothered her for 18 months, and she now wears a pad every day. She has no sudden urge to urinate, pain, or blood in the urine. She wakes no more than once at night. She has had three vaginal births and no pelvic surgery. She has regular periods. She has had no treatment for the leakage. BMI is 23 kg/m². When she coughs with a full bladder, urine leaks at once. There is no bulge of the vaginal walls, and sensation around the anus is normal. Urinalysis is normal, and 20 mL of urine remains after voiding. Which of the following is the most appropriate treatment at this time?",
+  "opts": [
+   "Pelvic floor muscle training",
+   "Midurethral sling",
+   "Mirabegron",
+   "Vaginal estrogen cream",
+   "Intermittent self-catheterization"
+  ],
+  "ans": 0,
+  "interp": "<b>เล็ดทันทีตอนไอ/กระโดด ไม่มีปวดรีบ + cough test บวก + PVR ปกติ</b> → <b>stress urinary incontinence (SUI) → ฝึกกล้ามเนื้ออุ้งเชิงกรานก่อน</b>",
+  "why": "<b>กลไก (ปี 1–3):</b> คลอดทางช่องคลอด → levator ani/pubourethral ligament หย่อน → urethra ขยับ หูรูดปิดไม่ทันเมื่อความดันท้องขึ้น · <table><tr><th>ชนิด</th><th>บอกใบ้</th><th>เริ่มด้วย</th></tr><tr><td><b>Stress</b></td><td>ไอแล้วเล็ดทันที</td><td><b>PFMT ≥ 3 เดือน</b>, pessary → <b>midurethral sling</b></td></tr><tr><td><b>Urge/OAB</b></td><td>ปวดรีบไปไม่ทัน ตื่นกลางคืน</td><td><b>bladder training</b> → β₃-agonist/antimuscarinic → botulinum, neuromodulation</td></tr><tr><td><b>Overflow</b></td><td>PVR สูง หยดตลอด</td><td>แก้เหตุ + CIC</td></tr><tr><td>Fistula</td><td>ไหลตลอดหลังผ่า/คลอดยาก</td><td>ผ่าซ่อม</td></tr></table> · <b>ตรวจพื้นฐาน:</b> UA, cough test, PVR, bladder diary; <b>SUI ชัดเจนไม่ต้องทำ urodynamics ก่อนผ่า</b> · <b>PFMT:</b> เกร็งค้าง 8–12 ครั้ง วันละ 3 รอบ มีผู้สอนได้ผลกว่า; หายหรือดีขึ้นราว 2 ใน 3 · ลดน้ำหนัก 5–10% ถ้าอ้วน · <b>ไม่มียาหลักสำหรับ SUI</b>; duloxetine เป็นทางเลือก (คลื่นไส้มาก)",
+  "wrong": {
+   "B": "ยังไม่เคยฝึกกล้ามเนื้อ · จะถูกถ้าผู้ป่วยอีกรายฝึกกับนักกายภาพครบ 6 เดือนแล้วยังเล็ดตอนไอทุกวัน มีบุตรพอแล้ว อยากหายขาด — midurethral sling",
+   "C": "ไม่มีอาการปวดรีบ · จะถูกถ้าผู้ป่วยอีกรายปวดรีบไปไม่ทัน ปัสสาวะ 14 ครั้ง/วัน ฝึกกระเพาะปัสสาวะแล้ว 3 เดือนไม่ดีขึ้น cough test ลบ — mirabegron",
+   "D": "ยังมีประจำเดือนปกติ · จะถูกถ้าผู้ป่วยอีกรายอายุ 63 ช่องคลอดแห้งซีด แสบ ปวดปัสสาวะรีบ UTI ซ้ำ 3 ครั้ง/ปี — vaginal estrogen cream",
+   "E": "PVR แค่ 20 mL · จะถูกถ้าผู้ป่วยอีกรายเบาหวานมานาน ปัสสาวะหยดตลอด PVR 650 mL ไม่มีอะไรอุดตัน — intermittent self-catheterization"
+  },
+  "trap": "เล็ดปัสสาวะ = ให้ยา antimuscarinic — <b>ยานั้นสำหรับ urge; stress เริ่มที่ฝึกกล้ามเนื้อ</b>",
+  "summary": [
+   "ไอแล้วเล็ดทันที = stress",
+   "UA + cough test + PVR",
+   "PFMT ≥ 3 เดือน",
+   "ไม่ดีขึ้น → sling",
+   "urge → bladder training",
+   "PVR สูง = overflow"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ A ความมั่นใจสูง",
+  "mnemonic": "<b>'Stress = Squeeze first, then Sling'</b>",
+  "guide": "AUA/SUFU Guideline: Surgical Treatment of Female SUI (2017, amended 2023; J Urol 2023;209:1091–8); NICE NG123",
+  "variants": [
+   "เล็ดทั้งตอนไอและปวดรีบ (mixed) → เริ่มที่อาการที่รบกวนที่สุด และทำ PFMT + bladder training คู่กัน",
+   "หลังใส่ sling ปัสสาวะไม่ออก PVR 480 → สวนเป็นครั้ง ๆ ถ้าไม่ดีขึ้นคลาย/ตัด sling",
+   "หลังตัดมดลูก 10 วัน ปัสสาวะไหลทางช่องคลอดตลอด → vesicovaginal fistula: ทดสอบด้วยสีใน bladder"
+  ],
+  "src": "Unit 2.3.14 Genitourinary · Stress urinary incontinence · Treatment · ปี 4–5 (OB-GYN/Uro)",
+  "tags": [
+   "2.3.14 Genitourinary",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 26,
+  "stem": "A 57-year-old man had an abdominal CT scan for diverticulitis, which has now resolved. The scan showed a solid, 3.6-cm mass on the outer edge of the lower pole of the left kidney. The mass brightens strongly after contrast and contains no fat. The renal vein, lymph nodes, liver, and right kidney are normal. He has no blood in the urine, flank pain, or weight loss. He has hypertension controlled with losartan. He is active and has no heart or lung disease. Blood pressure is 128/78 mm Hg. Serum creatinine is 1.1 mg/dL, and calcium and hemoglobin are normal. Chest CT is normal. Which of the following is the most appropriate treatment?",
+  "opts": [
+   "Radical nephrectomy",
+   "Pembrolizumab plus axitinib",
+   "Partial nephrectomy",
+   "Repeat CT in 6 months",
+   "Percutaneous cryoablation"
+  ],
+  "ans": 2,
+  "interp": "<b>ก้อนเนื้อไต enhance ไม่มีไขมัน 3.6 ซม. (cT1a) อยู่ขอบไต + แข็งแรง ไม่แพร่</b> → น่าจะเป็น <b>RCC → partial nephrectomy</b>",
+  "why": "<b>ทำไมเก็บไต:</b> ก้อน T1a ควบคุมมะเร็งได้เท่า radical แต่ <b>รักษา GFR และลด CKD</b> · <b>พยาธิ (ปี 3):</b> <table><tr><th>ชนิด</th><th>เด่น</th></tr><tr><td><b>Clear cell (~75%)</b></td><td><b>VHL (3p)</b> → HIF → VEGF: เลือดมาก enhance แรง; มาจาก proximal tubule</td></tr><tr><td>Papillary</td><td>MET, enhance น้อย</td></tr><tr><td>Chromophobe</td><td>intercalated cell, ดี</td></tr></table> · <b>ขนาด:</b> T1a ≤ 4, T1b 4–7, T2 > 7, <b>T3 เข้าหลอดเลือดดำ/ไขมัน</b>, T4 เลย Gerota · <b>ไขมันเห็นใน CT = angiomyolipoma</b> · <b>ไม่ต้องเจาะก่อน</b> ถ้าภาพชัดและจะผ่าอยู่แล้ว; เจาะเมื่อจะ ablation/เฝ้า/ให้ยา หรือสงสัย lymphoma/metastasis · <b>ทางเลือก T1a:</b> เฝ้า (&lt; 2 ซม., สูงอายุ/โรคร่วมมาก), ablation (≤ 3 ซม. ผ่าไม่ไหว) · <b>T2/ศูนย์กลางไต → radical nephrectomy</b>; เสี่ยงสูงหลังผ่า → adjuvant pembrolizumab 1 ปี · <b>แพร่:</b> IO + IO หรือ IO + TKI · <b>Paraneoplastic:</b> EPO (polycythemia), PTHrP, renin, Stauffer (ตับผิดปกติ) · varicocele ซ้ายเกิดใหม่ไม่ยุบ = ลิ่มใน renal vein ซ้าย",
+  "wrong": {
+   "A": "ก้อนเล็กอยู่ขอบไต เก็บเนื้อไตได้ · จะถูกถ้าผู้ป่วยอีกรายก้อน 10 ซม.กลางไตซ้ายลามเข้า renal vein ไม่แพร่ ไตขวาปกติ แข็งแรง — radical nephrectomy",
+   "B": "ไม่มีการแพร่ · จะถูกถ้าผู้ป่วยอีกราย clear cell RCC แพร่ปอดและกระดูกหลายจุด Hb ต่ำ Ca สูง ไม่มีโรคภูมิต้านตนเอง — pembrolizumab plus axitinib",
+   "D": "อายุ 57 แข็งแรง ผ่าได้ และก้อน 3.6 ซม. ใหญ่กว่ากลุ่มที่เหมาะเฝ้า (&lt; 2 ซม.) · จะถูกถ้าผู้ป่วยอีกรายอายุ 86 หัวใจวาย NYHA III ก้อนไต 1.3 ซม. ไม่มีอาการ — repeat CT in 6 months",
+   "E": "ผ่าได้ ก้อนเกิน 3 ซม. · จะถูกถ้าผู้ป่วยอีกรายอายุ 78 COPD ใช้ออกซิเจน ดมยาไม่ได้ ก้อน 2.2 ซม. ด้านหลังไต โตเร็วและชิ้นเนื้อเป็น RCC — percutaneous cryoablation"
+  },
+  "trap": "สงสัยมะเร็งไต = ตัดไตทั้งข้าง — <b>≤ 4 ซม. (และ T1b ที่ทำได้) เก็บไตก่อน</b>",
+  "summary": [
+   "T1a ≤ 4 ซม. → partial",
+   "enhance + ไม่มีไขมัน → คิดถึง RCC ก่อน",
+   "ไขมัน = AML",
+   "VHL → HIF → VEGF",
+   "ไม่ต้องเจาะก่อนผ่า",
+   "แพร่ → IO + TKI/IO",
+   "EPO, PTHrP, renin"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ C ความมั่นใจสูง",
+  "mnemonic": "<b>'Four or less → Part of the kidney'</b>",
+  "guide": "EAU Guidelines on Renal Cell Carcinoma (2026; สรุปฉบับ 2025: Eur Urol 2025;87:683–96)",
+  "variants": [
+   "ก้อน 5.5 ซม. มีไขมันชัดใน CT → angiomyolipoma: เกิน 4 ซม./หลอดเลือดโป่ง พิจารณา embolization หรือ mTOR inhibitor ใน TSC",
+   "อายุ 29 ก้อนไตหลายก้อน มี hemangioblastoma → ตรวจยีน VHL; ใช้ belzutifan ได้ เก็บไตให้มากที่สุด",
+   "ถุงน้ำไตผนังและ septa หนาและ enhance (Bosniak III) → ผ่าหรือเฝ้าใกล้ชิด; Bosniak I–II ไม่ต้องติดตาม"
+  ],
+  "src": "Unit 2.3.14 Genitourinary · Renal cell carcinoma cT1a · Treatment · ปี 4–5 (Uro)",
+  "tags": [
+   "2.3.14 Genitourinary",
+   "2.3.2 Neoplasm",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 27,
+  "stem": "A 37-year-old woman has had heavy menstrual bleeding for a year. Her periods come every 28 days and last 8 days. She passes large clots and changes a pad every hour on the first 2 days. She has two children and wants reliable contraception for at least 5 years but has not ruled out another pregnancy. She has migraines with zigzag lines in her vision and smokes half a pack of cigarettes a day. Blood pressure is 124/78 mm Hg. The uterus is normal in size, and the cervix looks normal. Hemoglobin is 10.1 g/dL, and ferritin is 8 ng/mL. A pregnancy test, thyrotropin, and tests for von Willebrand disease are normal. Pelvic ultrasound is normal. In addition to iron, which of the following is the most appropriate treatment?",
+  "opts": [
+   "Combined oral contraceptive pills",
+   "Tranexamic acid during periods",
+   "Endometrial ablation",
+   "Hysterectomy",
+   "Levonorgestrel intrauterine device"
+  ],
+  "ans": 4,
+  "interp": "<b>ประจำเดือนมากแต่สม่ำเสมอ มดลูกปกติ + อยากคุมกำเนิด 5 ปี ยังอาจอยากมีบุตร + migraine with aura และสูบบุหรี่ (ห้าม estrogen)</b> → <b>LNG-IUD 52 มก.</b>",
+  "why": "<b>กลไก (ปี 3):</b> levonorgestrel เฉพาะที่ → endometrium ฝ่อบาง → <b>เลือดลดลง ~70–95%</b>, คุมกำเนิดได้ 8 ปี ถอดแล้วเจริญพันธุ์กลับทันที · <b>แยกเหตุด้วย PALM-COEIN:</b> <table><tr><th>โครงสร้าง (PALM)</th><th>ไม่ใช่โครงสร้าง (COEIN)</th></tr><tr><td>Polyp, Adenomyosis, Leiomyoma, Malignancy/hyperplasia</td><td>Coagulopathy, Ovulatory, <b>Endometrial</b>, Iatrogenic, Not classified</td></tr></table> รอบสม่ำเสมอ + มดลูกปกติ + แข็งตัวปกติ = <b>AUB-E</b> · <b>ตัดชิ้นเนื้อ endometrium เมื่อ:</b> ≥ 45 ปี, หรือ &lt; 45 ที่มี unopposed estrogen/อ้วน/PCOS หรือยาไม่ได้ผล · <b>ตรวจ:</b> CBC, ferritin, hCG, TSH ถ้ามีอาการ, vWD ถ้าเลือดมากตั้งแต่มีประจำเดือนครั้งแรก · <b>ลำดับ:</b> LNG-IUD → TXA/NSAID หรือ COC → ablation (มีบุตรพอแล้ว) → ตัดมดลูก · <b>ห้าม COC:</b> <b>migraine with aura</b>, ≥ 35 ปี + สูบบุหรี่, VTE, BP ≥ 160/100, มะเร็งเต้านม · <b>เลือดออกมากเฉียบพลัน:</b> ไม่คงที่ → balloon หรือ D&C (IV estrogen ถ้าไม่มี aura/VTE); คงที่ → TXA หรือ progestin/COC ขนาดสูง",
+  "wrong": {
+   "A": "migraine with aura + สูบบุหรี่อายุ 37 ห้าม estrogen · จะถูกถ้าผู้ป่วยอีกรายอายุ 22 ไม่สูบบุหรี่ ไม่มี migraine เลือดมากและปวดประจำเดือน ต้องการคุมกำเนิดแต่ไม่อยากใส่ห่วง — combined oral contraceptive pills",
+   "B": "ไม่ได้คุมกำเนิด · จะถูกถ้าผู้ป่วยอีกรายเลือดมาก มดลูกปกติ กำลังพยายามมีบุตร ไม่เคยมีลิ่มเลือด — tranexamic acid during periods",
+   "C": "ยังอาจอยากมีบุตร · จะถูกถ้าผู้ป่วยอีกรายอายุ 46 มีบุตรพอแล้วและทำหมันแล้ว ใส่ LNG-IUD แล้วหลุดซ้ำ ไม่อยากตัดมดลูก ชิ้นเนื้อปกติ — endometrial ablation",
+   "D": "ยังอาจอยากมีบุตร และมดลูกปกติ ยังมีวิธีที่ไม่ต้องผ่าตัด · จะถูกถ้าผู้ป่วยอีกรายอายุ 47 มีบุตรพอแล้ว adenomyosis มดลูก 14 สัปดาห์ ใช้ LNG-IUD และยาครบแล้วยังซีดต้องให้เลือด — hysterectomy"
+  },
+  "trap": "เลือดมาก = ให้ COC คุมรอบ — <b>ถาม aura, บุหรี่, อายุ, ลิ่มเลือดก่อนให้ estrogen ทุกครั้ง</b>",
+  "summary": [
+   "PALM-COEIN",
+   "LNG-IUD ยาแรก",
+   "aura = ห้าม estrogen",
+   "≥ 45 ปี → ตัดชิ้นเนื้อ",
+   "TXA ถ้าอยากท้อง",
+   "ablation = มีบุตรพอ",
+   "เติมเหล็กคู่กัน"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ E ความมั่นใจสูง",
+  "mnemonic": "<b>'Heavy + Contraception → Hormone coil'</b>",
+  "guide": "NICE NG88 Heavy Menstrual Bleeding (2018, updated 2021); FIGO AUB system (Munro MG, et al. Int J Gynaecol Obstet 2018;143:393–408)",
+  "variants": [
+   "เลือดออกมากตั้งแต่ประจำเดือนครั้งแรก เลือดกำเดาบ่อย VWF activity 22% → von Willebrand disease: TXA/ฮอร์โมน ± desmopressin",
+   "ใส่ LNG-IUD แล้ว 2 เดือน เลือดกะปริบกะปรอย ห่วงอยู่ถูกที่ → พบได้ใน 3–6 เดือนแรก อธิบายและรอ ± NSAID ยังไม่ต้องถอด",
+   "fibroid ในโพรง 2.5 ซม. → hysteroscopic myomectomy เพราะห่วงมักหลุดและไม่แก้ต้นเหตุ"
+  ],
+  "src": "Unit 2.3.14 Genitourinary · Heavy menstrual bleeding (AUB-E) · Treatment · ปี 4–5 (OB-GYN)",
+  "tags": [
+   "2.3.14 Genitourinary",
+   "2.3.3 Blood & immune",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 28,
+  "stem": "A 66-year-old woman with chronic kidney disease comes for a routine visit. She feels well and has no shortness of breath, vomiting, or diarrhea. Her medicines are candesartan and atorvastatin. Blood pressure is 126/74 mm Hg, and she has no edema. Estimated GFR has been 21 to 23 mL/min/1.73 m² for a year. Serum sodium is 140 mEq/L, potassium 4.8 mEq/L, chloride 111 mEq/L, and bicarbonate 16 mEq/L; bicarbonate was 17 mEq/L 2 months ago. Serum albumin and glucose are normal. Venous pH is 7.30. She already eats less meat and more vegetables, as advised by a dietitian. Which of the following is the most appropriate treatment to add?",
+  "opts": [
+   "Oral sodium bicarbonate",
+   "Calcium polystyrene sulfonate",
+   "Fludrocortisone",
+   "Acetazolamide",
+   "Hemodialysis"
+  ],
+  "ans": 0,
+  "interp": "<b>CKD G4 + HCO₃ 16–17 เรื้อรัง (&lt; 18) + pH 7.30 ปรับอาหารแล้ว ไม่บวม ความดันดี</b> → <b>sodium bicarbonate กิน</b>",
+  "why": "<b>กลไก (ปี 2–3):</b> nephron น้อย → <b>สร้าง NH₃/NH₄⁺ ไม่พอ</b> ขับกรดได้น้อย (~1 mEq/kg/วัน); <b>ระยะแรก anion gap ปกติ (hyperchloremic)</b> → GFR &lt; 15–20 phosphate/sulfate คั่ง → <b>AG สูง</b>; ในโจทย์ AG = 140 − 111 − 16 = 13 (ปกติ) · <b>ผลของกรดเรื้อรัง:</b> กระดูกละลาย, กล้ามเนื้อสลาย, ไตเสื่อมเร็วขึ้น, K ออกนอกเซลล์ · <b>KDIGO 2024: พิจารณาอาหาร ± ยา เพื่อไม่ให้ HCO₃ &lt; 18</b> และไม่ให้เกินค่าปกติ; หลักฐานเรื่องชะลอไตขัดกัน (BiCARB ในผู้สูงอายุไม่ได้ประโยชน์) · <b>ขนาด:</b> 0.5–1 mEq/kg/วัน (เม็ด 300 มก. ≈ 3.6 mEq) ตรวจซ้ำ 1–3 เดือน; <b>ระวัง Na → บวม ความดัน</b> · <table><tr><th>ชนิดกรดใน CKD</th><th>K</th><th>จุดจำ</th></tr><tr><td>ไตเสื่อม G4–5</td><td>ปกติ–สูง</td><td>AG ปกติแล้วค่อยสูง</td></tr><tr><td><b>Type 4 RTA</b></td><td><b>สูง</b></td><td>เบาหวาน, ACEI/ARB, aldosterone ต่ำ</td></tr><tr><td>Type 1/2 RTA</td><td>ต่ำ</td><td>GFR มักปกติ</td></tr></table> · <b>เลี่ยง citrate คู่กับ aluminium</b> (ดูดซึม Al เพิ่ม)",
+  "wrong": {
+   "B": "K 4.8 ปกติ · จะถูกถ้าผู้ป่วยอีกราย CKD G4 ใช้ ARB ที่ต้องใช้ต่อ K 5.9 ซ้ำสองครั้ง ECG ปกติ HCO₃ 23 — calcium polystyrene sulfonate",
+   "C": "K ปกติ ความดันไม่ต่ำ · จะถูกถ้าผู้ป่วยอีกราย K 6.0 HCO₃ 18 BP 92/58 หน้ามืด ได้ hydrocortisone แล้ว renin สูง aldosterone ต่ำ จาก primary adrenal insufficiency — fludrocortisone",
+   "D": "ยานี้ทำให้เสีย HCO₃ เพิ่ม · จะถูกถ้าผู้ป่วยอีกรายหัวใจวายยังบวมมาก ได้ furosemide สูง HCO₃ 39 pH 7.52 K แก้แล้ว — acetazolamide",
+   "E": "สบายดี ไม่บวม K 4.8 pH 7.30 ยังแก้ด้วยยากินได้ · จะถูกถ้าผู้ป่วยอีกราย eGFR 5 ซึม คลื่นไส้ตลอด น้ำท่วมปอดดื้อยาขับปัสสาวะ pH 7.08 — hemodialysis"
+  },
+  "trap": "AG ปกติ = ไม่ใช่กรดจากไต — <b>CKD ระยะกลาง AG ปกติได้ เพราะขาด NH₄⁺ ก่อนกรดคั่ง</b>",
+  "summary": [
+   "HCO₃ &lt; 18 → พิจารณาให้",
+   "NH₄⁺ ไม่พอ",
+   "AG ปกติก่อนแล้วสูง",
+   "อาหารพืช + NaHCO₃",
+   "ระวัง Na บวม",
+   "type 4 RTA = K สูง"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ A ความมั่นใจสูง",
+  "mnemonic": "<b>'Kidneys lose Ammonia → Add Alkali'</b>",
+  "guide": "KDIGO 2024 Clinical Practice Guideline for the Evaluation and Management of CKD (Kidney Int 2024;105(4S):S117–314)",
+  "variants": [
+   "กินยาแล้ว HCO₃ 25 แต่ขาบวม BP 158/90 → ลดขนาด ให้ยาขับปัสสาวะ ลดเกลือในอาหาร",
+   "HCO₃ 9 pH 7.12 หลังท้องเสีย 4 วันใน CKD → IV bicarbonate + สารน้ำ ประเมินฟอกถ้าไม่ดีขึ้น",
+   "HCO₃ 20 → KDIGO 2012 เคยให้เริ่มยาที่ &lt; 22 แต่ฉบับ 2024 เน้น &lt; 18: ปรับอาหารและติดตามก่อน"
+  ],
+  "src": "Unit 2.3.14 Genitourinary · Metabolic acidosis of CKD · Treatment · ปี 4–5 (Med Nephro) + สรีรวิทยา ปี 2",
+  "tags": [
+   "2.3.14 Genitourinary",
+   "2.3.4 Endocrine, nutrition & metabolic",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 29,
+  "stem": "A 23-year-old woman has had muscle cramps and tiredness for 2 years. She also craves salty food. She has had no vomiting or diarrhea, and her weight is stable. She takes no medicines, and a urine test for diuretics is negative. Her growth was normal as a child, and her brother has similar cramps. Blood pressure is 100/62 mm Hg. She has no dental erosion or swelling. Serum potassium is 2.8 mEq/L, bicarbonate 31 mEq/L, magnesium 1.1 mg/dL (normal, 1.7–2.2), and creatinine 0.7 mg/dL. Urine chloride is 74 mEq/L. The urine calcium-to-creatinine ratio is very low. Impaired function of which of the following best explains her findings?",
+  "opts": [
+   "Na–K–2Cl cotransporter in the thick ascending limb",
+   "Epithelial sodium channel in the collecting duct",
+   "Proton pump in α-intercalated cells",
+   "Na–Cl cotransporter in the distal convoluted tubule",
+   "Vasopressin V2 receptor in the collecting duct"
+  ],
+  "ans": 3,
+  "interp": "<b>K ต่ำ + alkalosis + BP ต่ำ + urine Cl สูง (ไม่ใช่อาเจียน) + Mg ต่ำ + urine Ca ต่ำ</b> → <b>Gitelman syndrome = NCC ที่ distal convoluted tubule เสีย</b> (เหมือนกิน thiazide ตลอดชีวิต)",
+  "why": "<b>กลไก (ปี 2):</b> <i>SLC12A3</i> เสีย (AR) → Na/Cl ไม่ถูกดูดที่ DCT → ปริมาตรลด → renin–aldosterone ↑ → ดูด Na แลก K/H ที่ collecting duct → <b>K ต่ำ, alkalosis</b>; <b>Ca ถูกดูดกลับมากขึ้น → urine Ca ต่ำ</b>; TRPM6 ลด → <b>Mg ต่ำ</b> · <table><tr><th></th><th>Bartter</th><th>Gitelman</th><th>Liddle</th></tr><tr><td>เหมือนยา</td><td>loop</td><td><b>thiazide</b></td><td>ตรงข้าม amiloride (ENaC ทำงานเกิน)</td></tr><tr><td>BP</td><td>ต่ำ</td><td>ต่ำ</td><td><b>สูง</b></td></tr><tr><td>urine Ca</td><td><b>สูง</b> นิ่ว/nephrocalcinosis</td><td><b>ต่ำ</b></td><td>ปกติ</td></tr><tr><td>เริ่ม</td><td>ทารก/เด็กเล็ก โตช้า</td><td><b>วัยรุ่น–ผู้ใหญ่</b></td><td>หนุ่มสาว</td></tr></table> · <b>แยกก่อน: urine Cl</b> &lt; 20 = อาเจียน; > 40 + BP ปกติ/ต่ำ = ยาขับปัสสาวะ หรือ Gitelman/Bartter; > 40 + BP สูง = ฤทธิ์ mineralocorticoid เกิน (aldosterone เกิน หรือ Liddle ซึ่ง aldosterone ต่ำ) · <b>รักษา:</b> กินเกลือตามใจ, <b>Mg + K ทดแทนตลอดชีวิต</b>, ไม่พอเติม amiloride/spironolactone · ระวัง QT ยาว, chondrocalcinosis",
+  "wrong": {
+   "A": "urine Ca ต่ำ และเริ่มอาการตอนโต · จะถูกถ้าผู้ป่วยอีกรายอายุ 2 ปี โตช้า ปัสสาวะมาก K 2.4 HCO₃ 33 urine Ca สูง ไตมี nephrocalcinosis — Na–K–2Cl cotransporter in the thick ascending limb",
+   "B": "K ต่ำ ตรงข้ามกับขาด channel นี้ · จะถูกถ้าผู้ป่วยอีกรายทารก ช็อก Na 118 K 8.1 acidosis aldosterone สูงมาก 17-OHP ปกติ — epithelial sodium channel in the collecting duct",
+   "C": "มี alkalosis ไม่ใช่ acidosis · จะถูกถ้าผู้ป่วยอีกราย Sjögren K 2.6 HCO₃ 13 AG ปกติ urine pH 6.8 นิ่วไตซ้ำ — proton pump in α-intercalated cells",
+   "E": "V2 คุมการดูดน้ำ เสียแล้วปัสสาวะเจือจางและ Na สูง ไม่ทำให้ Mg ต่ำหรือ alkalosis · จะถูกถ้าผู้ป่วยอีกรายทารกชาย ปัสสาวะมาก ไข้ขึ้นลง Na 158 urine osmolality 90 ให้ desmopressin ไม่ตอบสนอง — vasopressin V2 receptor in the collecting duct"
+  },
+  "trap": "K ต่ำ + alkalosis = primary aldosteronism — <b>ดูความดัน: ต่ำ = Gitelman/Bartter; สูง = aldosterone เกิน/Liddle</b>",
+  "summary": [
+   "NCC ที่ DCT",
+   "เหมือน thiazide",
+   "Mg ต่ำ urine Ca ต่ำ",
+   "urine Cl > 40",
+   "BP ปกติ–ต่ำ",
+   "Bartter = loop, Ca สูง",
+   "K ไม่ขึ้นจนแก้ Mg"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ D ความมั่นใจสูง",
+  "mnemonic": "<b>'Gitelman = Grown-up, Thiazide; Bartter = Baby, Loop'</b>",
+  "guide": "KDIGO Controversies Conference: Gitelman syndrome (Blanchard A, et al. Kidney Int 2017;91:24–33)",
+  "variants": [
+   "K 2.1 ใจสั่น QTc 520 → Mg sulfate IV + KCl IV พร้อมติดตาม ECG",
+   "ตั้งครรภ์ → ต้องการ K/Mg เพิ่มขึ้นมาก เลี่ยง spironolactone ตรวจถี่",
+   "BP 168/104 K 2.9 renin และ aldosterone ต่ำทั้งคู่ กินชะเอมทุกวัน → 11β-HSD2 ถูกยับยั้ง cortisol กระตุ้น mineralocorticoid receptor: หยุดชะเอม"
+  ],
+  "src": "Unit 2.3.14 Genitourinary · Gitelman syndrome · Pathophysiology · ปี 2–3 + ปี 4–5 (Med Nephro)",
+  "tags": [
+   "2.3.14 Genitourinary",
+   "2.3.4 Endocrine, nutrition & metabolic",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 30,
+  "stem": "A 72-year-old man is found to have a serum creatinine of 2.2 mg/dL at a follow-up visit. It was 1.1 mg/dL last month. He has hypertension treated with enalapril and hydrochlorothiazide, with no recent change in dose. Six days ago he began taking naproxen twice a day for knee pain. He feels well except for passing less urine. He has had no vomiting, fever, or difficulty starting urination. Blood pressure is 122/70 mm Hg. His mouth is slightly dry. Urinalysis shows no protein, blood, cells, or casts. Urine osmolality is 560 mOsm/kg. Ultrasound shows normal kidneys without hydronephrosis. Which of the following best explains his kidney injury?",
+  "opts": [
+   "Direct toxic damage to proximal tubular cells",
+   "Narrowed afferent and widened efferent arterioles",
+   "Drug crystals blocking the tubules",
+   "Immune complexes in the glomeruli",
+   "Cholesterol crystals blocking small arteries"
+  ],
+  "ans": 1,
+  "interp": "<b>ACEI + diuretic + เพิ่ม NSAID แล้ว creatinine เพิ่มเท่าตัว + ตะกอนว่าง + urine osmolality สูง</b> → <b>afferent หด + efferent คลาย → ความดันใน glomerulus ตก</b> (triple whammy)",
+  "why": "<b>กลไก (ปี 2):</b> GFR อาศัยความดันใน glomerulus · <table><tr><th>ยา</th><th>ทำอะไร</th></tr><tr><td><b>NSAID</b></td><td>PGE₂/PGI₂ ↓ → <b>afferent หด</b></td></tr><tr><td><b>ACEI/ARB</b></td><td>angiotensin II ↓ → <b>efferent คลาย</b></td></tr><tr><td><b>Diuretic</b></td><td>ปริมาตรลด → ไตพึ่งกลไกนี้มากขึ้น</td></tr><tr><td>CNI, contrast</td><td>afferent หด</td></tr><tr><td>SGLT2i</td><td>afferent หดผ่าน tubuloglomerular feedback (ดีระยะยาว)</td></tr></table> · <b>เนื้อไตยังดี:</b> UA ว่าง, urine osm > 500, FENa &lt; 1% (<b>กิน diuretic ใช้ FEurea &lt; 35%</b>) · <b>แก้:</b> <b>หยุด NSAID</b>, หยุด ACEI/diuretic ชั่วคราว, เติมสารน้ำ; ค่ากลับใน 2–7 วัน แล้วเริ่ม ACEI ใหม่ · <b>ป้องกัน:</b> ใน CKD/หัวใจวาย/ใช้ ACEI + diuretic เลี่ยง NSAID → paracetamol, NSAID ทา; <b>sick day: หยุด ACEI/ARB, diuretic, SGLT2i, metformin ชั่วคราวตอนอาเจียน/ท้องเสีย</b> · <b>creatinine ขึ้น ≤ 30% หลังเริ่ม ACEI = ยอมรับได้</b> · NSAID ยังทำ AIN, MCD, K สูง, บวม",
+  "wrong": {
+   "A": "ไม่มี cast และ urine osm 560 = tubule ยังทำงาน · จะถูกถ้าผู้ป่วยอีกรายได้ gentamicin 9 วัน creatinine ค่อยขึ้น muddy brown cast urine osm 300 Mg ต่ำ — direct toxic damage to proximal tubular cells",
+   "C": "naproxen, enalapril, hydrochlorothiazide ไม่ใช่ยาที่ตกผลึกในท่อไต · จะถูกถ้าผู้ป่วยอีกรายได้ acyclovir IV เร็ว ๆ วันก่อน ปวดสีข้าง creatinine ขึ้น เห็นผลึกรูปเข็ม — drug crystals blocking the tubules",
+   "D": "ไม่มีโปรตีน เลือด หรือ RBC cast · จะถูกถ้าผู้ป่วยอีกรายไข้ 3 สัปดาห์ ลิ้นหัวใจมี vegetation creatinine ขึ้น RBC cast C3 ต่ำ — immune complexes in the glomeruli",
+   "E": "เริ่มหลังเพิ่ม naproxen บน ACEI + diuretic และปัสสาวะเข้มข้น อธิบายด้วยยาได้ครบ · จะถูกถ้าผู้ป่วยอีกราย 2 สัปดาห์หลังสวนหัวใจ นิ้วเท้าม่วง livedo eosinophil สูง creatinine ไต่ขึ้น — cholesterol crystals blocking small arteries"
+  },
+  "trap": "UA ว่าง = ไตไม่เป็นอะไร — <b>UA ว่าง + creatinine ขึ้น = คิดถึงเลือดมาเลี้ยงน้อยและยาที่กิน</b>",
+  "summary": [
+   "NSAID → afferent หด",
+   "ACEI → efferent คลาย",
+   "diuretic ขาดน้ำ",
+   "UA ว่าง osm > 500",
+   "FEurea &lt; 35%",
+   "หยุด NSAID",
+   "ใช้ paracetamol แทน"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ B ความมั่นใจสูง",
+  "mnemonic": "<b>'Triple whammy: A-fferent tight, E-fferent loose, D-ry'</b>",
+  "guide": "KDIGO 2012 Clinical Practice Guideline for Acute Kidney Injury (Kidney Int Suppl 2012;2:1–138); ตำรา Guyton and Hall Textbook of Medical Physiology — บท glomerular filtration",
+  "variants": [
+   "หยุดยาและให้น้ำแล้ว 5 วัน creatinine 2.2 → 4.6 เห็น muddy brown cast → กลายเป็น ATN: ประคับประคอง ติดตามข้อบ่งชี้ฟอก",
+   "K 6.4 ECG QRS กว้าง → calcium gluconate IV ก่อนทุกอย่าง",
+   "หายแล้ว ขอกิน celecoxib แทน → ไม่ได้: COX-2 inhibitor ลด prostaglandin ที่ไตเหมือนกัน"
+  ],
+  "src": "Unit 2.3.14 Genitourinary · Hemodynamic AKI from NSAID plus ACE inhibitor and diuretic · Pathophysiology · ปี 2–3 + ปี 4–5 (Med Nephro)",
+  "tags": [
+   "2.3.14 Genitourinary",
+   "2.3.18 Injury & poisoning",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ }
+]

@@ -1,0 +1,441 @@
+[
+ {
+  "n": 51,
+  "stem": "A 2-year-old boy is brought because his right knee became swollen, warm, and painful the day after a minor fall while playing. He bruises easily, and his circumcision at age 6 months was followed by bleeding that required several visits. His maternal uncle had frequent joint swelling. Platelet count is 290,000/mm³, PT is normal, and aPTT is 68 seconds (reference 25–35). The prolonged aPTT corrects completely after mixing with normal plasma. Factor VIII activity is 92%, von Willebrand factor antigen and activity are normal, and factor IX activity is 2%. Which of the following is the most likely diagnosis?",
+  "opts": [
+   "Hemophilia A",
+   "Von Willebrand disease type 2N",
+   "Hemophilia B",
+   "Factor XI deficiency",
+   "Acquired hemophilia A"
+  ],
+  "ans": 2,
+  "interp": "<b>เด็กชาย + เลือดออกในข้อหลังล้มเล็กน้อย + เลือดออกหลังขลิบ + ลุงฝั่งแม่ข้อบวมบ่อย (X-linked) + aPTT ยาว PT ปกติ + mixing study แก้ได้หมด (ขาด factor ไม่ใช่ inhibitor) + FVIII 92% ปกติ VWF ปกติ + <b>FIX 2%</b></b> → <b>hemophilia B (Christmas disease) ระดับ moderate</b> (FIX 1–5%)",
+  "why": "<b>สรีรวิทยา (ปี 1–2):</b> FIXa + FVIIIa (cofactor) + Ca²⁺ + phospholipid = <b>intrinsic tenase</b> → กระตุ้น FX → thrombin burst · ขาด FIX หรือ FVIII ให้อาการเหมือนกัน (เลือดออกในข้อ กล้ามเนื้อ หลังผ่าตัด) · ทั้งสองเป็น <b>X-linked recessive</b> (F8, F9 บน X) · hemophilia B พบน้อยกว่า A (~1:5) · <b>แยกด้วย factor assay เท่านั้น</b> · aPTT ยาว PT ปกติ → mixing แก้ได้ = factor deficiency (VIII IX XI XII) · ความรุนแรง: severe &lt; 1% · moderate 1–5% · mild 5–40% · <b>ทารกแรกเกิด:</b> FIX ต่ำตามอายุ (vitamin K–dependent) → mild hemophilia B อาจต้องตรวจซ้ำหลัง 6 เดือน · <b>รักษา:</b> FIX concentrate (standard/extended half-life) — <b>desmopressin และ emicizumab ใช้ไม่ได้</b>ใน hemophilia B · ยีนบำบัด (AAV-FIX Padua) ในผู้ใหญ่บางราย · prophylaxis ใน severe phenotype",
+  "wrong": {
+   "A": "FVIII 92% ปกติ และ FIX 2% · จะถูกถ้าผู้ป่วยอีกรายเด็กชายอายุ 2 ปี เข่าบวมหลังล้ม aPTT ยาว mixing แก้ได้ FVIII 3% FIX ปกติ VWF ปกติ — hemophilia A",
+   "B": "FVIII 92% ปกติ และ VWF ปกติ · จะถูกถ้าผู้ป่วยอีกรายหญิงเลือดออกหลังผ่าตัด FVIII 8% VWF:Ag และ activity ปกติ VWF จับ FVIII ได้ลดลง — von Willebrand disease type 2N",
+   "D": "เด็กชายมีลุงฝั่งแม่เป็นโรค (X-linked) และ FIX 2% · จะถูกถ้าผู้ป่วยอีกรายหญิงเชื้อสายยิว Ashkenazi เลือดออกมากหลังถอนฟัน aPTT ยาว FVIII FIX ปกติ FXI 15% — factor XI deficiency",
+   "E": "อายุ 2 ปี มีเลือดออกตั้งแต่ขลิบ ลุงฝั่งแม่เป็น และ mixing study แก้ได้หมด · จะถูกถ้าผู้ป่วยอีกรายชายอายุ 74 ปี จ้ำเลือดใหญ่ขึ้นเอง ไม่เคยเลือดออกมาก่อน aPTT ยาว mixing ยาวขึ้นหลังบ่ม FVIII 3% — acquired hemophilia A"
+  },
+  "trap": "เห็นเด็กชายเลือดออกในข้อแล้วให้ FVIII ทันทีโดยไม่ตรวจ factor หรือให้ desmopressin ใน hemophilia B — <b>aPTT ยาว + mixing แก้ได้ → ตรวจ FVIII และ FIX · FIX ต่ำ = hemophilia B → FIX concentrate (desmopressin/emicizumab ไม่ได้ผล)</b>",
+  "summary": [
+   "FIXa + FVIIIa = intrinsic tenase → FX",
+   "Hemophilia A (F8) และ B (F9) อาการเหมือนกัน · X-linked recessive",
+   "aPTT ยาว PT ปกติ mixing แก้ได้ → ตรวจ factor VIII IX XI",
+   "Severe &lt; 1% · moderate 1–5% · mild 5–40%",
+   "ทารก FIX ต่ำตามอายุ → mild B ตรวจซ้ำหลัง 6 เดือน",
+   "รักษา: FIX concentrate · desmopressin/emicizumab ใช้ไม่ได้ · ยีนบำบัดในผู้ใหญ่"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ C ความมั่นใจสูง",
+  "mnemonic": "<b>'Hemophilia B = factor IX (Christmas) — Boys, Bleeding joints, give factor IX'</b>",
+  "guide": "Srivastava A, et al. WFH Guidelines for the Management of Hemophilia, 3rd edition. Haemophilia 2020;26(Suppl 6):1–158 · Guyton and Hall Textbook of Medical Physiology, 14th ed. Hall JE, Hall ME. Elsevier 2021",
+  "variants": [
+   "ชาย hemophilia B รุนแรงอายุ 30 ปี ไม่มี antibody ต่อ AAV → ยีนบำบัด FIX Padua ลดการเลือดออก",
+   "เด็กชาย hemophilia B ได้ FIX ครั้งแรก ๆ แล้วเกิด anaphylaxis → FIX inhibitor (มักร่วม large F9 deletion)",
+   "ทารกแรกเกิดที่แม่เป็นพาหะ hemophilia B FIX จากสายสะดือ 15% → ตรวจซ้ำหลังอายุ 6 เดือน"
+  ],
+  "src": "Unit 2.3.3 Blood & immune · Hemophilia B (factor IX deficiency) · Diagnosis · ปี 1–2 (สรีรวิทยา coagulation) · ปี 4–5 (Peds)",
+  "tags": [
+   "2.3.3 Blood & immune",
+   "2.3.17 Congenital & chromosomal",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 52,
+  "stem": "A 24-year-old man had an anaphylactic reaction with hypotension and wheezing within minutes of his first red-cell transfusion after a motorcycle crash. During follow-up, he reports three episodes of sinusitis per year and an episode of chronic diarrhea with Giardia lamblia last year. He has no failure to thrive, opportunistic infections, or severe pneumonia. Serum IgA is undetectable (&lt;7 mg/dL), whereas IgG is 1,050 mg/dL and IgM is 110 mg/dL, both normal. Antibody responses to tetanus and pneumococcal polysaccharide vaccines are normal. Anti-IgA antibodies are detected. Which of the following is the most likely diagnosis?",
+  "opts": [
+   "Common variable immunodeficiency",
+   "X-linked agammaglobulinemia",
+   "Hyper-IgM syndrome",
+   "Transient hypogammaglobulinemia",
+   "Selective IgA deficiency"
+  ],
+  "ans": 4,
+  "interp": "<b>anaphylaxis ภายในไม่กี่นาทีหลังได้เลือดครั้งแรก + ไซนัสอักเสบซ้ำ + Giardia + <b>IgA ตรวจไม่พบ (&lt; 7 mg/dL) แต่ IgG IgM ปกติ</b> + ตอบสนองวัคซีนปกติ + มี anti-IgA antibody + อายุ 24 ปี (&gt; 4 ปี)</b> → <b>selective IgA deficiency</b>",
+  "why": "<b>ภูมิคุ้มกัน (ปี 2):</b> IgA (โดยเฉพาะ secretory IgA ที่ผ่าน polymeric Ig receptor) ปกป้อง<b>เยื่อบุ</b>ทางเดินหายใจ ลำไส้ · selective IgA deficiency = ภูมิคุ้มกันบกพร่องปฐมภูมิที่พบบ่อยที่สุด (~1:300–700 ในคนยุโรป พบน้อยกว่าในเอเชีย) · B cell เปลี่ยนเป็น IgA-secreting plasma cell ไม่ได้ · ส่วนใหญ่<b>ไม่มีอาการ</b> · อาการ: ไซนัส/ปอดอักเสบซ้ำ <b>Giardia</b> · โรคร่วม: <b>celiac</b> (ต้องตรวจ tTG-IgG/DGP-IgG เพราะ tTG-IgA ลบหลอก) autoimmune (SLE ITP thyroid) atopy · บางรายสร้าง <b>anti-IgA (IgG/IgE)</b> → <b>anaphylaxis จากเลือด/พลาสมา/IVIG</b> ที่มี IgA · <b>นิยาม:</b> IgA &lt; 7 mg/dL ในผู้ที่อายุ &gt; 4 ปี IgG IgM ปกติ ตอบสนองวัคซีนปกติ · <b>ดูแล:</b> รักษาการติดเชื้อ บันทึกในเวชระเบียน ผู้มี anti-IgA → เลือดจากผู้บริจาคที่ขาด IgA หรือ <b>washed red cells</b> · IVIG ส่วนใหญ่ไม่จำเป็น · บางรายกลายเป็น CVID → ติดตาม IgG",
+  "wrong": {
+   "A": "IgG 1,050 และ IgM 110 ปกติ และตอบสนองวัคซีนปกติ · จะถูกถ้าผู้ป่วยอีกรายชายอายุ 24 ปี ไซนัสและปอดอักเสบซ้ำ bronchiectasis IgG 280 IgA ต่ำ ตอบสนองวัคซีนไม่ดี — common variable immunodeficiency",
+   "B": "IgG IgM ปกติ ตอบสนองวัคซีนปกติ · จะถูกถ้าผู้ป่วยอีกรายเด็กชายอายุ 1 ปี ปอดอักเสบซ้ำหลัง 6 เดือน Ig ทุกชนิดต่ำมาก CD19 B cell เกือบไม่มี — X-linked agammaglobulinemia",
+   "C": "IgM 110 ปกติ (ไม่สูง) IgG ปกติ ไม่มีการติดเชื้อฉวยโอกาส · จะถูกถ้าผู้ป่วยอีกรายเด็กชายอายุ 14 เดือน Pneumocystis Cryptosporidium IgM สูง IgG IgA ต่ำ ไม่มี CD40L — hyper-IgM syndrome",
+   "D": "อายุ 24 ปี และ IgG ปกติ · จะถูกถ้าผู้ป่วยอีกรายทารกอายุ 8 เดือน หูน้ำหนวกซ้ำ IgG ต่ำ ตอบสนองวัคซีนโปรตีนได้ B cell ปกติ IgG กลับปกติเมื่ออายุ 2 ปี — transient hypogammaglobulinemia"
+  },
+  "trap": "ตรวจ celiac ด้วย tTG-IgA อย่างเดียวในผู้ป่วยที่ขาด IgA หรือให้เลือดธรรมดาซ้ำหลัง anaphylaxis — <b>anaphylaxis จากเลือด + IgA ตรวจไม่พบ + anti-IgA → selective IgA deficiency → washed/IgA-deficient blood · celiac ใช้ tTG-IgG/DGP-IgG</b>",
+  "summary": [
+   "Secretory IgA ปกป้องเยื่อบุ",
+   "PID ที่พบบ่อยที่สุด · ส่วนใหญ่ไม่มีอาการ",
+   "นิยาม: IgA &lt; 7 mg/dL อายุ &gt; 4 ปี IgG IgM ปกติ วัคซีนปกติ",
+   "ไซนัส/ปอดอักเสบ Giardia · celiac autoimmune atopy",
+   "Anti-IgA → anaphylaxis จากเลือด/IVIG → washed/IgA-deficient blood",
+   "Celiac: tTG-IgG/DGP-IgG · ติดตามการกลายเป็น CVID"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ E ความมั่นใจสูง",
+  "mnemonic": "<b>'IgA deficiency: Infections of mucosa, Giardia, Anaphylaxis to blood, Autoimmunity (celiac)'</b>",
+  "guide": "Tangye SG, et al. Human Inborn Errors of Immunity: 2022 Update on the Classification from the IUIS Expert Committee. J Clin Immunol 2022;42(7):1473–1507 · Bonilla FA, et al. Practice parameter for the diagnosis and management of primary immunodeficiency. J Allergy Clin Immunol 2015;136(5):1186–1205",
+  "variants": [
+   "ผู้ป่วยท้องเสีย น้ำหนักลด IgA ตรวจไม่พบ tTG-IgA ลบ → ตรวจ tTG-IgG/DGP-IgG และส่องกล้องตัดชิ้นเนื้อลำไส้เล็ก",
+   "ผู้ป่วย IgA deficiency ต้องผ่าตัดใหญ่ มี anti-IgA → เตรียม washed red cells หรือเลือดจากผู้บริจาคที่ขาด IgA",
+   "ผู้ป่วย IgA deficiency 10 ปีต่อมาปอดอักเสบบ่อยขึ้น IgG ลดลง → progression เป็น CVID"
+  ],
+  "src": "Unit 2.3.3 Blood & immune · Selective IgA deficiency · Diagnosis · ปี 2 (ภูมิคุ้มกันเยื่อบุ) · ปี 4–5 (Med)",
+  "tags": [
+   "2.3.3 Blood & immune",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 53,
+  "stem": "A 52-year-old man had a proximal deep venous thrombosis of the right leg 2 weeks after a total knee replacement and is being treated with apixaban, planned for 3 months. He has no previous thrombosis, no family history of venous thromboembolism, no cancer symptoms, and normal age-appropriate cancer screening. Complete blood count, kidney function, and liver tests are normal. He asks whether he should be tested for inherited clotting disorders. Which of the following is the most appropriate approach to thrombophilia testing?",
+  "opts": [
+   "Protein C, protein S, and antithrombin now",
+   "No thrombophilia testing",
+   "Factor V Leiden and prothrombin gene testing",
+   "Antiphospholipid antibodies now",
+   "JAK2 V617F mutation testing"
+  ],
+  "ans": 1,
+  "interp": "<b>DVT ที่<b>เกิดจากการผ่าตัดใหญ่</b> (total knee replacement 2 สัปดาห์ก่อน = major transient surgical risk factor) + ครั้งแรก + ไม่มีประวัติครอบครัว + ไม่มีอาการมะเร็ง CBC ปกติ + แผนรักษา 3 เดือน</b> → <b>ไม่ต้องตรวจ thrombophilia</b> (ผลไม่เปลี่ยนการรักษา)",
+  "why": "<b>สรีรวิทยา (ปี 1–2):</b> Virchow triad (stasis, endothelial injury, hypercoagulability) · การผ่าตัดใหญ่ (โดยเฉพาะข้อสะโพก/เข่า) เป็นตัวกระตุ้นที่แรงมากพอจะอธิบาย VTE ได้เอง · ความเสี่ยงกลับเป็นซ้ำหลังหยุดยา<b>ต่ำมาก</b> (~1%/ปี) แม้มี thrombophilia ร่วม → ไม่ต้องยืดเวลายา → <b>ผลตรวจไม่เปลี่ยนการรักษา</b> · <b>ASH 2023 thrombophilia testing:</b> VTE จาก<b>การผ่าตัด</b> → แนะนำ<b>ไม่ตรวจ</b> · แต่ VTE จาก<b>ปัจจัยกระตุ้นชั่วคราวที่ไม่ใช่การผ่าตัด</b> (นอนโรงพยาบาล บาดเจ็บ ตั้งครรภ์/หลังคลอด ยาคุมฮอร์โมน) → แนะนำตรวจ thrombophilia เพื่อพิจารณาให้ยาต่อในผู้ที่ผลบวก (conditional) · ตรวจเมื่อ VTE ตำแหน่งแปลก (splanchnic, cerebral) ในกรณีที่จะหยุดยาต้านลิ่มเลือด และในผู้หญิงที่มีประวัติครอบครัว high-risk thrombophilia ก่อนตั้งครรภ์/ใช้ยาคุม · <b>ข้อควรระวังเวลาตรวจ:</b> protein C/S/AT ลดลงในลิ่มเลือดเฉียบพลัน เฮพาริน warfarin → แปลผลผิด · NICE NG158: ไม่ตรวจในผู้ที่ VTE มีปัจจัยกระตุ้น",
+  "wrong": {
+   "A": "เป็น DVT หลังผ่าตัดเปลี่ยนข้อเข่า (ปัจจัยกระตุ้นจากการผ่าตัด) และเพิ่งเกิดลิ่ม · จะถูกถ้าผู้ป่วยอีกรายหญิงอายุ 25 ปี ไม่มีลิ่มเลือด แม่และพี่สาวเป็น VTE จาก antithrombin deficiency กำลังวางแผนตั้งครรภ์",
+   "C": "VTE เกิดจากการผ่าตัดใหญ่ ไม่มีประวัติครอบครัว · จะถูกถ้าผู้ป่วยอีกรายหญิงอายุ 30 ปี DVT ขณะใช้ยาคุมฮอร์โมนรวม (ปัจจัยกระตุ้นที่ไม่ใช่การผ่าตัด) รักษาครบ 3 เดือนแล้ว ต้องการตัดสินใจว่าจะให้ยาต้านลิ่มเลือดต่อหรือไม่",
+   "D": "ไม่มีประวัติแท้งซ้ำหรือโรคภูมิต้านตนเอง และ DVT มีปัจจัยกระตุ้นจากการผ่าตัด · จะถูกถ้าผู้ป่วยอีกรายหญิงอายุ 30 ปี DVT ไม่มีปัจจัยกระตุ้น แท้งซ้ำ 3 ครั้ง เกล็ดเลือดต่ำเล็กน้อย aPTT ยาว",
+   "E": "CBC ปกติ และ DVT มีปัจจัยกระตุ้นจากการผ่าตัด · จะถูกถ้าผู้ป่วยอีกรายชายอายุ 45 ปี portal vein thrombosis ไม่มีตับแข็ง Hct 52% เกล็ดเลือด 620,000 ม้ามโต"
+  },
+  "trap": "ส่งตรวจ thrombophilia ครบชุดในทุกคนที่เป็น VTE หรือตรวจ protein C/S ขณะเป็นลิ่มเลือดเฉียบพลัน — <b>VTE จากการผ่าตัด → ไม่ตรวจ · VTE จากปัจจัยชั่วคราวที่ไม่ใช่ผ่าตัด/ตำแหน่งแปลก/ครอบครัว high-risk → พิจารณาตรวจ (ASH 2023)</b>",
+  "summary": [
+   "Virchow triad · การผ่าตัดใหญ่เป็นตัวกระตุ้นแรง",
+   "VTE จากผ่าตัด: เสี่ยงกลับซ้ำต่ำมาก → ผลตรวจไม่เปลี่ยนการรักษา",
+   "ASH 2023: surgical VTE → ไม่ตรวจ",
+   "Non-surgical transient (นอน รพ. บาดเจ็บ ตั้งครรภ์ ยาคุม) → พิจารณาตรวจ",
+   "ตรวจ: VTE ตำแหน่งแปลก (ถ้าจะหยุดยา) · ผู้หญิงที่ครอบครัวมี high-risk thrombophilia",
+   "Protein C/S/AT แปลผลผิดช่วงลิ่มเฉียบพลัน heparin warfarin"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ B ความมั่นใจสูง",
+  "mnemonic": "<b>'Surgery Supplies the Cause — Skip the thrombophilia Screen'</b>",
+  "guide": "Middeldorp S, et al. American Society of Hematology 2023 guidelines for management of venous thromboembolism: thrombophilia testing. Blood Adv 2023;7(22):7101–7138 · National Institute for Health and Care Excellence. Venous thromboembolic diseases: diagnosis, management and thrombophilia testing (NG158). NICE 2020",
+  "variants": [
+   "หญิงที่ DVT ขณะตั้งครรภ์ รักษาครบแล้ว → ASH 2023 แนะนำพิจารณาตรวจ thrombophilia เพื่อตัดสินใจยาต้านลิ่มเลือดต่อ",
+   "ชาย cerebral venous sinus thrombosis รักษาครบ 6 เดือน กำลังพิจารณาหยุดยา → ตรวจ thrombophilia และ antiphospholipid",
+   "ผู้ป่วยได้ warfarin อยู่ ส่ง protein C และ S ต่ำทั้งคู่ → ผลจากยา ไม่ใช่ deficiency จริง"
+  ],
+  "src": "Unit 2.3.3 Blood & immune · Thrombophilia testing after surgery-provoked VTE · Laboratory · ปี 1–2 (Virchow triad) · ปี 4–5 (Med)",
+  "tags": [
+   "2.3.3 Blood & immune",
+   "2.3.9 Circulatory",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 54,
+  "stem": "A 23-year-old Thai woman planning to marry is screened before pregnancy. She is well and has never been pregnant. Hemoglobin is 11.9 g/dL, MCV 68 fL, MCH 21 pg, and red-cell count 5.6 million/mm³. The dichlorophenolindophenol (DCIP) precipitation test is negative. Serum ferritin is 92 ng/mL. Hemoglobin analysis by capillary electrophoresis shows HbA2 2.4% and no HbE, HbF, or other variants. Her fiancé has an MCV of 66 fL and MCH 20 pg with a normal HbA2 and ferritin. Which of the following is the most appropriate next test for her?",
+  "opts": [
+   "Oral iron trial and repeat MCV",
+   "Bone marrow iron stain",
+   "Osmotic fragility test",
+   "α-Thalassemia-1 gap-PCR",
+   "Repeat hemoglobin analysis in 1 year"
+  ],
+  "ans": 3,
+  "interp": "<b>microcytosis (MCV 68 MCH 21) + RBC 5.6 ล้าน (สูง) + ferritin 92 ปกติ (ไม่ใช่ IDA) + HbA2 2.4% ปกติ (ไม่ใช่ β-thal trait) + ไม่มี HbE/DCIP ลบ</b> → ต้องคิดถึง <b>α-thalassemia-1 (α⁰) carrier</b> ซึ่ง Hb analysis ตรวจไม่เห็นในผู้ใหญ่ · คู่ก็ microcytosis เหมือนกัน → เสี่ยง <b>Hb Bart's hydrops fetalis</b> → ตรวจ <b>DNA (gap-PCR) หา α-thal-1 (SEA/THAI deletion)</b>",
+  "why": "<b>พันธุศาสตร์ (ปี 1):</b> α-globin มี 4 ยีน (αα/αα) บนโครโมโซม 16 · <b>α-thal-1 (α⁰)</b> = ขาดทั้งสองยีนบนโครโมโซมเดียว (--/ ; ในไทยส่วนใหญ่ <b>--SEA</b> รองลงมา --THAI) · <b>α-thal-2 (α⁺)</b> = ขาดหนึ่งยีน (-α3.7, -α4.2) · พาหะ α⁰ (--/αα): microcytosis ชัด HbA2 ปกติหรือต่ำ <b>Hb typing ในผู้ใหญ่ปกติ</b> (Hb Bart's เห็นเฉพาะทารกแรกเกิด) → <b>ต้องใช้ DNA</b> · <b>คู่ที่ทั้งสองเป็น α⁰ carrier</b> → ลูก 25% <b>Hb Bart's hydrops fetalis (--/--)</b> ตายในครรภ์ + แม่เสี่ยง preeclampsia/ตกเลือด · <b>แนวทางไทย (กรมอนามัย/โครงการควบคุมธาลัสซีเมีย):</b> คัดกรอง MCV &lt; 80 หรือ MCH &lt; 27 (หรือ OF) + DCIP → ผลบวกตรวจ Hb typing → MCV/MCH ต่ำ HbA2 ปกติ ไม่มีเหล็กต่ำ → ตรวจ α-thal-1 ด้วย PCR · คู่เสี่ยง → ให้คำปรึกษา prenatal diagnosis",
+  "wrong": {
+   "A": "ferritin 92 ปกติ และ RBC 5.6 ล้าน · จะถูกถ้าผู้ป่วยอีกรายหญิงอายุ 23 ปี ประจำเดือนมาก MCV 70 RBC 4.0 ล้าน ferritin 6 HbA2 2.0%",
+   "B": "ferritin 92 บอกสถานะเหล็กได้แล้ว และไม่มีความผิดปกติของเม็ดเลือดชนิดอื่น · จะถูกถ้าผู้ป่วยอีกรายชายอายุ 20 ปี microcytic anemia ตั้งแต่เด็ก ferritin สูง Hb typing และ DNA α-thal ปกติ smear เป็น dimorphic มี Pappenheimer bodies (สงสัย X-linked sideroblastic anemia)",
+   "C": "microcytosis ชัด RBC สูง และคู่ก็ microcytosis · OF แบบหลอดเดียวในไทยเป็นเพียงการคัดกรองซึ่ง MCV/MCH ต่ำบอกแล้ว และแยกพาหะ α-thal-1 ไม่ได้ · จะถูกถ้าผู้ป่วยอีกรายเด็กตัวเหลืองซ้ำ ม้ามโต spherocytes MCHC สูง DAT ลบ โรงพยาบาลไม่มีการตรวจ EMA binding",
+   "E": "คู่ microcytosis ทั้งสองคนและวางแผนแต่งงาน/ตั้งครรภ์ · Hb analysis ในผู้ใหญ่ไม่แสดง α⁰ carrier ไม่ว่าตรวจซ้ำกี่ครั้ง ต้องใช้ DNA · จะถูกถ้าผู้ป่วยอีกรายทารกอายุ 3 เดือน ตรวจเพราะพ่อแม่เป็นพาหะ β-thalassemia ไม่ซีด Hb analysis ยังมี HbF สูงตามวัยจนแปลผล HbA2 ไม่ได้"
+  },
+  "trap": "เห็น MCV ต่ำ ferritin ปกติ HbA2 ปกติ แล้วบอกว่า 'ไม่เป็นอะไร' — <b>microcytosis + เหล็กปกติ + HbA2 ปกติ + ไม่มี HbE → α-thal-1 carrier ได้ → gap-PCR (SEA) · คู่ α⁰ ทั้งคู่ → ลูก 25% Hb Bart's hydrops</b>",
+  "summary": [
+   "α-globin 4 ยีน บน chr 16 · α⁰ (--/) · α⁺ (-α/)",
+   "ไทย: --SEA เด่น รองลงมา --THAI",
+   "α⁰ carrier: MCV/MCH ต่ำ HbA2 ปกติ Hb typing ผู้ใหญ่ปกติ → ต้องตรวจ DNA",
+   "คู่ α⁰ ทั้งสอง → ลูก 25% Hb Bart's hydrops · แม่เสี่ยง preeclampsia ตกเลือด",
+   "ขั้นตอน: MCV/MCH (OF) + DCIP → Hb typing → α-thal-1 PCR",
+   "คู่เสี่ยง → ปรึกษา prenatal diagnosis"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ D ความมั่นใจสูง",
+  "mnemonic": "<b>'Small cells, Sufficient iron, Standard A2 → Search for SEA deletion by PCR'</b>",
+  "guide": "Thalassaemia International Federation. Guidelines for the Management of α-Thalassaemia. Amid A, et al. (eds). TIF 2023 (NBK602230) · Harrison's Principles of Internal Medicine, 22nd ed. McGraw Hill 2025",
+  "variants": [
+   "คู่สามีภรรยาเป็น α⁰ carrier ทั้งคู่ ภรรยาตั้งครรภ์ 18 สัปดาห์ ultrasound พบรกหนา หัวใจโต → สงสัย Hb Bart's hydrops ตรวจ cordocentesis/DNA",
+   "ทารกแรกเกิดตรวจ Hb typing พบ Hb Bart's 6% → พาหะ α-thalassemia",
+   "หญิง MCV 78 HbA2 ปกติ ferritin ปกติ ตรวจ PCR ไม่พบ SEA/THAI → อาจเป็น α⁺ carrier ซึ่งไม่เสี่ยง Hb Bart's"
+  ],
+  "src": "Unit 2.3.3 Blood & immune · α-Thalassemia-1 (α⁰) carrier detection by DNA analysis · Laboratory · ปี 1 (พันธุศาสตร์ globin) · ปี 4–5 (OB/Med) · บริบทไทย",
+  "tags": [
+   "2.3.3 Blood & immune",
+   "2.3.17 Congenital & chromosomal",
+   "1.4 Family health",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system",
+   "1 Normal & general care"
+  ]
+ },
+ {
+  "n": 55,
+  "stem": "A 76-year-old man has a large spontaneous hematoma of the left thigh and flank. Hemoglobin has fallen from 12.4 to 8.1 g/dL over 2 days, and he remains hemodynamically stable. He has no previous bleeding history and takes no anticoagulants. PT is normal, aPTT is 82 seconds, and the mixing study shows prolongation after 2 hours of incubation. Factor VIII activity is 2%, and a factor VIII inhibitor of 18 Bethesda units is detected. Lupus anticoagulant is negative. Which of the following is the most appropriate management?",
+  "opts": [
+   "Bypassing agent plus prednisolone",
+   "Human factor VIII concentrate alone",
+   "Desmopressin with tranexamic acid",
+   "Fresh frozen plasma and vitamin K",
+   "Observation with compression only"
+  ],
+  "ans": 0,
+  "interp": "<b>ผู้สูงอายุไม่เคยเลือดออก + ก้อนเลือดใหญ่ขึ้นเองที่ต้นขาและสีข้าง Hb ลดลง 4 g/dL + aPTT ยาว PT ปกติ + mixing study ยาวขึ้นหลังบ่ม + FVIII 2% + <b>FVIII inhibitor 18 BU</b> + LA ลบ</b> = <b>acquired hemophilia A ที่มีเลือดออกรุนแรง</b> → <b>hemostatic agent (bypassing agent: rFVIIa/aPCC หรือ recombinant porcine FVIII)</b> + <b>เริ่มยากดภูมิ (prednisolone ± cyclophosphamide/rituximab) ทันที</b>",
+  "why": "<b>ภูมิคุ้มกัน (ปี 2):</b> autoantibody IgG (มัก IgG4) ต่อ FVIII ของตนเอง · พบในผู้สูงอายุ (&gt; 60 ปี) หลังคลอด มะเร็ง autoimmune ยา (ครึ่งหนึ่งไม่ทราบสาเหตุ) · <b>ลักษณะ:</b> เลือดออกใต้ผิวหนัง กล้ามเนื้อ จ้ำใหญ่ (ไม่ใช่ข้อแบบ congenital) · FVIII ที่วัดได้ไม่สัมพันธ์กับความรุนแรง (kinetics แบบ type 2) · <b>Tiede 2020 international recommendations:</b> (1) <b>หยุดเลือด</b>: bypassing agent (<b>rFVIIa</b> หรือ <b>aPCC</b>) หรือ <b>recombinant porcine FVIII</b> — ไม่ใช้ human FVIII/desmopressin ถ้า inhibitor สูง (2) <b>กำจัด inhibitor</b>: เริ่มยากดภูมิทันทีที่วินิจฉัย — prednisolone 1 มก./กก. ± cyclophosphamide หรือ rituximab (เลือกตาม FVIII และ inhibitor titer) (3) <b>เลี่ยงหัตถการ</b> เจาะหลอดเลือดแดง IM injection · emicizumab มีบทบาทเพิ่มขึ้นสำหรับป้องกันเลือดออก · หาสาเหตุ (มะเร็ง) · ติดตาม FVIII หลังหายเพราะกลับเป็นซ้ำได้ · อัตราตาย ~20% (ติดเชื้อจากยากดภูมิเป็นสาเหตุสำคัญ)",
+  "wrong": {
+   "B": "มี FVIII inhibitor 18 BU ซึ่งจะทำลาย human FVIII · จะถูกถ้าผู้ป่วยอีกรายชาย severe hemophilia A แต่กำเนิด ไม่มี inhibitor เลือดออกในกล้ามเนื้อ",
+   "C": "FVIII 2% และ inhibitor 18 BU · จะถูกถ้าผู้ป่วยอีกรายหญิง VWD type 1 ที่ทดสอบแล้วตอบสนองต่อ desmopressin จะถอนฟัน",
+   "D": "PT ปกติ ไม่ใช้ anticoagulant และปัญหาคือ inhibitor ต่อ FVIII · จะถูกถ้าผู้ป่วยอีกรายชายดื่มสุรากินน้อย ได้ยาปฏิชีวนะนาน PT ยาวมาก aPTT ยาวเล็กน้อย mixing แก้ได้ มีเลือดออก",
+   "E": "Hb ลดลง 4 g/dL ใน 2 วัน และก้อนเลือดใหญ่ขึ้นเรื่อย ๆ · AHA ต้องเริ่มยากดภูมิทันทีเพื่อกำจัด inhibitor แม้เลือดออกไม่มาก และเลือดออกรุนแรงต้องให้ hemostatic agent · จะถูกถ้าผู้ป่วยอีกรายชายอายุ 76 ปี ก้อนเลือดเล็กที่ขาหนีบหลังสวนหัวใจ ขนาดคงที่ Hb คงที่ PT aPTT ปกติ ultrasound ไม่พบ pseudoaneurysm"
+  },
+  "trap": "ให้ FFP/FVIII ขนาดปกติหรือรอผลดูอาการใน acquired hemophilia — <b>AHA: เลือดออก → bypassing agent (rFVIIa/aPCC) หรือ rpFVIII + เริ่ม prednisolone ± cyclophosphamide/rituximab ทันที · เลี่ยงหัตถการ · หาสาเหตุ</b>",
+  "summary": [
+   "Autoantibody IgG ต่อ FVIII · ผู้สูงอายุ หลังคลอด มะเร็ง autoimmune",
+   "เลือดออกใต้ผิวหนัง/กล้ามเนื้อ · FVIII ไม่สัมพันธ์กับความรุนแรง",
+   "หยุดเลือด: rFVIIa/aPCC หรือ recombinant porcine FVIII",
+   "กำจัด inhibitor: prednisolone ± cyclophosphamide/rituximab ทันที",
+   "เลี่ยงหัตถการ IM/arterial puncture · emicizumab ป้องกันเลือดออก",
+   "หาสาเหตุ (มะเร็ง) · ติดตามการกลับเป็นซ้ำ · ระวังติดเชื้อ"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ A ความมั่นใจสูง",
+  "mnemonic": "<b>'Acquired hemophilia: Bypass the bleeding + Bring down the antibody (steroid) — Both at once'</b>",
+  "guide": "Tiede A, et al. International recommendations on the diagnosis and treatment of acquired hemophilia A. Haematologica 2020;105(7):1791–1801",
+  "variants": [
+   "หญิงหลังคลอด 3 เดือน จ้ำเลือดใหญ่ aPTT ยาว FVIII 4% inhibitor 6 BU → acquired hemophilia A หลังคลอด prednisolone และ bypassing agent เมื่อเลือดออก",
+   "ผู้ป่วย AHA ได้ prednisolone + cyclophosphamide 3 สัปดาห์ ไข้ ปอดอักเสบ neutropenia → ภาวะแทรกซ้อนจากยากดภูมิ",
+   "ผู้ป่วย AHA ที่ไม่มีสาเหตุชัด → ตรวจหามะเร็ง (CT, SPEP) และโรคภูมิต้านตนเอง"
+  ],
+  "src": "Unit 2.3.3 Blood & immune · Acquired hemophilia A — hemostatic and immunosuppressive treatment · Treatment · ปี 2 (ภูมิคุ้มกัน autoantibody) · ปี 4–5 (Med)",
+  "tags": [
+   "2.3.3 Blood & immune",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 56,
+  "stem": "A 63-year-old woman has had fatigue, gum bleeding, and recurrent fevers for 2 months. Absolute neutrophil count is 320/mm³, platelet count 11,000/mm³, absolute reticulocyte count 15,000/mm³, and hemoglobin 6.9 g/dL. Bone marrow biopsy shows 5% cellularity without dysplasia, blasts, fibrosis, or abnormal cytogenetics, and a small PNH clone (2%) is detected. She has no siblings and is otherwise fit, with normal kidney and liver function. Telomere length is normal for age. Which of the following is the most appropriate first-line treatment?",
+  "opts": [
+   "Prednisolone 1 mg/kg daily",
+   "Granulocyte colony-stimulating factor alone",
+   "Horse ATG, ciclosporin, and eltrombopag",
+   "Danazol",
+   "Azacitidine"
+  ],
+  "ans": 2,
+  "interp": "<b>severe aplastic anemia (cellularity 5% + ANC 320 &lt; 500 + เกล็ดเลือด 11,000 &lt; 20,000 + retic 15,000 &lt; 60,000) ไม่มี dysplasia/blast/fibrosis/cytogenetics ผิดปกติ + PNH clone เล็ก + telomere ปกติ + <b>อายุ 63 ปี ไม่มีพี่น้อง (ไม่มี matched sibling donor)</b> + ร่างกายแข็งแรง</b> → <b>immunosuppressive therapy: horse ATG + ciclosporin + eltrombopag</b>",
+  "why": "<b>ภูมิคุ้มกัน (ปี 2):</b> acquired AA = T cell (cytotoxic, IFN-γ) ทำลาย hematopoietic stem cell · <b>ATG</b> (antithymocyte globulin จากม้า) กำจัด/ปรับ T cell · <b>ciclosporin</b> ยับยั้ง calcineurin → ลด IL-2 → T cell ไม่ขยายตัว · <b>eltrombopag</b> (TPO receptor agonist) กระตุ้น stem cell ที่เหลือ (c-MPL บน HSC) · <b>RACE trial (NEJM 2022):</b> เพิ่ม eltrombopag → ตอบสนองสมบูรณ์มากขึ้นและเร็วขึ้น · <b>BSH 2024:</b> SAA ที่ไม่มี matched sibling หรืออายุมาก (โดยทั่วไป &gt; 35–40 ปี) → <b>hATG + CsA + eltrombopag</b> (horse ดีกว่า rabbit ATG) · ผู้ป่วยอายุมากที่ไม่ทนต่อ ATG → CsA + eltrombopag · ตอบสนองใน 3–6 เดือน · ระหว่างรอ: เลือด/เกล็ดเลือดชนิด irradiated ยาต้านเชื้อรา ยาปฏิชีวนะเมื่อมีไข้ · <b>ระยะยาว:</b> relapse ~30% และ clonal evolution (MDS/AML) ~10–15% · <b>steroid ไม่ใช่การรักษา AA</b> (ใช้เพียงป้องกัน serum sickness จาก ATG)",
+  "wrong": {
+   "A": "cellularity 5% ไขกระดูกฝ่อจาก T cell ทำลาย stem cell · prednisolone เดี่ยวไม่ได้ผลใน AA และเพิ่มการติดเชื้อ (ใช้เพียงป้องกัน serum sickness ระหว่างให้ ATG) · จะถูกถ้าผู้ป่วยอีกรายหญิงอายุ 35 ปี จุดเลือดออกและเลือดออกตามไรฟัน เกล็ดเลือด 11,000 Hb และ WBC ปกติ ไม่มีสาเหตุอื่น ไม่มี thrombopoietic agent หรือ rituximab — immune thrombocytopenia",
+   "B": "severe AA ที่ stem cell ถูกทำลาย · G-CSF เดี่ยวไม่ทำให้ไขกระดูกฟื้นและไม่ได้แก้การทำลายโดย T cell · จะถูกถ้าผู้ป่วยอีกรายเด็กอายุ 1 ปี ติดเชื้อแบคทีเรียซ้ำ แผลในปาก ANC &lt; 200 ตลอด Hb และเกล็ดเลือดปกติ ไขกระดูกหยุดเจริญที่ระยะ promyelocyte ยีน ELANE กลายพันธุ์ — severe congenital neutropenia",
+   "D": "telomere ปกติ และเป็น SAA ที่วินิจฉัยใหม่ในผู้ที่แข็งแรงพอรับ IST · จะถูกถ้าผู้ป่วยอีกรายชายอายุ 35 ปี ไขกระดูกฝ่อ เล็บผิดรูป ผิวเป็นลายตาข่าย ฝ้าขาวในปาก telomere สั้นมาก (dyskeratosis congenita) ไม่มี donor",
+   "E": "ไม่มี dysplasia blast หรือ cytogenetics ผิดปกติ ไขกระดูก cellularity 5% · จะถูกถ้าผู้ป่วยอีกรายหญิงอายุ 75 ปี pancytopenia ไขกระดูก cellularity สูง dysplasia หลายสาย blast 12% monosomy 7 ไม่เหมาะปลูกถ่าย"
+  },
+  "trap": "ให้ steroid รักษา aplastic anemia หรือรอให้ G-CSF ช่วย — <b>SAA ไม่มี sibling/อายุมาก → horse ATG + ciclosporin + eltrombopag · อายุน้อย + sibling → HSCT · steroid แค่ป้องกัน serum sickness จาก ATG</b>",
+  "summary": [
+   "Acquired AA: T cell (IFN-γ) ทำลาย HSC",
+   "ATG กำจัด T cell · ciclosporin ยับยั้ง calcineurin/IL-2 · eltrombopag กระตุ้น HSC (c-MPL)",
+   "RACE trial: เพิ่ม eltrombopag → ตอบสนองมากและเร็วขึ้น",
+   "BSH 2024: ไม่มี sibling/อายุมาก → hATG + CsA + eltrombopag",
+   "ไม่ทน ATG → CsA + eltrombopag · supportive: irradiated blood ยาต้านเชื้อรา",
+   "ระยะยาว: relapse ~30% · clonal evolution ~10–15%"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ C ความมั่นใจสูง",
+  "mnemonic": "<b>'Older aplastic: ATG + CsA + Eltrombopag = 'ACE' the marrow back'</b>",
+  "guide": "Kulasekararaj A, et al. Guidelines for the diagnosis and management of adult aplastic anaemia: A British Society for Haematology Guideline. Br J Haematol 2024;204(3):784–804 · Peffault de Latour R, et al. Eltrombopag Added to Immunosuppression in Severe Aplastic Anemia (RACE). N Engl J Med 2022;386(1):11–23",
+  "variants": [
+   "ผู้ป่วย SAA ได้ horse ATG วันที่ 9 ไข้ ผื่น ปวดข้อ → serum sickness จาก ATG ให้ prednisolone",
+   "ผู้ป่วย SAA หลัง IST 6 เดือนยังไม่ตอบสนอง อายุ 45 ปี มี unrelated donor ตรง → unrelated donor HSCT",
+   "หญิงอายุ 63 ปี ไม่ทนต่อ ATG เพราะหัวใจล้มเหลว → ciclosporin + eltrombopag"
+  ],
+  "src": "Unit 2.3.3 Blood & immune · Severe aplastic anemia in older adults — immunosuppressive therapy · Treatment · ปี 2 (ภูมิคุ้มกัน T cell) · ปี 4–5 (Med)",
+  "tags": [
+   "2.3.3 Blood & immune",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 57,
+  "stem": "A 78-year-old woman with known primary cold agglutinin disease is admitted with pneumonia. Her hemoglobin has fallen from 9.2 to 5.6 g/dL, with worsening fatigue, dyspnea at rest, heart rate 118/min, and chest tightness. LDH and bilirubin have risen. The direct antiglobulin test is positive for C3d. The blood bank reports that crossmatching is difficult because of the cold agglutinin but provides units that are compatible at 37 °C. Antibiotics have been started. Which of the following is the most appropriate approach to her anemia now?",
+  "opts": [
+   "Delay transfusion until a perfectly compatible unit is found",
+   "High-dose prednisolone and no transfusion",
+   "Emergency splenectomy",
+   "Transfuse refrigerated units rapidly through a large-bore cannula",
+   "Transfuse via an in-line blood warmer in a warm room"
+  ],
+  "ans": 4,
+  "interp": "<b>cold agglutinin disease ที่ Hb ตกจาก 9.2 เป็น 5.6 ระหว่างติดเชื้อ (ปอดอักเสบกระตุ้น complement) + มีอาการ (หอบขณะพัก ชีพจร 118 แน่นหน้าอก)</b> → ต้องให้เลือด → <b>ให้ผ่าน in-line blood warmer ในห้องที่อุ่น ห่มผ้าให้อบอุ่น</b> (ไม่เลื่อนการให้เลือดเพราะ crossmatch ยาก)",
+  "why": "<b>ภูมิคุ้มกัน (ปี 2):</b> cold agglutinin (IgM anti-I) จับเม็ดเลือดแดงที่อุณหภูมิต่ำ → กระตุ้น classical complement → hemolysis · <b>ติดเชื้อ/ไข้ กระตุ้น complement (acute-phase)</b> → hemolysis กำเริบ · การให้เลือดเย็น (2–6 °C) → เม็ดเลือดแดงที่ได้รับ (มี I antigen เหมือนกัน) และของผู้ป่วยถูกจับกลุ่ม/ทำลายเพิ่ม · <b>Jäger 2020 / แนวทาง CAD:</b> ให้เลือดได้เมื่อจำเป็น ผ่าน<b>อุปกรณ์อุ่นเลือด (in-line warmer)</b> ผู้ป่วยและห้องอุ่น สารน้ำอุ่น · ธนาคารเลือดใช้ pre-warm technique ทำ crossmatch · <b>ไม่ควรเลื่อนการให้เลือด</b>ในผู้มีอาการเพราะ crossmatch ไม่สมบูรณ์ · รักษาการติดเชื้อ · <b>steroid และตัดม้ามไม่ได้ผล</b> (ทำลายในตับ) · กำเริบรุนแรง/ต้องรีบลด: <b>C1s inhibitor (sutimlimab)</b> หรือ plasmapheresis ชั่วคราว (IgM อยู่ในหลอดเลือด) · ระยะยาว: rituximab ± bendamustine",
+  "wrong": {
+   "A": "มีอาการรุนแรง (หอบขณะพัก ชีพจร 118 แน่นหน้าอก) และธนาคารเลือดให้ยูนิตที่เข้ากันได้ที่ 37 °C แล้ว · autoantibody ทำให้หาเลือดที่เข้ากันสมบูรณ์ไม่ได้ และการรอเสี่ยงต่อชีวิต · จะถูกถ้าผู้ป่วยอีกรายหญิง thalassemia ที่ได้เลือดประจำ Hb 7.5 ไม่มีอาการ ตรวจพบ alloantibody (anti-E, anti-Jkᵇ) ใหม่ ธนาคารเลือดขอเวลาหายูนิตที่ antigen-negative",
+   "B": "เป็น cold agglutinin disease (DAT บวก C3d) ที่ทำลายในตับโดย complement · steroid ไม่ค่อยได้ผลใน CAD และไม่แก้ภาวะขาดออกซิเจนทันที · จะถูกถ้าผู้ป่วยอีกรายหญิงอายุ 40 ปี warm AIHA (DAT บวก IgG) Hb 8.5 ไม่มีอาการ สัญญาณชีพปกติ",
+   "C": "การทำลายใน CAD เกิดที่ตับเป็นหลัก ไม่ใช่ม้าม · จะถูกถ้าผู้ป่วยอีกรายถูกรถชน ม้ามฉีกขาด ความดันต่ำไม่ตอบสนองต่อสารน้ำ",
+   "D": "เป็น cold agglutinin disease ที่ความเย็นทำให้ hemolysis มากขึ้น · ไม่มีสถานการณ์ใดที่การให้เลือดเย็นจากตู้เย็นอย่างรวดเร็วเหมาะกับผู้ป่วย cold agglutinin disease เพราะความเย็นทำให้ IgM จับเม็ดเลือดแดงและกระตุ้น complement มากขึ้น (การให้เลือดเร็วปริมาณมากต้องใช้ warmer เสมอ)"
+  },
+  "trap": "ไม่กล้าให้เลือดผู้ป่วย AIHA เพราะ crossmatch ไม่ผ่าน หรือให้เลือดเย็นแก่ CAD — <b>CAD ซีดมีอาการ → ให้เลือดผ่าน blood warmer ห้องอุ่น ผู้ป่วยอุ่น · รักษาตัวกระตุ้น (ติดเชื้อ) · steroid/ตัดม้ามไม่ได้ผล · กำเริบรุนแรง → sutimlimab/plasmapheresis</b>",
+  "summary": [
+   "IgM anti-I + ความเย็น → complement → hemolysis",
+   "ติดเชื้อ/ไข้ → complement เพิ่ม → กำเริบ",
+   "ให้เลือดผ่าน in-line warmer · ห้อง ผู้ป่วย สารน้ำอุ่น",
+   "ไม่เลื่อนการให้เลือดในผู้มีอาการ · ธนาคารเลือดใช้ pre-warm",
+   "Steroid/ตัดม้ามไม่ได้ผล · รุนแรง: sutimlimab หรือ plasmapheresis",
+   "ระยะยาว: rituximab ± bendamustine"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ E ความมั่นใจสูง",
+  "mnemonic": "<b>'Cold disease → Warm everything: Warmer, Ward, Wrap the patient'</b>",
+  "guide": "Jäger U, et al. Diagnosis and treatment of autoimmune hemolytic anemia in adults: Recommendations from the First International Consensus Meeting. Blood Rev 2020;41:100648 · Berentsen S, Barcellini W. Autoimmune Hemolytic Anemias. N Engl J Med 2021;385(15):1407–1419",
+  "variants": [
+   "ผู้ป่วย CAD จะผ่าตัดหัวใจแบบลดอุณหภูมิ → วางแผนอุ่นร่างกายและ plasmapheresis ก่อนผ่าตัด",
+   "ผู้ป่วย CAD ต้องการรักษาระยะยาวเพราะซีดมีอาการ → rituximab + bendamustine",
+   "ผู้ป่วย CAD เดินทางไปประเทศหนาว นิ้วม่วงชา ปัสสาวะเข้ม → หลีกเลี่ยงความเย็น สวมถุงมือ"
+  ],
+  "src": "Unit 2.3.3 Blood & immune · Cold agglutinin disease — warmed transfusion · Treatment · ปี 2 (ภูมิคุ้มกัน complement) · ปี 4–5 (Med)",
+  "tags": [
+   "2.3.3 Blood & immune",
+   "2.3.1 Infectious & parasitic",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 58,
+  "stem": "An 18-month-old boy is brought for a routine visit. He is pale but active and developing normally. He drinks about 1.2 L of cow's milk daily from a bottle and eats little solid food. Weight is at the 25th percentile. Hemoglobin is 8.6 g/dL, MCV 61 fL, RDW 19%, and red-cell count 4.1 million/mm³. Serum ferritin is 4 ng/mL. Stool occult blood is negative, and there is no history of bleeding. He has no tachycardia or signs of heart failure. Which of the following is the most appropriate management?",
+  "opts": [
+   "Limit milk and give oral iron 3 mg/kg/day",
+   "Red-cell transfusion",
+   "Intravenous iron sucrose",
+   "Hemoglobin typing before starting iron",
+   "Switch to goat's milk without iron"
+  ],
+  "ans": 0,
+  "interp": "<b>เด็ก 18 เดือน ดื่มนมวัว 1.2 ลิตร/วันจากขวด กินอาหารน้อย + microcytic anemia (Hb 8.6 MCV 61 RDW 19 RBC 4.1 ล้าน) + <b>ferritin 4</b> + ไม่มีเลือดออก + อาการคงที่</b> = <b>iron deficiency anemia จากการดื่มนมวัวมากเกิน</b> → <b>จำกัดนมวัว ≤ 500 มล./วัน + เลิกขวด + ธาตุเหล็กทางปาก 3 มก./กก./วัน (elemental iron)</b>",
+  "why": "<b>สรีรวิทยา/โภชนาการ (ปี 1–2):</b> นมวัว: <b>ธาตุเหล็กน้อย</b> ดูดซึมได้ไม่ดี calcium/casein ยับยั้งการดูดซึม ทำให้อิ่มจนไม่กินอาหารที่มีเหล็ก และในเด็กเล็กอาจทำให้ <b>เสียเลือดในลำไส้เล็กน้อย</b> (cow's milk protein colitis) · ช่วง 6–24 เดือนต้องการเหล็กสูงเพราะโตเร็ว และเหล็กสะสมจากแม่หมดหลัง ~6 เดือน · ขาดเหล็กในวัยนี้ <b>กระทบพัฒนาการสมอง</b> (อาจถาวร) · <b>AAP:</b> นมวัวเริ่มหลัง 12 เดือน ไม่เกิน 16–24 oz (~500–700 มล.)/วัน · <b>รักษา:</b> ferrous sulfate <b>3 มก./กก./วัน</b> (elemental) วันละครั้ง ระหว่างมื้อ ตรวจ Hb ซ้ำ 4 สัปดาห์ (ควรขึ้น ≥ 1 g/dL — ยืนยันการวินิจฉัย) ให้ต่ออีก ~3 เดือนหลัง Hb ปกติเพื่อเติมเหล็กสะสม · อาหารเหล็กสูง (เนื้อสัตว์ ตับ) + วิตามินซี · <b>ไทย:</b> พาหะ thalassemia พบบ่อย แต่ ferritin 4 ยืนยันการขาดเหล็ก — ถ้า Hb ไม่ขึ้นหลังให้เหล็กเหมาะสม ค่อยตรวจ Hb typing · ให้เลือดเฉพาะเมื่อหัวใจล้มเหลว/Hb ต่ำมากมีอาการ",
+  "wrong": {
+   "B": "ไม่มีชีพจรเร็วหรือหัวใจล้มเหลว อาการคงที่ · จะถูกถ้าผู้ป่วยอีกรายเด็กอายุ 18 เดือน Hb 3.5 หอบ ชีพจร 180 ตับโต gallop",
+   "C": "ยังไม่เคยได้ธาตุเหล็กทางปาก และไม่มีโรคลำไส้ที่ดูดซึมไม่ได้ · จะถูกถ้าผู้ป่วยอีกรายเด็กอายุ 8 ปี Crohn disease active ขาดเหล็ก Hb 8.5 กินยาเม็ดเหล็กครบ 3 เดือนแล้ว Hb ไม่ขึ้น",
+   "D": "ferritin 4 ยืนยันการขาดเหล็กแล้ว และดื่มนมวัวมาก · จะถูกถ้าผู้ป่วยอีกรายเด็กอายุ 18 เดือน MCV 60 RBC 5.8 ล้าน RDW ปกติ ferritin 80 ไม่ซีดมาก",
+   "E": "ferritin 4 ขาดเหล็กชัด · ไม่มีสถานการณ์ใดที่การเปลี่ยนเป็นนมแพะโดยไม่ให้ธาตุเหล็กเหมาะกับ iron deficiency anemia เพราะนมแพะก็มีเหล็กน้อยและขาด folate ไม่ได้แก้การขาดเหล็ก"
+  },
+  "trap": "ให้เลือดหรือ IV iron ในเด็กที่ซีดจากนมวัวแต่อาการคงที่ หรือส่ง Hb typing ก่อนทั้งที่ ferritin ต่ำชัด — <b>เด็กดื่มนมวัวมาก + ferritin ต่ำ → จำกัดนม ≤ 500 มล. เลิกขวด + เหล็ก 3 มก./กก./วัน → Hb ขึ้น ≥ 1 ใน 4 สัปดาห์ → ให้ต่อ 3 เดือน</b>",
+  "summary": [
+   "นมวัว: เหล็กน้อย ดูดซึมไม่ดี อิ่มจนไม่กินอาหาร เสียเลือดในลำไส้เล็กน้อย",
+   "6–24 เดือน: ต้องการเหล็กสูง · ขาดเหล็กกระทบพัฒนาการสมอง",
+   "จำกัดนมวัว ≤ ~500 มล./วัน เลิกขวด",
+   "Ferrous sulfate 3 มก./กก./วัน (elemental)",
+   "Hb ขึ้น ≥ 1 g/dL ใน 4 สัปดาห์ · ให้ต่อ ~3 เดือนหลัง Hb ปกติ",
+   "Hb ไม่ขึ้น → พิจารณา thal/เลือดออก/ดูดซึมผิดปกติ"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ A ความมั่นใจสูง",
+  "mnemonic": "<b>'Too much Milk Makes toddlers anemic — Less Milk, More iron (3 mg/kg)'</b>",
+  "guide": "Baker RD, Greer FR; Committee on Nutrition, American Academy of Pediatrics. Diagnosis and prevention of iron deficiency and iron-deficiency anemia in infants and young children (0–3 years of age). Pediatrics 2010;126(5):1040–1050 · Kliegman RM, et al. Nelson Textbook of Pediatrics, 22nd ed. Elsevier 2024",
+  "variants": [
+   "เด็กขาดเหล็กกินยาเหล็ก 4 สัปดาห์ Hb ขึ้น 1.5 g/dL → ยืนยัน IDA ให้ต่ออีก 3 เดือน",
+   "เด็กขาดเหล็กกินยาเหล็กครบแต่ Hb ไม่ขึ้น ferritin ปกติแล้ว MCV ยังต่ำ → ตรวจ Hb typing หา thalassemia",
+   "ทารกคลอดก่อนกำหนดกินนมแม่ → เสริมเหล็ก 2 มก./กก./วันตั้งแต่ 1 เดือน"
+  ],
+  "src": "Unit 2.3.3 Blood & immune · Iron deficiency anemia in toddlers (excess cow's milk) · Treatment · ปี 1–2 (สรีรวิทยาเหล็ก/โภชนาการ) · ปี 4–5 (Peds)",
+  "tags": [
+   "2.3.3 Blood & immune",
+   "2.3.4 Endocrine, nutrition & metabolic",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 59,
+  "stem": "A 47-year-old woman with a newly diagnosed proximal deep venous thrombosis is started on warfarin 10 mg daily without overlapping heparin because the clinic had no injectable anticoagulant. On day 4, she develops painful, well-demarcated purple patches on her breasts and thighs that progress to hemorrhagic bullae and black eschar. Her INR is 2.6, and her platelet count is normal. She has never received heparin. Which of the following best explains this complication?",
+  "opts": [
+   "Antibodies against platelet factor 4–heparin complexes",
+   "A rapid early fall in protein C before the procoagulant factors",
+   "Vitamin K deficiency causing bleeding into the skin",
+   "IgE-mediated allergy to warfarin",
+   "Immune-complex vasculitis caused by warfarin"
+  ],
+  "ans": 1,
+  "interp": "<b>เริ่ม warfarin ขนาดสูง (10 มก.) <b>โดยไม่มีเฮพารินซ้อน</b> + วันที่ 4 เกิดผื่นม่วงขอบชัด เจ็บ ที่เต้านมและต้นขา (บริเวณไขมันมาก) → ตุ่มเลือด → เนื้อตายสีดำ + เกล็ดเลือดปกติ ไม่เคยได้เฮพาริน</b> → <b>warfarin-induced skin necrosis</b> จาก <b>protein C ลดลงเร็วกว่า procoagulant factor</b> → ภาวะเลือดแข็งตัวง่ายชั่วคราว → ลิ่มในหลอดเลือดฝอยผิวหนัง",
+  "why": "<b>เภสัช/สรีรวิทยา (ปี 2–3):</b> warfarin ยับยั้ง <b>vitamin K epoxide reductase (VKORC1)</b> → ลดการ γ-carboxylation ของ factor II VII IX X และ <b>protein C, S</b> · ระดับแต่ละตัวลดตาม<b>ครึ่งชีวิต</b>: <b>protein C (~6–8 ชม.)</b> และ FVII (~6 ชม.) ลดเร็วที่สุด · FII (~60–72 ชม.) และ FX (~40 ชม.) ลดช้า → ช่วง 1–5 วันแรก <b>สารต้านการแข็งตัวหายก่อน</b>แต่ prothrombin ยังอยู่ → hypercoagulable ชั่วคราว (INR ยาวเพราะ FVII ต่ำ แต่ยังไม่ต้านลิ่มจริง) · เสี่ยงสูง: <b>protein C/S deficiency</b> แต่กำเนิด ขนาดยาเริ่มต้นสูง ไม่ได้ให้เฮพารินซ้อน · <b>ป้องกัน:</b> ให้ heparin/LMWH ซ้อนอย่างน้อย 5 วันและจน INR ≥ 2 สองวันติด · <b>รักษา:</b> หยุด warfarin ให้ vitamin K + heparin ± protein C concentrate/FFP · ภาวะคล้ายกัน: venous limb gangrene ใน HIT ที่ได้ warfarin โดยไม่หยุด/ไม่มียาต้านลิ่มอื่น",
+  "wrong": {
+   "A": "ไม่เคยได้เฮพาริน และเกล็ดเลือดปกติ · จะถูกถ้าผู้ป่วยอีกรายได้ unfractionated heparin หลังผ่าตัดหัวใจ วันที่ 7 เกล็ดเลือดลดลง 60% และมีลิ่มเลือดใหม่ที่ขา",
+   "C": "INR 2.6 ไม่ได้ยาวมาก และรอยโรคเป็นเนื้อตายจากลิ่มในหลอดเลือดฝอย (ตุ่มเลือด → เนื้อตายสีดำ) ไม่ใช่จ้ำเลือดกระจาย · จะถูกถ้าผู้ป่วยอีกรายทารกอายุ 4 สัปดาห์ กินนมแม่ ไม่ได้รับวิตามินเคตอนเกิด มีจ้ำเลือดตามผิวหนังและเลือดซึมจากสะดือ PT ยาวมาก aPTT ยาว เกล็ดเลือดปกติ",
+   "D": "รอยโรคเริ่มวันที่ 4 เป็นเนื้อตายเฉพาะบริเวณไขมันมาก ไม่มีลมพิษหรือบวม · ไม่มีสถานการณ์ใดที่การแพ้ warfarin แบบ IgE เป็นกลไกของเนื้อตายที่ผิวหนังหลังเริ่ม warfarin เพราะกลไกคือลิ่มเลือดในหลอดเลือดฝอยจาก protein C ลดลงเร็ว",
+   "E": "เกิดเร็วในวันที่ 4 หลังเริ่มยาครั้งแรก รอยโรคเป็นเนื้อตายขอบชัดบริเวณไขมันมาก · ไม่มีสถานการณ์ใดที่ immune-complex vasculitis จาก warfarin เป็นกลไกของเนื้อตายที่ผิวหนังช่วงเริ่ม warfarin เพราะกลไกคือลิ่มเลือดในหลอดเลือดฝอยจากการลดลงของ protein C"
+  },
+  "trap": "เริ่ม warfarin ขนาดสูงโดยไม่มีเฮพารินซ้อนในผู้ป่วยลิ่มเลือดเฉียบพลัน — <b>protein C (ครึ่งชีวิตสั้น) ลดก่อน FII/FX → hypercoagulable ช่วงแรก → skin necrosis · ซ้อน heparin ≥ 5 วันและ INR ≥ 2 สองวัน</b>",
+  "summary": [
+   "Warfarin ยับยั้ง VKORC1 → ลด γ-carboxylation ของ II VII IX X C S",
+   "Protein C (~6–8 ชม.) FVII ลดเร็ว · FII (~60–72 ชม.) FX ลดช้า",
+   "1–5 วันแรก: hypercoagulable ชั่วคราว (INR ยาวจาก FVII)",
+   "เสี่ยง: protein C/S deficiency ขนาดเริ่มสูง ไม่มีเฮพารินซ้อน",
+   "เนื้อตายบริเวณไขมันมาก (เต้านม ต้นขา ก้น)",
+   "ป้องกัน: heparin ซ้อน ≥ 5 วันและ INR ≥ 2 สองวันติด · รักษา: หยุดยา vit K heparin protein C"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ B ความมั่นใจสูง",
+  "mnemonic": "<b>'Protein C Crashes first — warfarin's early Clotting paradox'</b>",
+  "guide": "Katzung BG, Vanderah TW (eds). Basic and Clinical Pharmacology, 16th ed. McGraw Hill 2024 · Harrison's Principles of Internal Medicine, 22nd ed. McGraw Hill 2025",
+  "variants": [
+   "ผู้ป่วย HIT ได้ warfarin โดยไม่ได้ให้ argatroban ขาเขียวคล้ำ ชีพจรเท้าคลำได้ → venous limb gangrene หยุด warfarin ให้ vitamin K และ non-heparin anticoagulant",
+   "ผู้ป่วยที่มีประวัติ warfarin skin necrosis ต้องใช้ anticoagulant ระยะยาว → เริ่ม warfarin ขนาดต่ำภายใต้ heparin เต็มขนาด หรือใช้ DOAC ถ้าไม่มีข้อห้าม",
+   "ทารกแรกเกิดมีเนื้อตายผิวหนังและลิ่มเลือดกระจาย protein C ตรวจไม่พบ → purpura fulminans จาก homozygous protein C deficiency"
+  ],
+  "src": "Unit 2.3.3 Blood & immune · Warfarin-induced skin necrosis — early protein C depletion · Pathophysiology · ปี 2–3 (เภสัช/coagulation) · ปี 4–5 (Med)",
+  "tags": [
+   "2.3.3 Blood & immune",
+   "2.3.12 Skin & subcutaneous",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 60,
+  "stem": "A 41-year-old man with severe aplastic anemia and no matched sibling donor was treated with horse antithymocyte globulin, ciclosporin, and eltrombopag 2 years ago. He achieved a complete response and has been transfusion-independent for 18 months; ciclosporin was tapered and stopped 6 months ago. Hemoglobin is 13.6 g/dL, absolute neutrophil count 2,100/mm³, and platelet count 168,000/mm³. He asks what long-term problem he should be monitored for. Which of the following is the most important late risk in his follow-up?",
+  "opts": [
+   "Progression to chronic myeloid leukemia",
+   "Hereditary transmission to his children",
+   "Iron deficiency from ciclosporin",
+   "Clonal evolution to MDS or AML",
+   "Hodgkin lymphoma from eltrombopag"
+  ],
+  "ans": 3,
+  "interp": "<b>severe aplastic anemia ที่รักษาด้วย immunosuppressive therapy (hATG + CsA + eltrombopag) แล้วตอบสนองสมบูรณ์</b> → ความเสี่ยงระยะยาวที่สำคัญ: <b>relapse</b> (~30%) และ <b>clonal evolution เป็น MDS/AML</b> (~10–15% ใน 10 ปี; รวมถึง PNH ที่มีอาการ) → ติดตาม CBC สม่ำเสมอ และเจาะไขกระดูก/cytogenetics เมื่อ CBC เปลี่ยน",
+  "why": "<b>ภูมิคุ้มกัน/พยาธิ (ปี 2–3):</b> หลัง IST ไขกระดูกฟื้นจาก<b>จำนวน stem cell ที่เหลือน้อย</b> (oligoclonal hematopoiesis) · ภายใต้แรงกดดันทางภูมิคุ้มกัน clone ที่หลบได้ถูกคัดเลือก: <b>HLA class I loss</b>, <b>PNH (PIGA)</b>, <b>BCOR/BCORL1</b> (พยากรณ์ดี) หรือ <b>DNMT3A ASXL1</b> และ <b>monosomy 7</b> (พยากรณ์แย่ → MDS/AML) · ความเสี่ยง clonal evolution ~10–15% ใน 10 ปี (eltrombopag อาจเพิ่ม monosomy 7 ในบางรายงาน) · relapse ~30% (มักตอบสนองต่อ CsA ซ้ำ) · <b>ต่างจาก HSCT:</b> HSCT มี relapse/clonal evolution น้อยมาก แต่มี graft failure GVHD และความเสี่ยงจากการปลูกถ่าย · <b>BSH 2024:</b> ติดตาม CBC และตรวจ PNH clone เป็นระยะ ถ้า CBC แย่ลงหรือเปลี่ยนแปลง → ไขกระดูก + cytogenetics/NGS · acquired AA <b>ไม่ใช่โรคถ่ายทอดทางพันธุกรรม</b> (ต่างจาก Fanconi/telomere disease)",
+  "wrong": {
+   "A": "ไม่มีข้อมูลบ่งชี้ BCR-ABL และ CML ไม่ใช่ clonal evolution ที่พบหลัง aplastic anemia · ไม่มีสถานการณ์ใดที่ CML เป็นความเสี่ยงระยะยาวที่สำคัญที่สุดหลัง IST สำหรับ aplastic anemia เพราะ clone ที่เกิดขึ้นเป็นแบบ MDS/AML (monosomy 7) และ PNH ไม่ใช่ BCR-ABL",
+   "B": "ไขกระดูกฝ่อจากภูมิคุ้มกัน (ตอบสนองต่อ IST) ไม่ใช่ inherited bone marrow failure · ไม่มีสถานการณ์ใดที่การถ่ายทอดสู่ลูกเป็นความเสี่ยงระยะยาวที่สำคัญที่สุดที่ต้องติดตามในผู้ป่วยไขกระดูกฝ่อ เพราะเป็นเรื่องให้คำปรึกษาทางพันธุกรรม ไม่ใช่ภาวะที่เฝ้าระวังในตัวผู้ป่วย และแม้ใน inherited marrow failure เช่น Fanconi anemia (autosomal recessive) ความเสี่ยงหลักคือ MDS/AML และมะเร็ง squamous cell",
+   "C": "Hb 13.6 ปกติ และหยุด ciclosporin แล้ว · ไม่มีสถานการณ์ใดที่ ciclosporin ทำให้ขาดธาตุเหล็กจนเป็นความเสี่ยงระยะยาวหลักหลัง IST เพราะผลข้างเคียงหลักของ ciclosporin คือไตเสื่อม ความดันสูง เหงือกโต ขนดก",
+   "E": "ไม่มีหลักฐานว่า eltrombopag ทำให้ Hodgkin lymphoma · ไม่มีสถานการณ์ใดที่ Hodgkin lymphoma จาก eltrombopag เป็นความเสี่ยงระยะยาวหลักหลัง IST เพราะ clone ที่กังวลคือ myeloid (MDS/AML, monosomy 7) และ PNH"
+  },
+  "trap": "คิดว่า aplastic anemia ที่ตอบสนองต่อ IST หายขาดแล้วไม่ต้องติดตาม — <b>หลัง IST: relapse ~30% + clonal evolution (MDS/AML monosomy 7, PNH) ~10–15% → ติดตาม CBC/PNH clone · CBC เปลี่ยน → ไขกระดูก + cytogenetics</b>",
+  "summary": [
+   "หลัง IST: hematopoiesis จาก stem cell น้อย (oligoclonal)",
+   "Clone หลบภูมิ: HLA loss PNH BCOR (ดี) · DNMT3A ASXL1 monosomy 7 (แย่)",
+   "Clonal evolution MDS/AML ~10–15% ใน 10 ปี",
+   "Relapse ~30% · มักตอบสนองต่อ CsA ซ้ำ",
+   "HSCT: relapse/clonal evolution น้อยมาก แต่มี graft failure GVHD",
+   "Acquired AA ไม่ถ่ายทอดทางพันธุกรรม"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ D ความมั่นใจสูง",
+  "mnemonic": "<b>'After IST: watch for Relapse and Rogue clones (monosomy 7, PNH)'</b>",
+  "guide": "Kulasekararaj A, et al. Guidelines for the diagnosis and management of adult aplastic anaemia: A British Society for Haematology Guideline. Br J Haematol 2024;204(3):784–804 · Peffault de Latour R, et al. Eltrombopag Added to Immunosuppression in Severe Aplastic Anemia (RACE). N Engl J Med 2022;386(1):11–23",
+  "variants": [
+   "ผู้ป่วย AA หลัง IST 5 ปี เกล็ดเลือดลดลงเรื่อย ๆ MCV สูงขึ้น → เจาะไขกระดูก พบ monosomy 7 → MDS เตรียม HSCT",
+   "ผู้ป่วย AA หลัง IST ปัสสาวะสีเข้มตอนเช้า LDH สูง PNH clone เพิ่มเป็น 60% → classic PNH",
+   "ผู้ป่วย AA หลัง IST 2 ปี Hb เกล็ดเลือดลดลงหลังหยุด ciclosporin ไขกระดูกไม่มี clone → relapse กลับมาให้ ciclosporin"
+  ],
+  "src": "Unit 2.3.3 Blood & immune · Severe aplastic anemia after immunosuppression — clonal evolution and relapse · Prognosis · ปี 2–3 (ภูมิคุ้มกัน/พยาธิ clonal) · ปี 4–5 (Med)",
+  "tags": [
+   "2.3.3 Blood & immune",
+   "2.3.2 Neoplasm",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ }
+]

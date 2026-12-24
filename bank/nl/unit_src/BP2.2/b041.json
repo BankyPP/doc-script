@@ -1,0 +1,461 @@
+[
+ {
+  "n": 401,
+  "stem": "A 71-year-old man in respiratory failure from pneumonia undergoes rapid sequence intubation in the emergency department. The operator reports a poor view but believes that the tube went between the cords. Mist is seen inside the tube, and a nurse hears breath sounds on both sides of the chest. Before intubation his blood pressure was 118/70 mmHg and oxygen saturation was 97% with preoxygenation. One minute after intubation, the waveform capnography line is completely flat through 7 breaths, although the sensor gives a normal trace when the operator breathes into it. Blood pressure is 124/72 mmHg, a strong carotid pulse is present, and oxygen saturation is now 88%. Which of the following is the most appropriate next step?",
+  "opts": [
+   "Order a portable chest radiograph",
+   "Remove the tube and ventilate by mask",
+   "Advance the tube by 2 cm",
+   "Give nebulized salbutamol through the tube",
+   "Increase PEEP and continue ventilation"
+  ],
+  "ans": 1,
+  "interp": "ใส่ท่อเห็นไม่ชัด + <b>capnography ราบสนิท 7 ครั้ง ทั้งที่เครื่องวัดปกติและยังมีชีพจรแรง</b> → <b>ท่ออยู่ในหลอดอาหารจนกว่าจะพิสูจน์เป็นอย่างอื่น</b> → <b>ถอดท่อแล้วช่วยหายใจด้วยหน้ากาก/LMA ทันที</b> ไม่เชื่อไอน้ำหรือเสียงปอด",
+  "why": "มีชีพจร = มีเลือดพา CO₂ มาปอด ถ้าท่ออยู่ในหลอดลมต้องเห็นคลื่น (สรีรวิทยา ปี 2) → <b>'No trace = wrong place'</b> · <b>ไอน้ำในท่อ เสียงหายใจ อกขยับ หลอกได้ทั้งหมด</b> เพราะลมในกระเพาะส่งเสียงผ่านอก · SpO₂ ตกช้าหลัง preoxygenation จึงไม่ใช่ตัวเตือนเร็ว; SpO₂ 97% ไม่ได้แปลว่าท่อถูก · <b>เกณฑ์ PUMA 'sustained exhaled CO₂':</b> คลื่นขึ้นลงตามหายใจ ≥ 7 ครั้ง สูงสม่ำเสมอ, ยอด > 7.5 mmHg เหนือฐาน — ขาดข้อใด = ให้ถอดท่อเป็นค่าเริ่มต้น · หัวใจหยุดเต้นที่ CPR ดี<b>ยังมีคลื่นต่ำ ๆ</b> ราบสนิทจึงยังต้องสงสัยหลอดอาหาร · หลอดลมตีบรุนแรงมากให้คลื่นเตี้ยแบบครีบฉลาม ไม่ใช่เส้นตรง · ใส่ใหม่: video laryngoscope, bougie, จัดท่า, คนที่สอง, จำกัดจำนวนครั้ง · (PUMA 2022 และ AHA 2025: <b>ใช้ waveform capnography ยืนยันท่อทุกครั้ง และถอดท่อเมื่อไม่มี CO₂ ที่คงอยู่</b>)",
+  "wrong": {
+   "A": "CXR ช้าและแยกหลอดอาหารกับหลอดลมในท่าตรงไม่ได้ · จะถูกถ้าผู้ป่วยอีกรายใส่ท่อแล้วคลื่น CO₂ ปกติ SpO₂ 98% ต้องการดูระดับปลายท่อเหนือ carina — portable chest radiograph",
+   "C": "ดันลึกในหลอดอาหารไม่ช่วย · จะถูกถ้าผู้ป่วยอีกรายคลื่น CO₂ ดี แต่ CXR ปลายท่ออยู่ระดับ clavicle เหนือ carina 8 cm มีลมรั่วรอบ cuff — advance the tube by 2 cm",
+   "D": "หลอดลมตีบยังมีคลื่น CO₂ · จะถูกถ้าผู้ป่วยอีกรายหอบหืดใส่ท่อ คลื่นเป็นครีบฉลาม wheeze สองข้าง peak pressure สูง — nebulized salbutamol through the tube",
+   "E": "เท่ากับอัดลมเข้ากระเพาะต่อ · จะถูกถ้าผู้ป่วยอีกราย ARDS คลื่น CO₂ ปกติ FiO₂ 0.9 PEEP 5 SpO₂ 84% — increase PEEP and continue ventilation"
+  },
+  "trap": "ได้ยินเสียงปอดสองข้าง + เห็นไอน้ำ จึงเชื่อว่าท่อถูก แล้วโทษเครื่อง capnography — <b>เส้นราบ = ถอดท่อก่อน สงสัยทีหลัง</b>",
+  "summary": [
+   "ยืนยันท่อ: waveform capnography ทุกราย ทุกที่",
+   "No trace = wrong place",
+   "≥ 7 ลมหายใจ คลื่นสม่ำเสมอ",
+   "เช็กเครื่องได้เร็ว แต่อย่าชะลอการถอดท่อ",
+   "ท่อถูกแต่ SpO₂ ตก → DOPE",
+   "CPR: ETCO₂ ต่ำแต่ไม่ราบ",
+   "ใส่ใหม่: VL + bougie + ตำแหน่งศีรษะ"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ B ความมั่นใจสูง — โจทย์ตัดเครื่องเสียและหัวใจหยุดเต้นออกแล้ว เหลือคำอธิบายเดียว",
+  "mnemonic": "<b>'No trace = Wrong place → Take it out'</b>",
+  "guide": "Chrimes N, et al. Preventing unrecognised oesophageal intubation: PUMA consensus guideline (Anaesthesia 2022;77:1395–1415); Part 9: Adult Advanced Life Support — 2025 AHA Guidelines for CPR and ECC",
+  "variants": [
+   "ระหว่าง CPR ใส่ท่อแล้ว ETCO₂ 12 mmHg เป็นคลื่นสม่ำเสมอ → ท่ออยู่ในหลอดลม: ปรับคุณภาพ CPR",
+   "ถอดท่อแล้วช่วยหายใจด้วยหน้ากาก SpO₂ ขึ้น 96% → ลองใหม่ด้วย video laryngoscope + bougie",
+   "ใส่ LMA ได้คลื่น CO₂ ดี แต่ลมรั่วมาก → ใส่ท่อผ่าน LMA ด้วยกล้อง"
+  ],
+  "src": "Unit 2.2 Emergency · Unrecognized esophageal intubation (flat capnography) → tube removal · Treatment · ปี 4–5 (Anesthesia / EM) + สรีรวิทยา ปี 2",
+  "tags": [
+   "2.2 Emergency",
+   "2.3.10 Respiratory",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 402,
+  "stem": "A 39-year-old man is admitted with 6 days of progressive weakness that began in his legs and now involves his arms. He had diarrhea 2 weeks before the onset. He can no longer stand without help. Temperature is 36.9°C, pulse 104/min, and blood pressure 148/88 mmHg. Strength is 2/5 in the legs and 3/5 in the arms, and tendon reflexes are absent. There is mild bilateral facial weakness. Forced vital capacity is 34 mL/kg and stable. Cerebrospinal fluid shows 3 white blood cells/mm³ and protein 118 mg/dL. Nerve conduction studies are consistent with an acute demyelinating polyneuropathy. Renal function is normal. Which of the following is the most appropriate treatment?",
+  "opts": [
+   "High-dose intravenous methylprednisolone",
+   "Oral pyridostigmine",
+   "Intravenous cyclophosphamide",
+   "Intravenous immune globulin",
+   "Oral azithromycin"
+  ],
+  "ans": 3,
+  "interp": "อ่อนแรงจากขาขึ้นบนใน 6 วัน reflex หาย หลังท้องเสีย + CSF <b>albuminocytologic dissociation</b> (cell 3, protein 118) → <b>Guillain–Barré syndrome</b> · <b>ยืนเองไม่ได้ (GBS disability ≥ 3) ภายใน 2 สัปดาห์</b> → <b>IVIG 0.4 g/kg/วัน × 5 วัน</b> (หรือ plasma exchange)",
+  "why": "<i>Campylobacter jejuni</i> มี lipooligosaccharide คล้าย <b>ganglioside (GM1, GD1a)</b> → molecular mimicry → แอนติบอดี + complement ทำลาย myelin (AIDP) หรือ axon (AMAN พบมากในเอเชีย) (ภูมิคุ้มกัน ปี 2–3) · IVIG กลบ Fc receptor/complement · <b>IVIG ≈ PLEX</b>: IVIG เริ่มใน 2 สัปดาห์; PLEX 4–5 ครั้ง เริ่มใน 4 สัปดาห์; ให้ต่อกันไม่ได้ประโยชน์เพิ่ม และ<b>ไม่ให้ IVIG รอบสองเป็นประจำ</b> (SID-GBS) · <b>corticosteroid ไม่ได้ผล ชนิดกินอาจแย่ลง</b> (ต่างจาก CIDP) · เฝ้า: FVC/นับเลขลมหายใจเดียว ทุก 4–6 ชม. (&lt; 20 mL/kg หรือลด > 30% → ICU/ใส่ท่อ), <b>autonomic</b>: ความดันแกว่ง arrhythmia, ปัสสาวะค้าง; VTE prophylaxis; แก้ปวด (gabapentin) · <b>ห้าม succinylcholine</b> (K พุ่ง) · แย่ลงหลังรักษา (TRF) ใน 2 เดือน → ให้ IVIG ซ้ำได้ · ~20% เดินเองไม่ได้ที่ 6 เดือน · (EAN/PNS 2023: <b>ผู้ที่เดินเองไม่ได้ให้ IVIG หรือ plasma exchange โดยเร็ว และไม่ใช้ corticosteroid</b>)",
+  "wrong": {
+   "A": "ไม่ช่วยใน GBS · จะถูกถ้าผู้ป่วยอีกรายขาอ่อนแรงสองข้าง reflex ไว ระดับความรู้สึก T6 ปัสสาวะค้าง MRI ไขสันหลังสว่างยาว ไม่มีก้อนกด — high-dose methylprednisolone (transverse myelitis)",
+   "B": "ปัญหาไม่ได้อยู่ที่ neuromuscular junction · จะถูกถ้าผู้ป่วยอีกรายหนังตาตกเป็นมากตอนเย็น reflex ปกติ AChR antibody บวก หายใจดี — oral pyridostigmine",
+   "C": "ไม่มีประโยชน์ใน GBS พิษมาก · จะถูกถ้าผู้ป่วยอีกรายเท้าตกข้อมือตกไม่พร้อมกัน ไตอักเสบ MPO-ANCA บวก — cyclophosphamide",
+   "E": "เชื้อหมดแล้ว ไม่เปลี่ยนการดำเนินโรค · จะถูกถ้าผู้ป่วยอีกรายไข้ ถ่ายเป็นมูกเลือด 2 วัน เพาะพบ Campylobacter อาการรุนแรง — oral azithromycin"
+  },
+  "trap": "โรคจากภูมิคุ้มกัน = steroid — <b>GBS คือข้อยกเว้น: IVIG หรือ PLEX เท่านั้น</b>",
+  "summary": [
+   "อ่อนแรงขึ้นบน + reflex หาย + CSF protein สูง cell &lt; 50",
+   "protein ปกติได้ในสัปดาห์แรก",
+   "ข้อบ่งชี้: เดินเองไม่ได้ ≤ 2–4 สัปดาห์ / กลืน หายใจ แย่",
+   "IVIG 2 g/kg รวม หรือ PLEX อย่างใดอย่างหนึ่ง",
+   "EGRIS ทำนายการใช้เครื่องช่วยหายใจ",
+   "Miller Fisher: ตาขยับไม่ได้ + ataxia + reflex หาย (GQ1b)",
+   "cell > 50: คิดถึง HIV, Lyme, โปลิโอ"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ D ความมั่นใจสูง — อยู่ในช่วงเวลาและไม่มีข้อห้าม · FVC ยังดีแต่หน้าอ่อนแรงแล้ว จึงต้องเฝ้าการหายใจใกล้ชิด",
+  "mnemonic": "<b>'GBS: Globulin (IVIG) or Blood Swap (PLEX) — no Steroid'</b>",
+  "guide": "van Doorn PA, et al. European Academy of Neurology/Peripheral Nerve Society Guideline on diagnosis and treatment of Guillain–Barré syndrome (Eur J Neurol 2023;30:3646–74)",
+  "variants": [
+   "GBS FVC 34 → 17 mL/kg ใน 12 ชม. ไอไม่แรง → ใส่ท่อแบบวางแผน ไม่ใช้ succinylcholine",
+   "GBS วันที่ 6 ความดันแกว่ง 190/110 ↔ 80/50 หัวใจช้าเป็นช่วง → autonomic dysfunction: เฝ้าใน ICU ใช้ยาออกฤทธิ์สั้น",
+   "อาการแย่ลงต่อเนื่อง > 8 สัปดาห์ → CIDP: ตอบสนองต่อ steroid/IVIG"
+  ],
+  "src": "Unit 2.2 Emergency · Guillain–Barré syndrome unable to walk → IVIG · Treatment · ปี 4–5 (Med Neuro) + ภูมิคุ้มกันวิทยา ปี 2",
+  "tags": [
+   "2.2 Emergency",
+   "2.3.6 Nervous system",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 403,
+  "stem": "A 69-year-old man with diabetes, hypertension, and a history of smoking comes to the emergency department because of 40 minutes of crushing chest pain with cold sweats. Pulse is 108/min, respiratory rate 24/min, blood pressure 92/60 mmHg, and oxygen saturation 92% on room air. Crackles are heard at both lung bases. ECG shows sinus tachycardia, horizontal ST-segment depression of 2 to 3 mm in leads I, II, aVL, aVF, and V3 through V6, and 1.5-mm ST-segment elevation in lead aVR. QRS duration is normal. Leads V7 through V9 show no ST-segment elevation. Hemoglobin is 13.6 g/dL. Bedside echocardiography shows global left ventricular hypokinesis and no pericardial effusion. Which of the following best explains these findings?",
+  "opts": [
+   "Occlusion of the right coronary artery",
+   "Isolated posterior wall infarction",
+   "Acute myopericarditis",
+   "Acute pulmonary embolism",
+   "Left main or severe multivessel disease"
+  ],
+  "ans": 4,
+  "interp": "ST กด > 1 mm <b>กระจาย ≥ 6 lead + ST ยกที่ aVR</b> + เจ็บอกต่อเนื่อง ความดันต่ำ น้ำท่วมปอด LV บีบแย่ทั่ว → <b>ขาดเลือด subendocardium ทั้ง LV จาก left main ตีบรุนแรง/3 เส้น</b> → สวนหัวใจทันที (&lt; 2 ชม.) และเตรียม CABG/PCI + MCS",
+  "why": "subendocardium ได้เลือดช่วง diastole ความดันในผนังสูงสุด จึงขาดก่อน (สรีรวิทยา ปี 2) → เวกเตอร์ ST ชี้ไปทาง<b>โพรงหัวใจ/ไหล่ขวา = aVR ยก</b> และ lead ที่เหลือกด (reciprocal) · <b>aVR ยก</b>จึงไม่ใช่ 'STEMI ของ aVR' แต่เป็นสัญญาณของ demand–supply ทั้งหัวใจ · left main อุดสนิทจริงมักเสียชีวิต/ช็อก มี LAD+LCx STE หรือ RBBB + LAFB ใหม่ · <b>เหตุอื่นที่ได้ ECG เดียวกัน:</b> ซีด เสียเลือดมาก, ช็อก, SVT, severe AS, หลัง ROSC (รอ ≥ 8–10 นาทีก่อนอ่าน) → โจทย์ตัดด้วย Hb ปกติและ sinus · รักษา: aspirin, UFH, <b>สวนหัวใจทันทีตามเกณฑ์ very-high-risk</b>; <b>งด P2Y₁₂ ก่อนสวน</b>เพราะอาจต้อง CABG; เลี่ยง β-blocker ขณะช็อก · Heart Team เลือก CABG หรือ PCI · (ESC 2023: <b>ST กด > 1 mm ใน ≥ 6 lead ร่วมกับ aVR/V1 ยก โดยเฉพาะการไหลเวียนไม่คงที่ ชี้ multivessel/left main → immediate angiography</b>)",
+  "wrong": {
+   "A": "RCA ทำให้ ST ยก II, III, aVF กดที่ aVL · จะถูกถ้าผู้ป่วยอีกรายเจ็บอก ST ยก III > II กดที่ I, aVL หัวใจเต้นช้า 48 — occlusion of the right coronary artery",
+   "B": "posterior ST กดเฉพาะ V1–V3 R สูง V7–V9 ยก · จะถูกถ้าผู้ป่วยอีกราย ST กด V1–V3 T ตั้ง V7–V9 ยก 1 mm — isolated posterior wall infarction",
+   "C": "ST <b>ยก</b>กระจาย PR กด aVR <b>กด</b> · จะถูกถ้าผู้ป่วยอีกรายอายุ 24 เป็นหวัด เจ็บแปลบเมื่อนอน ST ยกทั่ว PR กดใน II aVR ST กด — acute myopericarditis",
+   "D": "PE: T กลับ V1–V4, S1Q3T3 RV โต ไม่ใช่ LV บีบแย่ทั่ว · จะถูกถ้าผู้ป่วยอีกรายหลังผ่าตัดเข่า 8 วัน เหนื่อยทันที RV โต LV ปกติ ขาบวม — acute pulmonary embolism"
+  },
+  "trap": "ไม่เห็น ST ยกสอง lead ติดกันจึงจัดเป็น NSTEMI รอเช้า — <b>ST กดทั่ว + aVR ยก + การไหลเวียนไม่คงที่/น้ำท่วมปอด = สวนทันทีเหมือน STEMI</b>",
+  "summary": [
+   "aVR ยก + ST กด ≥ 6 lead = left main/3VD/global ischemia",
+   "ตัด: ซีด, ช็อกอื่น, tachyarrhythmia, AS, หลัง ROSC",
+   "very high risk → angiography &lt; 2 ชม.",
+   "ยังไม่ให้ P2Y₁₂ ล่วงหน้า",
+   "CABG vs PCI โดย Heart Team",
+   "ช็อก: NE + revascularization",
+   "aVR ยก ≥ V1 ชี้ left main มากกว่า LAD"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ E ความมั่นใจสูง — echo บีบแย่ทั้งห้องและความดันต่ำสนับสนุนการขาดเลือดกว้าง",
+  "mnemonic": "<b>'aVR up, all else down → the Left Main frown'</b>",
+  "guide": "Byrne RA, et al. 2023 ESC Guidelines for the management of acute coronary syndromes (Eur Heart J 2023)",
+  "variants": [
+   "UGIB Hb 5.4 เจ็บอก ST กดทั่ว aVR ยก → type 2 ischemia: ให้เลือดก่อนสวนหัวใจ",
+   "อายุ 80 เป็นลมเมื่อออกแรง murmur ที่ RUSB ร้าวคอ ST กดทั่ว aVR ยก → severe aortic stenosis: echo เลี่ยง nitrate",
+   "หลัง ROSC 3 นาที ST กดทั่ว aVR ยก → ทำ ECG ซ้ำที่ ≥ 8–10 นาที"
+  ],
+  "src": "Unit 2.2 Emergency · Diffuse ST depression with aVR elevation (left main/multivessel disease) · Diagnosis · ปี 4–5 (Med Cardio) + สรีรวิทยา ปี 2",
+  "tags": [
+   "2.2 Emergency",
+   "2.3.9 Circulatory",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 404,
+  "stem": "A 55-year-old man has been in the hospital for 5 weeks with severe acute pancreatitis. He improved at first, but for the past 4 days he has had fever, abdominal pain, and poor appetite. Temperature is 39.0°C, pulse 112/min, and blood pressure 112/68 mmHg. White blood cell count is 21,000/mm³, and C-reactive protein is 284 mg/L. CT shows a 13-cm encapsulated collection replacing the body of the pancreas and lying against the stomach; it contains solid debris and gas bubbles. He has received meropenem for 3 days without improvement. Coagulation tests are normal. Which of the following is the most appropriate next step in management?",
+  "opts": [
+   "Minimally invasive drainage",
+   "Open pancreatic necrosectomy",
+   "Total pancreatectomy",
+   "Change meropenem to colistin",
+   "Octreotide infusion"
+  ],
+  "ans": 0,
+  "interp": "ตับอ่อนอักเสบรุนแรงสัปดาห์ที่ 5 + ไข้กลับ + <b>ก้อนมีผนังหุ้ม (walled-off necrosis) มีฟองแก๊ส</b> = <b>infected necrosis</b> ไม่ดีขึ้นด้วย carbapenem → <b>step-up approach: ระบายผ่านกล้อง (EUS-guided ผ่านกระเพาะ) หรือผ่านผิวหนังก่อน</b>",
+  "why": "เนื้อตายติดเชื้อจากแบคทีเรียลำไส้ (translocation) มักสัปดาห์ที่ 2–4 ขึ้นไป (พยาธิวิทยา ปี 3) · <b>แก๊สในเนื้อตาย = ติดเชื้อ</b> ไม่ต้องเจาะ · ยาที่ซึมเข้าเนื้อตาย: carbapenem, quinolone + metronidazole · <b>รอให้มีผนัง (~4 สัปดาห์)</b>ถ้าคงที่ เพราะแยกเนื้อตายจากเนื้อดีได้ เลือดออกน้อย · <b>step-up (PANTER):</b> ระบายก่อน → ~1/3 ไม่ต้องตัดเนื้อตาย → ถ้าไม่พอ necrosectomy แบบแผลเล็ก (ผ่านกล้อง/VARD) → ลดอวัยวะล้มเหลวและไส้เลื่อนเทียบเปิดหน้าท้องตั้งแต่แรก · ก้อน<b>ติดกระเพาะ</b>เหมาะกับ lumen-apposing stent ซึ่งลด pancreatic fistula เทียบผ่าตัด · แทรกซ้อนเฝ้า: เลือดออกจาก <b>pseudoaneurysm</b> (splenic/GDA) → CTA + embolization, abdominal compartment syndrome, splenic vein thrombosis · เนื้อตายปลอดเชื้อไม่มีอาการ ไม่ต้องทำอะไร · (ACG 2024/AGA 2020: <b>infected necrosis เริ่มด้วยยาปฏิชีวนะ ชะลอการระบายจนมีผนังถ้าคงที่ แล้วระบายแบบแผลเล็กเป็นขั้นแรก</b>)",
+  "wrong": {
+   "B": "เปิดหน้าท้องตั้งแต่แรก แทรกซ้อนและตายมากกว่า · จะถูกถ้าผู้ป่วยอีกรายระบายและทำ necrosectomy ผ่านกล้อง 4 ครั้งแล้วยังช็อก มีลำไส้ใหญ่ตายร่วม — open necrosectomy",
+   "C": "เสียทั้งตับอ่อน ไม่จำเป็น · ไม่มีสถานการณ์ใดใน infected necrosis ที่ตัดตับอ่อนทั้งหมดเป็นขั้นแรก เพราะอัตราตายสูงและเอาเฉพาะเนื้อตายออกก็พอ",
+   "D": "ยังไม่มีหลักฐานเชื้อดื้อ ปัญหาคือหนองไม่ได้ระบาย · จะถูกถ้าผู้ป่วยอีกรายระบายแล้ว เพาะได้ Acinetobacter ดื้อ carbapenem ไวต่อ colistin — เปลี่ยนเป็น colistin",
+   "E": "ลดการหลั่งแต่ไม่รักษาติดเชื้อ · จะถูกถ้าผู้ป่วยอีกรายหลังตัดตับอ่อนส่วนหัว น้ำย่อยรั่วทางท่อระบายวันละ 600 mL — octreotide"
+  },
+  "trap": "ติดเชื้อในท้อง = ผ่าตัดเปิดล้าง หรือเปลี่ยนยาไปเรื่อย ๆ — <b>infected necrosis: ระบายก่อน ตัดทีหลัง ไม่เปิดท้องเป็นอันดับแรก</b>",
+  "summary": [
+   "≤ 4 สัปดาห์: ANC · > 4 สัปดาห์: WON",
+   "ไม่มีเนื้อตาย: APFC → pseudocyst",
+   "แก๊ส/ไข้กลับสัปดาห์ 2+ = infected",
+   "carbapenem → ระบายเมื่อไม่ดี/มีผนัง",
+   "step-up: drain → endoscopic/VARD necrosectomy",
+   "เลือดออก: CTA หา pseudoaneurysm",
+   "ระยะยาว: เบาหวาน, ขาด enzyme"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ A ความมั่นใจสูง — มีผนังครบ 5 สัปดาห์และยาอย่างเดียวไม่พอ · ตำแหน่งชิดกระเพาะเหมาะทางกล้องเป็นพิเศษ",
+  "mnemonic": "<b>3D: Delay (4 สัปดาห์) – Drain – Debride</b>",
+  "guide": "Tenner S, et al. ACG Guidelines: Management of Acute Pancreatitis (Am J Gastroenterol 2024;119:419–37); Baron TH, et al. AGA Clinical Practice Update: Management of Pancreatic Necrosis (Gastroenterology 2020;158:67–75)",
+  "variants": [
+   "ตับอ่อนเนื้อตายวันที่ 12 ไข้ มีแก๊ส ความดันดี ตอบสนองต่อ meropenem → ให้ยาต่อ รอผนัง",
+   "หลังระบาย 5 วัน อาเจียนเป็นเลือด Hb ลด 3 → CTA: pseudoaneurysm embolization",
+   "pseudocyst 5 cm ไม่มีอาการ 8 สัปดาห์ → เฝ้าดู"
+  ],
+  "src": "Unit 2.2 Emergency · Infected walled-off pancreatic necrosis → step-up drainage · Treatment · ปี 4–5 (Sx HBP / Med GI) + พยาธิวิทยา ปี 3",
+  "tags": [
+   "2.2 Emergency",
+   "2.3.11 Digestive",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 405,
+  "stem": "A 27-year-old woman with epilepsy is brought to the emergency department because of increasing confusion, vomiting, and unsteadiness for 2 days. Her valproate dose was raised 10 days ago, and topiramate was added. She has had no seizures. Temperature is 36.8°C, pulse 88/min, respiratory rate 24/min, and blood pressure 112/68 mmHg. She is drowsy and disoriented, and has a flapping tremor of the outstretched hands. There is no jaundice, neck stiffness, or focal weakness. Glucose, electrolytes, creatinine, AST, ALT, bilirubin, and INR are normal. Electroencephalography shows diffuse slowing without epileptiform discharges, and CT of the head is normal. Total valproate level is 96 mcg/mL (therapeutic, 50–100). Which of the following tests is most likely to explain her condition?",
+  "opts": [
+   "Serum ceruloplasmin",
+   "Cerebrospinal fluid examination",
+   "Plasma ammonia",
+   "Serum lipase",
+   "Urine porphobilinogen"
+  ],
+  "ans": 2,
+  "interp": "ซึมสับสน + <b>asterixis</b> หลังเพิ่ม valproate + เติม <b>topiramate</b> แต่ <b>ตับปกติและระดับยาอยู่ในช่วง</b> → <b>valproate-induced hyperammonemic encephalopathy</b> → ตรวจ <b>plasma ammonia</b> (แช่น้ำแข็ง ส่งทันที) → หยุด valproate ให้ <b>L-carnitine</b>",
+  "why": "valproate ใช้ <b>carnitine</b> หมด → β-oxidation บกพร่อง → <b>propionyl/valproyl-CoA ยับยั้ง N-acetylglutamate synthase → CPS-1 ทำงานลด</b> → urea cycle ช้า ammonia คั่ง (ชีวเคมี ปี 2) · topiramate ยับยั้ง carbonic anhydrase ลด HCO₃⁻ ที่ urea cycle ใช้ + ยับยั้ง glutamine synthetase → เสริมกัน · <b>เกิดได้แม้ระดับยาและตับปกติ</b> → ซึมในคนกิน valproate ต้องวัด ammonia เสมอ · เสี่ยง: ยากันชักหลายตัว, urea cycle defect แฝง (OTC carrier), ขาดอาหาร/carnitine · รักษา: หยุดยา, <b>L-carnitine IV 100 mg/kg (สูงสุด 6 g) แล้ว 50 mg/kg ทุก 8 ชม.</b>, lactulose หลักฐานน้อย · <b>กินเกินขนาดรุนแรง</b>: EXTRIP แนะนำฟอกเมื่อ > 1,300 mcg/mL สมองบวม หรือช็อก; พิจารณาเมื่อ > 900 mcg/mL โคม่า/ต้องใช้เครื่องช่วยหายใจ hyperammonemia หรือ pH ≤ 7.10 · เก็บเลือดไม่รัดแขนนาน แช่เย็น แยกพลาสมาใน 15–30 นาที ไม่งั้นสูงลวง · พิษอื่นของ valproate: ตับวาย, ตับอ่อนอักเสบ, เกล็ดเลือดต่ำ, teratogenic · (ฉลากยา FDA: <b>มีอาการซึม/สับสนขณะใช้ valproate ให้วัด ammonia และหยุดยาถ้าสูง</b>)",
+  "wrong": {
+   "A": "Wilson มีโรคตับ/ตา KF ring เรื้อรัง · จะถูกถ้าผู้ป่วยอีกรายอายุ 19 มือสั่น พูดไม่ชัด 6 เดือน AST สูง hemolysis Coombs ลบ KF ring — serum ceruloplasmin",
+   "B": "ไม่มีไข้ คอแข็ง และมีเหตุจากยาชัด · จะถูกถ้าผู้ป่วยอีกรายไข้ 3 วัน ปวดหัว สับสน ชัก CT ปกติ — cerebrospinal fluid examination",
+   "D": "ไม่ปวดท้อง และไม่อธิบาย asterixis · จะถูกถ้าผู้ป่วยอีกรายกิน valproate ปวดลิ้นปี่ร้าวหลัง อาเจียน กดเจ็บท้อง รู้ตัวดี — serum lipase",
+   "E": "porphyria ปวดท้องมาก ปัสสาวะแดงคล้ำ อ่อนแรง Na ต่ำ · จะถูกถ้าผู้ป่วยอีกรายปวดท้องซ้ำ ๆ หลังเริ่ม phenobarbital อ่อนแรง ปัสสาวะสีแดงเมื่อโดนแดด — urine porphobilinogen"
+  },
+  "trap": "ระดับ valproate 'ปกติ' และ LFT ปกติ จึงไม่คิดถึงยา — <b>valproate + ซึม = ammonia เสมอ</b>",
+  "summary": [
+   "กลไก: carnitine ↓ CPS-1 ↓ → NH₃ ↑",
+   "topiramate/phenobarbital เพิ่มความเสี่ยง",
+   "ระดับยาปกติไม่ตัดออก (albumin ต่ำ → free สูง)",
+   "รักษา: หยุดยา + L-carnitine",
+   "เปลี่ยนเป็น levetiracetam",
+   "เหตุ NH₃ สูงตับปกติ: urea cycle, UTI เชื้อ urease, TPN, shunt",
+   "เก็บตัวอย่างแช่น้ำแข็ง"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ C ความมั่นใจสูง — EEG ตัด nonconvulsive status แล้ว และเวลาสัมพันธ์กับการปรับยา",
+  "mnemonic": "<b>'VALproate → VALues normal, but NH₃ up → CARnitine'</b>",
+  "guide": "Goldfrank's Toxicologic Emergencies, 11th ed., บท Antiepileptics; Ghannoum M, et al. Extracorporeal treatment for valproic acid poisoning: EXTRIP workgroup (Clin Toxicol 2015;53:454–65)",
+  "variants": [
+   "valproate 20 g กินเกินขนาด ระดับ 1,450 โคม่า → hemodialysis + carnitine",
+   "ชายหนุ่มปกติ หลังได้โปรตีน/steroid สูง ซึม NH₃ 240 glutamine สูง → late-onset OTC deficiency",
+   "กิน valproate 3 เดือน เด็ก 18 เดือน ตัวเหลือง INR 3 → valproate hepatotoxicity (คัดกรอง POLG)"
+  ],
+  "src": "Unit 2.2 Emergency · Valproate-induced hyperammonemic encephalopathy → plasma ammonia · Lab/Investigation · ปี 4–5 (Med Neuro / Toxicology) + ชีวเคมี ปี 2",
+  "tags": [
+   "2.2 Emergency",
+   "2.3.6 Nervous system",
+   "2.3.18 Injury & poisoning",
+   "2.3.4 Endocrine, nutrition & metabolic",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 406,
+  "stem": "During a school sports day, lightning strikes a field where children are lined up. Five victims are found, and the storm has moved away. One rescuer with a bag-valve mask arrives first. Victim 1, aged 12, is awake and screaming with leg pain. Victim 2, aged 13, is confused, with a pulse of 110/min and breathing at 22/min. Victim 3, aged 11, has fern-like red marks on the back and is walking. Victim 4, aged 12, has temporary weakness of both legs, with normal breathing. Victim 5, aged 13, is motionless and not breathing, and has no palpable pulse; he collapsed 2 minutes ago. Which victim should receive care first?",
+  "opts": [
+   "Victim 1",
+   "Victim 2",
+   "Victim 3",
+   "Victim 4",
+   "Victim 5"
+  ],
+  "ans": 4,
+  "interp": "ฟ้าผ่าหลายคน ใช้ <b>'reverse triage'</b>: คนที่<b>หยุดหายใจ/หัวใจหยุดเต้นช่วยก่อน</b> (victim 5 ล้มมา 2 นาที) เพราะมีโอกาสรอดสูงถ้าได้ช่วยหายใจ + CPR ทันที ส่วนคนที่หายใจและมีชีพจรอยู่มักรอดเอง",
+  "why": "ฟ้าผ่าเป็นไฟกระแสตรงพลังสูงมากแต่สั้นมาก → depolarize หัวใจทั้งหมดพร้อมกัน = <b>asystole ชั่วคราว</b> แล้ว SA node มักกลับมาเต้นเอง (สรีรวิทยา ปี 2) แต่<b>ศูนย์หายใจที่ medulla หยุดนานกว่า</b> → ขาด O₂ → หัวใจหยุดซ้ำเป็น VF → <b>ช่วยหายใจเร็วจึงรอด</b> · ต่างจาก triage สาธารณภัยทั่วไปที่คนไม่หายใจหลังเปิดทางเดินหายใจ = ดำ · ตัวผู้ป่วยไม่มีไฟค้าง แตะได้ทันที แต่ดูความปลอดภัยจากฟ้าซ้ำก่อน ('30–30 rule') · <b>pupil ขยายไม่ตอบสนองไม่ใช่สัญญาณตาย</b> (autonomic) · รอยเฟิร์น <b>Lichtenberg figure</b> ไม่ใช่แผลไหม้ หายเอง · <b>keraunoparalysis</b>: ขาอ่อนแรง ซีด ไม่มีชีพจรชั่วคราวจาก sympathetic ดีขึ้นในชั่วโมง · ตรวจต่อ: ECG, CK/troponin, หู (แก้วหูทะลุ ~50%), ตา (cataract), บาดเจ็บจากการกระเด็น, หญิงตั้งครรภ์ตรวจทารก · myoglobinuria พบน้อยกว่าไฟแรงสูง ไม่ต้องให้สารน้ำแบบนั้นทุกราย · (Wilderness Medical Society และ AHA 2025: <b>เหตุฟ้าผ่าหลายคนให้ช่วยผู้ที่หัวใจหรือการหายใจหยุดก่อน</b>)",
+  "wrong": {
+   "A": "ตื่น ร้องได้ = ทางเดินหายใจดี รอได้ · จะถูกถ้าผู้ประสบเหตุอีกเหตุการณ์ ทุกคนเดินได้ยกเว้นคนที่ปวดขา กระดูกหักผิดรูปและเท้าซีด — ช่วยคนที่ปวดขาก่อน",
+   "B": "หายใจและมีชีพจร มักดีขึ้นเอง ประเมินถัดไป · จะถูกถ้าผู้ประสบเหตุอีกเหตุการณ์ไม่มีใครหัวใจหยุดเต้น คนที่สับสนมี GCS 9 pupil ไม่เท่ากัน — ช่วยคนที่สับสนก่อน",
+   "C": "Lichtenberg figure ไม่อันตราย เดินได้ · ไม่มีสถานการณ์ใดที่รอยนี้อย่างเดียวทำให้ได้ลำดับแรก เพราะไม่ใช่แผลไหม้และหายเองใน 24–48 ชม.",
+   "D": "keraunoparalysis หายเอง หายใจปกติ · จะถูกถ้าผู้ประสบเหตุอีกเหตุการณ์ คนขาอ่อนแรงมีปวดคอ หายใจแผ่วลงจากกระเด็นตกแรง คนอื่นเดินได้หมด — ช่วยคนขาอ่อนแรงก่อน"
+  },
+  "trap": "ใช้ START แล้วติดป้ายดำคนที่ไม่หายใจ — <b>ฟ้าผ่ากลับด้าน: 'คนที่ดูตายแล้ว' คือคนที่ช่วยได้มากที่สุด</b>",
+  "summary": [
+   "reverse triage ใช้เฉพาะฟ้าผ่า",
+   "ตายจากหยุดหายใจ > แผลไหม้",
+   "asystole → ROSC เอง → ขาด O₂ → VF",
+   "Lichtenberg, keraunoparalysis, แก้วหูทะลุ",
+   "pupil ขยายไม่ใช่เหตุหยุด CPR",
+   "ไฟบ้าน AC: VF · DC/ฟ้าผ่า: asystole",
+   "หลบฟ้า: อาคาร/รถปิด ไม่ใต้ต้นไม้ ไม่นอนราบ"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ E ความมั่นใจสูง — เพิ่งหยุดหายใจ 2 นาที มีอุปกรณ์ช่วยหายใจ และอีก 4 คนหายใจเองได้",
+  "mnemonic": "<b>'Lightning: Treat the Dead first'</b>",
+  "guide": "Davis C, et al. Wilderness Medical Society Practice Guidelines for the Prevention and Treatment of Lightning Injuries: 2014 Update (Wilderness Environ Med 2014;25(4 Suppl):S86–95); 2025 AHA Guidelines for CPR and ECC, Special Circumstances of Resuscitation",
+  "variants": [
+   "รถบัสชน 12 คน คนหนึ่งไม่หายใจแม้เปิดทางเดินหายใจแล้ว → START: ดำ ช่วยคนแดงก่อน",
+   "ฟ้าผ่าแล้ว ROSC แต่ยังไม่หายใจ → ช่วยหายใจต่อ ไม่หยุดเพียงเพราะชีพจรกลับ",
+   "หูอื้อ เลือดออกหูหลังฟ้าผ่า เดินได้ → แก้วหูทะลุ: ส่ง ENT"
+  ],
+  "src": "Unit 2.2 Emergency · Mass lightning injury → reverse triage (apneic/pulseless first) · Treatment · ปี 4–5 (EM) + สรีรวิทยา ปี 2",
+  "tags": [
+   "2.2 Emergency",
+   "2.3.18 Injury & poisoning",
+   "2.3.19 External causes",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 407,
+  "stem": "A 3,000-g term newborn is delivered by emergency cesarean section after the mother had heavy painless vaginal bleeding at the time of membrane rupture. The infant is limp, apneic, and extremely pale. Ventilation through an endotracheal tube with good chest rise, chest compressions with 100% oxygen, and two doses of intravenous epinephrine have been given. Heart rate is now 52/min, pulses are barely palpable, and the skin remains white despite an oxygen saturation probe reading of 90%. An umbilical venous catheter is in place. Which of the following is the most appropriate next step?",
+  "opts": [
+   "30 mL of 5% dextrose over 5 minutes",
+   "30 mL of 0.9% saline over 5 to 10 minutes",
+   "90 mL of 0.9% saline over 1 minute",
+   "6 mEq of sodium bicarbonate over 1 minute",
+   "Needle decompression of both sides of the chest"
+  ],
+  "ans": 1,
+  "interp": "แม่เลือดออกไม่เจ็บพร้อมถุงน้ำแตก (<b>vasa previa</b>) → ทารก<b>ซีดมาก ชีพจรเบา ไม่ตอบสนองต่อ PPV + กดหน้าอก + epinephrine 2 ครั้ง</b> = <b>hypovolemic shock</b> → <b>ขยายปริมาตร 10 mL/kg (3 kg = 30 mL) NSS หรือ PRC O neg ทาง UVC ใน 5–10 นาที</b>",
+  "why": "เลือดทารกทั้งตัว ~80–85 mL/kg (≈ 250 mL) เสียแค่ 50–60 mL ก็ช็อก (สรีรวิทยา ปี 2) · <b>สงสัยเมื่อ:</b> รกลอก, placenta/vasa previa, สายสะดือฉีก, feto-maternal hemorrhage + ซีด CRT นาน ไม่ตอบสนองทั้งที่ช่วยหายใจดี (SpO₂ ดีแต่ซีด) · <b>0.9% saline หรือ O Rh-neg PRC/whole blood</b> 10 mL/kg ซ้ำได้; เสียเลือดมากใช้เลือดดีกว่า · <b>ให้ช้า 5–10 นาที</b>: เร็ว/มากเกินเสี่ยง IVH (โดยเฉพาะ preterm) และหัวใจที่ขาด O₂ รับไม่ไหว · ไม่ให้สารน้ำเป็นประจำในทารกที่ไม่มีประวัติเสียเลือด · หลัง ROSC: ตรวจ Hb (ช่วงแรกอาจปกติ), glucose, gas และประเมิน cooling · bicarbonate ไม่ใช้ระหว่างกู้ชีพ · (AHA/AAP 2025: <b>สงสัยเสียเลือดจากประวัติ/ตรวจ และ HR ไม่ตอบสนองต่อการกู้ชีพอื่น อาจขยายปริมาตรด้วย NSS หรือเลือด 10–20 mL/kg</b>)",
+  "wrong": {
+   "A": "dextrose ไม่คงในหลอดเลือด Na ต่ำ · ไม่มีสถานการณ์ใดที่ใช้ 5% dextrose ขยายปริมาตรในช็อก เพราะน้ำออกนอกหลอดเลือดเกือบหมด",
+   "C": "30 mL/kg ใน 1 นาที เสี่ยง IVH/หัวใจวาย · ไม่มีสถานการณ์ใดในทารกแรกเกิดหนัก 3 kg ที่ให้ 30 mL/kg ใน 1 นาที เพราะมากและเร็วเกิน แม้เสียเลือดก็เริ่ม 10 mL/kg แล้วประเมินซ้ำ",
+   "D": "เพิ่ม CO₂ และ osmolality ไม่แก้การเสียเลือด · ไม่มีสถานการณ์ใดระหว่างกู้ชีพทารกในห้องคลอดที่ให้เป็นประจำ เพราะไม่พบประโยชน์และอาจมีโทษ",
+   "E": "อกยกดีทั้งสองข้าง · จะถูกถ้าทารกอีกรายได้ PPV แล้วอกโป่งสองข้าง เสียงปอดหาย ส่องไฟสว่าง HR ตก — needle decompression"
+  },
+  "trap": "HR ไม่ขึ้นแล้วให้ epinephrine ซ้ำอย่างเดียวโดยไม่เติมปริมาตร — <b>ซีด + ประวัติเลือดออก = เติมเลือด/NSS 10 mL/kg ควบคู่ CPR</b>",
+  "summary": [
+   "volume: 10 mL/kg ใน 5–10 นาที ทาง UVC/IO",
+   "เลือด O Rh-neg ดีสุดถ้าเสียเลือดชัด",
+   "ซีด ≠ เขียว: SpO₂ ดีแต่ซีด = เสียเลือด",
+   "ไม่ให้สารน้ำทุกราย",
+   "ไม่ตอบสนอง: ท่อ? pneumothorax? เสียเลือด? หัวใจ/CDH?",
+   "vasa previa: เลือดเป็นของทารก",
+   "Hb แรกปกติได้"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ B ความมั่นใจสูง — ปริมาณ ชนิด และอัตราถูกทั้งหมด · ควรเรียก O neg พร้อมกันเพราะน่าจะต้องใช้",
+  "mnemonic": "<b>'Pale + Pulseless + Placenta bled → 10 in 10' (10 mL/kg ใน 10 นาที)</b>",
+  "guide": "Part 5: Neonatal Resuscitation — 2025 American Heart Association and American Academy of Pediatrics Guidelines for CPR and ECC (Circulation 2025;152(suppl 2):S385–S423)",
+  "variants": [
+   "หลัง NSS 10 mL/kg HR 96 ยังซีด Hb 6.8 → PRC O neg 10 mL/kg ซ้ำ",
+   "ทารกซีด ตับม้ามโต บวม Hb 4 ไม่มีประวัติเลือดออก → hydrops จาก Hb Bart/Rh: PRC ช้า/แลกเปลี่ยนเลือด",
+   "แม่ไม่มีเลือดออก ทารกซีด Kleihauer–Betke แม่บวกสูง → feto-maternal hemorrhage"
+  ],
+  "src": "Unit 2.2 Emergency · Neonatal hypovolemic shock after fetal blood loss → 10 mL/kg volume expansion · Treatment · ปี 4–5 (Ped Neonatology / OB) + สรีรวิทยา ปี 2",
+  "tags": [
+   "2.2 Emergency",
+   "2.3.16 Perinatal period",
+   "2.3.15 Pregnancy, childbirth & puerperium",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 408,
+  "stem": "A 7-week-old girl is brought to the emergency department because of spells in which her face turns red and then blue. She has had a runny nose and mild cough for 10 days without fever. For 3 days she has had bouts of rapid coughing followed by vomiting, and twice she stopped breathing for several seconds. Between spells she looks well. She has not received any vaccines. Her grandmother has had a cough for 5 weeks. Temperature is 37.0°C, pulse 168/min, respiratory rate 44/min, and oxygen saturation 98% on room air. The lungs are clear. White blood cell count is 46,000/mm³ with 76% lymphocytes, and platelet count is 620,000/mm³. Chest radiograph is normal. Which of the following is the most likely diagnosis?",
+  "opts": [
+   "Respiratory syncytial virus bronchiolitis",
+   "Chlamydia trachomatis pneumonia",
+   "Acute lymphoblastic leukemia",
+   "Pertussis",
+   "Viral croup"
+  ],
+  "ans": 3,
+  "interp": "ทารก 7 สัปดาห์ ยังไม่ได้วัคซีน + หวัดนำ 10 วัน <b>ไม่มีไข้</b> → <b>ไอเป็นชุด หน้าแดงเขียว อาเจียนหลังไอ หยุดหายใจ</b> ระหว่างชุดดูปกติ + <b>lymphocytosis 35,000</b> + ผู้ใหญ่ในบ้านไอเรื้อรัง → <b>pertussis</b> → รับไว้ แยกห้อง azithromycin",
+  "why": "<i>Bordetella pertussis</i> สร้าง <b>pertussis toxin</b> ADP-ribosylate Gᵢ → cAMP สูง → lymphocyte ออกจากหลอดเลือดไม่ได้ = <b>lymphocytosis</b>; tracheal cytotoxin ทำลาย cilia (จุลชีววิทยา ปี 3) · <b>ทารก &lt; 3 เดือนมักไม่มีเสียง whoop มาด้วย apnea/เขียว</b> ตายมากที่สุด · ระยะ: catarrhal 1–2 สัปดาห์ (แพร่มากสุด) → paroxysmal 2–6 สัปดาห์ → convalescent · ตรวจ <b>PCR จาก nasopharynx</b> (ใน 3–4 สัปดาห์แรก) · รักษา: <b>azithromycin 10 mg/kg/วัน × 5 วัน</b> (&lt; 6 เดือน; erythromycin/azithro ใน &lt; 1 เดือนเฝ้า pyloric stenosis) ลดการแพร่ ไม่ค่อยลดอาการถ้าเริ่มช้า · ดูแล: O₂ ดูดเสมหะเบา ให้อาหารทีละน้อย · <b>WBC สูงมาก (> 50,000–100,000) + pulmonary hypertension</b> → leukoreduction/exchange transfusion · <b>PEP azithromycin ให้ทุกคนในบ้าน</b> + แยก droplet 5 วัน · ป้องกัน: <b>Tdap/aP แม่ 27–36 สัปดาห์ทุกครรภ์</b>, DTP 2, 4, 6 เดือน · (CDC/AAP: <b>ทารกที่สงสัยให้เริ่มยาโดยไม่รอผล และให้ยาป้องกันผู้สัมผัสใกล้ชิด</b>)",
+  "wrong": {
+   "A": "RSV มี wheeze/crackles หายใจเร็ว SpO₂ ต่ำ ไม่มี lymphocytosis มาก · จะถูกถ้าทารกอีกรายอายุ 4 เดือน หวัด 3 วัน wheeze อกบุ๋ม SpO₂ 89% WBC 11,000 — RSV bronchiolitis",
+   "B": "Chlamydia ไอ staccato ฝ้า interstitial eosinophilia เคยตาแฉะ · จะถูกถ้าทารกอีกรายอายุ 6 สัปดาห์ เคยตาอักเสบหลังเกิด 10 วัน ไอแห้ง ฝ้าสองข้าง eosinophil 600 — Chlamydia trachomatis pneumonia",
+   "C": "ไม่มีซีด เกล็ดเลือดต่ำ หรือ blast · จะถูกถ้าเด็กอีกราย 3 ขวบ ซีด จ้ำเลือด ตับม้ามโต เกล็ดเลือด 18,000 blast 70% — acute lymphoblastic leukemia",
+   "E": "croup เสียงก้อง stridor อายุ 6 เดือน–3 ปี · จะถูกถ้าเด็กอีกราย 18 เดือน ไอเสียงก้องกลางคืน stridor เมื่อร้อง — viral croup"
+  },
+  "trap": "ปอดใส ไม่มีไข้ ดูดีระหว่างไอ จึงให้กลับบ้าน — <b>ทารก &lt; 3 เดือน ไอเป็นชุด + apnea = รับไว้ทุกราย</b>",
+  "summary": [
+   "ไอ > 2 สัปดาห์ + ชุด/whoop/อาเจียน/apnea",
+   "lymphocytosis สูง + เกล็ดเลือดสูง",
+   "ไข้ไม่มีหรือต่ำ; มีไข้สูง → ปอดอักเสบแทรก",
+   "PCR nasopharyngeal",
+   "azithromycin 5 วัน ทั้งผู้ป่วยและบ้าน",
+   "แทรกซ้อน: ปอดอักเสบ ชัก PHT เสียชีวิต",
+   "วัคซีนแม่ทุกครรภ์"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ D ความมั่นใจสูง — lymphocytosis ระดับนี้ร่วมกับผู้ใหญ่ไอเรื้อรังในบ้านแทบจำเพาะ",
+  "mnemonic": "<b>'100-day cough: Paroxysm, Puke, Purple, Pause (apnea)'</b>",
+  "guide": "CDC. Clinical Care and Treatment of Pertussis / Postexposure Antimicrobial Prophylaxis; American Academy of Pediatrics. Red Book 2024–2027, บท Pertussis",
+  "variants": [
+   "pertussis อายุ 5 สัปดาห์ WBC 98,000 HR 210 SpO₂ ตก ช็อก → pulmonary hypertension: double-volume exchange transfusion/ECMO",
+   "แม่ตั้งครรภ์ 30 สัปดาห์อยู่บ้านเดียวกัน → azithromycin PEP + Tdap",
+   "ครูไอ 3 สัปดาห์ อาเจียนหลังไอ PCR บวก → azithromycin และหยุดสอน 5 วันหลังเริ่มยา"
+  ],
+  "src": "Unit 2.2 Emergency · Pertussis with apnea in a young infant · Diagnosis · ปี 4–5 (Ped ID) + จุลชีววิทยา ปี 3",
+  "tags": [
+   "2.2 Emergency",
+   "2.3.1 Infectious & parasitic",
+   "2.3.10 Respiratory",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 409,
+  "stem": "A 6-year-old boy is brought to the emergency department 2 hours after falling from monkey bars onto his outstretched left hand. The elbow is severely swollen and deformed, and there is bruising over the front of the elbow. The skin is intact. The left hand is pale and cool, with a capillary refill time of 5 seconds, and no radial pulse is felt or heard with Doppler. He cannot make an 'OK' sign with the thumb and index finger. Radiographs show a completely displaced extension-type supracondylar fracture of the humerus. Analgesia is given, and an operating room is ready. Which of the following is the most appropriate next step in management?",
+  "opts": [
+   "Urgent closed reduction and pinning",
+   "CT angiography of the left arm",
+   "Above-elbow cast with the elbow at 120 degrees",
+   "Immediate forearm fasciotomy",
+   "Elevation and reassessment in 12 hours"
+  ],
+  "ans": 0,
+  "interp": "supracondylar humerus fracture type III + <b>มือซีดเย็น ไม่มีชีพจร CRT 5 วินาที (pale pulseless hand)</b> + ทำ 'OK' ไม่ได้ (anterior interosseous nerve) → <b>จัดกระดูกและตรึง pin ในห้องผ่าตัดด่วนทันที</b> เพราะส่วนใหญ่เลือดกลับมาเมื่อกระดูกเข้าที่",
+  "why": "ปลายกระดูกชิ้นบนแทงไปข้างหน้า → <b>brachial artery และ median nerve (AIN)</b> ถูกดึง/หนีบ (กายวิภาค ปี 1) · AIN เสีย = งอปลายนิ้วโป้ง–ชี้ไม่ได้ (FPL, FDP นิ้วชี้) → บาดเจ็บเส้นประสาทที่พบบ่อยสุด · <b>แนวทาง:</b> ไม่มีชีพจร (ซีดหรือชมพู) → reduction + percutaneous pinning ทันที ไม่รอ angiogram เพราะรู้ตำแหน่งอยู่แล้ว → หลังจัด: ชีพจรกลับ/มือชมพู CRT ดี → เฝ้า; <b>ยังซีด → สำรวจหลอดเลือดเปิดเดี๋ยวนั้น</b> · ถ้าต้องรอนาน งอ 30–45° ดึงเบา ๆ ช่วยได้ชั่วคราว · <b>งอเกิน 90° ยิ่งบีบหลอดเลือด</b> · ปล่อยไว้ → compartment syndrome → <b>Volkmann ischemic contracture</b> · เฝ้าหลังผ่าตัด 24–48 ชม. ปวดเพิ่ม/ต้องใช้ยาแก้ปวดมาก = สัญญาณ compartment ในเด็ก (3A: anxiety, agitation, analgesia) · ระยะยาว: cubitus varus · (AAOS/BOAST: <b>fracture ที่เลือดไปเลี้ยงมือลดลงต้อง emergent closed reduction และเปิดสำรวจถ้ายังขาดเลือดหลังจัด</b>)",
+  "wrong": {
+   "B": "เสียเวลา รู้ตำแหน่งบาดเจ็บแล้ว · จะถูกถ้าผู้ป่วยอีกรายถูกยิงแขนหลายจุด ชีพจรเบา มือยังอุ่น ไม่แน่ใจตำแหน่ง — CT angiography",
+   "C": "งอมากบีบ brachial artery · ไม่มีสถานการณ์ใดที่ใส่เฝือกงอ 120° ในแขนที่บวมและขาดเลือด เพราะเพิ่มแรงกดและเสี่ยง Volkmann contracture",
+   "D": "ยังไม่มี compartment syndrome และต้องแก้หลอดเลือดก่อน · จะถูกถ้าเด็กอีกรายหลังตรึงกระดูก 10 ชม. ปวดมากขึ้น ท่อนแขนตึงแข็ง เหยียดนิ้วแล้วร้อง ชีพจรดี — forearm fasciotomy",
+   "E": "ขาดเลือด 2 ชม.แล้ว รออีก 12 ชม.กล้ามเนื้อตาย · จะถูกถ้าเด็กอีกราย supracondylar ไม่เคลื่อน (type I) มืออุ่น ชีพจรดี — splint ยกสูง นัดตรวจซ้ำ"
+  },
+  "trap": "ส่ง CTA ก่อนเพราะคลำชีพจรไม่ได้ — <b>จัดกระดูกให้เข้าที่คือการรักษาหลอดเลือดขั้นแรก</b>",
+  "summary": [
+   "Gartland I: splint · II: ส่วนใหญ่ pin · III: pin",
+   "AIN: OK sign · radial: กระดกข้อมือ · ulnar (flexion type/pin ด้านใน)",
+   "pale pulseless → จัดทันที → ยังซีด → เปิด",
+   "pink pulseless หลังจัด → เฝ้าใกล้ชิด",
+   "ห้ามงอ > 90°",
+   "compartment: 3A ในเด็ก",
+   "CRITOE อ่านฟิล์มข้อศอกเด็ก"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ A ความมั่นใจสูง — มือซีดและ Doppler ไม่ได้ยิน ห้องผ่าตัดพร้อม ไม่มีเหตุให้ตรวจเพิ่ม",
+  "mnemonic": "<b>'Pale? Pull (reduce), Pin, then Probe the artery'</b>",
+  "guide": "Ibrahim T, et al. / BOA: BOAST — Management of Supracondylar Fractures in the Humerus in Children; American Academy of Orthopaedic Surgeons. Clinical Practice Guideline: Management of Pediatric Supracondylar Humerus Fractures",
+  "variants": [
+   "หลังจัดและ pin มือชมพูอุ่น CRT 2 วินาที ยังคลำชีพจรไม่ได้ → รับเฝ้า 24–48 ชม. ไม่ต้องเปิดทันที",
+   "หลังจัดมือยังซีดเย็น → เปิดสำรวจ brachial artery",
+   "จัดแล้วชีพจรที่เคยมีหายไป → หลอดเลือดถูกหนีบในรอยหัก: ถอด pin จัดใหม่/เปิดสำรวจ"
+  ],
+  "src": "Unit 2.2 Emergency · Pulseless supracondylar humerus fracture in a child → urgent closed reduction and pinning · Treatment · ปี 4–5 (Ortho) + กายวิภาค ปี 1",
+  "tags": [
+   "2.2 Emergency",
+   "2.3.18 Injury & poisoning",
+   "2.3.13 Musculoskeletal & connective tissue",
+   "2.3.19 External causes",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 410,
+  "stem": "A 35-year-old woman is brought to a hospital 50 minutes after drinking about 15 mL of a 27.6% herbicide concentrate that turned her vomit blue-green. She is alert and has burning in the mouth. Temperature is 36.8°C, pulse 98/min, respiratory rate 18/min, blood pressure 118/74 mmHg, and oxygen saturation 95% on room air. The lungs are clear, she can swallow, and her gag reflex is normal. A urine dithionite test is strongly positive. Serum creatinine is 0.8 mg/dL. Arrangements for hemoperfusion are being made. Which of the following is the most appropriate immediate management?",
+  "opts": [
+   "High-flow oxygen and gastric lavage",
+   "High-flow oxygen and activated charcoal",
+   "Activated charcoal without extra oxygen",
+   "Atropine and pralidoxime",
+   "Induced vomiting with syrup of ipecac"
+  ],
+  "ans": 2,
+  "interp": "ยาฆ่าหญ้า + อาเจียนสีน้ำเงินเขียว + <b>urine dithionite บวกแรง = paraquat</b> · SpO₂ 95% → <b>ห้ามให้ O₂ เสริม</b> (เร่งพิษปอด) · มาใน 1 ชม. รู้ตัวกลืนได้ → <b>activated charcoal (หรือ Fuller's earth) ทันที</b> แล้วตามด้วย hemoperfusion เร็ว",
+  "why": "paraquat เข้า type I/II pneumocyte ผ่าน <b>polyamine transporter</b> เข้มข้นในปอด 10–20 เท่าของเลือด → <b>redox cycling ใช้ NADPH + O₂ สร้าง superoxide</b> → lipid peroxidation → ถุงลมอักเสบแล้ว fibrosis (ชีวเคมี/พิษวิทยา ปี 2–3) → <b>O₂ คือเชื้อเพลิง</b> ให้เมื่อ SpO₂ &lt; ~88% หรือ PaO₂ &lt; 50–55 หรือเพื่อบรรเทาเท่านั้น · ดูดซึมเร็ว (สูงสุด 1–2 ชม.) <b>เวลาสำคัญที่สุด: charcoal 1–2 g/kg หรือ Fuller's earth 1–2 g/kg</b> + ยาระบายครั้งแรก · lavage ศูนย์พิษรามาฯ ให้ทำได้ใน 1 ชม. แต่ประโยชน์จำกัดและเสี่ยงทะลุ ต้องไม่ทำให้สารดูดซับช้า · hemoperfusion/HD ช่วยเมื่อเริ่มใน &lt; 4 ชม. · cyclophosphamide + dexamethasone มีในแนวทางรามาฯ แต่หลักฐานยังไม่ชัด · <b>พยากรณ์:</b> &lt; 20 mg/kg รอดได้; 20–40 ตายจาก fibrosis ใน 2–3 สัปดาห์; > 40 ตายใน 1–5 วัน · (คิดเป็น paraquat ion) ในโจทย์ 15 mL × ~200 mg ion/mL ≈ 3 g (~60 mg/kg ถ้าหนัก 50 kg) = รุนแรงมาก ต้องคุยพยากรณ์ตรงไปตรงมา · ไทย<b>ห้ามใช้ paraquat ตั้งแต่ 1 มิ.ย. 2563</b> แต่ยังพบ · (ศูนย์พิษวิทยารามาธิบดี: <b>ให้สารดูดซับเร็วที่สุดและทำ hemoperfusion ภายใน 4 ชม.</b>)",
+  "wrong": {
+   "A": "ให้ O₂ ขณะ SpO₂ 95% เร่งทำลายปอด และยังขาดสารดูดซับ · จะถูกถ้าผู้ป่วยอีกรายกิน organophosphate ชนิดน้ำ 30 นาทีก่อน ซึม SpO₂ 82% ใส่ท่อกันสำลักแล้ว — high-flow oxygen and gastric lavage",
+   "B": "charcoal ถูกแต่ O₂ ทำให้แย่ลงขณะ SpO₂ 95% · จะถูกถ้าผู้ป่วยอีกรายกิน aspirin 30 นาทีก่อน ตื่นดี มีปอดอักเสบร่วม SpO₂ 88% — oxygen และ activated charcoal",
+   "D": "ไม่ใช่ cholinesterase inhibitor · จะถูกถ้าผู้ป่วยอีกรายกิน chlorpyrifos น้ำลายฟูมปาก ม่านตาเล็ก fasciculation — atropine และ pralidoxime",
+   "E": "ไหม้หลอดอาหารซ้ำ สำลัก · ไม่มีสถานการณ์ใดที่แนะนำ syrup of ipecac ในปัจจุบัน เพราะไม่พิสูจน์ว่าได้ประโยชน์และทำให้ให้ charcoal ช้า"
+  },
+  "trap": "ผู้ป่วยพิษทุกรายเปิด O₂ ไว้ก่อน — <b>paraquat คือข้อยกเว้น: SpO₂ ≥ 88% งด O₂</b>",
+  "summary": [
+   "สีน้ำเงินเขียว + เจ็บปาก + dithionite → paraquat",
+   "charcoal/Fuller's earth เร็วที่สุด",
+   "งด O₂ ถ้าไม่ hypoxemia รุนแรง",
+   "hemoperfusion &lt; 4 ชม.",
+   "ปาก/หลอดอาหารไหม้ → ไต/ตับ (วัน 2–5) → fibrosis (สัปดาห์)",
+   "SIPP/Proudfoot nomogram พยากรณ์",
+   "glyphosate ต่างกัน: ให้ O₂ ได้ dithionite ลบ"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ C ความมั่นใจสูง — อาการในโจทย์ยังน้อยแต่ขนาดที่กินสูงมาก ต้องเริ่ม hemoperfusion เร็ว พร้อมประเมินเจตนาทำร้ายตนเองและดูแลใจ",
+  "mnemonic": "<b>'ParaQuat: Quit oxygen, Quick charcoal'</b>",
+  "guide": "Goldfrank's Toxicologic Emergencies, 11th ed., บท Herbicides; Gawarammana IB, Buckley NA. Medical management of paraquat ingestion (Br J Clin Pharmacol 2011;72:745–57); ศูนย์พิษวิทยารามาธิบดี แนวทางการดูแลผู้ป่วยพิษ paraquat",
+  "variants": [
+   "วันที่ 9 เหนื่อยมากขึ้น PaO₂ 46 ฝ้า fibrosis สองข้าง → ให้ O₂ เพื่อบรรเทาและ morphine ดูแลประคับประคอง",
+   "หกใส่แขนที่มีแผลถลอก 1 ชม. → ถอดเสื้อผ้า ล้างน้ำสบู่ ตรวจ dithionite ติดตามไต/ปอด",
+   "กินมา 6 ชม. urine dithionite ลบ ไม่มีอาการ → โอกาสพิษรุนแรงต่ำ ตรวจซ้ำและติดตาม Cr"
+  ],
+  "src": "Unit 2.2 Emergency · Paraquat ingestion → activated charcoal and avoidance of supplemental oxygen · Treatment · ปี 4–5 (Med Toxicology) + ชีวเคมี ปี 2",
+  "tags": [
+   "2.2 Emergency",
+   "2.3.18 Injury & poisoning",
+   "2.3.10 Respiratory",
+   "2.3.19 External causes",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ }
+]

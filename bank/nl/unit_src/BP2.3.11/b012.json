@@ -1,0 +1,452 @@
+[
+ {
+  "n": 111,
+  "stem": "A 37-year-old woman has had slowly increasing swelling of her abdomen for 2 months, with evening fevers, night sweats, and a 7-kg weight loss. She shares a room with her uncle, who coughs. She does not drink alcohol. Temperature is 38.1 °C. The abdomen feels doughy and is mildly tender, with shifting dullness. CT shows a large amount of fluid, smooth thickening of the peritoneum, and stranding of the omentum; the liver, pancreas, ovaries, and spleen are normal. CA-125 is 520 U/mL. Serum albumin is 3.1 g/dL. Ascitic fluid is straw colored, with albumin 2.5 g/dL, total protein 5.1 g/dL, 1,200 white cells/µL (84% lymphocytes), adenosine deaminase 82 U/L, and no malignant cells in three large samples. Which of the following is the most likely diagnosis?",
+  "opts": [
+   "Ovarian cancer with peritoneal spread",
+   "Tuberculous peritonitis",
+   "Spontaneous bacterial peritonitis",
+   "Ascites from cirrhosis",
+   "Pancreatic ascites"
+  ],
+  "ans": 1,
+  "interp": "<b>ไข้เย็น น้ำหนักลด ท้องมาน + SAAG 0.6 โปรตีนสูง lymphocyte เด่น ADA 82 + cytology ลบ</b> → <b>tuberculous peritonitis</b>",
+  "why": "<b>อ่านน้ำ:</b> SAAG = 3.1 − 2.5 = <b>0.6 (&lt; 1.1 = ไม่ใช่ portal hypertension)</b> + protein > 2.5 + lymphocyte → <b>TB หรือ carcinomatosis</b> → ตัดด้วย ADA/cytology/ชิ้นเนื้อ · <table><tr><th></th><th>TB</th><th>Carcinomatosis</th></tr><tr><td>ไข้</td><td><b>บ่อย</b></td><td>น้อย</td></tr><tr><td>ผนัง peritoneum (CT)</td><td><b>หนาเรียบสม่ำเสมอ</b></td><td>เป็นก้อนขรุขระ omental cake</td></tr><tr><td>ADA</td><td><b>> 36–40 (ไว/จำเพาะ > 90%)</b></td><td>ต่ำ</td></tr><tr><td>Cytology</td><td>ลบ</td><td>บวก ~97% เมื่อ ≥ 50 mL × 3</td></tr><tr><td>CA-125</td><td><b>สูงได้ทั้งคู่</b></td><td>สูง</td></tr></table> · <b>AFB ย้อม &lt; 5%, เพาะ ~35%</b> ช้า; Xpert ในน้ำไว ~40–60% → <b>มาตรฐาน = laparoscopy + ชิ้นเนื้อ peritoneum</b> (ตุ่มขาวเล็ก caseating granuloma ~90%+) · <b>ADA ต่ำลวงเมื่อมีตับแข็งร่วม</b> (โปรตีนต่ำ) · <b>รักษา: 2HRZE/4HR</b> (6 เดือน), steroid ไม่แนะนำเป็นประจำ; CA-125 ลดตามใช้ตามผลได้ · ตรวจ <b>HIV, CXR, เสมหะ</b>, ผู้สัมผัสร่วมบ้าน · รูปแบบ: wet ~90%, fibrotic, dry · แทรกซ้อน: ลำไส้อุดตันจากพังผืด",
+  "wrong": {
+   "A": "รังไข่ปกติ cytology ลบ 3 ครั้ง ADA สูง · จะถูกถ้าผู้ป่วยอีกรายอายุ 62 ไม่มีไข้ ก้อนรังไข่ 11 ซม. peritoneum เป็นก้อนขรุขระ ADA 12 cytology พบ adenocarcinoma — ovarian cancer with peritoneal spread",
+   "C": "ต้อง PMN เด่นและมีตับแข็ง · จะถูกถ้าผู้ป่วยอีกรายตับแข็ง ไข้ ปวดท้อง SAAG 1.9 protein 0.8 PMN 1,400/µL — spontaneous bacterial peritonitis",
+   "D": "SAAG ต้อง ≥ 1.1 · จะถูกถ้าผู้ป่วยอีกรายดื่มหนัก spider nevi ตับผิวขรุขระ SAAG 2.0 protein 1.1 WBC 90 ไม่มีไข้ — ascites from cirrhosis",
+   "E": "ตับอ่อนปกติ และไม่อธิบายไข้เย็นกับ ADA 82 · จะถูกถ้าผู้ป่วยอีกราย chronic pancreatitis ท้องบวมเร็ว amylase ในน้ำ 14,000 U/L SAAG 0.8 protein 3.6 — pancreatic ascites"
+  },
+  "trap": "ท้องมาน + CA-125 520 = มะเร็งรังไข่ ผ่าเปิด — <b>CA-125 สูงจาก peritoneum อักเสบได้ ดู ADA และไข้ก่อน</b>",
+  "summary": [
+   "SAAG &lt; 1.1 protein สูง",
+   "lymphocyte เด่น",
+   "ADA > 36–40",
+   "AFB ไวต่ำมาก",
+   "laparoscopy ยืนยัน",
+   "2HRZE/4HR",
+   "CA-125 สูงลวง"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ B ความมั่นใจสูง",
+  "mnemonic": "<b>'TB peritoneum: ท้อง Doughy, ADA สูง, ผนังเรียบ'</b>",
+  "guide": "Sharma SK, et al. Index-TB guidelines on extrapulmonary tuberculosis (Indian J Med Res 2017;145:448–63)",
+  "variants": [
+   "ADA 24 ก้ำกึ่ง cytology ลบ ไข้ต่ำ → laparoscopy ตัดชิ้นเนื้อ ไม่เริ่มยาเดา",
+   "ตับแข็งร่วม SAAG 1.4 lymphocyte 70% ไข้ 3 สัปดาห์ → ยังต้องคิด TB: ADA ใช้เกณฑ์ต่ำลง + laparoscopy",
+   "3 สัปดาห์หลังเริ่มยา ALT 260 คลื่นไส้ → DILI: หยุด H R Z แล้วเริ่มใหม่ทีละตัว"
+  ],
+  "src": "Unit 2.3.11 Digestive · Tuberculous peritonitis · Diagnosis · ปี 4–5 (Med GI/ID)",
+  "tags": [
+   "2.3.11 Digestive",
+   "2.3.1 Infectious & parasitic",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 112,
+  "stem": "A 61-year-old woman has had episodes of redness of her face and neck for 18 months. Each lasts several minutes and is often set off by alcohol. She also passes watery stools six times a day, even at night, and wheezes at times. She has lost 5 kg and has swelling of her legs. Blood pressure is 124/76 mm Hg, also during an attack. Jugular venous pressure is high with large v waves, and a blowing murmur at the left lower sternal border gets louder when she breathes in. The liver is enlarged and firm. CT shows many liver masses and a 2-cm mass in the ileal mesentery with strands spreading out from it. Which of the following is the most likely diagnosis?",
+  "opts": [
+   "VIP-secreting tumor",
+   "Systemic mastocytosis",
+   "Medullary thyroid carcinoma",
+   "Carcinoid syndrome",
+   "Pheochromocytoma"
+  ],
+  "ans": 3,
+  "interp": "<b>หน้าแดงเป็นพัก + ท้องเสีย + wheeze + tricuspid regurgitation + ก้อนตับและก้อน mesentery แฉก</b> → <b>carcinoid syndrome จาก ileal NET แพร่ตับ</b>",
+  "why": "<b>กลไก (ปี 2–3):</b> enterochromaffin cell → <b>serotonin</b>, histamine, tachykinin, kallikrein; <b>ตับและปอดทำลาย (MAO) → มีอาการเมื่อแพร่ตับ</b> หรือก้อนที่ปอด/รังไข่ (ไม่ผ่าน portal) · <b>หัวใจขวา:</b> serotonin → fibrosis → <b>TIPS: Tricuspid Insufficiency, Pulmonic Stenosis</b>; ซ้ายรอดเพราะปอดทำลาย · <b>Tryptophan ถูกดึงไปสร้าง serotonin → ขาด niacin → pellagra</b> · <table><tr><th>ตรวจ</th><th></th></tr><tr><td><b>5-HIAA ปัสสาวะ 24 ชม./plasma</b></td><td>งดกล้วย สับปะรด วอลนัท กีวี ก่อน 3 วัน</td></tr><tr><td><b>⁶⁸Ga-DOTATATE PET</b></td><td>หาก้อนและเลือก PRRT</td></tr><tr><td>Echo + NT-proBNP</td><td><b>ทุกราย carcinoid syndrome</b></td></tr><tr><td>ชิ้นเนื้อ</td><td>grade ตาม Ki-67 (G1 &lt; 3, G2 3–20, G3 > 20)</td></tr></table> · <b>รักษา:</b> <b>octreotide LAR/lanreotide</b> (คุมอาการ + ชะลอโต) → telotristat (ท้องเสีย), <b>PRRT ¹⁷⁷Lu</b>, everolimus, ผ่าลดก้อน/embolization; niacin · <b>Carcinoid crisis ตอนดมยา/เจาะก้อน → octreotide IV + สารน้ำ</b> · <b>ทั่วไป GI NET:</b> ileum (แพร่บ่อย), appendix (&lt; 2 ซม. พยากรณ์ดี), rectum (&lt; 1 ซม. ตัดผ่านกล้อง)",
+  "wrong": {
+   "A": "VIPoma ไม่ทำให้ wheeze หรือลิ้นหัวใจขวาเสีย · จะถูกถ้าผู้ป่วยอีกรายถ่ายน้ำ 5 L/วัน K 2.0 กรดในกระเพาะต่ำ ก้อนหางตับอ่อน หน้าแดงเล็กน้อย — VIP-secreting tumor",
+   "B": "ไม่อธิบายลิ้นหัวใจขวารั่วและก้อน mesentery แฉก · จะถูกถ้าผู้ป่วยอีกรายหน้าแดงพร้อมคันและความดันตก ตุ่มน้ำตาลที่ผิวบวมแดงเมื่อถู tryptase 64 — systemic mastocytosis",
+   "C": "ไม่ทำให้ลิ้นหัวใจขวาเสีย และไม่อธิบายก้อน mesentery แฉก · จะถูกถ้าผู้ป่วยอีกรายท้องเสียหน้าแดง ก้อนไทรอยด์ 3 ซม. calcitonin 2,400 พี่ชายเป็น RET บวก — medullary thyroid carcinoma",
+   "E": "ความดันไม่ขึ้น และมักซีดไม่แดง · จะถูกถ้าผู้ป่วยอีกรายปวดหัว ใจสั่น เหงื่อแตก หน้าซีด BP 210/120 เป็นพัก metanephrine สูง 6 เท่า — pheochromocytoma"
+  },
+  "trap": "หน้าแดงในหญิงวัย 60 = วัยหมดประจำเดือน — <b>หน้าแดงแห้ง + ท้องเสียกลางคืน + TR = ส่ง 5-HIAA</b>",
+  "summary": [
+   "แพร่ตับจึงมีอาการ",
+   "5-HIAA งดกล้วย/สับปะรด",
+   "TR PS (หัวใจขวา)",
+   "echo ทุกราย",
+   "octreotide LAR",
+   "pellagra",
+   "crisis → octreotide IV"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ D ความมั่นใจสูง",
+  "mnemonic": "<b>'FDR: Flushing, Diarrhea, Right heart'</b>",
+  "guide": "Grozinsky-Glasberg S, et al. ENETS Guidance Paper for Carcinoid Syndrome and Carcinoid Heart Disease (J Neuroendocrinol 2022;34:e13146)",
+  "variants": [
+   "ระหว่างเจาะก้อนตับ หน้าแดงจัด BP 70/40 หลอดลมตีบ → carcinoid crisis: octreotide 100–500 µg IV",
+   "ได้ octreotide LAR 6 เดือน หน้าแดงหาย แต่ถ่ายเป็นมันลอย → pancreatic insufficiency จากยา: pancreatic enzyme",
+   "ไส้ติ่งที่ตัดออกพบ NET 0.8 ซม. ขอบชัด ไม่มีอาการ → หายแล้ว ไม่ต้องตามเป็นประจำ"
+  ],
+  "src": "Unit 2.3.11 Digestive · Carcinoid syndrome from ileal neuroendocrine tumor · Diagnosis · ปี 4–5 (Med GI/Endo/Cardio)",
+  "tags": [
+   "2.3.11 Digestive",
+   "2.3.2 Neoplasm",
+   "2.3.9 Circulatory",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 113,
+  "stem": "A 29-year-old woman with type 1 diabetes has had iron-deficiency anemia for a year. It did not improve with 4 months of ferrous sulfate taken correctly. She has mild bloating but no diarrhea, bleeding, or weight loss, and her menstrual periods are light. She eats bread and noodles every day. Hemoglobin is 9.4 g/dL, mean corpuscular volume is 71 fL, ferritin is 5 ng/mL, and folate is low. AST is 58 U/L, and ALT is 66 U/L. Hemoglobin typing is normal, and a breath test for <i>Helicobacter pylori</i> is negative. Which of the following is the most appropriate first test for the likely cause?",
+  "opts": [
+   "Transglutaminase IgA with total IgA",
+   "HLA-DQ2 and HLA-DQ8 typing",
+   "Conventional antigliadin antibodies",
+   "Video capsule endoscopy",
+   "Trial of a gluten-free diet"
+  ],
+  "ans": 0,
+  "interp": "ขาดเหล็กดื้อยา + type 1 DM + folate ต่ำ + transaminase สูงเล็กน้อย = สงสัย <b>celiac disease</b> → <b>tTG-IgA + total IgA ขณะยังกิน gluten</b>",
+  "why": "<b>กลไก:</b> gliadin ถูก <b>tTG deamidate</b> → HLA-DQ2/8 → CD4⁺ → villi ฝ่อที่ <b>duodenum (ดูดซึมเหล็ก Ca folate)</b> → มักมาด้วย <b>ขาดเหล็ก ไม่ใช่ท้องเสีย</b> · <b>ตรวจเมื่อ:</b> ขาดเหล็กดื้อ, T1DM, Hashimoto, ญาติสายตรง (~10%), Down/Turner, dermatitis herpetiformis, osteoporosis อายุน้อย, transaminase สูงไม่ทราบเหตุ, มีบุตรยาก · <table><tr><th>ลำดับ</th><th></th></tr><tr><td>1 <b>tTG-IgA + total IgA</b></td><td>ไว/จำเพาะ ~95%; <b>ต้องกิน gluten อยู่</b></td></tr><tr><td>IgA ต่ำ (2–3% ของ celiac)</td><td>tTG-IgG / <b>DGP-IgG</b></td></tr><tr><td>2 <b>EGD ชิ้นเนื้อ ≥ 4 (D2) + 1–2 bulb</b></td><td>Marsh 3: villi ฝ่อ, crypt hyperplasia, IEL</td></tr><tr><td>เด็ก tTG ≥ 10 เท่า + EMA บวก</td><td>ไม่ต้องเจาะได้</td></tr><tr><td><b>HLA-DQ2/8</b></td><td><b>ลบ = ตัดออก (NPV > 99%)</b> บวก ~30–40% ของคนทั่วไป</td></tr></table> · <b>รักษา:</b> <b>gluten-free ตลอดชีวิต</b> (ข้าวสาลี ไรย์ บาร์เลย์; ข้าวเจ้า/ข้าวโพดกินได้), เหล็ก folate vitamin D, DXA, วัคซีน pneumococcal (ม้ามทำงานลด) · <b>ไม่ดีขึ้น:</b> ปนเปื้อน gluten มากสุด → microscopic colitis, SIBO, <b>refractory celiac/EATL</b> · ในไทยพบน้อยแต่ไม่ใช่ไม่มี (กินแป้งสาลีมากขึ้น)",
+  "wrong": {
+   "B": "บวกไม่ยืนยัน · จะถูกถ้าผู้ป่วยอีกรายงด gluten เองมา 2 ปีและไม่ยอมกลับไปกิน อยากรู้ว่าตัดโรคออกได้ไหม — HLA-DQ2 and HLA-DQ8 typing",
+   "C": "ไม่มีสถานการณ์ใดที่ conventional antigliadin antibodies เป็นตัวแรกที่ควรส่ง เพราะไวและจำเพาะต่ำกว่า tTG/DGP จึงเลิกแนะนำแล้ว",
+   "D": "ยังไม่ได้ตรวจขั้นแรก · จะถูกถ้าผู้ป่วยอีกรายขาดเหล็กซ้ำ tTG ลบ EGD พร้อมชิ้นเนื้อและ colonoscopy ปกติแล้ว ถ่ายมีเลือดแฝง ไม่มีอาการลำไส้ตีบ ต้องเลือกการตรวจลำไส้เล็กตัวแรก — video capsule endoscopy",
+   "E": "ทำให้ serology/ชิ้นเนื้อลบลวง · จะถูกถ้าผู้ป่วยอีกรายท้องอืดหลังกินขนมปัง tTG-IgA, total IgA และชิ้นเนื้อ duodenum ปกติแล้วขณะกิน gluten และ wheat-specific IgE ลบ สงสัย nonceliac gluten sensitivity — trial of a gluten-free diet"
+  },
+  "trap": "ไม่ท้องเสีย = ไม่ใช่ celiac — <b>ขาดเหล็กดื้อยา + โรค autoimmune = ตรวจ tTG ก่อนงด gluten</b>",
+  "summary": [
+   "ขาดเหล็กดื้อยา",
+   "T1DM/Hashimoto",
+   "tTG-IgA + total IgA",
+   "กิน gluten อยู่",
+   "ชิ้นเนื้อ D2 + bulb",
+   "HLA ลบ = ตัดออก",
+   "gluten-free ตลอดชีวิต"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ A ความมั่นใจสูง",
+  "mnemonic": "<b>'กินก่อน ตรวจก่อน แล้วค่อยงด'</b>",
+  "guide": "Rubio-Tapia A, et al. ACG Clinical Guidelines Update: Diagnosis and Management of Celiac Disease (Am J Gastroenterol 2023;118:59–76)",
+  "variants": [
+   "กิน gluten-free 12 เดือน ยังท้องเสีย tTG ยังสูง → ทบทวน gluten ปนเปื้อนกับนักโภชนาการก่อน ค่อยตัดชิ้นเนื้อซ้ำ",
+   "งด gluten 1 ปี tTG กลับปกติ แต่ปวดท้อง น้ำหนักลดใหม่ ลำไส้หนา → enteropathy-associated T-cell lymphoma",
+   "ตุ่มน้ำคันที่ศอกและเข่าสองข้าง → dermatitis herpetiformis: dapsone (ตรวจ G6PD) + gluten-free"
+  ],
+  "src": "Unit 2.3.11 Digestive · Suspected celiac disease: first-line serology · Investigation · ปี 4–5 (Med GI) + ภูมิคุ้มกัน ปี 2",
+  "tags": [
+   "2.3.11 Digestive",
+   "2.3.3 Blood & immune",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 114,
+  "stem": "A 58-year-old man has newly diagnosed diffuse large B-cell lymphoma and will start rituximab with cyclophosphamide, doxorubicin, vincristine, and prednisone next week. He feels well and has never had jaundice. He was born in Thailand in 1968 and does not remember any vaccines. AST, ALT, and bilirubin are normal. Tests for hepatitis C and HIV are negative. Hepatitis B surface antigen is negative, and no other hepatitis B test has been done. Which of the following additional tests is most important before treatment?",
+  "opts": [
+   "Hepatitis B e antigen",
+   "Hepatitis B virus DNA",
+   "Antibody to hepatitis B surface antigen",
+   "Hepatitis B virus genotype",
+   "Antibody to hepatitis B core antigen"
+  ],
+  "ans": 4,
+  "interp": "ก่อนให้ <b>anti-CD20 (rituximab)</b> HBsAg ลบยังไม่พอ → ต้องตรวจ <b>anti-HBc (total)</b> หา past infection ที่ reactivate ได้",
+  "why": "<b>กลไก:</b> หายแล้วแต่ <b>cccDNA ค้างในนิวเคลียสตับตลอดชีวิต</b>; B/T cell คุมไว้ → กดภูมิ → ไวรัสเพิ่ม → ภูมิฟื้นแล้วโจมตีตับ → ตับวาย (ตาย ~20–30%) · <table><tr><th>HBsAg</th><th>anti-HBc</th><th>anti-HBs</th><th>แปล</th></tr><tr><td>+</td><td>+</td><td>−</td><td>ติดเชื้อ (IgM = เฉียบพลัน/กำเริบ)</td></tr><tr><td><b>−</b></td><td><b>+</b></td><td>±</td><td><b>เคยติด → เสี่ยง reactivation</b></td></tr><tr><td>−</td><td>−</td><td>+</td><td>วัคซีน</td></tr><tr><td>−</td><td>−</td><td>−</td><td>ไวต่อเชื้อ → ฉีดวัคซีน</td></tr></table> · <b>เสี่ยงสูง (≥ 10%):</b> <b>anti-CD20, stem cell transplant</b> ทุกคนที่ anti-HBc+; HBsAg+ กับเคมีกลุ่ม anthracycline หรือ prednisolone ≥ 20 มก. ≥ 4 สัปดาห์ · <b>ป้องกัน: entecavir หรือ TDF/TAF เริ่มก่อน/พร้อมเคมี ต่อหลังจบ — EASL ≥ 12 เดือน (anti-CD20 ≥ 18); AASLD 2018 ≥ 6 เดือน (anti-CD20 ≥ 12)</b> แล้วเฝ้าต่อ; <b>ไม่ใช้ lamivudine</b> (ดื้อ) · <b>anti-HBs บวกไม่ป้องกันได้แน่นอน</b> · <b>ไทยเริ่มวัคซีนทารกทั่วประเทศ พ.ศ. 2535</b> → คนเกิดก่อนพบ anti-HBc+ ได้ ~20–50% · reactivation = HBV DNA เพิ่ม/HBsAg กลับบวก; ALT ≥ 3 เท่าของค่าเดิมและ > 100 U/L = hepatitis flare · HCV DAA ก็ทำให้ HBV กลับได้",
+  "wrong": {
+   "A": "ใช้แบ่งระยะเมื่อ HBsAg บวก · จะถูกถ้าผู้ป่วยอีกราย HBsAg และ anti-HBc บวก วัด HBV DNA แล้วก่อนเริ่มยา ต้องรู้ phase — hepatitis B e antigen",
+   "B": "ทำหลังรู้ว่า anti-HBc บวก · จะถูกถ้าผู้ป่วยอีกราย HBsAg ลบ anti-HBc บวกแล้ว ก่อนให้ rituximab ต้องดู occult infection — hepatitis B virus DNA",
+   "C": "บวกได้ทั้งจากวัคซีนและเคยติดเชื้อ และลบก็ยังเคยติดได้ จึงใช้แทน anti-HBc ไม่ได้ · จะถูกถ้าผู้ป่วยอีกราย HBsAg และ anti-HBc ลบ เคยได้วัคซีน ก่อนให้เคมีต้องรู้ว่ายังมีภูมิหรือต้องฉีดกระตุ้น — antibody to hepatitis B surface antigen",
+   "D": "ไม่เปลี่ยนการป้องกัน · จะถูกถ้าผู้ป่วยอีกราย chronic hepatitis B อายุ 26 HBeAg บวก ALT สูง กำลังเลือกระหว่าง peginterferon กับยากิน — hepatitis B virus genotype"
+  },
+  "trap": "HBsAg ลบ = ปลอดภัย — <b>ต้องคู่ anti-HBc เสมอก่อนกดภูมิ</b>",
+  "summary": [
+   "HBsAg + anti-HBc ทุกราย",
+   "cccDNA ค้าง",
+   "anti-CD20 เสี่ยงสูงสุด",
+   "ETV/TDF/TAF ป้องกัน",
+   "≥ 18 เดือนหลัง anti-CD20",
+   "anti-HBs ไม่พอ",
+   "ไทยวัคซีน พ.ศ. 2535"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ E ความมั่นใจสูง",
+  "mnemonic": "<b>'ก่อน Rituximab: s กับ c ต้องมาคู่'</b>",
+  "guide": "Terrault NA, et al. AASLD 2018 Hepatitis B Guidance (Hepatology 2018;67:1560–99); EASL Clinical Practice Guidelines on hepatitis B (J Hepatol 2025)",
+  "variants": [
+   "ผล anti-HBc บวก HBV DNA ตรวจไม่พบ → entecavir เริ่มก่อน R-CHOP และต่อจนครบ 18 เดือนหลังเข็มสุดท้าย",
+   "ได้ R-CHOP ไปแล้ว 4 รอบ ALT 640 HBsAg กลับบวก DNA 10⁷ → เริ่ม tenofovir/entecavir ทันที ชะลอเคมี",
+   "ผลลบทุกตัวรวม anti-HBs → ฉีดวัคซีนเข็มแรกถ้าทัน ไม่เลื่อนเคมี; หลัง rituximab ตอบสนองต่ำ ตรวจ anti-HBs และฉีดซ้ำ ≥ 6 เดือนหลังจบ"
+  ],
+  "src": "Unit 2.3.11 Digestive · Hepatitis B screening before rituximab: anti-HBc · Investigation · ปี 4–5 (Med GI/Heme/ID)",
+  "tags": [
+   "2.3.11 Digestive",
+   "2.3.1 Infectious & parasitic",
+   "2.3.3 Blood & immune",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 115,
+  "stem": "A 70-year-old woman has noticed a small lump in her right groin for 2 months. It causes only slight discomfort when she stands for a long time. She has no vomiting or change in bowel habit and is otherwise healthy and active. A soft, 2-cm lump is felt below and to the outer side of the pubic tubercle. It is not tender and can be pushed back slowly. Ultrasound shows fat and a small piece of bowel passing medial to the femoral vein. Which of the following is the most appropriate management?",
+  "opts": [
+   "Watchful waiting",
+   "Ultrasound every year",
+   "Early elective repair",
+   "Hernia truss",
+   "Needle aspiration of the lump"
+  ],
+  "ans": 2,
+  "interp": "<b>femoral hernia (ล่าง–นอกต่อ pubic tubercle, medial ต่อ femoral vein)</b> แม้อาการน้อย → <b>ผ่าซ่อมโดยเร็ว เพราะรัดบ่อย</b>",
+  "why": "<b>กายวิภาค (ปี 1–2):</b> femoral ring: <b>หน้า inguinal ligament, หลัง pectineal (Cooper) ligament, ใน lacunar ligament (แข็ง คม), นอก femoral vein</b> → ช่องแคบแข็ง 3 ด้าน → <b>รัดง่าย</b> · จากนอกเข้าใน: <b>NAVEL</b> (Nerve, Artery, Vein, Empty space, Lymphatics) · <table><tr><th></th><th>Inguinal (ชาย อาการน้อย)</th><th>Femoral</th></tr><tr><td>รัด</td><td>~0.2%/ปี</td><td><b>~20% ใน 3 เดือน, ~45% ใน 21 เดือน</b></td></tr><tr><td>มาครั้งแรกแบบฉุกเฉิน</td><td>น้อย</td><td><b>~40%</b></td></tr><tr><td>ทำ</td><td>รอได้</td><td><b>ผ่าทุกราย</b></td></tr></table> · <b>Richter hernia</b> (รัดผนังลำไส้บางส่วน) พบบ่อยใน femoral → <b>ลำไส้ตายได้โดยไม่อุดตัน</b> · หญิง:ชาย ~4:1 แต่ <b>hernia ขาหนีบที่พบบ่อยสุดในหญิงยังเป็น indirect inguinal</b> · <b>วิธี:</b> ส่องกล้อง preperitoneal mesh (TEP/TAPP) แนะนำในหญิง (เห็น femoral ที่ซ่อนอยู่); เปิด → McVay/Lockwood/McEvedy หรือ plug · <b>หญิงสูงวัยลำไส้อุดตันไม่ทราบเหตุ → คลำขาหนีบใต้ inguinal ligament เสมอ</b> · <b>แยก:</b> ต่อมน้ำเหลือง Cloquet, saphena varix (ยุบเมื่อนอน มี thrill ตอนไอ), lipoma, psoas abscess, aneurysm",
+  "wrong": {
+   "A": "เฉพาะ inguinal ในชายแทบไม่มีอาการ · จะถูกถ้าผู้ป่วยอีกรายชายอายุ 68 ก้อนเหนือ–ในต่อ pubic tubercle ดันกลับง่าย ไม่มีอาการ ทำงานได้ปกติ รู้ความเสี่ยงแล้วเลือกไม่ผ่าตอนนี้ — watchful waiting",
+   "B": "ไม่ลดความเสี่ยงรัด · จะถูกถ้าผู้ป่วยอีกรายพบ aortic aneurysm 4.2 ซม.ไม่มีอาการ ต้องเฝ้าขนาด — ultrasound every year",
+   "D": "กดลำไส้ในช่องแข็ง อันตราย · จะถูกถ้าผู้ป่วยอีกรายชายอายุ 91 inguinal hernia ใหญ่ดันกลับง่าย หน่วงรำคาญ หัวใจวายระยะท้าย ไม่ขอผ่า — hernia truss",
+   "E": "เจาะถูกลำไส้ได้ · จะถูกถ้าผู้ป่วยอีกรายก้อนขาหนีบแข็ง 3 ซม.ไม่ยุบ ultrasound เป็นต่อมน้ำเหลืองไม่มีขั้วไขมัน เคยเป็น melanoma ที่ขา — needle aspiration of the lump"
+  },
+  "trap": "ก้อนเล็ก ดันกลับได้ อาการน้อย = รอ — <b>ใต้ inguinal ligament = femoral: ไม่รอ</b>",
+  "summary": [
+   "ล่าง–นอกต่อ tubercle",
+   "ช่องแข็ง 3 ด้าน",
+   "รัด ~45% ใน 21 เดือน",
+   "ผ่าทุกราย",
+   "Richter",
+   "หญิง → ส่องกล้อง",
+   "หญิงลำไส้อุดตัน คลำขาหนีบ"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ C ความมั่นใจสูง",
+  "mnemonic": "<b>'Femoral = Fix it Fast'</b>",
+  "guide": "Stabilini C, et al. Update of the international HerniaSurge guidelines for groin hernia management (BJS Open 2023;7:zrad080); Gallegos NC, et al. Risk of strangulation in groin hernias (Br J Surg 1991;78:1171–3)",
+  "variants": [
+   "คืนก่อนนัดผ่า ก้อนแข็งเจ็บ ดันไม่กลับ 7 ชม. ไม่อาเจียน → อาจเป็น Richter: ผ่าฉุกเฉิน แม้ไม่มีอาการอุดตัน",
+   "หญิงผอมอายุ 82 อาเจียน ท้องอืด ปวดต้นขาด้านในเมื่อเหยียดขา คลำขาหนีบไม่พบก้อน → obturator hernia: CT แล้วผ่าด่วน",
+   "ผ่า inguinal hernia ในหญิงแล้วกลับเป็นก้อนเร็ว → femoral ที่มองข้าม: ซ่อมแบบส่องกล้อง"
+  ],
+  "src": "Unit 2.3.11 Digestive · Femoral hernia with few symptoms → early repair · Treatment · ปี 4–5 (Sx) + กายวิภาค ปี 1–2",
+  "tags": [
+   "2.3.11 Digestive",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 116,
+  "stem": "A 53-year-old man has had swelling of his abdomen and yellow eyes for 4 weeks. He has known for 10 years that he carries hepatitis B but has never been treated. Shifting dullness and spider nevi are present. Hepatitis B surface antigen is positive, e antigen is negative, and hepatitis B virus DNA is 6,400 IU/mL. ALT is 48 U/L, bilirubin is 3.9 mg/dL, albumin is 2.6 g/dL, INR is 1.7, and creatinine is 0.7 mg/dL. Tests for hepatitis C, D, and HIV are negative. Ultrasound shows a small, nodular liver without a mass, and the ascitic fluid is not infected. Diuretics are started. Which of the following is the most appropriate additional treatment?",
+  "opts": [
+   "Peginterferon alfa",
+   "Prednisolone",
+   "Lamivudine",
+   "Tenofovir",
+   "Monitoring of ALT every 6 months"
+  ],
+  "ans": 3,
+  "interp": "<b>decompensated cirrhosis จาก HBV ตรวจพบ HBV DNA</b> → <b>เริ่ม nucleos(t)ide analogue ที่ดื้อยายาก (tenofovir/entecavir) ทันที ตลอดชีวิต</b> โดยไม่ดู ALT",
+  "why": "<b>เมื่อไรรักษา HBV:</b> <table><tr><th>กลุ่ม</th><th>เริ่มยา</th></tr><tr><td><b>Decompensated cirrhosis</b></td><td><b>ทุกราย HBV DNA พบเท่าไรก็ตาม + ประเมินปลูกถ่าย</b></td></tr><tr><td>Compensated cirrhosis</td><td>DNA ตรวจพบ → รักษา</td></tr><tr><td>DNA > 2,000 + ALT สูง หรือพังผืด ≥ F2</td><td>รักษา</td></tr><tr><td>ญาติ HCC, นอกตับ, กดภูมิ, ครรภ์ DNA > 200,000</td><td>รักษา/ป้องกัน</td></tr></table> · แนวโน้มใหม่ (WHO 2024, EASL 2025) ขยายให้รักษากว้างขึ้น · <b>เลือก:</b> <b>TDF 300 มก.</b> (ไต/กระดูกปกติ) · <b>TAF 25 มก.</b> (ไต/กระดูกเสี่ยง; ข้อมูลใน decompensated ยังจำกัด) · <b>entecavir 1 มก./วันใน decompensated</b> (0.5 มก.ในทั่วไป; ระวัง lactic acidosis เมื่อ MELD สูง; ไม่ใช้ถ้าเคยดื้อ lamivudine) · <b>ผล:</b> ~1/3–1/2 กลับเป็น compensated (recompensation), Child ดีขึ้นใน 6–12 เดือน, HCC ลดแต่ไม่หมด → <b>US + AFP ทุก 6 เดือนต่อ</b> · <b>ห้ามหยุดยาในตับแข็ง</b> (flare → ตับวาย) · ทุกราย: anti-HCV, HDV, HIV, วัคซีน HAV, ตรวจคนในบ้าน · ปลูกถ่ายแล้วให้ NA ± HBIG",
+  "wrong": {
+   "A": "ห้ามใน decompensated (ตับวาย/ติดเชื้อ) · จะถูกถ้าผู้ป่วยอีกรายอายุ 25 ไม่มีตับแข็ง HBeAg บวก ALT 5 เท่า อยากรักษาแบบมีกำหนด 48 สัปดาห์ ไม่มีข้อห้าม ได้คำแนะนำและวัคซีน HAV แล้ว ต้องเลือกการรักษาเพิ่ม — peginterferon alfa",
+   "B": "เพิ่มไวรัสและติดเชื้อ · จะถูกถ้าผู้ป่วยอีกราย HBsAg ลบ IgG 2.6 เท่า ANA/SMA บวก ชิ้นเนื้อ interface hepatitis ตับแข็ง ได้ diuretic แล้ว — prednisolone",
+   "C": "ไม่มีสถานการณ์ใดที่ lamivudine เหมาะเป็นยาเดี่ยวระยะยาวของ HBV decompensated cirrhosis เมื่อมียาอื่น เพราะดื้อ ~70% ใน 5 ปี แล้ว flare",
+   "E": "รอ = ตับวาย · จะถูกถ้าผู้ป่วยอีกรายอายุ 24 HBeAg บวก DNA 10⁸ ALT ปกติตลอด elastography ปกติ ไม่มีญาติ HCC และเลือกเฝ้า — monitoring of ALT every 6 months"
+  },
+  "trap": "ALT 48 เกือบปกติ DNA ไม่สูง ยังไม่เข้าเกณฑ์ — <b>ตับแข็งระยะเสื่อม: แค่ตรวจพบ DNA ก็เริ่มยา</b>",
+  "summary": [
+   "DNA พบ = รักษา",
+   "ไม่ดู ALT",
+   "TDF หรือ ETV 1 มก.",
+   "interferon ห้าม",
+   "ตลอดชีวิต",
+   "ประเมินปลูกถ่าย",
+   "HCC เฝ้าต่อ"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ D ความมั่นใจสูง",
+  "mnemonic": "<b>'เสื่อมแล้ว = ยาวันนี้ + คิวตับ'</b>",
+  "guide": "Terrault NA, et al. AASLD 2018 Hepatitis B Guidance (Hepatology 2018;67:1560–99); EASL Clinical Practice Guidelines on hepatitis B (J Hepatol 2025)",
+  "variants": [
+   "12 เดือน ascites หาย albumin 3.8 หยุด diuretic ได้ → recompensation: กินยาต่อ เฝ้า HCC ต่อ",
+   "creatinine 0.7 → 1.5 PO₄ 1.9 glucosuria ขณะได้ TDF → Fanconi: หยุด TDF เปลี่ยนเป็น entecavir 1 มก. ปรับตาม CrCl",
+   "ขาดยา 2 เดือน ALT 1,900 INR 3.2 → flare: เริ่มยาทันที รับไว้ ติดต่อศูนย์ปลูกถ่าย"
+  ],
+  "src": "Unit 2.3.11 Digestive · Decompensated hepatitis B cirrhosis → tenofovir · Treatment · ปี 4–5 (Med GI/ID)",
+  "tags": [
+   "2.3.11 Digestive",
+   "2.3.1 Infectious & parasitic",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 117,
+  "stem": "A 54-year-old man with a tight narrowing of his esophagus has swallowed only water and a little broth for 3 weeks. He has lost 14 kg in 3 months, and his body mass index is now 14.6. He drank heavily until last year. He is alert. Pulse is 54/min, and blood pressure is 98/60 mm Hg. Potassium is 3.1 mmol/L, phosphate is 2.1 mg/dL (normal, 2.5–4.5), magnesium is 1.3 mg/dL (normal, 1.7–2.2), and glucose is 72 mg/dL. A feeding tube has been passed into his stomach under endoscopic guidance, and its position is confirmed. The team plans to start feeding today. Which of the following is the most appropriate way to begin?",
+  "opts": [
+   "Full energy needs from the first day",
+   "Thiamine, electrolytes, then slow feeding",
+   "Rapid 50% dextrose infusion",
+   "No feeding for another week",
+   "Full-rate parenteral nutrition"
+  ],
+  "ans": 1,
+  "interp": "<b>อดนาน 3 สัปดาห์ BMI &lt; 16 + K/PO₄/Mg ต่ำก่อนเริ่ม</b> = <b>เสี่ยง refeeding syndrome สูงมาก</b> → <b>thiamine + แก้เกลือแร่ แล้วเริ่มอาหารช้า</b> (ในโจทย์อด > 15 วัน → เริ่ม 5 kcal/kg/วันตาม NICE)",
+  "why": "<b>กลไก (ปี 1–2):</b> อด → ใช้ไขมัน/ketone, PO₄ K Mg ในร่างกายหมด (เลือดยังพอดูได้) → ให้ carbohydrate → <b>insulin พุ่ง → PO₄ K Mg เข้าเซลล์ + ใช้ thiamine (pyruvate dehydrogenase) + เก็บ Na/น้ำ</b> → <b>PO₄ ต่ำ: หัวใจวาย หายใจล้ม rhabdo ชัก hemolysis; K/Mg ต่ำ: arrhythmia; thiamine ขาด: Wernicke, wet beriberi</b> มักใน <b>72 ชม.แรก</b> (ถึง 5 วัน) · <b>เสี่ยงสูง (NICE ≥ 1 ข้อ):</b> BMI &lt; 16 · ลด > 15% ใน 3–6 เดือน · กินแทบไม่ได้ > 10 วัน · K/PO₄/Mg ต่ำก่อนเริ่ม · <table><tr><th>ขั้น</th><th>ทำ</th></tr><tr><td>1 ก่อนป้อน</td><td><b>thiamine 100–300 มก. ≥ 30 นาทีก่อน</b> × 5–10 วัน; แก้ K, PO₄, Mg (ทำควบคู่ได้ ไม่ต้องรอปกติหมด)</td></tr><tr><td>2 วันแรก</td><td><b>10 kcal/kg/วัน (5 เมื่อ BMI &lt; 14 หรืออด > 15 วัน)</b></td></tr><tr><td>3</td><td>เพิ่ม ~33% ของเป้าทุก 1–2 วัน ถึงเป้าใน 4–7 วัน</td></tr><tr><td>4</td><td><b>ตรวจ PO₄ K Mg ทุก 12 ชม. 3 วันแรก</b>, ECG, น้ำหนัก/บวม, จำกัด Na/น้ำ</td></tr></table> · PO₄ ตก > 30% ขณะป้อน → ลดแคลอรี 50% + ให้ PO₄ · <b>ใครอีก:</b> anorexia nervosa, มะเร็ง, เหล้า, ผู้ประท้วงอดอาหาร, หลังผ่าลดความอ้วน",
+  "wrong": {
+   "A": "insulin พุ่ง PO₄ ตกถึงตาย · จะถูกถ้าผู้ป่วยอีกราย BMI 23 กินปกติจนถึงเมื่อวาน กลืนไม่ได้จาก stroke เกลือแร่ปกติ ไม่มีความเสี่ยง refeeding — full energy needs from the first day",
+   "C": "glucose ก่อน thiamine → Wernicke/PO₄ ตก · จะถูกถ้าผู้ป่วยอีกรายก่อนเริ่มป้อน ซึมลง glucose 28 mg/dL ได้ thiamine IV แล้ว — rapid 50% dextrose infusion",
+   "D": "อดต่อยิ่งแย่ · ไม่มีสถานการณ์ใดที่ no feeding for another week เป็นวิธีเริ่มที่เหมาะในคนขาดอาหารรุนแรงที่ทางเดินอาหารใช้ได้ เพราะสารอาหารยิ่งหมดและเสี่ยง refeeding มากขึ้น",
+   "E": "ลำไส้ใช้ได้ และเร็วเกินก็ refeeding เหมือนกัน · จะถูกถ้าผู้ป่วยอีกรายได้ TPN ที่บ้านมาหลายปีจากลำไส้สั้น เกลือแร่ปกติ มาเปลี่ยนสายแล้วต้องเริ่มกลับ — full-rate parenteral nutrition"
+  },
+  "trap": "ผอมมาก = รีบให้เยอะ ๆ — <b>ให้เร็วเกินตายได้: thiamine → เกลือแร่ → ช้า ๆ</b>",
+  "summary": [
+   "BMI &lt; 16 อด > 10 วัน",
+   "insulin ดึง PO₄ K Mg",
+   "thiamine ก่อน",
+   "10 kcal/kg/วัน; 5 ถ้าอด > 15 วัน/BMI &lt; 14",
+   "ตรวจทุก 12 ชม. 3 วัน",
+   "PO₄ ตก → ลด 50%",
+   "72 ชม.แรกอันตรายสุด"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ B ความมั่นใจสูง",
+  "mnemonic": "<b>'B1 ก่อน, Phos ตาม, Food ช้า'</b>",
+  "guide": "da Silva JSV, et al. ASPEN Consensus Recommendations for Refeeding Syndrome (Nutr Clin Pract 2020;35:178–95); NICE CG32: Nutrition support for adults (2006, updated 2017)",
+  "variants": [
+   "วันที่ 2 PO₄ 0.9 หายใจตื้น แขนขาอ่อน → IV phosphate ทันที ลดอาหารครึ่งหนึ่ง เฝ้า ICU",
+   "บวมสองขา HR 118 JVP สูงหลังเริ่มอาหาร 3 วัน → wet beriberi/น้ำเกิน: thiamine ขนาดสูง จำกัด Na",
+   "อายุ 34 จำคุก อดอาหารประท้วง 18 วัน ยอมกิน → เริ่ม 5 kcal/kg/วันในโรงพยาบาล"
+  ],
+  "src": "Unit 2.3.11 Digestive · Refeeding risk → thiamine, electrolytes, slow feeding · Treatment · ปี 4–5 (Sx/Med) + ชีวเคมี ปี 1–2",
+  "tags": [
+   "2.3.11 Digestive",
+   "2.3.4 Endocrine, nutrition & metabolic",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 118,
+  "stem": "A 47-year-old man had part of his small bowel removed 9 days ago for obstruction caused by scar tissue. Since yesterday, green-yellow fluid has been leaking through the lower end of his wound, about 900 mL in 24 hours. Temperature is 38.7 °C, pulse is 112/min, and blood pressure is 104/64 mm Hg. The skin around the wound is raw. The abdomen is tender only near the wound. White cell count is 18,600/µL, sodium is 130 mmol/L, potassium is 2.9 mmol/L, and albumin is 2.2 g/dL. CT with oral contrast shows contrast passing from the jejunum to the skin and a separate 7-cm collection with a bright rim. Which of the following is the most appropriate first management?",
+  "opts": [
+   "Immediate surgical closure of the opening",
+   "Octreotide alone",
+   "Unrestricted oral diet",
+   "Fibrin glue in the track",
+   "Fluids, antibiotics, and drainage"
+  ],
+  "ans": 4,
+  "interp": "<b>postoperative enterocutaneous fistula output สูง + sepsis จากฝี</b> → <b>สารน้ำ/เกลือแร่ + ยาปฏิชีวนะ + ระบายฝีผ่านผิวหนังก่อน</b>",
+  "why": "<b>SNAP:</b> <table><tr><th>ขั้น</th><th>ทำ</th></tr><tr><td><b>S</b>epsis + Skin (24–48 ชม.)</td><td><b>สารน้ำ แก้ K/Mg, ยาปฏิชีวนะ, ระบายฝีใต้ CT; ป้องกันผิว: ถุง ostomy/NPWT</b></td></tr><tr><td><b>N</b>utrition</td><td><b>25–30 kcal/kg, โปรตีน 1.5–2 g/kg</b>; TPN เมื่อ output สูง; enteral เมื่อมีลำไส้ ≥ 75–100 ซม. (fistuloclysis)</td></tr><tr><td><b>A</b>natomy (หลัง 7–10 วัน)</td><td>fistulogram/CT/MRE</td></tr><tr><td><b>P</b>rocedure</td><td><b>ผ่าเมื่อ ≥ 3–6 เดือน</b> พังผืดนิ่ม albumin > 3 ไม่มีติดเชื้อ</td></tr></table> · <b>Output:</b> ต่ำ &lt; 200, กลาง 200–500, <b>สูง > 500 mL/วัน</b> · <b>ปิดเอง ~30% ใน 4–6 สัปดาห์</b> · <b>ไม่ปิดเมื่อ FRIENDS:</b> <b>F</b>oreign body, <b>R</b>adiation, <b>I</b>nflammation/Infection (Crohn, TB), <b>E</b>pithelialization, <b>N</b>eoplasm, <b>D</b>istal obstruction, <b>S</b>hort tract (&lt; 2 ซม.) · <b>เหตุตายหลัก = sepsis + ขาดอาหาร + เกลือแร่</b> · <b>ลด output:</b> งดน้ำเปล่ามาก ให้ ORS, <b>loperamide, PPI</b>; octreotide ลดปริมาณ/เวลาปิดได้บ้าง ไม่ลดตาย · ผ่าเร็วช่วง 2–12 สัปดาห์ = ท้องแข็งติด ลำไส้ฉีกเพิ่ม · ผ่าด่วนเฉพาะ peritonitis ทั่ว ลำไส้ตาย เลือดออก หรือระบายไม่ได้",
+  "wrong": {
+   "A": "เนื้อเยื่ออักเสบ เย็บไม่อยู่ · จะถูกถ้าผู้ป่วยอีกรายหลังผ่า 24 ชม. ท้องแข็งทั่ว CT น้ำลำไส้รั่วอิสระ ไม่มีฝีให้ระบาย ได้สารน้ำและยาปฏิชีวนะแล้ว เนื้อเยื่อยังดี — immediate surgical closure of the opening",
+   "B": "เสริมเท่านั้น ไม่คุม sepsis · จะถูกถ้าผู้ป่วยอีกราย ileal NET grade 1 แพร่ตับผ่าไม่ได้ หน้าแดงและท้องเสีย ไม่มีติดเชื้อ ยังไม่เคยรักษา — octreotide alone",
+   "C": "เพิ่ม output ขณะติดเชื้อ · จะถูกถ้าผู้ป่วยอีกราย colocutaneous fistula ออก 40 mL/วัน ไม่มีไข้ ไม่มีฝี โภชนาการดี — unrestricted oral diet",
+   "D": "ใช้เมื่อสะอาด ทางยาว output ต่ำ · จะถูกถ้าผู้ป่วยอีกราย fistula มา 7 สัปดาห์ รักษาประคับประคองครบแล้วยังไม่ปิด ออก 30 mL/วัน ทางแคบยาว 5 ซม. ไม่มีฝี ไม่มีอุดตันปลาย — fibrin glue in the track"
+  },
+  "trap": "มีรูรั่ว = กลับเข้าห้องผ่าเย็บปิด — <b>SNAP: คุมติดเชื้อก่อน ผ่าซ่อมทีหลังหลายเดือน</b>",
+  "summary": [
+   "sepsis ก่อน",
+   "ระบายฝีผ่านผิวหนัง",
+   "> 500 = output สูง",
+   "โปรตีน 1.5–2 g/kg",
+   "ปกป้องผิว",
+   "FRIENDS ไม่ปิด",
+   "ผ่า ≥ 3–6 เดือน"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ E ความมั่นใจสูง",
+  "mnemonic": "<b>'SNAP แล้วดู FRIENDS'</b>",
+  "guide": "Kumpf VJ, et al. ASPEN–FELANPE Clinical Guidelines: Nutrition Support of Adult Patients with Enterocutaneous Fistula (JPEN 2017;41:104–12)",
+  "variants": [
+   "4 สัปดาห์ output ยัง 800 contrast พบลำไส้ส่วนปลายตีบ → ไม่ปิดเอง: เตรียมโภชนาการ วางแผนผ่าหลังเดือนที่ 3–6",
+   "pH 7.26 HCO₃ 12 Cl 116 ใน fistula ที่ duodenum/ตับอ่อน → เสีย HCO₃⁻: ทดแทน bicarbonate",
+   "TPN 10 วัน ไข้ใหม่ ไม่มีฝีใน CT → line infection: เพาะเชื้อจากสายและเลือด"
+  ],
+  "src": "Unit 2.3.11 Digestive · High-output enterocutaneous fistula with sepsis → resuscitate, antibiotics, drain · Treatment · ปี 4–5 (Sx)",
+  "tags": [
+   "2.3.11 Digestive",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 119,
+  "stem": "A 35-year-old man drank two bottles of whisky over a weekend party after several months of heavy drinking. He feels well. His liver is slightly enlarged. AST is 72 U/L, ALT is 38 U/L, triglycerides are 310 mg/dL, and blood glucose is 64 mg/dL. Body mass index is 22, and hemoglobin A1c is 5.1%. Ultrasound shows a bright liver. Liver biopsy shows large, clear fat droplets that push the nucleus aside in many liver cells, without inflammation or scarring. The changes disappear after he stops drinking for 6 weeks. Which of the following best explains why fat built up in his liver cells?",
+  "opts": [
+   "Insulin resistance sending fatty acids to the liver",
+   "Lack of apoproteins for exporting fat",
+   "High NADH slowing fatty acid oxidation",
+   "Mitochondrial injury after taking aspirin",
+   "Inherited lack of a fatty acid oxidation enzyme"
+  ],
+  "ans": 2,
+  "interp": "<b>alcohol-associated steatosis</b>: เผาผลาญ ethanol ได้ <b>NADH มาก (NADH/NAD⁺ สูง)</b> → ยับยั้ง β-oxidation และเพิ่มการสร้าง triglyceride",
+  "why": "<b>เส้นทาง (ปี 1):</b> ethanol —<b>alcohol dehydrogenase</b>→ acetaldehyde —<b>ALDH2</b>→ acetate; <b>แต่ละขั้นใช้ NAD⁺ → NADH</b> (NAD⁺ = ตัวจำกัด, zero-order) · <table><tr><th>NADH สูงทำให้</th><th>ผลคลินิก</th></tr><tr><td><b>β-oxidation และ TCA ช้า + DHAP → glycerol-3-phosphate</b></td><td><b>steatosis, TG สูง</b></td></tr><tr><td>pyruvate → lactate</td><td>lactic acidosis, uric acid ขับน้อย → เกาต์</td></tr><tr><td>OAA → malate, gluconeogenesis หยุด</td><td><b>hypoglycemia</b> เมื่อ glycogen หมด</td></tr><tr><td>acetyl-CoA → ketone (β-hydroxybutyrate เด่น)</td><td>alcoholic ketoacidosis (nitroprusside อ่อนลวง)</td></tr></table> · <b>ดื่มเรื้อรัง:</b> <b>CYP2E1 (MEOS) ↑</b> → ROS + แปลง paracetamol เป็น NAPQI มาก; VLDL ออกน้อยจาก microtubule เสีย; acetaldehyde + endotoxin → stellate cell → พังผืด · <b>ลำดับ:</b> steatosis (~90%, <b>กลับได้ใน 4–6 สัปดาห์</b>) → alcoholic hepatitis (Mallory–Denk, neutrophil, AST/ALT > 2) → cirrhosis (~10–20%) · <b>AST > ALT เพราะขาด B6 (PLP) และไมโตคอนเดรียเสีย</b> · <b>ALDH2*2 (เอเชียตะวันออก ~30–40% ไทยต่ำกว่า)</b> → หน้าแดง ใจสั่น เสี่ยงมะเร็งหลอดอาหาร; disulfiram เลียนแบบ · fomepizole ยับยั้ง ADH",
+  "wrong": {
+   "A": "BMI 22 HbA1c ปกติ หายเมื่อหยุดดื่ม · จะถูกถ้าผู้ป่วยอีกรายไม่ดื่ม BMI 33 เบาหวาน ตับขาวใน ultrasound ALT > AST ดีขึ้นเมื่อลดน้ำหนัก 8% — insulin resistance sending fatty acids to the liver",
+   "B": "BMI 22 และ triglyceride ในเลือดสูงแปลว่ายังส่งไขมันออกเป็น VLDL ได้ · จะถูกถ้าผู้ป่วยอีกรายเด็ก 2 ปี กินแต่ข้าวต้ม บวม ผมแดง ตับโต albumin 1.6 (kwashiorkor) — lack of apoproteins for exporting fat",
+   "D": "Reye syndrome ป่วยหนัก ซึม อาเจียน แต่ในโจทย์สบายดีและหายเมื่อหยุดดื่ม · จะถูกถ้าผู้ป่วยอีกรายเด็ก 7 ปี หลังอีสุกอีใสกิน aspirin อาเจียนไม่หยุด ซึม NH₃ 280 ตับมี microvesicular fat — mitochondrial injury after taking aspirin",
+   "E": "มักแสดงตั้งแต่เด็กเมื่ออดอาหาร และไม่หายเพราะหยุดดื่ม · จะถูกถ้าผู้ป่วยอีกรายอายุ 14 เดือน เป็นหวัดกินไม่ได้ 1 คืน ซึม glucose 24 ไม่มี ketone ตับโตมีไขมัน (MCAD) — inherited lack of a fatty acid oxidation enzyme"
+  },
+  "trap": "ไขมันพอกตับ = กินของมัน — <b>เหล้าทำ NAD⁺ หมด ไขมันเผาไม่ได้จึงค้างในตับ</b>",
+  "summary": [
+   "NADH/NAD⁺ สูง",
+   "β-oxidation ช้า",
+   "G3P → TG",
+   "hypoglycemia lactate",
+   "หาย 4–6 สัปดาห์",
+   "CYP2E1 + paracetamol",
+   "ALDH2*2 หน้าแดง"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ C ความมั่นใจสูง",
+  "mnemonic": "<b>'ALCOHOL กิน NAD → ไขมันค้าง น้ำตาลตก กรดขึ้น'</b>",
+  "guide": "Robbins & Cotran Pathologic Basis of Disease, 10th ed. (2021); Jophlin LL, et al. ACG Clinical Guideline: Alcohol-Associated Liver Disease (Am J Gastroenterol 2024;119:30–54)",
+  "variants": [
+   "อดอาหาร 2 วันหลังดื่ม อาเจียน pH 7.18 AG 26 glucose 70 ketone อ่อน → alcoholic ketoacidosis: thiamine + D5NSS ไม่ใช่ insulin",
+   "ดื่มประจำ กิน paracetamol วันละ 5 g 3 วัน AST 6,000 → CYP2E1 เพิ่ม NAPQI: N-acetylcysteine",
+   "ดื่มหนักต่อเนื่อง ตาเหลือง 3 สัปดาห์ bilirubin 14 AST 160 ALT 62 INR 2.0 → alcohol-associated hepatitis: คิด MELD/Maddrey ตัดติดเชื้อ แล้วพิจารณา prednisolone"
+  ],
+  "src": "Unit 2.3.11 Digestive · Ethanol metabolism, NADH, and hepatic steatosis · Pathophysiology · ปี 1–3 + ปี 4–5 (Med GI)",
+  "tags": [
+   "2.3.11 Digestive",
+   "2.3.4 Endocrine, nutrition & metabolic",
+   "2.3.5 Mental & behavioral",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 120,
+  "stem": "A 62-year-old man with cirrhosis is being considered for planned gallbladder surgery because of repeated biliary pain. He has a small amount of ascites that is controlled with spironolactone. He is fully alert, has no tremor of the hands, and has never had confusion. His referral letter lists laboratory values from another hospital: total bilirubin 44 µmol/L, albumin 29 g/L, INR 1.9, and creatinine 80 µmol/L. Total bilirubin in mg/dL is the value in µmol/L divided by 17.1. The surgical team uses the Child–Pugh score to estimate his survival and the danger of surgery. Which of the following is his correct class and score?",
+  "opts": [
+   "Class B (9 points)",
+   "Class A (6 points)",
+   "Class B (7 points)",
+   "Class C (10 points)",
+   "Class C (12 points)"
+  ],
+  "ans": 0,
+  "interp": "bilirubin 44/17.1 = <b>2.6 mg/dL (2)</b> · albumin <b>2.9 g/dL (2)</b> · INR 1.9 <b>(2)</b> · ascites เล็กน้อย <b>(2)</b> · ไม่มี HE <b>(1)</b> = <b>9 → Class B</b>",
+  "why": "<table><tr><th></th><th>1</th><th>2</th><th>3</th></tr><tr><td>Bilirubin (mg/dL)</td><td>&lt; 2</td><td><b>2–3</b></td><td>> 3</td></tr><tr><td>µmol/L</td><td>&lt; 34</td><td><b>34–51</b></td><td>> 51</td></tr><tr><td>Albumin (g/dL)</td><td>> 3.5</td><td><b>2.8–3.5</b></td><td>&lt; 2.8</td></tr><tr><td>INR</td><td>&lt; 1.7</td><td><b>1.7–2.3</b></td><td>> 2.3</td></tr><tr><td>Ascites</td><td>ไม่มี</td><td><b>เล็กน้อย/คุมได้</b></td><td>มาก/ดื้อยา</td></tr><tr><td>Encephalopathy</td><td><b>ไม่มี</b></td><td>grade 1–2</td><td>grade 3–4</td></tr></table> · <b>A 5–6 · B 7–9 · C 10–15</b> · <table><tr><th>Class</th><th>รอด 1 ปี / 2 ปี</th><th>ตายหลังผ่าตัดท้อง (ข้อมูลเดิม)</th></tr><tr><td>A</td><td>~100 / 85%</td><td>~10%</td></tr><tr><td><b>B</b></td><td><b>~80 / 60%</b></td><td><b>~30%</b></td></tr><tr><td>C</td><td>~45 / 35%</td><td>~70–80%</td></tr></table> · ข้อมูลใหม่ (ส่องกล้อง ดมยาดีขึ้น) ต่ำกว่านี้ → ใช้ <b>VOCAL-Penn/Mayo score</b> ร่วม · <b>LC ใน Child A–B ทำได้; C → เลี่ยง</b>: รักษาประคับประคอง, endoscopic gallbladder drainage, หรือทำหลังปลูกถ่าย · <b>ก่อนผ่า:</b> คุม ascites (± TIPS), โภชนาการ, ไม่แก้ INR/เกล็ดเลือดเป็นประจำ (พิจารณาเกล็ดเลือด > 50,000 เฉพาะผ่าตัดเสี่ยงเลือดออกสูง) · <b>ข้อเสียของคะแนน:</b> ascites/HE แล้วแต่คนดู ไม่มี creatinine → คิวปลูกถ่ายใช้ MELD 3.0 · PBC/PSC ใช้เกณฑ์ bilirubin สูงกว่า (&lt; 4, 4–10, > 10)",
+  "wrong": {
+   "B": "ต้องเกือบปกติทุกค่า · จะถูกถ้าผู้ป่วยอีกราย bilirubin 24 µmol/L albumin 32 g/L INR 1.2 ไม่มี ascites/HE (1+2+1+1+1) — Class A (6 points)",
+   "C": "ลืมคิด INR และ ascites · จะถูกถ้าผู้ป่วยอีกราย bilirubin 41 µmol/L albumin 31 g/L INR 1.3 ไม่มี ascites/HE (2+2+1+1+1) — Class B (7 points)",
+   "D": "เกิดจากอ่าน bilirubin 44 เป็นเกิน 3 mg/dL (3 คะแนน) · จะถูกถ้าผู้ป่วยอีกราย bilirubin 62 µmol/L albumin 25 g/L INR 1.5 ascites เล็กน้อย ไม่มี HE (3+3+1+2+1) — Class C (10 points)",
+   "E": "ต้อง ascites มากและค่าตับแย่กว่า · จะถูกถ้าผู้ป่วยอีกราย bilirubin 86 µmol/L albumin 23 g/L INR 1.9 ascites ดื้อยา ไม่มี HE (3+3+2+3+1) — Class C (12 points)"
+  },
+  "trap": "เห็น bilirubin 44 = สูงมาก ให้ 3 คะแนน — <b>ดูหน่วยก่อน: 44 µmol/L = 2.6 mg/dL; albumin 29 g/L = 2.9 g/dL</b>",
+  "summary": [
+   "ABCDE 5 ข้อ",
+   "A 5–6 B 7–9 C 10–15",
+   "µmol/L ÷ 17.1",
+   "g/L ÷ 10",
+   "B ตายหลังผ่า ~30%",
+   "C เลี่ยงผ่าตัดแบบนัด",
+   "MELD = คิวตับ"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ A ความมั่นใจสูง",
+  "mnemonic": "<b>'ABCDE: Albumin, Bilirubin, Coag, Distension, Encephalopathy'</b>",
+  "guide": "Northup PG, et al. AGA Clinical Practice Update: Surgical Risk Assessment and Perioperative Management in Cirrhosis (Clin Gastroenterol Hepatol 2019;17:595–606)",
+  "variants": [
+   "คืนก่อนผ่าสับสน มี asterixis → HE grade 2 เพิ่มเป็น 10 (Class C): เลื่อนผ่า หาเหตุกระตุ้น",
+   "ascites หายและหยุดยาขับปัสสาวะได้แล้ว albumin 3.6 ค่าอื่นเท่าเดิม → 2+1+2+1+1 = 7 (ยัง Class B): เวลาที่เหมาะกว่า",
+   "ไส้เลื่อนสะดือรัดใน Class C → ผ่าฉุกเฉินจำเป็น: คุม ascites หลังผ่า albumin และ ICU"
+  ],
+  "src": "Unit 2.3.11 Digestive · Child–Pugh class with unit conversion before surgery · Prognosis · ปี 4–5 (Med GI/Sx)",
+  "tags": [
+   "2.3.11 Digestive",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ }
+]

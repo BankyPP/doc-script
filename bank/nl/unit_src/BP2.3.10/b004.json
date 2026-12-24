@@ -1,0 +1,452 @@
+[
+ {
+  "n": 31,
+  "stem": "A 17-year-old high school student has had a low fever, headache, sore throat, and a dry cough that has kept him awake for 11 days. Two classmates had the same illness last month. He took amoxicillin for 5 days without benefit. For 2 days he has felt weak and his urine has been darker. He looks well but pale, with slightly yellow eyes. Temperature is 37.9 °C, and oxygen saturation is 97%. Only scattered fine crackles are heard, yet the chest radiograph shows patchy shadows in both lower lungs. Hemoglobin is 9.1 g/dL, and his blood clumps in the tube at room temperature and clears on warming. Which of the following organisms is the most likely cause of his illness?",
+  "opts": [
+   "Mycoplasma pneumoniae",
+   "Streptococcus pneumoniae",
+   "Legionella pneumophila",
+   "Influenza A virus",
+   "Coxiella burnetii"
+  ],
+  "ans": 0,
+  "interp": "วัยรุ่น ไอแห้ง 11 วัน ระบาดในโรงเรียน <b>amoxicillin ไม่ได้ผล ตรวจปอดน้อยแต่ฟิล์มมาก + ซีด ตาเหลือง เลือดจับกลุ่มเมื่อเย็น (cold agglutinin)</b> → <b>Mycoplasma pneumoniae + cold agglutinin hemolysis</b>",
+  "why": "<b>ไม่มีผนังเซลล์</b> → Gram ไม่ติด และ <b>β-lactam ไม่ได้ผล</b>; เยื่อหุ้มมี sterol · <b>P1 adhesin</b> เกาะ cilia หลั่ง H₂O₂ + CARDS toxin → ไอแห้งนาน (จุลชีววิทยา ปี 3) · <b>cold agglutinin:</b> เชื้อกระตุ้น IgM ต่อ <b>I antigen</b> บนเม็ดเลือดแดง → C3 เกาะ → extravascular (ตับ) ± intravascular hemolysis; Coombs บวก <b>C3 ลบ IgG</b> · <b>นอกปอด:</b> ผื่น/แผลเยื่อบุ (RIME/MIRM), encephalitis, GBS, myocarditis, bullous myringitis · <b>วินิจฉัย:</b> PCR จากคอ/จมูก; IgM อาจลบ 7 วันแรก · <b>รักษา:</b> <b>doxycycline</b> (เหมาะในที่ดื้อ macrolide 23S rRNA สูง เช่น เอเชียตะวันออก), azithromycin ในที่ดื้อต่ำ, levofloxacin ทางเลือก; hemolysis → ให้ความอบอุ่น ให้เลือดอุ่นถ้าจำเป็น มักหายเองใน 2–4 สัปดาห์ · ระบาดรอบ 3–7 ปี (กลับมามากหลัง COVID-19 ปี 2023–24) · (ATS/IDSA 2019: <b>doxycycline ใช้ได้ในผู้ป่วยนอกแข็งแรง ผู้ป่วยในคลุม atypical ทุกราย</b>)",
+  "wrong": {
+   "B": "มักเฉียบพลัน ไข้สูง เสมหะสนิม lobar และตอบสนอง amoxicillin · จะถูกถ้าผู้ป่วยอีกรายหนาวสั่นฉับพลัน เจ็บอกขวา เสมหะสนิม consolidation ทั้งกลีบ Gram พบ lancet diplococci — Streptococcus pneumoniae",
+   "C": "มักสูงวัย/สูบบุหรี่ ไข้สูง ท้องเสีย Na ต่ำ สับสน · จะถูกถ้าผู้ป่วยอีกรายอายุ 61 กลับจากโรงแรม ไข้ 40 °C ท้องเสีย Na 124 urine antigen บวก — Legionella pneumophila",
+   "D": "ไข้สูงปวดเมื่อยฉับพลัน หายใน ~1 สัปดาห์ ไม่มี cold agglutinin แบบนี้ · จะถูกถ้าผู้ป่วยอีกรายไข้ 39.5 °C ปวดเมื่อยทั้งตัว 2 วัน คนในบ้านตรวจบวก — influenza A virus",
+   "E": "มักมีประวัติสัมผัสสัตว์คลอดลูก ตับอักเสบเด่น · จะถูกถ้าผู้ป่วยอีกรายช่วยทำคลอดแพะ 3 สัปดาห์ก่อน ไข้ ปวดหัวมาก ALT 180 ปอดอักเสบ — Coxiella burnetii"
+  },
+  "trap": "ปอดอักเสบไม่ตอบสนอง amoxicillin = ดื้อยา เปลี่ยน cephalosporin — <b>ไม่มีผนังเซลล์ β-lactam ทุกตัวไม่ได้ผล</b>",
+  "summary": [
+   "walking pneumonia ในวัยเรียน",
+   "ไม่มีผนังเซลล์ → β-lactam ไม่ได้ผล",
+   "cold agglutinin = IgM ต่อ I",
+   "Coombs C3+ IgG−",
+   "ที่ดื้อ macrolide สูง → doxycycline",
+   "PCR ไวกว่า IgM ช่วงแรก",
+   "ฟิล์มแย่กว่าตรวจร่างกาย"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ A ความมั่นใจสูง",
+  "mnemonic": "<b>'Myco = Cold (agglutinin), no Wall, Walks'</b>",
+  "guide": "Metlay JP, et al. ATS/IDSA CAP Guideline (Am J Respir Crit Care Med 2019;200:e45–67); Waites KB, et al. Mycoplasma pneumoniae from the Respiratory Tract and Beyond (Clin Microbiol Rev 2017;30:747–809)",
+  "variants": [
+   "วันที่ 7 มีแผลในปาก ตาแดงเจ็บ ผื่นน้อย → RIME: ประคับประคอง ± steroid ปรึกษาตา",
+   "azithromycin 72 ชม.ไข้ไม่ลง PCR พบ A2063G → เปลี่ยนเป็น doxycycline",
+   "ขาอ่อนแรงสองข้าง reflex หายหลังไอ 2 สัปดาห์ → GBS: LP + วัด FVC"
+  ],
+  "src": "Unit 2.3.10 Respiratory · Mycoplasma pneumonia with cold agglutinin hemolysis · Diagnosis · ปี 4–5 (Med/Ped) + จุลชีววิทยา ปี 3",
+  "tags": [
+   "2.3.10 Respiratory",
+   "2.3.1 Infectious & parasitic",
+   "2.3.3 Blood & immune",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 32,
+  "stem": "A 23-year-old competitive swimmer has had attacks of sudden throat tightness and noisy breathing for 8 months. They begin at the hardest part of a race, peak within a minute, and end about 5 minutes after she stops. She can point to her throat as the tight place. She has taken an inhaled corticosteroid–formoterol for 4 months and salbutamol before races, with no benefit. Between attacks the examination is normal. During an attack at the pool, a harsh sound is heard over the neck on breathing in, the lungs are otherwise clear, and oxygen saturation is 99%. FEV₁ is normal, and a methacholine test is negative. Which of the following is the most likely diagnosis?",
+  "opts": [
+   "Exercise-induced bronchoconstriction",
+   "Subglottic stenosis",
+   "Swimming-induced pulmonary edema",
+   "Inducible laryngeal obstruction",
+   "Food-dependent exercise-induced anaphylaxis"
+  ],
+  "ans": 3,
+  "interp": "นักกีฬาหญิงอายุน้อย แน่นที่ <b>คอ</b> เสียงดังตอน <b>หายใจเข้า</b> ขึ้นเร็วตอนหนักสุด หายใน 5 นาทีหลังหยุด SpO₂ ปกติ <b>methacholine ลบ ยาหอบหืดไม่ช่วย</b> → <b>inducible laryngeal obstruction (ILO; vocal cord dysfunction)</b>",
+  "why": "<b>กลไก:</b> สายเสียง/supraglottis หุบเข้าหากันตอนหายใจเข้า (paradoxical adduction) ขณะลมไหลแรง → stridor หายใจเข้า ไม่ใช่หลอดลมเล็กตีบ จึงไม่มี hypoxemia และไม่ตอบสนอง β₂-agonist · <b>เทียบเวลา:</b> ILO ขึ้น<b>ระหว่าง</b>ออกแรงสูงสุด หายเร็วหลังหยุด; EIB เริ่ม 5–15 นาที<b>หลัง</b>หยุด นาน 30–60 นาที เสียงหวีดหายใจออก · <b>วินิจฉัย:</b> <b>ส่องกล่องเสียงขณะมีอาการ (continuous laryngoscopy during exercise)</b>; flow–volume loop ขณะมีอาการแบน<b>ด้านหายใจเข้า</b> · <b>สัมพันธ์:</b> กรดไหลย้อน จมูกอักเสบ ความเครียด กลิ่นระคาย พบร่วมหอบหืด ~25% · <b>รักษา:</b> หยุดยาหอบหืดที่ไม่จำเป็น, <b>speech therapy ฝึกหายใจ</b> (หายใจเข้าทางจมูก ออกผ่านริมฝีปากห่อ), คุมปัจจัยร่วม; เฉียบพลัน: ให้ความมั่นใจ สอนหายใจ ± CPAP/heliox · เสี่ยงถูกใส่ท่อโดยไม่จำเป็นถ้าเข้าใจผิดเป็นหอบหืดรุนแรง · (ERS/ELS 2017: <b>ใช้คำ ILO และยืนยันด้วยการส่องกล้องขณะมีอาการ</b>)",
+  "wrong": {
+   "A": "methacholine ลบ เสียงอยู่ที่คอ หายเร็วหลังหยุด · จะถูกถ้าผู้ป่วยอีกรายแน่นอก wheeze หายใจออก 10 นาทีหลังวิ่งจบ FEV₁ ลด 18% ใช้ budesonide–formoterol ก่อนออกกำลังแล้วดี — exercise-induced bronchoconstriction",
+   "B": "ตีบถาวรเหนื่อยทุกครั้งที่ออกแรงและค่อยเป็นมากขึ้น ไม่ขึ้น–หายในไม่กี่นาที loop แบนแม้ตอนพัก · จะถูกถ้าผู้ป่วยอีกรายเคยใส่ท่อช่วยหายใจ 3 สัปดาห์ เหนื่อยเวลาเดินทุกครั้ง stridor เข้าและออก loop แบนสองด้าน — subglottic stenosis",
+   "C": "ไอ เสมหะฟองเลือด crackles SpO₂ ต่ำ · จะถูกถ้าผู้ป่วยอีกรายว่ายน้ำเย็นระยะไกล ไอเป็นฟองชมพู crackles สองข้าง SpO₂ 86% — swimming-induced pulmonary edema",
+   "E": "ต้องมีลมพิษ คัน ความดันตก · จะถูกถ้าผู้ป่วยอีกรายกินขนมปังแล้ววิ่ง ลมพิษทั่วตัว หน้ามืด IgE ต่อ omega-5 gliadin บวก — food-dependent exercise-induced anaphylaxis"
+  },
+  "trap": "หอบตอนออกกำลัง = หอบหืด เพิ่มยา — <b>เสียงเข้าที่คอ + SpO₂ ปกติ + ยาไม่ได้ผล = กล่องเสียง</b>",
+  "summary": [
+   "stridor เข้า ไม่ใช่ wheeze ออก",
+   "ขึ้นตอนหนักสุด หาย ≤ 5–10 นาที",
+   "methacholine ลบ FEV₁ ปกติ",
+   "loop แบนด้านหายใจเข้า",
+   "ส่องกล่องเสียงขณะมีอาการ",
+   "speech therapy",
+   "พบร่วมหอบหืดได้ ~25%"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ D ความมั่นใจสูง",
+  "mnemonic": "<b>'ILO: Inspiratory, Larynx, Over quickly'</b>",
+  "guide": "Halvorsen T, et al. Inducible laryngeal obstruction: an official joint ERS and ELS statement (Eur Respir J 2017;50:1602221)",
+  "variants": [
+   "เสียงแหบค้างหลังผ่าไทรอยด์ สำลักน้ำ → unilateral vocal cord paralysis (recurrent laryngeal nerve)",
+   "ที่ ER หอบเสียงดัง SpO₂ 99% PaCO₂ 30 เกือบถูกใส่ท่อ → ส่องกล่องเสียงก่อน สอนหายใจแบบ pursed-lip",
+   "ร่วมกับ FeNO 70 และ FEV₁ แกว่ง → มีทั้งหอบหืดและ ILO: รักษาสองอย่าง"
+  ],
+  "src": "Unit 2.3.10 Respiratory · Inducible laryngeal obstruction mimicking asthma · Diagnosis · ปี 4–5 (Med Chest/ENT)",
+  "tags": [
+   "2.3.10 Respiratory",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 33,
+  "stem": "A 61-year-old man comes for a routine visit. He smoked one pack a day for 32 years and stopped 6 years ago. He walks daily, climbs three flights of stairs without stopping, and has no cough, weight loss, or coughing up of blood. His blood pressure is well controlled with amlodipine. He says that he would accept lung surgery if it were advised. Physical examination is normal. He asks whether he needs a test to look for lung cancer. Which of the following is most appropriate?",
+  "opts": [
+   "Chest radiography every year",
+   "Low-dose chest CT every year",
+   "Sputum cytology every year",
+   "Serum carcinoembryonic antigen every year",
+   "No test unless symptoms appear"
+  ],
+  "ans": 1,
+  "interp": "อายุ 61 สูบ <b>32 pack-years เลิกมา 6 ปี</b> แข็งแรง ยอมผ่าตัดได้ → เข้าเกณฑ์คัดกรองมะเร็งปอด → <b>annual low-dose CT (LDCT)</b>",
+  "why": "<b>เกณฑ์ USPSTF 2021:</b> อายุ 50–80 ปี + ≥ 20 pack-years + ยังสูบหรือเลิก ≤ 15 ปี → LDCT ทุกปี; <b>ACS 2023 ตัดเงื่อนไขปีที่เลิกออก</b> · <b>หลักฐาน:</b> NLST ลดตายจากมะเร็งปอด ~20% เทียบ CXR; NELSON ~24% ในชาย · <b>หยุดคัดเมื่อ:</b> อายุเกิน 80, เลิกเกิน 15 ปี (USPSTF), โรคร่วมจำกัดอายุขัยหรือไม่พร้อมรักษา · <b>ก่อนตรวจ:</b> shared decision-making + <b>เลิกบุหรี่สำคัญสุด</b> · <b>โทษ:</b> ผลบวกปลอม ~1 ใน 4 ต่อรอบใน NLST (Lung-RADS ลดลง), overdiagnosis, รังสี ~1–1.5 mSv, หัตถการเกินจำเป็น; ไทยพบก้อนจากวัณโรคเก่าบ่อย · <b>รายงาน Lung-RADS:</b> 1–2 ซ้ำ 12 เดือน, 3 ซ้ำ 6 เดือน, 4A 3 เดือน/PET, 4B PET-CT และ/หรือตัดชิ้นเนื้อ · <b>pack-years = ซอง/วัน × ปี</b> · ผู้ไม่สูบบุหรี่ในเอเชีย (ญาติสายตรงเป็นมะเร็งปอด) มีหลักฐานใหม่ (TALENT) แต่ยังไม่ใช่มาตรฐานสากล · (USPSTF 2021: <b>LDCT ปีละครั้งในผู้เสี่ยงสูง grade B</b>)",
+  "wrong": {
+   "A": "PLCO ไม่ลดการตายจากมะเร็งปอด · ไม่มีสถานการณ์ใดที่ CXR ทุกปีเป็นการคัดกรองมะเร็งปอดที่แนะนำ เพราะ RCT ไม่พบประโยชน์ต่อการตาย",
+   "C": "ไวต่ำและไม่ลดตาย · ไม่มีสถานการณ์ใดที่ cytology ทุกปีใช้คัดกรอง เพราะ RCT เมื่อเพิ่มจาก CXR ไม่ได้ประโยชน์",
+   "D": "ไม่ไวไม่จำเพาะ · ไม่มีสถานการณ์ใดที่ CEA ใช้คัดกรองมะเร็งปอด เพราะสูงได้จากบุหรี่และโรคอื่น บทบาทหลักคือติดตามมะเร็งลำไส้ใหญ่หลังรักษา",
+   "E": "อาการมักมาเมื่อระยะลุกลาม · จะถูกถ้าผู้ป่วยอีกรายอายุ 66 สูบ 40 pack-years ไม่มีอาการทางปอด แต่เป็นมะเร็งตับอ่อนแพร่กระจาย อายุขัยจำกัด — no test unless symptoms appear"
+  },
+  "trap": "ฟิล์มปอดทุกปีก็พอ — <b>CXR ไม่ลดการตาย LDCT เท่านั้นที่ลด</b>",
+  "summary": [
+   "50–80 ปี + ≥ 20 pack-years",
+   "ยังสูบ/เลิก ≤ 15 ปี (USPSTF)",
+   "LDCT ทุกปี",
+   "NLST ลดตาย ~20%",
+   "CXR, cytology, CEA ไม่ใช้",
+   "ต้องพร้อมรับการรักษา",
+   "เลิกบุหรี่คือหัวใจ"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ B ความมั่นใจสูง",
+  "mnemonic": "<b>'50–80, 20, 15 → LDCT'</b>",
+  "guide": "US Preventive Services Task Force. Screening for Lung Cancer (JAMA 2021;325:962–70); Wolf AMD, et al. ACS 2023 guideline update (CA Cancer J Clin 2024;74:50–81)",
+  "variants": [
+   "LDCT ครั้งแรก solid 5 มม. → Lung-RADS 2: ทำซ้ำ 12 เดือน",
+   "อายุ 45 ไม่เคยสูบบุหรี่ ไม่มีญาติเป็น อยากตรวจ → ไม่แนะนำคัดกรองประจำ อธิบายโทษ",
+   "LDCT พบหินปูนหลอดเลือดหัวใจมาก → คำนวณความเสี่ยง เริ่ม statin"
+  ],
+  "src": "Unit 2.3.10 Respiratory · Lung cancer screening with annual low-dose CT · Investigation · ปี 4–5 (Med Chest/FM)",
+  "tags": [
+   "2.3.10 Respiratory",
+   "2.3.2 Neoplasm",
+   "1.5 Check-up, screening & certificates",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system",
+   "1 Normal & general care"
+  ]
+ },
+ {
+  "n": 34,
+  "stem": "A 58-year-old woman with rheumatoid arthritis has become breathless on exertion over 6 months. She has never smoked and takes hydroxychloroquine and methotrexate. She has fine crackles at both lung bases. Spirometry of good quality shows an FEV₁ of 70% and a forced vital capacity of 64% of the predicted values. The FEV₁/FVC ratio is 0.87, and nothing changes after salbutamol. The chest radiograph shows faint lines at the bases. Her doctor wants to know whether her lungs are truly small, rather than holding trapped air that she cannot blow out. Which of the following tests best answers this question?",
+  "opts": [
+   "Methacholine challenge",
+   "Maximal inspiratory pressure",
+   "Arterial blood gas analysis",
+   "Six-minute walk test",
+   "Total lung capacity by plethysmography"
+  ],
+  "ans": 4,
+  "interp": "FVC 64% ratio 0.87 → <b>restrictive pattern จาก spirometry ซึ่งยืนยันไม่ได้</b> เพราะ FVC ต่ำได้ทั้งปอดเล็กและ air trapping → วัด <b>TLC ด้วย body plethysmography</b>",
+  "why": "<b>TLC = VC + RV;</b> spirometry วัดลมที่เป่าออกได้เท่านั้น <b>วัด RV, FRC, TLC ไม่ได้</b> (สรีรวิทยา ปี 2) · <b>FVC ต่ำ 2 แบบ:</b> (1) ปอดเล็กจริง → <b>TLC &lt; LLN (z &lt; −1.645; เดิมใช้ ~80%)</b> = restriction (2) RV สูง กินที่ VC → TLC ปกติ/สูง = air trapping (ratio อาจปกติ = nonspecific pattern) · <b>FVC ต่ำบน spirometry ทำนาย restriction จริงเพียง ~50–60%</b>; FVC ปกติตัด restriction ได้ดี · <b>plethysmography ใช้ Boyle (P₁V₁ = P₂V₂)</b> วัดก๊าซทั้งหมดในอก; helium dilution/N₂ washout <b>ประเมินต่ำเกินใน bulla</b> · <b>แปลต่อด้วย DLCO:</b> ต่ำ = ILD/หลอดเลือด; ปกติ = ผนังอก กล้ามเนื้ออ่อนแรง อ้วน · <b>RV/TLC สูง + MIP ต่ำ</b> → กล้ามเนื้ออ่อน · ขั้นต่อไปเมื่อยืนยัน: HRCT หา RA-ILD (UIP พบบ่อย), ทบทวน methotrexate · (ERS/ATS 2022: <b>ยืนยัน restriction ด้วย TLC ต่ำกว่า LLN ไม่ใช่ FVC</b>)",
+  "wrong": {
+   "A": "หาหลอดลมไวเกิน ไม่บอกปริมาตรปอด · จะถูกถ้าผู้ป่วยอีกรายไอกลางคืน spirometry ปกติ ต้องตอบว่าเป็นหอบหืดหรือไม่ — methacholine challenge",
+   "B": "บอกแรงกล้ามเนื้อ ไม่ใช่ขนาดปอด · จะถูกถ้าผู้ป่วยอีกราย ALS FVC นั่ง 70% นอน 45% ต้องตอบว่าแรงหายใจเข้าอ่อนแค่ไหน — maximal inspiratory pressure",
+   "C": "บอกผลการแลกเปลี่ยนก๊าซ ไม่แยกสาเหตุ FVC ต่ำ · จะถูกถ้าผู้ป่วยอีกรายอ้วน BMI 48 HCO₃⁻ 34 ง่วง ต้องตอบว่ามี CO₂ คั่งหรือไม่ — arterial blood gas analysis",
+   "D": "บอกความทนและ desat · จะถูกถ้าผู้ป่วยอีกราย IPF ยืนยันแล้ว ต้องตอบว่าต้องใช้ O₂ ตอนเดินหรือไม่ — six-minute walk test"
+  },
+  "trap": "FVC ต่ำ + ratio สูง = restrictive แน่ — <b>ต้อง TLC ยืนยัน; air trapping ก็ทำ FVC ต่ำได้</b>",
+  "summary": [
+   "spirometry วัด RV/TLC ไม่ได้",
+   "restriction = TLC &lt; LLN",
+   "FVC ต่ำ: เล็กจริง vs air trapping",
+   "plethysmography ใช้ Boyle",
+   "He dilution ต่ำเกินใน bulla",
+   "DLCO แยก ILD กับนอกปอด",
+   "RA มี crackles/เสี่ยงสูง → HRCT หา ILD"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ E ความมั่นใจสูง",
+  "mnemonic": "<b>'Restrict? → TLC; เหตุ? → DLCO'</b>",
+  "guide": "Stanojevic S, et al. ERS/ATS technical standard on interpretive strategies for routine lung function tests (Eur Respir J 2022;60:2101499)",
+  "variants": [
+   "TLC 66% DLCO 95% FVC ตกมากเมื่อนอน → กะบังลมอ่อนแรงสองข้าง: sniff/US กะบังลม",
+   "TLC 104% RV 160% ratio 0.74 → air trapping: RA obliterative bronchiolitis ทำ CT หายใจออก",
+   "TLC 68% DLCO 45% HRCT ground-glass ใหม่ 3 สัปดาห์หลังเริ่ม methotrexate → หยุดยา คิด MTX pneumonitis"
+  ],
+  "src": "Unit 2.3.10 Respiratory · Confirming restriction with total lung capacity · Investigation · ปี 2 (สรีรวิทยา) + ปี 4–5 (Med Chest)",
+  "tags": [
+   "2.3.10 Respiratory",
+   "2.3.13 Musculoskeletal & connective tissue",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 35,
+  "stem": "A 69-year-old man with type 2 diabetes is admitted from home with 3 days of fever, cough with yellow sputum, and breathlessness. He has not been in hospital or taken antibiotics in the past year. He is alert. Temperature is 38.7 °C, pulse is 104/min, respiratory rate is 24/min, blood pressure is 128/74 mmHg, and oxygen saturation is 91% on room air. He eats poorly. Chest radiography shows consolidation in one lobe. Blood urea nitrogen is 26 mg/dL, and creatinine is 1.1 mg/dL. The corrected QT interval is 410 ms. Tests for influenza and SARS-CoV-2 are negative. He has no drug allergy. Which of the following is the most appropriate initial treatment?",
+  "opts": [
+   "Oral doxycycline alone",
+   "Vancomycin and meropenem",
+   "Ceftriaxone and azithromycin",
+   "Oral amoxicillin alone",
+   "Ciprofloxacin and metronidazole"
+  ],
+  "ans": 2,
+  "interp": "CAP ต้องนอน รพ. (SpO₂ 91%, <b>CURB-65 = 2: BUN 26 + อายุ 69</b>) แต่ <b>ไม่ severe</b> ไม่มีเสี่ยง MRSA/Pseudomonas → <b>β-lactam + macrolide: ceftriaxone + azithromycin</b>",
+  "why": "<b>คลุม:</b> S. pneumoniae, H. influenzae (β-lactam) + Legionella, Mycoplasma, Chlamydophila (macrolide ยับยั้ง 50S และลดการอักเสบ); ขนาด ceftriaxone 1–2 g IV + azithromycin 500 mg วันละครั้ง · <b>ทางเลือก:</b> respiratory fluoroquinolone เดี่ยว (levofloxacin) — ในไทยระวังบดบังวัณโรค · <b>เกณฑ์ severe (ATS/IDSA: 1 major หรือ ≥ 3 minor):</b> ใส่ท่อ/vasopressor; RR ≥ 30, PaO₂/FiO₂ ≤ 250, หลายกลีบ, สับสน, BUN ≥ 20, WBC &lt; 4,000, plt &lt; 100,000, T &lt; 36 °C, ความดันต่ำต้องสารน้ำมาก → เท่าที่โจทย์ให้มี 1 (BUN) · <b>คลุม MRSA/Pseudomonas เมื่อ:</b> เคยเพาะพบ หรือ severe + นอน รพ. และได้ยาฉีดใน 90 วัน · <b>ในไทย:</b> เบาหวาน + ชาวนาอีสาน/หน้าฝน + แย่เร็ว → คิด melioidosis (ceftriaxone ไม่พอ) · <b>steroid ไม่ให้ใน nonsevere</b> · <b>ระยะเวลา:</b> คงที่แล้ว ≥ 3 วัน (&lt; 5 วันได้) · เปลี่ยนเป็นยากินเมื่อไข้ลงและกินได้ · เจาะเลือดเพาะเชื้อเฉพาะ severe หรือเสี่ยง MRSA/Pseudomonas · (ATS/IDSA 2019: <b>β-lactam + macrolide ในผู้ป่วยในที่ไม่รุนแรง</b>; ATS 2025: <b>ไม่ให้ corticosteroid ในรายไม่รุนแรง</b>)",
+  "wrong": {
+   "A": "ต้องนอน รพ. ขาด O₂ ยาเดี่ยวกินไม่พอ · จะถูกถ้าผู้ป่วยอีกรายอายุ 27 แข็งแรง SpO₂ 98% แพ้ penicillin รุนแรง รักษาที่บ้าน — oral doxycycline alone",
+   "B": "กว้างเกิน ไม่มีเสี่ยงดื้อยา · จะถูกถ้าผู้ป่วยอีกราย septic shock ใส่ท่อ เพาะเสมหะขึ้นทั้ง MRSA และ Pseudomonas ตรวจ Legionella ลบ — vancomycin and meropenem",
+   "D": "เหมาะผู้ป่วยนอกไม่มีโรคร่วม · จะถูกถ้าผู้ป่วยอีกรายหญิงครรภ์ 20 สัปดาห์ อายุ 29 ไม่มีโรคอื่น ปอดอักเสบกลีบเดียว SpO₂ 98% รักษาที่บ้าน — oral amoxicillin alone",
+   "E": "ciprofloxacin คลุม pneumococcus ไม่ดี และไม่ต้องคลุม anaerobe ประจำ · จะถูกถ้าผู้ป่วยอีกรายไม่มีปอดอักเสบ แต่เป็น diverticulitis ไม่ซับซ้อนมีไข้ แพ้ β-lactam — ciprofloxacin and metronidazole"
+  },
+  "trap": "เบาหวาน + สูงอายุ + นอน รพ. = ต้องคลุมดื้อยา — <b>ดูเชื้อเดิมและยาฉีดใน 90 วัน ไม่ใช่แค่โรคร่วม</b>",
+  "summary": [
+   "nonsevere ใน รพ. = β-lactam + macrolide",
+   "severe: 1 major หรือ ≥ 3 minor",
+   "MRSA/Pseudo เมื่อเคยเพาะพบ",
+   "nonsevere ไม่ให้ steroid รักษาปอดอักเสบ",
+   "≥ 3 วันเมื่อคงที่",
+   "เช็ก QT ก่อน macrolide/FQ",
+   "ไทย: คิด melioid, TB"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ C ความมั่นใจสูง",
+  "mnemonic": "<b>'Ward CAP = Cef + Azi'</b>",
+  "guide": "Metlay JP, et al. ATS/IDSA CAP Guideline (Am J Respir Crit Care Med 2019;200:e45–67); Jones BE, et al. ATS CAP Guideline Update (Am J Respir Crit Care Med 2026;212:24–44)",
+  "variants": [
+   "QTc 520 ms และ K 3.0 → ใช้ ceftriaxone + doxycycline แก้ K",
+   "วันที่ 3 ไข้ลง ชีพจร 84 SpO₂ 95% กินได้ → เปลี่ยนยากินหรือหยุดตามวันรวม แล้วกลับบ้าน",
+   "ชาวนาอุดรฯ ไข้ 10 วัน ฝีม้าม เพาะเลือด Gram-negative bipolar → ceftazidime/meropenem รักษา melioidosis"
+  ],
+  "src": "Unit 2.3.10 Respiratory · Nonsevere inpatient CAP → ceftriaxone + azithromycin · Treatment · ปี 4–5 (Med Chest/ID)",
+  "tags": [
+   "2.3.10 Respiratory",
+   "2.3.1 Infectious & parasitic",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 36,
+  "stem": "A 72-year-old man with COPD has used a once-daily umeclidinium–vilanterol inhaler correctly for 18 months. In the past year he has had two flares that each needed prednisolone and an antibiotic, the last one 7 weeks ago. He stopped smoking 5 years ago, has finished a pulmonary rehabilitation course, and has had his vaccines. He coughs up a little white sputum. Oxygen saturation is 94%, and FEV₁ is 46% of the predicted value. The blood eosinophil count, taken while he was well, is 340 cells/µL. He has never had pneumonia. Which of the following is the most appropriate next step?",
+  "opts": [
+   "Add an inhaled corticosteroid",
+   "Change to umeclidinium alone",
+   "Add daily oral prednisolone",
+   "Add long-term home oxygen",
+   "Add oral montelukast"
+  ],
+  "ans": 0,
+  "interp": "COPD บน LABA + LAMA เทคนิคดี <b>ยังกำเริบ 2 ครั้ง/ปี eosinophil 340</b> ไม่เคยปอดอักเสบ → <b>เพิ่ม ICS เป็น triple therapy</b>",
+  "why": "<b>แนวทางติดตาม (GOLD 2027) เมื่อกำเริบบน LABA + LAMA:</b> <b>eos ≥ 100 → เพิ่ม ICS (triple หลอดเดียว เช่น fluticasone furoate–umeclidinium–vilanterol วันละครั้ง)</b>; <b>eos &lt; 100 → roflumilast (FEV₁ &lt; 50% + chronic bronchitis) หรือ azithromycin (ผู้เลิกบุหรี่แล้วได้ผลดีกว่า)</b> · <b>บน triple ยังกำเริบ + eos ≥ 300 → dupilumab (มี chronic bronchitis) หรือ mepolizumab</b> · <b>หลักฐาน:</b> IMPACT, ETHOS triple ลดกำเริบ ~25% เทียบ LABA + LAMA (~15% เทียบ ICS + LABA) และตายน้อยกว่า LABA + LAMA (ผลรอง) · <b>ICS เพิ่มปอดอักเสบ</b> → ชั่งน้ำหนัก: <b>หนุน</b> eos ≥ 300, กำเริบปานกลาง ≥ 2 ครั้ง/ปี, เคยนอน รพ., มีหอบหืด; <b>ไม่หนุน</b> eos &lt; 100, ปอดอักเสบซ้ำ, NTM/วัณโรค · <b>กลไก:</b> eosinophil ↑ = การอักเสบ type 2 ที่ตอบสนอง steroid · <b>ก่อนเพิ่มยา:</b> เทคนิค ความสม่ำเสมอ บุหรี่ โรคร่วม (HF, หลอดลมโป่ง) · วัด eos ตอนคงที่ ไม่ใช่หลังได้ prednisolone · (GOLD 2027: <b>เพิ่ม ICS เมื่อยังกำเริบบน LABA + LAMA และ eos ≥ 100</b>)",
+  "wrong": {
+   "B": "ลดการรักษาทั้งที่กำเริบ · จะถูกถ้าผู้ป่วยอีกราย COPD กลุ่ม A ไม่เคยกำเริบ สั่น/ใจสั่นจาก LABA ชัด — change to umeclidinium alone",
+   "C": "กระดูกพรุน กล้ามเนื้อลีบ ตายเพิ่ม · ไม่มีสถานการณ์ใดที่กิน prednisolone ทุกวันใน COPD คงที่เหมาะ เพราะไม่มีหลักฐานลดกำเริบระยะยาวและโทษมาก",
+   "D": "SpO₂ 94% ไม่เข้าเกณฑ์ · จะถูกถ้าผู้ป่วยอีกราย COPD คงที่ PaO₂ 53 สองครั้งห่าง 3 สัปดาห์ — add long-term home oxygen",
+   "E": "ไม่มีหลักฐานใน COPD · จะถูกถ้าผู้ป่วยอีกรายหอบหืด + ภูมิแพ้จมูก บน ICS–LABA ยังมีอาการ ไม่ต้องการยาพ่นเพิ่ม — add oral montelukast"
+  },
+  "trap": "กำเริบบน dual → ให้ steroid กินกันไว้ — <b>ใช้ ICS ตาม eosinophil ไม่ใช่ prednisolone</b>",
+  "summary": [
+   "dual + กำเริบ + eos ≥ 100 → ICS",
+   "eos &lt; 100 → roflumilast/azithro",
+   "triple + eos ≥ 300 → biologic",
+   "ICS เพิ่มปอดอักเสบ",
+   "วัด eos ตอนคงที่",
+   "เช็กเทคนิคก่อน",
+   "IMPACT/ETHOS ลดตาย"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ A ความมั่นใจสูง",
+  "mnemonic": "<b>'Eos ≥ 100 → เพิ่ม S(teroid); ≥ 300 ยังกำเริบ → biologic'</b>",
+  "guide": "Global Initiative for Chronic Obstructive Lung Disease. 2027 Report (goldcopd.org); Lipson DA, et al. IMPACT (N Engl J Med 2018;378:1671–80)",
+  "variants": [
+   "eos 320 แต่ปอดอักเสบ 3 ครั้งใน 2 ปีและเคยเป็น NTM → ชั่งโทษ ICS พิจารณา roflumilast แทน",
+   "ลิ้นขาวเป็นฝ้า เสียงแหบหลังใช้ triple → บ้วนปาก ใช้ nystatin ไม่ต้องหยุด",
+   "3 เดือนหลังเพิ่ม ICS เหนื่อยขึ้น BNP สูง EF 35% → ไม่ใช่ COPD กำเริบ: รักษา HF"
+  ],
+  "src": "Unit 2.3.10 Respiratory · COPD exacerbating on dual bronchodilator, eosinophils 340 → add ICS · Treatment · ปี 4–5 (Med Chest) + เภสัช ปี 3",
+  "tags": [
+   "2.3.10 Respiratory",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 37,
+  "stem": "A 55-year-old woman with bronchiectasis in both lower lobes had four flares in the past 12 months, and one needed admission. She clears her chest twice a day as taught by a physiotherapist and has had all recommended vaccines. Testing has found no immune deficiency, cystic fibrosis, or Aspergillus allergy. Sputum collected while she was well grew Haemophilus influenzae, and three cultures for nontuberculous mycobacteria were negative. Her hearing and liver tests are normal, and the corrected QT interval is 415 ms. She has no asthma. Which of the following is the most appropriate addition to her treatment?",
+  "opts": [
+   "Daily inhaled fluticasone",
+   "Nebulized dornase alfa",
+   "Daily oral prednisolone",
+   "Removal of both lower lobes",
+   "Long-term oral azithromycin"
+  ],
+  "ans": 4,
+  "interp": "bronchiectasis กำเริบ <b>4 ครั้ง/ปี นอน รพ. 1 ครั้ง</b> แม้ airway clearance ดี NTM ลบ 3 ครั้ง QTc ปกติ → <b>long-term macrolide</b>",
+  "why": "<b>macrolide ระยะยาว</b> (azithromycin 250 mg ทุกวัน หรือ 500 mg สัปดาห์ละ 3 วัน ≥ 6–12 เดือน) <b>ลดกำเริบ ~50%</b> (EMBRACE, BAT; BLESS ใช้ erythromycin) ด้วยฤทธิ์ต้านอักเสบ/กด quorum sensing ไม่ใช่แค่ฆ่าเชื้อ · <b>ก่อนเริ่ม:</b> <b>ตัด NTM</b> (macrolide เดี่ยวทำ MAC ดื้อยา), ECG QTc, การได้ยิน, ตับ · <b>ลำดับรักษา:</b> airway clearance + rehab + วัคซีนทุกราย → เสี่ยงกำเริบสูง: macrolide; <b>Pseudomonas เรื้อรัง → ยาสูดปฏิชีวนะ (colistin, tobramycin) เป็นแนวแรกเท่ากับ macrolide</b> → ยังกำเริบ: brensocatib (ยับยั้ง DPP-1 ลด neutrophil elastase; ASPEN 2025) · <b>กำเริบ:</b> ยาตามเชื้อเดิม 14 วัน · <b>เลี่ยง ICS</b> ถ้าไม่มีหอบหืด/COPD eos สูง (เพิ่มติดเชื้อและ NTM) · dornase alfa <b>ทำให้แย่ลงใน non-CF</b> · (ERS 2025: <b>แนะนำอย่างหนักแน่นให้ macrolide ระยะยาวในผู้เสี่ยงกำเริบสูง</b>)",
+  "wrong": {
+   "A": "ไม่มีหอบหืด เพิ่มติดเชื้อ · จะถูกถ้าผู้ป่วยอีกรายหลอดลมโป่งร่วมหอบหืด FEV₁ แกว่ง eos 600 ยังไม่ได้ ICS — daily inhaled fluticasone ร่วมยาขยายหลอดลม",
+   "B": "เพิ่มกำเริบใน non-CF · จะถูกถ้าผู้ป่วยอีกรายอายุ 14 cystic fibrosis เสมหะเหนียว FEV₁ 68% — nebulized dornase alfa",
+   "C": "ไม่มีประโยชน์ ติดเชื้อเพิ่ม · จะถูกถ้าผู้ป่วยอีกรายหลอดลมโป่งตรงกลาง total IgE 2,800 Aspergillus IgE บวก หอบหืดกำเริบ (ABPA) — daily oral prednisolone",
+   "D": "เป็นสองข้างและคุมด้วยยาได้ · ไม่มีสถานการณ์ใดที่ตัดกลีบล่างทั้งสองข้างเป็นขั้นต่อไปในโรคสองข้างที่ยังไม่ได้ลองยากันกำเริบ เพราะเสียเนื้อปอดมากและโรคยังเหลือ"
+  },
+  "trap": "กำเริบบ่อยต้องให้ steroid เหมือน COPD — <b>bronchiectasis เป็นโรค neutrophil ตอบสนอง macrolide ไม่ใช่ steroid</b>",
+  "summary": [
+   "กำเริบ ≥ 2 ครั้ง/ปี หรือนอน รพ. ≥ 1 ครั้ง → macrolide",
+   "ตัด NTM ก่อนเริ่มเสมอ",
+   "เช็ก QTc การได้ยิน ตับ",
+   "Pseudomonas → ยาสูดปฏิชีวนะ",
+   "brensocatib ใหม่ 2025",
+   "ICS เฉพาะมีหอบหืด/COPD",
+   "dornase ใช้เฉพาะ CF"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ E ความมั่นใจสูง",
+  "mnemonic": "<b>'Macrolide ก่อน: Myco(NTM), hEar, Rhythm'</b>",
+  "guide": "Chalmers JD, et al. ERS clinical practice guideline for adult bronchiectasis (Eur Respir J 2025;66:2501126); Chalmers JD, et al. ASPEN (N Engl J Med 2025;392:1569–81)",
+  "variants": [
+   "เพาะขึ้น Pseudomonas ครั้งแรก → eradication: ciprofloxacin 2 สัปดาห์ ± ยาสูด แล้วเพาะซ้ำ",
+   "ใช้ azithromycin 4 เดือน หูอื้อมีเสียงวี้ด → หยุดยา ตรวจการได้ยิน",
+   "หลอดลมโป่งกลีบล่างซ้ายกลีบเดียวหลังสำลักของแข็งวัยเด็ก เลือดออกซ้ำ ยาไม่ได้ผล → ผ่าตัด lobectomy"
+  ],
+  "src": "Unit 2.3.10 Respiratory · Bronchiectasis with frequent exacerbations → long-term macrolide · Treatment · ปี 4–5 (Med Chest) + เภสัช ปี 3",
+  "tags": [
+   "2.3.10 Respiratory",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 38,
+  "stem": "A 66-year-old woman is recovering on a surgical ward 6 days after a planned hip replacement. Since last night she has had fever, a cough with thick green sputum, and breathlessness. She has received no antibiotic treatment this year. She is alert and has never needed a ventilator. Temperature is 38.8 °C, blood pressure is 118/70 mmHg, and oxygen saturation is 92% with 2 L/min of oxygen. Chest radiography shows a new shadow in the right lower lobe. Few of the Staphylococcus aureus isolates on this ward are methicillin-resistant. After blood and sputum cultures are taken, which of the following is the most appropriate treatment?",
+  "opts": [
+   "Oral amoxicillin–clavulanate",
+   "Vancomycin alone",
+   "Azithromycin alone",
+   "Piperacillin–tazobactam",
+   "Oral levofloxacin for 14 days"
+  ],
+  "ans": 3,
+  "interp": "ไข้ เสมหะเขียว เงาใหม่ <b>วันที่ 6 ใน รพ. ไม่ได้ใส่ท่อ = HAP</b> ความดันดี ไม่ได้ยาปฏิชีวนะในปีนี้ MRSA น้อย → <b>ยาเดี่ยวคลุม Pseudomonas + MSSA: piperacillin–tazobactam</b>",
+  "why": "<b>HAP</b> = เกิด ≥ 48 ชม.หลังนอน รพ.; <b>VAP</b> = ≥ 48 ชม.หลังใส่ท่อ · <b>เชื้อ:</b> enteric Gram-negative (Klebsiella, E. coli), P. aeruginosa, S. aureus; ไทยเพิ่ม <b>A. baumannii</b> และ CRE ใน ICU → <b>ใช้ antibiogram ของ รพ.</b> · <b>เลือกยา (IDSA/ATS 2016):</b> ไม่เสี่ยงตายสูงและไม่เสี่ยง MRSA → <b>ยาเดี่ยว 1 ตัว:</b> pip–tazo 4.5 g q6h, cefepime, levofloxacin 750 mg IV, imipenem/meropenem; <b>เสี่ยง MRSA</b> (ยาฉีดใน 90 วัน, MRSA > 20% หรือไม่รู้, เคยพบ) → + vancomycin/linezolid; <b>เสี่ยงตายสูง</b> (ช็อก/ใส่เครื่อง) หรือ IV ABx 90 วัน → Gram-negative 2 กลุ่ม + MRSA · <b>ระยะเวลา 7 วัน</b> ลดกว้างตามผลเพาะใน 48–72 ชม. (MRSA nares ลบ → หยุด vancomycin) · <b>ป้องกัน:</b> ดูแลช่องปาก ยกหัวเตียง ลุกเดินเร็ว incentive spirometry เลี่ยงยานอนหลับ/PPI เกินจำเป็น · แยก PE หลังผ่าสะโพกเสมอ · (IDSA/ATS 2016: <b>เริ่มตามความเสี่ยงและเชื้อในโรงพยาบาล แล้วให้รวม 7 วัน</b>)",
+  "wrong": {
+   "A": "ไม่คลุม Pseudomonas · จะถูกถ้าผู้ป่วยอีกรายไซนัสอักเสบจากแบคทีเรีย น้ำมูกเขียวปวดแก้ม 12 วันไม่ดีขึ้น กินยาได้ — oral amoxicillin–clavulanate",
+   "B": "ไม่คลุม Gram-negative · จะถูกถ้าผู้ป่วยอีกรายเพาะเสมหะและเลือดขึ้น MRSA ตัวเดียวแล้ว — vancomycin alone",
+   "C": "คลุมไม่พอ · จะถูกถ้าผู้ป่วยอีกราย Legionella urine antigen บวก ไม่รุนแรง เคยเอ็นอักเสบจาก fluoroquinolone — azithromycin alone",
+   "E": "กินและนาน 14 วันเกินจำเป็น · จะถูกถ้าผู้ป่วยอีกราย Legionella ปอดอักเสบในผู้ปลูกถ่ายไต แพ้ azithromycin อาการคงที่ กินได้ ต้องใช้คอร์สยาว — oral levofloxacin for 14 days"
+  },
+  "trap": "ปอดอักเสบใน รพ. ต้อง vancomycin + meropenem ทุกราย — <b>ดูเสี่ยงตาย ยาฉีด 90 วัน และอัตรา MRSA</b>",
+  "summary": [
+   "HAP ≥ 48 ชม.ใน รพ.",
+   "เสี่ยงต่ำ → ยาเดี่ยวต้าน Pseudomonas",
+   "MRSA > 20%/ยาฉีด 90 วัน → + vanco",
+   "ช็อก → Gram-neg 2 กลุ่ม",
+   "รวม 7 วัน",
+   "ลดตามผลเพาะ 48–72 ชม.",
+   "หลังผ่าสะโพกคิด PE ด้วย"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ D ความมั่นใจสูง",
+  "mnemonic": "<b>'HAP 48 ชม. → Pseudo cover → 7 วัน'</b>",
+  "guide": "Kalil AC, et al. Management of Adults With Hospital-acquired and Ventilator-associated Pneumonia: IDSA/ATS Guidelines (Clin Infect Dis 2016;63:e61–111)",
+  "variants": [
+   "วันที่ 3 เพาะขึ้น K. pneumoniae ไวต่อ ceftriaxone ไข้ลง → ลดเป็น ceftriaxone ครบ 7 วัน",
+   "VAP ใน ICU เพาะ A. baumannii ดื้อ carbapenem → sulbactam–durlobactam + carbapenem ถ้ามี; ไม่มีใช้ ampicillin–sulbactam ขนาดสูง + ยาอีกตัว",
+   "วันที่ 1 หลังผ่าตัด ไข้ 37.8 เงาเส้นฐานปอดสองข้าง ไม่มีเสมหะหนอง → ไข้จากการอักเสบหลังผ่าตัด + atelectasis ที่พบร่วม: ลุกเดิน ฝึกหายใจ ไม่ให้ยาปฏิชีวนะ"
+  ],
+  "src": "Unit 2.3.10 Respiratory · Low-risk hospital-acquired pneumonia → antipseudomonal monotherapy · Treatment · ปี 4–5 (Med ID/Sx)",
+  "tags": [
+   "2.3.10 Respiratory",
+   "2.3.1 Infectious & parasitic",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 39,
+  "stem": "A healthy 29-year-old man flies from sea level to a mountain town and climbs to 4,300 m within 2 days. On the second night he becomes short of breath at rest and coughs up pink froth. Oxygen saturation is 68%, and crackles are louder on the right. Echocardiography shows a very high pulmonary artery pressure, a normal left ventricle, and a normal left atrial pressure. Breathing oxygen and going down 1,000 m bring rapid recovery. Which of the following best explains the fluid in his lungs?",
+  "opts": [
+   "Weak contraction of the left ventricle",
+   "Uneven narrowing of pulmonary arterioles by low oxygen",
+   "Release of bacterial toxins into the alveoli",
+   "Loss of plasma protein through the kidneys",
+   "Blockage of the pulmonary veins by clot"
+  ],
+  "ans": 1,
+  "interp": "ขึ้นที่สูงเร็ว เหนื่อยขณะพักคืนที่ 2 เสมหะฟองชมพู <b>PAP สูงมาก แต่ LV/LA pressure ปกติ</b> หายเร็วเมื่อได้ O₂ → <b>HAPE จาก hypoxic pulmonary vasoconstriction ที่ไม่สม่ำเสมอ</b>",
+  "why": "<b>HPV (สรีรวิทยา ปี 2):</b> PAO₂ ต่ำ (&lt; ~60–70 mmHg) → K⁺ channel ใน smooth muscle ของ <b>arteriole ปอด</b>ปิด → depolarize → Ca²⁺ เข้า → หดตัว (ตรงข้ามกับหลอดเลือดทั้งร่างกายที่ขยาย) · <b>ประโยชน์เฉพาะที่:</b> ผันเลือดจากถุงลมที่ขาด O₂ → V/Q ดีขึ้น; <b>แต่ขาดทั้งปอด → PAP สูง</b> · <b>HAPE:</b> หดไม่เท่ากัน → บริเวณที่ไม่หดรับเลือดมากเกิน → <b>capillary stress failure</b> → โปรตีนและเม็ดเลือดแดงรั่ว (noncardiogenic, PCWP ปกติ) · <b>รักษา:</b> <b>O₂ + ลงจากที่สูง ≥ 1,000 ม.</b>, nifedipine ER 30 mg ทุก 12 ชม.ถ้าทำไม่ได้, portable hyperbaric bag · <b>ป้องกัน:</b> เกิน 3,000 ม. เพิ่มที่นอน ≤ 500 ม./วัน พักทุก 3–4 วัน; คนเคยเป็น → nifedipine; acetazolamide ป้องกัน AMS (ขับ HCO₃⁻ → หายใจมากขึ้น) · <b>HPV ทำให้เกิด cor pulmonale ใน COPD/OSA เรื้อรัง</b> · (WMS 2024: <b>ลงจากที่สูงและให้ออกซิเจนเป็นการรักษาหลัก</b>)",
+  "wrong": {
+   "A": "LV และ LA pressure ปกติ · จะถูกถ้าผู้ป่วยอีกรายอายุ 64 MI 2 วัน EF 25% PCWP 28 น้ำท่วมปอด — weak contraction of the left ventricle",
+   "C": "ไม่มีไข้ หายเร็วเมื่อได้ O₂ · จะถูกถ้าผู้ป่วยอีกรายไข้ 39.5 °C เสมหะหนอง ปอดอักเสบแล้วเกิด ARDS — release of bacterial toxins into the alveoli",
+   "D": "oncotic ต่ำไม่ทำให้ PAP สูง และน้ำมักอยู่ในเยื่อหุ้มปอด/ขา · จะถูกถ้าผู้ป่วยอีกรายบวมทั้งตัว albumin 1.2 ปัสสาวะโปรตีน 14 g/วัน น้ำคั่งในเนื้อปอด PAP และ LA pressure ปกติ — loss of plasma protein through the kidneys",
+   "E": "LA ปกติได้แต่ไม่หายใน O₂ · จะถูกถ้าผู้ป่วยอีกรายหลังจี้ AF 3 เดือน น้ำคั่งในปอดเฉพาะกลีบ CT เห็นหลอดเลือดดำปอดกลีบนั้นตีบมีลิ่ม — blockage of the pulmonary veins by clot"
+  },
+  "trap": "ฟองชมพู = หัวใจซ้ายล้มเหลว → furosemide — <b>HAPE ปริมาตรเลือดพร่อง ขับปัสสาวะทำให้แย่ลง</b>",
+  "summary": [
+   "HPV: ปอดหดเมื่อ O₂ ต่ำ",
+   "หดไม่เท่ากัน → เลือดเกินเฉพาะที่",
+   "PCWP ปกติ PAP สูง",
+   "O₂ + ลง ≥ 1,000 ม.",
+   "nifedipine กัน/รักษา HAPE",
+   "acetazolamide กัน AMS",
+   "HPV เรื้อรัง → cor pulmonale"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ B ความมั่นใจสูง",
+  "mnemonic": "<b>'ที่อื่นขาด O₂ ขยาย ปอดขาด O₂ หด'</b>",
+  "guide": "Luks AM, et al. Wilderness Medical Society Clinical Practice Guidelines for Acute Altitude Illness: 2024 Update (Wilderness Environ Med 2024;35 Suppl 1:2S–19S); West JB, Luks AM. West's Respiratory Physiology",
+  "variants": [
+   "ที่ 4,000 ม. เดินเซ สับสน → HACE: dexamethasone + ลงทันที",
+   "ICU ปอดอักเสบ เริ่ม nitroprusside แล้ว SpO₂ 94 → 86% → ยาลบ HPV เพิ่ม shunt",
+   "เริ่ม acetazolamide 1 วันก่อนขึ้น ชาปลายมือ ปัสสาวะบ่อย → ผลข้างเคียงปกติ ไม่ใช่การแพ้"
+  ],
+  "src": "Unit 2.3.10 Respiratory · High-altitude pulmonary edema: hypoxic vasoconstriction · Pathophysiology · ปี 2 (สรีรวิทยา) + ปี 4–5",
+  "tags": [
+   "2.3.10 Respiratory",
+   "2.3.19 External causes",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 40,
+  "stem": "A 63-year-old man comes to the emergency department with 4 days of fever, right-sided chest pain on breathing in, and cough with rusty sputum. He is fully alert. Temperature is 39.6 °C, pulse is 108/min, respiratory rate is 34/min, and blood pressure is 126/78 mmHg. Dullness and bronchial breath sounds are found over the right lower lobe, where chest radiography shows consolidation. White cell count is 19,400/µL, C-reactive protein is 210 mg/L, and blood urea nitrogen is 15 mg/dL. Which of the following findings is most strongly linked to a higher risk of death and counts toward a standard severity score for this illness?",
+  "opts": [
+   "Temperature of 39.6 °C",
+   "White cell count of 19,400/µL",
+   "Respiratory rate of 34/min",
+   "Pain on breathing in",
+   "Consolidation of one lobe"
+  ],
+  "ans": 2,
+  "interp": "CAP ในชายอายุ 63 ข้อเดียวที่ได้คะแนน <b>CURB-65</b> คือ <b>RR 34 (≥ 30/นาที)</b> (อายุ 63, BUN 15, BP 126/78, รู้ตัวดี = 0)",
+  "why": "<b>CURB-65 (ข้อละ 1):</b> Confusion, Urea > 7 mmol/L (<b>BUN > 19 mg/dL</b>), <b>RR ≥ 30</b>, BP SBP &lt; 90 หรือ DBP ≤ 60, อายุ ≥ 65 · <b>ตาย 30 วัน:</b> 0–1 ≈ 1.5%, 2 ≈ 9%, 3–5 ≈ 22% → 0–1 นอก รพ., 2 admit, ≥ 3 พิจารณา ICU · <b>PSI/PORT</b> แม่นกว่าในการหา <b>ความเสี่ยงต่ำ</b> (ATS/IDSA แนะนำเหนือ CURB-65) ใช้อายุ โรคร่วม Na, glucose, Hct, PaO₂, น้ำเยื่อหุ้มปอด · <b>RR สูง</b> = สะท้อน shunt, acidosis, กล้ามเนื้อล้า → ก่อนล้มเหลว; เป็นสัญญาณชีพที่ถูกบันทึกผิดบ่อยสุด · <b>WBC &lt; 4,000 (leukopenia) แย่กว่า leukocytosis</b>; อุณหภูมิ &lt; 36 °C แย่กว่าไข้สูง; หลายกลีบแย่กว่ากลีบเดียว · <b>ในโจทย์ score = 1 แต่ RR 34 ต้องวัด SpO₂/ABG และไม่ปล่อยกลับ</b> → คะแนนไม่แทนวิจารณญาณ · (ATS/IDSA 2019: <b>RR ≥ 30 เป็น minor criterion ของ severe CAP</b>)",
+  "wrong": {
+   "A": "ไข้สูงไม่อยู่ใน CURB-65 และไม่ทำนายตาย · ไม่มีสถานการณ์ใดที่ 39.6 °C ให้คะแนนในระบบของปอดอักเสบ เพราะ CURB-65 ไม่มีอุณหภูมิ และ PSI นับเฉพาะ &lt; 35 หรือ ≥ 40 °C",
+   "B": "leukocytosis พบได้ปกติในแบคทีเรีย ไม่อยู่ในคะแนน · ไม่มีสถานการณ์ใดที่ WBC 19,400 นับใน CURB-65 หรือ PSI เพราะใช้เฉพาะ WBC ต่ำในเกณฑ์ severe CAP",
+   "D": "pleuritic pain บอกการลามถึงเยื่อหุ้มปอด ไม่ทำนายตาย · ไม่มีสถานการณ์ใดที่อาการเจ็บนี้ให้คะแนน เพราะไม่อยู่ใน CURB-65, PSI หรือเกณฑ์ severe CAP",
+   "E": "กลีบเดียวพบบ่อยและพยากรณ์ดีกว่า · ไม่มีสถานการณ์ใดที่เงากลีบเดียวให้คะแนน เพราะเกณฑ์ severe CAP นับหลายกลีบ และ PSI นับน้ำเยื่อหุ้มปอด"
+  },
+  "trap": "ไข้สูง WBC สูง CRP สูง = รุนแรง — <b>ดูการทำงานของอวัยวะ (RR สับสน ไต ความดัน) ไม่ใช่ความแรงของการอักเสบ</b>",
+  "summary": [
+   "CURB-65: RR ≥ 30",
+   "BUN > 19 mg/dL",
+   "0–1 บ้าน · 2 รพ. · ≥ 3 ประเมิน ICU",
+   "PSI หาความเสี่ยงต่ำได้ดี",
+   "WBC ต่ำแย่กว่าสูง",
+   "ตัวเย็นแย่กว่าไข้",
+   "นับ RR เองเต็ม 1 นาที"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ C ความมั่นใจสูง",
+  "mnemonic": "<b>'CURB: Confusion, Urea, Resp ≥ 30, BP — 65'</b>",
+  "guide": "Lim WS, et al. Defining community acquired pneumonia severity (CURB-65) (Thorax 2003;58:377–82); Metlay JP, et al. ATS/IDSA CAP Guideline (Am J Respir Crit Care Med 2019;200:e45–67)",
+  "variants": [
+   "อายุ 82 สับสน BUN 42 BP 92/54 RR 32 → CURB-65 = 5: ICU + β-lactam + macrolide + hydrocortisone (ถ้าไม่ใช่ influenza)",
+   "อายุ 24 RR 32 SpO₂ 86% หลายกลีบ แต่ PSI ต่ำ → admit ตามคลินิก คะแนนต่ำเพราะอายุน้อย",
+   "วันที่ 4 procalcitonin ลด 85% ไข้ลง → สนับสนุนหยุดยาเร็ว"
+  ],
+  "src": "Unit 2.3.10 Respiratory · CAP severity: CURB-65 and respiratory rate · Prognosis · ปี 4–5 (Med Chest)",
+  "tags": [
+   "2.3.10 Respiratory",
+   "2.3.1 Infectious & parasitic",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ }
+]

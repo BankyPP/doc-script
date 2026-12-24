@@ -1,0 +1,453 @@
+[
+ {
+  "n": 81,
+  "stem": "A 35-year-old woman has her second collapse of the left lung in 8 months. For 2 years she has been short of breath when dancing. She has never smoked. There is no rash, seizure history, or family history of lung disease. Her periods are regular, and neither collapse happened near a period. After the lung is reexpanded, CT shows dozens of thin-walled round cysts spread evenly through all parts of both lungs, with normal lung between them. There is a small pleural effusion whose fluid is milky. Ultrasonography shows a fat-containing mass in the right kidney. Which of the following is the most likely diagnosis?",
+  "opts": [
+   "Pulmonary Langerhans cell histiocytosis",
+   "Birt–Hogg–Dubé syndrome",
+   "Lymphangioleiomyomatosis",
+   "Catamenial pneumothorax from endometriosis",
+   "Alpha-1 antitrypsin deficiency"
+  ],
+  "ans": 2,
+  "interp": "หญิงวัยเจริญพันธุ์ ไม่สูบบุหรี่ <b>pneumothorax ซ้ำ + ถุงผนังบางกระจายเท่ากันทั่วปอด + chylothorax + renal angiomyolipoma</b> → <b>lymphangioleiomyomatosis (LAM)</b>",
+  "why": "<b>กลไก (พยาธิ ปี 3):</b> เสีย <b>TSC2 (หรือ TSC1)</b> → <b>mTORC1 ทำงานเกิน</b> → เซลล์กล้ามเนื้อเรียบผิดปกติ (HMB-45 บวก, มีตัวรับ estrogen/progesterone) แพร่ในปอดและน้ำเหลือง → อุดหลอดลมฝอย = ถุง; อุดน้ำเหลือง = <b>chylothorax</b> · พบเดี่ยว (sporadic) หรือใน <b>tuberous sclerosis</b> (ชัก, facial angiofibroma, ash-leaf) → <b>ซักประวัติ/ตรวจหา TSC ทุกราย</b> MRI สมองเมื่อสงสัย · <b>วินิจฉัยโดยไม่ตัดปอด:</b> CT แบบฉบับ + ข้อใดข้อหนึ่ง: TSC, angiomyolipoma, chylous effusion, lymphangioleiomyoma, หรือ <b>VEGF-D ≥ 800 pg/mL</b> · <b>PFT:</b> อุดกั้น DLCO ต่ำ · <b>รักษา:</b> <b>sirolimus</b> เมื่อ FEV₁ &lt; 70% หรือลดเร็ว/chylous effusion (MILES: FEV₁ คงที่); <b>pleurodesis ตั้งแต่ pneumothorax ครั้งแรก</b> (ซ้ำ ~70%); <b>เลี่ยง estrogen</b>; แจ้งความเสี่ยงครรภ์; angiomyolipoma > 4 ซม. → everolimus/embolize · (ATS/JRS 2016–2017: <b>ใช้ VEGF-D และ sirolimus</b>)",
+  "wrong": {
+   "A": "ผู้สูบบุหรี่ ถุงรูปร่างแปลก + nodule เด่นกลีบบนเว้นฐานปอด · จะถูกถ้าผู้ป่วยอีกรายอายุ 29 สูบบุหรี่วันละซอง ถุงขอบหยักกับก้อนเล็กกลีบบน — pulmonary Langerhans cell histiocytosis",
+   "B": "ถุงน้อย กลีบล่าง/ชิด mediastinum + ตุ่มหน้า + ก้อนไตชนิดมะเร็ง ไม่ใช่ไขมัน · จะถูกถ้าผู้ป่วยอีกรายพ่อและพี่ปอดรั่ว ตุ่มขาวที่จมูก ถุงรูปเลนส์กลีบล่าง — Birt–Hogg–Dubé syndrome",
+   "D": "ไม่สัมพันธ์กับประจำเดือน และไม่มีถุงทั่วปอด · จะถูกถ้าผู้ป่วยอีกรายปอดขวารั่วทุกครั้งใน 72 ชม.ของประจำเดือน ปวดประจำเดือนมาก — catamenial pneumothorax from endometriosis",
+   "E": "เป็น emphysema ไม่มีผนังถุง กลีบล่าง · จะถูกถ้าผู้ป่วยอีกรายอายุ 41 panacinar emphysema ฐานปอด พ่อตับแข็ง — alpha-1 antitrypsin deficiency"
+  },
+  "trap": "หญิงอายุน้อยหอบเรื้อรัง = หอบหืด — <b>ปอดรั่วซ้ำในหญิงไม่สูบบุหรี่ ต้อง HRCT หาโรคถุง</b>",
+  "summary": [
+   "หญิงวัยเจริญพันธุ์ + ถุงกระจายเท่ากัน",
+   "pneumothorax ซ้ำ + chylothorax",
+   "angiomyolipoma ไต",
+   "VEGF-D ≥ 800 แทนชิ้นเนื้อ",
+   "TSC2 → mTOR → sirolimus",
+   "pleurodesis ตั้งแต่ครั้งแรก",
+   "เลี่ยง estrogen"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ C ความมั่นใจสูง",
+  "mnemonic": "<b>'LAM: Lady, Angiomyolipoma, Milky fluid'</b>",
+  "guide": "McCormack FX, et al. ATS/JRS Clinical Practice Guidelines: LAM Diagnosis and Management (Am J Respir Crit Care Med 2016;194:748–61); Gupta N, et al. ATS/JRS LAM (Am J Respir Crit Care Med 2017;196:1337–48)",
+  "variants": [
+   "FEV₁ ลดปีละ 150 มล. เหลือ 62% → sirolimus เป้าระดับยา 5–15 ng/mL",
+   "มี facial angiofibroma ชักตอนเด็ก → tuberous sclerosis: MRI สมอง ตรวจยีน ให้คำปรึกษาครอบครัว",
+   "angiomyolipoma ไต 6 ซม. ปวดเอวฉับพลัน Hb ลด → เลือดออก: embolization"
+  ],
+  "src": "Unit 2.3.10 Respiratory · Lymphangioleiomyomatosis · Diagnosis · ปี 4–5 (Med Chest) + พยาธิ ปี 3",
+  "tags": [
+   "2.3.10 Respiratory",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 82,
+  "stem": "A 32-year-old man who has never smoked has had wheeze and coughed up small amounts of blood on and off for 4 years. He has been treated for asthma and has had pneumonia of the right middle lobe three times. He has no flushing, diarrhea, or weight loss. The wheeze is heard only on the right side and does not change with salbutamol. CT shows a smooth, round 2-cm mass inside the bronchus intermedius that enhances brightly. Bronchoscopy shows a shiny, cherry-red mass covered by normal lining. Which of the following is the most likely diagnosis?",
+  "opts": [
+   "Typical carcinoid tumor",
+   "Squamous cell carcinoma",
+   "Inhaled foreign body",
+   "Endobronchial tuberculosis",
+   "Mucoepidermoid carcinoma"
+  ],
+  "ans": 0,
+  "interp": "อายุน้อย ไม่สูบบุหรี่ <b>wheeze ข้างเดียว ไอเป็นเลือด ปอดอักเสบซ้ำกลีบเดิมหลายปี + ก้อนเรียบแดงในหลอดลม enhance จัด</b> → <b>bronchial carcinoid (typical)</b>",
+  "why": "<b>neuroendocrine tumor เกรดต่ำ</b> จาก Kulchitsky cell (พยาธิ ปี 3): เซลล์เรียงเป็นรัง/trabecular นิวเคลียส salt-and-pepper, chromogranin/synaptophysin บวก · <b>typical:</b> mitosis &lt; 2/2 mm², ไม่มี necrosis (รอด 5 ปี > 90%); <b>atypical:</b> 2–10 หรือมี necrosis (~60–70%) · <b>ไม่สัมพันธ์บุหรี่</b>; MEN1 ~5% · <b>carcinoid syndrome พบน้อย (&lt; 5%)</b> แต่เกิดได้แม้ไม่ลามตับ เพราะเลือดปอดเข้าหัวใจซ้ายโดยไม่ผ่านตับ → ลิ้นหัวใจ<b>ซ้าย</b>เสียได้; <b>Cushing จาก ectopic ACTH</b> พบได้ · <b>ภาพ:</b> SSTR PET (68Ga-DOTATATE) ไวกว่า FDG · <b>ส่องกล้อง:</b> ตัดชิ้นเนื้อได้แต่<b>เสี่ยงเลือดออกมาก</b> เตรียมห้ามเลือด · <b>รักษา:</b> <b>ผ่าตัดเก็บปอด (sleeve/lobectomy) + ต่อมน้ำเหลือง</b>; แพร่กระจาย → somatostatin analog, everolimus, PRRT, cabozantinib · (ESMO 2021: <b>ผ่าตัดเป็นการรักษาหวังหายหลัก</b>)",
+  "wrong": {
+   "B": "สูงวัยสูบบุหรี่ ก้อนขรุขระมีเนื้อตาย · จะถูกถ้าผู้ป่วยอีกรายอายุ 67 สูบบุหรี่ 50 pack-years ก้อนขรุขระเลือดออกง่าย น้ำหนักลด 8 กก. ใน 3 เดือน — squamous cell carcinoma",
+   "C": "ไม่ enhance และไม่มีเยื่อปกติคลุม · จะถูกถ้าผู้ป่วยอีกรายสำลักเม็ดลำไยขณะหัวเราะ ไอฉับพลันแล้ว wheeze ข้างขวา — inhaled foreign body",
+   "D": "เยื่อบุบวมแผลขาวเน่าหรือตีบ · จะถูกถ้าผู้ป่วยอีกรายหญิงอายุ 25 ไอเสียงก้อง wheeze ข้างเดียว ส่องเห็น caseous คลุมหลอดลมซ้ายตีบ AFB บวก — endobronchial tuberculosis",
+   "E": "ก้อนในหลอดลมในคนอายุน้อยเช่นกัน แต่ enhance น้อยกว่าและพบน้อยกว่ามาก ตัดสินที่ชิ้นเนื้อ · จะถูกถ้าผู้ป่วยอีกรายก้อนในหลอดลมใหญ่ ชิ้นเนื้อมีเซลล์เมือก เซลล์ squamoid และ MAML2 fusion — mucoepidermoid carcinoma"
+  },
+  "trap": "wheeze เรื้อรังในคนอายุน้อย = หอบหืด — <b>wheeze ข้างเดียว + ปอดอักเสบกลีบเดิม = มีอะไรอุดหลอดลม</b>",
+  "summary": [
+   "wheeze ข้างเดียว + ปอดอักเสบซ้ำที่เดิม",
+   "ก้อนเรียบแดง enhance จัด",
+   "ไม่เกี่ยวบุหรี่",
+   "chromogranin/synaptophysin +",
+   "typical: mitosis &lt; 2 ไม่มี necrosis",
+   "carcinoid syndrome พบน้อย",
+   "รักษา: ผ่าเก็บปอด"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ A ความมั่นใจสูง",
+  "mnemonic": "<b>'Carcinoid: Cherry ในหลอดลม คนไม่สูบบุหรี่'</b>",
+  "guide": "Baudin E, et al. Lung and thymic carcinoids: ESMO Clinical Practice Guidelines (Ann Oncol 2021;32:439–51); WHO Classification of Thoracic Tumours, 5th ed. (2021)",
+  "variants": [
+   "ก้อนเดิม + หน้ากลม HT K 2.9 cortisol สูง ACTH สูง → ectopic ACTH จาก carcinoid: ผ่าตัดก้อนออกแล้วมักหาย",
+   "ชิ้นเนื้อ mitosis 6/2 mm² มี necrosis จุดเล็ก → atypical: lobectomy + เลาะต่อมเป็นระบบ (N+ บ่อยกว่า) ติดตามใกล้ชิดกว่า",
+   "น้องสาว Ca สูงและเนื้องอกต่อมใต้สมอง → MEN1: ตรวจยีน"
+  ],
+  "src": "Unit 2.3.10 Respiratory · Typical bronchial carcinoid · Diagnosis · ปี 4–5 (Med Chest/Sx) + พยาธิ ปี 3",
+  "tags": [
+   "2.3.10 Respiratory",
+   "2.3.2 Neoplasm",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 83,
+  "stem": "A 63-year-old man who smokes becomes ill 6 days after returning from a convention at a large hotel, where he used the spa each evening. He has had fever, headache, confusion, and watery diarrhea for 3 days and a cough with little sputum. Two other guests are in hospital with pneumonia. Temperature is 40.1 °C, pulse is 88/min, and oxygen saturation is 91%. Crackles are heard over both lower lungs, where the radiograph shows consolidation. Serum sodium is 125 mEq/L, aspartate aminotransferase is 98 U/L, and creatine kinase is 1,200 U/L. A sputum Gram stain shows many neutrophils but no bacteria. Ceftriaxone for 2 days has not helped. Which of the following organisms is the most likely cause?",
+  "opts": [
+   "Streptococcus pneumoniae",
+   "Klebsiella pneumoniae",
+   "Chlamydophila psittaci",
+   "Burkholderia pseudomallei",
+   "Legionella pneumophila"
+  ],
+  "ans": 4,
+  "interp": "สูบบุหรี่ <b>พักโรงแรมใช้สปา มีผู้ป่วยร่วมกลุ่ม ไข้ 40 ชีพจรช้ากว่าที่ควร สับสน ท้องเสีย Na 125 AST/CK สูง Gram ไม่เห็นเชื้อ ceftriaxone ไม่ได้ผล</b> → <b>Legionnaires' disease</b>",
+  "why": "<b>เชื้อในน้ำอุ่น 25–45 °C</b> (หอหล่อเย็น สปา ฝักบัว) สูดละอองน้ำ <b>ไม่ติดคนสู่คน</b>; ระยะฟัก 2–10 (–14) วัน · <b>กลไก (จุลชีววิทยา ปี 3):</b> อยู่ใน amoeba/alveolar macrophage → Dot/Icm (type IV secretion) กันการรวม phagolysosome → <b>β-lactam เข้าเซลล์ไม่ได้ ไม่ได้ผล</b> · <b>เบาะแส:</b> ไข้ > 39, Na &lt; 130, ท้องเสีย, สับสน, relative bradycardia, CK/AST สูง — ไม่จำเพาะ ต้องตรวจ · <b>วินิจฉัย:</b> <b>urine antigen</b> (เฉพาะ serogroup 1 ไว ~70–80%) + <b>PCR เสมหะ/เพาะ BCYE</b>; ลบไม่หยุดยา · <b>รักษา:</b> <b>levofloxacin 750 mg หรือ azithromycin 500 mg</b> ≥ 5–7 วัน; ภูมิคุ้มกันต่ำ/รุนแรง 14–21 วัน · <b>เสี่ยง:</b> > 50 ปี บุหรี่ COPD ภูมิคุ้มกันต่ำ · <b>แจ้งกรมควบคุมโรค</b> สอบสวนแหล่งน้ำ · (ATS/IDSA 2019: <b>ตรวจ Legionella เมื่อมีการระบาด/เดินทาง หรือ severe CAP</b>)",
+  "wrong": {
+   "A": "มัก lobar Gram เห็น lancet diplococci ตอบสนอง ceftriaxone · จะถูกถ้าผู้ป่วยอีกรายหนาวสั่นฉับพลัน เสมหะสนิม Gram บวกคู่ urine pneumococcal antigen บวก — Streptococcus pneumoniae",
+   "B": "Gram เห็นแท่งลบอ้วนมีแคปซูล · จะถูกถ้าผู้ป่วยอีกรายติดสุรา เบาหวาน เสมหะเหนียวแดงแบบ currant jelly กลีบบนมีโพรง — Klebsiella pneumoniae",
+   "C": "ต้องสัมผัสนก · จะถูกถ้าผู้ป่วยอีกรายเปิดร้านขายนกแก้ว นกตายหลายตัว ไข้ ปวดหัวมาก ม้ามโต — Chlamydophila psittaci",
+   "D": "สัมผัสดิน/น้ำในอีสาน เบาหวาน มีฝี · จะถูกถ้าผู้ป่วยอีกรายชาวนาขอนแก่น เบาหวาน หน้าฝน ฝีตับม้าม เพาะเลือด Gram-negative — Burkholderia pseudomallei"
+  },
+  "trap": "ท้องเสีย + สับสน = ติดเชื้อทางเดินอาหาร — <b>ไข้สูง Na ต่ำ ไปโรงแรม β-lactam ไม่ได้ผล คิด Legionella</b>",
+  "summary": [
+   "น้ำอุ่น/สปา/หอหล่อเย็น",
+   "ไข้สูง Na ต่ำ ท้องเสีย สับสน",
+   "Gram มี neutrophil ไม่มีเชื้อ",
+   "urine Ag = serogroup 1 เท่านั้น",
+   "levofloxacin/azithromycin",
+   "β-lactam ไม่ได้ผล (ในเซลล์)",
+   "แจ้งโรค ไม่ติดคนสู่คน"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ E ความมั่นใจสูง",
+  "mnemonic": "<b>'Legion: Loose stool, Low Na, Lodging (hotel), LFT ↑'</b>",
+  "guide": "Metlay JP, et al. ATS/IDSA CAP Guideline (Am J Respir Crit Care Med 2019;200:e45–67); Viasus D, et al. Legionnaires' Disease: Update on Diagnosis and Treatment (Infect Dis Ther 2022;11:973–86)",
+  "variants": [
+   "ผู้ป่วยในตึกเดียวกัน 2 รายเป็น Legionella หลังนอน > 10 วัน → hospital-acquired: ตรวจ/ฆ่าเชื้อระบบน้ำของ รพ.",
+   "แขกอีก 6 คนไข้ปวดเมื่อย 2 วัน CXR ปกติ หายเอง → Pontiac fever",
+   "ผู้ปลูกถ่ายไตได้ tacrolimus เป็น Legionella → ใช้ levofloxacin/azithromycin เลี่ยง clarithromycin (CYP3A4)"
+  ],
+  "src": "Unit 2.3.10 Respiratory · Legionnaires' disease · Diagnosis · ปี 4–5 (Med ID) + จุลชีววิทยา ปี 3",
+  "tags": [
+   "2.3.10 Respiratory",
+   "2.3.1 Infectious & parasitic",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 84,
+  "stem": "A 64-year-old man has been hoarse for 9 weeks. He has smoked since age 17 and drinks half a bottle of whisky a day. He was given amoxicillin for a week and then omeprazole for a month at a clinic, and his voice has slowly become rougher. He has no cold symptoms, fever, or reflux. Swallowing is normal, and he breathes without noise. The mouth and throat look normal, and no neck lump is felt. A chest radiograph taken last week is normal. Which of the following is the most appropriate next step?",
+  "opts": [
+   "A further month of omeprazole",
+   "Barium swallow",
+   "CT of the neck without laryngoscopy",
+   "Direct inspection of the larynx",
+   "Voice therapy and review in 3 months"
+  ],
+  "ans": 3,
+  "interp": "เสียงแหบ <b>9 สัปดาห์ แย่ลง สูบบุหรี่ + ดื่มสุรา</b> ยาไม่ได้ผล → สงสัยมะเร็งกล่องเสียง → <b>ส่องกล่องเสียง (flexible laryngoscopy ที่ OPD)</b>",
+  "why": "<b>AAO-HNSF 2018 (hoarseness):</b> <b>ส่องกล่องเสียงเมื่อแหบ > 4 สัปดาห์ หรือทันทีไม่ว่านานเท่าใดเมื่อสงสัยเหตุร้าย</b>: สูบบุหรี่ ก้อนคอ หลังผ่าตัดคอ/ใส่ท่อ หายใจลำบาก ใช้เสียงอาชีพ · <b>ไม่ควร:</b> ให้ยาลดกรด/antibiotic/steroid โดยไม่เห็นกล่องเสียง; <b>ไม่ทำ CT/MRI ก่อนส่องกล้อง</b> · <b>มะเร็งกล่องเสียง:</b> squamous > 95%; <b>glottic</b> แหบเร็ว น้ำเหลืองน้อย → พยากรณ์ดี (T1 หาย > 90%); <b>supraglottic</b> กลืนเจ็บ ก้อนคอ มาช้า; subglottic พบน้อย · <b>สุรา × บุหรี่ คูณความเสี่ยง</b>; HPV น้อยกว่า oropharynx · <b>พบก้อน:</b> direct laryngoscopy ใต้ดมยา + biopsy, CT คอ, CT ทรวงอก (มะเร็งปฐมภูมิที่สอง) · <b>รักษา:</b> T1–2 → laser หรือ RT; T3 → chemoradiation เก็บกล่องเสียง; T4a → total laryngectomy · <b>รอยโรคขาว (leukoplakia)</b> → ตัดชิ้นเนื้อ · เหตุอื่น: nodule จากใช้เสียง, polyp, อัมพาตสายเสียง (มะเร็งปอดซ้าย), hypothyroid · (AAO-HNSF 2018: <b>ตรวจกล่องเสียงก่อนรักษาแบบเดา</b>)",
+  "wrong": {
+   "A": "ยาลดกรดโดยไม่เห็นกล่องเสียงทำให้วินิจฉัยช้า · จะถูกถ้าผู้ป่วยอีกรายไม่สูบบุหรี่ ส่องกล่องเสียงแล้วไม่มีก้อน EGD พบ erosive esophagitis กิน omeprazole 4 สัปดาห์แล้วดีขึ้น (ต้องครบ 8 สัปดาห์) — a further month of omeprazole",
+   "B": "ดูการกลืน ไม่เห็นสายเสียง · จะถูกถ้าผู้ป่วยอีกรายอายุ 78 กลืนลำบาก อาหารเก่าย้อนออกมาหลายชั่วโมง ลมหายใจเหม็น สงสัย Zenker diverticulum — barium swallow",
+   "C": "ดูการลุกลามหลังเห็นก้อน · ไม่มีสถานการณ์ใดที่ CT คอโดยไม่ส่องกล่องเสียงเป็นขั้นแรกของเสียงแหบเรื้อรัง เพราะพลาดรอยโรคเล็กที่เยื่อบุ",
+   "E": "ใช้หลังส่องกล้องพบ nodule/functional · จะถูกถ้าผู้ป่วยอีกรายครูอายุ 30 ส่องกล่องเสียงแล้วพบ vocal nodule สองข้างเล็ก ไม่สูบบุหรี่ — voice therapy and review in 3 months"
+  },
+  "trap": "แหบ + CXR ปกติ = กรดไหลย้อน — <b>CXR ไม่เห็นกล่องเสียง ต้องส่อง</b>",
+  "summary": [
+   "แหบ > 4 สัปดาห์ → ส่องกล่องเสียง",
+   "สูบบุหรี่/ก้อนคอ → ส่องทันที",
+   "ไม่ให้ PPI/ABx แบบเดา",
+   "ไม่ CT ก่อนส่อง",
+   "glottic: แหบเร็ว พยากรณ์ดี",
+   "บุหรี่ × สุรา",
+   "T1 หาย > 90%"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ D ความมั่นใจสูง",
+  "mnemonic": "<b>'แหบ 4 สัปดาห์ ส่องก่อนสั่งยา'</b>",
+  "guide": "Stachler RJ, et al. AAO-HNSF Clinical Practice Guideline: Hoarseness (Dysphonia) (Update) (Otolaryngol Head Neck Surg 2018;158 Suppl 1:S1–42)",
+  "variants": [
+   "ส่องเห็นสายเสียงซ้ายไม่ขยับ ไม่มีก้อน → CT ตั้งแต่ฐานกะโหลกถึงใต้ aortic arch หามะเร็งปอด/ไทรอยด์",
+   "ก้อนขาวขรุขระที่สายเสียงขวา ขยับปกติ ชิ้นเนื้อ squamous T1a → laser excision หรือ RT",
+   "stridor และหายใจลำบากเพิ่มใน 2 วัน → ป้องกันทางหายใจ: tracheostomy ภายใต้ยาชา"
+  ],
+  "src": "Unit 2.3.10 Respiratory · Persistent hoarseness in a smoker: laryngoscopy · Investigation · ปี 4–5 (ENT)",
+  "tags": [
+   "2.3.10 Respiratory",
+   "2.3.2 Neoplasm",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 85,
+  "stem": "A 67-year-old thin woman who has never smoked has coughed for 14 months and is always tired. She has lost 5 kg. CT shows widened airways and clusters of small nodules in the middle lobe and lingula, with no cavity, and the changes have spread compared with last year. Mycobacterium avium complex has grown from three separate sputum samples in 4 months, and the organism is sensitive to clarithromycin. Tests for tuberculosis and HIV are negative. Liver tests, hearing, vision, and the corrected QT interval are normal. She wants treatment. Which of the following is the most appropriate regimen?",
+  "opts": [
+   "Azithromycin alone",
+   "Azithromycin, ethambutol, and rifampicin",
+   "Isoniazid, rifampicin, pyrazinamide, and ethambutol",
+   "Levofloxacin and doxycycline",
+   "Amikacin inhalation alone"
+  ],
+  "ans": 1,
+  "interp": "<b>MAC lung disease แบบ nodular-bronchiectatic (Lady Windermere)</b>: อาการ + CT ลุกลาม + เพาะขึ้น ≥ 2 ครั้ง ไวต่อ macrolide → <b>macrolide + ethambutol + rifamycin</b>",
+  "why": "<b>เกณฑ์วินิจฉัย NTM (ATS/ERS/ESCMID/IDSA 2020) ต้องครบ:</b> (1) อาการ (2) CT: bronchiectasis + nodule หรือโพรง (3) เพาะเสมหะบวก <b>≥ 2 ตัวอย่างแยกกัน</b> หรือ BAL 1 ครั้ง หรือชิ้นเนื้อ; ตัดวัณโรค → <b>เพาะบวกครั้งเดียว = อาจปนเปื้อน</b> (อยู่ในน้ำ/ดิน) ไม่ติดคนสู่คน · <b>ไม่ใช่ทุกรายต้องรักษา</b>: อาการ/ลุกลาม/โพรง/smear บวก → รักษา · <b>สูตร:</b> azithromycin (ดีกว่า clarithromycin) + ethambutol + rifampicin; <b>ไม่มีโพรง → สัปดาห์ละ 3 ครั้ง</b> (azithromycin 500 mg, ethambutol 25 mg/kg, rifampicin 600 mg); <b>มีโพรง → ทุกวัน + amikacin IV/streptomycin ช่วงแรก</b> · <b>นาน: จนเพาะลบติดต่อกัน ≥ 12 เดือน</b> (รวม ~15–18 เดือน) · <b>ห้าม macrolide เดี่ยว</b> → ดื้อ 23S rRNA รักษายากมาก; ต้องคู่ ethambutol · <b>ติดตาม:</b> เพาะทุก 1–2 เดือน ตา การได้ยิน ตับ QT · <b>airway clearance</b> ทุกราย · ดื้อการรักษา 6 เดือน → amikacin liposome inhalation เสริม · (แนวทาง 2020: <b>สูตร ≥ 3 ยาที่มี macrolide ใน MAC ที่ไวต่อ macrolide</b>)",
+  "wrong": {
+   "A": "macrolide เดี่ยวสร้างเชื้อดื้อยา · ไม่มีสถานการณ์ใดที่ azithromycin เดี่ยวรักษา MAC lung disease ได้เหมาะ เพราะเกิดการดื้อยาเร็ว (ก่อนให้ระยะยาวใน bronchiectasis จึงต้องตัด NTM ก่อน)",
+   "C": "สูตรวัณโรค INH/PZA ไม่ได้ผลกับ MAC · จะถูกถ้าผู้ป่วยอีกรายเสมหะ NAAT พบ M. tuberculosis ไวต่อ rifampicin — isoniazid, rifampicin, pyrazinamide, and ethambutol",
+   "D": "ไม่ใช่ยาหลักของ MAC · ไม่มีสถานการณ์ใดที่คู่นี้เป็นสูตรแรกของ MAC ที่ไวต่อ macrolide เพราะผลการรักษาด้อยกว่าสูตรที่มี macrolide",
+   "E": "เสริมเมื่อดื้อการรักษา ไม่ใช้เดี่ยว · ไม่มีสถานการณ์ใดที่ amikacin พ่นเดี่ยวรักษา MAC เพราะต้องใช้คู่ยาอื่นเพื่อกันดื้อยา"
+  },
+  "trap": "เพาะขึ้น mycobacteria = วัณโรค เริ่ม HRZE — <b>NAAT TB ลบ + เพาะ MAC ซ้ำ = NTM; และอย่าให้ macrolide เดี่ยว</b>",
+  "summary": [
+   "เพาะเสมหะ ≥ 2 ครั้ง + อาการ + CT",
+   "azithro + EMB + RIF",
+   "ไม่มีโพรง → 3 ครั้ง/สัปดาห์",
+   "โพรง → ทุกวัน + amikacin",
+   "เพาะลบครบ 12 เดือน",
+   "ห้าม macrolide เดี่ยว",
+   "ไม่ติดคนสู่คน"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ B ความมั่นใจสูง",
+  "mnemonic": "<b>'MAC = ต้องมี Macrolide + เพื่อน 2 ตัว + 12 เดือนหลังลบ'</b>",
+  "guide": "Daley CL, et al. Treatment of Nontuberculous Mycobacterial Pulmonary Disease: ATS/ERS/ESCMID/IDSA Clinical Practice Guideline (Clin Infect Dis 2020;71:e1–36)",
+  "variants": [
+   "เพาะขึ้น MAC ครั้งเดียวจาก 4 ครั้ง ไม่มีอาการ CT คงที่ → ติดตาม ไม่เริ่มยา",
+   "กินยา 3 เดือน อ่านหนังสือไม่ชัด แยกแดง–เขียวไม่ได้ → optic neuritis จาก ethambutol: หยุดทันที ส่งตรวจตา",
+   "เพาะขึ้น M. abscessus ดื้อ macrolide แบบ inducible (erm41) → สูตรฉีดหลายยา ส่งศูนย์เชี่ยวชาญ"
+  ],
+  "src": "Unit 2.3.10 Respiratory · Mycobacterium avium complex lung disease → macrolide-based triple therapy · Treatment · ปี 4–5 (Med Chest/ID)",
+  "tags": [
+   "2.3.10 Respiratory",
+   "2.3.1 Infectious & parasitic",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 86,
+  "stem": "A 30-year-old man from Bangkok plans to fly to a town at 3,500 m and begin walking to a camp at 5,000 m. His fixed schedule allows only one rest day. On a similar trip last year he had a pounding headache, vomiting, and poor sleep for 3 days at 3,600 m, but he did not become breathless at rest or unsteady. He is healthy, takes no medicine, and has no allergy to sulfonamides. In addition to climbing as slowly as possible, which of the following is the most appropriate drug to prevent the same problem?",
+  "opts": [
+   "Nifedipine",
+   "Furosemide",
+   "Acetazolamide",
+   "Zolpidem",
+   "Aspirin"
+  ],
+  "ans": 2,
+  "interp": "เคยเป็น <b>acute mountain sickness (AMS)</b> ที่ 3,600 ม. ครั้งนี้ขึ้นเร็ว (บินไป 3,500 ม.) = <b>ความเสี่ยงสูง</b> → ป้องกันด้วย <b>acetazolamide</b>",
+  "why": "<b>กลไก (เภสัช/สรีรวิทยา ปี 2–3):</b> ยับยั้ง carbonic anhydrase ที่ proximal tubule → ขับ HCO₃⁻ → <b>metabolic acidosis เล็กน้อย</b> → แก้ respiratory alkalosis ที่เบรกการหายใจ → หายใจมากขึ้น O₂ ดีขึ้น ลด periodic breathing = <b>เร่ง acclimatization</b> ไม่ใช่กลบอาการ · <b>ขนาดป้องกัน 125 mg วันละ 2 ครั้ง</b> เริ่ม <b>คืนก่อนขึ้น</b> ถึงอยู่ระดับเดิม 2 วัน (หรือ 2–4 วันถ้าขึ้นเร็ว) · <b>ทางเลือก:</b> dexamethasone 2 mg q6h/4 mg q12h (แพ้ sulfonamide รุนแรง/ทนไม่ได้); ไม่ช่วย acclimatize หยุดแล้วอาการกลับ · <b>โรคที่สูง:</b> AMS (ปวดหัว + คลื่นไส้/เพลีย/มึน), <b>HACE</b> (ซึม ataxia) → ลง + dexamethasone, <b>HAPE</b> (เหนื่อยขณะพัก) → ลง + O₂ ± nifedipine · <b>กฎ:</b> เกิน 3,000 ม. เพิ่มที่นอน ≤ 500 ม./วัน พัก 1 วันทุก 3–4 วัน; มีอาการห้ามขึ้นต่อ · <b>ผลข้างเคียง:</b> ชาปลายมือ ปัสสาวะบ่อย โซดารสเปลี่ยน; แพ้ยาปฏิชีวนะ sulfa ข้ามน้อย · (WMS 2024: <b>acetazolamide เป็นตัวแรกในผู้เสี่ยงปานกลาง–สูง</b>)",
+  "wrong": {
+   "A": "กัน HAPE โดยลด PAP ไม่กัน AMS · จะถูกถ้าผู้ป่วยอีกรายเคยเป็น HAPE: เหนื่อยขณะพัก ไอฟอง ที่ 4,000 ม. และจะขึ้นอีก — nifedipine",
+   "B": "ทำขาดน้ำ ไม่ช่วยปรับตัว · ไม่มีสถานการณ์ใดที่ furosemide ใช้ป้องกันโรคจากที่สูง เพราะไม่เร่งการหายใจและทำให้ปริมาตรเลือดพร่อง",
+   "D": "ช่วยแค่การนอนหลับ · ไม่มีสถานการณ์ใดที่ zolpidem ป้องกัน AMS เพราะไม่เร่งการปรับตัวของการหายใจ",
+   "E": "ลดปวดหัวได้บ้างแต่ไม่ใช่ยาป้องกันที่แนะนำ · ไม่มีสถานการณ์ใดที่ aspirin เป็นตัวแรกในการป้องกัน AMS เพราะไม่แก้กลไกการปรับตัวและเสี่ยงเลือดออก"
+  },
+  "trap": "nifedipine กันโรคที่สูงทุกแบบ — <b>nifedipine = HAPE; acetazolamide = AMS/HACE</b>",
+  "summary": [
+   "AMS เคยเป็น + ขึ้นเร็ว → acetazolamide",
+   "125 mg bid เริ่มคืนก่อนขึ้น",
+   "ขับ HCO₃⁻ → หายใจมากขึ้น",
+   "dexamethasone ถ้าใช้ไม่ได้",
+   "HAPE → nifedipine",
+   "≤ 500 ม./วัน เกิน 3,000 ม.",
+   "มีอาการ ห้ามขึ้นต่อ"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ C ความมั่นใจสูง",
+  "mnemonic": "<b>'A for AMS (Acetazolamide), N for Nasty lung (Nifedipine)'</b>",
+  "guide": "Luks AM, et al. Wilderness Medical Society Clinical Practice Guidelines for Acute Altitude Illness: 2024 Update (Wilderness Environ Med 2024;35 Suppl 1:2S–19S)",
+  "variants": [
+   "คืนที่ 2 เดินเซ พูดไม่รู้เรื่อง → HACE: dexamethasone 8 mg แล้ว 4 mg q6h + ลงทันที",
+   "ปวดหัวคลื่นไส้เล็กน้อยที่ 3,500 ม. → หยุดขึ้น พัก ibuprofen acetazolamide 250 mg bid",
+   "เคยเป็น Stevens–Johnson จาก sulfonamide → dexamethasone 4 mg ทุก 12 ชม.แทน"
+  ],
+  "src": "Unit 2.3.10 Respiratory · Prevention of acute mountain sickness → acetazolamide · Treatment/prevention · ปี 4–5 + เภสัช/สรีรวิทยา ปี 2",
+  "tags": [
+   "2.3.10 Respiratory",
+   "2.3.19 External causes",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 87,
+  "stem": "A 44-year-old woman with inflammatory muscle disease and scarring of the lungs will begin prednisolone 50 mg a day, to be lowered slowly over several months, together with monthly cyclophosphamide. She is HIV-negative. She has no cough or fever now, and her chest CT shows no new change. Blood glucose, potassium, creatinine, and blood counts are normal. Screening for latent tuberculosis, hepatitis B, and Strongyloides is negative. She has no drug allergy and normal glucose-6-phosphate dehydrogenase activity. Which of the following is the most appropriate drug to add now to prevent a serious lung infection?",
+  "opts": [
+   "Trimethoprim–sulfamethoxazole",
+   "Azithromycin once a week",
+   "Voriconazole every day",
+   "Amoxicillin twice a day",
+   "Oseltamivir every day"
+  ],
+  "ans": 0,
+  "interp": "ไม่ติด HIV แต่จะได้ <b>prednisolone 50 mg หลายเดือน + cyclophosphamide</b> + ILD → เสี่ยง <b>Pneumocystis jirovecii pneumonia (PJP) สูง</b> → <b>TMP–SMX ป้องกัน</b>",
+  "why": "<b>เกณฑ์ในผู้ไม่ติด HIV:</b> <b>prednisolone ≥ 20 mg/วัน ≥ 4 สัปดาห์ ร่วมกับยากดภูมิอื่น/โรคเสี่ยง</b> (cyclophosphamide, rituximab, GPA, myositis–ILD, lymphopenia, มะเร็งเม็ดเลือด, ปลูกถ่าย); EULAR 2022 ใช้ช่วง > 15–30 mg นาน > 2–4 สัปดาห์ · <b>PJP ในคนไม่ติด HIV เฉียบพลันและตายมากกว่า (30–50%)</b> เชื้อน้อยแต่อักเสบมาก · <b>ขนาด:</b> SS (80/400) วันละเม็ด หรือ DS สัปดาห์ละ 3 ครั้ง ปรับตามไต; ลด PJP ~85–90% · <b>โบนัส:</b> กัน Toxoplasma, Nocardia บางส่วน · <b>กลไก:</b> ยับยั้ง folate 2 ขั้น (DHPS + DHFR) · <b>ระวัง:</b> K สูง (คล้าย amiloride; ระวังคู่ ACEI/ARB), Cr ขึ้นเทียม, ผื่น/SJS, เม็ดเลือดต่ำ; <b>คู่ methotrexate เสี่ยงกดไขกระดูก</b> · <b>แพ้:</b> <b>atovaquone, dapsone (ตรวจ G6PD), pentamidine พ่น</b> · <b>หยุดเมื่อ</b> prednisolone &lt; 15–20 mg และไม่ได้ยากดภูมิแรง (rituximab คงถึง ~6 เดือนหลังเข็มสุดท้าย) · (EULAR 2022: <b>พิจารณาป้องกัน PJP ใน glucocorticoid ขนาดสูงโดยเฉพาะร่วมยากดภูมิ</b>)",
+  "wrong": {
+   "B": "กัน MAC ใน HIV CD4 &lt; 50 ที่ยังไม่ได้ ART · จะถูกถ้าผู้ป่วยอีกราย HIV CD4 20 ได้ TMP–SMX อยู่แล้ว ยังเริ่ม ART ไม่ได้ ต้องเพิ่มยากัน MAC แพร่กระจาย — azithromycin once a week",
+   "C": "กันเชื้อราเส้นใยในกลุ่มเฉพาะ · จะถูกถ้าผู้ป่วยอีกรายปลูกถ่ายไขกระดูก มี GVHD ได้ prednisolone สูงและ TMP–SMX อยู่แล้ว เคยเป็น invasive aspergillosis — voriconazole every day",
+   "D": "กัน pneumococcus ในผู้ไม่มีม้าม · จะถูกถ้าผู้ป่วยอีกรายเด็กอายุ 3 ปีเพิ่งตัดม้าม ต้องกัน pneumococcus รุนแรง ไม่มี penicillin V ให้ใช้ — amoxicillin twice a day",
+   "E": "ใช้หลังสัมผัสไข้หวัดใหญ่ระยะสั้น · จะถูกถ้าผู้ป่วยอีกรายอายุ 78 COPD ไม่ได้ยากดภูมิ ยังไม่ได้วัคซีน เพื่อนร่วมห้องเป็นไข้หวัดใหญ่เมื่อวาน — oseltamivir every day"
+  },
+  "trap": "PJP เป็นของผู้ป่วย HIV เท่านั้น — <b>ปัจจุบันผู้ได้ steroid + ยากดภูมิเป็นมากและตายมากกว่า</b>",
+  "summary": [
+   "pred ≥ 20 mg ≥ 4 สัปดาห์ + ยากดภูมิ",
+   "TMP–SMX SS ทุกวัน/DS 3 วัน",
+   "PJP ไม่ติด HIV ตาย 30–50%",
+   "แพ้ → atovaquone/dapsone/pentamidine",
+   "dapsone ต้องดู G6PD",
+   "ระวัง K สูง methotrexate",
+   "หยุดเมื่อ steroid ต่ำ"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ A ความมั่นใจสูง",
+  "mnemonic": "<b>'20–4–2: 20 mg, 4 สัปดาห์, ตัวที่ 2 → TMP–SMX'</b>",
+  "guide": "Fragoulis GE, et al. 2022 EULAR recommendations for screening and prophylaxis of chronic and opportunistic infections in adults with AIIRD (Ann Rheum Dis 2023;82:742–53)",
+  "variants": [
+   "กิน losartan + TMP–SMX 2 สัปดาห์ K 6.1 → หยุด TMP–SMX เปลี่ยนเป็น atovaquone แก้ K",
+   "เคย Stevens–Johnson จาก sulfa G6PD ต่ำ → atovaquone หรือ pentamidine พ่น ไม่ใช้ dapsone",
+   "IGRA บวกก่อนเริ่ม steroid CXR ปกติ → เพิ่ม TB preventive treatment"
+  ],
+  "src": "Unit 2.3.10 Respiratory · Pneumocystis prophylaxis during high-dose glucocorticoid and cyclophosphamide · Treatment/prevention · ปี 4–5 (Med Chest/ID/Rheum) + เภสัช ปี 3",
+  "tags": [
+   "2.3.10 Respiratory",
+   "2.3.1 Infectious & parasitic",
+   "2.3.13 Musculoskeletal & connective tissue",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 88,
+  "stem": "A 46-year-old man has granulomatosis with polyangiitis proven by kidney biopsy. He has crusting in his nose, several lung nodules, and blood-streaked sputum. Serum creatinine rose from 0.9 to 2.3 mg/dL in 3 weeks, and the urine contains red cell casts. Antibodies to proteinase 3 are strongly positive, and antibodies to the glomerular basement membrane are absent. Oxygen saturation is 96%. He and his wife hope to have children. Tests for tuberculosis and hepatitis B are negative, and he has received vaccines and methylprednisolone. Which of the following is the most appropriate drug to combine with the glucocorticoid to bring the disease under control?",
+  "opts": [
+   "Mycophenolate mofetil",
+   "Azathioprine",
+   "Methotrexate",
+   "Mepolizumab",
+   "Rituximab"
+  ],
+  "ans": 4,
+  "interp": "GPA <b>คุกคามอวัยวะ (GN Cr ขึ้นเร็ว + ปอด) PR3-ANCA บวก ต้องการมีบุตร</b> → <b>induction: glucocorticoid + rituximab</b> (แทน cyclophosphamide ที่ทำให้เป็นหมัน)",
+  "why": "<b>induction โรครุนแรง:</b> <b>rituximab (375 mg/m²/สัปดาห์ × 4 หรือ 1 g × 2) หรือ cyclophosphamide</b> + glucocorticoid ลดเร็ว (PEXIVAS) · <b>avacopan</b> (C5aR1 inhibitor): EMA แนะนำเพิกถอนทะเบียน มิ.ย. 2026 และ FDA เสนอถอน เพราะข้อมูล ADVOCATE เชื่อถือไม่ได้ + พิษตับ → ไม่ใช้เป็นหลัก · <b>เลือก rituximab เมื่อ:</b> อยากมีบุตร, <b>PR3-ANCA/กลับเป็นซ้ำ</b>, เด็ก, เคยได้ cyclophosphamide มาก; <b>cyclophosphamide หนุนเมื่อ</b> Cr > 4 mg/dL (มักให้คู่) · <b>กลไก (ภูมิคุ้มกัน ปี 2):</b> anti-CD20 ทำลาย B cell (ไม่ทำลาย plasma cell) → ANCA ลด · <b>พิษ cyclophosphamide:</b> หมัน, hemorrhagic cystitis (mesna), มะเร็งกระเพาะปัสสาวะ · <b>คงโรค:</b> rituximab 500 mg ทุก 6 เดือน 24–48 เดือน (ดีกว่า azathioprine — MAINRITSAN) · <b>ก่อนให้:</b> HBV (reactivation), IgG, วัคซีน ≥ 2–4 สัปดาห์ก่อนถ้ารอได้, PJP prophylaxis · <b>PLEX:</b> พิจารณาเมื่อ Cr > 3.4 mg/dL/ล้างไต; ไม่ใช้ประจำใน DAH · (EULAR 2022: <b>rituximab หรือ cyclophosphamide + glucocorticoid ในโรคคุกคามอวัยวะ; แนะนำ rituximab มากกว่า cyclophosphamide ในรายกลับซ้ำ</b>)",
+  "wrong": {
+   "A": "ใช้ induction รายไม่รุนแรง/คงโรคเมื่อใช้ตัวอื่นไม่ได้ กลับซ้ำบ่อยใน PR3 · จะถูกถ้าผู้ป่วยอีกรายหญิง MPO-ANCA ไม่มีอวัยวะคุกคาม ไม่ต้องการมีบุตร ใช้ rituximab และ methotrexate ไม่ได้ — mycophenolate mofetil",
+   "B": "คงโรค ออกฤทธิ์ช้า · ไม่มีสถานการณ์ใดที่ azathioprine ใช้ชักนำให้โรคสงบในโรคคุกคามอวัยวะ เพราะออกฤทธิ์ช้าหลายเดือน (ใช้คงโรคหลังสงบ)",
+   "C": "รายไม่คุกคามอวัยวะ ไตปกติ; Cr 2.3 เสี่ยงพิษ · จะถูกถ้าผู้ป่วยอีกราย GPA เฉพาะจมูกและข้อ Cr 0.8 ปัสสาวะปกติ เคยแพ้ rituximab รุนแรง — methotrexate",
+   "D": "anti-IL-5 สำหรับ EGPA · จะถูกถ้าผู้ป่วยอีกราย EGPA กลับซ้ำขณะลด prednisolone eosinophil 4,000 หัวใจ ไต เส้นประสาทปกติ — mepolizumab"
+  },
+  "trap": "vasculitis รุนแรง = cyclophosphamide เสมอ — <b>rituximab ได้ผลไม่ด้อยกว่า และเก็บภาวะเจริญพันธุ์</b>",
+  "summary": [
+   "คุกคามอวัยวะ → RTX หรือ CYC + steroid",
+   "อยากมีบุตร/PR3/กลับซ้ำ → RTX",
+   "avacopan กำลังถูกถอน (2026)",
+   "คงด้วย RTX ทุก 6 เดือน",
+   "ไม่คุกคาม → RTX; ทางเลือก MTX/MMF",
+   "ตรวจ HBV IgG ก่อน",
+   "พิจารณา PLEX เมื่อ Cr > 3.4"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ E ความมั่นใจสูง",
+  "mnemonic": "<b>'Want kids? Rituximab instead of Cyclo'</b>",
+  "guide": "Hellmich B, et al. EULAR recommendations for the management of ANCA-associated vasculitis: 2022 update (Ann Rheum Dis 2024;83:30–47); Stone JH, et al. RAVE (N Engl J Med 2010;363:221–32)",
+  "variants": [
+   "anti-HBc บวก HBsAg ลบ ก่อนเริ่ม rituximab → entecavir/tenofovir ป้องกัน reactivation ถึง ≥ 12 เดือนหลังหยุด",
+   "Cr 6.2 ปัสสาวะน้อย → CYC + RTX หรือ CYC + steroid พิจารณา PLEX และล้างไต",
+   "โรคสงบ 4 เดือน ANCA titer ขึ้นแต่ไม่มีอาการ → ไม่เพิ่มยาเพราะ titer อย่างเดียว ติดตามถี่ขึ้น"
+  ],
+  "src": "Unit 2.3.10 Respiratory · Organ-threatening GPA → rituximab plus glucocorticoid · Treatment · ปี 4–5 (Med Chest/Nephro/Rheum) + ภูมิคุ้มกัน ปี 2",
+  "tags": [
+   "2.3.10 Respiratory",
+   "2.3.14 Genitourinary",
+   "2.3.13 Musculoskeletal & connective tissue",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 89,
+  "stem": "A healthy 60-kg man is given a medicine for pain after knee surgery. One hour later he is very sleepy and breathes 6 times a minute. Carbon dioxide production is unchanged. Before surgery his alveolar ventilation was 4 L/min and his PaCO₂ was 40 mmHg. His alveolar ventilation is now 2 L/min. His lungs are normal. If nothing is done, which of the following is the best estimate of his PaCO₂ once a new steady state is reached?",
+  "opts": [
+   "60 mmHg",
+   "80 mmHg",
+   "20 mmHg",
+   "50 mmHg",
+   "120 mmHg"
+  ],
+  "ans": 1,
+  "interp": "ได้ opioid → หายใจช้า <b>alveolar ventilation ลดครึ่งหนึ่ง (4 → 2 L/นาที) CO₂ ที่สร้างเท่าเดิม</b> → <b>PaCO₂ เพิ่ม 2 เท่า = 80 mmHg</b>",
+  "why": "<b>สมการ alveolar ventilation (สรีรวิทยา ปี 2): PaCO₂ = K × V̇CO₂ / V̇A</b> → แปรผกผันกับ V̇A: 40 × (4/2) = <b>80</b> · <b>V̇A = (VT − VD) × RR</b>; dead space ~2 มล./กก. (~150 มล.ในคน 70 กก.) · <b>pH เฉียบพลัน:</b> CO₂ +10 → pH −0.08 (ใช้ได้เมื่อเปลี่ยนน้อย); ที่ PaCO₂ 80 HCO₃⁻ ~28 → pH ≈ 7.17 · <b>hypoxemia ตามมา:</b> PAO₂ = 150 − 80/0.8 = <b>50 mmHg</b> บน room air; <b>A–a ปกติ</b> → ให้ O₂ แล้ว SpO₂ ดูดีทั้งที่ CO₂ พุ่ง → <b>SpO₂ บังการหายใจไม่พอ ต้องดู RR/capnography</b> · <b>opioid (เภสัช ปี 3):</b> µ receptor ที่ preBötzinger complex/medulla → ลด RR และลดการตอบสนองต่อ CO₂ · <b>แก้:</b> ปลุก ช่วยหายใจ <b>naloxone 0.04–0.1 mg IV ไตเตรต</b> เป้า RR ≥ 10–12 ไม่ใช่ตื่นเต็มที่ · สูงขึ้นเร็วแค่ไหน: apnea นาทีแรก +6 แล้ว +3 mmHg/นาที",
+  "wrong": {
+   "A": "60 = V̇A เหลือ 2/3 · จะถูกถ้าผู้ป่วยอีกรายได้ยานอนหลับเกินเล็กน้อย CO₂ ที่สร้างเท่าเดิม alveolar ventilation ลดจาก 4 เหลือ 2.67 L/นาที — 60 mmHg",
+   "C": "20 = V̇A เพิ่ม 2 เท่า · จะถูกถ้าผู้ป่วยอีกรายตื่นตระหนก หายใจเร็ว CO₂ ที่สร้างเท่าเดิม alveolar ventilation เพิ่มจาก 4 เป็น 8 L/นาที — 20 mmHg",
+   "D": "50 = V̇A เหลือ 80% · จะถูกถ้าผู้ป่วยอีกรายง่วงเล็กน้อยหลังยาแก้ปวด CO₂ ที่สร้างเท่าเดิม alveolar ventilation ลดจาก 4 เหลือ 3.2 L/นาที — 50 mmHg",
+   "E": "120 = V̇A เหลือ 1/3 · จะถูกถ้าผู้ป่วยอีกรายได้ opioid เกินขนาดมาก ได้ O₂ อยู่ CO₂ ที่สร้างเท่าเดิม alveolar ventilation ลดจาก 4 เหลือ 1.33 L/นาที — 120 mmHg"
+  },
+  "trap": "SpO₂ 98% บน O₂ = หายใจพอ — <b>SpO₂ ไม่บอก CO₂; หายใจครึ่งเดียว CO₂ สองเท่า</b>",
+  "summary": [
+   "PaCO₂ ∝ 1/V̇A",
+   "V̇A ลดครึ่ง → CO₂ 2 เท่า",
+   "V̇A = (VT − VD) × RR",
+   "A–a ปกติใน hypoventilation",
+   "CO₂ +10 → pH −0.08 (เฉียบพลัน)",
+   "O₂ บังการหายใจไม่พอ",
+   "naloxone ไตเตรตทีละน้อย"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ B ความมั่นใจสูง",
+  "mnemonic": "<b>'หายใจครึ่ง CO₂ คู่'</b>",
+  "guide": "West JB, Luks AM. West's Respiratory Physiology: The Essentials, 11th ed. (บท Ventilation); Vanderah TW. Katzung's Basic & Clinical Pharmacology, 16th ed. (บท Opioid Agonists & Antagonists)",
+  "variants": [
+   "VT 250 มล. RR 24 VD 150 → V̇A 2.4 L/นาที แม้ minute ventilation 6 L/นาที → หายใจตื้นเร็วทำให้ CO₂ คั่ง",
+   "ไข้ 40 °C สร้าง CO₂ เพิ่ม 30% ใช้เครื่องตั้งค่าเดิม → PaCO₂ ขึ้นเป็น ~52: เพิ่ม RR",
+   "naloxone แล้วตื่น 40 นาทีต่อมาซึมอีก → ฤทธิ์ naloxone สั้นกว่า opioid: ให้ซ้ำ/หยด เฝ้าต่อ"
+  ],
+  "src": "Unit 2.3.10 Respiratory · Opioid hypoventilation: alveolar ventilation equation · Pathophysiology · ปี 2 (สรีรวิทยา) + เภสัช ปี 3",
+  "tags": [
+   "2.3.10 Respiratory",
+   "2.3.18 Injury & poisoning",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 90,
+  "stem": "A 10-year-old boy sneezes and has itchy eyes every time he visits his grandmother, who keeps two cats. He had no symptoms during his first few visits 2 years ago. A skin-prick test with cat extract raises a wheal within 15 minutes. During those first visits his immune system became prepared to react to cats. Which of the following changes in his lymphocytes during that period was the most important step?",
+  "opts": [
+   "CD8 T cells learning to kill cells lining the nose",
+   "B cells making immunoglobulin M to cat red cells",
+   "Regulatory T cells increasing their release of interleukin-10",
+   "B cells switching to make immunoglobulin E under interleukin-4",
+   "Natural killer cells releasing perforin into the mucosa"
+  ],
+  "ans": 3,
+  "interp": "แพ้แมวแบบ IgE: <b>ครั้งแรก ๆ ไม่มีอาการ = ระยะ sensitization</b> ครั้งต่อมามีอาการในนาที → <b>B cell เปลี่ยน class เป็น IgE โดย IL-4 (IL-13) จาก Th2/Tfh2</b>",
+  "why": "<b>sensitization (ภูมิคุ้มกัน ปี 2):</b> สารก่อแพ้ (Fel d 1 จากน้ำลาย/ต่อมไขมันแมว) ผ่านเยื่อบุ → <b>TSLP, IL-25, IL-33</b> จากเซลล์เยื่อบุ → dendritic cell → <b>Th2 (GATA3)</b> → <b>IL-4/IL-13 → STAT6 → class-switch recombination เป็น ε (AID, CD40–CD40L)</b> → IgE จับ <b>FcεRI บน mast cell/basophil</b> → <b>พร้อมทำงาน ยังไม่มีอาการ</b> · <b>สัมผัสซ้ำ (elicitation):</b> เชื่อม IgE ข้ามกัน → degranulation: histamine (จาม คัน), PGD₂, LTC₄ (คัด) → 4–8 ชม. eosinophil (IL-5) · <b>hygiene hypothesis:</b> ขาดการกระตุ้น Th1/Treg วัยเด็ก · <b>การรักษาตามกลไก:</b> anti-IgE (omalizumab), anti-IL-4Rα (dupilumab), anti-TSLP (ใช้ในหอบหืดรุนแรง/ผื่น/polyp); <b>immunotherapy → Treg IL-10 + IgG4 แข่งจับแอนติเจน</b> · <b>skin-prick</b> ต้องหยุด antihistamine ~7 วัน · Fel d 1 ติดเสื้อผ้า พบแม้บ้านไม่มีแมว",
+  "wrong": {
+   "A": "CD8 ฆ่าเซลล์ติดไวรัส/ปฏิเสธอวัยวะ (type IV) ช้าเป็นวัน · ไม่มีสถานการณ์ใดที่ CD8 ฆ่าเซลล์เยื่อบุจมูกเป็นขั้นเตรียมแพ้แมวชนิดเฉียบพลัน เพราะต้องมี IgE บน mast cell",
+   "B": "IgM ต่อเม็ดเลือดแดงเป็น type II · ไม่มีสถานการณ์ใดที่ IgM ต่อเม็ดเลือดแดงแมวเป็นขั้นเตรียมแพ้แมว เพราะสารก่อแพ้คือ Fel d 1 และต้องเปลี่ยนเป็น IgE",
+   "C": "Treg/IL-10 คือการทนต่อสาร ตรงข้ามกับแพ้ · จะถูกถ้าผู้ป่วยอีกรายฉีดวัคซีนภูมิแพ้ (immunotherapy) ครบ 3 ปีแล้วเข้าบ้านแมวไม่มีอาการ ถามการเปลี่ยนแปลงของลิมโฟไซต์ที่สำคัญในช่วงนั้น — regulatory T cells increasing their release of interleukin-10",
+   "E": "NK ฆ่าเซลล์ติดไวรัส/มะเร็ง · ไม่มีสถานการณ์ใดที่ NK หลั่ง perforin เป็นขั้นสร้างความไวต่อแมว เพราะไม่เกี่ยวกับการสร้าง IgE"
+  },
+  "trap": "ครั้งแรกไม่แพ้ = ไม่แพ้ตลอดไป — <b>ครั้งแรกคือช่วงสร้าง IgE อาการมาครั้งหลัง</b>",
+  "summary": [
+   "sensitization ไม่มีอาการ",
+   "IL-4 + CD40L → IgE switching",
+   "IgE จับ FcεRI บน mast cell",
+   "TSLP/IL-33 เริ่มจากเยื่อบุ",
+   "สัมผัสซ้ำ → histamine ใน 15 นาที",
+   "immunotherapy → Treg + IgG4",
+   "หยุด antihistamine ก่อน skin test"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ D ความมั่นใจสูง",
+  "mnemonic": "<b>'IL-4 = E (4 → E), IL-5 = Eosinophil, IL-13 = mucus'</b>",
+  "guide": "Abbas AK, et al. Cellular and Molecular Immunology, 10th ed. (บท Allergy)",
+  "variants": [
+   "กิน loratadine เมื่อวาน skin test ลบ รวม histamine control ไม่ขึ้น → แปลผลไม่ได้: ตรวจ specific IgE ในเลือดแทน",
+   "ขาด AID ตั้งแต่เกิด IgM สูง IgG IgA IgE ต่ำ → hyper-IgM syndrome (เปลี่ยน class ไม่ได้)",
+   "ฉีด immunotherapy แล้ว 10 นาที ลมพิษ หายใจลำบาก → anaphylaxis: IM epinephrine"
+  ],
+  "src": "Unit 2.3.10 Respiratory · Allergic sensitization: IgE class switching · Pathophysiology · ปี 2 (ภูมิคุ้มกัน) + Ped/ENT ปี 4–5",
+  "tags": [
+   "2.3.10 Respiratory",
+   "2.3.3 Blood & immune",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ }
+]

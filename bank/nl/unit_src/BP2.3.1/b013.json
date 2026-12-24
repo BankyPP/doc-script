@@ -1,0 +1,458 @@
+[
+ {
+  "n": 121,
+  "stem": "Nine days after a student club explored a cave in Kanchanaburi Province, seven of its 12 members become ill with fever, headache, dry cough, and chest discomfort. The cave floor was covered with bat droppings, and the students stirred up dust as they crawled. One of them, a 21-year-old man who has always been healthy, has a temperature of 38.8°C, pulse 102/min, respirations 22/min, and oxygen saturation 95% while he breathes room air. The lungs are clear, and he has no rash, jaundice, or calf tenderness. Leukocyte count is 8,900/mm³. Chest x-ray shows many small nodules in both lungs and enlarged lymph nodes at both hila. Tests for influenza and SARS-CoV-2 are negative. Which of the following is the most likely diagnosis?",
+  "opts": [
+   "Severe leptospirosis",
+   "Miliary tuberculosis",
+   "Acute melioidosis",
+   "Pulmonary aspergilloma",
+   "Pulmonary histoplasmosis"
+  ],
+  "ans": 4,
+  "interp": "ป่วยเป็นกลุ่ม 9 วันหลังเข้าถ้ำค้างคาว สูดฝุ่นมูล + <b>nodule เล็กกระจายสองปอด + hilar node โตสองข้าง</b> ในคนแข็งแรง → <b>acute pulmonary histoplasmosis (<i>Histoplasma capsulatum</i>)</b>",
+  "why": "ราสองรูป: ดินมูลค้างคาว/นก = mold → สูด microconidia → <b>ในร่างกายเป็นยีสต์เล็กใน macrophage</b> → granuloma ใน 2–3 สัปดาห์เมื่อ T cell ทำงาน (จุลชีววิทยา ปี 3) · ฟัก 3–17 วัน; ส่วนใหญ่ไม่มีอาการ ความรุนแรงขึ้นกับปริมาณสปอร์ · <b>วินิจฉัย:</b> antigen ปัสสาวะ/เลือด (ไวในเฉียบพลันแบบกระจายทั่วปอด), แอนติบอดี (CF/ID) ขึ้น 2–6 สัปดาห์, เพาะ/GMS · <b>รักษา:</b> เบา–ปานกลาง &lt; 4 สัปดาห์ = เฝ้าดู; อาการ > 4 สัปดาห์ = <b>itraconazole 6–12 สัปดาห์</b>; รุนแรง/หอบ = L-AmB 1–2 สัปดาห์ ± methylprednisolone → itraconazole · <b>HIV CD4 &lt; 150:</b> แบบกระจาย ไข้ ตับม้าม pancytopenia แผลปาก ผื่น → L-AmB → itraconazole ≥ 12 เดือน · แผลเป็น: หินปูนในปอด/ม้าม · หลีกเลี่ยงถ้ำ, N95 · แยก sarcoidosis: ห้ามให้ steroid ก่อนตัดออก · (IDSA 2007/2025: <b>เบา–ปานกลางในคนแข็งแรงไม่ต้องให้ยาเป็นกิจวัตร อาการเกิน 4 สัปดาห์ใช้ itraconazole ส่วนรายรุนแรงเริ่ม L-AmB แล้วต่อ itraconazole</b>)",
+  "wrong": {
+   "A": "ตาแดง ปวดน่อง ไตวาย ไม่มี hilar node · จะถูกถ้าผู้ป่วยอีกรายลุยน้ำท่วม 10 วันก่อน ตัวเหลือง Cr 3.8 ไอเป็นเลือด ปอดขาวเป็นปื้น — severe leptospirosis",
+   "B": "ไม่ระบาดเป็นกลุ่มใน 9 วัน · จะถูกถ้าผู้ป่วยอีกรายไข้ 6 สัปดาห์ ผอม เป็น HIV ฟิล์มจุดเล็กเท่าเม็ดข้าวฟ่าง CSF ผิดปกติ — miliary tuberculosis",
+   "C": "เบาหวาน สัมผัสดิน/น้ำ ฝี sepsis · จะถูกถ้าผู้ป่วยอีกรายชาวนาเบาหวาน ปอดบวมรุนแรงหลังฝนตกหนัก เลือดขึ้นแท่งแกรมลบ oxidase บวก — acute melioidosis",
+   "D": "ก้อนในโพรงเดิม · จะถูกถ้าผู้ป่วยอีกรายเคยเป็นวัณโรค มีโพรงปอดบน ก้อนกลมเคลื่อนที่ตามท่า ไอเป็นเลือด — pulmonary aspergilloma"
+  },
+  "trap": "จุดกระจายสองปอด = miliary TB — <b>ป่วยพร้อมกันทั้งกลุ่มหลังเข้าถ้ำ = histoplasmosis</b>",
+  "summary": [
+   "ถ้ำค้างคาว/มูลนก",
+   "ป่วยเป็นกลุ่ม 3–17 วัน",
+   "nodule + hilar node",
+   "ยีสต์ใน macrophage",
+   "เบา: เฝ้าดู",
+   "นาน > 4 สัปดาห์: itraconazole",
+   "รุนแรง: L-AmB"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ E ความมั่นใจสูง — การระบาดร่วมแหล่งเดียวกับภาพปอดเข้ากัน",
+  "mnemonic": "<b>'Histo = Hidden ใน macrophage, Hilar node, Holes (ถ้ำ)'</b>",
+  "guide": "Wheat LJ, et al. IDSA Clinical Practice Guidelines for the Management of Patients with Histoplasmosis (Clin Infect Dis 2007;45:807–25) และ 2025 Guideline Update (Clin Infect Dis 2025; ciaf257); Harrison's Principles of Internal Medicine, 22nd ed., บท Histoplasmosis",
+  "variants": [
+   "สบายขึ้นเองในสัปดาห์ที่ 2 → ไม่ต้องให้ยา นัดฟิล์มปอดซ้ำ",
+   "อีกคนในกลุ่ม SpO₂ 84% ปอดขาวทั้งสองข้าง → L-AmB + methylprednisolone ระยะสั้น + ออกซิเจน",
+   "5 สัปดาห์ยังไอและไข้ต่ำ → itraconazole 6–12 สัปดาห์ ตรวจระดับยา"
+  ],
+  "src": "Unit 2.3.1 Infectious & parasitic · Acute pulmonary histoplasmosis after cave exposure · Diagnosis · ปี 4–5 (Med Pulm / ID) + จุลชีววิทยา ปี 3",
+  "tags": [
+   "2.3.1 Infectious & parasitic",
+   "2.3.10 Respiratory",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 122,
+  "stem": "A 19-year-old soccer player is seen because of light-colored spots on his upper back and chest for 2 months. They became more obvious after he trained in the sun. They itch slightly when he sweats. He is otherwise well and takes no medication. Vital signs are normal. There are many oval, pale spots, 0.5 to 2 cm in diameter, some joined together; light scratching brings up fine, powdery scale. Feeling to light touch and pinprick within the spots is normal. The palms, scalp, and nails are normal. A potassium hydroxide preparation of the scale shows short hyphae and clusters of round yeast cells. Which of the following is the most appropriate treatment?",
+  "opts": [
+   "Ketoconazole shampoo",
+   "Nystatin cream",
+   "Oral griseofulvin",
+   "Topical hydrocortisone",
+   "Oral terbinafine"
+  ],
+  "ans": 0,
+  "interp": "วงจางที่หลัง–อก ขูดมีขุยละเอียด <b>ไม่ชา</b> + KOH hyphae สั้นและยีสต์กลม (<b>spaghetti and meatballs</b>) → <b>tinea (pityriasis) versicolor จาก <i>Malassezia</i></b> → <b>ketoconazole 2% shampoo ทิ้งไว้ 3–5 นาที 1–5 วัน</b>",
+  "why": "<i>Malassezia</i> เป็นยีสต์ประจำผิวที่ชอบไขมัน → อากาศร้อน เหงื่อ → เปลี่ยนเป็น hyphae; <b>azelaic acid ยับยั้ง tyrosinase → สีจาง</b> (จุลชีววิทยา ปี 3) · <b>ยาทาเป็นตัวเลือกแรก:</b> ketoconazole shampoo, selenium sulfide 2.5% ทิ้ง 10 นาที 7 วัน, azole cream 2–4 สัปดาห์ · <b>กว้าง/ดื้อ/กลับซ้ำ:</b> fluconazole 300 mg สัปดาห์ละครั้ง 2 ครั้ง หรือ itraconazole 200 mg 5–7 วัน · <b>terbinafine กินและ griseofulvin ไม่ได้ผล</b> (terbinafine ทาได้ผล) · <b>สีผิวกลับช้าเป็นเดือน ไม่แปลว่ารักษาล้มเหลว</b> ดูที่ขุย/KOH · กลับซ้ำ 60–80% → ฟอกเดือนละครั้งช่วงหน้าร้อน · Wood's lamp เหลือง–ทอง · ไม่ติดต่อ · <b>ต้องทดสอบความรู้สึกเสมอเพื่อตัดโรคเรื้อน</b> · (Fitzpatrick's และ Leung 2022: <b>tinea versicolor ใช้ azole หรือ selenium sulfide ทาเป็นอันดับแรก ยากินสำหรับรายกว้างหรือดื้อ</b>)",
+  "wrong": {
+   "B": "ได้ผลกับ Candida · จะถูกถ้าผู้ป่วยอีกรายผื่นแดงชื้นในขาหนีบ มีตุ่มหนองรอบนอก KOH พบ pseudohyphae — nystatin cream",
+   "C": "เฉพาะ dermatophyte · จะถูกถ้าผู้ป่วยอีกรายเด็กผมร่วงเป็นหย่อม ผมหัก เพาะได้ Microsporum canis — oral griseofulvin",
+   "D": "ยิ่งทำให้เชื้อโต · จะถูกถ้าผู้ป่วยอีกรายเด็ก atopic แก้มมีวงจางขอบไม่ชัด ขุยบาง KOH ลบ (pityriasis alba) — topical hydrocortisone",
+   "E": "กินแล้วระดับยาในชั้นผิวไม่พอต่อ Malassezia · จะถูกถ้าผู้ป่วยอีกรายเล็บเท้าหนาเหลืองหลายเล็บ เพาะได้ Trichophyton rubrum — oral terbinafine"
+  },
+  "trap": "เชื้อราที่ผิวหนังให้ terbinafine กิน — <b>ได้ผลกับ dermatophyte ไม่ใช่ Malassezia</b>",
+  "summary": [
+   "KOH spaghetti–meatballs",
+   "ketoconazole/selenium shampoo",
+   "terbinafine กินไม่ได้ผล",
+   "สีกลับช้าหลายเดือน",
+   "กลับซ้ำบ่อย → ฟอกรายเดือน",
+   "กว้าง → fluconazole/itraconazole",
+   "ทดสอบชาแยกโรคเรื้อน"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ A ความมั่นใจสูง — ถูก ปลอดภัย และคลุมพื้นที่ลำตัวได้กว้าง",
+  "mnemonic": "<b>'Versicolor: Very oily yeast → Shampoo ทั้งตัว'</b>",
+  "guide": "Leung AKC, et al. Tinea versicolor: an updated review (Drugs Context 2022;11:2022-9-2); Fitzpatrick's Dermatology, 9th ed., บท Yeast Infections",
+  "variants": [
+   "6 สัปดาห์หลังรักษา ไม่มีขุย KOH ลบ แต่ยังจาง → หายแล้ว รอสีกลับ ไม่ต้องให้ยาเพิ่ม",
+   "เป็นทุกหน้าร้อน 3 ปีติด → ketoconazole shampoo เดือนละ 1 ครั้งป้องกัน",
+   "ตุ่มแดงคันรอบรูขนที่หลัง ยาปฏิชีวนะไม่ช่วย KOH ยีสต์มาก → Malassezia folliculitis: fluconazole กิน"
+  ],
+  "src": "Unit 2.3.1 Infectious & parasitic · Tinea versicolor → ketoconazole shampoo · Treatment · ปี 4–5 (Derm) + จุลชีววิทยา ปี 3",
+  "tags": [
+   "2.3.1 Infectious & parasitic",
+   "2.3.12 Skin & subcutaneous",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 123,
+  "stem": "A 39-year-old woman with Crohn disease is being prepared to start infliximab. She has no cough, fever, or weight loss and has never been treated for tuberculosis. She works as a hotel receptionist, and no one in her family has had tuberculosis. She received BCG vaccine at birth and again in primary school. She takes mesalamine only. Vital signs are normal, and the lungs are clear. A tuberculin skin test placed 2 days ago shows 12 mm of induration. HIV test is negative, and chest x-ray is normal. Her physician wants to know whether the skin reaction is caused by the vaccine. Which of the following tests is most appropriate?",
+  "opts": [
+   "Second tuberculin skin test in 2 weeks",
+   "Sputum culture for mycobacteria",
+   "Interferon-gamma release assay",
+   "CT scan of the chest",
+   "Serum antibody test for tuberculosis"
+  ],
+  "ans": 2,
+  "interp": "จะเริ่ม anti-TNF, TST 12 มม. แต่ <b>ได้ BCG สองครั้ง (ครั้งหลังวัยประถม)</b> → อาจบวกลวง → <b>IGRA ใช้แอนติเจนที่ไม่มีใน BCG</b>",
+  "why": "<b>IGRA วัด IFN-γ จาก T cell เมื่อเจอ ESAT-6/CFP-10 (ยีน RD1) ซึ่ง BCG และ NTM ส่วนใหญ่ไม่มี</b> (ยกเว้น <i>M. marinum, kansasii, szulgai</i>) ส่วน TST ใช้ PPD ที่ปนกับ BCG (ภูมิคุ้มกัน ปี 3) · BCG แรกเกิดรบกวน TST น้อยหลัง 10 ปี แต่<b>ฉีดหลังอายุ 1 ปี/ซ้ำ รบกวนนาน</b> · <b>ทั้งคู่แยก latent กับ active ไม่ได้ และลบลวงเมื่อกดภูมิ</b> · IGRA: มาครั้งเดียว ไม่มีผล booster; indeterminate = mitogen control ต่ำ · <b>ก่อน anti-TNF:</b> ประวัติ + CXR + IGRA/TST; บวก → ตัด active แล้วให้ TPT (3HP, 3HR, 4R, 6–9H) <b>อย่างน้อย 1 เดือนก่อนเริ่มยา</b> · เกณฑ์ TST: ≥ 5 มม. ในผู้ติด HIV/กดภูมิรวมผู้จะได้ anti-TNF/สัมผัสใกล้ชิด; ≥ 10 มม. เสี่ยงอื่น · WHO แนะนำ TBST (ESAT-6/CFP-10 skin test) เป็นอีกทางเลือก · (ATS/IDSA/CDC 2017: <b>ผู้รับการตรวจอายุ ≥ 5 ปีที่เคยได้ BCG ให้เลือก IGRA แทน TST</b>)",
+  "wrong": {
+   "A": "กระตุ้น boosting ทำให้บวกลวงขึ้นอีก · จะถูกถ้าผู้ป่วยอีกรายเจ้าหน้าที่ใหม่ TST ครั้งแรก 4 มม. ต้องทำ two-step เป็นค่าพื้นฐาน — second tuberculin skin test in 2 weeks",
+   "B": "ไม่มีอาการ ฟิล์มปกติ · จะถูกถ้าผู้ป่วยอีกรายไอ 3 สัปดาห์ ฟิล์มมีปื้นปอดบน — sputum culture for mycobacteria",
+   "D": "ฟิล์มปกติ ไม่ตอบว่าเกิดจากวัคซีน · จะถูกถ้าผู้ป่วยอีกราย IGRA บวก ไอเรื้อรัง ฟิล์มสงสัยต่อมน้ำเหลือง mediastinum โต — CT scan of the chest",
+   "E": "ไม่มีสถานการณ์ใดที่ serum antibody test ใช้วินิจฉัยวัณโรคได้ เพราะไวและจำเพาะต่ำ WHO แนะนำไม่ให้ใช้ตั้งแต่ 2011"
+  },
+  "trap": "12 มม. เกินเกณฑ์ (≥ 5 มม. ในผู้จะได้ anti-TNF) จึงเป็นวัณโรคแฝงแน่ ให้ยาเลย — <b>BCG ซ้ำในวัยเรียนทำให้บวกลวงได้ ตรวจ IGRA แยกก่อน</b>",
+  "summary": [
+   "IGRA = ESAT-6/CFP-10",
+   "BCG ไม่ทำให้ IGRA บวก",
+   "BCG หลัง 1 ปี รบกวน TST นาน",
+   "แยก latent/active ไม่ได้",
+   "ก่อน anti-TNF ตรวจทุกราย",
+   "TPT ≥ 1 เดือนก่อนเริ่มยา",
+   "ห้ามใช้ antibody test"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ C ความมั่นใจสูง — ในทางปฏิบัติบางแห่งถือบวกตัวใดตัวหนึ่งเป็นบวกก่อน anti-TNF แต่คำถามคือแยกผลของวัคซีน",
+  "mnemonic": "<b>'IGRA Ignores BCG'</b>",
+  "guide": "Lewinsohn DM, et al. ATS/IDSA/CDC Clinical Practice Guidelines: Diagnosis of Tuberculosis in Adults and Children (Clin Infect Dis 2017;64:111–5); WHO. Consolidated guidelines on tuberculosis, Module 3: Diagnosis — tests for tuberculosis infection (2022)",
+  "variants": [
+   "IGRA ลบ แต่สัมผัสผู้ป่วยวัณโรคในบ้าน 2 สัปดาห์ก่อน → ยังเชื่อผลลบไม่ได้ ตรวจซ้ำ 8–10 สัปดาห์หลังสัมผัส",
+   "IGRA indeterminate เพราะ mitogen ต่ำ → ตรวจซ้ำ/ใช้ TST และประวัติเสี่ยงร่วม",
+   "ระหว่าง infliximab 4 เดือน ไข้ ผอม ต่อมโต IGRA เดิมลบ → ยังต้องหาวัณโรคระยะป่วย หยุดยาก่อน"
+  ],
+  "src": "Unit 2.3.1 Infectious & parasitic · Positive tuberculin test after BCG → interferon-gamma release assay · Lab/Investigation · ปี 4–5 (Med) + ภูมิคุ้มกันวิทยา ปี 3",
+  "tags": [
+   "2.3.1 Infectious & parasitic",
+   "2.3.10 Respiratory",
+   "2.3.3 Blood & immune",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 124,
+  "stem": "A 26-year-old woman has had loose, foul-smelling stools, gas, and belching for 3 weeks. The stools are pale, greasy, and hard to flush, and she has lost 3 kg. She has had no fever or blood in the stool. The illness began 10 days after a camping trip on which she drank from a stream. She is not pregnant and takes no medication. Temperature is 36.8°C, pulse 76/min, and blood pressure 110/70 mmHg. The abdomen is mildly distended and not tender. Leukocyte count and hemoglobin are normal, and there is no eosinophilia. Stool examination shows pear-shaped organisms with two nuclei and several flagella, along with oval cysts. Which of the following is the most appropriate treatment?",
+  "opts": [
+   "Ciprofloxacin",
+   "Loperamide",
+   "Praziquantel",
+   "Tinidazole",
+   "Oral vancomycin"
+  ],
+  "ans": 3,
+  "interp": "ดื่มน้ำลำธาร ท้องเสียเรื้อรัง <b>อุจจาระมันเหม็น เรอ ผอม ไม่มีไข้/เลือด</b> + trophozoite รูปลูกแพร์สองนิวเคลียส → <b>giardiasis</b> → <b>tinidazole 2 g ครั้งเดียว</b> (หรือ metronidazole 250–500 mg วันละ 3 ครั้ง 5–7 วัน)",
+  "why": "<i>Giardia duodenalis</i>: cyst ทน chlorine ติดด้วย 10–25 cyst → trophozoite เกาะ duodenum/jejunum ด้วย <b>ventral disk ไม่บุกรุก</b> → villi แบน lactase ลด → <b>malabsorption</b> (ปรสิตวิทยา ปี 3) · <b>ไม่บุกรุก จึงไม่มีเลือด ไข้ หรือ eosinophil</b> · ตรวจ: antigen EIA/NAAT ไวกว่า O&P 3 ครั้ง · nitroimidazole ถูกรีดิวซ์ในเชื้อไร้ออกซิเจน → ทำลาย DNA; tinidazole ครึ่งชีวิตยาว จึงกินครั้งเดียว หาย > 90% (เภสัช ปี 3) · ทางเลือก: nitazoxanide 3 วัน, albendazole 400 mg 5 วัน; <b>ครรภ์ไตรมาสแรก: paromomycin</b> · ติดซ้ำ/เรื้อรัง → คิดถึง <b>IgA deficiency/CVID/hypogammaglobulinemia</b> · หลังรักษา lactose intolerance อยู่หลายสัปดาห์ (ไม่ใช่ล้มเหลว) · งดสุรา 72 ชม. · ป้องกัน: ต้มน้ำ 1 นาที กรอง 1 μm · (IDSA 2017: <b>giardiasis ใช้ tinidazole หรือ nitazoxanide เป็นตัวเลือกแรก</b>)",
+  "wrong": {
+   "A": "แบคทีเรีย · จะถูกถ้าผู้ป่วยอีกรายไข้สูง ปวดเบ่ง ถ่ายมูกเลือด 2 วัน เพาะได้ Shigella ไวต่อ ciprofloxacin — ciprofloxacin",
+   "B": "ไม่กำจัดเชื้อ · จะถูกถ้าผู้ป่วยอีกราย IBS ชนิดท้องเสีย ตรวจทุกอย่างปกติ ต้องคุมอาการก่อนประชุม — loperamide",
+   "C": "ใบไม้/ตืด · จะถูกถ้าผู้ป่วยอีกรายกินก้อยปลาดิบ แน่นชายโครงขวา ไข่มีฝาเล็กในอุจจาระ — praziquantel",
+   "E": "C. difficile · จะถูกถ้าผู้ป่วยอีกรายถ่ายเหลววันละ 6 ครั้งหลัง clindamycin toxin บวก — oral vancomycin"
+  },
+  "trap": "ท้องเสียหลังเที่ยว = ciprofloxacin — <b>เกิน 2 สัปดาห์ + มัน + เรอ = ปรสิต ไม่ใช่แบคทีเรีย</b>",
+  "summary": [
+   "อุจจาระมัน เรอ นานเกิน 2 สัปดาห์",
+   "เกาะ ไม่บุกรุก → ไม่มีเลือด/eosinophil",
+   "tinidazole ครั้งเดียว",
+   "antigen/NAAT ไวกว่า O&P",
+   "เป็นซ้ำ → ดู IgA/CVID",
+   "ครรภ์ต้น: paromomycin",
+   "lactose intolerance ชั่วคราว"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ D ความมั่นใจสูง — เห็นตัวเชื้อแล้ว ยาอื่นในช้อยไม่ได้ผล",
+  "mnemonic": "<b>'Giardia: Greasy, Gassy, Glide on villi → Tini ครั้งเดียว'</b>",
+  "guide": "Shane AL, et al. 2017 IDSA Clinical Practice Guidelines for the Diagnosis and Management of Infectious Diarrhea (Clin Infect Dis 2017;65:e45–80); CDC. Clinical Care of Giardia Infection",
+  "variants": [
+   "หลังรักษา 2 สัปดาห์ ท้องอืดเฉพาะเวลาดื่มนม antigen ลบ → lactose intolerance ชั่วคราว: งดนมชั่วคราว",
+   "เป็นครั้งที่ 4 ใน 2 ปี ไซนัสอักเสบบ่อย IgG 280 mg/dL → CVID: ให้ IgG ทดแทน",
+   "เด็กเนิร์สเซอรีไม่มีอาการ พบ cyst → ไม่ต้องรักษาเป็นกิจวัตร"
+  ],
+  "src": "Unit 2.3.1 Infectious & parasitic · Giardiasis → tinidazole · Treatment · ปี 4–5 (Med GI) + ปรสิตวิทยา ปี 3",
+  "tags": [
+   "2.3.1 Infectious & parasitic",
+   "2.3.11 Digestive",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 125,
+  "stem": "A 23-year-old man is admitted because of jaundice, poor appetite, and fatigue for 6 days. Three months ago, he received a tattoo at a street stall. He takes no medication and does not drink alcohol. Temperature is 37.4°C, pulse 80/min, and blood pressure 120/74 mmHg. He has scleral icterus, and the liver is tender. Serum alanine aminotransferase is 1,640 U/L, bilirubin 7.2 mg/dL, and INR 1.1. Hepatitis B surface antigen and hepatitis B core IgM are positive. His cousin, who was infected at birth, has a hepatitis B virus DNA level 1,000 times higher but normal liver enzymes. Which of the following best explains why the patient, and not his cousin, has severe liver injury?",
+  "opts": [
+   "Direct killing of hepatocytes by viral replication",
+   "Cytotoxic T cells that kill infected hepatocytes",
+   "Immune complexes deposited in hepatic sinusoids",
+   "Iron overload caused by the viral proteins",
+   "Blockage of small bile ducts by viral particles"
+  ],
+  "ans": 1,
+  "interp": "acute hepatitis B ALT 1,640 ทั้งที่ไวรัสน้อยกว่าญาติที่เป็นระยะ immune-tolerant มาก → <b>HBV ไม่ทำลายเซลล์โดยตรง ความเสียหายมาจาก CD8+ cytotoxic T cell</b>",
+  "why": "HBsAg/HBcAg ถูกนำเสนอบน <b>MHC class I</b> → CD8 T cell → <b>perforin/granzyme, Fas–FasL</b> → apoptosis (Councilman body) (ภูมิคุ้มกัน/พยาธิ ปี 3) · <b>ผู้ใหญ่ภูมิแรง → อาการมาก แต่กำจัดได้ > 95%; ทารกทนต่อไวรัส (HBeAg ผ่านรก) → ALT ปกติ แต่เรื้อรัง 90%</b> · แนวคิดเดียวกัน: ได้ chemo/rituximab ไวรัสเพิ่มโดย ALT ปกติ → <b>ภูมิฟื้นจึงตับอักเสบรุนแรง</b> → ให้ ETV/TAF ป้องกัน · ตอบสนองแรงเกิน = ตับวายเฉียบพลัน · <b>immune complex อธิบายอาการนอกตับ:</b> ผื่นลมพิษ ข้ออักเสบ, polyarteritis nodosa, membranous nephropathy · acute HBV: ประคับประคอง; ให้ TDF/TAF/ETV เมื่อรุนแรงหรือยืดเยื้อ (INR > 1.5, bilirubin > 3 mg/dL นาน > 4 สัปดาห์, encephalopathy, ascites) · ติดตาม HBsAg ที่ 6 เดือน; คู่/คนในบ้าน: วัคซีน ± HBIG · (Robbins: <b>การบาดเจ็บของตับใน HBV เกิดจากภูมิคุ้มกันชนิดเซลล์ ไม่ใช่ฤทธิ์ไวรัสโดยตรง</b>)",
+  "wrong": {
+   "A": "ญาติมีไวรัสมากกว่า 1,000 เท่าแต่ ALT ปกติ · จะถูกถ้าผู้ป่วยอีกรายกดภูมิรุนแรง HSV hepatitis ตับตายเป็นหย่อมมี viral inclusion — direct killing of hepatocytes by viral replication",
+   "C": "ทำให้เกิดอาการนอกตับ · ไม่มีสถานการณ์ใดที่ immune complex เป็นเหตุหลักของตับตายจาก HBV เพราะมันสะสมที่หลอดเลือด ข้อ และไต",
+   "D": "ไม่มีสถานการณ์ใดที่โปรตีนของ HBV ทำให้เหล็กเกินจนตับอักเสบเฉียบพลัน เพราะเหล็กเกินมาจาก HFE หรือการให้เลือด และค่อยเป็นค่อยไป",
+   "E": "ไม่มีสถานการณ์ใดที่อนุภาคไวรัสอุดท่อน้ำดี เพราะเล็กระดับนาโนเมตร การอุดตันมาจากนิ่ว เนื้องอก หรือพยาธิ และ ALP จะสูงเด่น"
+  },
+  "trap": "ไวรัสมาก = ตับพังมาก — <b>ใน HBV ระดับ ALT สะท้อนภูมิคุ้มกัน ไม่ใช่จำนวนไวรัส</b>",
+  "summary": [
+   "HBV ไม่ cytopathic",
+   "CD8 → perforin/Fas",
+   "ผู้ใหญ่: ดีซ่านมาก หายมาก",
+   "ทารก: เงียบแต่เรื้อรัง",
+   "กดภูมิแล้วฟื้น → flare",
+   "immune complex: PAN, ไต, ข้อ",
+   "ติดตาม HBsAg 6 เดือน"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ B ความมั่นใจสูง — โจทย์ให้ญาติเป็นตัวเปรียบเทียบที่ตัดข้อ A โดยตรง",
+  "mnemonic": "<b>'HBV = Host Breaks liver, not Virus'</b>",
+  "guide": "Robbins & Cotran Pathologic Basis of Disease, 10th ed., บท Liver and Gallbladder; Harrison's Principles of Internal Medicine, 22nd ed., บท Acute Viral Hepatitis",
+  "variants": [
+   "วันที่ 9 สับสน INR 2.4 → acute liver failure: ICU + entecavir/tenofovir + ปรึกษาปลูกถ่ายตับ",
+   "6 เดือนต่อมา HBsAg ลบ anti-HBs บวก → หายและมีภูมิ ไม่ต้องติดตาม HCC",
+   "ไข้ ปวดเส้นประสาทหลายเส้น ความดันสูง ลำไส้ขาดเลือด HBsAg บวก → polyarteritis nodosa"
+  ],
+  "src": "Unit 2.3.1 Infectious & parasitic · Immune-mediated hepatocyte injury in acute hepatitis B · Pathophysiology · ปี 4–5 (Med GI) + ภูมิคุ้มกัน/พยาธิวิทยา ปี 3",
+  "tags": [
+   "2.3.1 Infectious & parasitic",
+   "2.3.11 Digestive",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 126,
+  "stem": "A 47-year-old man has had blurred vision, floaters, and redness in both eyes for 10 days. He also has ringing in the ears and a mild headache. Two months ago, he had a faint rash on his trunk that went away by itself. He has had several sexual partners this year. Temperature is 36.9°C, and other vital signs are normal. He is alert. Visual acuity is 6/36 in both eyes, and slit-lamp examination shows inflammatory cells in the anterior chamber and vitreous. Neurologic examination is otherwise normal. Rapid plasma reagin is reactive at 1:256, and a treponemal test is reactive. HIV test is negative. Cerebrospinal fluid shows 28 lymphocytes/mm³, protein 62 mg/dL, and a nonreactive VDRL test. He has no drug allergies. Which of the following is the most appropriate treatment?",
+  "opts": [
+   "Intravenous aqueous crystalline penicillin G",
+   "Intramuscular benzathine penicillin G once",
+   "Intramuscular benzathine penicillin G weekly",
+   "Oral doxycycline for 28 days",
+   "Corticosteroid eye drops alone"
+  ],
+  "ans": 0,
+  "interp": "uveitis สองข้าง + หูมีเสียง + <b>RPR 1:256</b> + CSF เซลล์/โปรตีนสูง (VDRL ลบไม่ตัดออก) → <b>ocular/otic syphilis ร่วม neurosyphilis ระยะต้น</b> → <b>penicillin G IV 18–24 MU/วัน 10–14 วัน</b>",
+  "why": "เชื้อเข้า CNS ได้ตั้งแต่สัปดาห์แรก ๆ; <b>benzathine ให้ระดับยาใน CSF/ตาต่ำกว่าที่ฆ่าเชื้อ</b> จึงใช้ไม่ได้ (เภสัช ปี 3) · <b>CSF-VDRL จำเพาะสูงแต่ไวแค่ 50–70%</b>: ลบ + เซลล์ > 5 + อาการ = รักษา; CSF FTA-ABS ไวสูง ใช้ช่วยตัดออก · <b>ระยะต้น:</b> meningitis, CN VII/VIII, uveitis, meningovascular (stroke อายุน้อย); <b>ระยะปลาย:</b> tabes dorsalis (Argyll Robertson, sensory ataxia), general paresis · มีเฉพาะอาการตา/หู ตรวจประสาทปกติ → ไม่ต้องรอ LP รักษาแบบเดียวกัน · ทางเลือก: procaine penicillin 2.4 MU IM + probenecid; ceftriaxone 1–2 g/วัน 10–14 วัน · ครบแล้วอาจต่อ benzathine 1–3 เข็มเมื่อเป็น late/ไม่ทราบระยะ · steroid หยอดตาเสริมโดยจักษุแพทย์ · ติดตาม RPR; LP ซ้ำไม่จำเป็นถ้า RPR และอาการดีขึ้น · (CDC 2021: <b>neuro/ocular/otic syphilis ให้ aqueous penicillin G IV 10–14 วัน</b>)",
+  "wrong": {
+   "B": "ระดับยาในตา/CSF ไม่พอ · จะถูกถ้าผู้ป่วยอีกรายผื่นฝ่ามือ condyloma lata RPR 1:64 ไม่มีอาการตา หู หรือประสาท — intramuscular benzathine penicillin G once",
+   "C": "สำหรับ late latent · จะถูกถ้าผู้ป่วยอีกรายไม่มีอาการ RPR 1:4 treponemal บวก ไม่เคยรักษา ไม่ทราบเวลาติด — intramuscular benzathine penicillin G weekly",
+   "D": "ไม่ใช่มาตรฐานของ neurosyphilis · จะถูกถ้าผู้ป่วยอีกราย late latent ไม่ตั้งครรภ์ แพ้ penicillin รุนแรง — oral doxycycline for 28 days",
+   "E": "กดอักเสบแต่เชื้อลุกลาม · จะถูกถ้าผู้ป่วยอีกรายชาย HLA-B27 บวก ปวดหลังตอนเช้า ตาแดงข้างเดียวเฉียบพลัน syphilis และ TB ลบ — corticosteroid eye drops alone"
+  },
+  "trap": "CSF-VDRL ลบ = ไม่ใช่ neurosyphilis ฉีดเข็มเดียว — <b>ไวต่ำ และตา/หูอย่างเดียวก็ต้องให้ทาง IV</b>",
+  "summary": [
+   "ตา หู ประสาท = IV",
+   "CSF-VDRL จำเพาะ ไม่ไว",
+   "penicillin G 18–24 MU 10–14 วัน",
+   "ceftriaxone ทางเลือก",
+   "uveitis ทุกราย ตรวจ syphilis",
+   "ตรวจ HIV",
+   "steroid หยอดเสริม ไม่แทน"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ A ความมั่นใจสูง — อาการตาอย่างเดียวก็พอให้ทาง IV แม้ไม่มีผล CSF",
+  "mnemonic": "<b>'Eye–Ear–Brain = In the Vein'</b>",
+  "guide": "Workowski KA, et al. STI Treatment Guidelines, 2021 (MMWR Recomm Rep 2021;70(4):1–187) — Neurosyphilis, Ocular Syphilis, and Otosyphilis",
+  "variants": [
+   "ผู้ป่วยแพ้ penicillin แบบผื่นเล็กน้อยตอนเด็ก → ทดสอบแพ้/ceftriaxone ได้",
+   "อายุ 60 รูม่านตาเล็กไม่ตอบสนองแสงแต่หดเมื่อมองใกล้ เดินเซในที่มืด → tabes dorsalis",
+   "6 เดือนหลังรักษา RPR จาก 1:256 เป็น 1:16 ตาดีขึ้น → ตอบสนองดี ไม่ต้องเจาะ CSF ซ้ำ"
+  ],
+  "src": "Unit 2.3.1 Infectious & parasitic · Ocular and otic syphilis with CSF inflammation → intravenous penicillin G · Treatment · ปี 4–5 (Med ID / Eye) + เภสัชวิทยา ปี 3",
+  "tags": [
+   "2.3.1 Infectious & parasitic",
+   "2.3.7 Eye & adnexa",
+   "2.3.6 Nervous system",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 127,
+  "stem": "A 71-year-old man is seen 5 days after a painful rash appeared on the left side of his chest. The pain began 3 days before the rash and is now 8 out of 10. He began valacyclovir 36 hours after the rash appeared and has taken every dose. He has no chronic illness and has never smoked. Vital signs are normal. There are crusting blisters in a band from the left side of the back to the sternum; they do not cross the midline, and there are no blisters elsewhere. He asks how likely it is that the pain will last for many months. Which of the following features in his case is most strongly associated with long-lasting pain after the rash heals?",
+  "opts": [
+   "Being male",
+   "The left side of the body",
+   "Early use of valacyclovir",
+   "Lack of blisters elsewhere",
+   "Being older than 70 years"
+  ],
+  "ans": 4,
+  "interp": "zoster ทรวงอกในชายอายุ 71 ปวดนำและปวดมาก → ปัจจัยทำนาย <b>postherpetic neuralgia (PHN)</b> ที่แรงที่สุด = <b>อายุมาก</b> (รองลงมา: ปวดเฉียบพลันรุนแรง prodrome ผื่นมาก)",
+  "why": "VZV แฝงใน dorsal root ganglion → T cell จำเพาะลดตามอายุ → กลับออกตาม sensory nerve → <b>ganglion/เส้นประสาทอักเสบและเสียใย → central sensitization</b> → ปวดแม้แตะเบา ๆ (allodynia) (พยาธิ/สรีรวิทยา ปี 2–3) · <b>PHN = ปวด > 90 วันหลังผื่น</b>: อายุ &lt; 50 ~2–5%, 60–69 ~10–15%, ≥ 80 > 20–30% · เสี่ยงเพิ่ม: กดภูมิ ตา (ophthalmic) เบาหวาน · <b>antiviral ≤ 72 ชม. ลดปวดเฉียบพลันและระยะผื่น แต่ไม่พิสูจน์ว่ากัน PHN</b>; steroid ไม่กัน PHN · <b>รักษา PHN:</b> gabapentin/pregabalin, TCA (nortriptyline — ระวังสูงอายุ), lidocaine patch 5%, capsaicin 8% · <b>ป้องกันดีที่สุด = recombinant zoster vaccine 2 เข็ม</b> อายุ ≥ 50 หรือกดภูมิ ≥ 18 ปี (อายุ ≥ 70 ลด zoster ~90% PHN ~89%) ฉีดได้แม้เคยเป็น (รอหายเฉียบพลัน) · ผื่นยังมีตุ่มน้ำ: เลี่ยงหญิงครรภ์/ทารก · (ACIP/CDC: <b>ความเสี่ยงและระยะของ PHN เพิ่มตามอายุ แนะนำวัคซีนตั้งแต่ 50 ปี</b>)",
+  "wrong": {
+   "A": "เพศไม่ใช่ปัจจัยหลัก (บางการศึกษาพบหญิงมากกว่าเล็กน้อย) · ไม่มีสถานการณ์ใดที่ความเป็นชายทำนาย PHN แรงกว่าอายุ เพราะความสัมพันธ์อ่อนหรือไปทางตรงข้าม",
+   "B": "ไม่มีสถานการณ์ใดที่ข้างซ้ายหรือขวาทำนาย PHN เพราะ ganglion สองข้างเหมือนกัน (ตำแหน่งที่มีผลคือ ophthalmic)",
+   "C": "ไม่มีสถานการณ์ใดที่เริ่ม valacyclovir เร็วเพิ่มความเสี่ยง PHN เพราะยาลดการแบ่งตัวและความปวดระยะแรก",
+   "D": "ไม่มีสถานการณ์ใดที่ผื่นจำกัด dermatome เดียวเพิ่มความเสี่ยง เพราะผื่นกระจายต่างหากที่บ่งชี้กดภูมิและโรครุนแรง"
+  },
+  "trap": "ได้ยาต้านไวรัสเร็วจึงไม่เสี่ยงแล้ว — <b>ยาไม่ลบความเสี่ยงจากอายุ ต้องเตรียมแผนคุมปวด</b>",
+  "summary": [
+   "อายุ = ตัวทำนายแรงสุด",
+   "ปวดมาก + prodrome + ผื่นมาก",
+   "PHN > 90 วัน",
+   "antiviral ไม่พิสูจน์ว่ากัน PHN",
+   "gabapentinoid/TCA/lidocaine",
+   "RZV 2 เข็ม ≥ 50 ปี",
+   "ตา V1 → จักษุด่วน"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ E ความมั่นใจสูง — พบตรงกันทุก cohort",
+  "mnemonic": "<b>'PHN: Past 70, Pain severe, Prodrome'</b>",
+  "guide": "Dooling KL, et al. Recommendations of the ACIP for Use of Herpes Zoster Vaccines (MMWR 2018;67:103–8); Johnson RW, Rice ASC. Postherpetic Neuralgia (N Engl J Med 2014;371:1526–33)",
+  "variants": [
+   "4 เดือนต่อมาปวดแสบเมื่อเสื้อสัมผัส ผื่นหาย → PHN: pregabalin ปรับตามไต ± lidocaine patch",
+   "หายแล้ว 6 เดือน ถามเรื่องวัคซีน → ฉีด recombinant zoster vaccine 2 เข็มได้",
+   "ตุ่มน้ำที่ปลายจมูก ตาแดง → herpes zoster ophthalmicus: valacyclovir + จักษุแพทย์วันนี้"
+  ],
+  "src": "Unit 2.3.1 Infectious & parasitic · Risk of postherpetic neuralgia after herpes zoster (older age) · Prognosis/Risk · ปี 4–5 (Med / Derm) + สรีรวิทยา ปี 2",
+  "tags": [
+   "2.3.1 Infectious & parasitic",
+   "2.3.6 Nervous system",
+   "2.3.12 Skin & subcutaneous",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 128,
+  "stem": "A healthy 28-year-old woman asks for advice because her roommate was admitted yesterday with jaundice. The roommate's hepatitis A IgM test is positive. They share a kitchen and bathroom and last ate together 4 days ago. The patient has no fever, nausea, or dark urine. She has never had hepatitis or received hepatitis A vaccine, and a test for hepatitis A IgG is negative. She takes no medication and is not pregnant. Temperature is 36.7°C, and the physical examination is normal. Serum alanine aminotransferase is 16 U/L. Which of the following is the most appropriate measure now?",
+  "opts": [
+   "Observation for jaundice for 6 weeks",
+   "Hepatitis B immune globulin",
+   "Hepatitis A vaccine",
+   "Oral ribavirin",
+   "Hepatitis A vaccine after 6 months"
+  ],
+  "ans": 2,
+  "interp": "สัมผัสร่วมบ้านกับ hepatitis A 4 วันก่อน <b>ไม่มีภูมิ (IgG ลบ) แข็งแรง อายุ 28</b> → <b>hepatitis A vaccine 1 เข็มทันที (ภายใน 2 สัปดาห์)</b>",
+  "why": "ระยะฟัก HAV 15–50 วัน (เฉลี่ย 28) ขณะที่วัคซีนเชื้อตายสร้างภูมิใน 2–4 สัปดาห์ → แซงไวรัสได้ (ภูมิคุ้มกัน/ไวรัสวิทยา ปี 3) · <b>PEP ใน 2 สัปดาห์ (ACIP 2018/2020):</b> อายุ ≥ 12 เดือนแข็งแรง → <b>วัคซีน</b>; <b>> 40 ปีพิจารณาเพิ่ม IG</b>; <b>&lt; 12 เดือน แพ้วัคซีน → IG 0.1 mL/kg; กดภูมิ/โรคตับเรื้อรัง → วัคซีน + IG</b> · วัคซีนดีกว่า IG: คุ้มระยะยาว หาง่าย · ฉีดเข็ม 2 อีก 6–12 เดือน · แพร่เชื้อทางอุจจาระมากสุด <b>2 สัปดาห์ก่อนดีซ่านถึง 1 สัปดาห์หลัง</b> → คนไข้หยุดงานทำอาหาร 1 สัปดาห์หลังเหลือง · HAV <b>ไม่เรื้อรัง</b>; ผู้ใหญ่อาการมากกว่าเด็ก; relapsing/cholestatic ได้ · ไทย: วัคซีนแนะนำในโรคตับเรื้อรัง MSM ผู้ประกอบอาหาร · ล้างมือด้วยสบู่ · (CDC/ACIP 2020: <b>ผู้สัมผัสไม่มีภูมิให้วัคซีนตับอักเสบเอเข็มเดียวโดยเร็วภายใน 2 สัปดาห์</b>)",
+  "wrong": {
+   "A": "เสียโอกาสป้องกัน · จะถูกถ้าผู้ป่วยอีกรายเพิ่งทราบว่าสัมผัสเมื่อ 3 สัปดาห์ก่อน เลยช่วง PEP แล้ว ไม่มีอาการ — observation for jaundice for 6 weeks (จนพ้นระยะฟัก 50 วัน)",
+   "B": "คนละไวรัส · จะถูกถ้าผู้ป่วยอีกรายไม่เคยได้วัคซีน B ถูกเข็มตำจากผู้ป่วย HBsAg บวกเมื่อเช้า — hepatitis B immune globulin (ร่วมกับวัคซีน B)",
+   "D": "ไม่มีสถานการณ์ใดที่ ribavirin ใช้ป้องกันหรือรักษา hepatitis A เพราะไม่มีหลักฐานและโรคหายเอง",
+   "E": "ช้าเกินไปสำหรับการสัมผัสครั้งนี้ · จะถูกถ้าผู้ป่วยอีกรายได้เข็มแรกไปแล้ววันนี้ ถามเวลาฉีดครั้งต่อไป — hepatitis A vaccine after 6 months"
+  },
+  "trap": "ใช้ immune globulin เพราะต้องคุ้มทันที — <b>อายุ 1–40 ปีแข็งแรง วัคซีนอย่างเดียวพอและคุ้มนานกว่า</b>",
+  "summary": [
+   "HAV PEP ≤ 2 สัปดาห์",
+   "1–40 ปีแข็งแรง → วัคซีน",
+   "&lt; 1 ปี → IG",
+   "กดภูมิ/ตับเรื้อรัง → วัคซีน + IG",
+   "แพร่ก่อนเหลือง 2 สัปดาห์",
+   "ไม่เรื้อรัง",
+   "เข็ม 2 ที่ 6–12 เดือน"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ C ความมั่นใจสูง — เวลา อายุ ภูมิ เข้าเกณฑ์วัคซีนเดี่ยว",
+  "mnemonic": "<b>'A = Active vaccine ภายใน 2 สัปดาห์'</b>",
+  "guide": "Nelson NP, et al. Prevention of Hepatitis A Virus Infection in the United States: Recommendations of the ACIP, 2020 (MMWR Recomm Rep 2020;69(5):1–38)",
+  "variants": [
+   "เพื่อนร่วมบ้านที่ป่วยเป็นพ่อครัว → หยุดทำอาหารจนพ้น 1 สัปดาห์หลังเริ่มเหลือง แจ้งโรค",
+   "ชายอายุ 58 ตับแข็งจากสุรา สัมผัส 5 วัน → วัคซีน + IG",
+   "หญิงอายุ 28 เคยได้วัคซีนครบ 2 เข็มเมื่อ 8 ปีก่อน → ไม่ต้องทำอะไรเพิ่ม"
+  ],
+  "src": "Unit 2.3.1 Infectious & parasitic · Hepatitis A household exposure → vaccine within 2 weeks · Treatment · ปี 4–5 (Med / Prevent Med) + ภูมิคุ้มกันวิทยา ปี 3",
+  "tags": [
+   "2.3.1 Infectious & parasitic",
+   "2.3.11 Digestive",
+   "1.1 Health system & promotion",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system",
+   "1 Normal & general care"
+  ]
+ },
+ {
+  "n": 129,
+  "stem": "An 8-year-old boy who recently moved to a pig-farming district of northern Thailand is admitted in July because of fever, headache, and vomiting for 4 days. Since this morning he has been confused and has had a seizure. His vaccine record was lost. Temperature is 39.6°C, pulse 124/min, and blood pressure 104/64 mmHg. He opens his eyes to voice. His face has little expression, and there is tremor with stiffness of both arms; the neck is mildly stiff. Cerebrospinal fluid shows 110 leukocytes/mm³ (85% lymphocytes), protein 78 mg/dL, and glucose 62 mg/dL (blood 98 mg/dL). Gram stain and herpes simplex virus PCR are negative. MRI shows bright T2 signal in both thalami. Which of the following tests is most likely to establish the diagnosis?",
+  "opts": [
+   "Viral culture of the blood",
+   "Virus-specific IgM in cerebrospinal fluid",
+   "Virus-specific IgG in a single serum sample",
+   "Cryptococcal antigen in cerebrospinal fluid",
+   "Aerobic culture of cerebrospinal fluid"
+  ],
+  "ans": 1,
+  "interp": "ฤดูฝน พื้นที่เลี้ยงหมู ไข้ ชัก ซึม <b>parkinsonism (หน้าไม่แสดงสีหน้า สั่น เกร็ง) + thalamus สองข้าง</b> CSF แบบไวรัส HSV ลบ → <b>Japanese encephalitis</b> → <b>JE IgM ใน CSF</b>",
+  "why": "JE = flavivirus, <i>Culex tritaeniorhynchus</i>, หมู/นกน้ำเป็น amplifying host, <b>คนเป็น dead-end: viremia สั้นและต่ำ</b> → PCR/เพาะมักลบเมื่อมีอาการประสาท (ไวรัสวิทยา ปี 3) · <b>IgM ไม่ผ่าน blood–brain barrier → พบใน CSF = สร้างในสมอง</b>; CSF บวก ~70–90% วันที่ 4 และเกือบทุกรายวันที่ 7–10 → ลบเร็วให้เจาะซ้ำ · ซีรัม IgM/IgG ข้ามกับ dengue และวัคซีน → ยืนยันด้วย PRNT/ซีรัมคู่ · ตำแหน่ง: <b>thalamus, basal ganglia, substantia nigra</b> (HSV = temporal lobe) · ไม่มียาต้านไวรัส: คุมชัก ความดันกะโหลก สารน้ำ; <b>ให้ acyclovir จนตัด HSV ได้</b> · ตาย 20–30% เหลือความพิการ 30–50% · <b>ป้องกัน: LAJE (เชื้อเป็น) ไทย 1 ปี และ 2 ปีครึ่ง</b> · (WHO: <b>ยืนยัน JE ด้วย JE-specific IgM ใน CSF หรือซีรัม โดย CSF จำเพาะกว่า</b>)",
+  "wrong": {
+   "A": "viremia หมดแล้ว · ไม่มีสถานการณ์ใดที่เพาะไวรัสจากเลือดเป็นการตรวจที่ได้ผลที่สุดใน JE ระยะสมองอักเสบ เพราะคนเป็น dead-end host ไวรัสในเลือดต่ำและสั้น",
+   "C": "บอกแค่เคยติด/วัคซีน/ข้ามกับ dengue · ไม่มีสถานการณ์ใดที่ IgG ครั้งเดียวยืนยันสมองอักเสบเฉียบพลันได้ เพราะต้องเห็นไตเตอร์ขึ้น ≥ 4 เท่าในซีรัมคู่",
+   "D": "คนกดภูมิ ปวดศีรษะเรื้อรัง ความดันสูง · จะถูกถ้าผู้ป่วยอีกราย HIV CD4 30 ปวดศีรษะ 3 สัปดาห์ opening pressure 38 — cryptococcal antigen in cerebrospinal fluid",
+   "E": "น้ำตาลปกติ lymphocyte เด่น · จะถูกถ้าผู้ป่วยอีกรายไข้ 1 วัน คอแข็ง CSF neutrophil 3,200 น้ำตาล 12 ก่อนได้ยาปฏิชีวนะ — aerobic culture of cerebrospinal fluid"
+  },
+  "trap": "ส่ง PCR หรือเพาะไวรัสดีที่สุดเสมอ — <b>JE ใช้ IgM ใน CSF เพราะเมื่อมีอาการสมองอักเสบ ไวรัสในเลือดและ CSF เหลือน้อยจน PCR/เพาะมักลบ</b>",
+  "summary": [
+   "หมู + Culex + ฤดูฝน",
+   "parkinsonism + thalamus",
+   "JE IgM ใน CSF",
+   "ลบเร็ว → เจาะซ้ำวัน 7–10",
+   "ประคับประคอง + acyclovir จนตัด HSV",
+   "LAJE 2 เข็ม",
+   "คน = dead-end host"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ B ความมั่นใจสูง — วันที่ 4 อาจลบได้ แต่ยังเป็นการตรวจที่ให้ผลมากที่สุดในช้อย",
+  "mnemonic": "<b>'JE: IgM Inside CSF, In thalamI'</b>",
+  "guide": "WHO. Japanese encephalitis: Fact sheet และ Japanese Encephalitis Vaccines: WHO position paper (2015); Nelson Textbook of Pediatrics, 22nd ed., บท Arboviral Infections",
+  "variants": [
+   "JE IgM บวกเฉพาะในซีรัม CSF ลบ เพิ่งเป็น dengue → อาจข้ามกลุ่ม flavivirus: ยืนยันด้วย PRNT",
+   "MRI temporal lobe ข้างเดียว พฤติกรรมเปลี่ยน ชักเฉพาะที่ → HSV encephalitis: acyclovir IV 14–21 วัน",
+   "นักท่องเที่ยวจะอยู่ชนบทไทย 2 เดือนช่วงฝน → วัคซีน JE ก่อนเดินทาง"
+  ],
+  "src": "Unit 2.3.1 Infectious & parasitic · Japanese encephalitis → CSF IgM · Lab/Investigation · ปี 4–5 (Ped / Neuro) + ไวรัสวิทยา ปี 3",
+  "tags": [
+   "2.3.1 Infectious & parasitic",
+   "2.3.6 Nervous system",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 130,
+  "stem": "A 54-year-old woman has had back pain for 5 months. The pain is constant and wakes her at night. She has lost 6 kg and has had low fevers in the evening. During the past 2 weeks, her legs have become weak, and she now needs a cane. She has no history of cancer. Temperature is 37.8°C, and other vital signs are normal. There is a sharp forward bend with tenderness at the middle of the thoracic spine. Leg strength is 4/5 on both sides, and knee reflexes are brisk. Erythrocyte sedimentation rate is 88 mm/h, leukocyte count 7,200/mm³, and two blood cultures are negative. MRI shows destruction of the front parts of T7 and T8, narrowing of the disk between them, and large, smooth, thin-walled abscesses beside the spine that track under the anterior ligament. Which of the following is the most likely diagnosis?",
+  "opts": [
+   "Pyogenic vertebral osteomyelitis",
+   "Metastatic breast cancer",
+   "Multiple myeloma",
+   "Tuberculous spondylitis",
+   "Osteoporotic compression fracture"
+  ],
+  "ans": 3,
+  "interp": "ปวดหลังเรื้อรัง 5 เดือน ไข้เย็น ผอม หลังค่อมมุม (gibbus) + <b>ทำลายตัวกระดูกส่วนหน้าสองข้อติดกัน + ฝีผนังบางเรียบขนาดใหญ่ลามใต้เอ็นหน้า</b> → <b>tuberculous spondylitis (Pott disease)</b>",
+  "why": "เชื้อมาทางเลือด → <b>ขอบหน้าตัวกระดูก (paradiskal)</b> → ลามใต้ anterior longitudinal ligament ข้ามหลายข้อ; <i>M. tuberculosis</i> <b>ไม่มี proteolytic enzyme จึงหมอนรองกระดูกเสียช้า</b> (พยาธิ ปี 3) · ชอบ <b>T ล่าง–L บน</b>; cold abscess/psoas abscess · <b>แยก pyogenic:</b> เร็ว ไข้สูง lumbar หมอนเสียเร็ว ฝีผนังหนา; <b>มะเร็ง: pedicle เสีย หมอนปกติ</b> · <b>ยืนยัน: CT-guided biopsy/ดูดฝี → NAAT (Xpert Ultra) + เพาะ + histology</b> ก่อนให้ยา ยกเว้นไขสันหลังถูกกดรุนแรง · <b>ยา 2HRZE + 7–10 HR (รวม 9–12 เดือน)</b> · <b>ผ่าตัดเมื่อ:</b> อ่อนแรงมาก/แย่ลง, ไม่มั่นคง, ค่อมมาก (> 30–60°), ฝีใหญ่ไม่ตอบสนอง · ในโจทย์มี myelopathy → ปรึกษาศัลยกรรมกระดูกสันหลังด่วน · CXR พบวัณโรคปอดแค่ ~1/3–1/2 · ตรวจ HIV · (แนวทางวัณโรคไทย: <b>กระดูกและข้อรักษา 9–12 เดือน</b>; ATS/CDC/IDSA 2016 ให้ 6–9 เดือน นานขึ้นเมื่อโรคกว้างหรือตอบสนองช้า)",
+  "wrong": {
+   "A": "เฉียบพลันกว่า หมอนเสียเร็ว เลือดมักขึ้นเชื้อ · จะถูกถ้าผู้ป่วยอีกรายเบาหวาน ไข้สูง 10 วัน ปวด L4–5 หมอนถูกทำลาย เลือดขึ้น S. aureus — pyogenic vertebral osteomyelitis",
+   "B": "pedicle เสีย หมอนรองปกติ · จะถูกถ้าผู้ป่วยอีกรายเคยเป็นมะเร็งเต้านม กระดูกหลายระดับไม่ติดกัน pedicle หาย หมอนรองปกติ — metastatic breast cancer",
+   "C": "lytic หลายที่ ไม่มีฝี · จะถูกถ้าผู้ป่วยอีกรายอายุ 68 ซีด Ca สูง ไตเสื่อม M-spike กะโหลก lytic หลายจุด — multiple myeloma",
+   "E": "ปวดทันทีหลังยก ไม่มีไข้ ไม่มีฝี · จะถูกถ้าผู้ป่วยอีกรายอายุ 78 ก้มยกของแล้วปวดทันที ตัวกระดูกยุบรูปลิ่ม ESR ปกติ — osteoporotic compression fracture"
+  },
+  "trap": "ปวดหลัง + ผอม + อายุ > 50 = มะเร็งแพร่กระจาย — <b>หมอนรองและสองข้อติดกันเสียพร้อมฝี = ติดเชื้อ</b>",
+  "summary": [
+   "ปวดเรื้อรัง + gibbus",
+   "ส่วนหน้า 2 ข้อ ลามใต้เอ็น",
+   "ฝีผนังบาง ไม่ร้อน",
+   "หมอนเสียช้ากว่า pyogenic",
+   "biopsy + NAAT + เพาะ",
+   "9–12 เดือน",
+   "อ่อนแรง/ไม่มั่นคง → ผ่าตัด"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ D ความมั่นใจสูง — เวลาและลักษณะฝีแยกจาก pyogenic ได้ แต่ต้องได้เนื้อเยื่อยืนยัน",
+  "mnemonic": "<b>'POTT: Paradiskal, Over months, Thoracic, Thin-walled abscess'</b>",
+  "guide": "กองวัณโรค กรมควบคุมโรค. แนวทางการควบคุมวัณโรคประเทศไทย พ.ศ. 2564; Nahid P, et al. ATS/CDC/IDSA Treatment of Drug-Susceptible Tuberculosis (Clin Infect Dis 2016;63:e147–95); Harrison's, 22nd ed., บท Tuberculosis",
+  "variants": [
+   "รักษา 3 สัปดาห์ ขาอ่อนแรงเป็น 2/5 ปัสสาวะไม่ออก → ผ่าตัดลดการกดด่วน",
+   "ก้อนนุ่มที่ขาหนีบ เดินงอสะโพก → psoas abscess จาก L-spine: ระบายผ่านผิวหนัง + ยา",
+   "ผลชิ้นเนื้อไม่ใช่วัณโรค serology Brucella สูง เลี้ยงแพะ → brucellar spondylitis"
+  ],
+  "src": "Unit 2.3.1 Infectious & parasitic · Tuberculous spondylitis (Pott disease) · Diagnosis · ปี 4–5 (Ortho / Med) + พยาธิวิทยา ปี 3",
+  "tags": [
+   "2.3.1 Infectious & parasitic",
+   "2.3.13 Musculoskeletal & connective tissue",
+   "2.3.6 Nervous system",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ }
+]

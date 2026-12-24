@@ -1,0 +1,456 @@
+[
+ {
+  "n": 41,
+  "stem": "A 28-year-old man from Phetchabun Province has coughed up rusty-brown sputum, sometimes streaked with blood, every morning for 5 months. His appetite is good, and his weight has not changed. He was told that he had tuberculosis and took standard drugs for 2 months without benefit. He often eats raw, soy-marinated freshwater crabs from mountain streams. Temperature is 36.9°C, and oxygen saturation is 98% on room air. The fingers are not clubbed. White blood cell count is 9,900/mm³ with 19% eosinophils. Chest radiograph shows ring-shaped shadows 2 cm across in the right middle zone and a small pleural effusion. Four sputum smears and a molecular test for tuberculosis are negative. Which of the following is the most likely diagnosis?",
+  "opts": [
+   "Pulmonary aspergilloma",
+   "Multidrug-resistant tuberculosis",
+   "Bronchogenic carcinoma",
+   "Pulmonary paragonimiasis",
+   "Löffler syndrome"
+  ],
+  "ans": 3,
+  "interp": "ไอเสมหะสีสนิมเรื้อรังแต่<b>กินได้ น้ำหนักไม่ลด</b> + กิน<b>ปูน้ำตกดอง/ดิบ</b> + eosinophil 19% + เงาวงแหวน น้ำในเยื่อหุ้มปอด ยา TB ไม่ได้ผล → <b>pulmonary paragonimiasis</b> (<i>Paragonimus heterotremus</i> ในไทย)",
+  "why": "<b>วงจร:</b> ไข่ในเสมหะ/อุจจาระ → หอย → <b>ปู/กุ้งน้ำจืด (metacercaria)</b> → ลำไส้เล็ก → ทะลุช่องท้อง กระบังลม → ปอด สร้างถุงเชื่อมหลอดลม → เสมหะมีไข่+เลือด+Charcot–Leyden (ปรสิตวิทยา ปี 3) · อยู่ได้ 5–20 ปี · นอกปอด: สมอง (ชัก 'soap-bubble' calcification), ใต้ผิวหนังเคลื่อนที่ · วินิจฉัย: <b>ไข่มีฝาสีน้ำตาลทอง 80–120 μm ใน sputum/stool/น้ำเยื่อหุ้มปอด</b> (เก็บหลายครั้ง; <b>อย่าย้อมแบบ AFB เพราะ NaOH/ความร้อนทำลายไข่</b>), serology · น้ำเยื่อหุ้มปอด eosinophil สูง <b>กลูโคสต่ำ LDH สูง</b> · รักษา: <b>praziquantel 25 mg/kg × 3 ครั้ง/วัน 2–3 วัน</b> หรือ triclabendazole 10 mg/kg 1–2 ครั้ง; สมอง + steroid · ป้องกัน: ปูสุก; น้ำปลา ซีอิ๊ว มะนาวไม่ฆ่า ระวังเขียง/มือ · (CDC 2024: <b>paragonimiasis ให้ praziquantel และสงสัยในผู้ไอเป็นเลือดที่กินปูดิบและตรวจ TB ลบ</b>)",
+  "wrong": {
+   "A": "ก้อนในโพรงเก่า มี air crescent ไม่มี eosinophilia มาก · จะถูกถ้าผู้ป่วยอีกรายเคยเป็น TB โพรงเก่ามีก้อนกลมขยับตามท่า ไอเป็นเลือด — pulmonary aspergilloma",
+   "B": "smear/NAAT ลบ ไม่ผอม ไม่มีไข้ · จะถูกถ้าผู้ป่วยอีกรายรักษา TB 5 เดือน smear ยัง 2+ ไข้ ผอม Xpert พบดื้อ rifampicin — multidrug-resistant tuberculosis",
+   "C": "สูงอายุ สูบบุหรี่ น้ำหนักลด · จะถูกถ้าผู้ป่วยอีกรายอายุ 64 สูบ 50 pack-year นิ้วปุ้ม ก้อนขอบหยัก 5 cm — bronchogenic carcinoma",
+   "E": "เงาเคลื่อนที่หายใน 2–4 สัปดาห์ จากตัวอ่อนผ่านปอด · จะถูกถ้าผู้ป่วยอีกรายไอแห้ง 10 วัน infiltrate ย้ายที่แล้วหายเอง พบไข่ Ascaris ภายหลัง — Löffler syndrome"
+  },
+  "trap": "ไอเป็นเลือดเรื้อรัง = TB รักษาซ้ำ — <b>ดูแข็งแรงเกินไปสำหรับ TB + eosinophil → ถามปูดิบ</b>",
+  "summary": [
+   "ปูน้ำจืดดิบ → ปอด",
+   "เสมหะสีสนิม กินได้",
+   "ring shadow + effusion eosinophil",
+   "หาไข่ในเสมหะสดหลายครั้ง",
+   "praziquantel 2–3 วัน",
+   "สมอง: ชัก",
+   "เพชรบูรณ์ น่าน นครนายก"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ D ความมั่นใจสูง — ประวัติอาหารและ eosinophil แยกจาก TB ชัด",
+  "mnemonic": "<b>'ปู = ปอด (P–P): Paragonimus–Pulmonary'</b>",
+  "guide": "CDC. Clinical Overview of Paragonimiasis (2024); Harrison's Principles of Internal Medicine, 22nd ed., บท Schistosomiasis and Other Trematode Infections",
+  "variants": [
+   "ประวัติปูดิบ ชักครั้งแรก CT แคลเซียมวงแหวนเป็นกลุ่ม → cerebral paragonimiasis: praziquantel + steroid",
+   "น้ำเยื่อหุ้มปอด eosinophil 48% glucose 8 pH 7.0 → paragonimiasis ไม่ใช่ empyema",
+   "หลัง praziquantel 2 วัน eosinophil ยังสูงใน 1 สัปดาห์ → ปกติ ติดตาม 1–3 เดือน"
+  ],
+  "src": "Unit 2.3.1 Infectious & parasitic · Pulmonary paragonimiasis mimicking tuberculosis · Diagnosis · ปี 4–5 (Med Chest/ID) + ปรสิตวิทยา ปี 3",
+  "tags": [
+   "2.3.1 Infectious & parasitic",
+   "2.3.10 Respiratory",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 42,
+  "stem": "A 2-year-old boy weighing 12 kg is examined because his grandmother, who lives in the same room, was found last week to have smear-positive pulmonary tuberculosis that is susceptible to rifampin and isoniazid. The boy is playful and growing well, with no cough, fever, or weight loss. He received BCG vaccine at birth. Vital signs and examination are normal, and no lymph nodes are enlarged. Chest radiographs, frontal and lateral, are normal. Tuberculin skin test shows 12 mm of induration. HIV test is negative. He takes no medications and has no liver disease. Which of the following is the most appropriate management?",
+  "opts": [
+   "Repeat BCG vaccination",
+   "Isoniazid and rifampin for 3 months",
+   "Four-drug tuberculosis treatment",
+   "Chest CT and gastric aspirate",
+   "No treatment because he is well"
+  ],
+  "ans": 1,
+  "interp": "เด็ก &lt; 5 ปี ผู้สัมผัสร่วมห้อง TST 12 mm <b>ไม่มีอาการ CXR ปกติ</b> = <b>วัณโรคแฝง (LTBI)</b> เสี่ยงกำเริบสูงมาก → <b>TB preventive treatment: 3HR (isoniazid + rifampicin ทุกวัน 3 เดือน)</b>",
+  "why": "เด็ก &lt; 1 ปีติดเชื้อแล้วเป็นโรค <b>~50%</b>, 1–2 ปี ~20–25%, 2–5 ปี ~5% และเด็กเล็กมักเป็นแบบรุนแรง (miliary, meningitis) ภายใน 1 ปี (ภูมิคุ้มกัน ปี 3) → <b>WHO: &lt; 5 ปีสัมผัสในบ้านให้ TPT ทุกราย หลังตัดโรคกำเริบ แม้ไม่ตรวจ TST/IGRA</b> · <b>สูตร:</b> 3HR (H 10, R 15 mg/kg/วัน; ไทยใช้เม็ดผสมเด็ก), <b>3HP สัปดาห์ละครั้ง 12 ครั้ง</b> (WHO 2024 ขยายถึง &lt; 2 ปี), 1HP (≥ 13 ปี), 4R, 6–9H · ตัดโรคก่อน: ไอ ไข้ โตช้า ต่อมโต CXR หน้า+ข้าง · BCG ไม่ได้กันการติด แต่ลด miliary/meningitis; TST ≥ 10 mm ในผู้สัมผัสใกล้ชิดถือบวกไม่ว่าฉีด BCG (บางแนวทาง ≥ 5) · ให้ pyridoxine ในทารกกินนมแม่/ขาดสารอาหาร · index ดื้อ RIF → <b>levofloxacin 6 เดือน (6Lfx)</b> · นัดดูอาการตับ · คัดกรองคนในบ้านทุกคน · (WHO Module 1 2024 และแนวทางไทย: <b>เด็กสัมผัสร่วมบ้านที่ไม่มีโรคกำเริบให้ยาป้องกันวัณโรค</b>)",
+  "wrong": {
+   "A": "ติดเชื้อแล้ว BCG ไม่ช่วย · ไม่มีสถานการณ์ใดที่การฉีด BCG ซ้ำเป็นคำตอบ เพราะไม่เพิ่มการป้องกัน แม้ไม่มีแผลเป็นแต่มีหลักฐานว่าเคยฉีด",
+   "C": "รักษาโรคกำเริบ · จะถูกถ้าเด็กอีกรายไอ 3 สัปดาห์ น้ำหนักลด ต่อมขั้วปอดโต ปอดเป็นฝ้ากว้าง Xpert จาก gastric aspirate บวก — four-drug tuberculosis treatment (2HRZE/4HR; ไม่รุนแรงใช้สูตร 4 เดือนได้)",
+   "D": "ไม่มีอาการและ CXR ปกติ ไม่ต้องทำ · จะถูกถ้าเด็กอีกรายไข้ 3 สัปดาห์ CXR ก้ำกึ่งที่ขั้วปอด TST บวก — chest CT and gastric aspirate",
+   "E": "โอกาสเป็น TB รุนแรงสูง · จะถูกถ้าเด็กอีกรายอายุ 9 พบเพื่อนร่วมชั้นที่เป็น TB ครั้งเดียวกลางแจ้ง TST 0 mm ที่ 8 สัปดาห์ — no treatment"
+  },
+  "trap": "เด็กแข็งแรงดี ได้ BCG แล้ว จึงนัดดูเฉย ๆ — <b>&lt; 5 ปี + สัมผัสในบ้าน = ให้ยาป้องกันทุกคนที่ไม่มีโรค</b>",
+  "summary": [
+   "&lt; 5 ปี ผู้สัมผัสบ้าน → TPT เสมอ",
+   "ตัดโรคกำเริบก่อน",
+   "3HR / 3HP / 4R / 6H",
+   "TST ≥ 10 (หรือ ≥ 5 ในสัมผัส/HIV)",
+   "BCG กัน meningitis/miliary",
+   "ดื้อ RIF: levofloxacin",
+   "ทารกแม่เสมหะบวก: TPT ก่อน แล้ว BCG ทีหลัง"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ B ความมั่นใจสูง — สูตรสั้นทนได้ดีในเด็กและเชื้อของยายไวต่อทั้งสองตัว",
+  "mnemonic": "<b>'Latent = Less drugs (1–2 ตัว) · Active = All four'</b>",
+  "guide": "WHO consolidated guidelines on tuberculosis. Module 1: prevention – tuberculosis preventive treatment, 2nd ed. (2024); กรมควบคุมโรค แนวทางการควบคุมวัณโรคประเทศไทย พ.ศ. 2564",
+  "variants": [
+   "ทารกแรกเกิด แม่เสมหะบวกเพิ่งรักษา 1 สัปดาห์ ทารกไม่มีอาการ → TPT ก่อน เลื่อน BCG จนครบ ให้นมได้ (แม่ใส่หน้ากาก)",
+   "เด็ก 4 ขวบ TST 0 ตอนแรก สัมผัสในบ้าน → ยังให้ TPT",
+   "ระหว่างกิน 3HR ไอ ไข้ ต่อมขั้วปอดโต → หยุด TPT เก็บ gastric aspirate ส่ง Xpert/ดื้อยา แล้วให้สูตรรักษา"
+  ],
+  "src": "Unit 2.3.1 Infectious & parasitic · Latent tuberculosis in a young household contact → 3 months of isoniazid plus rifampin · Treatment · ปี 4–5 (Ped ID) + ภูมิคุ้มกันวิทยา ปี 3",
+  "tags": [
+   "2.3.1 Infectious & parasitic",
+   "2.3.10 Respiratory",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 43,
+  "stem": "A 44-year-old man has been neutropenic for 18 days after induction chemotherapy for acute myeloid leukemia. He has received cefepime and vancomycin for 7 days, but fever has continued. Since yesterday he has had right-sided chest pain and has coughed up a little blood. He is not receiving antifungal medication. Temperature is 39.0°C, pulse 112/min, and oxygen saturation 94% on room air. Absolute neutrophil count is 40/mm³. High-resolution CT of the chest shows two nodules surrounded by ground-glass haze, the larger measuring 2.5 cm. Platelet count is 14,000/mm³, so biopsy is considered unsafe. Blood cultures have been negative. Which of the following blood tests is most likely to support the suspected diagnosis?",
+  "opts": [
+   "Galactomannan antigen",
+   "Cryptococcal antigen",
+   "Histoplasma antibody",
+   "Cold agglutinin titer",
+   "Antineutrophil cytoplasmic antibody"
+  ],
+  "ans": 0,
+  "interp": "neutropenia ยาวนาน + ไข้ดื้อยาปฏิชีวนะ + เจ็บอก ไอเป็นเลือด + <b>nodule มี halo sign</b> = สงสัย <b>invasive pulmonary aspergillosis</b> · ตัดชิ้นเนื้อไม่ได้ → <b>serum galactomannan</b> (ผนังเชื้อ Aspergillus) แล้วเริ่ม voriconazole",
+  "why": "neutrophil คือด่านหลักฆ่า <b>hyphae</b> (macrophage ฆ่า conidia) → ขาดแล้วราบุกหลอดเลือด (<b>angioinvasion</b>) → ขาดเลือด/เลือดออกรอบก้อน = halo (จุลชีววิทยา/พยาธิ ปี 3) · hyphae <b>มีผนังกั้น แตกแขนงมุมแหลม 45°</b>; Mucor กว้าง ไม่มีผนังกั้น 90° · <b>GM</b> serum ไว ~70% ใน neutropenia (ต่ำในผู้ได้ยาต้านรา); <b>BAL GM ไวกว่า</b>; cutoff ≥ 0.5 (2 ครั้ง) หรือ ≥ 1.0 (EORTC/MSGERC 2020) · β-D-glucan ไวแต่ไม่จำเพาะ (Candida, PJP) · ภายหลังเมื่อ neutrophil ฟื้น → <b>air-crescent</b> · รักษา: <b>voriconazole หรือ isavuconazole</b> ≥ 6–12 สัปดาห์ (ไม่รอผล); วัดระดับ voriconazole 1–5.5; ทางเลือก L-AmB · GM ลบ + reversed halo/sinusitis → คิด <b>mucormycosis → L-AmB</b> · ป้องกัน: posaconazole ใน AML induction · (IDSA 2016: <b>แนะนำ serum/BAL galactomannan ในผู้ป่วยเม็ดเลือด และรักษาด้วย voriconazole ตั้งแต่สงสัย</b>)",
+  "wrong": {
+   "B": "crypto มักเป็นก้อนไม่มี halo ใน T-cell บกพร่อง · จะถูกถ้าผู้ป่วยอีกรายปลูกถ่ายไต ปวดหัว 2 สัปดาห์ ก้อนปอดเดี่ยว — cryptococcal antigen",
+   "C": "ช่วยวินิจฉัย histoplasmosis ในผู้ภูมิปกติ (ขึ้น ~4–8 สัปดาห์) · จะถูกถ้าผู้ป่วยอีกรายสำรวจถ้ำค้างคาว 7 สัปดาห์ก่อน ไอ ต่อมขั้วปอดโตสองข้าง ภูมิปกติ — Histoplasma antibody",
+   "D": "Mycoplasma/EBV · จะถูกถ้าผู้ป่วยอีกรายอายุ 19 ไอ 2 สัปดาห์ ซีด ปลายมือเขียวเมื่อเย็น — cold agglutinin titer",
+   "E": "GPA · จะถูกถ้าผู้ป่วยอีกรายไซนัสอักเสบเรื้อรัง ก้อนปอดมีโพรง ไตอักเสบ RBC cast — antineutrophil cytoplasmic antibody"
+  },
+  "trap": "รอผลชิ้นเนื้อ/เพาะเชื้อก่อนให้ยา — <b>halo + neutropenia > 10 วัน: ส่ง GM แล้วเริ่ม voriconazole วันนี้</b>",
+  "summary": [
+   "neutropenia > 10 วัน + ไข้ดื้อ → CT chest",
+   "halo = เลือดออกรอบก้อน",
+   "GM สนับสนุน Aspergillus (ข้ามกับ Talaromyces, Histoplasma, Fusarium ได้); BAL ดีกว่า",
+   "voriconazole/isavuconazole",
+   "45° septate vs 90° aseptate",
+   "air crescent = ฟื้น",
+   "voriconazole: ตาพร่า ตับ QT ระดับยา"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ A ความมั่นใจสูง — เป็นการตรวจไม่รุกล้ำที่นับเป็นหลักฐาน mycologic ตามเกณฑ์",
+  "mnemonic": "<b>'Aspergillus: Acute angle (45°), Antigen = galactomannan, Azole (vori)'</b>",
+  "guide": "Patterson TF, et al. Practice Guidelines for the Diagnosis and Management of Aspergillosis: 2016 Update by IDSA (Clin Infect Dis 2016;63:e1–60)",
+  "variants": [
+   "เบาหวาน ketoacidosis ปวดเบ้าตา เพดานปากดำ → mucormycosis: L-AmB + ผ่าตัดเนื้อตาย",
+   "voriconazole วันที่ 5 เห็นแสงสี สับสน ระดับ 8.2 → งดชั่วคราว แล้วเริ่มขนาดต่ำลงหรือเปลี่ยนเป็น isavuconazole",
+   "หอบหืด eosinophil สูง IgE 4,200 bronchiectasis กลางปอด → ABPA: prednisolone ± itraconazole"
+  ],
+  "src": "Unit 2.3.1 Infectious & parasitic · Suspected invasive pulmonary aspergillosis in neutropenia → galactomannan · Lab/Investigation · ปี 4–5 (Med ID / Hemato) + จุลชีววิทยา ปี 3",
+  "tags": [
+   "2.3.1 Infectious & parasitic",
+   "2.3.10 Respiratory",
+   "2.3.2 Neoplasm",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 44,
+  "stem": "A 38-year-old woman is found to have a high-grade squamous intraepithelial lesion on cervical biopsy. She has had several sexual partners and has never been vaccinated against human papillomavirus. She feels well, and vital signs are normal. Testing detects human papillomavirus type 16, and analysis of the abnormal cells shows that viral DNA has been inserted into the host genome, with loss of the viral E2 gene. Immunostaining is strongly and diffusely positive for p16. Which of the following best explains how the virus drives growth of these cells?",
+  "opts": [
+   "Translocation that places MYC beside an immunoglobulin gene",
+   "Activating mutation of the KRAS gene",
+   "Loss of both copies of the APC gene",
+   "Reverse transcription of viral RNA into DNA",
+   "Viral proteins that disable p53 and Rb"
+  ],
+  "ans": 4,
+  "interp": "HPV 16 แทรกเข้า genome เสีย <b>E2 (ตัวกด E6/E7)</b> → E6/E7 มากเกิน → <b>E6 ทำลาย p53 · E7 จับ Rb</b> → cell cycle ไม่หยุด; <b>p16 สูงเพราะ Rb ถูกปิด (ไม่มี negative feedback)</b>",
+  "why": "<b>E6 + E6AP → ubiquitin ทำลาย p53</b> → ไม่ apoptosis, เพิ่ม telomerase (TERT) · <b>E7 จับ Rb → ปล่อย E2F</b> → G1→S → p16 (CDKN2A) ถูกปลดการกด → ย้อมติดแน่น = ตัวแทน high-risk HPV (พยาธิ/จุลชีววิทยา ปี 3) · <b>high-risk:</b> 16, 18 (~70% มะเร็งปากมดลูก), 31, 33, 45, 52, 58 (เอเชียพบ 52/58 มาก) · <b>low-risk 6, 11</b> → หูดหงอนไก่, laryngeal papillomatosis (อยู่แบบ episome) · ส่วนใหญ่หายเองใน 1–2 ปี; <b>คงอยู่ + HIV, บุหรี่, กดภูมิ</b> → CIN → มะเร็ง 10–20 ปี · มะเร็งอื่น: ทวาร, oropharynx, องคชาต · <b>วัคซีน:</b> L1 VLP; ไทยฉีด ป.5 (9vHPV/เข็มเดียวตาม WHO 2022 ได้) ป้องกัน ไม่รักษา · คัดกรอง: <b>HPV DNA ทุก 5 ปี อายุ 30–60</b>; self-sampling · HSIL → LEEP/conization · (WHO 2021/2022: <b>แนะนำ HPV DNA เป็นการคัดกรองหลัก และวัคซีน 1–2 เข็มในเด็กหญิง 9–14 ปี</b>)",
+  "wrong": {
+   "A": "t(8;14) Burkitt (EBV) · จะถูกถ้าผู้ป่วยอีกรายเด็ก ก้อนที่กรามโตเร็ว starry-sky EBV บวก — translocation that places MYC beside an immunoglobulin gene",
+   "B": "KRAS ในตับอ่อน/ลำไส้/ปอด · จะถูกถ้าผู้ป่วยอีกรายมะเร็งตับอ่อน หัวตับอ่อน ตัวเหลือง — activating mutation of KRAS",
+   "C": "APC ในมะเร็งลำไส้/FAP · จะถูกถ้าผู้ป่วยอีกรายอายุ 17 polyp นับร้อยในลำไส้ พ่อเป็นมะเร็งลำไส้ตอน 38 — loss of both copies of APC",
+   "D": "เป็นของ retrovirus; HPV เป็น DNA virus · จะถูกถ้าผู้ป่วยอีกรายจากพื้นที่ชุกในญี่ปุ่น มะเร็ง T cell ผื่น แคลเซียมสูง HTLV-1 บวก — reverse transcription of viral RNA"
+  },
+  "trap": "p16 สูงแปลว่ายับยั้งการแบ่งตัวได้ดี — <b>ใน HPV p16 สูงเป็นผลจาก Rb เสีย ไม่ได้หยุดเซลล์</b>",
+  "summary": [
+   "E6–p53 · E7–Rb",
+   "E2 หาย = E6/E7 พุ่ง",
+   "p16 + = high-risk HPV",
+   "16/18 มะเร็ง · 6/11 หูด",
+   "วัคซีน L1 VLP",
+   "HPV DNA ทุก 5 ปี",
+   "คงอยู่ต่อเนื่อง = เสี่ยง"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ E ความมั่นใจสูง — การแทรก genome และ p16 เป็นร่องรอยของ E6/E7",
+  "mnemonic": "<b>'E6 → p53 (6 กับ 5-3 มาก่อน) · E7 → Rb (7 กับ R มาหลัง)'</b>",
+  "guide": "Robbins & Cotran Pathologic Basis of Disease, 10th ed., บท Neoplasia และ The Female Genital Tract; WHO. Human papillomavirus vaccines: WHO position paper (Wkly Epidemiol Rec 2022;97:645–72)",
+  "variants": [
+   "หูดหงอนไก่ที่อวัยวะเพศ HPV 6 → imiquimod/podophyllotoxin/cryotherapy ไม่ใช่มะเร็ง",
+   "ตรวจ HPV 16 บวก cytology ปกติ → colposcopy ทันที",
+   "HIV หญิง 28 → คัดกรองเริ่มเร็วกว่าและถี่กว่าคนทั่วไป"
+  ],
+  "src": "Unit 2.3.1 Infectious & parasitic · High-risk HPV oncogenesis (E6–p53, E7–Rb) · Pathophysiology · ปี 4–5 (OB-GYN) + พยาธิวิทยา ปี 3",
+  "tags": [
+   "2.3.1 Infectious & parasitic",
+   "2.3.2 Neoplasm",
+   "2.3.14 Genitourinary",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 45,
+  "stem": "A 53-year-old man from Mukdahan Province has a sore on his right hand that began as an itchy bump 6 days ago. Nine days ago he helped to butcher a cow that had died suddenly, and the meat was shared in the village. Temperature is 37.8°C, pulse 88/min, and blood pressure 126/78 mmHg. On the back of the hand there is a painless 3-cm ulcer with a black, leathery center, surrounded by small blisters and striking swelling up to the mid-forearm. Right axillary nodes are tender. He has no breathlessness, abdominal pain, or headache. Gram stain of blister fluid shows large gram-positive rods in chains. Dengue testing and HIV test are negative. Which of the following is the most likely diagnosis?",
+  "opts": [
+   "Scrub typhus eschar",
+   "Ecthyma gangrenosum",
+   "Cutaneous anthrax",
+   "Brown recluse spider bite",
+   "Orf"
+  ],
+  "ans": 2,
+  "interp": "ชำแหละวัวตาย → ตุ่มคัน → <b>แผลไม่เจ็บ สะเก็ดดำ + ตุ่มน้ำรอบ + บวมมากเกินแผล</b> + <b>gram-positive rod ใหญ่เป็นสาย</b> → <b>cutaneous anthrax (<i>Bacillus anthracis</i>)</b>",
+  "why": "spore ทนในดินนับสิบปี → เข้าแผล → งอก มี <b>capsule poly-D-glutamate</b> + toxin: <b>PA + EF (adenylate cyclase → cAMP → บวม) + LF (ตัด MAPKK → เซลล์ตาย)</b> (จุลชีววิทยา ปี 3) · 4 แบบ: ผิวหนัง 95% (ตาย &lt; 1–2% เมื่อรักษา, ~20% ไม่รักษา), <b>ลำไส้ (กินเนื้อดิบ)</b>, <b>หายใจ (mediastinum กว้าง, ตายสูง)</b>, ฉีด · ไทยพบการระบาดที่<b>มุกดาหารปี 2568</b> จากชำแหละ/กินโคดิบ · <b>รักษาผิวหนังไม่ซับซ้อน: doxycycline หรือ ciprofloxacin 7–10 วัน</b> (60 วันถ้าสัมผัส aerosol); รุนแรง/หน้า–คอ/ทั่วตัว: IV meropenem + ciprofloxacin + minocycline/doxycycline ± antitoxin · <b>ไม่ผ่า/ไม่ขูดแผล</b> · ไม่แพร่คนสู่คน (contact ช่วงมีหนอง) · <b>แจ้งด่วน + ปศุสัตว์</b>; ผู้สัมผัส PEP doxycycline/cipro · ฝังซาก ห้ามชำแหละ · (CDC 2023: <b>cutaneous anthrax ไม่มีอาการทั่วตัวให้ยากินตัวเดียว เช่น doxycycline หรือ ciprofloxacin</b>)",
+  "wrong": {
+   "A": "eschar แห้ง เล็ก ไม่บวม มีไข้สูงปวดหัว ตับขึ้น · จะถูกถ้าผู้ป่วยอีกรายเข้าป่า ไข้ 39.5 ปวดหัว 7 วัน สะเก็ด 6 มม.ในรักแร้ เกล็ดเลือดต่ำ — scrub typhus eschar",
+   "B": "Pseudomonas ในคน neutropenia ป่วยหนัก · จะถูกถ้าผู้ป่วยอีกราย ANC 60 ช็อก แผลดำขอบแดงหลายแห่ง เลือดพบ gram ลบ — ecthyma gangrenosum",
+   "D": "แรกกัดมักไม่เจ็บ แล้วปวดมากขึ้นใน 2–8 ชม. ไม่พบในไทยเป็นปกติ · จะถูกถ้าผู้ป่วยอีกรายในมิสซูรีถูกแมงมุมกัดขณะใส่รองเท้าเก่า ปวดมาก แผลม่วงกลางซีด — brown recluse spider bite",
+   "E": "parapox จากแกะแพะ ไม่มีสะเก็ดดำบวมมาก · จะถูกถ้าผู้ป่วยอีกรายป้อนนมลูกแพะปากเป็นแผล ตุ่มเดี่ยวเป็นวงแดง–ขาวที่นิ้ว — orf"
+  },
+  "trap": "แผลไม่เจ็บจึงคิดว่าไม่รุนแรง กรีดระบาย — <b>anthrax ห้ามกรีด ให้ยา แจ้งโรค ตามคนที่ร่วมชำแหละ/กิน</b>",
+  "summary": [
+   "ไม่เจ็บ + ดำ + บวมเกินแผล",
+   "สัตว์ตายกะทันหัน/ชำแหละ",
+   "gram + rod เป็นสาย",
+   "doxy/cipro 7–10 วัน",
+   "EF บวม · LF ตาย",
+   "PEP ผู้สัมผัส",
+   "แจ้งกรมควบคุมโรค/ปศุสัตว์"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ C ความมั่นใจสูง — ประวัติสัตว์ตายและ Gram stain จำเพาะ",
+  "mnemonic": "<b>'Anthrax = Animal, Anesthetic (ไม่เจ็บ), coal-black (anthrakis = ถ่าน)'</b>",
+  "guide": "Bower WA, et al. CDC Guidelines for the Prevention and Treatment of Anthrax, 2023 (MMWR Recomm Rep 2023;72(6):1–47)",
+  "variants": [
+   "เพื่อนร่วมกินลาบวัวดิบ ไข้ ปวดท้อง ถ่ายเป็นเลือด ท้องมาน → gastrointestinal anthrax: IV combination",
+   "ผู้ชำแหละอีกรายไม่มีอาการ 3 วันหลังสัมผัส → PEP doxycycline หรือ ciprofloxacin 7 วัน (60 วันถ้าสัมผัส aerosol) + เฝ้า",
+   "แผลที่คอบวมจนหายใจลำบาก → รุนแรง: เตรียม airway + IV หลายตัว ± antitoxin (steroid ไม่ใช่มาตรฐาน)"
+  ],
+  "src": "Unit 2.3.1 Infectious & parasitic · Cutaneous anthrax after butchering a dead cow · Diagnosis · ปี 4–5 (Med ID / Skin) + จุลชีววิทยา ปี 3",
+  "tags": [
+   "2.3.1 Infectious & parasitic",
+   "2.3.12 Skin & subcutaneous",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 46,
+  "stem": "A 34-year-old man with HIV infection and his HIV-negative wife ask for advice. He has taken tenofovir, lamivudine, and dolutegravir without missing doses for 3 years. His viral load has been below 20 copies/mL at every test for the past 30 months, most recently 2 weeks ago. Neither partner has other sexual partners, genital sores, or other sexually transmitted infections. They would like to stop using condoms so that they can have a child naturally. He feels well, and his examination is normal. CD4+ T-cell count is 640/mm³. Which of the following best describes the risk that he will transmit HIV to his wife through sexual intercourse?",
+  "opts": [
+   "About 10% each year",
+   "About 30% for each act",
+   "Low only if his CD4+ count exceeds 1,000/mm³",
+   "High when he is not taking preexposure prophylaxis",
+   "Effectively zero while suppression is maintained"
+  ],
+  "ans": 4,
+  "interp": "กิน ART สม่ำเสมอ <b>viral load ตรวจไม่พบ ≥ 6 เดือน</b> → <b>U = U (Undetectable = Untransmittable)</b> → ความเสี่ยงแพร่ทางเพศสัมพันธ์<b>เท่ากับศูนย์ในทางปฏิบัติ</b> ตราบที่ยังกดไวรัสได้",
+  "why": "ปริมาณไวรัสใน genital tract ขนานกับในเลือด → ไม่มีไวรัสเพียงพอให้ติด (จุลชีววิทยา ปี 3) · <b>หลักฐาน:</b> HPTN 052, <b>PARTNER 1/2, Opposites Attract</b>: > 100,000 ครั้งไม่ใช้ถุงยาง <b>ไม่มีการติดที่เชื่อมโยงกันแม้รายเดียว</b> · <b>เงื่อนไข:</b> กินยาต่อเนื่อง, VL &lt; 200 (WHO: ตรวจไม่พบ = ศูนย์; กดได้ ≤ 1,000 = เกือบศูนย์), รอ ≥ 6 เดือนหลังเริ่ม/กดได้ · <b>ไม่ครอบคลุม:</b> STI อื่น, การใช้เข็มร่วม, การให้นมแม่ (ต่ำแต่ไม่ศูนย์) · มีบุตร: มีเพศสัมพันธ์โดยไม่ใช้ถุงยางได้; ภรรยา <b>PrEP เป็นทางเลือก</b> (กังวล/กดไวรัสไม่แน่นอน); ตรวจ HIV ภรรยาเป็นระยะและเมื่อตั้งครรภ์ · ความเสี่ยงต่อครั้งเมื่อไม่รักษา: receptive anal ~1.4%, vaginal 0.04–0.08% · ลดตีตรา เพิ่ม adherence · (WHO 2023 policy brief: <b>ผู้ที่ viral load ตรวจไม่พบมีความเสี่ยงถ่ายทอดทางเพศสัมพันธ์เป็นศูนย์</b>)",
+  "wrong": {
+   "A": "เป็นตัวเลขใกล้คู่ที่ไม่ได้รักษา · จะถูกถ้าคู่อีกราย สามีไม่ได้กิน ART VL สูง ไม่ใช้ถุงยางสม่ำเสมอ — ราว 5–10% ต่อปี",
+   "B": "สูงเกินจริงทุกกรณี · ไม่มีสถานการณ์ใดที่เพศสัมพันธ์ครั้งเดียวมีโอกาสติด HIV ถึง 30% เพราะความเสี่ยงสูงสุดต่อครั้ง (receptive anal) อยู่ราว 1–2%",
+   "C": "ตัวกำหนดคือ viral load ไม่ใช่ CD4 · ไม่มีสถานการณ์ใดที่ใช้ CD4 > 1,000 เป็นเกณฑ์ความปลอดภัยของคู่ เพราะการแพร่เชื้อขึ้นกับปริมาณไวรัส",
+   "D": "PrEP ใช้ในผู้ไม่ติดเชื้อ · จะถูกถ้าคู่อีกราย ฝ่ายติดเชื้อเพิ่งเริ่ม ART 1 เดือน VL 40,000 และฝ่ายไม่ติดเชื้อ (ไม่ใช่เขา) ไม่ได้กิน PrEP — ความเสี่ยงยังสูง"
+  },
+  "trap": "แนะนำใช้ถุงยางตลอดชีวิตเพื่อกัน HIV — <b>กดไวรัสได้ ≥ 6 เดือน = ไม่แพร่; ถุงยางมีไว้เพื่อ STI อื่น/คุมกำเนิด</b>",
+  "summary": [
+   "U=U: VL ตรวจไม่พบ ≥ 6 เดือน",
+   "ไม่ใช่ CD4",
+   "ต้องกินยาต่อ",
+   "ไม่กัน STI อื่น",
+   "PrEP เสริมได้",
+   "มีบุตรธรรมชาติได้",
+   "ครรภ์: แม่ติดเชื้อกิน ART ทารกเสี่ยง &lt; 1%"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ E ความมั่นใจสูง — กดไวรัสนาน 30 เดือนและไม่มี STI",
+  "mnemonic": "<b>'U = U: 6 months, stay on pills'</b>",
+  "guide": "WHO. The role of HIV viral suppression in improving individual health and reducing transmission: policy brief (2023); Rodger AJ, et al. PARTNER2 (Lancet 2019;393:2428–38)",
+  "variants": [
+   "VL 60 แล้วครั้งถัดไป &lt; 20 (blip) → กินยาต่อ ไม่เปลี่ยนสูตร U=U ยังใช้ได้",
+   "หยุดยา 6 สัปดาห์ VL 88,000 → แพร่ได้: ถุงยาง/PrEP คู่ + เริ่ม ART ใหม่",
+   "หญิงติดเชื้อ VL ตรวจไม่พบอยากให้นม → ความเสี่ยง &lt; 1% ไม่เป็นศูนย์: ตัดสินใจร่วมกัน"
+  ],
+  "src": "Unit 2.3.1 Infectious & parasitic · Undetectable viral load and sexual transmission risk (U=U) · Prognosis · ปี 4–5 (Med ID / เวชศาสตร์ป้องกัน)",
+  "tags": [
+   "2.3.1 Infectious & parasitic",
+   "2.3.3 Blood & immune",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 47,
+  "stem": "A 40-year-old woman with HIV infection returns for a routine visit. She has taken efavirenz, tenofovir, and lamivudine for 5 years. She admits that during the past 8 months she has often missed doses. She feels well. Temperature is 36.7°C, and examination is normal. HIV RNA is 18,000 copies/mL; it was below 20 copies/mL a year ago. After 3 months of carefully supervised pill taking, HIV RNA is 14,500 copies/mL. CD4+ T-cell count is 290/mm³. Creatinine is normal, and hepatitis B surface antigen is negative. She is still taking the same three drugs. Which of the following is the most appropriate next test?",
+  "opts": [
+   "HLA-B*57:01 testing",
+   "Genotypic resistance testing",
+   "Western blot",
+   "p24 antigen level",
+   "Repeat CD4+ count in 1 week"
+  ],
+  "ans": 1,
+  "interp": "VL กลับขึ้นและ<b>ยังสูง > 1,000 หลังกินยาดีมา 3 เดือน</b> = <b>virologic failure</b> → <b>genotypic resistance test ขณะยังกินสูตรเดิม</b> ก่อนเปลี่ยนยา",
+  "why": "กินยาไม่ครบ → ระดับยาต่ำ + ไวรัสยังเพิ่ม → คัดเลือกสายพันธุ์ดื้อ; reverse transcriptase ไม่มี proofreading (~1 การกลายพันธุ์ต่อรอบ) (จุลชีววิทยา ปี 3) · <b>NNRTI barrier ต่ำ:</b> K103N (EFV/NVP); <b>M184V</b> (3TC/FTC; แต่ไวต่อ TDF/AZT มากขึ้น), <b>K65R</b> (TDF) · <b>ต้องตรวจขณะกินยา (หรือ ≤ 4 สัปดาห์หลังหยุด)</b> เพราะสายดื้อถูก wild-type กลบ · ส่งเมื่อยืนยัน VL > 200 (ผลน่าเชื่อถือสุดเมื่อ > 1,000) · <b>ขั้นตอน:</b> VL > 1,000 → เสริม adherence 3 เดือน → VL ซ้ำ → ยัง > 1,000 → genotype + เปลี่ยนสูตร · สูตรถัดไปทั่วไป: <b>DTG + TDF/3TC (NRTI เดิมใช้ต่อได้: NADIA, WHO 2021/2025)</b> หรือ boosted darunavir · ตรวจ VL ที่ 6 เดือนแรก แล้วปีละครั้ง (ไทย 6, 12 เดือน แล้วทุกปี) — <b>ไม่ใช้ CD4 ติดตามความล้มเหลว</b> · หาเหตุ: ยาตีกัน, ซึมเศร้า, ตีตรา · (WHO: <b>virologic failure = VL > 1,000 สองครั้งห่างกันหลังเสริมการกินยา</b>; DHHS ใช้ ≥ 200 และให้ตรวจดื้อยาขณะกินสูตรเดิม)",
+  "wrong": {
+   "A": "ใช้ก่อนเริ่ม abacavir · จะถูกถ้าผู้ป่วยอีกราย CrCl 28 วางแผนใช้ abacavir + lamivudine — HLA-B*57:01 testing",
+   "C": "ยืนยันวินิจฉัยแบบเก่า · ไม่มีสถานการณ์ใดที่ Western blot ช่วยหาสาเหตุของ viral load ที่กลับขึ้นระหว่างรักษา เพราะบอกเพียงว่ามีแอนติบอดี",
+   "D": "ใช้ในช่วงติดเชื้อใหม่ · จะถูกถ้าผู้ป่วยอีกรายสัมผัสเสี่ยง 3 สัปดาห์ ไข้ ผื่น ไม่มีการตรวจ RNA — p24 antigen (ใน 4th-generation test)",
+   "E": "CD4 เปลี่ยนช้าและไม่บอกดื้อยา · ไม่มีสถานการณ์ใดที่การตรวจ CD4 ซ้ำใน 1 สัปดาห์เป็นขั้นต่อไปของ viral load ที่ยังสูงระหว่างกินยา เพราะ CD4 เปลี่ยนช้าและแปรปรวนตามการเจ็บป่วย"
+  },
+  "trap": "หยุดยาก่อนแล้วค่อยส่งตรวจดื้อยา — <b>ต้องตรวจขณะกินยา ไม่งั้นสายดื้อซ่อน</b>",
+  "summary": [
+   "VL > 1,000 → adherence 3 เดือน → ซ้ำ",
+   "genotype ขณะกินยา",
+   "K103N NNRTI · M184V 3TC · K65R TDF",
+   "เปลี่ยนเป็น DTG-based",
+   "ติดตามด้วย VL",
+   "HBV ร่วม: คง TDF",
+   "blip &lt; 200 ไม่ใช่ล้มเหลว"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ B ความมั่นใจสูง — adherence แก้แล้วแต่ไวรัสยังสูง แปลว่าน่าจะดื้อ",
+  "mnemonic": "<b>'Fail → Fix adherence → Find genotype (on drug) → Fresh regimen'</b>",
+  "guide": "WHO consolidated guidelines on HIV prevention, testing, treatment, service delivery and monitoring (2021) และคำแนะนำปรับปรุง (2025–26); กรมควบคุมโรค แนวทางการตรวจรักษาและป้องกันการติดเชื้อเอชไอวี ประเทศไทย; DHHS Adult and Adolescent ARV Guidelines: Drug-Resistance Testing",
+  "variants": [
+   "genotype: K103N + M184V → TDF/3TC/DTG",
+   "VL 120 แล้วซ้ำ &lt; 20 → blip: ไม่ต้องตรวจดื้อยา",
+   "กิน DTG พร้อมแคลเซียมเม็ดทุกเช้า VL 2,400 → แยกเวลา 2 ชม.ก่อน/6 ชม.หลัง แล้วตรวจซ้ำ"
+  ],
+  "src": "Unit 2.3.1 Infectious & parasitic · HIV virologic failure despite restored adherence → genotypic resistance testing · Lab/Investigation · ปี 4–5 (Med ID) + จุลชีววิทยา ปี 3",
+  "tags": [
+   "2.3.1 Infectious & parasitic",
+   "2.3.3 Blood & immune",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 48,
+  "stem": "A 33-year-old man who has never been treated for HIV infection is admitted because of 8 days of headache and 2 days of weakness of his right arm and leg. He had a brief seizure this morning. Temperature is 38.0°C, pulse 90/min, and blood pressure 124/76 mmHg. He is awake but slow to respond. Strength is 3/5 on the right side. MRI of the brain shows four ring-enhancing lesions, the largest 2.5 cm in the left basal ganglia, with surrounding edema but no midline shift. CD4+ T-cell count is 34/mm³. Serum <i>Toxoplasma</i> IgG is positive, and cryptococcal antigen is negative. Chest radiograph is normal. He can swallow and has no drug allergies. Which of the following is the most appropriate initial management?",
+  "opts": [
+   "Stereotactic brain biopsy today",
+   "Whole-brain radiotherapy",
+   "Co-trimoxazole, then repeat MRI",
+   "High-dose methotrexate",
+   "Albendazole with praziquantel"
+  ],
+  "ans": 2,
+  "interp": "HIV CD4 34 + <b>ring-enhancing หลายก้อนที่ basal ganglia + Toxoplasma IgG บวก</b> ไม่ได้กิน prophylaxis → <b>toxoplasmic encephalitis</b> → <b>รักษาแบบ empirical (TMP-SMX หรือ pyrimethamine–sulfadiazine + leucovorin) แล้วประเมินซ้ำ 10–14 วัน</b>",
+  "why": "bradyzoite แฝงใน tissue cyst → T cell ต่ำ → กลับเป็น tachyzoite แบ่งตัวเร็วทำลายเนื้อสมอง (ปรสิตวิทยา ปี 3) · โอกาสถูก ~90% เมื่อ CD4 &lt; 100 + IgG + + หลายก้อน + ไม่ได้ prophylaxis → <b>ไม่ต้อง biopsy ก่อน</b> · ดีทางคลินิก > 50% ใน 5 วัน ~90% ใน 14 วัน; ภาพดีขึ้นใน 2 สัปดาห์ · <b>ไม่ดีขึ้น/ก้อนเดียว/IgG ลบ → biopsy</b>: <b>primary CNS lymphoma</b> (ก้อนเดียว > 4 cm, corpus callosum, EBV PCR ใน CSF +, PET/thallium +), TB, crypto · TMP-SMX 5/25 mg/kg วันละ 2 ครั้ง ≥ 6 สัปดาห์ → maintenance จน CD4 > 200 นาน 6 เดือน (NIH ปรับปรุงยอมรับ TMP-SMX เทียบเท่า) · <b>leucovorin</b> (ไม่ใช่ folic acid) กันไขกระดูกกดจาก pyrimethamine · <b>dexamethasone เฉพาะ midline shift/ICP สูง</b> (ทำให้ lymphoma ยุบ → แปลผลผิด) · ยากันชักเมื่อชักแล้ว (levetiracetam ไม่ตีกับ ART) · ART ใน 2–3 สัปดาห์ · ป้องกัน: TMP-SMX เมื่อ CD4 &lt; 100 + IgG + · (NIH OI guidelines: <b>ให้รักษา toxoplasma แบบ empirical และ biopsy เมื่อแย่ลงในสัปดาห์แรกหรือไม่ตอบสนองใน 10–14 วัน</b>)",
+  "wrong": {
+   "A": "เสี่ยงโดยไม่จำเป็นก่อนลองยา · จะถูกถ้าผู้ป่วยอีกราย HIV ก้อนเดียว 5 cm ที่ corpus callosum IgG ลบ แย่ลงเร็ว — stereotactic brain biopsy",
+   "B": "รักษา metastasis/lymphoma · จะถูกถ้าผู้ป่วยอีกรายมะเร็งปอด metastasis สมอง 15 ก้อน อาการทั่วไปพอใช้ — whole-brain radiotherapy",
+   "D": "ใช้ใน PCNSL ที่ยืนยันแล้ว · จะถูกถ้าผู้ป่วยอีกรายภูมิปกติ ชิ้นเนื้อสมองเป็น diffuse large B-cell lymphoma ไตปกติ — high-dose methotrexate",
+   "E": "ใช้ neurocysticercosis · จะถูกถ้าผู้ป่วยอีกราย HIV ลบ ถุงมี scolex 4 ก้อน ตรวจตาปกติ — albendazole with praziquantel"
+  },
+  "trap": "ให้ dexamethasone พร้อมยาทุกราย — <b>steroid ทำให้ lymphoma ดีขึ้นชั่วคราวและบังการวินิจฉัย</b>",
+  "summary": [
+   "CD4 &lt; 100 + IgG + + หลายก้อน → รักษาเลย",
+   "TMP-SMX หรือ P-S + leucovorin",
+   "MRI ซ้ำ 2 สัปดาห์",
+   "ไม่ดี → biopsy/EBV PCR",
+   "steroid เฉพาะ mass effect",
+   "รักษา ≥ 6 สัปดาห์ → maintenance จน CD4 > 200 นาน > 6 เดือน",
+   "prophylaxis CD4 &lt; 100"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ C ความมั่นใจสูง — ความน่าจะเป็นสูงและหายาได้ง่ายในไทย",
+  "mnemonic": "<b>'Toxo = Treat, Test of response at Two weeks; Lymphoma = Lone lesion'</b>",
+  "guide": "NIH/CDC/IDSA. Guidelines for the Prevention and Treatment of Opportunistic Infections in Adults and Adolescents With HIV: Toxoplasma gondii Encephalitis",
+  "variants": [
+   "14 วันหลัง TMP-SMX ก้อนโตขึ้น CSF EBV PCR บวก → primary CNS lymphoma: biopsy",
+   "midline shift 8 mm ซึม → เพิ่ม dexamethasone ระยะสั้น + ศัลยกรรมประสาท",
+   "แพ้ sulfa แบบ SJS → pyrimethamine + clindamycin + leucovorin (ต้องกัน PJP เพิ่ม)"
+  ],
+  "src": "Unit 2.3.1 Infectious & parasitic · Presumed toxoplasmic encephalitis in HIV → empirical TMP-SMX and reassessment · Treatment · ปี 4–5 (Med ID / Neuro) + ปรสิตวิทยา ปี 3",
+  "tags": [
+   "2.3.1 Infectious & parasitic",
+   "2.3.6 Nervous system",
+   "2.3.3 Blood & immune",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 49,
+  "stem": "A 26-year-old woman, gravida 2, para 1, at 35 weeks' gestation is seen for a prenatal visit. She had her first outbreak of genital herpes 3 years ago and has had four recurrences since then, the latest at 20 weeks of this pregnancy. She has no sores now. Temperature is 36.6°C, pulse 82/min, and blood pressure 112/68 mmHg. The fetus is growing normally. HIV and syphilis tests are negative, and creatinine is normal. She hopes for a vaginal birth and asks how to lower the chance that her baby will be infected. Which of the following is the most appropriate recommendation?",
+  "opts": [
+   "Planned cesarean delivery at 39 weeks regardless of symptoms",
+   "Weekly viral cultures until labor",
+   "Induction of labor at 37 weeks",
+   "Acyclovir from 36 weeks until delivery",
+   "No treatment because the infection is old"
+  ],
+  "ans": 3,
+  "interp": "ครรภ์ 35 สัปดาห์ <b>เริมอวัยวะเพศเป็นซ้ำ</b> ตอนนี้ไม่มีแผล → <b>suppressive acyclovir 400 mg วันละ 3 ครั้ง ตั้งแต่ 36 สัปดาห์ถึงคลอด</b> → ลดแผล/การปล่อยเชื้อตอนคลอด และลดการผ่าคลอด",
+  "why": "HSV แฝงใน <b>sacral ganglion</b> → กลับเป็นซ้ำ/ปล่อยเชื้อแบบไม่มีอาการ → ทารกติด<b>ขณะผ่านช่องคลอด (85%)</b> (จุลชีววิทยา ปี 3) · <b>ความเสี่ยงทารก:</b> ติดครั้งแรกใกล้คลอด <b>30–50%</b> (ไม่มี IgG ผ่านรก) ≫ เป็นซ้ำมีแผล ~2–3% ≫ เป็นซ้ำไม่มีแผล ~0.02–0.05% · <b>ตอนเจ็บครรภ์:</b> ดูแผล + ถามอาการนำ (แสบ ปวด) → <b>มี → ผ่าคลอด</b> (ดีที่สุดก่อน/ภายใน 4–6 ชม.หลังน้ำเดิน); ไม่มี → คลอดทางช่องคลอด เลี่ยง scalp electrode/เครื่องดูด · แผลที่ต้นขา/ก้น → ปิดแล้วคลอดได้ · <b>ติดครั้งแรกไตรมาส 3</b>: acyclovir + พิจารณาผ่าคลอด (ภายใน 6 สัปดาห์ก่อนคลอด) · neonatal HSV: SEM, CNS, disseminated → acyclovir 20 mg/kg q8h 14/21 วัน · ให้นมได้ถ้าเต้านมไม่มีแผล · acyclovir/valacyclovir (500 mg bid) ปลอดภัยในครรภ์ · (ACOG PB 220: <b>หญิงที่เคยเป็นเริมอวัยวะเพศให้ยากดเชื้อตั้งแต่ 36 สัปดาห์จนคลอด</b>)",
+  "wrong": {
+   "A": "ไม่มีแผลก็คลอดเองได้ · จะถูกถ้าผู้ป่วยอีกรายเคยผ่าคลอดแบบ low transverse 2 ครั้งและไม่ต้องการลองคลอดเอง ไม่ขึ้นกับอาการเริม — planned cesarean at 39 weeks",
+   "B": "ไม่ทำนายการปล่อยเชื้อวันคลอด · ไม่มีสถานการณ์ใดที่แนะนำเพาะเชื้อเริมทุกสัปดาห์ก่อนคลอด เพราะผลไม่สัมพันธ์กับการปล่อยเชื้อขณะเจ็บครรภ์",
+   "C": "ทำให้คลอดก่อนกำหนดโดยไม่ลดเสี่ยง · จะถูกถ้าผู้ป่วยอีกราย preeclampsia ไม่มี severe features ครบ 37 สัปดาห์ — induction of labor",
+   "E": "ยังกลับเป็นซ้ำได้ตอนคลอด · จะถูกถ้าผู้ป่วยอีกรายมีแต่เริมที่ริมฝีปากนาน ๆ ครั้ง HSV-2 IgG ลบ ไม่เคยมีแผลอวัยวะเพศ — no treatment"
+  },
+  "trap": "เคยเป็นเริม = ผ่าคลอดทุกราย — <b>ผ่าเมื่อมีแผล/อาการนำตอนเจ็บครรภ์เท่านั้น</b>",
+  "summary": [
+   "suppression 36 สัปดาห์ → คลอด",
+   "แผล/prodrome ตอนคลอด → ผ่า",
+   "ครั้งแรกไตรมาส 3 = เสี่ยงสุด",
+   "เลี่ยง scalp electrode",
+   "ทารกเฝ้า 14 วัน–6 สัปดาห์",
+   "ให้นมได้",
+   "คู่ไม่มีประวัติ: ระวังติดใหม่ในครรภ์"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ D ความมั่นใจสูง — ให้นัดเริ่มยาที่ 36 สัปดาห์และอธิบายแผนเมื่อเจ็บครรภ์",
+  "mnemonic": "<b>'Herpes at 36: suppress; at labor: see sore → section'</b>",
+  "guide": "ACOG Practice Bulletin No. 220: Management of Genital Herpes in Pregnancy (Obstet Gynecol 2020;135:e193–202)",
+  "variants": [
+   "เจ็บครรภ์ 39 สัปดาห์ มีตุ่มน้ำที่แคม → ผ่าคลอด",
+   "34 สัปดาห์ ตุ่มน้ำครั้งแรกในชีวิต เจ็บมาก HSV-2 IgG ลบ → acyclovir ต่อเนื่องถึงคลอด + วางแผนผ่าคลอด",
+   "ทารก 10 วัน ซึม ชัก ตุ่มน้ำหนังศีรษะ → LP + HSV PCR + acyclovir IV ทันที"
+  ],
+  "src": "Unit 2.3.1 Infectious & parasitic · Recurrent genital herpes in pregnancy → suppressive acyclovir from 36 weeks · Treatment · ปี 4–5 (OB-GYN) + จุลชีววิทยา ปี 3",
+  "tags": [
+   "2.3.1 Infectious & parasitic",
+   "2.3.15 Pregnancy, childbirth & puerperium",
+   "2.3.14 Genitourinary",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 50,
+  "stem": "A 17-year-old boy has had fever, headache, and painful swelling in front of both ears for 5 days. Chewing and sour drinks make the pain worse. Since this morning he has also had severe pain in his right testis. He is not sure whether he was vaccinated as a child, and two boys in his boarding house had swollen cheeks last month. He has never been sexually active. Temperature is 38.9°C, and pulse is 98/min. Both parotid glands are tender, and the openings of their ducts are red without pus. The right testis is swollen, warm, and very tender; the cremasteric reflex is present, and Doppler ultrasonography shows increased blood flow. Urinalysis is normal. Which of the following is the most likely diagnosis?",
+  "opts": [
+   "Mumps with orchitis",
+   "Bacterial parotitis with sepsis",
+   "Testicular torsion",
+   "Chlamydial epididymitis",
+   "Sjögren syndrome"
+  ],
+  "ans": 0,
+  "interp": "ไข้ + <b>parotid โตเจ็บสองข้าง ปวดเมื่อเคี้ยว/ของเปรี้ยว ท่อแดงไม่มีหนอง</b> วัคซีนไม่แน่ใจ มีผู้ป่วยรอบตัว + <b>อัณฑะปวดบวม เลือดไหลเพิ่ม</b> → <b>mumps ร่วม orchitis</b>",
+  "why": "paramyxovirus (RNA) ทางละออง → ต่อมน้ำลาย อัณฑะ ตับอ่อน เยื่อหุ้มสมอง (จุลชีววิทยา ปี 3) · ฟักตัว 16–18 (12–25) วัน แพร่ <b>2 วันก่อน–5 วันหลังบวม</b> → แยก droplet 5 วัน · <b>orchitis 15–30% ในชายหลังวัยรุ่น</b> เกิด 4–8 วันหลัง parotitis มักข้างเดียว → ฝ่อ ~30–50% แต่<b>เป็นหมันพบน้อย</b> · แทรกซ้อนอื่น: aseptic meningitis (พบบ่อยสุดนอกต่อม), encephalitis, <b>หูหนวกข้างเดียวถาวร</b>, pancreatitis, oophoritis · ยืนยัน: <b>RT-PCR จาก buccal swab (นวด parotid) ≤ 3–8 วัน</b>, IgM (ลบลวงในผู้ฉีดวัคซีน) · amylase สูงจากน้ำลายได้ → ดู lipase · รักษาประคับประคอง: ประคบ NSAID พยุงถุงอัณฑะ ไม่ใช้ steroid เป็นประจำ · ป้องกัน MMR 2 เข็ม; ระบาด → เข็มที่ 3 ในกลุ่มเสี่ยง; MMR หลังสัมผัสไม่กันครั้งนั้น · (CDC: <b>mumps รักษาตามอาการและแยกตัว 5 วันนับจากเริ่มบวม</b>)",
+  "wrong": {
+   "B": "ข้างเดียว กดมีหนองจากท่อ ผู้สูงอายุขาดน้ำ · จะถูกถ้าผู้ป่วยอีกรายอายุ 80 หลังผ่าตัด ปากแห้ง แก้มขวาบวมแดง กดมีหนองออกจาก Stensen duct — bacterial parotitis",
+   "C": "ปวดทันที cremasteric หาย เลือดไหลลด · จะถูกถ้าผู้ป่วยอีกรายอายุ 14 ปวดอัณฑะทันที 3 ชม. อัณฑะสูงขวาง Doppler ไม่มีเลือด — testicular torsion",
+   "D": "ไม่เคยมีเพศสัมพันธ์ ปัสสาวะปกติ ไม่อธิบาย parotid · จะถูกถ้าผู้ป่วยอีกรายอายุ 23 ปัสสาวะแสบ หนองใส epididymis เจ็บ NAAT chlamydia บวก — chlamydial epididymitis",
+   "E": "เรื้อรัง ตาแห้งปากแห้ง หญิงวัยกลางคน · จะถูกถ้าผู้ป่วยอีกรายหญิง 48 ตาแห้งปากแห้ง 2 ปี parotid โตไม่เจ็บ anti-SSA บวก — Sjögren syndrome"
+  },
+  "trap": "บอกว่าจะเป็นหมันแน่ — <b>มักข้างเดียว อัณฑะอาจฝ่อ แต่หมันถาวรพบน้อย</b>",
+  "summary": [
+   "parotid สองข้าง + ปวดเมื่อเปรี้ยว",
+   "orchitis หลังวัยรุ่น 15–30%",
+   "aseptic meningitis, หูหนวก",
+   "แยก 5 วัน",
+   "RT-PCR buccal",
+   "ประคับประคอง",
+   "MMR 2 เข็ม"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ A ความมั่นใจสูง — Doppler ตัด torsion และมีผู้ป่วยร่วมหอ",
+  "mnemonic": "<b>'MUMPS = POM: Parotitis, Orchitis, Meningitis'</b>",
+  "guide": "CDC. Clinical Overview of Mumps; Nelson Textbook of Pediatrics, 22nd ed., บท Mumps",
+  "variants": [
+   "วันที่ 7 ปวดลิ้นปี่ อาเจียน lipase 4 เท่า → mumps pancreatitis: ประคับประคอง",
+   "ปวดหัว คอแข็ง CSF lymphocyte 300 glucose ปกติ → mumps meningitis หายเอง",
+   "เด็ก 6 ขวบ parotid บวมข้างเดียวซ้ำปีละ 3 ครั้ง ไม่มีไข้ → juvenile recurrent parotitis"
+  ],
+  "src": "Unit 2.3.1 Infectious & parasitic · Mumps with orchitis · Diagnosis · ปี 4–5 (Ped ID / Uro) + จุลชีววิทยา ปี 3",
+  "tags": [
+   "2.3.1 Infectious & parasitic",
+   "2.3.14 Genitourinary",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ }
+]

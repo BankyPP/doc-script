@@ -1,0 +1,452 @@
+[
+ {
+  "n": 21,
+  "stem": "A 57-year-old woman with a 12-year history of type 2 diabetes returns to the clinic for a blood test. Four weeks ago, her blood pressure was 152/90 mmHg and her urine albumin-to-creatinine ratio was 480 mg/g, so enalapril was added to metformin, empagliflozin, and amlodipine. She feels well and has had no vomiting, diarrhea, or use of painkillers. Pulse is 74/min, and blood pressure is 128/76 mmHg. She has no edema, and no bruit is heard over the abdomen. Serum creatinine is 1.4 mg/dL (1.2 mg/dL before enalapril), and potassium is 4.9 mEq/L. Which of the following is the most appropriate next step in management?",
+  "opts": [
+   "Replace enalapril with hydralazine",
+   "Stop enalapril permanently",
+   "Add losartan to enalapril",
+   "Continue enalapril and recheck labs",
+   "Arrange renal angiography"
+  ],
+  "ans": 3,
+  "interp": "เบาหวาน + <b>albuminuria A3 (480 mg/g)</b> เพิ่งเริ่ม ACEI 4 สัปดาห์ · Cr 1.2 → 1.4 = <b>ขึ้น ~17% (&lt; 30%)</b> K 4.9 ไม่มีอาการ BP ถึงเป้า → <b>ผลที่คาดไว้ของยา ให้กินต่อและตรวจซ้ำ</b>",
+  "why": "Angiotensin II บีบ <b>efferent arteriole</b> → ACEI/ARB คลาย efferent → ความดันใน glomerulus ↓ → <b>GFR ลดเล็กน้อยทันที แต่ albuminuria ↓ และไตเสื่อมช้าลง</b> (สรีรวิทยา ปี 2) · <b>เกณฑ์:</b> Cr ขึ้น ≤ 30% ใน 4 สัปดาห์ = กินต่อ; <b>> 30%</b> = หาภาวะขาดน้ำ NSAID ยาขับปัสสาวะมากไป และ <b>renal artery stenosis สองข้าง</b> · <b>K:</b> คุมอาหาร หยุดยาเสริม K ให้ยาขับปัสสาวะ/ยาจับ K หรือแก้ acidosis ก่อน ค่อยลดหรือหยุด ACEI เป็นทางท้าย · ตรวจ Cr + K ภายใน <b>2–4 สัปดาห์</b>หลังเริ่มหรือเพิ่มขนาด · ปรับจนถึงขนาดสูงสุดที่ทนได้ · <b>สี่เสาของ diabetic kidney disease:</b> ACEI/ARB + SGLT2i + finerenone (เมื่อ K ปกติ) + GLP-1 RA; statin ทุกราย · <b>sick day:</b> อาเจียน/ท้องเสีย พักยาชั่วคราว · ห้ามในครรภ์ · (KDIGO 2024: <b>ให้ ACEI/ARB ต่อ เว้นแต่ creatinine ขึ้นเกิน 30% ภายในสี่สัปดาห์</b>; AHA/ACC 2025: albuminuria ≥ 30 mg/g ใช้ ACEI หรือ ARB เป็นหลัก)",
+  "wrong": {
+   "A": "ไม่ลด albuminuria · จะถูกถ้าผู้ป่วยอีกรายEF 30% กิน enalapril แล้ว K 6.2 และ Cr ขึ้นเท่าตัว ลอง ARB ก็เป็นซ้ำ — replace enalapril with hydralazine (คู่ isosorbide dinitrate)",
+   "B": "ทิ้งยาหลักที่ปกป้องไต · จะถูกถ้าผู้ป่วยอีกรายลิ้นและริมฝีปากบวมหลังกิน enalapril 2 สัปดาห์ — stop enalapril permanently",
+   "C": "ไม่มีสถานการณ์ใดที่เพิ่ม losartan คู่ enalapril เพื่อรักษาความดันหรือชะลอไตเสื่อมเหมาะสม เพราะ ONTARGET/VA NEPHRON-D พบไตวายเฉียบพลันและ K สูงเพิ่ม โดยไม่ได้ประโยชน์",
+   "E": "ไม่มี bruit Cr ขึ้นน้อย · จะถูกถ้าผู้ป่วยอีกรายเริ่ม ACEI แล้ว Cr จาก 1.2 เป็น 2.6 มี flash pulmonary edema ซ้ำ และ duplex พบตีบทั้งสองข้าง เตรียมใส่ stent — arrange renal angiography"
+  },
+  "trap": "Cr ขึ้นหลังเริ่ม ACEI = ยาทำลายไต ต้องหยุด — <b>ขึ้นไม่เกิน 30% คือยากำลังทำงาน</b>",
+  "summary": [
+   "albuminuria ≥ 30 → ACEI/ARB",
+   "Cr ขึ้น ≤ 30% = กินต่อ",
+   "> 30% → หา RAS / ขาดน้ำ / NSAID",
+   "ตรวจ Cr + K ใน 2–4 สัปดาห์",
+   "ห้าม ACEI + ARB",
+   "K สูง แก้เหตุก่อนหยุดยา",
+   "เสริม SGLT2i, finerenone, GLP-1 RA"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ D ความมั่นใจสูง — คำนวณร้อยละก่อนตัดสินเสมอ",
+  "mnemonic": "<b>'30 ยังไม่หนี': Cr ขึ้นไม่ถึง 30% อย่าหนีจาก ACEI</b>",
+  "guide": "KDIGO 2024 Clinical Practice Guideline for the Evaluation and Management of Chronic Kidney Disease (Kidney Int 2024;105(4S)); Jones DW, et al. 2025 AHA/ACC Guideline for the Prevention, Detection, Evaluation, and Management of High Blood Pressure in Adults (Circulation 2025)",
+  "variants": [
+   "ไอแห้งรบกวนนอน 6 สัปดาห์หลังเริ่ม ปอดปกติ → เปลี่ยนเป็น ARB (ไม่มี bradykinin สะสม)",
+   "เตรียมตั้งครรภ์ใน 3 เดือน → เปลี่ยนเป็น labetalol หรือ nifedipine ก่อน",
+   "UACR ยัง 350 หลังยาเต็มขนาด K 4.5 eGFR 55 → เพิ่ม finerenone"
+  ],
+  "src": "Unit 2.3.9 Circulatory · Expected creatinine rise after starting ACE inhibitor in albuminuric diabetic kidney disease · Treatment · ปี 4–5 (Med Cardio/Nephro) + สรีรวิทยา ปี 2",
+  "tags": [
+   "2.3.9 Circulatory",
+   "2.3.14 Genitourinary",
+   "2.3.4 Endocrine, nutrition & metabolic",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 22,
+  "stem": "A 43-year-old schoolteacher is seen because her blood pressure was 148/92 mmHg at a health fair. At two clinic visits during the past month, it was 146/90 and 150/92 mmHg. She says that her heart races every time the cuff is put on. She feels well, does not smoke, and takes no medicines. Body mass index is 22 kg/m². Pulse is 92/min. The optic discs and vessels, heart, and peripheral pulses are normal. Fasting glucose, creatinine, potassium, urine albumin, and ECG are all normal. Which of the following is the most appropriate next step to establish the diagnosis?",
+  "opts": [
+   "Plasma aldosterone and renin",
+   "Home blood pressure monitoring",
+   "Echocardiography",
+   "24-hour urine metanephrines",
+   "Renal artery ultrasonography"
+  ],
+  "ans": 1,
+  "interp": "BP ที่วัดโดยบุคลากรสูงซ้ำ 3 ครั้ง (ไม่ถึง 160/100) แต่<b>ตื่นเต้นทุกครั้งที่วัด ไม่มีอวัยวะเป้าหมายเสียหาย</b> → สงสัย <b>white-coat hypertension</b> → <b>วัดนอกสถานพยาบาลก่อนวินิจฉัยหรือให้ยา</b>",
+  "why": "สิ่งแวดล้อมในคลินิกกระตุ้น sympathetic → BP และชีพจรขึ้นชั่วคราว (สรีรวิทยา ปี 2) · <b>พบ 15–30% ของผู้ที่ BP ในคลินิกสูง</b> · <b>เกณฑ์ HBPM:</b> AHA/ACC 2025 ≥ 130/80, ESC 2024 ≥ 135/85 · <b>ABPM = มาตรฐาน</b> 24 ชม. ≥ 130/80, กลางวัน ≥ 135/85, กลางคืน ≥ 120/70 (ESC); AHA/ACC ใช้ 125/75, 130/80, 110/65; ดู nocturnal dipping ได้ · <b>วิธีวัดที่บ้าน:</b> นั่งพัก 5 นาที หลังพิง เท้าวางพื้น ไม่คุย cuff พอดีแขน วัด 2 ครั้งห่าง 1 นาที เช้า–เย็น 3–7 วัน เฉลี่ยโดยตัดวันแรก · <b>แปลผล 4 แบบ:</b> ปกติ / white-coat (คลินิกสูง บ้านปกติ) / <b>masked (คลินิกปกติ บ้านสูง — เสี่ยงเท่าความดันสูงจริง)</b> / sustained · white-coat: ปรับพฤติกรรม ติดตามวัดที่บ้านทุกปี (กลายเป็นความดันสูงจริงได้ ~1–5% ต่อปี) · <b>ให้ยาได้เลยไม่ต้องรอเมื่อ</b> BP สูงมาก/มีอวัยวะเสียหาย · (AHA/ACC 2025: <b>ยืนยันการวินิจฉัยด้วยการวัดนอกสถานพยาบาล</b>)",
+  "wrong": {
+   "A": "ใช้หาสาเหตุหลังยืนยันว่าความดันสูงจริงแล้ว · จะถูกถ้าผู้ป่วยอีกราย BP 164/100 ที่บ้านทั้งที่กินยา 3 ชนิด K 3.1 — plasma aldosterone and renin",
+   "C": "ประเมินผลของความดันสูง ไม่ใช่ยืนยันการวินิจฉัย · จะถูกถ้าผู้ป่วยอีกรายความดันสูงมานาน เหนื่อย มี S4 ECG เข้าได้กับ LVH ต้องยืนยัน hypertensive heart disease — echocardiography",
+   "D": "ไม่มีอาการเป็นพัก ๆ · จะถูกถ้าผู้ป่วยอีกรายปวดหัว ใจสั่น เหงื่อแตกเป็นพัก BP พุ่ง 210/120 ขณะมีอาการ — 24-hour urine metanephrines",
+   "E": "ไตปกติ ความดันไม่รุนแรง · จะถูกถ้าผู้ป่วยอีกรายหญิงอายุ 28 BP 178/108 เพิ่งเกิด มี bruit ข้างสะดือ — renal artery ultrasonography"
+  },
+  "trap": "สูงซ้ำ 3 ครั้งครบเกณฑ์ เริ่มยาหรือหาสาเหตุ secondary ได้เลย — <b>ยังไม่ได้วัดนอกคลินิก</b>",
+  "summary": [
+   "คลินิกสูง บ้านปกติ = white-coat",
+   "คลินิกปกติ บ้านสูง = masked (เสี่ยงจริง)",
+   "HBPM: AHA 130/80, ESC 135/85",
+   "2 ครั้ง เช้า–เย็น 3–7 วัน",
+   "ABPM ดีที่สุด เห็นค่ากลางคืน",
+   "white-coat ติดตามทุกปี"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ B ความมั่นใจสูง — ราคาถูกและเปลี่ยนการรักษาทันที",
+  "mnemonic": "<b>'เสื้อขาวสูง บ้านต่ำ · หน้ากากต่ำ บ้านสูง'</b> (White coat / Masked)",
+  "guide": "Jones DW, et al. 2025 AHA/ACC Guideline for the Prevention, Detection, Evaluation, and Management of High Blood Pressure in Adults (Circulation 2025); McEvoy JW, et al. 2024 ESC Guidelines for the management of elevated blood pressure and hypertension (Eur Heart J 2024;45:3912–4018)",
+  "variants": [
+   "กินยา 2 ชนิด คลินิก 152/90 แต่ที่บ้าน 112/70 หน้ามืดเวลาลุก → white-coat effect: ไม่เพิ่มยา",
+   "BP คลินิก 124/78 แต่ ECG เข้าได้กับ LVH และมี albuminuria → สงสัย masked hypertension: ABPM",
+   "ค่าที่บ้านเฉลี่ย 146/92 → ความดันสูงจริง stage 2 ประเมินความเสี่ยงและเริ่มยา",
+   "cuff เล็กเกินแขน → อ่านสูงเกินจริง ต้องเปลี่ยนขนาดก่อนแปลผล"
+  ],
+  "src": "Unit 2.3.9 Circulatory · Suspected white-coat hypertension → out-of-office (home) blood pressure monitoring · Investigation · ปี 4–5 (Med Cardio / Family Med)",
+  "tags": [
+   "2.3.9 Circulatory",
+   "1.5 Check-up, screening & certificates",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system",
+   "1 Normal & general care"
+  ]
+ },
+ {
+  "n": 23,
+  "stem": "A 47-year-old man has been awakened by tightness in the middle of his chest on six nights during the past month. Each episode comes between 3 and 5 a.m., lasts about 10 minutes, and goes away soon after he puts a nitroglycerin tablet under his tongue. He can run 5 km without discomfort. He smokes 20 cigarettes daily. Physical examination, resting ECG, and troponin are normal, and an exercise test brings on no symptoms or ECG changes. During an episode in the hospital, the monitor shows 3-mm ST-segment elevation in leads II, III, and aVF that clears completely within 8 minutes. Coronary angiography shows smooth arteries without narrowing. Which of the following is the most likely diagnosis?",
+  "opts": [
+   "Diffuse esophageal spasm",
+   "Acute pericarditis",
+   "Vasospastic angina",
+   "Microvascular angina",
+   "Takotsubo cardiomyopathy"
+  ],
+  "ans": 2,
+  "interp": "เจ็บหน้าอก<b>ขณะพัก ช่วงเช้ามืด</b> ออกแรงได้ปกติ สูบบุหรี่ + <b>ST ยกชั่วคราวเฉพาะเส้น RCA แล้วหายหมด</b> + หลอดเลือดเรียบ → <b>vasospastic (Prinzmetal) angina</b>",
+  "why": "เส้นหลอดเลือดใหญ่ที่ผิว (epicardial) หดเกร็ง → อุดชั่วคราว → <b>ขาดเลือดเต็มผนัง = ST ยก</b> แล้วคลาย ไม่ทัน infarct (พยาธิสรีรวิทยา ปี 3) · กลไก: endothelium สร้าง <b>NO</b> ลดลง + Rho-kinase ใน smooth muscle ไวเกิน; ช่วงเช้ามืด vagal/autonomic แกว่ง · <b>ตัวกระตุ้น:</b> บุหรี่ โคเคน/ยาบ้า triptan ergot 5-FU <b>β-blocker ชนิดไม่เลือก (α ไม่ถูกต้าน)</b> · พบในคนเอเชียมากกว่า · <b>ยืนยันเมื่อจับ ECG ไม่ได้:</b> ฉีด acetylcholine/ergonovine ขณะสวนหัวใจ · <b>รักษา:</b> เลิกบุหรี่ + <b>CCB ขนาดพอ (diltiazem, amlodipine) ก่อนนอน</b> ± long-acting nitrate, nitroglycerin อมขณะมีอาการ; statin · <b>ภาวะแทรกซ้อน:</b> VT/VF (LAD), AV block (RCA), MI · พยากรณ์ดีถ้าคุมอาการและไม่มีหลอดเลือดตีบ · (ESC CCS 2024: <b>ใช้ CCB เป็นหลักเมื่อยืนยัน epicardial spasm</b>)",
+  "wrong": {
+   "A": "nitroglycerin ช่วยได้เหมือนกัน แต่ ECG ไม่เปลี่ยน · จะถูกถ้าผู้ป่วยอีกรายเจ็บหน้าอกขณะกลืนน้ำเย็น กลืนติดทั้งน้ำและของแข็ง ECG ปกติตลอด — diffuse esophageal spasm",
+   "B": "ST ยกหลายเส้นและอยู่นาน · จะถูกถ้าผู้ป่วยอีกรายเจ็บแปลบเมื่อนอนหงาย ดีขึ้นเมื่อโน้มตัว ST ยกทั่วพร้อม PR กด 2 วัน — acute pericarditis",
+   "D": "ผิดที่หลอดเลือดเล็ก มักเป็น ST กดตอนออกแรง · จะถูกถ้าผู้ป่วยอีกรายหญิงอายุ 58 เจ็บเมื่อขึ้นบันได ST กดขณะวิ่ง หลอดเลือดใหญ่ไม่ตีบ coronary flow reserve 1.7 — microvascular angina",
+   "E": "ผนังหัวใจบีบผิดปกติและ troponin ขึ้น · จะถูกถ้าผู้ป่วยอีกรายหญิงอายุ 69 หลังสามีเสียชีวิต เจ็บหน้าอก ST ยก apex โป่งบีบไม่ดี หลอดเลือดปกติ — Takotsubo cardiomyopathy"
+  },
+  "trap": "อายุ 47 สูบบุหรี่ ST ยก = plaque แตก — <b>หายเองใน 8 นาที หลอดเลือดเรียบ คือหดเกร็ง</b>",
+  "summary": [
+   "เจ็บขณะพัก 00–06 น.",
+   "ST ยกชั่วคราว กลับปกติ",
+   "ออกแรงได้ปกติ",
+   "CCB ± nitrate",
+   "เลิกบุหรี่ เลี่ยง triptan/โคเคน",
+   "เลี่ยง propranolol เดี่ยว",
+   "provocation: ACh/ergonovine"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ C ความมั่นใจสูง — ได้ ECG ขณะมีอาการซึ่งชี้ขาด",
+  "mnemonic": "<b>'Prinzmetal = เจ้าชายนอนแล้วเจ็บ' → CCB ก่อนนอน</b>",
+  "guide": "Vrints C, et al. 2024 ESC Guidelines for the management of chronic coronary syndromes (Eur Heart J 2024;45:3415–537); Beltrame JF, et al. International standardization of diagnostic criteria for vasospastic angina (Eur Heart J 2017;38:2565–8)",
+  "variants": [
+   "เจ็บนาน 25 นาที ST ยังยกหลังอม nitroglycerin → รักษาแบบ STEMI สวนหัวใจฉุกเฉิน",
+   "ได้ capecitabine รักษามะเร็งลำไส้วันที่ 3 เจ็บหน้าอก ST ยกชั่วคราว → หยุดยา ให้ CCB/nitrate ไม่ให้ซ้ำโดยไม่ปรึกษา",
+   "หมดสติขณะเจ็บ จอภาพพบ VF ทั้งที่กิน CCB เต็มขนาด → พิจารณา ICD"
+  ],
+  "src": "Unit 2.3.9 Circulatory · Vasospastic (Prinzmetal) angina · Diagnosis · ปี 4–5 (Med Cardio)",
+  "tags": [
+   "2.3.9 Circulatory",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 24,
+  "stem": "A 71-year-old woman with dilated cardiomyopathy and permanent atrial fibrillation remains tired and short of breath when she walks, although she takes the highest doses of bisoprolol, sacubitril–valsartan, spironolactone, and dapagliflozin that she can tolerate. Blood pressure is 102/64 mmHg, and the resting ventricular rate is 112/min. A drug obtained from the foxglove plant is added in a low dose. During the next few weeks, her ventricular rate falls to 78/min, and a repeat study shows slightly stronger contraction of the left ventricle. Which of the following best explains the stronger contraction?",
+  "opts": [
+   "Less calcium is pumped out by sodium–calcium exchange",
+   "Cyclic AMP is made faster after beta-receptor binding",
+   "Cyclic AMP is broken down more slowly",
+   "Troponin C becomes more sensitive to calcium",
+   "Myosin splits ATP more slowly"
+  ],
+  "ans": 0,
+  "interp": "ยาจาก foxglove = <b>digoxin</b> → ยับยั้ง <b>Na⁺/K⁺-ATPase</b> → Na⁺ ในเซลล์สูง → <b>Na⁺/Ca²⁺ exchanger ขับ Ca²⁺ ออกได้น้อยลง</b> → Ca²⁺ ใน SR มากขึ้น → บีบแรงขึ้น",
+  "why": "digoxin จับ subunit α ของ Na⁺/K⁺-ATPase ตรงตำแหน่ง K⁺ → gradient ของ Na⁺ ลดลง → NCX ซึ่งใช้ Na⁺ เข้าแลก Ca²⁺ ออกทำงานน้อยลง → <b>calcium-induced calcium release แรงขึ้น</b> (เภสัช ปี 3) · <b>ชีพจรช้าลงเป็นอีกกลไก: เพิ่ม vagal tone ที่ AV node</b> → คุมได้ขณะพัก แต่คุมขณะออกแรงไม่ดี · <b>K ต่ำ → digoxin จับมากขึ้น → เป็นพิษ</b>; Mg ต่ำ Ca สูง ไตเสื่อม ยา amiodarone/verapamil/clarithromycin เสริมพิษ · <b>พิษเฉียบพลัน K สูง</b> เพราะปั๊มหยุด · ระดับยาเป้าใน HF <b>0.5–0.9 ng/mL</b> เจาะ ≥ 6 ชม. หลังกิน · ECG ขณะได้ยา: ST แอ่นแบบ scooped (ไม่ใช่พิษ) · <b>ประโยชน์:</b> ลดการนอน รพ. ไม่ลดการตาย (DIG, ผู้ป่วย sinus rhythm); DIGIT-HF 2025 (digitoxin) ลดจุดรวมของการตายหรือนอน รพ. จาก HF · (ESC HF 2026: <b>เป็นยาเสริมหลังได้ยาหลักครบ ไม่ใช่ยาลำดับแรก</b>)",
+  "wrong": {
+   "B": "เป็นกลไกของ β₁ agonist · จะถูกถ้าผู้ป่วยอีกรายช็อกจากหัวใจได้ dobutamine ทางหลอดเลือด แล้วหัวใจบีบแรงขึ้น — cyclic AMP is made faster after beta-receptor binding",
+   "C": "เป็นกลไกของ PDE-3 inhibitor · จะถูกถ้าผู้ป่วยอีกรายกิน β-blocker อยู่ ได้ milrinone แล้วบีบแรงขึ้นพร้อมหลอดเลือดขยาย — cyclic AMP is broken down more slowly",
+   "D": "เป็นกลไกของ levosimendan · จะถูกถ้าผู้ป่วยอีกรายได้ levosimendan หยดทางหลอดเลือด บีบแรงขึ้นโดยใช้ออกซิเจนไม่เพิ่ม — troponin C becomes more sensitive to calcium",
+   "E": "ไม่มีสถานการณ์ใดที่ใช้อธิบายแรงบีบที่เพิ่มขึ้นได้ เพราะการยับยั้ง myosin ATPase (mavacamten) ลดจำนวน cross-bridge → แรงบีบลดลง"
+  },
+  "trap": "คิดว่าบีบแรงขึ้นผ่าน cAMP แบบ dobutamine/milrinone — <b>digoxin ออกฤทธิ์ที่ Na⁺/K⁺-ATPase ส่วนชีพจรช้ามาจาก vagus</b>",
+  "summary": [
+   "digoxin ยับยั้ง Na⁺/K⁺-ATPase",
+   "Na ในเซลล์ ↑ → NCX ↓ → Ca ↑",
+   "vagal → AV node ช้า",
+   "K ต่ำเสริมพิษ",
+   "พิษเฉียบพลัน K สูง",
+   "เป้า 0.5–0.9 ng/mL",
+   "ลดนอน รพ. ไม่ลดตาย (DIG)"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ A ความมั่นใจสูง",
+  "mnemonic": "<b>'Dig ปิดปั๊ม Na → Ca ค้าง → บีบแรง'</b>",
+  "guide": "Vanderah TW. Katzung’s Basic & Clinical Pharmacology, 16th ed., บท Drugs Used in Heart Failure; 2026 ESC Guidelines for the management of heart failure (Eur Heart J 2026, doi 10.1093/eurheartj/ehag100)",
+  "variants": [
+   "เริ่ม furosemide เพิ่ม K 2.9 มี bigeminy คลื่นไส้ เห็นแสงเหลือง → digoxin toxicity: หยุดยา แก้ K",
+   "eGFR 28 → ลดขนาด 0.0625 mg วันละครั้งหรือวันเว้นวัน และตามระดับยา",
+   "เริ่ม amiodarone → ลด digoxin ลงครึ่งหนึ่ง (P-glycoprotein)"
+  ],
+  "src": "Unit 2.3.9 Circulatory · Digoxin mechanism (Na⁺/K⁺-ATPase inhibition → reduced Na⁺/Ca²⁺ exchange) · Pathophysiology/Pharmacology · เภสัชวิทยา ปี 3 + ปี 4–5 (Med Cardio)",
+  "tags": [
+   "2.3.9 Circulatory",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 25,
+  "stem": "A 39-year-old woman had a bileaflet mechanical mitral valve placed 3 years ago for rheumatic mitral stenosis. She comes to the clinic because she lives 80 km away and finds the monthly blood tests for warfarin difficult. She has seen an advertisement for drugs that need no blood tests. She has no bleeding, and she has had a tubal ligation. Pulse is 78/min and irregularly irregular, and blood pressure is 114/70 mmHg. Crisp metallic clicks are heard. Creatinine is 0.8 mg/dL. Her INR values during the past 6 months have been between 2.6 and 3.4. Which of the following is the most appropriate long-term treatment?",
+  "opts": [
+   "Apixaban 5 mg twice daily",
+   "Aspirin and clopidogrel",
+   "Dabigatran 150 mg twice daily",
+   "Warfarin, target INR 2.5",
+   "Warfarin, target INR 3.0"
+  ],
+  "ans": 4,
+  "interp": "<b>ลิ้นโลหะตำแหน่ง mitral + AF</b> ขอเปลี่ยนเป็น DOAC · INR คุมดี 2.6–3.4 → <b>ต้องใช้ warfarin ตลอดชีวิต เป้า INR 3.0 (2.5–3.5)</b>",
+  "why": "ผิวโลหะกระตุ้น <b>contact pathway (factor XII)</b> ต่อเนื่อง + เลือดผ่าน mitral ช้าความดันต่ำ → thrombin มากเกินที่ DOAC ซึ่งยับยั้งปัจจัยเดียวจะคุมได้; warfarin ลด II VII IX X พร้อมกัน (โลหิตวิทยา ปี 2–3) · <b>หลักฐาน:</b> RE-ALIGN (dabigatran) ลิ่มและเลือดออกมากขึ้น หยุดก่อนกำหนด; PROACT Xa (apixaban ใน On-X aortic) หยุดเพราะลิ่มเลือดมากกว่า · <b>เป้า INR:</b> mitral โลหะ 3.0 · aortic โลหะ bileaflet ไม่มีปัจจัยเสี่ยง 2.5; มี AF/EF ต่ำ/เคยมีลิ่ม → 3.0 · <b>DOAC ห้ามใน 2 กลุ่ม: ลิ้นโลหะ และ rheumatic MS ปานกลาง–รุนแรง</b> (INVICTUS: VKA ตายน้อยกว่า rivaroxaban) · bioprosthesis + AF หลัง 3 เดือน ใช้ DOAC ได้ · aspirin เสริมเฉพาะมี ASCVD/มีลิ่มทั้งที่ INR ถึงเป้า · <b>แก้ความลำบาก:</b> ตรวจ INR เอง/รพ.สต. เว้นระยะได้ถึง 12 สัปดาห์เมื่อคงที่ · (ESC/EACTS 2025: <b>ลิ้นโลหะใช้ VKA ตลอดชีวิต ห้ามใช้ DOAC</b>)",
+  "wrong": {
+   "A": "ลิ่มเลือดบนลิ้นโลหะมากขึ้น · จะถูกถ้าผู้ป่วยอีกรายอายุ 77 AF ไม่มีลิ้นโลหะ/MS เคยเลือดออกทางเดินอาหาร หนัก 68 กก. Cr 1.1 — apixaban 5 mg twice daily",
+   "B": "ยับยั้งเกล็ดเลือด ไม่กัน fibrin clot · จะถูกถ้าผู้ป่วยอีกรายลิ้นธรรมชาติ จังหวะ sinus เพิ่งใส่ drug-eluting stent แบบนัดจาก chronic coronary syndrome — aspirin and clopidogrel",
+   "C": "ห้ามใช้โดยตรงจาก RE-ALIGN · จะถูกถ้าผู้ป่วยอีกรายอายุ 66 AF กับเบาหวาน ลิ้นปกติ CrCl 80 เคยผื่นแพ้ apixaban — dabigatran 150 mg twice daily",
+   "D": "ต่ำไปสำหรับ mitral + AF · จะถูกถ้าผู้ป่วยอีกรายลิ้นโลหะ bileaflet ตำแหน่ง aortic จังหวะ sinus EF ปกติ ไม่เคยมีลิ่ม — warfarin, target INR 2.5"
+  },
+  "trap": "DOAC ดีกว่า warfarin ใน AF ทุกราย — <b>ยกเว้นลิ้นโลหะกับ rheumatic MS ปานกลาง–รุนแรง</b>",
+  "summary": [
+   "ลิ้นโลหะ = warfarin ตลอดชีวิต",
+   "mitral 3.0 · aortic 2.5",
+   "DOAC ห้าม: ลิ้นโลหะ, rheumatic MS ปานกลาง–รุนแรง",
+   "RE-ALIGN, PROACT Xa",
+   "bioprosthesis + AF ใช้ DOAC ได้",
+   "คงที่แล้วเว้นตรวจได้นานขึ้น"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ E ความมั่นใจสูง — INR ที่ผ่านมาคุมได้ดีอยู่แล้ว ไม่มีเหตุให้เปลี่ยน",
+  "mnemonic": "<b>'โลหะต้องวาร์ฟ: Mitral 3, Aortic 2.5'</b>",
+  "guide": "Praz F, et al. 2025 ESC/EACTS Guidelines for the management of valvular heart disease (Eur Heart J 2025, doi 10.1093/eurheartj/ehaf194); Eikelboom JW, et al. RE-ALIGN (N Engl J Med 2013;369:1206–14)",
+  "variants": [
+   "INR 6.2 ไม่มีเลือดออก ลิ้นโลหะ → งดยา ตรวจซ้ำ 24–48 ชม. เลี่ยง vitamin K ขนาดสูง",
+   "เหนื่อยเฉียบพลัน เสียง click หาย INR 1.4 → prosthetic valve thrombosis: echo ฉุกเฉิน",
+   "จะถอนฟัน 1 ซี่ INR 2.8 → ไม่หยุด warfarin และให้ amoxicillin 2 g ก่อนทำ",
+   "วัณโรคปอดต้องกิน rifampicin → INR ตก ต้องเพิ่ม warfarin และตรวจทุกสัปดาห์"
+  ],
+  "src": "Unit 2.3.9 Circulatory · Mechanical mitral valve → lifelong vitamin K antagonist, DOACs contraindicated · Treatment · ปี 4–5 (Med Cardio / Sx CVT) + เภสัชวิทยา ปี 3",
+  "tags": [
+   "2.3.9 Circulatory",
+   "2.3.3 Blood & immune",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 26,
+  "stem": "A 24-year-old marathon runner is referred after a 24-hour ECG recording was done as part of a sports study. He has never fainted or felt dizzy, and his times have been improving. No relative has died suddenly. He takes no medicines. Resting pulse is 46/min, and blood pressure is 112/68 mmHg. Physical examination is normal. The recording shows that between 2 and 5 a.m. the PR interval becomes longer over four beats and then one P wave is not followed by a QRS complex; the pattern then repeats. While he is awake, the PR interval is 0.22 s and every P wave is conducted. The QRS complex is narrow. Echocardiography is normal. Which of the following is the most appropriate management?",
+  "opts": [
+   "Permanent pacemaker",
+   "Electrophysiologic study",
+   "Reassurance",
+   "Theophylline at bedtime",
+   "Avoidance of all sports"
+  ],
+  "ans": 2,
+  "interp": "นักวิ่ง ไม่มีอาการ · <b>Mobitz I (Wenckebach) เฉพาะขณะหลับ + first-degree block เล็กน้อยตอนตื่น</b> QRS แคบ echo ปกติ = <b>vagal tone สูงในนักกีฬา</b> → <b>ไม่ต้องรักษา เล่นกีฬาต่อได้</b>",
+  "why": "vagus หลั่ง ACh → M₂ → <b>AV node นำช้าลงและล้าทีละจังหวะ</b> (decremental conduction) → PR ยาวขึ้นจนตก 1 จังหวะ (สรีรวิทยา ปี 2) · <b>แยกตำแหน่ง:</b> <b>Mobitz I = AV node</b> QRS แคบ ดีขึ้นเมื่อออกแรง/atropine มักไม่ลุกลาม; <b>Mobitz II = His–Purkinje</b> PR คงที่แล้วตก QRS มักกว้าง แย่ลงเมื่อออกแรง → <b>pacemaker แม้ไม่มีอาการ</b> · <b>ECG ปกติของนักกีฬา:</b> sinus bradycardia ≥ 30, first-degree block &lt; 400 ms, Wenckebach, early repolarization, incomplete RBBB · <b>ผิดปกติต้องตรวจต่อ:</b> T กลับด้านข้าง/ล่าง, ST กด, Q ลึก, LBBB, Mobitz II, QTc ≥ 470 (ชาย) / ≥ 480 (หญิง) · <b>ข้อบ่งชี้ pacemaker:</b> Mobitz II, high-grade, third-degree (ไม่กลับคืน), หรือ bradycardia ที่มีอาการสัมพันธ์กัน · กลางคืนมี pause → คัดกรอง OSA ถ้ากรน · (ACC/AHA/HRS 2018: <b>ไม่ใส่ pacemaker ใน first-degree/Mobitz I ที่ไม่มีอาการและเกิดที่ AV node</b>)",
+  "wrong": {
+   "A": "ไม่มีอาการและ block อยู่ที่ AV node · จะถูกถ้าผู้ป่วยอีกรายอายุ 70 เป็นลม PR คงที่แล้ว QRS หายเป็นช่วง QRS กว้าง 140 ms — permanent pacemaker",
+   "B": "ECG บอกตำแหน่งแล้ว · จะถูกถ้าผู้ป่วยอีกรายเป็นลมซ้ำ มี bifascicular block Holter 24 ชม. ไม่พบจังหวะผิดปกติ — electrophysiologic study",
+   "D": "ไม่มีอาการให้รักษา · จะถูกถ้าผู้ป่วยอีกรายหลังปลูกถ่ายหัวใจ 3 สัปดาห์ sinus bradycardia มีอาการช่วงกลางคืน ยังไม่ต้องใส่เครื่อง — theophylline at bedtime",
+   "E": "ไม่มีโรคหัวใจ · จะถูกถ้าผู้ป่วยอีกรายเป็น myocarditis สัปดาห์ที่ 1 troponin ยังสูง — avoidance of all sports (ชั่วคราวจนหายอักเสบ)"
+  },
+  "trap": "second-degree AV block ต้องใส่ pacemaker — <b>เฉพาะ Mobitz II ขึ้นไป หรือมีอาการ</b>",
+  "summary": [
+   "PR ยาวขึ้นแล้วตก = Mobitz I",
+   "AV node, vagal, ดีเมื่อออกแรง",
+   "ไม่มีอาการ → ไม่รักษา",
+   "Mobitz II ไม่มีเหตุแก้ได้ → pacemaker",
+   "นักกีฬา: bradycardia, PR ยาว ปกติ",
+   "T กลับ lateral ไม่ปกติ"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ C ความมั่นใจสูง — เกิดเฉพาะตอนหลับและหายเมื่อตื่น",
+  "mnemonic": "<b>'ยาว ยาว ยาว ตก = Wenckebach ไม่ต้องตกใจ'</b>",
+  "guide": "Kusumoto FM, et al. 2018 ACC/AHA/HRS Guideline on the Evaluation and Management of Patients With Bradycardia and Cardiac Conduction Delay (Circulation 2019;140:e382–482); Drezner JA, et al. International criteria for electrocardiographic interpretation in athletes (Br J Sports Med 2017;51:704–31)",
+  "variants": [
+   "inferior MI วันแรก เกิด Wenckebach BP 118/70 → เฝ้าติดตาม มักหายเอง ไม่ต้องใส่ pacemaker",
+   "กิน verapamil + atenolol แล้วเวียนหัว PR ยาวแล้วตก → หยุดยาที่กด AV node",
+   "2:1 block แยก Mobitz ไม่ได้ ให้เดินสายพานแล้ว block แย่ลง → infranodal: ปรึกษาใส่ pacemaker"
+  ],
+  "src": "Unit 2.3.9 Circulatory · Asymptomatic nocturnal Mobitz I AV block in an athlete → no treatment · Treatment · ปี 4–5 (Med Cardio) + สรีรวิทยา ปี 2",
+  "tags": [
+   "2.3.9 Circulatory",
+   "1.5 Check-up, screening & certificates",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system",
+   "1 Normal & general care"
+  ]
+ },
+ {
+  "n": 27,
+  "stem": "A 27-year-old man is found to have high blood pressure when he applies for a job on a ship. For years, he has had headaches and nosebleeds, and his calves tire when he plays football. He takes no medicines. His shoulders and arms are well developed, but his legs are thin. Blood pressure is 172/98 mmHg in both arms, and pulse is 80/min. When the radial and femoral pulses are felt together, the femoral pulse is weak and arrives later. A systolic murmur is heard best between the shoulder blades, and a click is heard at the apex. Potassium, creatinine, and erythrocyte sedimentation rate are normal. Chest x-ray shows irregular lower borders of the fourth to eighth ribs. Which of the following is the most likely diagnosis?",
+  "opts": [
+   "Takayasu arteritis",
+   "Coarctation of the aorta",
+   "Fibromuscular dysplasia of the renal artery",
+   "Primary aldosteronism",
+   "Pheochromocytoma"
+  ],
+  "ans": 1,
+  "interp": "ชายอายุน้อยความดันสูง + <b>radio-femoral delay ขาเล็กกว่าแขน น่องล้า</b> + murmur ระหว่างสะบัก + <b>rib notching</b> + click (bicuspid valve) → <b>coarctation of the aorta</b>",
+  "why": "คอดที่ใกล้ ligamentum arteriosum <b>หลังแขนง left subclavian</b> → แขนความดันสูง ขาต่ำ; ไตได้เลือดน้อย → RAAS กระตุ้น → ความดันสูงขึ้นอีก (พยาธิสรีรวิทยา ปี 3) · <b>collateral:</b> internal mammary → <b>intercostal arteries โต กัดขอบล่างซี่โครง 4–8</b> (ซี่ 1–2 ไม่เป็น เพราะมาจาก costocervical trunk) · CXR อีกแบบ: '3' sign · <b>พบร่วม:</b> <b>bicuspid aortic valve > 50%</b>, berry aneurysm ~10%, <b>Turner syndrome</b> · <b>ขั้นตรวจ:</b> วัด BP แขนขวา–ขา (ต่าง ≥ 20 mmHg) → echo → <b>CT/MR angiography ทั้งเส้น</b> · <b>รักษา:</b> ความดันสูง + gradient ≥ 20 mmHg → ใส่ stent (ผู้ใหญ่) หรือผ่าตัด; ก่อนหน้านั้นคุมด้วย β-blocker/ACEI · <b>หลังแก้:</b> ความดันสูงค้างได้ ต้องตรวจภาพหลอดเลือดทุก 3–5 ปี (aneurysm, ตีบซ้ำ) · ถ้าไม่รักษาตายเฉลี่ย ~35 ปีจาก HF, aortic rupture, IE, เลือดออกในสมอง · (ESC 2020 ACHD: <b>แนะนำแก้ไขเมื่อความดันสูงและ gradient ≥ 20 mmHg</b>)",
+  "wrong": {
+   "A": "ESR ปกติ ไม่มีชีพจรแขนหาย · จะถูกถ้าผู้ป่วยอีกรายหญิงอายุ 24 ไข้ น้ำหนักลด แขนซ้ายล้า ชีพจร radial ซ้ายคลำไม่ได้ ESR 88 — Takayasu arteritis",
+   "C": "ชีพจรขาปกติ · จะถูกถ้าผู้ป่วยอีกรายหญิงอายุ 30 BP 176/106 bruit ข้างสะดือ CTA renal artery เป็นลูกประคำ — fibromuscular dysplasia of the renal artery",
+   "D": "K ปกติ ไม่อธิบายชีพจรขา · จะถูกถ้าผู้ป่วยอีกราย BP 168/102 K 2.9 aldosterone สูง renin ถูกกด — primary aldosteronism",
+   "E": "ความดันสูงคงที่ ไม่มีอาการเป็นพัก · จะถูกถ้าผู้ป่วยอีกรายปวดหัว ใจสั่น เหงื่อแตกเป็นพัก ๆ metanephrine สูง 5 เท่า — pheochromocytoma"
+  },
+  "trap": "ความดันสูงในคนอายุน้อยนึกถึงไตและต่อมหมวกไตก่อน — <b>ต้องคลำ femoral pulse ทุกราย</b>",
+  "summary": [
+   "อายุน้อย HT → คลำ femoral",
+   "radio-femoral delay",
+   "rib notching ซี่ 4–8",
+   "ร่วม bicuspid, berry aneurysm, Turner",
+   "CT/MRA ยืนยัน",
+   "gradient ≥ 20 + HT → stent/ผ่าตัด",
+   "ติดตามภาพตลอดชีวิต"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ B ความมั่นใจสูง",
+  "mnemonic": "<b>'แขนแข็งแรง ขาอ่อนแรง ซี่โครงแหว่ง = CoA'</b>",
+  "guide": "Baumgartner H, et al. 2020 ESC Guidelines for the management of adult congenital heart disease (Eur Heart J 2021;42:563–645); Braunwald's Heart Disease, 12th ed., บท Congenital Heart Disease in the Adolescent and Adult",
+  "variants": [
+   "BP แขนขวา 170/96 แขนซ้าย 118/70 → คอดอยู่ก่อนแขนง left subclavian",
+   "หญิงสูง 140 ซม. ไม่มีประจำเดือน คอมีแผ่นพังผืด พบคอดแบบเดียวกัน → ตรวจ karyotype",
+   "วันที่ 3 หลังผ่าตัดปวดท้อง BP 180/100 → postcoarctectomy syndrome: คุมความดัน งดอาหาร"
+  ],
+  "src": "Unit 2.3.9 Circulatory · Adult coarctation of the aorta · Diagnosis · ปี 4–5 (Med Cardio / Sx CVT)",
+  "tags": [
+   "2.3.9 Circulatory",
+   "2.3.17 Congenital & chromosomal",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 28,
+  "stem": "A 41-year-old woman has had spells of pounding headache, sweating, and palpitations for 8 months. They last about 20 minutes and leave her pale and shaky. Today she has no symptoms. Pulse is 104/min, and blood pressure is 176/104 mmHg while lying and 150/90 mmHg after standing for 3 minutes. Plasma free metanephrine and normetanephrine levels are six times the upper limit of normal. CT scan shows a 5-cm mass in the right adrenal gland and no other lesions. Laparoscopic adrenalectomy is planned in 2 weeks. Which of the following drugs should be started first?",
+  "opts": [
+   "Propranolol",
+   "Labetalol",
+   "Enalapril",
+   "Doxazosin",
+   "Furosemide"
+  ],
+  "ans": 3,
+  "interp": "<b>pheochromocytoma</b> ยืนยันแล้ว รอผ่าตัด 2 สัปดาห์ → <b>ต้อง block α ก่อนเสมอ</b> → <b>doxazosin</b> (หรือ phenoxybenzamine)",
+  "why": "เนื้องอกหลั่ง norepinephrine/epinephrine → α₁ หดหลอดเลือด + β₁ ใจเร็ว · <b>ให้ β-blocker ก่อน = ปิด β₂ ที่ขยายหลอดเลือด เหลือ α เดี่ยว → hypertensive crisis/น้ำท่วมปอด</b> (เภสัช ปี 3) · <b>ลำดับเตรียม 7–14 วัน:</b> (1) α-blocker ปรับจน BP นั่ง &lt; 130/80 และยืน SBP > 90 (2) <b>เกลือสูงและน้ำมาก</b> เพราะหลอดเลือดหดนานทำให้ปริมาตรน้อย (orthostatic ในโจทย์) (3) <b>เพิ่ม β-blocker หลัง α ≥ 3–4 วัน เมื่อชีพจรยังเร็ว</b> (4) CCB เสริมได้ · phenoxybenzamine จับถาวร ใจเร็วและความดันต่ำหลังผ่าตัดมากกว่า; doxazosin เลือก α₁ หาง่ายกว่าในไทย · <b>หลังผ่าตัด:</b> ความดันต่ำ (ให้สารน้ำ) และ <b>น้ำตาลต่ำ</b> (insulin เด้ง) · <b>ตรวจยีนทุกราย</b> (RET, VHL, SDHx, NF1) ~35–40% ถ่ายทอดได้ · ห้าม: metoclopramide, glucocorticoid ขนาดสูง, เจาะชิ้นเนื้อก่อนตรวจ metanephrine · (Endocrine Society 2014: <b>ให้ยาต้าน α ก่อนผ่าตัด 7–14 วัน</b>)",
+  "wrong": {
+   "A": "unopposed α → วิกฤตความดัน · จะถูกถ้าผู้ป่วยอีกรายใจสั่น มือสั่น คอพอกโต TSH กดต่ำ รอ methimazole ออกฤทธิ์ — propranolol",
+   "B": "β เด่นกว่า α (~7:1 ทางหลอดเลือด) ทำความดันพุ่งได้ · จะถูกถ้าผู้ป่วยอีกรายครรภ์ 30 สัปดาห์ preeclampsia BP 166/112 — labetalol",
+   "C": "ไม่กันผลของ catecholamine · จะถูกถ้าผู้ป่วยอีกรายความดันสูงกับเบาหวาน UACR 300 mg/g — enalapril",
+   "E": "ปริมาตรเลือดน้อยอยู่แล้ว · จะถูกถ้าผู้ป่วยอีกราย BP 176/104 น้ำท่วมปอดและขาบวมจาก CKD ระยะ 4 — furosemide"
+  },
+  "trap": "ชีพจร 104 และใจสั่น → propranolol — <b>α ก่อน β เสมอ</b>",
+  "summary": [
+   "α-blocker ก่อน 7–14 วัน",
+   "β หลัง α ≥ 3–4 วัน",
+   "เกลือ + น้ำ คืนปริมาตร",
+   "labetalol ไม่ใช่ตัวแรก",
+   "หลังผ่าตัด: BP ต่ำ น้ำตาลต่ำ",
+   "ตรวจยีนทุกราย",
+   "ห้าม biopsy ก่อนตรวจ metanephrine"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ D ความมั่นใจสูง — มีงานวิจัยตั้งคำถามกับ α-block ทุกราย แต่ในโจทย์มีอาการและความดันสูงมาก แนวทางหลักยังแนะนำ",
+  "mnemonic": "<b>'A มาก่อน B': Alpha ก่อน Beta</b>",
+  "guide": "Lenders JWM, et al. Pheochromocytoma and Paraganglioma: An Endocrine Society Clinical Practice Guideline (J Clin Endocrinol Metab 2014;99:1915–42); Fang F, et al. Preoperative Management of Pheochromocytoma and Paraganglioma (Front Endocrinol 2020;11:586795)",
+  "variants": [
+   "อีกรายได้ propranolol ก่อนเดี่ยว ๆ แล้ว BP 240/130 น้ำท่วมปอด → หยุด β-blocker ให้ phentolamine IV",
+   "ระหว่างจับก้อน BP 250/140 → phentolamine หรือ nitroprusside IV",
+   "พบก้อนไทรอยด์ calcitonin สูงร่วม → MEN2: ผ่าตัดต่อมหมวกไตก่อนไทรอยด์"
+  ],
+  "src": "Unit 2.3.9 Circulatory · Pheochromocytoma, preoperative preparation → alpha-blockade first · Treatment · ปี 4–5 (Med Endocrine / Sx) + เภสัชวิทยา ปี 3",
+  "tags": [
+   "2.3.9 Circulatory",
+   "2.3.4 Endocrine, nutrition & metabolic",
+   "2.3.2 Neoplasm",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 29,
+  "stem": "A 33-year-old woman has had soreness in her left calf for 2 days. It began the day after a 15-km mountain walk and is worst when she stands on her toes. She takes a combined oral contraceptive, and she is worried because her aunt once had a blood clot. She has no chest pain or shortness of breath, has never had a clot or cancer, and has not had surgery or a long trip. Vital signs are normal. The calf muscle is tender on its outer side when squeezed. The left calf measures 37 cm and the right 36.5 cm. There is no edema, redness, or visible superficial veins. Which of the following is the most appropriate first test to rule out deep venous thrombosis?",
+  "opts": [
+   "Plasma D-dimer",
+   "Compression ultrasonography",
+   "CT venography",
+   "Factor V Leiden testing",
+   "Contrast venography"
+  ],
+  "ans": 0,
+  "interp": "ปวดน่องหลังเดินเขา กดเจ็บที่กล้ามเนื้อ ขาต่างกัน 0.5 ซม. ไม่บวมกดบุ๋ม · <b>Wells = −2 (มีการวินิจฉัยอื่นที่น่าจะเป็นเท่ากัน)</b> → ความน่าจะเป็นต่ำ → <b>D-dimer ก่อน; ลบ = ตัด DVT ได้</b>",
+  "why": "D-dimer = ชิ้นส่วนที่ plasmin ตัดจาก <b>cross-linked fibrin</b> → <b>ไวสูง จำเพาะต่ำ</b> → ใช้ตัดออก (ชีวเคมี/โลหิตวิทยา ปี 2) · <b>Wells DVT:</b> มะเร็ง active +1, อัมพาต/เฝือก +1, นอนติดเตียง ≥ 3 วัน/ผ่าตัดใน 12 สัปดาห์ +1, กดเจ็บตามแนวหลอดเลือดดำลึก +1, บวมทั้งขา +1, <b>น่องโตกว่า > 3 ซม.</b> +1, บวมกดบุ๋ม +1, collateral vein +1, เคยเป็น DVT +1, <b>การวินิจฉัยอื่นเป็นไปได้เท่ากันหรือมากกว่า −2</b> (ยาคุมไม่อยู่ในคะแนน) · <b>≤ 1 = unlikely → D-dimer</b>: ลบ หยุด, บวก → อัลตราซาวนด์; <b>≥ 2 = likely → อัลตราซาวนด์เลย</b> · อายุ > 50 ใช้ cut-off <b>อายุ × 10 ng/mL (FEU)</b> · <b>D-dimer ไม่มีประโยชน์</b>เมื่อบวกอยู่แล้ว: ครรภ์ หลังผ่าตัด มะเร็ง ติดเชื้อ นอน รพ. · ตรวจอัลตราซาวนด์ทุกรายเสี่ยงพบ distal DVT เล็กที่ไม่จำเป็นต้องรักษา · (ASH 2018: <b>ความน่าจะเป็นต่ำเริ่มด้วย D-dimer</b>)",
+  "wrong": {
+   "B": "ขั้นถัดไปเมื่อ D-dimer บวก · จะถูกถ้าผู้ป่วยอีกรายนอน รพ. หลังผ่าตัดสะโพก 10 วัน ขาบวมทั้งข้าง น่องโตกว่า 4 ซม. — compression ultrasonography",
+   "C": "รังสีและสารทึบ · จะถูกถ้าผู้ป่วยอีกรายต้นขาบวมทั้งข้าง อัลตราซาวนด์ขาปกติ สงสัยลิ่มใน iliac vein — CT venography",
+   "D": "ไม่มีสถานการณ์ใดที่ตรวจ factor V Leiden ใช้ตัด DVT ได้ เพราะบอกแนวโน้มการแข็งตัว ไม่บอกว่ามีลิ่มอยู่หรือไม่",
+   "E": "รุกล้ำ แทบเลิกใช้ · จะถูกถ้าผู้ป่วยอีกรายความน่าจะเป็นสูง อัลตราซาวนด์ไม่ชัดซ้ำ มีโลหะที่สะโพกสองข้างบังภาพ CT/MR — contrast venography"
+  },
+  "trap": "กินยาคุม + ญาติเป็นลิ่มเลือด → อัลตราซาวนด์เลย — <b>คิดคะแนนก่อน ความน่าจะเป็นต่ำใช้ D-dimer</b>",
+  "summary": [
+   "Wells ก่อนเลือกการตรวจ",
+   "≤ 1 → D-dimer",
+   "≥ 2 → อัลตราซาวนด์",
+   "ลบ + unlikely = จบ",
+   "อายุ × 10 เมื่อ > 50 ปี",
+   "ครรภ์/หลังผ่าตัด/มะเร็ง ข้าม D-dimer"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ A ความมั่นใจสูง — จุดกดเจ็บและประวัติชี้กล้ามเนื้อฉีกเล็กน้อย",
+  "mnemonic": "<b>'D-dimer = Deny: ใช้ปฏิเสธ ไม่ใช้ยืนยัน'</b>",
+  "guide": "Lim W, et al. ASH 2018 guidelines for management of venous thromboembolism: diagnosis (Blood Adv 2018;2:3226–56); Wells PS, et al. Evaluation of D-dimer in the diagnosis of suspected deep-vein thrombosis (N Engl J Med 2003;349:1227–35)",
+  "variants": [
+   "D-dimer 900 ng/mL → อัลตราซาวนด์ขา ยังไม่ให้ยากันเลือดแข็งเต็มขนาดถ้าทำได้ในวันเดียว",
+   "Wells 3 อัลตราซาวนด์ proximal ลบ D-dimer บวก → ตรวจซ้ำใน 1 สัปดาห์",
+   "ครรภ์ 30 สัปดาห์ ขาซ้ายบวมทั้งขา อัลตราซาวนด์ขาปกติ → สงสัย iliac vein: MR venography ไม่ใช้ gadolinium",
+   "อายุ 78 Wells 0 D-dimer 700 ng/mL FEU → ต่ำกว่า 780 = ถือว่าลบ"
+  ],
+  "src": "Unit 2.3.9 Circulatory · Low pretest probability of DVT (Wells) → D-dimer · Investigation · ปี 4–5 (Med) + โลหิตวิทยา ปี 2",
+  "tags": [
+   "2.3.9 Circulatory",
+   "2.3.3 Blood & immune",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 30,
+  "stem": "A 66-year-old man has had cramping in his right calf for 10 months. It comes after he walks about 200 m and goes away within 3 minutes when he stands still. He has no pain at night. He stopped smoking last year. He has ischemic cardiomyopathy with an ejection fraction of 34%; he can climb two flights of stairs without shortness of breath. He takes aspirin, rosuvastatin, sacubitril–valsartan, carvedilol, eplerenone, and empagliflozin. Blood pressure is 118/70 mmHg. The right popliteal and foot pulses are weak, and the skin is intact. The ankle–brachial index is 0.64 on the right and 0.98 on the left. He asks for help to walk farther. Which of the following is the most appropriate next step?",
+  "opts": [
+   "Cilostazol",
+   "Warfarin",
+   "Femoropopliteal bypass",
+   "Rest with as little walking as possible",
+   "Supervised walking exercise program"
+  ],
+  "ans": 4,
+  "interp": "<b>claudication จาก PAD (ABI 0.64)</b> ไม่มีปวดขณะพัก/แผล ได้ยาป้องกันครบ + <b>HFrEF</b> → <b>supervised exercise therapy</b> เพราะ <b>cilostazol ห้ามใน heart failure</b>",
+  "why": "ตีบที่ femoropopliteal → กล้ามเนื้อน่องขาดเลือดตอนใช้แรง · <b>ฝึกเดินจนเกือบปวดสุดแล้วพัก สลับกัน 30–45 นาที ≥ 3 ครั้ง/สัปดาห์ ≥ 12 สัปดาห์</b> → endothelium ดีขึ้น ใช้ออกซิเจนเก่งขึ้น → <b>เดินไกลขึ้น 50–200%</b> เทียบเท่าการใส่ stent ในระยะยาว · <b>cilostazol = PDE-3 inhibitor</b> (cAMP ↑ ขยายหลอดเลือด ต้านเกล็ดเลือด) กลุ่มเดียวกับ milrinone ซึ่งเพิ่มการตายใน HF → <b>boxed warning ห้ามใน HF ทุกระดับ</b> (เภสัช ปี 3) · pentoxifylline ไม่ได้ผล · <b>ลดเหตุการณ์หัวใจ/ขา:</b> antiplatelet ตัวเดียว (หรือ aspirin + rivaroxaban 2.5 mg วันละ 2 ครั้งเมื่อเลือดออกยาก), statin แรงสูง, เลิกบุหรี่, คุมความดัน/เบาหวาน, ดูแลเท้า · <b>revascularization:</b> ยังเดินไม่ได้ตามชีวิตประจำวันหลังฝึก + ยา หรือ <b>CLTI (ปวดขณะพัก แผล gangrene)</b> · ABI: 0.91–0.99 ก้ำกึ่ง, ≤ 0.90 PAD, > 1.40 แข็ง → TBI · (ACC/AHA PAD 2024: <b>แนะนำ supervised exercise ใน claudication และห้าม cilostazol ในหัวใจล้มเหลว</b>)",
+  "wrong": {
+   "A": "ห้ามใน HF · จะถูกถ้าผู้ป่วยอีกราย claudication ABI 0.66 EF 62% ไม่เคยมี HF ฝึกเดินครบ 12 สัปดาห์แล้วยังเดินได้ 250 ม. — cilostazol",
+   "B": "ไม่มีสถานการณ์ใดที่ warfarin เหมาะเป็นวิธีเพิ่มระยะเดินใน claudication เพราะไม่เพิ่มการไหลเวียนขณะออกแรง และเลือดออกมากขึ้น (WAVE)",
+   "C": "ยังไม่ได้ลองฝึก ขาไม่เสี่ยงเสีย · จะถูกถ้าผู้ป่วยอีกรายปวดเท้าขณะพัก แผลนิ้วเท้าไม่หาย superficial femoral อุดยาว มี saphenous vein ดี — femoropopliteal bypass",
+   "D": "ทำให้กล้ามเนื้อและระยะเดินแย่ลง · จะถูกถ้าผู้ป่วยอีกรายเป็นนักวิ่งปวดหลังเท้า กดเจ็บจุดเดียว MRI พบ navicular stress fracture — rest with as little walking as possible"
+  },
+  "trap": "claudication = cilostazol — <b>EF 34% แม้ไม่มีอาการเหนื่อยก็ห้าม</b>",
+  "summary": [
+   "claudication → ฝึกเดิน + ยา",
+   "30–45 นาที ≥ 3/สัปดาห์ 12 สัปดาห์",
+   "cilostazol ห้ามใน HF",
+   "statin แรง + antiplatelet ทุกราย",
+   "CLTI → revascularize",
+   "ABI ≤ 0.90 = PAD",
+   "> 1.40 → TBI"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ E ความมั่นใจสูง — HF คงที่ ออกกำลังกายได้และได้ประโยชน์ทั้งหัวใจและขา",
+  "mnemonic": "<b>'Cilostazol: C = Contraindicated in CHF'</b>",
+  "guide": "Gornik HL, et al. 2024 ACC/AHA Multisociety Guideline for the Management of Lower Extremity Peripheral Artery Disease (Circulation 2024;149:e1313–410); Mazzolai L, et al. 2024 ESC Guidelines for peripheral arterial and aortic diseases (Eur Heart J 2024;45:3538–700)",
+  "variants": [
+   "ไม่มีศูนย์ฝึกใกล้บ้าน → โปรแกรมเดินที่บ้านแบบมีโครงสร้างพร้อมติดตามทางโทรศัพท์",
+   "ปวดก้นกับต้นขาสองข้าง อวัยวะเพศไม่แข็งตัว femoral pulse หาย → Leriche: aortoiliac disease",
+   "ปวดน่องเมื่อยืนนาน ดีเมื่อนั่งงอตัว ABI 1.02 → lumbar spinal stenosis"
+  ],
+  "src": "Unit 2.3.9 Circulatory · Claudication with HFrEF → supervised exercise (cilostazol contraindicated) · Treatment · ปี 4–5 (Med / Sx Vascular) + เภสัชวิทยา ปี 3",
+  "tags": [
+   "2.3.9 Circulatory",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ }
+]

@@ -1,0 +1,438 @@
+[
+ {
+  "n": 81,
+  "stem": "A 29-year-old woman, gravida 1, with a monochorionic diamniotic twin pregnancy is at 28 weeks' gestation for her scheduled ultrasonography every 2 weeks. The middle cerebral artery peak systolic velocity is 1.8 multiples of the median (MoM) in twin A and 0.6 MoM in twin B. The deepest vertical pocket of amniotic fluid is 4.5 cm around twin A and 5.0 cm around twin B, and both fetal bladders are visible. Estimated fetal weights differ by 8%, and both umbilical artery Doppler studies are normal. The placenta of twin A appears thick and echogenic. There is no fetal ascites. Her blood type is A, Rh positive, with a negative antibody screen, and she has had no fever or rash. Which of the following is the most likely diagnosis?",
+  "opts": [
+   "Selective fetal growth restriction",
+   "Twin–twin transfusion syndrome",
+   "Parvovirus B19 fetal anemia",
+   "Rh(D) alloimmunization",
+   "Twin anemia–polycythemia sequence"
+  ],
+  "ans": 4,
+  "interp": "<b>แฝด MCDA + MCA-PSV แฝด A 1.8 MoM (ซีด) แฝด B 0.6 MoM (เลือดข้น) + น้ำคร่ำทั้งสองปกติ ไม่มี oligo/poly + น้ำหนักต่างเพียง 8% + ไม่มี alloimmunization/ติดเชื้อ</b> → <b>twin anemia–polycythemia sequence (TAPS)</b>",
+  "why": "<b>กลไก (ปี 1–3):</b> หลอดเลือดเชื่อมในรก monochorionic แบบ<b>arteriovenous ขนาดเล็กมาก</b> → เลือดไหลจากแฝดหนึ่งไปอีกแฝดช้า ๆ เรื้อรัง → แฝดผู้ให้<b>ซีด</b> แฝดผู้รับ<b>เลือดข้น</b> โดย<b>ไม่มีความไม่สมดุลของน้ำคร่ำ</b> (ต่างจาก TTTS) · เกิดเอง ~3–5% ของ MCDA หรือหลังทำ laser รักษา TTTS · <b>เกณฑ์ก่อนคลอด (Delphi 2020):</b> MCA-PSV ≥ 1.5 MoM ในแฝดซีด และ ≤ 0.8 MoM ในแฝดเลือดข้น หรือ MCA-PSV ต่างกัน ≥ 1.0 MoM · <b>หลังคลอด:</b> Hb ต่างกัน ≥ 8 g/dL + อัตราส่วน reticulocyte ≥ 1.7 · US อื่น: รกของแฝดซีดหนาสว่าง, ตับแฝดเลือดข้นเป็น starry sky · <b>ISUOG 2025:</b> MC ทุกรายตรวจ US ทุก 2 สัปดาห์ตั้งแต่ 16 สัปดาห์ และวัด MCA-PSV ตั้งแต่ 20 สัปดาห์เพื่อคัดกรอง TAPS · <b>รักษา:</b> ตามอายุครรภ์และความรุนแรง — fetoscopic laser, ให้เลือดในครรภ์แก่แฝดซีด, หรือคลอด",
+  "wrong": {
+   "A": "น้ำหนักต่างเพียง 8% และ umbilical artery Doppler ปกติ · จะถูกถ้าผู้ป่วยอีกรายเป็นแฝด MCDA 24 สัปดาห์ แฝดหนึ่งน้ำหนักต่ำกว่า percentile ที่ 3 น้ำหนักต่างกัน 30% น้ำคร่ำปกติ MCA-PSV ปกติทั้งคู่ — selective fetal growth restriction",
+   "B": "น้ำคร่ำทั้งสองแฝดปกติ เห็นกระเพาะปัสสาวะทั้งคู่ · จะถูกถ้าผู้ป่วยอีกรายเป็นแฝด MCDA 20 สัปดาห์ แฝดหนึ่ง DVP 10 ซม. อีกแฝด 1.5 ซม. มองไม่เห็นกระเพาะปัสสาวะ — twin–twin transfusion syndrome",
+   "C": "แฝดหนึ่งเลือดข้น (MCA-PSV 0.6 MoM) และไม่มีไข้/ผื่น · จะถูกถ้าผู้ป่วยอีกรายครรภ์เดี่ยว 22 สัปดาห์ ลูกคนโตเพิ่งเป็นโรคผื่นแดงที่แก้ม แม่ปวดข้อ parvovirus IgM บวก ทารก MCA-PSV 1.8 MoM มี ascites — parvovirus B19 fetal anemia",
+   "D": "antibody screen ลบ และแฝดหนึ่งเลือดข้น ไม่ได้ซีดทั้งคู่ · จะถูกถ้าผู้ป่วยอีกรายครรภ์เดี่ยว 26 สัปดาห์ Rh(D) ลบ anti-D titer 1:64 ทารก RhD บวก MCA-PSV 1.6 MoM — Rh(D) alloimmunization"
+  },
+  "trap": "MC แฝดน้ำคร่ำปกติ = ไม่มีภาวะแทรกซ้อนจากรก — <b>TAPS ไม่มีความไม่สมดุลของน้ำคร่ำ ต้องตรวจ MCA-PSV ทั้งสองแฝดจึงจะพบ</b>",
+  "summary": [
+   "TAPS = AV anastomosis เล็ก เลือดไหลช้าเรื้อรัง",
+   "แฝดหนึ่งซีด อีกแฝดเลือดข้น",
+   "ไม่มี oligo/poly (ต่างจาก TTTS)",
+   "MCA-PSV ≥ 1.5 และ ≤ 0.8 MoM หรือต่าง ≥ 1.0",
+   "เกิดเองหรือหลัง laser TTTS",
+   "MC → US ทุก 2 สัปดาห์จาก 16 สัปดาห์ + MCA-PSV จาก 20 สัปดาห์"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ E ความมั่นใจสูง",
+  "mnemonic": "<b>'TAPS: Thin blood vs Thick blood, Amniotic fluid Plain'</b>",
+  "guide": "Khalil A, et al. Consensus diagnostic criteria and monitoring of twin anemia–polycythemia sequence: Delphi procedure (Ultrasound Obstet Gynecol 2020;56:388–94); Khalil A, et al. ISUOG Practice Guidelines (updated): role of ultrasound in twin pregnancy (Ultrasound Obstet Gynecol 2025;65(2); doi 10.1002/uog.29166)",
+  "variants": [
+   "หลังทำ laser รักษา TTTS 3 สัปดาห์ → เฝ้า MCA-PSV เพราะเกิด TAPS ได้จาก anastomosis ที่เหลือ",
+   "แฝด MC แฝดหนึ่งไม่มีหัวใจ ได้เลือดจากแฝดปกติ → TRAP sequence",
+   "แฝด MC ทารกหนึ่งเสียชีวิต → แฝดที่เหลือเสี่ยงซีดเฉียบพลันจากเลือดไหลย้อนผ่าน anastomosis"
+  ],
+  "src": "Unit 2.3.15 Pregnancy, childbirth & puerperium · Twin anemia–polycythemia sequence · Diagnosis · ปี 1–3 (เอ็มบริโอ/รก) · ปี 4–5 (OB)",
+  "tags": [
+   "2.3.15 Pregnancy, childbirth & puerperium",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 82,
+  "stem": "A 30-year-old woman, gravida 3, para 1, comes to the clinic because of mild right lower abdominal discomfort. Her last menstrual period was 7 weeks ago. Two years ago, she had a right salpingectomy for a ruptured tubal pregnancy. Blood pressure is 118/74 mm Hg, and pulse is 80/min. The abdomen is soft with minimal right-sided tenderness. Serum β-hCG is 9,800 mIU/mL. Transvaginal ultrasonography shows an empty endometrial cavity. A gestational sac containing a live embryo is located at the upper right corner of the uterus, separated from the lateral edge of the endometrial cavity, with a surrounding myometrial layer of 3 mm and a thin echogenic line extending from the endometrium to the sac. There is no free fluid. Which of the following is the most likely diagnosis?",
+  "opts": [
+   "Ampullary tubal pregnancy",
+   "Interstitial pregnancy",
+   "Cesarean scar pregnancy",
+   "Cervical pregnancy",
+   "Angular intrauterine pregnancy"
+  ],
+  "ans": 1,
+  "interp": "<b>เคยตัดท่อนำไข่ขวา + โพรงมดลูกว่าง + ถุงการตั้งครรภ์อยู่มุมบนขวาแยกจากโพรงมดลูก + กล้ามเนื้อมดลูกล้อมรอบบางเพียง 3 มม. + interstitial line sign</b> → <b>interstitial pregnancy</b>",
+  "why": "<b>นิยาม (ESHRE 2020):</b> interstitial = ฝังในส่วนของท่อนำไข่ที่วิ่งผ่านผนังมดลูก · ESHRE ให้เลิกใช้คำว่า angular (ถือเป็นครรภ์ในโพรงมดลูกตำแหน่งปกติที่ฝังมุมบนด้านข้าง ต่อได้) และเลิกใช้คำว่า cornual · ครรภ์ใน rudimentary horn ของ unicornuate uterus เรียก rudimentary horn pregnancy · <b>US ของ interstitial:</b> โพรงมดลูกว่าง, ถุงอยู่นอกโพรงมดลูกที่มุมบน, <b>กล้ามเนื้อมดลูกรอบถุง &lt; 5 มม.</b>, <b>interstitial line sign</b> (เส้นสว่างจากเยื่อบุถึงถุง) · 3D US/MRI ช่วยเมื่อไม่ชัด · <b>ปัจจัยเสี่ยง:</b> เคยตัดท่อนำไข่ข้างเดียวกัน, เคย ectopic, IVF · <b>อันตราย:</b> ผนังยืดได้มากกว่าจึงแตกช้า (มัก 8–16 สัปดาห์) แต่<b>แตกแล้วเลือดออกรุนแรง</b> (ใกล้ uterine และ ovarian vessels) · <b>รักษา:</b> คงที่ → methotrexate (systemic/เฉพาะที่) หรือผ่าตัดผ่านกล้อง (cornuostomy/wedge resection); ไม่คงที่ → ผ่าตัดฉุกเฉิน · ครรภ์ถัดไปเสี่ยงมดลูกแตก → พิจารณาผ่าคลอดก่อนเจ็บครรภ์",
+  "wrong": {
+   "A": "ถุงอยู่ภายในขอบเขตของมดลูกและมีกล้ามเนื้อมดลูกล้อมรอบ · จะถูกถ้าผู้ป่วยอีกรายมีท่อนำไข่ครบ TVS โพรงมดลูกว่าง เห็นก้อน adnexa ด้านซ้ายแยกจากรังไข่และมดลูก มีวงแหวนรอบถุง (tubal ring) — ampullary tubal pregnancy",
+   "C": "ถุงอยู่มุมบนของมดลูก ไม่ใช่ที่ส่วนล่างด้านหน้าซึ่งเป็นตำแหน่งแผลผ่าคลอด · จะถูกถ้าผู้ป่วยอีกรายเคยผ่าคลอด 2 ครั้ง TVS เห็นถุงฝังที่แผลผ่าตัดด้านหน้าของส่วนล่างมดลูก โพรงมดลูกและคอมดลูกว่าง — cesarean scar pregnancy",
+   "D": "ถุงอยู่มุมบนของมดลูก ไม่ใช่ในคอมดลูก · จะถูกถ้าผู้ป่วยอีกรายเลือดออกทางช่องคลอดมากไม่เจ็บ TVS เห็นถุงพร้อมตัวอ่อนที่มีหัวใจเต้นภายในคอมดลูกใต้ internal os มดลูกรูปนาฬิกาทราย — cervical pregnancy",
+   "E": "ถุงแยกออกจากขอบโพรงมดลูก และกล้ามเนื้อรอบถุงบาง 3 มม. · จะถูกถ้าผู้ป่วยอีกรายมีถุงอยู่ที่มุมข้างของโพรงมดลูก ต่อเนื่องกับเยื่อบุโพรงมดลูก กล้ามเนื้อรอบถุงหนา > 5 มม. — angular intrauterine pregnancy"
+  },
+  "trap": "ถุงอยู่ในมดลูก = ครรภ์ปกติ — <b>ถุงที่มุมบนแยกจากโพรงมดลูก กล้ามเนื้อรอบถุง &lt; 5 มม. = interstitial ectopic เสี่ยงแตกเลือดออกรุนแรง</b>",
+  "summary": [
+   "interstitial = ในส่วนท่อนำไข่ที่อยู่ในผนังมดลูก",
+   "โพรงมดลูกว่าง ถุงอยู่มุมบนนอกโพรง",
+   "กล้ามเนื้อรอบถุง &lt; 5 มม. + interstitial line",
+   "ปัจจัยเสี่ยง: เคยตัดท่อนำไข่ข้างเดียวกัน",
+   "แตกช้าแต่เลือดออกรุนแรง",
+   "angular = อยู่ในโพรงมดลูก ต่อได้"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ B ความมั่นใจสูง",
+  "mnemonic": "<b>'Interstitial: In the wall, Isolated from cavity, Increased bleeding risk'</b>",
+  "guide": "ESHRE Working Group on Ectopic Pregnancy. Terminology for describing normally sited and ectopic pregnancies on ultrasound: ESHRE recommendations for good practice (Hum Reprod Open 2020;2020:hoaa055); ACOG Practice Bulletin No. 193: Tubal Ectopic Pregnancy (Obstet Gynecol 2018;131:e91–103)",
+  "variants": [
+   "IVF ใส่ตัวอ่อน 2 ตัว TVS เห็นครรภ์ในโพรงมดลูกร่วมกับก้อนที่ adnexa และเลือดในช่องท้อง → heterotopic pregnancy",
+   "ectopic ที่รังไข่ → ถุงอยู่ภายในรังไข่ เคลื่อนไปพร้อมรังไข่เมื่อกดหัวตรวจ",
+   "interstitial ยังไม่แตก hCG ต่ำ ไม่มีหัวใจตัวอ่อน → methotrexate ได้ ติดตาม hCG"
+  ],
+  "src": "Unit 2.3.15 Pregnancy, childbirth & puerperium · Interstitial ectopic pregnancy · Diagnosis · ปี 1–3 (กายวิภาคท่อนำไข่) · ปี 4–5 (OB-GYN)",
+  "tags": [
+   "2.3.15 Pregnancy, childbirth & puerperium",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 83,
+  "stem": "A 34-year-old woman comes to the emergency department 2 weeks after an uncomplicated vaginal birth because of sudden, crushing chest pain radiating to her left arm with sweating that began 1 hour ago. She has no hypertension, diabetes, hyperlipidemia, or tobacco use, and she has never used cocaine. Blood pressure is 128/78 mm Hg, pulse is 96/min, and oxygen saturation is 98% on room air. The legs are not swollen. ECG shows ST-segment elevation in leads V2–V4. High-sensitivity troponin is markedly elevated. Echocardiography shows anterior wall hypokinesis with a left ventricular ejection fraction of 50%. Emergency coronary angiography shows a long, smooth, tapering narrowing of the mid left anterior descending artery that persists after intracoronary nitroglycerin, without atherosclerotic plaque or intraluminal filling defect. Which of the following is the most likely diagnosis?",
+  "opts": [
+   "Atherosclerotic plaque rupture with thrombus",
+   "Transient coronary artery vasospasm",
+   "Peripartum dilated cardiomyopathy",
+   "Spontaneous coronary artery dissection",
+   "Acute pulmonary thromboembolism"
+  ],
+  "ans": 3,
+  "interp": "<b>หลังคลอด 2 สัปดาห์ ไม่มีปัจจัยเสี่ยงหลอดเลือด + STEMI + angiography เห็นหลอดเลือดตีบยาวเรียวค่อย ๆ แคบ ไม่มี plaque/ลิ่มเลือด</b> → <b>spontaneous coronary artery dissection (SCAD)</b> (type 2)",
+  "why": "<b>SCAD:</b> ผนังหลอดเลือดหัวใจฉีก/มีเลือดออกในชั้น media → <b>intramural hematoma</b> ดันผนังจนรูตีบ (ไม่ใช่ atherosclerosis) · <b>สาเหตุที่พบบ่อยที่สุดของกล้ามเนื้อหัวใจขาดเลือดที่สัมพันธ์กับการตั้งครรภ์</b> พบมากในช่วงหลังคลอดไม่กี่สัปดาห์แรก — ฮอร์โมน (progesterone/estrogen ทำให้ผนังหลอดเลือดอ่อนแอ) + แรงเฉือนจากการไหลเวียนที่เพิ่มขึ้นและแรงเบ่ง · สัมพันธ์กับ <b>fibromuscular dysplasia</b> · <b>angiography:</b> type 1 เห็น double lumen, <b>type 2 ตีบยาวเรียว</b> (พบบ่อยสุด), type 3 คล้าย plaque · <b>รักษา:</b> คงที่และเลือดไหลดี → <b>รักษาแบบอนุรักษ์</b> (ส่วนใหญ่หายเองใน 30–90 วัน) เพราะใส่ขดลวดเสี่ยง dissection ลาม · ไม่ให้ fibrinolysis · β-blocker, aspirin · ตรวจหา FMD ในหลอดเลือดอื่น · ระวังการตั้งครรภ์ซ้ำ (Pregnancy Heart Team)",
+  "wrong": {
+   "A": "ไม่มีปัจจัยเสี่ยงหลอดเลือดแดงแข็ง และ angiography ไม่พบ plaque หรือลิ่มเลือด · จะถูกถ้าผู้ป่วยอีกรายเป็นชายอายุ 58 ปี สูบบุหรี่ เบาหวาน angiography เห็น plaque แตกพร้อมลิ่มเลือดอุดใน LAD — atherosclerotic plaque rupture with thrombus",
+   "B": "การตีบยังคงอยู่หลังฉีด nitroglycerin เข้าหลอดเลือดหัวใจ จึงไม่ใช่การหดเกร็ง · จะถูกถ้าผู้ป่วยอีกรายเจ็บหน้าอกตอนเช้ามืดเป็นพัก ๆ ขณะพัก ST ยกชั่วคราวแล้วกลับปกติ angiography ตีบเมื่อกระตุ้นด้วย acetylcholine และหายด้วย nitroglycerin — transient coronary artery vasospasm",
+   "C": "EF 50% และผนังหัวใจผิดปกติเฉพาะส่วนตรงกับหลอดเลือดที่ตีบ · จะถูกถ้าผู้ป่วยอีกรายหลังคลอด 1 เดือน เหนื่อยง่าย นอนราบไม่ได้ ขาบวม echo หัวใจห้องล่างซ้ายขยาย EF 30% บีบตัวลดลงทั่ว ๆ ไม่มีโรคหัวใจเดิม — peripartum dilated cardiomyopathy",
+   "E": "ออกซิเจนปกติ ขาไม่บวม และมี ST ยกพร้อมหลอดเลือดหัวใจตีบ · จะถูกถ้าผู้ป่วยอีกรายหลังผ่าคลอด 5 วัน หอบเหนื่อยทันที SpO₂ 88% หัวใจเต้นเร็ว CTPA เห็นลิ่มเลือดใน pulmonary artery — acute pulmonary thromboembolism"
+  },
+  "trap": "หญิงหลังคลอดอายุน้อยไม่มีปัจจัยเสี่ยง เจ็บหน้าอก = ไม่ใช่โรคหัวใจ — <b>SCAD เป็นสาเหตุ MI ที่พบบ่อยที่สุดช่วงตั้งครรภ์/หลังคลอด และมักรักษาแบบอนุรักษ์</b>",
+  "summary": [
+   "SCAD = intramural hematoma ไม่ใช่ plaque",
+   "สาเหตุ MI สัมพันธ์การตั้งครรภ์ที่พบบ่อยที่สุด",
+   "พบมากช่วงหลังคลอดสัปดาห์แรก ๆ",
+   "type 2 = ตีบยาวเรียว (พบบ่อยสุด)",
+   "คงที่ → อนุรักษ์ ไม่ให้ fibrinolysis",
+   "ตรวจหา fibromuscular dysplasia"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ D ความมั่นใจสูง",
+  "mnemonic": "<b>'SCAD: Smooth tapering, Sudden, Seen after delivery'</b>",
+  "guide": "Hayes SN, et al. Spontaneous Coronary Artery Dissection: Current State of the Science — A Scientific Statement From the American Heart Association (Circulation 2018;137:e523–57); 2025 ESC Guidelines for the management of cardiovascular disease and pregnancy (Eur Heart J 2025; doi 10.1093/eurheartj/ehaf193)",
+  "variants": [
+   "SCAD ที่ left main อุดตันไม่คงที่ → revascularization (PCI/CABG) ตามสภาพ",
+   "หญิงตั้งครรภ์ 32 สัปดาห์ STEMI จาก plaque → primary PCI ได้ (ป้องกันรังสีท้อง)",
+   "หลัง SCAD ต้องการตั้งครรภ์อีก → ปรึกษา Pregnancy Heart Team เพราะเสี่ยงเกิดซ้ำ"
+  ],
+  "src": "Unit 2.3.15 Pregnancy, childbirth & puerperium · Postpartum spontaneous coronary artery dissection · Diagnosis · ปี 2–3 (พยาธิหลอดเลือด) · ปี 4–5 (Med/OB)",
+  "tags": [
+   "2.3.15 Pregnancy, childbirth & puerperium",
+   "2.3.9 Circulatory",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 84,
+  "stem": "A 26-year-old woman, gravida 1, at 14 weeks' gestation works as a teacher at a day-care center. Three weeks ago, she had a mild illness with fever, fatigue, and sore throat that resolved without treatment. Because of a cytomegalovirus outbreak among the children, her physician ordered serologic testing, which shows positive CMV IgM and positive CMV IgG. She has no stored serum samples from before this pregnancy. Ultrasonography today shows a normal fetus consistent with dates. She asks whether this is a new infection. Which of the following is the most appropriate next step in evaluation?",
+  "opts": [
+   "CMV IgG avidity testing",
+   "Amniocentesis for CMV PCR now",
+   "Repeat CMV IgG in 2 to 3 weeks",
+   "Urine CMV polymerase chain reaction",
+   "Fetal magnetic resonance imaging"
+  ],
+  "ans": 0,
+  "interp": "<b>ครรภ์ 14 สัปดาห์ สัมผัสเด็กเล็ก มีไข้ไม่สบายเมื่อ 3 สัปดาห์ก่อน + CMV IgM บวก IgG บวก + ไม่มีผลเลือดเก่าเทียบ</b> → แยก primary infection ด้วย <b>CMV IgG avidity</b>",
+  "why": "<b>ปัญหาของ IgM:</b> CMV IgM บวกได้นานหลายเดือนหลังติดเชื้อ, บวกจาก reactivation/reinfection และ cross-reactivity → IgM บวกเดี่ยว ๆ บอก primary infection ไม่ได้ · <b>SMFM #39:</b> วินิจฉัย primary CMV ในครรภ์จาก <b>IgG seroconversion</b> (เดิมลบ → บวก) หรือ <b>IgM บวก + IgG บวก + IgG avidity ต่ำ</b> · avidity ต่ำ = ติดเชื้อภายในราว 3–4 เดือน · avidity สูงตั้งแต่ไตรมาสแรก = ติดเชื้อก่อนตั้งครรภ์ เสี่ยงต่อทารกต่ำมาก · <b>ความเสี่ยงส่งต่อทารก</b> หลัง primary infection ~30% ไตรมาสแรก ถึง 40–70% ไตรมาสสาม แต่<b>ความพิการรุนแรงเกิดจากการติดเชื้อช่วงต้นครรภ์</b> · ยืนยัน primary → amniocentesis ตรวจ CMV PCR <b>หลัง 21 สัปดาห์และ ≥ 6–8 สัปดาห์หลังแม่ติดเชื้อ</b> + US ติดตาม · ป้องกัน: ล้างมือหลังสัมผัสน้ำลาย/ปัสสาวะเด็ก ไม่ใช้ช้อนแก้วร่วม",
+  "wrong": {
+   "B": "ครรภ์ 14 สัปดาห์และเพิ่งป่วยเมื่อ 3 สัปดาห์ก่อน ยังเร็วเกินจะตรวจน้ำคร่ำได้แม่น และยังไม่ยืนยัน primary infection · จะถูกถ้าผู้ป่วยอีกรายครรภ์ 22 สัปดาห์ ยืนยัน primary CMV ตั้งแต่ 12 สัปดาห์ (avidity ต่ำ) — amniocentesis for CMV PCR now",
+   "C": "IgG บวกอยู่แล้ว การตรวจซ้ำแสดง seroconversion ไม่ได้ · จะถูกถ้าผู้ป่วยอีกรายครรภ์ 12 สัปดาห์ มี CMV IgM บวกแต่ IgG ลบ หลังป่วยคล้ายไข้หวัด 1 สัปดาห์ — repeat CMV IgG in 2 to 3 weeks",
+   "D": "แม่ที่ติดเชื้อซ้ำหรือ reactivation ก็ขับเชื้อทางปัสสาวะได้ แยก primary ไม่ได้ · จะถูกถ้าผู้ป่วยอีกรายเป็นทารกอายุ 7 วัน ไม่ผ่านการตรวจคัดกรองการได้ยิน ต้องการวินิจฉัย congenital CMV ภายใน 21 วันแรก — urine CMV polymerase chain reaction",
+   "E": "US ทารกปกติ และยังไม่ทราบว่าแม่เป็น primary infection หรือทารกติดเชื้อ · จะถูกถ้าผู้ป่วยอีกรายครรภ์ 28 สัปดาห์ ยืนยันทารกติดเชื้อ CMV จาก PCR น้ำคร่ำ US เห็นโพรงสมองขยายเล็กน้อย — fetal magnetic resonance imaging"
+  },
+  "trap": "CMV IgM บวก = ติดเชื้อใหม่ แนะนำยุติการตั้งครรภ์ — <b>IgM บวกได้นาน/บวกลวง ต้องยืนยันด้วย IgG avidity ต่ำหรือ seroconversion</b>",
+  "summary": [
+   "CMV IgM บวกบอก primary ไม่ได้",
+   "primary = seroconversion หรือ IgM+ IgG+ avidity ต่ำ",
+   "avidity ต่ำ = ติดเชื้อใน ~3–4 เดือน",
+   "avidity สูงในไตรมาสแรก = ติดเชื้อก่อนตั้งครรภ์",
+   "amnio PCR หลัง 21 สัปดาห์ และ ≥ 6–8 สัปดาห์หลังติดเชื้อ",
+   "ทารกแรกเกิด: urine/saliva PCR ภายใน 21 วัน"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ A ความมั่นใจสูง",
+  "mnemonic": "<b>'IgM is Misleading → Avidity Answers'</b>",
+  "guide": "Society for Maternal-Fetal Medicine Consult Series #39: Diagnosis and antenatal management of congenital cytomegalovirus infection (Am J Obstet Gynecol 2016;214:B5–11; reaffirmed 2022); Leruez-Ville M, et al. Cytomegalovirus infection during pregnancy: state of the science (Am J Obstet Gynecol 2020;223:330–49)",
+  "variants": [
+   "primary CMV ไตรมาสแรกยืนยันแล้ว → valacyclovir ขนาดสูงลดการส่งต่อทารกได้ในบาง RCT (ยังไม่เป็นมาตรฐานทุกแนวทาง)",
+   "avidity สูงตรวจที่ 12 สัปดาห์ → ติดเชื้อก่อนตั้งครรภ์ ให้ความมั่นใจ",
+   "ทารก congenital CMV มีอาการ (ศีรษะเล็ก ตับม้ามโต) → valganciclovir 6 เดือน เริ่มภายในเดือนแรก"
+  ],
+  "src": "Unit 2.3.15 Pregnancy, childbirth & puerperium · Primary cytomegalovirus infection in pregnancy → IgG avidity · Laboratory · ปี 2–3 (จุลชีววิทยา/ภูมิคุ้มกัน) · ปี 4–5 (OB)",
+  "tags": [
+   "2.3.15 Pregnancy, childbirth & puerperium",
+   "2.3.1 Infectious & parasitic",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 85,
+  "stem": "A 31-year-old woman, gravida 3, para 2, at 32 weeks' gestation has transvaginal ultrasonography showing a posterior placenta that completely covers the internal cervical os. Both previous children were born vaginally at term, and she has never had uterine surgery. There are no signs of placenta accreta spectrum. She has never had vaginal bleeding during this pregnancy, has no contractions, lives 15 minutes from the hospital, and has a reliable car. Fetal growth is normal, and her hemoglobin is 11.8 g/dL. Which of the following is the most appropriate management plan?",
+  "opts": [
+   "Planned cesarean at 39 0/7 weeks",
+   "Inpatient admission until delivery",
+   "Planned cesarean at 36 0/7 to 37 6/7 weeks",
+   "Await labor with planned vaginal birth",
+   "Cervical cerclage now"
+  ],
+  "ans": 2,
+  "interp": "<b>รกเกาะต่ำคลุมปากมดลูกทั้งหมดที่ 32 สัปดาห์ + ไม่เคยเลือดออก + ไม่มี PAS + บ้านใกล้</b> → ดูแลแบบผู้ป่วยนอก และ<b>นัดผ่าตัดคลอดที่ 36 0/7–37 6/7 สัปดาห์</b>",
+  "why": "<b>หลัก (ACOG CO 831; RCOG GTG 27a):</b> placenta previa → <b>ผ่าตัดคลอดตามนัด 36 0/7–37 6/7 สัปดาห์</b> (ชั่งน้ำหนักระหว่างความเสี่ยงเลือดออกเมื่อเจ็บครรภ์กับผลของคลอดก่อนกำหนด) · PAS → 34 0/7–35 6/7 สัปดาห์ · <b>การตรวจติดตาม:</b> รกต่ำที่ 20 สัปดาห์ส่วนใหญ่เลื่อนขึ้นเอง → ตรวจซ้ำราว 32 สัปดาห์ ยังคลุมอยู่ → ตรวจอีกครั้งราว 36 สัปดาห์ · ขอบรกห่าง os &lt; 2 ซม. (low-lying) อาจลองคลอดได้ตามรายบุคคล; ≥ 2 ซม. คลอดทางช่องคลอดได้ · <b>ระหว่างรอ:</b> งดตรวจภายในด้วยนิ้ว/มีเพศสัมพันธ์, แจ้งให้มาทันทีเมื่อเลือดออก, แก้ซีด, steroid เมื่อเสี่ยงคลอดก่อน 34 สัปดาห์, Rh ลบ → anti-D เมื่อเลือดออก · เลือดออกมาก/ไม่คงที่ → ผ่าตัดคลอดฉุกเฉินทุกอายุครรภ์ · ไม่เคยผ่าตัดมดลูก → เสี่ยง PAS ต่ำ",
+  "wrong": {
+   "A": "การรอถึง 39 สัปดาห์เพิ่มโอกาสเจ็บครรภ์และเลือดออกมากก่อนผ่าตัด · จะถูกถ้าผู้ป่วยอีกรายครรภ์ครบกำหนด รกอยู่ยอดมดลูก ทารกท่าก้นที่ปฏิเสธการหมุนกลับท่า — planned cesarean at 39 0/7 weeks",
+   "B": "ไม่เคยเลือดออก บ้านใกล้และเดินทางสะดวก จึงดูแลแบบผู้ป่วยนอกได้ · จะถูกถ้าผู้ป่วยอีกรายเป็น previa ที่มีเลือดออก 3 ครั้งแล้ว บ้านอยู่ห่างโรงพยาบาล 3 ชม. และไม่มีรถ — inpatient admission until delivery",
+   "D": "รกคลุมปากมดลูกทั้งหมด คลอดทางช่องคลอดไม่ได้ · จะถูกถ้าผู้ป่วยอีกรายตรวจซ้ำที่ 36 สัปดาห์พบขอบรกห่าง internal os 2.5 ซม. ทารกศีรษะลง — await labor with planned vaginal birth",
+   "E": "ลูกสองคนก่อนคลอดครบกำหนด ไม่มีประวัติแท้งไตรมาสสองหรือปากมดลูกเปิดโดยไม่เจ็บ และ cerclage ไม่ได้ช่วยป้องกันเลือดออกจากรกเกาะต่ำ · จะถูกถ้าผู้ป่วยอีกรายครรภ์ 13 สัปดาห์ เคยแท้งไตรมาสสองจากปากมดลูกเปิดโดยไม่เจ็บ 3 ครั้ง — cervical cerclage now"
+  },
+  "trap": "รกเกาะต่ำไม่มีอาการ รอผ่าคลอดที่ 39 สัปดาห์เหมือนการผ่าคลอดตามนัดทั่วไป — <b>previa นัดผ่าตัดคลอด 36 0/7–37 6/7 สัปดาห์ (PAS 34–35 6/7)</b>",
+  "summary": [
+   "previa → ผ่าตัดคลอด 36 0/7–37 6/7",
+   "PAS → 34 0/7–35 6/7",
+   "ตรวจซ้ำที่ ~32 และ ~36 สัปดาห์",
+   "ขอบรก ≥ 2 ซม. จาก os → คลอดทางช่องคลอดได้",
+   "งดตรวจภายในด้วยนิ้ว",
+   "เลือดออกมาก → ผ่าตัดฉุกเฉิน"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ C ความมั่นใจสูง",
+  "mnemonic": "<b>'Previa: Plan the section at Thirty-six to Thirty-seven'</b>",
+  "guide": "ACOG Committee Opinion No. 831: Medically Indicated Late-Preterm and Early-Term Deliveries (Obstet Gynecol 2021;138:e35–9); RCOG Green-top Guideline No. 27a: Placenta Praevia and Placenta Accreta: Diagnosis and Management (BJOG 2019;126:e1–48)",
+  "variants": [
+   "previa + เคยผ่าคลอด 2 ครั้ง รกด้านหน้าทับแผล → ประเมิน PAS ส่งศูนย์เฉพาะ",
+   "previa เลือดออกครั้งแรกที่ 30 สัปดาห์ ปริมาณน้อย หยุดเอง สัญญาณชีพปกติ → รับไว้สังเกต ให้ steroid",
+   "previa Rh(D) ลบ มีเลือดออก → ให้ anti-D และตรวจ Kleihauer–Betke"
+  ],
+  "src": "Unit 2.3.15 Pregnancy, childbirth & puerperium · Asymptomatic placenta previa → planned cesarean at 36 0/7–37 6/7 weeks · Treatment · ปี 4–5 (OB)",
+  "tags": [
+   "2.3.15 Pregnancy, childbirth & puerperium",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 86,
+  "stem": "At 40 weeks' gestation, a 27-year-old woman, gravida 1, has been in labor for 14 hours with ruptured membranes for 10 hours. A cesarean delivery is planned for arrest of dilation at 7 cm. Temperature is 37.3°C, the uterus is nontender, the fetal heart rate tracing is category I, and her group B streptococcus culture was negative. She weighs 80 kg and has no drug allergies. Which of the following is the most appropriate antimicrobial prophylaxis?",
+  "opts": [
+   "Cefazolin plus azithromycin before incision",
+   "Cefazolin 2 g IV after the cord is clamped",
+   "Ampicillin plus gentamicin",
+   "Clindamycin plus gentamicin before incision",
+   "No antibiotics unless she becomes febrile"
+  ],
+  "ans": 0,
+  "interp": "<b>ผ่าตัดคลอดระหว่างเจ็บครรภ์ + ถุงน้ำแตกแล้ว + ไม่มีไข้ ไม่แพ้ยา น้ำหนัก 80 kg</b> → <b>cefazolin 2 g IV ร่วมกับ azithromycin 500 mg IV ภายใน 60 นาทีก่อนลงมีด</b>",
+  "why": "<b>ACOG PB 199:</b> ทุกการผ่าตัดคลอดให้ยาปฏิชีวนะป้องกัน <b>ภายใน 60 นาทีก่อนลงมีด</b> (ดีกว่าให้หลังหนีบสายสะดือ — ลดการติดเชื้อแผลและ endometritis โดยไม่เพิ่มผลเสียต่อทารก) · <b>cefazolin 2 g</b> (≥ 120 kg → 3 g) · <b>ผ่าตัดคลอดระหว่างเจ็บครรภ์หรือหลังถุงน้ำแตก → เพิ่ม azithromycin 500 mg IV</b> (C/SOAP, NEJM 2016: ลด endometritis + แผลติดเชื้อ) · แพ้ β-lactam รุนแรง (anaphylaxis, angioedema) → <b>clindamycin 900 mg + gentamicin 5 mg/kg</b> · ผ่าตัดนานกว่า 4 ชม. หรือเสียเลือด > 1,500 mL → ให้ซ้ำ · ทำความสะอาดช่องคลอดด้วย povidone-iodine/chlorhexidine ก่อนผ่าตัดในรายเจ็บครรภ์/ถุงน้ำแตก · มีไข้ intraamniotic infection → เป็นการรักษา ไม่ใช่การป้องกัน",
+  "wrong": {
+   "B": "ให้หลังหนีบสายสะดือได้ผลป้องกันน้อยกว่าให้ก่อนลงมีด · ไม่มีสถานการณ์ใดที่การให้ cefazolin หลังหนีบสายสะดือเหมาะกว่าการให้ก่อนลงมีดในการผ่าตัดคลอด เพราะ ACOG PB 199 แนะนำให้ภายใน 60 นาทีก่อนลงมีดทุกราย",
+   "C": "ไม่มีไข้ มดลูกไม่กดเจ็บ จึงยังไม่มี intraamniotic infection · ไม่มีสถานการณ์ใดที่ ampicillin ร่วมกับ gentamicin เป็นยาป้องกันการติดเชื้อที่เหมาะสมที่สุดสำหรับการผ่าตัดคลอด เพราะยาป้องกันมาตรฐานคือ cefazolin (± azithromycin) หรือ clindamycin + gentamicin เมื่อแพ้ β-lactam รุนแรง ส่วน ampicillin + gentamicin เป็นยารักษา intraamniotic infection ไม่ใช่ยาป้องกัน",
+   "D": "ไม่มีประวัติแพ้ยา · จะถูกถ้าผู้ป่วยอีกรายต้องผ่าตัดคลอด เคยแพ้ penicillin แบบ anaphylaxis — clindamycin plus gentamicin before incision",
+   "E": "การผ่าตัดคลอดทุกรายต้องได้ยาป้องกัน ไม่ใช่รอให้มีไข้ · ไม่มีสถานการณ์ใดที่การไม่ให้ยาปฏิชีวนะป้องกันเลยเป็นการเตรียมผ่าตัดคลอดที่เหมาะสม เพราะยาป้องกันลดการติดเชื้อหลังผ่าตัดคลอดทั้งแบบนัดและฉุกเฉิน"
+  },
+  "trap": "ให้ยาหลังหนีบสายสะดือเพื่อไม่ให้ยาถึงทารก — <b>ให้ cefazolin ก่อนลงมีด 60 นาที และเพิ่ม azithromycin เมื่อผ่าตัดระหว่างเจ็บครรภ์/ถุงน้ำแตก</b>",
+  "summary": [
+   "ให้ภายใน 60 นาทีก่อนลงมีด",
+   "cefazolin 2 g (≥ 120 kg → 3 g)",
+   "เจ็บครรภ์/ถุงน้ำแตก → + azithromycin 500 mg",
+   "แพ้รุนแรง → clindamycin + gentamicin",
+   "ให้ซ้ำเมื่อ > 4 ชม. หรือเสียเลือด > 1,500 mL",
+   "เตรียมช่องคลอดด้วยน้ำยาฆ่าเชื้อ"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ A ความมั่นใจสูง",
+  "mnemonic": "<b>'Before the Blade: Cefazolin + Azithro when in labor'</b>",
+  "guide": "ACOG Practice Bulletin No. 199: Use of Prophylactic Antibiotics in Labor and Delivery (Obstet Gynecol 2018;132:e103–19); Tita ATN, et al. Adjunctive Azithromycin Prophylaxis for Cesarean Delivery (C/SOAP) (N Engl J Med 2016;375:1231–41)",
+  "variants": [
+   "ผ่าตัดคลอดตามนัด ถุงน้ำไม่แตก ไม่เจ็บครรภ์ → cefazolin เดี่ยว (ไม่ต้อง azithromycin)",
+   "น้ำหนัก 130 kg → cefazolin 3 g",
+   "ผ่าตัดคลอดนาน 4.5 ชม. → ให้ cefazolin ซ้ำระหว่างผ่าตัด"
+  ],
+  "src": "Unit 2.3.15 Pregnancy, childbirth & puerperium · Cesarean in labor → cefazolin plus azithromycin before incision · Treatment · ปี 2–3 (เภสัชวิทยา) · ปี 4–5 (OB)",
+  "tags": [
+   "2.3.15 Pregnancy, childbirth & puerperium",
+   "2.3.1 Infectious & parasitic",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 87,
+  "stem": "A scheduled repeat cesarean delivery under spinal anesthesia is under way for a 30-year-old woman, gravida 2, para 1, at 39 weeks' gestation. A 1-L crystalloid co-load is running, and left uterine displacement is in place. Five minutes after the spinal injection, she reports nausea and lightheadedness. Blood pressure has fallen from 124/76 mm Hg to 82/48 mm Hg, and pulse is 96/min. Oxygen saturation is 99%, and she is awake and talking. The fetal heart rate is 140/min. Which of the following is the most appropriate next step?",
+  "opts": [
+   "Intravenous ephedrine",
+   "Intravenous naloxone",
+   "Intravenous atropine",
+   "Intravenous phenylephrine",
+   "Epinephrine 1 mg intravenously"
+  ],
+  "ans": 3,
+  "interp": "<b>หลัง spinal anesthesia ความดันตกจาก 124 เหลือ 82 mmHg (> 20%) มีคลื่นไส้หน้ามืด + ชีพจรไม่ช้า (96/นาที) + จัดท่าและให้สารน้ำแล้ว</b> → <b>phenylephrine ทางหลอดเลือดดำ</b>",
+  "why": "<b>กลไก (ปี 2–3):</b> spinal ยับยั้ง sympathetic → หลอดเลือดดำและแดงขยาย → preload และ SVR ลด → ความดันตก ทำให้เลือดไปมดลูกลด (ไม่มี autoregulation) → ทารกเป็นกรด · <b>International consensus (Kinsella, Anaesthesia 2018):</b> <b>phenylephrine (α1 agonist) เป็นยาแรก</b> ให้ป้องกันแบบ infusion ตั้งแต่หลังฉีด spinal และ bolus เมื่อความดันตก · เป้า SBP ≥ 90% ของ baseline หลีกเลี่ยง &lt; 80% · phenylephrine ดีต่อภาวะกรดด่างของทารกกว่า ephedrine (ephedrine ผ่านรก เพิ่มเมแทบอลิซึมทารก) · <b>ความดันตก + หัวใจช้า</b> → ephedrine หรือ glycopyrrolate/atropine · norepinephrine ขนาดต่ำเป็นทางเลือก · ร่วมกับ <b>left uterine displacement</b> และ crystalloid co-load · ระวัง reflex bradycardia จาก phenylephrine",
+  "wrong": {
+   "A": "ชีพจร 96/นาที ไม่ช้า จึงใช้ phenylephrine ซึ่งดีต่อทารกกว่า · จะถูกถ้าผู้ป่วยอีกรายหลัง spinal เพื่อผ่าคลอด ความดันลดจาก 120/70 เหลือ 100/60 mmHg (ราว 83% ของ baseline) ร่วมกับชีพจรลดเหลือ 56/นาที — intravenous ephedrine",
+   "B": "รู้สึกตัวดี พูดคุยได้ SpO₂ 99% ไม่มีภาวะกดการหายใจจาก opioid · จะถูกถ้าผู้ป่วยอีกรายหลังได้ intrathecal morphine 6 ชม. ซึม หายใจ 6 ครั้ง/นาที รูม่านตาเล็ก — intravenous naloxone",
+   "C": "ชีพจรไม่ช้า ปัญหาคือหลอดเลือดขยาย · จะถูกถ้าผู้ป่วยอีกรายเป็นชายอายุ 60 ปี หัวใจเต้นช้า 38/นาที จาก sinus bradycardia เวียนศีรษะ ความดันต่ำ — intravenous atropine",
+   "E": "ยังมีชีพจรและรู้สึกตัวดี ไม่ใช่หัวใจหยุดเต้น · จะถูกถ้าผู้ป่วยอีกรายหญิงตั้งครรภ์ 36 สัปดาห์ หัวใจหยุดเต้นแบบ asystole กำลังทำ CPR พร้อมดันมดลูกไปทางซ้าย — epinephrine 1 mg intravenously"
+  },
+  "trap": "ความดันตกหลัง spinal ให้ ephedrine เป็นยาแรกเสมอ — <b>ปัจจุบันใช้ phenylephrine เป็นยาแรก (ทารกเป็นกรดน้อยกว่า) ยกเว้นมีหัวใจช้าจึงใช้ ephedrine</b>",
+  "summary": [
+   "spinal → sympathectomy → ความดันตก",
+   "ยาแรก: phenylephrine (bolus/infusion)",
+   "เป้า SBP ≥ 90% ของ baseline",
+   "หัวใจช้า + ความดันตก → ephedrine/anticholinergic",
+   "left uterine displacement + co-load",
+   "ephedrine ทำให้ทารกเป็นกรดมากกว่า"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ D ความมั่นใจสูง",
+  "mnemonic": "<b>'Spinal drop → Phenylephrine first, Ephedrine if slow'</b>",
+  "guide": "Kinsella SM, et al. International consensus statement on the management of hypotension with vasopressors during caesarean section under spinal anaesthesia (Anaesthesia 2018;73:71–92); ACOG Practice Bulletin No. 209: Obstetric Analgesia and Anesthesia (Obstet Gynecol 2019;133:e208–25)",
+  "variants": [
+   "หลัง spinal ผ่าคลอด หายใจลำบาก แขนอ่อนแรง พูดเสียงเบา → high/total spinal: ช่วยหายใจ ใส่ท่อ ให้ยาเพิ่มความดัน",
+   "epidural ระหว่างเจ็บครรภ์ ชาริมฝีปาก หูอื้อ ชักหลังให้ยาชา → local anesthetic systemic toxicity: lipid emulsion 20%",
+   "spinal ผ่าคลอดในผู้ที่มี severe preeclampsia → ความดันตกน้อยกว่าคนปกติ ใช้ vasopressor ขนาดน้อย"
+  ],
+  "src": "Unit 2.3.15 Pregnancy, childbirth & puerperium · Hypotension after spinal anesthesia for cesarean → phenylephrine · Treatment · ปี 2–3 (เภสัชวิทยา) · ปี 4–5 (OB/Anes)",
+  "tags": [
+   "2.3.15 Pregnancy, childbirth & puerperium",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 88,
+  "stem": "A 32-year-old woman, gravida 1, with a dichorionic twin pregnancy at 34 weeks' gestation comes to the clinic because of extreme thirst and passing large volumes of urine for 1 week. She drinks about 7 L of water daily and wakes up four times each night to urinate. Blood pressure is 118/72 mm Hg. Serum studies show sodium 149 mEq/L, potassium 4.0 mEq/L, calcium 9.2 mg/dL, glucose 92 mg/dL, creatinine 0.6 mg/dL, and normal AST, ALT, and platelet count. Serum osmolality is 305 mOsm/kg, and urine osmolality is 110 mOsm/kg. She takes no medications other than prenatal vitamins and has no history of head trauma or psychiatric illness. Which of the following is the most appropriate next step in management?",
+  "opts": [
+   "Overnight water deprivation test",
+   "Hydrochlorothiazide",
+   "Intravenous vasopressin infusion",
+   "Free-water restriction",
+   "Desmopressin (DDAVP)"
+  ],
+  "ans": 4,
+  "interp": "<b>ครรภ์แฝดไตรมาสสาม + ปัสสาวะมาก กระหายน้ำมาก + Na 149 serum osm สูงแต่ urine osm ต่ำมาก (110) + น้ำตาล แคลเซียม K ปกติ ไม่ใช้ยา</b> → <b>transient gestational diabetes insipidus</b> จาก placental vasopressinase → <b>desmopressin</b>",
+  "why": "<b>กลไก (ปี 2–3):</b> รก (syncytiotrophoblast) สร้าง <b>vasopressinase</b> (cystine aminopeptidase) ซึ่งทำลาย AVP · ระดับเพิ่มตามมวลรก สูงสุดไตรมาสสาม → <b>พบมากในครรภ์แฝด</b> · ตับกำจัดเอนไซม์ → <b>ภาวะตับผิดปกติ (preeclampsia, HELLP, AFLP) ทำให้เอนไซม์สูงขึ้น</b> จึงต้องตรวจตับ/ความดันเสมอ · ผู้ที่มี central DI ระดับอ่อนแฝงอยู่ก็อาการแย่ลงได้ · <b>desmopressin</b> (1-deamino-8-D-arginine vasopressin) <b>ทนต่อ vasopressinase</b> → ใช้รักษาได้ผล (AVP ธรรมชาติถูกทำลาย) · <b>ไม่ทำ water deprivation test ในครรภ์</b> (ขาดน้ำเป็นอันตรายต่อแม่และทารก) · ระวัง Na ต่ำเมื่อได้ DDAVP ร่วมกับสารน้ำมากช่วงคลอด · หายเองภายใน 2–6 สัปดาห์หลังคลอด · ภาวะปกติของครรภ์: osmotic threshold ของการกระหายน้ำลดลง → serum osm ปกติในครรภ์ต่ำกว่าคนทั่วไปราว 10 mOsm/kg",
+  "wrong": {
+   "A": "กำลังตั้งครรภ์ การงดน้ำทำให้ขาดน้ำอันตรายต่อแม่และทารก และภาพเข้าได้กับ DI ชัดแล้ว · จะถูกถ้าผู้ป่วยอีกรายไม่ตั้งครรภ์ ปัสสาวะมาก Na 138 urine osm ต่ำ ต้องแยก primary polydipsia จาก DI — overnight water deprivation test",
+   "B": "ไม่ได้ใช้ lithium และไม่มีหลักฐาน nephrogenic DI · จะถูกถ้าผู้ป่วยอีกรายไม่ตั้งครรภ์ ใช้ lithium มาหลายปี ปัสสาวะมาก urine osm ไม่เพิ่มหลังได้ desmopressin — hydrochlorothiazide",
+   "C": "AVP ที่ให้ถูก vasopressinase จากรกทำลายได้ จึงไม่ใช่ยาที่ใช้รักษา DI ในครรภ์ · จะถูกถ้าผู้ป่วยอีกรายเป็น septic shock ได้ norepinephrine ขนาดเพิ่มขึ้นเรื่อย ๆ ความดันยังต่ำ — intravenous vasopressin infusion",
+   "D": "Na สูง serum osm สูง และปัสสาวะเจือจาง การจำกัดน้ำทำให้ Na สูงขึ้นอีก · จะถูกถ้าผู้ป่วยอีกรายมี Na 124 mEq/L serum osm 260 urine osm 480 ปริมาตรร่างกายปกติ จาก SIADH — free-water restriction"
+  },
+  "trap": "ครรภ์แฝดปัสสาวะบ่อย = ภาวะปกติของการตั้งครรภ์ — <b>ปัสสาวะมากหลายลิตร + urine osm ต่ำ + Na สูง = gestational DI จาก vasopressinase รักษาด้วย desmopressin</b>",
+  "summary": [
+   "รกสร้าง vasopressinase ทำลาย AVP",
+   "เพิ่มตามมวลรก → ครรภ์แฝด ไตรมาสสาม",
+   "ตับผิดปกติ (PE/HELLP/AFLP) → เป็นมากขึ้น",
+   "desmopressin ทนต่อ vasopressinase",
+   "ห้าม water deprivation test ในครรภ์",
+   "หายใน 2–6 สัปดาห์หลังคลอด"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ E ความมั่นใจสูง",
+  "mnemonic": "<b>'Placental vasopressinase Destroys AVP — DDAVP Dodges it'</b>",
+  "guide": "Hoffman BL, et al. Williams Obstetrics, 27th ed. (McGraw Hill; 2027) — Pituitary Disorders: Diabetes Insipidus; Loscalzo J, et al. Harrison’s Principles of Internal Medicine, 22nd ed. (McGraw Hill; 2025) — Disorders of the Neurohypophysis",
+  "variants": [
+   "gestational DI ร่วมกับปวดใต้ชายโครง AST สูง เกล็ดเลือดต่ำ → หา HELLP/AFLP ร่วม",
+   "ได้ DDAVP แล้วช่วงคลอดได้สารน้ำมาก ชัก Na 122 → hyponatremia จากยา: หยุดยา แก้ Na",
+   "หลังคลอด 8 สัปดาห์ยังปัสสาวะมาก → ประเมิน central DI (MRI ต่อมใต้สมอง)"
+  ],
+  "src": "Unit 2.3.15 Pregnancy, childbirth & puerperium · Transient gestational diabetes insipidus → desmopressin · Treatment · ปี 2–3 (สรีรวิทยาไต/ต่อมใต้สมอง) · ปี 4–5 (OB/Med)",
+  "tags": [
+   "2.3.15 Pregnancy, childbirth & puerperium",
+   "2.3.4 Endocrine, nutrition & metabolic",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 89,
+  "stem": "A 27-year-old woman, gravida 1, at 26 weeks' gestation has rheumatic mitral stenosis with a mitral valve area of 1.1 cm². Before pregnancy, she could climb two flights of stairs without symptoms. Over the past 2 weeks, she has developed dyspnea on mild exertion and orthopnea. Pulse is 112/min and regular, blood pressure is 108/66 mm Hg, and there are bibasilar crackles. Echocardiography shows a mean transmitral gradient of 15 mm Hg, compared with 8 mm Hg before pregnancy, with an unchanged valve area and normal left ventricular function. Which of the following physiologic changes of pregnancy best explains her deterioration?",
+  "opts": [
+   "Lower systemic vascular resistance",
+   "Higher heart rate and plasma volume",
+   "Lower plasma colloid oncotic pressure",
+   "Higher clotting factor concentrations",
+   "Caval compression lowering preload"
+  ],
+  "ans": 1,
+  "interp": "<b>MS (MVA 1.1 ซม.²) ไม่มีอาการก่อนตั้งครรภ์ → ครรภ์ 26 สัปดาห์ หอบ นอนราบไม่ได้ + ชีพจร 112 + mean gradient เพิ่ม 8 → 15 mmHg โดยลิ้นเท่าเดิม</b> → เกิดจาก<b>หัวใจเต้นเร็วขึ้นและปริมาตรเลือดเพิ่ม</b>",
+  "why": "<b>สรีรวิทยา (ปี 1–3):</b> การตั้งครรภ์: ปริมาตรพลาสมา ↑ 40–50%, cardiac output ↑ 30–50% (สูงสุดราวปลายไตรมาสสอง), ชีพจร ↑ 10–20 ครั้ง/นาที, SVR ↓ · <b>MS เป็นการอุดกั้นคงที่</b> — ความดันคร่อมลิ้นแปรตาม<b>อัตราการไหลยกกำลังสอง</b>และเวลาที่เลือดผ่านลิ้นใน diastole · <b>HR เร็ว → diastole สั้น</b> + <b>flow มากขึ้น</b> → gradient และความดัน left atrium สูงขึ้นมาก → pulmonary edema · ช่วงอันตราย: ปลายไตรมาสสอง, เจ็บครรภ์ (catecholamine), <b>ทันทีหลังคลอด</b> (autotransfusion จากมดลูก) · AF เกิดแล้วทนได้แย่มาก · <b>รักษา:</b> β1-blocker (metoprolol/bisoprolol) ลดชีพจร + ยาขับปัสสาวะ; ดื้อยา → percutaneous mitral commissurotomy · ตรงข้าม: <b>โรคลิ้นรั่ว (MR/AR) ทนการตั้งครรภ์ได้ดี</b> เพราะ SVR ต่ำลดการไหลย้อน · ESC 2025: ใช้ mWHO 2.0 และ Pregnancy Heart Team",
+  "wrong": {
+   "A": "SVR ที่ลดลงช่วยลดการไหลย้อนในโรคลิ้นรั่ว แต่ไม่ได้เพิ่ม gradient ของลิ้นตีบ และความดันในโจทย์ไม่ได้ต่ำ · จะถูกถ้าผู้ป่วยอีกรายเป็น VSD ร่วมกับ Eisenmenger syndrome ครรภ์ 24 สัปดาห์ เขียวมากขึ้น SpO₂ ลดจาก 88% เหลือ 78% จาก shunt ขวาไปซ้ายที่เพิ่มขึ้น — lower systemic vascular resistance",
+   "C": "echo บอกว่า gradient คร่อมลิ้นสูงขึ้นโดยหัวใจห้องล่างซ้ายปกติ ซึ่งอธิบายด้วย oncotic pressure ไม่ได้ · จะถูกถ้าผู้ป่วยอีกรายเป็น preeclampsia รุนแรง หลังคลอดได้สารน้ำมาก เกิดน้ำท่วมปอดโดย echo หัวใจและลิ้นปกติ albumin ต่ำ — lower plasma colloid oncotic pressure",
+   "D": "ไม่มีหลักฐานลิ่มเลือดหรือลิ้นติดขัด ลิ้นยังมีพื้นที่เท่าเดิม · จะถูกถ้าผู้ป่วยอีกรายมีลิ้นหัวใจเทียมชนิดโลหะ ตั้งครรภ์ได้ heparin ขนาดไม่ถึงเป้า หอบเหนื่อย echo ลิ้นขยับไม่ได้และมีลิ่มเลือด — higher clotting factor concentrations",
+   "E": "อาการคือหอบเมื่อออกแรงและนอนราบไม่ได้ ไม่ใช่หน้ามืดเมื่อนอนหงาย ไม่มีความดันตก และ preload ที่ลดลงจะทำให้ gradient ลดลง ไม่ใช่เพิ่ม · จะถูกถ้าผู้ป่วยอีกรายครรภ์ 36 สัปดาห์ นอนหงายแล้วหน้ามืด ความดันตก หายเมื่อตะแคงซ้าย — caval compression lowering preload"
+  },
+  "trap": "MS ไม่มีอาการก่อนตั้งครรภ์จึงตั้งครรภ์ได้ปลอดภัย — <b>MS ทนการตั้งครรภ์แย่ เพราะชีพจรเร็วและปริมาตรเลือดเพิ่มทำให้ gradient และความดัน LA สูงขึ้น</b>",
+  "summary": [
+   "ปริมาตรพลาสมา ↑ 40–50% · CO ↑ 30–50%",
+   "ชีพจรเร็ว → diastole สั้น",
+   "MS อุดกั้นคงที่ → gradient ↑ ตาม flow",
+   "ช่วงอันตราย: ปลายไตรมาส 2, เจ็บครรภ์, หลังคลอดทันที",
+   "β1-blocker + ยาขับปัสสาวะ",
+   "ลิ้นรั่ว (MR/AR) ทนการตั้งครรภ์ได้ดีกว่า"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ B ความมั่นใจสูง",
+  "mnemonic": "<b>'Stenosis hates Speed and Volume; Regurgitation loves low Resistance'</b>",
+  "guide": "2025 ESC Guidelines for the management of cardiovascular disease and pregnancy (Eur Heart J 2025; doi 10.1093/eurheartj/ehaf193); Hoffman BL, et al. Williams Obstetrics, 27th ed. (McGraw Hill; 2027) — Cardiovascular Disorders",
+  "variants": [
+   "MS ครรภ์ 28 สัปดาห์ ได้ β-blocker และยาขับปัสสาวะแล้วยัง NYHA III ลิ้นเหมาะสม → percutaneous mitral commissurotomy",
+   "MS ครรภ์เกิด AF เร็ว → ควบคุมอัตรา/ปรับจังหวะ และให้ heparin ป้องกันลิ่มเลือด",
+   "MS ระหว่างคลอด → epidural ลดความปวดและ catecholamine ระยะที่สองช่วยด้วยเครื่องมือลดการเบ่ง"
+  ],
+  "src": "Unit 2.3.15 Pregnancy, childbirth & puerperium · Mitral stenosis decompensation in pregnancy · Pathophysiology · ปี 1–3 (สรีรวิทยาหัวใจ) · ปี 4–5 (OB/Med)",
+  "tags": [
+   "2.3.15 Pregnancy, childbirth & puerperium",
+   "2.3.9 Circulatory",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 90,
+  "stem": "A 28-year-old woman, gravida 1, at 6 weeks' gestation undergoes emergency laparoscopy for torsion of the left ovary. The ovary is necrotic and is removed together with a 4-cm corpus luteum cyst. Before surgery, ultrasonography showed a live intrauterine pregnancy with normal cardiac activity. The right ovary appears normal. After surgery, she is started on vaginal progesterone supplementation, which is planned to continue until about 10 weeks' gestation. Which of the following best explains the need for this supplementation?",
+  "opts": [
+   "Fetal adrenal DHEA-S supports early pregnancy",
+   "Maternal adrenals are the main progesterone source",
+   "Corpus luteum is still the main progesterone source",
+   "Placental lactogen maintains the decidua",
+   "Pituitary LH keeps the corpus luteum active"
+  ],
+  "ans": 2,
+  "interp": "<b>ครรภ์ 6 สัปดาห์ (ก่อน luteal–placental shift) + ตัด corpus luteum ออกไปกับรังไข่</b> → ขาดแหล่ง progesterone หลักที่เลี้ยง decidua ในช่วงนี้ → ต้องให้ <b>progesterone เสริมจนราว 10 สัปดาห์</b>",
+  "why": "<b>สรีรวิทยา (ปี 1–2):</b> หลังฝังตัว syncytiotrophoblast หลั่ง <b>hCG</b> (โครงสร้างคล้าย LH จับ LH/hCG receptor) → <b>ช่วย corpus luteum ไม่ให้ฝ่อ</b> และหลั่ง progesterone ต่อ · progesterone รักษา decidua ลดการบีบตัวของมดลูก · <b>luteal–placental shift</b>: รกสร้าง progesterone ได้พอราว <b>7–9 สัปดาห์</b> (ครบราว 10 สัปดาห์) · การศึกษาคลาสสิก (Csapo): ตัด corpus luteum ก่อน ~7 สัปดาห์ → progesterone ตก แท้ง เว้นแต่ให้ progesterone เสริม · ตัดหลังราว 10 สัปดาห์ → ไม่ต้องเสริม · รกสร้าง progesterone จาก <b>cholesterol (LDL) ของแม่</b> ไม่พึ่งทารก ส่วน <b>estriol ต้องใช้ DHEA-S จากต่อมหมวกไตทารก</b> และ 16-hydroxylation ในตับทารก · hCG สูงสุดราว 10 สัปดาห์แล้วลดลงพร้อมกับที่รกพึ่งตนเองได้",
+  "wrong": {
+   "A": "DHEA-S จากต่อมหมวกไตทารกเป็นสารตั้งต้นของ estriol ไม่ใช่ progesterone และไม่เกี่ยวกับการตัด corpus luteum · ไม่มีสถานการณ์ใดที่ DHEA-S จากต่อมหมวกไตทารกอธิบายความจำเป็นต้องให้ progesterone เสริมในช่วงต้นครรภ์ เพราะ progesterone ช่วงนี้มาจาก corpus luteum และต่อมาจากรกโดยใช้ cholesterol ของแม่",
+   "B": "ต่อมหมวกไตแม่ไม่ได้เป็นแหล่ง progesterone หลักของการตั้งครรภ์ · ไม่มีสถานการณ์ใดที่ต่อมหมวกไตของแม่เป็นแหล่ง progesterone หลักของการตั้งครรภ์ เพราะแหล่งหลักคือ corpus luteum ช่วงแรกแล้วเป็นรก",
+   "D": "hPL ไม่ได้ทำหน้าที่รักษา decidua และสร้างจากรกซึ่งยังอยู่ครบหลังผ่าตัด · ไม่มีสถานการณ์ใดที่ hPL อธิบายความจำเป็นต้องให้ progesterone เสริมหลังตัด corpus luteum เพราะ hPL มีบทบาทด้านเมแทบอลิซึม (ดื้ออินซูลิน) ไม่ใช่รักษาเยื่อบุโพรงมดลูก",
+   "E": "ในครรภ์ hCG เป็นตัวรักษา corpus luteum ไม่ใช่ LH ซึ่งถูกกด · จะถูกถ้าผู้ป่วยอีกรายทำ IVF แบบ GnRH agonist long protocol (กดการหลั่ง LH จากต่อมใต้สมอง) แล้วได้ progesterone เสริมในช่วง luteal phase หลังย้ายตัวอ่อน — pituitary LH keeps the corpus luteum active"
+  },
+  "trap": "ตัดรังไข่ข้างหนึ่งไปไม่เป็นไรเพราะรกสร้างฮอร์โมนได้ตั้งแต่ฝังตัว — <b>ก่อน ~10 สัปดาห์ progesterone ยังพึ่ง corpus luteum ตัดออกต้องให้ progesterone เสริม</b>",
+  "summary": [
+   "hCG (คล้าย LH) ช่วย corpus luteum",
+   "corpus luteum → progesterone ช่วงต้นครรภ์",
+   "luteal–placental shift ~7–9 สัปดาห์",
+   "ตัด CL ก่อน ~10 สัปดาห์ → ให้ progesterone",
+   "รกสร้าง progesterone จาก LDL แม่",
+   "estriol ต้องใช้ DHEA-S จากทารก"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ C ความมั่นใจสูง",
+  "mnemonic": "<b>'hCG Holds the Corpus luteum until the placenta Takes over (~Ten weeks)'</b>",
+  "guide": "Hoffman BL, et al. Williams Obstetrics, 27th ed. (McGraw Hill; 2027) — Implantation and Placental Development / Placental Hormones; ACOG Committee Opinion No. 775: Nonobstetric Surgery During Pregnancy (Obstet Gynecol 2019;133:e285–6)",
+  "variants": [
+   "ทารก anencephaly → estriol ในเลือดแม่ต่ำมาก (ต่อมหมวกไตทารกเล็ก)",
+   "ครรภ์ไข่ปลาอุก hCG สูงมาก → theca lutein cyst ทั้งสองข้าง ยุบเองหลังดูด",
+   "ได้ mifepristone (ต้านตัวรับ progesterone) ช่วงต้นครรภ์ → decidua สลาย แท้ง"
+  ],
+  "src": "Unit 2.3.15 Pregnancy, childbirth & puerperium · Corpus luteum and the luteal–placental shift · Pathophysiology · ปี 1–2 (สรีรวิทยาต่อมไร้ท่อ) · ปี 4–5 (OB-GYN)",
+  "tags": [
+   "2.3.15 Pregnancy, childbirth & puerperium",
+   "2.3.4 Endocrine, nutrition & metabolic",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ }
+]

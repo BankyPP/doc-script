@@ -1,0 +1,463 @@
+[
+ {
+  "n": 391,
+  "stem": "A 52-year-old man who completed treatment for pulmonary tuberculosis 8 years ago is brought to the emergency department after coughing up about 400 mL of bright red blood in 12 hours. He is intubated with a single-lumen tube and placed with his right side down. Bronchoscopy shows blood coming from the right upper lobe bronchus; iced saline and a balloon blocker slow the bleeding. Pulse is 104/min, and blood pressure is 114/70 mmHg. Hemoglobin is 10.1 g/dL, and INR is 1.0. CT angiography shows a thick-walled cavity in the right upper lobe supplied by an enlarged, tortuous right bronchial artery. Three sputum smears for acid-fast bacilli and an Xpert MTB/RIF test are negative. Which of the following is the most appropriate next treatment?",
+  "opts": [
+   "Emergency right upper lobectomy",
+   "Radiotherapy to the right upper lobe",
+   "A new course of antituberculous drugs",
+   "Right pulmonary artery ligation",
+   "Bronchial artery embolization"
+  ],
+  "ans": 4,
+  "interp": "ไอเป็นเลือดมากจนคุกคามชีวิต จาก<b>โพรงแผลเป็นวัณโรคเก่า</b> (AFB/Xpert ลบ) ระบุตำแหน่งได้ คุมเลือดชั่วคราวและการไหลเวียนคงที่แล้ว CTA เห็น <b>bronchial artery โตคดเคี้ยว</b> → <b>bronchial artery embolization (BAE)</b>",
+  "why": "เลือดออกมาก ~90% มาจาก <b>bronchial artery</b> (ความดันเท่าระบบ systemic) ไม่ใช่ pulmonary artery (กายวิภาค/สรีรวิทยา ปี 1–2) เพราะการอักเสบเรื้อรัง (วัณโรคเก่า, bronchiectasis, aspergilloma) กระตุ้นหลอดเลือดใหม่ · BAE หยุดเลือดทันที ~85–95% กลับเป็นซ้ำ ~10–50% แล้วแต่โรค โดยเฉพาะ <b>aspergilloma</b> → วางแผนผ่าตัดภายหลัง · ขั้นแรกเสมอ: <b>ตะแคงข้างที่เลือดออกลง</b> กันเลือดท่วมปอดดี, ใส่ท่อ ≥ 8.0 ให้ส่องกล้องได้ หรือเลือกหลอดลมข้างดี, blocker, แก้การแข็งตัว, TXA พ่น/IV เสริม · คนตายจาก<b>ขาดอากาศ ไม่ใช่เสียเลือด</b> (dead space ~150 mL) · ก่อนอุดต้องดู <b>anterior spinal artery</b> (อาจออกจาก right intercostobronchial trunk) → อัมพาต &lt; 1% · แหล่งจาก pulmonary artery: <b>Rasmussen aneurysm</b> ในโพรงวัณโรค → อุด pulmonary artery · ผ่าตัดด่วนเสี่ยงสูง ใช้เมื่อ BAE ไม่สำเร็จ · (Davidson & Shojaee, Chest 2020 และ ACR 2020: <b>massive hemoptysis ที่คุมชั่วคราวได้ให้ BAE เป็นการรักษาแรก</b>)",
+  "wrong": {
+   "A": "ผ่าฉุกเฉินขณะเลือดออกตายสูง ควรคุมด้วย BAE ก่อน · จะถูกถ้าผู้ป่วยอีกรายทำ BAE 2 ครั้งล้มเหลว เลือดยังท่วม โพรงข้างเดียว สมรรถภาพปอดดี — emergency lobectomy",
+   "B": "ออกฤทธิ์ช้า ใช้กับมะเร็งที่ไอเป็นเลือดไม่มาก · จะถูกถ้าผู้ป่วยอีกรายมะเร็งปอดกลีบบนขวาผ่าไม่ได้ ไอเป็นเลือดวันละ 20 mL ซ้ำ ๆ — radiotherapy",
+   "C": "AFB/Xpert ลบ เลือดมาจากแผลเป็น ยาไม่หยุดเลือด · จะถูกถ้าผู้ป่วยอีกรายไข้ น้ำหนักลด ไอเป็นเลือดเล็กน้อย Xpert บวก — antituberculous drugs",
+   "D": "แหล่งเลือดไม่ใช่ pulmonary artery · จะถูกถ้าผู้ป่วยอีกรายถูกยิงอก pulmonary artery ขวาฉีกที่ขั้ว เห็นขณะเปิดอก ซ่อมไม่ได้ ช็อกหนักทนตัดปอดไม่ได้ — pulmonary artery ligation"
+  },
+  "trap": "เคยเป็นวัณโรคแล้วไอเป็นเลือด = วัณโรคกำเริบ ให้ยาต้านวัณโรคอย่างเดียว — <b>พิสูจน์เชื้อก่อน และหยุดเลือดด้วย BAE</b>",
+  "summary": [
+   "massive: คุกคามชีวิต/หายใจ (ตัวเลข > 100–600 mL/24 ชม. ต่างกัน)",
+   "ข้างที่ออกอยู่ล่าง · airway ก่อน",
+   "CTA หาแหล่งก่อน BAE",
+   "BAE: สำเร็จสูง ซ้ำได้",
+   "เหตุไทย: TB เก่า, bronchiectasis, aspergilloma, มะเร็ง",
+   "แทรกซ้อน BAE: เจ็บอก, กลืนลำบาก, spinal cord ischemia",
+   "DAH ต่างกัน: ฝ้าสองข้าง Hb ตก ไม่อุดหลอดเลือด"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ E ความมั่นใจสูง — เห็นหลอดเลือดต้นเหตุบน CTA และผู้ป่วยคงที่พอไปห้องรังสีร่วมรักษา",
+  "mnemonic": "<b>'Bad lung Down – Tube – Scope – BAE'</b>",
+  "guide": "Davidson K, Shojaee S. Managing Massive Hemoptysis (Chest 2020;157:77–88); ACR Appropriateness Criteria: Hemoptysis (2020)",
+  "variants": [
+   "หลัง BAE 6 ชม. ขาอ่อนแรงสองข้าง ปัสสาวะไม่ออก → spinal cord ischemia จาก anterior spinal artery",
+   "โพรงเก่ามีก้อนกลมเคลื่อนตามท่า (air crescent) ไอเป็นเลือดซ้ำหลัง BAE → aspergilloma: ประเมินผ่าตัด",
+   "ไอเป็นเลือด Hb ตก ฝ้าสองข้าง ไตอักเสบ → diffuse alveolar hemorrhage: รักษาโรคต้นเหตุ ไม่ใช่ BAE"
+  ],
+  "src": "Unit 2.2 Emergency · Life-threatening hemoptysis from old tuberculosis cavity → bronchial artery embolization · Treatment · ปี 4–5 (Med Chest / Sx CVT) + กายวิภาค ปี 1",
+  "tags": [
+   "2.2 Emergency",
+   "2.3.10 Respiratory",
+   "2.3.1 Infectious & parasitic",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 392,
+  "stem": "A 69-year-old man with severe chronic obstructive pulmonary disease is treated in the emergency department for an exacerbation with nebulized bronchodilators, prednisolone, an antibiotic, and controlled oxygen. Initial pH was 7.26 and PaCO2 was 78 mmHg. After 2 hours of noninvasive ventilation with a well-fitting mask and optimized pressures, he is more drowsy and opens his eyes only to pain. He has copious secretions that he cannot clear. Respiratory rate is 38/min, pulse 128/min, blood pressure 104/62 mmHg, and oxygen saturation 86%. Arterial pH is 7.14, PaCO2 102 mmHg, and HCO3- 34 mEq/L. He lived independently before this illness and had told his family that he would accept intensive care. Which of the following is the most appropriate next step?",
+  "opts": [
+   "Endotracheal intubation",
+   "Four more hours of the same support",
+   "Doxapram infusion",
+   "High-flow nasal oxygen at 60 L/min",
+   "Intravenous sodium bicarbonate"
+  ],
+  "ans": 0,
+  "interp": "COPD กำเริบ + NIV ที่ตั้งดีแล้ว 2 ชม. แต่ <b>pH ลดจาก 7.26 → 7.14, PaCO₂ 78 → 102, ซึมลง เสมหะมากไอไม่ออก</b> = <b>NIV ล้มเหลว</b> · เดิมช่วยตัวเองได้และยอมรับ ICU → <b>ใส่ท่อช่วยหายใจ</b>",
+  "why": "NIV แทนกล้ามเนื้อหายใจที่ล้า ลดใส่ท่อและการตายใน pH 7.25–7.35 · <b>ประเมินที่ 1–2 ชม.</b>: pH/RR ต้องดีขึ้น ไม่ดีขึ้น = ยิ่งรอยิ่งตาย · <b>ข้อบ่งชี้ใส่ท่อ:</b> NIV ล้มเหลว/ทนไม่ได้, หยุดหายใจ, ซึม GCS ต่ำ ป้องกัน airway ไม่ได้, เสมหะมาก, ช็อก/arrhythmia รุนแรง, pH &lt; 7.15 · <b>ตั้งเครื่อง:</b> TV 6–8 mL/kg PBW, <b>RR ต่ำ 10–14, I:E ≥ 1:3–1:4</b> ให้หายใจออกหมด กัน auto-PEEP, ตั้ง PEEP ~75–80% ของ auto-PEEP, เป้า <b>pH ไม่ใช่ PaCO₂ ปกติ</b> — ลด CO₂ เร็วในคนที่ HCO₃⁻ สูง → post-hypercapnic alkalosis, ชัก (สรีรวิทยา ปี 2) · ความดันตกหลังใส่ท่อ: auto-PEEP/ยานำสลบ → ปลดเครื่อง ให้สารน้ำ · ถอดท่อแล้วใช้ NIV ต่อช่วยลดการใส่ท่อซ้ำ · COPD ไม่ใช่เหตุห้ามใส่ท่อ ดูสภาพเดิมและความต้องการ · (GOLD 2026 และ BTS/ICS: <b>NIV เป็นวิธีแรก; ถ้าล้มเหลวหรือมีข้อห้ามให้ใส่ท่อช่วยหายใจ</b>)",
+  "wrong": {
+   "B": "แย่ลงชัดทั้งสติและ pH การรอเพิ่มการตาย · จะถูกถ้าผู้ป่วยอีกราย COPD ได้ NIV 2 ชม. pH 7.27 → 7.32 RR 34 → 24 ตื่นดีขึ้น — ให้ noninvasive ventilation ต่อ",
+   "C": "ผลน้อย ผลข้างเคียงมาก ไม่แก้กล้ามเนื้อล้า · ไม่มีสถานการณ์ใดในปัจจุบันที่เลือก doxapram แทนการช่วยหายใจใน COPD เพราะ NIV ได้ผลดีกว่าและปลอดภัยกว่า",
+   "D": "ไม่ช่วยระบาย CO₂ พอในกรดรุนแรงและผู้ป่วยซึม · จะถูกถ้าผู้ป่วยอีกรายปอดอักเสบ PaO₂/FiO₂ 180 PaCO₂ 34 ตื่นดี — high-flow nasal oxygen",
+   "E": "HCO₃⁻ 34 สูงอยู่แล้ว เพิ่ม CO₂ ที่ต้องขับ · จะถูกถ้าผู้ป่วยอีกรายกิน nortriptyline เกินขนาด QRS 148 ms ความดัน 78/40 — sodium bicarbonate"
+  },
+  "trap": "กลัวถอดเครื่องไม่ได้จึงใช้ NIV ต่อทั้งที่ซึมลง — <b>NIV ไม่ดีขึ้นใน 1–2 ชม. = ใส่ท่อ (ถ้าผู้ป่วยต้องการ)</b>",
+  "summary": [
+   "NIV: pH ≤ 7.35 + PaCO₂ > 45 + RR > 23 หลังยา",
+   "ตรวจ ABG ซ้ำ 1–2 ชม.",
+   "ห้าม NIV: หยุดหายใจ, ใบหน้าบาดเจ็บ, อาเจียน, ซึมไม่ใช่จาก CO₂",
+   "ตั้งเครื่อง COPD: RR ต่ำ หายใจออกยาว",
+   "SpO₂ 88–92%",
+   "เป้า pH > 7.25–7.30",
+   "คุยเป้าหมายการรักษาตั้งแต่ตอนคงที่"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ A ความมั่นใจสูง — แย่ลงครบทุกตัวชี้วัดและรู้ความประสงค์ผู้ป่วยแล้ว",
+  "mnemonic": "<b>NIV fail = 'pH Falls, Phlegm Floods, Person Fades' → Tube</b>",
+  "guide": "Global Initiative for Chronic Obstructive Lung Disease (GOLD) 2026 Report; Davidson AC, et al. BTS/ICS guideline for the ventilatory management of acute hypercapnic respiratory failure in adults (Thorax 2016;71(Suppl 2):ii1–35)",
+  "variants": [
+   "ใส่ท่อแล้ว RR ตั้ง 24 ความดัน 72/40 flow ไม่กลับศูนย์ → auto-PEEP: ปลดเครื่อง ลด RR",
+   "ใส่เครื่อง 6 ชม. PaCO₂ 36 HCO₃⁻ 34 pH 7.59 ชัก → post-hypercapnic alkalosis: ลด minute ventilation",
+   "COPD ระยะท้าย ทำเอกสารไม่ขอใส่ท่อ NIV ไม่ได้ผล → ดูแลแบบประคับประคอง ยาลดเหนื่อย"
+  ],
+  "src": "Unit 2.2 Emergency · COPD exacerbation with failure of noninvasive ventilation → intubation · Treatment · ปี 4–5 (Med Chest) + สรีรวิทยา ปี 2",
+  "tags": [
+   "2.2 Emergency",
+   "2.3.10 Respiratory",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 393,
+  "stem": "A 44-year-old man with type 2 diabetes comes to the emergency department because of a severe sore throat for 18 hours. Swallowing has become so painful that he spits out his saliva, and his voice is muffled. He prefers to sit leaning forward. Temperature is 39.1°C, pulse 112/min, respiratory rate 24/min, blood pressure 132/80 mmHg, and oxygen saturation 96% on room air. A soft inspiratory stridor is heard. The tonsils, uvula, soft palate, and floor of the mouth look nearly normal, and mouth opening is full. Gentle pressure over the hyoid bone is very painful. A lateral neck radiograph shows a broad, rounded soft-tissue shadow at the base of the tongue just above the larynx; the prevertebral space is normal. Which of the following is the most likely diagnosis?",
+  "opts": [
+   "Peritonsillar abscess",
+   "Ludwig angina",
+   "Retropharyngeal abscess",
+   "Acute epiglottitis",
+   "Respiratory diphtheria"
+  ],
+  "ans": 3,
+  "interp": "ผู้ใหญ่เบาหวาน ไข้ <b>เจ็บคอรุนแรงแต่คอหอยดูเกือบปกติ</b> + น้ำลายไหล เสียงอู้อี้ นั่งโน้มหน้า stridor + กดเจ็บที่ hyoid + เงาหนากลมเหนือกล่องเสียง (<b>thumb sign</b>) → <b>acute epiglottitis (supraglottitis)</b> → เตรียม airway ในที่ปลอดภัย + ceftriaxone ± vancomycin",
+  "why": "หลังมีวัคซีน Hib โรคนี้<b>พบในผู้ใหญ่มากกว่าเด็ก</b> เชื้อ: <i>H. influenzae</i>, <i>Streptococcus</i>, <i>S. aureus</i> (จุลชีววิทยา ปี 3) · supraglottis มีเนื้อเยื่อหลวม บวมเร็ว แต่ช่องทางผู้ใหญ่กว้างกว่าเด็ก จึงมาช้ากว่าและส่วนใหญ่ไม่ต้องใส่ท่อ · <b>อาการเกินกว่าที่ตรวจพบ ('pain out of proportion to the oropharyngeal exam') = เบาะแสสำคัญ</b> · ยืนยันด้วย <b>flexible nasopharyngoscopy</b> (ทำได้ในผู้ใหญ่ที่คงที่ ต่างจากเด็กที่ห้ามกระตุ้น) · <b>ใส่ท่อเร็วเมื่อ:</b> stridor, หายใจลำบาก, นั่งโน้ม, ลุกลามใน &lt; 12–24 ชม., ฝี epiglottis, เบาหวาน → awake flexible intubation โดยทีมพร้อมเจาะคอ · ยา: ceftriaxone 2 g/วัน + vancomycin/clindamycin ถ้าเสี่ยง MRSA; dexamethasone ใช้กันแต่หลักฐานจำกัด · นอน ICU · prevertebral ปกติ (C2 ≤ 7 mm) ตัด retropharyngeal · (Harrison's/ตำรา ENT: <b>ผู้ใหญ่เจ็บคอมากแต่คอดูปกติ ต้องส่องดู supraglottis</b>)",
+  "wrong": {
+   "A": "quinsy มี trismus ต่อมทอนซิลโป่งข้างเดียว uvula เบี่ยง · จะถูกถ้าผู้ป่วยอีกรายเจ็บคอ 5 วัน อ้าปากได้ 2 cm เพดานอ่อนซ้ายโป่ง uvula เบี่ยงขวา — peritonsillar abscess",
+   "B": "พื้นปากแข็งบวม ลิ้นยก มักมาจากฟัน · จะถูกถ้าผู้ป่วยอีกรายปวดฟันกรามล่าง ใต้คางบวมแข็งสองข้าง ลิ้นถูกดันขึ้น — Ludwig angina",
+   "C": "prevertebral หนา คอแข็งเงยไม่ได้ · จะถูกถ้าผู้ป่วยอีกรายก้างปลาตำคอ 4 วันก่อน ไข้ เงยคอไม่ได้ เงาหน้า C2–C4 หนา 20 mm — retropharyngeal abscess",
+   "E": "แผ่นเทาติดแน่น เลือดออกเมื่อลอก คอบวม · จะถูกถ้าผู้ป่วยอีกรายไม่เคยฉีดวัคซีน แผ่นเทาคลุมทอนซิลและลิ้นไก่ bull neck — respiratory diphtheria"
+  },
+  "trap": "คอดูปกติจึงให้ยาแก้เจ็บคอกลับบ้าน — <b>เจ็บคอมาก + น้ำลายไหล + คอปกติ = ส่องดู epiglottis ก่อนกลับ</b>",
+  "summary": [
+   "4D: Dysphagia, Drooling, Dysphonia, Distress",
+   "lateral neck: thumb sign (ปกติไม่ตัดออก)",
+   "ผู้ใหญ่คงที่: flexible scope · เด็ก: ห้องผ่าตัด",
+   "airway plan ก่อน CT (ห้ามนอนราบถ้าหายใจลำบาก)",
+   "ceftriaxone ± vancomycin",
+   "แทรกซ้อน: epiglottic abscess, mediastinitis",
+   "Hib contact: rifampicin ตามข้อบ่งชี้"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ D ความมั่นใจสูง — มี stridor และเบาหวาน จึงควรอยู่ในห้องที่พร้อมใส่ท่อ/เจาะคอทันที",
+  "mnemonic": "<b>'Sore throat, Normal throat → Look lower' + Thumb = epiglottis</b>",
+  "guide": "Harrison's Principles of Internal Medicine, 22nd ed., บท Sore Throat, Earache, and Upper Respiratory Symptoms; Baird SM, et al. Review of epiglottitis in the post Haemophilus influenzae type-b vaccine era (ANZ J Surg 2018;88:1135–40)",
+  "variants": [
+   "epiglottitis หอบมากขึ้น SpO₂ 88% ใส่ท่อด้วยกล้องไม่ผ่าน → front-of-neck airway ทันที",
+   "CT พบโพรงหนองที่ epiglottis 2 cm → ระบายหนองในห้องผ่าตัด + ยา",
+   "เด็ก 3 ขวบ นั่งโน้ม น้ำลายไหล ไม่ได้วัคซีน → อยู่กับแม่ ไม่ตรวจคอ ไปห้องผ่าตัดใส่ท่อ"
+  ],
+  "src": "Unit 2.2 Emergency · Acute epiglottitis in an adult · Diagnosis · ปี 4–5 (ENT / EM) + จุลชีววิทยา ปี 3",
+  "tags": [
+   "2.2 Emergency",
+   "2.3.10 Respiratory",
+   "2.3.1 Infectious & parasitic",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 394,
+  "stem": "A 66-year-old woman with hypertension is brought to the emergency department because of sudden occipital headache, vomiting, and inability to walk that began 3 hours ago. On arrival she is awake, with dysarthria and limb ataxia on the right. Blood pressure is 188/102 mmHg. CT shows a 4-cm hemorrhage in the right cerebellar hemisphere (estimated volume, 26 mL) compressing the fourth ventricle, with enlargement of the lateral ventricles. One hour later her Glasgow Coma Scale score falls from 14 to 9, and she develops a right gaze palsy. She is intubated, and blood pressure is lowered to 142/80 mmHg. She takes no anticoagulant, and coagulation tests are normal. Which of the following is the most appropriate next treatment?",
+  "opts": [
+   "External ventricular drain alone",
+   "Mannitol and close observation",
+   "Surgical evacuation of the hematoma",
+   "Intravenous dexamethasone",
+   "Intravenous tranexamic acid"
+  ],
+  "ans": 2,
+  "interp": "cerebellar hemorrhage <b>26 mL (≥ 15 mL) กด fourth ventricle + hydrocephalus + ทรุดลง GCS 14 → 9 + gaze palsy (ก้านสมองถูกกด)</b> → <b>ผ่าตัดเอาก้อนเลือดออกทันที (suboccipital craniectomy + evacuation)</b> ± EVD",
+  "why": "posterior fossa แคบ มีที่ขยายน้อย (กายวิภาค ปี 1) → ก้อนเลือดกด <b>fourth ventricle → obstructive hydrocephalus</b> และกด pons โดยตรง → ซึม, CN VI/gaze palsy, หยุดหายใจ ทรุดเร็วเป็นนาที · <b>EVD อย่างเดียว</b>ลดน้ำแต่ไม่แก้ก้านสมองถูกกด และเสี่ยง <b>upward herniation</b> · cerebellum ทนการผ่าตัดดี ฟื้นได้ดีหากทำก่อนโคม่าลึก → ต่างจาก supratentorial ที่ผ่าตัดเป็นประจำไม่ได้ประโยชน์ชัด · <b>เกณฑ์ผ่า (ข้อใดข้อหนึ่ง):</b> ทรุดทางระบบประสาท, ก้านสมองถูกกด, hydrocephalus, ปริมาตร ≥ 15 mL (เดิมใช้ &gt; 3 cm) · ดูแลร่วม: SBP เป้า 140 (130–150; หลักฐานมาจากก้อนเล็ก–ปานกลาง รายก้อนใหญ่ต้องผ่าตัดความปลอดภัยยังไม่ชัด), แก้ยาต้านการแข็งตัว, หัวสูง 30°, น้ำตาล 140–180, เลี่ยงไข้ · เหตุ: ความดัน (dentate nucleus), amyloid, AVM ในคนหนุ่ม · (AHA/ASA 2022: <b>cerebellar ICH ที่ทรุดลง มีก้านสมองถูกกด/hydrocephalus หรือ ≥ 15 mL ให้ผ่าตัดเอาเลือดออกทันที ร่วมกับหรือไม่ร่วมกับ EVD เพื่อลดการตาย</b>)",
+  "wrong": {
+   "A": "ไม่แก้แรงกดก้านสมอง เสี่ยงสมองเลื่อนขึ้น · จะถูกถ้าผู้ป่วยอีกราย thalamic hemorrhage 8 mL แตกเข้า ventricle hydrocephalus ซึม GCS 8 — external ventricular drain alone",
+   "B": "ซื้อเวลาระหว่างเข้าห้องผ่าตัดเท่านั้น · จะถูกถ้าผู้ป่วยอีกรายอายุ 84 MCA infarct วันที่ 3 สมองบวมเริ่มซึม ครอบครัวเลือกไม่ผ่าตัด — mannitol and close observation",
+   "D": "ไม่ลดบวมจาก ICH และเพิ่มติดเชื้อ น้ำตาลสูง · จะถูกถ้าผู้ป่วยอีกรายเนื้องอกแพร่กระจายที่ cerebellum บวมรอบก้อนมาก ปวดหัว — IV dexamethasone",
+   "E": "TICH-2 ไม่เปลี่ยนผลลัพธ์ระยะยาว และไม่ลดแรงกดที่มีอยู่ · จะถูกถ้าผู้ป่วยอีกรายรถชน 1 ชม. GCS 12 CT มีเลือดในสมองเล็กน้อย ไม่ต้องผ่าตัด ความดันปกติ — IV tranexamic acid (CRASH-3: ภายใน 3 ชม.)"
+  },
+  "trap": "ใช้หลัก 'ICH ส่วนใหญ่ไม่ผ่า' กับ cerebellum — <b>cerebellar ≥ 15 mL/3 cm หรือทรุด = ผ่าเลย</b>",
+  "summary": [
+   "อาการ: ปวดท้ายทอย อาเจียน เดินไม่ได้ ataxia ข้างเดียวกับรอยโรค",
+   "ผ่า: ทรุด · brainstem · hydrocephalus · ≥ 15 mL",
+   "EVD เสริม ไม่ใช้เดี่ยว",
+   "SBP 130–150",
+   "supratentorial: ผ่าเฉพาะราย/minimally invasive",
+   "cerebellar infarct บวม → suboccipital decompression",
+   "เฝ้า ICU ≥ 72 ชม."
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ C ความมั่นใจสูง — เข้าข้อบ่งชี้ครบทั้งสี่ข้อ",
+  "mnemonic": "<b>'Cerebellum: Small room, Cut soon' (≥ 15 mL)</b>",
+  "guide": "Greenberg SM, et al. 2022 Guideline for the Management of Patients With Spontaneous Intracerebral Hemorrhage (AHA/ASA, Stroke 2022;53:e282–e361)",
+  "variants": [
+   "putaminal hemorrhage 18 mL GCS 14 คงที่ → คุม SBP 140 ใน stroke unit ไม่ผ่า",
+   "อายุ 24 cerebellar hemorrhage ไม่มีความดันสูง → CTA/DSA หา AVM",
+   "กิน warfarin INR 3.1 cerebellar ICH ทรุด → 4F-PCC + vitamin K แล้วเข้าผ่าตัดทันที"
+  ],
+  "src": "Unit 2.2 Emergency · Cerebellar hemorrhage with brainstem compression → surgical evacuation · Treatment · ปี 4–5 (Sx Neuro / Med Neuro) + กายวิภาค ปี 1",
+  "tags": [
+   "2.2 Emergency",
+   "2.3.6 Nervous system",
+   "2.3.9 Circulatory",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 395,
+  "stem": "A 62-year-old man with poorly controlled type 2 diabetes comes to the emergency department because of 2 days of worsening scrotal and perineal pain. Temperature is 39.3°C, pulse 126/min, respiratory rate 26/min, and blood pressure 86/50 mmHg. The scrotum is swollen and dusky with a 3-cm black patch; crepitus is felt up to the lower abdominal wall, and there is a foul odor. The testes are not tender. White blood cell count is 24,600/mm³, glucose is 418 mg/dL, and lactate is 5.2 mmol/L. Blood cultures are drawn; he receives crystalloid, norepinephrine, insulin, meropenem, vancomycin, and clindamycin. Which of the following is the most appropriate next step in management?",
+  "opts": [
+   "Hyperbaric oxygen therapy",
+   "Emergency surgical debridement",
+   "Needle aspiration for culture",
+   "Magnetic resonance imaging",
+   "Bilateral orchiectomy"
+  ],
+  "ans": 1,
+  "interp": "เบาหวานคุมไม่ดี + ปวดอัณฑะ/ฝีเย็บ + <b>ผิวดำ กรอบแกรบลามถึงหน้าท้อง กลิ่นเหม็น</b> + septic shock → <b>Fournier gangrene</b> (necrotizing fasciitis ของ perineum) · ได้ยาและกู้ชีพแล้ว → <b>ผ่าตัด debridement กว้างทันที</b>",
+  "why": "เชื้อผสม (type I: gram ลบ, anaerobe, Streptococcus) เข้าจากทวารหนัก/ท่อปัสสาวะ/ผิวหนัง → ลามตาม <b>Colles → dartos → Scarpa fascia</b> ขึ้นหน้าท้อง 2–3 cm/ชม. (กายวิภาค ปี 1) หลอดเลือดใต้ผิวอุดตัน → เนื้อตาย ยาเข้าไม่ถึง · <b>อัณฑะมักรอด</b>เพราะเลือดมาจาก testicular artery จากช่องท้อง · วินิจฉัยทางคลินิก: ปวดเกินตรวจพบ กรอบแกรบ ช็อก → <b>ห้ามรอภาพ</b>; CT ใช้เมื่อยังไม่ชัดและคงที่ · ตัดจนถึงเนื้อที่เลือดออก กลับมาดูซ้ำใน 12–24 ชม. หลายครั้ง · colostomy/suprapubic tube เฉพาะเมื่อ sphincter/ท่อปัสสาวะเสียหาย · ยา: carbapenem หรือ pip-tazo + vancomycin/linezolid + <b>clindamycin</b> (ยับยั้ง toxin) · คุมน้ำตาล · <b>SGLT2 inhibitor สัมพันธ์กับโรคนี้</b> → หยุดยา · ผ่าตัดใน 6–12 ชม.ลดการตาย · (WSES/SIS-E 2022: <b>necrotizing soft tissue infection ต้องผ่าตัดเร็วที่สุด และสำรวจซ้ำภายใน 12–24 ชม.</b>)",
+  "wrong": {
+   "A": "ไม่ใช่สิ่งทดแทนผ่าตัด หลักฐานไม่ชัด · จะถูกถ้าผู้ป่วยอีกรายรมควันจากไฟไหม้ ตั้งครรภ์ COHb 24% หมดสติชั่วครู่ — hyperbaric oxygen",
+   "C": "ไม่รักษาและพลาดได้ เก็บเนื้อตอนผ่าตัดดีกว่า · จะถูกถ้าผู้ป่วยอีกรายฝีตับ 7 cm ไข้ คงที่ ต้องการเชื้อและระบาย — needle aspiration",
+   "D": "ช้า ไม่เปลี่ยนการตัดสินใจ · จะถูกถ้าผู้ป่วยอีกรายปวดหลัง ไข้ ขาอ่อนแรง สงสัย spinal epidural abscess — MRI",
+   "E": "อัณฑะยังมีเลือดเลี้ยงแยกและไม่เจ็บ · จะถูกถ้าผู้ป่วยอีกรายมะเร็งต่อมลูกหมากแพร่กระจาย ต้องลด testosterone ระยะยาวและเลือกวิธีผ่าตัด — bilateral orchiectomy"
+  },
+  "trap": "ให้ยาแรงแล้วรอดูอาการหรือรอ CT — <b>กรอบแกรบ + ช็อก = มีดก่อน ภาพทีหลัง</b>",
+  "summary": [
+   "เสี่ยง: เบาหวาน สุรา ภูมิต่ำ SGLT2i แผลรอบทวาร",
+   "ลามตาม fascia Colles–Scarpa",
+   "LRINEC ต่ำไม่ตัดออก",
+   "กู้ชีพ + ATB กว้าง + clindamycin → ผ่าตัดด่วน",
+   "second look 12–24 ชม.",
+   "อัณฑะมักเก็บได้",
+   "ตาย 20–40%"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ B ความมั่นใจสูง — ทุกอย่างก่อนผ่าตัดทำแล้ว สิ่งที่เหลือและเปลี่ยนอัตราตายคือ source control",
+  "mnemonic": "<b>'Fournier: Fascia on Fire → Fillet Fast'</b>",
+  "guide": "Sartelli M, et al. WSES/GAIS/WSIS/SIS-E/AAST global clinical pathways for patients with skin and soft tissue infections (World J Emerg Surg 2022;17:3); EAU Guidelines on Urological Infections (2025)",
+  "variants": [
+   "หลังผ่าตัด 18 ชม. ขอบแผลดำเพิ่ม → debridement ซ้ำ",
+   "กิน empagliflozin ปวดฝีเย็บ บวมแดง ไข้ → คิดถึง Fournier ตั้งแต่แรก หยุดยา",
+   "อัณฑะปวดบวมข้างเดียว ปัสสาวะแสบ ผิวอุ่นไม่มีกรอบแกรบ → epididymo-orchitis: ยาปฏิชีวนะ"
+  ],
+  "src": "Unit 2.2 Emergency · Fournier gangrene with septic shock → emergency debridement · Treatment · ปี 4–5 (Sx Uro / General) + กายวิภาค ปี 1",
+  "tags": [
+   "2.2 Emergency",
+   "2.3.1 Infectious & parasitic",
+   "2.3.14 Genitourinary",
+   "2.3.12 Skin & subcutaneous",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 396,
+  "stem": "A 24-year-old woman comes to the emergency department because of sudden sharp pain in the left lower abdomen that began during sexual intercourse 5 hours ago. Her last menstrual period was 22 days ago, and her cycles are regular. She has no fever, vaginal bleeding, or vomiting. Pulse is 82/min, and blood pressure is 118/72 mmHg, without change on standing. There is left lower quadrant tenderness without guarding. Urine and serum hCG tests are negative. Ultrasonography shows a 4-cm left ovarian cyst with internal echoes, normal ovarian blood flow, and a small to moderate amount of echogenic fluid in the pelvis. Hemoglobin is 12.0 g/dL and is 11.8 g/dL after 6 hours. She takes no anticoagulant. Which of the following is the most appropriate management?",
+  "opts": [
+   "Emergency left oophorectomy",
+   "Laparoscopic ovarian cystectomy",
+   "Intramuscular methotrexate",
+   "Analgesia and observation",
+   "Ceftriaxone, doxycycline, and metronidazole"
+  ],
+  "ans": 3,
+  "interp": "luteal phase (วันที่ 22) + ปวดทันทีขณะมีเพศสัมพันธ์ + hCG ลบ + cyst 4 cm มีเลือดข้างใน + เลือดในอุ้งเชิงกรานเล็กน้อยถึงปานกลาง → <b>ruptured hemorrhagic corpus luteum cyst</b> · สัญญาณชีพปกติ Hb คงที่ใน 6 ชม. → <b>แก้ปวดและเฝ้าสังเกต</b>",
+  "why": "หลังไข่ตก granulosa ถูกหลอดเลือดใหม่แทรก (VEGF) ผนังบาง เลือดออกในถุงแล้วแตก มักช่วง <b>วันที่ 20–26</b> และหลังออกแรง/มีเพศสัมพันธ์ (สรีรวิทยา ปี 2) · ส่วนใหญ่หยุดเอง เลือดถูกดูดซึมใน 2–3 สัปดาห์ · <b>ผ่าตัดผ่านกล้องเมื่อ:</b> ไม่คงที่, Hb ลดต่อเนื่อง, hemoperitoneum มาก/เพิ่มขึ้น, ปวดคุมไม่ได้, วินิจฉัยไม่ชัด (แยก torsion/ectopic) — และพยายาม<b>เก็บรังไข่</b> (จี้/cystectomy) · คนกิน <b>warfarin/เลือดออกง่าย</b> เลือดออกมากได้ → แก้ยา + ป้องกันซ้ำด้วยยาคุมยับยั้งไข่ตก · <b>hCG ต้องตรวจทุกราย</b> ก่อน · ก่อนหมดประจำเดือน ลักษณะ hemorrhagic cyst ชัดและ ≤ 5 cm ไม่จำเป็นต้องติดตาม; > 5 cm ลักษณะไม่ชัด หรืออาการไม่หาย → ultrasound ซ้ำ 6–12 สัปดาห์ · flow ปกติและไม่มีอาเจียนทำให้ torsion น้อยลงแต่ไม่ตัดขาด · (Williams Gynecology: <b>ถุงน้ำแตกที่การไหลเวียนคงที่รักษาแบบประคับประคอง</b>)",
+  "wrong": {
+   "A": "ตัดรังไข่ในหญิงวัยเจริญพันธุ์โดยไม่จำเป็น · จะถูกถ้าผู้ป่วยอีกรายอายุ 58 หมดประจำเดือน ก้อนรังไข่ซ้ายบิดขั้ว รังไข่ดำตาย — emergency left oophorectomy (มักตัดพร้อมท่อนำไข่)",
+   "B": "คงที่ เลือดหยุดแล้ว · จะถูกถ้าผู้ป่วยอีกรายปวดท้องน้อยเป็น ๆ หาย ๆ ถุงน้ำ 9 cm มีไขมันและฟัน ไม่แตก — laparoscopic cystectomy แบบเก็บรังไข่",
+   "C": "hCG ลบ ไม่ใช่ ectopic · จะถูกถ้าผู้ป่วยอีกรายขาดประจำเดือน 6 สัปดาห์ hCG 2,100 ก้อนข้างรังไข่ 2 cm ไม่มีหัวใจเด็ก คงที่ — IM methotrexate",
+   "E": "ไม่มีไข้ ตกขาว หรือ cervical motion tenderness · จะถูกถ้าผู้ป่วยอีกรายไข้ 38.8 °C ตกขาวหนอง กดเจ็บปีกมดลูกสองข้าง hCG ลบ — ceftriaxone, doxycycline, and metronidazole"
+  },
+  "trap": "เห็นเลือดในอุ้งเชิงกรานแล้วผ่าตัดทุกราย — <b>hCG ลบ + คงที่ + Hb ไม่ลด = เฝ้า</b>",
+  "summary": [
+   "หญิงวัยเจริญพันธุ์ปวดท้อง: hCG ก่อนเสมอ",
+   "corpus luteum แตก: luteal phase หลังเพศสัมพันธ์",
+   "mittelschmerz: ปวดจากไข่ตกกลางรอบ · follicular cyst แตก: น้ำใส มักไม่เสียเลือดมาก",
+   "เฝ้า: vitals + Hb ซ้ำ 4–6 ชม.",
+   "ผ่า: ไม่คงที่ Hb ตก ปวดมาก สงสัย torsion",
+   "กินยาต้านการแข็งตัว → เสี่ยงมาก/ซ้ำ",
+   "US ซ้ำ 6–12 สัปดาห์ เฉพาะ > 5 cm/ไม่ชัด/ไม่หาย"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ D ความมั่นใจสูง — มี Hb สองครั้งที่คงที่สนับสนุน · ต้องบอกอาการที่ต้องกลับมาทันที (ปวดเพิ่ม เวียนหัว เป็นลม)",
+  "mnemonic": "<b>'Luteal, Love-making, Left alone if stable'</b>",
+  "guide": "Hoffman BL, et al. Williams Gynecology, 4th ed., บท Acute Pelvic Pain / Benign Adnexal Mass; ACOG Practice Bulletin No. 174: Evaluation and Management of Adnexal Masses (2016)",
+  "variants": [
+   "กิน warfarin ลิ้นหัวใจเทียม ปวดท้องวันที่ 24 ของรอบ ความดัน 84/50 Hb 6.8 → แก้ INR + เลือด + ผ่าตัดผ่านกล้อง",
+   "ปวดบีบเป็นพัก อาเจียน รังไข่ 7 cm ไม่มี flow → torsion: detorsion ด่วน",
+   "ปวดหายแล้ว แต่ 8 สัปดาห์ต่อมาถุงโตเป็น 6 cm → ส่งนรีเวช ± MRI"
+  ],
+  "src": "Unit 2.2 Emergency · Ruptured hemorrhagic corpus luteum cyst, stable → observation · Treatment · ปี 4–5 (OB-GYN) + สรีรวิทยา ปี 2",
+  "tags": [
+   "2.2 Emergency",
+   "2.3.14 Genitourinary",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 397,
+  "stem": "A 29-year-old man is found confused in a vehicle repair shop and is brought to the emergency department. His coworkers do not know what happened. Temperature is 36.6°C, pulse 112/min, respiratory rate 34/min, and blood pressure 128/78 mmHg. He is slurring his words, but there is no odor of alcohol. Pupils and fundi are normal. Laboratory studies show sodium 140 mEq/L, potassium 5.1 mEq/L, chloride 104 mEq/L, bicarbonate 6 mEq/L, glucose 90 mg/dL, blood urea nitrogen 14 mg/dL, creatinine 1.3 mg/dL, and ionized calcium below normal. Lactate is 2.0 mmol/L, beta-hydroxybutyrate is 0.2 mmol/L, and salicylate and ethanol are undetectable. Arterial pH is 7.12 and PaCO2 is 19 mmHg. Which of the following is the most useful next laboratory test?",
+  "opts": [
+   "Measured serum osmolality",
+   "Urine anion gap",
+   "Serum ammonia",
+   "Serum creatine kinase",
+   "Plasma renin activity"
+  ],
+  "ans": 0,
+  "interp": "<b>anion gap = 140 − (104 + 6) = 30</b> โดย lactate, ketone, salicylate, ไต ไม่อธิบาย + พูดไม่ชัดแต่ ethanol 0 + อยู่อู่ซ่อมรถ + <b>Ca ต่ำ</b> → สงสัย <b>ethylene glycol</b> (น้ำยาหล่อเย็น) → วัด <b>serum osmolality จริง</b>เทียบค่าคำนวณ (2 × 140 + 90/18 + 14/2.8 = <b>290</b>) หา <b>osmolal gap</b>",
+  "why": "ethylene glycol ตัวแม่ทำให้ <b>osmolal gap สูง</b> (ระยะแรก) → alcohol dehydrogenase → glycolate (กรด, gap) → <b>oxalate จับ Ca</b> → ผลึกในไต Ca ต่ำ QT ยาว (ชีวเคมี ปี 2) · gap ค่อย ๆ ลดขณะ AG เพิ่ม: <b>มาช้า osmolal gap อาจปกติ ไม่ตัดออก</b> · osmolal gap > 10 ผิดปกติ > 25 จำเพาะมากขึ้น (ethanol, AKA, ช็อกก็เพิ่มได้) · ต้องวัดด้วย <b>freezing point depression</b> · ส่งระดับ methanol/ethylene glycol ถ้าทำได้ แต่<b>ไม่รอผล</b>: สงสัย → <b>fomepizole 15 mg/kg</b> หรือ ethanol ทันที + <b>hemodialysis</b> เมื่อกรดรุนแรง ไตเสีย หรือระดับสูง + thiamine, pyridoxine (ช่วยเปลี่ยน glyoxylate) · แยก: methanol → ตา, ไม่มี Ca ต่ำ/ผลึก; isopropanol → ketone โดยไม่มีกรด · ผลึก calcium oxalate ในปัสสาวะช่วยแต่ไม่พบไม่ตัดออก · เครื่องบางรุ่นอ่าน glycolate เป็น lactate สูงลวง · (EXTRIP 2023: <b>แนะนำฟอกเมื่อ AG คิดรวม K > 27, glycolate > 12 mmol/L, โคม่า ชัก หรือ AKI</b> — ในโจทย์ AG รวม K = 35 จึงเข้าเกณฑ์)",
+  "wrong": {
+   "B": "ใช้ใน normal anion gap acidosis · จะถูกถ้าผู้ป่วยอีกราย HCO₃⁻ 12 Cl 116 AG 10 ไม่แน่ว่าเสียทางไตหรือลำไส้ — urine anion gap",
+   "C": "ไม่มีโรคตับและไม่อธิบายกรด · จะถูกถ้าผู้ป่วยอีกรายกิน valproate เกินขนาด ซึม AST ปกติ HCO₃⁻ 22 — serum ammonia",
+   "D": "K 5.1 จากกรด ไม่มีปัสสาวะดำหรือปวดกล้ามเนื้อ CK ไม่อธิบาย AG 30 · จะถูกถ้าผู้ป่วยอีกรายนอนทับแขน 20 ชม. ปัสสาวะสีชา Cr 3.2 K 6.4 — serum creatine kinase",
+   "E": "ใช้หาสาเหตุความดันสูง/K ผิดปกติเรื้อรัง · จะถูกถ้าผู้ป่วยอีกรายความดัน 178/108 K 2.9 HCO₃⁻ 32 ไม่ได้กินยาขับปัสสาวะ — plasma renin activity (คู่ aldosterone)"
+  },
+  "trap": "lactate และ ketone ปกติแล้วหยุดหา — <b>AG สูงที่อธิบายไม่ได้ = คำนวณ osmolal gap ทุกครั้ง</b>",
+  "summary": [
+   "GOLD MARK: Glycols, Oxoproline, L/D-lactate, Methanol, Aspirin, Renal, Ketones",
+   "calc osm = 2Na + glu/18 + BUN/2.8 (+ EtOH/3.7–4.6)",
+   "osm gap สูงก่อน AG สูงทีหลัง",
+   "ethylene glycol: Ca ต่ำ ผลึก oxalate ไตวาย 24–72 ชม.",
+   "methanol: ตา putamen",
+   "รักษาไม่รอผล: fomepizole/ethanol ± HD",
+   "isopropanol: ketone ไม่มีกรด"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ A ความมั่นใจสูง — เป็นการตรวจที่ได้เร็วและเปลี่ยนการรักษาทันที · หาก osmolal gap ปกติแต่ยังสงสัย ต้องให้ยาต้านพิษอยู่ดี",
+  "mnemonic": "<b>'Gap high, no reason? Find the other Gap (osmolal)'</b>",
+  "guide": "Ghannoum M, et al. Extracorporeal treatment for ethylene glycol poisoning: systematic review and recommendations from the EXTRIP workgroup (Crit Care 2023;27:56); Harrison's Principles of Internal Medicine, 22nd ed., บท Acidosis and Alkalosis",
+  "variants": [
+   "osmolality วัดได้ 341 → gap 51: fomepizole + เตรียม hemodialysis",
+   "ดื่มน้ำยาหล่อเย็น 30 ชม.ก่อน osmolal gap 8 AG 28 Cr 5.2 → ethylene glycol ระยะท้าย: hemodialysis",
+   "ดื่มแอลกอฮอล์เช็ดแผล เมา ketone บวก pH 7.39 osm gap 60 → isopropanol: ประคับประคอง"
+  ],
+  "src": "Unit 2.2 Emergency · Unexplained high anion gap acidosis (ethylene glycol) → serum osmolality/osmolal gap · Lab/Investigation · ปี 4–5 (Med Toxicology / Nephro) + ชีวเคมี ปี 2",
+  "tags": [
+   "2.2 Emergency",
+   "2.3.18 Injury & poisoning",
+   "2.3.4 Endocrine, nutrition & metabolic",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 398,
+  "stem": "A 62-year-old woman with end-stage kidney disease on hemodialysis is brought to the emergency department because of severe breathlessness. She missed her last two sessions. She makes no urine. Pulse is 58/min, respiratory rate 34/min, blood pressure 204/108 mmHg, and oxygen saturation 84% on room air. Crackles are heard throughout both lungs. The arteriovenous fistula has a strong thrill. Potassium is 8.1 mEq/L, bicarbonate is 14 mEq/L, and the ECG shows absent P waves and a QRS duration of 160 ms. After intravenous calcium gluconate, insulin with glucose, nebulized salbutamol, nitroglycerin, and noninvasive ventilation, the QRS narrows to 110 ms and oxygen saturation rises to 94%. Which of the following is the most appropriate next step?",
+  "opts": [
+   "High-dose intravenous furosemide",
+   "Emergency hemodialysis",
+   "Oral sodium zirconium cyclosilicate alone",
+   "Intravenous sodium bicarbonate infusion",
+   "Dialysis at her next scheduled session"
+  ],
+  "ans": 1,
+  "interp": "ESKD ไม่มีปัสสาวะ ขาดฟอก 2 ครั้ง: <b>K 8.1 + QRS กว้าง + น้ำท่วมปอด + กรด</b> · ยาที่ให้แค่<b>ป้องกันหัวใจและย้าย K เข้าเซลล์ชั่วคราว</b> K และน้ำยังอยู่ในตัว → <b>hemodialysis ฉุกเฉินผ่าน AVF</b>",
+  "why": "<b>3 ขั้น:</b> 1) <b>Protect</b> — Ca ออกฤทธิ์ 1–3 นาที อยู่ 30–60 นาที 2) <b>Shift</b> — insulin–glucose ลด K 0.6–1.2 อยู่ 4–6 ชม., salbutamol 10–20 mg เสริม 3) <b>Remove</b> — ไต/ลำไส้/<b>ฟอก</b> → ไม่มีปัสสาวะจึงเหลือฟอกเป็นหลัก (สรีรวิทยา ปี 2) · หมดฤทธิ์แล้ว K เด้งกลับ → ต้องติดต่อหน่วยไตเทียม<b>ตั้งแต่แรก</b> · HD ลด K ~1 mEq/L ในชั่วโมงแรก และ ultrafiltration เอาน้ำออก · ระวัง dialysate K ต่ำมาก (&lt; 1–2) → ลดเร็ว arrhythmia; ตรวจ K ซ้ำ 2–6 ชม.หลังฟอก (rebound) · คนไม่มีปัสสาวะ insulin อยู่นาน → <b>น้ำตาลต่ำช้า เฝ้า ≥ 6 ชม.</b> · หัวใจช้าจาก K สูงไม่ตอบสนอง atropine · ระหว่างรอ: NIV + nitrate ลด preload/afterload · HD &gt; CRRT เพราะเอาออกเร็วกว่า · (UKKA 2026: <b>hyperK รุนแรงในผู้ป่วยฟอกไตให้ฟอกเลือดฉุกเฉินหลังให้ Ca และยาย้าย K</b>)",
+  "wrong": {
+   "A": "ไม่มีปัสสาวะ ยาไม่มีที่ออกฤทธิ์ · จะถูกถ้าผู้ป่วยอีกราย HFrEF ไตพอทำงาน ปัสสาวะออก น้ำท่วมปอด กิน furosemide 80 mg/วันอยู่แล้ว — high-dose IV furosemide",
+   "C": "ช้า (เริ่ม ~1 ชม. ลดราว 0.7–1 ใน 48 ชม.) ไม่แก้น้ำท่วมปอด · จะถูกถ้าผู้ป่วยอีกราย CKD 4 K 5.9 ECG ปกติ ต้องการใช้ ACEi ต่อ — sodium zirconium cyclosilicate",
+   "D": "ปริมาตรและ Na เพิ่มน้ำท่วมปอด ลด K ได้น้อย · จะถูกถ้าผู้ป่วยอีกราย K 6.6 pH 7.04 HCO₃⁻ 6 จากท้องเสียมาก ขาดน้ำ ไตยังทำงาน — sodium bicarbonate infusion",
+   "E": "K จะเด้งกลับใน 1–4 ชม. · จะถูกถ้าผู้ป่วยอีกรายฟอกไตสม่ำเสมอ K 5.4 ECG ปกติ ไม่เหนื่อย พรุ่งนี้ครบรอบฟอก — dialysis at the next scheduled session"
+  },
+  "trap": "QRS แคบลง SpO₂ ดีขึ้น แล้ววางใจ — <b>K ยังอยู่ครบในตัว: ฟอกก่อนฤทธิ์ยาหมด</b>",
+  "summary": [
+   "Protect – Shift – Remove",
+   "Ca gluconate 10% 30 mL ซ้ำถ้า ECG ยังผิดปกติใน 5–10 นาที",
+   "insulin 10 U + glucose 25 g เฝ้า glucose 6–12 ชม.",
+   "HD: K, น้ำ, กรด พร้อมกัน",
+   "AEIOU = ข้อบ่งชี้ฟอกด่วน",
+   "ECG: peaked T → P หาย → QRS กว้าง → sine wave",
+   "หาเหตุ: ขาดฟอก, ผลไม้, ยา, hemolysis"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ B ความมั่นใจสูง — มีข้อบ่งชี้ฟอกฉุกเฉิน 3 ข้อพร้อมกัน และมีเส้นพร้อมใช้",
+  "mnemonic": "<b>'C-BIG-K-Drop': Ca · β-agonist · Insulin+Glucose → Dialysis เท่านั้นที่ Drop K จริง</b>",
+  "guide": "UK Kidney Association. Clinical Practice Guideline: Management of Hyperkalaemia in Adults (ปรับปรุง ก.ค. 2026); KDIGO Controversies Conference: potassium homeostasis and management of dyskalemia (Kidney Int 2020)",
+  "variants": [
+   "หลังฟอก 4 ชม. K 4.2 อีก 5 ชม. 5.6 → rebound: เฝ้าซ้ำ ไม่ใช่ผลแล็บผิด",
+   "หลัง insulin 3 ชม. เหงื่อแตก สับสน glucose 38 → D50W + กลูโคสหยด",
+   "ฟอกไตอยู่ หัวใจหยุดเต้น sine wave → CPR + CaCl₂ + NaHCO₃ และฟอกขณะ CPR ได้ถ้าพร้อม"
+  ],
+  "src": "Unit 2.2 Emergency · Life-threatening hyperkalemia and pulmonary edema after missed dialysis → emergency hemodialysis · Treatment · ปี 4–5 (Med Nephro) + สรีรวิทยา ปี 2",
+  "tags": [
+   "2.2 Emergency",
+   "2.3.4 Endocrine, nutrition & metabolic",
+   "2.3.14 Genitourinary",
+   "2.3.9 Circulatory",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 399,
+  "stem": "A 71-year-old man who takes warfarin for atrial fibrillation is sent to the emergency department because a routine INR was 12.4. Ten days ago he began taking trimethoprim–sulfamethoxazole for a urinary tract infection. He feels well and has had no bleeding, black stools, headache, or fall. Pulse is 76/min, and blood pressure is 134/78 mmHg. Neurologic examination is normal, the stool is brown and negative for occult blood, and there are no bruises. Hemoglobin is 13.8 g/dL, unchanged from 2 months ago, and creatinine is 1.0 mg/dL. A repeat INR is 12.1. The antibiotic is stopped. Which of the following is the most appropriate management of his anticoagulation?",
+  "opts": [
+   "Four-factor prothrombin complex concentrate",
+   "Four units of fresh frozen plasma",
+   "Hold warfarin and give oral vitamin K",
+   "Reduce the weekly warfarin dose by 10%",
+   "Intramuscular vitamin K"
+  ],
+  "ans": 2,
+  "interp": "INR <b>12.1–12.4 (> 10) แต่ไม่มีเลือดออก</b> จาก TMP-SMX ยับยั้ง CYP2C9 → <b>หยุด warfarin ชั่วคราว + vitamin K กิน 2.5–5 mg</b> ตรวจ INR ซ้ำใน 24 ชม. เริ่มใหม่เมื่อ INR ใกล้ช่วงเป้า มักใช้ขนาดเดิมได้เพราะหยุดยาที่ตีกันแล้ว และตรวจ INR ถี่",
+  "why": "warfarin ยับยั้ง VKORC1 → factor II, VII, IX, X ไม่ถูก γ-carboxylate (ชีวเคมี/เภสัช ปี 2–3) · <b>ยาเพิ่ม INR:</b> TMP-SMX, metronidazole, fluconazole, amiodarone (ยับยั้ง <b>CYP2C9</b> ต่อ S-warfarin), macrolide, ฟลูออโรควิโนโลน + เชื้อในลำไส้ลด → ตรวจ INR ใน 3–5 วันเมื่อเริ่มยา · <b>แนวทางตามเลือดออก:</b> ไม่มีเลือดออก INR &lt; 4.5 ลด/ข้ามมื้อ; <b>4.5–10 หยุด 1–2 มื้อ ไม่ต้องให้ vitamin K เป็นประจำ; > 10 หยุด + vitamin K กิน</b>; เลือดออกรุนแรงที่ INR ใดก็ตาม → <b>4F-PCC + vitamin K 5–10 mg IV ช้า</b> · vitamin K กินลด INR ใน 24 ชม. คาดเดาได้ ไม่ดื้อ warfarin นานเหมือนขนาดสูง · IV เสี่ยง anaphylactoid ใช้เมื่อเลือดออก; <b>IM ทำ hematoma ดูดซึมไม่แน่นอน ห้าม</b> · PCC/FFP ไม่มีเลือดออก = เสี่ยงลิ่มเลือด/น้ำเกินโดยไม่ได้ประโยชน์ · (CHEST 2012: <b>INR > 10 ไม่มีเลือดออก ให้หยุด warfarin และ vitamin K ทางปาก</b>)",
+  "wrong": {
+   "A": "ไม่มีเลือดออก เสี่ยงลิ่มเลือดอุดตัน · จะถูกถ้าผู้ป่วยอีกรายกิน warfarin INR 3.4 ซึม CT พบ subdural hematoma — four-factor PCC (+ vitamin K IV)",
+   "B": "ปริมาตรมาก แก้ช้าไม่ครบ ไม่มีข้อบ่งชี้ · จะถูกถ้าผู้ป่วยอีกรายเลือดออกมากจากกระเพาะ กิน warfarin INR 5 โรงพยาบาลไม่มี PCC — fresh frozen plasma",
+   "D": "INR 12 สูงเกินจะลดขนาดโดยไม่หยุด · จะถูกถ้าผู้ป่วยอีกราย INR 3.4 สองครั้งติดกัน ไม่มีเลือดออก ไม่มียาใหม่ เป้า 2–3 — ลดขนาดต่อสัปดาห์ ~10%",
+   "E": "เลือดออกในกล้ามเนื้อ ดูดซึมไม่แน่นอน · ไม่มีสถานการณ์ใดที่ให้ vitamin K แบบ IM ในคนกิน warfarin ที่ INR สูง เพราะเกิด hematoma ได้ ใช้กินหรือ IV แทน (IM ใช้ป้องกันเลือดออกในทารกแรกเกิด)"
+  },
+  "trap": "เห็น INR 12 แล้วสั่ง PCC/FFP — <b>รักษาเลือดออก ไม่ใช่ตัวเลข: ไม่ออก = หยุดยา + vitamin K กิน</b>",
+  "summary": [
+   "ไม่ออก: 4.5–10 หยุด · > 10 หยุด + vit K PO 2.5–5 mg",
+   "ออกรุนแรง: 4F-PCC + vit K 5–10 mg IV ช้า",
+   "ห้าม IM ในคนกิน anticoagulant",
+   "ยาชน: TMP-SMX, metronidazole, azole, amiodarone, paracetamol มาก",
+   "ลด INR: rifampicin, carbamazepine, ผักใบเขียวมาก",
+   "ตรวจ INR 24 ชม. และใน 1 สัปดาห์",
+   "พิจารณาเปลี่ยนเป็น DOAC ใน AF ไม่มี MS/ลิ้นโลหะ"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ C ความมั่นใจสูง — ไม่มีเลือดออกจากประวัติ ตรวจร่างกาย และ Hb · ถ้าเคยล้มหรือปวดหัวต้องทำ CT ก่อน",
+  "mnemonic": "<b>'Ten is the line: > 10 → K by mouth · Bleeding at any INR → PCC + IV K'</b>",
+  "guide": "Holbrook A, et al. Evidence-Based Management of Anticoagulant Therapy: ACCP Guidelines, 9th ed. (Chest 2012;141(2 Suppl):e152S–e184S); Tomaselli GF, et al. 2020 ACC Expert Consensus Decision Pathway on Management of Bleeding in Patients on Oral Anticoagulants",
+  "variants": [
+   "INR 3.4 ล้มหัวกระแทก ปวดหัว → CT สมองก่อนปรับยา",
+   "INR 11 ถ่ายดำ ความดัน 88/50 → 4F-PCC + vitamin K 10 mg IV ช้า + ส่องกล้อง",
+   "กินยาเบื่อหนู superwarfarin INR 14 เลือดกำเดา → vitamin K ขนาดสูงนานหลายเดือน"
+  ],
+  "src": "Unit 2.2 Emergency · Supratherapeutic INR above 10 without bleeding → hold warfarin plus oral vitamin K · Treatment · ปี 4–5 (Med Hemato) + เภสัชวิทยา ปี 3",
+  "tags": [
+   "2.2 Emergency",
+   "2.3.3 Blood & immune",
+   "2.3.18 Injury & poisoning",
+   "2.3.9 Circulatory",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 400,
+  "stem": "A 38-year-old construction worker is brought to the emergency department because of agitation and fever. Three days ago he noticed tingling and itching in his right hand at the site of a wound that had healed. Since yesterday he has been unable to drink because his throat tightens painfully whenever he sees water, and he panics when the electric fan is turned on. Between these episodes he is calm, oriented, and able to talk. Six weeks ago he was bitten on that hand by a stray puppy, which he did not report. Temperature is 38.6°C, pulse 128/min, and blood pressure 158/90 mmHg. He is sweating and drooling. Jaw and limb muscle tone is normal. CT of the head is normal. Which of the following is the most likely diagnosis?",
+  "opts": [
+   "Generalized tetanus",
+   "Alcohol withdrawal delirium",
+   "Anti-NMDA receptor encephalitis",
+   "Herpes simplex encephalitis",
+   "Furious rabies"
+  ],
+  "ans": 4,
+  "interp": "ถูกลูกสุนัขกัด 6 สัปดาห์ก่อน ไม่ได้วัคซีน + <b>ชา/คันที่แผลเก่า</b> → <b>กลัวน้ำ กลัวลม (hydrophobia, aerophobia)</b> + น้ำลาย เหงื่อ ชีพจรเร็ว + <b>สลับช่วงที่รู้ตัวดี</b> → <b>furious rabies</b>",
+  "why": "RNA virus (Lyssavirus) จับ nicotinic AChR ที่กล้ามเนื้อ → ขึ้นไปตามเส้นประสาทแบบ <b>retrograde axonal transport (dynein)</b> 50–100 mm/วัน → dorsal root ganglion (ชาที่แผล) → ก้านสมอง/limbic (จุลชีววิทยา ปี 3) · hydrophobia = reflex หดเกร็งกล้ามเนื้อหายใจเข้าที่ถูกเร้าเกิน จากก้านสมองเสีย · ระยะฟักตัว 1–3 เดือน สั้นลงเมื่อกัดใกล้สมอง/ปลายประสาทมาก (มือ หน้า) · แบบ <b>paralytic (~20–30%)</b> คล้าย GBS แต่มีไข้ ปัสสาวะไม่ออก · ยืนยัน: RT-PCR น้ำลายซ้ำหลายครั้ง, ชิ้นเนื้อผิวหนังท้ายทอย, CSF; พบ Negri body หลังเสียชีวิต · <b>เมื่อมีอาการแล้วแทบทั้งหมดเสียชีวิต</b>: ดูแลประคับประคอง — ห้องสงบ มืด, midazolam/morphine, ยาลดน้ำลาย; วัคซีน/RIG ไม่ช่วยแล้ว · ผู้สัมผัส<b>น้ำลาย/แผล/เยื่อบุ</b> ให้ PEP · <b>แจ้งกรมควบคุมโรคทันที</b> (โรคติดต่ออันตรายเฝ้าระวัง) และตามคนที่ถูกลูกสุนัขตัวเดียวกันกัด · (WHO 2018: <b>hydrophobia/aerophobia ร่วมประวัติสัมผัสสัตว์ วินิจฉัยทางคลินิกได้ ให้การดูแลแบบประคับประคอง</b>)",
+  "wrong": {
+   "A": "tetanus กรามแข็ง กล้ามเนื้อเกร็งค้าง ไม่กลัวน้ำ รู้ตัวตลอด · จะถูกถ้าผู้ป่วยอีกรายตะปูตำเท้า 9 วันก่อน อ้าปากไม่ได้ หลังแอ่น กระตุกเมื่อได้ยินเสียง — generalized tetanus",
+   "B": "DT สับสนตลอด มือสั่น หลังหยุดสุรา 2–4 วัน · จะถูกถ้าผู้ป่วยอีกรายหยุดสุรา 3 วัน มือสั่น เห็นแมลงไต่ HR 136 ไม่รู้วันเวลา — alcohol withdrawal delirium",
+   "C": "พบในหญิงอายุน้อย อาการจิต ปากขยับผิดปกติ ชัก เป็นสัปดาห์ · จะถูกถ้าผู้ป่วยอีกรายหญิง 21 ปี หวาดระแวง 2 สัปดาห์ ชัก ปากขมุบขมิบ teratoma ที่รังไข่ — anti-NMDA receptor encephalitis",
+   "D": "HSV ไข้ สับสนต่อเนื่อง ชัก พูดผิดปกติ MRI temporal lobe · จะถูกถ้าผู้ป่วยอีกรายไข้ 3 วัน พูดไม่รู้เรื่อง ชัก CSF lymphocyte + RBC MRI temporal สว่าง — herpes simplex encephalitis"
+  },
+  "trap": "อาการแปลก สลับรู้ตัวดี แล้ววินิจฉัยเป็นโรคจิต/panic — <b>กลัวน้ำ + กลัวลม + ชาที่แผลเก่า = rabies ถามเรื่องสัตว์กัดทุกราย</b>",
+  "summary": [
+   "prodrome: ชา/คันที่แผล ไข้ 2–10 วัน",
+   "furious: hydrophobia, aerophobia, autonomic, สลับรู้ตัว",
+   "paralytic: อ่อนแรงขึ้นจากแขนขาที่ถูกกัด",
+   "ลูกสุนัข/แมวเป็นพาหะได้",
+   "PEP ก่อนมีอาการเท่านั้นที่ช่วยได้",
+   "ดูแล: sedation, ป้องกันผู้สัมผัส",
+   "แจ้งกรมควบคุมโรค"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ E ความมั่นใจสูง — phobic spasm จำเพาะมาก · ต้องบอกครอบครัวตามจริงและเปิดโอกาสสั่งเสียขณะยังรู้ตัว",
+  "mnemonic": "<b>'Wound tingles → Water & Wind terrify → Will die' — ป้องกันได้ก่อนเท่านั้น</b>",
+  "guide": "WHO Expert Consultation on Rabies, third report (WHO Technical Report Series 1012, 2018); กรมควบคุมโรค กระทรวงสาธารณสุข แนวทางเวชปฏิบัติโรคพิษสุนัขบ้า",
+  "variants": [
+   "แม่ยายป้อนข้าว น้ำลายผู้ป่วย rabies เข้าตา → PEP category III: วัคซีน + RIG",
+   "ถูกสุนัขกัดขา 2 เดือนก่อน ขาข้างนั้นอ่อนแรง ไข้ ปัสสาวะไม่ออก reflex หาย → paralytic rabies",
+   "ลูกสุนัขกัดเมื่อวาน ยังไม่มีอาการ → ล้างแผล 15 นาที + วัคซีน + RIG ทันที"
+  ],
+  "src": "Unit 2.2 Emergency · Furious rabies · Diagnosis · ปี 4–5 (Med ID / Neuro) + จุลชีววิทยา ปี 3",
+  "tags": [
+   "2.2 Emergency",
+   "2.3.1 Infectious & parasitic",
+   "2.3.6 Nervous system",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ }
+]

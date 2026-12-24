@@ -1,0 +1,447 @@
+[
+ {
+  "n": 31,
+  "stem": "A 77-year-old retired carpenter has had swelling of his legs and shortness of breath on walking for 8 months. He had surgery on both wrists for carpal tunnel syndrome 7 years ago and a torn biceps tendon 4 years ago. His blood pressure used to be high, but he has had to stop his drugs one after another because of dizziness. Blood pressure is 106/66 mmHg, and pulse is 78/min. The jugular veins are distended. ECG shows low voltage in the limb leads. Echocardiography shows walls that are 17 mm thick, large atria, and an ejection fraction of 55%. Serum and urine immunofixation and the free light-chain ratio are normal. Technetium-99m pyrophosphate scanning shows strong uptake in the heart. Which of the following is the most likely cause of his heart failure?",
+  "opts": [
+   "Light-chain amyloidosis",
+   "Hypertensive heart disease",
+   "Transthyretin amyloidosis",
+   "Hypertrophic cardiomyopathy",
+   "Cardiac sarcoidosis"
+  ],
+  "ans": 2,
+  "interp": "ชายสูงอายุ HFpEF + <b>carpal tunnel สองข้าง เอ็น biceps ขาด ทนยาความดันไม่ได้</b> + <b>ผนังหนาแต่ voltage ต่ำ</b> + <b>PYP จับที่หัวใจ โดยไม่มี monoclonal protein</b> → <b>ATTR cardiac amyloidosis</b>",
+  "why": "transthyretin (ตับสร้าง ขนส่ง T4/retinol) เป็น tetramer → แตกเป็น monomer พับผิด → <b>fibril สะสมนอกเซลล์</b> → หัวใจแข็ง เติมเลือดไม่ได้ (restrictive) และสะสมที่เอ็น/ช่องข้อมือก่อนหัวใจ 5–10 ปี (พยาธิ ปี 3) · <b>ผนังหนา + voltage ต่ำ = เนื้อที่หนาไม่ใช่กล้ามเนื้อ</b> (LVH จริง voltage สูง) · <b>ขั้นวินิจฉัย:</b> (1) ตรวจ <b>serum/urine immunofixation + free light chain ก่อนเสมอ</b> เพื่อตัด AL (2) ลบ → <b>bone scintigraphy (PYP/DPD) grade 2–3 และ SPECT ยืนยันว่าจับที่กล้ามเนื้อหัวใจ = วินิจฉัย ATTR ได้โดยไม่ต้องตัดชิ้นเนื้อ</b> (3) ตรวจยีน TTR แยก wild-type กับ hereditary · echo: strain ลดแต่ apex ดี ('cherry on top') · <b>รักษาจำเพาะ:</b> stabilizer (<b>tafamidis, acoramidis</b>) หรือ silencer (<b>vutrisiran</b>) · <b>ประคอง:</b> ยาขับปัสสาวะ SGLT2i; ระวัง β-blocker/ACEI (BP ตก), เลี่ยง verapamil/diltiazem; AF → กันเลือดแข็งทุกราย · AV block พบบ่อย · (ACC 2025 Concise Clinical Guidance: <b>ตรวจ monoclonal protein ก่อนแปลผล scintigraphy ทุกครั้ง</b>)",
+  "wrong": {
+   "A": "light chain ปกติ · จะถูกถ้าผู้ป่วยอีกรายอายุ 62 เหนื่อย ขาบวม ลิ้นโต จ้ำรอบตา nephrotic syndrome free light chain λ สูงมาก ผนังหัวใจหนา — light-chain amyloidosis",
+   "B": "voltage ควรสูงและ PYP ไม่จับ · จะถูกถ้าผู้ป่วยอีกรายเหนื่อย นอนราบไม่ได้ BP 172/96 ไม่ได้รักษา 20 ปี ECG เข้าได้กับ LVH ผนังหนา 13 มม. — hypertensive heart disease",
+   "D": "ECG มัก voltage สูง Q/T ผิดปกติ ผนังหนาไม่สมมาตร · จะถูกถ้าผู้ป่วยอีกรายอายุ 34 เหนื่อยเมื่อออกแรง พ่อเสียชีวิตเฉียบพลัน septum 24 มม. เสียง murmur ดังขึ้นเมื่อ Valsalva — hypertrophic cardiomyopathy",
+   "E": "เด่นที่ AV block/VT ผนังบางเฉพาะที่ · จะถูกถ้าผู้ป่วยอีกรายอายุ 44 เหนื่อย ขาบวม ต่อมน้ำเหลืองขั้วปอดโต complete heart block basal septum บาง — cardiac sarcoidosis"
+  },
+  "trap": "ประวัติความดันสูง + ผนังหนา = hypertensive heart disease — <b>voltage ต่ำและความดันที่ 'หายเอง' คือสัญญาณ amyloid</b>",
+  "summary": [
+   "ผนังหนา + voltage ต่ำ = amyloid",
+   "carpal tunnel สองข้าง, biceps ขาด",
+   "ตรวจ light chain ก่อน scan",
+   "PYP 2–3 + ไม่มี M-protein = ATTR",
+   "ตรวจยีน TTR",
+   "tafamidis / acoramidis / vutrisiran",
+   "AF กันเลือดแข็งทุกราย"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ C ความมั่นใจสูง — ครบเกณฑ์วินิจฉัยโดยไม่ต้องตัดชิ้นเนื้อ",
+  "mnemonic": "<b>'หนาแต่เบา': หัวใจหนา คลื่นไฟฟ้าเบา = amyloid</b>",
+  "guide": "Transthyretin Cardiac Amyloidosis Evaluation and Management: 2025 ACC Concise Clinical Guidance (J Am Coll Cardiol 2025); 2026 ESC Guidelines for the management of heart failure (Eur Heart J 2026, doi 10.1093/eurheartj/ehag100)",
+  "variants": [
+   "ยีน TTR พบ Val142Ile/Ala97Ser → ตรวจญาติสายตรงและประเมินเส้นประสาท",
+   "free light chain κ สูงผิดปกติทั้งที่ PYP บวก → ห้ามสรุป ATTR: ส่งโลหิตวิทยาและตัดชิ้นเนื้อ",
+   "หน้ามืด ECG third-degree AV block → pacemaker"
+  ],
+  "src": "Unit 2.3.9 Circulatory · Transthyretin cardiac amyloidosis · Diagnosis · ปี 4–5 (Med Cardio) + พยาธิวิทยา ปี 3",
+  "tags": [
+   "2.3.9 Circulatory",
+   "2.3.4 Endocrine, nutrition & metabolic",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 32,
+  "stem": "A 22-year-old university student has had tiredness, low-grade fever, and a weight loss of 5 kg during the past 4 months. For 6 weeks, her left arm has ached when she writes on the whiteboard, and she has nearly fainted twice when standing up quickly. She does not smoke. Temperature is 37.8°C. Blood pressure is 142/88 mmHg in the right arm and 92/60 mmHg in the left arm. The left radial pulse is barely felt, and a bruit is heard above the left clavicle. The fingers are warm and have no ulcers. Hemoglobin is 10.4 g/dL, erythrocyte sedimentation rate is 92 mm/h, and creatinine and urinalysis are normal. Which of the following is the most likely diagnosis?",
+  "opts": [
+   "Giant cell arteritis",
+   "Polyarteritis nodosa",
+   "Thromboangiitis obliterans",
+   "Takayasu arteritis",
+   "Thoracic outlet syndrome"
+  ],
+  "ans": 3,
+  "interp": "หญิงอายุ 22 ไข้ น้ำหนักลด ESR 92 + <b>แขนซ้ายล้า ชีพจรเบา BP ต่างกัน 50 mmHg bruit เหนือไหปลาร้า</b> → <b>Takayasu arteritis ('pulseless disease')</b>",
+  "why": "granulomatous inflammation ของ <b>aorta และแขนงใหญ่</b> → ผนังหนา ตีบ อุดหรือโป่ง (พยาธิ ปี 3) · <b>สองระยะ:</b> อักเสบทั่วตัว (ไข้ อ่อนเพลีย) → ตีบ (แขนล้า เวียนหัว ชีพจรหาย ความดันสูงจาก renal artery ตีบ) · <b>วัด BP แขนที่ไม่ตีบ หรือขา</b> เพราะแขนที่ตีบอ่านต่ำลวง · <b>ตรวจ:</b> <b>CT/MR angiography ทั้ง aorta</b> (ผนังหนา ตีบยาวเรียบ), FDG-PET ดูการอักเสบ · <b>ACR/EULAR 2022:</b> อายุ ≤ 60 + ภาพเห็นการอักเสบของ aorta/แขนง แล้วรวมคะแนน ≥ 5 · <b>รักษา:</b> prednisolone ขนาดสูง + ยากดภูมิที่ไม่ใช่ steroid ตั้งแต่แรก (methotrexate, azathioprine; TNF inhibitor/tocilizumab เมื่อดื้อ) · ผ่าตัด/บอลลูนเมื่อโรคสงบ · ในไทยพบ descending/abdominal aorta บ่อย → หญิงอายุน้อยความดันสูงต้องฟัง bruit ท้อง · ภาวะแทรกซ้อน: AR, stroke, HF · (ACR/VF 2021: <b>ให้ยากดภูมิที่ไม่ใช่ glucocorticoid ร่วมตั้งแต่เริ่มในโรคที่ยัง active</b>)",
+  "wrong": {
+   "A": "เกิดหลังอายุ 50 · จะถูกถ้าผู้ป่วยอีกรายหญิงอายุ 74 ปวดขมับใหม่ เคี้ยวแล้วเมื่อยกราม ESR 95 — giant cell arteritis",
+   "B": "หลอดเลือดขนาดกลาง ไม่เป็นที่ aorta/subclavian · จะถูกถ้าผู้ป่วยอีกรายชายอายุ 45 HBsAg บวก ความดันสูงใหม่ เท้าตก ปวดท้องหลังอาหาร angiography เห็น microaneurysm ที่ไต — polyarteritis nodosa",
+   "C": "ผู้สูบบุหรี่ หลอดเลือดเล็ก–กลางส่วนปลาย · จะถูกถ้าผู้ป่วยอีกรายชายอายุ 35 สูบวันละ 2 ซอง แผลปลายนิ้ว ESR ปกติ radial ข้อมือตัน subclavian ปกติ — thromboangiitis obliterans",
+   "E": "ไม่มีไข้/ESR สูง · จะถูกถ้าผู้ป่วยอีกรายยกแขนแล้วชานิ้วก้อย ชีพจรหายเฉพาะตอนกางแขน มี cervical rib ESR 8 — thoracic outlet syndrome"
+  },
+  "trap": "แขนปวดชีพจรเบาในคนอายุน้อย = Buerger — <b>Buerger เป็นหลอดเลือดเล็ก–กลางส่วนปลายในคนสูบบุหรี่ และ ESR ไม่สูง</b>",
+  "summary": [
+   "หญิง &lt; 40 + ชีพจรหาย + ESR สูง",
+   "SBP สองแขนต่าง ≥ 20",
+   "CTA/MRA ทั้ง aorta",
+   "steroid + methotrexate",
+   "วัด BP แขนที่ไม่ตีบ",
+   "ผ่าตัดเมื่อสงบ",
+   "> 50 ปี นึกถึง GCA"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ D ความมั่นใจสูง",
+  "mnemonic": "<b>'Takayasu = Take pulse ไม่ได้'</b>",
+  "guide": "Maz M, et al. 2021 ACR/Vasculitis Foundation Guideline for the Management of Giant Cell Arteritis and Takayasu Arteritis (Arthritis Rheumatol 2021;73:1349–65); Grayson PC, et al. 2022 ACR/EULAR classification criteria for Takayasu arteritis (Ann Rheum Dis 2022;81:1654–60)",
+  "variants": [
+   "BP แขนปกติสองข้าง แต่ขา 200/110 → หลอดเลือดแขนตีบทั้งคู่ ใช้ค่าที่ขาติดตาม",
+   "ลด prednisolone แล้ว ESR ขึ้น ปวดคอแนว carotid → กำเริบ: เพิ่มยากดภูมิ",
+   "วางแผนมีบุตรขณะกิน methotrexate → เปลี่ยนเป็น azathioprine ล่วงหน้าอย่างน้อย 1–3 เดือน"
+  ],
+  "src": "Unit 2.3.9 Circulatory · Takayasu arteritis · Diagnosis · ปี 4–5 (Med Rheum/Cardio) + พยาธิวิทยา ปี 3",
+  "tags": [
+   "2.3.9 Circulatory",
+   "2.3.13 Musculoskeletal & connective tissue",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 33,
+  "stem": "A 29-year-old woman comes to the clinic because of skipped beats and brief, sharp pains near the left breast when she is tense. The pains last a few seconds and do not occur when she climbs stairs. She is slim and has a mildly curved spine. Pulse is 76/min with an occasional early beat, and blood pressure is 108/66 mmHg. At the apex, an extra high-pitched sound is heard in the middle of systole, followed by a short murmur that lasts until the second heart sound. When she stands up, the extra sound moves closer to the first heart sound and the murmur becomes longer. When she squats, both occur later. Which of the following is the most likely diagnosis?",
+  "opts": [
+   "Mitral valve prolapse",
+   "Bicuspid aortic valve",
+   "Hypertrophic obstructive cardiomyopathy",
+   "Small ventricular septal defect",
+   "Rheumatic mitral regurgitation"
+  ],
+  "ans": 0,
+  "interp": "<b>mid-systolic click + late systolic murmur ที่ apex</b> · <b>ยืน → click เร็วขึ้น murmur ยาวขึ้น; นั่งยอง → ช้าลง</b> → <b>mitral valve prolapse</b>",
+  "why": "<b>myxomatous degeneration</b> → leaflet และ chordae ยืดหย่อน → โป่งเข้า LA กลาง systole → chordae ตึง = click → รั่วช่วงปลาย (พยาธิ ปี 3) · <b>LV เล็กลง (ยืน, Valsalva) → หย่อนเร็ว = click เร็ว murmur ยาว</b>; LV ใหญ่ขึ้น (นั่งยอง, handgrip) → ช้าลง · <b>echo:</b> leaflet เลย annulus ≥ 2 มม. ใน parasternal long axis · <b>พบร่วม:</b> Marfan, Ehlers–Danlos, pectus, scoliosis · <b>ส่วนใหญ่พยากรณ์ดี</b>: ให้ความมั่นใจ ลดคาเฟอีน; ใจสั่นรบกวน → β-blocker · <b>ไม่ต้องให้ยาป้องกัน IE ก่อนทำฟัน</b> · <b>ส่วนน้อยที่เสี่ยง:</b> MR รุนแรง (chordae ขาด), IE, VT/SCD (bileaflet, <b>mitral annular disjunction</b>, T กลับ inferior, LGE ที่ papillary muscle) · <b>ผ่าตัดซ่อม:</b> primary MR รุนแรง + มีอาการ หรือ LVEF ≤ 60% หรือ LVESD ≥ 40 มม. · (ESC/EACTS 2025: <b>เลือกซ่อมลิ้นก่อนเปลี่ยนลิ้นเมื่อทำได้</b>)",
+  "wrong": {
+   "B": "click ต้น systole ไม่ขยับตามท่า ที่ขอบขวาบน · จะถูกถ้าผู้ป่วยอีกรายชายอายุ 25 มี ejection click หลัง S1 ทันที ไม่เลื่อนเมื่อยืน ตามด้วย ejection murmur ที่ช่องซี่โครงที่ 2 ขวา — bicuspid aortic valve",
+   "C": "ยืนแล้วดังขึ้นเหมือนกัน แต่ไม่มี click และเป็นแบบ crescendo–decrescendo ที่ขอบซ้าย · จะถูกถ้าผู้ป่วยอีกรายเป็นลมขณะวิ่ง carotid กระตุกสองยอด murmur ขอบซ้ายดังเมื่อยืน — hypertrophic obstructive cardiomyopathy",
+   "D": "holosystolic หยาบขอบซ้ายล่าง ไม่มี click · จะถูกถ้าผู้ป่วยอีกรายมี murmur หยาบตลอด systole พร้อม thrill ที่ช่องซี่โครงที่ 4 ซ้าย ไม่มีอาการตั้งแต่เด็ก — small ventricular septal defect",
+   "E": "holosystolic ตั้งแต่ S1 · จะถูกถ้าผู้ป่วยอีกรายเคยเป็นไข้รูมาติก S1 เบา murmur ตลอด systole ร้าวรักแร้ ไม่ขยับตามท่า — rheumatic mitral regurgitation"
+  },
+  "trap": "ยืนแล้ว murmur ดัง/ยาวขึ้น = HOCM — <b>click กลาง systole ที่ขยับได้มีเฉพาะ MVP</b>",
+  "summary": [
+   "mid-systolic click + late murmur",
+   "ยืน/Valsalva → เร็วและยาวขึ้น",
+   "นั่งยอง/handgrip → ช้าลง",
+   "ไม่ให้ยาป้องกัน IE",
+   "ใจสั่น → β-blocker",
+   "ซ่อม: MR รุนแรง + อาการ/EF ≤ 60/LVESD ≥ 40",
+   "สงสัยอันตราย: MAD, VT, เป็นลม"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ A ความมั่นใจสูง — เจ็บหน้าอกไม่ใช่แบบ angina",
+  "mnemonic": "<b>'ลิ้นหย่อน: ห้องเล็ก หย่อนเร็ว'</b>",
+  "guide": "Praz F, et al. 2025 ESC/EACTS Guidelines for the management of valvular heart disease (Eur Heart J 2025, doi 10.1093/eurheartj/ehaf194); Delling FN, Vasan RS. Epidemiology and pathophysiology of mitral valve prolapse (Circulation 2014;129:2158–70)",
+  "variants": [
+   "อายุ 61 เหนื่อยเฉียบพลัน murmur ดังตลอด systole น้ำท่วมปอด → chordae ขาด: ผ่าตัดซ่อมด่วน",
+   "เคยซ่อมลิ้นใส่ annuloplasty ring แล้วจะขูดหินปูน → ให้ amoxicillin 2 g ก่อนทำ 30–60 นาที",
+   "เป็นลม Holter พบ VT ไม่ต่อเนื่อง MRI มี LGE ที่ papillary muscle → ประเมินความเสี่ยงเพื่อใส่ ICD"
+  ],
+  "src": "Unit 2.3.9 Circulatory · Mitral valve prolapse (dynamic auscultation) · Diagnosis · ปี 4–5 (Med Cardio) + สรีรวิทยา ปี 2",
+  "tags": [
+   "2.3.9 Circulatory",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 34,
+  "stem": "A 63-year-old woman has become short of breath during the past 5 months. She now sleeps on three pillows and wakes at night gasping. She has hypertension and takes losartan and chlorthalidone. Body mass index is 42 kg/m². Pulse is 84/min and regular, blood pressure is 148/84 mmHg, and oxygen saturation is 95% on room air. The neck veins are hard to see because of her body shape. A few crackles are heard at both lung bases, and there is pitting edema up to the knees. Chest x-ray shows mild vascular congestion. Hemoglobin, creatinine, albumin, and urinalysis are normal. Plasma B-type natriuretic peptide is 58 pg/mL (reference cutoff for outpatients, 35 pg/mL; for acute dyspnea, 100 pg/mL). Which of the following is the most appropriate next test?",
+  "opts": [
+   "Repeat natriuretic peptide in 3 months",
+   "CT pulmonary angiography",
+   "Overnight sleep study",
+   "Coronary angiography",
+   "Echocardiography"
+  ],
+  "ans": 4,
+  "interp": "orthopnea PND บวม ปอดคั่ง = <b>สงสัย HF สูง</b> BNP 58 ต่ำกว่า 100 แต่เกิน 35 ของผู้ป่วยนอกแล้ว และ <b>BMI 42 ทำให้ natriuretic peptide ต่ำลวง</b> → ตัด HF ไม่ได้ → <b>echocardiography</b>",
+  "why": "BNP หลั่งเมื่อผนัง ventricle ตึง; <b>อ้วน → adipocyte มี clearance receptor (NPR-C) และ neprilysin มาก สร้างน้อยลง</b> → ค่าต่ำกว่าคนผอมราวครึ่งหนึ่ง (สรีรวิทยา ปี 2) · <b>เกณฑ์ผู้ป่วยนอก:</b> BNP ≥ 35, NT-proBNP ≥ 125; <b>ฉุกเฉิน:</b> BNP ≥ 100, NT-proBNP ≥ 300 · <b>ต่ำลวง:</b> อ้วน, constrictive pericarditis, flash pulmonary edema ระยะแรก, MS · <b>สูงลวง:</b> อายุมาก AF ไตเสื่อม PE sepsis · sacubitril ทำให้ BNP ขึ้น → ใช้ <b>NT-proBNP</b> · <b>H₂FPEF:</b> BMI > 30 (2), ยาความดัน ≥ 2 ชนิด (1), AF (3), PASP > 35 (1), อายุ > 60 (1), E/e′ > 9 (1); ≥ 6 = น่าจะใช่ — ในโจทย์ 4 ก่อน echo · echo ดู EF ผนัง LA E/e′ PASP ลิ้น; ก้ำกึ่ง → diastolic stress echo/RHC ขณะออกแรง · <b>รักษา HFpEF:</b> SGLT2i, MRA (finerenone), ยาขับปัสสาวะ, semaglutide/tirzepatide เมื่ออ้วน · (ESC HF 2026: <b>ยืนยัน HF ด้วยอาการ + หลักฐานความผิดปกติจากภาพหัวใจ/natriuretic peptide โดยดูปัจจัยที่เปลี่ยนค่า</b>)",
+  "wrong": {
+   "A": "เสียเวลา ค่าจะต่ำเหมือนเดิม · จะถูกถ้าผู้ป่วยอีกรายกำลังได้ trastuzumab ไม่มีอาการ echo และ BNP สัปดาห์นี้ปกติ นัดเฝ้าระวังพิษต่อหัวใจรอบถัดไป — repeat natriuretic peptide in 3 months",
+   "B": "ไม่เฉียบพลัน บวมสองข้าง ปอดคั่ง · จะถูกถ้าผู้ป่วยอีกรายเหนื่อยฉับพลัน เจ็บเวลาหายใจ ขาบวมข้างเดียวหลังนั่งเครื่องบิน 14 ชม. D-dimer สูง — CT pulmonary angiography",
+   "C": "OSA พบร่วมได้ แต่ไม่อธิบายปอดคั่ง · จะถูกถ้าผู้ป่วยอีกราย BMI 42 กรนดัง ง่วงกลางวัน ไม่มีบวม/ปอดคั่ง echo ปกติ — overnight sleep study",
+   "D": "รุกล้ำและยังไม่รู้ชนิด HF · จะถูกถ้าผู้ป่วยอีกราย echo พบ EF 30% มีเจ็บหน้าอกเมื่อออกแรง ผนังด้านหน้าไม่บีบ — coronary angiography"
+  },
+  "trap": "BNP &lt; 100 = ไม่ใช่ HF — <b>คนอ้วนมากค่าต่ำลวง และเกณฑ์ผู้ป่วยนอกคือ 35</b>",
+  "summary": [
+   "อ้วน → BNP/NT-proBNP ต่ำลวง",
+   "ผู้ป่วยนอก: 35 / 125",
+   "ฉุกเฉิน: 100 / 300",
+   "สงสัยสูง → echo เลย",
+   "H₂FPEF ≥ 6",
+   "ARNI → ใช้ NT-proBNP",
+   "สูงลวง: AF, CKD, อายุ"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ E ความมั่นใจสูง",
+  "mnemonic": "<b>'Big body, Baby BNP'</b> — ตัวใหญ่ BNP เล็ก",
+  "guide": "2026 ESC Guidelines for the management of heart failure (Eur Heart J 2026, doi 10.1093/eurheartj/ehag100); Reddy YNV, et al. A Simple, Evidence-Based Approach to Help Guide Diagnosis of HFpEF (H2FPEF) (Circulation 2018;138:861–70)",
+  "variants": [
+   "echo EF 62% LA โต E/e′ 16 → HFpEF: เริ่ม empagliflozin + furosemide",
+   "echo EF 60% E/e′ 9 ยังเหนื่อย → วัด wedge pressure ขณะออกแรง",
+   "อายุ 82 AF eGFR 38 NT-proBNP 900 ไม่บวม ปอดใส → ค่าสูงจากปัจจัยร่วมได้ ต้องดูคลินิก"
+  ],
+  "src": "Unit 2.3.9 Circulatory · Suspected HFpEF with falsely low BNP in obesity → echocardiography · Investigation · ปี 4–5 (Med Cardio) + สรีรวิทยา ปี 2",
+  "tags": [
+   "2.3.9 Circulatory",
+   "2.3.4 Endocrine, nutrition & metabolic",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 35,
+  "stem": "A 73-year-old man asks during a routine visit whether he should take a small daily dose of aspirin, because his neighbor started it after a heart attack. He has never had chest pain, stroke, leg pain on walking, or a stent. He has hypertension and takes amlodipine, valsartan, and rosuvastatin. He does not smoke, and he walks for 40 minutes every day. Blood pressure is 124/74 mmHg. Physical examination is normal. Fasting glucose is 94 mg/dL, LDL cholesterol is 82 mg/dL, hemoglobin is 14.2 g/dL, and creatinine is 0.9 mg/dL. Which of the following is the most appropriate recommendation?",
+  "opts": [
+   "Aspirin 81 mg daily",
+   "No antiplatelet drug",
+   "Clopidogrel 75 mg daily",
+   "Aspirin with omeprazole",
+   "Apixaban 2.5 mg twice daily"
+  ],
+  "ans": 1,
+  "interp": "อายุ 73 <b>ไม่เคยมี ASCVD</b> (primary prevention) คุมความดันและไขมันได้ดี → <b>ไม่เริ่ม aspirin</b> เพราะเลือดออกเพิ่มมากกว่าประโยชน์",
+  "why": "aspirin ยับยั้ง <b>COX-1 ถาวร → TXA₂ ↓ ตลอดอายุเกล็ดเลือด 7–10 วัน</b>; และลด PGE₂ ที่ปกป้องกระเพาะ (เภสัช ปี 3) · <b>secondary prevention (เคย MI/stroke/PAD/stent):</b> ประโยชน์ชัด ให้ระยะยาว (ผู้ที่ต้องกินยากันเลือดแข็งอยู่มักหยุด aspirin หลัง ~1 ปี) · <b>primary prevention:</b> <b>ASPREE (≥ 70 ปี)</b> ไม่ลดเหตุการณ์หัวใจ เลือดออกรุนแรง +38% และการตายรวมสูงขึ้น; ASCEND (เบาหวาน) และ ARRIVE ประโยชน์ถูกหักล้าง · <b>อายุกับการตัดสิน:</b> USPSTF 2022: <b>≥ 60 ปี ไม่เริ่ม</b>; 40–59 ปีความเสี่ยง ≥ 10% เลือดออกต่ำ → คุยเป็นรายคน · enteric-coated หรือ PPI <b>ไม่ทำให้สมดุลเปลี่ยนเป็นคุ้ม</b> และไม่กันเลือดออกในสมอง · <b>สิ่งที่ได้ผลกว่า:</b> คุม BP, statin, เลิกบุหรี่, ออกกำลัง · CAC ≥ 100 อาจพิจารณาในคนอายุ &lt; 70 · กินมานานโดยไม่มี ASCVD เมื่อถึง ~75 → คุยเรื่องหยุด · (ACC/AHA primary prevention 10 ธ.ค. 2026: <b>aspirin ขนาดต่ำเป็นกิจวัตรในผู้อายุเกิน 70 ปี = เป็นโทษ, Class 3: Harm</b>)",
+  "wrong": {
+   "A": "เสี่ยงเลือดออกเกินประโยชน์ · จะถูกถ้าผู้ป่วยอีกรายอายุ 55 หลังทำ CABG ไม่เคยเป็นแผลกระเพาะหรือเลือดออก เคยผื่นแพ้ clopidogrel — aspirin 81 mg daily",
+   "C": "ไม่มีข้อบ่งชี้ · จะถูกถ้าผู้ป่วยอีกรายเคยขาดเลือดที่ขา ABI 0.62 มีอาการ แพ้ aspirin เป็นลมพิษ — clopidogrel 75 mg daily",
+   "D": "PPI ลดเฉพาะเลือดออกกระเพาะ ไม่แก้ว่าไม่มีข้อบ่งชี้ · จะถูกถ้าผู้ป่วยอีกรายเคย stent และเคยเลือดออกจากแผลกระเพาะที่หายแล้ว ต้องกินยาต้านเกล็ดเลือดต่อ — aspirin with omeprazole",
+   "E": "ไม่มี AF/VTE · จะถูกถ้าผู้ป่วยอีกราย unprovoked PE กินยาเต็มขนาดครบ 6 เดือน ต้องการป้องกันซ้ำระยะยาว — apixaban 2.5 mg twice daily"
+  },
+  "trap": "ความดันสูง อายุมาก = เสี่ยงหัวใจ ต้องกิน aspirin — <b>ต้องมีโรคหลอดเลือดแล้วจึงคุ้ม</b>",
+  "summary": [
+   "primary: ไม่เริ่มเมื่อ ≥ 60 (USPSTF) / > 70 (ACC/AHA)",
+   "secondary ให้ระยะยาว",
+   "ASPREE: เลือดออก +38%",
+   "enteric-coated ไม่ช่วย",
+   "40–59 เสี่ยงสูง คุยรายคน",
+   "BP + statin สำคัญกว่า"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ B ความมั่นใจสูง",
+  "mnemonic": "<b>'ยังไม่เคยเป็น ไม่ต้องกิน'</b> (primary ≠ secondary)",
+  "guide": "US Preventive Services Task Force. Aspirin Use to Prevent Cardiovascular Disease (JAMA 2022;327:1577–84); McNeil JJ, et al. ASPREE (N Engl J Med 2018;379:1509–18); 2026 ACC/AHA Multisociety Guideline on the Primary Prevention of Cardiovascular Disease (Circulation/J Am Coll Cardiol 2026)",
+  "variants": [
+   "มาขอใบสั่งยาเดิมที่กิน aspirin เองมา 8 ปี ไม่เคยมีโรค อายุ 76 Hb ลด → แนะนำหยุด ตรวจหาเลือดออก",
+   "ครรภ์ 12 สัปดาห์ เคย preeclampsia → aspirin ขนาดต่ำก่อน 16 สัปดาห์ (คนละข้อบ่งชี้)",
+   "อายุ 52 เบาหวาน CAC 320 ไม่เคยเลือดออก → คุยเรื่องเริ่ม aspirin ได้"
+  ],
+  "src": "Unit 2.3.9 Circulatory · No aspirin for primary prevention in older adults · Treatment · ปี 4–5 (Med Cardio / Family Med) + เภสัชวิทยา ปี 3",
+  "tags": [
+   "2.3.9 Circulatory",
+   "1.1 Health system & promotion",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system",
+   "1 Normal & general care"
+  ]
+ },
+ {
+  "n": 36,
+  "stem": "A 59-year-old man with dilated cardiomyopathy and an ejection fraction of 28% becomes tired when he climbs one flight of stairs. He takes enalapril 10 mg twice daily, metoprolol succinate, spironolactone, and dapagliflozin. He has never had swelling of the face or tongue. Blood pressure is 118/72 mmHg, pulse is 64/min, and the lungs are clear. Potassium is 4.6 mEq/L, and creatinine is 1.0 mg/dL. A decision is made to replace enalapril with sacubitril–valsartan. Which of the following describes when the new drug should be started?",
+  "opts": [
+   "At the time of the next scheduled dose",
+   "While the present drug is continued",
+   "It should not be given at all",
+   "36 hours after the last dose",
+   "2 weeks after the last dose"
+  ],
+  "ans": 3,
+  "interp": "เปลี่ยน <b>ACEI → ARNI</b> ใน HFrEF ที่ยังมีอาการ → <b>หยุด enalapril ให้ครบ 36 ชม. ก่อน</b> เพื่อกัน <b>angioedema</b>",
+  "why": "<b>sacubitril ยับยั้ง neprilysin</b> → natriuretic peptide ↑ (ขับเกลือ ขยายหลอดเลือด ลด fibrosis) แต่ neprilysin <b>ก็สลาย bradykinin</b>; ACEI ก็กั้นการสลาย bradykinin → <b>ใช้ซ้อนกัน bradykinin สะสม → angioedema</b> (บทเรียนจาก omapatrilat) (เภสัช ปี 3) · จับคู่กับ valsartan เพราะ neprilysin สลาย angiotensin II ด้วย · <b>36 ชม. = ราว 3 ครึ่งชีวิตของ enalaprilat</b> · <b>จาก ARB เปลี่ยนได้ทันทีที่มื้อถัดไป</b> · <b>ขนาดเริ่ม:</b> เคยได้ ACEI/ARB ขนาดปานกลาง–สูง 49/51 mg วันละ 2 ครั้ง; ขนาดต่ำ/ไม่เคยได้/eGFR &lt; 30/ตับ Child B → 24/26; เพิ่มเท่าตัวทุก 2–4 สัปดาห์ ถึง 97/103 · <b>ห้าม:</b> เคย angioedema, ครรภ์, ร่วม ACEI; <b>ระวัง:</b> SBP &lt; 100 · ติดตาม BP K Cr ใน 1–2 สัปดาห์ · ติดตามด้วย <b>NT-proBNP</b> · PARADIGM-HF: ตายจากหัวใจ/นอน รพ. ลด 20% เทียบ enalapril · (ESC HF 2026: <b>ARNI อยู่ในยาพื้นฐานของ HFrEF แทน ACEI ได้</b>)",
+  "wrong": {
+   "A": "เวลาสั้นไป bradykinin ยังสะสม · จะถูกถ้าผู้ป่วยอีกรายกิน losartan อยู่ก่อน — at the time of the next scheduled dose",
+   "B": "ไม่มีสถานการณ์ใดที่ใช้ sacubitril–valsartan คู่กับ enalapril ได้ เพราะเสี่ยง angioedema รุนแรง เป็นข้อห้ามใช้",
+   "C": "ไม่มีข้อห้าม · จะถูกถ้าผู้ป่วยอีกรายเคยลิ้นบวมจนต้องใส่ท่อหลังกิน lisinopril — it should not be given at all",
+   "E": "ไม่มีสถานการณ์ใดที่ต้องรอถึง 2 สัปดาห์เพื่อกัน angioedema เพราะเว้น 36 ชม. เพียงพอตามฉลากยา และการขาดยากั้น RAAS นานเสี่ยง HF กำเริบ"
+  },
+  "trap": "เปลี่ยนยากลุ่มใกล้กันสลับมื้อถัดไปได้เลย — <b>ใช้ได้กับ ARB ไม่ใช่ ACEI</b>",
+  "summary": [
+   "ACEI → ARNI เว้น 36 ชม.",
+   "ARB → ARNI ทันที",
+   "เคย angioedema = ห้าม",
+   "ติดตาม NT-proBNP ไม่ใช่ BNP",
+   "เริ่ม 49/51 หรือ 24/26",
+   "ตรวจ K Cr 1–2 สัปดาห์"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ D ความมั่นใจสูง",
+  "mnemonic": "<b>'36 ชั่วโมง: ล้าง ACE ก่อนเจอ Neprilysin'</b>",
+  "guide": "2026 ESC Guidelines for the management of heart failure (Eur Heart J 2026, doi 10.1093/eurheartj/ehag100); McMurray JJV, et al. PARADIGM-HF (N Engl J Med 2014;371:993–1004)",
+  "variants": [
+   "2 สัปดาห์หลังเริ่ม BP 92/58 เวียนหัว ปอดใส ไม่บวม → ลด/หยุดยาขับปัสสาวะก่อนลด ARNI",
+   "ต้องเปลี่ยนกลับจาก sacubitril–valsartan เป็น enalapril → เว้น 36 ชม. เช่นกัน",
+   "K 5.8 หลังเริ่ม → ตรวจซ้ำ ลด/พัก spironolactone ก่อน พิจารณา K binder แล้วเริ่มใหม่เมื่อ K ลง"
+  ],
+  "src": "Unit 2.3.9 Circulatory · Switching ACE inhibitor to ARNI (36-hour washout) · Treatment · ปี 4–5 (Med Cardio) + เภสัชวิทยา ปี 3",
+  "tags": [
+   "2.3.9 Circulatory",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 37,
+  "stem": "A 74-year-old woman has fainted twice in the past 2 months while sitting in a chair. She has had episodes of fast heartbeat for 3 years and takes apixaban, but she cannot take bisoprolol because it makes her pulse too slow. Pulse is 48/min, and blood pressure is 136/78 mmHg lying and 134/80 mmHg standing. Physical examination is normal. Thyroid function, potassium, and echocardiography are normal. A 7-day ECG recording shows atrial fibrillation at 140/min that stops and is followed by a 6-second pause before sinus rhythm returns; she pressed the event button and wrote 'almost blacked out.' Which of the following is the most appropriate treatment?",
+  "opts": [
+   "Dual-chamber pacemaker",
+   "Implantable defibrillator",
+   "Stopping apixaban",
+   "Daily amiodarone",
+   "Midodrine"
+  ],
+  "ans": 0,
+  "interp": "AF เร็วสลับ <b>sinus pause 6 วินาทีตรงกับอาการ</b> + sinus bradycardia 48 = <b>sick sinus syndrome แบบ tachy–brady</b> → <b>pacemaker</b> แล้วจึงให้ยาคุมอัตราได้",
+  "why": "SA node เสื่อม (fibrosis ตามอายุ) → ช้า หยุด; ขณะ AF SA node ถูกกด (<b>overdrive suppression</b>) → พอ AF หยุดต้องใช้เวลาฟื้น = pause (สรีรวิทยา ปี 2) · <b>ข้อบ่งชี้ pacemaker ใน sinus node disease = อาการสัมพันธ์กับจังหวะช้า</b> (ไม่มีตัวเลข pause ที่ต้องใส่ถ้าไม่มีอาการ) · <b>ก่อนใส่:</b> หาเหตุกลับคืนได้ — ยา (β-blocker, non-DHP CCB, digoxin, clonidine, lithium), ไทรอยด์ต่ำ, K สูง, OSA · <b>ชนิด:</b> DDD ดีกว่า VVI (AF และ pacemaker syndrome น้อยกว่า) · หลังใส่ → เริ่ม β-blocker คุมอัตราได้ปลอดภัย · <b>ทางเลือก:</b> ถ้าอาการเกิดเฉพาะ pause หลัง AF หยุด <b>catheter ablation</b> อาจเลี่ยง pacemaker ได้ (ESC 2024) · <b>กันเลือดแข็งต่อ</b>ตาม CHA₂DS₂-VA (อายุ 74 = 1; ความเสี่ยงดูรายคน) · ไม่ช่วยอายุขัย ช่วยอาการ · (ACC/AHA/HRS 2018: <b>ใส่ pacemaker ถาวรเมื่ออาการเกิดจาก sinus node dysfunction โดยตรง</b>)",
+  "wrong": {
+   "B": "ไม่มี VT/VF EF ปกติ · จะถูกถ้าผู้ป่วยอีกราย MI เก่า 1 ปี EF 28% NYHA II ได้ยาครบ 3 เดือน — implantable defibrillator",
+   "C": "ไม่เกี่ยวกับการเป็นลม และเพิ่ม stroke · จะถูกถ้าผู้ป่วยอีกรายกำลังเลือดออกทางเดินอาหารรุนแรง Hb 6 — stopping apixaban (ชั่วคราว)",
+   "D": "กด SA node เพิ่ม pause · จะถูกถ้าผู้ป่วยอีกราย AF กลับซ้ำ มีอาการ EF 40% ไม่ต้องการ ablation ชีพจรขณะ sinus 72 ไม่มี pause — daily amiodarone",
+   "E": "ความดันไม่ตกเมื่อยืน · จะถูกถ้าผู้ป่วยอีกราย BP นอน 128/76 ยืน 84/50 จาก autonomic failure แก้ปริมาตรแล้วยังเป็นลม — midodrine"
+  },
+  "trap": "ใจสั่นเร็วจาก AF ต้องเพิ่มยาคุม — <b>ยาทุกตัวทำให้ pause ยาวขึ้น ต้องมี pacemaker ก่อน</b>",
+  "summary": [
+   "tachy–brady = AF + pause",
+   "อาการตรงกับ pause → pacemaker",
+   "หาเหตุยา/ไทรอยด์/K ก่อน",
+   "DDD ดีกว่า VVI",
+   "ใส่แล้วให้ β-blocker ได้",
+   "กันเลือดแข็งต่อ",
+   "ablation เป็นทางเลือก"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ A ความมั่นใจสูง — เป็นลมขณะนั่งและมีบันทึกตรงอาการ",
+  "mnemonic": "<b>'เร็วแล้วหยุด = ใส่เครื่องก่อน ให้ยาทีหลัง'</b>",
+  "guide": "Kusumoto FM, et al. 2018 ACC/AHA/HRS Guideline on the Evaluation and Management of Patients With Bradycardia and Cardiac Conduction Delay (Circulation 2019;140:e382–482); Van Gelder IC, et al. 2024 ESC Guidelines for the management of atrial fibrillation (Eur Heart J 2024;45:3314–414)",
+  "variants": [
+   "ชีพจร 44 ไม่มีอาการ ออกแรงขึ้นถึง 120 → ติดตาม ไม่ใส่เครื่อง",
+   "วันที่ 2 หลังใส่เครื่อง เจ็บหน้าอก เสียงปอดซ้ายเบา → pneumothorax: CXR",
+   "6 สัปดาห์ต่อมาผิวเหนือเครื่องแดง มีหนอง → เอาทั้งเครื่องและสายออก + ยาปฏิชีวนะ"
+  ],
+  "src": "Unit 2.3.9 Circulatory · Sick sinus (tachycardia–bradycardia) syndrome with symptomatic pauses → pacemaker · Treatment · ปี 4–5 (Med Cardio) + สรีรวิทยา ปี 2",
+  "tags": [
+   "2.3.9 Circulatory",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 38,
+  "stem": "A 70-year-old man has an ultrasound examination of his prostate and bladder, and the sonographer also notes that his abdominal aorta is enlarged. He has no abdominal or back pain. He smoked for 40 years and stopped 5 years ago. He has well-controlled hypertension and walks 3 km daily. Blood pressure is 128/76 mmHg. A pulsating, nontender mass is felt above the umbilicus, and foot pulses are normal. CT angiography shows a fusiform aneurysm below the renal arteries with a largest diameter of 5.8 cm; it has a suitable neck and healthy iliac arteries. Creatinine, ECG, and echocardiography are normal. Which of the following is the most appropriate management?",
+  "opts": [
+   "Repeat ultrasonography in 6 months",
+   "Elective aneurysm repair",
+   "Daily doxycycline",
+   "Daily propranolol",
+   "Emergency open repair tonight"
+  ],
+  "ans": 1,
+  "interp": "ชาย AAA ใต้ไต <b>5.8 ซม. (≥ 5.5) ไม่มีอาการ</b> ร่างกายแข็งแรง กายวิภาคเหมาะ → <b>ผ่าตัด/ใส่ stent graft แบบนัด (EVAR หรือเปิด)</b>",
+  "why": "แรงตึงผนังตาม <b>Laplace (T ∝ P × r / h)</b> → ยิ่งใหญ่ยิ่งตึงและแตกง่าย; ผนังเสีย elastin จาก MMP (พยาธิ ปี 3) · <b>ความเสี่ยงแตกต่อปี:</b> &lt; 5.5 ซม. ~≤ 1%, 5.5–5.9 ~ 5–10%, ≥ 7 > 30% · <b>ซ่อมเมื่อ:</b> ชาย ≥ 5.5, หญิง ≥ 5.0, โต > 1 ซม./ปี (ยืนยันแล้ว), มีอาการ, saccular · <b>EVAR vs เปิด:</b> EVAR ตาย 30 วันต่ำกว่า (~1–2% vs 4–5%) แต่ต้อง<b>ถ่ายภาพติดตามตลอดชีวิต (endoleak)</b>; เปิดเหมาะกับอายุยืนยาว/กายวิภาคไม่เอื้อ · <b>เฝ้าระวัง (ESC 2024):</b> 3.0–3.9 ทุก 3 ปี, 4.0–4.9 ทุกปี, 5.0–5.5 ทุก 6 เดือน (หญิงเร็วกว่า) · <b>ไม่มียาที่ชะลอการโต</b> (doxycycline, β-blocker ไม่ได้ผล); ให้ statin + antiplatelet ลดเหตุการณ์หัวใจ, เลิกบุหรี่ · เลี่ยง fluoroquinolone · <b>คัดกรอง:</b> ชาย ≥ 65 เคยสูบบุหรี่ อัลตราซาวนด์ 1 ครั้ง; ญาติสายตรง · (ESC 2024: <b>ซ่อมแบบนัดเมื่อ ≥ 55 มม. ในชาย และ ≥ 50 มม. ในหญิง</b>)",
+  "wrong": {
+   "A": "ถึงเกณฑ์ซ่อมแล้ว · จะถูกถ้าผู้ป่วยอีกรายชายอายุ 70 AAA 5.2 ซม. ไม่มีอาการ โต 2 มม. ในปีที่ผ่านมา — repeat ultrasonography in 6 months",
+   "C": "ไม่มีสถานการณ์ใดที่ให้ doxycycline เพื่อชะลอ AAA เพราะ N-TA³CT พบว่าไม่ลดการโต แม้ยับยั้ง MMP ได้ในหลอดทดลอง",
+   "D": "ไม่ลดการโตของ AAA · จะถูกถ้าผู้ป่วยอีกราย Marfan aortic root 42 มม. ใช้ชะลอการโตของ root — daily propranolol",
+   "E": "ไม่แตก ไม่มีอาการ · จะถูกถ้าผู้ป่วยอีกราย AAA 7 ซม. ปวดหลังฉับพลัน BP 80/50 มีเลือดหลังช่องท้อง กายวิภาคทำ EVAR ไม่ได้ — emergency open repair tonight"
+  },
+  "trap": "ไม่มีอาการ = เฝ้าดู — <b>AAA ตัดสินจากขนาด 5.5 / 5.0 ซม.</b>",
+  "summary": [
+   "ชาย ≥ 5.5 / หญิง ≥ 5.0 → ซ่อม",
+   "โต > 1 ซม./ปี หรือมีอาการ → ซ่อม",
+   "EVAR: ตายต้นต่ำ แต่ติดตามตลอดชีวิต",
+   "5.0–5.5 ทุก 6 เดือน",
+   "ไม่มียาชะลอ",
+   "ชาย ≥ 65 เคยสูบ: US 1 ครั้ง"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ B ความมั่นใจสูง",
+  "mnemonic": "<b>'ชายห้าครึ่ง หญิงห้า → ผ่า'</b>",
+  "guide": "Mazzolai L, et al. 2024 ESC Guidelines for the management of peripheral arterial and aortic diseases (Eur Heart J 2024;45:3538–700); Wanhainen A, et al. ESVS 2024 Guidelines on Abdominal Aorto-Iliac Artery Aneurysms (Eur J Vasc Endovasc Surg 2024;67:192–331)",
+  "variants": [
+   "1 เดือนหลัง EVAR CT เห็นสารทึบรั่วที่คอบน → type I endoleak: ต้องซ่อมโดยเร็ว",
+   "หลังผ่าตัดเปิดวันที่ 2 ถ่ายเป็นเลือด ปวดท้องซ้าย → ischemic colitis: flexible sigmoidoscopy",
+   "พบก้อนเต้นหลังเข่าร่วม 2.5 ซม. → popliteal aneurysm: ซ่อม (≥ 2 ซม.)"
+  ],
+  "src": "Unit 2.3.9 Circulatory · Asymptomatic abdominal aortic aneurysm ≥ 5.5 cm → elective repair · Treatment · ปี 4–5 (Sx Vascular) + พยาธิวิทยา ปี 3",
+  "tags": [
+   "2.3.9 Circulatory",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 39,
+  "stem": "A 61-year-old man becomes pale and faints at home 20 minutes after he puts a tablet under his tongue for chest tightness. He has stable angina, for which he takes bisoprolol and uses isosorbide dinitrate when needed. His wife tells the ambulance crew that he bought a tablet to improve his erections and took it for the first time 2 hours earlier. Blood pressure is 68/40 mmHg, and pulse is 96/min. After he is laid flat with his legs raised and given intravenous saline, the pressure rises to 98/60 mmHg. Which of the following best explains the severe fall in blood pressure?",
+  "opts": [
+   "Blockade of alpha-1 receptors in arterioles",
+   "Loss of sympathetic outflow from the brainstem",
+   "Opening of potassium channels in the sinus node",
+   "Less calcium entry into heart muscle cells",
+   "Buildup of cyclic GMP in vascular smooth muscle"
+  ],
+  "ans": 4,
+  "interp": "<b>nitrate + PDE-5 inhibitor (sildenafil)</b> → nitrate สร้าง cGMP, sildenafil กันการสลาย → <b>cGMP สะสม</b> → หลอดเลือดดำและแดงคลายมากจนช็อก",
+  "why": "nitrate → <b>NO → soluble guanylate cyclase → cGMP → protein kinase G → myosin light-chain phosphatase ↑</b> → กล้ามเนื้อเรียบคลาย; <b>PDE-5 สลาย cGMP</b> (เภสัช ปี 3) · nitrate ขนาดรักษา<b>ขยายหลอดเลือดดำเด่น → preload ↓ → wall tension ↓ → ใช้ออกซิเจนลดลง</b> (กลไกหลักที่หายเจ็บ) ไม่ใช่ขยาย coronary ที่ตีบ · <b>ระยะห้ามใช้ nitrate หลัง PDE-5:</b> <b>sildenafil/vardenafil 24 ชม., tadalafil 48 ชม.</b>, avanafil 12 ชม. · <b>riociguat ก็ห้ามร่วม</b> · <b>รักษา:</b> นอนราบยกขา สารน้ำ; ไม่ขึ้น → phenylephrine/norepinephrine; ห้ามให้ nitrate เพิ่ม · <b>nitrate อื่นที่ต้องรู้:</b> ปวดหัว หน้าแดง ใจเร็ว; <b>tolerance</b> → เว้นช่วงปลอดยา 10–14 ชม.; ห้ามใน RV infarct, HOCM, AS รุนแรง (ระวัง) · <b>มาด้วยเจ็บหน้าอกต้องถามยาเพิ่มสมรรถภาพทุกราย</b> รวมยาสมุนไพรปลอมปน · (ACC/AHA ACS 2025: <b>ห้าม nitrate ในผู้ใช้ PDE-5 inhibitor ภายในเวลาดังกล่าว</b>)",
+  "wrong": {
+   "A": "เป็นกลไกของ doxazosin/tamsulosin · จะถูกถ้าผู้ป่วยอีกรายเริ่ม doxazosin 4 mg เม็ดแรกก่อนนอน ลุกแล้วหน้ามืด BP 78/50 — blockade of alpha-1 receptors in arterioles",
+   "B": "เป็นกลไกของ clonidine/opioid · จะถูกถ้าผู้ป่วยอีกรายเด็กกิน clonidine ของยาย ซึม รูม่านตาเล็ก BP ต่ำ ชีพจร 50 — loss of sympathetic outflow from the brainstem",
+   "C": "ทำให้ชีพจรช้า ในโจทย์ 96 · จะถูกถ้าผู้ป่วยอีกรายได้ neostigmine หลังผ่าตัดโดยไม่ได้ให้ atropine ร่วม ชีพจร 32 BP 70/40 (M₂ → K⁺ channel) — opening of potassium channels in the sinus node",
+   "D": "bisoprolol ขนาดเดิม ไม่อธิบายการทรุดฉับพลัน · จะถูกถ้าผู้ป่วยอีกรายกิน verapamil เกินขนาด BP 70/40 ชีพจร 42 หัวใจบีบอ่อน — less calcium entry into heart muscle cells"
+  },
+  "trap": "sildenafil ออกฤทธิ์เฉพาะอวัยวะเพศ ปลอดภัยเดี่ยว ๆ — <b>รวม nitrate เมื่อไร cGMP ทวีคูณทั้งตัว</b>",
+  "summary": [
+   "nitrate → NO → cGMP ↑",
+   "PDE-5 inhibitor → cGMP ไม่ถูกสลาย",
+   "sildenafil 24 ชม., tadalafil 48 ชม.",
+   "nitrate ลด preload เป็นหลัก",
+   "รักษา: นอนราบ สารน้ำ phenylephrine",
+   "tolerance → เว้นช่วงยา"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ E ความมั่นใจสูง — ลำดับเวลาของยาสองตัวตรงกัน",
+  "mnemonic": "<b>'Nitrate สร้าง · Sildenafil กักไว้ → cGMP ล้น'</b>",
+  "guide": "Vanderah TW. Katzung’s Basic & Clinical Pharmacology, 16th ed., บท Vasodilators & the Treatment of Angina Pectoris; Rao SV, et al. 2025 ACC/AHA/ACEP/NAEMSP/SCAI Guideline for the Management of Patients With Acute Coronary Syndromes (Circulation 2025;151:e771–862)",
+  "variants": [
+   "กิน tadalafil เมื่อวานเย็น วันนี้เจ็บหน้าอก STEMI → งด nitroglycerin ใช้ fentanyl และไปสวนหัวใจ",
+   "ได้ nitroglycerin หยดขนาดสูงหลายวันแล้วเขียว SpO₂ 85% แต่ PaO₂ ปกติ → methemoglobinemia: methylene blue",
+   "ขอยาเพิ่มสมรรถภาพทั้งที่ต้องกิน isosorbide mononitrate ทุกวัน → ไม่ให้ ปรับยา angina เป็น CCB ก่อน"
+  ],
+  "src": "Unit 2.3.9 Circulatory · Nitrate–PDE-5 inhibitor interaction (cyclic GMP accumulation) · Pathophysiology/Pharmacology · เภสัชวิทยา ปี 3 + ปี 4–5 (Med Cardio)",
+  "tags": [
+   "2.3.9 Circulatory",
+   "2.3.18 Injury & poisoning",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system"
+  ]
+ },
+ {
+  "n": 40,
+  "stem": "An 83-year-old woman has been short of breath for 3 months and now has to stop after 50 m. She slept in a chair last night. Blood pressure is 108/84 mmHg, and pulse is 80/min. The carotid pulse rises slowly, and a harsh systolic murmur at the right upper sternal border peaks late. Fine crackles are heard at both lung bases. Echocardiography shows a heavily calcified aortic valve with an area of 0.7 cm², a mean gradient of 52 mmHg, and an ejection fraction of 58%. After a long talk with her family and the heart team, she firmly declines any valve procedure and chooses treatment of symptoms only. She asks what is likely to happen. Without valve replacement, which of the following best describes the average survival of patients in her condition?",
+  "opts": [
+   "A few weeks",
+   "About 10 years",
+   "About 2 years",
+   "About 5 years",
+   "Same as others of her age"
+  ],
+  "ans": 2,
+  "interp": "<b>severe AS (0.7 ซม.² gradient 52) ที่มี heart failure แล้ว</b> และปฏิเสธการเปลี่ยนลิ้น → <b>อยู่ได้เฉลี่ย ~2 ปี</b>",
+  "why": "LV หนาชดเชยได้นาน → ไม่มีอาการหลายปี → เมื่อ afterload เกินกำลัง ความดันใน LA ขึ้น = HF → <b>กราฟการอยู่รอดตกฮวบหลังเริ่มมีอาการ</b> (Ross–Braunwald) · <b>เฉลี่ยหลังเริ่มมีอาการ:</b> <b>angina ~5 ปี · syncope ~3 ปี · heart failure ~2 ปี</b> (พยาธิสรีรวิทยา ปี 3) · ข้อมูลยุคใหม่ในคนผ่าตัดไม่ได้ (PARTNER B): <b>ตาย ~50% ใน 1 ปี</b>ถ้ารักษาด้วยยา; TAVI ลดเหลือ ~31% · <b>ยาไม่เปลี่ยนการดำเนินโรค</b> (statin ไม่ชะลอ) · <b>ประคอง:</b> ยาขับปัสสาวะขนาดน้อย ๆ, คุม AF, ระวังยาขยายหลอดเลือด, palliative care ตั้งแต่ต้น, คุยแผนล่วงหน้า · <b>ข้อบ่งชี้เปลี่ยนลิ้น:</b> severe + มีอาการ, หรือไม่มีอาการแต่ EF &lt; 50% (ESC 2025 พิจารณาทำเร็วในรายไม่มีอาการความเสี่ยงต่ำ) · <b>TAVI ≥ 70 ปี</b> (ESC 2025) · อายุอย่างเดียวไม่ใช่ข้อห้าม ต้องเสนอซ้ำถ้าเปลี่ยนใจ · (ESC/EACTS 2025: <b>severe AS ที่มีอาการพยากรณ์แย่ ควรแก้ไขเร็ว เว้นแต่ไม่ได้ประโยชน์ต่อคุณภาพชีวิต</b>)",
+  "wrong": {
+   "A": "ยังไม่ช็อก (BP 108/84) · จะถูกถ้าผู้ป่วยอีกราย severe AS EF 15% cardiogenic shock ได้ norepinephrine และปฏิเสธการทำหัตถการ — a few weeks",
+   "B": "ไม่มีสถานการณ์ใดที่ severe AS ซึ่งมีอาการแล้วอยู่ได้เฉลี่ย 10 ปีโดยไม่เปลี่ยนลิ้น เพราะหลังมีอาการอัตราตายสูงถึงราว 25% ต่อปีขึ้นไป",
+   "D": "เป็นค่าเฉลี่ยของกลุ่มที่มาด้วย angina · จะถูกถ้าผู้ป่วยอีกราย severe AS มีเพียงเจ็บหน้าอกเมื่อขึ้นเขา ไม่เหนื่อย ไม่เป็นลม — about 5 years",
+   "E": "ใช้ไม่ได้เมื่อมีอาการแล้ว · จะถูกถ้าผู้ป่วยอีกรายอายุ 80 ไม่มีอาการ มีเสียง murmur เบา echo ลิ้นบางปกติ ไม่มีหินปูน — same as others of her age"
+  },
+  "trap": "EF 58% ยังดี จึงน่าจะอยู่ได้นาน — <b>ใน AS อาการบอกพยากรณ์ได้แม้ EF ยังดี</b>",
+  "summary": [
+   "angina 5 · syncope 3 · HF 2 ปี",
+   "หลังมีอาการกราฟตกฮวบ",
+   "ยาไม่ชะลอโรค",
+   "PARTNER B: ตาย 50% ใน 1 ปี",
+   "severe + อาการ = เปลี่ยนลิ้น",
+   "TAVI ≥ 70 ปี",
+   "ปฏิเสธ → palliative + คุยซ้ำ"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ C ความมั่นใจสูงตามข้อมูลธรรมชาติของโรคคลาสสิก — ผู้ป่วยอายุมากอาจสั้นกว่าค่าเฉลี่ย ควรสื่อสารเป็นช่วงเวลา",
+  "mnemonic": "<b>'A-S-H = 5-3-2': Angina 5, Syncope 3, Heart failure 2 ปี</b>",
+  "guide": "Ross J Jr, Braunwald E. Aortic stenosis (Circulation 1968;38(Suppl):61–7); Leon MB, et al. PARTNER B (N Engl J Med 2010;363:1597–607); Praz F, et al. 2025 ESC/EACTS Guidelines for the management of valvular heart disease",
+  "variants": [
+   "AF ใหม่ 140/min BP 78/50 น้ำท่วมปอด → เสีย atrial kick: synchronized cardioversion ถ้าตรงกับเป้าหมายการรักษา",
+   "เหนื่อยและเจ็บช่วงท้ายชีวิต → morphine ขนาดต่ำ + furosemide เพื่อบรรเทา",
+   "BP 82/64 หลังเริ่ม furosemide 80 mg แล้วหน้ามืด → ขับน้ำมากไป ลด preload เกิน: ลดขนาด",
+   "gradient 28 area 0.8 EF 32% → low-flow low-gradient AS: dobutamine stress echo"
+  ],
+  "src": "Unit 2.3.9 Circulatory · Natural history of symptomatic severe aortic stenosis without valve replacement · Prognosis · ปี 4–5 (Med Cardio)",
+  "tags": [
+   "2.3.9 Circulatory",
+   "1.8 Medical ethics & law",
+   "2 Organ-system disorders",
+   "2.3 Diseases by system",
+   "1 Normal & general care"
+  ]
+ }
+]

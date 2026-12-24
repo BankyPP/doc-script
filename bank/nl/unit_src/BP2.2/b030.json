@@ -1,0 +1,341 @@
+[
+{
+"n": 291,
+"stem": "A 25-year-old veterinary student comes to the clinic 2 hours after a stray dog bit his forearm without provocation. He has two deep puncture wounds that bled freely and have already been washed with soap and running water for 15 minutes. The dog died shortly afterward, and its brain tissue tests positive by direct fluorescent antibody. Three years ago he completed a three-dose series of cell-culture rabies vaccine and has a written record of it. He has no chronic illness and takes no medications. Which of the following is the most appropriate postexposure management?",
+"opts": ["Rabies immune globulin plus vaccine on days 0, 3, 7, 14, and 28", "Rabies vaccine on day 0 only", "Rabies vaccine on days 0 and 3", "Rabies antibody titer, with vaccine only if the titer is low", "Rabies immune globulin only"],
+"ans": 2,
+"interp": "สัมผัส category III จากสุนัขที่<b>ยืนยันว่าเป็นพิษสุนัขบ้า</b> แต่<b>เคยได้วัคซีนครบชุดมีหลักฐาน (3 ปีก่อน = เกิน 6 เดือน)</b> → มี memory B cell แล้ว → <b>ฉีดกระตุ้น 2 เข็ม วันที่ 0 และ 3 โดยไม่ต้องให้ RIG</b> + ล้างแผล ใส่ povidone–iodine บาดทะยัก และยาปฏิชีวนะตามลักษณะแผล",
+"why": "ผู้ที่เคยได้วัคซีนครบมี <b>memory B/T cell</b> เมื่อกระตุ้นซ้ำเกิด <b>anamnestic response</b>: IgG affinity สูงขึ้นภายในไม่กี่วัน (ภูมิคุ้มกันวิทยา ปี 2) จึงไม่ต้องพึ่ง passive antibody · RIG มีไว้ปิดช่องว่าง 7–10 วันแรกของผู้ที่<b>ไม่เคย</b>มีภูมิ และในผู้ที่มีภูมิแล้วอาจรบกวนการตอบสนองต่อวัคซีน ทั้งยังแพงและขาดแคลน · คำว่า 'เคยได้ครบ' = pre-exposure อย่างน้อย 2–3 เข็มตามสูตร หรือ post-exposure อย่างน้อย 3 เข็มแรก ด้วยวัคซีนเซลล์เพาะเลี้ยง · <b>ความรุนแรงของแผล (แม้ category III) ไม่เปลี่ยนแนวทางนี้</b> · ข้อยกเว้น: ภูมิคุ้มกันบกพร่องรุนแรง (HIV CD4 ต่ำ ได้ยากดภูมิมาก) → WHO ให้วัคซีนครบชุด + RIG · ประวัติไม่ชัดหรือเคยได้วัคซีนสมองสัตว์รุ่นเก่า → ทำเหมือนไม่เคยได้ · อย่ารอผล titer หรือผลตรวจหัวสุนัขก่อนเริ่มฉีด · (กรมควบคุมโรค: <b>เข็มสุดท้ายเกิน 6 เดือนฉีดกระตุ้น 2 เข็มวันที่ 0 และ 3 · ภายใน 6 เดือนฉีด 1 เข็ม · ทั้งสองกรณีไม่ต้องให้ RIG</b>)",
+"wrong": {
+"A": "เป็นสูตรของผู้ไม่เคยได้วัคซีน (Essen IM 5 เข็ม + RIG) · จะถูกถ้าผู้ป่วยอีกรายอายุ 40 ปี ไม่เคยฉีดวัคซีนเลย ถูกสุนัขจรจัดกัดมือเลือดออกหลายแผล — RIG ฉีดรอบแผล + วัคซีนวันที่ 0, 3, 7, 14, 28",
+"B": "เข็มเดียวใช้เมื่อเพิ่งได้วัคซีนมาไม่นาน · จะถูกถ้าผู้ป่วยอีกรายได้วัคซีนครบชุดหลังถูกกัดเมื่อ 3 เดือนก่อน วันนี้ถูกแมวจรจัดข่วนเลือดออกซ้ำ — วัคซีนวันที่ 0 เข็มเดียวตามแนวทางไทย (ภายใน 6 เดือน)",
+"D": "ผลใช้เวลานานและไม่ใช้ตัดสินหลังสัมผัสโรค ต้องกระตุ้นทุกราย · จะถูกถ้าผู้ป่วยอีกรายทำงานในห้องปฏิบัติการเพาะไวรัสพิษสุนัขบ้า ไม่ได้ถูกกัด มาตรวจติดตามตามรอบ — ตรวจ titer แล้วฉีดกระตุ้นเมื่อ &lt; 0.5 IU/mL",
+"E": "RIG ให้ภูมิชั่วคราว ไม่สร้างภูมิระยะยาว และไม่จำเป็นในผู้มี memory · จะถูกถ้าผู้ป่วยอีกรายไม่เคยได้วัคซีนมาก่อน ถูกกัดแผลลึก ได้วัคซีนวันที่ 0 และ 3 จากที่ที่ไม่มี RIG แล้วส่งต่อมาถึงวันที่ 5 — วันนี้ให้ RIG อย่างเดียวรอบแผล แล้วฉีดวัคซีนต่อตามนัด"
+},
+"trap": "แผลลึก เลือดออก สุนัขยืนยันว่าเป็นโรค จึงให้ RIG — <b>เคยได้วัคซีนครบ = ไม่ต้อง RIG ไม่ว่าแผลระดับใด</b>",
+"summary": [
+"ไม่เคยได้: category II = วัคซีน · III = วัคซีน + RIG",
+"เคยได้ครบ: &gt; 6 เดือน → วันที่ 0, 3 · ≤ 6 เดือน → 1 เข็ม · ไม่ให้ RIG",
+"WHO 2018: ID 0.1 mL 4 จุดในวันเดียว เป็นอีกสูตรกระตุ้น · ภายใน 3 เดือนหลังครบชุดไม่ต้องฉีดซ้ำ",
+"RIG: HRIG 20 IU/kg · ERIG 40 IU/kg ฉีดในและรอบแผล ภายใน 7 วันหลังวัคซีนเข็มแรก",
+"ฉีด IM ที่ deltoid (เด็กเล็กต้นขาด้านหน้านอก) ห้ามสะโพก",
+"pre-exposure: สัตวแพทย์ คนเลี้ยงสัตว์ ผู้เดินทางไปพื้นที่เสี่ยง",
+"ภูมิคุ้มกันบกพร่องรุนแรง → วัคซีนครบชุด + RIG แม้เคยได้"
+],
+"opinion": "เห็นด้วยกับคำตอบ C ความมั่นใจสูง — WHO, CDC และไทยตรงกันเรื่องไม่ให้ RIG และ 2 เข็ม · ช่วงเวลาที่ลดเข็ม (3 หรือ 6 เดือน) ต่างกันตามแนวทาง แต่ 3 ปีเกินทั้งสองเกณฑ์",
+"mnemonic": "<b>'Primed = 0 and 3, RIG-free'</b>",
+"guide": "กรมควบคุมโรค กระทรวงสาธารณสุข. แนวทางเวชปฏิบัติโรคพิษสุนัขบ้าและคำถามที่พบบ่อย (พิมพ์ครั้งที่ 7, 2564); WHO. Rabies vaccines: WHO position paper – April 2018; CDC. Rabies Post-exposure Prophylaxis Guidance",
+"variants": [
+"ตั้งครรภ์ 20 สัปดาห์ ไม่เคยได้วัคซีน ถูกสุนัขจรจัดกัดเลือดออก → วัคซีนครบชุด + RIG เหมือนคนทั่วไป การตั้งครรภ์ไม่ใช่ข้อห้าม",
+"จำได้ว่า 'เคยฉีดตอนเด็ก' ไม่มีเอกสารและไม่รู้จำนวนเข็ม → ถือว่าไม่เคยได้",
+"ได้ชุดหลังสัมผัสมาแล้ว 3 เข็ม (วันที่ 0, 3, 7) ครั้งก่อน สุนัขปกติจึงหยุด อีก 2 ปีถูกกัดใหม่ → นับว่าเคยได้: วันที่ 0 และ 3"
+],
+"src": "Unit 2.2 Emergency · Rabies PEP in a previously immunized person → two-dose booster without RIG · Treatment · ปี 4–5 (Med ID / Prevent) + ภูมิคุ้มกันวิทยา ปี 2",
+"tags": ["2.2 Emergency", "2.3.1 Infectious & parasitic", "2.3.19 External causes", "2 Organ-system disorders", "2.3 Diseases by system"]
+},
+{
+"n": 292,
+"stem": "A 46-year-old farmer from northeastern Thailand is transferred because of jaundice and confusion. Three days ago he ate soup made from white mushrooms that he had collected in a forest. About 10 hours after the meal he developed severe vomiting and profuse watery diarrhea, which lasted 1 day and then improved, and he went back to work. His wife, who ate a small portion, also had diarrhea. He does not drink alcohol and has taken no medications. He is drowsy with asterixis. The pupils are normal, and there is no sweating or salivation. Laboratory studies show AST 4,120 U/L, ALT 3,860 U/L, total bilirubin 6.8 mg/dL, INR 3.4, and creatinine 2.6 mg/dL. Which of the following toxins is most likely responsible?",
+"opts": ["Muscarine", "Psilocybin", "Coprine", "Amatoxin", "Ibotenic acid"],
+"ans": 3,
+"interp": "เห็ดป่าสีขาว + อาการทางเดินอาหาร<b>เริ่มช้า (10 ชม. &gt; 6 ชม.)</b> → ดีขึ้นชั่วคราว → <b>ตับวาย + ไตวายวันที่ 3</b> → <b>amatoxin</b> จาก <i>Amanita</i> (เห็ดระโงกหิน/ไข่ตายซาก) · ประคับประคองในไอซียู, silibinin หรือ penicillin G ขนาดสูง + acetylcysteine และประเมินปลูกถ่ายตับ",
+"why": "<b>α-amanitin จับ RNA polymerase II หยุดการสร้าง mRNA</b> (ชีวเคมี ปี 1–2) → เซลล์ที่สร้างโปรตีนมากตายก่อน: เยื่อบุลำไส้ ตับ ท่อไต จึงต้องรอเวลากว่าจะมีอาการ · เข้าสู่ hepatocyte ผ่าน <b>OATP1B3</b> และวนกลับทาง enterohepatic circulation → silibinin และ penicillin แย่งตัวขนส่งนี้, activated charcoal ซ้ำ ๆ ช่วยตัดวงจร · สารทนความร้อน ต้มไม่สลาย · 4 ระยะ: เงียบ 6–24 ชม. → ท้องร่วงรุนแรงแบบอหิวาต์ → <b>ดีขึ้นหลอก ๆ (honeymoon) 24–48 ชม. ขณะ ALT เริ่มขึ้น</b> → ตับวาย/ไตวายวันที่ 3–5 · กฎเตียงฉุกเฉิน: เห็ดที่อาการเริ่ม<b>เร็ว &lt; 6 ชม.</b> มักไม่ถึงตาย ส่วน<b>เริ่ม ≥ 6 ชม.</b> ให้คิดถึง amatoxin (หรือ gyromitrin/orellanine) และรับไว้ทุกราย ตรวจ ALT/INR ทุกวันอย่างน้อย 2–3 วัน · หลักฐานยาต้านพิษเป็นเชิงสังเกต จึงปรึกษาศูนย์พิษวิทยา (รามาฯ 1367) · ตามผู้ที่กินร่วมวงมาตรวจทุกคน · (ชุดข้อมูลศูนย์พิษรามาฯ 2017: <b>55 ราย ส่วนใหญ่จากอีสาน ตับอักเสบราว 3 ใน 4 และเสียชีวิต 27%</b>)",
+"wrong": {
+"A": "muscarine กระตุ้น M receptor เริ่มภายใน 2 ชม. เหงื่อ น้ำลาย รูม่านตาเล็ก หัวใจช้า ไม่ทำลายตับ · จะถูกถ้าผู้ป่วยอีกราย 1 ชม. หลังกินเห็ด เหงื่อท่วม น้ำลายไหล น้ำตาไหล รูม่านตาเล็ก ชีพจร 44 ALT ปกติ — muscarine",
+"B": "psilocybin ออกฤทธิ์ที่ 5-HT2A เห็นภาพหลอนใน 30–60 นาที หายใน 6 ชม. · จะถูกถ้าผู้ป่วยอีกรายเป็นนักท่องเที่ยวดื่ม 'mushroom shake' แล้ว 40 นาทีเห็นสีสันบิดเบี้ยว หัวเราะ รูม่านตาโต ชีพจรเร็ว — psilocybin",
+"C": "coprine ยับยั้ง aldehyde dehydrogenase คล้าย disulfiram เกิดเฉพาะเมื่อดื่มแอลกอฮอล์ · จะถูกถ้าผู้ป่วยอีกรายกินเห็ดหมึกเมื่อวาน วันนี้ดื่มเบียร์แล้ว 20 นาทีหน้าแดง ใจสั่น คลื่นไส้ — coprine",
+"E": "ibotenic acid/muscimol ออกฤทธิ์ที่ glutamate/GABA เริ่มเร็ว 30 นาที–2 ชม. ซึมสลับกระวนกระวาย · จะถูกถ้าผู้ป่วยอีกรายเป็นเด็กกินเห็ดหมวกแดงจุดขาว 1 ชม. แล้วซึมสลับเพ้อ กล้ามเนื้อกระตุก ชัก ตับปกติ — ibotenic acid"
+},
+"trap": "ท้องเสียดีขึ้นแล้วจึงให้กลับบ้าน — <b>กินเห็ดแล้วอาการเริ่มช้า ≥ 6 ชม. = amatoxin จนกว่าจะพิสูจน์ · ช่วงดีขึ้นคือช่วงที่ตับกำลังตาย</b>",
+"summary": [
+"amatoxin → RNA polymerase II → ตับ ไต ลำไส้",
+"อาการเริ่ม 6–24 ชม. → ท้องร่วง → honeymoon → ตับ/ไตวายวันที่ 3–5",
+"ทุกรายที่กินเห็ดไม่ทราบชนิดและอาการเริ่มช้า: รับไว้ ตรวจ ALT INR glucose Cr ซ้ำ",
+"รักษา: สารน้ำ, activated charcoal ซ้ำ, silibinin IV หรือ penicillin G, acetylcysteine",
+"แก้น้ำตาลต่ำ เฝ้า encephalopathy ติดต่อศูนย์ปลูกถ่ายตับเร็ว",
+"ต้ม/ตากแห้งไม่ทำลายพิษ · ทดสอบช้อนเงินหรือข้าวสารเชื่อไม่ได้"
+],
+"opinion": "เห็นด้วยกับคำตอบ D ความมั่นใจสูง — เวลาเริ่มอาการและตับวายตัดสารอื่นได้หมด · ต้องคิด paracetamol และ viral hepatitis ร่วมด้วยเสมอเมื่อ ALT หลักพัน",
+"mnemonic": "<b>'Amanita: Asymptomatic 6+ h, Awful diarrhea, Apparent recovery, Acute liver failure'</b>",
+"guide": "Trakulsrichai S, et al. Clinical characteristics and outcome of toxicity from Amanita mushroom poisoning (Int J Gen Med 2017;10:395–400); Goldfrank's Toxicologic Emergencies, 11th ed., บท Mushrooms",
+"variants": [
+"ครอบครัว 4 คนกินเห็ดป่า อาเจียนทุกคนใน 1 ชม. สัญญาณชีพปกติ → gastroenteritis จากเห็ดพิษต่อทางเดินอาหาร: สารน้ำ แต่ถ้ากินหลายชนิดยังต้องติดตาม ALT",
+"กินเห็ดมา 14 ชม. ท้องร่วง ALT 60 INR 1.1 → รับไว้ ให้ charcoal ซ้ำ + silibinin/penicillin G ก่อนตับวาย",
+"หลังกินเห็ด 1 สัปดาห์ กระหายน้ำ ปัสสาวะลดลง Cr 9 ตับปกติ → orellanine (<i>Cortinarius</i>) nephrotoxicity"
+],
+"src": "Unit 2.2 Emergency · Amatoxin (Amanita) mushroom poisoning with acute liver failure · Diagnosis · ปี 4–5 (Med Tox / GI) + ชีวเคมี ปี 1–2",
+"tags": ["2.2 Emergency", "2.3.18 Injury & poisoning", "2.3.11 Digestive", "2.3.19 External causes", "2 Organ-system disorders", "2.3 Diseases by system"]
+},
+{
+"n": 293,
+"stem": "A 35-year-old man is brought to a provincial hospital at 5 am. He was sleeping on the floor of a rice-field hut and awoke at 2 am with a tingling finger and abdominal cramps. He now has difficulty opening his eyes, speaking, and swallowing. Pulse is 116/min, respiratory rate 32/min and shallow, blood pressure 164/98 mmHg, and oxygen saturation 92% on room air. There is bilateral ptosis with ophthalmoplegia, pooling of saliva in the pharynx, and weak neck flexion. He can count only to 5 in one breath. There are two tiny marks on the right index finger without swelling or necrosis. Arterial blood gas analysis shows pH 7.29, PaCO₂ 54 mmHg, and bicarbonate 25 mEq/L. Which of the following should be done first?",
+"opts": ["Intravenous neurotoxic antivenom", "Endotracheal intubation", "Intravenous neostigmine", "Noninvasive positive-pressure ventilation", "Hourly measurement of vital capacity"],
+"ans": 1,
+"interp": "นอนพื้นกลางคืน + รอยเล็ก ๆ <b>ไม่บวมไม่เนื้อตาย</b> + ปวดท้อง + ptosis → bulbar → หายใจตื้น → <b>งูสามเหลี่ยม/ทับสมิงคลา (krait)</b> · นับได้แค่ 5, น้ำลายคั่ง, PaCO₂ 54 (acute respiratory acidosis) = <b>กล้ามเนื้อหายใจล้มเหลวแล้ว → ใส่ท่อช่วยหายใจก่อน</b> แล้วให้ antivenom ตาม",
+"why": "พิษ krait มี <b>β-bungarotoxin (presynaptic phospholipase A₂)</b> ทำลายปลายประสาทจน ACh vesicle หมด และ α-bungarotoxin จับ nicotinic receptor ที่ postsynaptic (สรีรวิทยา/เภสัชวิทยา ปี 2) · ปลายประสาทที่เสียแล้วต้อง<b>งอกใหม่ใช้เวลาหลายวัน</b> antivenom จับได้เฉพาะพิษที่ยังไหลเวียน <b>จึงไม่ทำให้หายใจได้ทันที</b> → การช่วยหายใจคือสิ่งที่ช่วยชีวิต · งูเห่าต่างกัน: พิษ postsynaptic + cytotoxin จึงแผลบวมเนื้อตาย และฟื้นเร็วกว่า · ตรวจก๊าซ: pH = 6.1 + log[25/(0.03 × 54)] = 7.29 HCO₃⁻ เพิ่มเพียง 1 = เฉียบพลัน · สัญญาณใส่ท่อ: กลืนน้ำลายไม่ได้, คอตก, single-breath count ต่ำ (&lt; 10–15), VC &lt; 15–20 mL/kg, PaCO₂ สูง (SpO₂ ตกเป็นสัญญาณช้า) · เลี่ยง succinylcholine ถ้าอัมพาตมานาน · ผู้ป่วย<b>ตื่นรู้ตัวแต่ขยับไม่ได้</b> ต้องให้ยานอนหลับ และอย่าเข้าใจผิดว่าสมองตาย (รูม่านตาอาจขยายไม่ตอบสนอง) · ระบบประสาทอัตโนมัติ: ความดันสูง ชีพจรเร็ว ปวดท้อง และ Na ต่ำได้ · (ข้อมูลศูนย์พิษรามาฯ 2018: <b>ราว 3 ใน 4 ต้องใส่ท่อ ค่ากลางของการใช้เครื่องช่วยหายใจ 6 วัน</b>)",
+"wrong": {
+"A": "ต้องให้เช่นกัน แต่ให้หลังคุมทางเดินหายใจแล้ว เพราะใช้เวลาเตรียมและหยดราว 1 ชม. โดยไม่คืนแรงหายใจทันที · จะถูกถ้าผู้ป่วยอีกรายถูกงูเห่ากัด 1 ชม. เริ่มหนังตาตก กลืนได้ดี VC 45 mL/kg PaCO₂ 38 — antivenom ต่อพิษระบบประสาททางหลอดเลือดดำ",
+"C": "neostigmine ได้ผลกับพิษ postsynaptic บางราย แต่ krait ปลายประสาทไม่มี ACh ให้ใช้ และเพิ่มเสมหะ/หัวใจช้า · จะถูกถ้าผู้ป่วยอีกรายหลังผ่าตัดช่องท้องได้ cisatracurium train-of-four ratio 0.6 ยังหายใจตื้น — neostigmine IV ร่วมกับ glycopyrrolate",
+"D": "กลืนไม่ได้และน้ำลายคั่ง → เสี่ยงสำลัก และอัมพาตจะเป็นมากขึ้นหลายวัน · จะถูกถ้าผู้ป่วยอีกรายเป็น COPD กำเริบ pH 7.28 PaCO₂ 68 รู้สึกตัวดี ไอขับเสมหะได้ — noninvasive positive-pressure ventilation",
+"E": "เลยจุดที่เฝ้าดูได้แล้ว มีทั้ง CO₂ คั่งและ bulbar palsy · จะถูกถ้าผู้ป่วยอีกรายเป็น Guillain–Barré เริ่มขาอ่อนแรง 3 วัน กลืนปกติ VC 38 mL/kg PaCO₂ 38 — วัด VC เป็นระยะทุกชั่วโมงถึงไม่กี่ชั่วโมง"
+},
+"trap": "รีบหาเซรุ่มก่อนเพราะเป็นงูพิษ — <b>พิษ krait ทำลายปลายประสาท เซรุ่มไม่คืนแรงหายใจทันที: Airway ก่อนเสมอ</b>",
+"summary": [
+"krait: กัดตอนนอนกลางคืน แผลเล็กแทบไม่เจ็บ ไม่บวม → ptosis (บางรายปวดท้องนำ ไม่มีก็ไม่ตัดออก)",
+"cobra: แผลปวดบวมเนื้อตาย + ptosis · งูทะเล: ปวดกล้ามเนื้อ ปัสสาวะดำ",
+"ลำดับอัมพาต: หนังตา → ตา → bulbar → คอ → หายใจ → แขนขา",
+"ใส่ท่อเมื่อ bulbar/คอตก/PaCO₂ ขึ้น ไม่รอ SpO₂ ตก",
+"ให้ antivenom จำเพาะหรือ polyvalent ระบบประสาท (เตรียม epinephrine)",
+"ไม่พบรอยเขี้ยวไม่ตัดออก · ไม่ขันชะเนาะ ไม่กรีดดูด",
+"ไม่มีอาการหลังถูกกัด → เฝ้าอย่างน้อย 24 ชม."
+],
+"opinion": "เห็นด้วยกับคำตอบ B ความมั่นใจสูง — PaCO₂ สูงในคนที่หายใจ 32 ครั้ง/นาทีแปลว่าหมดแรงแล้ว · แม้ไม่มี antivenom ผู้ป่วยรอดได้ถ้าช่วยหายใจนานพอ",
+"mnemonic": "<b>'Krait = Knocks out nerve terminals: Keep breathing for them'</b>",
+"guide": "Tongpoo A, et al. Krait envenomation in Thailand (Ther Clin Risk Manag 2018;14:1711–1717); Ramathibodi Poison Center. Neurotoxic Snakebite protocol; WHO SEARO. Guidelines for the management of snakebites, 2nd ed. (2016)",
+"variants": [
+"ชาวประมงถูกงูกัดขาในทะเล 2 ชม. ปวดกล้ามเนื้อทั้งตัว อ้าปากลำบาก ปัสสาวะสีน้ำตาล K 6.4 → งูทะเล: รักษา hyperkalemia/rhabdomyolysis และประคับประคองเป็นหลัก (ไทยไม่มีเซรุ่มงูทะเล)",
+"krait ใส่ท่อวันที่ 2 รูม่านตา 7 mm ไม่ตอบสนอง ไม่ขยับ → อย่าประกาศสมองตาย ทำ EEG และช่วยหายใจต่อ",
+"ถูก krait กัด ใส่ท่อแล้ว Na 118 ชัก → hyponatremia จากพิษ: 3% saline bolus"
+],
+"src": "Unit 2.2 Emergency · Krait envenoming with respiratory failure → intubation first · Treatment · ปี 4–5 (Med Tox / EM) + สรีรวิทยา neuromuscular junction ปี 2",
+"tags": ["2.2 Emergency", "2.3.18 Injury & poisoning", "2.3.19 External causes", "2 Organ-system disorders", "2.3 Diseases by system"]
+},
+{
+"n": 294,
+"stem": "A 66-year-old woman is receiving intravenous alteplase for an acute left middle cerebral artery ischemic stroke. Forty minutes after the start of the infusion she develops a severe headache, vomits, and becomes less responsive. Blood pressure is 178/96 mmHg. The infusion is stopped, and emergency noncontrast CT of the head shows a 28-mL left basal ganglia hematoma with mass effect. She was not taking any antithrombotic medications before the stroke. Laboratory studies obtained after the CT show platelet count 214,000/mm³, INR 1.2, activated partial thromboplastin time 33 seconds, and fibrinogen 104 mg/dL. Which of the following is the most appropriate treatment to reverse the coagulopathy?",
+"opts": ["Platelet transfusion", "Prothrombin complex concentrate", "Protamine sulfate", "Phytonadione", "Cryoprecipitate"],
+"ans": 4,
+"interp": "ปวดหัว อาเจียน ซึมลงระหว่างหยด alteplase + CT พบเลือดออก → <b>symptomatic intracranial hemorrhage หลัง thrombolysis</b> หยุดยาแล้ว · <b>fibrinogen 104 mg/dL (&lt; 150)</b> เกล็ดเลือด INR aPTT ปกติ → <b>cryoprecipitate 10 units ใน 10–30 นาที</b> เป้า fibrinogen ≥ 150 mg/dL",
+"why": "alteplase เปลี่ยน plasminogen เป็น <b>plasmin</b> ซึ่งย่อยทั้ง fibrin และ fibrinogen ในกระแสเลือด (และ factor V, VIII บางส่วน) (เภสัชวิทยา ปี 2–3) · ครึ่งชีวิตยาเพียง ~5 นาที แต่ <b>fibrinogen ต่ำต่อได้ถึงราว 24 ชม.</b> จึงต้องเติม ไม่ใช่แค่หยุดยา · cryoprecipitate มี fibrinogen, factor VIII, vWF, factor XIII, fibronectin · 10 units เพิ่ม fibrinogen ราว 50 mg/dL → 104 + 50 ≈ 154 ต้องเจาะซ้ำหลังให้ · ไม่มี cryoprecipitate หรือต้องรอละลาย → tranexamic acid 1 g IV ใน 10 นาที (หรือ ε-aminocaproic acid) ยับยั้ง plasminogen จับ lysine · พร้อมกัน: คุมความดัน, ยกหัว, ปรึกษาประสาทศัลยกรรม/โลหิตวิทยา · ปัจจัยเสี่ยง: อายุมาก NIHSS สูง น้ำตาลสูง ความดันสูง เริ่มรักษาช้า infarct ใหญ่ · <b>อาการเตือน: ปวดหัวรุนแรง ความดันพุ่ง คลื่นไส้อาเจียน ระบบประสาทแย่ลง → หยุดยาก่อนแล้วส่ง CT</b> · (AHA/ASA 2026 ตาราง 5: <b>หยุดยา ตรวจ CBC PT/INR aPTT fibrinogen และ CT ด่วน แล้วให้ cryoprecipitate 10 U ให้ fibrinogen ≥ 150 mg/dL และ/หรือยาต้าน fibrinolysis</b>)",
+"wrong": {
+"A": "เกล็ดเลือดจำนวนปกติและไม่ได้กินยาต้านเกล็ดเลือด · จะถูกถ้าผู้ป่วยอีกรายเป็น aplastic anemia เกล็ดเลือด 8,000/mm³ มีเลือดออกในสมอง — platelet transfusion",
+"B": "PCC มี factor II, VII, IX, X ไม่มี fibrinogen และเพิ่มความเสี่ยงลิ่มเลือด · จะถูกถ้าผู้ป่วยอีกรายกิน warfarin มีเลือดออกในสมอง INR 3.4 fibrinogen ปกติ — prothrombin complex concentrate (ให้คู่กับ vitamin K)",
+"C": "protamine จับ heparin ซึ่งไม่ได้ให้ในโจทย์ · จะถูกถ้าผู้ป่วยอีกรายได้ unfractionated heparin หยดรักษา PE แล้วซึม CT มีเลือดออกในสมอง aPTT 110 วินาที — protamine sulfate",
+"D": "INR ปกติ ไม่ขาด vitamin K และออกฤทธิ์ช้าหลายชั่วโมง · จะถูกถ้าผู้ป่วยอีกรายกิน warfarin INR 12 ไม่มีเลือดออก — phytonadione ชนิดกิน + หยุด warfarin"
+},
+"trap": "หยุด alteplase แล้วคิดว่าพอเพราะครึ่งชีวิตสั้น หรือให้ FFP/PCC ตามความเคยชิน — <b>หลัง thrombolytic สิ่งที่ขาดคือ fibrinogen → cryoprecipitate</b>",
+"summary": [
+"sICH หลัง IV thrombolysis ราว 2–6%",
+"สงสัย → หยุดยา → CT → CBC, coag, fibrinogen, จองเลือด",
+"cryoprecipitate 10 U เป้า ≥ 150 mg/dL · เจาะซ้ำแล้วให้เพิ่มได้",
+"TXA 1 g/10 นาที เป็นทางเลือก โดยเฉพาะเมื่อรอเลือดนาน",
+"เฝ้าหลังให้ยา: BP/neuro ทุก 15 นาที × 2 ชม. → 30 นาที × 6 ชม. → ทุกชั่วโมงจนครบ 24 ชม. คุม &lt; 180/105",
+"ห้ามยาต้านลิ่มเลือด/ต้านเกล็ดเลือดจนกว่า CT ที่ 24 ชม. ไม่มีเลือดออก",
+"tenecteplase ใช้หลักเดียวกัน (จำเพาะต่อ fibrin กว่า fibrinogen จึงลดน้อยกว่า)"
+],
+"opinion": "เห็นด้วยกับคำตอบ E ความมั่นใจสูง — ตัวเลข fibrinogen ชี้ตรง · หลักฐานว่าการแก้ลดการตายยังจำกัด แต่ทุกแนวทางแนะนำเพราะแก้ความผิดปกติที่พบได้จริง",
+"mnemonic": "<b>'tPA bleed: Stop, Scan, Send fibrinogen, Supply Cryo'</b>",
+"guide": "Prabhakaran S, et al. 2026 Guideline for the Early Management of Patients With Acute Ischemic Stroke (AHA/ASA; Stroke 2026), Table 5 Management of symptomatic intracranial bleeding after IV thrombolysis",
+"variants": [
+"ระหว่างหยด alteplase เหงือกซึมเล็กน้อย ระบบประสาทดีขึ้น → กดเฉพาะที่ หยดต่อได้",
+"CT ที่ 24 ชม. พบจุดเลือดเล็ก ๆ ในบริเวณ infarct ไม่มีอาการ (HI1) → ไม่ต้องให้ cryoprecipitate พิจารณาเลื่อนยาต้านเกล็ดเลือดเป็นรายบุคคล",
+"หลังได้ TNK รักษา STEMI ถ่ายดำ ความดันตก fibrinogen 90 → cryoprecipitate + PRC"
+],
+"src": "Unit 2.2 Emergency · Symptomatic ICH after IV alteplase → cryoprecipitate · Treatment · ปี 4–5 (Med Neuro / Hemato) + เภสัชวิทยา fibrinolysis ปี 2–3",
+"tags": ["2.2 Emergency", "2.3.9 Circulatory", "2.3.6 Nervous system", "2.3.3 Blood & immune", "2 Organ-system disorders", "2.3 Diseases by system"]
+},
+{
+"n": 295,
+"stem": "A 38-year-old driver is brought to a trauma center after a head-on collision at high speed; he was not wearing a seat belt. He reports chest and interscapular pain. The airway is patent, respiratory rate is 22/min, oxygen saturation 97% with supplemental oxygen, blood pressure 142/86 mmHg, and pulse 104/min. GCS score is 15. There is bruising over the sternum. Breath sounds are equal, and extended FAST shows no pericardial or peritoneal fluid and no pneumothorax. Supine chest radiograph shows a mediastinal width of 10 cm, an indistinct aortic knob, a left apical cap, and deviation of the trachea to the right. Which of the following is the most appropriate next diagnostic study?",
+"opts": ["CT angiography of the chest", "Transthoracic echocardiography", "Catheter aortography", "Serum D-dimer level", "Magnetic resonance imaging of the chest"],
+"ans": 0,
+"interp": "ชนแรง/หยุดกะทันหัน + เจ็บระหว่างสะบัก + CXR: <b>mediastinum กว้าง (&gt; 8 cm) ขอบ aortic knob หาย left apical cap trachea เบนขวา</b> → สงสัย <b>blunt thoracic aortic injury (BTAI)</b> · สัญญาณชีพคงที่ → <b>CT angiography ทรวงอกทันที</b> พร้อมเริ่มคุมความดัน/ชีพจรถ้าไม่มีข้อห้าม",
+"why": "aortic arch เคลื่อนได้ แต่ descending aorta ถูกยึดกับผนังทรวงอก → แรงเฉือนสูงสุดที่ <b>aortic isthmus ใต้ left subclavian artery ตรงจุดเกาะ ligamentum arteriosum</b> (กายวิภาค ปี 1) · ส่วนใหญ่ตายที่เกิดเหตุ ผู้รอดมาถึงคือชั้น adventitia ยังกั้นเลือดไว้ (contained) <b>สัญญาณชีพจึงปกติได้</b> · ความดันต่ำในผู้ป่วยกลุ่มนี้มักมาจากเลือดออกที่อื่น (ท้อง เชิงกราน) ต้องหาก่อน · CXR ปกติไม่ตัดออก ถ้ากลไกรุนแรงให้ทำ CTA · CTA sensitivity/NPV ใกล้ 100% ทำเร็ว เห็นอวัยวะอื่นพร้อมกัน จึงแทน aortography · <b>เกรด SVS: 1 intimal tear · 2 intramural hematoma · 3 pseudoaneurysm · 4 rupture</b> · anti-impulse: esmolol ให้ชีพจรและ SBP ต่ำลง (ราว SBP ≤ 120, HR ≤ 90–100) ลด dP/dt ยกเว้นมี TBI หรือช็อกที่ต้องรักษา perfusion · ผู้ป่วยไม่คงที่ไปห้องผ่าตัด → TEE ในห้องผ่าตัด · (SVS 2026: <b>เกรด 1–2 รักษาโดยไม่ผ่าตัด · เกรด 3 ที่คงที่ทำ TEVAR แบบรอได้ (&gt; 24 ชม.) · เกรด 4 ซ่อมฉุกเฉิน</b>)",
+"wrong": {
+"B": "TTE มองไม่เห็น isthmus ชัด ใช้หาน้ำรอบหัวใจซึ่ง eFAST ทำแล้ว · จะถูกถ้าผู้ป่วยอีกรายหลังกระแทกกระดูกอก ECG มี PVC ถี่ troponin สูง ความดัน 88/60 CTA หลอดเลือดปกติ — transthoracic echocardiography หา blunt cardiac injury",
+"C": "รุกล้ำ ช้า ถูกแทนด้วย CTA · จะถูกถ้าผู้ป่วยอีกราย CTA พบรอยโป่งที่ isthmus แยกไม่ได้ระหว่าง ductus diverticulum กับการบาดเจ็บ ไม่มีเลือดรอบ aorta — catheter aortography (± intravascular ultrasound)",
+"D": "D-dimer ขึ้นในอุบัติเหตุทุกราย ไม่จำเพาะ · จะถูกถ้าผู้ป่วยอีกรายหญิง 30 ปี เจ็บอกเวลาหายใจ ไม่มีอุบัติเหตุ Wells 1.5 สัญญาณชีพปกติ — serum D-dimer",
+"E": "ใช้เวลานาน เฝ้าผู้ป่วยบาดเจ็บยาก ไม่พร้อมตลอดเวลา · จะถูกถ้าผู้ป่วยอีกรายเป็น Marfan syndrome อายุ 20 ปี ไม่มีอาการ ต้องติดตามขนาด aorta ทั้งเส้นทุกปีโดยเลี่ยงรังสี — MRI ของทรวงอก"
+},
+"trap": "ความดันปกติ FAST ลบ จึงคิดว่าไม่มีหลอดเลือดใหญ่ฉีก — <b>aorta ฉีกแบบ contained สัญญาณชีพปกติได้ · mediastinum กว้าง = CTA</b>",
+"summary": [
+"กลไก: ชนด้านหน้า/ด้านข้างความเร็วสูง ตกจากที่สูง",
+"ตำแหน่ง: isthmus ใต้ left subclavian",
+"CXR: mediastinum &gt; 8 cm, aortic knob ไม่ชัด, apical cap, trachea/NG เบนขวา, left main bronchus กดลง, hemothorax ซ้าย, ซี่โครง 1–2/scapula หัก",
+"คงที่ → CTA · ไม่คงที่ → หาเลือดออกก่อน TEE ในห้องผ่าตัด",
+"คุมชีพจรและความดันก่อนซ่อม (esmolol/labetalol)",
+"เกรด 1–2 ไม่ผ่าตัด (เกรด 2 ทำ CTA ติดตาม 1 ครั้ง) · 3 TEVAR แบบรอได้ · 4 ฉุกเฉิน",
+"รักษาเลือดออกในท้องหรือสมองที่คุกคามชีวิตก่อน aorta ที่ contained"
+],
+"opinion": "เห็นด้วยกับคำตอบ A ความมั่นใจสูง — ATLS และ SVS ใช้ CTA เป็นการตรวจหลักเหมือนกัน · ฟิล์มท่านอนทำให้ mediastinum ดูกว้างเกินจริงได้ แต่มีสัญญาณอื่นร่วมหลายอย่างจึงต้องตรวจต่อ",
+"mnemonic": "<b>'Wide mediastinum, Wipe-out knob, White cap → Work-up with CTA'</b>",
+"guide": "DuBose J, et al. Society for Vascular Surgery clinical practice guideline on the management of blunt thoracic aortic injury (J Vasc Surg 2026;83:1281–1290); American College of Surgeons. ATLS Student Course Manual, 11th ed. (2025)",
+"variants": [
+"BTAI เกรด 3 + ม้ามแตกความดัน 74/40 FAST บวก → ผ่าตัดท้องก่อน แล้ว TEVAR ภายหลัง",
+"BTAI เกรด 1 จาก CTA → คุมความดันและชีพจร ไม่ต้องผ่าตัดและไม่ต้องตรวจภาพซ้ำเป็นประจำ",
+"หลังรถชน หายใจลำบาก subcutaneous emphysema มาก ใส่ chest tube แล้วลมรั่วต่อเนื่อง ปอดไม่ขยาย → tracheobronchial injury: bronchoscopy"
+],
+"src": "Unit 2.2 Emergency · Suspected blunt thoracic aortic injury → CT angiography · Lab/Investigation · ปี 4–5 (Sx Trauma / CVT) + กายวิภาค ปี 1",
+"tags": ["2.2 Emergency", "2.3.18 Injury & poisoning", "2.3.9 Circulatory", "2.3.19 External causes", "2 Organ-system disorders", "2.3 Diseases by system"]
+},
+{
+"n": 296,
+"stem": "A 52-year-old woman with stage 5 chronic kidney disease due to IgA nephropathy comes to the emergency department because of sharp chest pain for 2 days that worsens when she lies down. She has also had anorexia, nausea, and generalized itching for 3 weeks. She has postponed starting renal replacement therapy. Temperature is 36.8°C, pulse 92/min, and blood pressure 152/88 mmHg without pulsus paradoxus. Jugular venous pressure is normal. A scratchy three-component sound is heard along the left sternal border. The lungs are clear. Laboratory studies show blood urea nitrogen 146 mg/dL, creatinine 12.4 mg/dL, potassium 5.3 mEq/L, and bicarbonate 17 mEq/L; troponin is normal. Echocardiography shows a small pericardial effusion without chamber collapse. Which of the following is the most appropriate treatment?",
+"opts": ["High-dose ibuprofen", "Pericardiocentesis", "Prednisone", "Hemodialysis", "Intravenous furosemide"],
+"ans": 3,
+"interp": "CKD 5 ยังไม่ฟอกไต + BUN 146 + อาการ uremia + เจ็บอกท่านอน + <b>pericardial friction rub</b> ไม่มี tamponade → <b>uremic pericarditis = ข้อบ่งชี้ฟอกไตเร่งด่วน</b> → <b>hemodialysis แบบไม่ใช้ heparin</b> เริ่มสั้นและช้า (กัน dialysis disequilibrium) แล้วทำถี่ขึ้น",
+"why": "ของเสีย uremia ทำให้ mesothelium อักเสบแบบ<b>fibrinous (bread-and-butter)</b> (พยาธิวิทยา ปี 2–3) · การอักเสบไม่ลงถึงกล้ามเนื้อหัวใจ ECG จึง<b>มักไม่เห็น ST ยกทั่ว</b>แบบไวรัส และ troponin ปกติ · หลอดเลือดฝอยเปราะ + เกล็ดเลือดทำงานบกพร่องจาก uremia → น้ำอาจเป็นเลือดและโตเร็วจน tamponade ได้ · การฟอกไตกำจัดสาเหตุ: ในรายที่ยังไม่เคยฟอก (uremic) ตอบสนองราว 85% ใน 1–2 สัปดาห์ ส่วนที่เกิดขณะฟอกอยู่แล้ว (dialysis-associated) ตอบสนองเพียงราวครึ่ง ต้องเพิ่มความถี่และหาเหตุอื่น · <b>เลี่ยง heparin</b> เพราะเสี่ยง hemopericardium · ระวังดึงน้ำมากเกินเพราะ preload ต่ำทำให้ tamponade ชัดขึ้น · ข้อบ่งชี้ฟอกเร่งด่วน <b>AEIOU</b>: Acidosis, Electrolyte (K), Intoxication, Overload, Uremia (pericarditis, encephalopathy, เลือดออก) · ติดตาม echo ซ้ำ น้ำมาก (&gt; 20 mm) หรือไม่ตอบสนองหลัง 1–2 สัปดาห์ → ระบายน้ำ · ต่อไปวางแผนฟอกไตถาวรและปลูกถ่ายไต · (Cleveland Clinic 2023: <b>การบำบัดทดแทนไตเป็นหลักของการรักษาและควรเริ่มโดยเร็วที่สุด ยาใช้เมื่อไม่ตอบสนอง</b>)",
+"wrong": {
+"A": "NSAID ทำให้เลือดออกทางเดินอาหารและ K สูงขึ้น ทั้งไม่แก้สาเหตุ · จะถูกถ้าผู้ป่วยอีกรายเป็นชาย 26 ปี ไตปกติ เป็นหวัดนำ เจ็บอกดีขึ้นเมื่อนั่งโน้มตัว ST ยกแบบเว้าทั่วไป PR กด — ibuprofen ขนาดสูงร่วมกับ colchicine",
+"B": "น้ำน้อย ไม่มี tamponade การเจาะมีแต่ความเสี่ยง · จะถูกถ้าผู้ป่วยอีกราย CKD 5 ความดัน 82/60 pulsus paradoxus 22 mmHg หลอดเลือดดำคอโป่ง น้ำรอบหัวใจ 28 mm RV ยุบช่วง diastole — pericardiocentesis",
+"C": "steroid ไม่ใช่ยาแรก เสี่ยงติดเชื้อและกลับเป็นซ้ำ · จะถูกถ้าผู้ป่วยอีกรายเป็น SLE กำเริบ ผื่น ข้ออักเสบ pericarditis C3 ต่ำ ไตปกติ ไม่ตอบสนองต่อ NSAID + colchicine — prednisone",
+"E": "ไม่มีน้ำเกิน ปอดใส JVP ปกติ ยาขับปัสสาวะไม่กำจัดของเสีย · จะถูกถ้าผู้ป่วยอีกราย CKD 4 หยุดยาขับปัสสาวะเอง ขาบวม นอนราบไม่ได้ crackles ทั้งสองข้าง ยังปัสสาวะออก ไม่มี uremia — furosemide IV"
+},
+"trap": "เห็น pericarditis แล้วให้ NSAID + colchicine ตามสูตรทั่วไป — <b>BUN สูงมาก + friction rub = ฟอกไต</b>",
+"summary": [
+"uremic pericarditis: ก่อนฟอกหรือภายใน 8 สัปดาห์แรก · dialysis-associated: หลังจากนั้น",
+"ECG มักไม่มี diffuse ST elevation",
+"รักษา: ฟอกไตทันที ไม่ใช้ heparin · เดิมฟอกอยู่ → เพิ่มเป็น 5–7 ครั้ง/สัปดาห์",
+"ฟอกครั้งแรก BUN สูงมาก: flow ต่ำ เวลาสั้น กัน disequilibrium (สมองบวม ชัก)",
+"tamponade → ระบายน้ำก่อน แล้วฟอก",
+"colchicine ต้องลดขนาด/เลี่ยงในไตวายรุนแรง (พิษต่อกล้ามเนื้อและไขกระดูก)",
+"ข้อบ่งชี้ uremia อื่น: encephalopathy, asterixis, ชัก, เลือดออกจากเกล็ดเลือดทำงานผิดปกติ"
+],
+"opinion": "เห็นด้วยกับคำตอบ D ความมั่นใจสูง — K และ HCO₃⁻ ยังไม่ถึงเกณฑ์ฟอก แต่ pericarditis อย่างเดียวพอแล้ว · ต้องเฝ้า tamponade ใกล้ชิดระหว่างฟอก",
+"mnemonic": "<b>'U in AEIOU: Uremic rub → Urgent dialysis, no heparin'</b>",
+"guide": "Rosen RJ, Valeri AM. Management of Patients with Kidney Failure and Pericarditis (Clin J Am Soc Nephrol 2023); When should pharmacologic therapies be used for uremic pericarditis? (Cleve Clin J Med 2023;90(9):549)",
+"variants": [
+"ฟอกครั้งแรก BUN 170 ท้ายการฟอกปวดหัว อาเจียน ชัก CT ปกติ → dialysis disequilibrium: หยุดฟอก ให้ mannitol/hypertonic saline",
+"ฟอกประจำ 3 ปี ขาดฟอก 2 ครั้ง เจ็บอก friction rub → dialysis-associated pericarditis: ฟอกถี่ขึ้นไม่ใช้ heparin",
+"CKD 5 จะเจาะไต เลือดออกไม่หยุด เกล็ดเลือดจำนวนปกติ bleeding time ยาว → desmopressin (ฟอกไตช่วยด้วย)"
+],
+"src": "Unit 2.2 Emergency · Uremic pericarditis → urgent heparin-free hemodialysis · Treatment · ปี 4–5 (Med Nephro / Cardio) + พยาธิ ปี 2–3",
+"tags": ["2.2 Emergency", "2.3.14 Genitourinary", "2.3.9 Circulatory", "2 Organ-system disorders", "2.3 Diseases by system"]
+},
+{
+"n": 297,
+"stem": "A 34-year-old man comes to the emergency department 3 hours after a piece of grilled pork became stuck in his chest while he was eating. He has not been able to swallow anything since then, including his own saliva, and is spitting into a cup. For 4 years he has had intermittent difficulty swallowing meat and has learned to drink water with every bite. He has allergic rhinitis and asthma. Vital signs are normal, and oxygen saturation is 99% on room air. He speaks in full sentences without stridor. There is no subcutaneous emphysema or abdominal tenderness. The pork had no bone. Which of the following is the most appropriate next step in management?",
+"opts": ["Barium esophagography", "Emergent upper endoscopy", "Intravenous hyoscine butylbromide", "Oral papain solution", "Elective outpatient upper endoscopy"],
+"ans": 1,
+"interp": "เนื้อติดหลอดอาหาร + <b>กลืนน้ำลายตัวเองไม่ได้ = complete esophageal obstruction</b> → <b>ส่องกล้องฉุกเฉิน (ดีที่สุดใน 2 ชม. ไม่เกิน 6 ชม.)</b> เอาก้อนออก/ดันลงเบา ๆ · กลืนลำบากเป็น ๆ หาย ๆ ในหนุ่มที่มีภูมิแพ้ → สงสัย <b>eosinophilic esophagitis</b> ให้ตัดชิ้นเนื้อด้วย",
+"why": "ก้อนค้างกดผนังนาน → ขาดเลือดและเนื้อตาย เสี่ยงทะลุ/mediastinitis เพิ่มตามเวลา และน้ำลายที่คั่งเหนือจุดอุดเสี่ยงสำลัก · จุดแคบของหลอดอาหาร: cricopharyngeus, aortic arch, left main bronchus, hiatus (กายวิภาค ปี 1) แต่ผู้ใหญ่ที่เนื้อติดราวส่วนใหญ่<b>มีรอยโรคเดิม</b>: EoE, Schatzki ring, peptic stricture, มะเร็ง · EoE: ภูมิแพ้ Th2 (IL-5, IL-13, eotaxin-3) ≥ 15 eosinophils/HPF กล้องพบวงแหวน ร่องตามยาว จุดขาว ผนังเปราะฉีกง่าย · ก้อนไม่มีกระดูกและไม่มีอาการแทรก → ไม่ต้องถ่ายภาพรังสีก่อน · <b>glucagon หรือยาคลายกล้ามเนื้อหลักฐานอ่อน ห้ามทำให้ส่องกล้องช้า</b> · กลืนน้ำลายไม่ได้/ก้อนอยู่สูง → ใส่ท่อช่วยหายใจก่อนส่องได้ · หลังเอาออกตรวจรอยฉีก ให้ PPI และนัดรักษาสาเหตุ (EoE: PPI, topical budesonide/fluticasone, ตัดอาหารแพ้, dupilumab, ขยาย) · (ESGE 2016: <b>อุดสมบูรณ์ส่องกล้องฉุกเฉินภายใน 2 ชม. อย่างช้า 6 ชม. · อุดไม่สมบูรณ์ภายใน 24 ชม. · การรักษาด้วยยาไม่ควรทำให้ส่องกล้องล่าช้า</b> · ASGE แนะนำเอาออกแบบฉุกเฉินเช่นกัน)",
+"wrong": {
+"A": "barium เคลือบก้อน บังกล้อง และเสี่ยงสำลักเพราะผ่านไม่ได้ · จะถูกถ้าผู้ป่วยอีกรายกลืนลำบากทั้งน้ำและของแข็ง 1 ปี สำรอกอาหารตอนกลางคืน ยังกลืนน้ำได้ ส่องกล้องไม่พบก้อน สงสัย achalasia — barium esophagography",
+"C": "หลอดอาหารส่วนบนเป็นกล้ามเนื้อลาย และยาไม่แก้จุดตีบ ทำให้เสียเวลา · จะถูกถ้าผู้ป่วยอีกรายปวดบิดท้องเป็นพัก ๆ จาก gastroenteritis ท้องนุ่ม สัญญาณชีพปกติ — hyoscine butylbromide IV",
+"D": "ไม่มีสถานการณ์ใดที่ควรให้ papain (ผงหมักเนื้อ) ละลายก้อนอาหารที่ติด เพราะย่อยผนังหลอดอาหารจนทะลุ และเกิดปอดอักเสบ/บวมน้ำรุนแรงเมื่อสำลัก",
+"E": "อุดสมบูรณ์รอไม่ได้ · จะถูกถ้าผู้ป่วยอีกรายเนื้อติด 20 นาทีแล้วหลุดเอง ตอนนี้กินน้ำและข้าวได้ปกติ ไม่เจ็บ — นัดส่องกล้องแบบผู้ป่วยนอกเพื่อหาสาเหตุ"
+},
+"trap": "สัญญาณชีพปกติจึงให้ยาแล้วรอให้หลุดเองข้ามคืน — <b>กลืนน้ำลายไม่ได้ = ส่องกล้องใน 2–6 ชม.</b>",
+"summary": [
+"complete obstruction = กลืนน้ำลายไม่ได้/น้ำลายไหล",
+"ฉุกเฉิน ≤ 2–6 ชม.: อุดสมบูรณ์ · ของมีคมหรือถ่านในหลอดอาหาร",
+"ภายใน 24 ชม.: อุดไม่สมบูรณ์ · แม่เหล็ก/ของมีคม/ของยาว &gt; 5–6 cm ในกระเพาะ",
+"ไม่มีกระดูกและไม่มีภาวะแทรก → ไม่ต้อง X-ray · มีกระดูก/ไข้/crepitus → CT",
+"สงสัยทะลุ → CT + งดอาหาร + ยาปฏิชีวนะ + ศัลยแพทย์",
+"ตัดชิ้นเนื้อหา EoE (อย่างน้อย 6 ชิ้นจาก 2 ระดับขึ้นไป)",
+"ห้าม papain และ barium"
+],
+"opinion": "เห็นด้วยกับคำตอบ B ความมั่นใจสูง — เกณฑ์กลืนน้ำลายไม่ได้ชัด · ให้ตัดชิ้นเนื้อในครั้งเดียวกันเพราะผู้ป่วยมักไม่กลับมาติดตาม",
+"mnemonic": "<b>'Can't swallow Spit → Scope Stat'</b>",
+"guide": "Birk M, et al. Removal of foreign bodies in the upper gastrointestinal tract in adults: ESGE Clinical Guideline (Endoscopy 2016;48:489–496); ASGE. Management of ingested foreign bodies and food impactions (Gastrointest Endosc 2011)",
+"variants": [
+"หลังเอาเนื้อออก 2 ชม. เจ็บอกมาก คอมี crepitus → esophageal perforation: CT + esophagram ชนิดละลายน้ำ",
+"หญิง 68 ปี ก้างปลาทูติดคอ 1 วัน ไข้ เจ็บอก → CT neck/chest หา abscess หรือ aortoesophageal fistula ก่อนส่องกล้อง",
+"เด็ก 3 ปี กลืนแม่เหล็ก 2 เม็ด เห็นในกระเพาะ → เอาออกด้วยกล้องเร่งด่วน กันหนีบผนังลำไส้"
+],
+"src": "Unit 2.2 Emergency · Esophageal food bolus impaction with complete obstruction → emergent endoscopy · Treatment · ปี 4–5 (Med GI / Sx) + กายวิภาค ปี 1",
+"tags": ["2.2 Emergency", "2.3.11 Digestive", "2.3.18 Injury & poisoning", "2 Organ-system disorders", "2.3 Diseases by system"]
+},
+{
+"n": 298,
+"stem": "A 5-year-old girl is brought to the emergency department because of high fever and noisy breathing for 10 hours. She had a runny nose, cough, and low-grade fever for 4 days before this. Immunizations are up to date. Temperature is 40.0°C, pulse 152/min, respiratory rate 44/min, and oxygen saturation 91% on room air. She looks toxic and has a barking cough, inspiratory and expiratory stridor, and suprasternal retractions. She is lying flat and is not drooling. Two doses of nebulized epinephrine and a dose of dexamethasone produce no improvement. Leukocyte count is 24,600/mm³ with 88% neutrophils. Lateral neck radiograph shows a normal epiglottis, normal prevertebral soft tissue, and an irregular, shaggy tracheal air column. Which of the following is the most likely diagnosis?",
+"opts": ["Viral croup", "Epiglottitis", "Bacterial tracheitis", "Retropharyngeal abscess", "Foreign body aspiration"],
+"ans": 2,
+"interp": "หวัดนำ 4 วันแล้ว<b>ทรุดเร็ว ไข้ 40°C ดูเป็นพิษ</b> + ไอก้อง stridor ทั้งเข้าออก + <b>ไม่ตอบสนองต่อ epinephrine พ่นและ steroid</b> + ฟิล์ม epiglottis ปกติแต่<b>ขอบหลอดลมขรุขระ (membrane)</b> → <b>bacterial tracheitis</b> · ใส่ท่อในห้องผ่าตัดพร้อม bronchoscopy ดูดหนอง/membrane + ยาปฏิชีวนะคลุม <i>S. aureus</i>",
+"why": "ไวรัส (โดยเฉพาะ influenza, parainfluenza) ทำลาย ciliated epithelium → แบคทีเรียเข้าซ้ำ: <b><i>S. aureus</i> พบบ่อยสุด</b>, <i>S. pyogenes</i>, <i>S. pneumoniae</i>, <i>H. influenzae</i>, <i>M. catarrhalis</i> (จุลชีววิทยา/พยาธิ ปี 3) · เยื่อบุหลุดลอกปนหนองเป็น pseudomembrane อุดหลอดลมเป็นแผ่น ๆ → อุดกั้นเฉียบพลันได้แม้ดูเหมือนดีขึ้น · หลอดลมเด็กเล็ก แรงต้านแปรตาม 1/r⁴ บวม 1 mm จึงอันตรายมาก (สรีรวิทยา ปี 1) · subglottic บวมด้วยจึงอาจเห็น steeple sign เหมือน croup · แยกจาก epiglottitis: ไม่มีน้ำลายไหล นอนราบได้ มีหวัดนำและไอ · การดูแล: ให้เด็กอยู่ในท่าสบาย ออกซิเจน ทีมดมยา+ENT, ETT เล็กกว่าปกติ 0.5–1 เบอร์ ดูดบ่อยเพราะ membrane อุดท่อ · ยา: ceftriaxone + vancomycin หรือ clindamycin (ปรับตามเชื้อ) ~10–14 วัน · ภาวะแทรก: ปอดอักเสบ toxic shock ARDS subglottic stenosis · (MSD Manual 2026: <b>สงสัยเมื่อมี stridor ดูเป็นพิษมาก และทรุดลงหลังติดเชื้อไวรัส ยืนยันด้วยการส่องกล้องในที่ที่ควบคุมได้</b>)",
+"wrong": {
+"A": "croup ไข้ไม่สูง ไม่ดูเป็นพิษ และดีขึ้นหลัง epinephrine/dexamethasone · จะถูกถ้าผู้ป่วยอีกรายเป็นเด็ก 18 เดือน น้ำมูก 2 วัน ไข้ 38°C ไอก้องตอนกลางคืน stridor เวลาร้อง หายเมื่อได้ dexamethasone — viral croup",
+"B": "epiglottitis ไม่มีไอ/หวัดนำ นั่งโน้มตัว น้ำลายไหล ฟิล์มพบ thumb sign · จะถูกถ้าผู้ป่วยอีกรายเป็นเด็ก 4 ปี ไม่ได้วัคซีน Hib ไข้สูง 6 ชม. เจ็บคอ น้ำลายไหล เสียงอู้อี้ นั่งโน้มตัวไม่ยอมนอน — epiglottitis",
+"D": "retropharyngeal abscess ฟิล์มพบ prevertebral soft tissue หนา คอแข็งเงยไม่ได้ · จะถูกถ้าผู้ป่วยอีกรายเป็นเด็ก 3 ปี ไข้ กลืนเจ็บ ไม่ยอมเงยคอ คอเอียง prevertebral ที่ C2 กว้าง 14 mm — retropharyngeal abscess",
+"E": "สิ่งแปลกปลอมเริ่มทันทีหลังสำลัก ไม่มีไข้สูงหรือหวัดนำ · จะถูกถ้าผู้ป่วยอีกรายเป็นเด็ก 2 ปี แข็งแรงดี กินถั่วแล้วสำลักไอทันที ไม่มีไข้ เสียงหายใจปอดขวาลด มี wheeze ข้างเดียว — foreign body aspiration"
+},
+"trap": "ไอก้อง + stridor = croup แล้วพ่น epinephrine ซ้ำไปเรื่อย ๆ — <b>croup ที่ดูเป็นพิษและไม่ตอบสนองต่อ epinephrine = bacterial tracheitis</b>",
+"summary": [
+"อายุพบบ่อย 3–8 ปี · หวัดนำ 1–3+ วันแล้วทรุดใน 2–10 ชม.",
+"ไข้สูง ดูเป็นพิษ ไอก้อง stridor สองจังหวะ นอนราบได้",
+"เชื้อ: <i>S. aureus</i> (รวม MRSA) &gt; streptococci, <i>M. catarrhalis</i>",
+"ยืนยัน: laryngotracheobronchoscopy เห็นหนอง/pseudomembrane",
+"ส่วนใหญ่ต้องใส่ท่อ ICU · ดูดเสมหะถี่",
+"ยา: vancomycin (หรือ clindamycin) + ceftriaxone",
+"อย่าให้การถ่ายฟิล์มทำให้การดูแลทางเดินหายใจช้า"
+],
+"opinion": "เห็นด้วยกับคำตอบ C ความมั่นใจสูง — ฟิล์มปกติที่ epiglottis และ prevertebral ช่วยตัดสองโรคหลัก · คอตีบคล้ายกันได้ แต่ได้วัคซีนครบและไม่มีฝ้าที่คอ",
+"mnemonic": "<b>'Croup that's Toxic and Treatment-resistant = Tracheitis'</b>",
+"guide": "MSD Manual Professional. Bacterial Tracheitis (full review Mar 2026); Shargorodsky J, et al. Bacterial tracheitis: a therapeutic approach (Laryngoscope 2010;120:2498–2501); Nelson Textbook of Pediatrics, 22nd ed.",
+"variants": [
+"bacterial tracheitis ใส่ท่อแล้ว วันที่ 2 ความดันในทางเดินหายใจพุ่ง SpO₂ 70% ใส่สายดูดไม่ลง → membrane อุดท่อ: เปลี่ยนท่อทันที",
+"เด็ก 6 ปีใส่ tracheostomy เสมหะเขียวข้น ไข้ → ต้องคลุม <i>Pseudomonas</i> ด้วย",
+"bacterial tracheitis จาก <i>S. aureus</i> มีผื่นแดงทั่วตัว ความดันตก → toxic shock: เพิ่ม clindamycin + สารน้ำ/vasopressor"
+],
+"src": "Unit 2.2 Emergency · Bacterial tracheitis · Diagnosis · ปี 4–5 (Ped Chest / ENT) + จุลชีววิทยา/สรีรวิทยา ปี 1–3",
+"tags": ["2.2 Emergency", "2.3.10 Respiratory", "2.3.1 Infectious & parasitic", "2 Organ-system disorders", "2.3 Diseases by system"]
+},
+{
+"n": 299,
+"stem": "A 27-year-old primigravid woman at 39 weeks' gestation is in active labor. Her membranes ruptured 20 hours ago. Her temperature is now 39.3°C, pulse 118/min, and blood pressure 112/70 mmHg. The uterus is tender between contractions, and the amniotic fluid is cloudy with a foul odor. The fetal heart rate is 172/min with moderate variability and no decelerations. Contractions occur every 5 minutes. The cervix is 6 cm dilated and was 5 cm dilated 2 hours ago. Leukocyte count is 19,800/mm³. Vaginal–rectal culture at 36 weeks was negative for group B streptococcus. She has no drug allergies. Which of the following is the most appropriate management?",
+"opts": ["Emergency cesarean delivery", "Antibiotics after the umbilical cord is clamped", "Acetaminophen and repeat temperature in 30 minutes", "Terbutaline to stop uterine contractions", "Ampicillin plus gentamicin and augmentation of labor"],
+"ans": 4,
+"interp": "ถุงน้ำแตก 20 ชม. + <b>ไข้ ≥ 39.0°C</b> + fetal tachycardia + WBC สูง + น้ำคร่ำเหม็น → <b>suspected intraamniotic infection (chorioamnionitis)</b> → <b>ampicillin 2 g IV ทุก 6 ชม. + gentamicin 5 mg/kg IV วันละครั้ง ทันที ระหว่างคลอด</b> + ลดไข้ + เร่งคลอดด้วย oxytocin (หดรัดตัวห่างทุก 5 นาที) · <b>ผ่าตัดเมื่อมีข้อบ่งชี้ทางสูติเท่านั้น</b>",
+"why": "เชื้อขึ้นจากช่องคลอดผ่านถุงน้ำที่แตก มักหลายชนิด: <i>Ureaplasma/Mycoplasma</i>, <i>E. coli</i>, GBS, anaerobe, <i>Gardnerella</i> (จุลชีววิทยา ปี 3) · ampicillin คลุม GBS/enterococcus, gentamicin คลุมแกรมลบ · <b>การให้ยาขณะยังไม่คลอด</b>ทำให้ยาผ่านรกถึงทารก ลด neonatal sepsis และ maternal morbidity เทียบกับรอหลังคลอด · การติดเชื้อจบเมื่อรกและถุงน้ำออก จึงต้องคลอด แต่ระยะเวลาจนคลอดไม่สัมพันธ์กับผลลัพธ์มาก ผ่าตัดในมดลูกติดเชื้อกลับเพิ่มเลือดออก แผลติดเชื้อ endometritis · มดลูกติดเชื้อบีบตัวไม่ดี → คลอดช้าและ<b>เสี่ยง PPH จาก uterine atony</b> เตรียม uterotonic · หลังคลอดทางช่องคลอดไม่ต้องให้ยาต่อเป็นประจำ · ผ่าตัดคลอด → เพิ่ม clindamycin (หรือ metronidazole) และให้ต่ออีก 1 ครั้ง · แจ้งกุมารแพทย์ประเมิน early-onset sepsis · (ACOG CO 712 + Clinical Practice Update 2024: <b>ไข้ครั้งเดียว ≥ 39.0°C หรือ 38.0–38.9°C ร่วมกับปัจจัยเพิ่ม (WBC สูง, น้ำคร่ำเป็นหนอง, fetal tachycardia) ให้สงสัยและเริ่มยาปฏิชีวนะ · การติดเชื้ออย่างเดียวไม่ใช่ข้อบ่งชี้ผ่าตัดคลอด</b>)",
+"wrong": {
+"A": "ปากมดลูกยังเปิดต่อเนื่อง หัวใจทารก variability ดี ไม่มี deceleration · จะถูกถ้าผู้ป่วยอีกราย cervix 4 cm late deceleration ทุกครั้งที่หดรัดตัว variability หายไป แก้ด้วยการเปลี่ยนท่า สารน้ำ หยุด oxytocin แล้วไม่ดีขึ้น — emergency cesarean delivery",
+"B": "รอจนหนีบสายสะดือทำให้ทารกไม่ได้รับยาและแม่ได้ยาช้า · จะถูกถ้าผู้ป่วยอีกรายติดเชื้อในโพรงมดลูก ได้ ampicillin + gentamicin ระหว่างคลอดครบแล้ว กำลังผ่าตัดคลอดเพราะปากมดลูกไม่เปิดต่อ ต้องเพิ่มยาคลุม anaerobe — clindamycin 900 mg IV หลังหนีบสายสะดือ",
+"C": "ไข้สูงถึง 39.3°C และมีอาการร่วมหลายอย่างแล้ว · จะถูกถ้าผู้ป่วยอีกรายได้ epidural มา 4 ชม. ไข้ 38.2°C ครั้งเดียว ถุงน้ำเพิ่งแตก น้ำคร่ำใส หัวใจทารก 142 WBC ปกติ — ลดไข้แล้ววัดซ้ำใน 30 นาที",
+"D": "ยับยั้งการคลอดทำให้ทารกอยู่ในโพรงมดลูกที่ติดเชื้อนานขึ้น · จะถูกถ้าผู้ป่วยอีกรายได้ oxytocin มดลูกหดรัดตัว 7 ครั้งใน 10 นาที หัวใจทารกช้าเป็น prolonged deceleration หยุด oxytocin แล้วยังไม่ดี — terbutaline ใต้ผิวหนัง"
+},
+"trap": "ติดเชื้อในโพรงมดลูกต้องรีบเอาเด็กออกด้วยการผ่าตัด — <b>ให้ยาทันทีแล้วคลอดทางช่องคลอดได้ · ผ่าตัดตามข้อบ่งชี้ทางสูติ</b>",
+"summary": [
+"เสี่ยง: ถุงน้ำแตกนาน ตรวจภายในบ่อย คลอดนาน ครรภ์แรก internal monitor",
+"isolated fever 38.0–38.9°C → วัดซ้ำ 30 นาที · ≥ 39.0°C หรือมีปัจจัยเพิ่ม → suspected IAI",
+"confirmed: Gram stain/เพาะเชื้อน้ำคร่ำ หรือพยาธิรก",
+"ampicillin + gentamicin ระหว่างคลอด · แพ้ penicillin ไม่รุนแรง → cefazolin + gentamicin · รุนแรง → clindamycin หรือ vancomycin + gentamicin",
+"ผ่าตัดคลอด → เพิ่ม clindamycin ตอนหนีบสายสะดือ",
+"แทรกซ้อน: PPH จาก atony, endometritis, sepsis · ทารก sepsis, ปอดอักเสบ",
+"ก่อนกำหนดก็ต้องคลอด ไม่ยืดครรภ์"
+],
+"opinion": "เห็นด้วยกับคำตอบ E ความมั่นใจสูง — อาการครบทุกข้อ · GBS ลบไม่ได้แปลว่าไม่ต้องให้ยา เพราะเชื้อหลายชนิด",
+"mnemonic": "<b>'Chorio: Amp + Gent, get it out vaginally; C-section? add Clinda'</b>",
+"guide": "ACOG Committee Opinion No. 712: Intrapartum Management of Intraamniotic Infection (Obstet Gynecol 2017;130:e95–e101); ACOG Clinical Practice Update: Criteria for Suspected Diagnosis of Intraamniotic Infection (Obstet Gynecol 2024;144:e17–e19)",
+"variants": [
+"PPROM 30 สัปดาห์ ได้ antenatal steroid อยู่ ไข้ 39°C มดลูกกดเจ็บ → ยาปฏิชีวนะ + ชักนำคลอด ไม่รอครบคอร์ส",
+"IAI คลอดแล้วรกออกครบ เลือดออก 900 mL มดลูกนิ่ม → atony: massage + oxytocin + TXA",
+"IAI ผ่าตัดคลอดแล้ว วันที่ 4 ไข้ยังสูงแม้ได้ clindamycin + gentamicin + ampicillin เกิน 72 ชม. CT ไม่พบฝี → สงสัย septic pelvic thrombophlebitis: เพิ่ม heparin"
+],
+"src": "Unit 2.2 Emergency · Intraamniotic infection in labor → intrapartum ampicillin + gentamicin and vaginal delivery · Treatment · ปี 4–5 (OB-GYN) + จุลชีววิทยา ปี 3",
+"tags": ["2.2 Emergency", "2.3.15 Pregnancy, childbirth & puerperium", "2.3.1 Infectious & parasitic", "2 Organ-system disorders", "2.3 Diseases by system"]
+},
+{
+"n": 300,
+"stem": "An 8-year-old boy is brought to the emergency department 2 hours after falling onto the handlebar of his bicycle. He has pain in the left upper abdomen and left shoulder. Pulse is 98/min, respiratory rate 20/min, and blood pressure 106/68 mmHg; these values remain unchanged after 1 hour. GCS score is 15. The abdomen is soft with tenderness and bruising in the left upper quadrant but no guarding. Hemoglobin is 11.9 g/dL. Contrast-enhanced CT shows a 4-cm-deep splenic parenchymal laceration (grade III) with a small amount of perisplenic fluid; there is no contrast extravasation, free air, or other injury. Which of the following is the most appropriate management?",
+"opts": ["Nonoperative management in the hospital", "Total splenectomy", "Splenic artery embolization", "Discharge home with activity restriction", "Exploratory laparotomy with splenorrhaphy"],
+"ans": 0,
+"interp": "ม้ามฉีก grade III จากแฮนด์จักรยาน (<b>Kehr sign</b> ปวดไหล่ซ้าย) แต่<b>สัญญาณชีพคงที่ Hb ปกติ ไม่มี peritonitis ไม่มีเลือดรั่ว</b> → เด็ก: <b>รักษาโดยไม่ผ่าตัดในโรงพยาบาล</b> เฝ้าสัญญาณชีพ ตรวจ Hb ซ้ำ ~6 ชม. กินและเดินได้เมื่อไหว กลับบ้านตามอาการไม่ใช่ตามเกรด",
+"why": "ม้ามเด็กมี capsule หนาและ myoepithelial cell มาก หลอดเลือดหดตัวดี เลือดจึงหยุดเองได้บ่อย (กายวิภาค/จุลกายวิภาค ปี 1) → รักษาโดยไม่ผ่าตัดสำเร็จ &gt; 90–95% · การเก็บม้ามป้องกัน OPSI ตลอดชีวิต · <b>ตัวตัดสินคือ hemodynamic ไม่ใช่เกรดหรือปริมาณเลือดใน CT</b> · เด็กชดเชยเก่ง: ชีพจรเร็วผิดอายุ มือเย็น CRT ช้า คือสัญญาณแรก ความดันตก (&lt; 70 + 2×อายุ = 86 mmHg) เป็นสัญญาณช้า · แผนเมื่อแย่ลง: สารน้ำ ≤ 20 mL/kg แล้ว <b>PRC 10–20 mL/kg</b> · ให้เลือดแล้วยังเสียเลือดช้า ๆ → angioembolization · ไม่คงที่แม้ให้เลือด หรือ peritonitis → ผ่าตัด · แฮนด์จักรยานกระแทกยังทำให้ duodenal hematoma และตับอ่อนบาดเจ็บ → ปวดมาก/อาเจียนต้องตรวจซ้ำ lipase · หลังกลับบ้าน: งดกีฬากระแทกราว <b>เกรด + 2 สัปดาห์</b> (grade III = 5 สัปดาห์) ไม่ต้องถ่ายภาพซ้ำถ้าไม่มีอาการ · (APSA 2023: <b>รับเข้า ICU ตามสัญญาณชีพไม่ใช่เกรด · จำหน่ายตามอาการ · ตรวจภาพซ้ำเฉพาะเมื่อมีอาการ</b>)",
+"wrong": {
+"B": "ตัดม้ามทั้งที่เลือดหยุดแล้วเพิ่มความเสี่ยง OPSI ตลอดชีวิต · จะถูกถ้าผู้ป่วยอีกราย 10 ปี ม้ามแตกละเอียด grade V ได้เลือดครบ massive transfusion แล้วความดันยัง 60/30 เปิดท้องพบขั้วม้ามฉีก — total splenectomy",
+"C": "ไม่มีเลือดรั่วและสัญญาณชีพปกติ · จะถูกถ้าผู้ป่วยอีกรายเป็นชาย 40 ปี ม้ามแตก grade IV มี contrast blush ความดันคงที่หลังให้สารน้ำ — splenic artery embolization",
+"D": "บาดเจ็บ 2 ชม. ยังเสี่ยงเลือดออกซ้ำ ต้องเฝ้าในโรงพยาบาลก่อน · จะถูกถ้าผู้ป่วยอีกราย 9 ปี นอนครบ 36 ชม. Hb คงที่ กินได้ เดินได้ ปวดเล็กน้อยคุมด้วยยากิน — กลับบ้านพร้อมงดกิจกรรมกระแทก",
+"E": "ผ่าตัดเปิดท้องทำให้ clot หลุดและเลือดออกใหม่โดยไม่จำเป็น · จะถูกถ้าผู้ป่วยอีกราย 7 ปี ถูกรถชน ท้องแข็งเกร็ง มีลมในช่องท้องจากลำไส้ทะลุ ระหว่างผ่าตัดพบม้ามฉีกตื้น 2 cm ยังซึม — laparotomy พร้อม splenorrhaphy"
+},
+"trap": "เห็น grade III แล้วรีบผ่าตัดหรือ embolize — <b>เด็ก: สัญญาณชีพคงที่ = ไม่ผ่าตัด ไม่ว่าเกรดใด</b>",
+"summary": [
+"ม้ามเป็นอวัยวะในท้องที่บาดเจ็บบ่อยสุดจาก blunt trauma ในเด็ก",
+"AAST 2018 (แผลฉีก): I &lt; 1 cm · II 1–3 cm · III &gt; 3 cm · IV ขาดเลือด &gt; 25% หรือเลือดรั่วยังอยู่ใน capsule · V แตกละเอียดหรือเลือดรั่วเข้าช่องท้อง",
+"คงที่ → หอผู้ป่วย Hb ซ้ำ 6 ชม. อาหารปกติ เดินได้",
+"ให้เลือดเมื่อ Hb &lt; 7 หรือมีสัญญาณเลือดออก",
+"ล้มเหลว: ให้เลือด &gt; ~40 mL/kg (ราว 4 units) ยังไม่คงที่ → ผ่าตัด",
+"งดกีฬากระแทก = เกรด + 2 สัปดาห์",
+"ตัดม้าม → วัคซีน encapsulated + penicillin + ยาสำรอง"
+],
+"opinion": "เห็นด้วยกับคำตอบ A ความมั่นใจสูง — เข้าเกณฑ์ทุกข้อ · embolization ในเด็กใช้น้อยกว่าผู้ใหญ่มาก และ contrast blush อย่างเดียวไม่ใช่ข้อบ่งชี้ถ้าสัญญาณชีพปกติ",
+"mnemonic": "<b>'Kids' spleens: Treat the Vitals, not the Grade · rest = Grade + 2 weeks'</b>",
+"guide": "Williams RF, et al. Updated APSA Guidelines for the Management of Blunt Liver and Spleen Injuries (J Pediatr Surg 2023;58:1411–1418)",
+"variants": [
+"เด็ก 12 ปี รักษาม้ามฉีกโดยไม่ผ่าตัด 10 วัน ปวดท้องซ้ายบนซ้ำ ซีดลง → CTA หา splenic pseudoaneurysm",
+"ตกแฮนด์จักรยาน 2 วัน อาเจียนเป็นน้ำดี ท้องไม่แข็ง CT ก้อนในผนัง duodenum → duodenal hematoma: NG + TPN รอหาย",
+"วัยรุ่นเป็น infectious mononucleosis ปวดท้องซ้ายบนทันทีหลังเล่นบาส ความดัน 80/50 → spontaneous splenic rupture"
+],
+"src": "Unit 2.2 Emergency · Pediatric blunt splenic injury, hemodynamically stable → nonoperative management · Treatment · ปี 4–5 (Ped Sx / Trauma) + กายวิภาค ปี 1",
+"tags": ["2.2 Emergency", "2.3.18 Injury & poisoning", "2.3.19 External causes", "2 Organ-system disorders", "2.3 Diseases by system"]
+}
+]
