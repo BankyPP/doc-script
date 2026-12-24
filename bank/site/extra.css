@@ -1147,3 +1147,10 @@ body{overflow-wrap:break-word}
 .k3host{margin:0 -16px;display:block}
 .k3wrap{--sheet:var(--card);--rule:var(--line);--form:var(--accent);--form-soft:var(--accent-soft);--num:var(--f-head);--body:var(--f-body);font-family:var(--f-body);background:var(--paper);color:var(--ink);margin:0 -16px;padding:4px 12px 20px}
 .k3wrap .card{border-radius:8px}
+
+/* Parallel Quiz (24 Dec 2026): a related question opened over the round */
+.pqbar{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;margin:0 0 12px}
+.pqbar.on{border:1.5px dashed var(--form);border-radius:8px;padding:10px 12px}
+.pqbar .pqt{flex:1 1 220px;min-width:0;font-size:13px;color:var(--muted)}
+.pqbar .pqt b{display:block;font-family:var(--num);font-size:16px;color:var(--form)}
+.pqbar .btn{white-space:normal;text-align:left}

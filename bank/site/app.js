@@ -118,7 +118,7 @@ function initWard(w){
   W.byU={};QB.forEach(q=>{W.byU[q.uid]=q;});
   W.NOTE.forEach(q=>{q.id=0;q.uid="NOTE|"+q.set+"|"+q.ro;q.opts=q.opts||["ปิด"];W.byU[q.uid]=q;});
   /* related questions (data/dups.js: groups of set|ro|orig) → W.REL[uid] = [other uids] */
-  {const k2u={};QB.forEach(q=>{k2u[q.set+"|"+q.ro+"|"+q.orig]=q.uid;});W.REL={};(W.DUP||[]).forEach(g=>{const us=g.map(k=>k2u[k]).filter(Boolean);us.forEach(u=>{W.REL[u]=us.filter(x=>x!==u);});});
+  {const k2u={};QB.forEach(q=>{k2u[q.set+"|"+q.ro+"|"+q.orig]=q.uid;});W.REL={};(W.DUP||[]).forEach(g=>{const us=g.map(k=>k2u[k]).filter(Boolean);us.forEach(u=>{const a=W.REL[u]||(W.REL[u]=[]);us.forEach(x=>{if(x!==u&&!a.includes(x))a.push(x);});});});   /* a question in several groups keeps the links of all of them, so A↔B always shows on both sides (24 Dec 2026) */
     /* list related questions in the same order as the Service round year picker (newest year first, then RoA→RoD…) — QB is already sorted that way, so q.id order = picker order */
     Object.values(W.REL).forEach(a=>a.sort((x,y)=>(W.byU[x]?W.byU[x].id:1e9)-(W.byU[y]?W.byU[y].id:1e9)));}
   W.sets=[...new Set(QB.map(setKey))];
@@ -355,7 +355,7 @@ window.addEventListener("hashchange",route);
 function route(){
   if(/[#&]meq=/.test(location.hash||"")){mqCheckImport();return;}
   if(gateOn())return rGate();document.body.classList.remove("gated");
-  const h=parseHash();closeS(true);pick=null;
+  const h=parseHash();PQ=null;closeS(true);pick=null;
   if(h.w==="signin"){ward=null;return show("signin");}
   if(h.w==="grades"){ward=null;return show("grades");}
   if(!h.w||!WARDS[h.w]||!WL.some(x=>x.id===h.w)){if(QR)qStop();ward=null;return show("wards");}
@@ -1057,13 +1057,13 @@ function svcQ(){const W=W_(),s=svcS();let q=W.byU[s.cur];if(!q||!inSet(q)){q=svc
 const isSess=()=>view==="sess";
 const legPaper=()=>view==="exam"?P_().leg:bank[st.legSel];
 const legIdx=()=>view==="exam"?P_().leg.cur:Math.max(0,Math.min((legPaper().list.length-1),st.legIdx||0));
-function curQ(){if(isAIV())return AS().cur;if(view==="admq"){const it=bank[st.admSel];return it&&it.q;}if(view==="lrev"||view==="exam"){const X=legPaper();return X?legQ(X.list[legIdx()]):null;}if(isSess()){const s=P_().sess;return qAny(s.list[s.cur]);}return svcQ();}
+function curQ(){if(view==="pq")return PQ&&qAny(PQ.cur);if(isAIV())return AS().cur;if(view==="admq"){const it=bank[st.admSel];return it&&it.q;}if(view==="lrev"||view==="exam"){const X=legPaper();return X?legQ(X.list[legIdx()]):null;}if(isSess()){const s=P_().sess;return qAny(s.list[s.cur]);}return svcQ();}
 /* "ทำข้อนี้ใหม่" where answers aren't kept in a session: Legendary review, Admission (current case and bank), Advisor — null = answering again, a number = the new answer */
 /* 15 Dec 2026 (ทวทว): a question cleared with "ทำข้อนี้ใหม่" stays cleared after reload / closing the tab, so it can be answered in a later visit and counted */
 const REDO=(()=>{try{const o=JSON.parse(localStorage.getItem("acRedo1")||"{}"),r={};Object.keys(o).forEach(k=>{r[k]=null;});return r;}catch(e){return {};}})();
 function redoKeep(k,clr){try{const o=JSON.parse(localStorage.getItem("acRedo1")||"{}");if(clr)o[k]=now();else delete o[k];localStorage.setItem("acRedo1",JSON.stringify(o));}catch(e){}}
 function redoKey(q){if(!q)return "";if(view==="lrev")return "lrev|"+st.legSel+"|"+q.uid;if(view==="admq")return "admq|"+st.admSel;if(isAIV())return AM+"|"+q.uid;if(isAdv())return "adv|"+q.uid;return "";}
-function doneAns(q){{const k=redoKey(q);if(k&&k in REDO)return REDO[k]===null?undefined:REDO[k];}if(view==="admq"){const it=bank[st.admSel];return it&&it.a!=null?it.a:undefined;}if(view==="lrev"){const a=bank[st.legSel].ans[q.uid];return a==null?-2:a;}if(isAdv()){const d=dispOf(P_(),q,ph());if(d)return d[0];const h=hist(P_(),q.uid,P_().sess.hp,true);return h.length?h[h.length-1][0]:null;}if(isAIV()){const a=AS().ans;return a==null?undefined:a;}return isSess()?P_().sess.ans[q.uid]:lockedAns(P_(),ph(),q.uid);}
+function doneAns(q){if(view==="pq"){const a=PQ&&PQ.ans;if(a&&q.uid in a)return a[q.uid]===null?undefined:a[q.uid];return q.unit?undefined:lockedAns(P_(),ph(),q.uid);}{const k=redoKey(q);if(k&&k in REDO)return REDO[k]===null?undefined:REDO[k];}if(view==="admq"){const it=bank[st.admSel];return it&&it.a!=null?it.a:undefined;}if(view==="lrev"){const a=bank[st.legSel].ans[q.uid];return a==null?-2:a;}if(isAdv()){const d=dispOf(P_(),q,ph());if(d)return d[0];const h=hist(P_(),q.uid,P_().sess.hp,true);return h.length?h[h.length-1][0]:null;}if(isAIV()){const a=AS().ans;return a==null?undefined:a;}return isSess()?P_().sess.ans[q.uid]:lockedAns(P_(),ph(),q.uid);}
 
 /* ---------------- one visit of a question (user 16 Nov 2026, ทวทว) ----------------
    Counting (user 15 Dec 2026, ทวทว — replaces the "first answer of each visit" rule of 16 Nov):
@@ -1074,7 +1074,7 @@ function doneAns(q){{const k=redoKey(q);if(k&&k in REDO)return REDO[k]===null?un
    A visit ends when another question is shown (next / previous / another number in the answer sheet / a new case), when the quiz pages are left, or when the page is reloaded or closed.
    Tapping the number of the question already open in the answer sheet keeps the visit. */
 let VIS={k:"",done:0,rd:0};
-function visTouch(q){const k=q?view+"|"+q.uid:"";if(VIS.k!==k)VIS={k,done:0,rd:0};}
+function visTouch(q){if(view==="pq")return;const k=q?view+"|"+q.uid:"";if(VIS.k!==k)VIS={k,done:0,rd:0};}
 function visLeave(){VIS={k:"",done:0,rd:0};}
 /* ทำใหม่ was pressed during this visit of the question → its next answer is not counted */
 const visRepeat=q=>!!q&&VIS.k===view+"|"+q.uid&&VIS.rd>0;
@@ -1177,13 +1177,13 @@ function seenHistHTML(q,rk){const P=P_(),W=W_(),g={},L_=[];
 function rQuiz(){const r=pfT("วาดหน้าข้อ",rQuiz0);if(PF)pfImgs();return r;}
 function rQuiz0(){
   const W=W_(),P=P_(),R=W.R,q=curQ();
-  {const o=view==="svc"?svcS():isSess()?P.sess:null;rsVisit(P,o,[(view==="svc"?"svc|":"sess|")+ph(),"pg:quality|"+ph()]);}   /* last visit — the home "ทำต่อ" box shows whichever was used last */
+  if(view!=="pq"){const o=view==="svc"?svcS():isSess()?P.sess:null;rsVisit(P,o,[(view==="svc"?"svc|":"sess|")+ph(),"pg:quality|"+ph()]);}   /* last visit — the home "ทำต่อ" box shows whichever was used last */
   visTouch(q);
   if(!q){$("main").innerHTML=`<div class="empty">ไม่มีข้อในชุดนี้</div>`;return;}
   if(q.notice){rNotice(q);return;}
   const done=doneAns(q);if(done!==undefined)pick=done!=null&&done>=0?done:null;const locked=done!==undefined;
   if(isAdv()){const s=P.sess;if(s.ans[q.uid]===undefined){s.ans[q.uid]=-9;s.ts=now();save();}}   /* advisor: -9 = answer read */
-  let h="";
+  let h=pqBar(q);
   if(isAIV()){const A=AS();h+=`<div class="sessbar">${AMN()} · ข้อที่ ${A.n+(locked?0:1)} · ถูกแล้ว ${A.right}/${A.n} · ${esc(W.cfg.short||"")}${AM==="spc"?` · <button class="linkbtn" id="spcEnd" style="font-size:13px;padding:0">จบรอบ / เปลี่ยนเรื่อง</button>`:""}</div>`;}
   else if(view==="lrev"){const X=legPaper(),i=legIdx();h+=`<div class="sessbar">Legendary round · เฉลยข้อ ${i+1}/${X.list.length} · ได้เกรด ${esc(gradeOf(X.pct))}${X.star[q.uid]?" · ★ ติดดาวไว้":""}</div>`;}
   else if(view==="admq"){const L_=bankItems(AM,ward),i=L_.findIndex(x=>x.key===st.admSel);h+=`<div class="sessbar">${AMN()} · คลังของฉัน ข้อ ${i+1}/${L_.length} · สร้างเมื่อ ${fmtD(bank[st.admSel].c)}</div>`;}
@@ -1205,7 +1205,7 @@ function rQuiz0(){
   h+=`</ul>`;
   const p=isSess()?P.sess.ph:ph();
   if(!locked){
-    h+=`<div class="actions"><button class="btn primary" id="confirm" ${pick===null?"disabled":""}>ยืนยันคำตอบ</button><span class="hint">กด A–E แล้ว Enter ได้</span></div>`;
+    h+=`<div class="actions"><button class="btn primary" id="confirm" ${pick===null?"disabled":""}>ยืนยันคำตอบ</button>${view==="pq"?`<button class="btn ghost" id="pqKey" type="button">ดูเฉลยเลย</button>`:""}<span class="hint">กด A–E แล้ว Enter ได้</span></div>`;
     const has=noteHas("pre",p,q.uid);
     h+=`<details class="pre" id="preBox" ${has?"open":""}><summary>✎ ทด / จดก่อนตอบ</summary>${noteHTML("pre",p,q)}</details>`;
   }else h+=explain(q,done,R,p);
@@ -1228,6 +1228,7 @@ function noteGo(q){const P=P_(),p=ph();P.noteSeen=P.noteSeen||{};P.noteSeen[q.ui
   if(t)svcS().cur=t.uid;pick=null;save();rQuiz();window.scrollTo(0,0);}
 function paintNav(){
   const P=P_();let a=0,n=0;
+  if(view==="pq"){$("pos").textContent="Parallel Quiz";$("prev").disabled=$("next").disabled=true;$("next").textContent="ข้อถัดไป";return;}   /* the round's own counter and progress bar stay as they were */
   if(view==="exam"||view==="lrev"){const X=legPaper(),i=legIdx(),n=X.list.length;$("pos").textContent=`${i+1} / ${n}`;$("prev").disabled=i===0;$("next").disabled=false;
     $("next").textContent=i===n-1?(view==="exam"?"ดูกระดาษคำตอบ":"กลับไปผลสอบ"):"ข้อถัดไป";
     const a=view==="exam"?Object.keys(X.ans).length:X.score;$("count").textContent=`${a}/${n}`;$("prog").style.width=(view==="exam"?a/n*100:(i+1)/n*100)+"%";return;}
@@ -1243,18 +1244,19 @@ function bindQuiz(q,locked){
   const P=P_();
   document.querySelectorAll(".opt").forEach(el=>{const f=()=>{if(locked)return;pick=+el.dataset.i;rQuiz();};el.addEventListener("click",f);el.addEventListener("keydown",e=>{if(e.key===" "||e.key==="Enter"){e.preventDefault();f();}});});
   const c=$("confirm");if(c)c.onclick=confirmAns;
+  pqBind(q);
   {const se=$("spcEnd");if(se)se.onclick=spcEndRun;}
   {const kb=$("keepBtn");if(kb)kb.onclick=()=>{const on=!kept(P,q.uid);P.skeep[q.uid]=[on?1:0,now()];save();toast(on?"เก็บข้อนี้ไว้ใน Ward staff round แล้ว":"เอาออกจากที่เก็บไว้แล้ว");rQuiz();};}
   if($("flagBtn"))$("flagBtn").onclick=()=>{const on=!flagged(P,q.uid);P.flag[q.uid]=[on?1:0,now()];save();$("flagBtn").setAttribute("aria-pressed",on);toast(on?"ทำเครื่องหมาย ไม่มั่นใจ แล้ว":"เอาเครื่องหมายออกแล้ว");};
   if(isAdv())bindAdv(q);
-  const rb=$("redo");if(rb)rb.onclick=()=>{visTouch(q);VIS.rd++;const rk=redoKey(q);if(rk){REDO[rk]=null;redoKeep(rk,1);pick=null;rQuiz();window.scrollTo(0,0);return;}if(isSess()){delete P.sess.ans[q.uid];if(P.sess.kind==="morning"&&P.morn[1]&&P.morn[1].day===P.sess.day)delete P.morn[1].ans[q.uid];}else P.open[ph()][q.uid]=now();if(P.sess)P.sess.ts=now();pick=null;save();rQuiz();window.scrollTo(0,0);};
+  const rb=$("redo");if(rb)rb.onclick=()=>{if(view==="pq"){PQ.ans[q.uid]=null;pick=null;rQuiz();window.scrollTo(0,0);return;}visTouch(q);VIS.rd++;const rk=redoKey(q);if(rk){REDO[rk]=null;redoKeep(rk,1);pick=null;rQuiz();window.scrollTo(0,0);return;}if(isSess()){delete P.sess.ans[q.uid];if(P.sess.kind==="morning"&&P.morn[1]&&P.morn[1].day===P.sess.day)delete P.morn[1].ans[q.uid];}else P.open[ph()][q.uid]=now();if(P.sess)P.sess.ts=now();pick=null;save();rQuiz();window.scrollTo(0,0);};
   const pb=$("preBox");if(pb)pb.addEventListener("toggle",()=>{if(pb.open)mountNotes(pb);});
   mountNotes(document);
   bindAsk(q);
 }
 function confirmAns(){return pfT("กดยืนยันคำตอบ",confirmAns0);}
 function confirmAns0(){
-  if(pick===null)return;const P=P_(),q=curQ(),p=isSess()?P.sess.ph:ph();
+  if(pick===null)return;if(view==="pq"){pqAnswer(pick);return;}const P=P_(),q=curQ(),p=isSess()?P.sess.ph:ph();
   const rdk=redoKey(q),again=rdk&&REDO[rdk]===null;
   /* answered again without leaving this question (user 16 Nov 2026): kept as the latest answer, not counted for right/wrong */
   const nc=visRepeat(q);
@@ -1285,6 +1287,7 @@ function confirmAns0(){
   const e=document.querySelector(".exp");if(e)setTimeout(()=>e.scrollIntoView({behavior:matchMedia("(prefers-reduced-motion: reduce)").matches?"auto":"smooth",block:"start"}),60);
 }
 function step(d){
+  if(view==="pq")return;
   if(view==="mq")return mqStep(d);
   if(isAIV()){if(d>0)admNext();return;}
   if(view==="exam"){const X=P_().leg;if(d>0&&X.cur===X.list.length-1){openS();return;}X.cur=Math.max(0,Math.min(X.list.length-1,X.cur+d));save();rExam();window.scrollTo(0,0);return;}
@@ -1308,6 +1311,7 @@ function explain(q,done,R,p){
   let h=`<section class="exp" aria-live="polite">`;
   if(q.alert)h+=`<div class="qalert">${q.alert}</div>`;   /* red banner at the very top of the answer (e.g. "YUZU & MDCU78 เฉลยไม่ตรง") */
   if(adv&&done==null)h+=`<div class="verdict"><span class="v new">ยังไม่เคยทำ</span><span class="ans">เฉลย <b>${L[q.ans]}. ${esc(q.opts[q.ans])}</b></span></div>`;
+  else if(view==="pq"&&done===-2)h+=`<div class="verdict"><span class="v new">ดูเฉลย</span><span class="ans">เฉลย <b>${L[q.ans]}. ${esc(q.opts[q.ans])}</b></span></div>`;
   else if(view==="lrev"&&done===-2)h+=`<div class="verdict"><span class="v new">ไม่ได้ทำ</span><span class="ans">ข้อนี้ไม่ได้ตอบในการสอบ · เฉลย <b>${L[q.ans]}. ${esc(q.opts[q.ans])}</b></span></div>`;
   else h+=`<div class="verdict"><span class="v ${ok?"ok":"no"}">${ok?"ถูก":skip?"หมดเวลา":"ผิด"}</span><span class="ans">${adv?"ครั้งล่าสุด · ":""}${ok?"":skip?"ไม่ได้ตอบ · ":`คุณตอบ ${L[done]} · `}เฉลย <b>${L[q.ans]}. ${esc(q.opts[q.ans])}</b></span></div>`;
   h+=`<div class="tagline">`;
@@ -1317,7 +1321,7 @@ function explain(q,done,R,p){
     if(X.star[q.uid])h+=`<span class="tag starTag">★ ติดดาวไว้ตอนสอบ</span>`;}
   if(adv)h+=advResetBtn(q);
   h+=`<button class="link redo" id="redo" type="button">ทำข้อนี้ใหม่</button>`;
-  {const dd=view!=="exam"&&Array.isArray(q.opts)?dispOf(P,q,s?s.ph:ph()):null;if(dd&&done===dd[0])h+=`<div class="ncnote">↺ กดทำใหม่แล้วตอบเลยโดยยังไม่ได้ออกจากข้อนี้ — เก็บคำตอบนี้ไว้ให้เห็น แต่<b>ไม่นับถูก/ผิด</b> (Ward staff และสถิติยังใช้ผลที่นับไว้ก่อนหน้า) · อยากให้นับ: กดทำใหม่ แล้วเปลี่ยนข้อหรือออกจากหน้าทำข้อสอบก่อน ค่อยกลับมาตอบ</div>`;}
+  {const dd=view!=="exam"&&view!=="pq"&&Array.isArray(q.opts)?dispOf(P,q,s?s.ph:ph()):null;if(dd&&done===dd[0])h+=`<div class="ncnote">↺ กดทำใหม่แล้วตอบเลยโดยยังไม่ได้ออกจากข้อนี้ — เก็บคำตอบนี้ไว้ให้เห็น แต่<b>ไม่นับถูก/ผิด</b> (Ward staff และสถิติยังใช้ผลที่นับไว้ก่อนหน้า) · อยากให้นับ: กดทำใหม่ แล้วเปลี่ยนข้อหรือออกจากหน้าทำข้อสอบก่อน ค่อยกลับมาตอบ</div>`;}
   if(view!=="exam"&&Array.isArray(q.opts)){const a=qAttsOf(P,q),k=stk(a,q),fl=flagged(P,q.uid),kp=kept(P,q.uid),justNow=!adv&&done===q.ans&&k===2&&a.length&&a[a.length-1][1]>now()-5*60e3;
     /* status always reflects the LATEST answers of this question (any round) — so every place this explanation shows stays up to date */
     if(a.length||fl||kp)h+=`<div class="staffnote${k>=2&&!fl&&!kp?" grad":""}">${justNow?"🎓 ถูก 2 ครั้งติดกันแล้ว — ข้อนี้<b>พ้นจาก Ward staff round</b>":k>=2?`✓ <b>พ้นจาก Ward staff round แล้ว</b> · ถูกติดกัน ${k} ครั้งล่าสุด`:a.length?`อยู่ใน Ward staff round · ถูกติดกันล่าสุด ${k}/2 ครั้ง${a.length&&a[a.length-1][0]!==q.ans?" (ล่าสุดผิด — นับใหม่)":""}`:"ยังไม่เคยตอบข้อนี้"}${k>=2&&fl?" · แต่ยังอยู่ใน Ward staff round เพราะติด ⚑ ไม่มั่นใจไว้":""}${k>=2&&kp?" · แต่ยังอยู่ใน Ward staff round เพราะกด 📌 เก็บไว้":""}
@@ -1378,7 +1382,7 @@ function askPrompt(q,done,ask,cut){
     `ช่วยอธิบายข้อสอบ MCQ ข้อนี้ให้ฉันหน่อย (ข้อสอบเก่า ${W.cfg.name}${W.cfg.sub?" "+W.cfg.sub:""} · ${q.set} ${q.ro})`,
     "",`โจทย์: ${plain(q.stem)}`,
     `ตัวเลือก: ${q.opts.map((o,i)=>L[i]+". "+plain(o)).join(" | ")}`,
-    `เฉลยในคลัง: ${L[q.ans]}`+(done!==undefined?` · ฉันตอบ ${L[done]}${done===q.ans?" (ถูก)":" (ผิด)"}`:""),
+    `เฉลยในคลัง: ${L[q.ans]}`+(done!==undefined&&done>=0?` · ฉันตอบ ${L[done]}${done===q.ans?" (ถูก)":" (ผิด)"}`:""),
     q.guide?`Guideline ที่คลังอ้าง: ${plain(q.guide)}`:"",
     `คำอธิบายในคลัง: ${why}`,
     wr?`ทำไมข้ออื่นผิด: ${wr}`:"",
@@ -2431,7 +2435,7 @@ function legSheet(){
   if(ex)sheetQPaint(v.length);
   const cur=legIdx();
   if(ex){$("rows").innerHTML=!v.length&&T.length?`<div class="empty">ไม่พบข้อที่มีคำว่า “${esc(sheetQ.trim())}”</div>`:v.length?v.map(([q,i])=>{const a=X.ans[q.uid];return `<button class="srow${i===cur?" cur":""}" data-xi="${i}"><span class="n">${i+1}</span><span class="bs">${[0,1,2,3,4].map(j=>`<span class="b${a===j?" f":""}">${L[j]}</span>`).join("")}</span><span class="meta">${X.star[q.uid]?"★":""}${a==null?" ยังไม่ทำ":""}</span></button>`;}).join(""):`<div class="empty">ไม่มีข้อที่ตรงกับตัวกรองนี้</div>`;
-    document.querySelectorAll("[data-xi]").forEach(b=>b.onclick=()=>{closeS();X.cur=+b.dataset.xi;save();rExam();window.scrollTo(0,0);});
+    document.querySelectorAll("[data-xi]").forEach(b=>b.onclick=()=>{pqDrop();closeS();X.cur=+b.dataset.xi;save();rExam();window.scrollTo(0,0);});
     $("sheetFoot").innerHTML=`<span class="hint">ยังไม่เฉลยจนกว่าจะส่ง · ★ = ติดดาวไว้</span><span class="spacer"></span><button class="btn primary" id="sheetSub" type="button">Submit ส่งข้อสอบ</button>`;$("sheetSub").onclick=legAskSubmit;return;}
   rows(v.map(([q,i])=>({q:Object.assign({},q,{id:i+1,set:LSRS[legSrc(X,q.uid)]||"AC",ro:""}),rev:true,a:X.ans[q.uid]==null?-2:X.ans[q.uid],cur:i===cur,meta:(X.star[q.uid]?"★ ":"")+(X.ans[q.uid]==null?"ไม่ได้ทำ · ":""),go:()=>{st.legIdx=i;persist();pick=null;rQuiz();window.scrollTo(0,0);}})),"ไม่มีข้อที่ตรงกับตัวกรองนี้");
   $("sheetFoot").innerHTML=`<span class="hint">เส้นเขียวรอบวง = เฉลย · ★ = ติดดาวไว้ตอนสอบ · 📝 = มีโน้ต</span><span class="spacer"></span><button class="link" id="toLres">กลับไปผลสอบ</button>`;$("toLres").onclick=()=>{closeS(true);go(ward+"/lres");};
@@ -2573,9 +2577,47 @@ function rResult(){
 }
 
 /* ---------------- Phase 2: high-yield & keywords ---------------- */
+/* ---------------- Parallel Quiz (user 24 Dec 2026, every round whose explanation links to similar questions) ----------------
+   A related question that is NOT on the current answer sheet opens here: only that question, over the round — answer it, read its explanation, go on to its related
+   questions, and step back one by one in the order they were opened. Nothing is recorded: the round, its answer sheet, statistics and Ward staff stay exactly as they were.
+   One that IS on the current answer sheet → the round itself moves to it (with the same back button). Picking any question on the answer sheet returns to the round.
+   PQ = {v: the round's view, back:[{u, real, y}], cur: question shown in Parallel Quiz (null = on the real page), at: real question reached through a link, ans:{uid: pick | null (cleared) | -2 (key only)}, h: browser-history entries, sus: answer sheet open} */
+let PQ=null,PQ_SK=0;
+const PQV=["svc","sess","lrev","admq","adm","spc","pq"];
+const pqY=()=>window.scrollY||0;
+function pqOnSheet(u,v){if(v==="svc")return svcVisible().some(q=>q.uid===u);if(v==="sess"){const s=P_().sess,i=s?s.list.indexOf(u):-1;return i>=0&&qNavOK(i);}if(v==="lrev"){const X=bank[st.legSel];return !!X&&X.list.includes(u);}return false;}
+function pqReal(u){const v=PQ.v;view=v;PQ.cur=null;PQ.at=u;
+  if(v==="svc")svcS().cur=u;else if(v==="sess"){const s=P_().sess,i=s.list.indexOf(u);if(i>=0)s.cur=i;}else if(v==="lrev"){const i=bank[st.legSel].list.indexOf(u);if(i>=0)st.legIdx=i;}
+  save();}
+function pqOpen(u){const q=curQ();if(!q||!qAny(u)||u===q.uid)return;
+  if(PQ&&PQ.back.length&&PQ.back[PQ.back.length-1].u===u){pqBack();return;}   /* the question we just came from = go back */
+  if(!PQ)PQ={v:view,back:[],cur:null,at:null,ans:{},h:0,hash:location.hash};
+  PQ.back.push({u:q.uid,real:view!=="pq",y:pqY()});pick=null;
+  if(pqOnSheet(u,PQ.v))pqReal(u);else{PQ.cur=u;PQ.at=null;view="pq";}
+  if(!IN_FRAME)try{history.pushState({pq:PQ.back.length},"");PQ.h++;}catch(e){}
+  rQuiz();window.scrollTo(0,0);}
+function pqBack(pop){if(!PQ||!PQ.back.length)return;const e=PQ.back.pop();pick=null;
+  if(!pop&&PQ.h>0){PQ.h--;PQ_SK=now();try{history.back();}catch(x){PQ_SK=0;}}
+  if(e.real)pqReal(e.u);else{PQ.cur=e.u;PQ.at=null;view="pq";}
+  if(!PQ.back.length)PQ=null;
+  rQuiz();const y=e.y||0;window.scrollTo(0,y);requestAnimationFrame(()=>window.scrollTo(0,y));}
+/* leave for the round itself; its unused browser-history entries go too */
+function pqEnd(){if(!PQ)return;const n=PQ.h;PQ=null;if(n>0){PQ_SK=now();try{history.go(-n);}catch(e){PQ_SK=0;}}}
+window.addEventListener("popstate",()=>{if(PQ_SK&&now()-PQ_SK<1500){PQ_SK=0;return;}PQ_SK=0;if(PQ&&PQ.h>0&&location.hash===PQ.hash){PQ.h--;closeS(true);pqBack(true);}});
+/* the answer sheet always shows the round's own sheet: while it is open the page counts as the round; closed without picking → back to Parallel Quiz */
+function pqSus(){if(PQ&&view==="pq"){PQ.sus=pick===null?-1:pick;view=PQ.v;pick=null;}}
+function pqResume(){if(!PQ||PQ.sus===undefined)return;pick=PQ.sus<0?null:PQ.sus;delete PQ.sus;view="pq";if(!document.querySelector(".pqbar.on"))rQuiz();}
+function pqDrop(){if(!PQ)return;const s=PQ.sus!==undefined;pqEnd();if(s)rQuiz();}
+function pqAnswer(a){const u=PQ.cur;PQ.ans[u]=a;rQuiz();const e=document.querySelector(".exp");if(e)setTimeout(()=>e.scrollIntoView({behavior:matchMedia("(prefers-reduced-motion: reduce)").matches?"auto":"smooth",block:"start"}),60);}
+const pqName=q=>q?`ข้อ ${q.id||""} · ${q.set||""} ${q.ro||""}`.trim():"ข้อก่อนหน้า";
+function pqBar(q){if(!PQ||PQ.sus!==undefined)return "";const on=view==="pq";
+  if(!on&&PQ.at!==q.uid){pqEnd();return "";}   /* moved on inside the round → the trail ends */
+  const b=PQ.back[PQ.back.length-1];if(!b)return "";
+  return `<div class="pqbar${on?" on":""}">${on?`<div class="pqt"><b>Parallel Quiz</b><span>ดูข้อคล้าย · ไม่ได้อยู่ในกระดาษคำตอบของรอบนี้ คำตอบในหน้านี้ไม่นับและไม่บันทึก</span></div>`:""}<button class="btn" id="pqBk" type="button">← กลับไป${esc(pqName(qAny(b.u)))}</button></div>`;}
+function pqBind(){const b=$("pqBk");if(b)b.onclick=()=>pqBack();const k=$("pqKey");if(k)k.onclick=()=>pqAnswer(-2);}
 function openQ(u){const s=P_().svc[ph()];s.set="all";s.status="all";if(s.tg)s.tg.on=false;s.cur=u;save();go(ward+"/svc");}
 function refBtns(refs){const W=W_();return (refs||[]).map(r=>W.byRid[r]).filter(Boolean).map(q=>`<button class="qref" data-u="${esc(q.uid)}">ข้อ ${q.id}</button>`).join(" ");}
-function bindRefs(){document.querySelectorAll("[data-u].qref").forEach(b=>b.onclick=()=>openQ(b.dataset.u));}
+function bindRefs(){document.querySelectorAll("[data-u].qref").forEach(b=>b.onclick=()=>PQV.includes(view)?pqOpen(b.dataset.u):openQ(b.dataset.u));}
 function rHY(){rHySum("MCQ");}   /* หน้าเต็มอยู่ที่ site/hysum.js — W.HY (highyield.js) แบบเดิมเลิกใช้ */
 function rKW(){
   const W=W_(),HY=W.HY||{},R=W.R;
@@ -2673,22 +2715,22 @@ function rows(list,empty){
   $("rows").innerHTML=list.map((x,i)=>{const q=x.q,a=x.a;
     if(x.lock)return `<button class="srow lock" data-r="${i}"><span class="n">${x.lock}</span><span class="bs">${[0,1,2,3,4].map(j=>`<span class="b">${L[j]}</span>`).join("")}</span><span class="meta">🔒 ยังไม่ถึงข้อนี้</span></button>`;const bs=[0,1,2,3,4].map(j=>{let c="b";if(a===j)c+=" f "+(j===q.ans?"ok":"no");else if(a!==undefined&&j===q.ans)c+=" k";return `<span class="${c}">${L[j]}</span>`;}).join("");
     return `<button class="srow ${x.cur?"cur":""}" data-r="${i}"><span class="n">${q.id}</span><span class="bs">${bs}</span><span class="meta">${x.meta||""}${esc(q.set)} ${esc(q.ro)}${((W_()||{}).CHAP||{})[setKey(q)]?" · "+esc(q.orig):""}${flagged(P_(),q.uid)?" ⚑":""}${noted(q.uid)?" 📝":""}</span></button>`;}).join("");
-  document.querySelectorAll("[data-r]").forEach(b=>b.onclick=()=>{const x=list[+b.dataset.r];if(x.lock){toast(navMsg());return;}closeS();x.go();});
+  document.querySelectorAll("[data-r]").forEach(b=>b.onclick=()=>{const x=list[+b.dataset.r];if(x.lock){toast(navMsg());return;}pqDrop();closeS();x.go();});
 }
 /* sliding chip rows in the answer sheet (sets / Ro, chapters, MEQ parts): re-rendering after a tap keeps the row exactly where it was —
    never jumps back to the left or to the first selected chip (user 14 Nov 2026, every ward, every site); only a fresh open centres the first selected chip */
 function chipCenter(el){if(!el||el.hidden)return;const on=[...el.querySelectorAll('[aria-pressed="true"]')].find(b=>!["set","ch","sms","smp"].some(k=>b.dataset[k]==="all"));el.scrollLeft=on?on.offsetLeft-el.offsetLeft-el.clientWidth/2+on.offsetWidth/2:0;}
 function chipRowKeep(el,k){if(!el)return;const S=sheet._sx||(sheet._sx={});if(k in S)el.scrollLeft=S[k];else if($("overlay").classList.contains("open")){chipCenter(el);S[k]=el.scrollLeft;}
   el.onscroll=()=>{S[k]=el.scrollLeft;};el.onwheel=e=>{if(Math.abs(e.deltaY)>Math.abs(e.deltaX)){el.scrollLeft+=e.deltaY;e.preventDefault();}};}
-function openS(){sheet._sx={};sheet();$("overlay").classList.add("open");[["setChips","set"],["chChips","ch"]].forEach(([id,k])=>{const el=$(id);if(el&&!el.hidden&&el.children.length){chipCenter(el);sheet._sx[k]=el.scrollLeft;}});const c=document.querySelector(".srow.cur,.crow.cur");if(c)c.scrollIntoView({block:"center"});$("closeSheet").focus();}
-function closeS(silent){$("overlay").classList.remove("open");if(!silent&&!$("openSheet").hidden)$("openSheet").focus();}
+function openS(){pqSus();sheet._sx={};sheet();$("overlay").classList.add("open");[["setChips","set"],["chChips","ch"]].forEach(([id,k])=>{const el=$(id);if(el&&!el.hidden&&el.children.length){chipCenter(el);sheet._sx[k]=el.scrollLeft;}});const c=document.querySelector(".srow.cur,.crow.cur");if(c)c.scrollIntoView({block:"center"});$("closeSheet").focus();}
+function closeS(silent){$("overlay").classList.remove("open");pqResume();if(!silent&&!$("openSheet").hidden)$("openSheet").focus();}
 $("openSheet").onclick=openS;$("closeSheet").onclick=()=>closeS();
 $("overlay").addEventListener("click",e=>{if(e.target.id==="overlay")closeS();});
 
 /* ---------------- keyboard ---------------- */
 document.addEventListener("keydown",e=>{
   if($("overlay").classList.contains("open")){if(e.key==="Escape")closeS();return;}
-  if(!["svc","sess","adm","spc","exam","lrev","admq"].includes(view))return;
+  if(!["svc","sess","adm","spc","exam","lrev","admq","pq"].includes(view))return;
   const tg=e.target;if(tg&&(tg.tagName==="INPUT"||tg.tagName==="TEXTAREA"||tg.isContentEditable))return;
   if(e.metaKey||e.ctrlKey||e.altKey)return;
   if(view==="exam"){const k=e.key.toUpperCase(),i="ABCDE".indexOf(k),n="12345".indexOf(e.key);if(i>=0||n>=0){legPick(i>=0?i:n);return;}if(e.key==="ArrowRight")step(1);if(e.key==="ArrowLeft")step(-1);return;}
@@ -2820,7 +2862,7 @@ async function initFB(){
     au.onAuthStateChanged(fb.auth,async u=>{
       fb.user=u;
       if(u){sync="saving";paintAcct();try{await pull();sync="cloud";}catch(e){console.warn(e);sync="error";}flushSharePend();}else sync="local";
-      paintAcct();if(view==="signin"||view==="wards"||view==="home")route();else if(view==="svc"||view==="sess")rQuiz();
+      paintAcct();if(view==="signin"||view==="wards"||view==="home")route();else if(view==="svc"||view==="sess"||view==="pq")rQuiz();
     });
   }catch(e){console.warn("firebase",e);fb=null;fbFail=true;if(view==="signin")rSignin();}
 }
@@ -2910,7 +2952,7 @@ async function initClaude(){
     cl={db,col:"data/users/"+uid,bcol:"data/bank/"+uid};sync="saving";paintAcct();
     await clPull();sync="cloud";
   }catch(e){console.warn("claude sync",e);if(cl)sync="error";}
-  paintAcct();if(view==="svc"||view==="sess")rQuiz();else if(view==="wards"&&!(location.hash||"").replace(/^#\/?/,"")&&startPath())go(startPath());else route();
+  paintAcct();if(view==="svc"||view==="sess"||view==="pq")rQuiz();else if(view==="wards"&&!(location.hash||"").replace(/^#\/?/,"")&&startPath())go(startPath());else route();
 }
 async function clPull(){
   const snap=await cl.db.collection(cl.col).limit(1000).get();
