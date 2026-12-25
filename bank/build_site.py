@@ -99,7 +99,7 @@ for w in cfg.get('wards',[]):
         if os.path.exists(op): js.append('(function(QB){\n'+open(op,encoding='utf-8').read()+'\n})(WARDS['+wid+'].'+arr+');')
     for f in sorted(glob.glob(os.path.join(d,'unit_*.js'))):     # Unit round banks: W.UNIT.push({id,title,short,src,QB:[…]})
         js.append('(function(W){W.UNIT=W.UNIT||[];\n'+open(f,encoding='utf-8').read()+'\n})(WARDS['+wid+']);')
-    for extra in ('topics.js','resources.js','dups.js','tags.js','io.js','chapters.js'):     # W.TOPIC={"set|ro|orig":"topic"} · W.RES=[{topic,title,type,url,note}] (Advisor round)
+    for extra in ('topics.js','resources.js','dups.js','mdups.js','tags.js','io.js','chapters.js'):     # W.TOPIC={"set|ro|orig":"topic"} · W.RES=[{topic,title,type,url,note}] (Advisor round)
         fp=os.path.join(d,extra)
         if os.path.exists(fp): js.append('(function(W){\n'+open(fp,encoding='utf-8').read()+'\n})(WARDS['+wid+']);')
     for f in sorted(glob.glob(os.path.join(d,'txt_T*.js'))):     # textbooks (code T), one file per book, after io.js: W.TXT.push({code,title,topic,tags,type,url,note,points}) per chapter + its Round I/O doc kind "T" into W.IO.docs

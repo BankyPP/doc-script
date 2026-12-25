@@ -355,7 +355,7 @@ window.addEventListener("hashchange",route);
 function route(){
   if(/[#&]meq=/.test(location.hash||"")){mqCheckImport();return;}
   if(gateOn())return rGate();document.body.classList.remove("gated");
-  const h=parseHash();PQ=null;closeS(true);pick=null;
+  const h=parseHash();PQ=null;MPQ=null;closeS(true);pick=null;
   if(h.w==="signin"){ward=null;return show("signin");}
   if(h.w==="grades"){ward=null;return show("grades");}
   if(!h.w||!WARDS[h.w]||!WL.some(x=>x.id===h.w)){if(QR)qStop();ward=null;return show("wards");}
@@ -2604,7 +2604,7 @@ function pqBack(pop){if(!PQ||!PQ.back.length)return;const e=PQ.back.pop();pick=n
   rQuiz();const y=e.y||0;window.scrollTo(0,y);requestAnimationFrame(()=>window.scrollTo(0,y));}
 /* leave for the round itself; its unused browser-history entries go too */
 function pqEnd(){if(!PQ)return;const n=PQ.h;PQ=null;if(n>0){PQ_SK=now();try{history.go(-n);}catch(e){PQ_SK=0;}}}
-window.addEventListener("popstate",()=>{if(PQ_SK&&now()-PQ_SK<1500){PQ_SK=0;return;}PQ_SK=0;if(PQ&&PQ.h>0&&location.hash===PQ.hash){PQ.h--;closeS(true);pqBack(true);}});
+window.addEventListener("popstate",()=>{if(PQ_SK&&now()-PQ_SK<1500){PQ_SK=0;return;}PQ_SK=0;if(PQ&&PQ.h>0&&location.hash===PQ.hash){PQ.h--;closeS(true);pqBack(true);}else if(MPQ&&MPQ.h>0&&location.hash===MPQ.hash){MPQ.h--;closeS(true);mpqBack(true);}});
 /* the answer sheet always shows the round's own sheet: while it is open the page counts as the round; closed without picking → back to Parallel Quiz */
 function pqSus(){if(PQ&&view==="pq"){PQ.sus=pick===null?-1:pick;view=PQ.v;pick=null;}}
 function pqResume(){if(!PQ||PQ.sus===undefined)return;pick=PQ.sus<0?null:PQ.sus;delete PQ.sus;view="pq";if(!document.querySelector(".pqbar.on"))rQuiz();}
@@ -2722,8 +2722,8 @@ function rows(list,empty){
 function chipCenter(el){if(!el||el.hidden)return;const on=[...el.querySelectorAll('[aria-pressed="true"]')].find(b=>!["set","ch","sms","smp"].some(k=>b.dataset[k]==="all"));el.scrollLeft=on?on.offsetLeft-el.offsetLeft-el.clientWidth/2+on.offsetWidth/2:0;}
 function chipRowKeep(el,k){if(!el)return;const S=sheet._sx||(sheet._sx={});if(k in S)el.scrollLeft=S[k];else if($("overlay").classList.contains("open")){chipCenter(el);S[k]=el.scrollLeft;}
   el.onscroll=()=>{S[k]=el.scrollLeft;};el.onwheel=e=>{if(Math.abs(e.deltaY)>Math.abs(e.deltaX)){el.scrollLeft+=e.deltaY;e.preventDefault();}};}
-function openS(){pqSus();sheet._sx={};sheet();$("overlay").classList.add("open");[["setChips","set"],["chChips","ch"]].forEach(([id,k])=>{const el=$(id);if(el&&!el.hidden&&el.children.length){chipCenter(el);sheet._sx[k]=el.scrollLeft;}});const c=document.querySelector(".srow.cur,.crow.cur");if(c)c.scrollIntoView({block:"center"});$("closeSheet").focus();}
-function closeS(silent){$("overlay").classList.remove("open");pqResume();if(!silent&&!$("openSheet").hidden)$("openSheet").focus();}
+function openS(){pqSus();mpqSus();sheet._sx={};sheet();$("overlay").classList.add("open");[["setChips","set"],["chChips","ch"]].forEach(([id,k])=>{const el=$(id);if(el&&!el.hidden&&el.children.length){chipCenter(el);sheet._sx[k]=el.scrollLeft;}});const c=document.querySelector(".srow.cur,.crow.cur");if(c)c.scrollIntoView({block:"center"});$("closeSheet").focus();}
+function closeS(silent){$("overlay").classList.remove("open");pqResume();mpqResume();if(!silent&&!$("openSheet").hidden)$("openSheet").focus();}
 $("openSheet").onclick=openS;$("closeSheet").onclick=()=>closeS();
 $("overlay").addEventListener("click",e=>{if(e.target.id==="overlay")closeS();});
 
