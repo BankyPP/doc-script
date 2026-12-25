@@ -405,8 +405,8 @@ details.tcard .tools{margin-top:10px}
 /* sprite images (Claude artifact build) — sized like the <img> they replace */
 .spr{display:block;background-repeat:no-repeat;background-color:#fff}
 .stem-img .spr{width:100%!important}
-.stem-img .spr+.spr{border-top:1px solid var(--rule)}
-.kimg .spr{width:100%!important;max-width:640px;border:1px solid var(--rule);border-radius:4px}
+.stem-img .spr+.spr{border-top:1px solid var(--rule);box-sizing:content-box}
+.kimg .spr{width:100%!important;max-width:640px;outline:1px solid var(--rule);outline-offset:-1px;border-radius:4px}   /* 26 Dec 2026: outline, not border — a border inside the aspect-ratio box cut the last px of every crop */
 figure .spr{width:100%!important}
 .spr{position:relative;overflow:hidden}
 .spr>img.sp{position:absolute;left:0;display:block!important;height:auto!important;max-width:none!important;max-height:none!important;object-fit:fill!important;min-width:0!important;margin:0!important;padding:0!important;border:0!important;border-radius:0!important;background:none!important}   /* the whole sheet, shifted to the slot (site/app.js imgHTML) */
@@ -1445,7 +1445,7 @@ body{background-image:radial-gradient(rgba(122,92,62,.045) 1px,transparent 1.2px
 <script>
 const IMGS={};const WARDS={};
 const CONFIG={"title": "คลังข้อสอบเก่า Compre · โพยหมอ", "brand": "AC Compre", "sub": "คลังข้อสอบเก่า", "storageKey": "poy-bank-compre-v1", "setLabel": "ปี", "roLabel": "สถาบัน", "chipStrip": "", "files": {}, "siteUrl": "https://bankypp.github.io/doc-script/bank/compre/", "siteName": "คลังข้อสอบเก่า Compre", "firebase": {"apiKey": "AIzaSyDIzd81Qw7shAOj3uiGU1T8tm90HXtF4yg", "authDomain": "ac-mdcu.firebaseapp.com", "projectId": "ac-mdcu", "storageBucket": "ac-mdcu.firebasestorage.app", "messagingSenderId": "537236830552", "appId": "1:537236830552:web:40d77940f7adf0fecd8d2d", "measurementId": "G-BYB1HZMHK6"}, "fbPath": ["poymor", "{uid}", "bank", "compre"], "sharedPrefix": "poy_compre_", "homeBrand": "AC {short} MDCU79 by BankyPP", "quizBrand": "AC {short} {type}", "artifactUrl": "", "subjects": [{"id": "compre", "name": "Comprehensive (Compre)", "wards": ["c1", "c2", "c3"]}], "gate": {"on": true, "salt": "06faf800614125fd", "h": "ed660d4b3559b47d9f0a826217ba1f983dcece43cd22b7e6a5f4413fdfc5d26b", "r": 0}, "inst": {"id": "compre", "name": "Compre", "th": "Compre", "en": "Comprehensive examination", "enShort": "Compre", "stu": "นิสิต/นักศึกษาแพทย์"}, "poy": {"exams": {"c1": "#/nl/x/c1", "c2": "#/nl/x/c2", "c3": "#/nl/x/c3"}, "others": {"inst": "nl", "before": true, "wards": [{"id": "nl1", "ids": ["nl1", "nl2"], "name": "NL", "short": "NL", "sub": "Part 1 · Part 2", "noExam": ["MEQ"]}]}}, "wards": [{"id": "c1", "name": "Compre 1", "short": "Compre 1", "sub": "MDCU", "brand": "AC Compre 1 MCQ", "dir": "data_c1", "scope": "Comprehensive 1 (จุฬาฯ เท่านั้น — ศิริราชไม่มี) ใช้ blueprint NL1 เก่า", "dates": [{"part": "MCQ", "at": "2026-03-16"}], "meqTopics": [], "osceTopics": [], "noExam": ["MEQ"]}, {"id": "c2", "name": "Compre 2", "short": "Compre 2", "sub": "", "brand": "AC Compre 2 MCQ", "dir": "data_c2", "scope": "Comprehensive 2 — ยังไม่มีประกาศ", "dates": [], "meqTopics": [], "osceTopics": [], "noExam": ["MEQ"]}, {"id": "c3", "name": "Compre 3", "short": "Compre 3", "sub": "", "brand": "AC Compre 3 MCQ", "dir": "data_c3", "scope": "Comprehensive 3 — ยังไม่มีประกาศ", "dates": [], "meqTopics": [], "osceTopics": [], "noExam": ["MEQ"]}]};
-const BUILD="25/12/2026 23:59";
+const BUILD="26/12/2026 00:29";
 WARDS["c1"]={QB:[],HY:null};
 WARDS["c1"].MQ=[];
 WARDS["c1"].OS=[];
@@ -4564,7 +4564,7 @@ function imgHTML(k,alt,lazy){const v=IMGS[k];if(!v)return "";if(typeof v==="stri
      (height:auto, no width/height) so its 0-height box sat at the slot's top offset, far above the visible crop for slots low in a tall sheet;
      Safari's small lazy-load margin never saw it on screen → never loaded. Sheets now load at once (decoding stays async, off the main thread)
      and carry width/height so the box has the sheet's shape before the file arrives. */
-  return `<span class="spr" role="img" aria-label="${alt}" style="width:min(100%,${v.w}px);aspect-ratio:${v.w}/${v.h}"><img class="sp" src="${v.p}" alt="" width="${v.W}" height="${v.H}" decoding="async" style="width:${(v.W/v.w*100).toFixed(4)}%;top:${(-v.y/v.h*100).toFixed(5)}%" onerror="acImgErr(this.parentNode)"></span>`;}
+  return `<span class="spr" role="img" aria-label="${alt}" style="width:min(100%,${v.w}px);aspect-ratio:${v.w}/${v.h}"><img class="sp" src="${v.p}" alt="" width="${v.W}" height="${v.H}" decoding="async" style="width:${(v.W/v.w*100).toFixed(4)}%;top:0;margin-top:${(-v.y/v.w*100).toFixed(5)}%!important" onerror="acImgErr(this.parentNode)"></span>`;}
 /* ---- stale page guard (11 Nov 2026) ----
    A phone keeps an open tab (or a home-screen web app) alive for days without reloading, so after a new deploy it still runs the old code,
    which asks for image files / sprite sheets / data hashes that the new deploy removed or replaced → answer-key pictures show "?" and text only.

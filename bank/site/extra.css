@@ -225,8 +225,8 @@ details.tcard .tools{margin-top:10px}
 /* sprite images (Claude artifact build) — sized like the <img> they replace */
 .spr{display:block;background-repeat:no-repeat;background-color:#fff}
 .stem-img .spr{width:100%!important}
-.stem-img .spr+.spr{border-top:1px solid var(--rule)}
-.kimg .spr{width:100%!important;max-width:640px;border:1px solid var(--rule);border-radius:4px}
+.stem-img .spr+.spr{border-top:1px solid var(--rule);box-sizing:content-box}
+.kimg .spr{width:100%!important;max-width:640px;outline:1px solid var(--rule);outline-offset:-1px;border-radius:4px}   /* 26 Dec 2026: outline, not border — a border inside the aspect-ratio box cut the last px of every crop */
 figure .spr{width:100%!important}
 .spr{position:relative;overflow:hidden}
 .spr>img.sp{position:absolute;left:0;display:block!important;height:auto!important;max-width:none!important;max-height:none!important;object-fit:fill!important;min-width:0!important;margin:0!important;padding:0!important;border:0!important;border-radius:0!important;background:none!important}   /* the whole sheet, shifted to the slot (site/app.js imgHTML) */
