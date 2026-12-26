@@ -6,6 +6,8 @@ H=os.path.dirname(os.path.abspath(__file__));sys.path.insert(0,H);os.chdir(H)
 from chk import check
 OUT='../data_nl1/';V={}
 for f in sorted(glob.glob('parts/*_[0-9]*.json')):V.update(json.load(open(f)))
+for k,p in json.load(open('fix.json')).items():   # แก้รายช่องหลังเขียน (ทับ parts)
+    if k in V:V[k].update(p)
 par=lambda t:[t]+(['2.3 Diseases by system','2 Organ-system disorders'] if t.startswith('2.3.') else ['2 Organ-system disorders'] if t[0]=='2' else ['1 Normal & general care'])
 def full(ts):
     o=list(ts)
@@ -30,7 +32,7 @@ for i,ro in enumerate(('Apr','Jul','Oct')):
         kl=re.sub(r'[^A-E]','',b['keyraw'][:8])[:1];a='ABCDE'.index(v['ans'])
         key=(f"{kl} (ไฟล์เฉลย NL2 {KN[ro]} 2568)"+('' if kl==v['ans'] else f" · เว็บตอบ {v['ans']}")) if kl else f"ไม่มีตัวอักษรคีย์ในไฟล์ (เฉลยโดย Claude: {v['ans']})"
         q=dict(set='2025',ro=ro,step='NL2',file=b['file'],kfile='KEY_'+b['file'],page=b['page'],page2=b['page2'],orig=b['orig'],stem=v.get('stem') or b['stem'],gray=re.sub(r' — A\. .*$','',b['gray'],flags=re.S).replace('<','&lt;'),opts=b['opts'],ans=a,key=key)
-        if b['img']:q['img']=b['img']
+        if b['img'] and b['img'] not in DROP:q['img']=b['img']
         if v.get('imgNote'):q['imgNote']=v['imgNote']
         if v.get('flag') or kl!=v['ans']:q['flag']=v.get('flag') or f"คีย์ในไฟล์คือ {kl or 'ไม่มี'} แต่เว็บตอบ {v['ans']} — ดูเหตุผลในความเห็น"
         for f in('interp','why','wrong','trap','summary','mnemonic','opinion','guide','variants'):q[f]=v[f]

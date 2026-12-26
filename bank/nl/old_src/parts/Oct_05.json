@@ -1,0 +1,666 @@
+{
+ "2025|Oct|77": {
+  "ans": "B",
+  "tags": [
+   "2.2 Emergency",
+   "2.3.18 Injury & poisoning"
+  ],
+  "notes": "<b>โจทย์ที่พิมพ์ในไฟล์ (หน้า 41):</b> {{GRAY}}<br><b>คีย์ (หน้า 47):</b> <b>B</b> (ไม่มีคำอธิบายพิมพ์เพิ่ม มีแต่บทความที่แปะ)<br><b>บทความที่แปะ (หัวข้อ Prehospital Resuscitation):</b> Early management of drowning begins at the scene, prioritizing rescuer and patient safety with rapid extrication followed by immediate assessment of airway, breathing, and circulation. Since tissue hypoxia, especially cerebral hypoxia, is the principal determinant of morbidity and mortality in nonfatal drowning, <b>airway and breathing take precedence over chest compressions</b>. <b>Rescue breaths should be initiated promptly for apneic patients</b>, with supplemental oxygen administered if available. Current guidelines recommend 5 initial rescue breaths before chest compressions, contrasting with the usual 2 breaths in standard BLS. · Ref: https://www.ncbi.nlm.nih.gov/books/NBK430833/<br><b>ลายมือ/ไฮไลต์:</b> ไม่มี",
+  "interp": "เด็ก 5 ปีจมน้ำ ได้ CPR แล้ว ตอนนี้<b>ไม่หายใจแต่ยังคลำชีพจรได้</b> = <b>respiratory arrest จากการจมน้ำ</b> ที่หัวใจยังเต้น — ถามสิ่งสำคัญที่สุดที่ต้องทำเป็นลำดับถัดไป",
+  "why": "การจมน้ำฆ่าด้วย<b>ภาวะขาดออกซิเจน</b> น้ำทำให้ถุงลมแฟบและ surfactant เสีย เด็กจึงหยุดหายใจก่อน แล้วหัวใจค่อยช้าลงจนหยุดตาม ช่วงที่ยังมีชีพจรจึงเป็นเวลาที่แก้ได้ด้วย<b>การช่วยหายใจ</b>เพียงอย่างเดียว ในเด็กให้ <b>1 ครั้งทุก 2–3 วินาที (20–30 ครั้ง/นาที)</b> ให้อกยกพอเห็น พร้อมออกซิเจน แล้วเช็คชีพจรซ้ำทุก 2 นาที หาก <b>HR &lt;60 ร่วมกับ perfusion ไม่ดี</b>จึงเริ่มกดหน้าอก · คีย์ในไฟล์ตอบ B และแปะบทความว่า <b>\"airway and breathing take precedence over chest compressions\"</b>",
+  "wrong": {
+   "A": "กดหน้าอกใช้เมื่อ<b>ไม่มีชีพจร หรือ HR &lt;60 ที่ perfusion ไม่ดี</b> การกดทั้งที่ชีพจรยังดีทำให้การช่วยหายใจขาดช่วง — จะถูกถ้าเป็นเด็ก 4 ปีจมน้ำ ช่วยหายใจด้วยออกซิเจนแล้ว <b>HR ยัง 40 ผิวซีดเย็น</b>",
+   "C": "การเปิดเส้นไม่ได้แก้ภาวะขาดออกซิเจน และทำให้<b>เสียเวลาช่วงที่สมองขาดอากาศ</b> จึงทำทีหลังได้ — จะถูกถ้าเป็นเด็ก 5 ปี ท้องเสียรุนแรง <b>ช็อกจากขาดน้ำแต่หายใจเองได้ดี</b>",
+   "D": "Epinephrine ใช้ใน <b>cardiac arrest หรือ bradycardia ที่ไม่ตอบสนองต่อการช่วยหายใจ</b> ซึ่งยังไม่ถึงขั้นนั้น — จะถูกถ้าเป็นเด็ก 5 ปี <b>จอเป็น asystole</b> กำลังทำ CPR และเปิด IO ได้แล้ว",
+   "E": "Cricothyroidotomy เป็นทางเลือกสุดท้ายเมื่อ<b>ใส่ท่อไม่ได้และช่วยหายใจไม่ได้</b> ส่วนเด็กเล็กมี membrane แคบจึงเลี่ยง — จะถูกถ้าเป็นชาย 30 ปี <b>ใบหน้าแหลกเลือดท่วมทางเดินหายใจ</b> bag-mask ไม่เข้า"
+  },
+  "trap": "เห็นคำว่า CPR แล้วกดหน้าอกต่อทันที — ให้หยุดดู<b>ชีพจรก่อนเสมอ</b> มีชีพจรแต่ไม่หายใจคือช่วยหายใจอย่างเดียว และอย่าเสียเวลา<b>กดท้องไล่น้ำ</b>เพราะเสี่ยงสำลัก",
+  "summary": [
+   "จมน้ำ: ปัญหาหลักคือ <b>hypoxia</b> จึงเริ่มที่ airway และ breathing ต่างจากหัวใจหยุดเต้นเฉียบพลันในผู้ใหญ่",
+   "มีชีพจร ไม่หายใจ (เด็ก): <b>ช่วยหายใจ 1 ครั้งทุก 2–3 วินาที</b> พร้อมให้ออกซิเจนความเข้มข้นสูง",
+   "ผู้ใหญ่ที่มีชีพจรแต่ไม่หายใจ: <b>1 ครั้งทุก 6 วินาที (10 ครั้ง/นาที)</b> และเช็คชีพจรซ้ำทุก 2 นาที",
+   "HR &lt;60 และ perfusion ไม่ดีหลังช่วยหายใจแล้ว → <b>เริ่ม CPR</b> ด้วยอัตรา 15:2 เมื่อมีผู้ช่วย 2 คน",
+   "ไม่มีชีพจรจากการจมน้ำ: เริ่มด้วย <b>rescue breaths</b> แล้วจึงกดหน้าอก ไม่ใช้ compression-only",
+   "ไม่ต้องดาม C-spine ทุกราย ทำเมื่อ<b>มีประวัติกระโดดน้ำหรือบาดเจ็บ</b>",
+   "รอดแล้วยังต้องสังเกตอาการ <b>4–8 ชั่วโมง</b> เพราะปอดบวมน้ำและ ARDS อาจตามมาทีหลัง"
+  ],
+  "opinion": "เห็นด้วยกับคีย์ B <b>มั่นใจสูงมาก</b> และตรงกับ AHA 2025 จุดที่ควรรู้คือบทความในไฟล์ให้เป่าครั้งแรก 5 ครั้งตามแนว ERC ส่วน <b>AHA ให้เริ่ม 2 ครั้ง</b> แต่หลักช่วยหายใจก่อนเหมือนกัน",
+  "mnemonic": "<b>\"จมน้ำขาดลม → ให้ลมก่อน · มีชีพจรไม่กด ไม่มีชีพจรค่อยกด\"</b>",
+  "guide": "2025 AHA Guidelines for CPR and ECC (Pediatric Basic Life Support; Special Circumstances); 2024 AHA/AAP Focused Update on Resuscitation Following Drowning",
+  "variants": [
+   "เด็ก 3 ปีเพิ่งขึ้นจากสระ ไม่หายใจ คลำชีพจรไม่ได้ → <b>rescue breaths แล้ว CPR</b>",
+   "เด็ก 6 ปีจมน้ำ ช่วยหายใจด้วยออกซิเจนแล้ว ชีพจรยัง 50 ผิวซีดเย็น → <b>เริ่มกดหน้าอก</b>",
+   "ชาย 20 ปีกระโดดน้ำตื้น แขนขาไม่ขยับ → <b>จำกัดการเคลื่อนไหวของ C-spine</b> ขณะช่วยหายใจ",
+   "เด็ก 7 ปีจมน้ำแล้วตื่นดี ไอเล็กน้อย SpO₂ 97% → <b>สังเกตอาการ 4–8 ชั่วโมง</b>"
+  ]
+ },
+ "2025|Oct|78": {
+  "ans": "B",
+  "tags": [
+   "2.2 Emergency",
+   "2.3.18 Injury & poisoning",
+   "2.3.10 Respiratory"
+  ],
+  "notes": "<b>โจทย์ที่พิมพ์ในไฟล์ (หน้า 41):</b> {{GRAY}}<br><b>คีย์ (หน้า 47):</b> <b>B</b> · \"เหมือน #65\" (คำอธิบายของ #65 ในไฟล์: \"Tension pneumothorax -&gt; Needle decom ก่อนเลย\")<br><b>ลายมือ/ไฮไลต์:</b> ไม่มี",
+  "interp": "ชาย 25 ปีรถชนแรง ชีพจรเร็ว ออกซิเจนต่ำ <b>เสียงหายใจซ้ายลดลงและหลอดลมเบี้ยวไปขวา</b> = <b>tension pneumothorax ข้างซ้าย</b> — ถามหัตถการที่ต้องทำทันทีเพื่อช่วยชีวิต",
+  "why": "ลมรั่วเข้าช่องเยื่อหุ้มปอดทางเดียวจนความดันสูงขึ้นเรื่อย ๆ ปอดซ้ายแฟบและ<b>ดัน mediastinum ไปฝั่งตรงข้าม</b> หลอดเลือดดำใหญ่ถูกบีบ เลือดกลับหัวใจลดจนเป็น <b>obstructive shock</b> วินิจฉัยจากการตรวจร่างกาย ไม่รอ X-ray ต้องปล่อยลมทันทีด้วยเข็มหรือ finger thoracostomy ที่ <b>ช่องซี่โครงที่ 4–5 หน้าต่อ midaxillary line</b> ในผู้ใหญ่ แล้ว<b>ใส่ chest tube ตามเสมอ</b> · คีย์ในไฟล์ตอบ B และเขียนว่าเหมือน #65 ซึ่งจดไว้ว่า <b>\"Needle decom ก่อนเลย\"</b>",
+  "wrong": {
+   "A": "ใส่ท่อแล้วช่วยหายใจแรงดันบวกจะ<b>อัดลมเข้าช่องเยื่อหุ้มปอดเพิ่ม</b> ทำให้หัวใจหยุดเต้นได้ ต้องปล่อยลมก่อน — จะถูกถ้าเป็นชาย 30 ปี ศีรษะกระแทก <b>GCS 6 เสียงปอดเท่ากันสองข้าง</b>",
+   "C": "Chest tube คือการรักษาขั้นถัดไปที่<b>ต้องทำหลังปล่อยลม</b> แต่ใช้เวลาเตรียมนานกว่า — จะถูกถ้าเป็นชาย 25 ปี <b>simple pneumothorax ขนาดใหญ่จากรถชน</b> ความดันปกติ หลอดลมไม่เบี้ยว",
+   "D": "Pericardiocentesis ใช้กับ <b>cardiac tamponade</b> ซึ่งเสียงหายใจเท่ากันและหลอดลมอยู่ตรงกลาง — จะถูกถ้าเป็นหญิง 60 ปี มะเร็งปอด ความดันต่ำ คอโป่ง และ<b>น้ำในเยื่อหุ้มหัวใจกดหัวใจ</b>",
+   "E": "Emergency thoracotomy สงวนไว้สำหรับ<b>ผู้บาดเจ็บทะลุที่เพิ่งหมดชีพจร</b>ต่อหน้า ไม่ใช่คนที่ยังมีชีพจรและแก้ได้ด้วยเข็ม — จะถูกถ้าเป็นชาย 22 ปี <b>ถูกแทงอกซ้ายแล้วหัวใจหยุด</b>ที่ห้องฉุกเฉิน"
+  },
+  "trap": "เห็นช้อย chest tube แล้วเลือกเพราะเป็นการรักษาที่แน่นอนกว่า — คำว่า <b>most critical immediate</b> หมายถึงปล่อยแรงดันก่อน และห้าม<b>รอ X-ray หรือใส่ท่อช่วยหายใจ</b>ก่อนระบายลม",
+  "summary": [
+   "Tension pneumothorax: <b>เสียงหายใจหาย + หลอดลมเบี้ยวไปข้างดี + shock</b> วินิจฉัยทางคลินิก",
+   "ทำทันที: <b>needle หรือ finger decompression</b> แล้วใส่ chest tube ต่อที่ช่องซี่โครงที่ 5",
+   "ตำแหน่งในผู้ใหญ่: <b>ช่องซี่โครงที่ 4–5 หน้าต่อ midaxillary line</b> เพราะผนังอกบางกว่า เข็มถึงง่ายกว่า",
+   "ตำแหน่งในเด็ก: <b>ช่องซี่โครงที่ 2 แนวกลางไหปลาร้า</b>",
+   "Massive hemothorax: <b>เคาะทึบ คอแฟบ</b> → chest tube พร้อมให้เลือด และผ่าตัดเมื่อเลือดออก ≥1,500 mL",
+   "Cardiac tamponade: <b>เสียงหัวใจเบา คอโป่ง แต่เสียงปอดเท่ากัน</b> → ยืนยันด้วย eFAST แล้วผ่าตัดระบาย",
+   "คอโป่งอาจไม่เห็นใน<b>คนที่เสียเลือดร่วมด้วย</b> จึงไม่ใช้เป็นข้อมูลตัดโรคนี้ออก"
+  ],
+  "opinion": "เห็นด้วยกับคีย์ B <b>มั่นใจสูง</b> ตาม ATLS 11th ed. (2025) ซึ่งใช้ finger thoracostomy แทนเข็มได้ ประโยค<b>เสียงหัวใจดังทางซ้าย</b>แปลก เพราะลมข้างซ้ายควรดันหัวใจไปขวา แต่ข้อมูลอื่นชี้โรคชัด",
+  "mnemonic": "<b>\"หลอดลมหนีไปข้างไหน เจาะอีกข้าง · เข็มก่อน ท่อตาม\"</b>",
+  "guide": "American College of Surgeons. ATLS Student Course Manual 11th ed. (2025), Thoracic Trauma",
+  "variants": [
+   "ชาย 30 ปี เจาะเข็มแล้วความดันดีขึ้น ทำอะไรต่อ → <b>ใส่ chest tube</b>",
+   "หญิง 40 ปี อกกระแทก เคาะทึบซ้าย ความดัน 80/50 คอแฟบ → <b>massive hemothorax</b>",
+   "ชาย 20 ปี แผลที่อกมีเสียงลมดูด → <b>ปิดแผลด้วย vented chest seal</b>",
+   "ผู้ป่วยใช้เครื่องช่วยหายใจ airway pressure สูงขึ้นทันที ความดันตก ปอดขวาไม่ได้ยิน → <b>ระบายลมข้างขวาทันที</b>"
+  ]
+ },
+ "2025|Oct|79": {
+  "ans": "C",
+  "tags": [
+   "2.3.18 Injury & poisoning",
+   "2.2 Emergency",
+   "2.3.3 Blood & immune"
+  ],
+  "notes": "<b>โจทย์ที่พิมพ์ในไฟล์ (หน้า 41):</b> {{GRAY}}<br><b>คีย์ (หน้า 48–49):</b> <b>C</b> · Ref: สไลด์ Snake bite: Management<br><b>สไลด์ที่แปะ 1 \"Management\":</b> <b>First aid:</b> – Stabilized and transported – Immobilized affected site (pressure bandage) – Venous compression band → not recommended (may cause arterial compression) – Analgesic → considered acetaminophen (avoid morphine, aspirin) – Antibiotic (sign of infection) – Tetanus toxoid (delayed if abnormal coagulogram)<br><b>สไลด์ที่แปะ 2 \"General Management\":</b> Neurotoxicin – Observe ptosis &amp; follow up peak flow meter – Every 30-60 minutes · Hematoxin – Venous clotting time (VCT) – Coagulogram – Complete blood count – Urinalysis · รูปหลอดเลือด 3 หลอดกับนาฬิกาจับเวลา คำบรรยาย \"Venous clotting time\"<br><b>สไลด์ที่แปะ 3 \"Neurotoxin : management\":</b> On Endotracheal tube if – Palpebral fissure &lt; 0.5 cm (ptosis) – Peak flow &lt; 200 liter/min (วัดทุก 1 ชั่วโมง) – Respiratory paradox, respiratory alternans · Start Antivenom if – Ptosis · กรอบ: *Antivenom ช่วยลดระยะเวลาในการใช้เครื่องช่วยหายใจ แต่ไม่ป้องกันการเกิด respiratory failure<br><b>สไลด์ที่แปะ 4 \"Hematotoxin : management\":</b> Observe bleeding every 4-6 hr. · Start Antivenom if 1. Systemic bleeding (except microscopic hematuria) 2. Bleeding in muscle 3. VCT &gt; 20 min. 4. 20WBCT &gt; 20 min. 5. Severe thrombocytopenia (&lt; 50,000/ul) 6. INR &gt; 2 7. Fibrinogen &lt; 100 8. Impending compartment syndrome · *Repeat every 6 hours until VCT is normal (&lt; 20 min.) or bleeding stopped · If normal → repeat VCT in 12-24 hrs<br><b>ตัวอักษรสีเหลืองบนสไลด์:</b> ptosis · peak flow meter · &gt; 20 min. (ทั้ง VCT และ 20WBCT) · thrombocytopenia (&lt; 50,000/ul) · &gt; 2 · &lt; 100",
+  "interp": "เกษตรกร 45 ปีถูก <b>pit viper</b> กัดขา 30 นาที มีเพียง<b>บวมและปวดเฉพาะที่</b> ยังไม่มีเลือดออก = <b>พิษงูระบบเลือดระยะแรก</b> — ถามสิ่งแรกที่ควรทำ",
+  "why": "งู pit viper ในไทย เช่น กะปะและเขียวหางไหม้ มีพิษที่<b>ใช้ fibrinogen และเกล็ดเลือดจนเลือดไม่แข็งตัว</b> แต่ช่วงแรกอาจมีแค่บวม จึงเริ่มจาก<b>ให้อยู่นิ่งและดามขาข้างที่ถูกกัด</b>เพื่อลดการกระจายของพิษ แล้วตรวจ 20WBCT หรือ VCT, INR, platelet เพราะผลนี้เป็น<b>ตัวตัดสินว่าต้องให้เซรุ่มหรือไม่</b> ผลแรกปกติก็ต้องตรวจซ้ำ · คีย์ในไฟล์ตอบ C และแปะสไลด์ว่า <b>\"Immobilized affected site\"</b> กับ \"Venous clotting time (VCT), Coagulogram\"",
+  "wrong": {
+   "A": "เซรุ่ม<b>ให้เมื่อเข้าเกณฑ์เท่านั้น</b> เพราะเสี่ยง anaphylaxis และบวมเฉพาะที่อย่างเดียวยังไม่นับ — จะถูกถ้าเป็นชาย 40 ปี งูกะปะกัด 6 ชั่วโมง <b>20WBCT ไม่แข็งตัว</b> และเลือดออกตามไรฟัน",
+   "B": "การรัดแน่นตัดเลือดแดงทำให้<b>ขาขาดเลือดและเนื้อตายมากขึ้น</b> และตอนคลายพิษจะเข้ากระแสเลือดพร้อมกัน — จะถูกถ้าเป็นชาย 25 ปี เครื่องจักรตัดต้นขา <b>เลือดแดงพุ่งกดแล้วไม่หยุด</b>",
+   "D": "กรีดและดูดแผลเอาพิษออกได้น้อยมาก แต่เพิ่ม<b>เลือดออก ติดเชื้อ และบาดเจ็บต่อเส้นประสาท</b> — ไม่มีสถานการณ์ใดที่แนะนำในงูกัด เพราะ<b>โทษมากกว่าประโยชน์</b>เสมอ โดยเฉพาะพิษที่ทำให้เลือดไม่แข็งตัว",
+   "E": "แผลงูกัดติดเชื้อไม่บ่อย จึง<b>ไม่ให้ antibiotic ป้องกันเป็นประจำ</b> ให้เมื่อมีหลักฐานติดเชื้อ — จะถูกถ้าเป็นชาย 50 ปี ถูกงูกัด 3 วัน <b>แผลเป็นหนอง มีเนื้อตาย และไข้ 39 °C</b>"
+  },
+  "trap": "เห็นงูพิษแล้วรีบให้เซรุ่ม — ต้องหา<b>เลือดออกหรือค่าการแข็งตัวผิดปกติ</b>ก่อน อีกจุดคือดามแบบพันแน่น (pressure immobilization) ใช้กับ<b>งูพิษต่อประสาท</b> ไม่ใช้กับงูที่ทำให้บวมและเนื้อตาย",
+  "summary": [
+   "ปฐมพยาบาลงูกัด: <b>อยู่นิ่ง ดามส่วนที่ถูกกัด รีบส่งโรงพยาบาล</b> ห้ามกรีด ดูด ขันชะเนาะ",
+   "พิษต่อเลือด: <b>กะปะ เขียวหางไหม้ แมวเซา</b> → 20WBCT/VCT, INR, platelet",
+   "พิษต่อประสาท: <b>เห่า จงอาง สามเหลี่ยม ทับสมิงคลา</b> → ดู ptosis และ peak flow เป็นระยะ",
+   "เกณฑ์เซรุ่มพิษต่อเลือด: <b>เลือดออกในระบบ, 20WBCT ไม่แข็งตัว, platelet &lt;50,000</b> หรือ INR ผิดปกติ",
+   "ให้เซรุ่มแล้ว<b>ตรวจซ้ำทุก 6 ชั่วโมง</b> จนเลือดแข็งตัว และเฝ้าดูต่ออย่างน้อย 24 ชั่วโมงเพราะพิษออกซ้ำได้",
+   "แมวเซาเด่นที่ <b>DIC ร่วมกับไตวาย</b> และบวมน้อย ต่างจากกะปะที่บวมมากมีตุ่มน้ำ",
+   "ปวดใช้ paracetamol เลี่ยง <b>aspirin และ NSAID</b> ส่วนการฉีดบาดทะยักรอให้เลือดแข็งตัวดีก่อน"
+  ],
+  "opinion": "เห็นด้วยกับคีย์ C <b>มั่นใจสูง</b> ตาม WHO SEARO 2016 แต่เกณฑ์ INR ต่างกัน สไลด์ใช้ &gt;2 ส่วน<b>สถานเสาวภาใช้ &gt;1.2</b> และไม่ควรพันผ้ายืดแน่นใน pit viper ตามวงเล็บในสไลด์",
+  "mnemonic": "<b>\"งูกัด: นิ่ง–ดาม–ดูเลือด · ไม่กรีด ไม่ดูด ไม่รัด\"</b>",
+  "guide": "WHO SEARO Guidelines for the management of snakebites 2nd ed. (2016); Tangtrongchitr T, et al. Ther Clin Risk Manag 2021;17:1257–1266 (เกณฑ์เซรุ่มของสถานเสาวภา)",
+  "variants": [
+   "ชาย 50 ปี กรีดยาง งูกะปะกัดเท้า 20WBCT ไม่แข็งตัว → <b>ให้เซรุ่มแก้พิษงูกะปะ IV</b>",
+   "หญิง 30 ปี ถูกงูกัดตอนนอน แผลไม่บวม หนังตาตก → <b>งูพิษต่อประสาท เตรียมช่วยหายใจ</b>",
+   "ชาย 45 ปี งูในนาข้าวกัด บวมน้อย ปัสสาวะออกน้อย เลือดไม่แข็งตัว → <b>งูแมวเซา</b>",
+   "หญิง 38 ปี งูเขียวหางไหม้กัดนิ้ว 20WBCT ครั้งแรกปกติ → <b>สังเกตอาการและตรวจซ้ำ</b>"
+  ]
+ },
+ "2025|Oct|80": {
+  "ans": "B",
+  "tags": [
+   "2.3.18 Injury & poisoning",
+   "2.2 Emergency",
+   "2.3.9 Circulatory"
+  ],
+  "notes": "<b>โจทย์ที่พิมพ์ในไฟล์ (หน้า 42):</b> {{GRAY}}<br><b>คีย์ (หน้า 50):</b> <b>B</b> (ไม่มีคำอธิบายพิมพ์เพิ่ม มีแต่บทความที่แปะ)<br><b>บทความที่แปะ ย่อหน้า 1:</b> Most lightning survivors who appear well without abnormal vital signs or injury requiring hospitalization can safely be discharged <b>if they also do not have high-risk findings/history including suspected direct strike, loss of consciousness</b>, focal neurological complaint, chest pain, dyspnea, major trauma, cranial or significant burns. Appropriate consultation/referral should be obtained for those with ophthalmic, audio-vestibular system, or other injuries as seemingly fit.<br><b>บทความที่แปะ ย่อหน้า 2:</b> Select \"high-risk\" patients, those with a direct strike, chest pain, dyspnea, status post-arrest, <b>should have an ECG and echocardiogram and be monitored on telemetry for 24 hours</b> with other imaging and labs guided by history and physical exam. Many would advocate for an ECG in all victims of lightning strike/injury, but the data on this is mixed as many individuals will have transient and benign ECG changes. Cardiac markers commonly are elevated but are not prognostic, and routine screening is of limited utility. · Ref: https://www.ncbi.nlm.nih.gov/books/NBK441920/<br><b>ลายมือ/ไฮไลต์:</b> ไม่มี",
+  "interp": "ชาย 19 ปี <b>ถูกฟ้าผ่าและหมดสติไปชั่วครู่</b> ตอนนี้ตื่นดี สัญญาณชีพปกติ ไม่มีแผล = <b>lightning injury กลุ่มเสี่ยงสูง</b> แม้ดูเหมือนปกติ — ถามขั้นตอนการดูแลต่อที่เหมาะที่สุด",
+  "why": "ฟ้าผ่าเป็นไฟกระแสตรงแรงสูงช่วงสั้น ทำให้เซลล์หัวใจทั้งหมด depolarize พร้อมกัน อาจเกิด <b>arrhythmia, ST-T เปลี่ยน, QT ยาว หรือ myocardial stunning</b> โดยผิวหนังแทบไม่มีรอย ผู้ที่กลับบ้านได้ต้องไม่มีปัจจัยเสี่ยงสูงเลย คือ <b>ถูกผ่าโดยตรง หมดสติ</b> อาการทางระบบประสาท เจ็บอก หอบ บาดเจ็บรุนแรง หรือไหม้ที่ศีรษะ รายนี้มี 2 ข้อจึงควรทำ <b>ECG, echocardiogram และ telemetry 24 ชั่วโมง</b> · คีย์ในไฟล์ตอบ B และแปะบทความว่า <b>\"monitored on telemetry for 24 hours\"</b>",
+  "wrong": {
+   "A": "ให้กลับบ้านได้เฉพาะคนที่<b>ไม่มีปัจจัยเสี่ยงสูงและ ECG ปกติ</b> แต่รายนี้ถูกผ่าและหมดสติ — จะถูกถ้าเป็นหญิง 22 ปี อยู่ในอาคารใกล้จุดฟ้าผ่า <b>ไม่หมดสติ ไม่มีอาการ</b> ตรวจและ ECG ปกติ",
+   "C": "ฟ้าผ่ามักไหลผ่านผิว จึง<b>ไม่ค่อยมีกล้ามเนื้อตายลึก</b>แบบไฟแรงสูง และรายนี้ความดันปกติ — จะถูกถ้าเป็นช่างไฟ 35 ปี โดนไฟแรงสูง <b>ปัสสาวะสีโคล่า CK 20,000</b>",
+   "D": "CT ทั้งตัวใช้เมื่อมี<b>กลไกบาดเจ็บรุนแรงร่วม</b> ตรวจร่างกายปกติแล้วได้รับรังสีโดยเปล่าประโยชน์ — จะถูกถ้าเป็นชาย 40 ปี ถูกไฟดูดแล้ว<b>ตกจากหลังคา 5 เมตร</b> GCS 9",
+   "E": "ยาแก้ปวดเป็นเพียงการรักษาตามอาการ และ<b>ไม่ได้เฝ้าระวังหัวใจ</b>ซึ่งเป็นความเสี่ยงหลัก — จะถูกถ้าเป็นหญิง 25 ปี ผ่านการประเมินครบ ผลปกติ เหลือเพียง<b>ปวดกล้ามเนื้อเล็กน้อย</b>ก่อนกลับบ้าน"
+  },
+  "trap": "เห็น<b>ตื่นดี สัญญาณชีพปกติ ไม่มีแผล</b>แล้วให้กลับบ้าน — ในฟ้าผ่า ผิวหนังไม่บอกความรุนแรง ให้หาคำว่า<b>ถูกผ่าโดยตรงหรือหมดสติ</b> ซึ่งเปลี่ยนการดูแลเป็นเฝ้าคลื่นหัวใจ",
+  "summary": [
+   "ฟ้าผ่า + <b>ถูกผ่าโดยตรง หมดสติ เจ็บอก หรืออาการทางประสาท</b> = เสี่ยงสูง → ECG, echo, telemetry",
+   "สาเหตุตายทันที: <b>asystole และหยุดหายใจ</b> หัวใจมักกลับมาเต้นเองแต่การหายใจกลับช้ากว่า จึงต้องช่วยหายใจเร็ว",
+   "หลายคนเจ็บพร้อมกัน: ใช้ <b>reverse triage</b> ช่วยคนที่ไม่หายใจก่อน",
+   "Lichtenberg figure: <b>รอยรูปเฟิร์น</b> ไม่ใช่แผลไหม้ หายเองใน 24 ชั่วโมง",
+   "Keraunoparalysis: <b>ขาอ่อนแรงซีดเย็นชั่วคราว</b> จาก sympathetic ทำงานมาก ดีขึ้นเองในไม่กี่ชั่วโมง",
+   "ตรวจ<b>แก้วหูและตา</b>ทุกราย เพราะแก้วหูทะลุและต้อกระจกพบได้บ่อยแม้ไม่มีอาการตอนแรก",
+   "ไฟแรงสูงต่างจากฟ้าผ่าตรงที่ <b>กล้ามเนื้อตายลึก CK สูง</b> ต้องให้น้ำมาก"
+  ],
+  "opinion": "เห็นด้วยกับคีย์ B <b>มั่นใจสูง</b> ตาม Wilderness Medical Society 2014 จุดกำกวมคือโรงพยาบาลที่มี ECG ปกติบางแห่งอาจสังเกตอาการสั้นกว่านี้ แต่<b>ประวัติหมดสติ</b>ทำให้ช้อยกลับบ้านไม่ปลอดภัย",
+  "mnemonic": "<b>\"ฟ้าผ่า + วูบ = เฝ้าหัวใจ 24 ชั่วโมง แม้ผิวไม่มีรอย\"</b>",
+  "guide": "Davis C, et al. Wilderness Medical Society Practice Guidelines for Lightning Injuries: 2014 Update (Wilderness Environ Med 2014;25:S86–95); 2025 AHA Guidelines for CPR and ECC",
+  "variants": [
+   "ฟ้าผ่ากลุ่มนักกีฬา 5 คน คนหนึ่งไม่หายใจ ที่เหลือร้องปวดแขน ช่วยใครก่อน → <b>คนที่ไม่หายใจ</b>",
+   "หญิง 30 ปี หลังฟ้าผ่ามีรอยแดงรูปเฟิร์นที่หลัง ไม่เจ็บ → <b>Lichtenberg figure หายเอง</b>",
+   "ชาย 28 ปี หลังฟ้าผ่าขาสองข้างซีดขยับไม่ได้ → <b>keraunoparalysis ดีขึ้นเอง</b>",
+   "ชาย 35 ปี หลังฟ้าผ่าหูอื้อ ได้ยินลดลง มีเลือดในช่องหู → <b>แก้วหูทะลุ</b>"
+  ]
+ },
+ "2025|Oct|81": {
+  "ans": "C",
+  "tags": [
+   "1.1 Health system & promotion",
+   "2.3.1 Infectious & parasitic",
+   "2.3.10 Respiratory"
+  ],
+  "notes": "<b>โจทย์ที่พิมพ์ในไฟล์ (หน้า 44):</b> {{GRAY}}<br><b>คีย์ (หน้า 50):</b> <b>C</b> · ในโจทย์คนไข้อายุ &gt;= 65 ปี จึงแนะนำให้ฉีด pneumococcal vaccine โดยจะมี 2 แบบ – ถ้าฉีด PCV13/PCV15 -&gt; ต้องฉีด PPSV23 ต่อ เว้นห่าง 1 ปี – แต่ถ้าฉีด PCV20 ฉีดแค่เข็มเดียวพอ ไม่ต้องฉีด PPSV23 · ข้อนี้ช้อยมีแต่ PCV13, PPSV23 จึงฉีดทั้งคู่ · https://idthai.org/Contents/Views/?d=!17!9!!1046<br><b>ตารางที่แปะ:</b> \"ตารางที่ 1 คำแนะนำการให้วัคซีนป้องกันโรคสำหรับผู้ใหญ่และผู้สูงอายุ จำแนกตามอายุ\" สมาคมโรคติดเชื้อแห่งประเทศไทย · คอลัมน์ Age groups 18-26 / 27-64 / ≥65 years · Tetanus, diphtheria, and pertussis: Boost with 1 dose of Td every 10 years; Substitute one-time of Td with Tdap or TdaP · Influenza: 1 dose annually (≥65 see text) · COVID-19: 1 dose annually (see text); 1 dose annually (age ≥60 years) · Measles, mumps, and rubella: 2 doses (see text) · Varicella: 2 doses (see text) · Hepatitis A virus: 2 doses (see text) · Hepatitis B virus: See text; 3 doses (see text) · Human papillomavirus: 3 doses for female, 3 doses for male, Age 27-45 years · <b>Pneumococcal:</b> อายุ 18–64 \"PCV20 1 dose or PCV13/PCV15 1 dose; consider followed by PPSV23 1 dose (see text)\" และ \"PCV20 1 dose or PCV13/PCV15 1 dose followed by PPSV23 1-2 dose(s) for persons with immunocompromising conditions including cerebrospinal fluid leak and cochlear implant (see text)\" · <b>≥65: \"PCV20 1 dose or PCV13/PCV15 1 dose; consider followed by PPSV23 1 dose (see text)\"</b> · Respiratory syncytial virus: 1 dose in pregnancy (see text); 1 dose (age 60–74 years) (see text); 1 dose (age ≥75 years) · Live-attenuated zoster: 1 dose (age ≥60 years) · Recombinant zoster: 2 doses for persons with immunocompromising conditions; 2 doses (age ≥50 years) · Live-attenuated dengue 2 - dengue: 2 doses (age 4-60 years) · Live-attenuated chimeric yellow fever dengue: 3 doses (age 6-45 years) only for persons with evidence of past dengue infection · Japanese encephalitis: 1, 2, or 3 dose(s) depending on types of vaccine and risk conditions (see text) · Meningococcal: 1 or 2 dose(s) depending on types of vaccine and risk conditions (see text) · Mpox: 2 doses; 1 or 2 dose(s) depending on risk conditions and previous vaccination history<br><b>คำอธิบายสี:</b> เขียว = Recommended for adults with age requirement or lack evidence of protective immunity · เหลือง = Consider (optional vaccine) for adults with age requirement · ม่วง = Recommended for adults with an additional risk factor · ฟ้า = Share clinical decision making · แดง = Contraindicated or cautious · เทา = No specific recommendation<br><b>ลายมือ/ไฮไลต์:</b> ไม่มี",
+  "interp": "ชาย 72 ปี มีเบาหวานและความดันสูง <b>ไม่เคยได้วัคซีน pneumococcus เลย</b> และภูมิคุ้มกันปกติ = ผู้สูงอายุที่<b>ควรได้วัคซีนทั้งจากอายุและโรคร่วม</b> — ถามว่าควรให้วัคซีนใดในช้อยที่มี",
+  "why": "PCV เชื่อมน้ำตาลของเชื้อกับโปรตีนพาหะ จึง<b>กระตุ้น T cell และสร้าง memory</b> ได้ดีแต่คลุมสายพันธุ์น้อยกว่า ส่วน <b>PPSV23 คลุมกว้าง</b>แต่ภูมิสั้นและไม่มีความจำ การให้คู่กันโดย<b>ฉีด PCV ก่อน แล้ว PPSV23 ห่างอย่างน้อย 1 ปี</b>ในคนภูมิคุ้มกันปกติจึงได้ทั้งความจำและความครอบคลุม ปัจจุบันฉีด <b>PCV20 เข็มเดียวแทนได้</b> แต่ไม่มีในช้อย · คีย์ในไฟล์ตอบ C และเขียนว่า <b>\"ข้อนี้ช้อยมีแต่ PCV13, PPSV23 จึงฉีดทั้งคู่\"</b>",
+  "wrong": {
+   "A": "PCV13 อย่างเดียว<b>คลุมเพียง 13 สายพันธุ์</b> ในคนไม่เคยได้วัคซีนควรตามด้วย PPSV23 — จะถูกถ้าเป็นชาย 70 ปี <b>เคยได้ PPSV23 มาแล้ว 3 ปี</b> และในโรงพยาบาลมี PCV13 ให้ฉีดเพิ่ม 1 เข็ม",
+   "B": "PPSV23 เข็มเดียวกระตุ้นแบบไม่พึ่ง T cell <b>ภูมิลดเร็วและไม่มีความจำ</b> จึงไม่ใช้เริ่มต้นเดี่ยว ๆ — จะถูกถ้าเป็นหญิง 68 ปี <b>ได้ PCV15 แล้วเมื่อ 1 ปีก่อน</b> มารับเข็มต่อไป",
+   "D": "อายุ ≥65 ปีและเบาหวานทำให้<b>เสี่ยง invasive pneumococcal disease สูง</b> จึงต้องได้วัคซีน — จะถูกถ้าเป็นชาย 75 ปี ภูมิคุ้มกันปกติ <b>ได้ PCV20 ไปแล้ว 2 ปี</b> ซึ่งถือว่าครบ",
+   "E": "Hepatitis B vaccine ป้องกันคนละโรค และ<b>ไม่ใช่ pneumococcal vaccine</b> ตามที่ต้องการ — จะถูกถ้าเป็นหญิง 35 ปี เบาหวาน <b>HBsAg และ anti-HBs เป็นลบ</b> ต้องการป้องกันไวรัสตับอักเสบบี"
+  },
+  "trap": "จำว่าผู้สูงอายุฉีด PPSV23 เข็มเดียวแบบเก่า — ตอนนี้ต้อง<b>เริ่มด้วย PCV เสมอ</b> และอย่าฉีดสองชนิดพร้อมกันในวันเดียว ให้ <b>PCV นำก่อน แล้วเว้นอย่างน้อย 1 ปี</b> (ภูมิบกพร่องเว้น 8 สัปดาห์)",
+  "summary": [
+   "อายุ ≥65 ปี ไม่เคยฉีด: <b>PCV20 เข็มเดียว</b> หรือ <b>PCV13/PCV15 แล้วตามด้วย PPSV23</b>",
+   "ระยะห่าง PCV → PPSV23: <b>≥1 ปี</b> ในคนทั่วไป · <b>≥8 สัปดาห์</b>ในภูมิบกพร่อง น้ำไขสันหลังรั่ว หรือ cochlear implant",
+   "เคยได้ PPSV23 อย่างเดียว: ฉีด <b>PCV เพิ่ม 1 เข็มหลังครบ 1 ปี</b> จะเลือก PCV20 หรือ PCV15 ก็ได้",
+   "PCV = T-dependent <b>มี memory</b> · PPSV23 = T-independent ไม่มี memory และไม่ลดเชื้อในโพรงจมูก",
+   "สหรัฐฯ ปรับเกณฑ์อายุลงเป็น <b>≥50 ปี</b> ตั้งแต่ปลายปี 2024 และเพิ่ม PCV21 เข็มเดียวเป็นอีกทางเลือก",
+   "วัคซีนอื่นในวัยนี้: <b>influenza ทุกปี, zoster, RSV, Td ทุก 10 ปี</b>",
+   "ฉีด influenza กับ pneumococcal <b>วันเดียวกันคนละแขน</b>ได้"
+  ],
+  "opinion": "เห็นด้วยกับคีย์ C <b>มั่นใจสูง</b>ภายใต้ช้อยที่มี และตรงกับตารางสมาคมโรคติดเชื้อไทยในไฟล์ แต่ปัจจุบันทางที่ง่ายกว่าคือ <b>PCV20 เข็มเดียว</b> และคำว่า Both ไม่ได้หมายถึงฉีดพร้อมกัน",
+  "mnemonic": "<b>\"13 หรือ 15 ต้องมี 23 ตาม · 20 เข็มเดียวจบ\"</b>",
+  "guide": "สมาคมโรคติดเชื้อแห่งประเทศไทย คำแนะนำการให้วัคซีนผู้ใหญ่และผู้สูงอายุ (ตารางในไฟล์ปี 2025); CDC/ACIP Pneumococcal Vaccine Recommendations for Adults (MMWR 2025;74:1–8)",
+  "variants": [
+   "หญิง 66 ปี ไม่เคยฉีดวัคซีนปอดอักเสบเลย โรงพยาบาลมี PCV20 → <b>PCV20 เข็มเดียว</b>",
+   "ชาย 70 ปี แข็งแรงดี ได้ PCV15 เมื่อ 1 ปีก่อน มารับเข็มต่อไป → <b>PPSV23 1 เข็ม</b>",
+   "หญิง 40 ปี จะตัดม้ามแบบนัดล่วงหน้า → <b>ให้วัคซีนก่อนผ่าตัดอย่างน้อย 2 สัปดาห์</b>",
+   "ชาย 72 ปี เคยได้ PPSV23 เข็มเดียวเมื่อ 2 ปีก่อน → <b>PCV เพิ่ม 1 เข็ม</b> เช่น PCV20"
+  ]
+ },
+ "2025|Oct|82": {
+  "ans": "B",
+  "tags": [
+   "2.3.1 Infectious & parasitic",
+   "2.3.18 Injury & poisoning"
+  ],
+  "notes": "<b>โจทย์ที่พิมพ์ในไฟล์ (หน้า 44):</b> {{GRAY}}<br><b>คีย์ (หน้า 51):</b> <b>B</b> (ไม่มีคำอธิบายพิมพ์เพิ่ม มีแต่สไลด์ที่แปะ)<br><b>สไลด์ที่แปะ \"Animal bites\" (สไลด์ Infectious Diseases - NL2):</b> <b>Rabies Post-exposure prophylaxis</b> · No history of vaccination – CAT2: Rabies vaccine 1 course – CAT3: Rabies vaccine 1 course + Rabies immunoglobulin (ERIG OR HRIG) (1 course = IM at day 0,3,7,14,28 OR ID at day 0,3,7,28) · <b>History of at least 3 dose of vaccination</b> – Last dose &lt; 6 months: 1 dose at day 0 – <b>Last dose &gt; 6 months: 2 doses at day 0, 3</b><br><b>Tetanus prophylaxis</b> · Unknown history of tetanus vaccination OR &lt; 3 doses: dT +/- TIG · &gt;3 doses – Time since most recent dose &gt; 10 years: dT – Time since most recent dose &gt; 5 years: dT if the wound looks more than minor<br><b>ลายมือ/ไฮไลต์:</b> ไม่มี (หัวข้อบนสไลด์เป็นตัวสีเหลือง)",
+  "interp": "ชาย 30 ปี <b>สุนัขไม่ทราบประวัติวัคซีนกัดเป็นแผลเปิด</b> 24 ชั่วโมง = <b>WHO category III</b> แต่เคยได้วัคซีนพิษสุนัขบ้าครบเมื่อ 5 ปีก่อน — ถามการป้องกันหลังสัมผัสที่เหมาะสม",
+  "why": "คนที่เคยได้วัคซีนครบมี <b>memory B cell</b> เมื่อกระตุ้นภูมิจะขึ้นสูงภายในไม่กี่วัน จึงใช้วัคซีนน้อยเข็มและ<b>ไม่ต้องให้ RIG</b> ซึ่งอาจไปกดการสร้างภูมิด้วย เกณฑ์ไทยดูเวลาจากเข็มสุดท้าย <b>เกิน 6 เดือนให้ 2 เข็ม วันที่ 0 และ 3</b> ส่วนภายใน 6 เดือนให้เข็มเดียว รายนี้ห่าง 5 ปีจึงได้ 2 เข็ม ร่วมกับ<b>ล้างแผลด้วยสบู่และน้ำไหล 15 นาที</b> · คีย์ในไฟล์ตอบ B และแปะสไลด์ว่า <b>\"Last dose &gt; 6 months: 2 doses at day 0, 3\"</b>",
+  "wrong": {
+   "A": "แผลเปิดจากสุนัขที่<b>ไม่รู้ประวัติวัคซีน</b>ถือเป็นสัมผัสเสี่ยงสูง แม้เคยฉีดก็ต้องกระตุ้น — จะถูกถ้าเป็นหญิง 25 ปี <b>สุนัขเลียผิวหนังที่ไม่มีแผล</b> (category I)",
+   "C": "RIG มีไว้ให้ภูมิชั่วคราวใน<b>คนที่ยังไม่เคยมีภูมิ</b> — ไม่มีสถานการณ์ใดที่ให้วัคซีนแค่ 2 เข็มคู่กับ RIG เพราะคนที่ต้องใช้ RIG คือ<b>คนที่ต้องฉีดวัคซีนครบชุด</b>",
+   "D": "ชุดเต็มใช้กับ<b>คนไม่เคยได้วัคซีนหรือได้ไม่ครบ</b> คนที่มีความจำแล้วไม่ได้ประโยชน์เพิ่ม — จะถูกถ้าเป็นชาย 30 ปี ไม่เคยฉีด สุนัขจร<b>ข่วนถลอกไม่มีเลือดออก</b> (category II)",
+   "E": "เข็มเดียวใช้เมื่อได้วัคซีนเข็มสุดท้าย<b>ภายใน 6 เดือน</b> ระยะ 5 ปีต้องให้วันที่ 3 อีกเข็ม — จะถูกถ้าเป็นหญิง 28 ปี <b>ฉีดครบชุดเมื่อ 3 เดือนก่อน</b> แล้วถูกสุนัขกัดซ้ำ"
+  },
+  "trap": "เห็น<b>แผลเปิดเป็น category III แล้วให้ RIG</b> ทันที — ต้องถามประวัติวัคซีนก่อน คนที่เคยได้ครบ<b>ไม่ให้ RIG</b> ไม่ว่าจะห่างกี่ปี และอย่ารอดูอาการสุนัขก่อนเริ่มฉีด",
+  "summary": [
+   "เคยได้วัคซีนครบ (≥3 เข็ม): เข็มสุดท้าย <b>≤6 เดือน ฉีด 1 เข็ม · &gt;6 เดือน ฉีด 2 เข็ม วันที่ 0, 3</b>",
+   "คนที่เคยได้ครบ <b>ไม่ต้องให้ RIG</b> แม้แผลเป็น category III หรือห่างมาหลายปีแล้ว",
+   "ไม่เคยฉีด + category II: <b>วัคซีนครบชุดอย่างเดียว</b> ยกเว้นภูมิคุ้มกันบกพร่องรุนแรงให้ RIG ด้วย",
+   "ไม่เคยฉีด + category III: <b>วัคซีนครบชุด + RIG</b> ฉีดในและรอบแผล (ERIG 40 หรือ HRIG 20 IU/kg)",
+   "สูตรในไทย: <b>IM วันที่ 0, 3, 7, 14, 28</b> หรือ <b>ID วันที่ 0, 3, 7, 28</b>",
+   "ทุกราย: <b>ล้างแผลสบู่ 15 นาที</b> ประเมินบาดทะยัก และให้ antibiotic ในแผลเสี่ยงติดเชื้อ",
+   "กักดูสุนัขได้และ<b>ปกติครบ 10 วัน</b> → หยุดวัคซีนเข็มที่เหลือได้"
+  ],
+  "opinion": "เห็นด้วยกับคีย์ B <b>มั่นใจสูง</b> ตรงกับแนวทางไทยและ WHO 2018 ซึ่งมีทางเลือกคือ<b>ฉีดเข้าผิวหนัง 4 จุดในครั้งเดียว</b> แต่ช้อย E ไม่ได้ระบุวิธีนี้ จึงหมายถึงฉีดเข็มเดียวแบบปกติ",
+  "mnemonic": "<b>\"เคยครบ ไม่ใช้ RIG · เกินครึ่งปีฉีด 0 กับ 3 · ไม่เกินฉีดเข็มเดียว\"</b>",
+  "guide": "WHO Rabies vaccines position paper April 2018 (Wkly Epidemiol Rec 2018;93:201–220); แนวทางเวชปฏิบัติโรคพิษสุนัขบ้า กรมควบคุมโรค และสถานเสาวภา สภากาชาดไทย",
+  "variants": [
+   "เด็ก 8 ปี ไม่เคยฉีดวัคซีน สุนัขจรกัดเลือดออก → <b>วัคซีนครบชุด + RIG</b>",
+   "ชาย 40 ปี ฉีดครบชุดเมื่อ 4 เดือนก่อน ถูกแมวจรข่วนมีเลือดออก → <b>กระตุ้น 1 เข็ม</b>",
+   "หญิง 35 ปี ให้อาหารสุนัขจร ถูกเลียมือที่ผิวปกติไม่มีแผล → <b>ไม่ต้องฉีด</b>",
+   "ชาย 30 ปี ถูกค้างคาวกัด เคยฉีดครบชุดเมื่อ 10 ปีก่อน → <b>วัคซีน 2 เข็ม วันที่ 0, 3 ไม่ให้ RIG</b>"
+  ]
+ },
+ "2025|Oct|83": {
+  "ans": "C",
+  "tags": [
+   "1.5 Check-up, screening & certificates",
+   "1.2 Epidemiology & community health",
+   "2.3.9 Circulatory"
+  ],
+  "notes": "<b>โจทย์ที่พิมพ์ในไฟล์ (หน้า 45):</b> {{GRAY}}<br><b>คีย์ (หน้า 51):</b> <b>C</b> (ไม่มีคำอธิบายพิมพ์เพิ่ม มีแต่รูปที่แปะ)<br><b>รูปที่แปะ \"Disease prevention\" [FIRST AID FOR THE USMLE STEP 1]:</b> พีระมิด 4 ชั้น ซ้าย = Target population ขวา = Goals · ชั้นบนสุด <b>Quaternary</b> – Quit unnecessary medical interventions to minimize incidental harm · Symptomatic patients → Decrease overtreatment and iatrogenic harm; eg, discontinuing sulfonylurea after multiple hypoglycemic events · <b>Tertiary</b> – Treat to reduce complications from disease that is ongoing · Asymptomatic and early disease patients → Decrease associated morbidity, mortality, and disability; eg, hemoglobin A1c monitoring to guide treatment and prevent complications · <b>Secondary – Screen for and manage presymptomatic disease</b> · Susceptible population → Decrease prevalence and severity of disease; eg, glucose screening for type 2 diabetes mellitus · ชั้นล่างสุด <b>Primary</b> – Prevent disease before it occurs · General population → Decrease incidence; eg, healthy diet and exercise to prevent diabetes · ตัวอักษรแรกของแต่ละชั้น (Q, T, S, P) และคำนำหน้าแต่ละข้อเป็นสีแดง<br><b>ลายมือ/ไฮไลต์:</b> ไม่มี",
+  "interp": "ชาย 40 ปี<b>ไม่มีอาการ</b> มาตรวจสุขภาพ สูบบุหรี่และมีประวัติครอบครัวโรคหัวใจ แพทย์ส่ง <b>fasting lipid panel</b> = <b>การคัดกรองในคนที่ยังไม่มีอาการ</b> — ถามว่าเป็นการป้องกันระดับใด",
+  "why": "ระดับการป้องกันแบ่งตาม<b>จุดที่เข้าไปแทรกในเส้นทางของโรค</b> การตรวจไขมันในเลือดไม่ได้ป้องกันไม่ให้ไขมันสูงเกิดขึ้น แต่เป็นการ<b>ค้นหาความผิดปกติที่เกิดแล้วโดยยังไม่มีอาการ</b> เพื่อรักษาก่อนเกิดหลอดเลือดตีบ จึงเป็น <b>secondary prevention</b> เหมือนการวัดความดัน ตรวจน้ำตาล หรือ Pap smear ส่วนถ้าแนะนำให้เลิกบุหรี่ในวันเดียวกัน คำแนะนำนั้นเป็น primary · คีย์ในไฟล์ตอบ C และแปะรูปว่า Secondary = <b>\"Screen for and manage presymptomatic disease\"</b>",
+  "wrong": {
+   "A": "Primordial คือการ<b>กันไม่ให้ปัจจัยเสี่ยงเกิดในสังคม</b> ไม่ใช่การตรวจรายบุคคล — จะถูกถ้าเป็นกระทรวงสาธารณสุขออก<b>ภาษีน้ำตาลและห้ามโฆษณาบุหรี่</b>ก่อนคนรุ่นใหม่เริ่มมีปัจจัยเสี่ยง",
+   "B": "Primary คือ<b>ลดปัจจัยเสี่ยงหรือเพิ่มภูมิก่อนเกิดโรค</b> เช่น วัคซีน แต่การเจาะไขมันเป็นการค้นหา — จะถูกถ้าเป็นชาย 40 ปี แข็งแรงดี แพทย์<b>ให้คำปรึกษาจนเลิกบุหรี่ได้</b>",
+   "D": "Tertiary ทำใน<b>คนที่เป็นโรคชัดเจนแล้ว</b> เพื่อลดภาวะแทรกซ้อนและฟื้นฟู — จะถูกถ้าเป็นชาย 60 ปี หลังกล้ามเนื้อหัวใจตาย เข้าโปรแกรม <b>cardiac rehabilitation</b>",
+   "E": "Quaternary คือ<b>ปกป้องผู้ป่วยจากการตรวจรักษาเกินจำเป็น</b> — จะถูกถ้าเป็นหญิง 82 ปี กินยา 12 ชนิด น้ำตาลต่ำบ่อย แพทย์จึง<b>หยุด sulfonylurea ที่ไม่จำเป็น</b>"
+  },
+  "trap": "เห็นว่าผู้ป่วย<b>ยังไม่เป็นโรคหัวใจ</b>แล้วเลือก primary — ให้ดู<b>สิ่งที่แพทย์ทำ</b> ตรวจหาโรคในคนไม่มีอาการคือ secondary ส่วนลดปัจจัยเสี่ยงหรือฉีดวัคซีนคือ primary",
+  "summary": [
+   "แยกระดับด้วยคำถามเดียว: <b>กันไม่ให้เกิด = primary · ตรวจหาให้เร็ว = secondary</b> · ลดผลเสีย = tertiary",
+   "Primordial: ทำที่ระดับสังคม <b>ก่อนมีปัจจัยเสี่ยง</b> เช่น ภาษีน้ำตาล ผังเมืองที่เดินได้",
+   "Primary: <b>วัคซีน เลิกบุหรี่ หมวกกันน็อก</b> ลดอุบัติการณ์ (incidence) ของโรค",
+   "Secondary: <b>คัดกรองในคนไม่มีอาการ</b> เช่น mammogram, Pap smear/HPV, FIT, วัดความดัน, lipid panel",
+   "Tertiary: <b>กายภาพหลัง stroke, ตรวจเท้าและตาเบาหวาน</b> ลดความพิการและภาวะแทรกซ้อน",
+   "Quaternary: <b>หยุดยาหรือการตรวจที่ไม่จำเป็น</b> เพื่อไม่ให้เกิดอันตรายจากการแพทย์",
+   "โรคที่ควรคัดกรอง: <b>พบบ่อย มีระยะก่อนอาการ มีวิธีรักษา</b> และการตรวจยอมรับได้"
+  ],
+  "opinion": "เห็นด้วยกับคีย์ C <b>มั่นใจปานกลางถึงสูง</b> เพราะการคัดกรองจัดเป็น secondary แต่ในมุมโรคหัวใจ แนวทางเรียกการให้ statin ในคนยังไม่เป็นโรคว่า <b>primary prevention of ASCVD</b> จึงเถียงได้",
+  "mnemonic": "<b>\"P กันก่อนเกิด · S = Screen · T = Treat ลดผลเสีย · Q = Quit สิ่งที่เกินจำเป็น\"</b>",
+  "guide": "First Aid for the USMLE Step 1 2025 (Disease prevention); Kisling LA, Das JM. Prevention Strategies (StatPearls 2023)",
+  "variants": [
+   "หญิง 50 ปี ไม่มีอาการ มาทำ mammogram ตามรอบ → <b>secondary prevention</b>",
+   "เด็กหญิง 11 ปี ได้รับวัคซีน HPV ที่โรงเรียน → <b>primary prevention</b>",
+   "ชาย 65 ปี หลัง stroke ฝึกเดินกับนักกายภาพบำบัดทุกสัปดาห์ → <b>tertiary prevention</b>",
+   "ชาย 30 ปี ปวดหลังทั่วไป 3 วัน แพทย์อธิบายและไม่ส่ง MRI ที่ไม่จำเป็น → <b>quaternary prevention</b>"
+  ]
+ },
+ "2025|Oct|84": {
+  "ans": "B",
+  "tags": [
+   "1.1 Health system & promotion",
+   "1.2 Epidemiology & community health",
+   "2.3.4 Endocrine, nutrition & metabolic"
+  ],
+  "notes": "<b>โจทย์ที่พิมพ์ในไฟล์ (หน้า 45):</b> {{GRAY}}<br><b>คีย์ (หน้า 51):</b> <b>B</b> · ช่องคำอธิบายพิมพ์ไว้เพียง \"-\"<br><b>ลายมือ/ไฮไลต์:</b> ไม่มี",
+  "interp": "โรงเรียนประถมมี<b>เด็กอ้วนจำนวนมาก</b> ผู้อำนวยการขอคำแนะนำแบบ <b>population-based</b> ที่ได้ผลยั่งยืนที่สุด = โจทย์<b>เลือกมาตรการระดับประชากร</b> ไม่ใช่การรักษารายคน",
+  "why": "เมื่อปัญหาพบทั้งโรงเรียน ต้นเหตุอยู่ที่<b>สภาพแวดล้อม</b> เช่น อาหารกลางวัน น้ำหวาน และเวลาเรียนที่นั่งนาน การเปลี่ยนนโยบายให้<b>ทุกคนได้อาหารดีขึ้นและขยับร่างกายมากขึ้น</b>ทำให้ค่าเฉลี่ย BMI ของทั้งกลุ่มเลื่อนลง เด็กไม่ต้องใช้ความตั้งใจเอง ไม่ถูกตีตรา และได้ผลต่อเนื่องถึงรุ่นถัดไป ตามหลัก <b>population strategy</b> ของ Rose และ<b>แนวทาง WHO ที่ให้ทำอาหารคู่กับกิจกรรม</b> · คีย์ในไฟล์ตอบ B แต่ช่องคำอธิบายมีเพียงขีด \"-\"",
+  "wrong": {
+   "A": "ชวนเฉพาะเด็กอ้วนคือ<b>high-risk approach</b> ทำให้ถูกตีตรา และสิ่งแวดล้อมที่ทำให้อ้วนยังเหมือนเดิม — จะถูกถ้าเป็นเด็กชาย 10 ปี อ้วนมาก มาคลินิกแล้ว<b>ต้องการโปรแกรมปรับพฤติกรรมเข้มข้น</b>",
+   "C": "แผ่นพับให้<b>ความรู้อย่างเดียว</b> ซึ่งเปลี่ยนพฤติกรรมระยะยาวได้น้อย — จะถูกถ้าเป็นโรงเรียนที่<b>ปรับอาหารและเพิ่มกิจกรรมครบแล้ว</b> เหลือเพียงสื่อเสริมให้ผู้ปกครองทำต่อที่บ้าน",
+   "D": "ชั่งวัด BMI เป็นการ<b>เฝ้าระวัง ไม่ใช่การแก้ปัญหา</b> และวัดทุกเดือนถี่เกินจำเป็น — จะถูกถ้าเป็นโรงเรียนที่<b>ยังไม่เคยมีข้อมูลความชุก</b> ต้องการรู้ขนาดปัญหาก่อนวางแผน",
+   "E": "สั่งอาหารลดน้ำหนักรายคนเป็น<b>การรักษาทางคลินิก</b> เสี่ยงขาดสารอาหารในวัยกำลังโตหากไม่มีผู้ดูแล — จะถูกถ้าเป็นเด็ก 12 ปี <b>อ้วนร่วมกับไขมันพอกตับ</b> ดูแลโดยแพทย์และนักโภชนาการ"
+  },
+  "trap": "เลือกมาตรการที่<b>เล็งตรงเด็กอ้วน</b>เพราะดูตรงเป้า — คำว่า <b>population-based</b> และ sustainable ชี้ไปที่นโยบายกับสิ่งแวดล้อมที่ครอบคลุมเด็กทุกคน ไม่ใช่การรักษาหรือตรวจรายบุคคล",
+  "summary": [
+   "Population strategy: <b>เปลี่ยนสภาพแวดล้อมให้ทุกคน</b> ความเสี่ยงของทั้งกลุ่มลดลงพร้อมกัน",
+   "High-risk strategy: <b>เลือกเฉพาะคนเสี่ยงสูง</b> ได้ผลต่อคนมาก แต่ไม่แก้ต้นเหตุของชุมชน",
+   "มาตรการในโรงเรียนที่ได้ผล: <b>อาหารกลางวันมีคุณภาพ งดน้ำหวาน</b> เพิ่มพละและเวลาวิ่งเล่น",
+   "เด็ก 5–17 ปีควรมีกิจกรรมปานกลางถึงหนัก <b>เฉลี่ย ≥60 นาทีต่อวัน</b> (WHO 2020)",
+   "ให้<b>อาหารคู่กับกิจกรรมทางกาย</b> และดึงครอบครัวเข้าร่วม ได้ผลกว่าให้ความรู้อย่างเดียว",
+   "Ottawa Charter: <b>นโยบายสาธารณะและสิ่งแวดล้อมที่เอื้อ</b> เป็นแกนของการสร้างเสริมสุขภาพ",
+   "เด็กอ้วนรายบุคคล: ตรวจ<b>ความดัน ไขมัน น้ำตาล เอนไซม์ตับ</b> และปรับพฤติกรรมทั้งครอบครัว"
+  ],
+  "opinion": "เห็นด้วยกับคีย์ B <b>มั่นใจสูงมาก</b> เป็นช้อยเดียวที่เปลี่ยนทั้งระบบและครอบคลุมทุกคน ตรงกับ <b>WHO 2016</b> ข้อควรรู้คือผลต่อ BMI ในงานวิจัยมักเล็กน้อยต่อคน แต่รวมทั้งโรงเรียนแล้วมีความหมาย",
+  "mnemonic": "<b>\"ปัญหาทั้งโรงเรียน → แก้ที่นโยบาย ไม่ใช่แก้ทีละคน\"</b>",
+  "guide": "WHO Report of the Commission on Ending Childhood Obesity (2016); WHO Guidelines on physical activity and sedentary behaviour (2020); Rose G. Sick individuals and sick populations (Int J Epidemiol 1985)",
+  "variants": [
+   "ตำบลมีคนสูบบุหรี่มาก มาตรการใดได้ผลกว้างที่สุด → <b>ขึ้นภาษีและเขตปลอดบุหรี่</b>",
+   "เด็ก 11 ปี BMI เกิน 95th percentile มาคลินิก ตรวจอะไรต่อ → <b>ความดัน ไขมัน น้ำตาล ALT</b>",
+   "หมู่บ้านกินเค็ม ความดันสูงมาก ทำอะไรระดับชุมชน → <b>ลดโซเดียมในร้านอาหารและเครื่องปรุง</b>",
+   "โรงเรียนมีเด็กฟันผุสูงทั้งโรงเรียน → <b>แปรงฟันด้วยฟลูออไรด์หลังอาหารกลางวันทุกคน</b>"
+  ]
+ },
+ "2025|Oct|85": {
+  "ans": "C",
+  "tags": [
+   "2.3.8 Ear & mastoid",
+   "2.3.6 Nervous system"
+  ],
+  "notes": "<b>โจทย์ที่พิมพ์ในไฟล์ (หน้า 47):</b> {{GRAY}}<br><b>คีย์ (หน้า 51–52):</b> <b>C</b> (ไม่มีคำอธิบายพิมพ์เพิ่ม มีแต่สไลด์ที่แปะ) · สไลด์ ENT tutorial for NLE step 2 2023<br><b>สไลด์ที่แปะ 1 \"Vertigo: Clinical course\" (ตาราง Duration / Conditions):</b> <b>Seconds:</b> BPPV (อักษรแดง Normal hearing, triggered episodic) · <b>Minutes – hours:</b> Meniere disease (อักษรฟ้า 20min-12hr, SNHL, Spont episodic), Migraine associated vertigo, Otosyphilis, Cogan disease · <b>Days – weeks:</b> Vestibular neuritis (อักษรแดง Normal hearing; Acute vestubular syndrome: &gt;24hr, rapid onset) · <b>Variable:</b> Inner ear fistula (อักษรฟ้า Can be Sec-min, SNHL), Labyrinthine concussion, Blast trauma, SCDS (อักษรฟ้า Can be Sec-min), Bilateral vestibular hypofunction · <b>Constant:</b> Central cause Exc Vestibular migrain, TIA<br><b>สไลด์ที่แปะ 2 \"Benign paroxysmal peripheral vertigo(BPPV)\":</b> <b>Symptoms</b> – Associated head position change – Sudden onset (with some delay latency) – Duration secs-a min (usually misperception of longer actual duration) – Relief: stay still, Trigger: movement – <b>No hearing loss/tinnitus</b> · <b>Signs</b> – Dix-Hallpike maneuver (PSCC/ASCC) – Supine roll test (LSCC) – Specific pattern nystagmus · รูปวาดท่า Dix-Hallpike maneuver (A, B) และ Supine Head Roll Test (1, 2, 3)<br><b>ไฮไลต์:</b> เหลืองที่ \"No hearing loss/tinnitus\" · ไม่มีลายมือ",
+  "interp": "หญิง 58 ปี <b>บ้านหมุนสั้นไม่ถึง 1 นาที</b> เกิดเมื่อพลิกตัวบนเตียงหรือเงยหน้า ไม่มีอาการทางหูอื่น = <b>BPPV</b> — ถามโรคที่เข้าได้ที่สุดพร้อมกลไกการเกิด",
+  "why": "ตะกอนหินปูน (<b>otoconia</b>) หลุดจาก utricle เข้าไปลอยใน semicircular canal ส่วนใหญ่เป็น <b>posterior canal</b> เพราะอยู่ต่ำสุด เมื่อขยับศีรษะตามแรงโน้มถ่วง ตะกอนลากน้ำในท่อให้ไหลต่อ สมองจึงรับสัญญาณว่ากำลังหมุน พอตะกอนหยุดอาการก็<b>หายในไม่ถึง 1 นาที</b> ยืนยันด้วย <b>Dix–Hallpike</b> ที่เห็นตากระตุกแบบบิดและตีขึ้น แล้วรักษาด้วย Epley · คีย์ในไฟล์ตอบ C และไฮไลต์บนสไลด์ว่า <b>\"No hearing loss/tinnitus\"</b> กับแถว Seconds = BPPV",
+  "wrong": {
+   "A": "Vestibular neuritis <b>หมุนต่อเนื่องเป็นวัน</b>แม้อยู่นิ่ง คลื่นไส้มาก เดินเซ แต่การได้ยินปกติ — จะถูกถ้าเป็นชาย 40 ปี หลังเป็นหวัด <b>เวียนหมุนตลอด 2 วัน</b> head impulse test ผิดปกติ",
+   "B": "Meniere หมุนนาน <b>20 นาทีถึง 12 ชั่วโมง</b> ร่วมกับหูอื้อ เสียงในหู และหูตึง ไม่ขึ้นกับท่า — จะถูกถ้าเป็นหญิง 45 ปี เวียนครั้งละ 3 ชั่วโมงพร้อม<b>หูตึงความถี่ต่ำขึ้นลง</b>",
+   "D": "Vertebrobasilar insufficiency มักมี<b>อาการก้านสมองร่วม</b> เช่น เห็นภาพซ้อน พูดไม่ชัด เดินเซ — จะถูกถ้าเป็นชาย 70 ปี ความดันสูงและเบาหวาน เวียนหมุน 10 นาทีพร้อม<b>ภาพซ้อนและชาหน้า</b>",
+   "E": "Acoustic neuroma โตช้า มักมาด้วย<b>หูตึงข้างเดียวและเสียงในหู</b> มากกว่าเวียนเป็นครั้งตามท่า — จะถูกถ้าเป็นชาย 50 ปี หูตึงข้างซ้ายค่อย ๆ แย่ลง <b>MRI พบก้อนที่ cerebellopontine angle</b>"
+  },
+  "trap": "จับแค่คำว่าบ้านหมุนแล้วเลือก Meniere — ให้ถาม<b>ระยะเวลาต่อครั้งและตัวกระตุ้น</b> วินาทีและขึ้นกับท่าคือ BPPV ส่วน<b>หูตึงหรือเสียงในหู</b>ต้องคิดโรคอื่น",
+  "summary": [
+   "BPPV: <b>หมุนเป็นวินาทีเมื่อเปลี่ยนท่าศีรษะ</b> ไม่มีหูตึงหรือเสียงในหู",
+   "ตรวจ posterior canal: <b>Dix–Hallpike</b> มี latency แล้วตาบิดตีขึ้นไม่เกิน 1 นาที",
+   "ตรวจ lateral canal: <b>supine roll test</b> เห็นตากระตุกแนวนอน",
+   "รักษา: <b>Epley (canalith repositioning)</b> ได้ผลราว 80% ใน 1–3 ครั้ง ไม่ใช้ยาแก้เวียนเป็นประจำ",
+   "Meniere: <b>20 นาที–12 ชั่วโมง + หูตึงขึ้นลง</b> · Neuritis: หลายวัน การได้ยินปกติ · Labyrinthitis: หลายวัน + หูตึง",
+   "สงสัย central: <b>HINTS ผิดแบบ stroke</b> ตากระตุกแนวดิ่งล้วน เดินไม่ได้ หรือมีอาการก้านสมอง → MRI",
+   "ไม่ต้องส่ง <b>CT/MRI หรือตรวจการทรงตัว</b>เมื่อประวัติและ Dix–Hallpike ชัด"
+  ],
+  "opinion": "เห็นด้วยกับคีย์ C <b>มั่นใจสูงมาก</b> ประวัติครบทั้งเวลาและตัวกระตุ้น ตรงกับ AAO-HNS 2017 แม้โจทย์ไม่ให้ผล Dix–Hallpike ในทางปฏิบัติ<b>ต้องทำเพื่อยืนยัน</b>และรู้ข้างที่เป็น",
+  "mnemonic": "<b>\"วินาที = BPPV · ชั่วโมง = Meniere · วัน = Neuritis\"</b>",
+  "guide": "Bhattacharyya N, et al. AAO-HNSF Clinical Practice Guideline: BPPV (Update) (Otolaryngol Head Neck Surg 2017;156:S1–S47)",
+  "variants": [
+   "หญิง 60 ปี Dix–Hallpike ขวาบวก ตาบิดตีขึ้น รักษาอย่างไร → <b>Epley ข้างขวา</b>",
+   "ชาย 50 ปี เวียนครั้งละ 2 ชั่วโมง หูซ้ายอื้อและได้ยินลดลงเป็นพัก ๆ → <b>Meniere disease</b>",
+   "ชาย 68 ปี เวียนตลอด 6 ชั่วโมง เดินไม่ได้ head impulse ปกติ → <b>posterior circulation stroke</b>",
+   "หญิง 35 ปี เวียนตลอด 3 วันหลังไข้หวัด การได้ยินปกติ → <b>vestibular neuritis</b>"
+  ]
+ },
+ "2025|Oct|86": {
+  "ans": "C",
+  "tags": [
+   "2.3.18 Injury & poisoning",
+   "2.3.13 Musculoskeletal & connective tissue"
+  ],
+  "notes": "<b>โจทย์ที่พิมพ์ในไฟล์ (หน้า 49):</b> {{GRAY}}<br><b>คีย์ (หน้า 52):</b> <b>C</b> (ไม่มีคำอธิบายพิมพ์เพิ่ม มีแต่รูปและสไลด์ที่แปะ)<br><b>รูปที่แปะ [Schwartz's Principles of Surgery]:</b> ภาพกระดูก femur ส่วนต้น 3 ภาพ รอยหักสีแดง · <b>Femoral Neck (subcapital fracture)</b> หักที่คอกระดูก · <b>Inter-trochanteric</b> หักเฉียงระหว่าง greater กับ lesser trochanter · <b>Sub-trochanteric</b> หักใต้ lesser trochanter<br><b>สไลด์ที่แปะ [สไลด์ Lower extremities injury II]:</b> หัวข้อ \"Subtrochanter fem…\" (รูปบังท้ายคำ) · X-ray สะโพก มีเส้นฟ้า 2 เส้นที่ระดับ lesser trochanter และต่ำลงมา ปีกกาชี้ \"<b>Subtrochanter femur 5 cm</b>\"<br><b>ลายมือ/ไฮไลต์:</b> ไฮไลต์เหลือง \"Subtrochanter\" และ \"5 cm\" · ลายมือเหนือคำว่า Subtrochanter: \"= ต่ำกว่า lesser troc 5 cm\"",
+  "interp": "หญิง 72 ปี<b>กระดูกพรุน ล้มจากท่ายืน</b> ปวดต้นขาขวาลงน้ำหนักไม่ได้ X-ray หักขวาง<b>ระหว่าง lesser trochanter กับ isthmus</b> = <b>subtrochanteric fracture</b> — ถามชื่อเรียกที่จำเพาะที่สุด",
+  "why": "การเรียกชื่อกระดูกต้นขาหักส่วนต้นใช้<b>ตำแหน่งเทียบกับ trochanter</b> ถ้าอยู่ตั้งแต่ lesser trochanter ลงมา<b>ราว 5 ซม.</b> คือ subtrochanteric บริเวณนี้เป็น cortical bone รับแรงดัดสูงและเลือดเลี้ยงน้อยกว่า จึงติดช้า ชิ้นบนถูก <b>iliopsoas และ abductor ดึงให้งอ กาง และหมุนออก</b> รักษาด้วย cephalomedullary nail รอยหักขวางจากแรงน้อยแบบนี้ต้องถามประวัติ bisphosphonate ด้วย · คีย์ในไฟล์ตอบ C และลายมือบนสไลด์เขียนว่า <b>\"= ต่ำกว่า lesser troc 5 cm\"</b>",
+  "wrong": {
+   "A": "Femoral neck อยู่<b>ใน joint capsule เหนือแนว trochanter</b> ปวดที่ขาหนีบ และเสี่ยงหัวกระดูกตาย — จะถูกถ้าเป็นหญิง 75 ปี ล้ม ขาสั้นและหมุนออก X-ray <b>หักใต้หัวกระดูก (subcapital)</b>",
+   "B": "Intertrochanteric คือรอยหัก<b>ระหว่าง greater กับ lesser trochanter</b> เป็น cancellous bone ติดง่ายกว่า — จะถูกถ้าเป็นชาย 80 ปี ล้มในห้องน้ำ รอยหัก<b>เฉียงจาก greater ลงมา lesser trochanter</b>",
+   "D": "Pathological fracture หมายถึงหักผ่าน<b>กระดูกที่มีรอยโรคเฉพาะ</b> เช่น มะเร็งกระจาย และไม่ได้บอกตำแหน่ง — จะถูกถ้าเป็นหญิง 60 ปี มะเร็งเต้านม X-ray เห็น <b>lytic lesion ตรงรอยหัก</b>",
+   "E": "Supracondylar อยู่<b>ปลายล่างของ femur เหนือเข่า</b> ห่างจากตำแหน่งนี้มาก — จะถูกถ้าเป็นหญิง 78 ปี ล้มเข่ากระแทก <b>ปวดบวมเหนือเข่า</b> ชิ้นล่างถูก gastrocnemius ดึงไปด้านหลัง"
+  },
+  "trap": "เห็นหญิงสูงอายุล้มแล้วตอบ <b>intertrochanteric หรือ femoral neck</b> ตามความพบบ่อย — ให้อ่านตำแหน่งในฟิล์ม และกระดูกพรุนไม่ได้ทำให้คำตอบเป็น pathological เพราะ<b>ถามชนิดตามตำแหน่ง</b>",
+  "summary": [
+   "Subtrochanteric: <b>จาก lesser trochanter ลงมา 5 ซม.</b> ปวดต้นขามากกว่าขาหนีบ",
+   "แรงดึงของชิ้นบน: <b>งอ กาง และหมุนออก</b> จาก iliopsoas, gluteus medius/minimus และ short external rotator",
+   "รักษา: <b>cephalomedullary (intramedullary) nail</b> เป็นหลัก เพราะรับแรงดัดได้ดีกว่า plate",
+   "Femoral neck: <b>intracapsular เสี่ยง AVN และ nonunion</b> → ตรึงหรือเปลี่ยนข้อ",
+   "Intertrochanteric: <b>extracapsular เลือดเลี้ยงดี</b> → sliding hip screw หรือ nail",
+   "Atypical femoral fracture: <b>แรงน้อย หักขวาง เริ่มที่ผิวนอก cortex หนา</b> สัมพันธ์กับ bisphosphonate ใช้นาน",
+   "หลังผ่าตัด: <b>เริ่มรักษากระดูกพรุนและป้องกันล้ม</b> ผ่าตัดเร็วใน 24–48 ชั่วโมง"
+  ],
+  "opinion": "เห็นด้วยกับคีย์ C <b>มั่นใจสูงมาก</b> เพราะบอกตำแหน่งตรงนิยาม ข้อสังเกตคือรอยหักขวางจากแรงน้อยเข้ากับ <b>atypical femoral fracture</b> ตาม ASBMR 2013 ควรถามยาและถ่าย X-ray ต้นขาอีกข้าง",
+  "mnemonic": "<b>\"Neck ในแคปซูล · Inter ระหว่างสองปุ่ม · Sub ใต้ปุ่มเล็ก 5 ซม.\"</b>",
+  "guide": "Schwartz's Principles of Surgery 11th ed. 2019 (Orthopedic Surgery); Shane E, et al. Atypical femoral fractures: ASBMR task force second report (J Bone Miner Res 2014;29:1–23)",
+  "variants": [
+   "หญิง 70 ปี กิน alendronate 9 ปี ปวดต้นขาก่อนล้มเบา ๆ แล้วหักขวาง → <b>atypical femoral fracture</b>",
+   "ชาย 45 ปี ตกตึก femoral neck หักเคลื่อน → <b>จัดเข้าที่และตรึงด่วน</b> เพื่อลด AVN",
+   "หญิง 82 ปี เดินได้เองก่อนล้ม femoral neck หักเคลื่อน → <b>เปลี่ยนข้อสะโพกเทียม</b>",
+   "หญิง 78 ปี intertrochanteric แบบไม่มั่นคง → <b>cephalomedullary nail</b>"
+  ]
+ },
+ "2025|Oct|87": {
+  "ans": "B",
+  "tags": [
+   "2.3.18 Injury & poisoning",
+   "2.3.13 Musculoskeletal & connective tissue"
+  ],
+  "notes": "<b>โจทย์ที่พิมพ์ในไฟล์ (หน้า 49):</b> {{GRAY}}<br><b>คีย์ (หน้า 53):</b> <b>B</b> (ไม่มีคำอธิบายพิมพ์เพิ่ม มีแต่สไลด์ที่แปะ) · สไลด์ Upper extremities injury I<br><b>สไลด์ที่แปะ 1 \"Mallet finger\":</b> ซ้าย \"tendon\" รูปวาด \"Mallet Finger Injury\" เอ็นเหยียดขาดจากฐาน distal phalanx ปลายนิ้วตก (©MMG 2001) · ขวา \"bone\" X-ray นิ้วด้านข้าง วงส้มรอบชิ้นกระดูกที่หลุดจากฐานด้านหลังของ distal phalanx · มีข้อความค้าง \"Click to add text\" ทั้งสองช่อง<br><b>สไลด์ที่แปะ 2:</b> รูปถ่ายปลายนิ้วตกที่ DIP · รูปใส่ splint พลาสติกให้ DIP เหยียดตรงติดเทป · X-ray ชิ้นกระดูกหักขนาดใหญ่ที่ผิวข้อ DIP · ภาพวาด A, B, C ขั้นตอนตรึงชิ้นกระดูกด้วยลวด (extension block pinning)<br><b>ลายมือ/ไฮไลต์:</b> เหนือหัวข้อ \"= นิ้วที่ปลายตก (เหยียดไม่ขึ้น)\" · ข้าง tendon \"= tendon ขาด = tendon mallet\" · ข้าง bone \"= distal phalanx Fx (mallet Fx)\" · บน X-ray <b>\"หักชิ้นใหญ่ &gt;30% (&gt;1/3) of articular surface ควรผ่า · &lt;30% ให้ใส่ splint\"</b> · ข้างภาพ A \"Sx เมื่อ &lt; หัก &gt;1/3, volar angulation\"",
+  "interp": "นักบาส 25 ปี<b>ลูกบอลกระแทกปลายนิ้ว</b> แล้วเหยียดข้อ DIP เองไม่ได้ แต่จับเหยียดได้ ไม่มีแผล = <b>mallet finger แบบปิด</b> — ถามการรักษาแรกที่เหมาะสม",
+  "why": "ลูกบอลดันปลายนิ้วให้งอทันทีขณะที่เอ็นเกร็ง ทำให้ <b>terminal extensor tendon</b> ขาดจากฐานของ distal phalanx หรือดึงกระดูกหลุดมาด้วย ปลายนิ้วจึงตก การดามให้ <b>DIP เหยียดตรงตลอดเวลา</b>ทำให้ปลายเอ็นอยู่ชิดกันจนติดเอง ใส่ต่อเนื่อง <b>6–8 สัปดาห์</b> แล้วใส่ตอนกลางคืนต่ออีก 2–4 สัปดาห์ โดยปล่อยให้ PIP ขยับได้ · คีย์ในไฟล์ตอบ B และลายมือบนสไลด์เขียนว่า <b>\"&lt;30% ให้ใส่ splint\"</b> กับ \"หักชิ้นใหญ่ &gt;30% ควรผ่า\"",
+  "wrong": {
+   "A": "ผ่าตัดเก็บไว้สำหรับ<b>แผลเปิด ชิ้นกระดูกเกิน 1/3 ของผิวข้อ หรือข้อเคลื่อนไปด้าน volar</b> — จะถูกถ้าเป็นชาย 30 ปี X-ray ชิ้นหัก 50% ของผิวข้อและ <b>distal phalanx เลื่อนไปทางฝ่ามือ</b>",
+   "C": "Buddy taping ยอมให้<b>DIP งอได้ เอ็นจึงไม่ติด</b> ใช้กับข้อที่มั่นคง — จะถูกถ้าเป็นหญิง 20 ปี เล่นวอลเลย์บอล <b>PIP แพลงเล็กน้อย ข้อมั่นคง</b> เหยียดงอได้ครบ",
+   "D": "Dynamic splint ออกแรงดึงโดย<b>ยังให้ข้อขยับได้ตลอด</b> จึงใช้ช่วงฟื้นฟูไม่ใช่ช่วงที่เอ็นยังไม่ติด — จะถูกถ้าเป็นชาย 40 ปี <b>หลังเย็บเอ็นเหยียดที่หลังมือ</b> อยู่ในโปรแกรมกายภาพ",
+   "E": "ฉีด steroid ไม่ช่วยให้เอ็นติด และ<b>ทำให้เอ็นอ่อนแอลง</b> — จะถูกถ้าเป็นหญิง 55 ปี เบาหวาน <b>นิ้วล็อก (trigger finger)</b> งอแล้วสะดุดที่โคนนิ้ว"
+  },
+  "trap": "เห็น<b>เหยียดเองไม่ได้</b>แล้วคิดว่าเอ็นขาดต้องผ่าตัด — ถ้าเป็นแบบปิดและไม่มีชิ้นกระดูกใหญ่ให้ดามก่อนเสมอ และต้องบอกคนไข้ว่า <b>งอ DIP เพียงครั้งเดียวต้องเริ่มนับใหม่</b>",
+  "summary": [
+   "Mallet finger: <b>ปลายนิ้วตก เหยียด DIP เองไม่ได้ แต่ passive เหยียดได้</b> หลังโดนกระแทกปลายนิ้ว เช่น เล่นบอล",
+   "ส่ง <b>X-ray ด้านข้าง</b>ทุกราย เพื่อหาชิ้นกระดูกหลุดและดูว่าข้อเคลื่อนหรือไม่",
+   "รักษาหลัก: <b>splint DIP เหยียดตรงตลอด 6–8 สัปดาห์</b> ปล่อย PIP ให้ขยับเพื่อไม่ให้ข้อติด",
+   "ผ่าตัดเมื่อ<b>แผลเปิด ชิ้นหัก &gt;1/3 ของผิวข้อ หรือ volar subluxation</b>",
+   "ไม่รักษา → <b>swan-neck deformity</b> คือ DIP งอ PIP แอ่น เพราะแรงเหยียดไปรวมที่ PIP",
+   "Jersey finger ตรงข้ามกัน: <b>งอ DIP เองไม่ได้</b> จาก FDP ขาด มักเป็นนิ้วนาง → ผ่าตัดเร็วภายใน 1–2 สัปดาห์",
+   "Boutonnière: <b>central slip ขาดที่ PIP</b> → PIP งอ DIP แอ่น ให้ดาม PIP เหยียด"
+  ],
+  "opinion": "เห็นด้วยกับคีย์ B <b>มั่นใจสูงมาก</b> เป็นการรักษามาตรฐานของแบบปิด โจทย์ไม่ได้ให้ผล X-ray ในทางปฏิบัติต้อง<b>ถ่ายด้านข้างก่อนดาม</b> และเลี่ยงการแอ่น DIP มากจนผิวด้านหลังขาดเลือด",
+  "mnemonic": "<b>\"Mallet ปลายตก → ดามตรง 6–8 สัปดาห์ ห้ามงอแม้ครั้งเดียว\"</b>",
+  "guide": "Valdes K, et al. Conservative treatment of mallet finger: a systematic review (J Hand Ther 2015;28:237–245); Tintinalli's Emergency Medicine 9th ed. 2020 (Hand injuries)",
+  "variants": [
+   "ชาย 20 ปี รักบี้ ดึงเสื้อคู่แข่งแล้วงอปลายนิ้วนางไม่ได้ → <b>jersey finger ผ่าตัดซ่อม FDP</b>",
+   "หญิง 30 ปี นิ้วกระแทก PIP งอค้าง DIP แอ่น 2 สัปดาห์ต่อมา → <b>boutonnière ดาม PIP เหยียด</b>",
+   "ชาย 35 ปี มีดบาดหลังข้อ DIP เหยียดปลายนิ้วไม่ได้ → <b>ล้างแผลและเย็บซ่อมเอ็น</b>",
+   "ชาย 25 ปี ดามครบ 8 สัปดาห์แล้วเหยียดได้ → <b>ใส่เฉพาะกลางคืนต่อ 2–4 สัปดาห์</b>"
+  ]
+ },
+ "2025|Oct|88": {
+  "ans": "C",
+  "tags": [
+   "2.3.13 Musculoskeletal & connective tissue"
+  ],
+  "notes": "<b>โจทย์ที่พิมพ์ในไฟล์ (หน้า 49):</b> {{GRAY}}<br><b>คีย์ (หน้า 54):</b> <b>C</b> (ไม่มีคำอธิบายพิมพ์เพิ่ม มีแต่สไลด์ที่แปะ) · สไลด์ Soft tissue rheumatism<br><b>สไลด์ที่แปะ 1 \"Ganglion cyst\":</b> <b>Pathology</b> – Dorsal ganglion cyst : origin from SL interval – Volar ganglion cyst · Near radial artery · Can come from CMCJ arthritis or FCR tendon · Df/Dx : radial artery aneurysm – DIPJ , mucous cyst · Associated with OA DIPJ · <b>Rx : Observe, **Aspiration, Surgery</b> · ภาพวาดกระดูกข้อมือ 2 ภาพ (Ganglion, Joint capsule, Scaphoid, Lunate, Triquetrum, Pisiform, Trapezium, Trapezoid, Capitate, Hamate, Scapholunate ligament) · รูปส่องไฟผ่านก้อนที่ข้อมือ<br><b>สไลด์ที่แปะ 2 \"2. Ganglion cyst\":</b> รูปก้อนที่ DIP · X-ray นิ้วมีลูกศรชี้ข้อเสื่อม · รูปก้อนหลังข้อมือ · รูปก้อนด้าน volar ของข้อมือ 2 รูป (a) · รูปก้อนขณะผ่าตัด (b)<br><b>ลายมือบนสไลด์ 1:</b> \"ถ้า Dx ไม่ผิด → ไม่ turn malignant sure แต่บางคน[อ่านไม่ออก]มีโอกาส [อ่านไม่ออก]% → เป็นโอกาสที่เรา Dx ผิดตั้งแต่ต้น\" · เหนือ aneurysm \"(AVM)\" · ข้าง Aspiration \"ต้องมั่นใจก่อนว่าไม่เป็น AVM\" \"= therapeutic diagnosis (แต่ทำ transillumination ก่อน) → หากเป็น AVM; aspiration จะเลือดออกมาก [อ่านไม่ออก]\" \"ได้ clear yellowish jelly-liked content = confirm Dx → ∴ ไม่ค่อยได้ US, MRI\" · บนรูปส่องไฟ \"ช่วย Dx\" \"Transillumination test = ส่องไฟในที่มืด จะเห็นว่าเรืองแสง (ถ้าเป็น clear liquid content) (ใช้แยก ganglion cyst จาก mass) ถ้าผล equivocal (ไม่เรืองแสงมาก) = ส่ง USG (อย่าเพิ่งรีบ aspirate)\"<br><b>ลายมือบนสไลด์ 2:</b> \"(common)\" \"= m/c tumour of hand\" \"เจอได้ทุกตน.ที่มี synovium\" · \"DIP jt = Heberden's nodes (in OA)\" · \"OA change · osteophyte · jt space narrowing\" · \"* จำภาพ!! m/c site = dorsal ganglion cyst (SL) · เกิดจาก scapholunate ligament injury = synovium form เป็นกระเปาะโผล่ขึ้นมาเป็น cyst\" · \"volar ganglion cyst (2nd m/c)\" · \"DDx vascular malformation\"<br><b>ไฮไลต์:</b> เขียว Dorsal ganglion cyst, Volar ganglion cyst, DIPJ mucous cyst · เหลือง from SL interval, Df/Dx radial artery aneurysm, OA DIPJ, Observe, Aspiration, Surgery, clear yellowish jelly-liked",
+  "interp": "หญิง 32 ปี ก้อนเรียบกลม 1.5 ซม.ที่<b>หลังข้อมือ</b>หลายเดือน ไม่เจ็บ <b>ส่องไฟผ่านได้สว่าง และโตยุบได้</b> = ถุงน้ำที่มีของเหลวใส คือ <b>ganglion cyst</b> — ถามการวินิจฉัย",
+  "why": "Ganglion เป็นถุงที่มี<b>เมือกใสข้นคล้ายเจลลี่</b> ต่อกับข้อหรือปลอกเอ็นผ่านก้านแบบลิ้นทางเดียว ก้อนจึง<b>โตขึ้นเมื่อใช้งานและยุบได้</b> ตำแหน่งที่พบมากที่สุดคือหลังข้อมือเหนือ <b>scapholunate ligament</b> รองลงมาคือด้าน volar ใกล้ radial artery ของเหลวใสทำให้<b>ส่องไฟผ่านได้</b> ต่างจากก้อนตันที่ทึบแสง · คีย์ในไฟล์ตอบ C และลายมือบนสไลด์เขียนว่า <b>\"m/c site = dorsal ganglion cyst\"</b> กับ \"ส่องไฟในที่มืด จะเห็นว่าเรืองแสง\"",
+  "wrong": {
+   "A": "Giant cell tumor of tendon sheath เป็น<b>ก้อนตันแข็ง ส่องไฟไม่ผ่าน</b> มักอยู่ที่นิ้วด้าน volar — จะถูกถ้าเป็นหญิง 40 ปี <b>ก้อนแข็งขรุขระที่นิ้วชี้</b> โตช้า ไม่ยุบ ขยับไปกับเอ็น",
+   "B": "Lipoma <b>นุ่มหยุ่น กดแล้วลื่นหนีนิ้ว (slip sign)</b> ขนาดคงที่ พบที่หลัง ไหล่ แขน มากกว่าหลังข้อมือ — จะถูกถ้าเป็นชาย 45 ปี <b>ก้อนนุ่มใต้ผิวหนังที่หลัง</b> 5 ซม. ไม่เจ็บ มานาน 3 ปี",
+   "D": "Rheumatoid nodule เป็น<b>ก้อนแข็งทึบแสงที่จุดกดทับ</b> เช่น หลังศอก ใน RA ที่ RF สูง — จะถูกถ้าเป็นหญิง 50 ปี <b>RA หลายปี RF สูง</b> มีก้อนไม่เจ็บที่ปลายแขนด้านหลัง",
+   "E": "Sebaceous (epidermoid) cyst <b>ติดกับผิวหนังและมีรูเปิดตรงกลาง (punctum)</b> ภายในเป็น keratin ทึบแสง — จะถูกถ้าเป็นชาย 30 ปี <b>ก้อนที่หลังคอมีรูดำ</b> บีบได้สารขาวกลิ่นเหม็น"
+  },
+  "trap": "เห็นก้อนแล้วรีบเจาะดูด — ก้อนด้าน <b>volar อยู่ชิด radial artery</b> ต้องคลำชีพจรและส่องไฟก่อน หากไม่สว่างหรือเต้นตามชีพจรให้<b>ส่ง ultrasound</b> ก่อน เพราะอาจเป็นหลอดเลือดโป่งพอง",
+  "summary": [
+   "Ganglion: ก้อนที่พบบ่อยที่สุดของมือและข้อมือ <b>เรียบ ไม่เจ็บ โตยุบได้ ส่องไฟผ่าน</b>",
+   "ตำแหน่ง: <b>หลังข้อมือ (scapholunate)</b> มากที่สุด · รองมาคือด้าน volar ใกล้ radial artery",
+   "Mucous cyst: อยู่ที่ <b>DIP ร่วมกับ OA</b> กดโคนเล็บจนเล็บเป็นร่องตามยาวได้",
+   "ไม่มีอาการ: <b>สังเกตอาการ</b> เพราะยุบเองได้ราวครึ่งหนึ่งในหลายปี และไม่กลายเป็นมะเร็ง",
+   "รบกวนหรือปวด: <b>เจาะดูด</b> ได้เมือกใสข้นยืนยันการวินิจฉัย แต่กลับเป็นซ้ำบ่อยกว่าครึ่ง",
+   "กลับเป็นซ้ำหรือกดเส้นประสาท: <b>ผ่าตัดเลาะออกพร้อมก้าน</b> กลับเป็นซ้ำน้อยกว่า",
+   "ภาพถ่ายส่งเมื่อไม่ชัด: <b>ultrasound ก่อน</b> · MRI เมื่อปวดข้อมือโดยคลำก้อนไม่ได้ (occult)"
+  ],
+  "opinion": "เห็นด้วยกับคีย์ C <b>มั่นใจสูงมาก</b> ทั้งตำแหน่ง การส่องไฟ และการโตยุบตรงกันหมด วินิจฉัยได้ทางคลินิก คำว่า fluctuating ในโจทย์หมายถึง<b>ก้อนมีของเหลว</b> ไม่ใช่ฝี เพราะไม่เจ็บ",
+  "mnemonic": "<b>\"หลังข้อมือ + ไฟทะลุ + โตยุบได้ = ganglion\"</b>",
+  "guide": "Gude W, Morelli V. Ganglion cysts of the wrist (Curr Rev Musculoskelet Med 2008;1:205–211); Schwartz's Principles of Surgery 11th ed. 2019 (Surgery of the Hand and Wrist)",
+  "variants": [
+   "หญิง 28 ปี ganglion หลังข้อมือ ไม่ปวด ไม่กังวลเรื่องรูปลักษณ์ ทำอะไร → <b>สังเกตอาการ</b>",
+   "หญิง 62 ปี ก้อนใสข้างข้อ DIP เล็บเป็นร่องตามยาว → <b>digital mucous cyst</b>",
+   "ชาย 50 ปี ก้อนด้าน volar เต้นตามชีพจร หลังเคยใส่สาย radial artery → <b>pseudoaneurysm ห้ามเจาะ</b>",
+   "หญิง 30 ปี ก้อนกลับมาหลังเจาะ 2 ครั้ง ปวดเวลาทำงาน → <b>ผ่าตัดเลาะพร้อมก้าน</b>"
+  ]
+ },
+ "2025|Oct|89": {
+  "ans": "A",
+  "tags": [
+   "2.3.13 Musculoskeletal & connective tissue"
+  ],
+  "notes": "<b>โจทย์ที่พิมพ์ในไฟล์ (หน้า 50):</b> {{GRAY}}<br><b>คีย์ (หน้า 55–56):</b> <b>A</b> (ไม่มีคำอธิบายพิมพ์เพิ่ม มีแต่สไลด์ที่แปะ) · สไลด์ Soft tissue rheumatism<br><b>สไลด์ที่แปะ 1 \"Rotator cuff syndrome\":</b> Acute : shoulder pain + inflammation · Subacute : painful arc syndrome – Painful arc (˚60-120 active abduction) – Neer's impingement test + – Hawkin-Kennedy test + · Chronic : stiff shoulder or loss active ROM – Frozen shoulder – Partial / full thickness rotator cuff tear<br><b>สไลด์ที่แปะ 2 \"Physical examination\":</b> Muscle atrophy · Tender point · ROM shoulder ( active/passive ) · Impingement test ( Neer's , Hawkin ) · Tendon/muscle test ( Jobe's , Lift-off test , resisted external rotation test ) · <b>Investigation</b> – Plain X-ray – MRI – Ultrasound<br><b>สไลด์ที่แปะ 3 \"Treatment\":</b> <b>Pain , no impingement , no stiffness , full active ROM → conservative Rx ( 3 mo. )</b> · Impingement → Work up causes + associated pathology → Conservative Rx +/- steroid injection → Acromioplasty · Loss active ROM → Suspected rotator cuff pathology ( work up USG , MRI ) → Try conservative Rx → Surgery · Frozen shoulder → Pain control + ROM therapy → Manipulation under anesthesia → Surgery · ภาพวาด Torn rotator cuff / Repaired rotator cuff<br><b>ลายมือบนสไลด์ 1:</b> \"แยก pain จาก &lt; shoulder / c spine\" · ข้าง Painful arc \"เริ่มมี pain ตอน\" \"เริ่มใช้\" \"initiation จะไม่ปวด ∵ ใช้ deltoid → หลังจากนั้นค่อยใช้ rotator cuff ตั้งแต่ 60˚ เป็นต้นไป = เริ่มปวด\" \"= acromion มี hook ไปโดน supraspinatus tendon (พบร่วมกับ rotator cuff tendinitis; [อ่านไม่ออก])\" · ใต้ stiff shoulder \"[อ่านไม่ออก] passive ROM : ทำไม่[อ่านไม่ออก]\" · Frozen shoulder \"→ asso c̄ thyroid, DM\" · tear \"= คนแก่ มี chronic pain มานาน [อ่านไม่ออก]\" · รูป Neer's impingement test \"= ยกแขนขึ้น (forward flexion) · นิ้วโป้งชี้พื้น = เอา tendon ไปชน acromion [อ่านไม่ออก]\" · รูป Hawkin-Kennedy test \"forward flex\" \"flex elbow 90˚\" \"internal rotate\"<br><b>ลายมือบนสไลด์ 2:</b> \"for shoulder syndrome\" · Jobe's \"= forward flex + นิ้วโป้งชี้พื้น → ที่แขน 90 แล้ว resist = ตรวจ supraspinatus\" · Lift-off test \"= มือไพล่หลัง (int rotate) สู้มือหมอ = ตรวจ subscapularis\" · Resisted ext rotation \"= ตรวจ infraspinatus + teres minor\" · Plain X-ray \"→ ควรส่ง X-ray ก่อน MRI = เพื่อ r/o calcific tendinitis\"<br><b>ไฮไลต์:</b> เหลือง Painful arc, Neer's impingement test, Hawkin-Kennedy test, stiff shoulder, loss active ROM, Frozen shoulder, Partial / full thickness rotator cuff tear, Tender point, ROM, Impingement test, Tendon/muscle test, Plain X-ray, MRI, Ultrasound",
+  "interp": "วัยรุ่น 17 ปี<b>ปวดไหล่ด้านนอกหลังเริ่มยกน้ำหนัก</b> ปวดเมื่อยกเหนือศีรษะและเมื่อต้านแรงกางกับหมุนออก แต่ <b>passive ROM เต็ม</b> = <b>rotator cuff tendinopathy จากใช้งานเกิน</b> — ถามการรักษาแรก",
+  "why": "การยกน้ำหนักเหนือศีรษะซ้ำ ๆ ทำให้ supraspinatus และ infraspinatus ล้าและอักเสบ หัวกระดูก humerus จึงเลื่อนขึ้นไปเบียดใต้ acromion เกิด <b>subacromial pain</b> เมื่อฝึกกล้ามเนื้อ <b>rotator cuff กับกลุ่มที่คุมสะบัก</b>ให้แข็งแรง หัวกระดูกจะกลับมาอยู่กลางเบ้าและหายปวดได้โดยไม่ผ่าตัด จึงเริ่มด้วย<b>กายภาพและลดท่าที่กระตุ้นราว 3 เดือน</b> แรงยังดีและ ROM เต็มจึงไม่ต้องรีบทำ MRI · คีย์ในไฟล์ตอบ A และแปะสไลด์ว่า <b>\"no stiffness, full active ROM → conservative Rx (3 mo.)\"</b>",
+  "wrong": {
+   "B": "ฉีด steroid <b>ลดปวดได้เพียงระยะสั้น</b> และทำให้เอ็นอ่อนแอ จึงไม่ใช้เป็นขั้นแรกในวัยรุ่น — จะถูกถ้าเป็นชาย 50 ปี ทำกายภาพ 8 สัปดาห์แล้ว<b>ยังปวดจนฝึกต่อไม่ได้</b>",
+   "C": "ผ่าตัดขยายช่องใต้ acromion <b>ไม่ได้ผลดีกว่าการออกกำลังกาย</b>ในงานวิจัยแบบสุ่ม — จะถูกถ้าเป็นชาย 45 ปี ตกบันได <b>rotator cuff ขาดเต็มความหนาเฉียบพลัน</b> ยกแขนไม่ขึ้น ต้องส่งศัลยแพทย์",
+   "D": "NSAID ช่วยลดปวดได้ แต่<b>คล้องแขนนาน 2 สัปดาห์ทำให้ไหล่ติดและกล้ามเนื้อลีบ</b> — จะถูกถ้าเป็นชาย 19 ปี <b>ไหล่หลุดครั้งแรก</b> จัดเข้าที่แล้ว ต้องพักในสายคล้องช่วงสั้น",
+   "E": "MRI เก็บไว้เมื่อ<b>สงสัยเอ็นขาด หรือไม่ดีขึ้นหลังกายภาพ</b> และควรถ่าย X-ray ก่อน — จะถูกถ้าเป็นชาย 55 ปี ล้มแล้ว<b>ยกแขนเองไม่ขึ้น drop-arm บวก</b> แต่จับยกได้เต็ม"
+  },
+  "trap": "ปวดไหล่แล้วรีบส่ง MRI หรือให้พักนิ่ง — ใช้ <b>active กับ passive ROM</b> แยกก่อน passive เต็มไม่ใช่ไหล่ติด และแรงยังดีไม่ใช่เอ็นขาด จึงเริ่มที่<b>การออกกำลังเฉพาะกลุ่ม</b>",
+  "summary": [
+   "Rotator cuff tendinopathy: <b>ปวดด้านนอกไหล่เมื่อยกเหนือศีรษะ</b> และมี painful arc ช่วง 60–120°",
+   "รักษาแรก: <b>กายภาพเสริม rotator cuff และสะบัก</b> ปรับท่ายกน้ำหนัก ราว 6–12 สัปดาห์",
+   "ตรวจ: <b>Neer/Hawkins = impingement</b> · Jobe = supraspinatus · lift-off = subscapularis · ต้านหมุนออก = infraspinatus",
+   "เอ็นขาด: <b>active ยกไม่ขึ้นแต่ passive เต็ม</b> drop-arm บวก → ultrasound หรือ MRI",
+   "Frozen shoulder: <b>active และ passive เสียทั้งคู่</b> โดยเฉพาะหมุนออก พบในเบาหวานและไทรอยด์",
+   "ภาพแรกคือ <b>X-ray</b> ดูหินปูน ข้อเสื่อม และรูป acromion ก่อนส่ง MRI",
+   "วัยรุ่นที่ใช้ไหล่ซ้ำ ให้คิดถึง <b>ข้อไหล่หลวมและ proximal humeral epiphysitis</b> ด้วย"
+  ],
+  "opinion": "เห็นด้วยกับคีย์ A <b>มั่นใจสูง</b> ตรงกับ BMJ Rapid Recommendation 2019 ที่<b>ไม่แนะนำผ่าตัดขยายช่องใต้ acromion</b> ให้ NSAID ช่วงสั้นร่วมได้ แต่ส่วนที่ทำให้ช้อย D ผิดคือการพักนิ่ง 2 สัปดาห์",
+  "mnemonic": "<b>\"ไหล่ปวดยกสูง passive เต็ม → ฝึก cuff + สะบัก ไม่พักนิ่ง\"</b>",
+  "guide": "Vandvik PO, et al. Subacromial decompression surgery for adults with shoulder pain: a clinical practice guideline (BMJ 2019;364:l294); AAOS Management of Rotator Cuff Injuries (2019)",
+  "variants": [
+   "หญิง 55 ปี เบาหวาน ไหล่ขยับไม่ได้ทั้ง active และ passive 4 เดือน → <b>frozen shoulder</b>",
+   "ชาย 65 ปี ล้มแล้วยกแขนไม่ขึ้น จับยกได้เต็ม ส่งอะไร → <b>ultrasound หรือ MRI หาเอ็นขาด</b>",
+   "หญิง 45 ปี ปวดไหล่รุนแรงฉับพลัน X-ray มีหินปูนใกล้ greater tuberosity → <b>calcific tendinitis</b>",
+   "เด็กชาย 13 ปี นักเบสบอลตำแหน่งขว้าง ปวดไหล่ X-ray แผ่นการเติบโตกว้าง → <b>พักขว้างจนหาย</b>"
+  ]
+ },
+ "2025|Oct|90": {
+  "ans": "A",
+  "tags": [
+   "2.3.13 Musculoskeletal & connective tissue"
+  ],
+  "notes": "<b>โจทย์ที่พิมพ์ในไฟล์ (หน้า 50):</b> {{GRAY}}<br><b>คีย์ (หน้า 56):</b> <b>A</b> · \"Tenderness over the lateral epicondyle -&gt; Tennis elbow, โดนพวก Extensor muscle\"<br><b>ลายมือ/ไฮไลต์:</b> ไม่มี",
+  "interp": "แม่บ้าน 45 ปี<b>ปวดด้านนอกศอก</b> 2 เดือน แย่ลงเมื่อยกของ บิดผ้า ไขสกรู กดเจ็บที่ lateral epicondyle และ<b>ต้านกระดกข้อมือแล้วเจ็บ</b> = <b>lateral epicondylitis</b> — ถามการวินิจฉัย",
+  "why": "กล้ามเนื้อกระดกข้อมือเกาะร่วมกันที่ lateral epicondyle ตัวที่เสียบ่อยสุดคือ <b>extensor carpi radialis brevis (ECRB)</b> การบิดและยกซ้ำทำให้เอ็น<b>ฉีกเล็ก ๆ และเสื่อม (tendinosis)</b> มากกว่าอักเสบ จึงเจ็บเมื่อ<b>ต้านการกระดกข้อมือหรือเหยียดนิ้วกลาง</b>ขณะศอกเหยียด วินิจฉัยจากการตรวจได้โดยไม่ต้องถ่ายภาพ รักษาด้วยการลดกิจกรรมที่กระตุ้นและออกกำลังแบบลงน้ำหนัก · คีย์ในไฟล์ตอบ A และเขียนว่า <b>\"Tenderness over the lateral epicondyle -&gt; Tennis elbow, โดนพวก Extensor muscle\"</b>",
+  "wrong": {
+   "B": "Medial epicondylitis เจ็บ<b>ด้านในศอก และเจ็บเมื่อต้านงอข้อมือหรือคว่ำมือ</b> — จะถูกถ้าเป็นชาย 40 ปี เล่นกอล์ฟ <b>กดเจ็บที่ medial epicondyle</b> และกำมือแล้วปวดด้านใน",
+   "C": "Olecranon bursitis เป็น<b>ก้อนบวมนุ่มที่ปลายศอกด้านหลัง</b> ไม่เกี่ยวกับแรงกระดกข้อมือ — จะถูกถ้าเป็นช่างปูพื้น 50 ปี <b>หลังศอกบวมเป็นถุงน้ำ</b>หลังเท้าศอกนาน",
+   "D": "Radial tunnel syndrome กดเจ็บ<b>ต่ำกว่า lateral epicondyle 3–5 ซม.</b> และปวดเมื่อต้านหงายมือ — จะถูกถ้าเป็นชาย 38 ปี ปวดลึกที่แขนท่อนล่าง <b>รักษา tennis elbow แล้วไม่ดีขึ้น</b>",
+   "E": "Cervical radiculopathy มี<b>ปวดคอร้าวลงแขน ชา หรืออ่อนแรงตาม dermatome</b> และ Spurling บวก — จะถูกถ้าเป็นชาย 52 ปี ปวดคอร้าวถึงนิ้วกลาง <b>triceps อ่อนแรงและ reflex ลดลง</b>"
+  },
+  "trap": "สลับระหว่าง tennis กับ golfer — ให้ใช้<b>ทิศที่ออกแรงต้าน</b> กระดกข้อมือขึ้นเจ็บคือด้านนอก งอข้อมือเจ็บคือด้านใน และอย่าคิดว่าเป็นเฉพาะนักกีฬา เพราะ<b>งานบ้านซ้ำ ๆ</b>ก็เป็นได้",
+  "summary": [
+   "Tennis elbow: กดเจ็บที่ lateral epicondyle และ<b>เจ็บเมื่อต้านกระดกข้อมือ</b> (Cozen test) พบบ่อยอายุ 35–55 ปี",
+   "เอ็นที่เสีย: <b>ECRB</b> เป็นการเสื่อม (tendinosis) มากกว่าการอักเสบ จึงหายช้าเป็นเดือน",
+   "รักษาแรก: <b>ลดกิจกรรมที่กระตุ้น + ออกกำลังเอ็นแบบลงแรง</b> อาจใช้สายรัดใต้ศอกหรือ NSAID ทา",
+   "ฉีด steroid: <b>ดีช่วง 6 สัปดาห์แรก แต่ 1 ปีแย่กว่า</b> และกลับเป็นซ้ำมากกว่า",
+   "ส่วนใหญ่<b>หายเองภายใน 1 ปี</b> · ผ่าตัดเมื่อรักษาเต็มที่ 6–12 เดือนแล้วไม่ดีขึ้น",
+   "Golfer's elbow: <b>medial epicondyle กลุ่มงอข้อมือ</b> ต้องตรวจ ulnar nerve ร่วมด้วยเพราะอยู่ชิดกัน",
+   "ส่ง X-ray เมื่อ<b>ข้อขยับได้จำกัด มีอุบัติเหตุ หรืออาการไม่ตรงแบบ</b>"
+  ],
+  "opinion": "เห็นด้วยกับคีย์ A <b>มั่นใจสูงมาก</b> มีครบทั้งตำแหน่งกดเจ็บและการทดสอบต้านแรง ข้อสังเกตคือชื่อ epicondylitis ใช้กันมานาน แต่พยาธิจริงเป็น <b>tendinosis</b> ยาต้านอักเสบจึงช่วยได้แค่ระยะสั้น",
+  "mnemonic": "<b>\"Lateral–Tennis–กระดกขึ้น · Medial–Golf–งอลง\"</b>",
+  "guide": "Coombes BK, et al. Corticosteroid injection, physiotherapy, or both in lateral epicondylalgia (JAMA 2013;309:461–469); Bisset L, et al. (BMJ 2006;333:939)",
+  "variants": [
+   "หญิง 40 ปี tennis elbow 1 เดือน ยังไม่เคยรักษา เริ่มอย่างไร → <b>ลดกิจกรรมและออกกำลังเอ็น</b>",
+   "ชาย 45 ปี ช่างไม้ ปวดด้านในศอก ชานิ้วก้อย → <b>golfer's elbow ร่วมกับ ulnar neuropathy</b>",
+   "ชาย 60 ปี หลังศอกบวมแดงร้อน มีไข้ มีแผลถลอก → <b>septic olecranon bursitis เจาะตรวจ</b>",
+   "เด็กหญิง 2 ปี ถูกดึงแขน ไม่ยอมงอศอก แขนคว่ำแนบตัว → <b>radial head subluxation</b>"
+  ]
+ },
+ "2025|Oct|91": {
+  "ans": "C",
+  "tags": [
+   "2.3.13 Musculoskeletal & connective tissue"
+  ],
+  "notes": "<b>โจทย์ที่พิมพ์ในไฟล์ (หน้า 50):</b> {{GRAY}}<br><b>คีย์ (หน้า 56):</b> <b>C</b> · จากโจทย์+ตัวเลือก ชาย 60 ปี ดูมีประวัติ heavy manual labor, slow growing, limit extension ดูน่าจะเข้าได้กับ Osteophyte มากที่สุด · A -&gt; ควร tender · B,D -&gt; โจทย์น่าจะให้ประวัติหรือ clue อื่นของโรคมาด้วย · E -&gt; มักเจอในอายุน้อยมากกว่า · Note: จริง ๆ ควรมี Film มาให้<br><b>ลายมือ/ไฮไลต์:</b> ไม่มี",
+  "interp": "ชาย 60 ปี<b>ทำงานหนักมานาน</b> ก้อนหลังศอก<b>แข็งเหมือนกระดูก ไม่เจ็บ โตช้า และเหยียดศอกไม่สุด</b> = กระดูกงอกที่ olecranon จาก <b>ข้อศอกเสื่อม</b> — ถามการวินิจฉัยที่เป็นไปได้มากที่สุด",
+  "why": "งานใช้แรงแขนนานหลายปีทำให้ข้อศอกเสื่อม ร่างกายสร้าง<b>กระดูกงอกที่ขอบข้อ</b> โดยเฉพาะปลาย olecranon และในแอ่ง olecranon fossa เมื่อเหยียดแขน กระดูกงอกจะชนกันก่อน จึง<b>เหยียดไม่สุดและปวดช่วงปลายการเหยียด</b> ก้อนที่<b>แข็งเท่ากระดูกและขยับไม่ได้</b>ทำให้ก้อนน้ำ ก้อนยูริก และก้อนรูมาตอยด์เข้าได้น้อยกว่า ควรยืนยันด้วย X-ray · คีย์ในไฟล์ตอบ C และเขียนว่า <b>\"heavy manual labor, slow growing, limit extension\"</b> เข้ากับ osteophyte มากที่สุด",
+  "wrong": {
+   "A": "Olecranon bursitis เป็น<b>ก้อนนุ่มมีน้ำ คลึงแล้วกระเพื่อม</b> และข้อศอกยังเหยียดได้เกือบเต็ม — จะถูกถ้าเป็นชาย 45 ปี เท้าศอกทำงานนาน <b>หลังศอกบวมนุ่มเป็นถุง</b> กดเจ็บเล็กน้อย",
+   "B": "Rheumatoid nodule <b>แข็งคล้ายยาง ขยับได้ใต้ผิวหนัง</b> และพบใน RA ที่เป็นมานาน — จะถูกถ้าเป็นหญิง 55 ปี <b>ข้อมือและ MCP บวม 2 ข้างมา 10 ปี</b> anti-CCP สูง มีก้อนหลังศอก",
+   "D": "Gouty tophus เป็น<b>ก้อนแข็งปนนุ่ม เห็นสีขาวเหลืองคล้ายชอล์ก</b> ในคนเป็นเกาต์หลายปี — จะถูกถ้าเป็นชาย 60 ปี <b>ข้อหัวแม่เท้าอักเสบซ้ำ</b> uric acid 10 mg/dL มีก้อนที่ศอกและใบหู",
+   "E": "Osteochondroma โตในวัยรุ่นและ<b>หยุดโตเมื่อแผ่นการเติบโตปิด</b> มักอยู่รอบเข่า — จะถูกถ้าเป็นชาย 16 ปี <b>ก้อนแข็งเหนือเข่า</b> X-ray เห็นโพรงกระดูกต่อเนื่องกับก้อน"
+  },
+  "trap": "เห็นก้อนหลังศอกแล้วตอบ <b>olecranon bursitis</b> เพราะพบบ่อยที่สุด — ให้ดู<b>เนื้อสัมผัส</b>ก่อน แข็งเหมือนกระดูกและเหยียดไม่สุดชี้ไปที่ข้อหรือกระดูก ไม่ใช่ถุงน้ำใต้ผิวหนัง",
+  "summary": [
+   "ข้อศอกเสื่อม: ชายวัยกลางคนขึ้นไป <b>ใช้แรงแขนมาก เหยียดไม่สุด</b> ปวดตอนสุดช่วงขยับ",
+   "X-ray: <b>osteophyte ที่ olecranon และ coronoid</b> อาจมี loose body แต่ช่องข้อกลางมักยังเหลือ",
+   "รักษาแรก: <b>ปรับกิจกรรม ยาแก้ปวด กายภาพ</b> · ขยับติดมาก → ผ่าตัดเอากระดูกงอกออก",
+   "Olecranon bursitis: <b>นุ่ม กระเพื่อม ข้อขยับได้</b> · แดงร้อนหรือมีไข้ → เจาะน้ำย้อมเชื้อและดูผลึก",
+   "Rheumatoid nodule: <b>RF/anti-CCP สูง</b> อยู่ที่จุดกดทับของปลายแขน เป็นก้อนแน่นไม่เจ็บ",
+   "Tophus: <b>เกาต์เรื้อรัง</b> เจาะพบผลึกรูปเข็ม negatively birefringent ใต้กล้อง polarized",
+   "Osteochondroma ที่<b>โตหรือปวดหลังวัยรุ่น</b> → ระวังกลายเป็น chondrosarcoma"
+  ],
+  "opinion": "เห็นด้วยกับคีย์ C แต่<b>มั่นใจปานกลาง</b> เพราะโจทย์ไม่มี X-ray และข้อศอกเสื่อมมักมาด้วยข้อฝืดมากกว่าคลำก้อน คีย์เองก็จดว่าควรมี film ในทางปฏิบัติ<b>ต้องถ่าย X-ray ก่อนสรุป</b>",
+  "mnemonic": "<b>\"ก้อนหลังศอก: นุ่ม = bursa · ยาง = RA · ชอล์ก = gout · กระดูก = osteophyte\"</b>",
+  "guide": "Harrison's Principles of Internal Medicine 22nd ed. 2025 (Osteoarthritis); Miller's Review of Orthopaedics 8th ed. 2020 (Elbow arthritis)",
+  "variants": [
+   "ชาย 50 ปี หลังศอกบวมนุ่ม ไม่แดง ขยับข้อได้เต็ม → <b>olecranon bursitis แบบไม่ติดเชื้อ</b>",
+   "ชาย 62 ปี ข้อศอกเสื่อม ศอกล็อกเป็นพัก ๆ สาเหตุ → <b>loose body ในข้อ</b>",
+   "ชาย 30 ปี osteochondroma ที่ femur โตขึ้นและปวดใน 6 เดือน → <b>สงสัย chondrosarcoma ส่ง MRI</b>",
+   "ชาย 58 ปี ก้อนที่ศอกแตกมีสารขาวคล้ายชอล์ก → <b>tophaceous gout ให้ยาลดกรดยูริก</b>"
+  ]
+ },
+ "2025|Oct|92": {
+  "ans": "B",
+  "tags": [
+   "2.3.13 Musculoskeletal & connective tissue"
+  ],
+  "notes": "<b>โจทย์ที่พิมพ์ในไฟล์ (หน้า 51):</b> {{GRAY}}<br><b>คีย์ (หน้า 56):</b> <b>B</b> · \"เหมือน #88\" (#88 ในไฟล์ตอบ Carpal ganglion cyst และแปะสไลด์ Ganglion cyst: Dorsal ganglion cyst origin from SL interval · Rx : Observe, Aspiration, Surgery · ลายมือ \"Transillumination test = ส่องไฟในที่มืด จะเห็นว่าเรืองแสง\")<br><b>ลายมือ/ไฮไลต์:</b> ไม่มี",
+  "interp": "หญิง 35 ปีทำงานเอกสาร มีก้อนแน่นคล้ายยางที่<b>หลังข้อมือ</b>หลายเดือน ไม่เจ็บ ขนาดคงที่ แต่<b>ส่องไฟผ่านได้สว่าง</b> = ก้อนที่มีของเหลวใส เข้ากับ <b>ganglion cyst</b> — ถามการวินิจฉัย",
+  "why": "ก้อนนี้<b>คลำแน่นคล้ายยาง</b>เพราะเมือกในถุงมีแรงดันสูง จึงดูเหมือนก้อนตัน การส่องไฟเป็นตัวตัดสิน แสงที่<b>ผ่านได้สว่าง</b>แปลว่าข้างในเป็นของเหลวใส ซึ่งบนหลังข้อมือคือถุงที่ยื่นจาก joint capsule แถว <b>scapholunate</b> การที่ขนาดไม่เปลี่ยนตามการใช้งานพบได้เมื่อก้านแคบหรือปิด จึงไม่ตัดโรคนี้ออก ไม่เจ็บก็<b>สังเกตอาการได้</b> · คีย์ในไฟล์ตอบ B และเขียนเพียงว่า <b>\"เหมือน #88\"</b> ซึ่งเป็นข้อ ganglion ที่ส่องไฟผ่านเช่นกัน",
+  "wrong": {
+   "A": "Giant cell tumor of tendon sheath แน่นเหมือนกันแต่เป็น<b>เนื้อตันที่มี hemosiderin แสงจึงไม่ผ่าน</b> — จะถูกถ้าเป็นชาย 42 ปี ก้อนแน่นด้าน volar ของนิ้วกลาง <b>ส่องไฟทึบ MRI สัญญาณต่ำทั้ง T1 และ T2</b>",
+   "C": "Lipoma <b>นิ่มเป็นก้อนไขมัน ไม่แน่นแบบยาง</b> และไม่ยึดกับข้อ — จะถูกถ้าเป็นหญิง 50 ปี ก้อนนิ่มที่ต้นแขน เลื่อนไปมาได้ <b>ultrasound เห็นเนื้อไขมัน</b>ใต้ผิวหนัง",
+   "D": "Rheumatoid nodule เกิดใน<b>คนที่เป็น RA ชัดเจนอยู่แล้ว</b> และเป็นก้อนตัน — จะถูกถ้าเป็นหญิง 48 ปี <b>ข้อมือบวมฝืดเช้า 2 ชั่วโมงมาหลายปี</b> มีก้อนตามแนว ulna ที่ปลายแขน",
+   "E": "Heberden's node เป็น<b>กระดูกงอกแข็งที่ข้อ DIP</b> ไม่ใช่ข้อมือ — จะถูกถ้าเป็นหญิง 65 ปี ปุ่มแข็งที่<b>ข้อปลายนิ้วหลายนิ้ว</b> ปวดเวลาใช้งาน ฝืดเช้าไม่ถึง 30 นาที"
+  },
+  "trap": "อ่านคำว่า <b>firm, rubbery และขนาดไม่เปลี่ยน</b> แล้วตัด ganglion ออก — ganglion ที่ตึงคลำแน่นได้ ให้ใช้<b>ผลส่องไฟ</b>เป็นตัวตัดสิน ก้อนตันทุกชนิดในช้อยแสงไม่ผ่านชัดแบบนี้",
+  "summary": [
+   "ส่องไฟผ่าน = <b>ของเหลวใส</b> · ไม่ผ่าน = ก้อนตัน เลือด หรือ keratin → ultrasound",
+   "Ganglion ที่ตึงมาก <b>คลำแน่นหรือแข็งได้</b> อย่าตัดออกเพราะไม่นิ่ม",
+   "ไม่ใช่ถุงบุเยื่อแท้: ผนังเป็น<b>เส้นใยไม่มี epithelium</b> ข้างในเป็น mucin ที่มี hyaluronic acid",
+   "Occult ganglion: <b>ปวดหลังข้อมือตอนกระดก คลำไม่ได้ก้อน</b> → ยืนยันด้วย ultrasound หรือ MRI",
+   "Volar ganglion ใกล้ radial artery: <b>ทำ Allen test ก่อนผ่าตัด</b> และเลี่ยงการเจาะโดยไม่มี ultrasound",
+   "ห้ามใช้<b>ของหนักทุบก้อน</b> เพราะเสี่ยงกระดูกและเนื้อเยื่อรอบก้อนบาดเจ็บ",
+   "หลังผ่าตัดเปิดหรือส่องกล้อง: เลาะ<b>ก้านและ capsule รอบก้าน</b>ออกเพื่อลดการกลับเป็นซ้ำ"
+  ],
+  "opinion": "เห็นด้วยกับคีย์ B <b>มั่นใจสูง</b> ข้อความว่าขนาดไม่เปลี่ยนต่างจาก ganglion ทั่วไปที่โตยุบได้ แต่ตำแหน่งกับ<b>ผลส่องไฟมีน้ำหนักมากกว่า</b> ถ้าส่องแล้วไม่ชัดจึงส่ง ultrasound",
+  "mnemonic": "<b>\"แน่นแค่ไหนก็ช่าง ไฟทะลุ = ganglion\"</b>",
+  "guide": "Gude W, Morelli V. Ganglion cysts of the wrist (Curr Rev Musculoskelet Med 2008;1:205–211)",
+  "variants": [
+   "ชาย 38 ปี ก้อนแน่นที่นิ้วด้าน volar ส่องไฟไม่ผ่าน โตช้า → <b>giant cell tumor of tendon sheath</b>",
+   "หญิง 26 ปี นักยิมนาสติก ปวดหลังข้อมือตอนกระดก คลำไม่ได้ก้อน → <b>occult dorsal ganglion</b>",
+   "หญิง 35 ปี เจาะก้อนหลังข้อมือได้เมือกใสข้น แปลว่าอะไร → <b>ยืนยัน ganglion ไม่ต้องส่ง MRI</b>",
+   "ชาย 40 ปี ganglion ใน Guyon canal นิ้วก้อยชา → <b>ผ่าตัดคลาย ulnar nerve</b>"
+  ]
+ },
+ "2025|Oct|93": {
+  "ans": "D",
+  "tags": [
+   "2.3.13 Musculoskeletal & connective tissue"
+  ],
+  "notes": "<b>โจทย์ที่พิมพ์ในไฟล์ (หน้า 51):</b> {{GRAY}}<br><b>คีย์ (หน้า 56):</b> <b>D</b> · \"Severe OA, 2-3 compartment -&gt; TKA\" · สไลด์ Arthritis and osteonecrosis<br><b>สไลด์ที่แปะ \"Total Knee Arthroplasty (TKA)\":</b> X-ray เข่าขวาท่าตรง (PORTABLE R) และท่าด้านข้าง หลังใส่ข้อเข่าเทียม<br><b>ลายมือ/ไฮไลต์บนสไลด์:</b> เหนือหัวข้อ \"= Standard Sx for severe OA knee → เปลี่ยนข้อเข่าเทียม (Total knee replacement ; TKR)\" ขีดเส้นใต้ Total Knee Arthroplasty · บนภาพท่าตรง \"โลหะ: femoral &amp; tibial compartment\" \"ช่องว่าง = ultra-high molecular wt. polyethylene (plastic)\" · บนภาพด้านข้าง \"femur = J-shaped\" \"ทำให้ข้อเทียม[อ่านไม่ออก]เหมือน distal femur + proximal tibia = [อ่านไม่ออก]เป็นไปตามธรรมชาติ\"",
+  "interp": "หญิง 70 ปีปวดเข่าสองข้างเรื้อรัง <b>ขาโก่ง เดินได้ไม่ไกล</b> X-ray กระดูกชนกัน<b>ครบทั้ง 3 ช่องข้อ</b> = <b>severe tricompartmental knee OA</b> — ถามการรักษาระยะยาวที่ได้ผลเด็ดขาดที่สุด",
+  "why": "เข่ามี 3 ช่อง คือ medial, lateral และ patellofemoral เมื่อ<b>กระดูกอ่อนหมดทุกช่อง</b> ยาและกายภาพลดปวดได้แต่ไม่คืนผิวข้อ และการผ่าตัดที่แก้เฉพาะช่องเดียวจะเหลือช่องที่เสียไว้ <b>Total knee arthroplasty</b> เปลี่ยนผิวข้อทั้งหมดและ<b>แก้แนวขาโก่ง</b>ไปพร้อมกัน จึงลดปวดและเดินได้ไกลขึ้น ข้อเทียมส่วนใหญ่ใช้ได้เกิน 15–20 ปี ซึ่งเหมาะกับอายุ 70 ปี · คีย์ในไฟล์ตอบ D และเขียนว่า <b>\"Severe OA, 2-3 compartment -&gt; TKA\"</b>",
+  "wrong": {
+   "A": "ฉีด steroid เข้าข้อลดปวดได้เพียง<b>ไม่กี่สัปดาห์ถึง 3 เดือน</b> และฉีดก่อนผ่าตัดใน 3 เดือนเพิ่มเสี่ยงติดเชื้อ — จะถูกถ้าเป็นหญิง 60 ปี OA ปานกลาง <b>ปวดกำเริบมีน้ำในข้อ</b> ต้องการบรรเทาระยะสั้น",
+   "B": "Acetaminophen และกายภาพเป็น<b>การรักษาระยะต้น</b> ไม่พอเมื่อกระดูกชนกันและเดินแทบไม่ได้ — จะถูกถ้าเป็นหญิง 58 ปี <b>OA เล็กน้อย</b> ปวดเวลาขึ้นบันได ยังไม่เคยรักษา",
+   "C": "High tibial osteotomy ย้ายแรงไป<b>ช่อง lateral ที่ต้องยังดีอยู่</b> จึงใช้กับ 3 ช่องเสียไม่ได้ — จะถูกถ้าเป็นชาย 45 ปี ทำงานหนัก ขาโก่ง <b>เสียเฉพาะช่อง medial</b> เอ็นและ ROM ดี",
+   "E": "Unicompartmental <b>เปลี่ยนเพียงช่องเดียว</b> ช่องที่เหลือจึงยังปวด — จะถูกถ้าเป็นหญิง 68 ปี <b>เสียเฉพาะช่อง medial</b> ACL ดี ความโก่งแก้กลับได้ ปวดจุดเดียว"
+  },
+  "trap": "เห็น<b>ขาโก่ง (varus)</b> แล้วเลือก high tibial osteotomy — ให้นับ<b>จำนวนช่องที่เสีย</b>และดูอายุก่อน เสียช่องเดียวในคนอายุน้อยจึงตัดกระดูก เสีย 2–3 ช่องในผู้สูงอายุคือเปลี่ยนข้อทั้งหมด",
+  "summary": [
+   "เลือกผ่าตัดตามช่องที่เสีย: 1 ช่องในคนอายุน้อย = HTO · 1 ช่องในคนอายุมาก = UKA · <b>2–3 ช่อง = TKA</b>",
+   "ข้อบ่งชี้ TKA: <b>ปวดจนใช้ชีวิตลำบากร่วมกับ X-ray รุนแรง</b> และรักษาแบบไม่ผ่าตัดเต็มที่แล้ว",
+   "X-ray ของ OA: <b>ช่องข้อแคบและ osteophyte</b> ร่วมกับ subchondral sclerosis และ cyst ให้ถ่ายท่ายืนลงน้ำหนัก",
+   "รักษาพื้นฐานทุกระยะ: <b>ออกกำลังกาย ลดน้ำหนัก topical NSAID</b> แล้วจึง oral NSAID",
+   "ไม่ใช้ส่องกล้องล้างข้อหรือตัดหมอนรองใน OA เพราะ<b>ไม่ได้ผลดีกว่ากายภาพ</b>",
+   "ห้ามทำ TKA เมื่อ<b>มีการติดเชื้อในข้อหรือกลไกเหยียดเข่าเสีย</b>",
+   "หลังผ่าตัด: <b>ป้องกัน VTE เดินเร็ว</b> · ปวดมากขึ้นภายหลังต้องคิดข้อเทียมติดเชื้อ"
+  ],
+  "opinion": "เห็นด้วยกับคีย์ D <b>มั่นใจสูงมาก</b> โจทย์ให้ครบทั้งอายุ ความพิการ และเสีย 3 ช่อง แนวทาง ACR/AAHKS 2023 แนะว่าเมื่อเข้าเกณฑ์แล้ว<b>ไม่ควรเลื่อนผ่าตัดเพียงเพื่อรอครบเวลา</b>",
+  "mnemonic": "<b>\"1 ช่องหนุ่ม ตัดกระดูก · 1 ช่องแก่ เปลี่ยนครึ่ง · หลายช่อง เปลี่ยนทั้งข้อ\"</b>",
+  "guide": "AAOS Surgical Management of Osteoarthritis of the Knee (2022); Hannon CP, et al. 2023 ACR/AAHKS Guideline for the Optimal Timing of Elective Hip or Knee Arthroplasty",
+  "variants": [
+   "ชาย 42 ปี ขาโก่ง เสียช่อง medial อย่างเดียว ทำงานแบกของ → <b>high tibial osteotomy</b>",
+   "หญิง 55 ปี BMI 31 OA เข่าเล็กน้อย เริ่มรักษาอย่างไร → <b>ออกกำลังกาย ลดน้ำหนัก topical NSAID</b>",
+   "หญิง 72 ปี หลัง TKA 2 ปี ปวดมากขึ้น CRP สูง → <b>เจาะข้อหาการติดเชื้อ</b>",
+   "หญิง 66 ปี RA เข่าเสียทุกช่องแม้คุมโรคดีแล้ว → <b>total knee arthroplasty</b>"
+  ]
+ },
+ "2025|Oct|94": {
+  "ans": "B",
+  "tags": [
+   "2.3.18 Injury & poisoning",
+   "2.3.13 Musculoskeletal & connective tissue"
+  ],
+  "notes": "<b>โจทย์ที่พิมพ์ในไฟล์ (หน้า 52):</b> {{GRAY}}<br><b>รูปโจทย์:</b> X-ray นิ้วท่าด้านข้าง ข้อ DIP งอตกไปทางฝ่ามือ ไม่มีตัวอักษรบนภาพ<br><b>คีย์ (หน้า 56):</b> <b>B</b> · \"เหมือน #87\" (#87 ในไฟล์ตอบ Aluminum splint with DIP joint in extension และแปะสไลด์ Mallet finger · ลายมือ \"หักชิ้นใหญ่ &gt;30% of articular surface ควรผ่า · &lt;30% ให้ใส่ splint\")<br><b>ลายมือ/ไฮไลต์:</b> ไม่มี",
+  "interp": "ชาย 22 ปี<b>ลูกเทนนิสกระแทกปลายนิ้วกลาง</b> ปลายนิ้วตก เหยียดเองไม่ได้แต่จับเหยียดได้ X-ray เห็น DIP งอโดย<b>ไม่เห็นชิ้นกระดูกหักชัด</b> = <b>tendinous mallet finger</b> — ถามการรักษาแรก",
+  "why": "X-ray ด้านข้างใช้ตอบสองคำถาม คือ<b>มีชิ้นกระดูกหลุดใหญ่หรือไม่ และข้อเคลื่อนหรือไม่</b> ภาพนี้ไม่เห็นทั้งสองอย่างชัด จึงเป็นเอ็นเหยียดขาดล้วนแบบปิดซึ่งรักษาโดยไม่ผ่าตัด แผ่นอะลูมิเนียม<b>วางด้านหลังนิ้วค้ำ DIP ให้ตรง</b> ปล่อยปลายนิ้วด้านฝ่ามือไว้ใช้รับสัมผัส และไม่ล็อก PIP ใส่ <b>ตลอดเวลาราว 8 สัปดาห์</b>เพราะเอ็นล้วนติดช้ากว่าแบบมีกระดูก · คีย์ในไฟล์ตอบ B และเขียนว่า <b>\"เหมือน #87\"</b> ซึ่งแปะสไลด์ Mallet finger",
+  "wrong": {
+   "A": "Buddy taping พันกับนิ้วข้างเคียงคุมได้แค่<b>การเอียงซ้ายขวา ไม่ได้ค้ำ DIP</b> ปลายนิ้วจึงยังตก — จะถูกถ้าเป็นชาย 18 ปี <b>proximal phalanx หักไม่เคลื่อน</b> มั่นคง ไม่บิดหมุน",
+   "C": "ผ่าตัดทันทีเสี่ยง<b>ติดเชื้อ ข้อแข็ง และเล็บผิดรูป</b> โดยผลไม่ดีกว่าการดามในแบบปิด — จะถูกถ้าเป็นหญิง 30 ปี <b>มีดบาดหลัง DIP จนเห็นเอ็นขาด</b> ปลายนิ้วตก",
+   "D": "ดาม MCP งอเป็นท่าสำหรับ<b>กระดูกฝ่ามือหรือ proximal phalanx หัก</b> ไม่ได้ช่วยที่ DIP — จะถูกถ้าเป็นชาย 23 ปี ชกกำแพง <b>คอ metacarpal นิ้วก้อยหัก</b> (boxer's fracture)",
+   "E": "Dynamic extension splint มีสปริงดึงแต่<b>ยอมให้งอได้</b> ปลายเอ็นจึงแยกจากกันทุกครั้ง — จะถูกถ้าเป็นหญิง 45 ปี <b>radial nerve palsy</b> ข้อมือและนิ้วตก รอเส้นประสาทฟื้น"
+  },
+  "trap": "ช้อย B กับ E ต่างกันคำเดียวคือ <b>static กับ dynamic</b> — mallet finger ต้องตรึงนิ่ง ห้ามขยับ DIP และระวังช้อย D ที่เป็น splint เหมือนกันแต่<b>ดามผิดข้อ</b> (MCP ไม่ใช่ DIP)",
+  "summary": [
+   "อ่าน X-ray ด้านข้าง: <b>ขนาดชิ้นหักเทียบผิวข้อ และแนวข้อ DIP</b> คือสิ่งที่ตัดสินการผ่าตัด",
+   "Splint วางได้ทั้งด้านหลังและด้านฝ่ามือ หลักคือ<b>DIP เหยียดตรง PIP ขยับอิสระ</b> และใส่ได้สม่ำเสมอ",
+   "เอ็นล้วน <b>ราว 8 สัปดาห์</b> · แบบมีชิ้นกระดูกเล็ก <b>ราว 6 สัปดาห์</b> แล้วต่อเฉพาะกลางคืน",
+   "ตอนถอดล้างนิ้ว: <b>วางปลายนิ้วบนโต๊ะให้เหยียดตลอด</b> แล้วเช็กผิวหนังใต้ splint ว่าไม่ซีดหรือเป็นแผล",
+   "มาช้าหลายสัปดาห์ยัง<b>เริ่มดามได้ผล</b> จึงลองดามก่อน ไม่ต้องรีบผ่าตัด",
+   "เหลือปลายนิ้วตก <b>ราว 5–10°</b> พบได้บ่อย และมักไม่กระทบการใช้งาน",
+   "เด็กที่ปลายนิ้วตกพร้อม<b>แผลที่โคนเล็บ</b> → คิดถึง Seymour fracture ซึ่งเป็นกระดูกหักเปิด"
+  ],
+  "opinion": "เห็นด้วยกับคีย์ B <b>มั่นใจสูงมาก</b> ทั้งประวัติและภาพเข้ากัน ภาพที่ให้ความละเอียดจำกัดจึงตัดชิ้นหักเล็กมากไม่ได้ทั้งหมด แต่<b>ชิ้นเล็กก็ยังรักษาด้วย splint เหมือนกัน</b>",
+  "mnemonic": "<b>\"ปลายนิ้วตก ไม่มีแผล ไม่มีชิ้นใหญ่ → splint นิ่งที่ DIP\"</b>",
+  "guide": "Valdes K, et al. Conservative treatment of mallet finger: a systematic review (J Hand Ther 2015;28:237–245); Tintinalli's Emergency Medicine 9th ed. 2020 (Hand injuries)",
+  "variants": [
+   "ชาย 22 ปี mallet finger ชิ้นหัก 45% ของผิวข้อ DIP เคลื่อนไป volar → <b>ผ่าตัดตรึงด้วยลวด</b>",
+   "หญิง 28 ปี ดามมา 4 สัปดาห์ เผลองอปลายนิ้วตอนอาบน้ำ → <b>เริ่มนับเวลาดามใหม่</b>",
+   "เด็ก 9 ปี ประตูหนีบปลายนิ้ว โคนเล็บหลุด ปลายนิ้วตก → <b>Seymour fracture ล้างแผลและให้ antibiotic</b>",
+   "หญิง 33 ปี ปลายนิ้วตกมา 5 สัปดาห์ ยังไม่เคยรักษา → <b>เริ่ม extension splint</b>"
+  ]
+ },
+ "2025|Oct|95": {
+  "ans": "D",
+  "tags": [
+   "2.3.7 Eye & adnexa"
+  ],
+  "notes": "<b>โจทย์ที่พิมพ์ในไฟล์ (หน้า 54):</b> {{GRAY}}<br><b>คีย์ (หน้า 56–57):</b> <b>D</b> · โจทย์ให้อาการ+ลักษณะ Pterygium มา (มี corneal involvement แล้ว) โดยปกติถ้ายังไม่ได้ involve corneal (Pinguecula) ยังปล่อยไว้ได้ เน้นหลีกเลี่ยง risk factors เช่น UV ลม แต่ถ้าเริ่มเป็นเยอะ มี corneal involvement มี VA drop ควรต้องพิจารณาผ่าตัดออก<br><b>ตำราที่แปะ [Chula eye book 2nd edition, page 44]:</b> <b>ต้อเนื้อ</b> (Pterygium): ถ้าเป็นมากและขึ้นมาปิดกระจกตาก็ทำให้ผู้ป่วยมองเห็นได้น้อยลงเรื่อยๆ ในกรณีเช่นนี้จำเป็นต้องพิจารณาผ่าตัด Pterygium excision · รูปถ่ายตามีเนื้อเยื่อสีแดงรูปสามเหลี่ยมมีเส้นเลือดลามเข้ากระจกตา (คำบรรยายใต้รูปถูกตัด [อ่านไม่ออก])<br><b>ลายมือ/ไฮไลต์:</b> ไม่มี",
+  "interp": "ชาวประมง 55 ปี มี<b>เนื้อเยื่อรูปสามเหลี่ยมจากหัวตาลามเข้ากระจกตา</b> และล้ำเข้าแนวการมองเห็น 2 มม. = <b>pterygium ที่คุกคามการมองเห็น</b> — ถามข้อบ่งชี้หลักของการผ่าตัด",
+  "why": "แสง UV ลม และฝุ่นกระตุ้นให้เยื่อบุตาเสื่อมและงอกเป็น<b>แผ่นพังผืดมีเส้นเลือดข้ามขอบตาดำ</b> เมื่อลามเข้ากระจกตาจะดึงผิวให้เกิด<b>สายตาเอียง</b> และเมื่อถึงกลางตาดำจะบังแสงโดยตรง ข้อบ่งชี้ที่หนักที่สุดจึงเป็น<b>การลามเข้าใกล้หรือถึง visual axis จนตามัว</b> เพราะปล่อยไว้แล้วแผลเป็นที่กระจกตาอาจเหลือแม้ผ่าตัด วิธีที่กลับเป็นซ้ำน้อยคือตัดออกแล้วปะเยื่อบุตาตนเอง · คีย์ในไฟล์ตอบ D และเขียนว่า <b>\"มี corneal involvement มี VA drop ควรต้องพิจารณาผ่าตัดออก\"</b>",
+  "wrong": {
+   "A": "ความสวยงามเป็น<b>ข้อบ่งชี้รอง</b> ต้องชั่งกับโอกาสกลับเป็นซ้ำ — จะถูกถ้าเป็นหญิง 35 ปี pterygium ลาม 1 มม. คงที่ VA 20/20 ไม่ระคาย แต่<b>กังวลรูปลักษณ์มาก</b>และเข้าใจความเสี่ยง",
+   "B": "ตาแดงเป็น ๆ หาย ๆ เริ่มรักษาด้วย<b>น้ำตาเทียม แว่นกัน UV และยาหยอดช่วงสั้น</b> — จะถูกถ้าเป็นชาย 50 ปี pterygium ยังไม่ถึงกลางตา แต่<b>อักเสบซ้ำตลอดปีแม้ใช้ยาเต็มที่</b>",
+   "C": "Pterygium <b>ไม่ใช่รอยโรคก่อนมะเร็งโดยตรง</b> จึงไม่ผ่าเพราะกลัวกลายเป็นมะเร็ง — จะถูกถ้าเป็นชาย 68 ปี ก้อนที่ขอบตาดำ<b>คล้ายวุ้น มีเส้นเลือดเลี้ยงใหญ่</b> สงสัย ocular surface squamous neoplasia",
+   "E": "Pterygium ให้ความรู้สึก<b>เคืองเหมือนมีเศษผง ไม่ใช่ปวดตา</b> — ไม่มีสถานการณ์ใดที่ปวดเป็นข้อบ่งชี้หลัก เพราะตาปวดจริงต้อง<b>หาสาเหตุอื่นก่อน</b> เช่น แผลกระจกตา ม่านตาอักเสบ ต้อหินมุมปิด"
+  },
+  "trap": "เลือก <b>chronic redness หรือ cosmetic</b> เพราะเป็นอาการที่คนไข้บ่น — คำว่า primary indication ให้เลือกสิ่งที่<b>เสี่ยงเสียการมองเห็นถาวร</b>ก่อน และตัวเลข 2 มม. ใน visual axis คือเบาะแสของข้อนี้",
+  "summary": [
+   "Pterygium: แผ่นเนื้อสามเหลี่ยมมีเส้นเลือด <b>ข้ามขอบตาดำเข้ากระจกตา</b> มักเริ่มด้านหัวตา",
+   "Pinguecula: <b>ก้อนเหลืองข้างตาดำ ไม่ข้ามเข้ากระจกตา</b> → น้ำตาเทียมและกัน UV ไม่ต้องผ่าตัด",
+   "ข้อบ่งชี้ผ่าตัดหลัก: <b>ใกล้หรือบัง visual axis · สายตาเอียงจนตามัว</b> · กลอกตาจำกัด",
+   "ข้อบ่งชี้รอง: <b>อักเสบเรื้อรังที่ยาไม่ช่วย</b> และความสวยงาม หลังคุยเรื่องโอกาสกลับเป็นซ้ำ",
+   "วิธีที่แนะนำ: <b>ตัดออก + conjunctival autograft</b> เสริม mitomycin C ได้ในรายเสี่ยง",
+   "ตัดแบบเปิด sclera ทิ้งไว้ (bare sclera): <b>กลับเป็นซ้ำสูงมาก</b> จึงไม่ใช้เดี่ยว ๆ",
+   "ส่งชิ้นเนื้อตรวจเมื่อ<b>ก้อนเป็นวุ้น ขาวหนา หรือโตเร็ว</b> เพื่อแยก squamous neoplasia"
+  ],
+  "opinion": "เห็นด้วยกับคีย์ D <b>มั่นใจสูงมาก</b> ในช้อยเขียนว่า impending แต่โจทย์บอกว่าล้ำเข้าไปแล้ว 2 มม. ความหมายจึงไม่ตรงกันเล็กน้อย ถึงอย่างนั้น<b>การมองเห็นก็ยังเป็นข้อบ่งชี้ที่หนักที่สุด</b>",
+  "mnemonic": "<b>\"ต้อเนื้อ: ถึงกลางตา ค่อยพาไปผ่า · ยังไม่ถึง กันแดดกันลม\"</b>",
+  "guide": "Clearfield E, et al. Conjunctival autograft for pterygium (Cochrane Database Syst Rev 2016;2:CD011349); Kanski's Clinical Ophthalmology 9th ed. 2020 (Conjunctiva)",
+  "variants": [
+   "ชาวนา 40 ปี ก้อนเหลืองข้างตาดำ ไม่ข้ามเข้ากระจกตา → <b>pinguecula กัน UV และน้ำตาเทียม</b>",
+   "ชาย 50 ปี pterygium ลาม 1 มม. VA ปกติ เคืองเล็กน้อย → <b>แว่นกันแดดและน้ำตาเทียม</b>",
+   "ชาย 60 ปี จะผ่าตัด pterygium ใช้วิธีใดให้กลับเป็นซ้ำน้อย → <b>conjunctival autograft</b>",
+   "หญิง 70 ปี ก้อนคล้ายวุ้นที่ขอบตาดำ โตใน 3 เดือน → <b>ตัดชิ้นเนื้อแยก squamous neoplasia</b>"
+  ]
+ }
+}
