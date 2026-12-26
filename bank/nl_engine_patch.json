@@ -42,5 +42,25 @@
  [
   "const chSets=()=>selSets().filter(k=>(W_().CHAP||{})[k]);\nconst chOk=q=>{const sv=svcS();if(!sv.ch||sv.ch===\"all\")return true;const k=setKey(q);if(!(W_().CHAP||{})[k]||!selSets().includes(k))return true;return sv.ch.split(\"|\").includes(chOf(q));};\nconst tgOk=q=>!!q.notice||tgPass(qTags(q),svcS().tg);\nconst inSet=q=>tgOk(q)&&(svcS().set===\"all\"||selSets().includes(setKey(q))&&chOk(q));\nfunction svcPass(q){const P=P_(),p=ph(),f=svcS().status,a=lockedAns(P,p,q.uid);\n  switch(f){case\"todo\":return a===undefined;case\"wrong\":return a!==undefined&&a!==q.ans;case\"right\":return a!==undefined&&a===q.ans;case\"flag\":return flagged(P,q.uid);case\"note\":return noted(q.uid);case\"nop1\":return !atts(P,1,q.uid).length;default:return true;}}\nconst svcList=()=>W_().QB.filter(inSet);",
   "const chSets=()=>selSets().filter(k=>(W_().CHAP||{})[k]);\nconst chOk=q=>{const sv=svcS();if(!sv.ch||sv.ch===\"all\")return true;const k=setKey(q);if(!(W_().CHAP||{})[k]||!selSets().includes(k))return true;return sv.ch.split(\"|\").includes(chOf(q));};\nconst tgOk=q=>!!q.notice||tgPass(qTags(q),svcS().tg);\nconst inSet=q=>tgOk(q)&&stepOk(q,svcS().step)&&(svcS().set===\"all\"||selSets().includes(setKey(q))&&chOk(q));\nfunction svcPass(q){const P=P_(),p=ph(),f=svcS().status,a=lockedAns(P,p,q.uid);\n  switch(f){case\"todo\":return a===undefined;case\"wrong\":return a!==undefined&&a!==q.ans;case\"right\":return a!==undefined&&a===q.ans;case\"flag\":return flagged(P,q.uid);case\"note\":return noted(q.uid);case\"nop1\":return !atts(P,1,q.uid).length;default:return true;}}\nconst svcList=()=>W_().QB.filter(inSet);"
+ ],
+ [
+  "หรือติ๊ก \"เรียงข้อตามเรื่องในสไลด์\" เพื่อทำทุกข้อตามลำดับ U1, U2, …",
+  "หรือติ๊ก \"เรียงข้อตามเรื่องในบท\" เพื่อทำทุกข้อเรียงตามกลุ่มโรค U1, U2, …"
+ ],
+ [
+  "<span>เรียงข้อตามเรื่องในสไลด์ <span class=\"hint\">(ติ๊ก = ทำทุกข้อของบทที่เลือกเรียง U1, U2, … ตามสไลด์ ไม่ต้องเลือกจำนวนข้อ",
+  "<span>เรียงข้อตามเรื่องในบท <span class=\"hint\">(ติ๊ก = ทำทุกข้อของบทที่เลือกเรียงตามกลุ่มโรค/เรื่อง U1, U2, … ไม่ต้องเลือกจำนวนข้อ"
+ ],
+ [
+  "${ordM?\" (เรียงตามสไลด์)\":\"\"}",
+  "${ordM?\" (เรียงตามเรื่อง)\":\"\"}"
+ ],
+ [
+  "startSess(\"unit\",\"Unit round · \"+t+\" · เรียงตามสไลด์\",",
+  "startSess(\"unit\",\"Unit round · \"+t+\" · เรียงตามเรื่อง\","
+ ],
+ [
+  "startSess(\"unit\",\"Unit round · \"+t+(ordM?\" · เรียงตามสไลด์\":\"\"),",
+  "startSess(\"unit\",\"Unit round · \"+t+(ordM?\" · เรียงตามเรื่อง\":\"\"),"
  ]
 ]

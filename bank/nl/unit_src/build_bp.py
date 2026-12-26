@@ -97,6 +97,12 @@ def main():
                 'src': f'Unit round ตาม blueprint NLE Part I · หัวข้อ {code} · เป้า {target} ข้อ (10 × {bp} ข้อใน blueprint)' if bp else f'Unit round ตาม blueprint NLE Part I · หัวข้อ 2.1 (blueprint ไม่กำหนดจำนวน) · เป้า {target} ข้อ',
                 'tags': [tag] + parents(code)}
         if not qs: head['nolec'] = True
+        # ลำดับตอนติ๊ก "เรียงข้อตามเรื่อง" (ผู้ใช้ 26 ธ.ค. 2026: จัดเป็นกลุ่มโรคจริง) = ord/BP<code>.json [[กลุ่ม,[เลขข้อ…]],…] · ข้อใหม่ที่ยังไม่อยู่ในไฟล์ = ต่อท้ายข้อก่อนหน้า (engine uOrdOf)
+        of = os.path.join(HERE, 'ord', 'BP' + code + '.json')
+        if os.path.exists(of):
+            so = [n for g in json.load(open(of, encoding='utf-8')) for n in g[1]]
+            if len(so) != len(set(so)) or set(so) - {q['n'] for q in qs}: errs.append(f'BP{code}: ord มีเลขซ้ำหรือเลขที่ไม่มีข้อ')
+            head['slideOrd'] = so
         body = ',\n'.join(json.dumps(q, ensure_ascii=False) for q in qs)
         out['unit_BP' + code + '.js'] = ('/* Unit round — ' + head['title'] + ' · NL part 1 โพยหมอ\n   สร้างจาก unit_src/BP' + code +
             '/b*.json ด้วย unit_src/build_bp.py — ห้ามแก้ไฟล์นี้ด้วยมือ */\n(function(){\nconst H=' +
