@@ -52,6 +52,7 @@ def build(inst):
         for a, b in json.load(open(os.path.join(HERE, 'nl_engine_patch.json'), encoding='utf-8')):
             assert h.count(a) == 1, 'engine changed (nl_engine_patch.json): ' + a[:80]
             h = h.replace(a, b)
+        h = h.replace('const L="ABCDE";', 'const L="ABCDEFGH";')   # ข้อเก่าบางข้อมี 6–7 ช้อย (NL2 เม.ย. 2566 Eye 7, Psych 6)
         h = h.replace('</head>', '<style>\n' + NL_CSS + '</style>\n</head>', 1)
     css = open(os.path.join(HERE, 'poy.css'), encoding='utf-8').read(); js = open(os.path.join(HERE, 'poy.js'), encoding='utf-8').read()
     h = h.replace('</head>', '<style>\n' + css + '</style>\n<meta name="theme-color" content="#F3EFE5">\n</head>', 1)

@@ -1,0 +1,710 @@
+{
+ "2024|Apr|162": {
+  "ans": "A",
+  "tags": [
+   "2.3.1 Infectious & parasitic",
+   "2.3.6 Nervous system"
+  ],
+  "notes": "<b>โจทย์ที่พิมพ์ในไฟล์ (หน้า 40):</b> {{GRAY}}<br><b>คีย์ (หน้า 29):</b> <b>A</b> · \"Profile CSF ของ TB (Protein สูง แถมชงว่า india ink neg)\"<br><b>ไฟล์โจทย์ฉบับที่มีลายมือ:</b> ไฮไลต์ข้อ A · ไฮไลต์คำว่า 4 (อายุ), stiff neck, CSF, 80% lymphocytes, 20 (glucose)",
+  "interp": "เด็ก 4 ปี ไข้ ซึม คอแข็ง CSF ความดันสูง <b>lymphocyte 80% glucose 20 protein 800</b> โดยย้อม Gram และ India ink ลบ = <b>tuberculous meningitis</b> — ถามยาที่ควรเริ่มรักษา",
+  "why": "เชื้อวัณโรคจากก้อนเล็กใต้เยื่อหุ้มสมองแตกเข้า subarachnoid space ทำให้เกิดหนองข้นที่ฐานสมอง น้ำไขสันหลังไหลเวียนติดขัดจน <b>opening pressure สูง</b> และโปรตีนรั่วออกมามาก รูปแบบ <b>lymphocyte เด่นร่วมกับ glucose ต่ำ</b> จึงนึกถึงวัณโรคก่อน ผลย้อมและ Xpert ลบไม่ตัดโรค และการรอผลเพาะเชื้อทำให้พิการหรือตาย จึง<b>เริ่ม HRZE ทันทีที่สงสัย</b>พร้อม dexamethasone · คีย์ในไฟล์ตอบ A และเขียนว่า <b>\"Profile CSF ของ TB\"</b>",
+  "wrong": {
+   "B": "Acyclovir รักษา HSV encephalitis ซึ่ง CSF เป็น lymphocyte เด่นเช่นกัน แต่ <b>glucose มักปกติและโปรตีนขึ้นเล็กน้อย</b> — จะถูกถ้าเป็นเด็ก 6 ปี ไข้ 2 วัน <b>พฤติกรรมเปลี่ยน ชักเฉพาะที่</b> CSF glucose 60",
+   "C": "Oseltamivir ใช้กับ influenza ซึ่งทำให้ซึมได้จาก encephalopathy แต่<b>ไม่ทำให้ CSF glucose ต่ำหรือโปรตีนสูงมาก</b> — จะถูกถ้าเป็นเด็ก 4 ปี หอบหืด <b>ไข้สูง ไอ ปวดเมื่อย 1 วัน</b> และ rapid test influenza A บวก",
+   "D": "Cefotaxime เป็นยาของ bacterial meningitis ซึ่งมักเป็น<b>เซลล์หลักพันและ neutrophil เด่น</b> มาเร็วใน 1–2 วัน — จะถูกถ้าเป็นเด็ก 4 ปี ไข้สูง 1 วัน คอแข็ง <b>CSF WBC 3,000 neutrophil 95%</b> พบ gram-positive diplococci",
+   "E": "Amphotericin B ใช้กับ cryptococcal meningitis ซึ่ง CSF คล้ายกัน แต่ <b>India ink ลบและไม่มีภูมิคุ้มกันบกพร่อง</b> จึงคิดถึงน้อย — จะถูกถ้าเป็นวัยรุ่น HIV <b>CD4 40 ปวดหัว 2 สัปดาห์ CrAg บวก</b>"
+  },
+  "trap": "เห็นเด็กไข้คอแข็งแล้วรีบเลือก cefotaxime — ให้อ่าน<b>ชนิดเซลล์คู่กับ glucose</b> ถ้า lymphocyte เด่นแต่ glucose ต่ำ ไม่ใช่ไวรัสและไม่ใช่แบคทีเรียแบบตรงแบบ ต้องนึกถึง<b>วัณโรคกับเชื้อราก่อน</b>",
+  "summary": [
+   "CSF <b>lymphocyte เด่น + glucose ต่ำ + protein สูงมาก</b> → วัณโรคจนกว่าจะพิสูจน์ได้ว่าไม่ใช่",
+   "แบคทีเรีย: เซลล์หลักพัน <b>neutrophil เด่น glucose ต่ำ</b> · ไวรัส: lymphocyte เด่นแต่ <b>glucose ปกติ</b>",
+   "เชื้อรา: CSF คล้ายวัณโรค ให้ส่ง <b>India ink และ cryptococcal antigen</b> คู่กันเสมอ",
+   "ส่ง <b>Xpert MTB/RIF Ultra</b> และเพาะเชื้อจาก CSF ปริมาณมาก ผลลบไม่ตัดโรค",
+   "ยา: <b>2HRZE ต่อด้วย HR รวม 12 เดือน</b> · WHO มีสูตรเข้มข้น 6 เดือนที่ใช้ ethionamide แทน ethambutol เป็นทางเลือกในเด็ก",
+   "ให้ <b>dexamethasone หรือ prednisolone</b> แล้วลดขนาดใน 6–8 สัปดาห์ เพื่อลดการตาย",
+   "หา <b>hydrocephalus และ CN VI palsy</b> · ทำ X-ray ปอด และตามหาผู้ใหญ่ในบ้านที่เป็นวัณโรค"
+  ],
+  "opinion": "เห็นด้วยกับคีย์ A <b>มั่นใจสูง</b> สองแหล่งตรงกันและตรงกับ WHO 2025 จุดอ่อนของโจทย์คือไม่บอกระยะเวลาไข้ และฉบับ recall จำค่าโปรตีนได้ไม่แน่ แต่ <b>glucose 20 กับ lymphocyte 80%</b> พอชี้คำตอบ",
+  "mnemonic": "<b>\"Lymph เด่น หวานต่ำ โปรตีนล้น = TB\"</b>",
+  "guide": "WHO consolidated guidelines on tuberculosis, Module 4: treatment and care (2025); กรมควบคุมโรค แนวทางการควบคุมวัณโรคประเทศไทย พ.ศ. 2564",
+  "variants": [
+   "เด็ก 3 ปี TB meningitis ได้ยา 1 สัปดาห์ ซึมลง หัวโต อาเจียน ทำอะไรต่อ → <b>ภาพสมองหา hydrocephalus</b>",
+   "เด็ก 5 ปี ไข้ ปวดหัว 2 วัน CSF lymphocyte 90% glucose 65 protein 50 → <b>viral meningitis</b>",
+   "ทารก 8 เดือน แข็งแรงดี พ่อเสมหะ AFB บวก ตรวจแล้วไม่เป็นโรค → <b>ให้ยาป้องกันวัณโรค</b>",
+   "เด็ก 6 ปี กิน HRZE อยู่ มองเห็นสีแดงเขียวผิดไป ยาที่เป็นเหตุ → <b>ethambutol</b>"
+  ]
+ },
+ "2024|Apr|163": {
+  "ans": "E",
+  "tags": [
+   "2.3.1 Infectious & parasitic",
+   "2.2 Emergency",
+   "2.3.6 Nervous system"
+  ],
+  "face": [
+   [
+    "knl24a_163",
+    714,
+    284,
+    846,
+    390
+   ]
+  ],
+  "notes": "<b>โจทย์ที่พิมพ์ในไฟล์ (หน้า 40):</b> {{GRAY}}<br><b>คีย์ (หน้า 29):</b> <b>E</b> · บท Fever with rash · - Acute meningitis with palpable purpura for 2 days · คือ Clinical ดู septic shock เยิ้นสุด ๆ + ประกอบกับประวัติ Acute high grade fever with palpable purpura for 2 days นึกถึง Meningococcemia แล้วล่ะ · Treatment: Ceftriaxone IV · Fun fact: - Droplet isolation - Close contact อย่าลืม Chemoprophylaxis - Ceftriaxone/Ciprofloxacin/Rifampin - ใครบ้างต้องกิน Chemoprophylaxis (ตาราง 3.41)<br><b>สไลด์ที่แปะ 1:</b> \"Approach: fever with purpuric rash\" · Infection: Neisseria meningitidis (meningococcemia) · Other bacteremia: Streptococcus pneumoniae, Haemophilus influenzae · Virus: dengue · Non-infection: Henoch schonlein purpura, ITP · รูปเด็กที่มีจ้ำเลือดที่หน้า แขน ลำตัว<br><b>สไลด์ที่แปะ 2:</b> \"Meningococcemia\" · Etiology: Neisseria meningitidis · Diagnosis: Microbiological diagnosis: G/S, C/S (Gram-negative diplococci, grows well on chocolate or blood agar) · Specimen: Blood culture, CSF, skin lesion · Management: Ceftriaxone/cefotaxime · Urgent management of shock and supportive care · Duration of antibiotic: 7 days · Isolation &amp; prophylaxis: Droplet isolation until 24 hours after initiation of antibiotics · Serious disease but not highly contagious · Chemoprophylaxis within 24 hours in high risk group · Vaccine<br><b>ลายมือบนสไลด์:</b> \"3rd gen ceph\" เหนือ Ceftriaxone · \"in case suspected meningitis\" ใต้ CSF<br><b>ตารางที่แปะ 3.42 Recommended Chemoprophylaxis Regimens:</b> Rifampin &lt;1 mo 5 mg/kg, orally, every 12 h 2 days (Discussion with an expert for infants &lt;1 mo) · ≥1 mo 15–20 mg/kg (maximum 600 mg), orally, every 12 h 2 days Efficacy 90–95% (Can interfere with efficacy of oral contraceptives and some seizure and anticoagulant medications; can stain soft contact lenses) · Ceftriaxone &lt;15 y 125 mg IM single dose 90–95% · ≥15 y 250 mg IM single dose 90–95% (To decrease pain at injection site, dilute with 1% lidocaine) · Ciprofloxacin ≥1 mo 20 mg/kg (maximum 500 mg), orally single dose 90–95% · Azithromycin 10 mg/kg (maximum 500 mg) single dose 90% (Not recommended routinely) · Rifampin, Ciprofloxacin: Not recommended for use in pregnant women · Ciprofloxacin: Use only if fluoroquinolone-resistant strains of N meningitidis have not been identified in the community<br><b>ตารางที่แปะ 3.41 Disease Risk for Contacts of People With Invasive Meningococcal Disease:</b> High risk: chemoprophylaxis recommended (close contacts): Household contact, especially children younger than 2 years · Child care or preschool contact at any time during 7 days before onset of illness · Direct exposure to index patient's secretions through kissing or through sharing toothbrushes or eating utensils … during 7 days before onset · Mouth-to-mouth resuscitation, unprotected contact during endotracheal intubation at any time 7 days before onset of illness or within 24 h of initiation of effective antimicrobial therapy · Frequently slept in same dwelling as index patient during 7 days before onset of illness · Passengers seated directly next to the index case during airline flights lasting more than 8 hours · Low risk: chemoprophylaxis not recommended: Casual contact: no history of direct exposure to index patient's oral secretions (eg, school or work) · Indirect contact: only contact is with a high-risk contact · Health care personnel without direct exposure to patient's oral secretions · In outbreak or cluster: Chemoprophylaxis for people other than people at high risk should be administered only after consultation with local public health authorities<br><b>ไฟล์โจทย์ฉบับที่มีลายมือ:</b> ไฮไลต์ข้อ E · ไฮไลต์ a stiff neck, a purpuric rash on her · กล่องคำอธิบายที่แปะ (ตัวเล็กมาก อ่านได้บางส่วน): Correct Answer: E) Ceftriaxone · Severe headache, vomiting, confusion, stiff neck → Suggest meningitis · Purpuric rash → Characteristic of meningococcemia · Hypotension, tachycardia, and fever → Indicate sepsis · Ceftriaxone (or cefotaxime) is the first-line antibiotic, excellent CNS penetration · Dose: Ceftriaxone 100 mg/kg/day in children · Fluid resuscitation: isotonic fluids (e.g., 0.9% saline) · Dexamethasone: consider adjunctive therapy … though not typically indicated for meningococcal meningitis · Ciprofloxacin: prophylaxis, not for treatment of active meningitis · Imipenem: not first-line, higher seizure risk · Amoxicillin-clavulanate: poor CNS penetration · Vancomycin: used for resistant Gram-positive organisms but should be combined with a third-generation cephalosporin",
+  "interp": "วัยรุ่น 14 ปี ไข้ ปวดหัว สับสน <b>คอแข็ง + ผื่นจ้ำเลือด + BP 80/60</b> ชีพจร 140 = <b>meningococcal meningitis ร่วมกับ septic shock</b> — ถามการรักษาที่เหมาะที่สุด",
+  "why": "<b>Neisseria meningitidis</b> ปล่อย endotoxin จำนวนมากเข้ากระแสเลือด หลอดเลือดฝอยรั่วและเกิด DIC จึงเห็นผื่นจ้ำเลือดพร้อมความดันตกภายในไม่กี่ชั่วโมง ยาต้องฆ่า gram-negative diplococci ได้แรง <b>ผ่านเข้า CSF ได้ดี</b> และคลุม pneumococcus กับ Hib ที่อาการคล้ายกัน ceftriaxone IV ทำได้ครบ ให้<b>ทันทีภายใน 1 ชั่วโมง</b>คู่กับสารน้ำ โดยไม่รอเจาะหลัง · คีย์ในไฟล์ตอบ E และเขียนว่า <b>\"Treatment: Ceftriaxone IV\"</b>",
+  "wrong": {
+   "A": "Ciprofloxacin ใช้<b>กำจัดเชื้อในโพรงจมูกของผู้สัมผัส</b> ไม่ใช่รักษาคนที่ติดเชื้อรุนแรงแล้ว — จะถูกถ้าเป็นพี่ชาย 17 ปี <b>นอนห้องเดียวกับผู้ป่วย ยังไม่มีอาการ</b> ให้กินครั้งเดียว",
+   "B": "Imipenem ครอบคลุมกว้างเกินจำเป็นและ<b>เพิ่มความเสี่ยงชัก</b>เมื่อเยื่อหุ้มสมองอักเสบ — จะถูกถ้าเป็นผู้ใหญ่ <b>ติดเชื้อในช่องท้องจากเชื้อ ESBL</b> หลังผ่าตัด และไม่มีการติดเชื้อที่สมอง",
+   "C": "Amoxicillin-clavulanate <b>เข้า CSF ได้ไม่พอ</b> และเป็นยาที่มักใช้กับการติดเชื้อไม่รุนแรง — จะถูกถ้าเป็นเด็ก 6 ปี <b>ไซนัสอักเสบจากแบคทีเรีย</b> น้ำมูกข้น 12 วัน กินได้ดี",
+   "D": "Vancomycin <b>ไม่ฆ่าเชื้อ gram-negative</b> ใช้เสริม cephalosporin เมื่อกลัว pneumococcus ดื้อยาเท่านั้น — จะถูกถ้าเป็นวัยรุ่นใส่ VP shunt แล้วไข้ ปวดหัว เพาะ CSF ได้ <b>MRSA</b>"
+  },
+  "trap": "จำว่า ciprofloxacin ใช้กับ meningococcus แล้วเลือก A — ยานี้ใช้<b>ป้องกันผู้สัมผัส ไม่ใช่รักษาผู้ป่วย</b> และอีกจุดคือรอเจาะหลังหรือ CT ก่อนให้ยา ทั้งที่<b>ช็อกแล้วต้องให้ ceftriaxone ทันที</b>",
+  "summary": [
+   "ไข้ + <b>ผื่นจ้ำเลือดกดไม่จาง</b> ± คอแข็ง ± ช็อก → meningococcal disease ให้ ceftriaxone ทันที",
+   "ทำพร้อมกัน: เจาะ <b>hemoculture</b> ให้สารน้ำ isotonic ทีละ <b>10–20 mL/kg</b> แล้วประเมินซ้ำ",
+   "<b>เลื่อน LP</b> ถ้าช็อก ซึมมาก หรือเลือดออกง่าย ให้ยาไปก่อนแล้วค่อยเจาะ",
+   "Droplet isolation จน<b>ครบ 24 ชั่วโมงหลังเริ่มยา</b>",
+   "ผู้สัมผัสใกล้ชิดให้ยาภายใน 24 ชั่วโมง: <b>rifampicin 2 วัน, ceftriaxone IM หรือ ciprofloxacin ครั้งเดียว</b>",
+   "เพื่อนร่วมโรงเรียนและบุคลากรที่<b>ไม่ได้สัมผัสน้ำลายหรือเสมหะโดยตรง</b>ไม่ต้องได้ยาป้องกัน",
+   "ช็อกดื้อต่อสารน้ำและ vasopressor → นึกถึง <b>Waterhouse–Friderichsen syndrome</b> ให้ hydrocortisone"
+  ],
+  "opinion": "เห็นด้วยกับคีย์ E <b>มั่นใจสูงมาก</b> สองแหล่งตรงกันและตรงกับ NICE NG240 (2024) กับ WHO 2025 คีย์เขียนว่าเป็นผื่นมา 2 วัน แต่โจทย์ไม่ได้บอกเวลา ซึ่ง<b>ไม่เปลี่ยนคำตอบ</b>",
+  "mnemonic": "<b>\"จ้ำเลือด + ช็อก = Ceftriaxone ก่อน เจาะทีหลัง\"</b>",
+  "guide": "NICE NG240 Meningitis (bacterial) and meningococcal disease (2024); WHO guidelines on meningitis diagnosis, treatment and care (2025); AAP Red Book (Meningococcal Infections) 2024",
+  "variants": [
+   "แม่ตั้งครรภ์ที่ดูแลลูกป่วย meningococcemia ยาป้องกันที่เหมาะ → <b>ceftriaxone IM ครั้งเดียว</b>",
+   "เด็ก 5 ปี จ้ำเลือดนูนที่ขาและก้น ไม่มีไข้ ปวดเข่า เกล็ดเลือดปกติ → <b>IgA vasculitis</b>",
+   "วัยรุ่นติดเชื้อ Neisseria รุนแรงครั้งที่สอง ตรวจภูมิคุ้มกันอะไร → <b>CH50 หา complement บกพร่อง</b>",
+   "เด็ก 10 ปี ไข้ลงวันที่ 5 แล้วช็อก Hct 50% เกล็ดเลือด 40,000 → <b>dengue shock syndrome</b>"
+  ]
+ },
+ "2024|Apr|164": {
+  "ans": "C",
+  "tags": [
+   "2.3.14 Genitourinary",
+   "2.2 Emergency"
+  ],
+  "flag": "ไฟล์เฉลยตอบ C (albumin) · ฉบับลายมือตอบ A (furosemide) — เว็บตอบ C เพราะซึมและความดันต่ำบอกว่าน้ำในหลอดเลือดขาด การขับปัสสาวะจะทำให้ช็อกหนักขึ้น",
+  "notes": "<b>โจทย์ที่พิมพ์ในไฟล์ (หน้า 41):</b> {{GRAY}}<br><b>คีย์ (หน้า 29):</b> <b>C</b> · เด็กอายุ 3 ปี มาด้วย Nephrotic syndrome และมีเรื่องของ hypovolemia ด้วย hypotension, alteration of conscious (drowsy) · Initial Mx ของเรื่องบวม ในเด็ก Nephrotic syndrome อ้างอิงจาก The International Pediatric Nephrology Association (IPNA) 2022 · 1. เริ่มจากมี Sign ของ Hypovolemia มั้ย (แยกสีน้ำเงิน สีแดง): Tachycardia, Narrow pulse pressure, Cold extremities, Prolonged capillary refill (&gt;2 sec), Dizziness / lethargy, Oliguria · แต่โอเค ถ้าเชื่อเรื่อง hypotension จริง และมี Sign ของ Hypovolemia คือ alteration of conscious (drowsy) (เข้า tract สีแดง) · คนนี้ HR ปกติ (วัยนี้ normal HR 70-110), ส่วน BP 80/60 จริง ๆ ก็แอบต่ำ (ในเด็ก Low BP ก็ต่อเมื่อ SBP &lt; 70+2 x age ; คนนี้อายุ 3 ปี ∴ SBP &lt; 76 จึงจะถือว่า hypotension) ไม่แน่ใจคนจำโจทย์ เค้าจำ BP ออกมาผิดรึเปล่า คนนี้ BP 80/60 คือก็ low normal BP แต่ไม่มี Tachycardia เลยคิดว่าคงจำช้อยออกมาผิดมากกว่า แต่ช่างมัน เชื่อว่ามี hypotension เลยก็ได้ · 2. คนนี้ BP เป็นไง → คนนี้ให้เป็น low BP หรือยังไงก็ไม่ normal BP · # คนนี้จึงควรให้ 4 or 5% Albumin เป็น initial management · ตอบ C. Albumin<br><b>แผนผังที่แปะ:</b> แผนผัง \"Management of edema and hypovolemia in SSNS\" (Pediatric Nephrology): <b>Intravascular volume maintained</b> → Moderate edema → Sodium restriction · → Severe edema (1. Respiratory compromise: Dyspnea, Tachypnea from Pleural effusion or Ascites 2. Marked generalized edema – Scrotal/labial edema 3. Functional impairment – Difficulty walking, Poor feeding (especially in younger children) 4. complications: Skin infection (cellulitis), Severe discomfort/pain) → Sodium restriction +/- fluid restriction +/- albumin + diuretics · <b>Intravascular volume contracted</b> → Any degree of edema → Normal BP → 20% or 25% albumin infusion (0.5-1 g/kg over 4-6 h) → If volemia restored and low urine output, consider adding furosemide · → Low BP/signs of shock → 4% or 5% albumin infusion (20 ml/kg over 20-30 mins) → Refer to specific resuscitation guidelines · คำบรรยายใต้รูป (ไฮไลต์): maintained intravascular volume → low salt diet only, approximately 2 to 3 mEq per day (2000 mg/day in larger children) · In case of severe edema, fluid restriction … with loop diuretics · Fluid restriction is also indicated in case of hyponatremia &lt;130 meq/L · In case of contracted intravascular volume but normal blood pressure, IV albumin infusion (20% or 25% to avoid fluid overload) should be administered over 4–6 h +/− furosemide if volemia is restored · Hypovolemic shock … 20 mL/kg of 4% or 5% albumin over 20–30 min · Alternatively, isotonic saline can be used if 4% or 5% albumin is not readily available<br><b>ลายมือบนแผนผัง:</b> กล่อง \"signs of Hypovolemia: tachycardia, BP low/borderline, narrow PP, cold extremities, prolonged cap. refilled, Oliguria, AOC\" · เหนือกล่องฟ้า \"ไม่มี sign ของ Hypovolemia เลย\" · เหนือกล่องแดง \"มี sign ของ Hypovolemia เลย\" · Moderate \"บวมแต่ไม่มีอาการ/complication จากบวม\" \"+ ให้ Prednisolone\" · Severe \"= มีอาการจากบวม\" · ชี้ที่ +/- หน้า albumin + diuretics \"ไม่ให้ ถ้ามี Hyponat.\" · albumin \"ตามด้วย\" diuretics: \"20% or 25% Albumin over 4–6 hr. + Furosemide 1–2 mg/kg IV at the middle and/or at the end of infusion\" · รูปที่สองตีกรอบแดงและติ๊กถูกที่ Intravascular volume contracted → Low BP/signs of shock และดอกจันที่ 4% or 5% albumin infusion<br><b>ไฟล์โจทย์ฉบับที่มีลายมือ:</b> ไฮไลต์ข้อ A · ไฮไลต์ generalized edema",
+  "interp": "เด็ก 3 ปี <b>nephrotic syndrome</b> บวมทั้งตัว albumin 1.2 แต่ <b>ซึมและความดัน 80/50</b> = น้ำออกนอกหลอดเลือดจน<b>ปริมาตรเลือดไม่พอ</b> — ถามการรักษาแรก",
+  "why": "Albumin ที่เหลือ 1.2 g/dL ทำให้ <b>oncotic pressure ต่ำ</b> น้ำจึงซึมไปอยู่ในเนื้อเยื่อ ท้อง และปอด ขณะที่ในหลอดเลือดกลับแห้ง สมองได้เลือดน้อยจึงซึม ต้อง<b>เติมปริมาตรก่อนขับน้ำ</b> IPNA 2022 ให้ albumin 4–5% <b>20 mL/kg ใน 20–30 นาที</b>เมื่อช็อก และ albumin 20% 0.5–1 g/kg ใน 4–6 ชั่วโมงเมื่อขาดน้ำแต่ความดันยังปกติ ในช้อยจึงมี albumin ตัวเดียวที่ตรง · คีย์ในไฟล์ตอบ C แต่เขียนว่า<b>ควรให้ชนิด 4 or 5%</b>",
+  "wrong": {
+   "A": "Furosemide เดี่ยว ๆ ดึงน้ำออกจากหลอดเลือดที่แห้งอยู่แล้ว <b>เสี่ยงช็อก ไตวาย และลิ่มเลือด</b> — จะถูกถ้าเป็นเด็ก 7 ปี APSGN <b>BP 150/100 น้ำท่วมปอด</b> ปัสสาวะสีชา",
+   "B": "Dobutamine เพิ่มแรงบีบหัวใจ แต่ต้นเหตุที่นี่คือ<b>น้ำในหลอดเลือดน้อย</b> ไม่ใช่หัวใจบีบอ่อน — จะถูกถ้าเป็นเด็ก 5 ปี <b>myocarditis หัวใจโต EF 25%</b> มือเท้าเย็น",
+   "D": "Antibiotic IV ใช้เมื่อสงสัยติดเชื้อ ซึ่งเด็ก nephrotic เสี่ยงมาก แต่รายนี้<b>ไม่มีไข้หรือปวดท้อง</b> — จะถูกถ้าเป็นเด็ก nephrotic <b>ไข้ 39 ปวดท้อง กดเจ็บทั้งท้อง</b> สงสัย primary peritonitis",
+   "E": "Steroid ลดโปรตีนรั่วแต่<b>ใช้เวลาเป็นสัปดาห์</b> และปกติให้แบบกิน จึงไม่ช่วยความดันตอนนี้ — จะถูกถ้าเป็นเด็กที่กิน prednisolone นาน 6 เดือน <b>หยุดยาเองแล้วช็อก น้ำตาลต่ำ</b>"
+  },
+  "trap": "เห็นบวมมากกับ crepitation แล้วรีบให้ furosemide แบบฉบับลายมือ — ก่อนขับน้ำต้องถามว่า<b>ในหลอดเลือดแห้งหรือเกิน</b> ซึม ปลายมือเย็น ปัสสาวะน้อย หรือความดันต่ำ แปลว่า<b>เติม albumin ก่อน</b>",
+  "summary": [
+   "เด็ก nephrotic ที่บวม ขั้นแรกคือ<b>ประเมินปริมาตรเลือด</b> ไม่ใช่ดูว่าบวมมากแค่ไหน",
+   "สัญญาณเลือดพร่อง: <b>ชีพจรเร็ว pulse pressure แคบ ปลายมือเย็น CRT &gt;2 วินาที</b> ซึม ปัสสาวะน้อย",
+   "ช็อก → <b>albumin 4–5% หรือ isotonic saline 20 mL/kg</b> ใน 20–30 นาที แล้วประเมินซ้ำ",
+   "เลือดพร่องแต่ความดันปกติ → <b>albumin 20–25% 0.5–1 g/kg ใน 4–6 ชั่วโมง</b>",
+   "ให้ <b>furosemide เมื่อปริมาตรกลับมาแล้ว</b>เท่านั้น ถ้าปัสสาวะยังน้อย",
+   "SBP ต่ำในเด็ก 1–10 ปี = <b>&lt;70 + 2×อายุ</b> (3 ปี = &lt;76) แต่ซึมก็นับเป็นสัญญาณอันตรายแล้ว",
+   "ระหว่างให้ albumin เฝ้า<b>น้ำท่วมปอดและความดันสูง</b> หยุดเมื่อหอบมากขึ้น แล้วค่อยเริ่ม <b>prednisolone</b> รักษาตัวโรคเมื่อพ้นวิกฤต"
+  ],
+  "opinion": "เห็นด้วยกับคีย์ C <b>มั่นใจปานกลางถึงสูง</b> สองแหล่งขัดกันเพราะฉบับลายมือไฮไลต์ A จุดกำกวมคือ SBP 80 ยังไม่ต่ำกว่าเกณฑ์ 76 และ crepitation ชวนให้คิดว่าน้ำเกิน หากช็อกจริง <b>IPNA เลือก albumin 5%</b>",
+  "mnemonic": "<b>\"บวมนอก แห้งใน → เติมก่อนขับ\"</b>",
+  "guide": "IPNA clinical practice recommendations for steroid-sensitive nephrotic syndrome (Pediatr Nephrol 2023;38:877–919); KDIGO 2025 Guideline for Nephrotic Syndrome in Children",
+  "variants": [
+   "เด็ก nephrotic ช็อก รพ.ชุมชนไม่มี albumin 5% ให้อะไรแทน → <b>isotonic saline 20 mL/kg</b>",
+   "เด็ก nephrotic ได้ albumin 20% แล้วหอบ ความดันขึ้น 130/90 → <b>หยุด albumin และให้ furosemide</b>",
+   "เด็ก nephrotic ขาข้างเดียวบวมปวดหลังได้ยาขับปัสสาวะขนาดสูง → <b>deep vein thrombosis</b>",
+   "เด็ก nephrotic บวมเล็กน้อย กินได้ ความดันปกติ คุมบวมอย่างไร → <b>จำกัดเกลือ</b>"
+  ]
+ },
+ "2024|Apr|165": {
+  "ans": "A",
+  "tags": [
+   "2.3.14 Genitourinary"
+  ],
+  "face": [
+   [
+    "knl24a_165_2"
+   ]
+  ],
+  "notes": "<b>โจทย์ที่พิมพ์ในไฟล์ (หน้า 41):</b> {{GRAY}} · รูปตะกอนปัสสาวะ phase-contrast<br><b>คีย์ (หน้า 30):</b> <b>A.</b> · จริง ๆ 20 ปีนี่ไม่เด็กแล้วนะ 55555 แต่กลุ่มโรคก็คิดเหมือนกัน · คนนี้มาด้วยปัสสาวะแดง 1 วัน โดยที่มีประวัติเจ็บคอนำมาก่อน 3 วัน ตรวจร่างกาย: เจอ V/S stable ไม่ได้มี hypertension และ ตรวจร่างกายอย่างอื่น ไม่เจอ signs ของความบวมใด หรือปวดข้อ · ผล UA: Urine Sp.gr. 1.010, Trace protein, Blood 4+ และ dysmorphic RBC · ผล UA ที่เจอ Gross hematuria, Blood 4+, Dysmorphic RBC → ช่วย Confirm ว่ามี Acute glomerulonephritis · โดยประวัติ เลยคิดถึง Ig A nephropathy มากที่สุด เพราะว่า IgA nephropathy จะมีอาการ Synpharyngitic hematuria ประวัติ classic คือ มีอาการเจ็บคอนำมาก่อนไม่ถึง 1 สัปดาห์ แล้วจึงมีอาการของปัสสาวะเป็นเลือดตามมา · ช้อยอื่น ๆ: B. HSP - นึกถึง HSP น้อยเพราะว่ายังไม่มีผื่นขึ้นมา 75% ของ HSP ผื่นจะมาเป็น presentation แรก อย่างไรก็ตาม ก็มีประมาณ 25% ที่อาการอื่นมาก่อนผื่นจะมาได้ · C. APSGN โรคประจำชาติของกลุ่ม Acute glomerulonephritis ในเด็ก มาด้วยปัสสาวะแดงได้เหมือน IgA เลย แต่ประวัติสำคัญที่ทำให้คนนี้นึกถึง APSGN น้อยลง คือ มักจะมีเจ็บคอนำมาก่อนจะมีประวัติเกี่ยวกับปัสสาวะผิดปกติ 1-2 สัปดาห์ (หรือ มีประวัติ skin infection 2-3 สัปดาห์ก่อน) คนนี้ยังไม่ถึง 1 สัปดาห์เลย เลยนึกถึง IgAN มากกว่า · D. MPGN - สามารถมา present เหมือนกลุ่ม Nephritic, Nephrotic และ Nephrito-nephrotic ได้หมดเลย ดังนั้นเลยมาด้วยปัสสาวะสีแดงได้เหมือนกัน · E. Alport syndrome - เป็นโรคกลุ่ม Nephritis ที่ 80% เป็น X-linked ถ้าเป็นผู้ชาย มักจะมี renal failure และมักจะมี Sensorineural hearing loss ช่วงวัยรุ่นด้วย ในขณะที่ผู้หญิง โดยส่วนใหญ่จะเป็นแค่ Carrier ซึ่งอาการมักจะมีแค่เรื่อง microscopic hematuria แต่ถ้าเป็นโรคก็ไตวายและหูหนวกได้เหมือนกัน<br><b>สไลด์ที่แปะ 1:</b> \"Acute Glomerulonephritis\" characterized by hematuria, RBC cast, proteinuria, hypertension, renal insufficiency · clinical presentation vary from asymptomatic hematuria or proteinuria, acute nephritis, RPGN, chronic nephritis · ลายมือ: \"มาด้วย generalized edema\" · \"gross\" hematuria · \"micro: RBC &gt;5 cells/HPF Adult &gt;3 cells/HPF *dysmorphic RBC*\" · \"serum Cr ↑\"<br><b>สไลด์ที่แปะ 2:</b> \"Disease presenting with AGN in children\" · Common: ★ Postinfectious glomerulonephritis - poststreptococcal - other infection · Less common: MPGN, IgA nephropathy, lupus nephritis, Familial nephritis, Infective endocarditis-related nephritis, Shunt nephritis · Uncommon: Wegener's granulomatosis, polyarteritis nodosa · ลายมือ: \"= PSGN\" \"(80%)\" · MPGN \"(พบน้อย)\" → \"teenage อาการคล้าย poststrept · ตาม C3 แล้ว 8 wk ยังต่ำอยู่\" · IgA nephropathy → \"มาด้วย recurrent gross hematuria\" · lupus → \"girl: ปวดข้อ ผื่นที่หน้า\" · Familial → \"Alport syndrome, Benign familial hematuria\" · IE → \"U/D CHD c fever + murmur change then edema + hematuria\" · Shunt → \"hydrocephalus แล้วใส่ VP shunt · อยู่ ๆ มี edema, HTN, proteinuria, hematuria → infx ใน VP shunt → เกิดไตอักเสบตามมา\"<br><b>ตาราง/ตำราที่แปะ:</b> <b>Table 210.6 Classification Criteria for Henoch-Schönlein Purpura</b> (EULAR/PReS): Palpable purpura (in absence of coagulopathy or thrombocytopenia) and one or more of the following criteria must be present: Abdominal pain (acute, diffuse, colicky pain) · Arthritis or arthralgia · Biopsy of affected tissue demonstrating predominant IgA deposition · Renal involvement (proteinuria &gt;0.3 g/24 hr), hematuria, or red cell casts · Classification criteria are developed for use in research and are not validated for clinical diagnosis · DIAGNOSIS: The diagnosis of HSP is clinical … in at least 25% of cases, the rash appears after other manifestations, making early diagnosis challenging · <b>CLINICAL MANIFESTATIONS</b> (ตำรา ไฮไลต์): The hallmark of HSP is its rash: palpable purpura · symmetric, in gravity-dependent areas (lower extremities), the extensor aspect of the upper extremities, or on pressure points (buttocks) · Subcutaneous edema localized to the dorsa of the hands and feet, periorbital area, lips, scrotum, or scalp is also common · Musculoskeletal involvement, including arthritis and arthralgias, occurring in up to 75% of children with HSP · Gastrointestinal (GI) manifestations occur in up to 80% of children with HSP: abdominal pain, vomiting, diarrhea, paralytic ileus, and melena · Intussusception, mesenteric ischemia, and intestinal perforation are rare but serious complications · Renal involvement occurs in up to 30% of children with HSP: microscopic hematuria, proteinuria … progression to ESRD is uncommon in children (1–2%) · Neurologic manifestations of HSP, caused by hypertension: intracerebral hemorrhage, seizures, headaches, depressed level of consciousness · รูปถ่ายผื่น HSP ที่ขาและก้น (เว็บเอารูปออก) คำบรรยาย \"ลักษณะผื่น symmetrical palpable purpura เด่นที่ extremities ที่ก้น และที่ extensor area ของแขน\"<br><b>สไลด์ที่แปะ 3:</b> \"APSGN (Acute post-streptococcal glomerulonephritis)\" Clinical features: ★ variable from asymptomatic to oliguric ARF (AKI) · latent period: postpharyngitis 7-14 days (1-2 wk), post skin infection 14-21 days (2-3 wk) · but 38% latent period &lt;7 days, 9% &gt;3 weeks · ★ If latent period &lt;7 days (synpharyngitis syndrome) suggest exacerbation of underlying ie IgAN · ลายมือ: \"latent period สั้น/ยาวกว่าปกติได้\" \"= ให้สงสัยโรคไตอื่นก่อน\"<br><b>ตำราไทยที่แปะ:</b> อาการทางคลินิก (APSGN): ผู้ป่วยที่ไม่มีอาการพบได้ประมาณ 4-5 เท่าของผู้ป่วยที่มีภาวะไตอักเสบเฉียบพลัน · ระยะแฝง: หลังการติดเชื้อในลำคอประมาณ 1-2 สัปดาห์ และหลังการติดเชื้อที่ผิวหนังประมาณ 3-6 สัปดาห์ · ระยะเฉียบพลัน: ความดันเลือดสูง อาการบวมมักเริ่มที่บริเวณหนังตา บวมแบบกดไม่บุ๋ม microscopic hematuria พบร้อยละ 100, gross hematuria ร้อยละ 30-70, proteinuria ร้อยละ 5-10 พบเป็นกลุ่มอาการเนโฟรติก ความดันเลือดสูงพบร้อยละ 60-80 อาจมีอาการชักได้ (hypertensive encephalopathy) ปอดบวมน้ำและหัวใจวายได้ RPGN น้อยกว่าร้อยละ 0.5 · ระยะฟื้นตัว: บวมดีขึ้นใน 5-10 วัน gross hematuria หายไปใน 2-3 วัน แต่อาจนานถึง 10 วัน microscopic hematuria อาจนานถึง 1 ปี ความดันปกติภายใน 1-2 สัปดาห์ โปรตีนหายไปภายใน 6 เดือน<br><b>ไฟล์โจทย์ฉบับที่มีลายมือ:</b> ไฮไลต์ข้อ A · ไฮไลต์ acute pharyngitis, past 3 days, dysmorphic red blood cells · ตารางที่แปะ Nephritic syndrome (continued): Alport syndrome – Type IV collagen mutation → glomerular basement membrane alterations; mostly X-linked dominant. Eye problems (eg, retinopathy, anterior lenticonus), glomerulonephritis, SNHL (can't see, can't pee, can't hear a bee) · Irregular thinning and thickening and splitting of glomerular basement membrane · Initially negative; non-specific staining · \"Basket-weave\" appearance · กล่องคำอธิบายที่แปะ: The most likely diagnosis is A) IgA nephropathy · Red urine: sudden onset of visible hematuria · Timing (1-3 days after pharyngitis): synpharyngitic hematuria · Dysmorphic red blood cells and trace proteinuria indicate glomerular bleeding · HSP: purpuric rash, abdominal pain, and arthralgia, which are absent · APSGN typically occurs 1-3 weeks after a streptococcal infection, often hypertension, edema, significant proteinuria · MPGN: persistent proteinuria, nephrotic syndrome, or chronic infections · Alport: family history of kidney disease, progressive hearing loss, and/or ocular abnormalities<br><b>ฉบับ recall ต่างตรง:</b> อีกฉบับจำว่าเป็นเด็ก เจ็บคอ 2 วัน UA protein 2+ และไม่มีช้อย Alport (คำตอบไม่เปลี่ยน)",
+  "interp": "ชาย 20 ปี <b>ปัสสาวะแดงหลังเจ็บคอ 3 วัน</b> ไม่บวม ความดันปกติ ปัสสาวะมี <b>dysmorphic RBC</b> กับโปรตีนเล็กน้อย = เลือดออกจาก glomerulus แบบ synpharyngitic — ถามโรคที่น่าจะเป็นที่สุด",
+  "why": "การติดเชื้อที่เยื่อบุคอกระตุ้นให้หลั่ง <b>IgA1 ที่ขาด galactose</b> ซึ่งรวมกับ autoantibody ไปเกาะ mesangium และทำให้เลือดออกทันที ปัสสาวะจึงแดง<b>ภายใน 1–3 วัน</b>พร้อมกับเจ็บคอ ต่างจาก APSGN ที่ต้องรอสร้าง immune complex ราว 1–3 สัปดาห์และ C3 ต่ำ ส่วน <b>dysmorphic RBC</b> ยืนยันว่าเลือดมาจาก glomerulus ไม่ใช่นิ่วหรือกระเพาะปัสสาวะ · คีย์ในไฟล์ตอบ A และเขียนว่า <b>\"Synpharyngitic hematuria\"</b>",
+  "wrong": {
+   "B": "HSP มีการเกาะของ IgA ที่ไตเหมือนกัน แต่ต้องมี <b>palpable purpura</b> ร่วมกับปวดท้องหรือปวดข้อ — จะถูกถ้าเป็นเด็ก 6 ปี ปัสสาวะแดงร่วมกับ<b>จ้ำเลือดนูนที่ขาและก้น</b> ปวดข้อเท้า",
+   "C": "APSGN ปัสสาวะแดงเหมือนกัน แต่<b>ห่างจากเจ็บคอ 1–3 สัปดาห์</b> และมักบวม ความดันสูง — จะถูกถ้าเป็นเด็ก 8 ปี เจ็บคอ 2 สัปดาห์ก่อน <b>หนังตาบวม BP 140/95 C3 ต่ำ</b>",
+   "D": "MPGN มักมี<b>โปรตีนรั่วมากและ C3 ต่ำนานเกิน 8 สัปดาห์</b> ไม่ใช่เลือดออกชั่วคราวหลังเจ็บคอ — จะถูกถ้าเป็นวัยรุ่นปัสสาวะแดงและบวม <b>C3 ยังต่ำที่ 3 เดือน</b> protein 4+",
+   "E": "Alport เป็นความผิดปกติของ type IV collagen มักมี<b>ประวัติครอบครัว หูเสื่อม ตาผิดปกติ</b> — จะถูกถ้าเป็นชาย 17 ปี ปัสสาวะมีเลือดตั้งแต่เด็ก <b>ได้ยินลดลง ลุงฟอกไต</b>"
+  },
+  "trap": "จำว่าเจ็บคอแล้วปัสสาวะแดงคือ APSGN แล้วตอบ C — ให้<b>นับวันจากเจ็บคอ</b>ก่อน ไม่ถึง 1 สัปดาห์ชี้ไปที่ <b>IgA nephropathy</b> ส่วน C3 ช่วยยืนยันเมื่อเวลาคาบเกี่ยว",
+  "summary": [
+   "IgA nephropathy: <b>ปัสสาวะแดงภายใน 1–3 วันของไข้หวัด</b> เป็นซ้ำได้ และ C3 ปกติ",
+   "APSGN: หลังเจ็บคอ <b>1–3 สัปดาห์</b> หลังแผลผิวหนัง 3–6 สัปดาห์ และ <b>C3 ต่ำ</b> กลับปกติใน 8 สัปดาห์",
+   "เลือดจาก glomerulus: <b>dysmorphic RBC, RBC cast</b> สีน้ำล้างเนื้อหรือโค้ก ไม่มีลิ่มเลือด",
+   "IgA vasculitis = พยาธิสภาพไตเหมือนกัน แต่มี<b>ผื่น ข้อ และลำไส้</b>ร่วมด้วย",
+   "ยืนยันด้วย <b>kidney biopsy</b> พบ IgA เด่นที่ mesangium · KDIGO 2025 พิจารณาเมื่อโปรตีน <b>≥0.5 g/วัน</b>",
+   "รักษา: คุมความดัน <b>ACEI/ARB ± SGLT2i</b> ลดเกลือ และเพิ่มยาลดการสร้าง IgA ในรายเสี่ยงสูง",
+   "รายที่โปรตีนน้อยและไตปกติ: <b>ติดตามปัสสาวะ ความดัน และ creatinine</b> ต่อเนื่องหลายปี"
+  ],
+  "opinion": "เห็นด้วยกับคีย์ A <b>มั่นใจสูง</b> สองแหล่งตรงกัน จุดกำกวมคือสไลด์ในไฟล์บอกว่า APSGN <b>38% มี latent period สั้นกว่า 7 วัน</b> ในชีวิตจริงจึงควรส่ง C3 แต่ไม่บวมและความดันปกติช่วยหนุน A",
+  "mnemonic": "<b>\"เจ็บคอวันนี้ ฉี่แดงมะรืน = IgA · รอเป็นอาทิตย์ = Strep\"</b>",
+  "guide": "KDIGO 2025 Clinical Practice Guideline for IgA Nephropathy and IgA Vasculitis (Kidney Int 2025); Nelson Textbook of Pediatrics 22nd ed. 2024 (Glomerulonephritis)",
+  "variants": [
+   "ชาย 22 ปี IgA nephropathy โปรตีน 1.2 g/วัน BP 138/88 ยาแรก → <b>ACEI หรือ ARB</b>",
+   "เด็ก 9 ปี APSGN BP 170/110 ปวดหัว ชัก → <b>hypertensive encephalopathy</b>",
+   "ชาย 25 ปี ปัสสาวะแดงมีลิ่มเลือด RBC รูปร่างปกติ ปวดเอวบิดร้าวลงขาหนีบ → <b>นิ่วทางเดินปัสสาวะ</b>",
+   "หญิง 19 ปี ปัสสาวะแดง ผื่นแก้ม ปวดข้อ C3 และ C4 ต่ำ → <b>lupus nephritis</b>"
+  ]
+ },
+ "2024|Apr|166": {
+  "ans": "C",
+  "tags": [
+   "2.3.14 Genitourinary"
+  ],
+  "face": [
+   [
+    "knl24a_166_2",
+    464,
+    806,
+    548,
+    840
+   ]
+  ],
+  "flag": "ไฟล์เฉลยตอบ C (20% albumin) · ฉบับลายมือตอบ A (furosemide) — เว็บตอบ C เพราะบวมรุนแรงและ albumin 1.2 ต้องให้ albumin ก่อนแล้วจึงตามด้วย furosemide",
+  "notes": "<b>โจทย์ที่พิมพ์ในไฟล์ (หน้า 41):</b> {{GRAY}}<br><b>คีย์ (หน้า 31):</b> <b>C.</b> · เด็กอายุ 4 ปี มาด้วย clinical picture Nephrotic syndrome เลย ก็คือ - Edema เด่น: Puffy eyelids, scrotal edema, pitting edema in both legs, Decreased breath sounds at both lungs คิดว่าคงมี Pleural effusion และ มี Ascites - UA มี proteinuria 4+ (Nephrotic ตัด UA &gt;/= 3+) - Lab: มี Hypoalbuminemia · Mx ของ กลุ่ม Nephrotic syndrome อ้างอิงจาก IPNA 2022 · Initial Mx ของเรื่องบวม 1. เริ่มจากมี Sign ของ Hypovolemia มั้ย: Tachycardia, Narrow pulse pressure, Cold extremities, Prolonged capillary refill (&gt;2 sec), Dizziness / lethargy, Oliguria · คนนี้ HR ปกติ (วัยนี้ normal HR 70-110), ส่วน BP 80/60 จริง ๆ ก็แอบต่ำ (ในเด็ก Low BP ก็ต่อเมื่อ SBP &lt; 70+2 x age ; คนนี้อายุ 4 ปี ∴ SBP &lt; 78 จึงจะ ถือว่า Low BP) ไม่แน่ใจคนจำโจทย์ เค้าจำ BP ออกมาผิดรึเปล่า คนนี้ BP 80/60 คือค่อนต่ำแล้วแหละ แต่ไม่มี Tachycardia เลย คิดว่าคงจำโจทย์ / ช้อยออกมาผิดมากกว่า แถมถ้าโจทย์ ต้องการจะวัดว่า ถ้า low BP ใน nephrotic จะ Mx ยังไงก็ควรมีช้อย 4% Albumin 20 mL/kg รออยู่ (อันนี้คือมีแต่ 20% albumin ซึ่งใช้ในคนที่ไม่ได้ sign hypovolemia แต่ บวมมมมมมาก จนมีอาการของบวมแล้ว) · ก็เลยขอคิดว่าคนนี้ ไม่มี Sign ของ Hypovolemia ไปก่อน (เข้าช่องน้ำเงิน) ขอถือว่า BP ปกติละกัน เพื่อให้มีคำตอบนะ (เพราะถ้าคนนี้มี sign of hypovolemia อื่น ๆ เช่น drowsy, tachycardia → จะอยู่ช่องแดง แล้วค่อยมาคิดว่า low BP / normal BP แบบ #164 ที่มี drowsy มาด้วย ก็ไปอ่านเฉลยได้) · 2. ถ้าไม่มี sign ของ Hypovolemia (ไปช่องน้ำเงิน) – มี sign ของ severe edema มั้ย ? คนนี้ มี Scrotal edema · # คนนี้จึงให้ 20%Albumin เป็น initial management (ตามด้วยค่อยให้ Furosemide)<br><b>แผนผังที่แปะ:</b> แผนผัง \"Management of edema and hypovolemia in SSNS\" (Pediatric Nephrology): <b>Intravascular volume maintained</b> → Moderate edema → Sodium restriction · → Severe edema (1. Respiratory compromise: Dyspnea, Tachypnea from Pleural effusion or Ascites 2. Marked generalized edema – Scrotal/labial edema 3. Functional impairment – Difficulty walking, Poor feeding (especially in younger children) 4. complications: Skin infection (cellulitis), Severe discomfort/pain) → Sodium restriction +/- fluid restriction +/- albumin + diuretics · <b>Intravascular volume contracted</b> → Any degree of edema → Normal BP → 20% or 25% albumin infusion (0.5-1 g/kg over 4-6 h) → If volemia restored and low urine output, consider adding furosemide · → Low BP/signs of shock → 4% or 5% albumin infusion (20 ml/kg over 20-30 mins) → Refer to specific resuscitation guidelines · คำบรรยายใต้รูป (ไฮไลต์): maintained intravascular volume → low salt diet only, approximately 2 to 3 mEq per day (2000 mg/day in larger children) · In case of severe edema, fluid restriction … with loop diuretics · Fluid restriction is also indicated in case of hyponatremia &lt;130 meq/L · In case of contracted intravascular volume but normal blood pressure, IV albumin infusion (20% or 25% to avoid fluid overload) should be administered over 4–6 h +/− furosemide if volemia is restored · Hypovolemic shock … 20 mL/kg of 4% or 5% albumin over 20–30 min · Alternatively, isotonic saline can be used if 4% or 5% albumin is not readily available<br><b>ลายมือบนแผนผัง:</b> กล่อง \"signs of Hypovolemia: tachycardia, BP low/borderline, narrow PP, cold extremities, prolonged cap. refilled, Oliguria, AOC\" · เหนือกล่องฟ้า \"ไม่มี sign ของ Hypovolemia เลย\" · เหนือกล่องแดง \"มี sign ของ Hypovolemia เลย\" · Moderate \"บวมแต่ไม่มีอาการ/complication จากบวม\" \"+ ให้ Prednisolone\" · Severe \"= มีอาการจากบวม\" · ชี้ที่ +/- หน้า albumin + diuretics \"ไม่ให้ ถ้ามี Hyponat.\" · albumin \"ตามด้วย\" diuretics: \"20% or 25% Albumin over 4–6 hr. + Furosemide 1–2 mg/kg IV at the middle and/or at the end of infusion\" · รูปที่สองตีกรอบฟ้ารอบทาง Intravascular volume maintained → Severe edema ไฮไลต์ Scrotal/labial edema<br><b>สไลด์ที่แปะ (Lecture Glomerular disease):</b> \"Approach to management in children with NS(2)\" Edema: - Na+ restriction - Diuretics: mild case: thiazide ± K sparing diuretics (aldactone) · severe case: loop diuretics (furosemide) · ✓ Intravenous 20% albumin: in symptomatic case (respiratory distress due to ascites &amp; pleural effusion), genital swelling, cellulitis, hypovolemia : iv 0.5-1 g/kg in 2-4 hr + furosemide 1-2 mg/kg · ลายมือ: \"(drip ช้า ๆ)\" \"(ฉีดหลังให้ albumin เสร็จ) → บางที่อาจผสมกับ albumin แล้ว drip เลย (มี study บอกว่าทำให้ขับปัสสาวะดีขึ้น)\"<br><b>สไลด์ที่แปะ (Lecture Nephrotic syndrome ของศิริราช):</b> \"Algorithm for initial management: IPNA 2022\" Infant, child or adolescent with nephrotic syndrome → Age &lt;3 months or extra-renal features or family history suggesting syndromic/hereditary SRNS: yes → Perform genetic testing, Follow recommendations for CNS · no → Atypical features (macroscopic hematuria, low C3 levels, AKI not related to hypovolemia, sustained hypertension, arthritis and/or rash suggesting glomerulonephritis): yes → Kidney biopsy → MCD/FSGS → Start PDN หรือ Other histologies: specific management · no → Age 3-12 months: Consider 3 strategies (Genetic testing / Kidney biopsy / Start PDN) · Age 1-12 years → Start PDN · Age &gt;12 years: Consider 2 strategies (Start PDN / Kidney biopsy) · \"General management - 1\" Diet: protein intake as recommended for general pediatric, low salt diet (&lt;2-3 mmol/kg/day or &lt;2 g/day in older children), saturated fat reduction · Water restriction only in hyponatremia (Na &lt;130 mmol/L) and/or severe edema · Control hypertension · \"General management - 2\" แผนผัง IPNA เดียวกัน ตีกรอบแดงฝั่ง Intravascular volume maintained: 20% or 25% albumin over 4-6 hr and adding furosemide 1-2 mg/kg iv at the middle and/or at the end of infusion · \"General management - 3\" Prevention of thrombosis: Avoid immobilization and intravascular volume contraction · Prophylactic anticoagulant during relapse in high risk patients eg. previous thromboembolic events and hereditary predisposition · Prompt treatment of infections: dental caries<br><b>ไฟล์โจทย์ฉบับที่มีลายมือ:</b> ไฮไลต์ข้อ A",
+  "interp": "เด็ก 4 ปี บวมทั้งตัว 1 สัปดาห์ <b>protein 4+ albumin 1.2</b> มีน้ำในท้อง ช่องปอด และ<b>ถุงอัณฑะบวม</b> BP 80/60 = <b>nephrotic syndrome ที่บวมรุนแรง</b> — ถามการรักษาแรก",
+  "why": "บวมถึงอวัยวะเพศและน้ำในช่องปอดเข้าเกณฑ์ <b>severe edema</b> ของ IPNA 2022 เมื่อ albumin ต่ำมาก ยาขับปัสสาวะไปถึงท่อไตได้น้อยและดึงน้ำจากหลอดเลือดที่ตึงตัวอยู่แล้ว จึงให้ <b>albumin 20% 0.5–1 g/kg ใน 4–6 ชั่วโมง</b> ดึงน้ำกลับก่อน แล้วค่อยฉีด <b>furosemide 1–2 mg/kg</b> ช่วงกลางหรือท้าย BP 80/60 ที่เฉียดเกณฑ์ต่ำ (&lt;78) ยิ่งทำให้ขับน้ำอย่างเดียวไม่ปลอดภัย · คีย์ในไฟล์ตอบ C และเขียนว่า <b>\"ตามด้วยค่อยให้ Furosemide\"</b>",
+  "wrong": {
+   "A": "Furosemide เป็น<b>ยาที่ตามหลัง albumin</b> ให้เดี่ยวตอน BP 80/60 เสี่ยงช็อกและลิ่มเลือด — จะถูกถ้าเป็นเด็กที่ได้ albumin จนความดัน 105/65 ปลายมืออุ่นแล้ว แต่<b>ยังหอบและปัสสาวะน้อย</b>",
+   "B": "Dobutamine ใช้เมื่อหัวใจบีบตัวไม่ดี แต่รายนี้บวมจาก<b>โปรตีนรั่วทางไต</b> ไม่มี gallop หรือหัวใจโต — จะถูกถ้าเป็นเด็ก 4 ปี หลังไข้หวัด <b>หอบ ตับโต gallop ช็อกจากหัวใจ</b>",
+   "D": "Spironolactone ขับน้ำได้อ่อนและช้า สไลด์ใช้<b>เสริมในรายบวมน้อย</b> — จะถูกถ้าเป็นเด็ก 5 ปี <b>ตับแข็งจาก biliary atresia</b> มีน้ำในท้องปานกลาง ความดันปกติ",
+   "E": "HCTZ ออกฤทธิ์ที่ distal tubule ขับน้ำได้น้อย ใช้<b>เฉพาะรายบวมไม่มาก</b> และทำให้ Na กับ K ต่ำ — จะถูกถ้าเป็นเด็ก 10 ปี <b>นิ่วซ้ำจาก hypercalciuria</b> เพื่อลดแคลเซียมในปัสสาวะ"
+  },
+  "trap": "บวมมากแล้วเลือกยาขับปัสสาวะที่แรงที่สุด — ใน nephrotic ให้จำลำดับ <b>albumin ก่อน furosemide</b> และอย่าให้ albumin เพียงเพราะ<b>ตัวเลขในเลือดต่ำ</b> ต้องมีอาการบวมรุนแรงหรือเลือดพร่อง",
+  "summary": [
+   "Severe edema คือมีอาการจากบวม: <b>หอบจากน้ำในช่องปอดหรือท้อง อวัยวะเพศบวม</b> เดินหรือกินลำบาก ผิวหนังติดเชื้อ",
+   "รักษา: <b>albumin 20–25% 0.5–1 g/kg ใน 4–6 ชั่วโมง</b> + furosemide 1–2 mg/kg กลางหรือท้ายขวด",
+   "Moderate edema ที่ปริมาตรเลือดดี: <b>จำกัดเกลือ</b>อย่างเดียวก็พอ ไม่ต้องให้ albumin",
+   "จำกัดน้ำเฉพาะเมื่อ <b>Na &lt;130 mmol/L หรือบวมรุนแรง</b>เท่านั้น",
+   "ช็อก → เปลี่ยนเป็น <b>albumin 4–5% 20 mL/kg ใน 20–30 นาที</b>",
+   "รักษาตัวโรค: <b>prednisolone 60 mg/m²/วัน (สูงสุด 60 mg)</b> เมื่ออายุ 1–12 ปีและไม่มีลักษณะผิดแบบ",
+   "ป้องกันลิ่มเลือด: <b>ไม่นอนนิ่ง ไม่ขับน้ำจนเลือดข้น</b> · เฝ้า peritonitis และ cellulitis"
+  ],
+  "opinion": "เห็นด้วยกับคีย์ C <b>มั่นใจค่อนข้างสูง</b> สองแหล่งขัดกันเพราะฉบับลายมือเลือก A ซึ่งตรงกับสไลด์เรื่องยาขับปัสสาวะเท่านั้น BP 80/60 กำกวม แต่จะนับว่าพร่องหรือไม่ก็ยัง<b>ต้องให้ albumin ก่อน</b>",
+  "mnemonic": "<b>\"Albumin ดึงเข้า Lasix ขับออก — ห้ามสลับ\"</b>",
+  "guide": "IPNA clinical practice recommendations for steroid-sensitive nephrotic syndrome (Pediatr Nephrol 2023;38:877–919); KDIGO 2025 Guideline for Nephrotic Syndrome in Children",
+  "variants": [
+   "เด็ก 4 ปี nephrotic บวมที่ตาและขา albumin 2.2 สัญญาณชีพปกติ ยาหลัก → <b>oral prednisolone</b>",
+   "เด็ก nephrotic บวมรุนแรง Na 126 เพิ่มมาตรการใด → <b>จำกัดน้ำ</b>",
+   "เด็ก nephrotic ขณะโรคกำเริบ ถึงกำหนดวัคซีน MMR → <b>เลื่อนไปก่อนถ้าได้ steroid ขนาดสูง</b>",
+   "เด็ก 6 ปี nephrotic ปวดท้อง ไข้ น้ำในท้อง PMN 600 → <b>ceftriaxone รักษา peritonitis</b>"
+  ]
+ },
+ "2024|Apr|167": {
+  "ans": "B",
+  "tags": [
+   "2.3.14 Genitourinary",
+   "2.3.1 Infectious & parasitic"
+  ],
+  "notes": "<b>โจทย์ที่พิมพ์ในไฟล์ (หน้า 41):</b> {{GRAY}}<br><b>คีย์ (หน้า 32):</b> <b>B.</b> · ดูโจทย์ #167 + #168 ผสม ๆ ละกันนะ · เด็ก 7 เดือนมาด้วย ไข้ และมีเรื่องปัสสาวะแสบขัด (เด็กมันพูดไม่ได้ว่าแสบตอนฉี่มั้ย การที่ร้องเยอะตอนปัสสาวะ คือเป็น sign ที่คิดว่า เด็กมันอาจจะมีปัสสาวะแสบขัด รึเปล่า เด็กเลยร้องเยอะ) · PE: ไข้สูง 39C · ทีนี้เจาะ lab ไป CBC: WBC 14,000 PMN predominate, UA: WBC 50-100 (Pyuria &gt;/= 5/uL), Leukoesterase +ve, nitrite +ve ทำให้นึกถึง Acute Pyelonephritis · Appropriate management: Ceftriaxone<br><b>แผนภูมิที่แปะ:</b> แนวทางเวชปฏิบัติโรคติดเชื้อทางเดินปัสสาวะในผู้ป่วยเด็กอายุ 2 เดือนถึง 5 ปี พ.ศ. 2565 · แผนภูมิที่ 1: ไข้สูงไม่ทราบสาเหตุ หรือ มีอาการบ่งชี้ถึงการติดเชื้อทางเดินปัสสาวะ → สงสัยโรคติดเชื้อทางเดินปัสสาวะ → [1] วินิจฉัย: จากซักประวัติ ตรวจร่างกาย และตรวจสืบค้นเบื้องต้น พบ 1. ผล urinalysis พบผลบวก leukocyte esterase และ/หรือ nitrite, หรือพบ WBC ≥5/HPF, 10/µL และ 2. ผลเพาะเชื้อปัสสาวะเข้าเกณฑ์วินิจฉัย → [2] การดูแลรักษา: 1. ให้สารน้ำที่เพียงพอ 2. ให้ยาต้านจุลชีพโดยไม่รอผลเพาะเชื้อ 2.1 3rd generation cephalosporins, amoxicillin-clavulanate, หรือ aminoglycosides 2.2 ปรับยาตามความไวของเชื้อ 2.3 Upper UTI ให้ยานาน 7-14 วัน, lower UTI ให้ 3-5 วัน 3. พิจารณาตรวจภาพรังสีใน 48-72 ชั่วโมงหากมีข้อบ่งชี้ เช่น septic shock ปัสสาวะไม่เป็นลำหรือไม่พุ่ง ก้อนในท้องหรือก้อนที่กระเพาะปัสสาวะ ค่าครีแอทินินในเลือดสูง หรือไม่ตอบสนองต่อการรักษาด้วยยาต้านจุลชีพที่เหมาะสม 4. รักษา phimosis ในเด็กชายถ้ามี 5. ประเมินความผิดปกติของการถ่ายปัสสาวะและการถ่ายอุจจาระ (BBD) 6. พิจารณาให้ยาต้านจุลชีพเพื่อป้องกันการติดเชื้อทางเดินปัสสาวะ เฉพาะกรณีที่แนะนำให้ตรวจ VCUG โดยให้ยาจนกว่าจะทราบผล VCUG หรือมี recurrent UTI หรือ VUR ระดับ IV-V → [3] การตรวจสืบค้นความผิดปกติระบบทางเดินปัสสาวะ: ตรวจ Renal and bladder ultrasound ในผู้ป่วย first febrile UTI → ตรวจ VCUG ในผู้ป่วย febrile UTI ถ้ามีข้อบ่งชี้ข้อใดข้อหนึ่ง: ผิดปกติจากการตรวจอัลตราซาวด์ · recurrent UTI · พบเชื้อก่อโรคชนิด non-E.coli · ปัสสาวะผิดปกติ เช่น กะปริดกะปรอย ไม่พุ่ง ไหลออกมาตลอดเวลา · คลำได้ก้อนในท้องหรือท้องน้อย หรือบั้นเอว ผิดปกติบริเวณ lumbo-sacrum เช่น lipoma, dimple และ sinus tract, anal sphincter tone ลดลง · ไม่สามารถติดตามการรักษาได้ในระยะเวลา 2 ปี → ให้การดูแล VUR กรณีตรวจพบ → ปรึกษาหรือส่งต่อกุมารแพทย์โรคไตเมื่อ 1. ไม่ดีขึ้นภายใน 48-72 ชั่วโมง หรือฝีหนอง หรือไตวายเฉียบพลันรุนแรงที่ไม่ใช่ prerenal 2. โรคไตเรื้อรัง GFR &lt;60 นานไม่น้อยกว่า 3 เดือน 3. VUR ระดับ IV-V 4. ทางเดินปัสสาวะอุดกั้น หรือ neurogenic bladder 5. ติดเชื้อซ้ำแม้ได้รักษา BBD และยาป้องกัน 6. LUTD ที่ไม่ตอบสนอง<br><b>ลายมือบนแผนภูมิ:</b> 3rd gen: กิน \"cefixime, cefdinir, cefditoren\" · ฉีด \"cefotaxime, ceftriaxone, ceftazidime, cefoperazone\" · aminoglycosides \"= gentamycin\" · \"first Pyelonephritis\" · \"ขึ้นกับ indication\" · recurrent UTI \"= upper UTI ≥2 times = upper 1 time + lower UTI ≥1 time = lower ≥3 times\" · ผิดปกติจากอัลตราซาวด์: \"ไตเล็ก, เนื้อไตผิดปกติ, ท่อไตโป่งพอง เยื่อบุกรวยไตหนา c การโป่งพองชัดเจนของ calyx และกรวยไต, Bladder หนาตัว\"<br><b>ไฟล์โจทย์ฉบับที่มีลายมือ:</b> ไฮไลต์ข้อ B · ลายมือ \"(C/I in &lt;1 m)\" ข้าง Ceftriaxone และขีดเครื่องหมายที่ Ciprofloxacin · ไฮไลต์ 2, crying during urination, polymorphonuclear leukocytes, leukocyte esterase · กล่องคำอธิบายที่แปะ: The most appropriate management is B) Ceftriaxone · Diagnosis: Urinary Tract Infection (UTI) · Positive nitrites: gram-negative bacteria, most commonly E. coli · Infants with febrile UTIs require empiric IV antibiotic therapy because of the risk of pyelonephritis and complications such as sepsis · Imipenem: reserved for multidrug-resistant infections · Ciprofloxacin: avoided in infants due to potential cartilage toxicity · Ampicillin: not reliable against E. coli · Fluid hydration: supportive but not definitive · Management Plan: 1. Start IV ceftriaxone 2. Urine culture 3. Consider renal and bladder ultrasound",
+  "interp": "ทารก 7 เดือน <b>ไข้ 2 วัน ร้องทุกครั้งที่ปัสสาวะ</b> ปัสสาวะมี <b>WBC, leukocyte esterase และ nitrite</b> = <b>febrile UTI</b> ที่ต้องถือเป็น acute pyelonephritis — ถามการรักษาที่เหมาะที่สุด",
+  "why": "ทารกแยกกระเพาะปัสสาวะอักเสบกับกรวยไตอักเสบจากอาการไม่ได้ เมื่อมีไข้จึง<b>รักษาแบบ pyelonephritis</b> เพื่อกันแผลเป็นที่ไตและติดเชื้อในกระแสเลือด <b>nitrite บวก</b>ชี้เชื้อ gram-negative ซึ่งส่วนใหญ่เป็น E. coli ที่ดื้อ ampicillin บ่อย แนวทางไทย 2565 ให้เริ่ม <b>cephalosporin รุ่น 3</b> โดยไม่รอผลเพาะเชื้อ แล้วปรับตามความไว · คีย์ในไฟล์ตอบ B และเขียนว่า <b>\"ทำให้นึกถึง Acute Pyelonephritis\"</b>",
+  "wrong": {
+   "A": "Imipenem เก็บไว้สำหรับ<b>เชื้อดื้อยา ESBL</b> การใช้ตั้งแต่แรกในเด็กแข็งแรงทำให้เชื้อดื้อเพิ่ม — จะถูกถ้าเป็นทารกเคยนอน ICU ไข้สูง ช็อก และเพาะเชื้อครั้งก่อนพบ <b>E. coli ESBL</b>",
+   "C": "Ciprofloxacin เลี่ยงในทารกเพราะกังวล<b>กระดูกอ่อนและข้อ</b> และยังมียาอื่นที่ใช้ได้ — จะถูกถ้าเป็นเด็ก 6 ปี ไตผิดรูป UTI จาก <b>Pseudomonas ที่ไวต่อยานี้</b> และต้องการยากิน",
+   "D": "Ampicillin เดี่ยวไม่พอเพราะ <b>E. coli ดื้อยานี้เกินครึ่ง</b> — จะถูกถ้าเป็นทารกที่เพาะเชื้อได้ <b>Enterococcus faecalis ไวต่อ ampicillin</b> และอาการคงที่",
+   "E": "ให้สารน้ำเพียงพอเป็นการดูแลร่วม แต่<b>ไม่ฆ่าเชื้อ</b> ให้อย่างเดียวเสี่ยงไตเป็นแผลเป็น — จะถูกถ้าเป็นทารก 7 เดือน <b>ท้องเสียจากไวรัส ขาดน้ำเล็กน้อย</b> ผลปัสสาวะปกติ"
+  },
+  "trap": "เห็นไข้เพียง 38 °C แล้วคิดว่าเป็น cystitis หรือให้แค่สารน้ำ — ในทารก <b>ไข้ร่วมกับ pyuria ให้ถือว่าติดเชื้อถึงไต</b> และต้อง<b>เก็บปัสสาวะเพาะเชื้อก่อนเริ่มยา</b> ด้วยการสวน ไม่ใช่ถุงติด",
+  "summary": [
+   "Febrile UTI ในทารก = <b>รักษาแบบ pyelonephritis</b> เริ่มยาโดยไม่รอผลเพาะเชื้อ",
+   "ยาแรก: <b>cephalosporin รุ่น 3</b> · ทางเลือกตามแนวทางไทย: amoxicillin-clavulanate หรือ aminoglycoside",
+   "เก็บปัสสาวะโดย<b>สวนหรือเจาะเหนือหัวหน่าว</b> ถุงติดใช้ได้แค่คัดออกเมื่อผลลบ",
+   "Nitrite <b>จำเพาะสูงแต่ไวต่ำในทารก</b> เพราะปัสสาวะค้างในกระเพาะไม่นาน ผลลบจึงไม่ตัดโรค",
+   "Ceftriaxone ห้ามใน<b>ทารกแรกเกิดที่ตัวเหลืองหรือได้แคลเซียมทางเส้นเลือด</b> ใช้ cefotaxime แทน",
+   "ระยะเวลา: แนวทางไทย <b>7–14 วัน</b> · AAP 2026 ลดเหลือ <b>5–7 วัน</b>ในรายไม่ซับซ้อน",
+   "ครั้งแรกที่มีไข้: ทำ <b>renal and bladder ultrasound</b> ส่วน VCUG ทำเมื่อมีข้อบ่งชี้"
+  ],
+  "opinion": "เห็นด้วยกับคีย์ B <b>มั่นใจสูง</b> สองแหล่งตรงกันและตรงแนวทางไทย 2565 แม้ AAP 2026 ให้ยากินได้ในทารกที่กินได้ดี แต่<b>ในช้อยไม่มียากินที่เหมาะ</b> คีย์เขียนไข้ 39 ซึ่งเป็นค่าของข้อถัดไป",
+  "mnemonic": "<b>\"ทารกไข้ + ฉี่ขุ่น = ไต → Cef-3\"</b>",
+  "guide": "แนวทางเวชปฏิบัติโรคติดเชื้อทางเดินปัสสาวะในผู้ป่วยเด็กอายุ 2 เดือนถึง 5 ปี พ.ศ. 2565; AAP Clinical Practice Guideline: UTI in Children 8 Days to 5 Years (Pediatrics 2026)",
+  "variants": [
+   "ทารก 7 เดือน febrile UTI ครั้งแรก ไข้ลงแล้ว ส่งตรวจภาพอะไร → <b>renal and bladder ultrasound</b>",
+   "ทารก 10 วัน ไข้ ตัวเหลือง ปัสสาวะมี WBC มาก ยาที่เหมาะ → <b>ampicillin + gentamicin หรือ cefotaxime</b>",
+   "ทารก 9 เดือน ไข้ ผลปัสสาวะจากถุงติดเป็นบวก ทำอะไรต่อ → <b>สวนปัสสาวะส่งเพาะเชื้อ</b>",
+   "เด็กชาย 1 ปี febrile UTI ครั้งที่สอง ตรวจอะไรเพิ่ม → <b>VCUG หา VUR</b>"
+  ]
+ },
+ "2024|Apr|168": {
+  "ans": "C",
+  "tags": [
+   "2.3.14 Genitourinary",
+   "2.3.1 Infectious & parasitic"
+  ],
+  "notes": "<b>โจทย์ที่พิมพ์ในไฟล์ (หน้า 41):</b> {{GRAY}}<br><b>คีย์ (หน้า 32):</b> <b>C.</b> · ซ้ำ #167 · Note ผู้ใหญ่เวลาเจอ UTI → Fluoroquinolones (Ciprofloxacin) จะเป็น first line · ข้อสอบ ถ้าเป็นคนไข้เด็ก พยายามอย่าตอบยากลุ่ม Fluoroquinolones เพราะว่า หมอเด็กไม่ใช้เนื่องจาก กลัวเรื่องความผิดปกติของกระดูกและข้อในเด็ก<br><b>ไฟล์โจทย์ฉบับที่มีลายมือ:</b> ไฮไลต์ข้อ C",
+  "interp": "เด็กชาย 7 เดือน แข็งแรงดี <b>ไข้ 39 °C 2 วัน ร้องเวลาปัสสาวะ</b> WBC 14,500 neutrophil 70% ปัสสาวะ <b>WBC 50–100/HPF nitrite บวก</b> = <b>febrile UTI ครั้งแรก</b> — ถามยาและวิธีให้ที่เหมาะที่สุด",
+  "why": "ไข้สูงกับ neutrophil เด่นบอกว่าเชื้อขึ้นไปถึงเนื้อไต ยาที่เลือกจึงต้อง<b>ได้ระดับทั้งในปัสสาวะและในเนื้อไต</b> และครอบคลุม E. coli กับ Klebsiella ceftriaxone IV วันละครั้งทำได้ และเหมาะกับทารกที่ยัง<b>กินยาไม่แน่นอนหรืออาเจียน</b> เมื่อไข้ลงและรู้ผลเพาะเชื้อจึง<b>เปลี่ยนเป็นยากิน</b>ให้ครบ ในเด็กชายควรตรวจหนังหุ้มปลายร่วมด้วย · คีย์ในไฟล์ตอบ C และเตือนว่าเด็ก<b>อย่าตอบกลุ่ม fluoroquinolone</b>",
+  "wrong": {
+   "A": "Ampicillin IV ครอบคลุม Enterococcus แต่ <b>E. coli ส่วนใหญ่ดื้อแล้ว</b> จึงใช้เดี่ยวไม่ได้ — จะถูกถ้าเป็นทารก 9 เดือน ผลเพาะปัสสาวะกลับมาเป็น <b>Enterococcus ไวต่อ ampicillin</b> ไข้ยังไม่ลง",
+   "B": "Imipenem IV กว้างเกินไปสำหรับเด็กที่แข็งแรงดีและ<b>ไม่เคยได้ antibiotic</b> มาก่อน — จะถูกถ้าเป็นเด็ก 1 ปี ใส่สายสวนระยะยาว <b>ได้ ceftriaxone 3 วันไม่ดีขึ้น เพาะเชื้อพบ ESBL</b>",
+   "D": "Ciprofloxacin PO เป็นยาที่ใช้ใน<b>ผู้ใหญ่</b> ส่วนเด็กเลี่ยงเพราะกังวลกระดูกอ่อนและข้อ ใช้เมื่อไม่มีตัวอื่น — จะถูกถ้าเป็นหญิง 25 ปี ไม่ตั้งครรภ์ <b>pyelonephritis ไม่รุนแรง กินได้ เชื้อไวต่อยานี้</b>",
+   "E": "Amoxicillin-clavulanate PO อยู่ในแนวทางไทย แต่<b>เชื้อดื้อมากกว่า cephalosporin รุ่น 3</b> และทารกไข้ 39 กินยาไม่แน่นอน — จะถูกถ้าเป็นเด็ก 3 ปี UTI <b>กินได้ดี ไข้ต่ำ ผลเพาะเชื้อไวต่อยานี้</b>"
+  },
+  "trap": "ช้อยใส่<b>วิธีให้ยา</b>มาด้วย จึงต้องดูทั้งตัวยาและทางให้ เห็น ciprofloxacin แบบที่คุ้นในผู้ใหญ่แล้วเผลอเลือก ทั้งที่<b>เด็กไม่ใช้เป็นตัวแรก</b> และยากินไม่แน่นอนในทารกไข้สูง",
+  "summary": [
+   "ทารกไข้สูง + pyuria + nitrite → <b>ceftriaxone IV 50–75 mg/kg วันละครั้ง</b> หลังเก็บปัสสาวะเพาะเชื้อ",
+   "เริ่มด้วยยาฉีดเมื่อ <b>อายุน้อยมาก ดูป่วย อาเจียน กินไม่ได้</b> หรือมาติดตามไม่ได้",
+   "ไข้ลง 24–48 ชั่วโมง → <b>เปลี่ยนเป็นยากินตามความไวเชื้อ</b>จนครบคอร์ส",
+   "ไข้ไม่ลงใน 48–72 ชั่วโมง → <b>ultrasound หาฝีหรือการอุดกั้น</b> และทบทวนผลเพาะเชื้อ",
+   "เด็กชายอายุต่ำกว่า 1 ปีที่<b>ไม่ได้ขลิบ</b>เสี่ยง UTI สูงกว่า ให้ตรวจ phimosis ทุกราย",
+   "VCUG เมื่อ <b>ultrasound ผิดปกติ ติดเชื้อซ้ำ หรือเชื้อไม่ใช่ E. coli</b>",
+   "สอนผู้ปกครองว่าถ้ามีไข้โดยไม่ทราบสาเหตุอีก ให้มา<b>ตรวจปัสสาวะภายใน 48 ชั่วโมง</b> และดูแลเรื่องท้องผูกด้วย"
+  ],
+  "opinion": "เห็นด้วยกับคีย์ C <b>มั่นใจค่อนข้างสูง</b> สองแหล่งตรงกัน จุดกำกวมคือเด็กรายนี้ดูแข็งแรงดี ซึ่ง AAP 2026 ให้<b>ยากินได้ผลเท่ายาฉีด</b> ถ้ากินได้ แต่ข้อสอบไทยถือว่าไข้ 39 ในทารกควรเริ่มยาฉีด",
+  "mnemonic": "<b>\"เด็กไม่ cipro · ทารกไข้สูงไม่เริ่มกิน → Cef-3 IV\"</b>",
+  "guide": "แนวทางเวชปฏิบัติโรคติดเชื้อทางเดินปัสสาวะในผู้ป่วยเด็กอายุ 2 เดือนถึง 5 ปี พ.ศ. 2565; AAP Clinical Practice Guideline: UTI in Children 8 Days to 5 Years (Pediatrics 2026)",
+  "variants": [
+   "ทารก 7 เดือน ได้ ceftriaxone 2 วัน ไข้ลง กินนมดี ทำอะไรต่อ → <b>เปลี่ยนเป็นยากินตามผลเพาะเชื้อ</b>",
+   "ทารก 7 เดือน ได้ยา 3 วันไข้ยังสูง คลำได้ก้อนที่เอว → <b>ultrasound ทันที</b>",
+   "เด็กชาย 1 เดือน ปัสสาวะไม่พุ่ง กระเพาะปัสสาวะโป่ง ไตบวมสองข้าง → <b>posterior urethral valve</b>",
+   "เด็กหญิง 5 ปี ปัสสาวะแสบ ไม่มีไข้ ปวดท้องน้อย → <b>cystitis ให้ยากิน 3–5 วัน</b>"
+  ]
+ },
+ "2024|Apr|169": {
+  "ans": "C",
+  "tags": [
+   "2.3.4 Endocrine, nutrition & metabolic"
+  ],
+  "flag": "โจทย์ให้ TSH 3 (ปกติ) คู่กับ FT4 สูง ซึ่งไม่เข้ากับ Graves disease (TSH ต้องถูกกด) — เว็บตอบ C ตามเจตนาโจทย์ที่ให้คอโตทั่วกับอาการไทรอยด์เป็นพิษ",
+  "notes": "<b>โจทย์ที่พิมพ์ในไฟล์ (หน้า 42):</b> {{GRAY}}<br><b>คีย์ (หน้า 32):</b> <b>C.</b> · คนนี้ก็อาการ + Lab: high FT3, FT4 แต่ normal TSH คิดว่าเป็น Secondary hyperthyroidism · Mx. - Anti-thyroid medication: ให้ไป supportive ระหว่างหา cause - Methimazole, Carbimazole เป็น drug of choice - ในขณะที่ Propylthiouracil ไม่แนะนำให้ใช้ในเด็กเพราะกลัวเรื่อง Liver toxicity - Propranolol ก็ symptomatic treatment เรื่องควบคุมอาการใจสั่นกับอาการสั่น - ไปหา Underlying cause ต่อ · แต่โจทย์ถาม Most appropriate ก็เลยตอบ Methimazole ดูจะตรงกับโจทย์ที่เป็น Hyperthyroidism<br><b>ไฟล์โจทย์ฉบับที่มีลายมือ:</b> ไฮไลต์ข้อ C<br><b>ฉบับ recall ต่างตรง:</b> อีกฉบับจำว่าเป็นหญิง 30 ปี HR 100 BP 100/80 ต่อมนุ่ม FT3 5 FT4 2 TSH 3 (คำตอบไม่เปลี่ยน)",
+  "interp": "วัยรุ่นหญิง <b>ใจสั่น มือสั่น น้ำหนักลด 3 เดือน</b> ต่อมไทรอยด์<b>โตทั่ว ผิวเรียบ ไม่เจ็บ</b> FT3 และ FT4 สูง = ไทรอยด์เป็นพิษแบบ <b>Graves disease</b> มากที่สุด — ถามการรักษา",
+  "why": "วัยรุ่นที่คอโตทั่วกับฮอร์โมนสูงเกือบทั้งหมดเป็น Graves ซึ่ง <b>TRAb กระตุ้นต่อมให้สร้างฮอร์โมนเกิน</b> ยาที่หยุดการสร้างคือ thionamide <b>methimazole</b> ยับยั้ง thyroid peroxidase กินวันละครั้งและปลอดภัยต่อตับกว่า PTU แนวทาง ETA 2022 ให้เป็น<b>ทางเลือกแรกในเด็กและวัยรุ่น</b> โดยเสริม β-blocker ช่วงแรกเพื่อลดใจสั่น · คีย์ในไฟล์ตอบ C แต่เขียนว่า TSH ปกติจึง<b>คิดว่าเป็น secondary hyperthyroidism</b>",
+  "wrong": {
+   "A": "Propranolol ลดใจสั่นและมือสั่นได้เร็ว แต่<b>ไม่ลดการสร้างฮอร์โมน</b> จึงเป็นยาเสริม — จะถูกถ้าเป็นหญิง 28 ปี <b>หลังคลอด 3 เดือน ใจสั่น คอไม่เจ็บ uptake ต่ำ</b> (postpartum thyroiditis)",
+   "B": "Prednisolone ลดการอักเสบ <b>ไม่ใช่ยาหลักของต่อมที่สร้างฮอร์โมนเกิน</b> — จะถูกถ้าเป็นหญิง 40 ปี ปวดคอมาก ต่อมกดเจ็บ ESR 90 <b>subacute thyroiditis ที่ NSAID เอาไม่อยู่</b>",
+   "D": "Thyroidectomy ใช้เมื่อ<b>คอโตมาก แพ้ยา หรือสงสัยมะเร็ง</b> และต้องคุมฮอร์โมนก่อนผ่า — จะถูกถ้าเป็นวัยรุ่น Graves ที่<b>เม็ดเลือดขาวต่ำรุนแรงจาก methimazole</b> และต่อมหนัก 100 g",
+   "E": "RAI ทำลายต่อมถาวร ในวัยรุ่นมักเก็บไว้<b>เมื่อยาไม่ได้ผลหรือกลับเป็นซ้ำ</b> — จะถูกถ้าเป็นหญิง 45 ปี ไม่ตั้งครรภ์ <b>Graves กลับเป็นซ้ำหลังหยุดยา</b> ไม่มีตาโปน"
+  },
+  "trap": "เลือก propranolol เพราะอาการเด่นคือใจสั่น — ต้องแยก<b>ยาคุมอาการกับยาคุมโรค</b> และอย่าข้าม TSH: ถ้า FT4 สูงแต่ TSH ไม่ถูกกดจริง ต้องนึกถึง <b>TSH-secreting adenoma</b>",
+  "summary": [
+   "Graves ในวัยรุ่น: <b>คอโตทั่ว ไม่เจ็บ + FT4/FT3 สูง + TSH ต่ำ</b> ยืนยันด้วย TRAb",
+   "ยาแรก: <b>methimazole 0.15–0.5 mg/kg/วัน</b> วันละครั้ง ± propranolol ช่วงแรก",
+   "<b>PTU ห้ามใช้เป็นตัวแรกในเด็ก</b> เพราะตับวายได้ ใช้ในไตรมาสแรกของครรภ์และ thyroid storm",
+   "เตือนอาการ<b>ไข้ เจ็บคอ</b> → หยุดยาและตรวจ CBC ทันที หา agranulocytosis",
+   "เด็กมักต้องกินยา<b>อย่างน้อย 3 ปี</b> เพราะกลับเป็นซ้ำบ่อยกว่าผู้ใหญ่",
+   "FT4 สูง + <b>TSH ปกติหรือสูง</b> → ตรวจซ้ำ หา assay รบกวน (biotin) แล้วคิดถึง TSHoma หรือ thyroid hormone resistance",
+   "RAI ห้ามใน<b>หญิงตั้งครรภ์หรือให้นม</b> และเลี่ยงเมื่อมีตาโปนรุนแรง เพราะอาจทำให้ตาแย่ลง"
+  ],
+  "opinion": "เห็นด้วยกับคีย์ C <b>มั่นใจปานกลางถึงสูง</b> สองแหล่งตรงกัน แต่ TSH 3 ไม่เข้ากับ Graves น่าจะจำเลขตกหล่น ถ้าค่านี้จริงต้อง<b>ตรวจซ้ำและทำ MRI pituitary</b> ก่อน เพราะ methimazole ไม่ใช่ยาหลักของ TSHoma",
+  "mnemonic": "<b>\"MMI = Main Medicine · Propranolol = แค่กลบอาการ\"</b>",
+  "guide": "2022 European Thyroid Association Guideline for the management of pediatric Graves' disease (Eur Thyroid J 2022); ATA Guidelines for Hyperthyroidism (Thyroid 2016)",
+  "variants": [
+   "วัยรุ่นกิน methimazole 6 สัปดาห์ ไข้ เจ็บคอ ทำอะไรก่อน → <b>หยุดยาและตรวจ CBC</b>",
+   "หญิง 26 ปี Graves ตั้งครรภ์ 7 สัปดาห์ ยังต้องใช้ยาต่อ เลือกตัวใด → <b>PTU</b>",
+   "หญิง 35 ปี FT4 สูง TSH 6 ปวดหัว ตามองด้านข้างไม่เห็น → <b>TSH-secreting adenoma</b>",
+   "หญิง 60 ปี ใจสั่น คลำได้ก้อนเดียว scan พบก้อนร้อน ส่วนอื่นถูกกด → <b>toxic adenoma</b>"
+  ]
+ },
+ "2024|Apr|170": {
+  "ans": "A",
+  "tags": [
+   "2.3.4 Endocrine, nutrition & metabolic"
+  ],
+  "notes": "<b>โจทย์ที่พิมพ์ในไฟล์ (หน้า 42):</b> {{GRAY}}<br><b>คีย์ (หน้า 32):</b> <b>A.</b> · มาด้วย Diffusely enlarged thyroid without nodule ผลตรวจเกี่ยวกับ Hormone และ antibody ต่อ thyroid ก็ all normal · นึกถึง Simple goiter ซึ่งโดยทั่วไปจะหายได้เอง แต่ก็ต้องมานัด Follow up thyroid function<br><b>ตำราที่แปะ:</b> \"SIMPLE GOITER (COLLOID GOITER)\" Some children with euthyroid goiters have a simple goiter, a condition of unknown cause not associated with thyroid dysfunction and not caused by inflammation or neoplasia. Simple goiter is more common in girls, may be familial, and has its peak incidence during adolescence. Histologic examination of the thyroid either is normal or reveals variable follicular size, dense colloid, and flattened epithelium. The size of the goiter is variable. It can occasionally be firm, asymmetric, or nodular. Levels of TSH are normal, thyroid scintigraphy is normal, and thyroid antibodies are absent. Simple goiters usually decrease in size gradually over several years, without treatment. Patients should be reevaluated periodically because some have antibody-negative autoimmune thyroiditis and therefore are at risk for changes in thyroid function (see Chapter 604).<br><b>ลายมือ/ไฮไลต์:</b> ไฮไลต์ส้ม Simple goiter is more common in girls, peak incidence during adolescence, Levels of TSH are normal, thyroid antibodies are absent · ไฮไลต์เขียว Simple goiters usually decrease in size gradually over several years, without treatment<br><b>ไฟล์โจทย์ฉบับที่มีลายมือ:</b> ไฮไลต์ข้อ A · ลายมือ \"simple goiter\"",
+  "interp": "หญิง 15 ปี คอโตทั่ว 30 g ไม่มีก้อน 6 เดือน <b>FT4 และ TSH ปกติ</b> <b>anti-TPO และ TSH receptor antibody ลบ</b> = <b>simple (colloid) goiter</b> — ถามการดูแลที่เหมาะที่สุด",
+  "why": "ช่วงวัยรุ่นความต้องการฮอร์โมนเพิ่ม ต่อมไทรอยด์จึงโตขึ้นได้<b>โดยยังทำงานปกติ</b> พบบ่อยในเด็กหญิง การที่ไม่มีก้อน ฮอร์โมนปกติ และ<b>แอนติบอดีลบ</b> ตัด Graves กับ Hashimoto ออก จึงไม่มีอะไรต้องแก้ด้วยยา ต่อมส่วนใหญ่<b>ค่อย ๆ เล็กลงเองในหลายปี</b> แต่ต้องนัดคลำคอและตรวจ TSH เป็นระยะ เพราะบางรายเป็น thyroiditis ที่แอนติบอดียังไม่ขึ้น · คีย์ในไฟล์ตอบ A และเขียนว่า <b>\"ต้องมานัด Follow up thyroid function\"</b>",
+  "wrong": {
+   "B": "Methimazole ลดการสร้างฮอร์โมน แต่รายนี้ <b>FT4 และ TSH ปกติ</b> ให้ไปจะเกิด hypothyroid — จะถูกถ้าเป็นหญิง 15 ปี คอโตทั่ว น้ำหนักลด <b>FT4 สูง TSH &lt;0.01 TRAb บวก</b>",
+   "C": "Thyroxine เพื่อกด TSH ให้คอเล็กลง<b>ไม่แนะนำแล้ว</b> เพราะได้ผลน้อยและเสี่ยงใจสั่น กระดูกบาง — จะถูกถ้าเป็นหญิง 15 ปี คอโต เฉื่อยชา ท้องผูก <b>TSH 25 FT4 ต่ำ anti-TPO บวก</b>",
+   "D": "Surgery เก็บไว้เมื่อ<b>กดหลอดลม กลืนลำบาก หรือสงสัยมะเร็ง</b> ต่อม 30 g ไม่ถึงขั้นนั้น — จะถูกถ้าเป็นหญิง 16 ปี มี<b>ก้อนแข็ง FNA พบ papillary carcinoma</b>",
+   "E": "Prednisolone ใช้ลดการอักเสบ แต่ต่อมนี้<b>ไม่เจ็บและไม่อักเสบ</b> — จะถูกถ้าเป็นหญิง 35 ปี คอเจ็บมากร้าวไปหู ไข้ ESR 80 <b>ใช้ NSAID แล้วไม่ดีขึ้น</b>"
+  },
+  "trap": "เห็นคอโตขึ้นเรื่อย ๆ 6 เดือนแล้วรู้สึกว่าต้องให้ยา จึงเลือก thyroxine — ให้ดู<b>ฮอร์โมนกับแอนติบอดีก่อน</b> ถ้าปกติหมดให้<b>ติดตามอย่างเดียว</b> แต่ reassure ไม่ได้แปลว่าไม่ต้องนัด",
+  "summary": [
+   "Simple goiter: <b>คอโตทั่ว ไม่มีก้อน TFT ปกติ แอนติบอดีลบ</b> พบบ่อยในหญิงวัยรุ่น",
+   "ดูแล: <b>อธิบายให้คลายกังวลและนัดติดตาม</b> คลำคอกับ TSH ทุก 6–12 เดือน",
+   "TFT ปกติแต่ <b>anti-TPO บวก</b> → Hashimoto ระยะ euthyroid ต้องติดตามถี่กว่า",
+   "คอโตทั่ว + <b>TSH ต่ำ</b> → Graves · คอโต + <b>TSH สูง</b> → hypothyroid จาก Hashimoto หรือขาดไอโอดีน",
+   "ถามอาหารและพื้นที่อยู่: <b>ขาดไอโอดีน</b>ยังเป็นสาเหตุคอโตที่ป้องกันได้ด้วยเกลือเสริมไอโอดีน",
+   "ทำ ultrasound เมื่อ<b>คลำได้ก้อน ต่อมไม่สมมาตร หรือต่อมน้ำเหลืองคอโต</b> ไม่ต้องทำทุกราย",
+   "ส่งต่อผู้เชี่ยวชาญเมื่อมี<b>เสียงแหบ กลืนลำบาก หายใจติดขัด</b> หรือคอโตเร็วผิดปกติ"
+  ],
+  "opinion": "เห็นด้วยกับคีย์ A <b>มั่นใจสูง</b> สองแหล่งตรงกันและตรงกับ Nelson 2024 จุดที่ควรเสริมคือคำว่า reassure ต้องมา<b>พร้อมการนัดตรวจซ้ำ</b> และควรถามเรื่องไอโอดีนกับประวัติครอบครัวด้วย",
+  "mnemonic": "<b>\"โตเฉย ๆ เลือดปกติ แอนติบอดีลบ = เฝ้าดู\"</b>",
+  "guide": "Nelson Textbook of Pediatrics 22nd ed. 2024 (Goiter; Thyroiditis); Harrison's Principles of Internal Medicine 22nd ed. 2025 (Thyroid nodular disease and goiter)",
+  "variants": [
+   "หญิง 14 ปี คอโตหยุ่นแน่น TSH 3 FT4 ปกติ anti-TPO สูงมาก → <b>Hashimoto ติดตาม TSH</b>",
+   "หญิง 15 ปี simple goiter นัด 1 ปี TSH ขึ้นเป็น 18 FT4 ต่ำ → <b>เริ่ม levothyroxine</b>",
+   "เด็กทั้งหมู่บ้านบนดอยคอโตหลายคน ค่าฮอร์โมนใกล้ปกติ → <b>ขาดไอโอดีน ให้เกลือเสริมไอโอดีน</b>",
+   "หญิง 13 ปี คลำได้ก้อนเดียวแข็ง 2 ซม. TSH ปกติ ทำอะไร → <b>ultrasound และ FNA</b>"
+  ]
+ },
+ "2024|Apr|171": {
+  "ans": "D",
+  "tags": [
+   "2.3.4 Endocrine, nutrition & metabolic"
+  ],
+  "notes": "<b>โจทย์ที่พิมพ์ในไฟล์ (หน้า 42):</b> {{GRAY}}<br><b>คีย์ (หน้า 32):</b> <b>D</b> (ช่องระบายสีฟ้า) · คนนี้มาด้วยอาการไข้และเจ็บที่คอ ไม่มีอาการ hyperthyroidism, hypothyroidism เลย ตรวจร่างกายพบว่า Thyroid มี mild enlargement · Lab thyroid function test: all normal · นึกถึง Subacute (De Quervain) Thyroiditis มากที่สุด - Classic clinical presentation คือคนไข้จะมี Hyperthyroidism ในช่วงแรกตามด้วยอาการ Hypothyroidism และกลับมา Euthyroid ได้ - แต่อย่างไรก็ตามในช่วงแรกที่มีอาการอักเสบ สามารถมี Euthyroid ได้ แต่เมื่อการอักเสบจน hormone ที่ stored ไว้ leak ออกมา ก็จะมี clinical hyperthyroidism ตามตำรา - Mx Ibuprofen · Choice อื่น ๆ C. Amoxicillin คนนี้จริง ๆ ก็ DDx Acute infectious (suppurative) thyroiditis แต่ว่าโรคมัน rare มากในเด็ก แล้วก็ Treatment ที่ถูกต้องที่สุดคือ IV antibiotics ซึ่ง Amoxicillin มันเป็นยากิน เลยคิดว่าตอบ D.<br><b>ตำราที่แปะ (THYROIDITIS WITH PAIN):</b> Acute infectious (suppurative) thyroiditis is uncommon in children and typically is preceded by a respiratory infection or pharyngitis. The most common pathogenic organisms are α-hemolytic streptococci and Staphylococcus aureus, followed by gram-negative organisms and anaerobic bacteria … the left thyroid lobe is more commonly affected than the right. Recurrent episodes or detection of mixed bacterial flora suggest that the infection arises from a piriform sinus fistula or, less commonly, from a thyroglossal duct remnant. Acute infectious thyroiditis is characterized by acute onset of neck pain, thyroid tenderness, swelling, erythema, dysphagia, and decreased range of motion of the neck. Fever, chills, sore throat, and leukocytosis are common. Thyroid function is usually normal, but thyrotoxicosis can occur. Treatment of a thyroid abscess includes incision and drainage and administration of parenteral antibiotics · Subacute thyroiditis (de Quervain disease, subacute granulomatous thyroiditis) is believed to have a viral or postviral etiology and is usually transient. It typically presents with low-grade fever, minimal thyroid tenderness, and laboratory evidence of thyrotoxicosis (suppressed TSH and elevated T4 and T3). … radioiodine uptake is depressed in the thyrotoxic phase. The erythrocyte sedimentation rate (ESR) is increased. The course is variable but usually follows the classic pattern of thyrotoxicosis, hypothyroidism, and finally resolution to euthyroidism, usually occurring over several months. There is a strong association with HLA-B35 · Radiation thyroiditis can occur after treatment with radioactive iodine or external beam radiation. Thyroid pain and tenderness develop after 2-5 days … responsive to antiinflammatory therapies<br><b>ลายมือ/ไฮไลต์บนตำรา:</b> เขียน \"euthyroid\" แทรกหน้า thyrotoxicosis · ไฮไลต์ชมพูส่วน acute infectious thyroiditis · ไฮไลต์เหลือง presents with low-grade fever, minimal thyroid tenderness และ The course is variable…euthyroidism<br><b>ไฟล์โจทย์ฉบับที่มีลายมือ:</b> ไฮไลต์ข้อ D · ลายมือ \"subacute thyroiditis\" · กล่องคำอธิบายที่แปะ: The most appropriate management is D) Ibuprofen · Diagnosis: Subacute thyroiditis (de Quervain thyroiditis): Fever, neck pain, and a mildly enlarged, tender thyroid gland · Normal thyroid function tests (suggests early or mild disease) · Typically occurs after a viral illness and is self-limiting · NSAIDs: Ibuprofen is the first-line treatment to manage pain and inflammation · Glucocorticoids (e.g., prednisolone): Reserved for severe or refractory cases where NSAIDs are ineffective · A) Prednisolone: Not needed initially, as most cases respond to NSAIDs · B) Methimazole: Not appropriate since there is no hyperthyroidism · C) Amoxicillin: not caused by bacterial infection · E) Iodine solution: Used in certain thyroid conditions like iodine deficiency or hyperthyroidism, not in subacute thyroiditis",
+  "interp": "หญิง 14 ปี <b>ไข้และเจ็บคอด้านหน้า</b> ต่อมไทรอยด์โตเล็กน้อย <b>TFT ปกติ</b> และไม่มีอาการฮอร์โมนผิดปกติ = <b>subacute (de Quervain) thyroiditis</b> ระยะแรก — ถามการรักษา",
+  "why": "หลังติดเชื้อไวรัส ต่อมไทรอยด์อักเสบแบบ granuloma จึง<b>เจ็บและมีไข้</b> ในช่วงแรกฮอร์โมนที่เก็บไว้ยังไม่รั่วออกมาก ค่าจึงยังปกติได้ โรค<b>หายเองในหลายสัปดาห์ถึงหลายเดือน</b> เป้าหมายการรักษาจึงเป็นการลดปวดและลดการอักเสบ ATA 2016 ให้ <b>NSAID เป็นตัวแรก</b>ในรายไม่รุนแรง ส่วน steroid ใช้เมื่อปวดมากหรือ NSAID ไม่ได้ผลใน 2–3 วัน · คีย์ในไฟล์ตอบ D และเขียนว่าช่วงแรก<b>สามารถมี euthyroid ได้</b>",
+  "wrong": {
+   "A": "Prednisolone ลดปวดได้เร็วแต่เป็น<b>ขั้นที่สองเมื่อ NSAID ไม่พอ</b> และเสี่ยงบดบังการติดเชื้อ — จะถูกถ้าเป็นหญิง 40 ปี <b>กิน ibuprofen เต็มขนาด 3 วันยังปวดมาก</b> ESR 100",
+   "B": "Methimazole หยุดการสร้างฮอร์โมน แต่โรคนี้<b>ไม่ได้สร้างเกิน</b> และค่ายังปกติ — จะถูกถ้าเป็นวัยรุ่นคอโตทั่ว<b>ไม่เจ็บ ตาโปน TSH ถูกกด TRAb บวก</b>",
+   "C": "Amoxicillin ไม่ช่วยเพราะเหตุเป็นการอักเสบหลังไวรัส และถ้าเป็นฝีจริงก็ต้องใช้ <b>ยาฉีดร่วมกับระบาย</b> — จะถูกถ้าเป็นเด็ก 8 ปี ไข้ เจ็บคอ <b>ทอนซิลมีหนอง rapid strep บวก</b>",
+   "E": "Iodine solution กดการหลั่งฮอร์โมนชั่วคราว<b>ก่อนผ่าตัดหรือใน thyroid storm</b> ไม่ได้ลดปวด — จะถูกถ้าเป็นหญิง 30 ปี Graves คุมด้วย methimazole แล้ว <b>นัดผ่าตัดไทรอยด์อีก 10 วัน</b>"
+  },
+  "trap": "เห็นไข้กับเจ็บคอแล้วเลือก antibiotic หรือเห็น TFT ปกติแล้วตัด subacute thyroiditis ทิ้ง — <b>ค่าฮอร์โมนปกติพบได้ในช่วงแรก</b> และจุดที่ต้องคิดคือ<b>ผิวแดง ก้อนนุ่ม ไข้สูงหนาวสั่น</b> = ฝี",
+  "summary": [
+   "Subacute thyroiditis: <b>ต่อมกดเจ็บ ปวดร้าวไปหูหรือกราม ไข้ต่ำ</b> หลังไข้หวัด และ ESR สูง",
+   "ลำดับ: <b>thyrotoxic → hypothyroid → ปกติ</b> ภายในหลายเดือน ช่วงแรกสุดค่าอาจยังปกติ",
+   "รักษา: <b>NSAID ก่อน</b> · ปวดมากหรือไม่ดีขึ้น → prednisolone แล้วค่อย ๆ ลด · ใจสั่น → β-blocker",
+   "<b>ไม่ใช้ thionamide</b> แม้มีระยะเป็นพิษ เพราะฮอร์โมนรั่วจากต่อมที่เสียหาย ไม่ได้สร้างเพิ่ม",
+   "Suppurative thyroiditis: <b>ไข้สูง ผิวแดง กลืนเจ็บ WBC สูง</b> มักเป็นข้างซ้าย → ultrasound, antibiotic ฉีด, ระบายหนอง",
+   "เด็กที่เป็นฝีไทรอยด์<b>ซ้ำข้างซ้าย</b> → หา piriform sinus fistula",
+   "ติดตาม TSH ทุก <b>2–8 สัปดาห์</b> เพื่อจับระยะ hypothyroid"
+  ],
+  "opinion": "เห็นด้วยกับคีย์ D <b>มั่นใจค่อนข้างสูง</b> สองแหล่งตรงกัน จุดอ่อนคือโรคนี้พบน้อยในเด็ก และ TFT ปกติเข้ากับ <b>suppurative thyroiditis</b> ได้ด้วย ในชีวิตจริงจึงควรดู ESR, WBC และ ultrasound ก่อน",
+  "mnemonic": "<b>\"ไทรอยด์เจ็บ = de Quervain → NSAID ก่อน steroid\"</b>",
+  "guide": "2016 American Thyroid Association Guidelines for Hyperthyroidism and Other Causes of Thyrotoxicosis (Thyroid 2016;26:1343–1421); Nelson Textbook of Pediatrics 22nd ed. 2024 (Thyroiditis)",
+  "variants": [
+   "เด็ก 7 ปี ไข้สูง คอซ้ายบวมแดงกดเจ็บ ultrasound พบโพรงหนอง → <b>ระบายหนองและ antibiotic IV</b>",
+   "หญิง 38 ปี subacute thyroiditis ใจสั่น FT4 สูง uptake ต่ำ เพิ่มยาใด → <b>propranolol</b>",
+   "หญิง 42 ปี หลังปวดคอ 3 เดือน อ่อนเพลีย TSH 20 → <b>ระยะ hypothyroid ชั่วคราว</b>",
+   "ชาย 50 ปี ก้อนไทรอยด์เดิม ปวดบวมทันทีหลังไอแรง → <b>เลือดออกในก้อนไทรอยด์</b>"
+  ]
+ },
+ "2024|Apr|172": {
+  "ans": "B",
+  "tags": [
+   "2.3.4 Endocrine, nutrition & metabolic",
+   "2.3.7 Eye & adnexa"
+  ],
+  "notes": "<b>โจทย์ที่พิมพ์ในไฟล์ (หน้า 42):</b> {{GRAY}}<br><b>คีย์ (หน้า 32):</b> <b>B.</b> · เด็กคนนี้มีอาการของ vit A deficiency: Night blindness, Dry conjunctiva, Follicular keratosis · ข้อนี้คิดว่าควรตอบ serum retinol มากที่สุด เพื่อแบ่ง severity ของ vitamin A deficiency<br><b>ตารางที่แปะ (Table 66.1 Vitamin A Characteristics):</b> NAMES AND SYNONYMS: Retinol (vitamin A1); 1 µg retinol = 3.3 IU vitamin A = 1 RAE · Provitamins A: the plant pigments α-, β-, and γ-carotenes and cryptoxanthin have partial retinol activity: 12 µg β-carotene, or 24 µg other provitamin A carotenoids = 1 µg retinol · CHARACTERISTICS: Fat-soluble; heat-stable; destroyed by oxidation, drying · Bile necessary for absorption · Stored in liver · Protected by vitamin E · BIOCHEMICAL ACTION: In vision, as retinal, for synthesis of the visual pigments rhodopsin and iodopsin · In growth, reproduction, embryonic and fetal development, bone growth, immune and epithelial functions, via retinoic acid as a ligand for specific nuclear transcription factors · EFFECTS OF DEFICIENCY: Nyctalopia · Photophobia, xerophthalmia, Bitôt spots, conjunctivitis, keratomalacia leading to blindness · Faulty epiphyseal bone formation · Defective tooth enamel · Keratinization of mucous membranes and skin · Stunted growth · Impaired resistance to infection, anemia, reproductive failure, fetal abnormalities · EFFECTS OF EXCESS: Anorexia, slow growth, drying and cracking of skin, enlargement of liver and spleen, swelling and pain of long bones, bone fragility, increased intracranial pressure, alopecia, carotenemia · Fetal abnormalities · SOURCES: Liver, fish liver oils · Dairy products, except skim milk · Egg yolk, fortified margarine, fortified skim milk · Carotenoids from plants: green vegetables, yellow fruits, and vegetables · RAE, Retinol activity equivalent<br><b>ลายมือบนตาราง:</b> Nyctalopia \"= Night blindness\" · xerophthalmia \"Dry eye\" · ไฮไลต์ synthesis of the visual pigments, epithelial functions, Keratinization of mucous membranes and skin<br><b>ตำราที่แปะ (Diagnosis):</b> Dark adaptation tests can be used to assess early-stage vitamin A deficiency. Although Bitôt spots develop relatively early, those related to active vitamin A deficiency are usually confined to preschool-age children. Xerophthalmia is a very characteristic lesion of vitamin A deficiency. For detection of less severe deficiency (marginal vitamin A status), methods include conjunctival impression cytology, relative dose response, and modified relative dose response tests … Although plasma retinol level is not a completely accurate indicator of vitamin A status, various guidelines have been proposed for categorizing vitamin A status based on serum retinol. In children, plasma retinol &lt;0.35 µmol/L is considered very deficient, 0.35-0.7 µmol/L deficient, 0.7-1.05 µmol/L marginal, and &gt;1.05 µmol/L adequate. It has long been thought that a liver vitamin A concentration &gt;20 µg/g is needed to support a normal rate of secretion of retinol-RBP into plasma<br><b>ไฟล์โจทย์ฉบับที่มีลายมือ:</b> ไฮไลต์ข้อ B",
+  "interp": "เด็ก 4 ปี ตัวเล็ก <b>ท้องเสียเรื้อรัง</b> แล้ว<b>มองไม่เห็นตอนกลางคืน</b> เยื่อบุตาแห้ง และตุ่มสากที่ศอกกับเข่า = <b>vitamin A deficiency</b> — ถามการตรวจที่เหมาะที่สุด",
+  "why": "Vitamin A ละลายในไขมัน ท้องเสียเรื้อรังทำให้<b>ดูดซึมไม่ได้จนตับหมดคลัง</b> เมื่อขาด retinal ตัวรับแสง rod สร้าง rhodopsin ไม่ทันจึงตาบอดกลางคืนก่อน ต่อมาเยื่อบุตาและผิวหนังกลายเป็น keratin เห็นเป็นตาแห้งและ <b>follicular keratosis</b> การตรวจที่วัดสารที่ขาดโดยตรงคือ <b>serum retinol</b> ค่า &lt;0.7 µmol/L (20 µg/dL) ถือว่าขาด · คีย์ในไฟล์ตอบ B และเขียนว่าใช้<b>แบ่งความรุนแรงของการขาด</b>",
+  "wrong": {
+   "A": "Skin biopsy จะเห็นรูขุมขนอุดด้วย keratin แต่<b>ไม่จำเพาะและเจ็บโดยไม่จำเป็น</b> — จะถูกถ้าเป็นเด็ก 4 ปี <b>ผื่นนูนเรื้อรังไม่ทราบสาเหตุ</b>ที่รักษาแล้วไม่ดีขึ้น และสงสัย Langerhans cell histiocytosis",
+   "C": "Ocular tonometry วัดความดันลูกตาเพื่อหา <b>glaucoma</b> ซึ่งไม่ทำให้ตาแห้งหรือผิวหนังสาก — จะถูกถ้าเป็นทารก 5 เดือน <b>น้ำตาไหล กลัวแสง กระจกตาใหญ่และขุ่น</b>",
+   "D": "EEG ดูคลื่นไฟฟ้าสมอง แต่รายนี้มองไม่เห็นเฉพาะ<b>ในที่มืด</b> ไม่ได้หมดสติหรือชัก — จะถูกถ้าเป็นเด็ก 6 ปี <b>เหม่อนิ่งครั้งละ 10 วินาที</b>วันละหลายครั้ง",
+   "E": "Slit lamp ช่วยดู<b>แผลหรือกระจกตาแห้ง</b>เพื่อประเมินความเสียหาย แต่ไม่บอกว่าขาดสารใด — จะถูกถ้าเป็นเด็ก 5 ปี <b>กิ่งไม้เขี่ยตา ปวดตา กลัวแสง</b> ต้องหาแผลที่กระจกตา"
+  },
+  "trap": "อาการเด่นอยู่ที่ตาจึงเลือกเครื่องมือตรวจตา — ให้มองว่า<b>ตา ผิวหนัง และลำไส้</b>เชื่อมกันด้วยสารที่ขาด และในชีวิตจริงเมื่อมีตาแห้งแล้วต้อง<b>ให้ vitamin A ทันที ไม่รอผลเลือด</b>",
+  "summary": [
+   "Vitamin A ขาด: <b>ตาบอดกลางคืน → เยื่อบุตาแห้ง → Bitot spot</b> → กระจกตาเป็นแผลและเปื่อย",
+   "กลุ่มเสี่ยง: <b>ท้องเสียเรื้อรัง ดูดซึมไขมันไม่ได้</b> โรคตับและทางเดินน้ำดี เด็กขาดสารอาหาร และเด็กที่กำลังเป็นหัด",
+   "ตรวจ: <b>serum retinol &lt;0.7 µmol/L = ขาด</b> · &lt;0.35 = ขาดรุนแรง",
+   "Retinol <b>ต่ำลวงเมื่อมีการอักเสบ</b>หรือโปรตีนต่ำ จึงอ่านคู่กับ CRP และอาการ",
+   "รักษาอายุ ≥12 เดือน: <b>vitamin A กิน 200,000 IU</b> วันที่ 1, วันที่ 2 และอีกครั้งหลังจากนั้นอย่างน้อย 2 สัปดาห์",
+   "อายุ 6–11 เดือน <b>100,000 IU</b> · ต่ำกว่า 6 เดือน <b>50,000 IU</b>",
+   "ตรวจหา<b>วิตามินละลายในไขมันตัวอื่น (D, E, K)</b> และสาเหตุของท้องเสียเรื้อรังร่วมด้วย"
+  ],
+  "opinion": "เห็นด้วยกับคีย์ B <b>มั่นใจสูง</b> สองแหล่งตรงกัน จุดกำกวมคือ serum retinol ไม่ไวในรายขาดน้อย และ WHO วินิจฉัย xerophthalmia ได้<b>จากอาการโดยไม่ต้องเจาะเลือด</b> แต่ในช้อยไม่มีตัวอื่นที่ตรงกว่า",
+  "mnemonic": "<b>\"A = มืดมองไม่เห็น ตาแห้ง ผิวสาก\"</b>",
+  "guide": "WHO/UNICEF/IVACG Vitamin A supplements 2nd ed. (1997); Nelson Textbook of Pediatrics 22nd ed. 2024 (Vitamin A Deficiencies and Excess)",
+  "variants": [
+   "เด็ก 2 ปี เป็นหัด ยังไม่มีอาการทางตา ให้อะไรเสริม → <b>vitamin A 200,000 IU 2 วัน</b>",
+   "เด็ก 3 ปี เลือดออกตามไรฟัน ปวดขา ผมขด จุดเลือดรอบรูขุมขน → <b>ขาด vitamin C</b>",
+   "วัยรุ่นกินยาสิวกลุ่ม retinoid ปวดหัว จานประสาทตาบวม → <b>idiopathic intracranial hypertension</b>",
+   "เด็ก 4 ปี ผื่นรอบปากและรอบก้น ท้องเสียเรื้อรัง ผมร่วง → <b>ขาด zinc</b>"
+  ]
+ },
+ "2024|Apr|173": {
+  "ans": "A",
+  "tags": [
+   "2.3.12 Skin & subcutaneous"
+  ],
+  "face": [
+   [
+    "knl24a_173",
+    766,
+    384,
+    856,
+    448
+   ],
+   [
+    "knl24a_173_1"
+   ],
+   [
+    "knl24b_173",
+    336,
+    409,
+    386,
+    423
+   ],
+   [
+    "knl24b_173",
+    355,
+    616,
+    436,
+    646
+   ],
+   [
+    "knl24c_173",
+    74,
+    130,
+    236,
+    162
+   ],
+   [
+    "knl24c_173",
+    136,
+    862,
+    416,
+    957
+   ]
+  ],
+  "notes": "<b>โจทย์ที่พิมพ์ในไฟล์ (หน้า 43):</b> {{GRAY}} · มีรูปผื่นประกอบ<br><b>คีย์ (หน้า 33):</b> <b>A.</b> · เด็กอายุ 7 ขวบ มีผื่นที่เป็นตั้งแต่อายุ 4 ขวบ เป็น ๆ หาย ๆ แสดงถึงความ Chronic, relapsing มีผื่นคัน และ distribution อยู่ที่ Flexural area ซึ่งเป็น common distribution ในกลุ่ม children จึงเข้าได้กับ Atopic dermatitis ที่สุด<br><b>สไลด์ที่แปะ:</b> \"DIAGNOSIS\" • Clinical diagnosis • Hanifin and Rajka criteria, 1980 (≥3/4 major criteria) 1. Pruritis 2. Typical morphology and distribution 3. Chronic or chronically relapsing course 4. Personal or family history of atopy (asthma, allergic rhinitis, atopic dermatitis) · 3/23 of minor criteria: Xerosis · Ichthyosis/palmar hyperlinearity/keratosis pilaris · Immediate (type I) skin test reactivity · Elevated serum IgE · Early age of onset · Tendency towards cutaneous infections (especially Staph. Aureus and Herpes simplex)/impaired cell-mediated immunity · Tendency towards non-specific hand or foot dermatitis · Nipple eczema · Cheilitis · Recurrent conjunctivitis · Dennie-Morgan infraorbital fold · Keratoconus · Anterior subcapsular cataracts · Orbital darkening · Facial pallor/facial erythema · Pityriasis alba · Anterior neck folds · Itch when sweating · Intolerance to wool and lipid solvents · Perifollicular accentuation · Food intolerance · Course influenced by environmental/emotional factors · White dermographism/delayed blanch · กรอบเล็ก \"CLINICAL FEATURES\": Lesions: 'acute' (oozing, edema, erythema), 'subacute' (scaling, erythema), 'chronic' (dyspigmentation, lichenification) · All types of lesions can coexist during flares · Pruritus and excoriation (secondary to scratching) · Most individuals are sensitized to allergens and have a coexisting allergic disease<br><b>ลายมือบนสไลด์:</b> \"อาศัย ①+②\" · \"จำ\" หน้า 4 major criteria · \"คัน\" \"=eczema\" \"เป็น ๆ หาย ๆ\" · \"Atopy march 1st อาหาร 2nd AD 3rd Asthma 4th AR\" · \"ตามอายุ\" → \"≤2 ปี Infantile AD\" ติ๊ก Extensors, ใบหน้า (ในคนเป็นหนัก เจอที่ trunk, flexural areas ด้วยก็ได้) · \"AD ของ children &amp; adult\" → \"Flexor\" · minor: ติ๊ก Xerosis \"ผิวแห้ง\", Early age of onset, เพิ่ม \"Icthyosis vulgaris\" · chronic: \"= hypo-/hyper ก็ได้\" \"หนาขึ้น + เห็นเส้น\" · ข้อความเล็กข้าง Eczema [อ่านไม่ออก]<br><b>รูปตำราที่แปะ (Fig. 186.2 เว็บเอารูปออก):</b> Typical clinical appearance and locations of atopic dermatitis at different ages. A, In infants, atopic dermatitis is generally acute, with lesions mainly on the face and the extensor surfaces of the limbs. The trunk might be affected, but the napkin area is typically spared. B, From age 1-2 years onward, polymorphous manifestations with different types of skin lesions are seen, particularly in flexural folds. C, Adolescents and adults often present lichenified and excoriated plaques at flexures, wrists, ankles, and eyelids; in the head and neck type, the upper trunk, shoulders, and scalp are involved. Adults might have only chronic hand eczema or present with prurigo-like lesions<br><b>ไฟล์โจทย์ฉบับที่มีลายมือ:</b> ไฮไลต์ข้อ A · หน้าตำราที่แปะ \"Common skin disorders\": Acne – Multifactorial etiology: ↑ sebum/androgen production, abnormal keratinocyte desquamation, Cutibacterium acnes colonization of the pilosebaceous unit (comedones), and inflammation; Treatment: retinoids, benzoyl peroxide, and antibiotics · Atopic dermatitis (eczema) – Pruritic eruption associated with ichthyosis vulgaris and other atopic diseases (asthma, allergic rhinitis, food allergies); ↑ serum IgE. Often appears on face in infancy and then on flexural surfaces in children and adults · Allergic contact dermatitis – Type IV hypersensitivity reaction secondary to contact allergen (eg, nickel, poison ivy, neomycin) · Keratosis pilaris – Follicular-based papules from keratin plugging, most often on extensor surfaces of arms and thighs · Melanocytic nevus – Common mole. Benign, but melanoma can arise in congenital or atypical moles. Intradermal nevi are papular. Junctional nevi are flat macules · Pseudofolliculitis barbae – Inflammatory reaction to hair penetrating the skin characterized by firm papules and pustules that are painful and pruritic. Commonly occurs near jawline as a result of shaving (\"razor bumps\"), more common with naturally curly hair · Psoriasis – Papules and plaques with silvery scaling, especially on knees and elbows. Acanthosis with parakeratotic scaling, Munro microabscesses. ↑ stratum spinosum, ↓ stratum granulosum. Auspitz sign – pinpoint bleeding spots from exposure of dermal papillae when scales are scraped off. Associated with nail pitting and psoriatic arthritis · Rosacea – Inflammatory facial skin disorder characterized by erythematous papules and pustules, but no comedones. May be associated with facial flushing in response to external stimuli (eg, alcohol, heat). Complications include ocular involvement, rhinophyma · Seborrheic keratosis – Well-demarcated, verrucous, benign squamous epithelial proliferation of immature keratinocytes with keratin-filled cysts (horn cysts). Looks \"stuck on.\" Leser-Trélat sign – rapid onset of multiple seborrheic keratoses, indicates possible malignancy (eg, GI adenocarcinoma) · Verrucae – Warts; caused by low-risk HPV strains. Soft, tan-colored, cauliflowerlike papules. Epidermal hyperplasia, hyperkeratosis, koilocytosis. Condyloma acuminatum on anus or genitals · Urticaria – Hives. Pruritic wheals that form after mast cell degranulation. Characterized by superficial dermal edema and lymphatic channel dilation",
+  "interp": "เด็กหญิง 7 ปี ผื่น<b>คัน เป็น ๆ หาย ๆ ตั้งแต่อายุ 4 ปี</b> และตำแหน่งในรูปคือ<b>ข้อพับเข่าสองข้าง</b> = <b>atopic dermatitis</b> วัยเด็ก — ถามการวินิจฉัยที่น่าจะเป็นที่สุด",
+  "why": "โรคนี้เกิดจาก<b>เกราะผิวหนังบกพร่อง</b> น้ำระเหยง่ายและสารก่อระคายผ่านเข้ามากระตุ้นการอักเสบชนิด type 2 จึงคันและเกาจนผิวหนา ตำแหน่งเปลี่ยนตามวัย ทารกเป็นที่แก้มและด้านนอกแขนขา หลัง 2 ปีย้ายมา<b>ข้อพับแขนและเข่า</b> เกณฑ์ Hanifin–Rajka ใช้ major 3 ใน 4 ร่วมกับ minor 3 ข้อ รายนี้ได้<b>คัน เรื้อรังเป็นซ้ำ และตำแหน่งตรงแบบ</b>แล้ว · คีย์ในไฟล์ตอบ A และเขียนว่า <b>\"distribution อยู่ที่ Flexural area\"</b>",
+  "wrong": {
+   "B": "Psoriasis เป็น<b>ปื้นหนาขอบชัด สะเก็ดสีเงิน</b> ชอบด้านนอกข้อศอกและหน้าเข่า คันน้อยกว่า — จะถูกถ้าเป็นเด็ก 10 ปี ปื้นแดงขุยหนาที่<b>ศอก หน้าเข่า และหนังศีรษะ</b> เล็บเป็นหลุม",
+   "C": "Allergic contact dermatitis เป็น<b>เฉพาะบริเวณที่สัมผัสสารแพ้</b> รูปร่างตามวัตถุ และหายเมื่อเลี่ยง — จะถูกถ้าเป็นเด็ก 9 ปี ผื่นคันเป็นปื้น<b>ใต้สะดือตรงหัวเข็มขัดโลหะ</b>",
+   "D": "Irritant contact dermatitis เกิดจากสารระคายโดยตรง <b>แสบมากกว่าคัน</b> อยู่ตรงจุดสัมผัส — จะถูกถ้าเป็นทารก 8 เดือน <b>ผื่นแดงใต้ผ้าอ้อมแต่เว้นซอกขา</b>หลังท้องเสีย",
+   "E": "Scabies คันมากตอนกลางคืนและ<b>คนในบ้านคันด้วย</b> ตุ่มอยู่ที่ง่ามนิ้ว ข้อมือ รอบสะดือ — จะถูกถ้าเป็นเด็ก 7 ปี คันกลางคืน 3 สัปดาห์ <b>มีอุโมงค์ที่ง่ามนิ้ว</b> พี่น้องเป็นด้วยกัน"
+  },
+  "trap": "เห็นผื่นที่เข่าแล้วเลือก psoriasis — ต้องแยก<b>ข้อพับหลังเข่ากับหน้าเข่า</b> ด้านพับคือ atopic ด้านเหยียดคือ psoriasis และประวัติ<b>เป็นมาหลายปีแบบเป็น ๆ หาย ๆ</b> ตัด scabies ออก",
+  "summary": [
+   "AD วินิจฉัย<b>จากอาการ</b>: คัน + เรื้อรังเป็นซ้ำ + ตำแหน่งตามวัย ± ประวัติภูมิแพ้",
+   "ตำแหน่ง: ทารก = <b>แก้มและด้านเหยียด</b> · เด็กโต/ผู้ใหญ่ = <b>ข้อพับ</b> คอ ข้อมือ",
+   "ผื่นเฉียบพลัน<b>แดง บวม มีน้ำเหลือง</b> · เรื้อรัง<b>ผิวหนาเห็นลายชัด</b> (lichenification)",
+   "รักษาพื้นฐาน: <b>สารให้ความชุ่มชื้นทุกวัน</b> อาบน้ำสั้น เลี่ยงสบู่แรงและเหงื่อ",
+   "ช่วงกำเริบ: <b>topical corticosteroid</b> ตามตำแหน่ง · หน้าและข้อพับใช้ <b>calcineurin inhibitor</b> ได้",
+   "กำเริบบ่อย: ทายาแบบ proactive <b>สัปดาห์ละ 2 ครั้ง</b>ที่ตำแหน่งเดิม · ไม่ใช้ steroid กินประจำ",
+   "แทรกซ้อน: <b>S. aureus</b> (สะเก็ดเหลือง) และ <b>eczema herpeticum</b> (ตุ่มน้ำเจ็บ ไข้) → acyclovir"
+  ],
+  "opinion": "เห็นด้วยกับคีย์ A <b>มั่นใจสูง</b> สองแหล่งตรงกัน จุดกำกวมคือโจทย์ไม่บอกประวัติภูมิแพ้ในครอบครัวและอายุเริ่มเป็นค่อนข้างช้า แต่<b>ตำแหน่งข้อพับสองข้าง</b>กับอาการเรื้อรังพอวินิจฉัยได้",
+  "mnemonic": "<b>\"พับ = Atopic · เหยียด = Psoriasis\"</b>",
+  "guide": "Hanifin JM, Rajka G. Acta Derm Venereol 1980;92:44–7; Langan SM, et al. Atopic dermatitis (Lancet 2020;396:345–60); Nelson Textbook of Pediatrics 22nd ed. 2024",
+  "variants": [
+   "เด็ก AD ไข้ ตุ่มน้ำเจ็บหลายตุ่มแตกเป็นหลุมที่หน้า → <b>eczema herpeticum ให้ acyclovir</b>",
+   "ทารก 5 เดือน แก้มแดงคัน มีน้ำเหลือง ก้นปกติ → <b>infantile atopic dermatitis</b>",
+   "เด็ก AD ผื่นเปลือกตาต้องใช้ยาต่อเนื่อง เลือกยาใด → <b>topical tacrolimus</b>",
+   "เด็ก 6 ปี คันกลางคืน มีอุโมงค์ที่ง่ามนิ้ว รักษาอย่างไร → <b>permethrin 5% ทาทั้งบ้าน</b>"
+  ]
+ },
+ "2024|Apr|174": {
+  "ans": "B",
+  "tags": [
+   "2.3.13 Musculoskeletal & connective tissue",
+   "2.3.11 Digestive",
+   "2.3.14 Genitourinary"
+  ],
+  "face": [
+   [
+    "knl24a_174_1"
+   ],
+   [
+    "knl24a_174_2",
+    924,
+    845,
+    1016,
+    875
+   ]
+  ],
+  "flag": "ไฟล์เฉลยตอบ B (GI hemorrhage) · ฉบับลายมือตอบ D (glomerulonephritis) — เว็บตอบ B เพราะกำลังปวดท้องเฉียบพลัน ส่วน D คือภาวะแทรกซ้อนสำคัญระยะยาว",
+  "notes": "<b>โจทย์ที่พิมพ์ในไฟล์ (หน้า 43):</b> {{GRAY}}<br><b>คีย์ (หน้า 33):</b> <b>B.</b> · เด็กมาด้วย ปวดท้องมา 2 วันก่อนมารพ. โดยที่ 10 วันก่อนมารพ. มีผื่น ปวดข้อ ไม่มีไข้ 2 วันก่อนมารพ. มีปวดท้อง · ข้อนี้ก็ไม่มีทริคจำอะไร ก็ถ้ามีผื่น แล้วมาร่วมกับ อาการอันใดอันหนึ่งในนี้ ปวดท้อง / อาการทางไต / ปวดข้อ → นึกถึง Henoch-Schonlein purpura (HSP) · ด้วยความที่ HSP คนนี้ มีอาการปวดท้องมาเป็น chief complain ของเค้า ดังนั้น สิ่งที่กลัวคือ แก้ง Intussusception, intestinal perforation · เลยคิดว่า ในคนไข้รายนี้ serious complication ที่ต้องระวัง นึกถึง B. Gastrointestinal hemorrhage มากที่สุด · Choice อื่น ๆ D) Glomerulonephritis จริง ๆ ช้อยนี้ก็น่าตอบ แต่ว่าโจทย์มันบอกว่า \"Most serious complication associated with his condition\" ซึ่งถ้าไม่มี keyword ตรงที่ไฮไลท์สีเหลือง คงตอบ Glomerulonephritis เพราะว่าเป็น complication ที่จะส่งผลต่อ morbidity และ mortality (prognosis) ของเคส HSP แต่พอโจทย์บอกว่าเด็กมาด้วยปวดท้อง ก็ต้องนึกถึง complication ทาง GI เป็นหลัก<br><b>ตาราง/ตำราที่แปะ:</b> <b>Table 210.6 Classification Criteria for Henoch-Schönlein Purpura</b> (EULAR/PReS): Palpable purpura (in absence of coagulopathy or thrombocytopenia) and one or more of the following criteria must be present: Abdominal pain (acute, diffuse, colicky pain) · Arthritis or arthralgia · Biopsy of affected tissue demonstrating predominant IgA deposition · Renal involvement (proteinuria &gt;0.3 g/24 hr), hematuria, or red cell casts · Classification criteria are developed for use in research and are not validated for clinical diagnosis · <b>CLINICAL MANIFESTATIONS</b> (ตำรา ไฮไลต์): The hallmark of HSP is its rash: palpable purpura · symmetric, in gravity-dependent areas (lower extremities), the extensor aspect of the upper extremities, or on pressure points (buttocks) · Subcutaneous edema localized to the dorsa of the hands and feet, periorbital area, lips, scrotum, or scalp is also common · Musculoskeletal involvement, including arthritis and arthralgias, occurring in up to 75% of children with HSP · Gastrointestinal (GI) manifestations occur in up to 80% of children with HSP: abdominal pain, vomiting, diarrhea, paralytic ileus, and melena · Intussusception, mesenteric ischemia, and intestinal perforation are rare but serious complications · Renal involvement occurs in up to 30% of children with HSP: microscopic hematuria, proteinuria … progression to ESRD is uncommon in children (1–2%) · Neurologic manifestations of HSP, caused by hypertension: intracerebral hemorrhage, seizures, headaches, depressed level of consciousness · รูปถ่ายผื่น HSP ที่ขาและก้น (เว็บเอารูปออก) คำบรรยาย \"ลักษณะผื่น symmetrical palpable purpura เด่นที่ extremities ที่ก้น และที่ extensor area ของแขน\"<br><b>ตำราที่แปะ (COMPLICATIONS):</b> Acutely, serious GI involvement, including intussusception and intestinal perforation, imparts significant morbidity and mortality. Renal disease is the major long-term complication, occurring in 1–2% of children with HSP. Renal disease can develop up to 6 months after diagnosis but rarely does so if the initial urinalysis findings are normal. Therefore, it is recommended that children with HSP undergo serial monitoring of blood pressure and urinalysis for at least 6 months after diagnosis to monitor for development of nephritis · ลายมือ: \"UA\" \"(KCMH) ทุก 1 mo. จน 6 mo. ทุก 3 mo. จน 1 ปี\"<br><b>สไลด์ที่แปะ (Lecture Common Rheumatology Problems, KCMH):</b> \"Renal involvement\" • Renal pathology is the most important cause of morbidity and mortality of patients with HSP. • Consider performing kidney biopsy in ARF, heavy or persistent proteinuria (&gt;4 weeks) • Close F/U within 6 month then up to 2 years • UA and record BP every visit · ลายมือ: \"พบไม่บ่อย : อาจเกิดในภายหลังได้\" \"ทำให้ chronic renal failure ได้ แม้เป็น self-limited\" \"∵ renal involvement อาจเกิดในภายหลัง\" \"= ดู proteinuria / hematuria\"<br>\"HSP: GI symptoms\" • Abdominal pain is most common finding -&gt; bowel wall edema, bowel ischemia • Diarrhea with gross or occult blood • Vomiting, Hematemesis • Intussusception (occurring in 2-3% of patients; lead point can be a submucosal hematoma) • Bowel infarction (with or without perforation) · ลายมือ: \"GI vasculitis at GI\" โยงไป bowel ischemia → Bowel infarction · \"HSP ให้ส่ง stool exam / stool occult blood ด้วย\" · intussusception \"(emergency)\" → \"มาด้วยอาการ gut obstruction, ปวดท้อง, มีถ่ายเป็นมูกเลือด currant jelly stool +/- คลำได้ก้อน at บริเวณที่กลืนกัน\" · lead point \"= สิ่งที่ทำให้ลำไส้กลืนกัน\" · ข้อความเล็กที่ทับกัน [อ่านไม่ออก]<br><b>ไฟล์โจทย์ฉบับที่มีลายมือ:</b> ไฮไลต์ข้อ D · ไฮไลต์ abdominal pain for, days, rash and arthralgia · ตารางที่แปะ: Immunoglobulin A vasculitis – Most common childhood systemic vasculitis. Often follows URI. Classic triad: Hinge pain (arthralgias), Stomach pain (abdominal pain associated with intussusception), Palpable purpura on buttocks/legs · Formerly called Henoch-Schönlein purpura. Vasculitis 2° to IgA immune complex deposition. Associated with IgA nephropathy (Berger disease). Treatment: supportive care, possibly glucocorticoids · แถวบนที่ติดมา: Skin: purpura, typically on lower extremities · Treatment: glucocorticoids in combination with rituximab or cyclophosphamide",
+  "interp": "เด็กชาย 12 ปี <b>ผื่นกับปวดข้อ 10 วันก่อน</b> แล้วตามด้วย<b>ปวดท้อง 2 วัน</b> ไม่มีไข้ ท้องนุ่ม = <b>IgA vasculitis (HSP)</b> ที่ลงลำไส้แล้ว — ถามภาวะแทรกซ้อนร้ายแรงที่สุดของรายนี้",
+  "why": "IgA immune complex เกาะหลอดเลือดเล็กของลำไส้ ทำให้<b>ผนังลำไส้บวม ขาดเลือด และเลือดออกใต้เยื่อบุ</b> จึงปวดบิด ถ่ายเป็นเลือด และก้อนเลือดในผนังอาจเป็นจุดนำให้<b>ลำไส้กลืนกันหรือทะลุ</b> ในระยะเฉียบพลันกลุ่มนี้คือสิ่งที่ทำให้ตายได้ รายนี้กำลังปวดท้อง จึงต้องเฝ้า<b>เลือดออกในทางเดินอาหาร</b>ก่อน ส่วนไตกำหนดผลระยะยาว · คีย์ในไฟล์ตอบ B และเขียนว่ามาด้วยปวดท้อง<b>ต้องนึกถึง GI เป็นหลัก</b>",
+  "wrong": {
+   "A": "Carditis เป็นลักษณะของ <b>acute rheumatic fever</b> ซึ่งมีไข้ ข้ออักเสบย้ายที่ และไม่ค่อยปวดท้อง — จะถูกถ้าเป็นเด็ก 12 ปี เจ็บคอ 3 สัปดาห์ก่อน <b>ข้อบวมย้ายที่ ไข้ มี murmur ใหม่</b>",
+   "C": "Acute hemolysis ทำให้<b>ซีด เหลือง ปัสสาวะสีโค้ก</b> ไม่ได้เกิดจากหลอดเลือดอักเสบชนิดนี้ — จะถูกถ้าเป็นเด็กชาย <b>G6PD deficiency</b> ที่ปวดท้องและซีดหลังกินถั่วปากอ้า",
+   "D": "GN เป็น<b>ตัวกำหนดพยากรณ์ระยะยาว</b> มักตามมาในหลายสัปดาห์ถึง 6 เดือน และส่วนใหญ่ไม่รุนแรง — จะถูกถ้าเป็นเด็ก HSP ที่<b>หายปวดท้องแล้ว 2 เดือน BP 140/95</b> ปัสสาวะสีน้ำล้างเนื้อ",
+   "E": "Intracerebral hemorrhage พบ<b>น้อยมาก</b>ใน HSP มักเกิดจากความดันสูงรุนแรง และรายนี้สัญญาณชีพปกติ — จะถูกถ้าเป็นเด็ก 5 ปี <b>ITP เกล็ดเลือด 4,000</b> ปวดหัวรุนแรงและซึม"
+  },
+  "trap": "จำว่า HSP ต้องระวังไตแล้วเลือก D ทันที แบบฉบับลายมือ — ให้ดู<b>ช่วงเวลาของอาการ</b> ตอนนี้ลำไส้กำลังอักเสบ อันตรายเฉียบพลันคือ<b>เลือดออก ลำไส้กลืนกัน และทะลุ</b>",
+  "summary": [
+   "IgA vasculitis: <b>palpable purpura</b> + ปวดท้อง ข้อ ไต หรือชิ้นเนื้อพบ IgA อย่างน้อย 1 ข้อ เกล็ดเลือดปกติ",
+   "อันตราย<b>ระยะเฉียบพลันคือลำไส้</b>: เลือดออก กลืนกัน (2–3%) ขาดเลือด ทะลุ",
+   "อันตราย<b>ระยะยาวคือไต</b>: ตรวจ urinalysis และความดันอย่างน้อย 6 เดือน",
+   "ปวดท้องมาก ถ่ายเป็นเลือด หรือคลำได้ก้อน → <b>ultrasound หา intussusception</b> (มักเป็น ileoileal)",
+   "ปวดท้องหรือข้อรุนแรง: <b>prednisolone 1–2 mg/kg/วัน</b>ช่วยลดปวด แต่<b>ไม่ป้องกันไตอักเสบ</b>",
+   "เลี่ยง <b>NSAID</b> เมื่อมีเลือดออกในลำไส้หรือไตผิดปกติ ใช้ paracetamol แทน",
+   "อาการท้อง<b>นำหน้าผื่นได้ราว 1 ใน 4</b> อย่าเพิ่งส่งผ่าไส้ติ่งก่อนดูผิวหนังที่ขาและก้น"
+  ],
+  "opinion": "เลือก B ตามคีย์ <b>มั่นใจปานกลาง</b> สองแหล่งขัดกัน และสไลด์ในไฟล์เองเขียนว่า<b>ไตเป็นสาเหตุการป่วยและตายที่สำคัญที่สุด</b> D จึงเป็นคู่แข่งจริง ที่เลือก B เพราะ Nelson จัดลำไส้เป็นอันตรายเฉียบพลันและรายนี้กำลังปวดท้อง",
+  "mnemonic": "<b>\"HSP: วันนี้กลัวลำไส้ วันหน้ากลัวไต\"</b>",
+  "guide": "Nelson Textbook of Pediatrics 22nd ed. 2024 (Henoch-Schönlein Purpura); KDIGO 2025 Guideline for IgA Nephropathy and IgA Vasculitis; EULAR/PRINTO/PRES criteria (Ann Rheum Dis 2010)",
+  "variants": [
+   "เด็ก HSP ปวดท้องเป็นพัก ๆ ถ่ายเป็นมูกเลือด คลำได้ก้อน → <b>intussusception</b>",
+   "เด็ก HSP ผ่านไป 3 สัปดาห์ สบายดี ต้องทำอะไรทุกนัด → <b>urinalysis และวัดความดัน</b>",
+   "เด็ก HSP โปรตีนในปัสสาวะมาก creatinine สูงขึ้น ทำอะไรต่อ → <b>kidney biopsy</b>",
+   "เด็ก 4 ปี จ้ำเลือดแบนทั่วตัว ปกติดี เกล็ดเลือด 8,000 → <b>immune thrombocytopenia</b>"
+  ]
+ },
+ "2024|Apr|175": {
+  "ans": "A",
+  "tags": [
+   "2.3.1 Infectious & parasitic"
+  ],
+  "rep": [
+   "knl24c_175→ลบ"
+  ],
+  "flag": "ไฟล์เฉลยตอบ A (penicillin G) · ฉบับลายมือตอบ C (doxycycline) — เว็บตอบ A เพราะเหลืองและมีไตผิดปกติแล้ว ต้องใช้ยาฉีด ส่วน doxycycline ใช้ในรายเบา",
+  "notes": "<b>โจทย์ที่พิมพ์ในไฟล์ (หน้า 43):</b> {{GRAY}}<br><b>คีย์ (หน้า 33):</b> <b>A</b> · ข้อนี้เป็น Multiorgan dysfunction - ไข้สูง 39.5 - มี injected conjunctiva - Jaundice (icteric sclera, hepatomegaly) - Calf pain - ไตพังอีก มีปัสสาวะมี hematuria, pyuria, mild proteinuria · ไข้ เหลือง ปวดขาด้วย → นึกถึง Leptospirosis · คนนี้เลยตอบ Penicillin ((เว้นแต่เด็กมีประวัติแพ้ยากลุ่ม Penicillins ก็ตอบ Doxycycline))<br><b>ตำราที่แปะ (ไฮไลต์):</b> Icteric Leptospirosis (Weil Syndrome): Weil syndrome is a severe form of leptospirosis seen more commonly in adults (&gt;30 years) than in children. The initial manifestations are similar to those described for anicteric leptospirosis. The immune phase is characterized by jaundice, acute renal dysfunction, thrombocytopenia, and, in fulminant cases, pulmonary hemorrhage and cardiovascular collapse · right upper quadrant pain, hepatomegaly, direct and indirect hyperbilirubinemia, elevated hepatic enzymes · abnormal findings on urinalysis (hematuria, proteinuria, and casts), and azotemia is common, oliguria or anuria. Acute kidney failure occurs in 16–40% of cases · Transient thrombocytopenia occurs in &gt;50% of cases · Rarely, hemorrhagic manifestations · Patients with pulmonary hemorrhage syndrome may have &gt;50% mortality rate, although the overall mortality rate for severe disease is lower, about 5–15%<br><b>DIAGNOSIS:</b> acute flulike febrile illnesses with a history of direct contact with animals or with soil or water contaminated with animal urine · confirmed by serologic testing · gold-standard: microscopic agglutination test · A fourfold or greater increase in titer in paired sera confirms the diagnosis · Agglutinins usually appear by the 12th day of illness · The septicemic phase: fever, shaking chills, malaise, nausea, vomiting, severe debilitating myalgia most prominent in the lower extremities · Conjunctival suffusion, orbital pain (in the absence of chemosis and purulent exudate), generalized lymphadenopathy, and hepatosplenomegaly · รูปตา: Conjunctival suffusion (red conjunctiva) together with jaundice is a specific feature of leptospirosis<br><b>TREATMENT:</b> Leptospira spp. demonstrate in vitro susceptibility to penicillin and tetracyclines … initiation of treatment before the seventh day shortens the clinical course; thus treatment with penicillin G, ceftriaxone, or doxycycline (in children ≥8 years of age) should be instituted early when the diagnosis is suspected. There is evidence that a short (&lt;2 weeks) course of doxycycline may be safely used in children &gt;2 years of age. Parenteral penicillin G (6-8 million U/m2/day divided every 4 hours IV for 7 days) is recommended, with doxycycline 2 mg/kg/day divided in two doses with a maximum of 100 mg twice daily as an alternative for patients allergic to penicillin. Ceftriaxone, and azithromycin have been evaluated in clinical trials and have demonstrated equivalent effectiveness with doxycycline … In mild illness, oral doxycycline, amoxicillin, and ampicillin have been used successfully. In severe illness, supportive care with specific attention given to cardiopulmonary status, renal function, coagulopathy, and fluid and electrolyte balance is warranted<br><b>ไฟล์โจทย์ฉบับที่มีลายมือ:</b> ไฮไลต์ข้อ C · ไฮไลต์ mild icteric sclera, calf, hepatomegaly, 10-20 cells/hpf · สไลด์ \"Leptospirosis\": High fever, Myalgias, Conjunctival suffusion (injection without exudate) พร้อมรูปตาแดง · สไลด์ \"Severe leptospirosis (Weil disease)\": Multiorgan involvement – Jaundice, Acute kidney injury, Hepatitis, Hemorrhage, Pulmonary hemorrhage, Myocarditis · กรอบ \"Treatment\": 1st line: Doxycycline 200 mg/d x 7 days (เหมือน scrub เลย) · ถ้า severe: Doxycycline + Ceftriaxone + Admit · ลายมือ severe → \"Pen G (IV) + ceftriaxone\"<br><b>ฉบับ recall ต่างตรง:</b> อีกฉบับจำ BT 38.6 RR 20 (คำตอบไม่เปลี่ยน)",
+  "interp": "เด็ก 9 ปี ไข้ 5 วัน <b>ตาแดงสองข้าง ปวดน่อง ตาเหลือง ตับโต</b> neutrophil เด่น เกล็ดเลือด 100,000 และปัสสาวะผิดปกติ = <b>leptospirosis ที่มีตับและไตร่วม</b> — ถามยาที่เหมาะที่สุด",
+  "why": "Leptospira เข้าทางผิวหนังแล้วทำให้หลอดเลือดเล็กอักเสบ จึงมีตาแดงไม่มีขี้ตาและปวดน่อง เมื่อมี<b>ตัวเหลืองกับความผิดปกติของไต</b>ถือว่าเข้าสู่รูปแบบรุนแรง (Weil) ต้องรับไว้และให้<b>ยาฉีด</b> คือ <b>penicillin G หรือ ceftriaxone 7 วัน</b> ในช้อยมี penicillin G ตัวเดียวที่ตรง เริ่มทันทีโดยไม่รอผล serology และเฝ้าไตวายกับเลือดออกในปอด · คีย์ในไฟล์ตอบ A และเขียนว่า<b>ถ้าแพ้ penicillin จึงตอบ doxycycline</b>",
+  "wrong": {
+   "B": "Ceftazidime เป็นยาของ <b>melioidosis และ Pseudomonas</b> ไม่อยู่ในสูตรรักษา leptospirosis — จะถูกถ้าเป็นเด็ก 9 ปี ธาลัสซีเมีย ไข้ 10 วัน <b>ฝีในตับและม้ามหลายก้อน</b> เพาะเลือดพบ B. pseudomallei",
+   "C": "Doxycycline เป็นยากินของ <b>รายไม่รุนแรง</b> อายุ 9 ปีใช้ได้ แต่ใช้เดี่ยวไม่เหมาะเมื่อเหลืองและไตผิดปกติ — จะถูกถ้าเป็นวัยรุ่น 15 ปี ลุยน้ำท่วม ไข้ ปวดน่อง <b>ไม่เหลือง creatinine ปกติ</b> กินได้",
+   "D": "Azithromycin เป็น<b>ทางเลือกในรายเบา</b>หรือใช้คลุม scrub typhus เมื่อใช้ doxycycline ไม่ได้ — จะถูกถ้าเป็นหญิงตั้งครรภ์ ไข้ 7 วัน <b>มี eschar ใต้ราวนม</b> สัญญาณชีพคงที่",
+   "E": "Ciprofloxacin <b>ไม่ใช่ยาที่แนะนำ</b>ใน leptospirosis และเลี่ยงในเด็ก — จะถูกถ้าเป็นหญิง 30 ปี ไม่ตั้งครรภ์ <b>ไข้ ปวดเอว เคาะเจ็บ</b> เพาะปัสสาวะได้ E. coli ที่ไวต่อยานี้"
+  },
+  "trap": "จำว่า leptospirosis คู่กับ doxycycline แล้วเลือก C — ต้อง<b>แบ่งความรุนแรงก่อน</b> เหลือง ไตผิดปกติ ปอด หรือช็อก = ยาฉีด และอย่าเห็น <b>pyuria แล้วคิดว่าเป็น UTI</b> เพราะไตอักเสบก็มีได้",
+  "summary": [
+   "ไข้ + <b>conjunctival suffusion + ปวดน่อง</b> ± เหลือง → leptospirosis ให้ถามประวัติลุยน้ำหรือโคลน",
+   "รุนแรง: <b>penicillin G IV หรือ ceftriaxone IV 7 วัน</b> ± doxycycline ถ้าแยก scrub typhus ไม่ได้",
+   "รายเบา: <b>doxycycline</b> 7 วัน หรือ amoxicillin/azithromycin",
+   "ตัวเหลืองแต่ <b>transaminase ขึ้นไม่มาก</b> ต่างจาก viral hepatitis · ไตวายมักมี <b>K ต่ำ</b>",
+   "ตรวจ: สัปดาห์แรก <b>PCR เลือด</b> · หลังวันที่ 7 <b>MAT หรือ IgM</b>",
+   "ไอเป็นเลือดหรือ Hb ตก → <b>pulmonary hemorrhage</b> เข้า ICU ทันที",
+   "หลังให้ยาเข็มแรกอาจไข้หนาวสั่น ความดันตก = <b>Jarisch–Herxheimer reaction</b> ประคับประคอง ไม่ต้องหยุดยา"
+  ],
+  "opinion": "เห็นด้วยกับคีย์ A <b>มั่นใจค่อนข้างสูง</b> สองแหล่งขัดกัน แต่กรอบ severe ในฉบับลายมือเองก็เขียน Pen G จุดกำกวมคือไม่มี creatinine และในไทยมัก<b>ให้ doxycycline ร่วม</b>เพื่อคลุม scrub typhus",
+  "mnemonic": "<b>\"Lepto เบา = Doxy กิน · เหลือง/ไต = Pen G ฉีด\"</b>",
+  "guide": "แนวทางการวินิจฉัยและรักษาโรคเลปโตสไปโรสิส กรมควบคุมโรค; Nelson Textbook of Pediatrics 22nd ed. 2024 (Leptospira)",
+  "variants": [
+   "ชาวนา ไข้ 3 วัน ปวดน่อง ไม่เหลือง creatinine ปกติ กินได้ → <b>doxycycline 7 วัน</b>",
+   "เด็ก 10 ปี leptospirosis แพ้ penicillin แบบ anaphylaxis ยาที่เลือก → <b>doxycycline</b>",
+   "วัยรุ่นรักษา leptospirosis อยู่ เริ่มหอบ ไอเป็นเลือด Hb ตก → <b>pulmonary hemorrhage</b>",
+   "ไข้ 9 วัน สงสัย leptospirosis ส่งตรวจอะไรยืนยัน → <b>MAT ในซีรัมคู่</b>"
+  ]
+ },
+ "2024|Apr|176": {
+  "ans": "B",
+  "tags": [
+   "2.3.1 Infectious & parasitic",
+   "2.3.10 Respiratory"
+  ],
+  "flag": "ไฟล์เฉลยตอบ B (ceftazidime) · ฉบับลายมือตอบ A (cloxacillin) — เว็บตอบ B ตามเจตนา melioidosis แต่ S. aureus แยกไม่ขาดจากข้อมูลที่ให้ ในชีวิตจริงให้คลุมทั้งคู่",
+  "notes": "<b>โจทย์ที่พิมพ์ในไฟล์ (หน้า 43):</b> {{GRAY}}<br><b>คีย์ (หน้า 34):</b> <b>B.</b> · เด็กชาย 7 ปีมาด้วยไข้สูง 1 วันก่อนมารพ. ซักประวัติไปก็คือ 5 วันก่อนมารพ. ล้มจักรยาน เป็นแผลที่ขาซ้าย 1 วันก่อนมารพ. มีอาการไข้ เหนื่อย · PE: GA: Look ill, dyspneic ดูเยิน ๆ V/S: BT 39, PR 120 (tachycardia, Normal HR ของเด็ก &lt;110), BP 100/60 (Normal; hypotension = SBP &lt; 70+2 x age , คนนี้ hypotension ตัดที่ SBP &lt; 84 ) · Skin: Multiple abrasions at left legs · RS: Fine crepitation both lungs · คนนี้ถ้าดูแค่ประวัติมี skin lesions ก่อนแล้วค่อยเป็น pneumonia เชื้อที่นึกถึงก็มี Staphylococcus aureus ได้ แต่เชื้อที่ทำได้เหมือนกัน มี skin lesions + present with pneumonia และ south east asia เป็น endemic area (ที่เจอบ่อยในแถบภาคอีสาน) ก็คือ Burkholderia pseudomallei (โรค Melioidosis นั่นเอง) · ทีนี้พอเห็น Film CXR: Scattered nodular infiltrates in the lungs ทีนี้ล่ะ นึกถึง Burkholderia pseudomallei มากกว่า Staph เลย เพราะว่า Film ของ Burkholderia pseudomallei ใน Acute manifestation สามารถมาด้วย multiple nodular Opacities (ทำให้ Burkholderia pseudomallei มีฉายาว่า TB mimiker เลยจะเห็น CXR เหมือน TB หรือมีอาการเหมือน TB ได้เช่นกัน) · Drug of choice: Ceftazidime, Meropenem ปกติก็จะให้ Ceftazidime ก่อน ถ้าไม่ response ต่อ Ceftazidime ค่อยเปลี่ยนยาเป็น Meropenem · ( จริง ๆ ข้อนี้ถ้า film ออกมาแล้วเจอ bilateral patchy infiltration +- pleural effusion, pneumatoceles → นึกถึง Staphylococcal pneumina → ก็จะตอบ A. Cloxacillin)<br><b>ไฟล์โจทย์ฉบับที่มีลายมือ:</b> ไฮไลต์ข้อ A · ลายมือ \"Staph. / strep.\" · ไฮไลต์ a high-grade fever of, wound on his left leg sustained from a bicycle, 5, ill and dyspneic, 120, fine crepitations bilaterally in the lower lung fields, multiple abrasions with surrounding redness around the left leg wound, scattered nodular infiltrates in the lungs",
+  "interp": "เด็ก 7 ปี <b>แผลถลอกเปื้อนดิน 5 วัน</b> แล้วไข้สูง หอบ และ X-ray เป็น <b>nodular infiltrates กระจาย</b> = ติดเชื้อจากแผลเข้ากระแสเลือดไปปอด คีย์คิดถึง <b>melioidosis</b> — ถามยาที่เหมาะที่สุด",
+  "why": "<b>Burkholderia pseudomallei</b> อยู่ในดินและน้ำ เข้าทางแผลแล้วกระจายทางเลือดไปปอด เห็นเป็นจุดหลายตำแหน่งได้ ระยะฟักตัวราว 1–21 วันจึงเข้ากับแผล 5 วัน เชื้อนี้<b>ดื้อ penicillin, cloxacillin และ aminoglycoside</b> โดยธรรมชาติ ยาระยะเข้มข้นคือ <b>ceftazidime IV อย่างน้อย 2 สัปดาห์</b> ส่วน meropenem เก็บไว้เมื่อช็อกหรือเข้า ICU รายนี้ความดันยังดี · คีย์ในไฟล์ตอบ B เพราะ <b>\"multiple nodular Opacities\"</b>",
+  "wrong": {
+   "A": "Cloxacillin คลุม S. aureus ซึ่งทำให้เกิดก้อนกระจายในปอดได้จริง แต่<b>ไม่มีผลต่อ B. pseudomallei</b> — จะถูกถ้าเป็นเด็ก 3 ปี ฝีที่ก้น แล้วหอบ X-ray พบ <b>pneumatocele และหนองในช่องเยื่อหุ้มปอด</b>",
+   "C": "Clindamycin คลุม gram-positive และลดการสร้าง toxin แต่<b>ไม่ฆ่าเชื้อ gram-negative นี้</b> — จะถูกถ้าเป็นเด็ก 7 ปี <b>แพ้ penicillin รุนแรง</b> มี cellulitis รอบแผล ไม่หอบและไม่ซึม",
+   "D": "Meropenem ใช้กับเชื้อนี้ได้ผลดี แต่เก็บไว้เมื่อ<b>ช็อก เข้า ICU หรือไม่ตอบสนองต่อ ceftazidime</b> — จะถูกถ้าเป็นเด็ก 7 ปี melioidosis <b>BP 65/40 ใส่ท่อช่วยหายใจ</b>",
+   "E": "Vancomycin ใช้กับ <b>MRSA</b> และไม่ออกฤทธิ์ต่อ gram-negative เลย — จะถูกถ้าเป็นเด็กที่นอนโรงพยาบาลนาน ใส่สายสวนหลอดเลือด ไข้ <b>เพาะเลือดได้ MRSA</b> และมี septic emboli"
+  },
+  "trap": "เห็นแผลแดงแล้วคิดถึงแค่ Staph กับ Strep จึงเลือก cloxacillin — ในไทย <b>แผลสัมผัสดิน + ปอดอักเสบ + ป่วยหนัก</b> ต้องคลุม melioidosis เสมอ และ <b>ceftriaxone ใช้แทน ceftazidime ไม่ได้</b>",
+  "summary": [
+   "Melioidosis: <b>ดินหรือน้ำเข้าแผล สูดดม หรือกลืน</b> · พบมากในอีสานช่วงฤดูฝน",
+   "เด็กส่วนใหญ่<b>ไม่มีโรคประจำตัว</b> รูปแบบที่พบบ่อยคือฝีที่ผิวหนังและ<b>ต่อม parotid อักเสบเป็นหนอง</b>",
+   "ปอด: <b>nodular กระจาย กลีบบน หรือเป็นโพรง</b> เลียนแบบวัณโรคได้",
+   "ระยะเข้มข้น: <b>ceftazidime หรือ meropenem IV ≥2 สัปดาห์</b> (ICU หรือฝีลึก 4 สัปดาห์)",
+   "ระยะกำจัดเชื้อ: <b>co-trimoxazole 3–6 เดือน</b> กันกลับเป็นซ้ำ",
+   "เพาะเชื้อจาก<b>เลือด คอ ปัสสาวะ และหนอง</b> แล้วแจ้งห้องปฏิบัติการว่าสงสัยเชื้อนี้",
+   "S. aureus: <b>septic emboli, pneumatocele, empyema</b> → cloxacillin · แยกไม่ได้ให้ <b>ceftazidime + cloxacillin</b>"
+  ],
+  "opinion": "เลือก B ตามคีย์ <b>มั่นใจปานกลางค่อนไปทางต่ำ</b> สองแหล่งขัดกัน และ S. aureus จากแผลก็ให้ภาพนี้ได้จริงในเด็กแข็งแรง สิ่งที่หนุน B คือพื้นที่ระบาดกับแผลเปื้อนดิน ในชีวิตจริงต้อง<b>คลุมทั้งสองเชื้อจนได้ผลเพาะ</b>",
+  "mnemonic": "<b>\"แผลดิน + ปอดจุด ๆ = Melioid → Ceftaz\"</b>",
+  "guide": "2020 Revision of the Darwin melioidosis treatment guideline (PLoS Negl Trop Dis 2020;14:e0008659); Wiersinga WJ, et al. Melioidosis (Nat Rev Dis Primers 2018)",
+  "variants": [
+   "เด็ก 6 ปี อีสาน ต่อม parotid ข้างเดียวบวมเป็นหนอง → <b>melioidosis</b>",
+   "เด็ก melioidosis ได้ ceftazidime ครบ 2 สัปดาห์ ไข้ลง ต่อด้วย → <b>co-trimoxazole</b>",
+   "ชาย 50 ปี เบาหวาน ไข้ 3 สัปดาห์ ฝีหลายก้อนในตับและม้าม ยาแรก → <b>ceftazidime หรือ meropenem</b>",
+   "เด็ก 2 ปี หอบเร็ว ไข้สูง X-ray มี pneumatocele และลมรั่ว → <b>S. aureus pneumonia</b>"
+  ]
+ },
+ "2024|Apr|177": {
+  "ans": "A",
+  "tags": [
+   "2.3.14 Genitourinary",
+   "2.3.1 Infectious & parasitic"
+  ],
+  "notes": "<b>โจทย์ที่พิมพ์ในไฟล์ (หน้า 44):</b> {{GRAY}}<br><b>คีย์ (หน้า 34):</b> <b>A.</b> · ซ้ำ #167, #168<br><b>ไฟล์โจทย์ฉบับที่มีลายมือ:</b> ไฮไลต์ข้อ A · ลายมือ \"E. coli\" · ไฮไลต์ a urinary tract infection (UTI), of nitrites, bacterial infection, ill, 38.3°C, distention or tenderness<br><b>ฉบับ recall ต่างตรง:</b> จำช้อยได้ 3 ข้อ คือ Cef-3 IV, Ciprofloxacin, Ceftazidime (คำตอบไม่เปลี่ยน)",
+  "interp": "เด็กหญิง 7 เดือน ไข้ 38.3 °C งอแง <b>ดูป่วย (ill)</b> และ <b>nitrite ในปัสสาวะบวก</b> กำลังรอผลเพาะเชื้อ = <b>febrile UTI ที่ต้องเริ่มยาทันที</b> — ถาม antibiotic ที่เหมาะที่สุด",
+  "why": "Nitrite เกิดจากเชื้อ Enterobacterales เปลี่ยน nitrate ในปัสสาวะ จึงชี้ <b>E. coli</b> เป็นหลัก เด็กที่<b>ดูป่วยควรเริ่มด้วยยาฉีด</b>เพราะอาจมีเชื้อในเลือดและกินยาไม่แน่นอน ceftriaxone ฆ่า E. coli ในชุมชนได้ดี ให้<b>วันละครั้ง ไม่ต้องตรวจระดับยา</b> และไม่กว้างถึง Pseudomonas โดยไม่จำเป็น เมื่อได้ผลเพาะเชื้อจึงปรับยาให้แคบลงและเปลี่ยนเป็นยากิน · คีย์ในไฟล์ตอบ A โดยเขียนว่า<b>ซ้ำกับสองข้อก่อนหน้า</b>",
+  "wrong": {
+   "B": "Ciprofloxacin ครอบคลุม E. coli แต่ในทารก<b>เลี่ยงเพราะเสี่ยงต่อข้อและเอ็น</b> เมื่อยังมียาอื่น — จะถูกถ้าเป็นเด็ก 8 ปี ใส่ท่อระบายปัสสาวะ เพาะเชื้อพบ <b>Pseudomonas ไวเฉพาะยากินตัวนี้</b>",
+   "C": "Ceftazidime เป็นรุ่น 3 ที่<b>คลุม Pseudomonas</b> เก็บไว้ใช้เมื่อเสี่ยงเชื้อนี้ ใช้ในเด็กแข็งแรงทำให้เชื้อดื้อ — จะถูกถ้าเป็นทารก <b>neurogenic bladder สวนปัสสาวะประจำ</b> เคยเพาะพบ Pseudomonas",
+   "D": "Amoxicillin-clavulanate เป็นยากินสำหรับ<b>รายที่ไม่ดูป่วย</b> และ E. coli ดื้อมากกว่ารุ่น 3 — จะถูกถ้าเป็นเด็กหญิง 4 ปี <b>ปัสสาวะแสบ ไม่มีไข้</b> กินได้ดี เชื้อไวต่อยานี้",
+   "E": "Gentamicin ใช้ได้ตามแนวทางไทย แต่<b>เป็นพิษต่อไตและหู</b> ต้องตรวจระดับยา จึงเป็นรอง — จะถูกถ้าเป็นทารก 7 เดือน <b>แพ้ cephalosporin แบบ anaphylaxis</b> creatinine ปกติ"
+  },
+  "trap": "ช้อยมี cephalosporin รุ่น 3 สองตัว — ต่างกันที่ <b>ceftazidime มีไว้สำหรับ Pseudomonas</b> ส่วน UTI ในชุมชนใช้ <b>ceftriaxone</b> และอย่ามองข้ามคำว่า appears ill ซึ่งตัดยากินออก",
+  "summary": [
+   "เลือกยา UTI เด็กจาก 3 คำถาม: <b>อายุ ดูป่วยหรือไม่ และเสี่ยงเชื้อดื้อหรือไม่</b>",
+   "ดูป่วย อาเจียน หรืออายุ &lt;2 เดือน → <b>ยาฉีด รับไว้ในโรงพยาบาล</b>",
+   "เชื้อในชุมชน: <b>E. coli ราว 80%</b> รองลงมา Klebsiella, Proteus, Enterococcus",
+   "<b>Nitrite ลบไม่ตัด UTI</b> เพราะ Enterococcus ไม่สร้าง และปัสสาวะทารกค้างไม่นาน",
+   "Pseudomonas ให้คิดเมื่อ<b>ใส่สายสวน ไตผิดรูป หรือเพิ่งได้ antibiotic</b> → ceftazidime",
+   "เกณฑ์เพาะเชื้อจากการสวน: AAP 2026 ใช้ <b>≥10,000 CFU/mL ร่วมกับ pyuria</b>",
+   "ยังมีไข้หลังได้ยาที่ถูกต้อง <b>48–72 ชั่วโมง</b> → ultrasound หาฝีหรือการอุดกั้น"
+  ],
+  "opinion": "เห็นด้วยกับคีย์ A <b>มั่นใจสูง</b> สองแหล่งตรงกัน แม้แนวทางไทย 2565 ให้ใช้ amoxicillin-clavulanate หรือ aminoglycoside ได้ แต่<b>ทารกที่ดูป่วย</b>เหมาะกับ ceftriaxone กว่า เพราะได้ผลแน่นอนและพิษต่อไตต่ำ",
+  "mnemonic": "<b>\"ชุมชน = Ceftriaxone · สายสวน = Ceftazidime\"</b>",
+  "guide": "แนวทางเวชปฏิบัติโรคติดเชื้อทางเดินปัสสาวะในผู้ป่วยเด็กอายุ 2 เดือนถึง 5 ปี พ.ศ. 2565; AAP Clinical Practice Guideline: UTI in Children 8 Days to 5 Years (Pediatrics 2026)",
+  "variants": [
+   "เด็กหญิง 7 เดือน เพาะเชื้อเป็น E. coli ไวต่อ cephalexin ไข้ลงแล้ว → <b>เปลี่ยนเป็น cephalexin กิน</b>",
+   "ทารก 3 สัปดาห์ ไข้ 38.5 ปัสสาวะผิดปกติ ต้องทำอะไรเพิ่ม → <b>เพาะเลือดและพิจารณาเจาะ CSF</b>",
+   "เด็ก 3 ปี UTI ซ้ำ 3 ครั้ง ท้องผูก กลั้นปัสสาวะ → <b>รักษา bladder and bowel dysfunction</b>",
+   "เด็ก 2 ปี UTI จาก Proteus ปัสสาวะด่าง pH 8.5 → <b>หา struvite stone</b>"
+  ]
+ },
+ "2024|Apr|178": {
+  "ans": "B",
+  "tags": [
+   "2.3.1 Infectious & parasitic",
+   "1.2 Epidemiology & community health"
+  ],
+  "notes": "<b>โจทย์ที่พิมพ์ในไฟล์ (หน้า 44):</b> {{GRAY}}<br><b>คีย์ (หน้า 34):</b> <b>B.</b> · คนนี้มีตุ่มน้ำที่มือ เท้าและภายในปาก → เลยคิดถึง Hand foot mouth disease มากที่สุด · HFM เป็นโรคที่เป็น contact precaution → สิ่งสำคัญ คือ การลดการสัมผัสน้ำมูกหรือน้ำลายของผู้ป่วย หรือของเล่นที่มีน้ำมูกหรือน้ำลายของผู้ป่วยปะปน ∴ วิธีการที่เหมาะสมที่สุด คือ การล้างมือบ่อย ๆ (ช้อย B) · ช้อยอื่น ๆ C. คิดว่าข้อนี้ผิด เพราะ Close the nursery for 1 week → อันนี้ในกรณีที่มีเด็กป่วยตั้งแต่ 2 รายขึ้นไป ภายใน 1 สัปดาห์ ถึงจะปิดโรงเรียน และปิดแค่ 1 วัน (ไฟล์เขียนว่า C แต่เนื้อหาคือช้อย D)<br><b>สไลด์ที่แปะ:</b> \"Fever with rash (vesiculopustule, virus)\" · Chicken pox: Etiology Varicella zoster virus · Trunk &gt; Extremities · Clinical diagnosis · Lab Tzanck smear · Treatment Supportive, Acyclovir if indicated · Complication Skin infection, pneumonia · Prevention Vaccine · HFMD: Enterovirus · Extremities &gt; trunk · Clinical diagnosis · Lab PCR for enterovirus · Treatment Supportive, IVIg if indicated · Complication Brainstem encephalitis, myocarditis · Prevention - · ลายมือเหนือ Extremities \"= มือ เท้า ปาก\"<br><b>โปสเตอร์กรมควบคุมโรคที่แปะ:</b> ระวัง...โรคมือเท้าปากระบาด โรคฮิตในเด็กเล็กช่วงหน้าฝน!! · \"มือเท้าปาก\" เป็นโรคติดต่อที่พบได้บ่อยในเด็กเล็กอายุต่ำกว่า 5 ปี เกิดจากเชื้อไวรัสกลุ่มเอนเทอโรไวรัส (Enterovirus) ซึ่งมีหลากหลายสายพันธุ์ แม้เคยป่วยแล้วก็สามารถป่วยซ้ำได้อีก พบการระบาดมากในช่วงฤดูฝน ระหว่างเดือนมิถุนายนถึงสิงหาคม · ติดต่อยังไง: สัมผัสน้ำมูก น้ำลายของผู้ป่วย · สัมผัสผื่น ตุ่มน้ำใส หรือตุ่มแผลของผู้ป่วย · สัมผัสของเล่น อุปกรณ์เครื่องใช้ หรือภาชนะสิ่งของที่ใช้ร่วมกับผู้ป่วย · อาการที่พบบ่อย: มีไข้ต่ำ ๆ มีตุ่มหรือแผลในปาก บริเวณเพดานอ่อน กระพุ้งแก้ม ลิ้น ในเด็กเล็กสังเกตได้จากการไม่ยอมดูดนม ไม่รับประทานอาหาร มีน้ำลายไหล หรือบ่นเจ็บปาก มีผื่นแดงหรือตุ่มน้ำใสขนาดเล็ก บริเวณฝ่ามือ ฝ่าเท้า ลำตัว ก้น · หากอาการไม่ดีขึ้น เช่น มีไข้สูง รับประทานอาหารและน้ำได้น้อยมาก ซึมลง ชักเกร็ง หายใจหอบเหนื่อย อาเจียนมาก ควรรีบพาผู้ป่วยไปพบแพทย์โดยเร็วที่สุด · คำแนะนำทั่วไป: ให้เด็กล้างมือบ่อย ๆ ด้วยน้ำและสบู่ (แอลกอฮอล์ไม่สามารถฆ่าเชื้อนี้ได้) ทั้งก่อน-หลังรับประทานอาหาร หลังเข้าห้องน้ำ และหลังเล่นของเล่น · หมั่นทำความสะอาดของใช้ ของเล่น และพื้นที่ที่เด็กใช้ร่วมกันเป็นประจำ · หลีกเลี่ยงการใช้สิ่งของร่วมกัน เช่น แก้วน้ำ ช้อนอาหาร ผ้าเช็ดหน้า · คำแนะนำสำหรับสถานศึกษา: 1. คัดกรองเด็กทุกเช้าอย่างเคร่งครัด หากพบเด็กป่วยให้แยกออกจากเด็กปกติ แจ้งให้ผู้ปกครองรับกลับบ้านเพื่อพาไปพบแพทย์ และให้หยุดเรียนจนกว่าจะหายดี 2. หากมีเด็กป่วย 2 รายขึ้นไป ในห้องเดียวกัน ภายใน 1 สัปดาห์ ควรปิดห้องเรียนอย่างน้อย 1 วัน เพื่อทำความสะอาดและเฝ้าระวังคัดกรองเด็กในห้องเรียนที่มีการระบาดให้เข้มข้นต่ออีก 1 สัปดาห์ 3. ปฏิบัติตามคำแนะนำทั่วไป · สถานการณ์ (วันที่ 1 มกราคม–25 มิถุนายน 2568): ป่วย 21,315 ราย เสียชีวิต 0 ราย ผู้ป่วยใน 1,996 ราย ผู้ป่วยนอก 19,319 ราย · เด็กแรกเกิด-4 ปี 15,753 ราย เด็กอายุ 5-9 ปี 4,658 ราย เด็กอายุ 10-14 ปี 544 ราย<br><b>ไฟล์โจทย์ฉบับที่มีลายมือ:</b> ไฮไลต์ข้อ B · ลายมือ \"coxackie\" · ไฮไลต์ 3-day history of fever and a rash, vesicles on the hands, feet, and oral mucosa, fluid-filled vesicles",
+  "interp": "เด็ก 2 ปี <b>ตุ่มน้ำที่มือ เท้า และในปาก</b> = <b>hand, foot and mouth disease</b> โดยเป็น<b>รายเดียวในศูนย์เด็กเล็ก</b> — ถามวิธีป้องกันการแพร่ในศูนย์ที่ได้ผลที่สุด",
+  "why": "เชื้อ enterovirus เช่น <b>coxsackievirus A16 และ EV-A71</b> ออกมากับน้ำลาย น้ำในตุ่ม และอุจจาระ แล้วติดมือกับของเล่นเข้าปากเด็กคนอื่น การตัดทางแพร่จึงอยู่ที่<b>ล้างมือด้วยสบู่และน้ำ</b>ของทั้งเด็กและครู ไวรัสนี้<b>ไม่มีเปลือกหุ้ม</b> แอลกอฮอล์จึงทำลายได้ไม่ดี และอุจจาระแพร่เชื้อได้อีกหลายสัปดาห์แม้หายแล้ว · คีย์ในไฟล์ตอบ B และแปะโปสเตอร์ที่เขียนว่า <b>\"แอลกอฮอล์ไม่สามารถฆ่าเชื้อนี้ได้\"</b>",
+  "wrong": {
+   "A": "วัคซีนมีเฉพาะ <b>EV-A71</b> ไม่คุม coxsackievirus และภูมิขึ้นไม่ทันการแพร่ตอนนี้ — จะถูกถ้าเป็นศูนย์เด็กเล็กที่มี<b>เด็กป่วยเป็นหัด 1 ราย</b> และเด็กอื่นยังไม่ได้ MMR ภายใน 72 ชั่วโมง",
+   "C": "Alcohol ทำลายไวรัสที่มีเปลือกหุ้มได้ดี แต่ <b>enterovirus ไม่มีเปลือกหุ้มจึงทน</b> — จะถูกถ้าเป็นห้องเรียนที่มี<b>ไข้หวัดใหญ่ระบาด</b> มือไม่เปื้อนเห็นชัด และไม่มีอ่างล้างมือใกล้",
+   "D": "การปิดศูนย์ 1 สัปดาห์เกินจำเป็นเมื่อ<b>ป่วยรายเดียว</b> แนวทางไทยปิดห้องเมื่อป่วย ≥2 รายในห้องเดียวกัน — จะถูกถ้าเป็นศูนย์ที่<b>ป่วยหลายห้องพร้อมกันและยืนยัน EV-A71</b>",
+   "E": "หน้ากากลดละอองจากการไอ แต่เชื้อนี้ติดทาง<b>มือ ของเล่น และอุจจาระ</b>เป็นหลัก และเด็ก 2 ปีใส่ไม่ได้ตลอด — จะถูกถ้าเป็นโรงเรียนประถมที่มี<b>ไข้หวัดใหญ่ระบาด</b> เด็กใส่เองได้"
+  },
+  "trap": "ช้อยล้างมือกับเจลแอลกอฮอล์ดูเหมือนกัน — จุดตัดสินคือ<b>ไวรัสไม่มีเปลือกหุ้ม</b> ต้องใช้สบู่กับน้ำ และอย่าเลือกปิดศูนย์ก่อน<b>นับจำนวนเด็กป่วย</b> เพราะโจทย์ย้ำว่ามีรายเดียว",
+  "summary": [
+   "HFMD แพร่ทาง<b>สัมผัสน้ำลาย น้ำในตุ่ม และอุจจาระ</b> → ล้างมือด้วยสบู่และน้ำได้ผลที่สุด",
+   "ล้างเมื่อ: <b>ก่อนกินอาหาร หลังเข้าห้องน้ำ หลังเปลี่ยนผ้าอ้อม</b> และหลังเล่นของเล่น",
+   "ของเล่นและพื้นผิวใช้<b>น้ำยาฟอกขาว (คลอรีน)</b> ไม่ใช่แอลกอฮอล์",
+   "เด็กป่วย<b>หยุดเรียนจนหายดี</b> และคัดกรองเด็กทุกเช้า",
+   "ป่วย <b>≥2 รายในห้องเดียวกันใน 1 สัปดาห์</b> → ปิดห้องอย่างน้อย 1 วันเพื่อทำความสะอาด (กรมควบคุมโรค 2568)",
+   "เชื้อออกทาง<b>อุจจาระได้หลายสัปดาห์</b> จึงต้องล้างมือต่อแม้เด็กกลับมาเรียนแล้ว",
+   "สัญญาณอันตราย: <b>ซึม สะดุ้งผวา อาเจียนมาก หอบ</b> → นึกถึง EV-A71 ขึ้นสมอง"
+  ],
+  "opinion": "เห็นด้วยกับคีย์ B <b>มั่นใจสูง</b> สองแหล่งตรงกันและตรงกับกรมควบคุมโรค 2568 ในชีวิตจริงต้อง<b>ให้เด็กป่วยหยุดอยู่บ้าน</b>คู่กัน แต่ไม่มีในช้อย สไลด์ที่เว้นช่องวัคซีนไว้ไม่ทันสมัยแล้ว เพราะมีวัคซีน EV-A71",
+  "mnemonic": "<b>\"ไวรัสเปลือย กลัวสบู่ ไม่กลัวแอลกอฮอล์\"</b>",
+  "guide": "กองระบาดวิทยา กรมควบคุมโรค คำแนะนำโรคมือเท้าปากสำหรับสถานศึกษา พ.ศ. 2568 (2025); AAP Red Book 2024–2027 (Enterovirus)",
+  "variants": [
+   "ศูนย์เด็กเล็กห้องเดียวกันป่วย HFMD 3 รายใน 4 วัน → <b>ปิดห้องเรียนและทำความสะอาด</b>",
+   "เด็ก 2 ปี HFMD ใช้อะไรเช็ดของเล่นที่เปื้อนน้ำลาย → <b>น้ำยาฟอกขาวเจือจาง</b>",
+   "เด็ก 1 ปี HFMD วันที่ 2 สะดุ้งผวา เดินเซ มือสั่น → <b>รับไว้ สงสัย EV-A71 เข้าก้านสมอง</b>",
+   "เด็ก 3 ปี HFMD หายแล้ว 4 สัปดาห์ เล็บหลุดหลายนิ้ว → <b>onychomadesis หายเองได้</b>"
+  ]
+ },
+ "2024|Apr|179": {
+  "ans": "A",
+  "tags": [
+   "2.3.1 Infectious & parasitic"
+  ],
+  "notes": "<b>โจทย์ที่พิมพ์ในไฟล์ (หน้า 44):</b> {{GRAY}}<br><b>คีย์ (หน้า 34):</b> <b>A.</b> · ตอบ NS1 Ag<br><b>แนวทางที่แปะ:</b> 1.1 การตรวจแอนติเจนของไวรัสเด็งกี่ (non-structural protein 1 antigen: NS1Ag) เป็นวิธีการตรวจที่ได้รับความนิยมมากในปัจจุบัน เนื่องจากสามารถวินิจฉัยการติดเชื้อไวรัสเด็งกี่ได้ในระยะแรกที่ผู้ป่วยมีไข้ โดยอาศัยการตรวจ NS1Ag ซึ่งเป็นโปรตีนที่จำเพาะของไวรัสเด็งกี่ ระดับ NS1Ag ในเลือดสัมพันธ์กับปริมาณไวรัสในกระแสเลือด (viremia) โดยสามารถตรวจพบ NS1Ag ในเลือดของผู้ป่วยในช่วงไม่เกิน 5-7 วันหลังเริ่มมีไข้ และจะให้ผลบวกมากที่สุดในวันแรก ๆ ของการมีไข้ การตรวจ NS1Ag มีความจำเพาะสูงมากกว่าร้อยละ 95 แต่มีความไวต่ำ ร้อยละ 70-80 ดังนั้นในผู้ป่วยที่อาการสงสัยเข้าได้กับไข้เลือดออกเด็งกี่ แต่ผล NS1Ag เป็นลบ อาจยังไม่ (ข้อความถูกตัด) · 2. การตรวจหาแอนติบอดีต่อไวรัสเด็งกี่ ร่างกายจะเริ่มสร้างแอนติบอดีต่อเชื้อไวรัสเด็งกี่หลังจากติดเชื้อไปแล้ว 5-7 วัน ดังนั้นการตรวจแอนติบอดี ควรตรวจหลังวันที่ 5 ของไข้เป็นต้นไป หรือตรวจหลังไข้ลง 1 วัน จึงจะได้ผลบวก โดยในการติดเชื้อชนิดปฐมภูมิ (primary infection) จะตรวจพบแอนติบอดีชนิด IgM ได้ในระดับสูงก่อนพบ IgG ในขณะที่การติดเชื้อชนิดทุติยภูมิ (secondary infection) จะตรวจพบแอนติบอดีชนิด IgG ในระดับสูงมากก่อน หลังจากนั้นจึงพบ IgM ในระดับต่ำหรืออาจตรวจไม่พบ · ปัจจุบันมี rapid test ที่เป็นชุดตรวจรวมการตรวจ NS1Ag และ dengue IgM/IgG ไว้ด้วยกัน (duo test, combo test) เพิ่มความสะดวกและความไวในการวินิจฉัย เนื่องจากผู้ป่วยแต่ละรายอาจจะมีการตรวจพบ NS1Ag และ IgM/G ได้ในวันที่แตกต่างกันบ้าง โดยเฉพาะช่วงที่เป็นระยะไข้วันที่ 3-5 บางรายอาจจะตรวจไม่พบ NS1Ag แล้ว และเริ่มตรวจพบ IgM แล้ว ในขณะที่บางคนอาจยังตรวจพบ NS1Ag ได้ การตรวจทั้งสองอย่างจะเพิ่มความสามารถในการวินิจฉัยได้มากขึ้น แต่จะมีค่าใช้จ่ายในการตรวจที่เพิ่มขึ้น บางคนจึงอาจจะตรวจไปทีละอย่าง โดยเริ่มตรวจ NS1Ag ก่อน หากเป็นลบแต่อาการเหมือนไข้เลือดออกเด็งกี่ ค่อยส่งตรวจ IgM/G ต่อไป<br><b>สไลด์ที่แปะ:</b> \"Investigation\" • Confirmatory test • Early stage - antigen detection: NS1 Ag: sensitivity 50-70%, specificity 95% · PCR for Dengue RNA • Serology: Dengue IgM, IgG – Rapid test, ELISA, Haemaggutination-inhibition test, Neutralization test · กราฟระดับ Viral RNA, Secreted NS1, IgM, IgG ตามเวลา ใน Primary และ Secondary Infection<br><b>ลายมือบนสไลด์:</b> \"3-4 วันแรก\" เหนือ Early stage · \"ส่ง\" หน้า NS1 Ag · \"ส่ง DOI &gt;4 วัน (day 5 เป็นต้นไป)\" ข้าง Serology · \"ระวังช่วง day 4-5 ที่ NS1 ลงจนตรวจไม่ได้ และ IgM กำลังขึ้น อาจจะได้ false neg. ได้\" · บนกราฟ \"เป็นครั้งแรก\" \"เป็นครั้ง 2\" \"1st\" \"day 4\" \"IgG ⊕ = บอกว่าเคยติด\" \"IgM ขึ้นช้ากว่าติดครั้งแรก\" \"∴ เป็นที่มาของการส่งเป็น combo\"<br><b>ไฟล์โจทย์ฉบับที่มีลายมือ:</b> ไฮไลต์ข้อ A · ลายมือ \"Dengue\" · ไฮไลต์ grade fever and, (RUQ), 39.5, RUQ tenderness and hepatomegaly, crepitations, 80,000/µL, Atypical lymphocytes<br><b>ฉบับ recall ต่างตรง:</b> ระบุ L 50% และไม่มีช้อย Leptospirosis (คำตอบไม่เปลี่ยน)",
+  "interp": "เด็ก 6 ปี <b>ไข้สูง 4 วัน</b> ปวดเมื่อย ตับโตกดเจ็บ หอบ <b>เกล็ดเลือด 80,000 และ atypical lymphocyte 10%</b> = <b>dengue ที่มีสัญญาณเตือน</b> — ถามการตรวจยืนยันที่เหมาะที่สุด",
+  "why": "NS1 เป็นโปรตีนที่เซลล์ติดเชื้อหลั่งออกมาพร้อมไวรัส จึง<b>ตรวจพบตั้งแต่วันแรกของไข้ถึงราววันที่ 5</b> และจำเพาะกว่า 95% ขณะที่ IgM เพิ่งเริ่มขึ้นวันที่ 4–5 ส่งเดี่ยววันนี้จึง<b>ลบลวงได้มาก</b> รายนี้ไข้วันที่ 4 ยังสูงอยู่ NS1 จึงเหมาะกว่า ผลลบไม่ตัดโรค และการดูแลต้องเริ่มจาก Hct กับสัญญาณเตือนโดยไม่รอผล · คีย์ในไฟล์ตอบ A และแปะแนวทางว่า NS1 พบได้ <b>\"ไม่เกิน 5-7 วันหลังเริ่มมีไข้\"</b>",
+  "wrong": {
+   "B": "Dengue IgM/IgG เหมาะ<b>หลังวันที่ 5 ของไข้</b> ก่อนหน้านั้นภูมิยังไม่ขึ้น โดยเฉพาะการติดเชื้อครั้งแรก — จะถูกถ้าเป็นเด็ก 6 ปี <b>ไข้ลงแล้ว วันที่ 7</b> NS1 ลบ แต่ยังสงสัย dengue",
+   "C": "IFA ยืนยัน scrub typhus ซึ่งมีปอดอักเสบและตับโตได้ แต่มักไข้นานกว่าและ<b>ไม่ค่อยมี atypical lymphocyte</b> — จะถูกถ้าเป็นเด็ก 6 ปี เข้าสวน ไข้ 9 วัน <b>มี eschar ที่ขาหนีบ</b>",
+   "D": "Influenza มี<b>ไอ น้ำมูก เจ็บคอเด่น</b> และเกล็ดเลือดไม่ต่ำขนาดนี้ — จะถูกถ้าเป็นเด็ก 6 ปี หอบหืด <b>ไข้ ไอ ปวดเมื่อย 1 วัน</b> เพื่อนในห้องป่วยหลายคน ตับไม่โต",
+   "E": "Leptospirosis มัก<b>ปวดน่อง ตาแดง และ neutrophil เด่น</b> และแอนติบอดีขึ้นหลังวันที่ 7 — จะถูกถ้าเป็นเด็ก 12 ปี ลุยน้ำท่วม <b>ไข้ 9 วัน ตาเหลือง creatinine 2.5</b>"
+  },
+  "trap": "ช้อย A กับ B ตรวจ dengue เหมือนกัน — ตัวตัดสินคือ<b>วันของไข้</b>: ถึงวันที่ 5 ใช้ NS1 หลังจากนั้นใช้ IgM และอย่าเห็น crepitation แล้วเลือกโรคปอด เพราะ dengue <b>มีน้ำรั่วในช่องปอดได้</b>",
+  "summary": [
+   "Dengue ไข้วันที่ 1–5 → <b>NS1 antigen หรือ RT-PCR</b> · หลังวันที่ 5 → <b>IgM</b>",
+   "NS1 <b>จำเพาะสูงแต่ไวปานกลาง</b> และไวต่ำลงในการติดเชื้อครั้งที่สอง ผลลบไม่ตัดโรค",
+   "วันที่ 4–5 เป็นช่วงคาบเกี่ยว: <b>ชุดตรวจ combo NS1 + IgM/IgG</b> ดีที่สุดถ้ามี",
+   "สัญญาณเตือน: <b>ปวดท้อง อาเจียนมาก ตับโต &gt;2 ซม. ซึม เลือดออก น้ำในช่องปอด/ท้อง</b> Hct ขึ้นพร้อมเกล็ดเลือดลง",
+   "เฝ้าใกล้ชิดช่วง<b>ไข้ลง 24–48 ชั่วโมง</b> เพราะ plasma leakage และช็อก",
+   "ใช้ <b>paracetamol</b> เท่านั้น ห้าม NSAID และ aspirin",
+   "Atypical lymphocyte + ไข้: แยก <b>dengue กับ EBV</b> ด้วยเจ็บคอ ต่อมน้ำเหลืองโต และม้ามโต"
+  ],
+  "opinion": "เห็นด้วยกับคีย์ A <b>มั่นใจค่อนข้างสูง</b> สองแหล่งตรงกัน จุดกำกวมคือไข้วันที่ 4 คาบเกี่ยวกับช่วงที่ NS1 เริ่มลด และหอบกับ crepitation เข้ากับ scrub typhus ได้ ในชีวิตจริงจึงควร<b>ส่ง combo และหา eschar</b>",
+  "mnemonic": "<b>\"ไข้ยังสูง = NS1 · ไข้ลงแล้ว = IgM\"</b>",
+  "guide": "WHO Laboratory testing for dengue virus: interim guidance (April 2025); WHO Guidelines for clinical management of arboviral diseases (2025); กรมการแพทย์ แนวทางการวินิจฉัยและรักษาไข้เลือดออกเดงกี",
+  "variants": [
+   "เด็ก 8 ปี dengue วันที่ 5 ไข้ลง มือเย็น BP 90/75 ทำอะไร → <b>ให้ isotonic crystalloid ทันที</b>",
+   "วัยรุ่นไข้ 10 วัน ทอนซิลมีฝ้า ม้ามโต atypical lymphocyte 30% → <b>EBV infectious mononucleosis</b>",
+   "เด็ก 6 ปี ไข้ 8 วัน eschar ที่รักแร้ ปอดอักเสบ ยาที่ให้ → <b>doxycycline</b>",
+   "เด็ก 10 ปี ไข้วันที่ 2 NS1 ลบ แต่ระบาดในหมู่บ้าน → <b>นัดตรวจ CBC ซ้ำและเฝ้าสัญญาณเตือน</b>"
+  ]
+ }
+}

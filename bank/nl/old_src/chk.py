@@ -7,15 +7,21 @@ for f in glob.glob(H+'/base/*.json'):B.update(json.load(open(f)))
 TAGS=set('''1.1 Health system & promotion|1.2 Epidemiology & community health|1.3 Health assessment across life stages|1.4 Family health|1.5 Check-up, screening & certificates|1.6 Medicolegal examination & reports|1.7 Autopsy & forensic|1.8 Medical ethics & law|2.2 Emergency|2.3.1 Infectious & parasitic|2.3.2 Neoplasm|2.3.3 Blood & immune|2.3.4 Endocrine, nutrition & metabolic|2.3.5 Mental & behavioral|2.3.6 Nervous system|2.3.7 Eye & adnexa|2.3.8 Ear & mastoid|2.3.9 Circulatory|2.3.10 Respiratory|2.3.11 Digestive|2.3.12 Skin & subcutaneous|2.3.13 Musculoskeletal & connective tissue|2.3.14 Genitourinary|2.3.15 Pregnancy, childbirth & puerperium|2.3.16 Perinatal period|2.3.17 Congenital & chromosomal|2.3.18 Injury & poisoning|2.3.19 External causes'''.split('|'))
 T=lambda s:re.sub(r'\s+',' ',re.sub('<[^>]+>','',s if isinstance(s,str) else ' '.join(s or []))).replace('&lt;','<').replace('&gt;','>').replace('&amp;','&').replace('&#8203;','').strip()
 BAN=re.compile(r'นอกสไลด์|ถ้าโจทย์|จะถูกถ้า\s*(?:คำ)?ถาม|ผู้ป่วยรายนี้|คนไข้รายนี้|ผู้ป่วยคนนี้|รายเดียวกัน|ดูข้อ\s*\d|ข้อ\s*\d\d')
-LIM=dict(interp=(120,200),why=(350,600),trap=(130,230),opinion=(120,260));FL={'stem','stemWhy','ans','flag','imgNote','notes','interp','why','wrong','trap','summary','opinion','mnemonic','guide','variants','tags','face','rep'}
+LIM=dict(interp=(120,200),why=(350,600),trap=(130,230),opinion=(120,260));FL={'stem','stemWhy','ans','flag','imgNote','notes','interp','why','wrong','trap','summary','opinion','mnemonic','guide','variants','tags','face','rep','opts'}
 OKT={'b','br','i','u','sub','sup'}
 def bolds(x):return re.findall(r'<b>(.*?)</b>',x,re.S)
 def check(k,v):
     e=[];q=B[k]
     if set(v)-FL:e.append(f'ช่องไม่รู้จัก {set(v)-FL}')
-    a=v.get('ans');L='ABCDE'
-    if a not in list(L):return ['ans ต้องเป็น A–E']
-    kr=re.sub(r'[^A-E]','',q['keyraw'][:8]);
+    O=v.get('opts') or q['opts']
+    if v.get('opts'):   # เติมช้อยได้เฉพาะข้อที่ไฟล์ไม่มีช้อย/มีไม่ครบจนเลือกไม่ได้ (base webopts) · ช้อยเดิมต้องอยู่ครบ
+        if not q.get('webopts'):e.append('ข้อนี้ห้ามเติมช้อย (ไฟล์มีช้อยแล้ว)')
+        if set(q['opts'])-set(O) or len(O)!=5:e.append('opts ต้องมี 5 ช้อย และเก็บช้อยเดิมในไฟล์ครบ')
+        if 'ที่ปรับในเว็บ' not in (v.get('notes') or ''):e.append('เติมช้อยแล้วต้องบอกใน notes หัวข้อ "ที่ปรับในเว็บ"')
+    elif q.get('webopts'):e.append('ไฟล์มีช้อยไม่พอ ต้องใส่ opts 5 ช้อย')
+    a=v.get('ans');L='ABCDEFGH'[:len(O)]
+    if not a or a not in list(L):return e+['ans ต้องเป็น '+L]
+    kr=''.join(q['kl']) if 'kl' in q else re.sub(r'[^A-E]','',q['keyraw'][:8]);
     if a not in kr[:1] and 'คีย์' not in T(v.get('opinion')):e.append(f'ans {a} ≠ คีย์ไฟล์ "{q["keyraw"]}" แต่ opinion ไม่พูดถึงคีย์')
     for f in('interp','why','trap','opinion','mnemonic','guide','notes'):
         if not T(v.get(f)):e.append('ขาด '+f)
@@ -35,7 +41,8 @@ def check(k,v):
     for x in r:
         if '→' not in x:e.append('variants ต้องมี →')
     tot=sum(len(T(v.get(f))) for f in('interp','why','trap','opinion','summary','variants'))+sum(len(T(x)) for x in w.values())
-    if tot>3200:e.append(f'ทั้งข้อยาว {tot}>3200')
+    mx=3200+240*max(0,len(L)-5)
+    if tot>mx:e.append(f'ทั้งข้อยาว {tot}>{mx}')
     # ตัวหนา
     cells=[(f,v.get(f) or '') for f in('interp','why','trap','opinion','mnemonic')]+[('wrong '+c,t) for c,t in w.items()]+[(f'summary[{i}]',x) for i,x in enumerate(s)]+[(f'variants[{i}]',x) for i,x in enumerate(r)]
     for f,x in cells:

@@ -16,10 +16,17 @@ def full(ts):
             if p not in o:o.append(p)
     return o
 DROP=set(json.load(open('drop.json')))|{x[0] for v in V.values() for x in (v.get('face') or []) if isinstance(x,list) and len(x)==1}   # รูปที่ไม่ลงเว็บ
+MV={}   # ช่อง rep: "รูป→key" ย้ายไปข้อที่ถูก / "รูป→ลบ"
+for k,v in V.items():
+    for x in v.get('rep') or []:
+        if '→' in x:a_,b_=[y.strip() for y in x.split('→',1)];MV.setdefault(k,{})[a_]=b_
 TG,TP={},{};bad=[];tot={}
 KN={'Apr':'เม.ย.','Jul':'ก.ค.','Oct':'ต.ค.'}
-ONLY=sys.argv[1:] or ['Apr','Jul','Oct']   # python3 asm.py Jul → ลงเฉพาะเดือนนี้
-for i,ro in enumerate(('Apr','Jul','Oct')):
+# ชุด = ชื่อไฟล์ base · ลำดับ = เลขไฟล์ data_b2, b3, … (เพิ่มปีใหม่ให้ต่อท้ายเท่านั้น)
+SETS=['Apr','Jul','Oct','2024_Apr','2023_Apr','2023_Oct']   # สามตัวแรก = ปี 2025
+ONLY=sys.argv[1:] or SETS   # python3 asm.py 2024_Apr → ลงเฉพาะชุดนี้
+for i,st in enumerate(SETS):
+    ro=st
     if ro not in ONLY:
         if os.path.exists(OUT+f'data_b{i+2}.js'):os.remove(OUT+f'data_b{i+2}.js')
         continue
@@ -29,20 +36,21 @@ for i,ro in enumerate(('Apr','Jul','Oct')):
         if not v:continue
         e=check(k,v)
         if e:bad.append((k,e));continue
-        kl=re.sub(r'[^A-E]','',b['keyraw'][:8])[:1];a='ABCDE'.index(v['ans'])
-        key=(f"{kl} (ไฟล์เฉลย NL2 {KN[ro]} 2568)"+('' if kl==v['ans'] else f" · เว็บตอบ {v['ans']}")) if kl else f"ไม่มีตัวอักษรคีย์ในไฟล์ (เฉลยโดย Claude: {v['ans']})"
-        q=dict(set='2025',ro=ro,step='NL2',file=b['file'],kfile='KEY_'+b['file'],page=b['page'],page2=b['page2'],orig=b['orig'],stem=v.get('stem') or b['stem'],gray=re.sub(r' — A\. .*$','',b['gray'],flags=re.S).replace('<','&lt;'),opts=b['opts'],ans=a,key=key)
+        kl=(b['kl'] or [''])[0] if 'kl' in b else re.sub(r'[^A-E]','',b['keyraw'][:8])[:1];a='ABCDEFGH'.index(v['ans']);yr=b['set'];BE=str(int(yr)+543)
+        key=(f"{b['keyraw'] if len(b.get('kl') or [])>1 else kl} (ไฟล์เฉลย NL2 {KN[b['ro']]} {BE})"+('' if kl==v['ans'] else f" · เว็บตอบ {v['ans']}")) if kl else f"ไม่มีตัวอักษรคีย์ในไฟล์ (เฉลยโดย Claude: {v['ans']})"
+        q=dict(set=yr,ro=b['ro'],step='NL2',file=b['file'],kfile='KEY_'+b['file'],page=b['page'],page2=b['page2'],orig=b['orig'],stem=v.get('stem') or b['stem'],gray=re.sub(r' — A\. .*$','',b['gray'],flags=re.S).replace('<','&lt;'),opts=v.get('opts') or b['opts'],ans=a,key=key)
         if b['img'] and b['img'] not in DROP:q['img']=b['img']
         if v.get('imgNote'):q['imgNote']=v['imgNote']
+        if b.get('kfile',1) is None or not b['page2']:q.pop('kfile',None)
         if v.get('flag') or kl!=v['ans']:q['flag']=v.get('flag') or f"คีย์ในไฟล์คือ {kl or 'ไม่มี'} แต่เว็บตอบ {v['ans']} — ดูเหตุผลในความเห็น"
         for f in('interp','why','wrong','trap','summary','mnemonic','opinion','guide','variants'):q[f]=v[f]
-        q['notes']=v['notes'].replace('{{GRAY}}',b['gray'].replace('<','&lt;'));q['kimg']=[x for x in b['kimg'] if x not in DROP];L.append(q)
+        q['notes']=v['notes'].replace('{{GRAY}}',b['gray'].replace('<','&lt;'));q['kimg']=[x for x in b['kimg']+[a_ for m in MV.values() for a_,b_ in m.items() if b_==k and a_ not in b['kimg']] if x not in DROP and x not in MV.get(k,{})];L.append(q)
         for c in('stem','opts'):
             q[c]=re.sub(r'<(?!/?(?:b|br|i|sub|sup)>)','&lt;',q[c]) if c=='stem' else [x.replace('<','&lt;') for x in q[c]]
         TG[k]=full(v['tags']);TP[k]=v['tags'][0]
     tot[ro]=(len(L),len(B))
     p=OUT+f'data_b{i+2}.js'
-    if L:open(p,'w').write(f'(function(){{\n/* NL part 1 · NL2 เก่า {ro} 2025 — สร้างจาก old_src/ ด้วย asm.py ห้ามแก้ด้วยมือ */\nQB.push(\n'+',\n'.join(json.dumps(q,ensure_ascii=False) for q in L)+'\n);\n})();\n')
+    if L:open(p,'w').write(f'(function(){{\n/* NL part 1 · NL2 เก่า {ro} — สร้างจาก old_src/ ด้วย asm.py ห้ามแก้ด้วยมือ */\nQB.push(\n'+',\n'.join(json.dumps(q,ensure_ascii=False) for q in L)+'\n);\n})();\n')
 for fn,var,D in(('tags.js','TAGS',TG),('topics.js','TOPIC',TP)):
     s=open(OUT+fn).read().split('/* OLD-NL */')[0].rstrip()+'\n'
     open(OUT+fn,'w').write(s+'/* OLD-NL */ Object.assign(W.'+var+',{\n'+',\n'.join(json.dumps(k,ensure_ascii=False)+':'+json.dumps(v,ensure_ascii=False) for k,v in D.items())+'\n});\n')

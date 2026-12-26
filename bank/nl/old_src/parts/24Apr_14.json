@@ -1,0 +1,652 @@
+{
+ "2024|Apr|232": {
+  "ans": "A",
+  "tags": [
+   "2.3.15 Pregnancy, childbirth & puerperium"
+  ],
+  "flag": "ไฟล์เฉลยตอบ A/C/D · ฉบับลายมือตอบ A — เว็บตอบ A",
+  "notes": "<b>โจทย์ที่พิมพ์ในไฟล์ (หน้า 58):</b> {{GRAY}}<br><b>คีย์ (หน้า 44):</b> <b>A/C/D</b> · \"คล้ายกับข้อ #226\" (คำอธิบายที่ #226: ขึ้นกับว่ายึดเกณฑ์ active phase ของใคร — Friedman 3–4 cm, WHO Partograph 1994 3 cm, ACOG/SMFM 2016 6 cm, WHO 2018 และ WHO Labour Care Guide 2020 5 cm · ถ้าคิดว่า active บางคนทำ amniotomy ก่อน บางคนให้ oxytocin ก่อน · ถ้าคิดว่ายังไม่ active ควร observe labor progression)<br><b>ไฟล์โจทย์ฉบับที่มีลายมือ:</b> ไฮไลต์ชมพูที่ข้อ A (Observe) · ไฮไลต์ในโจทย์: 37, EFM, 7, 45, 4 cm, station 0 · กล่องข้อความสีน้ำเงินที่แปะ (ตัวเล็กมาก อ่านได้ใจความ): \"Correct Answer: A) Observe · gravida 1 woman at 37 weeks of gestation in active labor · Cervical dilation 4 cm, Effacement 80%, Station 0 (engaged fetal head), contractions at 7-minute intervals, lasting 45 seconds, which indicates the latent phase of active labor · The absence of complications (e.g., fetal distress or arrest of labor) suggests that the most appropriate management is observation to allow normal progression · PGE2 is used for cervical ripening and labor induction in cases with an unripe cervix … unnecessary · Oxytocin is indicated for augmentation of labor when there is an arrest or inadequate progression. There is no evidence of delayed labor · Amniotomy is not routinely indicated in early active labor · Intermittent auscultation of the fetal heart rate is sufficient for low-risk pregnancies\"",
+  "interp": "ครรภ์แรก 37 สัปดาห์ เจ็บครรภ์เอง ปากมดลูก <b>4 cm บาง 80%</b> หดรัดห่างทุก 7 นาที ไม่มีโรคร่วม = <b>latent phase ตามเกณฑ์ปัจจุบัน</b> และยังไม่มีหลักฐานว่าคลอดช้า — ถามการดูแลที่เหมาะที่สุด",
+  "why": "เกณฑ์ปัจจุบันเริ่มนับ active phase ที่ <b>5 cm (WHO)</b> หรือ <b>6 cm (ACOG)</b> ช่วงก่อนหน้านั้นปากมดลูกเปิดช้าและมดลูกหดรัดห่างได้โดยไม่ผิดปกติ การเร่งคลอดต้องมีหลักฐานจาก<b>การตรวจภายในซ้ำ</b>ว่าไม่ก้าวหน้า แต่ที่นี่ตรวจเพียงครั้งเดียว แม่และทารกไม่มีปัญหา จึงเฝ้าดู ฟัง FHR เป็นระยะ ให้เดินและดื่มน้ำได้ แล้ว<b>ประเมินซ้ำใน 4 ชั่วโมง</b> · คีย์ในไฟล์ตอบ A/C/D แล้วแต่เกณฑ์ที่ยึด ส่วน<b>ฉบับลายมือเลือก A</b>",
+  "wrong": {
+   "B": "PGE2 ใช้ทำให้<b>ปากมดลูกที่ยังไม่พร้อมนุ่มลง</b>ก่อนชักนำคลอด แต่รายนี้เปิด 4 cm บาง 80% และเจ็บครรภ์เองแล้ว — จะถูกถ้าเป็นครรภ์แรก 41 สัปดาห์ ยังไม่เจ็บครรภ์ <b>Bishop score 3</b> และไม่เคยผ่าคลอด",
+   "C": "Oxytocin ใช้เมื่อ<b>คลอดไม่ก้าวหน้าเพราะแรงหดรัดไม่พอ</b> ให้เร็วไปเสี่ยง tachysystole โดยยังไม่จำเป็น — จะถูกถ้าเป็นครรภ์แรก ปากมดลูก<b>ค้างที่ 6 cm มา 5 ชั่วโมง</b> หดรัด 2 ครั้งใน 10 นาที และไม่มี CPD",
+   "D": "Amniotomy ในคนที่คลอดปกติ<b>ไม่ได้ช่วยลดการผ่าคลอด</b> และเสี่ยงสายสะดือย้อยกับติดเชื้อ จึงไม่ทำเป็นกิจวัตร — จะถูกถ้าเป็นครรภ์แรก <b>เปิดจาก 6 เป็น 7 cm ใน 4 ชั่วโมง</b> ถุงน้ำยังอยู่ ศีรษะลงแล้ว",
+   "E": "Continuous monitoring ใช้กับ<b>ครรภ์เสี่ยงสูงหรือกำลังได้ oxytocin</b> รายเสี่ยงต่ำฟัง FHR เป็นระยะก็พอ — จะถูกถ้าเป็นครรภ์แรก 38 สัปดาห์ เจ็บครรภ์ร่วมกับ <b>preeclampsia หรือน้ำคร่ำมีขี้เทาข้น</b>"
+  },
+  "trap": "จำว่า 4 cm คือ active phase แล้วรีบเจาะถุงน้ำหรือให้ oxytocin — เกณฑ์นั้นมาจาก Friedman ปัจจุบันใช้ <b>5–6 cm</b> และก่อนเร่งต้องมี<b>ผลตรวจซ้ำที่บอกว่าไม่คืบหน้า</b>เสมอ",
+  "summary": [
+   "Latent phase เสี่ยงต่ำ ไม่มีหลักฐานว่าคลอดช้า → <b>เฝ้าดูความก้าวหน้า</b> ยังไม่เร่งคลอด",
+   "จุดเริ่ม active phase: Friedman 3–4 cm · <b>WHO 5 cm</b> · <b>ACOG 6 cm</b>",
+   "Prolonged latent phase: ครรภ์แรก <b>&gt;20 ชั่วโมง</b> ครรภ์หลัง &gt;14 ชั่วโมง → พักหรือเร่งคลอด ไม่ใช่ข้อบ่งชี้ผ่าคลอด",
+   "แรงหดรัดที่พอ: <b>3–5 ครั้งใน 10 นาที</b> นาน 40–60 วินาที หรือ &gt;200 Montevideo units",
+   "ตรวจภายในช่วงคลอดปกติ<b>ทุก 4 ชั่วโมง</b> ตรวจถี่เพิ่มความเสี่ยงติดเชื้อ",
+   "ฟัง FHR เป็นระยะ: active first stage <b>ทุก 15–30 นาที</b> · ระยะเบ่งทุก 5 นาที",
+   "ดูแลทั่วไป: <b>เดินหรือเปลี่ยนท่าได้</b> ดื่มน้ำใส ให้ญาติอยู่ด้วย และให้ยาแก้ปวดเมื่อขอ"
+  ],
+  "opinion": "เลือก A <b>มั่นใจปานกลางถึงสูง</b> — คีย์ในไฟล์ให้ A/C/D เพราะเกณฑ์ active phase ต่างกัน แต่ทั้ง WHO 2018 และ ACOG 2024 ถือว่า <b>4 cm ยังเป็น latent phase</b> และโจทย์ไม่ได้บอกว่าถุงน้ำแตกหรือยัง",
+  "mnemonic": "<b>\"4 ยังรอ · 5 WHO · 6 ACOG\"</b>",
+  "guide": "ACOG Clinical Practice Guideline No. 8: First and Second Stage Labor Management (Obstet Gynecol 2024;143:144–62); WHO Recommendations: Intrapartum Care for a Positive Childbirth Experience (2018)",
+  "variants": [
+   "ครรภ์แรก 3 cm เจ็บครรภ์มา 24 ชั่วโมง อ่อนเพลียมาก ทารกปกติ → <b>therapeutic rest หรือเร่งคลอด</b>",
+   "ครรภ์แรก 5 cm อีก 2 ชั่วโมงเปิด 7 cm หดรัดทุก 3 นาที → <b>ดูแลต่อตามปกติ</b>",
+   "ครรภ์แรก 37 สัปดาห์ ถุงน้ำแตก 14 ชั่วโมง ยังไม่เจ็บครรภ์ → <b>ชักนำคลอดด้วย oxytocin</b>",
+   "ครรภ์แรก 40 สัปดาห์ ปากมดลูกปิด หดรัดไม่สม่ำเสมอ พักแล้วหาย → <b>false labor ให้กลับบ้านได้</b>"
+  ]
+ },
+ "2024|Apr|233": {
+  "ans": "A",
+  "tags": [
+   "2.3.15 Pregnancy, childbirth & puerperium"
+  ],
+  "flag": "ไฟล์เฉลยตอบ D · ฉบับลายมือตอบ A — เว็บตอบ A",
+  "notes": "<b>โจทย์ที่พิมพ์ในไฟล์ (หน้า 58):</b> {{GRAY}}<br><b>คีย์ (หน้า 44):</b> <b>D</b> · สงสัยว่าเด็กมีภาวะ CPD เนื่องจากเข้าได้กับเกณฑ์การวินิจฉัยดังต่อไปนี้ 1. ปากมดลูกเปิดอย่างน้อย 4 เซนติเมตรขึ้นไป และบางตัวอย่างน้อยร้อยละ 80 ขึ้นไป 2. มดลูกหดรัดตัวสม่ำเสมอและแรงพออย่างน้อย 2 ชั่วโมง 3. การดำเนินการคลอดผิดปกติ คือมี protraction disorders หรือ arrest disorders → มีภาวะ Protracted active-phase dilation เพราะปากมดลูกเปิดน้อยกว่า 1.2 cm in 1 hr (เปิดเพิ่มแค่ 1 cm) · Ref: guideline CPD ของ CMU, Williams Obstetrics (26th edition) P.435 · \"ตอบ D. C/S\"<br><b>สไลด์/ตารางที่แปะ:</b> TABLE 23-2 Abnormal Labor Patterns, Diagnostic Criteria, and Methods of Treatment · <b>Latent phase</b> — Prolonged latent phase: nulliparas &gt;20 hr, multiparas &gt;14 hr → Supportive care, Oxytocin or amniotomy, CD not indicated (ทั้งเกณฑ์เดิมและ Obstetrical Care Consensus) · <b>Active phase – Protraction disorders</b> — Protracted active-phase dilation &lt;1.2 cm/hr | 1.5 cm/hr; Protracted descent &lt;1 cm/hr | &lt;2 cm/hr → Expectant care, CD for CPD · Obstetrical Care Consensus: <b>CD not indicated</b> · <b>Arrest disorders</b> — Prolonged deceleration phase &gt;3 hr | &gt;1 hr; Secondary arrest of dilation &gt;2 hr | &gt;2 hr; Arrest of descent &gt;1 hr | &gt;1 hr; Failure of descent: No descent in deceleration phase or second stage → CD for CPD, No CPD: oxytocin · Consensus CD indications: Ruptured membranes <b>and</b> No progress after 4 hr of adequate contractions <b>or</b> No progress after 6 hr of inadequate contractions despite oxytocin stimulation<br><b>ไฟล์โจทย์ฉบับที่มีลายมือ:</b> ไฮไลต์ข้อ A (Oxytocin infusion) · ไฮไลต์ในโจทย์: 39, labor pain, 8, 4 cm, 80%, 0, 3-4, \"5 cm dilated with the fetal station still at 0\"<br><b>ฉบับ recall ต่างตรง:</b> จำสั้น ๆ ว่า \"observe แล้ว dilate, ascend ช้า ทำยังไงต่อ\" และมีแค่ช้อย oxytocin infuse / continuous fetal monitoring / observe progression of labor (ไม่มี amniotomy และ C/S)",
+  "interp": "ครรภ์แรก 39 สัปดาห์ เปิดจาก <b>4 เป็น 5 cm ใน 4 ชั่วโมง</b> station คงที่ หดรัดทุก 3–4 นาที และ FHR ปกติ = <b>คลอดช้า (protraction) แต่ยังไม่ใช่ arrest</b> — ถามว่าควรจัดการอย่างไร",
+  "why": "ปากมดลูกยังเปิดเพิ่มได้ 1 cm จึงเป็น protraction ไม่ใช่ arrest และ <b>5 cm ยังไม่ถึง 6 cm</b> ที่ ACOG เริ่มนับ active phase การผ่าคลอดเพราะไม่ก้าวหน้าต้อง<b>เปิดอย่างน้อย 6 cm ถุงน้ำแตกแล้ว และไม่เปิดเพิ่มเลย</b> แม้หดรัดพอ 4 ชั่วโมงหรือได้ oxytocin 6 ชั่วโมง เมื่อทารกปกติและไม่มีหลักฐาน CPD จึงแก้ที่แรงหดรัดก่อนด้วย <b>oxytocin</b> ร่วมกับเจาะถุงน้ำถ้ายังไม่แตก · คีย์ในไฟล์ตอบ D เพราะสงสัย CPD แต่<b>ตารางที่แปะเองเขียนว่า CD not indicated</b>",
+  "wrong": {
+   "B": "การเฝ้า FHR ต่อเนื่อง<b>ทำควบคู่เมื่อให้ oxytocin</b> แต่ไม่ได้แก้การคลอดที่ช้า — จะถูกถ้าเป็นครรภ์แรก 38 สัปดาห์ คลอดก้าวหน้าดี แต่ตรวจพบ<b>น้ำคร่ำมีขี้เทาข้น</b>และยังฟัง FHR เป็นระยะอยู่",
+   "C": "Amniotomy อย่างเดียวช่วยได้น้อยกว่าทำคู่กับ oxytocin และโจทย์<b>ไม่ได้บอกว่าถุงน้ำยังอยู่</b> — จะถูกถ้าเป็นครรภ์หลัง 7 cm คลอดช้าลง <b>ถุงน้ำโป่งตึง ศีรษะ station +1</b> และหดรัดดีอยู่แล้ว",
+   "D": "ผ่าคลอดเร็วเกินไป เพราะ<b>ยังไม่เข้าเกณฑ์ arrest</b> และยังไม่ได้แก้แรงหดรัด — จะถูกถ้าเป็นครรภ์แรก 7 cm ถุงน้ำแตกแล้ว <b>ได้ oxytocin จนหดรัดพอ 4 ชั่วโมง</b> แต่ปากมดลูกไม่เปิดเพิ่ม",
+   "E": "เฝ้าดูต่อมีเหตุผลในคนที่เพิ่งเริ่มเจ็บ แต่รายนี้<b>เปิดแค่ 1 cm ใน 4 ชั่วโมง</b>และศีรษะไม่ลง จึงควรช่วย — จะถูกถ้าเป็นครรภ์แรก <b>เปิดจาก 5 เป็น 8 cm ใน 4 ชั่วโมง</b> และ station ลงจาก 0 เป็น +1"
+  },
+  "trap": "เห็นคำว่า adequate contractions แล้วตอบผ่าคลอด — ให้ดูก่อนว่าเป็น <b>protraction (ช้าแต่ยังเปิด) หรือ arrest (หยุดสนิท)</b> และหดรัด<b>ทุก 3–4 นาทีคือราว 3 ครั้งใน 10 นาที</b> ซึ่งยังเพิ่มได้",
+  "summary": [
+   "คลอดช้าแต่ยังเปิดเพิ่ม + ทารกปกติ + ไม่มี CPD → <b>oxytocin ± เจาะถุงน้ำ</b> แล้วประเมินซ้ำ",
+   "Protraction: เกณฑ์เดิม <b>&lt;1.2 cm/ชม. ในครรภ์แรก</b> และ &lt;1.5 cm/ชม. ในครรภ์หลัง · <b>ไม่ใช่ข้อบ่งชี้ผ่าคลอด</b>",
+   "Active phase arrest: <b>≥6 cm + ถุงน้ำแตก</b> + ไม่เปิดเพิ่มเมื่อหดรัดพอ 4 ชม. หรือได้ oxytocin 6 ชม. → ผ่าคลอด",
+   "NICE: เปิด <b>&lt;2 cm ใน 4 ชั่วโมง</b> = สงสัยคลอดช้า ให้เจาะถุงน้ำแล้วพิจารณา oxytocin",
+   "หดรัดพอ = <b>&gt;200 Montevideo units</b> วัดด้วย IUPC",
+   "ผ่าคลอดได้เลยเมื่อ <b>CPD ชัดเจน, FHR category III</b> หรือส่วนนำผิดท่า",
+   "ระหว่างให้ oxytocin เฝ้า <b>tachysystole &gt;5 ครั้งใน 10 นาที</b> และเฝ้า FHR ต่อเนื่อง"
+  ],
+  "opinion": "ไม่เห็นด้วยกับคีย์ D ในไฟล์ เลือก A ตามฉบับลายมือ <b>มั่นใจปานกลาง</b> — ACOG 2024 ไม่ให้ผ่าคลอดจาก <b>protraction ที่ 5 cm</b> จุดที่กำกวมคือโจทย์เขียนว่าหดรัดพอแล้ว ซึ่งทำให้คนเฉลยคิดถึง CPD",
+  "mnemonic": "<b>\"ช้าแต่ยังไป ให้ oxy · หยุดสนิทที่ ≥6 cm จึงผ่า\"</b>",
+  "guide": "ACOG Clinical Practice Guideline No. 8: First and Second Stage Labor Management (Obstet Gynecol 2024;143:144–62); NICE NG235 Intrapartum care (2023)",
+  "variants": [
+   "ครรภ์แรก 6 cm ได้ oxytocin 6 ชั่วโมง ถุงน้ำแตก ไม่เปิดเพิ่มเลย → <b>ผ่าคลอดจาก active phase arrest</b>",
+   "ครรภ์แรก 8 cm EFW 4,500 g ศีรษะไม่ลง molding 3+ → <b>CPD ผ่าคลอด</b>",
+   "ได้ oxytocin แล้วหดรัด 7 ครั้งใน 10 นาที FHR ช้าลง → <b>หยุด oxytocin ตะแคงซ้าย</b>",
+   "เคยผ่าคลอดแบบ classical เจ็บครรภ์ 4 cm คลอดช้า → <b>ผ่าคลอด ห้ามเร่งคลอด</b>"
+  ]
+ },
+ "2024|Apr|234": {
+  "ans": "B",
+  "tags": [
+   "2.3.15 Pregnancy, childbirth & puerperium",
+   "2.2 Emergency"
+  ],
+  "face": [
+   [
+    "knl24a_234_1",
+    346,
+    343,
+    520,
+    368
+   ],
+   [
+    "knl24a_234_1",
+    348,
+    805,
+    492,
+    830
+   ]
+  ],
+  "notes": "<b>โจทย์ที่พิมพ์ในไฟล์ (หน้า 58):</b> {{GRAY}}<br><b>คีย์ (หน้า 44):</b> <b>B.</b> · สงสัยภาวะ uterine rupture เนื่องจากมีประวัติการผ่าตัดมดลูกมาก่อน โดยเฉพาะ c/s และมี acute abdominal pain during labor · มี fetal bradycardia → distress/compromise · \"ตอบ B. uterine rupture\"<br><b>ตารางที่แปะ 1 (สไลด์ Ob-Gyn, PSU):</b> Causes | Clinical scenario | Signs&amp;symptoms | Diagnosis · A) Placenta previa: 2nd half bleeding, May have Hx of previous C/S | Painless 2nd half bleeding (can be painful with UC) | USG detect placenta over os · B) Uterine rupture: Women in labor or induction, With Hx of uterine surgery | Acute abdominal pain, usually during labor, Bleeding per Vg, Fetal compromise | Clinical Dx · C) Placental abruption: 2nd half bleeding, Risks: CHT, PIH, drug abuse, trauma | Painless 2nd half bleeding (พิมพ์ในตารางว่า Painless), Strong frequent UC (tetanic contraction), Fetal compromise | USG to exclude previa, May identify subchorionic hematoma · D) Preterm labor: (ว่าง) · E) Amniotic fluid embolism: Sudden maternal collapse during delivery / immediate postpartum | Sudden dyspnea, hypotension, desaturation, PPH, cardiac arrest | Clinical Dx + exclude other causes<br><b>ตารางที่แปะ 2 (สไลด์ Ob-Gyn, KCMH) \"Second half bleeding\":</b> หัวตาราง Pain | Maternal V/S | FHS | Other · Placenta previa: X | Normal | Normal | ห้าม PV (กรอบแดง), งด SI หลัง Dx · Uterine rupture: Severe pain | Shock | Distress | มักมี Hx previous c/s หรือ previous myomectomy, <b>คลำ fetal part ได้ชัดเจน</b>, Loss of fetal station · Abruptio placenta: <b>Tetanic UC</b> | Coagulopathy | Distress | มักมี Hx trauma หรือ preeclampsia · Vasa previa: X | Normal | Distress | มักเกิดตอน ARM ได้น้ำคร่ำปนเลือด (ไฮไลต์/ขีดเส้นใต้: previous c/s, คลำ fetal part ได้ชัดเจน, Tetanic UC, มักเกิดตอน ARM ได้น้ำคร่ำปนเลือด)<br><b>ไฟล์โจทย์ฉบับที่มีลายมือ:</b> ไฮไลต์ข้อ B · ไฮไลต์ในโจทย์: 38, labor pain, \"pain and generalized abdominal rigidity\", 80 · กล่องข้อความชมพูที่แปะ (ตัวเล็กมาก อ่านได้ใจความ): \"The most likely diagnosis is B) Uterine rupture · Previous cesarean section increases the risk · Severe abdominal pain: suggestive of a catastrophic event · Generalized abdominal rigidity: indicative of peritoneal irritation · Fetal heart rate of 80 bpm: severe fetal bradycardia, a hallmark of uterine rupture · Placenta previa: painless vaginal bleeding · Placental abruption: usually accompanied by vaginal bleeding, abdominal rigidity is less prominent · Preterm labor: does not fit the gestational age · AFE: sudden cardiopulmonary collapse, hypoxia, DIC · Management: Emergency cesarean delivery\"",
+  "interp": "ครรภ์ที่ 2 อายุครรภ์ 38 สัปดาห์ <b>เคยผ่าคลอด</b> ระหว่างเจ็บครรภ์เกิด<b>ปวดท้องรุนแรง ท้องแข็งเกร็งทั่ว</b> และ FHR 80 ครั้ง/นาที = <b>มดลูกแตกจากแผลผ่าคลอดเดิม</b> — ถามการวินิจฉัย",
+  "why": "แผลผ่าคลอดเดิมเป็นจุดอ่อน เมื่อมดลูกหดรัดแรงซ้ำ ๆ แผลอาจปริจน<b>ทะลุถึงช่องท้อง</b> เลือดและน้ำคร่ำระคายเยื่อบุช่องท้องจึง<b>ปวดรุนแรงและเกร็งทั่วท้อง</b> ส่วนเลือดไปรกลดลงทันทีทำให้ FHR ช้า ซึ่งเป็นสัญญาณที่พบบ่อยและมักมาก่อนอย่างอื่น ความเสี่ยงในแผล low transverse ครั้งเดียวราว <b>0.5–0.9%</b> วินิจฉัยจากอาการแล้วผ่าตัดทันที ไม่รอภาพถ่าย · คีย์ในไฟล์ตอบ B และเขียนว่า<b>มีประวัติผ่าตัดมดลูกร่วมกับ acute abdominal pain during labor</b>",
+  "wrong": {
+   "A": "Placenta previa ให้<b>เลือดออกสีแดงสดโดยไม่ปวด</b> มดลูกนุ่ม และ FHR มักปกติช่วงแรก — จะถูกถ้าเป็นหญิงครรภ์ 32 สัปดาห์ เคยผ่าคลอด <b>เลือดออกเองไม่เจ็บ</b> และ ultrasound เห็นรกคลุมปากมดลูก",
+   "C": "Placental abruption ปวดท้องและ FHR ช้าได้เหมือนกัน แต่เด่นที่<b>มดลูกหดเกร็งค้างและมีเลือดออกสีคล้ำ</b> — จะถูกถ้าเป็นหญิงครรภ์ 35 สัปดาห์ ไม่เคยผ่าตัดมดลูก <b>BP 170/110</b> มดลูกแข็งเป็นไม้กระดานและกดเจ็บ",
+   "D": "Preterm labor ต้อง<b>อายุครรภ์น้อยกว่า 37 สัปดาห์</b> และไม่ทำให้ท้องเกร็งหรือ FHR ช้า — จะถูกถ้าเป็นหญิงครรภ์ 31 สัปดาห์ <b>ท้องแข็งทุก 5 นาที</b> ปากมดลูกเปิด 2 cm บาง 80% แม่และทารกปกติ",
+   "E": "AFE มาด้วย<b>หอบ ความดันตก หัวใจหยุดเต้น และ DIC</b> กะทันหัน ไม่ใช่ปวดท้องเกร็งนำ — จะถูกถ้าเป็นหญิงที่กำลังเบ่งคลอดแล้ว <b>เขียว หมดสติ ความดันวัดไม่ได้</b> และเลือดไม่แข็งตัวตามมา"
+  },
+  "trap": "เห็นปวดท้องกับ FHR ช้าแล้วตอบ abruption — ให้ดู<b>ประวัติแผลผ่าตัดมดลูก</b>ก่อน และแยกว่าแข็งที่ตัวมดลูก (abruption) หรือ<b>เกร็งทั้งหน้าท้องจากเลือดในช่องท้อง</b> (rupture)",
+  "summary": [
+   "เคยผ่าคลอด + ปวดท้องทันทีระหว่างคลอด + FHR ช้า → <b>uterine rupture จนกว่าจะพิสูจน์ได้ว่าไม่ใช่</b>",
+   "สัญญาณแรกที่พบบ่อยสุด: <b>FHR ผิดปกติ</b> โดยเฉพาะ prolonged deceleration หรือ bradycardia",
+   "สัญญาณจำเพาะ: <b>ส่วนนำถอยขึ้น (loss of station)</b> มดลูกหยุดหดรัด คลำส่วนของทารกได้ชัดใต้หน้าท้อง",
+   "ความเสี่ยง: low transverse 1 ครั้ง <b>0.5–0.9%</b> · classical หรือ T-incision <b>4–9%</b> จึงห้ามลองคลอด",
+   "ห้ามใช้ <b>misoprostol</b> ชักนำคลอดในคนที่เคยผ่าคลอด · oxytocin ใช้ได้ด้วยความระวัง",
+   "รักษา: กู้ชีพ เตรียมเลือด แล้ว <b>laparotomy คลอดทันที</b> จากนั้นซ่อมหรือตัดมดลูก",
+   "Vasa previa: เลือดออก<b>ทันทีหลังถุงน้ำแตก</b> โดยไม่ปวด แม่คงที่แต่ทารกแย่"
+  ],
+  "opinion": "เห็นด้วยกับคีย์ B <b>มั่นใจสูง</b> สองแหล่งตอบตรงกัน ข้อสังเกตคือตารางที่แปะพิมพ์ว่า abruption เป็น painless ซึ่งไม่ถูก เพราะ <b>abruption ปวดท้องและมดลูกกดเจ็บ</b> ส่วนที่ไม่ปวดคือ previa",
+  "mnemonic": "<b>\"แผลเก่า + ปวดฉับพลัน + หัวใจลูกช้า = มดลูกแตก\"</b>",
+  "guide": "ACOG Practice Bulletin No. 205: Vaginal Birth After Cesarean Delivery (Obstet Gynecol 2019;133:e110–e127); RCOG Green-top Guideline No. 45: Birth After Previous Caesarean Birth (2015)",
+  "variants": [
+   "เคยผ่าคลอด 1 ครั้ง ระหว่างลองคลอด station ถอยจาก +1 เป็น −2 → <b>laparotomy ฉุกเฉิน</b>",
+   "หญิง 34 สัปดาห์ ท้องกระแทกพวงมาลัย มดลูกแข็งกดเจ็บ เลือดคล้ำ → <b>placental abruption</b>",
+   "เจาะถุงน้ำแล้วเลือดออกทันที แม่ปกติ FHR 70 → <b>vasa previa ผ่าคลอดด่วน</b>",
+   "เคยผ่าคลอดแบบ classical ครรภ์ 36 สัปดาห์ ยังไม่เจ็บครรภ์ → <b>นัดผ่าคลอด ไม่ลองคลอด</b>"
+  ]
+ },
+ "2024|Apr|235": {
+  "ans": "A",
+  "tags": [
+   "2.3.15 Pregnancy, childbirth & puerperium",
+   "2.2 Emergency"
+  ],
+  "notes": "<b>โจทย์ที่พิมพ์ในไฟล์ (หน้า 59):</b> {{GRAY}}<br><b>คีย์ (หน้า 44):</b> <b>A.</b> · ในหญิงตั้งครรภ์รายนี้มีภาวะ cord prolapse with fetal bradycardia suspected fetal distress จึงควร c/s emergency · \"ตอบ A. Emer C/S\" · Ref: RCOG Umbilical Cord Prolapse – Green-top Guideline No. 50, 2014 (reviewed 2024)<br><b>ข้อความ guideline ที่แปะ 4.5 (initial management in a fully equipped hospital):</b> When cord prolapse is diagnosed before full dilatation, assistance should be immediately called and preparations made for immediate birth in theatre · (ไฮไลต์เหลือง) <b>There are insufficient data to evaluate manual replacement of the prolapsed cord above the presenting part to allow continuation of labour. This practice is not recommended.</b> · To prevent vasospasm, there should be minimal handling of loops of cord lying outside the vagina · To prevent cord compression, it is recommended that the presenting part be elevated either manually or by filling the urinary bladder · Cord compression can be further reduced by the mother adopting the knee–chest or left lateral (preferably with head down and pillow under the left hip) position · Tocolysis can be considered while preparing for caesarean section if there are persistent fetal heart rate abnormalities … · these measures must not result in unnecessary delay<br><b>4.6 (optimal mode of birth):</b> (ไฮไลต์เหลือง) <b>Caesarean section is the recommended mode of delivery</b> in cases of cord prolapse when vaginal birth is not imminent in order to prevent hypoxic acidosis · A <b>category 1 caesarean section should be performed with the aim of achieving birth within 30 minutes or less</b> if the cord prolapse is associated with a suspicious or pathological fetal heart rate pattern but without compromising maternal safety<br><b>Flowchart ที่แปะ (Am J Obstet Gynecol 2021) \"Algorithm in acute management of cord prolapse with ruptured membranes\":</b> Alive fetus with cord prolapse, vaginal delivery not imminent → 1st line: Trendelenburg (15°) / wedging / digital elevation → Uterine contractions? Yes → Acute tocolysis · No ↓ → Cord outside vagina? Yes → Warm wrapping · No ↓ → Persistent fetal distress? No → Cesarean delivery · Yes → 2nd line: Knee-chest position (preferred as the elevation effect is the best, and additional instrument is not required; less preferred if the cord is outside the vagina, patient is no co-operative or under anesthesia, or long-distance transportation is needed), Bladder filling (500 ml) (considered if knee-chest position is not feasible, and urinary catheter is available), Steep Trendelenburg (30°) (considered if neither is feasible) → Cesarean delivery<br><b>ไฟล์โจทย์ฉบับที่มีลายมือ:</b> ไฮไลต์ข้อ A · ไฮไลต์ในโจทย์: 37, \"uterine contractions every 2\", 30 · ไม่มีลายมืออื่น",
+  "interp": "ครรภ์แรก 37 สัปดาห์ กำลังเจ็บครรภ์ <b>ถุงน้ำแตกขณะตรวจแล้วสายสะดือย้อย</b> และ FHR เหลือ 80 ครั้ง/นาที = <b>cord prolapse ที่ทารกกำลังขาดออกซิเจน</b> — ถามการรักษาที่เหมาะที่สุด",
+  "why": "เมื่อสายสะดืออยู่ต่ำกว่าส่วนนำ ทุกครั้งที่มดลูกหดรัด ศีรษะจะ<b>กดสายสะดือกับเชิงกราน</b>และเส้นเลือดหดเกร็งจากความเย็น เลือดไปทารกจึงขาดช่วง FHR 80 คือสัญญาณว่าต้องคลอดเดี๋ยวนี้ โจทย์ไม่ได้บอกว่าปากมดลูกเปิดหมด จึงใช้<b>ผ่าคลอด category 1 ให้ทารกออกภายใน 30 นาที</b> ระหว่างรอให้<b>ใช้มือดันส่วนนำขึ้นค้างไว้</b> จัดท่า knee-chest และจับสายสะดือให้น้อยที่สุด · คีย์ในไฟล์ตอบ A และไฮไลต์ว่า <b>Caesarean section is the recommended mode of delivery</b>",
+  "wrong": {
+   "B": "Vacuum ต้อง<b>ปากมดลูกเปิดหมดและศีรษะลงต่ำพอ</b> แต่โจทย์ไม่ได้บอกเลย จึงเสี่ยงดึงไม่ออกและเสียเวลา — จะถูกถ้าเป็นครรภ์หลัง เบ่งอยู่ <b>เปิดหมด station +3 ท่า OA</b> แล้วพบสายสะดือย้อย",
+   "C": "Forceps ใช้เงื่อนไขเดียวกับ vacuum คือ<b>เปิดหมด รู้ท่าศีรษะ และศีรษะ engaged</b> — จะถูกถ้าเป็นหญิงเปิดหมด <b>station +2 ท่า OA</b> FHR 70 ผู้ทำชำนาญ และคลอดได้เร็วกว่าย้ายไปห้องผ่าตัด",
+   "D": "การดันสายสะดือกลับทำให้<b>เส้นเลือดหดเกร็งและเสียเวลา</b> RCOG ไม่แนะนำ สิ่งที่ดันคือส่วนนำ ไม่ใช่สายสะดือ — ไม่มีสถานการณ์ใดที่<b>ดันสายกลับเป็นการรักษาหลัก</b>ในโรงพยาบาลที่ผ่าคลอดได้",
+   "E": "การเฝ้าดูขณะ <b>FHR 80 ทำให้ทารกเสียชีวิตหรือสมองขาดออกซิเจน</b>ได้ในไม่กี่นาที — จะถูกถ้าเป็นหญิงครรภ์ 23 สัปดาห์ต้น สายสะดือย้อย ทารก<b>ยังเลี้ยงไม่รอดและครอบครัวเลือกประคับประคอง</b>"
+  },
+  "trap": "เห็นสายสะดือย้อยแล้วคิดว่าต้องดันกลับ — สิ่งที่ต้องดันคือ<b>ส่วนนำของทารก</b>ไม่ใช่สายสะดือ และอย่าเลือก vacuum หรือ forceps ถ้าไม่ได้บอกว่า<b>ปากมดลูกเปิดหมด</b>",
+  "summary": [
+   "Cord prolapse + ทารกมีชีวิต + ยังคลอดเองไม่ได้ทันที → <b>ผ่าคลอดฉุกเฉิน</b>",
+   "FHR ผิดปกติ = <b>category 1 ภายใน 30 นาที</b> · FHR ปกติ = category 2 แต่ต้องเฝ้าตลอด",
+   "ระหว่างรอ: <b>มือดันส่วนนำค้างไว้</b> + knee-chest หรือตะแคงซ้ายศีรษะต่ำ",
+   "ถ้าต้องส่งต่อหรือรอนาน: <b>เติมน้ำเกลือในกระเพาะปัสสาวะ 500–750 mL</b> แล้วปล่อยออกก่อนผ่า",
+   "FHR ยังผิดปกติเพราะมดลูกหดรัด: <b>terbutaline 0.25 mg SC</b> ลดแรงกดสายสะดือ",
+   "ปัจจัยเสี่ยง: <b>ส่วนนำสูงหรือผิดท่า</b> ท่าก้น แฝด น้ำคร่ำมาก คลอดก่อนกำหนด และการเจาะถุงน้ำ",
+   "ป้องกัน: <b>ไม่เจาะถุงน้ำเมื่อศีรษะยังลอย</b> และฟัง FHR ร่วมกับตรวจภายในทันทีเมื่อถุงน้ำแตกแล้ว FHR ช้าลง"
+  ],
+  "opinion": "เห็นด้วยกับคีย์ A <b>มั่นใจสูง</b> สองแหล่งตรงกัน และตรงกับ RCOG No. 50 จุดที่โจทย์ขาดคือไม่บอก<b>การเปิดของปากมดลูก</b> ในครรภ์แรกที่ไม่ได้ระบุว่าเปิดหมด การผ่าคลอดจึงปลอดภัยที่สุด",
+  "mnemonic": "<b>\"สายย้อย: ดันหัว ไม่ดันสาย แล้วไปผ่า\"</b>",
+  "guide": "RCOG Green-top Guideline No. 50: Umbilical Cord Prolapse (2014); Wong L, et al. Umbilical cord prolapse: revisiting its definition and management (Am J Obstet Gynecol 2021;225:357–66)",
+  "variants": [
+   "สายสะดือย้อยที่โรงพยาบาลชุมชน ต้องส่งต่อ 40 นาที → <b>เติมน้ำในกระเพาะปัสสาวะและ knee-chest</b>",
+   "ถุงน้ำยังไม่แตก คลำได้สายสะดือเต้นใต้ศีรษะ → <b>cord presentation ห้ามเจาะถุงน้ำ ผ่าคลอด</b>",
+   "ศีรษะ station −3 น้ำคร่ำมาก ต้องการเร่งคลอด → <b>เลี่ยงเจาะถุงน้ำ</b>",
+   "สายสะดือย้อย ไม่เต้น ultrasound ไม่พบหัวใจทารกเต้น → <b>คลอดทางช่องคลอดได้</b>"
+  ]
+ },
+ "2024|Apr|236": {
+  "ans": "E",
+  "tags": [
+   "2.3.15 Pregnancy, childbirth & puerperium"
+  ],
+  "notes": "<b>โจทย์ที่พิมพ์ในไฟล์ (หน้า 59):</b> {{GRAY}}<br><b>คีย์ (หน้า 44):</b> <b>E.</b> · จากรูปจะเห็นได้ว่าในหญิงตั้งครรภ์รายนี้ยังไม่พบ abnormal labor patterns ใด ๆ โดยควร observe อีก 2 ชั่วโมงว่ามี progression หรือไม่ หากไม่มี progression เมื่อมี adequate UC ร่วมกับ ruptured membrane จะมีข้อบ่งชี้การนำไปผ่าตัดคลอด · Choice อื่น ๆ: A. ผู้ป่วยไม่ได้มี complain ปวด · B. ยังไม่มี role ที่จำเป็นต้องให้ในตอนนี้ · C. ไม่มีข้อบ่งชี้ในการทำ · D. WHO แนะนำอยู่ที่ 15-30 นาที · \"ตอบ E. Observe\" · Ref: Williams Gynecology (4th edition) P.435; WHO Recommendations: Intrapartum Care for a Positive Childbirth Experience, 2018<br><b>ตารางที่แปะ:</b> TABLE 23-2 Abnormal Labor Patterns, Diagnostic Criteria, and Methods of Treatment · Prolonged latent phase: nulliparas &gt;20 hr, multiparas &gt;14 hr → Supportive care, Oxytocin or amniotomy, CD not indicated · Protracted active-phase dilation &lt;1.2 cm/hr | 1.5 cm/hr; Protracted descent &lt;1 cm/hr | &lt;2 cm/hr → Expectant care, CD for CPD (Obstetrical Care Consensus: CD not indicated) · Prolonged deceleration phase &gt;3 hr | &gt;1 hr; Secondary arrest of dilation &gt;2 hr | &gt;2 hr; Arrest of descent &gt;1 hr | &gt;1 hr; Failure of descent: No descent in deceleration phase or second stage → CD for CPD, No CPD: oxytocin · Consensus CD indications: Ruptured membranes and No progress after 4 hr of adequate contractions or No progress after 6 hr of inadequate contractions despite oxytocin stimulation<br><b>ข้อความ WHO ที่แปะ:</b> The GDG acknowledged the lack of evidence of comparative benefits of different IA protocols … adopted the following protocol · Interval: Auscultate <b>every 15–30 minutes in active first stage of labour, and every 5 minutes in the second stage</b> · Duration: Each auscultation should last for at least 1 minute; if the FHR is not always in the normal range (i.e. 110–160 bpm), auscultation should be prolonged to cover at least three uterine contractions · Timing: Auscultate during a uterine contraction and continue for at least 30 seconds after the contraction · Recording: Record the baseline FHR and the presence or absence of accelerations and decelerations<br><b>ไฟล์โจทย์ฉบับที่มีลายมือ:</b> ไฮไลต์ข้อ E (หมึกเลอะขึ้นไปถึงตัวอักษร D) · ไฮไลต์ในโจทย์: 2, 39, 2 hours, 2-3, 50, 150, 8 cm, 100%, +1 · ไม่มีลายมืออื่น",
+  "interp": "ครรภ์หลัง 39 สัปดาห์ เจ็บครรภ์ 2 ชั่วโมง <b>เปิด 8 cm บางหมด station +1</b> หดรัดทุก 2–3 นาที FHR 150 น้ำคร่ำใส = <b>active phase ที่ก้าวหน้าปกติ</b> — ถามขั้นต่อไปที่เหมาะที่สุด",
+  "why": "ทุกองค์ประกอบของการคลอดดีอยู่แล้ว คือ<b>หดรัด 3–5 ครั้งใน 10 นาที นาน 50 วินาที</b> ศีรษะลงถึง +1 และ FHR อยู่ใน 110–160 ครรภ์หลังที่เปิด 8 cm มักเปิดหมดในเวลาไม่นาน จึงเฝ้าดูแล้วตรวจซ้ำ WHO Labour Care Guide ให้ระวังเมื่อ<b>ค้างที่ 8 cm ตั้งแต่ 2.5 ชั่วโมง</b> การนัดตรวจใน 2 ชั่วโมงจึงพอดี ระหว่างนั้นฟัง FHR <b>ทุก 15–30 นาที</b> และเตรียมห้องคลอด · คีย์ในไฟล์ตอบ E และเขียนว่า<b>ยังไม่พบ abnormal labor patterns ใด ๆ</b>",
+  "wrong": {
+   "A": "Opioid ใกล้คลอดผ่านรกไป<b>กดการหายใจของทารกแรกเกิด</b> และรายนี้น่าจะคลอดในไม่กี่ชั่วโมง — จะถูกถ้าเป็นครรภ์แรก 2 cm เจ็บมา 20 ชั่วโมง <b>อ่อนเพลียจาก prolonged latent phase</b>",
+   "B": "Oxytocin ใช้เมื่อหดรัดไม่พอ แต่รายนี้<b>หดรัดทุก 2–3 นาทีอยู่แล้ว</b> ให้เพิ่มเสี่ยง tachysystole และมดลูกแตก — จะถูกถ้าเป็นครรภ์หลัง ค้างที่ 7 cm 4 ชั่วโมง <b>หดรัดทุก 6 นาที</b> ทารกท่าปกติ",
+   "C": "Intrauterine resuscitation ใช้เมื่อ <b>FHR ผิดปกติ</b> แต่ค่า 150 และน้ำคร่ำใสคือปกติ — จะถูกถ้าเป็นหญิง 6 cm ได้ oxytocin แล้วเกิด <b>late deceleration ซ้ำ ๆ</b> ต้องหยุดยา ตะแคงซ้าย และให้สารน้ำ",
+   "D": "ฟัง FHR ทุก 60 นาที<b>ห่างเกินไปใน active phase</b> ซึ่งต้องทุก 15–30 นาที — จะถูกถ้าเป็นครรภ์แรกเสี่ยงต่ำ ปากมดลูก 2 cm <b>ยังอยู่ latent phase</b> หดรัดห่างและพักในหอผู้ป่วยได้"
+  },
+  "trap": "คิดว่าต้องลงมือทำอะไรสักอย่างเมื่อเห็นปากมดลูก 8 cm — <b>การคลอดที่ก้าวหน้าปกติไม่ต้องเร่ง</b> และข้อที่ดูเหมือนเฝ้าดูอย่าง D ผิดที่<b>ความถี่ 60 นาที</b> ไม่ใช่ที่การฟัง FHR",
+  "summary": [
+   "คลอดก้าวหน้าปกติ + FHR ปกติ → <b>เฝ้าดูและตรวจซ้ำตามเวลา</b> ไม่ต้องให้ยาหรือทำหัตถการเพิ่ม",
+   "เกณฑ์เตือนของ WHO: ค้างที่ 5 cm ≥6 ชม. · 6 cm ≥5 ชม. · 7 cm ≥3 ชม. · <b>8 cm ≥2.5 ชม.</b> · 9 cm ≥2 ชม.",
+   "FHR ใน active first stage <b>ทุก 15–30 นาที</b> · ระยะเบ่ง<b>ทุก 5 นาที</b> ฟังครั้งละอย่างน้อย 1 นาที",
+   "FHR ปกติ <b>110–160 ครั้ง/นาที</b> · น้ำคร่ำใสช่วยสนับสนุนว่าทารกปกติดี",
+   "ระยะเบ่งนานผิดปกติ: ครรภ์แรก <b>&gt;3 ชม.</b> ครรภ์หลัง <b>&gt;2 ชม.</b>",
+   "หดรัดเกิน <b>5 ครั้งใน 10 นาที</b> (เฉลี่ยใน 30 นาที) = tachysystole ต้องลดหรือหยุด oxytocin",
+   "ครรภ์หลังคลอดเร็ว ต้อง<b>เตรียมทีมและ oxytocin 10 ยูนิต</b>สำหรับระยะที่ 3 ไว้ล่วงหน้า"
+  ],
+  "opinion": "เห็นด้วยกับคีย์ E <b>มั่นใจสูง</b> สองแหล่งตอบตรงกัน คีย์อ้างเล่ม Williams Gynecology แต่ตาราง 23-2 อยู่ใน <b>Williams Obstetrics</b> และในทางปฏิบัติครรภ์หลังที่ 8 cm ควร<b>ตรวจเร็วกว่า 2 ชั่วโมงได้</b>ถ้าเริ่มอยากเบ่ง",
+  "mnemonic": "<b>\"เปิดดี หดดี หัวใจลูกดี = เฝ้าดู\"</b>",
+  "guide": "WHO Labour Care Guide: User's Manual (2020); WHO Recommendations: Intrapartum Care for a Positive Childbirth Experience (2018); ACOG Clinical Practice Guideline No. 8 (2024)",
+  "variants": [
+   "ครรภ์หลัง 8 cm ค้าง 4 ชั่วโมง ถุงน้ำแตก หดรัดพอ → <b>active phase arrest ผ่าคลอด</b>",
+   "ครรภ์หลัง เปิดหมด station +3 อยากเบ่งมาก FHR ปกติ → <b>ให้เบ่งคลอดได้เลย</b>",
+   "ครรภ์แรก 9 cm FHR 170 แม่ไข้ 39 °C น้ำคร่ำเหม็น → <b>ampicillin + gentamicin และให้คลอดต่อ</b>",
+   "ได้ pethidine 2 ชั่วโมงก่อนคลอด ทารกไม่หายใจ → <b>ช่วยหายใจด้วย PPV ก่อน</b>"
+  ]
+ },
+ "2024|Apr|237": {
+  "ans": "E",
+  "tags": [
+   "2.3.15 Pregnancy, childbirth & puerperium"
+  ],
+  "flag": "ไฟล์เฉลยตอบ A/D/E · ฉบับลายมือตอบ E — เว็บตอบ E",
+  "notes": "<b>โจทย์ที่พิมพ์ในไฟล์ (หน้า 59):</b> {{GRAY}}<br><b>คีย์ (หน้า 44):</b> <b>A/D/E.</b> · \"ลักษณะคล้ายข้อ #226\" (คำอธิบายที่ #226: แยกระหว่าง active กับ latent phase · ถ้าคิดว่า active → บางคนให้ทำ amniotomy ก่อน แต่บางคนถ้ามองว่า UC ยังไม่ค่อยดีก็ให้ oxytocin ก่อนค่อยเจาะถุง · ถ้าคิดว่า inactive → ควร observe labor progression)<br><b>ไฟล์โจทย์ฉบับที่มีลายมือ:</b> ไฮไลต์ชมพูที่ข้อ E (Observation of uterine contractions) · ไฮไลต์ในโจทย์: 38, 3/4, cephalic presentation, 7, 45, 4 cm, 80% · ไม่มีลายมืออื่น",
+  "interp": "หญิง 27 ปี ครรภ์<b>เสี่ยงต่ำ</b> 38 สัปดาห์ ท่าศีรษะ ปากมดลูก <b>4 cm ถุงน้ำยังอยู่</b> หดรัดทุก 7 นาที = <b>เจ็บครรภ์จริงระยะ latent</b> ที่เพิ่งตรวจครั้งแรก — ถามการดูแลที่เหมาะที่สุด",
+  "why": "หดรัดทุก 7 นาทีเท่ากับ <b>1–2 ครั้งใน 10 นาที</b> ซึ่งพบได้ตามปกติก่อนเข้า active phase และปากมดลูก 4 cm <b>ยังไม่ถึงเกณฑ์ 5 cm ของ WHO หรือ 6 cm ของ ACOG</b> WHO 2018 จึงไม่แนะนำให้ใช้ oxytocin หรือเจาะถุงน้ำเพื่อเร่งคลอดก่อนถึงจุดนี้ถ้าแม่และทารกปกติ การรอแล้วติดตามความถี่ของการหดรัดร่วมกับ<b>ตรวจภายในซ้ำ</b>จะบอกเองว่าต้องช่วยหรือไม่ · คีย์ในไฟล์ตอบ A/D/E แล้วแต่ว่ามองเป็น active หรือไม่ ส่วน<b>ฉบับลายมือเลือก E</b>",
+  "wrong": {
+   "A": "การเจาะถุงน้ำเร็วเพิ่มโอกาส<b>สายสะดือย้อย ติดเชื้อ และ variable deceleration</b> โดยไม่ลดการผ่าคลอด — จะถูกถ้าเป็นครรภ์หลัง 7 cm <b>ไม่เปิดเพิ่มมา 3 ชั่วโมง</b> ถุงน้ำโป่ง ศีรษะ station +1",
+   "B": "ไม่มีข้อบ่งชี้ผ่าคลอดเลย <b>ท่าศีรษะ engaged แล้วและเพิ่งเริ่มคลอด</b> — จะถูกถ้าเป็นครรภ์แรก 38 สัปดาห์ เจ็บครรภ์ 4 cm แต่ตรวจพบ<b>ทารกท่าขวางหรือรกเกาะต่ำคลุมปากมดลูก</b>",
+   "C": "PGE1 (misoprostol) ใช้กับ<b>ปากมดลูกที่ยังแข็งและปิด</b> ให้ในคนที่เจ็บครรภ์แล้วเสี่ยงหดรัดถี่เกิน — จะถูกถ้าเป็นครรภ์แรก 39 สัปดาห์ <b>preeclampsia ปากมดลูกปิด</b> Bishop 2 ไม่มีแผลที่มดลูก",
+   "D": "Oxytocin ต้องมีหลักฐานว่า<b>คลอดหยุดหรือช้าจากแรงหดรัดไม่พอ</b> ซึ่งยังไม่มีผลตรวจซ้ำ — จะถูกถ้าเป็นครรภ์แรก <b>ค้างที่ 5 cm มา 6 ชั่วโมง</b> หดรัดทุก 6 นาที เชิงกรานและขนาดทารกปกติ"
+  },
+  "trap": "เห็นหดรัดทุก 7 นาทีแล้วคิดว่าแรงไม่พอต้องให้ oxytocin — คำว่าไม่พอใช้เมื่ออยู่ใน<b>active phase แล้วไม่ก้าวหน้า</b> ส่วนระยะ latent หดรัดห่างเป็นเรื่องปกติ และ <b>low-risk</b> คือคำใบ้ว่าไม่ต้องเร่ง",
+  "summary": [
+   "เสี่ยงต่ำ + 4 cm + ถุงน้ำยังอยู่ + ตรวจครั้งแรก → <b>เฝ้าดูการหดรัดและความก้าวหน้า</b>",
+   "WHO 2018: <b>ไม่เร่งคลอดก่อน 5 cm</b> ถ้าแม่และทารกปกติ",
+   "เริ่มเร่งคลอดเมื่อ<b>ตรวจซ้ำแล้วพบว่าคลอดช้าหรือหยุด</b> และตัด CPD กับทารกผิดท่าออกแล้ว",
+   "ลำดับการเร่ง: เจาะถุงน้ำเมื่อ<b>ศีรษะ engaged</b> ร่วมกับ oxytocin หยดปรับทีละน้อย",
+   "<b>Bishop score ≤6</b> = ปากมดลูกยังไม่พร้อม ใช้ prostaglandin หรือ balloon ก่อน · <b>Bishop &gt;8</b> โอกาสชักนำสำเร็จใกล้เคียงเจ็บครรภ์เอง",
+   "ห้าม misoprostol เมื่อ<b>เคยผ่าคลอดหรือผ่ามดลูก</b>",
+   "True labor: หดรัด<b>สม่ำเสมอ ถี่ขึ้น แรงขึ้น</b>และปากมดลูกเปลี่ยน · false labor พักหรือได้ยาแก้ปวดแล้วหาย"
+  ],
+  "opinion": "เลือก E <b>มั่นใจปานกลางถึงสูง</b> — คีย์ในไฟล์เปิดไว้ทั้ง A/D/E เพราะตำราเก่านับ <b>active phase ที่ 3–4 cm</b> ถ้าผู้ออกข้อสอบยึดเกณฑ์นั้นอาจต้องการ A หรือ D แต่แนวทาง WHO 2018 และ ACOG 2024 สนับสนุน<b>การเฝ้าดู</b>มากที่สุด",
+  "mnemonic": "<b>\"เสี่ยงต่ำ 4 cm ถุงยังอยู่ → ดูไปก่อน\"</b>",
+  "guide": "WHO Recommendations: Intrapartum Care for a Positive Childbirth Experience (2018); ACOG Clinical Practice Guideline No. 8 (Obstet Gynecol 2024;143:144–62)",
+  "variants": [
+   "ครรภ์แรก 41 สัปดาห์ ยังไม่เจ็บครรภ์ Bishop 9 → <b>ชักนำด้วย oxytocin และเจาะถุงน้ำ</b>",
+   "หญิง 38 สัปดาห์ 4 cm FHR เป็น sinusoidal → <b>ผ่าคลอดฉุกเฉิน (category III)</b>",
+   "ครรภ์แรก 6 cm หดรัด 2 ครั้งใน 10 นาที ไม่เปิดเพิ่ม 5 ชั่วโมง → <b>oxytocin augmentation</b>",
+   "หญิง 38 สัปดาห์ เจ็บครรภ์ มีตุ่มน้ำ herpes ที่ปากช่องคลอด → <b>ผ่าคลอด</b>"
+  ]
+ },
+ "2024|Apr|238": {
+  "ans": "A",
+  "tags": [
+   "2.3.15 Pregnancy, childbirth & puerperium"
+  ],
+  "notes": "<b>โจทย์ที่พิมพ์ในไฟล์ (หน้า 59):</b> {{GRAY}}<br><b>คีย์ (หน้า 44):</b> <b>A.</b> · สงสัยภาวะ puerperal hematoma เนื่องจากพบก้อนลักษณะเป็น bluish mass ร่วมกับมีอาการปวดหลังทำ operative vaginal delivery and episiotomy · \"ตอบ A. Evacuation\" · Ref: Williams Obstetrics (26th edition) P.742-743<br><b>ข้อความตำราที่แปะ (ตัวหนา = ไฮไลต์เหลือง):</b> <b>Vulvovaginal hematomas are managed according to their size, location, duration since delivery, and expansion.</b> If bleeding ceases, then small- to moderate-sized hematomas may be treated expectantly until absorbed. Cool packs and analgesics are supportive care, and an inability to void merits catheter drainage. <b>But, if pain is severe or if the hematoma continues to enlarge, surgical exploration is preferable.</b> Blood loss with large puerperal hematomas is nearly always considerably more than the clinical estimate. Hypovolemia is common, and transfusions are frequently required when surgical repair is necessary. <b>For repair, an incision is made at the point of maximal distention, blood and clots are evacuated,</b> and bleeding points …<br><b>ไฟล์โจทย์ฉบับที่มีลายมือ:</b> ไฮไลต์ข้อ A · ไฮไลต์ที่คำว่า perineal · กล่องข้อความอธิบายของโจทย์นี้ไปแปะอยู่ในหน้าของ #239 (ตัวเล็กมาก อ่านได้ใจความ): \"A) Evacuation · Severe perineal pain shortly after forceps-assisted delivery suggests a traumatic injury · 5 cm bluish mass at the episiotomy site is highly suggestive of a vulvar or perineal hematoma resulting from ruptured blood vessels · Uterus well-contracted … the bleeding is not from the uterus but localized to the perineal region · A 5 cm hematoma is large and unlikely to resolve spontaneously · Evacuation allows for removal of the clot, ligation of bleeding vessels · Aspiration is less effective … does not address active bleeding · Antibiotics are not indicated unless there are signs of infection · Observation is inadequate … · Cold compression may help reduce minor hematomas\"",
+  "interp": "หญิงหลังคลอดด้วย <b>forceps 4 ชั่วโมง ปวดฝีเย็บรุนแรง</b> มีก้อนสีม่วงคล้ำ 5 cm ที่แผล episiotomy แต่มดลูกหดรัดดี = <b>puerperal (vulvar) hematoma</b> — ถามการรักษา",
+  "why": "Forceps และการตัดฝีเย็บทำให้แขนงของ <b>pudendal artery</b> ฉีกใต้ผิวที่เย็บปิดแล้ว เลือดจึงขังในเนื้อเยื่อหลวมจนตึงและ<b>ปวดเกินกว่าแผลปกติ</b> ก้อน 5 cm ที่เกิดภายใน 4 ชั่วโมงแปลว่าเลือดออกเร็ว และอาการปวดรุนแรงเป็นข้อบ่งชี้ให้<b>เปิดแผล เอาลิ่มเลือดออก หาจุดเลือดออกแล้วผูก</b> จากนั้นเย็บปิดโพรงและกดไว้ พร้อมเฝ้า vital signs เพราะเลือดที่เสียมักมากกว่าที่เห็น · คีย์ในไฟล์ตอบ A และไฮไลต์ตำราว่า <b>if pain is severe … surgical exploration is preferable</b>",
+  "wrong": {
+   "B": "เจาะดูดเอา<b>ลิ่มเลือดที่แข็งตัวแล้วออกไม่หมด</b> ไม่ได้ผูกหลอดเลือดที่รั่ว และนำเชื้อเข้าไป — จะถูกถ้าเป็นหญิงให้นมบุตร <b>ฝีเต้านมขนาด 3 cm</b> ที่ ultrasound เห็นเป็นโพรงหนองเดียว",
+   "C": "Antibiotic ไม่ได้หยุดเลือด และ 4 ชั่วโมงหลังคลอด<b>ไม่มีไข้หรือหนอง</b> — จะถูกถ้าเป็นหญิงหลังคลอดวันที่ 3 <b>ไข้ 39 °C มดลูกกดเจ็บ น้ำคาวปลาเหม็น</b> คือ endometritis ให้ clindamycin + gentamicin",
+   "D": "เฝ้าดูได้เมื่อ<b>ก้อนเล็ก ไม่โตขึ้น และปวดน้อย</b> ซึ่งตรงข้ามกับรายนี้ — จะถูกถ้าเป็นหญิงหลังคลอด 24 ชั่วโมง ก้อนเขียว <b>2 cm ขนาดเท่าเดิม</b> กดเจ็บเล็กน้อย ปัสสาวะได้เอง และ Hb คงที่",
+   "E": "ประคบเย็นลดบวมและปวด แต่<b>ไม่หยุดเลือดจากหลอดเลือดแดงที่ฉีก</b> — จะถูกถ้าเป็นหญิงหลังคลอดปกติ <b>ฝีเย็บบวมเล็กน้อยไม่มีก้อน</b> ปวดพอทน ใช้ประคบเย็นในวันแรกคู่กับ paracetamol"
+  },
+  "trap": "เห็น vital signs ปกติแล้วเลือกเฝ้าดูหรือประคบเย็น — ให้ตัดสินจาก<b>ความปวดรุนแรงและความเร็วที่ก้อนโต</b> ไม่ใช่รอให้ช็อก และ BP 140/90 อาจ<b>สูงจากความปวดจนบังการเสียเลือด</b>",
+  "summary": [
+   "Hematoma ที่ปวดรุนแรงหรือโตเร็ว → <b>เปิดแผล เอาลิ่มเลือดออก และผูกจุดเลือดออก</b>",
+   "เบาะแส: <b>ปวดฝีเย็บเกินคาด</b> ก้อนตึงสีม่วง ปวดเบ่งทวารหรือปัสสาวะไม่ออก",
+   "มดลูกหดรัดดีและเลือดออกให้เห็นน้อย แต่ชีพจรเร็ว → คิดถึง<b>เลือดขังที่มองไม่เห็น</b>",
+   "ปัจจัยเสี่ยง: <b>forceps หรือ vacuum, episiotomy</b>, ครรภ์แรก, ทารกตัวโต, เลือดแข็งตัวผิดปกติ",
+   "เฝ้าดูได้เมื่อ<b>ก้อนเล็กและไม่โต</b>: ประคบเย็น ยาแก้ปวด วัดขนาดซ้ำ และติดตาม Hb",
+   "Retroperitoneal hematoma: <b>ช็อกไม่สมกับเลือดที่เห็น</b> → กู้ชีพ ส่ง CT และทำ embolization หรือผ่าตัด",
+   "หลังระบาย: <b>ใส่สายสวนปัสสาวะ</b> กดด้วยผ้า packing 12–24 ชั่วโมง และเตรียมเลือด"
+  ],
+  "opinion": "เห็นด้วยกับคีย์ A <b>มั่นใจสูง</b> สองแหล่งตรงกัน ไม่มีเกณฑ์ขนาดที่ทุกตำราใช้ตรงกัน Williams จึงให้ดู<b>ความปวดและการโตของก้อน</b>เป็นหลัก รายนี้เข้าข้อปวดรุนแรงชัดเจน",
+  "mnemonic": "<b>\"ม่วง ตึง ปวดจัด → เปิดแล้วผูก\"</b>",
+  "guide": "Williams Obstetrics, 26th ed. 2022 (Obstetrical Hemorrhage: Puerperal hematomas)",
+  "variants": [
+   "หลังคลอด 1 ชั่วโมง เลือดออกมาก มดลูกนิ่ม → <b>uterine atony นวดมดลูกและให้ oxytocin</b>",
+   "หลัง vacuum เลือดแดงสดไหลไม่หยุด มดลูกแข็งดี → <b>หาแผลฉีกช่องคลอดและปากมดลูก</b>",
+   "เอาลิ่มเลือดออกแล้วยังซึมจากส่วนลึก สัญญาณชีพคงที่ → <b>arterial embolization</b>",
+   "หลังคลอด 5 วัน แผลฝีเย็บแดง มีหนอง แผลแยก → <b>เปิดแผลล้างและให้ antibiotic</b>"
+  ]
+ },
+ "2024|Apr|239": {
+  "ans": "A",
+  "tags": [
+   "2.3.15 Pregnancy, childbirth & puerperium"
+  ],
+  "notes": "<b>โจทย์ที่พิมพ์ในไฟล์ (หน้า 60):</b> {{GRAY}}<br><b>คีย์ (หน้า 45):</b> <b>A</b> · \"ลักษณะเหมือนข้อ #238\" (คำอธิบายที่ #238: สงสัย puerperal hematoma จาก bluish mass ร่วมกับปวดหลังคลอดและ episiotomy → Evacuation, Williams Obstetrics 26th edition P.742-743)<br><b>ไฟล์โจทย์ฉบับที่มีลายมือ:</b> ไฮไลต์ข้อ A (Evacuation) · ไฮไลต์ในโจทย์: \"bluish mass is noted at the site\" · กล่องข้อความชมพูที่แปะในหน้านี้เป็นคำอธิบายของ #238 (ช้อย D Observation, E Cold compression) ส่วนที่ใช้กับข้อนี้ได้: \"A 5 cm hematoma is large and unlikely to resolve spontaneously · Evacuation allows for removal of the clot, ligation of bleeding vessels, and prevention of further complications · Management Plan: 1. Perform surgical evacuation under anesthesia 2. Identify and ligate the bleeding vessels 3. Provide pain relief and monitor for signs of infection or reaccumulation 4. Administer prophylactic antibiotics if necessary\"<br><b>ฉบับ recall ต่างตรง:</b> จำสั้น ๆ ว่า \"ญ 30 หลังคลอด เจ็บ perineum มาก เจอก้อน 5 cm management\" และมีแค่ช้อย Evacuation / Aspiration / I&amp;D",
+  "interp": "หลังคลอด 4 ชั่วโมง ปวดฝีเย็บมาก พบ<b>ก้อนสีม่วงคล้ำ 5 cm กดเจ็บที่แผล episiotomy</b> สัญญาณชีพคงที่ มดลูกหดรัดดี = <b>vulvar hematoma</b> — ถามว่าควรจัดการกับก้อนอย่างไร",
+  "why": "ก้อนม่วงตึงที่เกิดภายในไม่กี่ชั่วโมงคือ<b>เลือดสดที่ยังขังอยู่ใต้แผลเย็บ</b> ไม่ใช่หนอง เนื้อเยื่อบริเวณนี้หลวมจึงขยายไปทางช่องคลอดหรือ ischiorectal fossa ได้โดยไม่เห็นจากภายนอก การทำ evacuation คือ<b>ดมยา กรีดตรงจุดที่โป่งที่สุด เอาลิ่มเลือดออก ผูกหลอดเลือดที่รั่ว</b> แล้วเย็บปิดโพรงเป็นชั้น ซึ่งแก้ทั้งความปวดและต้นเหตุ ถ้าปล่อยไว้เสี่ยง<b>ผิวหนังตาย ติดเชื้อ และเสียเลือดมาก</b> · คีย์ในไฟล์ตอบ A และเขียนว่า<b>ลักษณะเหมือน #238</b>",
+  "wrong": {
+   "B": "เข็ม<b>ดูดได้แต่ส่วนที่เป็นน้ำ</b> ลิ่มเลือดยังค้างและหลอดเลือดยังรั่ว ก้อนจึงกลับมา — จะถูกถ้าเป็นหญิงให้นมบุตร มีก้อนนิ่มที่เต้านมไม่เจ็บ ไม่มีไข้ คือ <b>galactocele</b> ที่ใหญ่จนรำคาญ",
+   "C": "I&amp;D คือกรีดให้<b>หนองไหลแล้วเปิดแผลทิ้งไว้</b> ไม่มีขั้นหาและผูกหลอดเลือด จึงเสี่ยงเลือดไหลไม่หยุด — จะถูกถ้าเป็นหญิง 28 ปี <b>ฝีที่ Bartholin gland</b> บวมแดงร้อน ปวดมา 4 วัน",
+   "D": "ก้อนนี้เกิดใน 4 ชั่วโมงและ<b>อุณหภูมิ 37 °C จึงไม่ใช่การติดเชื้อ</b> ยาใช้เสริมหลังผ่าตัดเท่านั้น — จะถูกถ้าเป็นหญิงหลังคลอด 6 วัน <b>ฝีเย็บแดงลาม กดเจ็บ มีไข้</b> แต่ไม่มีโพรงหนอง",
+   "E": "ใช้ได้เฉพาะ<b>ก้อนเล็กที่หยุดโตแล้ว</b> แต่ 5 cm พร้อมปวดมากควรผ่าตัด — จะถูกถ้าเป็นหญิงหลังคลอด 12 ชั่วโมง ก้อน <b>1.5 cm วัดซ้ำ 2 ครั้งเท่าเดิม</b> ปวดน้อยลงหลังได้ paracetamol"
+  },
+  "trap": "ลังเลระหว่าง evacuation กับ I&amp;D เพราะกรีดเหมือนกัน — ให้ดูว่า<b>ข้างในเป็นเลือดหรือหนอง</b> ถ้าเป็นเลือดต้องหาหลอดเลือดแล้วผูก และ<b>สัญญาณชีพปกติไม่ได้แปลว่ารอได้</b>",
+  "summary": [
+   "ก้อนม่วงตึง 5 cm ปวดมากหลังคลอดไม่กี่ชั่วโมง → <b>surgical evacuation + hemostasis</b>",
+   "ขั้นตอน: ดมยา → <b>กรีดจุดโป่งสุด</b> → เอาลิ่มเลือดออก → <b>ผูกจุดเลือดออก</b> → เย็บปิดโพรงเป็นชั้น",
+   "แยกจากฝี: ฝีเกิด<b>หลังคลอดหลายวัน แดงร้อน มีไข้</b> ส่วน hematoma เกิดใน<b>ไม่กี่ชั่วโมง</b>",
+   "หลอดเลือดต้นเหตุของก้อนที่ vulva มักเป็นแขนง <b>pudendal artery</b>",
+   "Vaginal hematoma: <b>ปวดหน่วงทวารหนัก</b> มองภายนอกปกติ ต้องตรวจภายในและทวารหนักจึงคลำเจอ",
+   "ก่อนผ่า: เปิดเส้นน้ำเกลือ ตรวจ <b>CBC, coagulogram และจองเลือด</b> เพราะเลือดที่เสียมักมากกว่าที่เห็น",
+   "ป้องกัน: เย็บ episiotomy ให้<b>เข็มแรกอยู่เหนือขอบบนของแผล</b>เพื่อรัดหลอดเลือดที่หดขึ้นไป"
+  ],
+  "opinion": "เห็นด้วยกับคีย์ A <b>มั่นใจสูง</b> สองแหล่งตรงกัน ฉบับ recall ให้เลือกระหว่าง evacuation กับ I&amp;D ซึ่งใกล้กันมากในทางปฏิบัติ แต่คำที่ตำราใช้กับ hematoma คือ <b>evacuate clots แล้วผูกจุดเลือดออก</b>",
+  "mnemonic": "<b>\"เลือดให้ evacuate · หนองให้ I&amp;D\"</b>",
+  "guide": "Williams Obstetrics, 26th ed. 2022 (Obstetrical Hemorrhage: Puerperal hematomas)",
+  "variants": [
+   "หลังคลอด 3 ชั่วโมง ปวดหน่วงก้นมาก ฝีเย็บปกติ ชีพจร 120 → <b>ตรวจภายในหา vaginal hematoma</b>",
+   "หลังคลอด 2 ชั่วโมง ปัสสาวะไม่ออก คลำกระเพาะปัสสาวะเต็ม ไม่มีก้อน → <b>สวนปัสสาวะ</b>",
+   "ฝีเย็บฉีกถึงกล้ามเนื้อหูรูดทวารหนัก → <b>third-degree tear เย็บซ่อมในห้องผ่าตัด</b>",
+   "หญิงหลังคลอด BP 80/50 ท้องอืด ปวดสีข้าง เลือดออกน้อย → <b>retroperitoneal hematoma</b>"
+  ]
+ },
+ "2024|Apr|240": {
+  "ans": "C",
+  "tags": [
+   "2.3.15 Pregnancy, childbirth & puerperium"
+  ],
+  "notes": "<b>โจทย์ที่พิมพ์ในไฟล์ (หน้า 60):</b> {{GRAY}}<br><b>คีย์ (หน้า 45):</b> <b>C</b> · หญิงรายนี้มีลักษณะอาการเข้าได้กับ Secondary Postpartum Hemorrhage หมายถึงการมีเลือดออกผิดปกติหลังคลอด (ตั้งแต่ 24 ชั่วโมงถึง 12 สัปดาห์หลังคลอด) โดยสาเหตุที่ทำให้เกิด secondary postpartum hemorrhage เช่น Retained products of conception, Subinvolution of placental site, Infection (Endometritis), Inherited coagulation defects โดยสงสัย subinvolution จากการที่มดลูกยังคงมีขนาดใหญ่ผิดปกติหลังคลอด โดยสาเหตุการเกิดจากน่าจะมี retained placenta จึงควรตอบ <b>C. F/C (ควรทำหลัง U/S น้าาาา)</b> · Choice อื่น ๆ: A. ให้เมื่อคิดถึง infection โดยอาการสำคัญคือ <b>ไข้</b> · B. Tranexamic acid ใช้ใน acute postpartum hemorrhage เพื่อช่วยลดการสลายลิ่มเลือด แต่ไม่ได้รักษาต้นเหตุ · D. Uterine artery embolization ใช้ในกรณีเลือดออกที่ไม่ตอบสนองต่อการรักษาอื่นและอยู่ในโรงพยาบาลที่มีศักยภาพ หรือมี vascular abnormality · E. Hysterectomy เป็นการรักษาในกรณีที่ไม่สามารถควบคุมการหยุดของเลือดด้วยวิธีอื่น ๆ · Ref: Williams Gynecology (4th edition) P.650; StatPearls: Endometritis (updated 2023)<br><b>ไฟล์โจทย์ฉบับที่มีลายมือ:</b> ไฮไลต์ข้อ C · ไฮไลต์ในโจทย์: postpartum period, \"bleeding for 5\", \"5 pads per day\", 2 weeks, 18-week size · ไม่มีลายมืออื่น",
+  "interp": "หลังผ่าคลอด 2 สัปดาห์ <b>เลือดออก 5 วัน มดลูกยังโตเท่า 18 สัปดาห์</b> และปากมดลูกยังเปิด 1 นิ้ว สัญญาณชีพคงที่ = <b>secondary PPH จากเนื้อรกค้างหรือมดลูกไม่เข้าอู่</b> — ถามการรักษา",
+  "why": "หลังคลอด 2 สัปดาห์มดลูกควรเล็กลงจน<b>เกือบคลำไม่ได้เหนือหัวหน่าว</b> ขนาด 18 สัปดาห์พร้อมปากมดลูกที่ยังเปิดบอกว่ามีของค้างในโพรง ทำให้มดลูกหดไม่ลงและหลอดเลือดที่รกเกาะไม่ปิด การ<b>เอาเนื้อรกหรือลิ่มเลือดออก</b>จึงหยุดเลือดที่ต้นเหตุ ควร<b>ทำ ultrasound ก่อน</b> ให้ยาหดรัดมดลูก และคลุม antibiotic เพราะมดลูกกดเจ็บ · คีย์ในไฟล์ตอบ C และเขียนว่าสงสัย subinvolution จาก retained placenta โดย<b>ควรทำหลัง U/S</b>",
+  "wrong": {
+   "A": "Antibiotic เดี่ยว ๆ ไม่เอาของค้างออก และ<b>ไม่มีไข้หรือน้ำคาวปลาเหม็น</b>บอกว่าติดเชื้อเป็นหลัก — จะถูกถ้าเป็นหญิงหลังผ่าคลอด 4 วัน <b>ไข้ 38.8 °C มดลูกกดเจ็บ</b> ultrasound โพรงมดลูกว่าง",
+   "B": "Tranexamic acid ช่วยใน PPH เฉียบพลัน<b>ถ้าให้ภายใน 3 ชั่วโมงหลังคลอด</b> และไม่แก้เนื้อรกค้าง — จะถูกถ้าเป็นหญิง<b>คลอดมา 1 ชั่วโมง เสียเลือด 1,000 mL</b> ได้ oxytocin แล้วเลือดยังออก",
+   "D": "Embolization เก็บไว้เมื่อ<b>วิธีอื่นไม่ได้ผลหรือมีหลอดเลือดผิดปกติ</b> — จะถูกถ้าเป็นหญิงหลังผ่าคลอด 3 สัปดาห์ เลือดพุ่งเป็นพัก ๆ Doppler พบ <b>uterine artery pseudoaneurysm</b> และสัญญาณชีพยังคงที่",
+   "E": "ตัดมดลูกเป็น<b>ทางสุดท้ายเมื่อเลือดออกคุมไม่ได้</b> แต่รายนี้สัญญาณชีพคงที่ — จะถูกถ้าเป็นหญิง 41 ปี มีบุตรพอแล้ว <b>placenta accreta เลือดออกจนช็อก</b> และคุมด้วยวิธีอื่นไม่สำเร็จ"
+  },
+  "trap": "เห็นมดลูกกดเจ็บแล้วตอบ antibiotic อย่างเดียว — คำใบ้หลักคือ<b>มดลูกโตเกินวันหลังคลอดและปากมดลูกยังเปิด</b> ซึ่งแปลว่ามีของค้าง ยาจึงเป็น<b>ตัวเสริม ไม่ใช่คำตอบหลัก</b>",
+  "summary": [
+   "Secondary PPH + มดลูกโต + ปากมดลูกเปิด → <b>สงสัย RPOC ให้ ultrasound แล้วเอาออก</b>",
+   "นิยาม: <b>เลือดออกผิดปกติตั้งแต่ 24 ชั่วโมงถึง 12 สัปดาห์</b>หลังคลอด",
+   "สาเหตุ: <b>เนื้อรกค้าง, subinvolution, endometritis</b> และโรคเลือดออกง่าย เช่น vWD",
+   "Ultrasound: ก้อน echogenic ที่<b>มี Doppler flow</b> = เนื้อรกค้าง · ไม่มี flow = น่าจะเป็นลิ่มเลือด",
+   "โพรงว่างและเลือดออกไม่มาก → <b>uterotonic</b> เช่น methylergonovine (ห้ามเมื่อความดันสูง) หรือ misoprostol",
+   "มดลูกหลังคลอดนิ่มและทะลุง่าย → ใช้ <b>suction ภายใต้ ultrasound</b> ดีกว่าขูดด้วยเหล็กคม",
+   "มีไข้หรือมดลูกกดเจ็บ: ให้ <b>clindamycin + gentamicin</b> ก่อนทำหัตถการ"
+  ],
+  "opinion": "เห็นด้วยกับคีย์ C <b>มั่นใจปานกลางถึงสูง</b> สองแหล่งตรงกัน แต่ชีวิตจริงขั้นแรกคือ <b>ultrasound และยาหดรัดมดลูก</b> ก่อนดูดหรือขูด โดยเฉพาะหลังผ่าคลอดที่แผลยังใหม่ ซึ่งช้อยไม่มีให้เลือก",
+  "mnemonic": "<b>\"2 สัปดาห์ยังโต ปากยังเปิด = ของยังค้าง\"</b>",
+  "guide": "WHO, FIGO, ICM. Consolidated guidelines for the prevention, diagnosis and treatment of postpartum haemorrhage (2025); Williams Obstetrics, 26th ed. 2022 (The Puerperium)",
+  "variants": [
+   "หลังคลอด 10 วัน เลือดออกเล็กน้อย โพรงมดลูกว่าง ไม่มีไข้ → <b>ยาหดรัดมดลูกและนัดติดตาม</b>",
+   "หลังคลอด 5 สัปดาห์ เลือดออกไม่หยุด β-hCG 80,000 → <b>gestational trophoblastic neoplasia</b>",
+   "หลังคลอด 3 สัปดาห์ เลือดออกนาน เคยเลือดออกมากหลังถอนฟัน → <b>ตรวจ von Willebrand disease</b>",
+   "หลังขูดมดลูก 6 เดือน ประจำเดือนไม่มา FSH ปกติ → <b>Asherman syndrome</b>"
+  ]
+ },
+ "2024|Apr|241": {
+  "ans": "C",
+  "tags": [
+   "2.3.15 Pregnancy, childbirth & puerperium"
+  ],
+  "flag": "ไฟล์เฉลยตอบ C (แต่ใต้ตารางพิมพ์ว่า ตอบ A. Mastitis) · ฉบับลายมือตอบ A — เว็บตอบ C",
+  "face": [
+   [
+    "knl24a_241_1",
+    346,
+    428,
+    520,
+    453
+   ]
+  ],
+  "notes": "<b>โจทย์ที่พิมพ์ในไฟล์ (หน้า 60):</b> {{GRAY}}<br><b>คีย์ (หน้า 45):</b> <b>C</b> · นึกถึง breast engorgement มากที่สุด เพราะ มีอาการเจ็บ เต้านมแข็งและบวม <b>แต่ไม่แดง</b> มักเกิดภายในสัปดาห์แรกหลังคลอด · ถ้า mastitis ควรพบ signs of infection e.g. fever แดง · \"ตอบ C. breast engorgement\" · แต่ท้ายตารางที่แปะ พิมพ์ว่า \"ตอบ A. Mastitis\" (ขัดกันเองในไฟล์)<br><b>ตารางที่แปะ (สไลด์ Ob-Gyn, PSU):</b> <b>Breast engorgement</b> — Day 3-5 PP · Milk leakage, breast pain · Fever (&lt;4-16hr) · Well-fitted bra, Cool packs, Oral analgesia | <b>Mastitis</b> — 3-4 wks PP · Unilateral breast pain, hard, erythematous · Fever with chills, S.aureus · Dicloxacillin PO, Continue BF | <b>Breast abscess</b> — Same as mastitis · Mastitis not improved after 48-72 hr, Fluctuated mass · IV ATB, USG-guided drainage | <b>Clogged/blocked duct/galactocele</b> — Fluctuant mass, Discomfort · Resolve spontaneously, Aspiration · มีภาพประกอบเต้านมของแต่ละภาวะ และภาพวาด Galactocele (Soft, mobile nontender mass · Milk retention cyst · Obstructed lactiferous duct · Clogged pore)<br><b>ลายมือบนตาราง:</b> เหนือ engorgement \"มักจะเป็น 2 ข้าง\" · \"เจ็บ นมแข็ง ×infection\" · \"เกิด ~1 wk. นมเริ่มมา\" · ข้าง Fever \"มีได้ ไม่ persist\" · \"เอานมออกให้ทัน\" · ช่อง mastitis ขีดเส้นใต้ Unilateral, \"เด็กงับ แม่หัวนมสั้น แตก → เชื้อเข้า\", ข้าง Continue BF \"ถ้าไม่ไหว → ปั๊ม/บีบมือ\", \"severe → IV ATB\" · ลูกศรจาก mastitis ไป breast abscess · ช่อง abscess ขีดเส้นใต้ Fluctuated mass และ drainage, \"ให้นมไม่ออกทางแผล → care ยาก\" · ช่อง clogged duct \"ท่อน้ำนมอุดตัน → คลำได้เป็นไต\", \"ดูดออกให้ดี/ปั๊ม/บีบมือ\", ข้าง Aspiration \"- ถ้าเป็นเยอะ\"<br><b>ไฟล์โจทย์ฉบับที่มีลายมือ:</b> ไฮไลต์ข้อ A (Mastitis) · ไฮไลต์ในโจทย์: 1 day, 1 week · ไม่มีลายมืออื่น",
+  "interp": "<b>หลังคลอด 1 สัปดาห์</b> ให้นมแม่ล้วน เต้านมขวาแข็ง บวม กดเจ็บทั้งเต้ามา 1 วัน แต่<b>ไม่แดงและไม่ได้บอกว่ามีไข้</b> = <b>เต้านมคัด (breast engorgement)</b> — ถามการวินิจฉัย",
+  "why": "ในสัปดาห์แรกน้ำนมสร้างเพิ่มเร็วกว่าที่ทารกดูดออก น้ำนมกับน้ำเหลืองจึงคั่ง ทำให้<b>เต้านมแข็งตึงและเจ็บทั่วทั้งเต้า</b>โดยผิวไม่แดง ส่วน mastitis คือการอักเสบของกลีบใดกลีบหนึ่ง จึงต้องเห็น<b>ผิวแดงร้อนเป็นหย่อม มักมีไข้และปวดเมื่อยตัว</b> และมักพบช่วงสัปดาห์ที่ 2–4 การที่โจทย์เจาะจงเขียนว่า <b>no redness</b> คือการตัด mastitis กับฝีออก · คีย์ในไฟล์ตอบ C และเขียนว่า<b>เจ็บ แข็ง บวม แต่ไม่แดง</b> แม้ใต้ตารางจะพิมพ์ว่าตอบ A",
+  "wrong": {
+   "A": "Mastitis ต้องมี<b>ผิวแดงร้อนเป็นรูปลิ่มและมักมีไข้</b> ซึ่งโจทย์บอกว่าไม่แดง — จะถูกถ้าเป็นหญิงหลังคลอด 3 สัปดาห์ หัวนมแตก เต้านมซ้าย<b>แดงร้อน ไข้ 39 °C หนาวสั่น</b>",
+   "B": "ฝีมักตามหลัง mastitis ที่ไม่หายใน 48–72 ชั่วโมงและ<b>คลำได้ก้อนนิ่มเป็นโพรง</b> — จะถูกถ้าเป็นหญิงหลังคลอด 5 สัปดาห์ กิน dicloxacillin 4 วันแล้ว<b>ยังไข้และมีก้อน fluctuation 4 cm</b>",
+   "D": "Plugged duct เป็น<b>ก้อนแข็งเจ็บเฉพาะจุด</b> ส่วนอื่นของเต้านมนุ่มปกติ แต่รายนี้แข็งบวมทั้งเต้า — จะถูกถ้าเป็นหญิงให้นมบุตร คลำได้<b>ไตแข็งขนาด 2 cm จุดเดียว</b> เจ็บลดลงหลังให้นม",
+   "E": "Galactocele เป็น<b>ถุงน้ำนมกลมนิ่ม ไม่ค่อยเจ็บ</b> และค่อย ๆ โต — จะถูกถ้าเป็นหญิงหลังหย่านม 1 เดือน คลำได้<b>ก้อนกลิ้งได้ ไม่เจ็บ</b> เจาะได้น้ำสีขาวเหมือนนม"
+  },
+  "trap": "เห็นเป็นข้างเดียวแล้วตอบ mastitis ทันที — แม้เต้านมคัดมักเป็นสองข้าง แต่<b>ผิวไม่แดง</b>มีน้ำหนักกว่าจำนวนข้าง และ <b>1 สัปดาห์หลังคลอด</b>ก็เป็นช่วงของเต้านมคัด",
+  "summary": [
+   "สัปดาห์แรก + แข็งบวมเจ็บทั้งเต้า + ไม่แดง → <b>breast engorgement</b>",
+   "เวลา: engorgement <b>วันที่ 3–7</b> · mastitis มัก<b>สัปดาห์ที่ 2–4</b> · ฝีตามหลัง mastitis",
+   "การกระจาย: คัด = <b>ทั่วทั้งเต้า</b> · mastitis = <b>แดงเป็นหย่อมรูปลิ่ม</b> · ท่อน้ำนมอุด = ไตแข็งเจ็บจุดเดียว",
+   "ไข้ในเต้านมคัดมีได้แต่ต่ำและ<b>ไม่เกิน 4–16 ชั่วโมง</b> ถ้าไข้นานกว่านี้ให้หาสาเหตุอื่น",
+   "รักษาเต้านมคัด: <b>ให้นมต่อตามความต้องการของทารก</b> จัดท่าเข้าเต้า ประคบเย็น และให้ ibuprofen",
+   "รักษา mastitis จากเชื้อแบคทีเรีย: <b>dicloxacillin หรือ cephalexin</b> 10–14 วัน และให้นมต่อได้ทั้งสองข้าง",
+   "ไม่ดีขึ้นใน <b>48–72 ชั่วโมง</b>หลังได้ยา → ultrasound หาฝี"
+  ],
+  "opinion": "เห็นด้วยกับคีย์ C <b>มั่นใจปานกลางถึงสูง</b> — ฉบับลายมือตอบ A และในไฟล์เฉลยเองก็พิมพ์ A ไว้ใต้ตาราง แต่เลือก C เพราะ<b>ไม่แดงและไม่มีไข้</b> จุดกำกวมคือเป็นข้างเดียว ซึ่งไม่ตรงแบบของเต้านมคัด",
+  "mnemonic": "<b>\"คัด: แข็งแต่ไม่แดง · Mastitis: แดงแล้วไข้ · ฝี: นิ่มเป็นโพรง\"</b>",
+  "guide": "Mitchell KB, et al. Academy of Breastfeeding Medicine Clinical Protocol #36: The Mastitis Spectrum, Revised 2022 (Breastfeed Med 2022;17:360–76)",
+  "variants": [
+   "หญิงให้นมบุตร mastitis แพ้ penicillin แบบ anaphylaxis ใช้ยาใด → <b>clindamycin</b>",
+   "หญิง 45 ปี ไม่ได้ให้นม เต้านมแดงบวมแบบผิวส้ม antibiotic ไม่ได้ผล → <b>inflammatory breast cancer</b>",
+   "หญิงหลังคลอด 5 วัน เต้านมคัด อยากให้นมต่อ ดูแลอย่างไร → <b>ให้นมบ่อยและประคบเย็น</b>",
+   "หญิงให้นม 4 เดือน เจ็บหัวนมแปลบ หัวนมซีดขาวเวลาเย็น → <b>vasospasm ของหัวนม</b>"
+  ]
+ },
+ "2024|Apr|242": {
+  "ans": "A",
+  "tags": [
+   "2.3.15 Pregnancy, childbirth & puerperium"
+  ],
+  "flag": "ไฟล์เฉลยตอบ B · ฉบับลายมือตอบ C — เว็บตอบ A",
+  "notes": "<b>โจทย์ที่พิมพ์ในไฟล์ (หน้า 60):</b> {{GRAY}}<br><b>คีย์ (หน้า 45):</b> <b>B</b> · \"ลักษณะคล้ายข้อ #241\" (คำอธิบายที่ #241: นึกถึง breast engorgement เพราะเจ็บ เต้านมแข็งและบวมแต่ไม่แดง มักเกิดภายในสัปดาห์แรกหลังคลอด · ถ้า mastitis ควรพบ signs of infection e.g. fever แดง · ลายมือบนตารางเขียนว่า engorgement \"มักจะเป็น 2 ข้าง\" และ clogged duct \"ท่อน้ำนมอุดตัน → คลำได้เป็นไต\")<br><b>ไฟล์โจทย์ฉบับที่มีลายมือ:</b> ไฮไลต์ข้อ C (Mastitis) · กล่องข้อความอธิบายของโจทย์นี้ไปแปะอยู่ในหน้าของ #243 (ตัวเล็กมาก อ่านได้ใจความ): \"The most likely diagnosis is C) Mastitis · 1 week postpartum and breastfeeding: a common period for breastfeeding complications · Tender breast pain localized to the periareolar area: typical of mastitis · Inadequate milk drainage or prolonged engorgement can predispose to mastitis · Mastitis: infection of breast tissue often caused by Staphylococcus aureus … localized breast pain, tenderness, erythema, and sometimes systemic symptoms like fever · <b>Clogged duct: presents with localized tenderness without systemic symptoms or signs of infection (no erythema or fever)</b>; usually resolves with improved breastfeeding techniques or warm compresses · Breast engorgement: generalized bilateral breast tenderness and swelling; early postpartum when milk supply exceeds demand · Galactocele: benign milk-filled cyst, painless or mildly tender mass · Breast abscess: complication of untreated mastitis, fluctuant, tender mass · Management of mastitis: continue breastfeeding or pumping; Dicloxacillin or cephalexin for MSSA; if MRSA is suspected clindamycin or trimethoprim-sulfamethoxazole; ibuprofen or acetaminophen\"<br><b>ฉบับ recall ต่างตรง:</b> ผู้จำเขียนว่า \"tender right breast, periareolar สักอย่าง\" แปลว่าจำคำบรรยายตรงลานนมได้ไม่ครบ และไม่มีช้อย breast abscess",
+  "interp": "หลังคลอด 1 สัปดาห์ ให้นมแม่ล้วน <b>เจ็บเต้านมขวาเฉพาะจุดใกล้ลานนม</b> โดยไม่มีไข้ รอยแดง หรือบวมทั้งเต้าในโจทย์ = <b>ท่อน้ำนมอุดตัน (clogged duct)</b> — ถามการวินิจฉัย",
+  "why": "คำที่ใช้แยกคือ<b>เจ็บเฉพาะที่ (localized)</b> ท่อน้ำนมที่ตีบจากการบวมรอบท่อทำให้น้ำนมค้างอยู่กลีบเดียว จึง<b>เจ็บเป็นจุด อาจคลำได้ไตแข็ง โดยไม่มีไข้</b> ต่างจากเต้านมคัดที่<b>แข็งบวมทั่วทั้งเต้าและมักเป็นสองข้าง</b> และต่างจาก mastitis ที่ผิวแดงร้อนพร้อมอาการทั่วตัว รักษาโดยให้นมต่อตามปกติ ประคบเย็น กิน ibuprofen และไม่นวดแรง · คีย์ในไฟล์ตอบ B โดยบอกว่าคล้าย #241 แต่ข้อนั้นบวมแข็งทั้งเต้า ส่วน<b>ฉบับลายมือตอบ C</b> ทั้งที่ไม่มีไข้หรือรอยแดง",
+  "wrong": {
+   "B": "เต้านมคัดเจ็บ<b>ทั่วทั้งเต้า ตึงแข็ง และมักเป็นสองข้าง</b> ไม่ใช่จุดเดียวใกล้ลานนม — จะถูกถ้าเป็นหญิงหลังคลอด 4 วัน <b>เต้านมทั้งสองข้างตึงแข็งเป็นมัน</b> ทารกงับลานนมไม่ติด ไม่มีไข้",
+   "C": "Mastitis ต้องมี<b>รอยแดงร้อนหรือไข้</b> แต่โจทย์ไม่ให้มาเลย — จะถูกถ้าเป็นหญิงหลังคลอด 2 สัปดาห์ เจ็บข้างเดียว <b>ผิวแดงเป็นลิ่ม ไข้ 38.7 °C</b> ปวดเมื่อยตัวเหมือนไข้หวัดใหญ่",
+   "D": "Galactocele เป็น<b>ก้อนถุงน้ำนิ่มที่ไม่เจ็บ</b> มักพบหลังให้นมมานานหรือช่วงหย่านม — จะถูกถ้าเป็นหญิงให้นมมา 6 เดือน มี<b>ก้อนกลมเรียบ 3 cm ไม่เจ็บ</b> ultrasound เป็นถุงน้ำมีชั้นไขมัน",
+   "E": "ฝีต้องมี<b>ก้อนนิ่มเป็นโพรงหนอง</b>และมักเป็นไข้ เกิดตาม mastitis ที่รักษาไม่หาย — จะถูกถ้าเป็นหญิงหลังคลอด 4 สัปดาห์ ได้ยา 3 วันไม่ดีขึ้น <b>ก้อนกดเจ็บ ผิวบางเป็นมัน</b>"
+  },
+  "trap": "ดึงคำตอบจากเคสที่คล้ายกันมาใช้เลย — เคสที่<b>แข็งบวมทั้งเต้า</b>เป็นเต้านมคัด แต่เคสที่<b>เจ็บเฉพาะที่ข้างเดียว</b>คือท่อน้ำนมอุด ส่วน mastitis ต้องมีรอยแดงหรือไข้มาสนับสนุน",
+  "summary": [
+   "ให้นมบุตร + เจ็บจุดเดียว + ไม่แดง ไม่มีไข้ → <b>clogged duct</b> (ductal narrowing)",
+   "ลักษณะ: <b>ไตแข็งเจ็บเฉพาะจุด</b> มักเจ็บก่อนให้นมแล้วเบาลงหลังให้นม อาจมีจุดขาวที่หัวนม",
+   "ABM 2022: เริ่มจาก<b>ท่อตีบ → อักเสบ → ติดเชื้อ → ฝี</b> เป็นโรคต่อเนื่องกัน",
+   "ดูแล: <b>ให้นมตามความต้องการของทารก</b> ประคบเย็น กิน ibuprofen และใส่ยกทรงพอดีตัว",
+   "เลี่ยง: <b>การนวดแรงและปั๊มถี่เกินความต้องการ</b> เพราะทำให้เนื้อเยื่อบวมและท่อตีบมากขึ้น",
+   "ยังไม่ต้องให้ antibiotic · ให้เมื่อ<b>แดงร้อนลามหรือไข้เกิน 24 ชั่วโมง</b>",
+   "ก้อนที่<b>ไม่ยุบหลังดูแลหลายวัน</b> หรือเป็นซ้ำที่เดิม → ultrasound เพื่อหาฝี galactocele หรือก้อนเนื้อ"
+  ],
+  "opinion": "ไม่ตรงทั้งสองแหล่ง: คีย์ในไฟล์ตอบ B ฉบับลายมือตอบ C เว็บเลือก A เพราะ<b>เจ็บเฉพาะที่และไม่มีสัญญาณติดเชื้อ</b> <b>มั่นใจปานกลาง</b> เนื่องจากโจทย์จำมาไม่ครบ ถ้าฉบับจริงมีรอยแดงหรือไข้ คำตอบจะเป็น mastitis",
+  "mnemonic": "<b>\"ทั้งเต้า = คัด · จุดเดียว = ท่ออุด · แดงไข้ = mastitis\"</b>",
+  "guide": "Mitchell KB, et al. Academy of Breastfeeding Medicine Clinical Protocol #36: The Mastitis Spectrum, Revised 2022 (Breastfeed Med 2022;17:360–76)",
+  "variants": [
+   "หญิงให้นมบุตร มีไตเจ็บจุดเดียว 1 วัน ไม่มีไข้ ดูแลอย่างไร → <b>ให้นมต่อ ประคบเย็น ibuprofen</b>",
+   "ไตเจ็บที่เดิมมา 3 วัน เริ่มแดงร้อน ไข้ 38.9 °C → <b>bacterial mastitis ให้ dicloxacillin</b>",
+   "หญิงให้นมบุตร ก้อนแข็งไม่เจ็บ โตขึ้นใน 2 เดือน → <b>ultrasound และตัดชิ้นเนื้อ</b>",
+   "หญิงหลังคลอด 1 สัปดาห์ หัวนมแตกเจ็บตอนลูกเริ่มดูด → <b>แก้การเข้าเต้า</b>"
+  ]
+ },
+ "2024|Apr|243": {
+  "ans": "D",
+  "tags": [
+   "2.3.15 Pregnancy, childbirth & puerperium"
+  ],
+  "notes": "<b>โจทย์ที่พิมพ์ในไฟล์ (หน้า 60):</b> {{GRAY}}<br><b>คีย์ (หน้า 45):</b> <b>D</b> · \"ลักษณะคล้ายข้อ #240\" (คำอธิบายที่ #240: secondary postpartum hemorrhage 24 ชั่วโมงถึง 12 สัปดาห์หลังคลอด สงสัย subinvolution จาก retained placenta → F/C ควรทำหลัง U/S)<br><b>ไฟล์โจทย์ฉบับที่มีลายมือ:</b> ไฮไลต์ข้อ D (D&amp;C) · กล่องข้อความชมพูที่ติดมาในหน้านี้เป็นคำอธิบายเรื่อง mastitis ของ #242 ไม่เกี่ยวกับข้อนี้ · ไม่มีลายมืออื่น<br><b>ฉบับ recall ต่างตรง:</b> มีอีกฉบับเพิ่มว่า \"bleed 10 pads/day มา 5 วัน <b>ไม่มีไข้</b>\" ซึ่งช่วยตัด endometritis",
+  "interp": "หลังผ่าคลอด 2 สัปดาห์ <b>เลือดออกมากวันละ 10 แผ่น มีลิ่มเลือดในช่องคลอด</b> มดลูกโตเท่า 18 สัปดาห์ ปากมดลูกเปิด = <b>secondary PPH ที่มีของค้างในโพรงมดลูก</b> — ถามการรักษา",
+  "why": "เลือดที่ออกมากขึ้นหลังคลอดหลายวันพร้อม<b>ลิ่มเลือดและปากมดลูกที่ปิดไม่ลง</b> แปลว่ามดลูกหดรัดไม่ได้เพราะมีเนื้อรกหรือลิ่มเลือดค้าง ยาอย่างเดียวจึงคุมได้ไม่นาน ต้อง<b>เอาสิ่งที่ค้างออกจากโพรงมดลูก</b> ร่วมกับยาหดรัดมดลูก ก่อนทำควรเปิดเส้น ตรวจ CBC จองเลือด ทำ ultrasound และให้ antibiotic เพราะ<b>มดลูกกดเจ็บ</b>อาจมีการติดเชื้อร่วม · คีย์ในไฟล์ตอบ D และเขียนว่า<b>ลักษณะคล้าย #240</b> ซึ่งอธิบายว่าเป็น retained placenta",
+  "wrong": {
+   "A": "IV antibiotic รักษา endometritis แต่ฉบับ recall บอกว่า<b>ไม่มีไข้</b> และยาไม่เอาเนื้อรกออก — จะถูกถ้าเป็นหญิงหลังผ่าคลอด 3 วัน <b>ไข้ 39.2 °C น้ำคาวปลาเหม็น</b> เลือดออกปกติ โพรงมดลูกว่าง",
+   "B": "Hysterectomy ทำเมื่อ<b>คุมเลือดด้วยวิธีอื่นไม่ได้และชีวิตอยู่ในอันตราย</b> — จะถูกถ้าเป็นหญิง 38 ปี มดลูกแตกฉีกขาดมากหลังคลอด <b>เย็บซ่อมไม่ได้และช็อกต่อเนื่อง</b>",
+   "C": "Tranexamic acid ช่วยลดเลือดได้บ้างแต่<b>ไม่เอาเนื้อรกที่ค้างออก</b> และหลักฐานหลักอยู่ที่ 3 ชั่วโมงแรกหลังคลอด — จะถูกถ้าเป็นหญิง 35 ปี <b>ประจำเดือนมามากทุกรอบ</b> อยากมีบุตร ไม่มีประวัติลิ่มเลือด",
+   "E": "Embolization ใช้เมื่อ<b>เลือดยังออกหลังทำให้โพรงมดลูกว่างแล้ว</b> หรือมี AVM — จะถูกถ้าเป็นหญิงหลังคลอด 4 สัปดาห์ ดูดมดลูกแล้วเลือดยังออก CT angiography พบ <b>uterine AVM</b>"
+  },
+  "trap": "เลือก tranexamic acid เพราะเห็นคำว่าเลือดออกหลังคลอด — ยานี้ใช้คู่กับการแก้สาเหตุใน <b>PPH เฉียบพลัน</b> ส่วนเลือดออกสัปดาห์ที่ 2 ให้หา<b>ของค้างในโพรงมดลูก</b>ก่อน",
+  "summary": [
+   "เลือดออกมาก + ลิ่มเลือด + มดลูกโต + ปากมดลูกเปิด → <b>uterine evacuation</b>",
+   "ขั้นแรกเสมอ: <b>ประเมินช็อก เปิดเส้น CBC จองเลือด</b> แล้วให้ยาหดรัดมดลูก",
+   "ขนาดมดลูกปกติ: หลังคลอดทันทีระดับสะดือ · <b>2 สัปดาห์ลงในอุ้งเชิงกราน</b> · 6 สัปดาห์เกือบเท่าเดิม",
+   "น้ำคาวปลา: แดง 3–4 วัน → ชมพูถึงราววันที่ 10 → ขาวเหลือง · <b>กลับมาแดงสดเป็นลิ่ม = ผิดปกติ</b>",
+   "ภาวะแทรกซ้อนของการขูด: <b>มดลูกทะลุ</b> และ <b>Asherman syndrome</b> จึงควรดูดและใช้ ultrasound นำ",
+   "หลังผ่าคลอดให้นึกถึง<b>แผลมดลูกแยกหรือ pseudoaneurysm</b>ก่อนขูด ถ้าโพรงมดลูกว่าง",
+   "<b>ส่งชิ้นเนื้อตรวจพยาธิวิทยา</b>ทุกครั้ง เพื่อไม่พลาด gestational trophoblastic disease"
+  ],
+  "opinion": "เห็นด้วยกับคีย์ D <b>มั่นใจปานกลางถึงสูง</b> สองแหล่งตรงกัน จุดที่ควรระวังคือมดลูก<b>เพิ่งผ่าคลอดมา 2 สัปดาห์และกดเจ็บ</b> ของจริงต้องมี ultrasound ยืนยันและให้ antibiotic คลุมก่อนขูดเสมอ",
+  "mnemonic": "<b>\"เลือดกลับมาแดง + มดลูกไม่ลง = เอาของค้างออก\"</b>",
+  "guide": "WHO, FIGO, ICM. Consolidated guidelines for the prevention, diagnosis and treatment of postpartum haemorrhage (2025); Williams Obstetrics, 26th ed. 2022 (The Puerperium)",
+  "variants": [
+   "หลังคลอด 30 นาที รกไม่คลอด เลือดออก 700 mL → <b>ล้วงรก (manual removal of placenta)</b>",
+   "หลังผ่าคลอด 7 วัน ไข้ไม่ลงแม้ได้ antibiotic 72 ชั่วโมง CT เห็นลิ่มเลือดใน ovarian vein → <b>เพิ่ม heparin</b>",
+   "หลังขูดมดลูกหลังคลอด ปวดท้องมาก BP 80/50 ท้องแข็ง → <b>มดลูกทะลุ ผ่าตัดเปิดช่องท้อง</b>",
+   "หลังคลอด 12 วัน น้ำคาวปลาสีขาวเหลือง ไม่มีกลิ่น → <b>lochia alba ปกติ</b>"
+  ]
+ },
+ "2024|Apr|244": {
+  "ans": "E",
+  "tags": [
+   "1.4 Family health",
+   "2.3.6 Nervous system"
+  ],
+  "notes": "<b>โจทย์ที่พิมพ์ในไฟล์ (หน้า 61):</b> {{GRAY}}<br><b>คีย์ (หน้า 45):</b> <b>E</b> · จากแหล่งข้อมูลด้านล่างจะเห็นได้ว่า ไม่ควรใช้ผลิตภัณฑ์คุมกำเนิดที่มีฮอร์โมน estrogen เป็นส่วนประกอบ ได้แก่ Choice B, C and D จึงเหลือ choices เพียง 2 ข้อ คือ choice A and E แต่จากโจทย์หญิงรายนี้ต้องการมีบุตรในปีถัดไป ดังนั้นจึงควรใช้ levonorgestrel intrauterine device (IUD) เพราะเมื่อนำออกแล้วสามารถเตรียมมีบุตรได้เลย ต่างจากการฉีด DMPA ที่อาจต้องรอถึง 15-49 weeks for ovulation (Berek and Novak's edition 16) · \"ตอบ E. Levonorgestrel IUD\"<br><b>ตารางที่แปะ (Family Planning: A Global Handbook for Providers 2022):</b> คอลัมน์ Combined oral contraceptives | Monthly injectables | Combined patch and combined vaginal ring | Progestin-only pills | Progestin-only injectables | Implants | Emergency contraceptive pills | Copper-bearing IUD | Levonorgestrel IUD | Female sterilization (I = initiation, C = continuation) · SLE, Positive (or unknown) antiphospholipid antibodies: 4 | 4 | 4 | 3 | 3 3 | 3 | — | 1 1 | 3 | S · Severe thrombocytopenia: 2 | 2 | 2 | 2 | 3 2 | 2 | — | 3 2 | 2 | S · Immunosuppressive treatment: 2 | 2 | 2 | 2 | 2 2 | 2 | — | 2 1 | 2 | S · None of the above: 2 | 2 | 2 | 2 | 2 2 | 2 | — | 1 1 | 2 | C · Headaches, Nonmigrainous: 1 2 | 1 2 | 1 2 | 1 1 | 1 1 | 1 1 | — | 1 | 1 1 | A · Migraine without aura, Age &lt;35: 2 3 | 2 3 | 2 3 | 1 2 | 2 2 | 2 2 | — | 1 | 2 2 | A · Age ≥35: 3 4 | 3 4 | 3 4 | 1 2 | 2 2 | 2 2 | — | 1 | 2 2 | A · <b>With aura, at any age: 4 4 | 4 4 | 4 4 | 2 3 | 2 3 | 2 3 | — | 1 | 2 3 | A</b> · Epilepsy: 1 | 1 | 1 | 1 | 1 | 1 | — | 1 | (ว่าง) | C · กรอบแดงรอบช่อง combined ของ SLE และ migraine<br><b>ข้อความที่แปะ (2024 AHA/ASA primary prevention of stroke):</b> ไฮไลต์ \"<b>Use of combined hormonal contraception in those with migraine with aura is associated with increased risk for ischemic stroke.</b>\" · Recommendations for Migraine, COR 1, LOE C-LD: In adults with migraine with aura who desire contraception, progestin-only or nonhormonal forms are recommended to avoid the increased risk of ischemic stroke associated with combined hormonal contraception<br><b>ไฟล์โจทย์ฉบับที่มีลายมือ:</b> ไฮไลต์ข้อ E · ลายมือแดงลากวงเล็บคลุม B, C, D เขียน \"↑ risk stroke\" · กล่องข้อความชมพูที่แปะ (ตัวเล็กมาก อ่านได้ใจความ): \"E) Levonorgestrel IUD · Estrogen-containing contraceptives are contraindicated in women with migraines with aura because of the increased risk of stroke · Planning pregnancy next year: a reversible method is preferred · Progestin-only method · LARC: effective while being easily reversible · Helps reduce menstrual pain and heavy bleeding · DMPA: progestin-only but associated with delayed return to fertility (may take 6-12 months), may exacerbate migraines in some women · Vaginal ring, OCP, patch: contain estrogen, contraindicated\"",
+  "interp": "หญิง 25 ปี ยังไม่เคยมีบุตร เป็น <b>migraine with aura</b> และ<b>อยากตั้งครรภ์ปีหน้า</b> ตรวจร่างกายปกติ = ห้าม estrogen และต้องเลือกวิธีที่ภาวะเจริญพันธุ์กลับมาเร็ว — ถามวิธีคุมกำเนิดที่เหมาะที่สุด",
+  "why": "Migraine with aura เพิ่มความเสี่ยง ischemic stroke อยู่แล้ว เมื่อได้ estrogen ความเสี่ยงยิ่งสูง จึงจัดเป็น <b>category 4 ของฮอร์โมนรวมทุกอายุ</b> ตัดยาเม็ด แผ่นแปะ และวงแหวนออก เหลือกลุ่ม progestin อย่างเดียว ระหว่างสองตัวนี้ <b>DMPA ทำให้ตกไข่ช้าได้หลายเดือนถึงเกือบปี</b> จึงขัดกับแผนมีบุตรปีหน้า ส่วน LNG-IUD <b>ถอดแล้วภาวะเจริญพันธุ์กลับทันที</b> และใส่ได้ในคนที่ยังไม่เคยคลอด · คีย์ในไฟล์ตอบ E และเขียนว่า<b>นำออกแล้วเตรียมมีบุตรได้เลย ต่างจาก DMPA</b>",
+  "wrong": {
+   "A": "DMPA ไม่มี estrogen จึงปลอดภัยเรื่อง stroke แต่<b>การตกไข่กลับมาช้า อาจนาน 15–49 สัปดาห์</b> — จะถูกถ้าเป็นหญิง 30 ปี <b>เป็นโรคลมชักกิน carbamazepine</b> ยังไม่อยากมีบุตรอีก 3 ปี และไม่ต้องการใส่ห่วง",
+   "B": "วงแหวนช่องคลอดปล่อย <b>ethinyl estradiol เข้ากระแสเลือด</b> ความเสี่ยง stroke จึงเหมือนยาเม็ดรวม — จะถูกถ้าเป็นหญิง 24 ปี <b>ไม่สูบบุหรี่ ไม่มีไมเกรน</b> ลืมกินยาบ่อย อยากได้วิธีเปลี่ยนเดือนละครั้ง",
+   "C": "OCP ทั่วไปหมายถึง<b>ยาเม็ดฮอร์โมนรวม ซึ่งเป็น category 4</b>ในคนที่มี aura — จะถูกถ้าเป็นหญิง 22 ปี สุขภาพดี <b>สิวและปวดประจำเดือน</b> ไม่มี aura ไม่มีประวัติลิ่มเลือด และ BP ปกติ",
+   "D": "แผ่นแปะ<b>ไม่ผ่านตับครั้งแรกแต่ยังได้ estrogen ทั่วร่างกาย</b> จึงห้ามเช่นเดียวกัน — จะถูกถ้าเป็นหญิง 28 ปี หนัก 55 kg <b>ท้องเสียเรื้อรังจนดูดซึมยาเม็ดไม่ดี</b> และไม่มีข้อห้ามของ estrogen"
+  },
+  "trap": "เห็นไมเกรนรอบประจำเดือนแล้วเลือกยาเม็ดรวมเพื่อคุมฮอร์โมน — คำที่ต้องจับคือ <b>with aura</b> ซึ่งห้าม estrogen ทุกรูปแบบ และแม้ DMPA จะปลอดภัย แต่<b>แผนตั้งครรภ์ปีหน้า</b>ตัดออก",
+  "summary": [
+   "Migraine with aura + อยากมีบุตรเร็ว → <b>LNG-IUD</b> (หรือ copper IUD, implant, ยาเม็ด progestin เดี่ยว)",
+   "Estrogen ห้ามใน aura <b>ทุกอายุ ทุกรูปแบบ</b>: ยาเม็ดรวม แผ่นแปะ วงแหวน ยาฉีดรายเดือน",
+   "Migraine ไม่มี aura: ใช้ฮอร์โมนรวมได้ถ้า<b>อายุ &lt;35 ปี</b>และไม่มีปัจจัยเสี่ยงหลอดเลือด",
+   "ข้อห้าม estrogen อื่น: <b>อายุ ≥35 ปี + สูบ ≥15 มวน/วัน</b>, VTE, BP ≥160/100, SLE ที่มี antiphospholipid",
+   "ภาวะเจริญพันธุ์หลังหยุด: IUD และ implant <b>กลับทันที</b> · DMPA <b>ช้าหลายเดือน</b>",
+   "LNG-IUD ใช้ใน<b>คนที่ยังไม่เคยคลอดได้</b> และช่วยลดเลือดกับปวดประจำเดือน",
+   "เริ่มมี aura ระหว่างกินยาเม็ดรวม → <b>หยุดทันที</b>แล้วเปลี่ยนวิธี"
+  ],
+  "opinion": "เห็นด้วยกับคีย์ E <b>มั่นใจสูง</b> สองแหล่งตรงกันและตรงกับ AHA/ASA 2024 ข้อสังเกตคือตาราง WHO ในไฟล์ให้ LNG-IUD เป็น 2 เมื่อเริ่มใช้ ส่วน <b>US MEC 2024 ให้เป็น 1</b> ซึ่งไม่เปลี่ยนคำตอบ",
+  "mnemonic": "<b>\"Aura = Avoid estrogen · อยากท้องปีหน้า = เลี่ยง Depo\"</b>",
+  "guide": "U.S. Medical Eligibility Criteria for Contraceptive Use, 2024 (MMWR Recomm Rep 2024;73(4):1–126); Bushnell C, et al. 2024 Guideline for the Primary Prevention of Stroke (AHA/ASA)",
+  "variants": [
+   "หญิง 32 ปี ไมเกรนมี aura เลือดประจำเดือนน้อย ไม่อยากได้ฮอร์โมนเลย → <b>copper IUD</b>",
+   "หญิง 37 ปี สูบบุหรี่วันละ 20 มวน อยากกินยาคุม → <b>ยาเม็ด progestin เดี่ยวหรือวิธีอื่นที่ไม่มี estrogen</b>",
+   "หญิงหลังคลอด 2 สัปดาห์ ให้นมแม่ อยากคุมกำเนิดนาน → <b>implant</b>",
+   "หญิง 26 ปี ถุงยางแตก 4 วันก่อน ต้องการวิธีที่ได้ผลที่สุด → <b>copper IUD ภายใน 5 วัน</b>"
+  ]
+ },
+ "2024|Apr|245": {
+  "ans": "B",
+  "tags": [
+   "2.3.13 Musculoskeletal & connective tissue",
+   "2.3.6 Nervous system"
+  ],
+  "notes": "<b>โจทย์ที่พิมพ์ในไฟล์ (หน้า 61):</b> {{GRAY}}<br><b>คีย์ (หน้า 45):</b> <b>Probably B</b> · TLDR: Numbness in Rt.thumb and index, neck flexion elicits radiating pain -&gt; Radiculopathy C6 · ดูเข้ากับ ช้อย <b>B</b> สุด: Disc herniation with C6 Radiculopathy · เฉลยละเอียด: คนนี้มีอาการหลายอย่าง 1. Pain localized around scapular: ดีขึ้นเมื่อนวดกับทายาแก้ปวดเลยค่อนข้างนึกถึงกล้ามเนื้อมากกว่า อาจจะเป็นพวก Rotator cuff strain ใดใด เพราะอยู่บริเวณ Scapular 2. Numbness in the right thumb and index: Distribution เหมือน Dermatome ของ C6 (Nerve root) +- Radial nerve แต่อาการที่ทำให้นึกถึง Nerve root มากกว่าคือ <b>neck flexion elicits radiating pain</b> ซึ่ง Radiating pain เป็นลักษณะของ pain จาก nerve root หรือ <b>Radicular pain</b> · ซึ่ง Motion ที่ทำให้ Neck pain แย่ลงถ้าเป็น <b>Flexion จะนึกถึง Disc herniation</b> ก็คือตอนก้มจะทำให้หมอนปลิ้นมากขึ้น ส่วนถ้า <b>Extension จะนึกถึง Facet joint degeneration</b> ก็คือแอ่นแล้ว nerve root จะถูกกดมากขึ้น · จึงทำให้นึกถึง Radiculopathy จาก Disc herniation มากที่สุด<br><b>ไฟล์โจทย์ฉบับที่มีลายมือ:</b> ไฮไลต์ข้อ B · ไฮไลต์ในโจทย์: A 45, \"localized around the right scapula\", analgesics and massage, numbness in the right thumb and index finger, \"flexing his neck, the pain radiates down his arm and intensifies\" · หน้าตำราที่แปะ \"Landmark dermatomes\": C2 Posterior half of skull · C3 High turtleneck shirt; Diaphragm and gallbladder pain referred to the right shoulder via phrenic nerve; C3, 4, 5 keeps the diaphragm alive · C4 Low-collar shirt · <b>C6 Includes thumbs; Thumbs up sign on left hand looks like a 6</b> · T4 At the nipple; T4 at the teat pore · T7 At the xiphoid process; 7 letters in xiphoid · T10 At the umbilicus (belly button); Point of referred pain in early appendicitis · L1 At the Inguinal Ligament · L4 Includes the kneecaps; Down on ALL 4's · S2, S3, S4 Sensation of penile and anal zones; S2, 3, 4 keep the penis off the floor (ไฮไลต์: dermatomes, nipple, xiphoid process, early appendicitis, At the Inguinal Ligament) · ส่วนบนของหน้าเดียวกัน: Plantar reflex — Dorsiflexion of large toe and fanning of other toes with plantar stimulation; Babinski sign may signify a UMN lesion · Galant reflex — Stroking along one side of the spine while newborn is in ventral suspension causes lateral flexion of lower body toward stimulated side · กล่องข้อความอธิบายของโจทย์นี้ไปแปะอยู่ในหน้าของ #246 (ตัวเล็กมาก อ่านได้ใจความ): \"B) Disc herniation with C6 radiculopathy · Numbness in the thumb and index finger: C6 dermatome · Radiating pain with neck flexion: nerve root irritation, often due to disc herniation · Relief with massage and analgesics: musculoskeletal involvement but does not exclude radiculopathy · Cervical spondylosis: more common in older patients, chronic stiffness · Thoracic outlet syndrome: typically ulnar nerve symptoms (ring and little fingers) · Rotator cuff tendinitis: shoulder pain, aggravated by overhead activity, no numbness · Herpes zoster: dermatomal vesicular rash\"",
+  "interp": "ชาย 45 ปี ปวดรอบสะบักขวา <b>ชานิ้วโป้งกับนิ้วชี้</b> และก้มคอแล้ว<b>ปวดร้าวลงแขน</b> = รากประสาท C6 ถูกกดจากหมอนรองกระดูกคอ (<b>C6 radiculopathy</b>) — ถามการวินิจฉัยที่น่าเป็นที่สุด",
+  "why": "หมอนรองกระดูกคอระดับ <b>C5–C6 กดราก C6</b> เพราะรากคอออกเหนือกระดูกชิ้นที่ชื่อเดียวกัน จึงชาที่<b>นิ้วโป้งและนิ้วชี้</b> ปวดอ้างอิงมาที่สะบักได้ และอาจพบกำลัง biceps กับ wrist extension ลดร่วมกับ brachioradialis reflex ลดลง การก้มคอเพิ่มแรงดันให้ nucleus เลื่อนไปด้านหลังและดึงรากประสาท จึง<b>ปวดร้าวลงแขนมากขึ้น</b> ส่วนนวดแล้วดีขึ้นมาจากกล้ามเนื้อที่เกร็งตาม ไม่ได้ตัดโรคนี้ · คีย์ในไฟล์ตอบ Probably B และเขียนว่า <b>flexion จะนึกถึง disc herniation</b>",
+  "wrong": {
+   "A": "Cervical spondylosis เป็นความเสื่อมเรื้อรังในคนอายุมาก <b>ปวดตึงคอและแย่ตอนเงยหน้า</b> และชื่อนี้ไม่ได้ระบุรากที่ถูกกด — จะถูกถ้าเป็นชาย 68 ปี <b>คอฝืดปวดเรื้อรังหลายปี</b> ขยับได้น้อย ไม่ชาไม่อ่อนแรง",
+   "C": "Thoracic outlet syndrome มักกด lower trunk (C8–T1) จึง<b>ชานิ้วนางกับนิ้วก้อย</b>เมื่อยกแขน — จะถูกถ้าเป็นหญิง 30 ปี มี <b>cervical rib ยกแขนเหนือศีรษะแล้วชานิ้วก้อย</b> และชีพจรเบาลง",
+   "D": "Rotator cuff tendinitis ปวด<b>ด้านข้างไหล่ตอนกางแขน 60–120 องศา</b> ไม่ทำให้ชานิ้ว — จะถูกถ้าเป็นช่างทาสี 48 ปี <b>ยกแขนแล้วปวดไหล่ Neer และ Hawkins บวก</b> คอขยับได้ปกติ",
+   "E": "Zoster ปวดแสบตาม dermatome แต่ต้องมี<b>ตุ่มน้ำเป็นกลุ่มตามมาใน 2–3 วัน</b> และไม่ขึ้นกับท่าคอ — จะถูกถ้าเป็นหญิง 70 ปี <b>ปวดแสบสะบักข้างเดียวแล้วมีตุ่มน้ำ</b>บนพื้นแดง"
+  },
+  "trap": "เห็นปวดสะบักที่นวดแล้วดีขึ้นจึงคิดว่าเป็นกล้ามเนื้อหรือ rotator cuff — ให้ยึด<b>ชานิ้วโป้งกับนิ้วชี้</b>และ<b>ปวดร้าวตามการขยับคอ</b> ซึ่งโรคที่ไหล่อธิบายไม่ได้",
+  "summary": [
+   "ปวดสะบักหรือคอ + ชานิ้วโป้ง–ชี้ + ขยับคอแล้วร้าว → <b>C6 radiculopathy</b>",
+   "C5: ไหล่ด้านนอก <b>กางไหล่อ่อนแรง</b> · C6: นิ้วโป้ง <b>brachioradialis reflex ลด</b>",
+   "C7 (พบบ่อยสุด): นิ้วกลาง <b>triceps อ่อนแรงและ reflex ลด</b> · C8: นิ้วก้อย กำมืออ่อนแรง",
+   "รากคอที่ถูกกดคือ<b>เลขของกระดูกชิ้นล่าง</b>: หมอน C5–6 กด C6 · C6–7 กด C7",
+   "ตรวจ: <b>Spurling test</b> จำเพาะสูงแต่ไวไม่มาก · <b>ยกมือวางบนศีรษะแล้วดีขึ้น</b> (shoulder abduction relief)",
+   "รักษาแรก: ยาแก้ปวด ปรับท่าทาง และกายภาพบำบัด <b>ราว 6 สัปดาห์</b> ส่วนใหญ่ดีขึ้นโดยไม่ต้องผ่าตัด",
+   "ส่ง MRI เมื่อ<b>อ่อนแรงมากขึ้น มี myelopathy มี red flag</b> หรือไม่ดีขึ้นหลังรักษา 6 สัปดาห์"
+  ],
+  "opinion": "เห็นด้วยกับคีย์ B <b>มั่นใจสูง</b> แม้ไฟล์เขียนว่า probably และสองแหล่งตรงกัน จุดที่ไม่ตรงแบบคือ<b>ท่าที่กระตุ้นรากคอชัดที่สุดคือเงยและเอียงคอไปข้างที่ปวด</b> แต่การก้มก็ทำให้ปวดจากหมอนรองกระดูกได้",
+  "mnemonic": "<b>\"ชูนิ้วโป้งเป็นเลข 6 = C6 · นิ้วกลาง C7 · นิ้วก้อย C8\"</b>",
+  "guide": "North American Spine Society. Evidence-Based Clinical Guidelines: Cervical Radiculopathy from Degenerative Disorders (2010); Harrison's Principles of Internal Medicine 22nd ed. 2025 (Back and Neck Pain)",
+  "variants": [
+   "ชาย 50 ปี ปวดคอร้าวถึงนิ้วกลาง triceps reflex หาย → <b>C7 radiculopathy จากหมอน C6–7</b>",
+   "ชาย 62 ปี มืองุ่มง่าม เดินเซ Hoffmann บวก → <b>cervical myelopathy ส่ง MRI ด่วน</b>",
+   "หญิง 40 ปี ชานิ้วโป้งถึงกลางตอนกลางคืน สะบัดมือแล้วดีขึ้น → <b>carpal tunnel syndrome</b>",
+   "ชาย 58 ปี สูบบุหรี่ ปวดไหล่ ชานิ้วก้อย หนังตาตก → <b>Pancoast tumor</b>"
+  ]
+ },
+ "2024|Apr|246": {
+  "ans": "C",
+  "tags": [
+   "2.3.13 Musculoskeletal & connective tissue",
+   "2.3.6 Nervous system"
+  ],
+  "flag": "ไฟล์เฉลยตอบ C · ฉบับลายมือตอบ B — เว็บตอบ C",
+  "notes": "<b>โจทย์ที่พิมพ์ในไฟล์ (หน้า 61):</b> {{GRAY}}<br><b>คีย์ (หน้า 45):</b> <b>Probably C (same as 246)</b> · \"Same as 246\" (ไฟล์พิมพ์เลขตัวเอง น่าจะหมายถึง #245: ชานิ้วโป้งกับนิ้วชี้ตาม dermatome C6 ร่วมกับ neck flexion แล้วปวดมากขึ้น → disc herniation) · <b>เพิ่มเติม:</b> คนไข้มี Red flag คือ 57 y/o -&gt; นึกถึง Tumor, Infection, Trauma ได้มากขึ้น แต่ clinical รายนี้ทำให้นึกถึงข้อ C มากกว่าข้ออื่น<br><b>สไลด์ที่แปะ \"Red flag sign*\":</b> Age: &lt;20 or &gt;50 · Trauma → Plain film +- CT, MRI · Night pain, Rest pain / History of malignancy / Constitutional symptoms → Lab: ESR, CRP, ALP; Plain film +- CT, MRI · Progressive neurodeficit → Urgent MRI + surgery<br><b>ลายมือบนสไลด์:</b> เหนือหัวข้อ \"พบน้อย → บางคนเลยไม่ซัก แต่ถ้า detect ได้ คือเปลี่ยนชีวิตคนไข้\" (ตัวเล็กมาก อ่านได้ใจความ) · เหนือ Night pain \"สงสัย infx/tumor\"<br><b>ไฟล์โจทย์ฉบับที่มีลายมือ:</b> ไฮไลต์ข้อ B (Myofascial syndrome) · กล่องข้อความชมพูที่ติดมาในหน้านี้เป็นคำอธิบายของ #245 (Disc herniation with C6 radiculopathy) ซึ่งขัดกับไฮไลต์ · ไม่มีลายมืออื่น",
+  "interp": "ชาย 57 ปี ปวดหลังส่วนบนด้านขวา <b>ชานิ้วโป้งกับนิ้วชี้ขวา</b> และ<b>ก้มคอสุดแล้วปวดมากขึ้น</b> แม้นวดกับยาแก้ปวดช่วยได้บ้าง = <b>รากประสาท C6 ถูกกดที่คอ</b> — ถามการวินิจฉัย",
+  "why": "อาการชาที่จำกัดอยู่<b>นิ้วโป้งกับนิ้วชี้</b>ต้องมีเส้นประสาทเกี่ยวข้อง กล้ามเนื้ออย่างเดียวอธิบายไม่ได้ เมื่อรวมกับปวดบริเวณสะบักที่<b>เปลี่ยนตามการขยับคอ</b> รอยโรคจึงอยู่ที่คอ ไม่ใช่ที่ข้อมือหรือไหล่ และ dermatome นี้คือ <b>C6 จากหมอนรองกระดูกระดับ C5–C6</b> อายุเกิน 50 ปีเป็น red flag ที่ต้องซักน้ำหนักลด ไข้ ปวดกลางคืน และประวัติมะเร็งเพิ่ม · คีย์ในไฟล์ตอบ Probably C และเขียนว่า <b>clinical รายนี้ทำให้นึกถึงข้อ C มากกว่าข้ออื่น</b>",
+  "wrong": {
+   "A": "Spondylosis พบบ่อยในวัยนี้และทำให้รากถูกกดได้ แต่เป็น<b>ชื่อของความเสื่อมโดยรวม</b> ไม่ได้อธิบายชา C6 ตรงเท่าข้อ C — จะถูกถ้าเป็นหญิง 65 ปี <b>คอฝืดปวดเวลาเงย</b> X-ray มี osteophyte ไม่มีชา",
+   "B": "Myofascial pain มี <b>trigger point กดแล้วร้าว</b> แต่ไม่ทำให้ชาตาม dermatome — จะถูกถ้าเป็นหญิง 35 ปี ทำงานหน้าจอ ปวดบ่า <b>คลำได้แถบกล้ามเนื้อตึง กดแล้วปวดร้าว</b> กำลังและความรู้สึกปกติ",
+   "D": "TOS กดส่วนล่างของ brachial plexus จึง<b>ชาด้านนิ้วก้อยและกล้ามเนื้อมือลีบ</b> — จะถูกถ้าเป็นนักว่ายน้ำ 26 ปี แขนบวมคล้ำหลังซ้อมหนัก <b>subclavian vein อุดตัน</b> จากช่องซี่โครงแรกแคบ",
+   "E": "Rotator cuff injury <b>ปวดและอ่อนแรงตอนยกหรือหมุนแขน</b> ไม่ขึ้นกับการก้มคอและไม่ชานิ้ว — จะถูกถ้าเป็นชาย 60 ปี ล้มไหล่กระแทก <b>กางแขนเองไม่ขึ้น drop arm บวก</b> แต่จับยกให้ได้"
+  },
+  "trap": "ถูกคำว่านวดแล้วดีขึ้นหลอกให้ตอบ myofascial — <b>อาการชาตาม dermatome</b> ตัดโรคกล้ามเนื้อออกได้ทันที และการได้ยาแล้วดีขึ้น<b>ไม่ใช่หลักฐานแยกโรค</b> เพราะรากประสาทที่ถูกกดก็ดีขึ้นได้",
+  "summary": [
+   "ปวดหลังส่วนบน + ชานิ้วโป้ง–ชี้ + สัมพันธ์กับคอ → <b>C6 radiculopathy</b>",
+   "ชา = รอยโรคที่<b>เส้นประสาทหรือรากประสาท</b> · myofascial pain ปวดร้าวได้แต่ <b>ตรวจ sensory ปกติ</b>",
+   "Red flags: <b>อายุ &lt;20 หรือ &gt;50 ปี</b>, บาดเจ็บ, มะเร็ง, ไข้ น้ำหนักลด, ปวดกลางคืน, อ่อนแรงมากขึ้น",
+   "มี red flag ของการติดเชื้อหรือมะเร็ง → <b>ส่ง ESR, CRP, ALP</b> ร่วมกับ X-ray แล้วต่อด้วย CT หรือ MRI",
+   "อ่อนแรงเพิ่มเร็วหรือมี myelopathy → <b>MRI ด่วนและปรึกษาผ่าตัด</b>",
+   "คอเสื่อมในคนอายุมาก: <b>osteophyte ทำให้ foramen แคบ</b> ปวดมากเมื่อเงยและเอียงคอ",
+   "แยก C6 กับ carpal tunnel: C6 มี<b>ปวดคอและ reflex ลด</b> · CTS ชาถึงนิ้วกลางและแย่<b>ตอนกลางคืน</b>"
+  ],
+  "opinion": "เลือก C ตามไฟล์เฉลย <b>มั่นใจสูง</b> ฉบับลายมือไฮไลต์ B แต่กล้ามเนื้ออย่างเดียว<b>ไม่ทำให้ชานิ้วโป้งกับนิ้วชี้</b> จุดกำกวมคือโจทย์เขียน right upper quadrant ซึ่งน่าจะหมายถึงหลังส่วนบนขวา ไม่ใช่ท้อง",
+  "mnemonic": "<b>\"มีชา = มีเส้นประสาท · นวดหายไม่ได้แปลว่ากล้ามเนื้อ\"</b>",
+  "guide": "North American Spine Society. Evidence-Based Clinical Guidelines: Cervical Radiculopathy from Degenerative Disorders (2010); Harrison's Principles of Internal Medicine 22nd ed. 2025 (Back and Neck Pain)",
+  "variants": [
+   "ชาย 57 ปี ปวดคอมากตอนกลางคืน น้ำหนักลด เคยเป็นมะเร็งปอด → <b>MRI หา spinal metastasis</b>",
+   "C6 radiculopathy ปวดมา 2 สัปดาห์ กำลังปกติ ไม่มี red flag → <b>ยาแก้ปวดและกายภาพบำบัด</b>",
+   "หญิง 50 ปี เบาหวาน ไข้ ปวดคอมาก ขาอ่อนแรง → <b>spinal epidural abscess</b>",
+   "หญิง 45 ปี ปวดทั่วตัว 6 เดือน นอนไม่หลับ ตรวจข้อปกติ → <b>fibromyalgia</b>"
+  ]
+ },
+ "2024|Apr|247": {
+  "ans": "A",
+  "tags": [
+   "2.3.13 Musculoskeletal & connective tissue"
+  ],
+  "notes": "<b>โจทย์ที่พิมพ์ในไฟล์ (หน้า 62):</b> {{GRAY}}<br><b>คีย์ (หน้า 45):</b> <b>A</b> · TLDR: Shooting pain at Rt.elbow worsen w/ gripping, lifting for weeks, PE: Tenderness at <b>Rt.lateral epicondyle</b> -&gt; Tennis elbow · S&amp;S: no Hx of trauma or neck pain · A.) ✅ Tennis elbow (Lateral epicondylitis): เกิดจาก Inflammation &amp; Degeneration of <b>Extensor Group</b> ซึ่งมีจุดเกาะอยู่ที่บริเวณ Lateral Epicondyle ทำให้มี Tenderness หรือ Pain บริเวณนั้นได้ ซึ่งปกติอาการจะ Worsen with gripping, Pronation, radial deviation = หมุนลูกบิดประตู เป็นต้น · ตรวจร่างกาย 1. <b>Middle finger test</b> -&gt; ให้ Resist มืออีกข้างซึ่งมา Extend PIP joint of middle finger 2. <b>Cozen test</b> -&gt; Resisted wrist extension w/ elbow flexion · Mx: Avoid pain inducing activities; Med: NSAID +- steroid injection; Modalities: U/S, hot pack, TENS, ESWT; Stretching exercise; Tennis elbow strap · B). ควรมีอาการเช่น Sensory loss, weakness ของ Nerve มากกว่า และพอมี Tenderness ที่จุดเกาะกล้ามเนื้อค่อนข้างนึกถึง Muscle มากกว่า · C). Overuse injury: อ่ะก็ถูก แต่กว้างไป · D). ควรมี Radicular pain, dermatomal distribution ที่สำคัญคือไม่มีปวดคอ เลยนึกถึงได้น้อยลง · E). มี Pain, Tenderness ได้ แต่ควรมี Swelling ด้วย แต่ที่สำคัญคือ Bursa ของแขนก็คือข้อศอก ดังนั้นจุดที่เจ็บและบวมควรเป็น Posterior aspect มากกว่า Lateral epicondyle ในโจทย์<br><b>ภาพที่แปะ (เทียบสองโรค):</b> <b>Tennis Elbow</b> — Lateral Epicondylitis · Located on the outside of the elbow · Affects the extensor tendons · Occurs due to repetitive wrist extension and gripping · Common in tennis, using tools, or typing · Pain worsens with activities like lifting, gripping, or twisting the forearm | <b>Golfer's Elbow</b> — Medial Epicondylitis · Located on the inside of the elbow · Affects the flexor tendons · Occurs due to repetitive wrist flexion and gripping · Common in golf, throwing, or weightlifting · Pain worsens with activities that involve flexing the wrist, squeezing, or lifting objects in wrist flexion<br><b>ไฟล์โจทย์ฉบับที่มีลายมือ:</b> ไฮไลต์ข้อ A · ไฮไลต์ในโจทย์: \"in her right elbow.\", \"right lateral epicondyle.\" · ไม่มีลายมืออื่น<br><b>ฉบับ recall ต่างตรง:</b> จำว่าปวดศอกขวาแต่กดเจ็บที่ <b>left</b> lateral epicondyle (\"โจทย์ให้ rt/lt มางี้จริงๆ\") และไม่มีช้อย Bursitis",
+  "interp": "แม่บ้าน 45 ปี ปวดศอกขวามาหลายสัปดาห์ <b>กำหรือยกของแล้วปวดมากขึ้น</b> กดเจ็บที่ <b>lateral epicondyle</b> ไม่ปวดคอและไม่เคยบาดเจ็บ = <b>tennis elbow</b> — ถามการวินิจฉัย",
+  "why": "เวลากำมือแน่น กล้ามเนื้อกระดกข้อมือต้องเกร็งเพื่อล็อกข้อมือไว้ แรงจึงไปลงที่<b>จุดเกาะของ ECRB ตรง lateral epicondyle</b> งานบ้านที่บิดผ้า ยกหม้อ หรือถือถุงซ้ำ ๆ ทำให้เอ็นเสื่อมสะสม อายุ 35–55 ปีพบมากที่สุด ยืนยันได้ด้วย<b>การต้านกระดกข้อมือ (Cozen)</b> หรือต้านเหยียดนิ้วกลางแล้วเจ็บที่เดิม และการ<b>ไม่ปวดคอ ไม่ชา</b>ช่วยตัดรากประสาทออก โดยไม่ต้องส่ง X-ray · คีย์ในไฟล์ตอบ A และเขียนว่า<b>กดเจ็บที่ Rt. lateral epicondyle → Tennis elbow</b>",
+  "wrong": {
+   "B": "Peripheral neuritis ต้องมี<b>ชาหรืออ่อนแรงตามเส้นประสาท</b> ไม่ใช่กดเจ็บที่จุดเกาะเอ็น — จะถูกถ้าเป็นชาย 50 ปี ดื่มสุราหนัก <b>แสบและชาปลายมือปลายเท้าสองข้าง</b> reflex ข้อเท้าหาย",
+   "C": "Overuse injury เป็น<b>คำกว้างที่บอกกลไก ไม่ใช่ชื่อโรค</b> ในเมื่อมีช้อยที่จำเพาะกว่าจึงไม่เลือก — จะถูกถ้าเป็นนักวิ่ง 20 ปี เพิ่มระยะเร็ว <b>ปวดหน้าแข้งกระจายหลายจุด</b> โดย X-ray ปกติ",
+   "D": "Cervical disc syndrome ต้องมี<b>ปวดคอร้าวลงแขนและชาตาม dermatome</b> ซึ่งโจทย์บอกว่าไม่ปวดคอ — จะถูกถ้าเป็นหญิง 48 ปี <b>เงยหรือเอียงคอแล้วร้าวถึงนิ้วโป้ง</b> กดศอกไม่เจ็บ",
+   "E": "Bursa ที่อักเสบบ่อยอยู่<b>หลังศอกตรง olecranon</b> และเห็นเป็นถุงบวม — จะถูกถ้าเป็นชาย 55 ปี เป็นเกาต์ <b>ปลายศอกด้านหลังบวมนุ่มเป็นถุง</b> กดเจ็บ แต่งอเหยียดศอกได้"
+  },
+  "trap": "ลังเลระหว่าง A กับ overuse injury เพราะเป็นความจริงทั้งคู่ — ข้อที่ถามการวินิจฉัยให้เลือก<b>ชื่อโรคที่จำเพาะที่สุด</b> และคำว่า shooting pain <b>ไม่ได้แปลว่าเป็นเส้นประสาท</b>เสมอไป",
+  "summary": [
+   "กำหรือยกของแล้วปวดศอกด้านนอก + กดเจ็บ lateral epicondyle → <b>tennis elbow</b>",
+   "ตรวจ: <b>Cozen</b> (ต้านกระดกข้อมือ) · <b>Maudsley</b> (ต้านเหยียดนิ้วกลาง) · Mill (ยืดเอ็นโดยงอข้อมือ)",
+   "วินิจฉัยจาก<b>ประวัติและตรวจร่างกาย</b> ไม่ต้องถ่ายภาพถ้าอาการตรงแบบ",
+   "รักษาแรก: <b>ปรับการใช้มือและออกกำลังเอ็นแบบลงแรง</b> ยกของโดยหงายฝ่ามือช่วยลดปวด",
+   "ฉีด steroid: <b>ดีขึ้นระยะสั้นแต่ผลที่ 1 ปีแย่กว่า</b>และกลับเป็นซ้ำมากกว่า จึงไม่ใช่ทางเลือกแรก",
+   "รักษาไม่หายและ<b>กดเจ็บต่ำกว่า epicondyle 3–5 ซม.</b> → คิดถึง radial tunnel syndrome",
+   "พยากรณ์: ส่วนใหญ่<b>หายใน 1 ปี</b> · ปรึกษาผ่าตัดเมื่อรักษาเต็มที่ 6–12 เดือนแล้วไม่ดีขึ้น"
+  ],
+  "opinion": "เห็นด้วยกับคีย์ A <b>มั่นใจสูง</b> สองแหล่งตรงกัน ฉบับ recall บอกว่าข้างที่กดเจ็บกับข้างที่ปวดไม่ตรงกัน ซึ่งน่าจะพิมพ์ผิดในข้อสอบ และ<b>ไม่เปลี่ยนคำตอบ</b> เพราะไม่มีช้อยอื่นที่อธิบายตำแหน่งนี้ได้",
+  "mnemonic": "<b>\"Tennis = ด้านนอก กระดกข้อมือ · Golf = ด้านใน งอข้อมือ\"</b>",
+  "guide": "Coombes BK, et al. Corticosteroid injection, physiotherapy, or both in lateral epicondylalgia (JAMA 2013;309:461–469); Bisset L, et al. (BMJ 2006;333:939)",
+  "variants": [
+   "หญิง 32 ปี เลี้ยงลูกอ่อน ปวดโคนนิ้วโป้ง กำนิ้วโป้งแล้วเอียงข้อมือเจ็บ → <b>de Quervain tenosynovitis</b>",
+   "ชาย 30 ปี ล้มมือยัน กดเจ็บด้านนอกศอก หงายมือไม่ได้ → <b>radial head fracture</b>",
+   "หญิง 50 ปี ตื่นมานิ้วนางงอค้าง เหยียดแล้วดีดดังกึก → <b>trigger finger</b>",
+   "ชาย 42 ปี ยกของหนักแล้วเสียงดังที่ข้อพับศอก หงายมืออ่อนแรง → <b>distal biceps rupture</b>"
+  ]
+ },
+ "2024|Apr|248": {
+  "ans": "D",
+  "tags": [
+   "2.3.18 Injury & poisoning",
+   "2.3.13 Musculoskeletal & connective tissue"
+  ],
+  "notes": "<b>โจทย์ที่พิมพ์ในไฟล์ (หน้า 62):</b> {{GRAY}}<br><b>คีย์ (หน้า 46):</b> <b>D</b> · TLDR: Middle ⅓ clavicle fracture, w/o indication for surgery -&gt; Figure of eight / <b>Arm sling</b> · Clavicle fracture ปกติจะแบ่งด้วย <b>Allman classification</b> ได้แก่ 1. <b>Type I: Fracture of middle clavicle (m/c)</b> 2. Type II: Fracture of distal ⅓ of clavicle 3. Type II [ในไฟล์พิมพ์ II แต่หมายถึง III]: Fracture of medial ⅓ of clavicle · รายนี้เป็น Type I, <b>Indication for surgery</b> ได้แก่ (Ref Orthopaedic Trauma จุฬา) 1.) Open fracture 2.) Neurovascular damage บริเวณ Subclavian · ข้อบ่งชี้รองได้แก่ 1.) ผิวหนังเป็นอันตราย หรือ ตึงมาก 2.) Fracture ชนิดเลื่อน ซึ่งแยกออกจากกัน และ ร่วมกับคอ Scapula หัก 3.) กลไกการยึดหัวไหล่มีการฉีกขาดสองแห่ง (Double disruption) · <b>Surgical Tx:</b> ORIF จะใช้ K-wire หรือ compression plate and screw · ในรายนี้ไม่มีลักษณะในข้อบ่งชี้จึงควรรักษาด้วย <b>Conservation Tx:</b> Figure of eight หรือ Arm sling (ใช้ได้เหมือนกันแต่ปกติเหมาะกับการใช้ใน Type II มากที่สุด) · จึงตอบ D) · <b>Type II:</b> จะมีความสัมพันธ์กับ Coracoclavicular ligament injury มี Indication for Sx คือมีการ Displaced มาก หรือมี Coracoclavicular ligament injury (ตั้งแต่ Rockwood II ขึ้นไป) · Sx treatment: plate and screw หรือ หากชิ้นเล็กใช้การเย็บซ่อมยึดตรึงกับ Ligament ได้ · Conservative Tx: Arm sling · <b>Type III:</b> อยู่ใกล้กับบริเวณ Mediastinum · Indication for Sx: Displacement, โดยเฉพาะ Posterior displacement เข้าไปบริเวณ Mediastinum · Sx treatment: ORIF · Conservative: Figure Eight<br><b>ไฟล์โจทย์ฉบับที่มีลายมือ:</b> ไฮไลต์ข้อ D · ไฮไลต์ในโจทย์: \"his shoulder.\", \"fracture in the middle third of the clavicle with inferior displacement and anterior angulation\" · ไม่มีลายมืออื่น",
+  "interp": "เด็กชาย 10 ปี ตกจักรยาน <b>ไหปลาร้าหักกลางท่อน เคลื่อนและโก่ง</b> แต่ผิวหนังไม่มีแผล และโจทย์ไม่ได้บอกว่ามีเส้นเลือดหรือเส้นประสาทบาดเจ็บ = <b>closed midshaft clavicle fracture ในเด็ก</b> — ถามการรักษา",
+  "why": "กระดูกเด็กมี<b>เยื่อหุ้มกระดูกหนาและปรับรูปได้มาก</b> ไหปลาร้าหักกลางท่อนจึงติดเกือบทุกราย แม้ปลายกระดูกเคลื่อน ปลายด้านในถูก sternocleidomastoid ดึงขึ้น ส่วนด้านนอกถูกน้ำหนักแขนดึงลง การรักษาคือ<b>ใส่ arm sling พักแขน 3–4 สัปดาห์</b> ให้ยาแก้ปวดและเริ่มขยับไหล่เมื่อหายปวด ผ่าตัดเก็บไว้เมื่อ<b>กระดูกทะลุผิว ผิวหนังตึงจนจะทะลุ หรือหลอดเลือดกับเส้นประสาทบาดเจ็บ</b> · คีย์ในไฟล์ตอบ D และเขียนว่า middle ⅓ <b>w/o indication for surgery → figure of eight / arm sling</b>",
+  "wrong": {
+   "A": "Shoulder spica <b>หนัก อึดอัด และไม่ได้ทำให้ไหปลาร้าติดดีกว่า sling</b> — ไม่มีสถานการณ์ใดที่ใช้เป็นตัวเลือกแรกในไหปลาร้าหักทั่วไป เพราะกระดูกชิ้นนี้<b>ติดเองได้โดยไม่ต้องตรึงแน่น</b>",
+   "B": "Plate ใช้เมื่อ<b>มีข้อบ่งชี้ผ่าตัด</b>ซึ่งรายนี้ไม่มี และเด็กไม่ได้ผลดีกว่าแต่เพิ่มแผลเป็นกับการผ่าเอาเหล็กออก — จะถูกถ้าเป็นชาย 28 ปี <b>หักแบบเปิดร่วมกับ subclavian artery บาดเจ็บ</b>",
+   "C": "K-wire ที่ไหปลาร้า<b>เลื่อนเข้าช่องอกได้</b> และกระดูกนี้ในเด็กไม่ต้องผ่า — จะถูกถ้าเป็นเด็ก 6 ปี ล้มศอกกระแทก <b>lateral condyle ของ humerus หักเคลื่อน 5 มม.</b> ต้องจัดผิวข้อให้ตรง",
+   "E": "Elastic nail เป็นการผ่าตัดแผลเล็กที่ใช้ใน<b>วัยรุ่นบางรายที่มีข้อบ่งชี้</b> ไม่ใช่เด็ก 10 ปีทั่วไป — จะถูกถ้าเป็นเด็ก 9 ปี <b>กระดูกต้นขาหักกลางท่อนแบบขวาง</b> ต้องการให้ลุกเดินเร็ว"
+  },
+  "trap": "เห็นคำว่า displacement และ angulation แล้วคิดว่าต้องผ่า — ในเด็ก<b>การเคลื่อนอย่างเดียวไม่ใช่ข้อบ่งชี้</b> ให้มองหา<b>แผลเปิด ผิวตึงซีด ชีพจรหรือความรู้สึกผิดปกติ</b> ซึ่งไม่มีในโจทย์",
+  "summary": [
+   "ไหปลาร้าหักกลางท่อนในเด็ก ไม่มีแผลเปิด → <b>arm sling</b> และยาแก้ปวด",
+   "Sling กับ figure-of-eight ติดได้ใกล้เคียงกัน แต่ <b>sling สบายกว่าและกดผิวน้อยกว่า</b>",
+   "ข้อบ่งชี้ผ่าตัด: <b>open fracture หรือผิวหนังจะทะลุ</b> · <b>หลอดเลือดหรือเส้นประสาทบาดเจ็บ</b> · ไหล่ลอย (floating shoulder) จากคอ scapula หักร่วม",
+   "Allman: I กลางท่อน (ราว <b>80%</b>) · II ปลายด้านนอก · III ปลายด้านใน",
+   "ต้องตรวจทุกราย: <b>ชีพจรแขน, brachial plexus, เสียงปอด</b> และผิวหนังเหนือรอยหัก",
+   "ปลายด้านในเคลื่อนไปหลัง: เสี่ยง<b>กดหลอดลมและหลอดเลือดใหญ่</b> → CT และผ่าตัด",
+   "บอกผู้ปกครอง: จะคลำได้<b>ก้อน callus</b> ซึ่งยุบเองใน 6–12 เดือน · งดกีฬาปะทะราว 6–8 สัปดาห์"
+  ],
+  "opinion": "เห็นด้วยกับคีย์ D <b>มั่นใจสูง</b> สองแหล่งตรงกัน ข้อสังเกตคือในเด็กจริง ๆ <b>ไม่จำเป็นต้องดึงจัดกระดูก</b> ใส่ sling อย่างเดียวก็พอ แต่ข้อนี้เป็นช้อยเดียวที่ไม่ผ่าตัดและใช้ sling",
+  "mnemonic": "<b>\"เด็กไหปลาร้าหัก → คล้อง sling · ผ่าเมื่อ เปิด–ตึง–เส้น\"</b>",
+  "guide": "AAOS Clinical Practice Guideline: Treatment of Clavicle Fractures (2022); Canadian Orthopaedic Trauma Society (J Bone Joint Surg Am 2007;89:1–10)",
+  "variants": [
+   "ชาย 30 ปี ไหปลาร้าหักกลางท่อน เคลื่อนเต็มที่ สั้นลง 2.5 ซม. ทำงานใช้แรง → <b>พิจารณา plate fixation</b>",
+   "ทารกคลอดติดไหล่ ไหปลาร้าหัก ขยับนิ้วได้ → <b>กลัดแขนเสื้อติดตัวเสื้อ หายเอง</b>",
+   "เด็ก 8 ปี ไหปลาร้าหัก ผิวซีดตึงเหนือปลายกระดูก → <b>ผ่าตัดจัดกระดูกด่วน</b>",
+   "เด็ก 5 ปี supracondylar fracture มือซีด คลำชีพจรไม่ได้ → <b>จัดกระดูกและใส่ pin ฉุกเฉิน</b>"
+  ]
+ },
+ "2024|Apr|249": {
+  "ans": "B",
+  "tags": [
+   "2.3.6 Nervous system",
+   "2.3.13 Musculoskeletal & connective tissue"
+  ],
+  "notes": "<b>โจทย์ที่พิมพ์ในไฟล์ (หน้า 62):</b> {{GRAY}}<br><b>คีย์ (หน้า 46):</b> <b>B</b> · TLDR: Thenar atrophy, decrease sensation in median nerve area, -&gt; Carpal tunnel · S&amp;S: Numbness in Lt.hand, U/D T2DM 2yrs · PE: Atrophy of thenar eminence, Decreased pinprick sensation in the thumb to the middle finger of Lt. hand · ผู้ป่วยมาด้วย <b>Unilateral sensory loss</b> (Numb Lt. hand) ทำให้นึกถึง Polyneuropathy ได้น้อยลง ไม่ว่าจะเป็น A. Vitamin B12 def -&gt; peripheral neuropathy, และ C. Diabetic polyneuropathy -&gt; gloves and stocking pattern · โดยช้อยส์ที่เหลือเป็น Unilateral pattern ทั้งหมดจึงต้องมาแยกกันว่า Lesion โดนบริเวณใดบ้าง ตรวจร่างกายพบว่ามี <b>Decrease sensation thumb-&gt;middle finger, Thenar atrophy</b> · B.) Carpal tunnel syndrome: lesion จะอยู่ที่ Middle nerve [ในไฟล์พิมพ์ Middle หมายถึง Median] ซึ่งรับ Sensory ที่บริเวณ <b>นิ้วโป้งถึงนิ้วกลาง + ½ นางพอดี</b>, รวมถึงมี Sign คือ <b>Thenar Atrophy</b> ทำให้นึกถึงมากที่สุด ✅ · D.) Cervical radiculopathy: ถึงแม้มักจะมี Unilateral presentation แต่ปกติควรมี <b>Radicular pain</b> ด้วยซึ่งในนี้ไม่มีจึงนึกถึงได้น้อยลง นอกจากนี้บริเวณที่กระทบจะเป็นลักษณะ <b>Dermatomal</b> ซึ่งไม่ตรงกับในรายนี้ · E.) Ulnar nerve neuropathy: ไม่ว่าจะ Guyon canal syndrome หรือ Cubital tunnel syndrome ก็ควรส่งผลที่<b>นิ้วก้อยและนิ้วนาง</b> ซึ่ง Ulnar nerve เลี้ยง<br><b>ภาพที่แปะ:</b> (1) แผนที่ความรู้สึกของมือ Median nerve / Ulnar nerve / Radial nerve (2) ภาพ carpal tunnel: Median nerve, Ligament, Tendons, Tendon sheath, Carpal bones, Area of numbness and pain (shaded) และภาพตัดขวาง (3) dermatome แขน C3–T1 (4) ภาพ Ulnar nerve — Symptoms: muscle weakness, decreased grip strength, clumsiness, muscle wasting, numbness, pain and tingling (paresthesia) in hand → clawing of the fourth and fifth fingers, permanent disability · Pathophysiology: compressive neuropathy anywhere along length of ulnar nerve · Causes at the elbow: cubital tunnel syndrome (elbow injuries, bone and joint disease, repeated bending, excessive leaning), diabetes, hereditary neuropathy with pressure palsies (HNPP) · Causes at the wrist: direct trauma, laceration, ganglion cysts, ulnar tunnel syndrome, distal vascular anomalies, some joint conditions, chronic and repeated external pressure<br><b>ไฟล์โจทย์ฉบับที่มีลายมือ:</b> ไฮไลต์ข้อ B · ลายมือแดงข้างข้อ B \"DM, RA, ↓thyroid\" · ไฮไลต์ในโจทย์: T2DM, 2, \"atrophy of the thenar eminence and decreased pinprick sensation\", \"thumb to middle finger of her left\"",
+  "interp": "หญิง 50 ปี เบาหวาน 2 ปี <b>มือซ้ายข้างเดียว</b> thenar ลีบและ pinprick ลดที่<b>นิ้วโป้งถึงนิ้วกลาง</b> ขณะที่มือขวาและเท้าปกติ = <b>median nerve ถูกกดที่ข้อมือ</b> — ถามการวินิจฉัย",
+  "why": "ให้ไล่จากการกระจายของอาการ มือข้างเดียวโดยเท้าปกติแปลว่าเป็น<b>เส้นประสาทเส้นเดียว ไม่ใช่ polyneuropathy</b> พื้นที่ชาโป้งถึงกลางกับกล้ามเนื้อ thenar คือเขตของ <b>median nerve</b> ซึ่งถูกกดบ่อยที่สุดในอุโมงค์ข้อมือที่มีเอ็น 9 เส้นอยู่ร่วมกัน เบาหวานทำให้เอ็นหนาและเส้นประสาทเปราะต่อแรงกด เมื่อ<b>กล้ามเนื้อลีบแล้วจัดเป็นขั้นรุนแรง</b> จึงควรส่งผ่าตัดคลายอุโมงค์ · คีย์ในไฟล์ตอบ B และเขียนว่า <b>thenar atrophy, decrease sensation in median nerve area → carpal tunnel</b>",
+  "wrong": {
+   "A": "ขาด B12 ทำลาย<b>dorsal column และเส้นประสาทยาวสองข้างเท่ากัน</b> มักเริ่มที่เท้า — จะถูกถ้าเป็นหญิง 58 ปี กินมังสวิรัติเคร่ง <b>เสีย vibration ที่เท้าสองข้าง Romberg บวก</b> MCV 118",
+   "C": "Diabetic polyneuropathy เริ่มที่<b>เท้าสองข้างแบบถุงเท้า</b> มือชาทีหลังเมื่อระดับชาขึ้นถึงเข่า แต่รายนี้เท้าปกติ — จะถูกถ้าเป็นชาย 62 ปี เบาหวานคุมไม่ดี 12 ปี <b>monofilament ที่เท้าไม่รู้สึกสองข้าง</b>",
+   "D": "C6–C7 radiculopathy ชาคล้ายกันแต่มี<b>ปวดคอร้าวลงแขน และ biceps หรือ triceps อ่อนแรง</b> โดย thenar ไม่ลีบเดี่ยว ๆ — จะถูกถ้าเป็นหญิง 52 ปี <b>Spurling บวก triceps reflex ลด</b>",
+   "E": "Ulnar neuropathy ชา<b>นิ้วก้อยและครึ่งนิ้วนาง</b> กล้ามเนื้อที่ลีบคือ interossei กับ hypothenar — จะถูกถ้าเป็นนักปั่นจักรยาน 40 ปี กดฝ่ามือนาน <b>กางนิ้วไม่ออก หนีบกระดาษไม่อยู่</b>"
+  },
+  "trap": "ให้เบาหวานมาเพื่อล่อไปที่ polyneuropathy และ B12 จาก metformin — แต่<b>ข้างเดียวและเท้าปกติ</b>ตัดทั้งสองออก เบาหวานในข้อนี้เป็นเพียง<b>ปัจจัยเสี่ยงของ carpal tunnel</b>",
+  "summary": [
+   "มือข้างเดียว + ชาโป้งถึงกลาง + thenar ลีบ → <b>carpal tunnel syndrome ขั้นรุนแรง</b>",
+   "อาการแรกเริ่ม: <b>ชาหรือปวดจนตื่นกลางคืน สะบัดมือแล้วดีขึ้น</b> (flick sign)",
+   "แยกจาก C6–C7 radiculopathy: CTS <b>ไม่มีปวดคอ reflex ปกติ</b> และชาครึ่งนิ้วนางเฉพาะฝั่งนิ้วกลาง",
+   "แยกจากการกดที่แขนท่อนล่าง: CTS <b>ผิวฝ่ามือตรงโคนนิ้วโป้งไม่ชา</b> เพราะแขนงนี้ไม่ผ่านอุโมงค์",
+   "ปัจจัยเสี่ยง: <b>เบาหวาน, RA, hypothyroid</b>, ตั้งครรภ์, อ้วน และงานที่งอข้อมือซ้ำ ๆ",
+   "ยืนยันด้วย <b>nerve conduction study</b> เมื่ออาการไม่ชัดหรือก่อนวางแผนผ่าตัด",
+   "รักษา: อาการน้อยใช้ <b>splint กลางคืน ± ฉีด steroid</b> · ลีบหรืออ่อนแรง → <b>ผ่าตัด</b>"
+  ],
+  "opinion": "เห็นด้วยกับคีย์ B <b>มั่นใจสูง</b> สองแหล่งตรงกัน และตรงกับข้อเดียวกันในปี 2025 สิ่งที่ควรทำเพิ่มคือ<b>คัดกรอง neuropathy ที่เท้าทุกปี</b> เพราะเบาหวานชนิดที่ 2 อาจมีภาวะนี้ตั้งแต่วันที่วินิจฉัย",
+  "mnemonic": "<b>\"โป้งลีบ ชาโป้ง–ชี้–กลาง ข้างเดียว = median ที่ข้อมือ\"</b>",
+  "guide": "AAOS Clinical Practice Guideline: Management of Carpal Tunnel Syndrome 2024; Padua L, et al. (Lancet Neurol 2016;15:1273–84)",
+  "variants": [
+   "หญิง 50 ปี CTS thenar ลีบ อ่อนแรง รักษาอย่างไรต่อ → <b>carpal tunnel release</b>",
+   "หญิง 45 ปี CTS สองข้าง น้ำหนักขึ้น ขี้หนาว ท้องผูก ผิวแห้ง → <b>ตรวจ TSH หา hypothyroidism</b>",
+   "ชาย 35 ปี เมาหลับทับแขน ตื่นมาข้อมือตก ชาหลังมือ → <b>radial nerve palsy</b>",
+   "ชาย 55 ปี มือลีบสองข้าง กล้ามเนื้อเต้นพลิ้ว reflex ไว ไม่ชาเลย → <b>ALS</b>"
+  ]
+ }
+}
