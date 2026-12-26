@@ -1154,3 +1154,38 @@ body{overflow-wrap:break-word}
 .pqbar .pqt{flex:1 1 220px;min-width:0;font-size:13px;color:var(--muted)}
 .pqbar .pqt b{display:block;font-family:var(--num);font-size:16px;color:var(--form)}
 .pqbar .btn{white-space:normal;text-align:left}
+
+/* ทดนอกกล่อง (27 Dec 2026) — site/scratch.js */
+.note[data-kind="pre"] .ntabs{flex-wrap:wrap}
+.ntabs [data-ox]{border-style:dashed;border-color:var(--form);color:var(--form)}
+.ntabs [data-ox][aria-pressed="true"]{border-style:solid;border-color:var(--form);background:var(--form);color:var(--paper)}
+.ntabs [data-ox][aria-pressed="true"].has::after{color:var(--paper)}
+.oxhint{margin:0 0 8px;line-height:1.6}.oxhint b{color:var(--ink);font-weight:600}
+.nclr{display:flex;flex-wrap:wrap;gap:4px 18px;margin-top:6px}
+.nclr .link{background:none;border:0;padding:4px 0;font-size:13.5px;color:var(--wrong);text-decoration:underline;cursor:pointer}
+.oxgap{height:0}
+.oxlay{position:absolute;left:0;top:0;overflow:hidden;pointer-events:none;z-index:5}
+.oxsvg{position:absolute;left:0;top:0;width:100%;height:100%;overflow:visible;pointer-events:none}
+.oxsvg path{fill:none;stroke-linecap:round;stroke-linejoin:round}
+.oxt{position:absolute;pointer-events:none;border-radius:5px}
+.oxt textarea{display:block;margin:0;padding:1px 6px;border:1px solid transparent;border-radius:5px;background:transparent;color:inherit;font:500 16px/1.5 var(--body);resize:none;overflow:hidden;pointer-events:none;-webkit-user-select:text;user-select:text;outline:0;box-shadow:none;opacity:1}
+.oxx{display:none;position:absolute;right:-13px;top:-15px;width:28px;height:28px;border-radius:50%;border:1.5px solid var(--rule);background:var(--sheet);color:var(--wrong);font-size:17px;line-height:1;padding:0;cursor:pointer}
+.oxtype .oxt{pointer-events:auto;cursor:text}
+.oxtype .oxt textarea{border:1px dashed var(--form)}
+.oxtype .oxt.ed textarea{pointer-events:auto;border-style:solid;background:var(--sheet)}
+.oxtype .oxt.ed .oxx{display:block}
+.oxt.lift{z-index:3;transform:scale(1.05);box-shadow:0 8px 20px rgba(0,0,0,.28);background:var(--sheet);cursor:grabbing!important;transition:transform .12s}
+.oxpv{position:absolute;border:1.5px dashed var(--form);border-radius:5px;background:var(--form-soft);opacity:.6}
+.oxon body{touch-action:none}
+.oxon #main{touch-action:none;-webkit-user-select:none;user-select:none;-webkit-touch-callout:none;cursor:crosshair}
+.oxon #main .opt{cursor:inherit}.oxon #main .opt:hover{background:transparent}.oxon #main .opt.correct:hover{background:var(--right-soft)}.oxon #main .opt.wrongpick:hover{background:var(--wrong-soft)}
+.oxon #main :is(textarea,input){-webkit-user-select:text;user-select:text}
+.oxon.oxtype #main{cursor:text}.oxon #main :is(button,.bub,a,summary){cursor:pointer}
+.oxbar{position:fixed;left:50%;transform:translateX(-50%);z-index:16;display:flex;align-items:center;gap:3px;padding:4px;max-width:calc(100vw - 8px);border:1.5px solid var(--form);border-radius:12px;background:var(--sheet);box-shadow:0 4px 16px rgba(0,0,0,.18)}
+.oxbar button{min-width:36px;height:38px;padding:0 4px;border:0;border-radius:8px;background:transparent;font-size:17px;line-height:1;color:var(--ink);cursor:pointer;display:grid;place-items:center}
+.oxbar button[hidden]{display:none}.oxbar button:disabled{opacity:.3}
+.oxbar button[aria-pressed="true"]{background:var(--form-soft);box-shadow:inset 0 0 0 1.5px var(--form)}
+.oxbar i{width:1px;height:22px;background:var(--rule)}
+.oxbar .dot{width:16px;height:16px;border-radius:50%;display:block}
+body.kbup .oxbar{display:none}
+@media (max-width:380px){.oxbar{gap:1px}.oxbar button{min-width:32px}}
