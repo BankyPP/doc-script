@@ -1,0 +1,667 @@
+{
+ "2025|Apr|127": {
+  "ans": "A",
+  "tags": [
+   "2.3.17 Congenital & chromosomal",
+   "2.3.14 Genitourinary"
+  ],
+  "face": [
+   [
+    "knl25a_127b"
+   ]
+  ],
+  "flag": "สองแหล่งตอบต่างกัน: ไฟล์เฉลยตอบ A (follow-up) ส่วนไฟล์โจทย์ฉบับลายมือวง A แต่ไฮไลต์ B (orchidopexy) — เว็บตอบ A เพราะยังเป็นทารกแรกเกิด ผ่าเมื่อยังไม่ลงที่ 6 เดือน",
+  "notes": "<b>โจทย์ที่พิมพ์ในไฟล์ (หน้า 68):</b> {{GRAY}}<br><b>คีย์ (หน้า 24):</b> <b>A</b> · Dx: Undescended testis · ปกติจะให้เวลาน้องไหลลงมาเองได้ถึง 6 เดือน (ก็ตอนมาตรวจ well baby clinic นั่นแหละ) ถ้าหลังจากนั้นยังไม่สำเร็จก็จะ orchiopexy เพื่อลดโอกาสการเป็น testicular cancer ตอนโตขึ้น<br><b>สไลด์ที่แปะ (Undescended testis):</b> Treatment if not descended at 6 mo · Complication: malignancy, tortion, infertility · <b>Treatment : orchidopexy at 6 mo to 15 mo</b> · Surgery: high undescend testis or ectopic or palpable testis · ภาพถ่ายทารกที่ถุงอัณฑะข้างหนึ่งแบนเล็กกว่าอีกข้าง (ไม่แสดงภาพในเว็บ)<br><b>ลายมือ/ไฮไลต์:</b> ในไฟล์เฉลยไม่มีลายมือ เลข 6 บนสไลด์เป็นสีแดง<br><b>ไฟล์โจทย์ฉบับที่มีลายมือ:</b> วงข้อ <b>A. Follow-up</b> · ไฮไลต์เหลืองข้อ <b>B. Orchidopexy</b>",
+  "interp": "ทารกแรกเกิดครบกำหนด อัณฑะขวาไม่อยู่ในถุง แต่<b>คลำได้ก้อนรูปไข่ขยับได้ที่ขาหนีบ</b> อีกข้างปกติ = <b>undescended testis ข้างเดียวแบบคลำได้</b> — ถามว่าตอนแรกเกิดควรทำอะไร",
+  "why": "อัณฑะเคลื่อนจากช่องท้องลงถุงในไตรมาสที่ 3 และยังลงต่อได้หลังคลอดจาก <b>testosterone ที่สูงขึ้นชั่วคราวในช่วงเดือนแรก ๆ (mini-puberty)</b> ทารกแรกเกิดจึงควร<b>นัดติดตามจนอายุ 6 เดือน</b> (นับอายุแก้ไขถ้าคลอดก่อนกำหนด) หลังจากนั้นโอกาสลงเองน้อยมาก จึงส่งทำ <b>orchidopexy ช่วงอายุ 6–18 เดือน</b> เพื่อรักษาเซลล์สร้างอสุจิ ลดเสี่ยงมะเร็ง และทำให้คลำตรวจได้ง่าย · คีย์ในไฟล์ตอบ A และเขียนว่าให้เวลาลงมาเองได้ถึง 6 เดือน",
+  "wrong": {
+   "B": "Orchidopexy เป็นการรักษาที่ถูก แต่<b>ผ่าตั้งแต่แรกเกิดเร็วเกินไป</b>เพราะอัณฑะยังลงเองได้ และเพิ่มความเสี่ยงจากดมยา — จะถูกถ้าเป็นเด็กชาย <b>อายุ 9 เดือน</b> อัณฑะขวายังคลำได้ที่ขาหนีบและดึงลงถุงไม่ได้",
+   "C": "Ultrasound <b>ไม่เปลี่ยนแผนรักษา</b>เมื่อคลำอัณฑะได้แล้ว และแม้คลำไม่ได้ก็ยังตัดอัณฑะในช่องท้องออกไม่ได้ — จะถูกถ้าเป็นทารก<b>อวัยวะเพศกำกวม</b> ต้องหามดลูกและต่อมหมวกไตอย่างเร่งด่วน",
+   "D": "Chromosome study ใช้เมื่อสงสัย <b>disorder of sex development</b> แต่รายนี้เป็นข้างเดียว คลำได้ และอีกข้างปกติ — จะถูกถ้าเป็นทารกที่<b>คลำอัณฑะไม่ได้ทั้งสองข้าง</b> หรือมี hypospadias ร่วมด้วย",
+   "E": "ฮอร์โมน hCG/GnRH <b>ได้ผลน้อยและไม่แนะนำให้ใช้เหนี่ยวนำอัณฑะลงถุง</b> — ไม่มีสถานการณ์ใดที่ใช้เป็นการรักษาแรกแทนผ่าตัด เพราะ<b>แนวทาง AUA และ EAU ให้ผ่าตัดเป็นมาตรฐาน</b>"
+  },
+  "trap": "เห็นคำว่า undescended testis แล้วตอบ orchidopexy ทันที — ให้<b>ดูอายุตอนที่มา</b>ก่อน แรกเกิดถึง 6 เดือนคือ<b>รอและนัดตรวจซ้ำ</b> ส่วนอีกจุดคือส่ง ultrasound ทั้งที่<b>คลำอัณฑะได้แล้ว</b>",
+  "summary": [
+   "แรกเกิดถึง 6 เดือน → <b>นัดตรวจซ้ำพร้อมวัคซีน</b> · เกิน 6 เดือนยังไม่ลง → <b>ส่งผ่าตัด</b>",
+   "Orchidopexy ทำช่วง <b>6–18 เดือน</b> (สไลด์ในไฟล์เขียน 6–15 เดือน) ยิ่งช้าเซลล์สร้างอสุจิยิ่งลด",
+   "คลำไม่ได้ข้างเดียว → ตรวจซ้ำขณะดมยา แล้วทำ <b>diagnostic laparoscopy</b> ไม่ใช่ ultrasound",
+   "คลำไม่ได้สองข้างในทารกที่ดูเป็นชาย → ต้องนึกถึง <b>congenital adrenal hyperplasia</b> ก่อนกลับบ้าน",
+   "Retractile testis: <b>ดึงลงถุงแล้วค้างได้</b> → ไม่ต้องผ่า ตรวจทุกปีเพราะอาจกลับขึ้นไปได้",
+   "ภาวะแทรกซ้อน: <b>มะเร็งอัณฑะ, มีบุตรยาก, อัณฑะบิดขั้ว</b> และไส้เลื่อนขาหนีบ",
+   "ผ่าแล้วความเสี่ยงมะเร็ง<b>ลดลงแต่ไม่หมด</b> ต้องสอนคลำตรวจเองเมื่อเข้าวัยรุ่น"
+  ],
+  "opinion": "เห็นด้วยกับคีย์ A <b>มั่นใจสูง</b> ตรงกับ AUA ที่ให้รอถึง 6 เดือน สองแหล่งขัดกันเพราะฉบับลายมือไฮไลต์ B ซึ่งใช้กับเด็กที่โตกว่านี้ <b>โจทย์ระบุ newborn ชัด</b> จึงยังไม่ใช่เวลาผ่าตัด",
+  "mnemonic": "<b>\"6 เดือนรอได้ · เกิน 6 เดือนส่งผ่า · จบก่อน 18 เดือน\"</b>",
+  "guide": "AUA Guideline: Evaluation and Treatment of Cryptorchidism (2014); EAU/ESPU Guidelines on Paediatric Urology 2026 (Undescended testes)",
+  "variants": [
+   "เด็กชาย 8 เดือน อัณฑะซ้ายคลำได้ที่ขาหนีบ ดึงลงถุงไม่ได้ → <b>orchidopexy</b>",
+   "เด็กชาย 1 ปี คลำอัณฑะขวาไม่ได้เลยแม้ตรวจซ้ำขณะดมยาสลบ ทำอะไรต่อ → <b>diagnostic laparoscopy</b>",
+   "เด็กชาย 4 ปี อัณฑะดึงลงถุงแล้วค้างอยู่ได้ → <b>retractile testis นัดตรวจทุกปี</b>",
+   "ทารกคลำอัณฑะไม่ได้สองข้าง ร่วมกับ Na ต่ำ K สูง → <b>congenital adrenal hyperplasia</b>"
+  ]
+ },
+ "2025|Apr|128": {
+  "ans": "D",
+  "tags": [
+   "2.3.16 Perinatal period",
+   "2.2 Emergency",
+   "2.3.14 Genitourinary"
+  ],
+  "flag": "สองแหล่งตอบต่างกัน: ไฟล์เฉลยตอบ D (EKG) ส่วนไฟล์โจทย์ฉบับลายมือวง E (urinary catheterization) — เว็บตอบ D เพราะ K 6.5 อันตรายต่อหัวใจและต้องประเมินก่อน",
+  "notes": "<b>โจทย์ที่พิมพ์ในไฟล์ (หน้า 68):</b> {{GRAY}}<br><b>คีย์ (หน้า 24):</b> <b>D.</b> · (ซ้ำ #108) · K 6.5 💀💀💀💀💀💀 จัดการก่อนเลย · เรื่อง cause ไม่ฉี่ค่อยว่ากัน<br><b>ลายมือ/ไฮไลต์:</b> ในไฟล์เฉลยไม่มี<br><b>ไฟล์โจทย์ฉบับที่มีลายมือ:</b> วงข้อ <b>E. Urinary catheterization</b> · ขีดไฮไลต์เหลืองทับเลขหน้าโจทย์",
+  "interp": "ทารก 16 ชั่วโมง <b>moderate HIE</b> ยังไม่มีปัสสาวะ Cr 1.5 และ <b>K 6.5 mEq/L</b> = สงสัยไตบาดเจ็บจากขาดออกซิเจนร่วมกับ <b>hyperkalemia</b> — ถามสิ่งที่ควรทำก่อนในช้อย",
+  "why": "HIE ทำให้เลือดไปไตลดลงจนเกิด <b>acute tubular necrosis</b> ไตขับ K ไม่ได้ และเซลล์ที่ขาดออกซิเจนยังปล่อย K ออกมาเพิ่ม K สูงทำให้เยื่อหุ้มเซลล์หัวใจนำไฟฟ้าผิดปกติ ไล่จาก <b>peaked T → PR ยาว → QRS กว้าง → sine wave/VF</b> จึงต้องทำ <b>EKG ทันที</b> เพื่อตัดสินว่าต้องให้ calcium gluconate เดี๋ยวนั้นหรือไม่ แล้วจึงหาสาเหตุที่ปัสสาวะไม่ออก · คีย์ในไฟล์ตอบ D และเขียนว่า <b>K 6.5 จัดการก่อนเลย</b> เรื่องสาเหตุไม่ฉี่ค่อยว่ากัน",
+  "wrong": {
+   "A": "Serum cortisol ใช้หา <b>adrenal insufficiency</b> ซึ่งทำให้ Na ต่ำ K สูงได้ แต่รายนี้สัญญาณชีพคงที่และมี HIE อธิบายได้แล้ว — จะถูกถ้าเป็นทารก 10 วัน<b>ช็อกดื้อสารน้ำ น้ำตาลต่ำ</b> Na 118 K 7",
+   "B": "Ultrasound KUB ช่วยหา<b>ทางเดินปัสสาวะอุดกั้น</b> แต่ทำทีหลังได้ เพราะไม่ใช่สิ่งที่ฆ่าเด็กในไม่กี่นาทีนี้ — จะถูกถ้าเป็นทารกชาย K ปกติ <b>คลำกระเพาะปัสสาวะโป่ง</b> และก่อนคลอดพบไตบวมน้ำสองข้าง",
+   "C": "ABG บอก <b>metabolic acidosis</b> ที่ดัน K ออกนอกเซลล์และควรส่งตามมา แต่ไม่บอกว่าหัวใจโดนพิษจาก K แล้วหรือยัง — จะถูกถ้าเป็นทารก HIE แรกคลอด <b>K ปกติ กำลังประเมินเกณฑ์ทำ cooling</b>",
+   "E": "สวนปัสสาวะแยก<b>ปัสสาวะค้างออกจากไตไม่สร้างปัสสาวะ</b>ได้ แต่ทารกปกติบางคนก็ยังไม่ปัสสาวะใน 24 ชั่วโมงแรก จึงรอหลัง EKG ได้ — จะถูกถ้าเป็นทารก 30 ชั่วโมง K 4.5 <b>คลำได้กระเพาะปัสสาวะเต็ม</b>"
+  },
+  "trap": "สะดุดที่คำว่า no urine output แล้วเลือกสวนปัสสาวะหรือ ultrasound — ให้กวาดดูค่าเลือดก่อนว่ามี<b>ค่าที่อันตรายถึงชีวิต</b>หรือไม่ <b>K 6.5 ต้องดู EKG ก่อนหาสาเหตุ</b> ส่วน Cr วันแรกยังสะท้อนค่าของแม่",
+  "summary": [
+   "Hyperkalemia ทุกวัย: <b>EKG ก่อน</b> แล้วยืนยันว่าไม่ใช่ค่าสูงลวงจากเลือดแตกขณะเจาะส้นเท้า",
+   "EKG ผิดปกติ → <b>calcium gluconate IV</b> เพื่อปกป้องหัวใจทันที ยานี้ไม่ได้ลด K",
+   "ดัน K เข้าเซลล์: <b>insulin + glucose</b>, salbutamol และแก้ acidosis · ในทารกต้องเฝ้าน้ำตาลต่ำ",
+   "เอา K ออกจากตัว: furosemide เมื่อยังมีปัสสาวะ · ไม่ตอบสนอง → <b>dialysis</b> · หยุด K ในสารน้ำทุกขวด",
+   "HIE กระทบหลายอวัยวะ: <b>สมอง ไต หัวใจ ตับ</b> ต้องตรวจเลือดและวัดปัสสาวะทุกราย",
+   "Moderate–severe HIE → <b>therapeutic hypothermia เริ่มภายใน 6 ชั่วโมง</b> นาน 72 ชั่วโมง",
+   "ทารกส่วนใหญ่ปัสสาวะครั้งแรก<b>ภายใน 24 ชั่วโมง</b> เกินกว่านี้จึงต้องหาสาเหตุจริงจัง"
+  ],
+  "opinion": "เห็นด้วยกับคีย์ D <b>มั่นใจค่อนข้างสูง</b> ฉบับลายมือวง E ซึ่งช่วยหาสาเหตุแต่ช้ากว่า จุดกำกวมคือทารกแรกเกิดมี K สูงกว่าผู้ใหญ่ได้เล็กน้อย และตัวเลือกไม่มี <b>calcium gluconate</b> จึงตอบสิ่งที่นำไปสู่การให้ยา",
+  "mnemonic": "<b>\"K สูง ดูหัวใจก่อนดูฉี่\"</b> → EKG → calcium → ดันเข้าเซลล์ → ขับออก",
+  "guide": "Nelson Textbook of Pediatrics 22nd ed. 2024 (Electrolyte disorders; Hypoxic-ischemic encephalopathy); KDIGO AKI guideline (2012)",
+  "variants": [
+   "ทารก HIE K 7.2 EKG เห็น QRS กว้าง ให้อะไรก่อน → <b>calcium gluconate IV</b>",
+   "ทารกครบกำหนด K 6.8 จากเจาะส้นเท้า EKG ปกติ อาการดี ทำอะไรต่อ → <b>เจาะซ้ำจากหลอดเลือดดำ</b>",
+   "ทารกชายคลอดแล้ว 30 ชั่วโมงไม่ปัสสาวะ กระเพาะปัสสาวะโป่ง → <b>posterior urethral valves</b>",
+   "ทารก 36 สัปดาห์ moderate HIE อายุ 3 ชั่วโมง รักษาอะไร → <b>therapeutic hypothermia</b>"
+  ]
+ },
+ "2025|Apr|129": {
+  "ans": "A",
+  "tags": [
+   "2.3.1 Infectious & parasitic"
+  ],
+  "notes": "<b>โจทย์ที่พิมพ์ในไฟล์ (หน้า 69):</b> {{GRAY}}<br><b>คีย์ (หน้า 24):</b> <b>A</b> · Imp: Infectious mononucleosis (IM) · Keyword: Downey cells, generalized lymphadenopathy, ไข้ เจ็บคอ, วัยรุ่น (Kissing disease)<br><b>ลายมือ/ไฮไลต์:</b> ในไฟล์เฉลยไม่มี<br><b>ไฟล์โจทย์ฉบับที่มีลายมือ:</b> วงข้อ <b>A. Epstein-Barr virus (EBV)</b> · ขีดเส้นใต้ \"(Downey cells)\" · ขีดไฮไลต์เหลืองทับเลขหน้าโจทย์",
+  "interp": "ชายวัยรุ่น <b>ไข้ เจ็บคอ ต่อมน้ำเหลืองโตทั่วตัว</b> 10 วัน และสเมียร์เลือดพบ <b>atypical lymphocyte (Downey cell)</b> = <b>infectious mononucleosis</b> — ถามเชื้อที่เป็นสาเหตุมากที่สุด",
+  "why": "EBV ติดทางน้ำลาย เข้า B cell ผ่าน <b>CD21</b> แล้วกระตุ้นให้ <b>CD8+ T cell</b> เพิ่มจำนวนจนเห็นเป็น atypical lymphocyte ตัวใหญ่ ไซโตพลาซึมโอบเม็ดเลือดแดง ในวัยรุ่นที่มีสามอาการหลักคือ <b>ไข้ คออักเสบ และต่อมน้ำเหลืองโต</b> EBV เป็นสาเหตุอันดับหนึ่ง ยืนยันด้วย heterophile antibody (Monospot) ถ้าลบให้ส่ง <b>VCA IgM</b> ม้ามคลำไม่ได้ก็ไม่ตัดโรคนี้ · คีย์ในไฟล์ตอบ A และจดคำสำคัญว่า Downey cells, generalized lymphadenopathy, วัยรุ่น <b>(Kissing disease)</b>",
+  "wrong": {
+   "B": "CMV ทำให้เกิด mononucleosis ได้ แต่มัก<b>ไข้นานโดยคออักเสบและต่อมโตไม่เด่น</b> และ heterophile ลบ — จะถูกถ้าเป็นชาย 35 ปี ไข้ 3 สัปดาห์ <b>atypical lymphocyte สูง แต่ Monospot ลบ</b> และเจ็บคอน้อย",
+   "C": "Toxoplasmosis ในคนภูมิปกติมักมี<b>ต่อมน้ำเหลืองคอโตไม่เจ็บโดยไม่มีคออักเสบ</b> และ atypical lymphocyte มีน้อย — จะถูกถ้าเป็นหญิง 25 ปี <b>เลี้ยงแมวและกินเนื้อดิบ</b> คลำต่อมคอโตเดี่ยว ไข้ต่ำ",
+   "D": "Acute HIV เลียนแบบได้มากและควรตรวจร่วม แต่มักมี<b>ผื่นและแผลในปาก</b>หลังสัมผัสเสี่ยง 2–4 สัปดาห์ — จะถูกถ้าเป็นชาย 24 ปี มีเพศสัมพันธ์ไม่ป้องกัน <b>ไข้ ผื่นลำตัว แผลในปาก</b> และ Monospot ลบ",
+   "E": "Hodgkin lymphoma มาด้วย<b>ต่อมน้ำเหลืองโตช้า แข็งหยุ่น ไม่เจ็บ</b> และไม่ทำให้มี Downey cell ในเลือด — จะถูกถ้าเป็นหญิง 22 ปี ก้อนคอโตขึ้น 3 เดือน น้ำหนักลด <b>ชิ้นเนื้อพบ Reed–Sternberg cell</b>"
+  },
+  "trap": "เห็นม้ามคลำไม่ได้แล้วตัด EBV ออก หรือเห็นต่อมโตทั่วตัวแล้วเลือก lymphoma — คำที่ชี้ขาดคือ <b>Downey cell คู่กับเจ็บคอในวัยรุ่น</b> อีกจุดคือให้ <b>amoxicillin เพราะคิดว่าเป็น strep</b> แล้วผื่นขึ้นทั้งตัว",
+  "summary": [
+   "IM: <b>ไข้ + คออักเสบ + ต่อมน้ำเหลืองคอด้านหลังโต</b> ในวัยรุ่น มักอ่อนเพลียต่อได้อีกหลายสัปดาห์",
+   "เลือด: lymphocyte เด่น มี <b>atypical lymphocyte &gt;10%</b> ซึ่งเป็น CD8+ T cell ไม่ใช่ B cell",
+   "Monospot <b>ลบลวงได้ในสัปดาห์แรก</b>และในเด็กเล็ก &lt;4 ปี → ส่ง <b>VCA IgM</b>",
+   "<b>รักษาตามอาการ</b> · steroid เมื่อทางเดินหายใจจะอุดหรือมี AIHA รุนแรง · acyclovir ไม่ช่วยให้หายเร็วขึ้น",
+   "งด<b>กีฬาปะทะอย่างน้อย 3–4 สัปดาห์</b> เพราะเสี่ยงม้ามแตกแม้คลำม้ามไม่ได้",
+   "Amoxicillin/ampicillin → <b>ผื่น maculopapular</b> ทั้งตัว ซึ่งไม่ใช่การแพ้ penicillin ถาวร",
+   "EBV สัมพันธ์กับ <b>nasopharyngeal carcinoma, Burkitt และ Hodgkin lymphoma</b>"
+  ],
+  "opinion": "เห็นด้วยกับคีย์ A <b>มั่นใจสูง</b> ทั้งสองไฟล์ตอบตรงกันและตรงกับ Harrison 2025 สิ่งที่ควรเพิ่มในชีวิตจริงคือ<b>ตรวจ HIV ร่วมด้วย</b> เพราะระยะเฉียบพลันมีอาการคล้ายกันและรักษาเร็วได้ประโยชน์",
+  "mnemonic": "<b>\"Kissing → คอเจ็บ ต่อมโต Downey cell = EBV\"</b>",
+  "guide": "Harrison's Principles of Internal Medicine 22nd ed. 2025 (Epstein-Barr Virus Infections, Including Infectious Mononucleosis)",
+  "variants": [
+   "หญิง 18 ปี เจ็บคอต่อมโต ได้ amoxicillin แล้วผื่นแดงทั้งตัว เกิดจาก → <b>EBV ร่วมกับ aminopenicillin</b>",
+   "ชาย 19 ปี IM ปวดท้องซ้ายบนร้าวไหล่ซ้าย ความดันตก → <b>ม้ามแตก</b>",
+   "ชาย 17 ปี IM ทอนซิลโตชนกันจนมี stridor รักษาอย่างไร → <b>corticosteroid และดูแลทางเดินหายใจ</b>",
+   "หญิง 16 ปี อาการเข้ากับ IM วันที่ 4 Monospot ลบ → <b>ส่ง EBV VCA IgM</b>"
+  ]
+ },
+ "2025|Apr|130": {
+  "ans": "E",
+  "tags": [
+   "2.3.4 Endocrine, nutrition & metabolic"
+  ],
+  "notes": "<b>โจทย์ที่พิมพ์ในไฟล์ (หน้า 69):</b> {{GRAY}}<br><b>คีย์ (หน้า 24):</b> <b>E</b> · Topic: thyroid mass · Key: ประวัติไม่มี hyperthyroidism, specific manifestations of GD, lab normal, anti-TPO ↑<br><b>ลายมือ/ไฮไลต์:</b> ในไฟล์เฉลยไม่มี<br><b>ไฟล์โจทย์ฉบับที่มีลายมือ:</b> วงข้อ <b>A. Simple goiter</b> · ไฮไลต์เหลืองข้อ <b>E. Hashimoto thyroiditis</b> · ขีดเส้นใต้ \"non-tender thyroid enlargement\"",
+  "interp": "หญิงวัยรุ่น <b>คอโตทั่วสมมาตร ไม่เจ็บ</b> 3 เดือน ไม่มีอาการไทรอยด์เป็นพิษ FT4 กับ TSH ปกติ แต่ <b>anti-TPO สูง</b> = <b>Hashimoto thyroiditis ระยะ euthyroid</b> — ถามการวินิจฉัย",
+  "why": "Hashimoto เกิดจาก <b>T cell และแอนติบอดีทำลายต่อมไทรอยด์</b> lymphocyte ที่แทรกในต่อมร่วมกับ TSH ที่กระตุ้นทำให้คอโตทั่ว เนื้อหยุ่นแน่น ไม่เจ็บ ช่วงแรกต่อมยังสร้างฮอร์โมนพอ ค่า <b>FT4 และ TSH จึงปกติได้</b> ตัวที่แยกจาก simple goiter คือ <b>anti-TPO ที่สูงขึ้น</b> ระยะนี้ยังไม่ต้องให้ levothyroxine แต่ต้องติดตาม TSH เพราะอาจกลายเป็น hypothyroidism · คีย์ในไฟล์ตอบ E และจดว่า<b>ไม่มีอาการ hyperthyroidism, lab ปกติ, anti-TPO ↑</b>",
+  "wrong": {
+   "A": "Simple (colloid) goiter ในวัยรุ่นหญิงดูเหมือนกันทุกอย่าง ทั้งโตทั่ว ไม่เจ็บ TFT ปกติ แต่<b>แอนติบอดีต้องลบ</b> — จะถูกถ้าเป็นหญิง 14 ปี คอโตสมมาตร FT4 กับ TSH ปกติ และ <b>anti-TPO กับ anti-Tg ลบ</b>",
+   "B": "Graves' disease ต้องมี <b>TSH ถูกกดและ FT4/T3 สูง</b> พร้อมใจสั่น น้ำหนักลด ซึ่งรายนี้ไม่มีเลย — จะถูกถ้าเป็นหญิง 16 ปี คอโตทั่ว มือสั่น ตาโปน TSH &lt;0.01 และ <b>TRAb บวก</b>",
+   "C": "Multinodular goiter คลำได้<b>หลายก้อนผิวขรุขระ</b> มักในผู้ใหญ่หรือพื้นที่ขาดไอโอดีน แต่รายนี้ตรวจแล้วไม่มีก้อน — จะถูกถ้าเป็นหญิง 60 ปี คอโตมาหลายปี <b>ultrasound พบก้อนหลายก้อนสองข้าง</b>",
+   "D": "Subacute thyroiditis มี<b>คอเจ็บมากหลังไข้หวัด</b> ESR สูง และช่วงแรกฮอร์โมนรั่วจน TSH ต่ำ — จะถูกถ้าเป็นหญิง 40 ปี ปวดคอร้าวไปหู มีไข้ <b>ต่อมกดเจ็บและ RAIU ต่ำ</b>"
+  },
+  "trap": "เห็น <b>TFT ปกติ</b>แล้วเลือก simple goiter — ต้องอ่านแอนติบอดีด้วย Hashimoto ไม่จำเป็นต้องมี hypothyroidism ตอนวินิจฉัย <b>anti-TPO บวก</b>คือสิ่งที่แยกสองโรคนี้ออกจากกัน",
+  "summary": [
+   "Hashimoto: คอโตทั่ว หยุ่นแน่น ไม่เจ็บ + <b>anti-TPO หรือ anti-Tg บวก</b> เป็นคอโตที่พบบ่อยในหญิงวัยรุ่น",
+   "ตอนวินิจฉัยเป็นได้ทั้ง <b>euthyroid</b>, subclinical, overt hypothyroid หรือ hashitoxicosis ชั่วคราว",
+   "Euthyroid → <b>ไม่ต้องให้ยา</b> แต่ตรวจ TSH ซ้ำทุก 6–12 เดือน เพราะกลายเป็น hypothyroid ได้",
+   "TSH สูงและ FT4 ต่ำ → <b>levothyroxine</b> ในเด็กต้องติดตามความสูงและการเข้าวัยรุ่นด้วย",
+   "Ultrasound ทำเมื่อ<b>คลำได้ก้อนหรือต่อมไม่สมมาตร</b> ไม่ต้องทำทุกราย",
+   "มองหาโรคร่วม: <b>type 1 diabetes, celiac, vitiligo</b> และพบบ่อยขึ้นใน Turner กับ Down syndrome",
+   "ก้อนโตเร็วในผู้สูงอายุที่เป็น Hashimoto มานาน → นึกถึง <b>primary thyroid lymphoma</b>"
+  ],
+  "opinion": "เห็นด้วยกับคีย์ E <b>มั่นใจสูง</b> ฉบับลายมือวง A ก่อนแล้วไฮไลต์แก้เป็น E จุดกำกวมคือ anti-TPO บวกพบในคนปกติบางส่วน แต่เมื่อมี<b>คอโตทั่วร่วมด้วย</b> Nelson 2024 ถือว่าเข้ากับโรคนี้",
+  "mnemonic": "<b>\"คอโต ฮอร์โมนปกติ: anti-TPO ลบ = simple · บวก = Hashimoto\"</b>",
+  "guide": "Nelson Textbook of Pediatrics 22nd ed. 2024 (Thyroiditis; Goiter); Harrison's Principles of Internal Medicine 22nd ed. 2025",
+  "variants": [
+   "หญิง 14 ปี คอโตทั่ว TFT ปกติ แอนติบอดีไทรอยด์ลบทั้งหมด → <b>simple (colloid) goiter</b>",
+   "หญิง 15 ปี Hashimoto TSH 45 FT4 ต่ำ และตัวโตช้า รักษาด้วย → <b>levothyroxine</b>",
+   "หญิง 45 ปี เจ็บคอด้านหน้าหลังไข้หวัด ESR 90 → <b>subacute thyroiditis ให้ NSAID</b>",
+   "หญิง 65 ปี Hashimoto มานาน ก้อนคอโตเร็วใน 1 เดือน → <b>primary thyroid lymphoma</b>"
+  ]
+ },
+ "2025|Apr|131": {
+  "ans": "A",
+  "tags": [
+   "2.3.1 Infectious & parasitic",
+   "2.3.12 Skin & subcutaneous"
+  ],
+  "notes": "<b>โจทย์ที่พิมพ์ในไฟล์ (หน้า 70):</b> {{GRAY}}<br><b>คีย์ (หน้า 24):</b> <b>A</b> · Topic: fever with rash · Key คือ - Pattern: มีไข้นำมาก่อนผื่น, พอไข้ลง → ผื่นขึ้น - Distribution: ผื่น ชอบขึ้น Trunk, spare palms and soles - Age: เด็กเล็ก 6 เดือน - ไม่เกิน 2 ขวบ, ลูกไม่ look sepsis ยังตื่นดีอยู่ · # Roseola infantum<br><b>สไลด์ที่แปะ (Exanthem subitum, roseola infantum):</b> Epidemiology: Infection rate peak between 6 and 24 months of age · Clinical features: High grade fever &gt;39.5 °c and persist for 3-7 days; Bulging fontanelle; Cervical, postoccipital lymphadenopathy; Erythematous maculopapular rash appears once fever resolves and last hours to days; Rash begin from trunk; No desquamation, no hyperpigmentation · Etiology: Human herpes virus 6 (HHV-6), incubation period 9-10 days · Diagnosis: Clinical diagnosis · Complications: Febrile seizure, status epilepticus, encephalopathy, encephalitis · ภาพถ่ายหลังคอและไหล่ทารกมีผื่นแดงจาง ๆ<br><b>ลายมือ/ไฮไลต์บนสไลด์:</b> เหนือ High grade fever เขียน \"- เด็กอาจมาด้วย febrile convulsion\" · ท้ายบรรทัดผื่น \"= ผื่นขึ้นตอนไข้ลง\" · ใต้ Febrile seizure \"แนะ advice tepid sponge เพื่อป้องกัน febrile seizure\" · ไฮไลต์เหลือง 6 and 24 months of age, High grade fever &gt;39.5 °c, 3-7 days, ทั้งประโยค Erythematous maculopapular rash…, Febrile seizure · ไฮไลต์ชมพู Complications<br><b>ไฟล์โจทย์ฉบับที่มีลายมือ:</b> วงข้อ <b>A. Roseola infantum</b> · ขีดเส้นใต้ \"generalized maculopapular\" และ \"spares the palms/soles\" · ขีดไฮไลต์เหลืองทับเลขหน้าโจทย์",
+  "interp": "ทารก 6 เดือน <b>ไข้สูง 39.5°C แล้วผื่น maculopapular ตามมา</b> ไม่มีรอยโรคเยื่อบุ ต่อมน้ำเหลืองไม่โต และยังตื่นดี = <b>roseola infantum (exanthem subitum)</b> — ถามการวินิจฉัยที่น่าจะเป็นที่สุด",
+  "why": "เชื้อหลักคือ <b>HHV-6B</b> (บางส่วน HHV-7) ติดทางน้ำลายผู้ใหญ่เมื่อภูมิจากแม่ลดลงตอนอายุ <b>6–24 เดือน</b> ไข้ขึ้นสูงฉับพลัน 3–5 วันโดยเด็กยังดูดี พอ<b>ไข้ลงผื่นจึงขึ้น</b>ที่ลำตัวก่อนแล้วลามไปคอกับแขน เป็นสีชมพูจาง ไม่คัน เว้นฝ่ามือฝ่าเท้า และหายใน 1–3 วันโดยไม่ลอก วินิจฉัยจากอาการ รักษาตามอาการ · คีย์ในไฟล์ตอบ A โดยดู 3 อย่างคือ <b>ไข้นำก่อนผื่น, ผื่นที่ลำตัวเว้นมือเท้า, อายุ 6 เดือนถึง 2 ขวบ</b>",
+  "wrong": {
+   "B": "Kawasaki ต้องมี<b>ไข้อย่างน้อย 5 วันร่วมกับอาการหลัก 4 ใน 5</b> เช่น ตาแดง ปากแดงแตก มือเท้าบวม — จะถูกถ้าเป็นเด็ก 2 ปี ไข้ 6 วัน <b>ตาแดงไม่มีขี้ตา ลิ้นสตรอว์เบอร์รี</b> มือเท้าบวม ต่อมคอโต",
+   "C": "Paracetamol ทำให้แพ้ยาได้น้อยมาก และผื่นแพ้ยามัก<b>คันและเกิดหลังได้ยาหลายวัน</b> — จะถูกถ้าเป็นเด็ก 5 ปี ได้ amoxicillin วันที่ 8 แล้ว<b>ผื่นแดงคันทั่วตัวโดยไม่มีไข้นำ</b>",
+   "D": "Measles ผื่นขึ้น<b>ขณะไข้สูงสุด</b> เริ่มหลังหูลงมา และมีไอ น้ำมูก ตาแดงชัด — จะถูกถ้าเป็นเด็ก 10 เดือน ยังไม่ได้วัคซีน <b>ไข้ 4 วัน มี 3C และ Koplik spot</b> แล้วผื่นลามจากหน้าลงล่าง",
+   "E": "Scarlet fever เกิดจาก <b>group A streptococcus</b> พบในเด็กวัยเรียน ผื่นสากคล้ายกระดาษทราย เข้มตามข้อพับ — จะถูกถ้าเป็นเด็ก 6 ปี เจ็บคอ <b>ลิ้นสตรอว์เบอร์รีและรอบปากซีด</b>"
+  },
+  "trap": "เห็นว่าผื่นขึ้น<b>หลังได้ paracetamol 24 ชั่วโมง</b>แล้วเลือก drug reaction — ยาให้เพราะมีไข้อยู่ก่อน ให้ดูลำดับ<b>ไข้สูงมาก่อน แล้วผื่นตามมา</b>ในทารกที่ยังเล่นได้ และไม่ควรติดป้ายแพ้ยาให้เด็ก",
+  "summary": [
+   "Roseola: <b>ไข้สูง 3–5 วัน → ไข้ลง → ผื่นขึ้น</b> ในเด็กอายุ 6–24 เดือน",
+   "เชื้อ <b>HHV-6B</b> เป็นหลัก แฝงอยู่ในร่างกายตลอดชีวิต · วินิจฉัยจากอาการ ไม่ต้องตรวจเลือด",
+   "ภาวะแทรกซ้อนที่พบบ่อยสุดคือ <b>ชักจากไข้ ราว 10–15%</b> · บางรายกระหม่อมโป่งเล็กน้อยจนสงสัย meningitis",
+   "รักษา: <b>paracetamol + สารน้ำ</b> · ไม่ต้องให้ยาต้านไวรัสในเด็กที่ภูมิคุ้มกันปกติ",
+   "Measles: ผื่น<b>ขณะไข้สูงสุด</b> + ไอ น้ำมูก ตาแดง + Koplik spot · หายแล้วลอกและทิ้งรอยคล้ำ",
+   "Rubella: ไข้ต่ำ ผื่นขึ้นพร้อมไข้และหายใน 3 วัน <b>ต่อมหลังหูและท้ายทอยโต</b>",
+   "Erythema infectiosum: <b>แก้มแดงเหมือนถูกตบ</b> แล้วผื่นลายลูกไม้ที่แขนขา (parvovirus B19)"
+  ],
+  "opinion": "เห็นด้วยกับคีย์ A <b>มั่นใจสูง</b> ทั้งสองไฟล์ตรงกันและตรงกับ Nelson 2024 จุดกำกวมคือโจทย์<b>ไม่ได้บอกว่าไข้ลงแล้ว</b>และไข้ดูสั้นกว่าปกติ แต่อายุ ผื่น และการไม่มีรอยโรคเยื่อบุตัดช้อยอื่นออกหมด",
+  "mnemonic": "<b>\"Roseola = ไข้ลา ผื่นมา\"</b> · หัด = ไข้พีค ผื่นพุ่ง",
+  "guide": "Nelson Textbook of Pediatrics 22nd ed. 2024 (Roseola); AAP Red Book 2024–2027 (Human Herpesvirus 6 and 7)",
+  "variants": [
+   "ทารก 10 เดือน ไข้ 40°C วันที่ 2 ชักทั้งตัว 2 นาที วันที่ 4 ไข้ลงแล้วผื่นขึ้น → <b>roseola</b>",
+   "เด็ก 3 ปี ไข้ 6 วัน ตาแดง ปากแตก มือเท้าบวม รักษาด้วย → <b>IVIG + aspirin (Kawasaki)</b>",
+   "เด็ก 7 ปี แก้มแดงจัดแล้วผื่นลายตาข่ายที่แขน → <b>parvovirus B19</b>",
+   "เด็ก 1 ปี ไข้ ไอ ตาแดง จุดขาวที่กระพุ้งแก้ม รักษาด้วย → <b>vitamin A (measles)</b>"
+  ]
+ },
+ "2025|Apr|132": {
+  "ans": "A",
+  "tags": [
+   "2.3.4 Endocrine, nutrition & metabolic",
+   "2.2 Emergency"
+  ],
+  "notes": "<b>โจทย์ที่พิมพ์ในไฟล์ (หน้า 70):</b> {{GRAY}}<br><b>คีย์ (หน้า 24):</b> <b>A</b> · Topic: hyponatremia · - Na 122 + seizure คิดว่าน่าจะเป็น acute severe hyponatremia · - ดูจาก lab ไวไวคิดว่า exclude pseudohyponatremia ได้ · - ประเมิน volume ต่อ คนนี้ได้น้ำเกลือมาตลอด + no signs of dehydration คิดว่าก็น่าจะต้องเป็นขา euvolemia, hypervolemia บวกกับมี urine Na ↑ แปลว่าร่างกายไม่สามารถเก็บ Na ไว้ได้ทั้ง ๆ ที่กำลัง hyponat (พูดเป็นภาษาวิชาการว่า FE<sub>Na</sub> &gt; 1) เลยคิดว่าเป็น SIADH · ชอยส์อื่น ๆ - Reset osmostat ไม่น่าจะ severe hyponatremia จนชักได้ - DI ต้องเก็บ free water ไม่ได้ ฉี่จาง ๆ แต่คนนี้ฉี่เข้มปี๊ด - Cerebral salt wasting คือเสียเกลือ แต่ปกติน้ำต้องไปพร้อมกับเกลือด้วย ตาม physio ที่เรียนกันตอนพรีคลินิก ดังนั้นน่าจะต้องมี clinical hypovolemia แต่ในคนนี้ก็ไม่มี<br><b>ลายมือ/ไฮไลต์:</b> ในไฟล์เฉลยไม่มี<br><b>ไฟล์โจทย์ฉบับที่มีลายมือ:</b> วงข้อ <b>A. SIADH</b> · ไฮไลต์เขียว \"Na 122 mEq/L\", \"specific gravity 1.028\", \"Na 80 mEq/L (high)\" · ขีดไฮไลต์เหลืองทับเลขหน้าโจทย์",
+  "interp": "เด็ก 3 ปี ปอดอักเสบ ชักหลังได้สารน้ำ 3 วัน Na 122 <b>ไม่มีภาวะขาดน้ำ</b> แต่ปัสสาวะเข้ม (SG 1.028) และ <b>urine Na 80</b> = hyponatremia แบบ euvolemic จาก <b>SIADH</b> — ถามการวินิจฉัย",
+  "why": "ปอดอักเสบกระตุ้นให้หลั่ง <b>ADH ทั้งที่ osmolality ต่ำ</b> ไตจึงดูดน้ำเปล่ากลับจน Na เจือจาง น้ำในหลอดเลือดที่เพิ่มเล็กน้อยทำให้ไตขับ Na ทิ้ง จึงได้ครบทั้ง <b>ปัสสาวะเข้ม (urine osm &gt;100), urine Na &gt;30 และ euvolemic</b> แม้ได้ DNSS ซึ่งเป็นสารน้ำ isotonic Na ก็ยังตกได้เพราะขับเกลือออกแต่เก็บน้ำไว้ การชักถือว่ารุนแรง ต้องให้ <b>3% NaCl bolus</b> ก่อน แล้วจึงจำกัดน้ำ · คีย์ในไฟล์ตอบ A และเขียนว่าไม่มี dehydration บวกกับ urine Na ↑ <b>จึงคิดว่าเป็น SIADH</b>",
+  "wrong": {
+   "B": "Reset osmostat ตั้งจุดหลั่ง ADH ต่ำลง Na จึง<b>ต่ำเล็กน้อยและคงที่ราว 125–135</b> ปัสสาวะยังเจือจางได้เมื่อดื่มน้ำมาก — จะถูกถ้าเป็นหญิงผอมป่วยเรื้อรัง <b>Na 130 นิ่งมาหลายเดือน</b> ไม่มีอาการ",
+   "C": "Diabetes insipidus เสียน้ำเปล่า ทำให้ <b>Na สูงและปัสสาวะจาง SG &lt;1.005</b> ซึ่งตรงข้ามกันทุกข้อ — จะถูกถ้าเป็นเด็ก 6 ปี หลังผ่าตัด craniopharyngioma <b>ปัสสาวะมาก Na 156</b>",
+   "D": "Cerebral salt wasting มี urine Na สูงเหมือนกัน แต่<b>ขาดน้ำชัด</b> ชีพจรเร็ว ความดันต่ำ และมักมีโรคในสมอง — จะถูกถ้าเป็นเด็ก 5 ปี หลังผ่าตัดสมอง <b>ปัสสาวะมาก น้ำหนักลด</b> Na 124",
+   "E": "Hypovolemic hyponatremia จากอาเจียนหรือท้องเสียต้องมี<b>อาการขาดน้ำและ urine Na &lt;20–30</b> เพราะไตพยายามเก็บเกลือ — จะถูกถ้าเป็นเด็ก 2 ปี ท้องเสีย 4 วัน <b>ตาโหล ผิวตั้ง</b> urine Na 8"
+  },
+  "trap": "เห็น urine Na สูงแล้วเลือก <b>cerebral salt wasting</b> — ค่าปัสสาวะเหมือน SIADH ทุกอย่าง ต้องแยกด้วย<b>ปริมาตรน้ำในร่างกาย</b> อีกจุดคือคิดว่าได้ DNSS แล้ว Na จะไม่มีทางต่ำ ซึ่งไม่จริงเมื่อ ADH สูง",
+  "summary": [
+   "SIADH = <b>Na ต่ำ + ปัสสาวะเข้ม + urine Na &gt;30 + euvolemic</b> โดยไทรอยด์และต่อมหมวกไตปกติ",
+   "สาเหตุในเด็ก: <b>ปอดอักเสบ, bronchiolitis, meningitis</b>, หลังผ่าตัด, ยา เช่น vincristine, carbamazepine",
+   "ชักหรือซึม → <b>3% NaCl bolus</b> ทันที หยุดเมื่ออาการดีขึ้น ไม่ต้องรอหาสาเหตุ",
+   "อาการน้อย → <b>จำกัดน้ำ</b>และรักษาต้นเหตุ · อย่าให้สารน้ำ hypotonic เพิ่ม",
+   "แก้ Na ไม่เกิน <b>8–10 mEq/L ใน 24 ชั่วโมง</b> เพื่อเลี่ยง osmotic demyelination",
+   "SIADH กับ CSW: urine Na สูงทั้งคู่ · <b>CSW ขาดน้ำ</b> → ให้ NSS · <b>SIADH ไม่ขาดน้ำ</b> → จำกัดน้ำ",
+   "เด็กในโรงพยาบาลให้สารน้ำ maintenance แบบ <b>isotonic</b> และตรวจ Na เป็นระยะเสมอ"
+  ],
+  "opinion": "เห็นด้วยกับคีย์ A <b>มั่นใจสูง</b> ทั้งสองไฟล์ตรงกันและเข้าเกณฑ์ European guideline 2014 จุดที่ขาดคือ <b>serum osmolality, TSH และ cortisol</b> ซึ่งต้องส่งเพื่อยืนยัน แต่ไม่มีช้อยอื่นที่ข้อมูลเข้าได้",
+  "mnemonic": "<b>\"SIADH = Soaked Inside: เลือดจาง ฉี่ข้น ตัวไม่แห้ง\"</b>",
+  "guide": "Clinical practice guideline on diagnosis and treatment of hyponatraemia (Eur J Endocrinol 2014;170:G1–47); AAP Maintenance Intravenous Fluids in Children (Pediatrics 2018)",
+  "variants": [
+   "เด็ก 3 ปี ปอดอักเสบ SIADH Na 120 กำลังชัก ให้อะไรก่อน → <b>3% NaCl bolus</b>",
+   "เด็ก 4 ปี SIADH จาก bronchiolitis Na 128 ไม่มีอาการ รักษาอย่างไร → <b>จำกัดน้ำ</b>",
+   "เด็ก 7 ปี หลังผ่าตัดสมอง ปัสสาวะมาก ขาดน้ำ Na 125 urine Na 110 → <b>cerebral salt wasting ให้ NSS</b>",
+   "เด็ก 8 ปี ปัสสาวะวันละ 5 ลิตร Na 155 SG 1.002 → <b>diabetes insipidus</b>"
+  ]
+ },
+ "2025|Apr|133": {
+  "ans": "A",
+  "tags": [
+   "2.3.3 Blood & immune",
+   "2.3.2 Neoplasm",
+   "2.2 Emergency"
+  ],
+  "flag": "ไฟล์เฉลยไม่ลงคีย์ (No Ans) เพราะสงสัยว่าคำว่า APL ในโจทย์อาจจำมาผิดจาก acquired platelet dysfunction with eosinophilia — ถ้าเป็น APL จริงตอบ A (PT/PTT) · ถ้าเป็นโรคเกล็ดเลือดทำงานผิดปกติตอบ C (stool exam) ซึ่งไฟล์โจทย์ฉบับลายมือวงไว้ · เว็บตอบ A ตามโจทย์ที่พิมพ์",
+  "notes": "<b>โจทย์ที่พิมพ์ในไฟล์ (หน้า 71):</b> {{GRAY}}<br><b>คีย์ (หน้า 24):</b> <b>No Ans</b> · Topic: Acquired Platelet Dysfunction with Eosinophilia (ADPE) / Acute leukemia · ข้อนี้ไม่แน่ใจว่า คนจดโจทย์มา อ่าน PBS เป็น APL จริง ๆ หรือเปล่า · - ผู้ป่วยเด็ก โอกาสเจอ APL น้อยมากกก ในผู้ป่วยที่สงสัย Acute leukemia 80% เป็น ALL, 20% เป็น AML และแค่ 5-10% ในผู้ป่วย AML เป็น APL ดังนั้น APL ในเด็ก Rare มาก ๆ ถ้าจะออกข้อสอบ APL ไปออกใน ข้อสอบของเมดอาจจะดีกว่า · สิ่งที่น่าเอะใจ 2 คือ เป็น APL แต่มี Eosinophilia 13% ? นี่ว่ามันแอบแปลก ๆ · - ถ้าข้อนี้ PBS เป็น APL จริง ๆ APL (AML M3) มาด้วย ecchymosis ยิ่งดูเสี่ยงเลย → ดังนั้น investigation แรกที่ควรส่งคือ work up DIC ก่อน risk DIC ก็จะตอบช้อย <b>A. PT/PTT</b> · แต่ด้วยความที่เห็น E 13% แถมมีประวัติ Recurrent ecchymosis → นึกถึง Acquired Platelet Dysfunction with Eosinophilia (ADPE) เพราะเป็นโรคที่ common ในเด็กมากกว่า · ถ้า PBS เป็นงี้ → เห็น Eosinophil แล้วก็ Platelet ติดสีจาง ๆ (ที่ลูกศรชี้ในรูป) นึกถึง ADPE ดังนั้น best investigation <u>ตอบ</u> <b>C. Stool examination for parasites</b><br><b>ภาพที่แปะ:</b> (1) \"PBS: APL\" เซลล์ตัวอ่อนขนาดใหญ่หลายตัว นิวเคลียสพับหรือเป็นสองพู ไซโตพลาซึมมีแกรนูลม่วงแน่น · (2) สเมียร์ที่มี eosinophil 3 ตัว และลูกศร 2 อันชี้เกล็ดเลือดที่ติดสีจาง<br><b>ลายมือ/ไฮไลต์:</b> ในไฟล์เฉลยไม่มี<br><b>ไฟล์โจทย์ฉบับที่มีลายมือ:</b> วงข้อ <b>C. Stool examination for parasites</b> · ไฮไลต์เขียว \"13% eosinophilia\" · เขียนตัวใหญ่สีเหลืองว่า \"DIC\" · ขีดไฮไลต์เหลืองที่เลขหน้าโจทย์",
+  "interp": "เด็กมี<b>จ้ำเลือดซ้ำ ๆ</b> โดยไม่มีไข้หรืออุบัติเหตุ สเมียร์เลือดชี้ไปที่ <b>acute promyelocytic leukemia (APL)</b> ซึ่งเสี่ยงเลือดออกรุนแรงจาก <b>DIC</b> — ถามการตรวจถัดไปที่ควรส่ง",
+  "why": "Promyelocyte ใน APL มียีน <b>PML::RARA จาก t(15;17)</b> แกรนูลปล่อย tissue factor และ annexin II ทำให้เกิด <b>DIC ร่วมกับ hyperfibrinolysis</b> เลือดออกในสมองเป็นสาเหตุตายสำคัญช่วงแรก เมื่อมีจ้ำเลือดแล้วจึงต้องส่ง <b>PT/PTT ร่วมกับ fibrinogen และ D-dimer ทันที</b> เพื่อให้เลือดทดแทน และเริ่ม ATRA ตั้งแต่สงสัยโดยไม่รอไขกระดูก · คีย์ในไฟล์เขียน No Ans แต่จดว่า<b>ถ้าเป็น APL จริงให้ตอบ A</b> ส่วนถ้าเป็นเกล็ดเลือดผิดปกติร่วมกับ eosinophilia ให้ตอบ C",
+  "wrong": {
+   "B": "vWF assay ใช้กับ<b>เลือดออกตามเยื่อบุแบบเป็นมาแต่เด็ก</b>และมีคนในครอบครัวเป็น สเมียร์เลือดต้องปกติ — จะถูกถ้าเป็นเด็กหญิง 13 ปี <b>เลือดกำเดาบ่อย ประจำเดือนมามาก</b> แม่ก็เป็น เกล็ดเลือดปกติ",
+   "C": "Stool exam ใช้หา<b>พยาธิที่สัมพันธ์กับ acquired platelet dysfunction with eosinophilia</b> แต่โรคนั้นต้องไม่มีเซลล์ตัวอ่อนในเลือด — จะถูกถ้าเป็นเด็ก 6 ปี แข็งแรงดี จ้ำเขียวเป็น ๆ หาย ๆ eosinophil 13% <b>เกล็ดเลือดจำนวนปกติแต่ติดสีจาง</b>",
+   "D": "Factor VIII assay ใช้เมื่อสงสัย <b>hemophilia A</b> ซึ่งเลือดออกในข้อหรือกล้ามเนื้อ และ PTT ยาวอย่างเดียว — จะถูกถ้าเป็นเด็กชาย 2 ปี <b>เข่าบวมหลังล้มเบา ๆ</b> PTT ยาว PT ปกติ ลุงฝั่งแม่เป็นเหมือนกัน",
+   "E": "Bone marrow ยืนยัน APL และตรวจยีน แต่<b>ไม่ควรมาก่อนการประเมินการแข็งตัวของเลือด</b> และไม่ต้องรอผลเพื่อเริ่ม ATRA — จะถูกถ้าเป็นเด็ก 5 ปี ซีด ไข้ <b>blast ในเลือด โดย PT/PTT และ fibrinogen ปกติแล้ว</b>"
+  },
+  "trap": "เห็น acute leukemia แล้วรีบเลือกเจาะไขกระดูก — ใน <b>APL สิ่งที่ฆ่าผู้ป่วยก่อนคือ DIC</b> จึงดูการแข็งตัวของเลือดก่อน อีกด้านคือ <b>eosinophilia ในเด็กไทยที่จ้ำเขียวแต่แข็งแรงดี</b> ให้นึกถึงโรคเกล็ดเลือด",
+  "summary": [
+   "APL + เลือดออก → <b>PT, PTT, fibrinogen, D-dimer ทันที</b> และตรวจซ้ำอย่างน้อยวันละ 2 ครั้ง",
+   "สงสัย APL ให้เริ่ม <b>ATRA ทันที</b>โดยไม่รอผลยีน แล้วต่อด้วย arsenic trioxide ในกลุ่มเสี่ยงต่ำ",
+   "ให้เลือดทดแทนจน<b>เกล็ดเลือด ≥30,000–50,000</b> และ <b>fibrinogen ≥100–150 mg/dL</b>",
+   "ไข้ หอบ น้ำหนักขึ้นหลังเริ่ม ATRA = <b>differentiation syndrome</b> → dexamethasone",
+   "ADPE: เด็กแข็งแรงดี <b>จ้ำเขียวเป็น ๆ หาย ๆ + eosinophilia</b> โดยจำนวนเกล็ดเลือดและ PT/PTT ปกติ",
+   "ADPE มักหายเอง → <b>ตรวจและรักษาพยาธิ</b> และเลี่ยง aspirin กับ NSAID จนกว่าจะหาย",
+   "เลือดออกตามผิวหนัง/เยื่อบุ = <b>ปัญหาเกล็ดเลือด</b> · ออกในข้อ/กล้ามเนื้อ = <b>ขาด factor</b>"
+  ],
+  "opinion": "<b>มั่นใจปานกลาง</b> คีย์ในไฟล์ไม่ลงคำตอบ และฉบับลายมือวง C ถ้ายึดคำว่า APL ที่พิมพ์มา A ปลอดภัยและตรง ELN 2019 ที่สุด แต่ข้อสอบจริงอาจเป็น <b>ADPE</b> เพราะ eosinophilia ไม่ใช่ลักษณะของ APL",
+  "mnemonic": "<b>\"APL = A PT-PTT ก่อน Leukemia workup\"</b> · จ้ำเขียว + eosinophil ในเด็กแข็งแรง → ตรวจอุจจาระ",
+  "guide": "Management of acute promyelocytic leukemia: updated recommendations, European LeukemiaNet (Blood 2019;133:1630–43); Nelson Textbook of Pediatrics 22nd ed. 2024 (Platelet disorders)",
+  "variants": [
+   "เด็ก 6 ปี แข็งแรงดี จ้ำเขียวซ้ำ eosinophil 15% เกล็ดเลือด 300,000 ติดสีจาง ส่งอะไร → <b>stool exam</b>",
+   "ชาย 30 ปี APL ยังไม่ได้ผลยีน เลือดออกตามไรฟัน เริ่มยาอะไร → <b>ATRA</b>",
+   "ชาย 35 ปี ได้ ATRA วันที่ 7 ไข้ หอบ น้ำหนักขึ้น 4 กก. → <b>dexamethasone</b>",
+   "เด็กชาย 2 ปี ข้อเข่าบวม PTT ยาว PT ปกติ ส่งอะไร → <b>factor VIII/IX assay</b>"
+  ]
+ },
+ "2025|Apr|134": {
+  "ans": "B",
+  "tags": [
+   "2.3.4 Endocrine, nutrition & metabolic",
+   "2.3.7 Eye & adnexa"
+  ],
+  "notes": "<b>โจทย์ที่พิมพ์ในไฟล์ (หน้า 71):</b> {{GRAY}}<br><b>รูปโจทย์:</b> ภาพถ่ายใกล้ของตา เห็นแผ่นสีขาวคล้ายฟองแห้ง ๆ บนเยื่อบุตาขาวข้างกระจกตา<br><b>คีย์ (หน้า 24):</b> <b>B</b> · Topic: Nutritional deficiency · Imp: Vitamin A deficiency · - Key คือ poor night vision, follicular hyperkeratosis, Bitot's spots, Underweighted<br><b>ลายมือ/ไฮไลต์:</b> ในไฟล์เฉลยไม่มี<br><b>ไฟล์โจทย์ฉบับที่มีลายมือ:</b> วงข้อ <b>B. Serum retinol level</b> · ขีดไฮไลต์เหลืองทับเลขหน้าโจทย์",
+  "interp": "เด็กหญิง 4 ปี <b>น้ำหนักน้อย ตามองไม่ชัดตอนกลางคืน</b> ผิวเป็นตุ่มแข็งตามรูขุมขนที่ศอกกับเข่า และมี <b>Bitot's spot</b> = <b>vitamin A deficiency</b> — ถามการตรวจที่เหมาะที่สุด",
+  "why": "Vitamin A ในรูป retinal เป็นส่วนของ <b>rhodopsin ใน rod</b> เมื่อขาดจึงมองกลางคืนไม่เห็นก่อน ส่วน retinoic acid คุมการเจริญของเยื่อบุ เมื่อขาดเยื่อบุตาจะแห้งและหนาตัวเป็น <b>Bitot's spot</b> ผิวหนังเกิด follicular hyperkeratosis การตรวจที่สะท้อนภาวะนี้ตรงที่สุดคือ <b>serum retinol</b> ค่า <b>&lt;0.70 µmol/L (20 µg/dL)</b> ถือว่าขาด แต่เมื่อมีอาการทางตาแล้วต้องให้ vitamin A เลยโดยไม่รอผล · คีย์ในไฟล์ตอบ B และจดคำสำคัญว่า poor night vision, follicular hyperkeratosis, <b>Bitot's spots</b>",
+  "wrong": {
+   "A": "Skin biopsy เห็น keratin อุดรูขุมขน แต่<b>ไม่จำเพาะและเจ็บตัวโดยไม่จำเป็น</b> เพราะอาการทางตาบอกสาเหตุได้แล้ว — จะถูกถ้าเป็นเด็ก 8 ปี ตุ่มนูนที่ผิวเรื้อรัง <b>รักษาแล้วไม่ดีขึ้นและยังไม่รู้โรค</b>",
+   "C": "Tonometry วัด<b>ความดันลูกตา</b>เพื่อหา glaucoma ซึ่งไม่ทำให้เกิด Bitot's spot — จะถูกถ้าเป็นทารก 5 เดือน <b>น้ำตาไหล กลัวแสง กระจกตาใหญ่ขุ่น</b> สงสัย congenital glaucoma",
+   "D": "EEG ดูคลื่นไฟฟ้าสมองในโรคลมชัก ส่วนการมองกลางคืนไม่เห็นเป็นปัญหาที่ <b>rod ในจอตา</b> ไม่ใช่สมอง — จะถูกถ้าเป็นเด็ก 7 ปี <b>เหม่อนิ่งครั้งละ 10 วินาที</b> วันละหลายสิบครั้ง",
+   "E": "Slit lamp ช่วยดู<b>ความแห้งและแผลที่กระจกตา</b>เพื่อแบ่งระยะ แต่ไม่ยืนยันว่าขาด vitamin A — จะถูกถ้าเป็นเด็กที่วินิจฉัยแล้วและเริ่ม<b>ปวดตา กลัวแสง กระจกตาขุ่น</b> สงสัย keratomalacia"
+  },
+  "trap": "เห็นรูปตาแล้วเลือก slit lamp เพราะดูเป็นโรคตา — อาการที่<b>ตาและผิวหนังพร้อมกันในเด็กน้ำหนักน้อย</b>ชี้ไปที่สารอาหาร ให้ตรวจ <b>serum retinol</b> และอย่ารอผลเลือดแล้วค่อยรักษา",
+  "summary": [
+   "ลำดับอาการ: <b>ตาบอดกลางคืน → conjunctival xerosis → Bitot's spot</b> → corneal xerosis → keratomalacia",
+   "ตรวจ: <b>serum retinol &lt;0.70 µmol/L</b> · ค่านี้ต่ำลวงได้เมื่อมีการติดเชื้อหรือโปรตีนในเลือดต่ำ",
+   "รักษาทันที: อายุ ≥12 เดือน <b>vitamin A 200,000 IU</b> วันที่ 1, 2 และอีกครั้งหลังจากนั้น ≥2 สัปดาห์",
+   "อายุ 6–11 เดือนให้ <b>100,000 IU</b> · อายุ &lt;6 เดือนให้ <b>50,000 IU</b> ตามวันเดียวกัน",
+   "กลุ่มเสี่ยง: ขาดอาหาร, <b>fat malabsorption</b> เช่น biliary atresia, และหลังเป็น<b>หัด</b>",
+   "กระจกตาเป็นแผลหรือนิ่มเละ = <b>ฉุกเฉินทางตา</b> ให้ vitamin A พร้อมปรึกษาจักษุแพทย์",
+   "แหล่งอาหาร: <b>ตับ ไข่แดง นม ผักใบเขียวและผลไม้สีส้ม</b> ร่วมกับไขมันช่วยดูดซึม"
+  ],
+  "opinion": "เห็นด้วยกับคีย์ B <b>มั่นใจสูง</b> ทั้งสองไฟล์ตรงกัน ข้อสังเกตคือ WHO ถือว่าอาการทางตาเพียงพอให้<b>รักษาได้เลยโดยไม่ต้องรอผลเลือด</b> และน้ำหนัก 10 กก.ที่ 4 ปีต่ำกว่า percentile ที่ 3 ชัดเจน",
+  "mnemonic": "<b>\"A = ตา: กลางคืนมืด → Bitot ฟองขาว → กระจกตาเละ\"</b>",
+  "guide": "WHO/UNICEF/IVACG Vitamin A supplements 2nd ed. 1997; WHO Serum retinol concentrations for determining the prevalence of vitamin A deficiency in populations (2011)",
+  "variants": [
+   "เด็ก 3 ปี มี Bitot's spot และน้ำหนักน้อย รักษาด้วย → <b>vitamin A 200,000 IU วันที่ 1, 2 และ ≥2 สัปดาห์</b>",
+   "ทารก 8 เดือนเป็นหัด ให้อะไรเสริม → <b>vitamin A 100,000 IU 2 วัน</b>",
+   "เด็ก 2 ปี เหงือกบวมเลือดออก ปวดขาจนไม่ยอมเดิน ขาดอะไร → <b>vitamin C deficiency</b>",
+   "เด็ก 18 เดือน ขาโก่ง ข้อมือบวม ALP สูง → <b>vitamin D deficiency (rickets)</b>"
+  ]
+ },
+ "2025|Apr|135": {
+  "ans": "E",
+  "tags": [
+   "2.3.1 Infectious & parasitic",
+   "2.3.13 Musculoskeletal & connective tissue"
+  ],
+  "face": [
+   [
+    "knl25a_135",
+    270,
+    968,
+    502,
+    990
+   ]
+  ],
+  "notes": "<b>โจทย์ที่พิมพ์ในไฟล์ (หน้า 72):</b> {{GRAY}}<br><b>คีย์ (หน้า 25):</b> <b>E</b> · Topic: Fever with rash · - Key คือ <b>ไข้ ผื่น ที่มีปวดข้อ</b> มือเท้าบวม ปวดหัว · - <b>Chikungunya เป็นไวรัสที่ข้อเด่นมากกกก เด่นมาก ๆๆๆ</b> น้อง trophic กับ joint tissue โดยเฉพาะ จะชอบข้อเล็ก ๆ มากกว่าข้อใหญ่ ๆ แล้วก็จะปวดไปได้เป็นปี ๆ เลย อยู่ยงคงกระพันมาก ! · - Fun fact คำว่า chikungunya แปลตรงตัวแปลว่าโก้งโค้ง เกิดจากปวดข้อจนยืนตรงไม่ได้นั่นเอง<br><b>สไลด์ที่แปะ (Clinical presentation):</b> Fever: For 4-8 days; High-grade fever to 40c with chill; Headache, photophobia, retro-orbital pain, sore throat · Frank arthritis: Very debilitating pain; Develop with/after fever; Poly-articular; small joint or previous injuries (Joint swelling, minimal joint fluid); Usually few days, but can be weeks to several months · Rash: Appear later; Flushing of face and neck, MP, pruritic<br><b>สไลด์ที่แปะ (Diagnostic):</b> CBC: Leucopenia, lymphocyte; CRP and ESR elevated · PCR detected viremia: In the first 2 days after fever · IgM: Increase after or overlap viremia · IgG: When viremia decreases; Responded 2-3 months · กราฟ 3 ช่องแสดงระดับไวรัส interferon/antibody และไข้/ปวดข้อตามวันหลังติดเชื้อ (คำบรรยายใต้กราฟเล็กมาก [อ่านไม่ออก])<br><b>ตาราง Fever with rash (Chikungunya / Zika / Dengue):</b> Virus: Togaviridae / Flaviviridae / Flaviviridae · Incubation: 1-4 days / 4-7 days / 3-15 days · Fever 3+ / 2+ / 3+ · Rash 2+ / 3+ / 1+ (convalescent) · Conjunctivitis 1+ / 2+ / - · Arthralgia <b>3+</b> / 2+ / 1+ · Myalgia 1+ / 1+ / 2+ · Headache 2+ / 1+ / 2+ · Other - / - / Hemorrhagic 2+ Shock 1+ · Asymptomatic no / yes / yes<br><b>ลายมือ/ไฮไลต์:</b> ข้างหัวข้อ Fever \"ไข้ ผื่น ข้อ\" · ข้าง Rash \"มาทีหลัง\" · ดาวและวงส้มที่ Arthralgia 3+ ของ chikungunya ขีดเส้นหยักใต้ 3+ และ Headache 2+ · ไฮไลต์ชื่อโรคทั้งสาม, Rash 3+ และ Conjunctivitis 2+ ของ Zika, คำว่า convalescent · จาก convalescent โยงไป \"ขึ้นตอนไข้ลง (อาจเจอ MP rash ได้) → ไม่เด่นเท่า Zika/Chikungunya\"<br><b>ไฟล์โจทย์ฉบับที่มีลายมือ:</b> วงข้อ <b>E. Chikungunya IgM</b> · ขีดไฮไลต์เหลืองทับเลขหน้าโจทย์",
+  "interp": "วัยรุ่น 15 ปี <b>ไข้ ปวดหลายข้อ มือเท้าบวม</b> ผื่น maculopapular ที่ลำตัวและแขนขา WBC กับ<b>เกล็ดเลือดเกือบปกติ</b> = <b>chikungunya</b> — ถามการตรวจที่ช่วยวินิจฉัยได้มากที่สุด",
+  "why": "Chikungunya เป็น <b>alphavirus ที่ยุงลายนำมา</b> เพิ่มจำนวนใน fibroblast ของข้อ จึงทำให้ข้อเล็กมือเท้าอักเสบ<b>บวมและปวดมากกว่าไข้ผื่นชนิดอื่น</b> และปวดต่อได้เป็นเดือน ส่วนเกล็ดเลือดมักไม่ต่ำและไม่มีการรั่วของพลาสมาแบบ dengue การยืนยันคือ <b>RT-PCR ในสัปดาห์แรก</b> หรือ <b>IgM ตั้งแต่ราววันที่ 5</b> ซึ่งช้อยนี้มีเพียง IgM · คีย์ในไฟล์ตอบ E และเขียนว่า <b>ไข้ ผื่น ที่มีปวดข้อ</b> คือคำสำคัญ และเป็นไวรัสที่ข้อเด่นมาก",
+  "wrong": {
+   "A": "Rubella ปวดข้อได้ในหญิงวัยรุ่น แต่<b>ไข้ต่ำ ผื่นเริ่มที่หน้าและหายใน 3 วัน</b> ต่อมหลังหูโตเด่น — จะถูกถ้าเป็นหญิง 20 ปี ไม่เคยได้วัคซีน ไข้ต่ำ ผื่นจากหน้าลงตัว <b>ต่อมท้ายทอยโต</b>",
+   "B": "Measles มี<b>ไอ น้ำมูก ตาแดง และ Koplik spot</b> นำมาก่อนผื่น และไม่ทำให้ข้อบวม — จะถูกถ้าเป็นเด็ก 5 ปี ไม่ได้วัคซีน <b>ไข้สูง ไอมาก ตาแดง</b> ผื่นเริ่มหลังหูแล้วลามลงขา",
+   "C": "Scrub typhus มี<b>ไข้นานเกินสัปดาห์และแผล eschar</b> หลังเข้าป่าหรือไร่ ข้อไม่บวม — จะถูกถ้าเป็นชาย 40 ปี ชาวสวน ไข้ 10 วัน <b>พบ eschar ที่รักแร้</b> ตับอักเสบและปอดอักเสบ",
+   "D": "Dengue ปวดกล้ามเนื้อและกระดูกแต่<b>ข้อไม่บวม</b> โดยมี WBC และเกล็ดเลือดต่ำ Hct สูงขึ้น — จะถูกถ้าเป็นเด็ก 12 ปี ไข้สูง 5 วัน ปวดท้อง <b>tourniquet test บวก เกล็ดเลือด 60,000</b>"
+  },
+  "trap": "ไข้ ผื่น ปวดหัวในไทยแล้วเลือก <b>dengue</b> ทันที — ให้ดู<b>ข้อบวมจริงหรือแค่ปวดเมื่อย</b> และดูเกล็ดเลือด รายนี้มือเท้าบวมและ<b>เกล็ดเลือด 156,000</b> จึงเข้ากับ chikungunya มากกว่า",
+  "summary": [
+   "Chikungunya: <b>ไข้สูงฉับพลัน + ข้อเล็กบวมสมมาตร + ผื่น</b> · ยุงลายเป็นพาหะ กัดตอนกลางวัน",
+   "ตรวจ: <b>RT-PCR ภายใน 7 วันแรก</b> · <b>IgM หลังวันที่ 5</b> · ในไทยควรตรวจ dengue ควบคู่ไปด้วยเสมอ",
+   "รักษา: <b>paracetamol + พัก + สารน้ำ</b> · เลี่ยง aspirin/NSAID จนกว่าจะตัด dengue ได้",
+   "<b>ปวดข้อเรื้อรัง &gt;3 เดือน</b> พบได้ไม่น้อย โดยเฉพาะหญิงวัยกลางคน → NSAID และส่งพบแพทย์โรคข้อ",
+   "Dengue: <b>เกล็ดเลือดต่ำ Hct สูง พลาสมารั่ว</b> ช็อกได้ช่วงไข้ลง ปวดเมื่อยมากแต่ข้อไม่บวม",
+   "Zika: ไข้ต่ำ <b>ผื่นคัน ตาแดงไม่มีขี้ตา</b> · อันตรายต่อทารกในครรภ์และสัมพันธ์กับ GBS",
+   "แม่ป่วยเป็น chikungunya ใกล้คลอด → <b>เฝ้าระวังทารกติดเชื้อรุนแรง</b>"
+  ],
+  "opinion": "เห็นด้วยกับคีย์ E <b>มั่นใจสูง</b> ทั้งสองไฟล์ตรงกัน จุดกำกวมคือโจทย์ไม่ได้บอกจำนวนวันที่ป่วย ถ้ายังไม่ถึงวันที่ 5 <b>IgM อาจลบลวง</b> และควรส่ง RT-PCR ตาม WHO 2025 แต่ไม่มีในช้อย",
+  "mnemonic": "<b>\"Chik = ข้อ · Dengue = เลือด · Zika = ตากับทารก\"</b>",
+  "guide": "WHO guidelines for clinical management of arboviral diseases: dengue, chikungunya, Zika and yellow fever (2025)",
+  "variants": [
+   "ชาย 30 ปี ไข้วันที่ 2 ข้อมือบวม ผื่น สงสัย chikungunya ส่งอะไร → <b>RT-PCR</b>",
+   "เด็ก 10 ปี ไข้วันที่ 4 ปวดท้อง เกล็ดเลือด 45,000 Hct เพิ่มขึ้น 20% → <b>dengue</b>",
+   "หญิงตั้งครรภ์ ผื่นคัน ตาแดง ไข้ต่ำ กลับจากพื้นที่ระบาด ทำอะไรต่อ → <b>ตรวจ Zika</b>",
+   "หญิง 45 ปี หลัง chikungunya 4 เดือน ข้อมือยังบวม → <b>chronic chikungunya arthritis</b>"
+  ]
+ },
+ "2025|Apr|136": {
+  "ans": "B",
+  "tags": [
+   "2.3.14 Genitourinary"
+  ],
+  "notes": "<b>โจทย์ที่พิมพ์ในไฟล์ (หน้า 72):</b> {{GRAY}}<br><b>คีย์ (หน้า 25):</b> <b>B</b> · Topic: glomerular diseases · Imp: acute post-streptococcal glomerulonephritis · - Key: UA + periorbital edema, non-pitting leg edema, HT → glomerulonephritis · - จาก age group ที่ common สุดก็ APSGN · Choice อื่น · - Lab Serum IgA ไม่ได้ใช้ในการ Dx IgA nephropathy เนื่องจากในคนไข้ IgA nephropathy จะเจอ Elevated serum IgA แค่ 50% · IgA nephropathy ก็อยู่ใน Ddx ได้ของกลุ่ม glomerulonephritis แต่น่าจะต้องให้ประวัติว่าตอนนี้กำลังมี URI symptoms (synpharyngitis) และถ้าจะส่ง Lab เพื่อช่วย Dx ควรส่ง Complement เพื่อแยก PSGN กับ IgA nephropathy (IgA nephropathy จะมี C3 ↔ ในขณะที่ APSGN จะมี C3 ↓) · - ANA ไม่น่า เขามิใช่ผู้หญิงวัยรุ่น — · - 24 urine protein น่าจะไว้ดูพวก nephrotic syndrome แต่ของคนนี้ไม่เหมือน · - Serum cholesterol/alb จะเหมาะกับคนที่สงสัย nephrotic syndrome<br><b>ลายมือ/ไฮไลต์:</b> ในไฟล์เฉลยไม่มี<br><b>ไฟล์โจทย์ฉบับที่มีลายมือ:</b> วงข้อ <b>A. Serum IgA level</b> · ไฮไลต์เหลืองข้อ <b>B. ASO titer</b>",
+  "interp": "เด็กชาย 10 ปี <b>ปัสสาวะสีชมพู บวมรอบตา ความดัน 140/90</b> RBC &gt;100/hpf โปรตีนแค่ 1+ = <b>acute nephritic syndrome</b> ที่คิดถึง poststreptococcal GN มากที่สุด — ถามการตรวจที่ช่วยวินิจฉัย",
+  "why": "เชื้อ group A streptococcus ทำให้เกิด <b>immune complex ใน glomerulus</b> GFR ลดและเก็บเกลือกับน้ำ จึงมีครบทั้ง<b>ปัสสาวะเป็นเลือด บวม และความดันสูง</b> วัย 5–12 ปีพบบ่อยที่สุด การวินิจฉัยต้องมีหลักฐานว่าเพิ่งติดเชื้อ คือ <b>ASO titer</b> (ขึ้นดีหลังคออักเสบ) หรือ anti-DNase B (ดีกว่าหลังติดเชื้อผิวหนัง) ร่วมกับ <b>C3 ต่ำ C4 ปกติ</b> · คีย์ในไฟล์ตอบ B และเขียนว่า periorbital edema กับ HT → glomerulonephritis และ<b>กลุ่มอายุนี้พบ APSGN บ่อยสุด</b>",
+  "wrong": {
+   "A": "Serum IgA <b>สูงเพียงราวครึ่งหนึ่งของ IgA nephropathy</b> และไม่จำเพาะ โรคนั้นยืนยันด้วยชิ้นเนื้อไต — ไม่มีสถานการณ์ใดที่ใช้ค่านี้ตัดสินโรคไตได้ เพราะ<b>ต้องเห็น IgA เกาะที่ mesangium</b>",
+   "C": "ANA ใช้เมื่อสงสัย <b>lupus nephritis</b> ซึ่งมี C3 และ C4 ต่ำทั้งคู่ และมีอาการหลายระบบ — จะถูกถ้าเป็นหญิง 14 ปี <b>ผื่นแก้ม ปวดข้อ ผมร่วง</b> ร่วมกับปัสสาวะเป็นเลือดและบวม",
+   "D": "24-hour urine protein บอก<b>ปริมาณโปรตีน</b>ในกลุ่ม nephrotic แต่ไม่บอกสาเหตุ และในเด็กใช้ UPCR แทนได้ — จะถูกถ้าเป็นชาย 50 ปี <b>เบาหวาน บวมมาก โปรตีน 4+</b> ต้องการวัดปริมาณให้แน่นอน",
+   "E": "Cholesterol/albumin ยืนยัน <b>nephrotic syndrome</b> ซึ่งบวมกดบุ๋ม โปรตีน 3–4+ และความดันมักปกติ — จะถูกถ้าเป็นเด็ก 4 ปี <b>บวมทั้งตัว โปรตีน 4+ ไม่มี RBC</b> ในปัสสาวะ"
+  },
+  "trap": "เห็นบวมแล้วคิดถึง nephrotic หรือเห็นปัสสาวะเป็นเลือดแล้วเลือก serum IgA — <b>เลือด + ความดันสูง + โปรตีนน้อย = nephritic</b> และในเด็กวัยเรียนให้หา<b>หลักฐาน streptococcus ก่อน</b>",
+  "summary": [
+   "Nephritic: <b>ปัสสาวะเป็นเลือด ความดันสูง</b> บวม GFR ลด · Nephrotic: <b>โปรตีนมาก albumin ต่ำ</b> ไขมันสูง",
+   "APSGN เกิดหลังคออักเสบ <b>1–3 สัปดาห์</b> หรือหลังผิวหนังติดเชื้อ <b>3–6 สัปดาห์</b>",
+   "หลักฐานเชื้อ: <b>ASO หลังคออักเสบ · anti-DNase B หลังผิวหนังติดเชื้อ</b>",
+   "<b>C3 ต่ำ C4 ปกติ</b> และกลับเป็นปกติใน 8–12 สัปดาห์ · ถ้าไม่กลับ → ตัดชิ้นเนื้อไต",
+   "รักษา: <b>จำกัดเกลือและน้ำ + furosemide</b> ถ้าความดันยังสูงให้เพิ่ม CCB · ไม่ใช้ steroid เพราะไม่ช่วย",
+   "IgA nephropathy: ปัสสาวะเป็นเลือด<b>พร้อมไข้หวัดใน 1–3 วัน C3 ปกติ</b> และเป็นซ้ำ",
+   "ปวดหัว ซึม หรือชักร่วมกับความดันสูง → <b>hypertensive encephalopathy</b> ต้องรีบลดความดัน"
+  ],
+  "opinion": "เห็นด้วยกับคีย์ B <b>มั่นใจสูง</b> ฉบับลายมือวง A แล้วไฮไลต์แก้เป็น B จุดกำกวมคือไม่มีประวัติเจ็บคอมาก่อน และในทางปฏิบัติ <b>C3 คู่กับ ASO</b> มีค่ากว่า ASO เดี่ยว แต่ไม่มี C3 ในช้อย",
+  "mnemonic": "<b>\"คอ → ASO · ผิว → anti-DNase B · C3 ต่ำแล้วต้องกลับ\"</b>",
+  "guide": "KDIGO 2021 Clinical Practice Guideline for the Management of Glomerular Diseases (Kidney Int 2021;100(4S):S1–276); Nelson Textbook of Pediatrics 22nd ed. 2024",
+  "variants": [
+   "เด็ก 6 ปี หลังแผลพุพอง 4 สัปดาห์ บวม ปัสสาวะสีน้ำล้างเนื้อ ส่งอะไร → <b>anti-DNase B และ C3</b>",
+   "ชาย 18 ปี ปัสสาวะเป็นเลือดหลังเริ่มเจ็บคอ 2 วัน เคยเป็นมาก่อน C3 ปกติ → <b>IgA nephropathy</b>",
+   "เด็ก 9 ปี APSGN บวม ความดัน 140/95 ปัสสาวะน้อย ให้ยาอะไรก่อน → <b>furosemide</b>",
+   "เด็ก 8 ปี หลัง APSGN 4 เดือน C3 ยังต่ำ ทำอะไรต่อ → <b>ตัดชิ้นเนื้อไต</b>"
+  ]
+ },
+ "2025|Apr|137": {
+  "ans": "C",
+  "tags": [
+   "2.2 Emergency",
+   "2.3.17 Congenital & chromosomal",
+   "2.3.10 Respiratory"
+  ],
+  "notes": "<b>โจทย์ที่พิมพ์ในไฟล์ (หน้า 73):</b> {{GRAY}}<br><b>คีย์ (หน้า 25):</b> <b>C</b> · Topic: respiratory distress in newborn · Imp: congenital diaphragmatic hernia · - Immediate respiratory distress - Keyword: Scaphoid abdomen + decreased left breath sounds · Initial management คือ ETT + OG tube เพื่อให้มี definite airway และไม่ให้ bowel ไปเบียดปอดแล้ว respiratory distress กว่าเดิม · Choice อื่น ๆ - Film abdomen ช้าไป เด็กกำลังหอบแฮ่กแล้ว มัน clinical diagnosis ได้ เอา ABC ให้รอดก่อน - IV furosemide ไม่รู้ให้ทำไม ไม่มีปัญหาเกี่ยวกับ volume อะไร - PPV ไม่ควรทำเพราะจะยิ่งทำให้ลมเข้าไปใน GI tract → intrathoracic pressure จะยิ่งเยอะเพราะไส้ขยาย - Needle thoracostomy ไม่มี role เพราะไม่ได้มีเรื่อง pneumothorax อะไร<br><b>ลายมือ/ไฮไลต์:</b> ในไฟล์เฉลยไม่มี<br><b>ไฟล์โจทย์ฉบับที่มีลายมือ:</b> วงข้อ <b>C. Endotracheal intubation</b> · ไฮไลต์เขียว \"scaphoid abdomen\" · ขีดไฮไลต์เหลืองทับเลขหน้าโจทย์",
+  "interp": "ทารกครบกำหนด<b>หอบทันทีหลังคลอด ท้องแฟบ (scaphoid)</b> เสียงปอดซ้ายเบาและเขียว = <b>congenital diaphragmatic hernia (CDH) ข้างซ้าย</b> — ถามการรักษาแรกที่เหมาะที่สุด",
+  "why": "กะบังลมปิดไม่สนิทตั้งแต่ในครรภ์ ลำไส้จึงขึ้นไปอยู่ในอก ปอดทั้งสองข้างเจริญไม่เต็มที่และ<b>ความดันหลอดเลือดปอดสูง</b> ถ้าช่วยหายใจผ่านหน้ากาก ลมจะเข้ากระเพาะและลำไส้จน<b>เบียดปอดมากขึ้น</b> จึงต้อง<b>ใส่ท่อช่วยหายใจเลย</b>แล้วใส่สาย OG ดูดลมออก ตั้งเครื่องด้วยแรงดันต่ำ รอให้ออกซิเจนและความดันคงที่แล้วจึงผ่าตัดซ่อม ไม่ผ่าฉุกเฉิน · คีย์ในไฟล์ตอบ C และเขียนว่า <b>ETT + OG tube</b> เพื่อไม่ให้ลำไส้ไปเบียดปอดกว่าเดิม",
+  "wrong": {
+   "A": "Film ยืนยันว่ามีลำไส้ในอกได้ แต่<b>ต้องทำหลังทางเดินหายใจปลอดภัยแล้ว</b> เด็กกำลังหอบและเขียว — จะถูกถ้าเป็นทารก 2 วัน <b>ท้องอืด อาเจียนเป็นน้ำดี</b> หายใจดี ต้องหาลำไส้อุดตัน",
+   "B": "Furosemide ลดน้ำในปอดเมื่อ<b>หัวใจล้มเหลวหรือน้ำเกิน</b> แต่ที่นี่ปอดถูกเบียด ยาจะทำให้ความดันตก — จะถูกถ้าเป็นทารก 6 สัปดาห์ <b>VSD ขนาดใหญ่ หอบ ตับโต</b> น้ำหนักไม่ขึ้น",
+   "D": "PPV ผ่านหน้ากากเป็นขั้นแรกของทารกทั่วไปที่หายใจไม่พอ แต่ใน CDH <b>ดันลมเข้าลำไส้ในอก</b> จึงควรเลี่ยง — จะถูกถ้าเป็นทารกท้องปกติ ไม่มีความผิดปกติก่อนคลอด <b>ไม่หายใจและ HR 80</b>",
+   "E": "Needle thoracostomy รักษา <b>tension pneumothorax</b> ใน CDH อาจแทงโดนลำไส้ — จะถูกถ้าเป็นทารกที่ใส่เครื่องช่วยหายใจอยู่แล้ว<b>ทรุดฉับพลัน ความดันตก ส่องไฟอกสว่างข้างเดียว</b>"
+  },
+  "trap": "จำว่าทารกหายใจไม่ดีต้อง <b>PPV ก่อนเสมอ</b> — CDH เป็นข้อยกเว้นที่ให้<b>ข้ามหน้ากากไปใส่ท่อเลย</b> อีกจุดคือเสียงปอดเบาข้างเดียวแล้วเจาะลม ทั้งที่ท้องแฟบบอกว่าลำไส้อยู่ในอก",
+  "summary": [
+   "CDH: หอบทันทีหลังคลอด + <b>ท้องแฟบ + เสียงปอดเบาข้างซ้าย</b> และอาจได้ยินเสียงลำไส้ในช่องอก",
+   "ขั้นแรก: <b>ใส่ท่อช่วยหายใจ + สาย OG/NG ดูดลม</b> · เลี่ยงการบีบลมผ่านหน้ากาก (bag-mask)",
+   "ช่วยหายใจแบบนุ่มนวล: <b>แรงดันต่ำ ยอมให้ CO₂ สูงได้บ้าง</b> เพื่อไม่ให้ปอดที่เล็กแตก",
+   "สิ่งที่ทำให้ตายคือ <b>pulmonary hypoplasia และ pulmonary hypertension</b> ไม่ใช่รูที่กะบังลม",
+   "ผ่าตัดซ่อมเมื่อ<b>ออกซิเจนและความดันคงที่แล้ว</b> · ถ้าดื้อต่อการรักษาพิจารณา ECMO",
+   "ชนิดพบบ่อยคือ <b>Bochdalek ด้านซ้ายหลัง</b> · Morgagni อยู่ด้านหน้าและมักเจอทีหลังตอนโต",
+   "ท้องแฟบ → CDH · <b>ท้องอืดน้ำลายฟูมปาก → esophageal atresia ร่วมกับ TEF</b>"
+  ],
+  "opinion": "เห็นด้วยกับคีย์ C <b>มั่นใจสูง</b> ทั้งสองไฟล์ตรงกันและตรงแนวทาง CDH ของแคนาดา 2018 จุดเล็กน้อยคือ HR 150 <b>ไม่ใช่ tachycardia ในทารกแรกเกิด</b> และรายที่อาการเบามากบางศูนย์อาจให้หายใจเองก่อน",
+  "mnemonic": "<b>\"ท้องแฟบ อกมีไส้ → ใส่ท่อ ใส่สาย ไม่บีบ mask\"</b>",
+  "guide": "Diagnosis and management of congenital diaphragmatic hernia: a clinical practice guideline (CMAJ 2018;190:E103–12); AHA Neonatal Resuscitation Guidelines 2025",
+  "variants": [
+   "ทารก CDH ใส่ท่อช่วยหายใจแล้ว ทำอะไรต่อทันที → <b>ใส่สาย OG ดูดลมออกจากกระเพาะ</b>",
+   "ทารกน้ำลายฟูมปาก ใส่สาย NG ติดที่ 10 ซม. ท้องอืด → <b>esophageal atresia with TEF</b>",
+   "ทารกแรกเกิดท้องปกติ ไม่หายใจ HR 70 ทำอะไรก่อน → <b>PPV ผ่านหน้ากาก</b>",
+   "ทารกผ่าคลอดก่อนเจ็บครรภ์ หอบเล็กน้อย film มีน้ำใน fissure → <b>transient tachypnea of the newborn</b>"
+  ]
+ },
+ "2025|Apr|138": {
+  "ans": "C",
+  "tags": [
+   "2.2 Emergency",
+   "2.3.2 Neoplasm",
+   "2.3.9 Circulatory"
+  ],
+  "notes": "<b>โจทย์ที่พิมพ์ในไฟล์ (หน้า 73):</b> {{GRAY}}<br><b>คีย์ (หน้า 25):</b> <b>C</b> · Imp: SVC syndrome · - Key: ดูจากประวัติ คนนี้มีต่อมน้ำเหลืองที่คอโตขึ้น 3 เดือน progressive dyspnea + อายุ 5 ขวบ ก็คงคิดถึงพวก hematologic malignancy (i.e. lymphoma) มากที่สุด · - นึกถึง Hematologic malignancy มากที่สุด → Mx dexa ลดบวม protect airway ให้ดี แล้วค่อยไป definite management ก้อน (chemotherapy) · <u>ตอบ</u> C. IV Dexamethasone<br><b>ลายมือ/ไฮไลต์:</b> ในไฟล์เฉลยไม่มี<br><b>ไฟล์โจทย์ฉบับที่มีลายมือ:</b> วงข้อ <b>C. IV dexamethasone</b> · ไฮไลต์เขียว \"cervical lymphadenopathy\" และ \"facial plethora\" · ขีดไฮไลต์เหลืองทับเลขหน้าโจทย์",
+  "interp": "เด็กชาย 5 ปี ต่อมน้ำเหลืองคอโต 3 เดือน <b>หน้าแดงบวม JVD แขนบวม</b> ร่วมกับ <b>stridor</b> = <b>SVC syndrome ที่กดทางเดินหายใจด้วย</b> น่าจะจาก lymphoma — ถามการรักษาเบื้องต้น",
+  "why": "ก้อนใน mediastinum กด SVC ซึ่งผนังบาง เลือดจากศีรษะและแขนจึงกลับไม่ได้ ในเด็กหลอดลมเล็กและนิ่มจึงถูกกดพร้อมกัน เรียก <b>superior mediastinal syndrome</b> สาเหตุหลักคือ <b>lymphoma และ T-cell ALL</b> ซึ่งไวต่อ steroid มาก เมื่อมี <b>stridor และหายใจอกบุ๋ม</b> ให้ <b>dexamethasone IV</b> ลดบวมและทำให้ก้อนยุบเร็วก่อน แล้วจึงเริ่มเคมีบำบัดเมื่อรู้ชนิด · คีย์ในไฟล์ตอบ C และเขียนว่า <b>dexa ลดบวม protect airway</b> แล้วค่อยไปรักษาก้อนด้วย chemotherapy",
+  "wrong": {
+   "A": "เคมีบำบัดเป็นการรักษาหลักของ lymphoma แต่<b>ต้องรู้ชนิดเซลล์ก่อน</b>และใช้เวลากว่าจะออกฤทธิ์ — จะถูกถ้าเป็นเด็ก 7 ปี ก้อน mediastinum <b>ชิ้นเนื้อยืนยัน lymphoblastic lymphoma แล้ว</b> และหายใจดี",
+   "B": "Furosemide <b>ลดเลือดที่กลับเข้าหัวใจซึ่งน้อยอยู่แล้ว</b> เสี่ยงความดันตกและลิ่มเลือด — จะถูกถ้าเป็นเด็ก 5 ปี <b>หัวใจล้มเหลวจาก myocarditis</b> ปอดบวมน้ำ ตับโต ขาบวม",
+   "D": "ฉายแสงลดก้อนได้เร็ว แต่<b>ทำให้หลอดลมบวมเพิ่มช่วงแรก</b>และทำให้อ่านชิ้นเนื้อยาก จึงเป็นทางเลือกรอง — จะถูกถ้าเป็นเด็กที่ได้ steroid แล้ว<b>ยังทรุดและก้อนไม่ไวต่อเคมี</b>",
+   "E": "ผ่าเปิดอกขณะก้อนกดหลอดลม<b>เสี่ยงทางเดินหายใจยุบตอนดมยา</b> และก้อนชนิดนี้รักษาด้วยยาได้ — จะถูกถ้าเป็นเด็ก 8 ปี <b>ถูกแทงที่อก เลือดออกในอกมาก</b> ใส่ท่อระบายแล้วความดันยังตก"
+  },
+  "trap": "คิดว่าต้องรักษามะเร็งด้วย<b>เคมีบำบัดทันที</b>หรือรีบส่ง CT/ผ่าตัดโดยให้ยานอนหลับ — <b>stridor</b> คือสัญญาณให้ช่วยทางเดินหายใจก่อน และ<b>ห้ามจับนอนราบหรือดมยาโดยไม่เตรียมทีม</b>",
+  "summary": [
+   "SVC syndrome: <b>หน้าแดงบวม หลอดเลือดคอโป่ง แขนบวม</b> เป็นมากขึ้นเมื่อก้มหรือนอนราบ",
+   "สาเหตุในเด็ก: <b>lymphoma, T-cell ALL</b> · ในผู้ใหญ่: <b>มะเร็งปอด</b> · อีกกลุ่มคือสายสวนหลอดเลือดดำ",
+   "มี stridor → <b>นั่งหัวสูง ให้ออกซิเจน dexamethasone IV</b> เปิดเส้นที่ขา ไม่ใช่แขน",
+   "หายใจยังดี → <b>หาชิ้นเนื้อด้วยวิธีเจ็บน้อยสุดก่อนให้ steroid</b> เพราะยาทำให้อ่านผลยาก",
+   "เลือกตรวจจาก <b>CBC/สเมียร์, ต่อมน้ำเหลืองคอ หรือน้ำในช่องปอด</b> โดยใช้ยาชาเฉพาะที่",
+   "ก่อนและหลังให้ steroid เฝ้าระวัง <b>tumor lysis syndrome</b>: K, phosphate, uric acid สูง Ca ต่ำ",
+   "ผู้ใหญ่ที่อาการรุนแรง → <b>endovascular stent</b> ให้ผลเร็วที่สุด"
+  ],
+  "opinion": "เห็นด้วยกับคีย์ C <b>มั่นใจค่อนข้างสูง</b> ทั้งสองไฟล์ตรงกัน จุดที่ถกเถียงคือ steroid ทำให้ผลชิ้นเนื้อเพี้ยน จึงควรเก็บตัวอย่างก่อนถ้าทำได้เร็ว แต่รายนี้มี <b>stridor และอกบุ๋ม</b> จึงรอไม่ได้",
+  "mnemonic": "<b>\"ก้อนอก + stridor: นั่งไว้ dexa ไป biopsy ตาม\"</b>",
+  "guide": "Nelson Textbook of Pediatrics 22nd ed. 2024 (Oncologic emergencies); Superior vena cava syndrome with malignant causes (N Engl J Med 2007;356:1862–9)",
+  "variants": [
+   "เด็ก 9 ปี ก้อน mediastinum ไม่มีอาการหายใจ ต่อมคอโต ทำอะไรก่อน → <b>ตัดชิ้นเนื้อต่อมน้ำเหลืองคอ</b>",
+   "เด็ก T-ALL หลังได้ steroid K 6.8 uric acid 14 → <b>tumor lysis syndrome</b>",
+   "ชาย 60 ปี สูบบุหรี่ หน้าบวม ซึม stridor จากมะเร็งปอด → <b>endovascular stent</b>",
+   "หญิง 40 ปี มีสาย dialysis หน้าและแขนบวม CT พบลิ่มเลือดใน SVC → <b>anticoagulant</b>"
+  ]
+ },
+ "2025|Apr|139": {
+  "ans": "A",
+  "tags": [
+   "2.3.4 Endocrine, nutrition & metabolic"
+  ],
+  "notes": "<b>โจทย์ที่พิมพ์ในไฟล์ (หน้า 74):</b> {{GRAY}}<br><b>คีย์ (หน้า 25):</b> <b>A</b> · Imp: Graves' disease · - Onset thyrotoxicosis 3 months + lab primary hyperthyroidism + diffuse goiter ถึงจะยังไม่มี ophthalmopathy ก็ยังคิดถึง GD มากที่สุดอยู่ดี · - MMI = first line in both children and adults - เพราะกลัวเรื่อง liver toxicity จาก PTU (อย่างไรก็ตาม PTU ยัง reserve ไว้ใช้ใน Thyroid storm นะทั้งเด็กและผู้ใหญ่เลย) · <u>ตอบ</u> A. Methimazole (MMI)<br><b>ลายมือ/ไฮไลต์:</b> ในไฟล์เฉลยไม่มี<br><b>ไฟล์โจทย์ฉบับที่มีลายมือ:</b> วงข้อ <b>A. Methimazole (MMI)</b> · ขีดไฮไลต์เหลืองทับเลขหน้าโจทย์",
+  "interp": "เด็กหญิง 10 ปี <b>น้ำหนักลด มือสั่น ใจสั่น ขี้ร้อน</b> 3 เดือน TSH ถูกกด free T4 สูง และคอโตทั่ว = <b>Graves' disease ในเด็ก</b> แม้ไม่มีตาโปน — ถามยาหลักที่ใช้ระยะยาวเป็นอันดับแรก",
+  "why": "Graves เกิดจาก <b>TRAb กระตุ้น TSH receptor</b> ต่อมจึงโตทั่วและสร้างฮอร์โมนเกิน เด็กเริ่มรักษาด้วยยาต้านไทรอยด์ก่อนเสมอ โดยเลือก <b>methimazole</b> ซึ่งยับยั้ง thyroid peroxidase กินวันละครั้งได้ ส่วน <b>PTU เสี่ยงตับวายในเด็ก</b>จึงไม่ใช้เป็นยาประจำ เด็กหายขาดช้ากว่าผู้ใหญ่ แนวทาง ETA 2022 จึงให้กินยานาน <b>อย่างน้อย 3 ปี</b> ร่วมกับ β-blocker ช่วงแรกเพื่อคุมอาการ · คีย์ในไฟล์ตอบ A และเขียนว่า <b>MMI เป็น first line ทั้งเด็กและผู้ใหญ่</b> เพราะกลัว liver toxicity จาก PTU",
+  "wrong": {
+   "B": "PTU ออกฤทธิ์คล้ายกันและลด T4 เป็น T3 ได้ แต่<b>ทำให้ตับวายในเด็ก</b> จึงไม่ใช้ระยะยาว — จะถูกถ้าเป็นหญิง 28 ปี <b>ตั้งครรภ์ 7 สัปดาห์</b> เป็น Graves ที่ยังต้องกินยา",
+   "C": "Potassium iodide กดการหลั่งฮอร์โมนได้เพียง<b>ราว 1–2 สัปดาห์แล้วหลุดฤทธิ์</b> จึงใช้ระยะสั้น — จะถูกถ้าเป็นหญิง 16 ปี คุมฮอร์โมนได้แล้ว <b>กำลังเตรียมผ่าตัดไทรอยด์ใน 10 วัน</b>",
+   "D": "Radioactive iodine เป็นการรักษาถาวรที่เก็บไว้เมื่อ<b>ยาไม่ได้ผลหรือแพ้ยา</b> และ ETA 2022 ให้เลี่ยงในเด็กอายุต่ำกว่า 10 ปี — จะถูกถ้าเป็นหญิง 17 ปี ไม่ตั้งครรภ์ <b>คอโตเล็ก กลับเป็นซ้ำหลังหยุดยา</b>",
+   "E": "Thyroidectomy ไม่ใช่ยาและมีความเสี่ยงต่อ <b>recurrent laryngeal nerve กับ parathyroid</b> จึงไม่ใช่ขั้นแรก — จะถูกถ้าเป็นเด็กหญิง 9 ปี <b>คอโตมากกดหลอดลม และเคย agranulocytosis จากยา</b>"
+  },
+  "trap": "จำสลับว่า PTU ปลอดภัยกว่าเพราะใช้ในคนท้อง — PTU ใช้เฉพาะ<b>ไตรมาสแรกและ thyroid storm</b> ส่วน<b>เด็กทุกอายุเริ่มด้วย methimazole</b> และอย่าตัด Graves ออกเพียงเพราะไม่มีตาโปน",
+  "summary": [
+   "Graves ในเด็ก: คอโตทั่ว น้ำหนักลด ใจสั่น <b>เรียนแย่ลงหรืออารมณ์เปลี่ยน</b> · ยืนยันด้วย <b>TRAb</b>",
+   "ยาหลัก: <b>methimazole</b> เริ่มราว 0.2–0.5 mg/kg/วัน แล้วปรับตาม FT4 · ให้ <b>β-blocker</b> ช่วงที่ใจสั่น",
+   "ระยะเวลา: เด็ก <b>≥3 ปี</b> · ผู้ใหญ่ <b>12–18 เดือน</b> · วัด TRAb ก่อนหยุดยา",
+   "กินยาแล้วมี<b>ไข้หรือเจ็บคอ</b> → หยุดยาและตรวจ CBC ทันที เพราะอาจเป็น <b>agranulocytosis</b>",
+   "PTU เก็บไว้ใช้เมื่อ <b>ตั้งครรภ์ไตรมาสแรก</b> หรือ <b>thyroid storm</b> เพราะเสี่ยงตับวาย",
+   "ดื้อยา แพ้ยา หรือกลับเป็นซ้ำ → <b>total thyroidectomy หรือ radioactive iodine</b>",
+   "คอโตมากหรือตาโปนรุนแรง → <b>เลือกผ่าตัด</b>มากกว่า radioactive iodine ซึ่งอาจทำให้ตาแย่ลง"
+  ],
+  "opinion": "เห็นด้วยกับคีย์ A <b>มั่นใจสูง</b> ทั้งสองไฟล์ตรงกันและตรงกับ ATA 2016 กับ ETA 2022 โจทย์ไม่ได้ให้ผล TRAb แต่<b>คอโตทั่วและเป็นมา 3 เดือน</b>ทำให้ Graves น่าจะเป็นกว่า thyroiditis มาก",
+  "mnemonic": "<b>\"M = Main ทุกวัย · P = Pregnancy ไตรมาสแรก + Panic (storm)\"</b>",
+  "guide": "2022 European Thyroid Association Guideline for the management of pediatric Graves' disease (Eur Thyroid J 2022); ATA Hyperthyroidism Guidelines (Thyroid 2016)",
+  "variants": [
+   "หญิง 12 ปี กิน methimazole 5 สัปดาห์ ไข้ เจ็บคอมาก ทำอะไรก่อน → <b>หยุดยาและตรวจ CBC</b>",
+   "หญิง 26 ปี Graves เพิ่งตั้งครรภ์ 6 สัปดาห์ กิน methimazole อยู่ → <b>เปลี่ยนเป็น PTU</b>",
+   "เด็ก 11 ปี Graves ไข้ 40°C ชีพจร 180 สับสน → <b>thyroid storm</b>",
+   "ทารกของแม่ที่เป็น Graves อายุ 5 วัน หัวใจเต้นเร็ว ไม่อ้วนขึ้น → <b>neonatal thyrotoxicosis</b>"
+  ]
+ },
+ "2025|Apr|140": {
+  "ans": "B",
+  "tags": [
+   "2.3.3 Blood & immune"
+  ],
+  "notes": "<b>โจทย์ที่พิมพ์ในไฟล์ (หน้า 74):</b> {{GRAY}}<br><b>รูปโจทย์:</b> สเมียร์เลือด มีเม็ดเลือดแดงหลายตัวที่ฮีโมโกลบินรวมอยู่ข้างเดียว อีกข้างใสเหมือนตุ่มน้ำ ลูกศรสีฟ้า 2 อันชี้ และมีเซลล์กลมเล็กติดสีเข้มปนอยู่<br><b>คีย์ (หน้า 25):</b> <b>B</b> · Imp: acute hemolytic anemia due to G6PD deficiency exacerbated by infection · เด็กผู้ชาย ซีด เหลือง หลังเป็นไข้เจ็บคอ ประวัติชงจัดเลย · PBS มี - polychromasia → Hemolysis - basket cell / eccentrocyte / Hb contracted cell (ลูกศรชี้) → นึกถึง G6PD deficiency · (แปะรูปสเมียร์เดียวกับโจทย์) · <u>ตอบ</u> B. G6PD level<br><b>ลายมือ/ไฮไลต์:</b> ในไฟล์เฉลยไม่มี<br><b>ไฟล์โจทย์ฉบับที่มีลายมือ:</b> วงข้อ <b>B. G6PD level</b> · ขีดไฮไลต์เหลืองทับเลขหน้าโจทย์",
+  "interp": "เด็กชาย 10 ปี <b>ซีดและเหลืองฉับพลันหลังไข้เจ็บคอ 2 วัน</b> Hb 7 MCV ปกติ สเมียร์พบ <b>blister cell</b> และ polychromasia = เม็ดเลือดแดงแตกเฉียบพลันจาก <b>G6PD deficiency</b> — ถามการตรวจที่ช่วยที่สุด",
+  "why": "G6PD สร้าง NADPH เพื่อคง glutathione เมื่อขาดเอนไซม์แล้วเจอ <b>oxidative stress เช่นการติดเชื้อ</b> ฮีโมโกลบินจะตกตะกอนเป็น Heinz body ม้ามตัดส่วนนั้นออกจึงเห็น <b>bite cell และ blister cell</b> ตามที่ลูกศรชี้ ยีนอยู่บน X ผู้ชายจึงเป็นมาก และพบบ่อยในไทย จึงควรส่ง <b>G6PD level</b> แต่ช่วงที่กำลังแตกค่าอาจปกติลวง ต้องตรวจซ้ำใน <b>2–3 เดือน</b> · คีย์ในไฟล์ตอบ B และเขียนว่า <b>basket cell / eccentrocyte → นึกถึง G6PD deficiency</b>",
+  "wrong": {
+   "A": "Hemoglobin typing หา <b>thalassemia</b> ซึ่งซีดเรื้อรัง MCV ต่ำ และตับม้ามโต แต่รายนี้ MCV 90 และเพิ่งเป็น — จะถูกถ้าเป็นเด็ก 3 ปี <b>ซีดเรื้อรัง MCV 62 ม้ามโต</b> หน้าเปลี่ยน",
+   "C": "Urine analysis อาจพบ <b>hemoglobinuria</b> ที่บอกว่าแตกในหลอดเลือด แต่ไม่บอกสาเหตุ — จะถูกถ้าเป็นเด็กที่รู้ว่าเป็น G6PD deficiency แล้ว <b>ปัสสาวะสีโคล่า</b> ต้องการแยกจากปัสสาวะเป็นเลือด",
+   "D": "Osmotic fragility ใช้กับ <b>hereditary spherocytosis</b> ซึ่งเป็นเรื้อรัง ม้ามโต และมีคนในครอบครัวเป็น — จะถูกถ้าเป็นเด็ก 8 ปี <b>เหลืองเป็น ๆ หาย ๆ ม้ามโต พ่อเคยตัดม้าม</b> spherocyte จำนวนมาก",
+   "E": "Direct Coombs ใช้หา <b>autoimmune hemolytic anemia</b> ซึ่งมี spherocyte ได้เช่นกันและควรส่งร่วม แต่ไม่ทำให้เกิด blister cell — จะถูกถ้าเป็นหญิง 14 ปี ซีดเร็ว ม้ามโต <b>มี spherocyte ล้วนและ SLE</b>"
+  },
+  "trap": "อ่านคำว่า <b>spherocyte</b> ในโจทย์แล้วเลือก Coombs หรือ osmotic fragility — ต้อง<b>ดูรูปด้วย</b> ลูกศรชี้ <b>blister cell</b> ซึ่งจำเพาะต่อ G6PD deficiency และอย่าตัดโรคออกเมื่อค่าเอนไซม์ช่วงแตกปกติ",
+  "summary": [
+   "G6PD deficiency: เด็กชาย <b>ซีดเหลืองฉับพลัน 1–3 วันหลังติดเชื้อหรือได้ยา</b> ร่วมกับปัสสาวะสีโคล่า",
+   "สเมียร์: <b>bite cell, blister cell</b> · ย้อมพิเศษ supravital เห็น <b>Heinz body</b>",
+   "ตัวกระตุ้น: <b>การติดเชื้อ, ถั่วปากอ้า, ลูกเหม็น</b> และยา เช่น primaquine, dapsone, rasburicase",
+   "ค่า G6PD ขณะแตก<b>ปกติลวงได้</b> เพราะเหลือแต่เซลล์อ่อน → ตรวจซ้ำใน 2–3 เดือน",
+   "รักษา: <b>หยุดตัวกระตุ้น ให้สารน้ำ ให้เลือดเมื่อซีดมาก</b> และเฝ้าการทำงานของไต",
+   "AIHA: <b>spherocyte + DAT บวก</b> → steroid · Hereditary spherocytosis: <b>DAT ลบ</b> มีประวัติครอบครัว",
+   "<b>Methylene blue ห้ามใช้</b>ใน G6PD deficiency เพราะทำให้เม็ดเลือดแดงแตกเพิ่ม"
+  ],
+  "opinion": "เห็นด้วยกับคีย์ B <b>มั่นใจค่อนข้างสูง</b> ทั้งสองไฟล์ตรงกัน จุดกำกวมคือโจทย์เขียน spherocytes ซึ่งชวนให้คิดถึง AIHA แต่<b>รูปเป็น blister cell ชัด</b> ในชีวิตจริงควรส่ง direct Coombs คู่กันเสมอ",
+  "mnemonic": "<b>\"G6PD: กัด (bite) พอง (blister) ตกตะกอน (Heinz) · แตกอยู่ ตรวจลวง\"</b>",
+  "guide": "Glucose-6-phosphate dehydrogenase deficiency (Blood 2020;136:1225–1240); Nelson Textbook of Pediatrics 22nd ed. 2024 (Hemolytic anemias)",
+  "variants": [
+   "เด็กชายสงสัย G6PD deficiency แต่ค่าเอนไซม์ขณะเม็ดเลือดแตกปกติ ทำอะไรต่อ → <b>ตรวจซ้ำใน 2–3 เดือน</b>",
+   "หญิง 25 ปี SLE ซีด เหลือง spherocyte retic สูง ส่งอะไร → <b>direct Coombs test</b>",
+   "เด็ก 7 ปี ม้ามโต spherocyte พ่อตัดม้าม DAT ลบ → <b>hereditary spherocytosis</b>",
+   "ชายติดเชื้อ P. vivax ก่อนให้ primaquine ต้องตรวจอะไร → <b>G6PD</b>"
+  ]
+ },
+ "2025|Apr|141": {
+  "ans": "C",
+  "tags": [
+   "2.3.12 Skin & subcutaneous",
+   "2.3.1 Infectious & parasitic"
+  ],
+  "notes": "<b>โจทย์ที่พิมพ์ในไฟล์ (หน้า 75):</b> {{GRAY}}<br><b>คีย์ (หน้า 25):</b> <b>C</b> · Key: ผื่น<b>คัน</b>ตรงหน้าอก ตรวจไปเจอ erythematous plaque มี <b>scaly border</b> และ <b>central clearing</b> นึกถึง <b>tinea corporis</b> มากที่สุด · จึงตอบให้ antifungal agents · <u>ตอบ</u> C. Clotrimazole cream<br><b>ลายมือ/ไฮไลต์:</b> ในไฟล์เฉลยไม่มี<br><b>ไฟล์โจทย์ฉบับที่มีลายมือ:</b> วงข้อ <b>A. Acyclovir cream</b> · ไฮไลต์เหลืองข้อ <b>C. Clotrimazole cream</b> · ไฮไลต์เขียว \"scaly border and central clearing\" · ลายมือสีน้ำเงิน \"Tinea corporis\"",
+  "interp": "เด็กชาย 10 ปี <b>ผื่นคันที่อก</b> 2 สัปดาห์ เป็นปื้นแดง 4 ซม. <b>ขอบเป็นขุย ตรงกลางจาง</b> ไม่มีตุ่มน้ำหรือหนอง = <b>tinea corporis (กลาก)</b> — ถามยาที่เหมาะที่สุด",
+  "why": "เชื้อ <b>dermatophyte</b> กินเคราตินในชั้นขี้ไคลแล้วลามออกเป็นวง ขอบที่กำลังลามจึงแดงและมีขุย ส่วนตรงกลางหายก่อน เกิดเป็นลักษณะ <b>annular plaque with central clearing</b> ยืนยันได้ด้วยการขูดขอบผื่นตรวจ <b>KOH เห็น septate hyphae</b> ผื่นวงเดียวขนาดเล็กใช้ยาทากลุ่ม azole เช่น <b>clotrimazole วันละ 2 ครั้ง 2–4 สัปดาห์</b> ทาเลยขอบออกไป 2 ซม. · คีย์ในไฟล์ตอบ C และเขียนว่า <b>scaly border กับ central clearing</b> นึกถึง tinea corporis จึงให้ antifungal",
+  "wrong": {
+   "A": "Acyclovir ใช้กับ <b>herpes simplex</b> ซึ่งเป็นตุ่มน้ำใสเป็นกลุ่มบนฐานแดง แต่รายนี้ไม่มีตุ่มน้ำ — จะถูกถ้าเป็นชาย 20 ปี <b>ตุ่มน้ำเป็นกลุ่มที่ริมฝีปาก</b> แสบนำก่อนขึ้น เพิ่งเป็นวันแรก",
+   "B": "Trimethoprim เป็น<b>ยาปฏิชีวนะ</b>ที่ใช้แบบกินหรือหยอดตา ไม่มีฤทธิ์ต่อเชื้อรา — จะถูกถ้าเป็นเด็ก 6 ปี <b>เยื่อบุตาอักเสบจากแบคทีเรีย</b> ที่ให้ polymyxin B/trimethoprim หยอดตา",
+   "D": "Mupirocin ฆ่า <b>S. aureus และ streptococcus</b> ใช้กับ impetigo ที่มีสะเก็ดสีน้ำผึ้ง ไม่ใช่เชื้อรา — จะถูกถ้าเป็นเด็ก 4 ปี <b>แผลตื้นมีสะเก็ดเหลืองรอบจมูก</b> 2 จุด ไม่มีไข้",
+   "E": "Triamcinolone ลดคันแต่<b>กดภูมิเฉพาะที่ทำให้เชื้อราลาม</b>และหน้าตาผื่นเปลี่ยน (tinea incognito) — จะถูกถ้าเป็นเด็ก 10 ปี <b>nummular eczema ปื้นกลมคันเต็มวง</b> ขูด KOH ลบ"
+  },
+  "trap": "เห็นผื่นแดงคันแล้วให้ <b>steroid ทา</b> หรือใช้ครีมผสม steroid กับยาฆ่าเชื้อรา — คันจะดีขึ้นชั่วคราวแต่เชื้อลาม ให้ดูว่า<b>ขุยอยู่ที่ขอบและกลางวงจาง</b> แล้วขูดตรวจ KOH ก่อน",
+  "summary": [
+   "Tinea corporis: <b>วงแดง ขอบนูนมีขุย กลางวงจาง</b> คัน และค่อย ๆ ลามออกเป็นวงใหญ่ขึ้น",
+   "ยืนยัน: <b>ขูดขอบผื่นตรวจ KOH</b> เห็น septate branching hyphae ก่อนเริ่มยาถ้าทำได้",
+   "วงเดียวหรือไม่กี่วง → <b>clotrimazole หรือ terbinafine ทา</b> ต่ออีกราว 1 สัปดาห์หลังผื่นหาย",
+   "ผื่นกว้าง ภูมิต่ำ หรือยาทาไม่ได้ผล → <b>terbinafine หรือ itraconazole กิน</b>",
+   "Tinea capitis ต้องใช้<b>ยากินเสมอ</b> (griseofulvin หรือ terbinafine) เพราะเชื้ออยู่ในเส้นผม",
+   "แยกจาก <b>pityriasis rosea</b>: วงแรกวงเดียว แล้วตามด้วยผื่นเล็กจำนวนมากเรียงแนวต้นคริสต์มาส",
+   "ป้องกันซ้ำ: <b>รักษาคนและสัตว์เลี้ยงที่เป็นกลากพร้อมกัน</b> ไม่ใช้ผ้าเช็ดตัวร่วมกัน"
+  ],
+  "opinion": "เห็นด้วยกับคีย์ C <b>มั่นใจสูง</b> ฉบับลายมือวง A แล้วไฮไลต์แก้เป็น C พร้อมเขียนชื่อโรคไว้ โจทย์ไม่ได้ให้ผล KOH แต่<b>ลักษณะวงขอบมีขุย</b>ชัดพอ และช้อยอื่นไม่มียาฆ่าเชื้อราเลย",
+  "mnemonic": "<b>\"วงขอบขุย กลางใส = กลาก → -azole ทา ไม่ใช่ -olone\"</b>",
+  "guide": "Nelson Textbook of Pediatrics 22nd ed. 2024 (Cutaneous fungal infections); Fitzpatrick's Dermatology 9th ed. 2019 (Dermatophytosis)",
+  "variants": [
+   "เด็ก 6 ปี ผมร่วงเป็นหย่อม มีขุยและผมหักสั้น KOH บวก → <b>griseofulvin หรือ terbinafine กิน</b>",
+   "ชาย 20 ปี ผื่นด่างขุยละเอียดที่หลัง KOH เห็น spaghetti and meatballs → <b>tinea versicolor</b>",
+   "วัยรุ่นมีปื้นเดียวที่อก 1 สัปดาห์ แล้วผื่นเล็กเต็มหลัง → <b>pityriasis rosea</b>",
+   "เด็กเป็นกลาก ทา steroid แล้วลามกว้าง ขอบไม่ชัด → <b>tinea incognito</b>"
+  ]
+ },
+ "2025|Apr|142": {
+  "ans": "D",
+  "tags": [
+   "2.2 Emergency",
+   "2.3.14 Genitourinary"
+  ],
+  "notes": "<b>โจทย์ที่พิมพ์ในไฟล์ (หน้า 75):</b> {{GRAY}}<br><b>คีย์ (หน้า 25–26):</b> <b>D.</b> · คล้าย #100 · ตาม Guideline UTI ในเด็ก นอกจาก Treat ด้วย antibiotics แล้วถ้ามี Phimosis ก็ต้องรักษาด้วย ข้อ A. Reassure and observation เลยผิด · คนนี้น่าจะเป็น Physiologic phimosis เพราะว่าไม่ได้มี scar tissue ที่ prepuce ซึ่งตาม guideline จะทา steroid หรือขลิบก็ได้แล้วแต่การตัดสินใจของผู้ปกครอง · <b>แต่คนนี้มาด้วย Acute urinary retention ตรวจร่างกายก็ Distended bladder โจทย์ถาม immediate management ข้อนี้คิดว่าตอบ D. Urethral catheterization ก่อน</b> · หลังจาก Solve AUR แล้วค่อย ให้ทา steroid · ถ้าข้อนี้ไม่มีคำว่า Acute urinary retention : พ่อแม่พามาด้วยลูกเป็น phimosis อายุ &lt; 4 ปี เคยมีประวัติมี UTI/Balanoposthitis/Ballooning prepuce (เหมือน #100) → ให้ทา Topical steroids กลับบ้าน · (ในทางกลับกัน ถ้าลูกเป็น phimosis อายุ &lt; 4 ปี สุขสบาย ไม่เคยมีประวัติมี UTI/Balanoposthitis/Ballooning prepuce ใด ๆ ทั้งสิ้น แต่พ่อแม่พามาเอง → Reassure 90% ของเด็กที่เป็น Phimosis เดี๋ยว 4 ปีปิดได้เองนะ แต่ถ้าน้องมีอาการฉี่แสบขัด มีไข้ ฉี่เป็นกระเปาะ (Ballooning prepuce) ให้มาหาหมอเด้อ (ทีนี้ถึงมี indication ทา steroid กัน)) · ไม่ตอบ C. เพราะว่าจะ <i>Emergency</i> ขลิบ เลยก็อาจจะยัง · <b>ถาม immediate management of Acute urinary retention</b> <u>ตอบ</u> D. Urethral catheterization<br><b>แผนภูมิที่แปะ (แนวทางเวชปฏิบัติโรคติดเชื้อทางเดินปัสสาวะในผู้ป่วยเด็กอายุ 2 เดือนถึง 5 ปี พ.ศ. 2565 หน้า 16):</b> ไข้สูงไม่ทราบสาเหตุ หรือ มีอาการบ่งชี้ถึงการติดเชื้อทางเดินปัสสาวะ → สงสัยโรคติดเชื้อทางเดินปัสสาวะ → <b>[1] วินิจฉัย</b> จากซักประวัติ ตรวจร่างกาย และตรวจสืบค้นเบื้องต้น พบ 1. ผล urinalysis พบผลบวก leukocyte esterase และ/หรือ nitrite, หรือพบ WBC ≥ 5/HPF, 10/µL และ 2. ผลเพาะเชื้อปัสสาวะเข้าเกณฑ์วินิจฉัย (บทที่ 1 ตารางที่ 1) → <b>[2] การดูแลรักษา</b> 1. ให้สารน้ำที่เพียงพอ 2. ให้ยาต้านจุลชีพโดยไม่รอผลเพาะเชื้อ 2.1 3rd generation cephalosporins, amoxicillin-clavulanate, หรือ aminoglycosides 2.2 ปรับยาตามความไวของเชื้อ 2.3 Upper UTI ให้ยานาน 7-14 วัน, lower UTI ให้ 3-5 วัน 3. พิจารณาตรวจภาพรังสีใน 48-72 ชั่วโมงหากมีข้อบ่งชี้ เช่น septic shock ปัสสาวะไม่เป็นลำหรือไม่พุ่ง ก้อนในท้องหรือก้อนที่กระเพาะปัสสาวะ ค่าครีแอทินินในเลือดสูง หรือไม่ตอบสนองต่อการรักษาด้วยยาต้านจุลชีพที่เหมาะสม <b>4. รักษา phimosis ในเด็กชายถ้ามี</b> 5. ประเมินความผิดปกติของการถ่ายปัสสาวะและการถ่ายอุจจาระ โดยเฉพาะในเด็กที่ฝึกขับถ่ายแล้ว พร้อมให้การวินิจฉัยและการรักษา ภาวะ bladder and bowel dysfunction (BBD) 6. พิจารณาให้ยาต้านจุลชีพเพื่อป้องกันการติดเชื้อทางเดินปัสสาวะ เฉพาะกรณีที่แนะนำให้ตรวจ VCUG โดยให้ยาจนกว่าจะทราบผล VCUG หรือมี recurrent UTI หรือ VUR ระดับ IV-V · [1] → <b>[3] การตรวจสืบค้นความผิดปกติระบบทางเดินปัสสาวะ</b> → ตรวจ Renal and bladder ultrasound ในผู้ป่วย first febrile UTI → ตรวจ voiding cystourethrogram (VCUG) ในผู้ป่วย febrile UTI ถ้ามีข้อบ่งชี้ข้อใดข้อหนึ่ง: มีความผิดปกติจากการตรวจอัลตราซาวด์ระบบทางเดินปัสสาวะ · ติดเชื้อทางเดินปัสสาวะซ้ำ (recurrent UTI) · พบเชื้อก่อโรคชนิด non-E.coli · มีประวัติ ขับถ่ายปัสสาวะผิดปกติ เช่น ปัสสาวะกะปริดกะปรอย ปัสสาวะไม่พุ่ง ปัสสาวะไหลออกมาตลอดเวลา (กลั้นปัสสาวะไม่ได้ ปัสสาวะเล็ด) · ตรวจร่างกาย คลำได้ก้อนในท้องหรือท้องน้อย หรือบั้นเอว พบความผิดปกติบริเวณ lumbo-sacrum เช่น lipoma, dimple และ sinus tract ตรวจพบ anal sphincter tone ลดลง · ไม่สามารถติดตามการรักษาได้ในระยะเวลา 2 ปี หลังการติดเชื้อ → ให้การดูแลผู้ป่วยเด็กที่มี vesicoureteral reflux (VUR) กรณีตรวจพบ → ตรวจติดตาม และ ปรึกษาหรือส่งต่อแก่ผู้เชี่ยวชาญด้านกุมารแพทย์โรคไตในกรณี 1. ไม่ตอบสนองต่อการรักษาเบื้องต้น เช่น อาการไม่ดีขึ้นภายใน 48-72 ชั่วโมงหลังได้ยาต้านจุลชีพที่เหมาะสม หรือตรวจพบฝีหนองจากภาพรังสี หรือมีภาวะไตวายเฉียบพลันระดับรุนแรง ที่ไม่ใช่ชนิด prerenal 2. โรคไตเรื้อรัง โดยเฉพาะที่มี glomerular filtration rate น้อยกว่า 60 มล./นาที/1.73 ตรม.พื้นที่ผิวกายมานานไม่น้อยกว่า 3 เดือน 3. โรคปัสสาวะไหลย้อนระดับ IV-V (high grade VUR) 4. ภาวะทางเดินปัสสาวะอุดกั้นชนิดต่าง ๆ หรือมี neurogenic bladder 5. ติดเชื้อทางเดินปัสสาวะซ้ำ แม้ว่าจะได้รับการรักษา BBD และยาต้านจุลชีพเพื่อป้องกันการติดเชื้อที่เหมาะสม 6. Lower urinary tract dysfunction (LUTD) ที่ให้การรักษาแล้วไม่ตอบสนอง<br><b>ตารางคำแนะนำที่แปะ:</b> 2.6.1 กรณี physiologic phimosis สามารถเลือกทำได้ทั้ง circumcision และการทายาสเตียรอยด์เฉพาะที่ โดยพิจารณาจากบริบททางสังคมและการตัดสินใจของผู้ปกครอง (A2, ++) · 2.6.2 กรณีที่เป็น pathologic phimosis หรือมีความผิดปกติร่วมของทางเดินปัสสาวะที่ต้องทำการผ่าตัดอยู่แล้ว อาจพิจารณา circumcision เป็นลำดับแรก (D1, +)<br><b>สไลด์ที่แปะ (Classification):</b> Physiologic phimosis – Natural adhesions exist between the prepuce and the glans · Pathologic phimosis – Scar tissue at tip of prepuce<br><b>ลายมือ/ไฮไลต์:</b> เลข 1–3 หน้ากล่องหลัก และ 1.1–1.3 ที่ leukocyte esterase, nitrite, WBC · \"first Pyelonephritis\" เหนือกล่อง ultrasound · \"ขึ้นกับ indication\" · ข้างข้อความผิดปกติจากอัลตราซาวด์: \"ไตเล็ก / เนื้อไตผิดปกติ / ท่อไตโป่งพอง เยื่อบุกรวยไตหนา c̄ ก.โป่งพองชัดเจนของ calyx และกรวยไต / Bladder หนาตัว\" · ข้าง recurrent UTI: \"= upper UTI ≥ 2 times · upper 1 time + lower UTI ≥ 1 time · lower ≥ 3 times\" · \"= gentamycin\" เหนือ aminoglycosides · กรอบเขียวข้าง 3rd generation cephalosporins แยกยากินกับยาฉีด (ยากิน cefixime, cefdinir, ceftibuten [อ่านไม่ชัด] · ยาฉีด cefotaxime, ceftriaxone, ceftazidime, cefoperazone) · ดอกจันแดงและไฮไลต์ส้มที่ \"4. รักษา phimosis ในเด็กชายถ้ามี\" · เหนือ Physiologic บนสไลด์ \"- พบในเด็กผู้ชายทุกคน\" · ไฮไลต์เขียว 2.6.1 และน้ำตาล 2.6.2<br><b>ไฟล์โจทย์ฉบับที่มีลายมือ:</b> วงข้อ <b>D. Urethral catheterization</b> · ขีดไฮไลต์เหลืองทับเลขหน้าโจทย์",
+  "interp": "เด็กชาย 3 ปี เพิ่งรักษา UTI มาด้วย<b>ปัสสาวะไม่ออกเฉียบพลัน กระเพาะปัสสาวะโป่ง</b> และมี phimosis ที่ไม่อักเสบ = <b>acute urinary retention</b> — ถามสิ่งที่ต้องทำทันที",
+  "why": "ปัสสาวะค้างทำให้<b>ปวดมาก แรงดันย้อนขึ้นไต</b> และติดเชื้อซ้ำได้ ขั้นแรกจึงเป็นการระบายปัสสาวะด้วย <b>urethral catheterization</b> แบบปลอดเชื้อ ไม่ต้องรูดหนังหุ้มปลายแรง เพียงเปิดให้เห็นรูเปิดท่อปัสสาวะ ถ้าใส่ไม่ได้จึงใช้ <b>suprapubic drainage</b> เมื่อปลอดภัยแล้วค่อยหาสาเหตุ เช่น ท้องผูก ติดเชื้อ หรือโรคทางระบบประสาท และรักษา phimosis ด้วย steroid ทา · คีย์ในไฟล์ตอบ D และเขียนว่า<b>โจทย์ถาม immediate management</b> หลังแก้ AUR แล้วค่อยให้ทา steroid",
+  "wrong": {
+   "A": "Reassurance เหมาะกับ <b>physiologic phimosis ที่ไม่มีอาการ</b> ซึ่งเปิดเองได้ตามอายุ แต่รายนี้ปัสสาวะค้างอยู่ — จะถูกถ้าเป็นเด็กชาย 2 ปี <b>ปัสสาวะพุ่งดี ไม่เคยติดเชื้อ</b> แม่กังวลว่ารูดไม่ได้",
+   "B": "Topical steroid ช่วยให้หนังหุ้มปลายยืดได้ แต่<b>ใช้เวลา 4–8 สัปดาห์</b> ไม่ทันกับปัสสาวะที่ค้าง — จะถูกถ้าเป็นเด็กชาย 3 ปี ปัสสาวะออกดี <b>เคย balanoposthitis หรือ UTI</b> และมี phimosis",
+   "C": "Circumcision แก้ phimosis ถาวรแต่<b>ไม่ใช่ขั้นแรกของปัสสาวะค้าง</b> และต้องดมยา — จะถูกถ้าเป็นเด็กชาย 8 ปี <b>วงแผลเป็นสีขาวแข็งที่ปลาย</b> ทา steroid แล้วไม่ดีขึ้น (แบบนัดผ่า)",
+   "E": "Antibiotics รักษาเชื้อแต่<b>ไม่ได้ระบายปัสสาวะ</b> และรายนี้เพิ่งรักษาครบ ไม่มีไข้ — จะถูกถ้าเป็นเด็กชาย 3 ปี <b>ไข้ ปัสสาวะแสบ แต่ยังปัสสาวะออกดี</b> pyuria และ nitrite บวก"
+  },
+  "trap": "เห็น phimosis แล้วตอบ <b>topical steroid</b> ตามที่จำมา — คำสำคัญคือ <b>acute urinary retention กับ immediate</b> ต้องระบายปัสสาวะก่อน ส่วนขลิบฉุกเฉินก็ไม่ใช่ เพราะใส่สายได้โดยไม่ต้องตัดหนัง",
+  "summary": [
+   "ปัสสาวะค้างเฉียบพลัน → <b>ใส่สายสวนทันที</b> บันทึกปริมาณที่ได้ แล้วค่อยหาสาเหตุ",
+   "ใส่ทางท่อปัสสาวะไม่ได้ → <b>suprapubic aspiration หรือ cystostomy</b> และตามศัลยแพทย์ระบบปัสสาวะ",
+   "สาเหตุในเด็ก: <b>ท้องผูก, UTI, หลังผ่าตัด, ยา anticholinergic</b> และโรคไขสันหลัง",
+   "ความจุกระเพาะปัสสาวะในเด็กประมาณ <b>(อายุเป็นปี + 1) × 30 mL</b> เช่น 3 ปีราว 120 mL",
+   "Phimosis ที่เคยติดเชื้อหรืออักเสบ → <b>steroid ทา 4–8 สัปดาห์</b> · มีแผลเป็น → <b>ขลิบ</b>",
+   "หลังระบายเฝ้า<b>ปัสสาวะออกมากผิดปกติ</b> และตรวจ creatinine กับเกลือแร่ถ้าค้างมานาน",
+   "UTI มีไข้ครั้งแรกในเด็กเล็ก → <b>ultrasound ไตและกระเพาะปัสสาวะ</b> · VCUG เมื่อมีข้อบ่งชี้"
+  ],
+  "opinion": "เห็นด้วยกับคีย์ D <b>มั่นใจสูง</b> ทั้งสองไฟล์ตรงกัน จุดน่าสังเกตคือ physiologic phimosis แทบไม่ทำให้ปัสสาวะไม่ออกด้วยตัวเอง จึงต้อง<b>หาสาเหตุอื่นหลังใส่สาย</b> และไม่รีบโทษหนังหุ้มปลาย",
+  "mnemonic": "<b>\"ฉี่ค้าง → สายก่อน · phimosis → ครีมทีหลัง · แผลเป็น → ขลิบ\"</b>",
+  "guide": "แนวทางเวชปฏิบัติโรคติดเชื้อทางเดินปัสสาวะในผู้ป่วยเด็กอายุ 2 เดือนถึง 5 ปี พ.ศ. 2565 (2022); EAU/ESPU Guidelines on Paediatric Urology 2026",
+  "variants": [
+   "เด็กชาย 3 ปี phimosis เคย UTI ปัสสาวะออกดี รักษาด้วย → <b>topical steroid</b>",
+   "เด็กชาย 5 ปี หนังหุ้มปลายรูดค้าง หัวอวัยวะเพศบวม → <b>manual reduction (paraphimosis)</b>",
+   "ชาย 70 ปี ปัสสาวะไม่ออก ต่อมลูกหมากโต ทำอะไรก่อน → <b>urethral catheterization</b>",
+   "ชายอุบัติเหตุเชิงกราน มีเลือดที่รูเปิดท่อปัสสาวะ → <b>retrograde urethrogram ก่อนใส่สาย</b>"
+  ]
+ },
+ "2025|Apr|143": {
+  "ans": "A",
+  "tags": [
+   "2.3.12 Skin & subcutaneous"
+  ],
+  "face": [
+   [
+    "knl25a_143b"
+   ],
+   [
+    "knl25a_143cf",
+    952,
+    118,
+    1062,
+    182
+   ],
+   [
+    "knl25a_143cf",
+    631,
+    347,
+    736,
+    419
+   ]
+  ],
+  "notes": "<b>โจทย์ที่พิมพ์ในไฟล์ (หน้า 76):</b> {{GRAY}}<br><b>คีย์ (หน้า 26):</b> <b>A</b> · Key: - เด็กอายุ 8 เดือน คงบอกว่าคันไม่ได้ แต่ · ✅ <b>Morphology:</b> มี erythematous, scaly plaques · ✅ <b>Distribution:</b> ตามอายุ - <b>แก๊ง Infant ผื่นก็จะขึ้นที่ Extensor area → ข้อศอกและเข่าทั้ง 2 ข้าง</b> · ✅ มีประวัติคนในครอบครัวเป็น Atopy: แม่เคยเป็น eczema · คนนี้เลย นึกถึง Atopic dermatitis มากที่สุด · <u>ตอบ</u> A. Atopic dermatitis<br><b>สไลด์ที่แปะ (DIAGNOSIS):</b> Clinical diagnosis · Hanifin and Rajka criteria, 1980 (≥3/4 major criteria) 1. Pruritis 2. Typical morphology and distribution 3. Chronic or chronically relapsing course 4. Personal or family history of atopy (asthma, allergic rhinitis, atopic dermatitis) · <b>3/23 of minor criteria:</b> Xerosis · Ichthyosis/palmar hyperlinearity/keratosis pilaris · Immediate (type I) skin test reactivity · Elevated serum IgE · Early age of onset · Tendency towards cutaneous infections (especially Staph. Aureus and Herpes simplex)/impaired cell-mediated immunity · Tendency towards non-specific hand or foot dermatitis · Nipple eczema · Cheilitis · Recurrent conjunctivitis · Dennie-Morgan infraorbital fold · Keratoconus · Anterior subcapsular cataracts · Orbital darkening · Facial pallor/facial erythema · Pityriasis alba · Anterior neck folds · Itch when sweating · Intolerance to wool and lipid solvents · Perifollicular accentuation · Food intolerance · Course influenced by environmental/emotional factors · White dermographism/delayed blanch · อ้างอิง Lancet 2020;396(10247):345-360 และ Acta Dermato-Venereol 1980;92:44–7<br><b>สไลด์ซ้อน (CLINICAL FEATURES):</b> Lesions 'acute' (oozing, edema, erythema) · 'subacute' (scaling, erythema) · 'chronic' (dyspigmentation, lichenification) · All types of lesions can coexist during flares · Pruritus and excoriations (secondary to scratching) · Most individuals are sensitized to allergens and have a coexisting allergic disease · ภาพผิว 4 แบบ Non-lesional, Acute, Subacute, Chronic<br><b>ภาพตำราที่แปะ (Fig. 186.2):</b> Typical clinical appearance and locations of atopic dermatitis at different ages. A, In infants, atopic dermatitis is generally acute, with lesions mainly on the face and the extensor surfaces of the limbs. The trunk might be affected, but the napkin area is typically spared. B, From age 1-2 years onward, polymorphous manifestations with different types of skin lesions are seen, particularly in flexural folds. C, Adolescents and adults often present lichenified and excoriated plaques at flexures, wrists, ankles, and eyelids; in the head and neck type, the upper trunk, shoulders, and scalp are involved. Adults might have only chronic hand eczema or present with prurigo-like lesions. (Lancet 2016;387:1111) · ภาพถ่ายผื่นตามวัยไม่แสดงในเว็บเพราะเห็นตัวเด็กเล็กชัด<br><b>ลายมือ/ไฮไลต์:</b> \"อาศัย ①+②\" (① major ≥3/4 · ② minor 3/23) · ปีกกา \"จำ\" หน้า major 4 ข้อ · \"คัน\" เหนือ Pruritis · \"=eczema\" ที่ morphology โยงไปสไลด์ซ้อน · \"เป็น ๆ หาย ๆ\" ที่ relapsing · \"ตามอายุ\" โยงไป \"≤2 ปี Infantile AD (ในคนเป็นจริงเจอที่ trunk, flexural areas ด้วยก็ได้)\" มี ✓Extensors ✓ใบหน้า และโยงไป \"AD ของ children &amp; adult\" → \"Flexor\" · \"Atopy march 1st อาหาร 2nd AD 3rd Asthma 4th AR\" · ✓Xerosis \"ผิวแห้ง\" ✓Early age of onset ✓Icthyosis vulgaris · สไลด์ซ้อน: \"Eczema มี 3 ระยะ โดยระยะที่ว่านี้ไม่ได้แบ่งตามเวลาของการเป็นโรค เราสามารถเจอได้ทั้ง 3 ระยะในคนเดียวได้\" \"เยิ้ม\" ที่ oozing [อ่านไม่ชัด] \"= hypo-/hyper ก็ได้\" ที่ dyspigmentation \"หนาขึ้น+เห็นเส้น\" ที่ lichenification \"คัน\" \"รอยเกา\" \"เกิดจากการเกา\"<br><b>ไฟล์โจทย์ฉบับที่มีลายมือ:</b> วงข้อ <b>B. Psoriasis</b> · ไฮไลต์เหลืองข้อ <b>A. Atopic dermatitis</b>",
+  "interp": "ทารก 8 เดือน <b>ผื่นแดงมีขุยที่ศอกและเข่าสองข้าง</b> 2 เดือน คัน มีรอยเกาและผิวหนาตัว <b>เว้นบริเวณผ้าอ้อม</b> แม่เป็น eczema = <b>atopic dermatitis วัยทารก</b> — ถามการวินิจฉัย",
+  "why": "Atopic dermatitis เกิดจาก<b>เกราะผิวหนังบกพร่องร่วมกับการอักเสบแบบ type 2</b> ตำแหน่งเปลี่ยนตามอายุ วัยทารกขึ้นที่<b>แก้มและด้าน extensor ของแขนขา</b> โดยเว้นบริเวณผ้าอ้อมซึ่งชื้นและเกาไม่ถึง เด็กโตจึงย้ายไปข้อพับ รายนี้เข้าเกณฑ์ Hanifin–Rajka ข้อหลัก <b>คัน ตำแหน่งตรงวัย เรื้อรัง และครอบครัวเป็น atopy</b> ครบอย่างน้อย 3 ใน 4 · คีย์ในไฟล์ตอบ A และเขียนว่า <b>ทารกผื่นขึ้นที่ extensor คือข้อศอกและเข่าทั้ง 2 ข้าง</b> ร่วมกับแม่เคยเป็น eczema",
+  "wrong": {
+   "B": "Psoriasis ชอบขึ้นศอกและเข่าเหมือนกัน แต่<b>ขอบชัด ขุยหนาสีเงิน คันน้อย</b> และในทารกมักเป็นบริเวณผ้าอ้อม — จะถูกถ้าเป็นเด็ก 10 ปี ปื้นขอบชัดขุยสีเงิน <b>เล็บเป็นหลุม พ่อเป็น psoriasis</b>",
+   "C": "Scabies ในทารกเป็น<b>ตุ่มแดง ตุ่มหนอง และรอยทางที่ฝ่ามือฝ่าเท้า</b> คันมากตอนกลางคืน — จะถูกถ้าเป็นทารก 7 เดือน ตุ่มที่ฝ่ามือฝ่าเท้าและรักแร้ <b>คนในบ้านคันพร้อมกันหลายคน</b>",
+   "D": "Contact dermatitis ขึ้น<b>เฉพาะบริเวณที่สัมผัสสาร</b> ขอบเขตตามรูปร่างของสิ่งนั้น — จะถูกถ้าเป็นทารก 8 เดือน <b>ผื่นแดงตรงส่วนที่แนบผ้าอ้อม แต่เว้นร่องพับ</b> (irritant diaper dermatitis)",
+   "E": "Tinea corporis เป็น<b>วงขอบมีขุย กลางวงจาง</b> มักข้างเดียวหรือไม่สมมาตร พบน้อยในทารก — จะถูกถ้าเป็นเด็ก 6 ปี เลี้ยงแมว ผื่นวงเดียวที่แขน <b>ขูดตรวจ KOH พบ hyphae</b>"
+  },
+  "trap": "จำว่า <b>ศอกกับเข่า = psoriasis</b> และ atopic dermatitis ต้องอยู่ข้อพับ — ในทารกกลับกัน <b>AD อยู่ด้าน extensor และเว้นผ้าอ้อม</b> ส่วน psoriasis ชอบบริเวณผ้าอ้อม ใช้อาการคันกับประวัติแม่ช่วยตัดสิน",
+  "summary": [
+   "AD ทารก (&lt;2 ปี): <b>แก้ม + extensor เว้นผ้าอ้อม</b> · เด็กโตและผู้ใหญ่: <b>ข้อพับ คอ ข้อมือ</b>",
+   "Hanifin–Rajka: major <b>≥3 ใน 4</b> (คัน, ลักษณะและตำแหน่ง, เรื้อรัง, atopy) + minor ≥3",
+   "พื้นฐานการรักษา: <b>moisturizer ทุกวัน</b> อาบน้ำสั้น ๆ ไม่ร้อน เลี่ยงสบู่ที่แรง",
+   "กำเริบ → <b>topical steroid ฤทธิ์อ่อนถึงปานกลาง</b> · หน้าและข้อพับใช้ calcineurin inhibitor ได้",
+   "ตุ่มน้ำแตกเป็นหลุมเจ็บทั่วผื่น + ไข้ = <b>eczema herpeticum</b> → acyclovir ทันที",
+   "สะเก็ดเหลืองเยิ้ม = <b>ติดเชื้อ S. aureus</b> → ยาปฏิชีวนะร่วมกับรักษาผื่นต่อ",
+   "Atopic march: <b>AD → แพ้อาหาร → หืด → allergic rhinitis</b> ไม่งดอาหารโดยไม่มีหลักฐาน"
+  ],
+  "opinion": "เห็นด้วยกับคีย์ A <b>มั่นใจสูง</b> ฉบับลายมือวง B แล้วไฮไลต์แก้เป็น A จุดลวงคือปื้นที่ศอกและเข่า แต่<b>คัน ผิวหนาจากการเกา เว้นผ้าอ้อม และแม่เป็น eczema</b> ชี้ไปทาง AD ครบทุกข้อ",
+  "mnemonic": "<b>\"ทารก: AD นอกข้อ (extensor) เว้นผ้าอ้อม · Psoriasis ในผ้าอ้อม\"</b>",
+  "guide": "American Academy of Dermatology Guidelines of care for atopic dermatitis (2023); Nelson Textbook of Pediatrics 22nd ed. 2024 (Atopic Dermatitis)",
+  "variants": [
+   "ทารก 5 เดือน ผื่นแดงขอบชัดเต็มบริเวณผ้าอ้อมและร่องพับ ขุยน้อย ไม่คัน → <b>psoriasis</b>",
+   "เด็ก 3 ปี AD ไข้ ตุ่มน้ำแตกเป็นหลุมทั่วใบหน้า → <b>eczema herpeticum ให้ acyclovir</b>",
+   "เด็ก 7 ปี คันข้อพับแขนและเข่า ผิวหนา เป็น ๆ หาย ๆ มาหลายปี → <b>atopic dermatitis</b>",
+   "ทารก 2 เดือน ขุยเหลืองมันที่หนังศีรษะ ไม่คัน → <b>seborrheic dermatitis</b>"
+  ]
+ },
+ "2025|Apr|144": {
+  "ans": "C",
+  "tags": [
+   "2.3.16 Perinatal period",
+   "2.3.11 Digestive"
+  ],
+  "flag": "สองแหล่งตอบต่างกัน: ไฟล์เฉลยตอบ C (serum bilirubin) ส่วนไฟล์โจทย์ฉบับลายมือวง C แต่ไฮไลต์ A (reassurance only) — เว็บตอบ C เพราะเหลืองที่อายุ 25 วันต้องแยก cholestasis ก่อน",
+  "notes": "<b>โจทย์ที่พิมพ์ในไฟล์ (หน้า 76):</b> {{GRAY}}<br><b>คีย์ (หน้า 26):</b> <b>C</b> · บท Neonatal jaundice · เด็ก Newborn เหลือง onset ที่อายุ 25 วัน · ตรวจร่างกายพบแค่ mild icteric sclerae · เวลา Approach Neonatal jaundice จะ Approach ตาม Age of the onset · คนนี้เหลืองหลังอายุ 2 สัปดาห์ · ดังนั้นควรส่ง Serum bilirubin level เพื่อ 1. เด็กมันเหลืองจริงใช่มั้ย เพื่อ reassure พ่อแม่ได้ ถ้ามันไม่ได้เหลืองถึงเกณฑ์รักษา 2. แยกว่าเป็นเหลืองจาก Unconjugated หรือ Conjugated<br><b>สไลด์ที่แปะ (AFTER 2 WEEKS OF LIFE):</b> <b>UNCONJUGATED</b> – Breast milk jaundice · Infection (UTI) · Hypothyroidism · Hemolytic anemia · G6PD deficiency · Crigler- Najjar syndrome | <b>CONJUGATED</b> – Bile duct obstruction · Neonatal hepatitis<br><b>ลายมือบนสไลด์:</b> \"DB &gt; 20% of TB or DB &gt; 1 if TB ≤ 5 mg/dL\" เหนือ Conjugated · จากหัวสไลด์โยงลูกศรไป Hypothyroidism \"อย่าลืมตรวจ Thyroid\" · G6PD \"อยู่ใน ddx. ได้เสมอ\" · Crigler-Najjar \"= เหลืองมาไม่หายสักที\" · Bile duct obstruction \": อึสีซีด Biliary atresia\" · Neonatal hepatitis \"Explanation: inflam. at bile duct → cholestasis\"<br><b>แผนภูมิที่แปะ (Textbook of Pediatric Gastroenterology, Hepatology and Nutrition 2016):</b> ① Neonatal jaundice → ② เหลืองตอน &gt; 2 week-old → ③ เจาะ TB,DB → (DB &lt;20%) ④ <b>Unconjugated hyperbilirubinemia</b> (indirect เด่น): Physiologic · Hemolysis · Sepsis · Hypothyroidism · Internal bleeding · Crigler-Najjar · Gilbert → (DB &gt;20% of TB or DB ≥1 if TB ≤5 mg/dL) ⑤ <b>Cholestasis</b> (direct เด่น) → ⑥ must Exclude surgical conditions (must ถาม สีอุจจาระ) → <b>Surgical causes:</b> Biliary atresia · Choledochal cyst · Inspissated bile syndrome · Spontaneous biliary duct perforation → <b>Non-obstruction (medical condition):</b> Infection (Sepsis, TORCH, UTI, Adenovirus) · Endocrine disorder (hypothyroidism, panhypopituitarism) · Metabolic and storage d/o (tyrosinemia, galactosemia, BASD, CF, NP type C, Gaucher, Wolman) · Genetics (PFIC, ALGs, ARC) · Others (systemic disease, TPN-induced)<br><b>ลายมือบนแผนภูมิ:</b> Sepsis \"M/C cause: gram⊖ → ให้ toxin → Jaundice\" · Hypothyroidism \"∵ UGT เอื่อยทำงานช้า → indirect เด่น\" โยงไป \"เจาะ TSH at ส้นเท้า → ส่งกรมวิทย์ c̄ FA oxidation defect\" \"TSH &gt;25 โทรบอกถ้าผิดปกติ\" · Internal bleeding \"เช่น Subgaleal hematoma → แนะนำ ถ้าเด็กเหลือง ให้มารพ. ! กลัว kernicterus\" · Crigler-Najjar \"enz. ทำงานไม่ดี\" · Gilbert \"เหลืองเวลาเครียด\" · Surgical causes \"สีอุจจาระซีด (เหลือง pastel ก็เอา)\" · Choledochal cyst \"เจอได้ทุกวัย อุจจาระสีซีดน้อย\" · Inspissated bile \"เกิดจาก severe hemolysis imaging: sludge/stone at gallbladder\" · perforation \"(rare) clinical: peritonitis, sepsis\" · Infection \"HIV จากยาของแม่\" \"toxin gram⊖\" \"Maternal Hx: URI เลยติด\" \"Syphilis → PE แม่: ผื่นที่มือ → VDRL / PRP (น่าจะหมายถึง RPR) ของแม่\" \"TORCH clinical: หัวเล็ก, preterm, symmetrical SGA\" · Endocrine \"GH, Thyroid, …\" \"มาได้ทั้ง direct, indirect\" \"PE: Midline defect\"<br><b>ไฟล์โจทย์ฉบับที่มีลายมือ:</b> วงข้อ <b>C. Serum bilirubin level</b> · ไฮไลต์เหลืองข้อ <b>A. Reassurance only</b>",
+  "interp": "ทารกครบกำหนดอายุ <b>25 วันยังตาเหลืองเล็กน้อย</b> กินนมแม่ น้ำหนักขึ้นดี ตรวจอื่นปกติ = <b>prolonged neonatal jaundice</b> น่าจะเป็น breast milk jaundice แต่ต้องแยก cholestasis — ถามว่าควรทำอะไร",
+  "why": "ตัวเหลืองปกติของทารกครบกำหนดควรหายใน 2 สัปดาห์ รายนี้น้ำหนักขึ้นราว 24 กรัม/วันและแข็งแรง จึงน่าจะเป็น <b>breast milk jaundice</b> แต่ <b>biliary atresia ระยะแรกก็ดูแข็งแรงเหมือนกัน</b> และต้องผ่าตัด Kasai เร็ว ยิ่งช้ากว่า 60 วันผลยิ่งแย่ จึงต้องเจาะ <b>total และ direct bilirubin</b> โดย <b>direct &gt;1 mg/dL</b> ถือว่าผิดปกติ พร้อมดูสีอุจจาระ · คีย์ในไฟล์ตอบ C และเขียนว่าส่งเพื่อดูว่าเหลืองจริงไหม และ<b>แยก unconjugated กับ conjugated</b>",
+  "wrong": {
+   "A": "Reassurance ใช้ได้<b>หลังรู้ว่า direct bilirubin ปกติแล้ว</b> การปลอบอย่างเดียวเสี่ยงพลาด biliary atresia — จะถูกถ้าเป็นทารกกินนมแม่ 25 วัน น้ำหนักขึ้นดี อุจจาระเหลือง <b>TSB 8 และ direct 0.3 mg/dL</b>",
+   "B": "Phototherapy ต้องมี<b>ระดับ bilirubin ถึงเกณฑ์ตามอายุ</b>ก่อน และไม่ช่วยถ้าเป็น cholestasis (ผิวจะคล้ำแบบ bronze baby) — จะถูกถ้าเป็นทารก 38 สัปดาห์ อายุ 48 ชั่วโมง <b>TSB 18 mg/dL</b>",
+   "D": "LFT เป็นขั้นต่อไป<b>เมื่อพบ direct bilirubin สูงแล้ว</b> ลำพัง LFT ไม่บอกชนิดของตัวเหลือง — จะถูกถ้าเป็นทารก 30 วัน <b>direct 5 mg/dL อุจจาระซีด</b> ต้องหาสาเหตุพร้อม ultrasound",
+   "E": "Hypothyroidism ทำให้เหลืองนานได้ ต้อง<b>ทบทวนผลคัดกรอง TSH แรกเกิด</b> แต่ตรวจหลังรู้ชนิดของ bilirubin — จะถูกถ้าเป็นทารก 25 วัน unconjugated สูง <b>ซึม ท้องผูก ลิ้นโต สะดือจุ่น</b>"
+  },
+  "trap": "เห็นเด็ก<b>แข็งแรง น้ำหนักขึ้นดี กินนมแม่</b>แล้วปลอบให้กลับบ้าน — biliary atresia ช่วงเดือนแรกก็ดูปกติ กฎคือ<b>เหลืองเกิน 2–3 สัปดาห์ต้องเจาะ direct bilirubin</b> อย่างน้อยหนึ่งครั้ง",
+  "summary": [
+   "เหลืองหลัง <b>2 สัปดาห์</b> (กินนมแม่และปกติดีรอได้ถึง 3 สัปดาห์) → <b>total + direct bilirubin</b>",
+   "<b>Direct &gt;1 mg/dL</b> = cholestasis → ultrasound ท้อง LFT ดูสีอุจจาระ และส่งต่อด่วนภายในสัปดาห์นั้น",
+   "Biliary atresia: <b>อุจจาระซีด ปัสสาวะเข้ม ตับโต</b> → Kasai ก่อนอายุ <b>60 วัน</b>",
+   "Breast milk jaundice: เริ่มหลังสัปดาห์แรก หายเองใน 3 เดือน direct ปกติ → <b>ให้นมแม่ต่อ</b>",
+   "Suboptimal intake jaundice: <b>สัปดาห์แรก น้ำหนักลดมาก</b> ปัสสาวะน้อย → ช่วยให้กินนมถี่ขึ้น",
+   "Unconjugated ที่เหลืองนาน: นึกถึง <b>hypothyroidism, UTI, G6PD deficiency</b> และ Crigler–Najjar syndrome",
+   "ให้แม่ดู <b>แถบเทียบสีอุจจาระ</b>ในสมุดสุขภาพทุกครั้งที่ตรวจทารก"
+  ],
+  "opinion": "เห็นด้วยกับคีย์ C <b>มั่นใจสูง</b> ตรงกับ AAP 2022 ฉบับลายมือไฮไลต์ A ซึ่งพลาดการแยก cholestasis เกณฑ์ direct &gt;20% บนสไลด์เป็นแบบเดิม ปัจจุบันใช้ <b>direct &gt;1 mg/dL</b> ไม่ว่า total จะเท่าไร",
+  "mnemonic": "<b>\"เหลืองเกิน 2 สัปดาห์: เจาะ Direct · ดูอึ · Kasai ก่อน 60 วัน\"</b>",
+  "guide": "AAP Clinical Practice Guideline Revision: Management of Hyperbilirubinemia in the Newborn (Pediatrics 2022); NASPGHAN/ESPGHAN cholestatic jaundice guideline (J Pediatr Gastroenterol Nutr 2017)",
+  "variants": [
+   "ทารก 4 สัปดาห์ อุจจาระซีด direct 6 mg/dL ตับโต → <b>biliary atresia</b>",
+   "ทารก 25 วัน TSB 9 direct 0.4 กินนมแม่ น้ำหนักขึ้นดี → <b>breast milk jaundice ให้นมแม่ต่อ</b>",
+   "ทารก 4 วัน น้ำหนักลด 12% ปัสสาวะน้อย TSB 15 → <b>suboptimal intake jaundice</b>",
+   "ทารกอายุ 12 ชั่วโมงเหลืองถึงท้อง แม่ O ลูก A → <b>hemolysis จาก ABO incompatibility</b>"
+  ]
+ }
+}
