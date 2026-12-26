@@ -1,0 +1,667 @@
+{
+ "2023|Apr|IM 18": {
+  "ans": "C",
+  "opts": [
+   "Adrenaline",
+   "Nebulized salbutamol",
+   "Stop transfusion and give IV furosemide",
+   "Continue transfusion and give paracetamol",
+   "Stop transfusion and give rapid IV normal saline"
+  ],
+  "tags": [
+   "2.3.3 Blood & immune",
+   "2.2 Emergency"
+  ],
+  "flag": "ไฟล์มีช้อย 2 ข้อและเขียน No answer เพราะไม่มีคำตอบที่ถูก (คิดถึง TACO → หยุดเลือด + IV diuretic) — เว็บเติมช้อย C–E และตอบ C",
+  "notes": "<b>โจทย์ที่พิมพ์ในไฟล์ (หน้า 10):</b> {{GRAY}}<br><b>ที่ปรับในเว็บ:</b> ช้อย C, D, E เว็บเติมเพราะไฟล์มีไม่ครบและไม่มีคำตอบที่ถูก<br><b>คีย์ (หน้า 7):</b> <b>No answer</b> · Imp: TACO · Mx: Stop blood transfusion, IV diuretic<br><b>แผนภาพ Transfusion reactions:</b> Acute → Immunologic: Hemolytic (กล่องชมพู), Febrile nonhemolytic, Allergic, TRALI (กล่องชมพู) · Acute → Nonimmunologic: Bacterial contamination, TACO, Physical/chemical hemolysis · Delayed/chronic → Immunologic: Hemolytic, Posttransfusion purpura · Delayed/chronic → Nonimmunologic: Hemosiderosis, Disease transmission<br><b>สไลด์ TRALI vs. TACO:</b> TRALI — Dyspnea, Fever, Usually hypotension, Hypoxia, Leukopenia, Thrombocytopenia, Pulmonary edema on CXR, Normal left ventricular function* (ไฮไลต์ชมพู), Normal pulmonary artery occlusion pressure · TACO (สไลด์พิมพ์ว่า TRACO) — Dyspnea, Usually hypertension, Hypoxia, Pulmonary edema on CXR, Normal or decreased left ventricular function, Increased pulmonary artery occlusion pressure, Raised brain natriuretic peptide<br><b>ลายมือบนสไลด์:</b> \"transfusion-associated lung injury\" · \"transfusion-associated circulatory overload\" · ชี้ที่ Normal left ventricular function \"non-cardiac pulm. edema\"<br><b>ไฟล์โจทย์ฉบับที่มีลายมือ:</b> ไม่วงช้อย · ไฮไลต์ 2 units of PRC in 2 hours, JVP 6 cm above sternum, liver can be palpated 2 cm, coarse crepitation with wheezing at both lungs · ลายมือ \"Volume overload\" \"Pulmonary edema\" \"TACO (Transfusion associated circulatory overload)\" \"น่าจะตอบ : Diuretics\" \"Ans\"<br><b>สไลด์ TACO: Diagnosis:</b> Evidence of respiratory distress and/or signs of pulmonary edema (left heart failure) · Onset: Within 12 hours of transfusion · Chest X-ray: Bilateral pulmonary infiltration (มีภาพ X-ray ปอดประกอบ) · Patients at risk: Pre-existing pulmonary edema, poor cardiac function; Poor renal function; Age &gt;65 y or newborn; Severe anemia<br><b>สไลด์ Managements &amp; Preventions:</b> Stop transfusion · Oxygen support · Diuresis administration (ไฮไลต์) · Monitor I/O · If need to continue transfusion, start at a very low rate · Preventions: Administer in the correct rate: RBCs 1ml/kg/h, Platelet &amp; FFP 2-4 ml/kg/h (maximum 4 hours) — ลายมือ \"ช้าสุด 4 hr\" · Consider pre-medication with diuresis in patients at risk · ป้ายห้าม Free flow",
+  "interp": "หญิงซีดจาก hemolytic anemia ได้ <b>PRC 2 ถุงใน 2 ชั่วโมง</b> แล้วหอบ ความดันสูง JVP สูง ตับโต ปอดมี crepitation = <b>TACO (น้ำเกินจากการให้เลือด)</b> — ถามการรักษาที่ควรทำทันที",
+  "why": "คนซีดเรื้อรังมีปริมาตรเลือดปกติหรือเกินอยู่แล้ว เมื่อให้เลือดเร็วหัวใจรับไม่ทัน ความดันในหลอดเลือดปอดสูงจนน้ำรั่ว จึงมี <b>ความดันสูง JVP สูง ตับโต และปอดบวมน้ำ</b> ต่างจาก TRALI ที่มักมีไข้และความดันต่ำ ขั้นแรกคือ<b>หยุดเลือดเพื่อไม่ให้น้ำเพิ่ม</b> นั่งหัวสูง ให้ O₂ แล้วให้ <b>furosemide IV เพื่อขับน้ำส่วนเกิน</b> เสียงหวีดในรายนี้มาจากหลอดลมบวมน้ำ ไม่ใช่หอบหืด · คีย์ในไฟล์เป็น No answer แต่คิดถึง TACO และเขียนว่า <b>\"Stop blood transfusion, IV diuretic\"</b> ตรงกับ C ที่เว็บเติม",
+  "wrong": {
+   "A": "Adrenaline บีบหลอดเลือดและเร่งหัวใจ ทำให้ <b>afterload สูงขึ้นและปอดบวมน้ำแย่ลง</b> ในคนที่ความดัน 140/90 อยู่แล้ว — จะถูกถ้าเป็นหญิง 30 ปี เริ่มให้เลือดได้ 5 นาทีแล้ว<b>ผื่นลมพิษ ปากบวม หายใจมีเสียงหวีด ความดัน 70/40</b>",
+   "B": "Salbutamol ขยายหลอดลมแต่<b>ไม่เอาน้ำส่วนเกินออก</b> และทำให้หัวใจเต้นเร็วขึ้น เสียงหวีดนี้เกิดจากน้ำท่วมปอด — จะถูกถ้าเป็นหญิง 20 ปี เป็นหอบหืด <b>หอบหลังเจอฝุ่น JVP ปกติ</b> ปอดมีเสียงหวีดอย่างเดียว",
+   "D": "ให้เลือดต่อทำให้<b>น้ำเกินมากขึ้น</b> และ paracetamol แก้แค่ไข้ซึ่งรายนี้ไม่ได้บอกว่ามี — จะถูกถ้าเป็นหญิง 25 ปี เคยมีไข้หลังให้เลือด ครั้งนี้<b>ไข้ขึ้น 1 °C อย่างเดียว</b> ตรวจแล้วไม่ใช่ hemolysis หรือติดเชื้อ จึงให้ต่อช้า ๆ ได้",
+   "E": "หยุดเลือดถูกแล้ว แต่<b>เร่งน้ำเกลือซ้ำเติมปอดบวมน้ำ</b>ในคนที่ JVP สูง — จะถูกถ้าเป็นชาย 50 ปี ได้เลือดผิดหมู่ 15 นาที <b>ไข้ ปวดหลัง ปัสสาวะแดง ความดัน 85/50</b> ต้องให้สารน้ำรักษาไต"
+  },
+  "trap": "ได้ยินเสียงหวีดระหว่างให้เลือดแล้วคิดว่าแพ้หรือหอบหืด จึงเลือก adrenaline หรือพ่นยา — ให้ดู<b>ความดันและ JVP ก่อน</b> ถ้า<b>สูงทั้งคู่คือน้ำเกิน</b> ถ้าความดันตกพร้อมผื่นจึงเป็น anaphylaxis",
+  "summary": [
+   "TACO: หอบระหว่างหรือ<b>ภายใน 12 ชม.หลังให้เลือด</b> + น้ำเกิน (ความดันสูง JVP สูง BNP สูง)",
+   "รักษา: <b>หยุดเลือด → หัวสูง + O₂ → furosemide IV</b> · หอบมากใช้ NIV และติดตามปัสสาวะ",
+   "TRALI: หอบภายใน 6 ชม. <b>ไข้ ความดันต่ำ JVP ไม่สูง</b> → ประคับประคอง ยาขับปัสสาวะไม่ช่วย",
+   "Anaphylaxis: <b>ผื่น หลอดลมตีบ ความดันตก</b> เร็วในไม่กี่นาที → adrenaline 0.5 mg IM",
+   "Acute hemolytic: <b>ไข้ ปวดหลัง ปัสสาวะแดง</b> → หยุดเลือด ตรวจ ABO ซ้ำ ให้ NSS",
+   "กลุ่มเสี่ยง TACO: อายุมาก หัวใจหรือไตไม่ดี และ<b>ซีดเรื้อรังรุนแรง</b> ที่ร่างกายปรับปริมาตรเลือดไว้แล้ว",
+   "ป้องกัน: ให้<b>ทีละ 1 ถุง ช้า ๆ ไม่เกิน 4 ชม./ถุง</b> พิจารณายาขับปัสสาวะก่อนให้ในกลุ่มเสี่ยง"
+  ],
+  "opinion": "คีย์ในไฟล์เป็น No answer เพราะช้อยเดิม 2 ข้อไม่มีคำตอบที่ถูก แต่ทั้งสองแหล่ง<b>คิดถึง TACO และให้ diuretic</b> เว็บจึงเติมช้อยแล้วตอบ C <b>มั่นใจสูง</b> ส่วนช้อยจริงในห้องสอบอาจใช้คำอื่น เช่น diuretics หรือ furosemide",
+  "mnemonic": "<b>\"TACO = Too much volume → ความดันสูง ขับน้ำ · TRALI = ความดันต่ำ ห้ามขับ\"</b>",
+  "guide": "ISBT/IHN/AABB revised TACO definition (Wiersum-Osselton JC, et al. Lancet Haematol 2019;6:e350–8); Harrison's Principles of Internal Medicine 22nd ed. 2025 (Transfusion Therapy)",
+  "variants": [
+   "หญิง 70 ปี ให้เลือดถุงที่ 2 แล้วหอบ BP 170/100 JVP สูง ทำอะไรก่อน → <b>หยุดเลือดแล้วให้ furosemide IV</b>",
+   "ชาย 40 ปี ได้ FFP 3 ชม. หอบ ไข้ BP 80/50 ปอดขาวสองข้าง → <b>TRALI</b>",
+   "หญิง 25 ปี ได้ PRC 1 ชม. ไข้ 38.6 °C หนาวสั่น อย่างอื่นปกติ → <b>febrile nonhemolytic reaction</b>",
+   "ชายหัวใจล้มเหลว Hb 6 จำเป็นต้องให้เลือด ให้อย่างไร → <b>ทีละ 1 ถุงช้า ๆ พร้อมยาขับปัสสาวะ</b>"
+  ]
+ },
+ "2023|Apr|IM 19": {
+  "ans": "E",
+  "tags": [
+   "2.3.18 Injury & poisoning",
+   "2.3.11 Digestive"
+  ],
+  "flag": "ไฟล์เฉลยตอบ D · ฉบับลายมือตอบ E — เว็บตอบ E ตามกลไกและตรงกับข้อเดียวกันในปี 2024 และ 2025",
+  "notes": "<b>โจทย์ที่พิมพ์ในไฟล์ (หน้า 10):</b> {{GRAY}}<br><b>คีย์ (หน้า 8):</b> <b>D</b> · A, B, C ประวัติไม่เหมือน ตัดทิ้ง · E กินพาราไป 4 g / day ยังไม่ถึง toxic dose ไม่น่าใช่ · ข้อ D alcoholic intoxication เข้าได้มากที่สุด<br><b>ไฟล์โจทย์ฉบับที่มีลายมือ:</b> วงและไฮไลต์ข้อ <b>E</b> · ไฮไลต์ \"paracetamol 2 tabs, 4 times/day\" · ลายมือเหนือบรรทัดนี้ \"เยอะ\" \"วันละ 8 เม็ด → 4 g/day เข้าได้กับ chronic Para tox\" · เหนือ spider angioma, palmar erythema \"sign of chronic liver disease\" · ข้างช้อย \"Para &gt; 4 g/day → ลุ้น Para tox\"",
+  "interp": "ชายดื่มวิสกี้หนัก 10 ปี มี<b>ร่องรอยโรคตับเรื้อรัง</b> กิน <b>paracetamol วันละ 8 เม็ดจากอาการปวดหัว</b> แล้วคลื่นไส้ ตาเหลือง ตับโตกดเจ็บ ไม่มีไข้ = ตับอักเสบเฉียบพลันบนตับเดิม — ถามสาเหตุ",
+  "why": "ตับกำจัด paracetamol ส่วนใหญ่แบบไม่มีพิษ เหลือส่วนน้อยที่ <b>CYP2E1 เปลี่ยนเป็น NAPQI</b> แล้วใช้ glutathione จับทิ้ง คนดื่มหนักมีเอนไซม์นี้มากขึ้นและ<b>glutathione สำรองน้อย</b> 4 g/วันที่คนทั่วไปทนได้จึงทำให้ตับอักเสบได้เมื่อกินติดกันหลายวัน อาการคลื่นไส้ เหลือง กดเจ็บชายโครงขวาคือ<b>ตับเสียหาย ไม่ใช่อาการเมา</b> · คีย์ในไฟล์ตอบ D โดยเขียนว่า 4 g/day ยังไม่ถึง toxic dose ส่วนฉบับลายมือตอบ E และจดว่า <b>\"เข้าได้กับ chronic Para tox\"</b>",
+  "wrong": {
+   "A": "Acute pancreatitis ต้องเด่นที่<b>ปวดลิ้นปี่รุนแรงร้าวไปหลัง</b> แต่รายนี้กดเจ็บเพียงเล็กน้อยที่ชายโครงขวาและตับโต — จะถูกถ้าเป็นชาย 38 ปี ดื่มหนักมา 3 วัน <b>ปวดลิ้นปี่ทะลุหลัง amylase 1,500</b> และนั่งโน้มตัวแล้วเบาลง",
+   "B": "ไวรัสตับอักเสบ B เฉียบพลันทำให้เหลืองได้ แต่<b>ไม่อธิบาย spider angioma และ palmar erythema</b> ซึ่งต้องใช้เวลาเป็นปี — จะถูกถ้าเป็นชาย 24 ปี ไม่ดื่มสุรา เพิ่งสักลายมา 2 เดือน ตาเหลือง และ<b>HBsAg กับ anti-HBc IgM บวก</b>",
+   "C": "Ascending cholangitis เกิดจากท่อน้ำดีอุดตันแล้วติดเชื้อ ต้องมี<b>ไข้หนาวสั่น</b> แต่รายนี้ 37.0 °C — จะถูกถ้าเป็นชาย 65 ปี ไข้ 39.5 °C ตาเหลือง ปวดชายโครงขวา และ<b>เห็นนิ่วในท่อน้ำดีร่วม</b>",
+   "D": "Alcoholic intoxication คือภาวะเมาจากระดับแอลกอฮอล์สูง แสดงด้วย<b>พูดอ้อแอ้ เดินเซ ซึม</b> ไม่ทำให้ตาเหลืองหรือตับกดเจ็บ ชื่อนี้ไม่ใช่ alcoholic hepatitis — จะถูกถ้าเป็นชาย 27 ปี เพิ่งออกจากงานเลี้ยง <b>ซึม เดินเซ ตากระตุก</b>"
+  },
+  "trap": "ใช้ตัวเลข 4 g/วันตัดพิษจากพาราทิ้งอย่างที่คีย์ทำ — เพดานนี้ใช้กับ<b>คนตับปกติ</b>เท่านั้น และอย่าอ่าน alcoholic intoxication เป็น alcoholic hepatitis เพราะ<b>ภาวะเมาไม่ทำให้ตาเหลือง</b>",
+  "summary": [
+   "ดื่มหนัก + กินพาราต่อเนื่อง + <b>ตาเหลือง ตับกดเจ็บ</b> → คิดถึงพิษจาก paracetamol แม้ไม่เกิน 4 g/วัน",
+   "กลไก: <b>CYP2E1 เพิ่ม + glutathione ลด</b> → NAPQI ค้าง → เซลล์ตับรอบ central vein ตาย",
+   "คนดื่มประจำหรือขาดอาหารควรจำกัด paracetamol <b>ไม่เกิน 2 g/วัน</b> และใช้ให้สั้นที่สุด",
+   "ส่งทันที: <b>ระดับยา, AST/ALT, INR, creatinine</b> และ blood gas เพื่อดูว่ากำลังเข้าสู่ตับวายหรือไม่",
+   "กินสะสมหลายวัน<b>ใช้ nomogram ไม่ได้</b> → ให้ N-acetylcysteine เมื่อยังพบยาในเลือดหรือ ALT สูง",
+   "Alcoholic hepatitis: <b>AST:ALT &gt;1.5 และค่าไม่เกิน 400</b> ส่วนพิษจากพารามักขึ้นหลักพัน",
+   "ภาวะเมา: <b>พูดไม่ชัด เดินเซ ซึม</b> → ประคับประคอง ตรวจน้ำตาลและให้ thiamine"
+  ],
+  "opinion": "คีย์ในไฟล์ตอบ D ส่วนฉบับลายมือตอบ E เว็บเลือก E <b>มั่นใจปานกลาง</b> เพราะภาวะเมาอธิบายตาเหลืองไม่ได้ โรคที่เข้าได้ดีไม่แพ้กันคือ <b>alcoholic hepatitis ซึ่งไม่มีในช้อย</b> ของจริงต้องดู AST/ALT",
+  "mnemonic": "<b>\"เหล้าเปิดโรงงาน NAPQI แต่ปล้น glutathione → พารา 8 เม็ดก็พังตับ\"</b>",
+  "guide": "Dart RC, et al. Management of acetaminophen poisoning in the US and Canada: a consensus statement (JAMA Netw Open 2023;6:e2327739); ACG Acute Liver Failure Guidelines (Am J Gastroenterol 2023;118:1128–1153)",
+  "variants": [
+   "หญิง 50 ปี วัณโรคกิน isoniazid กินพารา 4 g/วัน 5 วัน ALT 2,400 → <b>ให้ N-acetylcysteine</b>",
+   "ชาย 48 ปี ดื่มหนัก เหลือง 3 สัปดาห์ ไข้ต่ำ AST 210 ALT 90 → <b>alcoholic hepatitis</b>",
+   "ชาย 21 ปี ดื่มหนักคืนเดียว ซึม หายใจ 8 ครั้ง/นาที → <b>alcohol intoxication ดูแลทางเดินหายใจ</b>",
+   "หญิง 18 ปี กินพารา 12 g ครั้งเดียว มา 6 ชม. → <b>เจาะระดับยาแล้วพล็อต nomogram</b>"
+  ]
+ },
+ "2023|Apr|IM 20": {
+  "ans": "B",
+  "tags": [
+   "2.3.11 Digestive",
+   "1.5 Check-up, screening & certificates"
+  ],
+  "stem": "A previously healthy man, 55 years old, comes to your office for a health check-up. Physical examination Vital signs: BT 37 °C, PR 70/min, RR 18/min, BP 130/80 mmHg Abdomen: palpable liver, liver span 11 cm Laboratory investigation Total protein 7 g/dL, albumin 3.5 g/dL, total bilirubin 0.8 mg/dL, direct bilirubin 0.2 mg/dL, AST 270 U/L, ALT 137 U/L, ALP 102 U/L What is the most likely diagnosis?",
+  "flag": "โจทย์ในไฟล์พิมพ์ ALT ซ้ำ 2 ครั้ง — เว็บแก้ตัวหลังเป็น ALP 102 U/L ตามที่ฉบับลายมือแก้ไว้",
+  "notes": "<b>โจทย์ที่พิมพ์ในไฟล์ (หน้า 11):</b> {{GRAY}}<br><b>ที่ปรับในเว็บ:</b> ไฟล์พิมพ์ \"ALT 137 U/L, ALT 102 U/L\" เว็บแก้ตัวหลังเป็น ALP 102 U/L<br><b>คีย์ (หน้า 8):</b> <b>B</b> · AST &gt; ALT 4 อย่าง 1. Extrahepatic – hemolysis, MI, rhabdomyolysis 2. Ischemic 3. Alcohol 4. Cirrhosis<br><b>ไฟล์โจทย์ฉบับที่มีลายมือ:</b> วงและไฮไลต์ข้อ B · ขีดเส้นใต้ 55 years old, palpable liver, liver span 11 cm, AST 270 U/L · เหนือ ALT 137 เขียน \"?\" · ขีดทับ ALT ตัวหลังแล้วเขียน \"ALP\" · ข้าง A \"✗ setting มักเป็น ผญ\" · ข้าง B \"AST/ALT = 1.9 ~ 2\" · ข้าง C \"✗ มักขึ้นหลักพัน\" · ข้าง D \"ALT มักเด่น\" · ข้าง E \"✗ ALT &gt; AST\" · แผนผัง \"คร่าว ๆ AST/ALT\": &gt;1 → Alcohol hep, Cirrhosis, non-hepatic · &lt;1 → Chronic HBV, HCV, NASH, Wilson · ลายมือเล็กข้าง AST \"[อ่านไม่ออก] mitochondria\" ใต้ ALT \"ใน parenchyma\"",
+  "interp": "ชาย 55 ปีมาตรวจสุขภาพ ไม่มีอาการ คลำตับได้ <b>AST 270 / ALT 137 = อัตราส่วนราว 2 ต่อ 1</b> โดย bilirubin และ ALP ปกติ = <b>เซลล์ตับอักเสบแบบ AST เด่น</b> — ถามโรคที่น่าเป็นที่สุด",
+  "why": "<b>AST อยู่ใน mitochondria ด้วย</b> ส่วน ALT อยู่ในไซโทพลาซึมของเซลล์ตับ แอลกอฮอล์ทำลาย mitochondria จึงปล่อย AST มาก และ<b>ทำให้ขาด vitamin B6</b> ซึ่ง ALT ต้องใช้มากกว่า ค่าที่ได้จึงเป็น <b>AST:ALT เกิน 1.5–2 โดยไม่เกิน 400 U/L</b> ตรงกับ 270/137 ส่วนโรคตับอักเสบอื่นในช้อยมักมี ALT สูงกว่า ขั้นต่อไปคือถามปริมาณสุราให้ละเอียดและประเมิน fibrosis · คีย์ในไฟล์ตอบ B และเขียนรายการ <b>\"AST &gt; ALT 4 อย่าง\"</b> ที่มี Alcohol อยู่ด้วย",
+  "wrong": {
+   "A": "Autoimmune hepatitis พบในหญิงเป็นส่วนใหญ่ มักมี <b>ALT เด่นและ globulin สูง</b> แต่รายนี้ globulin 3.5 g/dL ไม่สูงชัด — จะถูกถ้าเป็นหญิง 35 ปี อ่อนเพลีย ALT 600 <b>IgG สูงและ anti-smooth muscle บวก</b>",
+   "C": "Drug-induced hepatitis ต้องมี<b>ประวัติยาหรือสมุนไพรในช่วงก่อนหน้า</b> และแบบเซลล์ตับมักมี ALT สูงกว่า AST — จะถูกถ้าเป็นหญิง 60 ปี เริ่ม <b>isoniazid มา 6 สัปดาห์</b> แล้วคลื่นไส้ ALT 850",
+   "D": "Fatty liver จาก metabolic (MASLD) มัก <b>ALT สูงกว่า AST และสูงไม่มาก</b> จนกว่าจะเป็นตับแข็ง — จะถูกถ้าเป็นชาย 50 ปี ไม่ดื่มสุรา BMI 32 เป็นเบาหวาน <b>ALT 70 AST 45</b> และ ultrasound ตับขาว",
+   "E": "ไวรัสตับอักเสบ B เรื้อรังมักมี <b>ALT สูงกว่า AST</b> และต้องมี HBsAg บวกซึ่งไม่ได้ให้มา — จะถูกถ้าเป็นชาย 45 ปี แม่เป็นมะเร็งตับ <b>HBsAg บวกเกิน 6 เดือน</b> ALT 120 AST 80"
+  },
+  "trap": "มาตรวจสุขภาพแล้วเอนไซม์ตับสูง คนส่วนใหญ่ตอบ fatty liver เพราะพบบ่อยสุด — ให้<b>หารค่า AST ด้วย ALT ก่อนเสมอ</b> ถ้าได้<b>ราว 2 ให้ถามเรื่องสุรา</b> แม้โจทย์เขียนว่า previously healthy",
+  "summary": [
+   "AST:ALT <b>ราว 2 ขึ้นไปและค่าไม่เกิน 400</b> → คิดถึงโรคตับจากแอลกอฮอล์ก่อน",
+   "ALT สูงกว่า AST → <b>ไวรัสตับอักเสบเรื้อรัง, MASLD, ยา</b> และ autoimmune hepatitis",
+   "AST สูงกว่า ALT จากเหตุอื่น: <b>ตับแข็ง, กล้ามเนื้อสลาย, MI, hemolysis</b> → ตรวจ CK ถ้าสงสัย",
+   "ค่าเกิน 1,000: <b>ไวรัสเฉียบพลัน, paracetamol, ตับขาดเลือด</b> ไม่ค่อยเกิดจากสุราอย่างเดียว",
+   "หลักฐานเสริมของสุรา: <b>GGT สูง MCV สูง</b> หรือ phosphatidylethanol (PEth)",
+   "Alcoholic hepatitis แบบมีอาการ: <b>ตาเหลืองใหม่ bilirubin &gt;3</b> → คิด Maddrey, ≥32 พิจารณา prednisolone",
+   "รักษาหลักคือ<b>หยุดสุรา</b> เสริมอาหาร และคัดกรองตับแข็งด้วย FIB-4 หรือ elastography"
+  ],
+  "opinion": "เห็นด้วยกับคีย์ B <b>มั่นใจปานกลางถึงสูง</b> จากอัตราส่วนเอนไซม์ จุดกำกวมคือ<b>ไม่ให้ประวัติดื่มสุรา</b> และ bilirubin ปกติ จึงยังไม่เข้าเกณฑ์ alcoholic hepatitis แบบมีอาการของ ACG 2024 แต่เข้ากับระยะไม่มีอาการ",
+  "mnemonic": "<b>\"AST = A Scotch &amp; Tonic → AST นำ คิดถึงเหล้า · ALT นำ คิดถึงไวรัสและไขมัน\"</b>",
+  "guide": "ACG Clinical Guideline: Alcohol-Associated Liver Disease (Am J Gastroenterol 2024;119:30–54); ACG Clinical Guideline: Evaluation of Abnormal Liver Chemistries (Am J Gastroenterol 2017;112:18–35)",
+  "variants": [
+   "ชาย 50 ปี ดื่มหนัก เหลือง bilirubin 14 Maddrey 45 ไม่มีการติดเชื้อ → <b>prednisolone 40 mg/วัน</b>",
+   "หญิง 48 ปี อ้วน เป็นเบาหวาน ALT 80 AST 50 ไม่ดื่มสุรา → <b>MASLD (ไขมันพอกตับ)</b>",
+   "ชาย 20 ปี วิ่งมาราธอน ปัสสาวะสีโคล่า AST 900 ALT 200 → <b>ตรวจ CK หา rhabdomyolysis</b>",
+   "ชาย 60 ปี หลังช็อก 1 วัน AST 5,000 ALT 4,200 → <b>ischemic hepatitis</b>"
+  ]
+ },
+ "2023|Apr|IM 21": {
+  "ans": "D",
+  "tags": [
+   "2.3.11 Digestive"
+  ],
+  "notes": "<b>โจทย์ที่พิมพ์ในไฟล์ (หน้า 11):</b> {{GRAY}}<br><b>คีย์ (หน้า 8):</b> <b>D</b> · Dyspepsia ทำ EGD เมื่อ… <b>Age of onset &gt;= 50 y/o</b> · Alarm symptom: GI bleeding, IDA, Unexplained Wt loss &gt; 5% in 1 mo. or 10% in 6 mo., Persistent vomiting w/o a known cause, 1st degree FH · Non-responsive to appropriate medical therapy<br><b>ไฟล์โจทย์ฉบับที่มีลายมือ:</b> วงและไฮไลต์ข้อ D · ไฮไลต์ \"burning sensation at epigastrium for 1 month\" และ \"denied other diseases\" · ลายมือ \"Dyspepsia\" · เหนือโจทย์ \"&gt; 50 ปี → r/o CA ก่อน[อ่านไม่ออก]\"<br><b>แผนภูมิที่แปะ (แนวทางประเทศไทย พ.ศ. 2561):</b> การสืบค้นและรักษาผู้ป่วย dyspepsia ที่ยังไม่เคยได้รับการสืบค้นมาก่อน (uninvestigated dyspepsia) ควรยึดตามแนวทางปฏิบัติของประเทศไทย พ.ศ. 2561 · Uninvestigated dyspepsia (Excluded medication-induced and organic diseases) → Age of onset &gt;50 years or alarm features of any age · Yes → EGD with Hp test → Abnormal: Test accordingly / Normal: Test as functional dyspepsia · No → PPI ± prokinetics 4-8 weeks → Not resolved → Test and treat Hp → Not resolved → EGD with Hp test · ทุกทาง Not resolved → Refer to specialist",
+  "interp": "หญิง <b>55 ปี แสบลิ้นปี่ 1 เดือน</b> ไม่มีโรคประจำตัวและไม่เคยตรวจมาก่อน = <b>uninvestigated dyspepsia ที่เริ่มเป็นหลังอายุ 50 ปี</b> — ถามการดูแลที่เหมาะที่สุดเป็นขั้นแรก",
+  "why": "Dyspepsia ส่วนใหญ่ไม่มีรอยโรค แต่ความเสี่ยงมะเร็งและแผลในกระเพาะเพิ่มตามอายุ แนวทางไทย พ.ศ. 2561 จึงให้ <b>EGD พร้อมตรวจ H. pylori เมื่อเริ่มเป็นหลังอายุ 50 ปี</b> หรือมี alarm feature ที่อายุใดก็ได้ การให้ PPI ไปก่อนอาจ<b>กลบอาการและทำให้แผลมะเร็งดูดีขึ้นชั่วคราว</b>จนวินิจฉัยช้า รายนี้อายุ 55 ปีและเพิ่งเป็น 1 เดือนจึง<b>เข้าเกณฑ์จากอายุอย่างเดียว</b> · คีย์ในไฟล์ตอบ D และเน้นตัวหนาว่า <b>\"Age of onset &gt;= 50 y/o\"</b>",
+  "wrong": {
+   "A": "Omeprazole เป็นยาแรกของ dyspepsia ใน<b>คนอายุน้อยที่ไม่มี alarm feature</b> แต่รายนี้อายุถึงเกณฑ์ต้องส่องก่อน — จะถูกถ้าเป็นหญิง <b>28 ปี แสบลิ้นปี่ 1 เดือน</b> น้ำหนักคงที่ ไม่ซีด และไม่ได้กิน NSAID",
+   "B": "Domperidone เร่งกระเพาะบีบตัว ใช้เสริมเมื่อเด่นที่<b>อิ่มเร็ว จุกแน่นหลังอาหาร</b> ไม่ใช่แสบลิ้นปี่ และไม่ช่วยหาสาเหตุ — จะถูกถ้าเป็นหญิง 32 ปี EGD ปกติ <b>แน่นท้องหลังอาหาร</b>และไม่ดีขึ้นด้วย PPI",
+   "C": "Ultrasound ใช้หา<b>นิ่วถุงน้ำดี</b> ซึ่งปวดเป็นพัก ๆ ชายโครงขวาหลังอาหารมัน มองไม่เห็นเยื่อบุกระเพาะ — จะถูกถ้าเป็นหญิง 45 ปี <b>ปวดชายโครงขวาครั้งละ 1–2 ชั่วโมงร้าวไปสะบัก</b> หลังกินของทอด"
+  },
+  "trap": "เห็นแสบลิ้นปี่ไม่มี red flag แล้วให้ omeprazole ทันที — <b>อายุที่เริ่มเป็นนับเป็นเกณฑ์ส่องกล้องด้วยตัวเอง</b> ในไทยใช้ <b>50 ปี</b> ส่วนแนวทางอเมริกาใช้ 60 ปี จำตัวเลขให้ถูกประเทศ",
+  "summary": [
+   "แนวทางไทย 2561: เริ่มเป็น<b>หลังอายุ 50 ปี หรือมี alarm feature</b> ที่อายุใดก็ได้ → EGD พร้อมตรวจ H. pylori",
+   "Alarm: <b>เลือดออก ซีดจากขาดเหล็ก น้ำหนักลด</b> อาเจียนไม่หยุด กลืนลำบาก ญาติสายตรงเป็นมะเร็งกระเพาะ",
+   "ก่อนอื่นถามยา: <b>NSAID, aspirin, steroid, bisphosphonate</b> หยุดได้ให้หยุด",
+   "อายุน้อยไม่มี alarm: <b>PPI 4–8 สัปดาห์</b> → ไม่ดี test-and-treat H. pylori → ไม่ดีจึงส่อง",
+   "EGD ปกติและอาการเรื้อรัง → <b>functional dyspepsia</b> (PPI, prokinetic, TCA ขนาดต่ำ)",
+   "แผลกระเพาะอาหาร: <b>ตัดชิ้นเนื้อและส่องซ้ำ</b>จนหาย เพราะอาจเป็นมะเร็ง",
+   "ACG/CAG 2017 ใช้เกณฑ์ <b>อายุ ≥60 ปี</b> เพราะมะเร็งกระเพาะพบน้อยกว่าในเอเชีย"
+  ],
+  "opinion": "เห็นด้วยกับคีย์ D <b>มั่นใจสูง</b> ทั้งสองแหล่งตรงกันและตรงแนวทางไทย 2561 ถ้ายึด ACG/CAG 2017 ที่ใช้ 60 ปี จะเริ่มจาก test-and-treat แทน ข้อสอบไทยจึงต้อง<b>ใช้เกณฑ์ 50 ปี</b>",
+  "mnemonic": "<b>\"แสบท้อง 50 ขึ้น → ส่องก่อนยา\"</b>",
+  "guide": "Pittayanon R, et al. Thailand Dyspepsia Guidelines: 2018 (J Neurogastroenterol Motil 2019;25:15–26); ACG/CAG Clinical Guideline: Management of Dyspepsia (Am J Gastroenterol 2017;112:988–1013)",
+  "variants": [
+   "หญิง 30 ปี แสบลิ้นปี่ 3 สัปดาห์ ไม่มี alarm feature → <b>PPI 4–8 สัปดาห์</b>",
+   "ชาย 35 ปี จุกแน่นท้อง Hb 8 MCV 68 ถ่ายดำเป็นบางวัน → <b>EGD โดยไม่รอผลการรักษา</b>",
+   "ชาย 40 ปี กิน PPI ครบ 8 สัปดาห์ไม่ดีขึ้น ไม่มี alarm → <b>ตรวจและรักษา H. pylori</b>",
+   "หญิง 58 ปี EGD พบแผลที่ antrum ชิ้นเนื้อไม่พบมะเร็ง ทำอะไรต่อ → <b>ให้ PPI แล้วส่องซ้ำ 8–12 สัปดาห์</b>"
+  ]
+ },
+ "2023|Apr|IM 22": {
+  "ans": "B",
+  "tags": [
+   "2.3.11 Digestive"
+  ],
+  "notes": "<b>โจทย์ที่พิมพ์ในไฟล์ (หน้า 11):</b> {{GRAY}}<br><b>คีย์ (หน้า 8):</b> <b>B</b> · Female 50 y/o (ในไฟล์พิมพ์แทรกคำเป็น \"Fem kid ale\") · RUQ abdominal pain suspected biliary colic · Fever w/o jaundice · Hx. of symptoms suspected symptomatic gallstone. · Imp: Acute cholecystitis · ตัวเลือกอื่น ๆ ผิดเห็น ๆ<br><b>ไฟล์โจทย์ฉบับที่มีลายมือ:</b> วงและไฮไลต์ข้อ B · ไฮไลต์ \"When the doctor placed the hand under her right ribs, she suddenly stopped breathing\" · ลายมือ \"Murphy's sign ⊕\" · ข้างช้อย \"Sx [อ่านไม่ออก]\"",
+  "interp": "หญิง 50 ปี เคยปวดแบบ <b>biliary colic</b> ที่หายเอง ครั้งนี้ปวดชายโครงขวา มีไข้ ไม่เหลือง และ<b>กลั้นหายใจเมื่อกดใต้ชายโครงขวา (Murphy's sign)</b> = ถุงน้ำดีอักเสบ — ถามการวินิจฉัย",
+  "why": "นิ่วที่เคยอุดแล้วหลุดทำให้ปวดเป็นพัก ๆ แต่ครั้งนี้<b>ค้างที่ cystic duct</b> ถุงน้ำดีจึงบวมตึงและอักเสบ เมื่อหายใจเข้า ถุงน้ำดีเลื่อนลงมาชนมือผู้ตรวจจึงเจ็บจนหยุดหายใจ เกณฑ์ TG18 ใช้ <b>อาการเฉพาะที่ (Murphy) + อาการทั่วไป (ไข้ CRP WBC)</b> = สงสัย แล้วยืนยันด้วย ultrasound และการที่<b>ไม่เหลืองแปลว่าท่อน้ำดีร่วมยังไม่อุด</b> · คีย์ในไฟล์ตอบ B โดยเขียนว่า <b>\"Fever w/o jaundice\"</b> และมีประวัติเข้ากับ symptomatic gallstone",
+  "wrong": {
+   "A": "Acute pancreatitis <b>ปวดลิ้นปี่ตลอดเวลาร้าวไปหลัง</b> และไม่มี Murphy's sign แม้ประวัติสุราจะชวนคิด — จะถูกถ้าเป็นหญิง 50 ปี ดื่มหนัก ปวดลิ้นปี่ทะลุหลัง อาเจียนมาก และ<b>lipase สูงเกิน 3 เท่า</b>",
+   "C": "Acute cholangitis ต้องมี<b>ตาเหลืองหรือท่อน้ำดีขยาย</b>ร่วมกับไข้และปวด (Charcot triad) แต่โจทย์เน้นว่าไม่เหลือง — จะถูกถ้าเป็นหญิง 60 ปี ไข้หนาวสั่น ปวดชายโครงขวา <b>bilirubin 6 และ CBD 11 มม.</b>",
+   "D": "Alcoholic hepatitis มาด้วย<b>ตาเหลืองที่เกิดใหม่ ตับโตกดเจ็บทั่ว</b> ไม่ใช่ปวดเป็นพักแล้วหายเอง — จะถูกถ้าเป็นชาย 48 ปี ดื่มวันละขวด <b>เหลือง 3 สัปดาห์</b> ไข้ต่ำ AST 190 ALT 80",
+   "E": "Gastric ulcer <b>ปวดแสบลิ้นปี่สัมพันธ์กับอาหาร</b> ไม่มีไข้และไม่ทำให้หยุดหายใจเมื่อกดชายโครงขวา — จะถูกถ้าเป็นหญิง 58 ปี กิน NSAID ประจำ <b>ปวดลิ้นปี่หลังอาหาร</b> และถ่ายดำ"
+  },
+  "trap": "เห็นดื่มสุรามากกว่า 10 ปีแล้วเลือก pancreatitis หรือ alcoholic hepatitis — ให้<b>ยึดผลตรวจร่างกายมากกว่าประวัติเสี่ยง</b> ท่าที่บรรยายคือ <b>Murphy's sign</b> และใช้คำว่า not jaundice เพื่อตัด cholangitis",
+  "summary": [
+   "Biliary colic: ปวดไม่เกิน ~6 ชม. <b>ไม่มีไข้ Murphy ลบ</b> → นัดผ่าตัดถุงน้ำดี",
+   "Acute cholecystitis: ปวดนานไม่หายเอง + <b>ไข้ + Murphy บวก</b> จากนิ่วอุด cystic duct",
+   "Cholangitis: <b>ไข้ + ปวด + เหลือง</b> นิ่วอุดท่อน้ำดีร่วม → antibiotic แล้วระบายด้วย ERCP",
+   "ตรวจแรก: <b>ultrasound</b> มองหานิ่ว ผนังหนา ≥4 มม. น้ำรอบถุงน้ำดี sonographic Murphy",
+   "Ultrasound ไม่ชัดแต่ยังสงสัย → <b>HIDA scan</b> ถ้าถุงน้ำดีไม่ขึ้นภาพแปลว่า cystic duct อุด",
+   "รักษา: NPO, สารน้ำ, antibiotic และ <b>laparoscopic cholecystectomy เร็ว</b>ในการนอนครั้งเดียวกัน",
+   "ผ่าตัดไม่ไหวและไม่ตอบสนองต่อยา → <b>percutaneous cholecystostomy</b> ระบายก่อน"
+  ],
+  "opinion": "เห็นด้วยกับคีย์ B <b>มั่นใจสูงมาก</b> ทั้งสองแหล่งตรงกัน อาการเข้าเกณฑ์สงสัยของ <b>Tokyo Guidelines 2018</b> จุดแปลกคือปวดร้าวไปแขนขวา ปกติจะร้าวไปสะบักหรือไหล่ขวา ของจริงต้องยืนยันด้วย ultrasound",
+  "mnemonic": "<b>\"คอลิก = ปวดเฉย ๆ · cystitis = + ไข้ + Murphy · cholangitis = + เหลือง\"</b>",
+  "guide": "Yokoe M, et al. Tokyo Guidelines 2018: diagnostic criteria and severity grading of acute cholecystitis (J Hepatobiliary Pancreat Sci 2018;25:41–54); 2020 WSES guidelines for acute calculous cholecystitis (World J Emerg Surg 2020;15:61)",
+  "variants": [
+   "หญิง 42 ปี ปวดชายโครงขวา 2 ชม.หลังอาหารมันแล้วหายสนิท ไม่มีไข้ → <b>biliary colic</b>",
+   "ชาย 66 ปี ไข้ เหลือง ความดันต่ำ ซึม ปวดชายโครงขวา → <b>antibiotic และ ERCP ระบายด่วน</b>",
+   "ชายใน ICU ไม่มีนิ่ว ไข้ ถุงน้ำดีบวมผนังหนา → <b>acalculous cholecystitis</b>",
+   "หญิง 50 ปี ถุงน้ำดีอักเสบ 1 วัน แข็งแรงดี รักษาอย่างไร → <b>early laparoscopic cholecystectomy</b>"
+  ]
+ },
+ "2023|Apr|IM 23": {
+  "ans": "D",
+  "tags": [
+   "2.3.11 Digestive"
+  ],
+  "face": [
+   [
+    "knl23b_0123",
+    490,
+    452,
+    652,
+    481
+   ]
+  ],
+  "notes": "<b>โจทย์ที่พิมพ์ในไฟล์ (หน้า 12):</b> {{GRAY}}<br><b>คีย์ (หน้า 9):</b> <b>D</b> · Acute pancreatitis · Early enteral nutrition within 24 hr.<br><b>สไลด์ 2. Early enteral nutrition within 24 hr.:</b> Decrease LOS, infectious, morbidity. · Mild: oral low fat soft diet after improvement of nausea and abdominal pain. · Severe: enteral tube feeding, NG = NJ, avoid parenteral nutrition as increase infectious complications, safety concern of NG feeding - risk of aspiration.<br><b>ลายมือ/ไฮไลต์บนสไลด์:</b> ไฮไลต์ within 24 hr, Mild, low fat soft diet, Severe, วง NG · \"length of stay\" · \"ไม่ต้อง step liquid ก่อน\" · \"ทำให้ infx ช่วงแรก\" · \"ระวัง aspiration pneumonia in every cases of ที่ใส่ tube\" · \"หลีกเลี่ยง parenteral ∵ ทำให้ infx ช่วงแรก ↑ โอกาส dead\"<br><b>แผนภูมิ Acute pancreatitis:</b> Epigastrium pain → 2/3 of Clinical, Lab, Imaging (ลายมือ \"pain epigastrium radiated to back\" \"×3 UNL\" \"(+ ทำ CT/MRI) in case ที่ inconsistent\") → Acute pancreatitis → Etiology: GS AP: ERCP/EUS and LC (ลายมือ \"only if มี Cholangitis\"); Alc AP: Brief alcohol intervention · &lt;48 hr: BISAP score (ลายมือสีชมพู BUN, impaired mental status, SIRS, Age, Pleural effusion) · &gt;48 hr: Clinical (true severity) → Severity (Severe: ICU ลายมือ \"BISAP ≥3\") → Management · Early phase: Adequate hydration (ลายมือ \"250-500 mL/hr\" \"F/U monitoring\"), Early enteral feeding (ลายมือ \"mild - low fat, severe : NPO, NG/NJ …\"), Pain control: Morphine, Antibiotic if presence of extra-pancreatic infection (ลายมือ \"Carbapenem, … Metronidazole\") · 7 days · Late phase: Local complication 3D's (ลายมือ Delayed ATB if stable (&gt;4 wks), Drainage: ERCP (urgent cholangitis), Debridement), Imaging (ลายมือ \"ดู local complications\"), Antibiotic for infectious complication (ลายมือ \"imaging: gas in necrotic t.\") · ตารางเล็กที่แปะ At 48 hours: true severity? และ modified Marshall scoring system [ตัวเลขเล็กอ่านไม่ออก]<br><b>ไฟล์โจทย์ฉบับที่มีลายมือ:</b> วงข้อ D · กากบาท A และ B · ปีกกา C–E \"enteral nutrition\" · ลายมือ \"Risk factor\" (ดื่มสุรา) \"Inflammation\" \"Start within 24-72 hr\" \"คนไข้ early enteral nutrition → แล้วลด Mortality ได้\"<br><b>สไลด์ 6. Enteral Nutrition:</b> Meta-analyses EN vs. TPN: ↓ Infection, ↓ LOS, ↓ Surgery, ↓ Mortality · Oral / NG drip / NJ drip · IV metoclopramide · Any formula · Start within 24-72 h · ESPEN Guideline Clin Nutr 2020;39:612-31 · ลายมือ \"เป็น treatment ที่ลด Mortality ได้อันเดียว\" \"ผลพอ ๆ กัน\" (NG กับ NJ) \"ตอนก่อนคิดว่าจะไปกระตุ้นตับอ่อน แต่จริง ๆ แล้ว Pancrease มันไม่ทำงานแล้ว\" \"gold standard\" \"ฉีด [อ่านไม่ออก] ทุกเคส\" \"อย่าช้ากว่า 72 hr\"<br><b>ข้อความที่แปะ:</b> Timing of Nutrition in Acute Pancreatitis — The American Gastroenterological Association recommends starting oral feeding within 24 h for patients with mild acute pancreatitis. Enteral nutritional support should be initiated within 24 to 72 h from admission for individuals unable to orally intake food · Nutritional management in mild AP — nearly 80%-85% will have acute interstitial pancreatitis, usually with mild severity · A low-fat, soft oral diet can be initiated as early as possible when patients feel hungry and are pain-free · Compared with the stepwise introduction of diet from a liquid diet to an oral diet, a full-calorie solid oral food is similarly tolerated and is associated with better calorie intake and a shorter hospital stay · Choice of formulation for EN — EN can be provided by elemental or semi-elemental or polymeric diets (ขีดเส้นแดง) … They contain simple carbohydrates and individual amino acids, are low in fat, and contain medium-chain triglycerides (ขีดเส้นแดง) … the guidelines recommend a standard polymeric diet for EN in AP including critically ill patients",
+  "interp": "ชายดื่มสุรา ปวดลิ้นปี่ร้าวไปหลัง amylase 2,000 = <b>acute pancreatitis แบบไม่รุนแรง</b> งดอาหารและให้สารน้ำ 1 วันแล้วปวดลดจาก 8 เหลือ 5 — ถาม<b>อาหารที่ควรเริ่ม</b>ในขั้นนี้",
+  "why": "การอดอาหารนานทำให้<b>เยื่อบุลำไส้ฝ่อและเชื้อลอดเข้ากระแสเลือด</b> จึงติดเชื้อมากขึ้นและนอนโรงพยาบาลนานขึ้น ในรายไม่รุนแรงที่ปวดและคลื่นไส้ดีขึ้นแล้ว ให้<b>กินทางปากได้เลยใน 24–48 ชม.</b> โดยไม่ต้องรอหายปวดสนิทหรือรอ amylase ลง และเริ่มที่ <b>low-fat solid diet ได้โดยไม่ต้องไต่จากน้ำใส</b> ไขมันต่ำช่วยลดการกระตุ้น CCK ให้ตับอ่อนหลั่งเอนไซม์ · คีย์ในไฟล์ตอบ D และเขียนว่า <b>\"Early enteral nutrition within 24 hr.\"</b>",
+  "wrong": {
+   "A": "งดอาหารต่อเป็นแนวเก่าที่เชื่อว่าต้องพักตับอ่อน ปัจจุบันพบว่า<b>เพิ่มการติดเชื้อและวันนอน</b> — จะถูกถ้าเป็นชาย 50 ปี ตับอ่อนอักเสบวันแรก <b>อาเจียนไม่หยุด ท้องอืดมากจาก ileus</b> ให้งดชั่วคราวจนกว่าจะดีขึ้น",
+   "B": "Clear fluid ให้พลังงานน้อย และ<b>ไม่ได้ปลอดภัยกว่า low-fat solid diet</b> แต่ทำให้ได้สารอาหารช้าลง — จะถูกถ้าเป็นชาย 60 ปี <b>คืนก่อนส่องลำไส้ใหญ่</b> ต้องกินอาหารไม่มีกากระหว่างเตรียมลำไส้",
+   "C": "Soft diet บอกแค่<b>ความนุ่ม ไม่ได้จำกัดไขมัน</b> เช่น โจ๊กใส่ไข่และหมูติดมันก็นับ จึงไม่ตรงเท่า low fat — จะถูกถ้าเป็นหญิง 75 ปี <b>ฟันหลุดเคี้ยวลำบาก</b> ไม่มีโรคทางเดินอาหาร",
+   "E": "Regular diet มีไขมันตามปกติ อาจกระตุ้นให้<b>ปวดกลับมาในช่วงที่ยังอักเสบ</b> — จะถูกถ้าเป็นชาย 45 ปี ตับอ่อนอักเสบ<b>หายดีแล้ว 6 สัปดาห์</b> กินได้ไม่ปวด น้ำหนักกลับมาเท่าเดิม"
+  },
+  "trap": "ยังปวด 5/10 จึงงดอาหารต่อหรือเริ่มแค่น้ำใส — <b>ไม่ต้องรอหายปวดสนิท</b> และ<b>ไม่ต้องไต่ทีละขั้น</b> ถ้าปวดลดลงและไม่อาเจียนก็เริ่ม low-fat diet ได้ อีกจุดคือไม่ใช้ amylase เป็นตัวตัดสิน",
+  "summary": [
+   "ตับอ่อนอักเสบไม่รุนแรง: <b>เริ่มกินใน 24–48 ชม.</b> เมื่อปวดและคลื่นไส้ดีขึ้น ไม่ต้องรอ amylase ลง",
+   "อาหารแรก: <b>low-fat soft หรือ solid diet</b> ไม่ต้องเริ่มจาก clear liquid",
+   "กินไม่ได้หรือรุนแรง: <b>NG หรือ NJ feeding ภายใน 72 ชม.</b> ทั้งสองทางได้ผลใกล้กัน",
+   "<b>เลี่ยง parenteral nutrition</b> เพราะติดเชื้อมากกว่า ใช้เฉพาะเมื่อให้ทางลำไส้ไม่ได้จริง ๆ",
+   "วินิจฉัย: 2 ใน 3 ของ <b>ปวดลิ้นปี่ร้าวไปหลัง, amylase/lipase ≥3 เท่า</b> และภาพรังสีเข้าได้",
+   "สารน้ำ: <b>LR แบบพอดี 1.5 mL/kg/ชม.</b> (bolus 10 mL/kg ถ้าขาดน้ำ) การให้เร็วเกินเพิ่มน้ำเกิน",
+   "<b>ไม่ให้ antibiotic ป้องกัน</b> · จากสุราให้คำปรึกษาหยุดดื่มก่อนกลับบ้าน"
+  ],
+  "opinion": "เห็นด้วยกับคีย์ D <b>มั่นใจสูง</b> ทั้งสองแหล่งตรงกันและตรง ACG 2024 ข้อ C ใกล้เคียงเพราะสไลด์ใช้คำว่า low fat soft diet แต่คำที่ทำให้ถูกคือ <b>ไขมันต่ำ</b> ส่วนสารน้ำ 250–500 mL/hr ในลายมือเป็นแนวเก่า",
+  "mnemonic": "<b>\"ปวดเบาลง → กินเลย ไขมันต่ำ ไม่ต้องเริ่มน้ำใส\"</b>",
+  "guide": "ACG Clinical Guideline: Management of Acute Pancreatitis (Am J Gastroenterol 2024;119:419–437); ESPEN guideline on clinical nutrition in acute and chronic pancreatitis (Clin Nutr 2020;39:612–631)",
+  "variants": [
+   "หญิง 60 ปี ตับอ่อนอักเสบรุนแรง ใส่ท่อช่วยหายใจ วันที่ 2 ให้อาหารทางใด → <b>NG หรือ NJ feeding</b>",
+   "หญิง 45 ปี ตับอ่อนอักเสบจากนิ่วแบบไม่รุนแรง หายปวดแล้ว → <b>ผ่าตัดถุงน้ำดีก่อนกลับบ้าน</b>",
+   "ชาย 50 ปี แรกรับ ปวดลิ้นปี่ lipase 2,400 เลือกสารน้ำใด → <b>lactated Ringer's แบบพอดี</b>",
+   "ชาย 48 ปี สัปดาห์ที่ 3 ไข้สูง CT เห็นแก๊สในเนื้อตาย → <b>antibiotic (infected necrosis)</b>"
+  ]
+ },
+ "2023|Apr|IM 24": {
+  "ans": "B",
+  "tags": [
+   "2.3.6 Nervous system",
+   "2.2 Emergency"
+  ],
+  "face": [
+   [
+    "knl23b_0124",
+    490,
+    0,
+    645,
+    18
+   ]
+  ],
+  "notes": "<b>โจทย์ที่พิมพ์ในไฟล์ (หน้า 12):</b> {{GRAY}}<br><b>คีย์ (หน้า 9):</b> <b>B</b> · Right hemiparesis for 1 hr · PR 100/min, irregular → suspected AF · Neurological exam → suspected large vessel occlusion · Imp: acute cardioembolic ischemic stroke · มาเร็วใน 4.5 hr มี role ของการให้ fibrinolytic agent → Rx. alteplase<br><b>สไลด์ Stroke Fast Track!:</b> Brain imaging (CT brain) is necessary (within 20 minutes after arrival, if possible) · Give IV rtPA if eligible (total 0.9 mg/kg: 10% bolus, 90% drip in 1 hr) · Perform vascular imaging of head and neck (to see whether the patient is a candidate for endovascular Rx)<br><b>ลายมือ/ไฮไลต์บนสไลด์:</b> ไฮไลต์เขียว CT brain, within 20 minutes, IV rtPA, vascular imaging, endovascular Rx · \"CTA head &amp; neck\" · \"ถ้า thrombus อุดตาม vss. เส้นใหญ่ clot!\"<br><b>สไลด์ rtPA: contraindications!:</b> Onset &gt; 4.5 hr · Large &amp; Obvious hypodensity lesion on CT brain · Hx of spontaneous intracranial hemorrhage · Hx of ischemic stroke or severe HI or CNS Sx in 3 mo · Suspicious of ischemic stroke due to IE · Presence of intraaxial brain tumor · Hx GI bleed in 3 wk, U/D GI malignancy · Coagulopathies (plt 100,000, INR 1.7, aPTT 40) · Receiving LMWH in 24 hr · Suspicious of ischemic stroke due to dissecting aorta<br><b>ลายมือบนสไลด์:</b> ปีกกา 6 ข้อแรก \"กลัว bleed ในหัว\" · ปีกกา 4 ข้อหลัง \"sys. bleed\" · ข้าง IE \"septic emboli ↑ risk bleeding\"<br><b>ไฟล์โจทย์ฉบับที่มีลายมือ:</b> วงและไฮไลต์ข้อ B · ไฮไลต์ right arm and leg weakness for 1 hour, left-sided forced eye deviation, right hemiparesis · ลายมือ \"ก่อนให้เอา BP 185/110 หลังให้ 180/105\" · เหนือ irregular \"AF\" · เหนือ eye deviation \"toward lesion\" · ข้าง B \"Ischemic stroke &lt;4.5 hr. ให้เลย\" · ข้าง C \"then 24 hr ต่อมา → ให้ OAC\"",
+  "interp": "ชาย 60 ปี <b>อ่อนแรงซีกขวา 1 ชั่วโมง</b> ตาเหลือบซ้าย พูดไม่ได้ ชีพจรไม่สม่ำเสมอ และ CT ไม่มีเลือดออก = <b>ischemic stroke จาก cardioembolism ที่ left MCA</b> — ถามการรักษาที่เหมาะที่สุด",
+  "why": "ตาเหลือบไปทางซ้ายร่วมกับอ่อนแรงขวาและ aphasia บอกว่า<b>สมองซีกซ้ายส่วนใหญ่ขาดเลือด</b> ทุกนาทีเสียเซลล์สมองเพิ่ม เมื่อมาภายใน 4.5 ชม. CT ไม่มีเลือด และไม่มีข้อห้าม ให้ <b>alteplase 0.9 mg/kg</b> (สูงสุด 90 mg, 10% bolus ที่เหลือหยด 1 ชม.) ความดัน 170/100 <b>ต่ำกว่าเกณฑ์ 185/110 จึงให้ยาได้เลย</b> แล้วทำ CTA ต่อเพื่อเอาลิ่มเลือดออกทางสายสวนโดยไม่รอดูผลยา · คีย์ในไฟล์ตอบ B และเขียนว่า <b>\"มาเร็วใน 4.5 hr มี role ของการให้ fibrinolytic agent\"</b>",
+  "wrong": {
+   "A": "Aspirin ใช้ใน 24–48 ชม.แรกของ<b>คนที่ไม่ได้ยาละลายลิ่มเลือด</b> ถ้าได้ alteplase ต้องรอ 24 ชม.และ CT ซ้ำก่อน — จะถูกถ้าเป็นหญิง 68 ปี อ่อนแรงครึ่งซีก<b>มา 20 ชั่วโมงแล้ว</b> CT ไม่มีเลือดและไม่มีเส้นเลือดใหญ่อุด",
+   "C": "Aspirin + clopidogrel ใช้กับ <b>minor stroke (NIHSS ≤3) หรือ TIA เสี่ยงสูง</b>ที่ไม่ได้มาจากหัวใจ รายนี้รุนแรงและมี AF — จะถูกถ้าเป็นชาย 62 ปี <b>แขนอ่อนแรง 30 นาทีแล้วหายสนิท</b> ECG ปกติ ABCD² 5",
+   "D": "Nicardipine ใช้ลดความดันก่อนให้ยาเมื่อ <b>เกิน 185/110</b> แต่รายนี้ 170/100 การลดลงอีกอาจทำให้สมองขาดเลือดมากขึ้น — จะถูกถ้าเป็นชาย 58 ปี อ่อนแรง 2 ชั่วโมง CT ปกติ แต่ <b>BP 210/120</b>",
+   "E": "Enoxaparin ขนาดรักษาใน stroke เฉียบพลัน<b>เพิ่มเลือดออกในสมองและไม่ลดความพิการ</b> แม้จะมี AF ก็ต้องรอเวลาแล้วใช้ DOAC — จะถูกถ้าเป็นหญิง 50 ปี CT ไม่มีเลือดออกแต่พบ <b>cerebral venous sinus thrombosis</b>"
+  },
+  "trap": "เห็น AF แล้วรีบให้ยาต้านการแข็งตัว หรือเห็น BP 170/100 แล้วรีบลดความดัน — ใน<b>ชั่วโมงแรก ๆ ต้องเปิดหลอดเลือดก่อน</b> และเกณฑ์ลดความดันคือ <b>&gt;185/110 ก่อนให้ยา</b>",
+  "summary": [
+   "Ischemic stroke <b>≤4.5 ชม. + CT ไม่มีเลือด + ไม่มีข้อห้าม</b> → ให้ยาละลายลิ่มเลือดทันที",
+   "AHA/ASA 2026: <b>tenecteplase 0.25 mg/kg</b> (สูงสุด 25 mg) หรือ <b>alteplase 0.9 mg/kg</b> ใช้แทนกันได้",
+   "ความดัน: ก่อนให้ <b>&lt;185/110</b> · หลังให้ <b>&lt;180/105</b> ต่อเนื่อง 24 ชม.",
+   "สงสัยเส้นใหญ่อุด (ตาเหลือบ aphasia อ่อนแรงครึ่งซีก) → <b>CTA แล้ว thrombectomy</b> ภายใน 6–24 ชม.ตามเกณฑ์",
+   "ตาเหลือบ<b>เข้าหาสมองข้างที่เสีย</b>ใน stroke แต่หนีจากรอยโรคเมื่อกำลังชัก",
+   "ก่อนให้ยาต้องรู้เพียง <b>CT และน้ำตาลปลายนิ้ว</b> ไม่ต้องรอผลเลือดอื่นถ้าไม่สงสัยเลือดออกง่าย",
+   "หลังให้ยา <b>24 ชม. ทำ CT ซ้ำ</b> ก่อนเริ่มยาต้านเกล็ดเลือดหรือยาต้านการแข็งตัว"
+  ],
+  "opinion": "เห็นด้วยกับคีย์ B <b>มั่นใจสูงมาก</b> สองแหล่งตรงกันและตรง AHA/ASA 2026 ซึ่งให้ใช้ tenecteplase แทนได้ โจทย์ไม่ได้บอกว่ากินยาต้านการแข็งตัวอยู่หรือไม่ ของจริง<b>ต้องถามก่อนให้ยา</b>เพราะมี AF",
+  "mnemonic": "<b>\"4.5 ชม. · CT ไม่ขาว · BP ไม่เกิน 185/110 → ให้ tPA แล้วไปสายสวน\"</b>",
+  "guide": "Prabhakaran S, et al. 2026 Guideline for the Early Management of Patients With Acute Ischemic Stroke (AHA/ASA, Stroke 2026)",
+  "variants": [
+   "ชาย 65 ปี อ่อนแรงซีกซ้าย 2 ชม. BP 200/115 CT ปกติ ทำอะไรก่อน → <b>ลด BP ให้ต่ำกว่า 185/110</b>",
+   "หญิง 70 ปี อ่อนแรง 8 ชม. CTA พบ MCA อุด เนื้อสมองยังดี → <b>mechanical thrombectomy</b>",
+   "หลังให้ alteplase 30 นาที ปวดหัวมาก ซึมลง → <b>หยุดยาและ CT brain ทันที</b>",
+   "ชาย 60 ปี stroke จาก AF ผ่านไปหลายวัน CT ซ้ำไม่มีเลือดออก → <b>เริ่ม DOAC</b>"
+  ]
+ },
+ "2023|Apr|IM 25": {
+  "ans": "A",
+  "tags": [
+   "2.3.6 Nervous system",
+   "2.3.7 Eye & adnexa"
+  ],
+  "notes": "<b>โจทย์ที่พิมพ์ในไฟล์ (หน้า 12):</b> {{GRAY}}<br><b>คีย์ (หน้า 10):</b> <b>A</b> · Fluctuating ptosis · EOM involvement (LR palsy) · Positive curtain sign · Imp: Ocular MG<br><b>ไฟล์โจทย์ฉบับที่มีลายมือ:</b> วงและไฮไลต์ข้อ A · ไฮไลต์ \"droopy eyelids that worsen in evening\" และ \"asymmetrical ptosis\" · ลายมือ \"Fluctuation\" · ใต้ positive curtain sign \"↳ = enhanced ptosis\" · ข้าง B \"โดน CN III, IV, V1, V2, VI\"",
+  "interp": "ชาย 40 ปี หนังตาตก<b>เป็นมากตอนเย็น</b> ตกสองข้างไม่เท่ากัน กลอกตาออกนอกไม่ได้ และ <b>curtain sign บวก</b> = อ่อนแรงเฉพาะกล้ามเนื้อตาแบบล้าได้ — ถามการวินิจฉัย",
+  "why": "ใน myasthenia gravis แอนติบอดีทำลาย <b>acetylcholine receptor ที่รอยต่อประสาทกับกล้ามเนื้อ</b> ใช้งานซ้ำจึงล้า อาการเลยแย่ลงตอนเย็นและดีขึ้นเมื่อพัก กล้ามเนื้อตาเป็นที่แรกบ่อยที่สุด curtain sign คือ<b>ยกหนังตาข้างที่ตกมากกว่าแล้วอีกข้างตกลงมา</b> เพราะสมองลดแรงสั่งที่ส่งเท่ากันทั้งสองข้าง การเสียทั้งหนังตาและ lateral rectus โดยรูม่านตาไม่ผิดปกติ<b>ไม่เข้ากับเส้นประสาทเส้นเดียว</b> · คีย์ในไฟล์ตอบ A และเขียนว่า <b>\"Fluctuating ptosis\"</b> กับ Positive curtain sign",
+  "wrong": {
+   "B": "Cavernous sinus syndrome กดหลายเส้นพร้อมกัน จึงมี<b>ชาหน้าผากหรือแก้ม ปวดตา ตาโปน</b> และอาการคงที่ทั้งวัน — จะถูกถ้าเป็นชาย 55 ปี เบาหวาน ไข้ ปวดหลังตา <b>กลอกตาไม่ได้ทุกทิศ ชาที่หน้าผาก</b>และเยื่อบุตาบวมแดง",
+   "C": "Horner syndrome ทำให้หนังตาตกเพียง 1–2 มม. ร่วมกับ<b>รูม่านตาเล็กและเหงื่อลด</b> แต่กลอกตาได้ปกติ — จะถูกถ้าเป็นชาย 60 ปี สูบบุหรี่จัด ปวดไหล่ร้าวลงแขน <b>รูม่านตาเล็กข้างเดียวกัน</b>จาก Pancoast tumor"
+  },
+  "trap": "เห็น lateral rectus อ่อนแรงแล้วคิดว่าเป็น CN VI palsy หรือ cavernous sinus — MG<b>เลียนแบบอัมพาตกล้ามเนื้อตาได้ทุกแบบ</b> ตัวแยกคือ<b>อาการขึ้นลงในวันเดียวกัน</b>และรูม่านตาปกติเสมอ",
+  "summary": [
+   "Ocular MG: <b>หนังตาตก ± เห็นภาพซ้อน แย่ลงตอนเย็น</b> รูม่านตาและความรู้สึกปกติ",
+   "ตรวจข้างเตียง: ให้<b>มองขึ้นค้าง 1–2 นาที</b>แล้วหนังตาตกลง, <b>ice pack test</b> แล้วดีขึ้น, curtain sign, Cogan lid twitch",
+   "ตรวจเลือด: <b>anti-AChR</b> (บวกราวครึ่งหนึ่งในชนิดตา) → ลบให้ส่ง anti-MuSK และ single-fiber EMG",
+   "ทุกรายทำ <b>CT chest หา thymoma</b> และตรวจไทรอยด์เพราะพบโรคร่วมบ่อย",
+   "รักษา: <b>pyridostigmine</b> → ไม่พอเพิ่ม prednisolone ขนาดต่ำแล้วค่อยเพิ่ม",
+   "ส่วนหนึ่งลามเป็นทั้งตัว ส่วนใหญ่<b>ภายใน 2 ปีแรก</b> → นัดถามเรื่องกลืน พูด หายใจ",
+   "เลี่ยงยาที่ทำให้แย่ลง: <b>aminoglycoside, fluoroquinolone, macrolide, magnesium</b> และ β-blocker"
+  ],
+  "opinion": "เห็นด้วยกับคีย์ A <b>มั่นใจสูงมาก</b> ทั้งสองแหล่งตรงกัน อาการขึ้นลงและ curtain sign ชี้ชัด โจทย์ไม่ได้บอกเรื่องแขนขาและการกลืน ของจริง<b>ต้องตรวจหา generalized MG</b> ก่อนเรียกว่าเป็นเฉพาะที่ตา",
+  "mnemonic": "<b>\"เย็นตก เช้าดี รูม่านตาปกติ = MG · ม่านตาเล็ก = Horner · ชาหน้า = cavernous sinus\"</b>",
+  "guide": "Narayanaswami P, et al. International consensus guidance for management of myasthenia gravis: 2020 update (Neurology 2021;96:114–122); Harrison's Principles of Internal Medicine 22nd ed. 2025 (Myasthenia Gravis)",
+  "variants": [
+   "หญิง 30 ปี หนังตาตกตอนเย็น วางน้ำแข็ง 2 นาทีแล้วเปิดได้มากขึ้น → <b>ocular MG</b>",
+   "ชาย 58 ปี หนังตาตกข้างเดียว ตาเหลือบลงและออกนอก รูม่านตาขยาย ปวดหัว → <b>CTA หา PCom aneurysm</b>",
+   "หญิง 45 ปี MG ไข้ ไอ กลืนสำลัก หายใจตื้น → <b>วัด FVC และให้ IVIG หรือ plasma exchange</b>",
+   "ชาย 50 ปี เพิ่งวินิจฉัย MG ต้องส่งภาพอะไร → <b>CT chest หา thymoma</b>"
+  ]
+ },
+ "2023|Apr|IM 26": {
+  "ans": "B",
+  "tags": [
+   "2.3.6 Nervous system",
+   "2.3.4 Endocrine, nutrition & metabolic"
+  ],
+  "notes": "<b>โจทย์ที่พิมพ์ในไฟล์ (หน้า 13):</b> {{GRAY}}<br><b>คีย์ (หน้า 10):</b> <b>B</b> · \"Periodic paralysis\" เกิดในคนที่มี channelopathy อยู่เดิม เจอบ่อยสุดคือ hypoK PP กินอาหารมื้อใหญ่ → insulin หลั่ง → K shift เข้าเซลล์ · ทั้งนี้มี periodic paralysis อื่น ๆ ด้วย เช่น Thyrotoxic PP หรือ hyperK PP<br><b>ตาราง Periodic paralysis:</b> HPP — Defect: Ca channel (CACNA1S) (Na channel 10%); Hereditary: AD; Aggravated by: Meal; Treatment: Acetazolamide, Spironolactone · Thyrotoxic PP — Defect: Muscle K channel (Kir2.6); Hereditary: ???; Aggravated by: Meal; Treatment: Propranolol · HyperK PP — Defect: Na channel; Hereditary: AD; Aggravated by: Fasting; Treatment: Insulin, Salbutamol, HCTZ<br><b>ลายมือ/ไฮไลต์บนตาราง:</b> เหนือ HPP \"M/C\" · ไฮไลต์ชมพู Ca channel, Acetazolamide, Spironolactone · ไฮไลต์เขียว Muscle K channel (Kir2.6) · ใต้ CACNA1S \"ใน m.\" · ใต้ HPP \"ช่วงที่ไม่ attack → K totally normal!\"<br><b>ไฟล์โจทย์ฉบับที่มีลายมือ:</b> วงและไฮไลต์ข้อ B · ไฮไลต์ \"proximal muscle motor\" และ \"DTR 1+\" · ลายมือ \"Hyporeflexia\" \"Pure motor\" · ข้าง B \"Associate กับมื้ออาหาร\" · ข้าง D \"โดน sensory ด้วย\"",
+  "interp": "ชาย 20 ปี อ่อนแรงต้นแขนต้นขา<b>หลังกินอิ่มแล้วนอน</b> เคยเป็นแบบเดียวกันและ<b>หายเองใน 3 ชั่วโมง</b> ความรู้สึกและเส้นประสาทสมองปกติ reflex ลด = <b>อ่อนแรงเป็นพัก ๆ</b> — ถามการวินิจฉัย",
+  "why": "มื้อใหญ่ทำให้ <b>insulin หลั่งและดึง K เข้าเซลล์กล้ามเนื้อ</b> คนที่มีช่องไอออนผิดปกติเยื่อหุ้มเซลล์จะค้างจนกระตุ้นไม่ขึ้น กล้ามเนื้อจึงอ่อนแรงชั่วคราวและ reflex ลด เมื่อ K กลับออกมาก็หายสนิท ลักษณะที่จำเพาะคือ<b>เป็นซ้ำ หายเองเป็นชั่วโมง ไม่ชา และรู้ตัวดี</b> ในชายเอเชียต้องตรวจ <b>K, ECG และ TSH/free T4</b> ทุกราย เพราะชนิดจากไทรอยด์เป็นพิษพบบ่อย · คีย์ในไฟล์ตอบ B และเขียนว่า <b>\"มื้อใหญ่ → insulin หลั่ง → K shift เข้าเซลล์\"</b>",
+  "wrong": {
+   "A": "MG ทำให้อ่อนแรงแบบล้าได้ เด่นที่<b>หนังตา การกลอกตา และการกลืน</b> โดย reflex ปกติ แต่รายนี้เส้นประสาทสมองปกติ — จะถูกถ้าเป็นหญิง 25 ปี <b>เคี้ยวนานแล้วเมื่อย ภาพซ้อนตอนเย็น</b> พักแล้วดีขึ้น",
+   "C": "Cord compression ต้องมี<b>ระดับชา ปัสสาวะผิดปกติ หรือ Babinski บวก</b> และไม่หายสนิทเองซ้ำ ๆ — จะถูกถ้าเป็นชาย 62 ปี มะเร็งต่อมลูกหมาก ปวดหลัง <b>ขาอ่อนแรงและชาถึงระดับสะดือ</b> ปัสสาวะไม่ออก",
+   "D": "GBS อ่อนแรง<b>ลุกลามต่อเนื่องเป็นวันถึงสัปดาห์</b> มีชาปลายมือเท้า และไม่หายใน 3 ชั่วโมง — จะถูกถ้าเป็นชาย 22 ปี ท้องเสียมา 2 สัปดาห์ <b>ขาอ่อนแรงไล่ขึ้นแขนใน 5 วัน</b> reflex หาย"
+  },
+  "trap": "เห็นอ่อนแรงสมมาตรกับ reflex ลดแล้วเลือก GBS — ให้ถาม<b>เวลาที่ใช้หาย</b> หายสนิทใน 3 ชั่วโมงและเป็นซ้ำคือ <b>periodic paralysis</b> และค่า K ปกติช่วงไม่มีอาการไม่ได้ตัดโรคนี้",
+  "summary": [
+   "Periodic paralysis: <b>อ่อนแรงเป็นพัก ๆ หายสนิท ไม่ชา รู้ตัวดี</b> มักเริ่มในวัยรุ่นหรือวัยหนุ่มสาว",
+   "ชนิด K ต่ำ: หลัง<b>มื้อแป้งหนักหรือพักหลังออกกำลัง</b> มักเป็นตอนตื่นนอน นานเป็นชั่วโมงถึงวัน",
+   "ชนิด K สูง: หลัง<b>อดอาหาร อากาศเย็น หรือกิน K</b> เป็นสั้นกว่าและถี่กว่า อาจมี myotonia",
+   "ชนิดไทรอยด์เป็นพิษ: <b>ชายเอเชีย 20–40 ปี</b> อาการไทรอยด์อาจน้อยจนมองข้าม",
+   "ตอนมีอาการ: <b>เจาะ K และทำ ECG ทันที</b> แล้วส่ง TSH กับ free T4",
+   "รักษา K ต่ำ: <b>KCl กินขนาดน้อย เจาะซ้ำบ่อย</b> ระวัง K พุ่งตอนหาย · เลี่ยงน้ำเกลือผสมน้ำตาล",
+   "ป้องกัน: เลี่ยงแป้งมื้อใหญ่ · <b>acetazolamide เฉพาะชนิดถ่ายทอด</b> · ชนิดไทรอยด์รักษาไทรอยด์"
+  ],
+  "opinion": "เห็นด้วยกับคีย์ B <b>มั่นใจสูง</b> ทั้งสองแหล่งตรงกัน โจทย์ไม่ให้ค่า K จึงบอกชนิดไม่ได้ แต่มื้ออาหารชี้ไปที่<b>ชนิด K ต่ำ</b> ในไทยต้องตรวจไทรอยด์ทุกรายก่อนสรุปว่าเป็นชนิดถ่ายทอดในครอบครัว",
+  "mnemonic": "<b>\"กินอิ่ม–นอน–ลุกไม่ขึ้น–หายเอง = K ต่ำเป็นพัก ๆ → เจาะ K + TSH\"</b>",
+  "guide": "Statland JM, et al. Review of the Diagnosis and Treatment of Periodic Paralysis (Muscle Nerve 2018;57:522–530); 2016 American Thyroid Association Guidelines for Hyperthyroidism (Thyroid 2016;26:1343–1421)",
+  "variants": [
+   "ชาย 30 ปี ตื่นมาขยับขาไม่ได้ K 1.9 มือสั่น ชีพจร 120 → <b>KCl ขนาดน้อย + propranolol</b>",
+   "เด็กชาย 10 ปี อ่อนแรง 30 นาทีหลังอดอาหาร K 5.9 เป็นบ่อย → <b>hyperkalemic periodic paralysis</b>",
+   "ชาย 19 ปี เป็นซ้ำหลังมื้อแป้ง ไทรอยด์ปกติ พ่อเป็นเหมือนกัน ป้องกันด้วย → <b>acetazolamide</b>",
+   "หญิง 30 ปี อ่อนแรงเรื้อรัง K 2.0 ปัสสาวะเสีย K มาก HCO₃ 14 → <b>distal RTA</b>"
+  ]
+ },
+ "2023|Apr|IM 27": {
+  "ans": "B",
+  "tags": [
+   "2.3.6 Nervous system",
+   "2.3.5 Mental & behavioral"
+  ],
+  "notes": "<b>โจทย์ที่พิมพ์ในไฟล์ (หน้า 13):</b> {{GRAY}}<br><b>คีย์ (หน้า 11):</b> <b>B</b> · อาการช่วยเหลือตัวเองไม่ได้เป็นตลอดวัน (impaired bADL) · เป็น dementia แน่ ๆ (แต่ยังอาจบอกไม่ได้ว่าเป็น Alzheimer) · ตัวเลือกอื่น ๆ ตอบไม่ได้: Delirium อาการสับสนดูเป็นมากตอนกลางคืนก็จริง แต่ช่วยเหลือตัวเองไม่ได้เป็นตลอดวัน; Korsakoff enceph: retrograde + anterograde amnesia &amp; confabulation; MCI ต้องทำ bADL ได้<br><b>ไฟล์โจทย์ฉบับที่มีลายมือ:</b> ไม่ได้วงคำตอบเดียว — ทำเครื่องหมายถูกทั้ง A และ B กากบาท C และ D · ขีดเส้นใต้ \"ทำกิจวัตรประจำวันเองไม่ได้\" และ \"ตอนกลางคืนมี disorientation to time and place\" · ลายมือ \"Dementia = ① cognitive ↓ ② รบกวน fn ③ r/o delirium ④ r/o psychi\" · โยงจาก disorientation ไป A \"acute\" และ B \"BPSD\" · ข้าง A \"✓ โจทย์ : onset เร็ว, มี precipitate cause\" · ข้าง B \"✓ onset นาน ๆ, มีปัญหา short term\" · ข้าง D \"cognitive impair แต่ fn ดี\" · ขอบซ้าย \"ดู context โจทย์อีกที\" · ขอบบน \"fn เสีย\"",
+  "interp": "หญิงสูงอายุ <b>อาบน้ำเองไม่ได้ ต้องมีคนดูแล</b> สับสนเวลาและสถานที่ตอนกลางคืน จำ 3 คำไม่ได้ วาดรูปไม่ได้ = <b>สมองเสื่อมหลายด้านจนเสียกิจวัตรพื้นฐาน</b> — ถามโรคที่น่าเป็นที่สุดในช้อย",
+  "why": "การเสียความจำคู่กับการวาดรูปแปลว่า<b>เสียหลายด้านของสมอง</b> (hippocampus และ parietal lobe) เมื่อ<b>กระทบกิจวัตรจนต้องมีคนช่วย</b>จึงเข้าเกณฑ์ dementia ไม่ใช่ MCI และสาเหตุที่พบบ่อยที่สุดในผู้สูงอายุคือ <b>Alzheimer's disease</b> ซึ่งสะสม amyloid และ tau เริ่มที่ความจำระยะสั้น ส่วนการสับสนกลางคืนอธิบายได้ด้วย <b>sundowning</b> ซึ่งพบในสมองเสื่อม · คีย์ในไฟล์ตอบ B และเขียนว่า <b>\"เป็น dementia แน่ ๆ (แต่ยังอาจบอกไม่ได้ว่าเป็น Alzheimer)\"</b>",
+  "wrong": {
+   "A": "Delirium ต้อง<b>เกิดเร็วเป็นชั่วโมงถึงวัน สมาธิเสีย ระดับรู้ตัวขึ้นลง</b> แต่รายนี้พึ่งพาคนอื่นตลอด ไม่ใช่เฉพาะช่วงที่สับสน — จะถูกถ้าเป็นหญิง 80 ปี เดิมปกติ <b>หลังผ่าตัดสะโพก 2 วัน</b>ซึมสลับวุ่นวาย ถามแล้วหลุดความสนใจ",
+   "C": "Korsakoff <b>เสียความจำใหม่เด่นและแต่งเรื่องแทน</b> โดยความสามารถด้านอื่นยังดี มักตามหลัง Wernicke — จะถูกถ้าเป็นชาย 55 ปี ดื่มสุราหนัก เคยเดินเซตากระตุก ตอนนี้<b>จำเรื่องเมื่อเช้าไม่ได้แล้วเล่าเรื่องที่ไม่จริง</b>",
+   "D": "MCI ผลทดสอบต่ำกว่าวัยแต่<b>ยังทำกิจวัตรเองได้</b> แต่รายนี้ต้องมีคนอาบน้ำให้ — จะถูกถ้าเป็นหญิง 70 ปี ลืมนัดบ่อยขึ้น MoCA 23 แต่<b>ยังขับรถ ทำอาหาร และจัดการเงินเองได้</b>"
+  },
+  "trap": "เห็นสับสนตอนกลางคืนแล้วรีบตอบ delirium — ถ้า<b>ช่วยตัวเองไม่ได้มานานและเป็นทั้งวัน</b>ให้คิดถึง dementia ก่อน แต่ถ้า<b>เพิ่งเปลี่ยนไปในไม่กี่วัน</b> ต้องหา delirium ซ้อนทุกครั้ง",
+  "summary": [
+   "Dementia: <b>cognition เสีย ≥1 ด้าน + กระทบกิจวัตร</b> และไม่ใช่ delirium หรือโรคจิตเวช",
+   "MCI: ผลทดสอบต่ำแต่ <b>ทำกิจวัตรเองได้</b> เปลี่ยนเป็น dementia ราว 10–15% ต่อปี",
+   "Alzheimer: เริ่มที่ <b>ความจำระยะสั้น</b> → ภาษา หลงทาง วาดรูปไม่ได้ ค่อย ๆ แย่ลงเป็นปี",
+   "Delirium: <b>เฉียบพลัน ขึ้นลง สมาธิเสีย</b> → หาการติดเชื้อ ยา ปัสสาวะคั่ง ท้องผูก",
+   "ชนิดอื่น: vascular <b>แย่เป็นขั้น</b> · Lewy body <b>เห็นภาพหลอน + parkinsonism</b> · frontotemporal <b>บุคลิกเปลี่ยน</b>",
+   "ตรวจหาสาเหตุที่แก้ได้: <b>TSH, B12, CBC, Na/Ca, CT หรือ MRI</b> ± syphilis, HIV และคัดกรองซึมเศร้า",
+   "รักษา: <b>donepezil</b> ทุกระยะ · <b>memantine</b> เมื่อปานกลางถึงรุนแรง ร่วมกับดูแลผู้ดูแล"
+  ],
+  "opinion": "เห็นด้วยกับคีย์ B <b>มั่นใจปานกลาง</b> เพราะเป็น dementia ชนิดเดียวในช้อย ฉบับลายมือลังเลระหว่าง A กับ B เนื่องจากโจทย์<b>ไม่บอกว่าเป็นมานานเท่าไร</b> ถ้าเพิ่งเป็นไม่กี่วันคำตอบจะเปลี่ยนเป็น delirium",
+  "mnemonic": "<b>\"MCI ยังทำเองได้ · Dementia ต้องมีคนทำให้ · Delirium เพิ่งเป็นและขึ้นลง\"</b>",
+  "guide": "DSM-5-TR (Neurocognitive Disorders, 2022); NICE NG97 Dementia: assessment, management and support (2018)",
+  "variants": [
+   "ชาย 78 ปี ไข้ สับสนมา 1 วัน ซึมสลับกระวนกระวาย → <b>delirium หาการติดเชื้อ</b>",
+   "หญิง 72 ปี เห็นเด็กในห้อง เดินช้า ตัวเกร็ง ความจำขึ้นลง → <b>dementia with Lewy bodies</b>",
+   "ชาย 70 ปี ปัสสาวะราด เดินติดพื้น หลงลืม โพรงสมองโต → <b>normal pressure hydrocephalus</b>",
+   "หญิง 68 ปี หลงลืมหลังสามีเสีย เบื่อ นอนไม่หลับ ตอบว่าไม่รู้บ่อย → <b>ประเมินโรคซึมเศร้า</b>"
+  ]
+ },
+ "2023|Apr|IM 28": {
+  "ans": "A",
+  "tags": [
+   "2.3.3 Blood & immune",
+   "2.3.4 Endocrine, nutrition & metabolic"
+  ],
+  "notes": "<b>โจทย์ที่พิมพ์ในไฟล์ (หน้า 13):</b> {{GRAY}}<br><b>คีย์ (หน้า 11):</b> <b>A</b> · Megaloblastic anemia · B9 (folate) deficiency → no neurological involvement · B12 deficiency → neurological involvement eg, subacute combined degeneration of the spinal cord<br><b>สไลด์ Causes of Megaloblastic Anemia:</b> Vitamin B12 deficiency (Pernicious anemia, Post gastrectomy, Very strict vegan) · Folate deficiency · Drug-induced · Antimetabolites · Antiretroviral agent · Anti-cancer · Anesthesia (nitrous oxide) · ภาพ smear<br><b>ลายมือ/ไฮไลต์บนสไลด์:</b> ไฮไลต์ Vitamin B12 deficiency และ Folate deficiency · \"Auto Ab ต่อ parietal cells\" · \"สิบ ๆ ปี\" (ข้าง vegan) · \"เจอน้อยกว่ามาก\" (ข้าง folate) · บนภาพ smear \"hypersegmented neut.\" \"macro-ovalocyte\"<br><b>สไลด์ Clinical manifestation of pernicious anemia:</b> Hematologic: macrocytosis, mild pancytopenia (ineffective erythropoiesis) · Neuropsychiatric: subacute combined degeneration of cord, cerebellar ataxia, cognitive impairment, polyneuropathy · Gastrointestinal: jaundice (mild degree hemolysis), glossitis, mucositis, dyspepsia, chronic diarrhea · Skin: hyperpigmentation, nail discoloration, vitiligo · Endocrine: autoimmune polyglandular endocrinopathy · ภาพมือคล้ำ vitiligo และลิ้นเลี่ยน<br><b>ลายมือบนสไลด์:</b> \"* B12\" \"large fiber neurons\" · โยงจาก jaundice \"RBC precursors เกิด apoptosis ตายใน BM\" · \"clues for autoimmune (pernicious anemia)\"<br><b>ไฟล์โจทย์ฉบับที่มีลายมือ:</b> วงและไฮไลต์ข้อ A · ขีดเส้นใต้ proper · ลายมือ \"Megaloblastic anemia\" โยงไป \"มี Pancytopenia ได้\" · ข้าง B \"มี CNS symptom\" · ข้าง C \"โรค BM MCV 80-100\"<br><b>ตารางที่แปะ Causes of pancytopenia (organized by mechanism) — Acquired:</b> Bone marrow infiltration/replacement — Malignant: Acute leukemias, Chronic leukemias/myeloproliferative neoplasms (MPN), Myelodysplastic syndromes (MDS), Multiple myeloma, Metastatic cancer; Nonmalignant: Infectious (eg, fungal, tuberculous), Storage diseases · Bone marrow failure — Immune destruction/suppression: Aplastic anemia/paroxysmal nocturnal hemoglobinuria, Medications (Cytotoxic drugs, Idiosyncratic reactions to medications), Large granular lymphocyte leukemia, Autoimmune disorders (eg, SLE, RA, sarcoidosis), Hemophagocytic lymphohistiocytosis (HLH); Nutritional: Megaloblastic (vitamin B12, folate), Excessive alcohol, Other (eg, copper deficiency, zinc toxicity), Malnutrition/anorexia nervosa with gelatinous degeneration; Marrow suppression: Viral infection (eg, HIV, hepatitis, EBV); Ineffective hematopoiesis (eg, MDS, nutritional) · Destruction/sequestration/redistribution — Consumption: DIC (eg, associated with sepsis, acute promyelocytic leukemia); Splenomegaly: Portal hypertension/cirrhosis, Infections (eg, EBV), Autoimmune disorders (eg, SLE, RA/Felty syndrome), Malignancies (eg, lymphomas, MPN), Myelofibrosis with myeloid metaplasia, Storage diseases (eg, Gaucher)",
+  "interp": "ผู้สูงอายุเหนื่อยขึ้น เม็ดเลือด<b>ต่ำทั้งสามสาย MCV 110</b> และ<b>ตรวจระบบประสาทปกติ</b> = สงสัย <b>megaloblastic anemia</b> ที่ไม่มีอาการทางประสาท — ถามการตรวจที่เหมาะที่สุดเพื่อหาสาเหตุ",
+  "why": "ทั้ง folate และ B12 ใช้สร้าง thymidine ให้ DNA เมื่อขาด เซลล์แบ่งตัวช้า ตัวโต และตายในไขกระดูก จึง<b>ต่ำทุกสายและ MCV เกิน 100</b> ข้อแยกที่โจทย์ให้มาคือระบบประสาท B12 ยังใช้สร้าง myelin ขาดแล้วจึงชาและเดินเซ ส่วน<b>ขาด folate ไม่ทำให้เสียไขสันหลัง</b> ข้อสอบจึงชี้ไปที่ serum folate แต่ของจริงต้อง<b>ส่ง B12 พร้อมกันเสมอ</b> เพราะระยะแรกอาจยังไม่มีอาการประสาท · คีย์ในไฟล์ตอบ A และเขียนว่า <b>\"B9 (folate) deficiency → no neurological involvement\"</b>",
+  "wrong": {
+   "B": "Serum B12 ก็ทำให้ภาพเลือดเหมือนกัน แต่คำว่า<b>ตรวจระบบประสาทปกติ</b>ถูกใส่มาเพื่อชี้ไปทาง folate — จะถูกถ้าเป็นหญิง 68 ปี MCV 118 <b>ชาเท้า เดินเซ เสีย vibration sense</b> หรือกินมังสวิรัติเคร่งมาหลายปี",
+   "C": "Bone marrow aspiration เป็นขั้นต่อไปเมื่อ<b>B12 และ folate ปกติ หรือพบ blast</b> ไม่ใช่ขั้นแรกเมื่อ MCV สูงชัด — จะถูกถ้าเป็นชาย 75 ปี เม็ดเลือดต่ำสามสาย MCV 104 <b>B12/folate ปกติ และ neutrophil มี 2 กลีบ</b> สงสัย MDS"
+  },
+  "trap": "เห็นเม็ดเลือดต่ำสามสายแล้วรีบเจาะไขกระดูก — ให้<b>ดู MCV และ smear ก่อน</b> ส่วนการใช้ระบบประสาทปกติตัด B12 ทิ้งใช้ได้<b>เฉพาะในข้อสอบ</b> ห้ามให้ folic acid เดี่ยวโดยไม่รู้ค่า B12",
+  "summary": [
+   "Pancytopenia + <b>MCV &gt;100 + hypersegmented neutrophil</b> → megaloblastic anemia ก่อนโรคไขกระดูก",
+   "ขาด folate: <b>ดื่มสุรา กินผักน้อย ตั้งครรภ์ hemolysis</b> หรือยา methotrexate, phenytoin, trimethoprim",
+   "ขาด B12: <b>pernicious anemia, ตัดกระเพาะ, metformin</b>, มังสวิรัติเคร่ง → มีอาการประสาทได้",
+   "แยกด้วยเลือด: homocysteine สูงทั้งคู่ แต่ <b>methylmalonic acid สูงเฉพาะขาด B12</b>",
+   "ร่างกายเก็บ folate ได้ราว <b>3–4 เดือน</b> แต่เก็บ B12 ได้หลายปี",
+   "รักษา: <b>ให้ B12 ก่อนหรือพร้อม folate</b> ถ้ายังไม่รู้ผล มิฉะนั้นอาการประสาทจะแย่ลง",
+   "B12 และ folate ปกติ → คิดถึง <b>MDS, ยา, สุรา, โรคตับ, hypothyroid</b> แล้วเจาะไขกระดูก"
+  ],
+  "opinion": "ตอบ A ตามคีย์และฉบับลายมือซึ่งตรงกัน แต่<b>มั่นใจแค่ปานกลาง</b> ในผู้สูงอายุขาด B12 พบบ่อยกว่า และ BSH 2014 ให้<b>ตรวจ B12 กับ folate คู่กัน</b> การตรวจประสาทปกติไม่ได้ตัดขาด B12",
+  "mnemonic": "<b>\"Folate = Free of neuro · B12 = Brain และไขสันหลังเสีย · ของจริงเจาะคู่กัน\"</b>",
+  "guide": "Devalia V, et al. BSH Guidelines for the diagnosis and treatment of cobalamin and folate disorders (Br J Haematol 2014;166:496–513); NICE NG239 Vitamin B12 deficiency in over 16s (2024)",
+  "variants": [
+   "ชาย 50 ปี ดื่มสุราหนัก MCV 112 B12 ปกติ folate ต่ำ → <b>folic acid 5 mg/วันและหยุดสุรา</b>",
+   "หญิง 65 ปี เบาหวานกิน metformin 10 ปี ชาเท้า MCV 108 → <b>serum vitamin B12</b>",
+   "หญิง 60 ปี ลิ้นเลี่ยน vitiligo B12 ต่ำ → <b>anti-intrinsic factor antibody</b>",
+   "ชาย 72 ปี pancytopenia MCV 103 smear พบ blast 8% → <b>เจาะไขกระดูกพร้อมโครโมโซม</b>"
+  ]
+ },
+ "2023|Apr|IM 29": {
+  "ans": "E",
+  "tags": [
+   "2.3.4 Endocrine, nutrition & metabolic",
+   "2.3.6 Nervous system"
+  ],
+  "notes": "<b>โจทย์ที่พิมพ์ในไฟล์ (หน้า 13):</b> {{GRAY}}<br><b>คีย์ (หน้า 12):</b> <b>E</b> · Chronic alcohol use · Quadriplegia (motor power grade III all) · Areflexia · Paresthesia · Imp: Dry beriberi from thiamine (B1) deficiency.<br><b>สไลด์ Thiamine (vitamin B1):</b> Beriberi is classified as 2 forms: 1. Dry beriberi - Symmetrical peripheral neuropathy with increasing weakness - Muscle wasting - Loss of deep tendon reflexes 2. Wet beriberi - Cardiac involvement predominates edema and congestive heart failure. - Infantile beriberi mostly occurs in breastfed children whose mothers have subclinical thiamine deficiency. - Hoarse, weak cry, and poor feeding - Wernicke encephalopathy: Infants and children is described by the triad of ophthalmoplegia, nystagmus, and ataxia.<br><b>ลายมือ/ไฮไลต์บนสไลด์:</b> ไฮไลต์ฟ้า Beriberi, Dry, Symmetrical, neuropathy, weakness, Muscle wasting, Loss of deep tendon reflexes, Wet, Cardiac, edema, congestive heart failure, Infantile · ดอกจันหน้า Loss of deep tendon reflexes · \"เด็กกินนมแม่ที่ B1 def.\" · \"ร้องเสียงแหบแห้ง\"<br><b>ไฟล์โจทย์ฉบับที่มีลายมือ:</b> วงและไฮไลต์ข้อ E · ไฮไลต์ long history of alcohol, motor power grade III all extremities, areflexia, paresthesia of hand and foot · ลายมือ \"Beri Beri\" · ข้าง C \"Sensory ควร Intact\" · ข้าง E \"B1 def → wet Beri : HF / dry Beri\" ลูกศรไปที่สไลด์<br><b>สไลด์ Dry Beriberi:</b> Peripheral nervous system involvement · Neurologic finding are bilateral symmetrical impairment of sensory, motor, and reflex · Paresthesia, muscle weakness, ataxia, Loss DTR · ภาพวาด Common early manifestations (Loss of tendon reflexes, Paresthesia, Painful tender muscles, Numbness of feet) → Dry beriberi (Foot drop, Wrist drop, Emaciation, Great weakness, Aphonia may appear)",
+  "interp": "ชายงานก่อสร้าง <b>ดื่มสุรานาน BMI 18</b> อ่อนแรงมากขึ้นใน 2 สัปดาห์ทั้งสี่ระยางค์ <b>reflex หาย ชามือเท้า</b> แต่รู้ตัวดี = <b>polyneuropathy แบบ dry beriberi</b> — ถามสาเหตุที่น่าเป็นที่สุด",
+  "why": "งานใช้แรงและกินข้าวขัดสีเป็นหลักทำให้<b>ใช้ thiamine มากแต่ได้รับน้อย</b> สุรายังลดการดูดซึมและการเก็บที่ตับ ของสำรองหมดใน 2–4 สัปดาห์ เส้นประสาทยาวที่พึ่งกลูโคสจึงเสื่อมก่อน เกิด<b>อ่อนแรงสมมาตร ชา และ reflex หาย</b> สามอย่างนี้บอกว่ารอยโรคอยู่ที่เส้นประสาท ไม่ใช่กล้ามเนื้อหรือรอยต่อ ให้ <b>thiamine ฉีดได้เลย</b>โดยไม่รอผลเลือด · คีย์ในไฟล์ตอบ E และเขียนว่า <b>\"Dry beriberi from thiamine (B1) deficiency\"</b>",
+  "wrong": {
+   "A": "Periodic paralysis<b>เป็นไม่กี่ชั่วโมงแล้วหาย และไม่ชา</b> แต่รายนี้แย่ลงเรื่อย ๆ 2 สัปดาห์ — จะถูกถ้าเป็นชาย 24 ปี <b>ตื่นเช้ามาลุกไม่ขึ้นหลังมื้อปิ้งย่าง</b> บ่ายหายเป็นปกติ เคยเป็นแล้ว 2 ครั้ง",
+   "B": "Myasthenia gravis อ่อนแรงแบบ<b>ล้าเมื่อใช้งาน เด่นที่ตา</b> และไม่ทำให้ชาหรือ reflex หาย — จะถูกถ้าเป็นชาย 60 ปี <b>พูดนานแล้วเสียงขึ้นจมูก</b> หนังตาตกตอนเย็น และ anti-AChR บวก",
+   "C": "Alcoholic myopathy อ่อนแรงต้นแขนต้นขาโดย<b>ความรู้สึกปกติ</b> และแบบเฉียบพลันมี CK สูง — จะถูกถ้าเป็นชาย 40 ปี ดื่มหนักมาหลายปี <b>ลุกจากเก้าอี้ลำบาก ไม่ชา</b> กล้ามเนื้อต้นขาลีบ",
+   "D": "Cannabis intoxication ทำให้<b>ตาแดง ชีพจรเร็ว หวาดระแวง</b>เพียงไม่กี่ชั่วโมง ไม่ทำลายเส้นประสาทส่วนปลาย — จะถูกถ้าเป็นหญิง 22 ปี กินคุกกี้ผสมกัญชา 1 ชั่วโมงก่อน <b>ใจสั่น ตาแดง หัวเราะไม่หยุด</b>"
+  },
+  "trap": "เห็นประวัติ alcohol คู่กับอ่อนแรงแล้วเลือก myopathy — ถ้า<b>ชาและ reflex หายต้องเป็นเส้นประสาท</b> ส่วน pupil 2 มม. กับกัญชาเป็นตัวหลอก และต้องไม่ลืมแยก <b>GBS ที่มาเร็วคล้ายกัน</b>",
+  "summary": [
+   "Dry beriberi: <b>อ่อนแรงสมมาตร ชาปลายมือเท้า reflex หาย</b> อาจมีเท้าตกและกล้ามเนื้อน่องกดเจ็บ",
+   "Wet beriberi: <b>บวม หอบ มืออุ่น pulse pressure กว้าง</b> จากหัวใจล้มเหลวแบบ high output",
+   "Shoshin beriberi: <b>ช็อกร่วมกับ lactic acidosis</b> ที่หาสาเหตุอื่นไม่ได้ → thiamine IV ทันที",
+   "กลุ่มเสี่ยงในไทย: <b>แรงงานกินข้าวขัดสี ดื่มสุรา</b> กินปลาร้าดิบ (มี thiaminase) ชา หมาก",
+   "รักษา: <b>thiamine 100 mg IV/IM ต่อวัน</b> แล้วเปลี่ยนเป็นยากิน · ถ้ามี Wernicke ใช้ 200–500 mg วันละ 3 ครั้ง",
+   "ให้พร้อม <b>magnesium และวิตามินบีอื่น</b> เพราะมักขาดร่วมกัน",
+   "แยก GBS: <b>ลุกลามในไม่กี่วันหลังติดเชื้อ</b> หน้าอ่อนแรง โปรตีนใน CSF สูง"
+  ],
+  "opinion": "เห็นด้วยกับคีย์ E <b>มั่นใจสูง</b> ทั้งสองแหล่งตรงกันและเป็นช้อยเดียวที่ทำให้ชาร่วมกับ reflex หาย แต่การลุกลามใน 2 สัปดาห์<b>เข้ากับ GBS ได้เช่นกัน</b> ซึ่งไม่มีในช้อย ของจริงควรพิจารณา LP และ NCS",
+  "mnemonic": "<b>\"Dry = เส้นประสาท (ชา อ่อนแรง reflex หาย) · Wet = หัวใจ (บวม หอบ)\"</b>",
+  "guide": "Harrison's Principles of Internal Medicine 22nd ed. 2025 (Vitamin and Trace Mineral Deficiency and Excess); WHO. Thiamine deficiency and its prevention and control in major emergencies (1999)",
+  "variants": [
+   "ชาย 40 ปี ดื่มหนัก ช็อก lactate 12 มืออุ่น หาแหล่งติดเชื้อไม่พบ → <b>thiamine IV ทันที</b>",
+   "ทารก 3 เดือน กินนมแม่ที่งดของแสลง เสียงแหบ หอบ หัวใจโต → <b>infantile beriberi</b>",
+   "หญิง 28 ปี แพ้ท้องอาเจียน 6 สัปดาห์ ตากระตุก เดินเซ → <b>Wernicke encephalopathy</b>",
+   "ชาย 45 ปี ดื่มสุรา ชาเท้านาน 3 ปี ปวดแสบ B1 ปกติ → <b>alcoholic polyneuropathy</b>"
+  ]
+ },
+ "2023|Apr|IM 30": {
+  "ans": "E",
+  "tags": [
+   "2.3.6 Nervous system",
+   "2.3.8 Ear & mastoid"
+  ],
+  "face": [
+   [
+    "knl23a_0130_1",
+    366,
+    56,
+    582,
+    328
+   ]
+  ],
+  "notes": "<b>โจทย์ที่พิมพ์ในไฟล์ (หน้า 14):</b> {{GRAY}}<br><b>คีย์ (หน้า 12):</b> <b>E.</b> · Imp: Idiopathic Lt. facial n. Palsy ⇒ Rx. Prednisolone 1 MKD x 2 wks (w/i 72 hr)<br><b>สไลด์ Bell's palsy:</b> ภาพใบหน้า 9 ท่า (Neutral, Eyes closed, Eyes shut, Surprise, Kiss, Balloon, Smile, Wide smile, Grin) · Etiology : Idiopathic &gt; Reactivation of herpes simplex virus · Investigation : physical examination is enough – no routine lab required \"mirror my facial expression\" · delay the treatment for investigation is not recommend · may offer electrodiagnostic testing to complete facial paralysis · Management : - Prednisolone 1 MKD for 2 weeks then taper off - Eye care – prevent corneal injury (artificial tear, lubricant, eye pad before bed) - no role of antiviral treatment as a sole treatment - no role surgical decompression - no role acupuncture · Prognosis : excellent 80-90% recover completely if steroid use &lt;72hr<br><b>ลายมือ/ไฮไลต์บนสไลด์:</b> ไฮไลต์เขียว Idiopathic, Prednisolone 1 MKD for 2 weeks, recover completely if steroid use &lt;72hr · \"ระวังถ้าโดน br. ปิดตา → ปิดตาไม่ได้ → exposure keratitis ได้\"<br><b>ไฟล์โจทย์ฉบับที่มีลายมือ:</b> วงและไฮไลต์ข้อ E · ไฮไลต์ \"drooping with weakness on the left side of his face\" · ลายมือ \"facial palsy (LMN type) - Bell's palsy\" · ข้าง C \"ใน Ramsay\"",
+  "interp": "ชาย 25 ปี หน้าเบี้ยวซ้าย อ่อนแรงทั้ง <b>orbicularis oculi และ oris</b> คือเสียทั้งส่วนบนและล่างของหน้า <b>หูปกติ ไม่มีอาการอื่น</b> = Bell's palsy — ถามการรักษาที่เหมาะที่สุด",
+  "why": "หน้าผากและรอบตาได้คำสั่งจากสมองสองซีก แต่ผ่านเส้นประสาทเส้นเดียว ถ้า<b>รอบตาอ่อนแรงด้วยแปลว่าเสียที่ CN VII เอง (LMN)</b> เส้นประสาทที่อักเสบบวมในช่องกระดูก temporal จะขาดเลือด steroid จึงช่วยได้เมื่อให้<b>ภายใน 72 ชั่วโมง</b> AAO-HNSF 2013 ใช้ <b>prednisolone 50 mg/วัน 10 วัน</b> (หรือ 60 mg 5 วันแล้วลดลง) ซึ่งใกล้กับ 1 mg/kg ในไฟล์ ร่วมกับดูแลตาที่ปิดไม่สนิท · คีย์ในไฟล์ตอบ E และเขียนว่า <b>\"Prednisolone 1 MKD x 2 wks (w/i 72 hr)\"</b>",
+  "wrong": {
+   "A": "เฝ้าดูอย่างเดียวส่วนใหญ่ก็หาย แต่<b>โอกาสหายสนิทต่ำกว่าให้ steroid</b> และรายนี้ไม่มีข้อห้าม — จะถูกถ้าเป็นเด็กหญิง 6 ปี Bell's palsy <b>อ่อนแรงบางส่วน ปิดตาได้</b> ซึ่งหลักฐานว่า steroid ช่วยในเด็กยังไม่ชัด",
+   "B": "Gabapentin เป็น<b>ยาแก้ปวดจากเส้นประสาท</b> ไม่ช่วยให้กล้ามเนื้อหน้ากลับมาทำงาน — จะถูกถ้าเป็นหญิง 58 ปี เบาหวาน 12 ปี <b>ปวดแสบร้อนปลายเท้าตอนกลางคืน</b> และไม่อยากใช้ยาต้านเศร้า",
+   "C": "Oral acyclovir <b>ห้ามใช้เดี่ยวใน Bell's palsy</b> เพราะไม่ต่างจากยาหลอก ให้ร่วมกับ steroid ได้ในรายรุนแรง — จะถูกถ้าเป็นชาย 30 ปี <b>งูสวัดที่ลำตัว ผื่นขึ้นมา 1 วัน</b> ภูมิคุ้มกันปกติ",
+   "D": "Vitamin B complex จ่ายกันบ่อยแต่<b>ไม่มีหลักฐานรองรับ</b>และทำให้เสียเวลาช่วงที่ steroid ได้ผล — จะถูกถ้าเป็นหญิง 40 ปี หลังผ่าตัดลดน้ำหนัก 1 ปี <b>ลิ้นอักเสบ มุมปากแตก ชาปลายมือ</b>จากขาดวิตามินบีหลายตัว"
+  },
+  "trap": "อ่านว่า normal ear แล้วไม่รู้ว่าใส่มาทำไม — ข้อมูลนี้<b>ตัด Ramsay Hunt และหูอักเสบ</b> ส่วน orbicularis oculi ที่อ่อนแรง<b>ตัด stroke</b> เหลือ Bell's palsy ที่ให้ steroid เดี่ยวได้",
+  "summary": [
+   "Bell's palsy: หน้าเบี้ยวครึ่งซีก<b>ทั้งบนและล่าง เกิดภายใน 72 ชม.</b> ไม่มีสาเหตุอื่น",
+   "UMN (stroke): <b>ย่นหน้าผากและปิดตาได้</b> มักมีแขนขาอ่อนแรงร่วม → CT ด่วน",
+   "Prednisolone: เริ่ม<b>ภายใน 72 ชม.</b> ได้เลยถ้าตรวจร่างกายเข้าได้ ไม่ต้องรอผลเลือดหรือภาพสมอง",
+   "Antiviral เดี่ยว ๆ ไม่ได้ผล · Ramsay Hunt ใช้ <b>valacyclovir คู่กับ prednisolone</b>",
+   "ดูแลตา: <b>น้ำตาเทียมกลางวัน</b> ใช้ขี้ผึ้งและปิดเปลือกตาตอนนอน เพื่อกัน <b>exposure keratitis</b>",
+   "สัญญาณว่าไม่ใช่ Bell: <b>ค่อย ๆ เป็นเกิน 3 สัปดาห์, เป็นสองข้าง, เป็นซ้ำข้างเดิม</b> หรือมีก้อน parotid",
+   "สองข้างพร้อมกัน → นึกถึง <b>GBS, HIV, sarcoidosis, Lyme</b> · ไม่ฟื้นใน 3 เดือน → ส่งต่อ"
+  ],
+  "opinion": "เห็นด้วยกับคีย์ E <b>มั่นใจสูง</b> ทั้งสองแหล่งตรงกัน ขนาดยาในไฟล์ (1 mg/kg 2 สัปดาห์) ยาวกว่า AAO-HNSF 2013 ที่ใช้ <b>10 วัน</b> แต่ไม่เปลี่ยนคำตอบ โจทย์ไม่ได้บอกว่าเป็นมากี่วัน",
+  "mnemonic": "<b>\"ปิดตาไม่ลง + หูปกติ = Bell → pred ใน 72 ชม. + กันกระจกตา\"</b>",
+  "guide": "Baugh RF, et al. AAO-HNSF Clinical Practice Guideline: Bell's Palsy (Otolaryngol Head Neck Surg 2013;149(3 Suppl):S1–27)",
+  "variants": [
+   "ชาย 35 ปี หน้าเบี้ยวซ้าย ปวดหู มีตุ่มน้ำในรูหู → <b>Ramsay Hunt ให้ valacyclovir + prednisolone</b>",
+   "หญิง 72 ปี มุมปากซ้ายตก ปิดตาและย่นหน้าผากได้ → <b>stroke ส่ง CT ด่วน</b>",
+   "ชาย 40 ปี หน้าอ่อนแรงสองข้าง ขาอ่อนแรง reflex หาย → <b>Guillain-Barré syndrome</b>",
+   "หญิง 29 ปี Bell's palsy มา 1 วัน เบาหวานคุมดี → <b>ให้ prednisolone และเฝ้าน้ำตาล</b>"
+  ]
+ },
+ "2023|Apr|IM 31": {
+  "ans": "E",
+  "tags": [
+   "2.3.13 Musculoskeletal & connective tissue"
+  ],
+  "notes": "<b>โจทย์ที่พิมพ์ในไฟล์ (หน้า 14):</b> {{GRAY}}<br><b>คีย์ (หน้า 13):</b> <b>E</b> · KW: tight group of bundle with marked tenderness → trigger point · Imp: Myofascial pain syndrome · ** ถ้า fibromyalgia จะไม่มี \"trigger point\"<br><b>ไฟล์โจทย์ฉบับที่มีลายมือ:</b> วงและไฮไลต์ข้อ E · ไฮไลต์ \"tight group bundle with marked tenderness\" · ลายมือเหนือคำนี้ \"Taut band\" และ \"Trigger point\"",
+  "interp": "เลขานุการหญิง 50 ปี ปวดหัวและเวียนหัว 3 เดือน ยา migraine ไม่ช่วย ตรวจพบ <b>แถบกล้ามเนื้อตึงที่ trapezius และ scalene กดเจ็บร้าวไปขมับ</b> ระบบประสาทปกติ — ถามการวินิจฉัย",
+  "why": "นั่งทำงานท่าเดิมนานทำให้กล้ามเนื้อหดค้างและขาดเลือดเฉพาะจุด เกิด <b>taut band ที่มี trigger point</b> เมื่อกดจะ<b>ปวดร้าวไปที่ไกลออกไป</b>ตามแบบแผนของมัดนั้น upper trapezius ร้าวขึ้นขมับ จึงดูเหมือนปวดหัว ส่วนกล้ามเนื้อคอที่ตึงรบกวนการรับรู้ตำแหน่งศีรษะจนเวียนได้ ยา migraine ไม่ได้ผลและ<b>ไม่มีชาหรืออ่อนแรง</b>ช่วยยืนยันว่าต้นเหตุอยู่ที่กล้ามเนื้อ · คีย์ในไฟล์ตอบ E และเขียนว่า <b>\"tight group of bundle with marked tenderness → trigger point\"</b>",
+  "wrong": {
+   "A": "Fibromyalgia ปวด<b>กระจายหลายส่วนทั้งตัวเกิน 3 เดือน</b> ร่วมกับนอนไม่สดชื่นและอ่อนเพลีย ไม่มีแถบตึงที่กดแล้วร้าว — จะถูกถ้าเป็นหญิง 42 ปี <b>ปวดแขน ขา หลัง ทั้งสองซีก</b> ตื่นมาไม่สดชื่น ผลเลือดปกติ",
+   "B": "Cervical spondylosis กดรากประสาทแล้วจะ<b>ชาหรืออ่อนแรงตาม dermatome</b> และปวดร้าวลงแขนเมื่อเงยคอ — จะถูกถ้าเป็นชาย 63 ปี ปวดคอร้าวลงแขน <b>ชานิ้วโป้ง reflex biceps ลด Spurling บวก</b>",
+   "C": "Atypical migraine ต้องมีลักษณะแบบ migraine เช่น <b>ปวดเป็นครั้ง คลื่นไส้ กลัวแสง</b> และควรตอบสนองต่อยาบ้าง — จะถูกถ้าเป็นหญิง 28 ปี ปวดตุบ ๆ ข้างเดียวครั้งละ 1 วัน <b>คลื่นไส้ กลัวแสง</b> กล้ามเนื้อคอไม่ตึง",
+   "D": "<b>ความดัน 145/70 ไม่ทำให้ปวดหัว</b> โดยทั่วไปต้องสูงระดับ ≥180/120 และไม่อธิบายจุดกดเจ็บ — จะถูกถ้าเป็นชาย 55 ปี ขาดยาความดัน ปวดท้ายทอย <b>BP 220/130</b> แล้วดีขึ้นเมื่อความดันลด"
+  },
+  "trap": "เห็น BP 145/70 หรืออาการปวดขมับแล้วไล่ไปทางความดันหรือ migraine — <b>คำตอบอยู่ที่ผลตรวจกล้ามเนื้อ</b> กดแล้วปวดร้าวไปที่เดิมที่บ่น อีกจุดคือสลับ <b>trigger point กับ tender point</b>",
+  "summary": [
+   "Myofascial pain: <b>taut band + trigger point + ปวดร้าว</b> เฉพาะกล้ามเนื้อบางมัด",
+   "Fibromyalgia: <b>ปวดทั่วตัว ≥3 เดือน</b> + นอนไม่ดี อ่อนเพลีย สมองล้า ไม่มี taut band",
+   "แบบแผนร้าว: <b>upper trapezius → ขมับ</b> · SCM → หน้าผากและเวียนหัว · scalene → แขนและหน้าอก",
+   "กลุ่มเสี่ยง: <b>งานหน้าจอ นั่งนาน ไหล่ห่อ</b> ร่วมกับเครียดและนอนน้อย ถ้าไม่แก้ท่าทางจะเป็นซ้ำ",
+   "รักษา: <b>ยืดกล้ามเนื้อทุกวัน + ปรับโต๊ะทำงาน</b> ประคบร้อน และกายภาพบำบัด",
+   "ไม่ดีขึ้น: <b>dry needling หรือฉีดยาชาที่ trigger point</b> · ยาคลายกล้ามเนื้อใช้ช่วงสั้น",
+   "ปวดหัวใหม่<b>หลังอายุ 50 ปี</b> ต้องถามปวดกรามและตามัว ตรวจ ESR/CRP หา giant cell arteritis"
+  ],
+  "opinion": "เห็นด้วยกับคีย์ E <b>มั่นใจสูง</b> สองแหล่งตรงกันและผลตรวจจำเพาะมาก จุดที่ต้องระวังคือ<b>ปวดขมับใหม่ในคนอายุ 50 ปี</b> ของจริงควรตัด giant cell arteritis ก่อน และวัดความดันซ้ำ",
+  "mnemonic": "<b>\"Myofascial = มัดเดียว กดแล้วร้าว · Fibro = ทั่วตัว ไม่มีแถบตึง\"</b>",
+  "guide": "Travell, Simons & Simons' Myofascial Pain and Dysfunction: The Trigger Point Manual 3rd ed. 2019; ACR Fibromyalgia Criteria (2016 revision)",
+  "variants": [
+   "หญิง 45 ปี ปวดทั่วตัว 6 เดือน นอนไม่หลับ ผลเลือดปกติ → <b>fibromyalgia เริ่มออกกำลังกายแบบแอโรบิก</b>",
+   "หญิง 66 ปี ปวดขมับ เคี้ยวแล้วเมื่อยกราม ESR 90 → <b>ให้ steroid ทันที (giant cell arteritis)</b>",
+   "โปรแกรมเมอร์ 30 ปี trigger point ที่ trapezius รักษาขั้นแรก → <b>ยืดกล้ามเนื้อและปรับท่านั่ง</b>",
+   "ชาย 50 ปี ปวดคอ เดินเซ มือเกร็ง Hoffmann บวก → <b>MRI คอหา myelopathy</b>"
+  ]
+ },
+ "2023|Apr|IM 32": {
+  "ans": "C",
+  "tags": [
+   "2.3.6 Nervous system",
+   "2.2 Emergency"
+  ],
+  "notes": "<b>โจทย์ที่พิมพ์ในไฟล์ (หน้า 14):</b> {{GRAY}}<br><b>คีย์ (หน้า 13):</b> <b>C</b> · Ascending progressive weakness for 3 days · Loss of gag reflex, DTR, proprioception · No long tract signs ⇒ Anatomical localization ที่ peripheral nerve เป็น polyneuropathy [อ่านเพิ่มเติม] ⇒ คนนี้คิดถึง Guillain-Barre syndrome มากที่สุด ⇒ Investigation: LP ดู albumino-cytologic dissociation<br><b>สไลด์ GBS:</b> AIDP (Acute inflammatory demyelinating polyneuropathies) – typical GBS - Paresthesia of hands and feet - Ascending fashion of generalized weakness (proximal &gt; distal) - Facial diparesis/diplegia - Denervation pain - Markedly decreased or absent DTR - Autonomic dysfunction<br><b>ลายมือบนสไลด์ GBS:</b> \"Typical GBS\" · \"ชามือชาเท้าพร้อมกัน\" · \"ascending weakness (LE→UE), เด่น px. &gt; distal\" · \"~ bilat. Bell's\" · \"ปวด 'ข้างใน' บอกไม่ถูก\" · \"DTR ↓↓↓\" · \"อาจ BP drop, heart block จน arrest เลยก็ได้\"<br><b>สไลด์ GBS variants:</b> AMAN (acute motor axonal neuropathies) – highly associated with C. jejuni · AMSAN (acute motor-sensory axonal neuropathies) · MFS (Miller-Fisher Syndrome) - GBS with ophthalmoplegia (ลายมือ \"กลอกตาไม่ได้\") - Triad: absent DTR + ophthalmoplegia + ataxia · Bickerstaff encephalitis = MFS + involve brain · Pharyngeal-cervical-brachial variant · Acute pandysautonomic neuropathies<br><b>สไลด์ GBS: treatment:</b> Admission if indicated · IVIg or plasma exchange if indicated - Rapidly progressive disease or (appear to be) severe disease - Shorten recovery duration · No role of steroid monotherapy · ลายมือ \"มีตั้งแต่รุนแรงน้อย → มาก\" \"ถ้าเริ่มมี weakness → admit for IVIG/PE\"<br><b>สไลด์ Infectious disease associated with GBS:</b> Bacteria – C. jejuni, H. influenzae, M. pneumoniae · Virus – HIV, VZV, HEV, HBV, HCV, CMV (วง HIV และ HEV ลายมือ \"เกิด variants ไหนก็ได้\") · Influenza vaccine · COVID-19 vaccine??? (ลายมือ \"อาจสัมพันธ์ transverse myelitis (แต่ very rare)\") · \"Activation of anti-ganglioside Ab\"<br><b>สไลด์ GBS: investigations:</b> CSF – albumino-cytologic dissociation · Electrophysiologic study (NCS, EMG) · ETKA / TPPE (only if suspected dry beri-beri as GBS mimics) · Urine porphobilinogen (only if suspected porphyria as GBS mimics) · ลายมือ \"ถ้าค่อนข้างมั่นใจจาก Hx, PE ทำ LP ดู\" \"↑ prtn โดย cells ไม่ค่อยขึ้น\" \"ถ้าไม่ค่อยมั่นใจว่าเป็น non-length dep. polyneuropathy จริงไหม\" \"ถ้าใช่ค่อย LP\" \"r/o โรคอื่น eg กินปลาดิบบางชนิดที่ [อ่านไม่ออก] ⊖B1\"<br><b>ไฟล์โจทย์ฉบับที่มีลายมือ:</b> วงและไฮไลต์ข้อ C · ไฮไลต์ progressive weakness for 3 days, symmetrical bilateral proximal weakness grade III, loss of proprioception of both hands, areflexia · ลายมือ \"weakness (LMN) + sensory loss ∴ GBS\" · ข้าง C \"for Albumino-cytologic dissociation\"",
+  "interp": "หญิง 40 ปี เดินเซแล้ว<b>อ่อนแรงสมมาตรลุกลามใน 3 วัน</b> ไม่มี gag reflex เสีย proprioception <b>reflex หายทั้งตัว</b> โดยไม่มี clonus หรือ Babinski = <b>Guillain-Barré syndrome</b> — ถามการตรวจที่ช่วยที่สุด",
+  "why": "เริ่มจากหาตำแหน่งก่อน <b>reflex หายและไม่มี long tract sign</b> ตัดสมองกับไขสันหลัง ส่วนการเสีย proprioception ตัดกล้ามเนื้อและรอยต่อ เหลือเส้นประสาทหลายเส้นที่ถูกทำลายเร็ว คือ GBS รากประสาทที่อักเสบแช่อยู่ใน CSF โปรตีนจึงรั่วออกมาแต่<b>เซลล์ไม่เกิน 10 ตัว/µL</b> และถ้าเซลล์สูงให้คิดถึง HIV หรือการติดเชื้อแทน สัปดาห์แรก<b>โปรตีนอาจยังปกติ</b>จึงไม่ตัดโรค · คีย์ในไฟล์ตอบ C และเขียนว่า <b>\"LP ดู albumino-cytologic dissociation\"</b>",
+  "wrong": {
+   "A": "Tensilon (edrophonium) test ใช้ดู<b>รอยต่อประสาทกับกล้ามเนื้อ</b>ใน MG ซึ่งไม่เสียความรู้สึกและ reflex ยังอยู่ — จะถูกถ้าเป็นหญิง 32 ปี หนังตาตกสองข้างไม่เท่ากัน <b>แย่ลงเมื่อมองขึ้นค้าง</b> ไม่ชา",
+   "B": "EEG บอกการทำงานของ<b>เปลือกสมอง</b> แต่รายนี้รู้ตัวดี ไม่มีชัก และรอยโรคอยู่ที่เส้นประสาทส่วนปลาย — จะถูกถ้าเป็นชาย 19 ปี <b>เหม่อเรียกไม่รู้ตัวเป็นพัก ๆ</b> เคี้ยวปากซ้ำ แล้วจำเหตุการณ์ไม่ได้",
+   "D": "MRI spine ใช้เมื่อเป็นไขสันหลัง ซึ่งมี<b>ระดับชา ปัสสาวะคั่ง และ gag ปกติ</b> ระยะแรก reflex หายได้จาก spinal shock แต่ต้องมีระดับชา — จะถูกถ้าเป็นหญิง 30 ปี <b>ขาชาถึงราวนม ปัสสาวะไม่ออก</b> ใน 2 วัน",
+   "E": "CT brain หา<b>เลือดออกหรือก้อนในสมอง</b> ซึ่งทำให้อ่อนแรงครึ่งซีกและ reflex ไว ไม่ใช่สมมาตรและหาย — จะถูกถ้าเป็นชาย 66 ปี ความดันสูง <b>แขนขาซ้ายอ่อนแรงทันที</b> ปวดหัว อาเจียน"
+  },
+  "trap": "เห็นเดินเซนำมาแล้วส่ง CT หรือ MRI — ใน GBS <b>เดินเซจากเสีย proprioception</b> ไม่ใช่ cerebellum และอย่ามองข้าม<b>gag reflex ที่หาย</b> เพราะต้องวัด FVC และเตรียมใส่ท่อก่อนไปเจาะหลัง",
+  "summary": [
+   "GBS: <b>อ่อนแรงสมมาตรลุกลาม + reflex หาย</b> รุนแรงสุดภายใน 4 สัปดาห์ มักตามหลังท้องเสียหรือไข้หวัด",
+   "CSF: <b>โปรตีนสูง เซลล์ &lt;10 ตัว/µL</b> · สัปดาห์แรกปกติได้ราวหนึ่งในสามถึงครึ่ง ไม่ต้องรอผลก่อนรักษา",
+   "เซลล์ใน CSF &gt;50 ตัว/µL → ไม่ใช่ GBS ธรรมดา ให้หา <b>HIV, CMV, lymphoma</b> หรือเยื่อหุ้มสมองอักเสบ",
+   "NCS/EMG แยกชนิด <b>AIDP กับ AMAN</b> ทำซ้ำใน 2–3 สัปดาห์ได้ถ้าครั้งแรกไม่ชัด",
+   "เฝ้าหายใจ: <b>FVC &lt;20 mL/kg, NIF แย่กว่า −30, MEP &lt;40</b> → ใส่ท่อแบบมีแผน",
+   "รักษา: <b>IVIG 0.4 g/kg/วัน 5 วัน หรือ plasma exchange</b> เลือกอย่างใดอย่างหนึ่ง · steroid ไม่ช่วย",
+   "Miller Fisher: <b>กลอกตาไม่ได้ + เดินเซ + reflex หาย</b> · anti-GQ1b บวก"
+  ],
+  "opinion": "เห็นด้วยกับคีย์ C <b>มั่นใจสูง</b> ทั้งสองแหล่งตรงกันและตรง EAN/PNS 2023 ข้อจำกัดคือเป็นมาแค่ 3 วัน <b>CSF ปกติยังไม่ตัด GBS</b> การวินิจฉัยหลักจึงมาจากอาการ และต้องดูการหายใจก่อน",
+  "mnemonic": "<b>\"GBS: Protein ขึ้น Cell ไม่ขึ้น · 20–30–40 เตรียมท่อ\"</b>",
+  "guide": "van Doorn PA, et al. EAN/PNS Guideline on diagnosis and treatment of Guillain–Barré syndrome (Eur J Neurol 2023;30:3646–3674)",
+  "variants": [
+   "ชาย 30 ปี GBS วันที่ 4 เดินไม่ได้ FVC 30 mL/kg รักษาด้วย → <b>IVIG หรือ plasma exchange</b>",
+   "หญิง 35 ปี GBS เสียงเบา FVC ลดเหลือ 14 mL/kg SpO₂ 97% → <b>ใส่ท่อช่วยหายใจโดยไม่รอ SpO₂ ตก</b>",
+   "ชาย 25 ปี กลอกตาไม่ได้ เดินเซ reflex หาย → <b>anti-GQ1b (Miller Fisher)</b>",
+   "ชาย 38 ปี อ่อนแรงแบบ GBS แต่ CSF มี lymphocyte 80 ตัว → <b>ตรวจ HIV</b>"
+  ]
+ },
+ "2023|Apr|IM 33": {
+  "ans": "F",
+  "opts": [
+   "Hemorrhagic stroke",
+   "Ischemic stroke",
+   "Brain abscess",
+   "Meningitis",
+   "Brain tumor",
+   "Guillain-Barré syndrome"
+  ],
+  "tags": [
+   "2.3.6 Nervous system"
+  ],
+  "flag": "ไฟล์เขียน No answer เพราะไม่มีช้อยที่ถูก แต่ทั้งสองแหล่งคิดถึง GBS — เว็บเติมช้อย F Guillain-Barré syndrome และตอบ F",
+  "notes": "<b>โจทย์ที่พิมพ์ในไฟล์ (หน้า 15):</b> {{GRAY}}<br><b>ที่ปรับในเว็บ:</b> ช้อย F Guillain-Barré syndrome เว็บเติมเพราะไฟล์มีไม่ครบ (5 ช้อยเดิมไม่มีคำตอบที่ถูก)<br><b>คีย์ (หน้า 14):</b> <b>No answer</b> · น่าจะจำมาผิด โจทย์เหมือน #32. คิดถึง GBS มากที่สุด · ** ตัวเลือกที่ให้มาตอบไม่ได้เลย · ข้อ A, B เป็น vascular causes ควร abrupt onset · ข้อ C brain abscess ควรมี KW: <b>ไข้ ปวดหัว focal neuro deficits</b> · ข้อ D meningitis ควรมี KW: <b>ไข้ ปวดหัว N/V, ± neck stiffness</b> · ข้อ E tumor ควรมีประวัติหลักเดือน ไม่น่าเป็นมาไม่กี่วัน<br><b>ไฟล์โจทย์ฉบับที่มีลายมือ:</b> ไม่วงช้อย · วงแดง \"few days ago\" · ปีกกา A–B \"Acute ไม่น่ามี progressive weakness\" · ข้าง C \"✗ Fever, subacute onset, Focal neuro deficit\" · ข้าง E \"✗ น่าจะ chronic\" · \"∴ น่าจะตอบ GBS\" (ไฮไลต์)<br><b>สไลด์ Guillain-Barre syndrome Diagnosis:</b> ภาพวาด Clinical phase 1: Tingling of hands and feet · Phase 2: Difficulty in arising from chair · Phase 3: Areflexia, weakness, distal sensory loss · Cerebrospinal fluid: Albuminocytologic dissociation; May be normal in early disease; Normal CSF does not R/O GBS · Electrodiagnostic study · Brain 2014: 137; 33–43<br><b>ลายมือบนสไลด์:</b> \"Typical-case\" · \"Ix : CSF, Electrodiag\" · เหนือ Phase 2 \"เสีย proprio\"",
+  "interp": "หญิง 40 ปี <b>อ่อนแรงสมมาตรลุกลามไม่กี่วัน</b> เสีย proprioception ปลายมือเท้า reflex และ gag หาย ไม่มี Babinski = <b>รอยโรคที่รากและเส้นประสาทหลายเส้น ตรงกับ GBS</b> — ถามการวินิจฉัย",
+  "why": "<b>Reflex หาย สมมาตร และไม่มี clonus หรือ Babinski</b> บอกว่าเป็น LMN ที่รากและเส้นประสาทหลายระดับ ไม่ใช่เนื้อสมอง เมื่อลุกลามเป็นวันจึงเข้ากับ <b>GBS ที่ภูมิคุ้มกันทำลาย myelin</b> เส้นใยใหญ่เสียก่อนจึงเสีย proprioception และเดินเซนำมา ส่วน gag reflex ที่หายคือเส้นประสาทสมองโดนด้วย ต้อง<b>วัด FVC และเฝ้าทางเดินหายใจ</b> ก่อนส่ง LP กับ NCS แล้วให้ IVIG หรือ plasma exchange · คีย์ในไฟล์เป็น No answer แต่เขียนว่า <b>\"คิดถึง GBS มากที่สุด\"</b> ตรงกับ F ที่เว็บเติม",
+  "wrong": {
+   "A": "Hemorrhagic stroke เกิด<b>ทันทีเป็นนาที ปวดหัว ซึม อ่อนแรงครึ่งซีก</b> ไม่ใช่สมมาตรที่ค่อย ๆ เพิ่มเป็นวัน — จะถูกถ้าเป็นหญิง 62 ปี ความดันสูง <b>ล้มลงทันที แขนขาขวาอ่อนแรง</b> อาเจียน GCS 9",
+   "B": "Ischemic stroke เกิดเฉียบพลันตาม<b>เขตของหลอดเลือดเส้นเดียว</b> และเป็น UMN ไม่ทำให้ reflex หายทั้งตัวกับชาปลายมือเท้าสองข้าง — จะถูกถ้าเป็นชาย 70 ปี มี AF <b>ตื่นมาปากเบี้ยว แขนขวายกไม่ขึ้น</b> พูดไม่ชัด",
+   "C": "Brain abscess ทำให้<b>ไข้ ปวดหัว ชัก และอ่อนแรงเฉพาะที่</b> รายนี้ไม่มีเลยและอ่อนแรงทั้งสองข้าง — จะถูกถ้าเป็นชาย 35 ปี หูน้ำหนวกเรื้อรัง ไข้ ปวดหัว 2 สัปดาห์ <b>CT เห็นก้อนขอบติดสีรอบ</b>",
+   "D": "Meningitis ต้องมี<b>ไข้ ปวดหัว คอแข็ง หรือซึม</b> และไม่ทำให้ reflex หายทั้งตัวโดยรู้ตัวดี — จะถูกถ้าเป็นชาย 22 ปี ไข้สูง ปวดหัว อาเจียน 1 วัน <b>คอแข็ง Kernig บวก</b> CSF เซลล์ 2,000 น้ำตาลต่ำ",
+   "E": "Brain tumor ค่อยเป็นค่อยไป<b>หลายสัปดาห์ถึงเดือน</b> มีปวดหัวตอนเช้า ชัก หรืออ่อนแรงเฉพาะที่ — จะถูกถ้าเป็นหญิง 55 ปี ปวดหัวตอนตื่นนอน 3 เดือน <b>แขนซ้ายอ่อนแรงมากขึ้นเรื่อย ๆ</b> และชักครั้งแรก"
+  },
+  "trap": "ช้อยเป็นโรคสมองเกือบหมดจึงพยายามยัดอาการให้เข้า stroke — ให้<b>หาตำแหน่งจากผลตรวจก่อน</b> ถ้า<b>reflex หายและ plantar ปกติไม่ใช่เนื้อสมอง</b> และอย่าลืมว่า gag reflex หายคือเสี่ยงสำลักและหายใจล้มเหลว",
+  "summary": [
+   "อ่อนแรงสมมาตรเป็นวัน + <b>reflex หาย</b> → GBS จนกว่าจะพิสูจน์เป็นอย่างอื่น",
+   "UMN: <b>reflex ไวและ Babinski บวก</b> กล้ามเนื้อเกร็ง · LMN: <b>reflex หายและ plantar ปกติ</b> กล้ามเนื้อนิ่ม",
+   "เวลา: <b>หลอดเลือด = นาที</b> · ติดเชื้อหรือภูมิคุ้มกัน = วันถึงสัปดาห์ · เนื้องอก = เดือน",
+   "Meningitis ทั่วไป: <b>ไข้ ปวดหัว คอแข็ง ซึม</b> → antibiotic ทันทีโดยไม่รอ LP",
+   "Meningitis ที่เป็นรากประสาทด้วย: <b>วัณโรค, CMV ใน HIV, Lyme, มะเร็งแพร่เข้าเยื่อหุ้มสมอง</b> → CSF เซลล์สูง",
+   "GBS แยกด้วย CSF: <b>โปรตีนสูงแต่เซลล์ &lt;10</b> และ NCS ผิดปกติหลายเส้นประสาท",
+   "ขั้นแรกของรายแบบนี้: <b>วัด FVC และรับไว้เฝ้าการหายใจ</b> เพราะ gag reflex หายแล้ว"
+  ],
+  "opinion": "คีย์ในไฟล์เป็น No answer เพราะ 5 ช้อยเดิมไม่มีข้อถูก แต่ทั้งสองแหล่ง<b>คิดถึง GBS</b> เว็บจึงเติมช้อย F แล้วตอบ F <b>มั่นใจสูง</b>ตาม EAN/PNS 2023 คนจดน่าจะจำช้อยมาผิดข้อ เพราะโจทย์แทบเหมือนข้อก่อนหน้า",
+  "mnemonic": "<b>\"Reflex หาย + สองข้างเท่ากัน + เป็นวัน = GBS ไม่ใช่สมอง\"</b>",
+  "guide": "van Doorn PA, et al. EAN/PNS Guideline on diagnosis and treatment of Guillain–Barré syndrome (Eur J Neurol 2023;30:3646–3674); Harrison's Principles of Internal Medicine 22nd ed. 2025 (Approach to Neurologic Disease)",
+  "variants": [
+   "ชาย 20 ปี ไข้ ปวดหัว คอแข็ง ซึม 1 วัน มีจ้ำเลือด → <b>bacterial meningitis ให้ ceftriaxone ทันที</b>",
+   "หญิง 50 ปี มะเร็งเต้านม ปวดหลัง ขาอ่อนแรง ภาพซ้อน CSF พบเซลล์มะเร็ง → <b>leptomeningeal metastasis</b>",
+   "ชาย 45 ปี ขาอ่อนแรงสองข้าง ระดับชา T6 ปัสสาวะคั่ง → <b>MRI spine ด่วน</b>",
+   "หญิง 30 ปี หลังท้องเสีย 10 วัน ขาอ่อนแรง reflex หาย → <b>Guillain-Barré syndrome</b>"
+  ]
+ },
+ "2023|Apr|IM 34": {
+  "ans": "B",
+  "tags": [
+   "2.3.6 Nervous system"
+  ],
+  "notes": "<b>โจทย์ที่พิมพ์ในไฟล์ (หน้า 15):</b> {{GRAY}}<br><b>คีย์ (หน้า 14):</b> <b>B</b> · Imp: TTH · Note: ** ข้อ D. Pseudotumor cerebri = idiopathic intracranial HT<br><b>สไลด์ Tension-type headache:</b> Band-liked (around temples) +/- neck and shoulder pain · Getting worse in the afternoon-evening of working days · Mild to moderate intensity (NOT severe) · Paracetamol / NSAIDS / COX-2 inhibitors · If migraine co-exists – consider tricyclic antidepressants<br><b>ลายมือ/ไฮไลต์บนสไลด์:</b> ไฮไลต์เหลือง worse in the afternoon-evening, NOT severe, Paracetamol, NSAIDS, COX-2 inhibitors · ไฮไลต์เขียว migraine co-exists, tricyclic antidepressants · \"อาการแย่ช่วงบ่าย ๆ เย็น ๆ\" · \"พักแปปนึงดีขึ้น\" · \"เจอเรื่อย ๆ\" · \"รักษาทีเดียว 2 โรคเลย\" · \"ควรใช้ TCA เป็น preventive med. ∵ มีฤทธิ์คลายกล้ามเนื้อด้วย\"<br><b>ภาพเปรียบเทียบตำแหน่งปวด:</b> Migraine headache (แดงที่หน้าผากและขมับ) · TTH (+/-MPS) (แถบรอบหน้าผากและต้นคอสองข้าง) · TACs (รอบตาข้างเดียวและน้ำตาไหล) · ลายมือ \"ปวดเด่นตรงขมับ 2 ข้าง เหมือนอะไรมารัด (temporalis m.)\" \"tension-type headache\" \"patho. คล้าย ๆ กัน จาก m. ตึงค้างนาน ๆ\" \"pt. มักมาร่วมกับ myofascial pain synd. (ปวดคอบ่าไหล่)\" \"TG autonomic cephalalgia\"<br><b>ไฟล์โจทย์ฉบับที่มีลายมือ:</b> วงและไฮไลต์ข้อ B · ขีดเส้นใต้ เป็นมากช่วงบ่าย · เหนือตำแหน่งปวด \"= bilat ?\" · ข้าง A \"มักเป็นรอบดวงตา, อาจมี lacrimation ร่วม\" \"มักเป็น unilat., retro-orbital pain\" · ข้าง B \"รอบหัว\" · ข้าง D–E \"น่าจะมี red flag sign\" · ข้าง E \"น่าจะเป็นช่วงเช้า\"<br><b>ภาพ Figure 4.2 Sites of head and facial pain (ภาพจากตำรา ปี 1986):</b> ice-cream headache (กลางหน้าผากและขมับ) · sinusitis (หน้าผากและแก้ม) · migraine (ครึ่งศีรษะข้างเดียว) · cluster (รอบตาข้างเดียวลงแก้มและคอ) · tension (คาดรอบศีรษะเหมือนมีน้ำหนัก 1 Kg ทับ) · trigeminal neuralgia (แปลบที่แก้มและคาง)",
+  "interp": "หญิง 30 ปี ปวดหัว 6 เดือน สัปดาห์ละ 2–3 วัน <b>เป็นมากช่วงบ่าย ปวดหน้าผากและท้ายทอย</b> นอนหลับได้ ไม่มีคลื่นไส้หรือสัญญาณอันตราย = <b>ปวดหัวแบบบีบรัดจากกล้ามเนื้อตึง</b> — ถามชนิดของปวดหัว",
+  "why": "กล้ามเนื้อรอบศีรษะและคอที่เกร็งสะสมระหว่างวันกระตุ้นปลายประสาท จึงปวด<b>ทั้งสองข้างแบบรัด ๆ และหนักขึ้นช่วงบ่าย</b> ICHD-3 ให้ปวดครั้งละ 30 นาทีถึง 7 วัน เบาถึงปานกลาง <b>ไม่แย่ลงเมื่อเดิน และไม่มีคลื่นไส้</b> ความถี่ 2–3 วันต่อสัปดาห์ (ราว 8–13 วัน/เดือน) จัดเป็นชนิด <b>frequent episodic</b> ถ้าถึง 15 วันต่อเดือนจึงเรียกเรื้อรัง · คีย์ในไฟล์ตอบ B และสไลด์เขียนว่า <b>\"Getting worse in the afternoon-evening of working days\"</b>",
+  "wrong": {
+   "A": "Cluster headache ปวด<b>รอบตาข้างเดียวรุนแรงมาก 15–180 นาที</b> มีน้ำตาไหล และอยู่นิ่งไม่ได้ ไม่ใช่ปวดจนหลับ — จะถูกถ้าเป็นชาย 32 ปี สูบบุหรี่ <b>ตื่นตี 2 ปวดตาขวาน้ำตาไหล</b> ทุกคืนมา 3 สัปดาห์",
+   "C": "Migraine ปวด<b>ตุบ ๆ มักข้างเดียว</b> ขยับแล้วแย่ลง ร่วมกับคลื่นไส้หรือกลัวแสงและเสียง ซึ่งไม่ได้บอกมา — จะถูกถ้าเป็นหญิง 26 ปี ปวดขมับซ้ายตุบ ๆ ครั้งละ 1 วัน <b>คลื่นไส้ ต้องนอนในห้องมืด</b>",
+   "D": "Pseudotumor cerebri ปวดเกือบทุกวันร่วมกับ<b>ตามัววูบ เสียงฟู่ในหู papilledema</b> มักในหญิงอ้วน — จะถูกถ้าเป็นหญิง 28 ปี BMI 36 <b>ตามืดวูบเมื่อก้ม</b> จอประสาทตาบวมสองข้าง MRI ปกติ",
+   "E": "ความดันในกะโหลกสูงทำให้<b>ปวดมากตอนเช้า แย่ลงเมื่อนอน ไอ หรือเบ่ง</b> และอาเจียน ตรงข้ามกับที่ปวดช่วงบ่าย — จะถูกถ้าเป็นชาย 50 ปี <b>ปวดหัวปลุกให้ตื่น อาเจียนพุ่ง</b> เดินเซ 1 เดือน"
+  },
+  "trap": "อ่านคำว่าปวดจนนอนหลับไปแล้วคิดว่ารุนแรงแบบ migraine หรือความดันในกะโหลกสูง — ให้ดู<b>เวลาที่ปวดมาก</b> <b>บ่ายคือกล้ามเนื้อตึง</b> เช้ามืดคือความดันในกะโหลก และการหลับได้แปลว่าไม่ใช่ cluster",
+  "summary": [
+   "Tension-type: <b>สองข้าง บีบรัด เบาถึงปานกลาง</b> ไม่คลื่นไส้ ทำงานต่อได้",
+   "ความถี่: &lt;1 วัน/เดือน = infrequent · <b>1–14 วัน/เดือน = frequent</b> · ≥15 วัน/เดือน = chronic",
+   "ตอนปวด: <b>paracetamol หรือ NSAID</b> ใช้ไม่เกินราว 2 วันต่อสัปดาห์เพื่อกันปวดจากยา",
+   "ใช้ยาแก้ปวดธรรมดา <b>≥15 วัน/เดือน</b> (triptan หรือยาผสม ≥10) → medication overuse headache",
+   "ปวดบ่อยหรือเรื้อรัง: <b>amitriptyline 10–25 mg ก่อนนอน</b> + ยืดกล้ามเนื้อ จัดการความเครียด",
+   "คลำ<b>กล้ามเนื้อรอบศีรษะ คอ และบ่า</b> เพราะมักมี myofascial pain ร่วม",
+   "ส่งภาพสมองเมื่อมี <b>red flag</b>: ปวดทันทีรุนแรง ตื่นเพราะปวด papilledema อ่อนแรง มะเร็ง เริ่มหลังอายุ 50"
+  ],
+  "opinion": "เห็นด้วยกับคีย์ B <b>มั่นใจสูง</b> ทั้งสองแหล่งตรงกัน แต่โจทย์แบบ recall <b>ไม่บอกลักษณะปวด คลื่นไส้ หรือผลตรวจตา</b> ของจริงต้องถามและส่องจอประสาทตาก่อน เพราะเป็นหญิงวัยที่พบ migraine และ IIH ได้บ่อย",
+  "mnemonic": "<b>\"บ่ายรัดรอบหัว = tension · ข้างเดียวตุบ = migraine · ตาข้างเดียวน้ำตาไหล = cluster · เช้าอาเจียน = IICP\"</b>",
+  "guide": "International Classification of Headache Disorders 3rd ed. (Cephalalgia 2018;38:1–211); Harrison's Principles of Internal Medicine 22nd ed. 2025 (Headache)",
+  "variants": [
+   "หญิง 35 ปี ปวดรัดรอบหัว 20 วัน/เดือน มา 5 เดือน ป้องกันด้วย → <b>amitriptyline</b>",
+   "หญิง 40 ปี กิน paracetamol เกือบทุกวัน 6 เดือน ปวดหัวทุกวัน → <b>medication overuse headache ให้หยุดยา</b>",
+   "ชาย 45 ปี ปวดหัวรุนแรงที่สุดในชีวิตใน 1 นาที → <b>CT brain หา SAH</b>",
+   "ชาย 30 ปี ปวดตาขวาเป็นชุดทุกคืน น้ำตาไหล → <b>ออกซิเจน 100% 12–15 L/min</b>"
+  ]
+ },
+ "2023|Apr|IM 35": {
+  "ans": "C",
+  "tags": [
+   "2.3.6 Nervous system",
+   "2.3.7 Eye & adnexa"
+  ],
+  "notes": "<b>โจทย์ที่พิมพ์ในไฟล์ (หน้า 15):</b> {{GRAY}}<br><b>คีย์ (หน้า 15):</b> <b>C</b> · Imp: Idiopathic intracranial HT (pseudotumor cerebri) · KW: Young female, obesity, drugs (ความเชื่อเก่า เช่น Vit. A, tetracycline) · <b>Normal imaging + normal CSF</b> · ทำ LP เพื่อ 1) ยืนยันการวินิจฉัย (increased opening pressure, normal CSF) 2) ช่วยลด pressure ด้วย<br><b>ไฟล์โจทย์ฉบับที่มีลายมือ:</b> วงข้อ C · ไฮไลต์ 1 month และ Papilledema · ขีดเส้นใต้ Obese, Papilledema, CT brain with contrast: normal · ลายมือ \"May be tension\" \"Chronic\" (โยงไป 1 month) · โยงจาก Obese \"Metabolic syndrome ??\" · โยงจาก Papilledema \"sign of IICP\" → \"Mass lesion / AVM / CNT disease / benign intracranial HT / Meningoencep\" · ข้าง C \"↗ r/o idiopathic increased intracranial pressure\"",
+  "interp": "หญิงอ้วน ปวดหัวสองข้างไม่ตุบ 1 เดือน มี <b>papilledema แต่ตรวจอย่างอื่นปกติ</b> และ CT ฉีดสีปกติ = <b>ความดันในกะโหลกสูงโดยไม่มีก้อน สงสัย IIH</b> — ถามขั้นตอนที่เหมาะที่สุดต่อไป",
+  "why": "Papilledema แปลว่าความดันในกะโหลกสูง เมื่อ<b>ภาพสมองไม่มีก้อนหรือน้ำคั่ง</b>แล้วจึงเจาะหลังได้ปลอดภัย การเจาะใช้<b>วัด opening pressure ท่านอนตะแคง ถ้า ≥25 cm CSF และน้ำปกติ</b>คือ idiopathic intracranial hypertension และยังตัดการติดเชื้อหรือมะเร็งที่เยื่อหุ้มสมองได้ในครั้งเดียว ทั้งช่วยลดความดันชั่วคราว จากนั้นลดน้ำหนักและให้ <b>acetazolamide เพื่อรักษาการมองเห็น</b> · คีย์ในไฟล์ตอบ C และเขียนว่า <b>\"ยืนยันการวินิจฉัย (increased opening pressure, normal CSF)\"</b>",
+  "wrong": {
+   "A": "Cerebral angiography แบบใส่สายสวนเสี่ยงและใช้หา <b>aneurysm, AVM หรือ dural fistula</b> ไม่ใช่ขั้นแรกเมื่อ CT ฉีดสีปกติ — จะถูกถ้าเป็นหญิง 48 ปี <b>ปวดหัวเฉียบพลันรุนแรง CT พบ SAH</b> แต่ CTA หาจุดเลือดออกไม่เจอ",
+   "B": "MRI ร่วมกับ MR venography ควรทำเพื่อตัด venous sinus thrombosis แต่ <b>MRI brain อย่างเดียววัดความดันไม่ได้</b> — จะถูกถ้าเป็นหญิง 27 ปี กินยาคุม ปวดหัว 5 วัน ชัก papilledema <b>CT สงสัยลิ่มเลือดใน sinus</b> ให้ทำ MRI/MRV",
+   "D": "TCA ใช้<b>ป้องกัน tension-type headache หรือ migraine</b> ไม่ลดความดันในกะโหลก และทำให้น้ำหนักขึ้นซึ่งยิ่งแย่ — จะถูกถ้าเป็นหญิง 38 ปี ปวดรัดรอบหัว 18 วัน/เดือน <b>จอประสาทตาปกติ</b>",
+   "E": "Corticosteroid <b>ไม่แนะนำใน IIH</b> เพราะน้ำหนักขึ้นและความดันพุ่งกลับเมื่อหยุดยา — จะถูกถ้าเป็นหญิง 60 ปี มะเร็งปอด ปวดหัว papilledema <b>CT พบก้อนที่มีสมองบวมรอบ ๆ</b> ให้ dexamethasone"
+  },
+  "trap": "กลัวว่า papilledema ห้ามเจาะหลัง — ข้อห้ามคือ<b>มีก้อนหรือสมองเคลื่อนในภาพ</b> เมื่อภาพปกติแล้วเจาะได้ อีกจุดคือปวดหัวไม่ตุบสองข้างแล้วตอบ TCA โดย<b>ข้าม papilledema ซึ่งเสี่ยงตาบอด</b>",
+  "summary": [
+   "IIH: <b>หญิงอ้วนวัยเจริญพันธุ์ + ปวดหัว + papilledema</b> ± ตามืดวูบ เสียงฟู่ในหู CN VI palsy",
+   "เกณฑ์: ภาพสมองปกติ + CSF ปกติ + <b>opening pressure ≥25 cm CSF</b> (เด็ก ≥28)",
+   "ลำดับ: วัดความดันโลหิต → <b>MRI/MRV หรือ CT/CTV</b> ตัดก้อนและ venous sinus thrombosis → LP",
+   "ยาที่ทำให้เกิด: <b>tetracycline, vitamin A/retinoid</b>, growth hormone, หยุด steroid",
+   "รักษา: <b>ลดน้ำหนัก</b> (ตั้งเป้าราว 5–15%) + <b>acetazolamide</b> · ปวดแบบ migraine ใช้ topiramate ได้",
+   "ติดตาม<b>ลานสายตาและจอประสาทตา</b>กับจักษุแพทย์ทุกราย เพราะอันตรายหลักคือตาบอดถาวร",
+   "การมองเห็นแย่ลงเร็ว → ผ่าตัดด่วนด้วย <b>CSF shunt</b> หรือ <b>optic nerve sheath fenestration (ONSF)</b>"
+  ],
+  "opinion": "เห็นด้วยกับคีย์ C <b>มั่นใจสูง</b> ทั้งสองแหล่งตรงกัน แต่แนวทาง IIH 2018 ให้<b>ทำ MRV หรือ CTV ภายใน 24 ชม.ก่อนสรุป</b> เพราะ CT ฉีดสีธรรมดาอาจพลาด venous sinus thrombosis ถ้าช้อยเป็น MRI + MRV จะน่าคิดกว่านี้",
+  "mnemonic": "<b>\"อ้วน + จานตาบวม + ภาพปกติ → เจาะวัด 25 → ลดน้ำหนัก + acetazolamide\"</b>",
+  "guide": "Mollan SP, et al. Idiopathic intracranial hypertension: consensus guidelines on management (J Neurol Neurosurg Psychiatry 2018;89:1088–1100); ICHD-3 (Cephalalgia 2018;38:1–211)",
+  "variants": [
+   "หญิง 25 ปี BMI 34 opening pressure 34 cm CSF ปกติ ตายังดี → <b>ลดน้ำหนัก + acetazolamide</b>",
+   "หญิง 20 ปี กิน isotretinoin รักษาสิว ปวดหัว papilledema MRI/MRV ปกติ → <b>หยุดยาและทำ LP</b>",
+   "หญิง 30 ปี IIH ตามัวลงเร็วใน 3 วัน → <b>ผ่าตัดระบาย CSF หรือ ONSF ด่วน</b>",
+   "หญิงหลังคลอด 10 วัน ปวดหัว ชัก papilledema → <b>MRV หา venous sinus thrombosis</b>"
+  ]
+ }
+}

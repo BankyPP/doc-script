@@ -1,0 +1,661 @@
+{
+ "2023|Apr|OB-GYN 11": {
+  "ans": "A",
+  "tags": [
+   "2.3.15 Pregnancy, childbirth & puerperium"
+  ],
+  "flag": "ไฟล์เฉลยตอบ A · ฉบับลายมือตอบ D — เว็บตอบ A",
+  "face": [
+   [
+    "knl23a_0411",
+    535,
+    440,
+    598,
+    466
+   ]
+  ],
+  "notes": "<b>โจทย์ที่พิมพ์ในไฟล์ (หน้า 58):</b> {{GRAY}}<br><b>คีย์ (หน้า 57):</b> <b>A</b> · Baseline 110-160 bpm, moderate variability (6-25 bpm) · <b>EFM cat I ยังไม่ต้องทำอะไร</b> · Ref: NL2 tutorial in OB (2022)<br><b>ตารางที่แปะ:</b> \"Three-tiered fetal heart rate interpretation system\" · <b>Category I</b> (ดอกจัน) include all of the following: Baseline rate 110–160 beats/min; Baseline FHR variability: moderate (ไฮไลต์ฟ้าทั้งสองบรรทัด); Late or variable decelerations: absent; Early decelerations: present or absent; Accelerations: present or absent · <b>Category II</b> = ทุกแบบที่ไม่เข้า I หรือ III เช่น bradycardia not accompanied by absent baseline variability; tachycardia; minimal variability; absent variability with no recurrent decelerations; marked variability; absence of induced accelerations after fetal stimulation; recurrent variable decelerations accompanied by minimal or moderate variability; prolonged deceleration more than 2 minutes but less than 10 minutes; recurrent late decelerations with moderate variability; variable decelerations with slow return to baseline, overshoots, or shoulders · <b>Category III</b> (ดอกจัน) = Absent baseline FHR variability and any of: Recurrent late decelerations, Recurrent variable decelerations, Bradycardia (ไฮไลต์ฟ้า) หรือ Sinusoidal pattern (ภาพประกอบเขียน Severe fetal anemia, asphyxia) · ที่มา: 2008 NICHD workshop report, Obstet Gynecol 2008;112:661<br><b>แผนภาพที่แปะ:</b> EFM cat 2, 3 (PV ดูว่ามี cord prolapse ไหม ถ้ามี → C/S) → Intrauterine resuscitation: off oxytocin, oxygen supplement (ขีดฆ่า), นอนตะแคงซ้าย, IV hydration, + PV หาสาเหตุ เช่น prolapsed cord (ลายมือแดง: immediate C/S + PV ดันส่วนนำทารกไม่ให้กด cord) → Reevaluation: If persistent non-reassuring FHS → Delivery → C/S หรือ Operative vaginal delivery<br><b>ไฟล์โจทย์ฉบับที่มีลายมือ:</b> วงข้อ <b>D</b> เขียนต่อท้าย \"เพิ่ม contraction\" · ข้าง E \"ยังไม่มี indication\" · ใต้ fully dilated \"เข้า second stage of labor\" · ข้างกราฟ \"NICHD cat. I: FHR baseline 110-160, moderate variability, absent late/variable deceleration, ⊕ acceleration\" · ด้านขวา \"Power: good uterine contraction interval 2-3 min, duration 45-60 sec, severity 2+ → ยังไม่ good UC\" · \"Passage\" \"Passenger\"",
+  "interp": "ครรภ์ 37 สัปดาห์ เจ็บครรภ์ <b>ปากมดลูกเปิดหมด station 0</b> = เพิ่งเข้าระยะที่สองของการคลอด และแถบหัวใจทารกเป็น <b>NICHD category I</b> — ถามว่าควรจัดการอย่างไรต่อ",
+  "why": "ดูสองเรื่องแยกกัน เรื่องแรกคือทารก แถบหัวใจมี baseline 110–160 variability 6–25 และไม่มี late หรือ variable deceleration จึงเป็น <b>category I ซึ่งไม่ต้องแก้อะไร</b> เรื่องที่สองคือความก้าวหน้า ระยะที่สองจะเรียกว่านานเมื่อ<b>เบ่งเกิน 3 ชม.ในครรภ์แรก หรือเกิน 2 ชม.ในครรภ์หลัง</b> รายนี้เพิ่งตรวจพบว่าเปิดหมดและศีรษะลงถึง station 0 แล้ว ยังไม่มีหลักฐานว่าหยุดชะงัก จึงให้<b>เบ่งและเฝ้าดูความก้าวหน้า</b>พร้อมติดตามหัวใจทารก · คีย์ในไฟล์ตอบ A และเขียนว่า <b>\"EFM cat I ยังไม่ต้องทำอะไร\"</b>",
+  "wrong": {
+   "B": "Vacuum ใช้เมื่อมีเหตุให้ต้องคลอดเร็ว เช่น ระยะที่สองนานหรือหัวใจทารกผิดปกติ ซึ่ง<b>รายนี้ยังไม่มีข้อบ่งชี้</b> — จะถูกถ้าเป็นหญิงครรภ์แรก <b>เบ่งมาเกิน 3 ชั่วโมง</b> แม่หมดแรง ศีรษะลงถึง station +2",
+   "C": "Forceps มีข้อบ่งชี้เดียวกับ vacuum แต่เสี่ยงฝีเย็บฉีกขาดมากกว่า และ<b>ศีรษะที่ station 0 ยังสูง</b>ทำยากกว่า — จะถูกถ้าเป็นหญิงโรคหัวใจที่<b>ห้ามเบ่งนาน</b> ปากมดลูกเปิดหมด ศีรษะ station +3 ท่า OA",
+   "D": "Oxytocin ใช้เมื่อ<b>หดรัดไม่พอร่วมกับไม่ก้าวหน้า</b> คลื่นเตี้ยบนกราฟ external toco ไม่ได้บอกแรงบีบจริง และยังไม่เห็นว่าศีรษะหยุดลง — จะถูกถ้าเป็นหญิงเปิดหมดมา 1 ชั่วโมง <b>หดรัดทุก 5 นาที ศีรษะไม่ลงเพิ่ม</b>",
+   "E": "ผ่าคลอดฉุกเฉินใช้เมื่อเป็น <b>category III ที่แก้ไม่ขึ้น</b> หรือคลอดทางช่องคลอดไม่ได้ ซึ่งตรงข้ามกับแถบหัวใจของรายนี้ — จะถูกถ้าเป็นหญิงเปิด 5 ซม. มี <b>สายสะดือย้อยและ bradycardia</b>"
+  },
+  "trap": "เห็นคลื่นมดลูกเตี้ยบนกราฟแล้วรีบให้ oxytocin — <b>external toco บอกได้แค่ความถี่และระยะเวลา</b> ความแรงต้องคลำหรือวัดด้วย IUPC และต้องมี<b>หลักฐานว่าคลอดไม่ก้าวหน้า</b>ก่อนจึงเร่ง",
+  "summary": [
+   "Category I: <b>baseline 110–160, variability 6–25</b> และไม่มี late/variable deceleration → <b>ดูแลตามปกติ</b>",
+   "Category III: <b>variability หายไป</b>ร่วมกับ late/variable ซ้ำ ๆ หรือ bradycardia หรือ <b>sinusoidal</b> → เตรียมคลอดทันที",
+   "ระยะที่สองเริ่มเมื่อ<b>ปากมดลูกเปิดหมด 10 ซม.</b> และจบเมื่อทารกคลอด",
+   "ระยะที่สองนาน: เบ่ง <b>&gt;3 ชม.ครรภ์แรก · &gt;2 ชม.ครรภ์หลัง</b> (ACOG 2024)",
+   "เร่งด้วย oxytocin เมื่อ <b>หดรัดห่างหรือไม่แรง + ไม่ก้าวหน้า</b> และไม่มีข้อห้าม",
+   "Operative vaginal delivery ต้อง<b>เปิดหมด ถุงน้ำแตก รู้ท่าศีรษะ ศีรษะ engaged</b> และมีข้อบ่งชี้",
+   "ไม่เคยฝากครรภ์ → ส่ง <b>HIV, syphilis, HBsAg, หมู่เลือด</b> ทันทีที่ห้องคลอด"
+  ],
+  "opinion": "เลือก A ตามไฟล์เฉลย <b>มั่นใจปานกลางถึงสูง</b> — ฉบับลายมือตอบ D เพราะเห็นว่าหดรัดยังไม่ดี แต่โจทย์<b>ไม่ได้บอกว่าคลอดช้า</b> จึงยังไม่เข้าเกณฑ์เร่งคลอดของ ACOG CPG 8 (2024)",
+  "mnemonic": "<b>\"Cat I + เพิ่งเปิดหมด = ให้เบ่งและเฝ้า · จะเร่งต้องไม่ก้าวหน้าก่อน\"</b>",
+  "guide": "ACOG Clinical Practice Guideline No. 8: First and Second Stage Labor Management (2024); ACOG Clinical Practice Guideline No. 10: Intrapartum Fetal Heart Rate Monitoring (2025)",
+  "variants": [
+   "ครรภ์แรก เบ่ง 3 ชม.ครึ่ง station +3 ท่า OA แม่หมดแรง → <b>vacuum หรือ forceps</b>",
+   "ปากมดลูก 7 ซม. variability หายไปและมี late deceleration ทุกครั้ง แก้แล้วไม่ดีขึ้น → <b>ผ่าคลอดฉุกเฉิน</b>",
+   "ปากมดลูก 6 ซม.คงที่ 2 ชม. หดรัดทุก 6 นาที แถบหัวใจ category I → <b>oxytocin</b>",
+   "แถบหัวใจทารกเป็นคลื่นเรียบสม่ำเสมอแบบ sinusoidal → <b>ทารกซีดรุนแรง</b>"
+  ]
+ },
+ "2023|Apr|OB-GYN 12": {
+  "ans": "B",
+  "tags": [
+   "2.3.15 Pregnancy, childbirth & puerperium"
+  ],
+  "notes": "<b>โจทย์ที่พิมพ์ในไฟล์ (หน้า 58):</b> {{GRAY}}<br><b>คีย์ (หน้า 57):</b> <b>B</b> · A. ไม่จำเป็น ข้อนี้ adequate contraction แล้ว · Adequate contraction = interval 2-3 mins, duration 40-60 s, moderate intensity · C. ถ้ามี contraction แล้ว เรียก EFM ไม่เรียก NST แล้ว · D. ถ้าคนไข้ปวดมากก็ให้ได้ แต่โจทย์ไม่ได้บอกอะไรนะ · E. ไม่จำเป็น<br><b>ไฟล์โจทย์ฉบับที่มีลายมือ:</b> วงข้อ <b>B</b> · ไฮไลต์ G2P1, GA 39 week; interval 2-3 minutes, duration 50 seconds (เขียน \"good uterine contraction\"); cervix 8 cm dilated, effacement 100%, station +1 · ข้าง A \"good แล้ว\" · ข้าง C กากบาท \"เป็น antepartum fetal surveillance แต่คนนี้ intrapartum แล้ว\" · ข้าง D กากบาท · ข้าง E กากบาท \"ยังไม่เห็น EFM เลย\"",
+  "interp": "ครรภ์หลังครบกำหนดความเสี่ยงต่ำ <b>ปากมดลูก 8 ซม. station +1</b> มดลูกหดรัดทุก 2–3 นาที นาน 50 วินาที = <b>active phase ที่ดำเนินไปตามปกติ</b> — ถามการจัดการที่เหมาะที่สุด",
+  "why": "Active phase เริ่มที่ 6 ซม. รายนี้เปิดถึง 8 ซม. บางหมดและศีรษะลงต่ำกว่า ischial spine แล้ว แรงหดรัดก็เข้าเกณฑ์ดี คือ<b>ห่าง 2–3 นาที นาน 40–60 วินาที</b> เท่ากับ power, passenger และ passage ยังไม่มีอะไรขัดขวาง จะเรียกว่า arrest ได้ต้อง<b>ไม่เปิดเพิ่มนาน 4 ชม.แม้หดรัดพอ</b> จึงยังไม่ต้องเร่งหรือผ่า การตรวจซ้ำใน 1 ชั่วโมงสมเหตุผลเพราะ<b>ครรภ์หลังใกล้เปิดหมด</b>และอาจคลอดเร็ว · คีย์ในไฟล์ตอบ B และเขียนว่า <b>\"adequate contraction แล้ว\"</b>",
+  "wrong": {
+   "A": "หดรัดดีอยู่แล้ว การให้ oxytocin เพิ่มเสี่ยง <b>tachysystole และทารกขาดออกซิเจน</b>โดยไม่ช่วยให้ดีขึ้น — จะถูกถ้าเป็นหญิงปากมดลูก 6 ซม. ค้าง 3 ชั่วโมง <b>หดรัดทุก 6–7 นาที นาน 25 วินาที</b>",
+   "C": "NST เป็นการตรวจสุขภาพทารก<b>ก่อนเจ็บครรภ์คลอด</b> เมื่อมดลูกหดรัดแล้วใช้ intrapartum monitoring แทน — จะถูกถ้าเป็นหญิงครรภ์ 38 สัปดาห์ ยังไม่เจ็บครรภ์ บอกว่า<b>ลูกดิ้นน้อยลง</b>ตั้งแต่เช้า",
+   "D": "Sedation ใช้ให้พักใน <b>latent phase ที่นานและเหนื่อยล้า</b> ให้ตอนใกล้คลอดทารกอาจกดการหายใจ — จะถูกถ้าเป็นหญิงครรภ์แรก <b>ปากมดลูก 2 ซม. เจ็บมา 22 ชั่วโมง</b> นอนไม่ได้ หดรัดไม่สม่ำเสมอ",
+   "E": "Intrauterine resuscitation ใช้แก้<b>แถบหัวใจทารกผิดปกติ</b> แต่รายนี้ไม่มีข้อมูลว่าหัวใจทารกผิดปกติเลย — จะถูกถ้าเป็นหญิงเปิด 8 ซม.เท่ากัน แต่มี <b>late deceleration ซ้ำ ๆ</b> ขณะได้ oxytocin"
+  },
+  "trap": "เห็นคำว่า management แล้วรู้สึกว่าต้องลงมือทำอะไรสักอย่าง — ให้เทียบ <b>power, passenger, passage</b> ก่อน เมื่อปกติทั้งหมดคำตอบคือ<b>เฝ้าดูและตรวจซ้ำตามเวลา</b> ส่วน NST เป็นตัวหลอกเรื่องชื่อ",
+  "summary": [
+   "การคลอดที่ power, passenger, passage ปกติครบ → <b>เฝ้าดู ไม่เร่ง ไม่ผ่า</b> ตรวจปากมดลูกซ้ำเป็นระยะ",
+   "หดรัดพอ: <b>ทุก 2–3 นาที นาน 40–60 วินาที</b> แรงปานกลางขึ้นไป หรือ &gt;200 Montevideo units",
+   "Active phase เริ่มที่ <b>6 ซม.</b> (เกณฑ์เดิมในบางตำรา 4 ซม.)",
+   "Active phase arrest: ≥6 ซม. ถุงน้ำแตกแล้ว ไม่เปิดเพิ่ม <b>4 ชม.เมื่อหดรัดพอ หรือ 6 ชม.หลังได้ oxytocin</b>",
+   "<b>NST ใช้ก่อนเจ็บครรภ์</b> · CST = ดูการตอบสนองต่อการหดรัด · <b>EFM ใช้ระหว่างคลอด</b>",
+   "ความเสี่ยงต่ำฟังหัวใจทารกเป็นระยะ: <b>ทุก 30 นาทีใน active phase · ทุก 15 นาทีในระยะที่สอง</b>",
+   "ปวดมาก → <b>ให้ epidural ได้เมื่อผู้คลอดต้องการ</b> ไม่ต้องรอให้ปากมดลูกเปิดถึงกี่ซม.ก่อน"
+  ],
+  "opinion": "เห็นด้วยกับคีย์ B <b>มั่นใจสูง</b> สองแหล่งตอบตรงกัน จุดที่ควรรู้คือโจทย์<b>ไม่ได้ให้ผลหัวใจทารกและสภาพถุงน้ำ</b> ในชีวิตจริงต้องประเมินทั้งสองอย่างก่อนบอกว่าเฝ้าดูได้ เกณฑ์เวลาใช้ ACOG CPG 8 (2024)",
+  "mnemonic": "<b>\"2–3 นาที · 40–60 วิ = แรงดีแล้ว ไม่ต้องเร่ง\"</b>",
+  "guide": "ACOG Clinical Practice Guideline No. 8: First and Second Stage Labor Management (2024); Cunningham FG, et al. Williams Obstetrics 26th ed. 2022 (Normal labor)",
+  "variants": [
+   "ปากมดลูก 7 ซม. ถุงน้ำแตก หดรัด 230 MVU ไม่เปิดเพิ่ม 5 ชั่วโมง → <b>ผ่าคลอด (active phase arrest)</b>",
+   "ครรภ์ 41 สัปดาห์ ยังไม่เจ็บครรภ์ มาตรวจสุขภาพทารก → <b>NST ร่วมกับวัดน้ำคร่ำ</b>",
+   "ครรภ์แรก เปิด 3 ซม. เจ็บห่าง 8 นาที ทารกปกติ → <b>ยังเป็น latent phase ให้รอได้</b>",
+   "ได้ oxytocin แล้วหดรัด 7 ครั้งใน 10 นาที → <b>ลดหรือหยุด oxytocin</b>"
+  ]
+ },
+ "2023|Apr|OB-GYN 13": {
+  "ans": "A",
+  "tags": [
+   "2.3.15 Pregnancy, childbirth & puerperium",
+   "2.2 Emergency"
+  ],
+  "face": [
+   [
+    "knl23a_0413_1",
+    535,
+    441,
+    598,
+    466
+   ]
+  ],
+  "notes": "<b>โจทย์ที่พิมพ์ในไฟล์ (หน้า 59):</b> {{GRAY}}<br><b>คีย์ (หน้า 57):</b> <b>A</b> · EFM: FHR drop after uterine contraction → <b>late deceleration</b> แปลว่ามี uteroplacental insufficiency · EFM cat II → ทำ IUR · Ref: NL2 tutorial in OB (2022) · หมายเหตุ: ตาม guideline ปัจจุบัน IUR ไม่ต้องให้ O₂ supplement แล้วถ้าคนไข้ Osat ไม่ต่ำ<br><b>สไลด์ที่แปะ:</b> หัวข้อ \"EFM\" 3 ช่อง แต่ละช่องมีภาพวาดกับแถบจริง · <b>Early deceleration</b>: gradual decline in the heart rate with both onset and recovery coincident with the onset and recovery of the contraction; nadir is 30 seconds or more after the deceleration onset → <b>Head compression (physiologic)</b> · <b>Late deceleration</b>: gradual decline in the heart rate with the contraction nadir, and recovery occurring after the end of the contraction; nadir occurs 30 seconds or more after the onset → <b>Uteroplacental insufficiency</b> · <b>Variable deceleration</b>: abrupt decline in the heart rate, onset commonly varies with successive contractions; ≥15 bpm for ≥15 seconds, onset-to-nadir phase of &lt;30 seconds, total duration &lt;2 minutes (ชี้ว่ามี shoulder) → <b>Cord compression</b><br><b>ไฟล์โจทย์ฉบับที่มีลายมือ:</b> วงข้อ <b>A</b> เขียน \"⊕ monitoring ต่อ\" · ขีดเส้นใต้ no ANC · ไฮไลต์ EFM: FHR drop after uterine contraction · ลายมือ \"# late deceleration ⇒ NICHD cat II = utero-placental insufficiency\"",
+  "interp": "หญิงระยะที่สองของการคลอด ปากมดลูกเปิดหมด <b>หัวใจทารกช้าลงหลังมดลูกหดรัด</b> = <b>late deceleration</b> จากเลือดไปรกไม่พอ โดยมดลูกหดรัดไม่ถี่เกิน — ถามการจัดการขั้นแรก",
+  "why": "ขณะมดลูกบีบ เลือดที่ผ่านรกลดลง ทารกที่มีออกซิเจนสำรองน้อยจะหัวใจช้าลงผ่าน chemoreceptor จึงเริ่มช้าและ<b>จุดต่ำสุดอยู่หลังยอดการหดรัด</b> โจทย์ไม่บอกว่า variability หายไป จึงจัดเป็น category II ซึ่งต้องเริ่มที่ <b>intrauterine resuscitation</b> ได้แก่ นอนตะแคง ให้สารน้ำ แก้ความดันต่ำ หยุด oxytocin และตรวจภายในหาสายสะดือย้อย แล้วประเมินซ้ำ เมื่อไม่ดีขึ้นและเปิดหมดแล้วจึง<b>ช่วยคลอดทางช่องคลอดหรือผ่าคลอด</b> · คีย์ในไฟล์ตอบ A และจดว่า <b>\"EFM cat II → ทำ IUR\"</b>",
+  "wrong": {
+   "B": "Terbutaline คลายมดลูก เก็บไว้ใช้เมื่อ <b>หดรัดถี่เกิน 5 ครั้งใน 10 นาที</b>จนหัวใจทารกผิดปกติ รายนี้ห่าง 2–2.5 นาทียังไม่ถี่เกิน — จะถูกถ้าเป็นหญิงได้ oxytocin แล้ว<b>หดรัดทุก 1 นาทีและหัวใจทารกช้าลง</b> หยุดยาแล้วยังไม่คลาย",
+   "C": "Oxytocin ทำให้มดลูกบีบแรงและถี่ขึ้น <b>เลือดผ่านรกยิ่งลด</b> จึงทำให้ late deceleration แย่ลง — จะถูกถ้าเป็นหญิงปากมดลูก 6 ซม.ไม่ก้าวหน้า 2 ชั่วโมง <b>หดรัดห่าง 6 นาที และหัวใจทารกปกติ</b>"
+  },
+  "trap": "จำว่า IUR ต้องให้ออกซิเจนทุกราย — แนวทางปัจจุบัน<b>ไม่ให้ O₂ เป็นกิจวัตรเมื่อแม่ออกซิเจนปกติ</b> และอีกจุดคือเห็น late deceleration แล้วกระโดดไปผ่าคลอด ทั้งที่ต้อง<b>แก้ในครรภ์แล้วประเมินซ้ำ</b>ก่อน",
+  "summary": [
+   "Late deceleration = <b>ลดช้า จุดต่ำสุดหลังยอดหดรัด</b> → uteroplacental insufficiency",
+   "Early = ลดช้าเป็น<b>ภาพกระจกกับการหดรัด</b> จากศีรษะถูกกด ไม่ต้องรักษา เฝ้าดูต่อ",
+   "Variable = <b>ลดเร็วภายใน 30 วินาที</b> จากสายสะดือถูกกด → เปลี่ยนท่า พิจารณา amnioinfusion",
+   "Late ซ้ำ + variability ปานกลาง = <b>category II</b> · late ซ้ำ + variability หาย = <b>category III</b>",
+   "IUR: <b>ตะแคง · หยุด oxytocin · ให้สารน้ำ · แก้ความดันต่ำ</b> · ตรวจภายใน",
+   "Tachysystole: <b>&gt;5 ครั้งใน 10 นาที</b> เฉลี่ย 30 นาที → ลดยาเร่ง ไม่พอจึงให้ tocolytic",
+   "แก้แล้วไม่ดีขึ้น: เปิดหมดและศีรษะต่ำ → <b>vacuum/forceps</b> · เงื่อนไขไม่ครบ → <b>ผ่าคลอด</b>"
+  ],
+  "opinion": "เห็นด้วยกับคีย์ A <b>มั่นใจสูง</b> สองแหล่งตรงกัน หมายเหตุในคีย์เรื่องไม่ต้องให้ O₂ ก็ตรงกับ ACOG CPG 10 (2025) จุดกำกวมคือโจทย์<b>ไม่ได้บอก variability</b> จึงแยก category II กับ III ไม่ได้เด็ดขาด แต่ IUR เป็นขั้นแรกทั้งคู่",
+  "mnemonic": "<b>VEAL CHOP</b>: Variable–Cord · Early–Head · Accel–OK · <b>Late–Placenta</b>",
+  "guide": "ACOG Clinical Practice Guideline No. 10: Intrapartum Fetal Heart Rate Monitoring: Interpretation and Management (Obstet Gynecol 2025;146:583–99)",
+  "variants": [
+   "หลังทำ epidural 10 นาที BP 80/50 มี late deceleration → <b>ให้สารน้ำและ vasopressor แก้ความดันต่ำ</b>",
+   "หัวใจทารกลดเร็วเป็นรูปตัว V ไม่ตรงจังหวะหดรัด เกิดจากอะไร → <b>สายสะดือถูกกด</b>",
+   "หัวใจทารกลดพร้อมการหดรัดแบบภาพกระจก เปิด 8 ซม. → <b>เฝ้าดูต่อได้</b>",
+   "ถุงน้ำแตกแล้วหัวใจทารกเหลือ 70 ทันที ขั้นแรก → <b>ตรวจภายในหาสายสะดือย้อย</b>"
+  ]
+ },
+ "2023|Apr|OB-GYN 14": {
+  "ans": "D",
+  "tags": [
+   "2.3.15 Pregnancy, childbirth & puerperium",
+   "2.2 Emergency"
+  ],
+  "face": [
+   [
+    "knl23b_0414",
+    552,
+    388,
+    626,
+    426
+   ]
+  ],
+  "notes": "<b>โจทย์ที่พิมพ์ในไฟล์ (หน้า 59):</b> {{GRAY}}<br><b>คีย์ (หน้า 58):</b> <b>D</b> · Transverse lie → C/S ดีที่สุด · Internal podalic version เอาไว้ใช้ในเคส twin<br><b>ไฟล์โจทย์ฉบับที่มีลายมือ:</b> วงข้อ <b>D</b> เขียน \"เฉลยตามอาจารย์\" · ไฮไลต์ G4P3, GA 39 week; transverse lie (โยงว่า \"contraindication for labor induction\"); cervical dilatation 5 cm, effacement 80%, station -3 (เขียน \"active phase แล้ว\") · กากบาท A, B, E · ข้าง C \"ล้วงมด[ลูก]เข้าไปหมุนเด็ก เอาไว้คลอดแฝดคนสอง\"<br><b>หน้าตำราที่แปะ (Williams 24th):</b> Management · ไฮไลต์ <b>\"Active labor in a woman with a transverse lie is usually an indication for cesarean delivery.\"</b> · Before labor or early in labor, with the membranes intact, attempts at external version are worthwhile in the absence of other complications. If the fetal head can be maneuvered by abdominal manipulation into the pelvis, it should be held there during the next several contractions in an attempt to fix the head in the pelvis. · With cesarean delivery, because neither the feet nor the head of the fetus occupies the lower uterine segment, a low transverse incision into the uterus may lead to difficult fetal extraction. This is especially true of dorsoanterior presentations. Therefore, a vertical incision is typically indicated.<br><b>ภาพที่แปะ:</b> Figure 45-27 Internal podalic version. Upward pressure on the head by an abdominal hand is applied as downward traction is exerted on the feet. (ไฮไลต์ Internal podalic)",
+  "interp": "ครรภ์ที่ 4 ครบกำหนด <b>ทารกท่าขวาง</b> และเจ็บครรภ์คลอดจริงแล้ว ปากมดลูก 5 ซม. ส่วนนำยังลอยที่ station -3 หัวใจทารกปกติ = <b>transverse lie in labor</b> — ถามวิธีจัดการที่เหมาะที่สุด",
+  "why": "ท่าขวางทำให้<b>ไม่มีส่วนนำที่ลงอุ้งเชิงกรานได้</b> คลอดทางช่องคลอดไม่ได้ในทารกครบกำหนดเดี่ยว ยิ่งมดลูกบีบต่อไหล่จะถูกอัดจนเป็น neglected shoulder presentation เสี่ยง<b>มดลูกแตก</b> โดยเฉพาะครรภ์หลังหลายครั้ง และเมื่อถุงน้ำแตกช่องว่างใต้ส่วนนำทำให้<b>สายสะดือย้อย</b>ง่าย การหมุนจากภายนอกเหมาะก่อนเจ็บครรภ์หรือช่วงแรกมาก ๆ เมื่อเปิด 5 ซม.และหดรัดทุก 3 นาทีแล้วจึงควรผ่าคลอดโดยไม่รอ · คีย์ในไฟล์ตอบ D และแปะตำราว่า <b>active labor + transverse lie = cesarean</b>",
+  "wrong": {
+   "A": "Oxytocin เร่งให้มดลูกบีบใส่ทารกที่ออกไม่ได้ <b>เสี่ยงมดลูกแตก</b> ท่าขวางจึงเป็นข้อห้ามของการเร่งคลอด — จะถูกถ้าเป็นหญิงครรภ์หลัง 39 สัปดาห์ <b>ท่าศีรษะ</b> เปิด 6 ซม. หดรัดห่าง 7 นาทีและไม่ก้าวหน้า",
+   "B": "รอไปทารกก็ไม่ลงมาเอง และ<b>เสี่ยงสายสะดือย้อยกับมดลูกแตก</b>เพิ่มทุกชั่วโมง — จะถูกถ้าเป็นหญิงครรภ์หลัง 39 สัปดาห์ <b>ศีรษะเป็นส่วนนำ</b> เปิด 5 ซม. หดรัดทุก 3 นาที หัวใจทารกปกติ",
+   "C": "การล้วงมือเข้าไปดึงเท้าใช้กับ<b>แฝดคนที่สอง</b>ซึ่งโพรงมดลูกกว้างและปากมดลูกเปิดหมดแล้ว ทารกเดี่ยวครบกำหนดเสี่ยงมดลูกแตก — จะถูกถ้าเป็นแฝดที่คนแรกคลอดแล้ว <b>คนที่สองท่าขวาง ถุงน้ำยังอยู่</b>",
+   "E": "เจาะถุงน้ำขณะส่วนนำลอยและท่าขวาง<b>ทำให้สายสะดือหรือแขนย้อยลงมา</b> ทั้งทำให้ผ่าเอาทารกออกยากขึ้น — จะถูกถ้าเป็นหญิงท่าศีรษะ เปิด 6 ซม. <b>ศีรษะ station 0</b> คลอดช้าและถุงน้ำยังไม่แตก"
+  },
+  "trap": "จำว่าท่าขวางหมุนได้แล้วเลือก internal podalic version — ต้องแยก <b>external version (ก่อนเจ็บครรภ์)</b> กับ <b>internal podalic version (แฝดคนที่สอง)</b> และดูว่าเจ็บครรภ์จริงหรือยัง เพราะเปิด 5 ซม.แล้วคำตอบคือผ่า",
+  "summary": [
+   "ท่าขวาง + เจ็บครรภ์คลอดจริง → <b>ผ่าคลอด</b> เพราะไม่มีส่วนนำที่คลอดทางช่องคลอดได้",
+   "ท่าขวางก่อนเจ็บครรภ์ ≥37 สัปดาห์ ถุงน้ำยังอยู่ → <b>external cephalic version</b> ได้เมื่อไม่มีข้อห้าม",
+   "ปัจจัยเสี่ยง: <b>ครรภ์หลังหลายครั้ง, placenta previa, น้ำคร่ำมาก</b>, มดลูกผิดรูป, คลอดก่อนกำหนด",
+   "ก่อนตรวจภายในต้องแน่ใจว่า<b>ไม่ใช่รกเกาะต่ำ</b> ซึ่งพบร่วมกับท่าขวางได้บ่อย",
+   "อันตรายเมื่อปล่อยให้เจ็บครรภ์ต่อไป: <b>สายสะดือย้อย มดลูกแตก</b> แขนยื่น และทารกขาดออกซิเจน",
+   "ลงแผลมดลูก: หลังทารกอยู่ล่าง (back-down) มักต้อง<b>แผลแนวตั้ง</b>เพราะจับเท้ายาก",
+   "Internal podalic version เหลือที่ใช้หลัก ๆ คือ <b>แฝดคนที่สอง</b>โดยผู้ชำนาญ"
+  ],
+  "opinion": "เห็นด้วยกับคีย์ D <b>มั่นใจสูง</b> สองแหล่งตรงกันและตรงกับ Williams มีบางแห่งลองหมุนภายนอกในช่วงเจ็บครรภ์ระยะแรก แต่รายนี้<b>เปิด 5 ซม.และหดรัดดี</b>แล้ว และไม่มี external version ให้เลือก",
+  "mnemonic": "<b>\"ขวาง + เจ็บจริง = ผ่า · ขวางยังไม่เจ็บ = หมุนนอก · แฝดสองขวาง = หมุนใน\"</b>",
+  "guide": "Cunningham FG, et al. Williams Obstetrics 26th ed. 2022 (Abnormal labor: transverse lie); ACOG Practice Bulletin No. 221: External Cephalic Version (2020)",
+  "variants": [
+   "ครรภ์ 37 สัปดาห์ ท่าขวาง ยังไม่เจ็บครรภ์ รกอยู่ด้านบน → <b>external cephalic version</b>",
+   "ท่าขวาง ถุงน้ำแตก คลำได้สายสะดือเต้นในช่องคลอด → <b>ดันส่วนนำขึ้นค้างไว้แล้วผ่าคลอดทันที</b>",
+   "ครรภ์ 32 สัปดาห์ ท่าขวาง เลือดสดออกไม่เจ็บ → <b>ultrasound ดูตำแหน่งรกก่อนตรวจภายใน</b>",
+   "เจ็บครรภ์นาน ปวดท้องมากแล้วมดลูกหยุดบีบ คลำตัวทารกได้ชัด → <b>มดลูกแตก</b>"
+  ]
+ },
+ "2023|Apr|OB-GYN 15": {
+  "ans": "A",
+  "tags": [
+   "2.3.15 Pregnancy, childbirth & puerperium",
+   "2.2 Emergency"
+  ],
+  "flag": "ไฟล์เฉลยตอบ A · ฉบับลายมือตอบ C — เว็บตอบ A",
+  "notes": "<b>โจทย์ที่พิมพ์ในไฟล์ (หน้า 59):</b> {{GRAY}}<br><b>คีย์ (หน้า 58):</b> <b>A</b> · Postpartum hemorrhage → 4T: tone, tissue, trauma, thrombin · โจทย์บอกว่า good uterine tone ดังนั้นไม่ต้องให้ oxytocin เพิ่มแล้ว · การใช้ vacuum, forceps ช่วยคลอด เพิ่มโอกาสเกิด trauma จึงตอบ vaginal laceration<br><b>ไฟล์โจทย์ฉบับที่มีลายมือ:</b> วงข้อ <b>C</b> เขียน \"รองลงมาจาก uterine atony ⊕ ไม่ได้บอกว่ารกครบมั้ย\" · ไฮไลต์ after the 3rd stage (เขียน \"หลังคลอดรก\"), Good uterine tone, fundal height at umbilicus · วงคำว่า at เขียน \"* ปกติหลัง normal labor uterus จะ &lt; ⊙ คนนี้เลยสงสัยว่า retain tissue\" · \"PPH: Tone ✗ good tone, Tissue (ขีดเส้นใต้), Trauma, Thrombin\"<br><b>ข้อความที่แปะ:</b> การตกเลือดหลังคลอดหมายถึงการเสียเลือดผ่านทางช่องคลอดภายหลังรกคลอด (complete 3rd stage of labor) ในปริมาณมากกว่า 500 ml. หรือมากกว่า 1000 ml. หลังการผ่าตัดคลอด · แบ่งเป็น 2 ชนิดตามระยะเวลา ได้แก่ 1. <b>Early / Primary postpartum hemorrhage</b> (การตกเลือดหลังคลอดทันที) ได้แก่การตกเลือดที่<b>เกิดขึ้นภายในเวลา 24 ชั่วโมงแรกหลังคลอด</b> เป็นภาวะที่พบได้บ่อย สาเหตุหลักคือ Uterine atony ซึ่งพบได้ถึง 80% ของ early PPH · ความรู้เพิ่มเติม Etiology of PPH — Primary PPH: Uterine atony, Retained placenta, Defects in coagulation, Genital tract trauma, Uterine rupture, Uterine inversion",
+  "interp": "หลังคลอดครบกำหนดด้วย <b>vacuum</b> รกคลอดแล้วแต่เลือดยังออก <b>มดลูกแข็งดี</b> ยอดอยู่ระดับสะดือ = primary postpartum hemorrhage ที่ไม่ใช่จากมดลูกไม่บีบตัว — ถามสาเหตุที่เป็นไปได้มากที่สุด",
+  "why": "ไล่ตาม 4T เริ่มที่ Tone ซึ่งพบบ่อยที่สุด แต่<b>มดลูกแข็งดีจึงตัดออก</b> Tissue หรือรกค้างมักทำให้มดลูกบีบไม่สนิท และระยะที่สามจบแล้วคือรกออกมาแล้ว ส่วนยอดมดลูก<b>ระดับสะดือถือว่าปกติทันทีหลังคลอด</b> Thrombin ไม่มีประวัติบอก เหลือ Trauma ซึ่งเข้ากับ<b>การช่วยคลอดด้วยเครื่องมือ</b> เลือดมักเป็นสีแดงสดไหลต่อเนื่องทั้งที่มดลูกแข็ง ขั้นต่อไปคือส่องดูและเย็บซ่อมแผลในช่องคลอดกับปากมดลูก · คีย์ในไฟล์ตอบ A โดยเขียนว่า <b>good uterine tone + vacuum → trauma</b>",
+  "wrong": {
+   "B": "Uterine atony เป็นเหตุอันดับหนึ่งของ PPH แต่ต้องคลำได้<b>มดลูกนุ่มและยอดสูงขึ้น</b> ซึ่งขัดกับที่ตรวจได้ — จะถูกถ้าเป็นหญิงคลอด<b>แฝดหรือทารก 4,200 g</b> เลือดออกเป็นลิ่ม มดลูกนุ่มเหลวเหนือสะดือ",
+   "C": "รกค้างหมายถึงรกยังไม่ออกหรือออกไม่ครบ ทำให้<b>มดลูกบีบไม่ดีเป็นพัก ๆ</b> แต่รายนี้พ้นระยะที่สามและมดลูกแข็ง — จะถูกถ้าเป็นหญิงที่<b>ตรวจรกแล้วขาดไป 1 cotyledon</b> มดลูกแข็งสลับนุ่มและเลือดออกซ้ำ"
+  },
+  "trap": "เห็นยอดมดลูกระดับสะดือแล้วคิดว่าสูงผิดปกติจนเลือกรกค้าง — <b>ทันทีหลังคลอดยอดอยู่ราวระดับสะดือได้</b> แล้วจึงลดวันละราว 1 ซม. ตัวตัดสินคือ <b>มดลูกแข็งแต่เลือดยังออก</b> หลังใช้เครื่องมือ",
+  "summary": [
+   "PPH ที่<b>มดลูกแข็งดี</b> → คิดถึงแผลฉีกขาดก่อน แล้วค่อยดูการแข็งตัวของเลือด",
+   "4T: <b>Tone พบบ่อยที่สุดราว 70–80%</b> ตามด้วย Trauma, Tissue และ Thrombin",
+   "ปัจจัยเสี่ยงของแผลฉีกขาด: <b>vacuum/forceps, ทารกตัวโต, คลอดเร็ว</b>, episiotomy และครรภ์แรก",
+   "ตรวจทุกราย: <b>คลำมดลูก → ดูรกครบไหม → ส่องช่องคลอดและปากมดลูก</b>",
+   "รักษาแผล: <b>เย็บซ่อมใต้แสงและการระงับปวดที่ดี</b> เริ่มเหนือมุมแผล · hematoma โตให้ระบาย",
+   "เสียเลือดมาก: เรียกทีม เปิดเส้นใหญ่ 2 เส้น ให้สารน้ำ เตรียมเลือด และให้ <b>TXA 1 g ภายใน 3 ชม.</b> ได้ทุกสาเหตุ",
+   "เริ่มรักษา PPH ตาม WHO 2025: เสียเลือด <b>≥300 mL ร่วมกับ vital signs ผิดปกติ หรือ ≥500 mL</b>"
+  ],
+  "opinion": "เลือก A ตามไฟล์เฉลย <b>มั่นใจสูง</b> — ฉบับลายมือตอบ C เพราะเห็นว่ายอดมดลูกสูงและไม่ได้บอกว่ารกครบ แต่<b>ระดับสะดือยังปกติหลังคลอดใหม่</b> และคำว่า vacuum กับ good tone ชี้ไปทาง trauma ชัดกว่า",
+  "mnemonic": "<b>\"แข็งแต่ยังไหล = แผล · นุ่มและไหล = atony · รกไม่ครบ = tissue\"</b>",
+  "guide": "WHO, FIGO, ICM. Consolidated guidelines for the prevention, diagnosis and treatment of postpartum haemorrhage (2025); RCOG Green-top Guideline No. 52 (2016)",
+  "variants": [
+   "หลังคลอดทารก 45 นาที รกยังไม่ออกและเลือดออกมาก → <b>ล้วงรกภายใต้การระงับปวด</b>",
+   "ดึงสายสะดือแล้วมีก้อนแดงโผล่ คลำยอดมดลูกไม่ได้ ช็อก → <b>uterine inversion ดันกลับทันที</b>",
+   "คลอดปกติ มดลูกนุ่ม เลือดออก 700 mL ยาแรก → <b>oxytocin ร่วมกับนวดมดลูก</b>",
+   "มดลูกแข็ง ไม่มีแผล เลือดไม่แข็งตัว fibrinogen 90 mg/dL → <b>ให้ cryoprecipitate</b>"
+  ]
+ },
+ "2023|Apr|OB-GYN 16": {
+  "ans": "D",
+  "tags": [
+   "2.3.15 Pregnancy, childbirth & puerperium"
+  ],
+  "face": [
+   [
+    "knl23a_0416",
+    535,
+    440,
+    598,
+    466
+   ],
+   [
+    "knl23b_0416",
+    370,
+    336,
+    438,
+    368
+   ]
+  ],
+  "notes": "<b>โจทย์ที่พิมพ์ในไฟล์ (หน้า 59):</b> {{GRAY}}<br><b>คีย์ (หน้า 58):</b> <b>D</b> · Ref: NL2 tutorial in OB (2022)<br><b>สไลด์ที่แปะ:</b> หัวข้อ \"Postpartum hemorrhage\" · Retained placenta &gt;&gt; manual removal of placenta (ภาพวาด) · Uterine inversion &gt;&gt; push upward (ภาพถ่ายและภาพวาด) · ในกรอบแดง <b>Hematoma &gt;&gt; evacuation</b>: Figure 41-12 Left-sided anterior perineal triangle hematoma associated with a vaginal laceration following spontaneous delivery in a woman with consumptive coagulopathy from acute fatty liver of pregnancy · ข้อความตำรา: Vulvovaginal hematomas are managed according to their size, location, duration since delivery, and expansion. If bleeding ceases, then small- to moderate-sized hematomas may be treated expectantly until absorbed. But, if pain is severe or if the hematoma continues to enlarge, <b>surgical exploration</b> (ไฮไลต์ฟ้า) is preferable. Blood loss with large puerperal hematomas is nearly always considerably more than the clinical estimate. Hypovolemia is common, and transfusions are frequently required when surgical repair is necessary.<br><b>ไฟล์โจทย์ฉบับที่มีลายมือ:</b> วงข้อ <b>D</b> เขียน \"เฉลยตามอาจารย์\" · ใต้ puerperium \"(postpartum)\" · ขีดเส้นใต้ severe pain · ไฮไลต์ 5 cm bluish mass at episiotomy wound เขียน \"= hematoma\" · ด้านขวา \"D1-D2 หลังคลอด <b>episiotomy hematoma</b>\" \"S&amp;S: บวมเป่ง + ปวดมาก\" \"mx: total stitch off &amp; wet dressing\"",
+  "interp": "หญิงหลังคลอด <b>ปวดแผลฝีเย็บรุนแรง</b> 4 ชั่วโมง ตรวจพบก้อนสีม่วงคล้ำ 5 ซม.ที่แผล episiotomy = <b>puerperal hematoma ที่มีอาการมาก</b> — ถามการรักษาที่เหมาะที่สุด",
+  "why": "หลอดเลือดใต้แผลเย็บฉีก เลือดจึงสะสมในเนื้อเยื่อหลวมที่ขยายได้มาก ผู้ป่วย<b>ปวดเกินกว่าแผลฝีเย็บปกติ</b>และอาจซีดทั้งที่ไม่เห็นเลือดออก การเลือกวิธีดูขนาด อาการ และการโตขึ้น ก้อนเล็กที่คงที่ประคบเย็นและเฝ้าดูได้ แต่เมื่อ<b>ปวดรุนแรง ก้อนใหญ่ราว 5 ซม. หรือกำลังโต</b> ให้เปิดแผล <b>เอาลิ่มเลือดออก หาจุดเลือดออกผูกหรือเย็บ</b> แล้วปิดช่องว่าง พร้อมตรวจ CBC และเตรียมเลือด · คีย์ในไฟล์ตอบ D และแปะสไลด์ว่า <b>\"Hematoma &gt;&gt; evacuation\"</b>",
+  "wrong": {
+   "A": "Antibiotic ไม่ได้เอาก้อนเลือดออกและไม่หยุดเลือด ใช้เสริมหลังผ่าได้ แต่<b>ก้อนม่วงใน 4 ชั่วโมงไม่ใช่การติดเชื้อ</b> — จะถูกถ้าเป็นหญิงหลังคลอดวันที่ 5 แผลฝีเย็บ<b>แดงร้อน มีไข้ ไม่มีก้อนหรือหนองขัง</b>",
+   "B": "ประคบเย็นลดบวมและปวดใน 24 ชั่วโมงแรก แต่<b>ไม่พอเมื่อปวดรุนแรงและก้อนใหญ่</b> — จะถูกถ้าเป็นหญิงหลังคลอด 6 ชั่วโมง <b>ก้อนช้ำ 2 ซม. ไม่โตขึ้น</b> ปวดเล็กน้อย สัญญาณชีพปกติ",
+   "C": "เข็มดูดลิ่มเลือดที่แข็งตัวแล้วไม่ออก <b>ไม่ได้ห้ามเลือดที่ต้นเหตุ</b> และเสี่ยงนำเชื้อเข้า — ไม่มีสถานการณ์ใดที่การดูดด้วยเข็มเป็นวิธีหลักของก้อนเลือดหลังคลอด เพราะ<b>ต้องเห็นจุดเลือดออกจึงจะหยุดได้</b>"
+  },
+  "trap": "คิดว่าปวดแผลฝีเย็บเป็นเรื่องธรรมดาแล้วให้ประคบเย็น — <b>ปวดมากผิดปกติหลังคลอดต้องเปิดดูแผลเสมอ</b> และอย่าดูแค่ก้อนที่เห็น เพราะเลือดที่เสียจริง<b>มากกว่าที่ประเมินด้วยตา</b>",
+  "summary": [
+   "Hematoma หลังคลอด: <b>ปวดรุนแรง + ก้อนตึงสีม่วง</b> ที่ vulva หรือฝีเย็บ มักเกิดในวันแรก",
+   "ผ่าระบายเมื่อ <b>ปวดมาก · โตขึ้น · ใหญ่ราว 5 ซม.ขึ้นไป</b> · สัญญาณชีพไม่คงที่",
+   "ก้อนเล็กขนาดคงที่ ปวดไม่มาก → <b>ประคบเย็น ให้ยาแก้ปวด วัดขนาดซ้ำ</b>",
+   "วิธีทำ: ตัดไหมเดิม <b>เอาลิ่มเลือดออก ผูกจุดเลือดออก</b> ปิดช่องว่าง ± ใส่ drain หรือ packing",
+   "ปวดหน่วงทวารหนักแต่ไม่เห็นก้อน → ตรวจช่องคลอดและทวารหนักหา <b>paravaginal hematoma</b>",
+   "ซีดหรือช็อกโดยไม่เห็นเลือด → คิดถึง <b>retroperitoneal/supralevator hematoma</b> ทำภาพถ่ายรังสี",
+   "ปัจจัยเสี่ยง: <b>episiotomy, forceps/vacuum</b>, ครรภ์แรก, ทารกตัวโต, เลือดแข็งตัวผิดปกติ"
+  ],
+  "opinion": "เห็นด้วยกับคีย์ D <b>มั่นใจสูง</b> สองแหล่งตรงกัน เกณฑ์ขนาดที่ต้องผ่า<b>ต่างกันในแต่ละตำรา</b> ไม่มีตัวเลขเดียวที่ยอมรับทั่วกัน แต่อาการปวดรุนแรงเพียงอย่างเดียวก็พอให้เปิดแผลตาม Williams",
+  "mnemonic": "<b>\"เล็กนิ่ง = เย็น · ใหญ่ โต ปวด = เปิด\"</b>",
+  "guide": "Cunningham FG, et al. Williams Obstetrics 26th ed. 2022 (Obstetrical hemorrhage: puerperal hematomas)",
+  "variants": [
+   "หลังคลอด 3 ชม. ก้อน vulva 2 ซม. ปวดน้อย ขนาดคงที่ → <b>ประคบเย็นและเฝ้าดู</b>",
+   "หลังคลอดปวดหน่วงก้นมาก ดูภายนอกปกติ ชีพจร 120 → <b>ตรวจช่องคลอดและทวารหนักหา hematoma</b>",
+   "หลังคลอดวันที่ 6 แผลฝีเย็บบวมแดง กดมีหนอง ไข้ → <b>เปิดแผลระบายหนองและให้ antibiotic</b>",
+   "ผ่าระบาย hematoma แล้วเลือดยังออก หาจุดไม่พบ → <b>packing หรือ embolization</b>"
+  ]
+ },
+ "2023|Apr|OB-GYN 17": {
+  "ans": "B",
+  "tags": [
+   "2.3.4 Endocrine, nutrition & metabolic",
+   "1.3 Health assessment across life stages"
+  ],
+  "face": [
+   [
+    "knl23a_0417_1",
+    612,
+    230,
+    708,
+    262
+   ]
+  ],
+  "notes": "<b>โจทย์ที่พิมพ์ในไฟล์ (หน้า 60):</b> {{GRAY}}<br><b>คีย์ (หน้า 58):</b> <b>B</b> · สูตร: นม หน่าว เต่า เมนส์ · Breast budding (ไฟล์พิมพ์ bidding) → pubic hair/axillary hair → menarche · ข้อนี้ pubic hair stage II, breast stage II มี signs puberty ครบ และมี menarche ก่อน 9 ปี จึงเป็น precocious puberty<br><b>สไลด์ที่แปะ:</b> หัวข้อ \"Abnormal Term\" · <b>Precocious puberty</b>: มี Secondary sexual characteristics ก่อนอายุ <b>8 ปี</b> หรือ menarche ก่อน <b>9 ปี</b> · <b>Premature thelarche</b>: มี unilateral / bilateral development of breast tissue ก่อนวัยที่ควรจะเป็น ส่วนใหญ่พบในเด็ก 12-24 mo มักไม่เกิน 4 ปี · <b>Premature menarche</b>: มีประจำเดือนตั้งแต่อายุ 1-9 ปี แต่ progression ของ puberty อื่นๆ ปกติดี · <b>Premature adrenarche</b>: มี pubic hair, body odor, acne ก่อนอายุ 8 ปี แต่ยังไม่มีเต้านม<br><b>ไฟล์โจทย์ฉบับที่มีลายมือ:</b> วงและเครื่องหมายถูกที่ข้อ <b>B</b> · ไฮไลต์ A 8-year-old female · ขีดเส้นใต้ vaginal, Pubic hair stage II, Breast stage II · ปีกกาข้อ C–E \"กรณีมีแค่อย่างใดอย่างหนึ่ง แต่คนนี้มีหมดเลย!\"",
+  "interp": "เด็กหญิง 8 ปี <b>มีเลือดออกทางช่องคลอด</b> พร้อมเต้านมและขนหัวหน่าวระดับ Tanner II = มีลักษณะเพศหญิงครบหลายอย่างและ<b>ประจำเดือนมาก่อน 9 ปี</b> — ถามการวินิจฉัย",
+  "why": "คำที่ขึ้นต้นด้วย premature ทั้งสามใช้เมื่อมี<b>ลักษณะเดียวโดด ๆ</b> และการเติบโตส่วนอื่นยังปกติ แต่รายนี้มีทั้งเต้านม ขนหัวหน่าว และเลือดออก จึงเป็นการเข้าวัยสาวทั้งระบบ เกณฑ์คือ<b>ลักษณะเพศขั้นที่สองก่อน 8 ปี หรือประจำเดือนก่อน 9 ปี</b> อายุ 8 ปีจึงเข้าที่ข้อหลัง ตามปกติประจำเดือนมาหลังเต้านมขึ้นราว 2–2.5 ปี เมื่อมาตั้งแต่ Tanner II จึงต้องหา <b>แหล่ง estrogen นอกแกน GnRH</b> ด้วย เช่น ถุงน้ำรังไข่ · คีย์ในไฟล์ตอบ B และเขียนว่า <b>\"menarche ก่อน 9 ปี จึงเป็น precocious puberty\"</b>",
+  "wrong": {
+   "A": "Early puberty หมายถึงเริ่ม<b>เร็วแต่ยังในช่วงปกติ</b> คือเต้านมขึ้นหลัง 8 ปีเล็กน้อยและดำเนินช้า ๆ ไม่ใช่มีประจำเดือนแล้ว — จะถูกถ้าเป็นเด็กหญิง <b>8 ปี 6 เดือน เต้านมเพิ่งขึ้น</b> ยังไม่มีเลือดออก",
+   "C": "Premature menarche คือ<b>เลือดออกอย่างเดียว</b>โดยไม่มีเต้านมหรือขนหัวหน่าว และต้องตัดสิ่งแปลกปลอม การบาดเจ็บ และเนื้องอกก่อน — จะถูกถ้าเป็นเด็กหญิง 7 ปี <b>เลือดออกเป็นรอบ แต่ Tanner I ทั้งหมด</b> ตรวจอื่นปกติ",
+   "D": "Premature pubarche คือ<b>ขนหัวหน่าวขึ้นอย่างเดียว</b> จาก androgen ของต่อมหมวกไต ไม่มีเต้านมและไม่มีเลือดออก — จะถูกถ้าเป็นเด็กหญิง 6 ปี มีขนหัวหน่าวและ<b>กลิ่นตัว แต่เต้านม Tanner I</b> สูงตามเกณฑ์",
+   "E": "Premature thelarche คือ<b>เต้านมโตอย่างเดียว</b> พบมากในช่วง 2 ปีแรก อายุกระดูกและความสูงปกติ — จะถูกถ้าเป็นเด็กหญิง <b>18 เดือน คลำได้เต้านมสองข้าง</b> ไม่มีขนและไม่มีเลือดออก"
+  },
+  "trap": "เห็น vaginal bleeding แล้วเลือก premature menarche — ให้ดูว่า<b>มีลักษณะอื่นร่วมไหม</b> ถ้ามีมากกว่าหนึ่งอย่างไม่ใช่กลุ่ม premature เดี่ยว ๆ และจำ<b>เกณฑ์สองตัวเลข</b>: ลักษณะเพศ 8 ปี ประจำเดือน 9 ปี",
+  "summary": [
+   "Precocious puberty ในหญิง: <b>ลักษณะเพศก่อน 8 ปี หรือประจำเดือนก่อน 9 ปี</b> · ในชายก่อน 9 ปี",
+   "ลำดับปกติของหญิง: <b>เต้านม → ขนหัวหน่าว → โตเร็ว → ประจำเดือน</b>",
+   "มีลักษณะเดียว: <b>thelarche, pubarche, menarche</b> → ส่วนใหญ่ไม่อันตราย ติดตามการเติบโตทุก 3–6 เดือน",
+   "ตรวจเริ่มต้น: <b>bone age, ความสูงย้อนหลัง, basal LH, estradiol</b>, ultrasound รังไข่และมดลูก",
+   "<b>LH ไม่ถูกกด = central</b> (basal LH &gt;0.3 IU/L) · <b>LH ถูกกด = peripheral</b>",
+   "Peripheral: <b>ถุงน้ำ/เนื้องอกรังไข่, McCune-Albright</b>, estrogen จากภายนอก, hypothyroid รุนแรง",
+   "รักษา central ที่ดำเนินเร็ว: <b>GnRH agonist</b> เพื่อรักษาความสูงและชะลอประจำเดือน"
+  ],
+  "opinion": "เห็นด้วยกับคีย์ B <b>มั่นใจสูง</b> สองแหล่งตรงกัน จุดที่ควรระวังคือประจำเดือนที่มาตั้งแต่ Tanner II <b>เร็วกว่าลำดับปกติ</b> ในชีวิตจริงต้องตรวจหาสิ่งแปลกปลอม การล่วงละเมิด และรอยโรครังไข่ร่วมด้วย",
+  "mnemonic": "<b>\"8 นม–หน่าว · 9 เมนส์ · มีอย่างเดียว = premature, มีหลายอย่าง = precocious\"</b>",
+  "guide": "Endocrine Society Clinical Practice Guideline: Central Precocious Puberty (2026); Nelson Textbook of Pediatrics 22nd ed. (Disorders of pubertal development)",
+  "variants": [
+   "หญิง 5 ปี เต้านม เลือดออก ปื้นสีน้ำตาลขอบหยัก กระดูกผิดรูป → <b>McCune-Albright syndrome</b>",
+   "หญิง 6 ปี เต้านม Tanner III สูงเร็ว ปวดหัว LH สูง ส่งอะไรต่อ → <b>MRI สมอง</b>",
+   "หญิง 4 ปี ตกขาวปนเลือด กลิ่นเหม็น ไม่มีเต้านม → <b>สิ่งแปลกปลอมในช่องคลอด</b>",
+   "ชาย 7 ปี อวัยวะเพศโต แต่อัณฑะเล็กเท่าเดิม → <b>androgen จากต่อมหมวกไต เช่น CAH</b>"
+  ]
+ },
+ "2023|Apr|OB-GYN 18": {
+  "ans": "A",
+  "tags": [
+   "2.3.14 Genitourinary",
+   "2.3.17 Congenital & chromosomal"
+  ],
+  "face": [
+   [
+    "knl23b_0418"
+   ]
+  ],
+  "imgNote": "ไฟล์ไม่มีรูปของข้อนี้ เว็บบรรยายแทน: เมื่อแหวกแคมทั้งสองข้าง เห็นเยื่อสีชมพูแดงโป่งนูนเต็มบริเวณปากช่องคลอด ผิวเรียบ ไม่เห็นรูเปิด ไม่มีเลือดไหลออกมา",
+  "notes": "<b>โจทย์ที่พิมพ์ในไฟล์ (หน้า 60):</b> {{GRAY}}<br><b>คีย์ (หน้า 59):</b> <b>A</b> · Hx: cyclic pelvic pain + PV ไม่เจอรู<br><b>ไฟล์โจทย์ฉบับที่มีลายมือ:</b> วงข้อ <b>A</b> · ขีดเส้นใต้ 16 · ไฮไลต์ chronic cyclic pelvic pain (เขียนข้างบน \"มีการสร้างประจำเดือนตามรอบ\") · ด้านขวา \"<b>primary amenorrhea</b> → outflow tract → ovary → pituitary → hypothalamus\" · รูปในฉบับนี้เป็นภาพถ่ายอวัยวะเพศของวัยรุ่น เห็นเยื่อปิดปากช่องคลอดโป่ง ไม่มีรูเปิด (เว็บไม่แสดงรูป)",
+  "interp": "วัยรุ่น 16 ปี <b>ปวดท้องน้อยเป็นรอบ แต่ไม่เคยมีประจำเดือน</b> และตรวจภายนอกเห็นความผิดปกติที่ปากช่องคลอด = primary amenorrhea จาก<b>ทางออกของเลือดประจำเดือนอุดตัน</b> — ถามการวินิจฉัย",
+  "why": "อาการปวดเป็นรอบบอกว่า<b>แกนฮอร์โมน รังไข่ และเยื่อบุโพรงมดลูกทำงานแล้ว</b> มีการลอกตัวทุกเดือนแต่เลือดออกมาไม่ได้ จึงเหลือสาเหตุที่ทางออก เยื่อพรหมจารีที่ไม่เปิดทำให้เลือดคั่งในช่องคลอด (hematocolpos) แล้วดันเยื่อให้<b>โป่งสีม่วงคล้ำ ตึงขึ้นเมื่อเบ่ง</b> ช้อยอื่นเป็นโรคของฮอร์โมนซึ่งไม่ทำให้ปวดเป็นรอบ ยืนยันด้วย ultrasound แล้วรักษาด้วย <b>hymenectomy</b> ระบายเลือดออก · คีย์ในไฟล์ตอบ A และเขียนว่า <b>\"cyclic pelvic pain + PV ไม่เจอรู\"</b>",
+  "wrong": {
+   "B": "PCOS ทำให้<b>ไข่ไม่ตกจึงประจำเดือนห่าง</b> มีสิวและขนดก ช่องคลอดปกติและไม่ปวดเป็นรอบ — จะถูกถ้าเป็นหญิง 17 ปี อ้วน <b>ประจำเดือนมาปีละ 4 ครั้ง ขนดก</b> testosterone สูงเล็กน้อย",
+   "C": "Prolactinoma กด GnRH ทำให้ estrogen ต่ำ เยื่อบุไม่หนา <b>จึงไม่มีเลือดให้คั่งและไม่ปวดเป็นรอบ</b> — จะถูกถ้าเป็นหญิง 18 ปี <b>ประจำเดือนหาย น้ำนมไหล</b> ปวดหัว ตามองด้านข้างแคบลง",
+   "D": "Anorexia nervosa ทำให้ hypothalamus หยุดหลั่ง GnRH <b>รังไข่ไม่ทำงาน</b> จึงขาดประจำเดือนโดยไม่ปวด — จะถูกถ้าเป็นหญิง 16 ปี <b>BMI 14 กลัวอ้วน</b> ออกกำลังหนัก ชีพจร 45 และขนอ่อนขึ้นตามตัว"
+  },
+  "trap": "เห็น primary amenorrhea แล้วไล่หาโรคฮอร์โมนก่อน — คำว่า <b>cyclic pain แปลว่าฮอร์โมนทำงานแล้ว</b> ให้ดูทางออกก่อน และอย่า<b>เจาะดูดผ่านเยื่อ</b>เพื่อวินิจฉัยเพราะเสี่ยงติดเชื้อในโพรง",
+  "summary": [
+   "Primary amenorrhea + <b>ปวดท้องเป็นรอบทุกเดือน</b> → ทางออกอุดตัน",
+   "Imperforate hymen: <b>เยื่อบางโป่งสีม่วงที่ปากช่องคลอด</b> ตึงขึ้นเมื่อเบ่ง มดลูกและรังไข่ปกติ",
+   "Transverse vaginal septum: <b>ไม่โป่งที่ปากช่องคลอด</b> ผนังหนาอยู่ลึก → MRI วัดความหนา",
+   "MRKH: <b>ไม่มีมดลูก</b> ช่องคลอดสั้นตัน มีเต้านม มักไม่ปวดเป็นรอบ และให้ตรวจไตร่วมด้วย",
+   "เลือดคั่งมากกดทับ → <b>ปัสสาวะไม่ออก ท้องผูก ปวดหลัง</b> คลำก้อนท้องน้อยได้ ultrasound เห็นช่องคลอดเต็มไปด้วยเลือด",
+   "รักษา: <b>hymenotomy/hymenectomy ในห้องผ่าตัด</b> ทันทีเมื่อวินิจฉัยได้",
+   "ปล่อยไว้นาน: เลือดไหลย้อน → <b>endometriosis และ hematosalpinx</b> กระทบการมีบุตร"
+  ],
+  "opinion": "เห็นด้วยกับคีย์ A <b>มั่นใจสูง</b> สองแหล่งตรงกัน และเป็นช้อยเดียวที่เป็นโรคของทางออก โจทย์ไม่ได้บอก Tanner stage ซึ่งควรเป็น<b>วัยสาวเต็มที่แล้ว</b> เพราะ estrogen ปกติ",
+  "mnemonic": "<b>\"ปวดทุกเดือน แต่เลือดไม่มา = ประตูปิด\"</b>",
+  "guide": "ACOG Committee Opinion No. 780: Diagnosis and Management of Hymenal Variants (Obstet Gynecol 2019;133:e372–6)",
+  "variants": [
+   "หญิง 17 ปี เต้านมปกติ ไม่มีมดลูก ช่องคลอดสั้น 46,XX → <b>MRKH syndrome</b>",
+   "หญิง 16 ปี ตัวเตี้ย คอเป็นปีก ไม่มีเต้านม FSH สูง → <b>Turner syndrome</b>",
+   "หญิง 14 ปี ปวดเป็นรอบ ปัสสาวะไม่ออก เยื่อโป่งม่วงที่ปากช่องคลอด รักษาอย่างไร → <b>hymenectomy</b>",
+   "หญิง 18 ปี เต้านมดี แทบไม่มีขนหัวหน่าว testosterone ระดับชาย → <b>CAIS (46,XY)</b>"
+  ]
+ },
+ "2023|Apr|OB-GYN 19": {
+  "ans": "B",
+  "tags": [
+   "2.3.14 Genitourinary",
+   "1.3 Health assessment across life stages"
+  ],
+  "face": [
+   [
+    "knl23a_0419",
+    612,
+    546,
+    708,
+    583
+   ]
+  ],
+  "notes": "<b>โจทย์ที่พิมพ์ในไฟล์ (หน้า 60):</b> {{GRAY}}<br><b>คีย์ (หน้า 59):</b> <b>B</b> · Sudden of hot and cold sensation = vasomotor symptoms · Pain in vagina during sex = genitourinary symptoms · มี indication ของการให้ hormone replacement therapy แต่คนไข้มีประวัติ hysterectomy จึงให้เป็น estrogen-only pill ได้ · A. OCP มี estrogen แรงไป · C. Progesterone-only pill ไม่แก้อาการคนไข้ · D. Cyclic estrogen + progesterone ให้ใน premature ovarian insufficiency · E. Continuous estrogen + progesterone ให้ใน menopause ที่ต้องการใช้ต่อเนื่องยาว ๆ<br><b>สไลด์ที่แปะ:</b> หัวข้อ \"Hormonal Replacement Therapy\" · <b>Cyclic/Sequential regimen</b>: ให้ E ทุกวัน ให้ P 10-14 วันต่อเดือน, ประจำเดือนมาเป็นรอบๆ (แถบภาพ Cyclical E + P = 21 วัน เว้น 7 วัน มี P ช่วงท้าย; Sequential E + P = E ต่อเนื่อง มี P เป็นช่วง) · <b>Continuous regimen</b>: ให้ E+P ทุกวัน ไม่เป็นประจำเดือน เหมาะสำหรับ menopause ที่ต้องการใช้ยาวๆ (แถบภาพ Continuous/combined E + P)<br><b>ไฟล์โจทย์ฉบับที่มีลายมือ:</b> วงข้อ <b>B</b> เขียน \"คนนี้ไม่มีมดลูกแล้ว\" · ไฮไลต์ 50, hot and cold sensation, underwent hysterectomy due to myoma uteri 2 years ago · เหนือ A \"ethinyl estradiol ใน OCP ไม่เหมือน E2\" · ข้าง C \"ไม่ช่วยไร\" · ข้าง D \"✓ ในผู้ป่วยที่ยังมีมดลูก\" · ด้านขวา \"menopausal symptoms + รบกวนการใช้ชีวิต → replace E2 estradiol ± progesterone ในผป.ที่ยังมีมดลูก เพื่อ ↓ risk CA endometrium\"",
+  "interp": "หญิง 50 ปี แข็งแรง มี<b>วูบวาบ นอนไม่หลับ เจ็บช่องคลอด อารมณ์แปรปรวน</b> เข้ากับวัยหมดระดู และ<b>ตัดมดลูกไปแล้ว</b>จาก myoma — ถามว่าควรใช้ฮอร์โมนสูตรใด",
+  "why": "อาการทั้งหมดมาจาก estrogen ลดลง จึงรักษาด้วย<b>การให้ estrogen กลับคืน</b> ซึ่งได้ผลดีที่สุดกับวูบวาบ เหตุผลเดียวที่ต้องเติม progestogen คือป้องกันเยื่อบุโพรงมดลูกหนาและเป็นมะเร็ง เมื่อ<b>ไม่มีมดลูกแล้วจึงไม่ต้องเติม</b> และการใช้ estrogen เดี่ยวยังเสี่ยงมะเร็งเต้านมน้อยกว่าสูตรรวม รายนี้อายุ<b>ต่ำกว่า 60 ปีและแข็งแรง</b> จึงอยู่ในช่วงที่ประโยชน์มากกว่าความเสี่ยง · คีย์ในไฟล์ตอบ B และเขียนว่า <b>มีประวัติ hysterectomy จึงให้ estrogen-only pill ได้</b>",
+  "wrong": {
+   "A": "ยาคุมรวมใช้ <b>ethinyl estradiol ซึ่งแรงกว่า</b> estradiol ที่ใช้ทดแทน เสี่ยงลิ่มเลือดมากกว่า และรายนี้ไม่ต้องคุมกำเนิดแล้ว — จะถูกถ้าเป็นหญิง 43 ปี ไม่สูบบุหรี่ วูบวาบ รอบเดือนรวน และ<b>ยังต้องการคุมกำเนิด</b>",
+   "C": "Progestogen เดี่ยว<b>ไม่แก้ช่องคลอดแห้ง</b> และไม่ใช่ยาหลักของวูบวาบ — จะถูกถ้าเป็นหญิง 45 ปี <b>ยังมีมดลูก เยื่อบุหนาแบบไม่มี atypia</b> ต้องการยาคุมเยื่อบุ ไม่มีวูบวาบ",
+   "D": "สูตรเป็นรอบใส่ progestogen เพื่อปกป้องเยื่อบุ ซึ่ง<b>รายนี้ไม่มีมดลูกให้ปกป้อง</b> — จะถูกถ้าเป็นหญิง 49 ปี อาการเหมือนกันแต่<b>ยังมีมดลูก ประจำเดือนขาดมา 5 เดือน</b>",
+   "E": "สูตรต่อเนื่องใช้ในคน<b>มีมดลูกที่หมดระดูเกิน 1 ปี</b>เพื่อไม่ให้มีเลือดออก การเติม progestogen ในรายนี้เพิ่มความเสี่ยงเต้านมโดยไม่ได้ประโยชน์ — จะถูกถ้าเป็นหญิง 54 ปี <b>ยังมีมดลูก หมดระดู 3 ปี</b>"
+  },
+  "trap": "อ่านแค่อาการวูบวาบแล้วเลือกสูตรรวมตามความเคยชิน — ประวัติ <b>hysterectomy คือคำที่โจทย์ใส่มาให้ตัดสิน</b> · แต่ถ้าตัดมดลูกเพราะ <b>endometriosis</b> บางรายยังพิจารณาเติม progestogen",
+  "summary": [
+   "ไม่มีมดลูก → <b>estrogen อย่างเดียว</b> · มีมดลูก → <b>estrogen + progestogen</b> เพื่อกันเยื่อบุหนา",
+   "ประโยชน์มากกว่าเสี่ยงเมื่อเริ่มก่อน <b>อายุ 60 ปี หรือภายใน 10 ปีหลังหมดระดู</b>",
+   "ข้อห้าม: <b>มะเร็งเต้านม, เคยเป็น VTE/stroke/MI</b>, เลือดออกไม่รู้สาเหตุ, โรคตับรุนแรง",
+   "ชนิดกินเพิ่มเสี่ยงลิ่มเลือดมากกว่า → เสี่ยงสูงเลือก <b>แผ่นแปะหรือเจล</b>ที่ไม่ผ่านตับรอบแรก",
+   "ช่องคลอดแห้งอย่างเดียว → <b>vaginal estrogen ขนาดต่ำ</b> ไม่ต้องเติม progestogen",
+   "ใช้ฮอร์โมนไม่ได้: <b>SSRI/SNRI, gabapentin, NK3 antagonist</b> ลดวูบวาบได้แต่ไม่ช่วยช่องคลอดแห้ง",
+   "ตัดมดลูกแล้วไม่มีประจำเดือนให้นับ → <b>วินิจฉัยหมดระดูจากอายุและอาการ</b>"
+  ],
+  "opinion": "เห็นด้วยกับคีย์ B <b>มั่นใจสูง</b> สองแหล่งตรงกันและตรงกับ Menopause Society 2022 คีย์เขียนว่า cyclic ใช้ใน premature ovarian insufficiency นั้นแคบไป เพราะ<b>ใช้ในวัยใกล้หมดระดูที่ยังมีมดลูก</b>ด้วย",
+  "mnemonic": "<b>\"No uterus, No progesterone\"</b>",
+  "guide": "The Menopause Society: 2022 Hormone Therapy Position Statement; NICE NG23 Menopause (updated 2024)",
+  "variants": [
+   "หญิง 52 ปี วูบวาบมาก เคยเป็นมะเร็งเต้านม → <b>ยาที่ไม่ใช่ฮอร์โมน เช่น venlafaxine</b>",
+   "หญิง 58 ปี ไม่วูบวาบ เจ็บช่องคลอดเวลามีเพศสัมพันธ์ เยื่อบุบาง → <b>vaginal estrogen</b>",
+   "หญิง 51 ปี ตัดมดลูกแล้ว อ้วน triglyceride 600 วูบวาบ → <b>estradiol ชนิดแผ่นแปะ</b>",
+   "หญิงมีมดลูก กิน estrogen เดี่ยว 3 ปี เลือดออก → <b>ตรวจชิ้นเนื้อเยื่อบุโพรงมดลูก</b>"
+  ]
+ },
+ "2023|Apr|OB-GYN 20": {
+  "ans": "B",
+  "tags": [
+   "2.3.4 Endocrine, nutrition & metabolic",
+   "2.3.15 Pregnancy, childbirth & puerperium"
+  ],
+  "notes": "<b>โจทย์ที่พิมพ์ในไฟล์ (หน้า 61):</b> {{GRAY}}<br><b>คีย์ (หน้า 59):</b> <b>B</b> · Hx มีลูก + hypopituitarism → <b>Sheehan's syndrome</b> · ตอบ prolactin เพราะเกี่ยวสุด แต่ถ้าจะ definite dx ก็ต้องส่ง MRI อยู่ดี<br><b>ไฟล์โจทย์ฉบับที่มีลายมือ:</b> วงข้อ <b>B</b> · ไฮไลต์ agalactorrhea (ตัว a ตัวแรกถูกระบายสีแดงทับ) และ amenorrhea · ลายมือ \"Secondary amenorrhea\" ชี้ไปที่ช่อง Check TSH &amp; PRL ในแผนภาพ<br><b>แผนภาพที่แปะ:</b> Patient presenting with secondary amenorrhea &amp; negative pregnancy test → <b>Check TSH &amp; PRL levels</b> → แยก 3 ทาง · (1) Both normal → Progestogen challenge test → Withdrawal bleed → Normogonadotropic hypogonadism / No withdrawal bleed → Estrogen/Progestogen challenge test → No withdrawal bleed → Outflow tract obstruction / Withdrawal bleed → Check FSH &amp; LH levels → FSH &gt;20 IU/L &amp; LH &gt;40 IU/L → Hypergonadotropic hypogonadism / FSH &amp; LH &lt;5 IU/L → Perform MRI to evaluate for pituitary tumor → Normal MRI → hypogonadotropic hypogonadism · (2) Normal PRL, abnormal TSH → Thyroid disease · (3) Normal TSH, abnormal PRL → PRL ≤100 ng/ml → Consider other causes (table 2) / PRL &gt;100 ng/ml → MRI to evaluate for prolactinoma → Negative MRI → Consider other causes (table 2)",
+  "interp": "หญิงเคยคลอดบุตร <b>ไม่มีน้ำนมและประจำเดือนไม่มา</b> หลังคลอด = ต่อมใต้สมองส่วนหน้าทำงานลดลง เข้ากับ <b>Sheehan syndrome</b> — ถามการตรวจเลือดที่ช่วยวินิจฉัย",
+  "why": "ต่อมใต้สมองโตขึ้นในครรภ์จึงต้องการเลือดมาก เมื่อ<b>ตกเลือดหลังคลอดจนช็อก</b>ต่อมส่วนหน้าขาดเลือดตาย เซลล์ที่สร้าง GH และ prolactin มักเสียก่อน ทำให้<b>ไม่มีน้ำนมเป็นอาการแรก</b> ตามด้วยประจำเดือนไม่มาจาก LH/FSH ต่ำ ในช้อยทั้งสี่ prolactin เป็นค่าเดียวที่อธิบายเรื่องน้ำนมโดยตรง และ<b>prolactin ต่ำชี้ว่าโรคอยู่ที่ต่อมใต้สมอง</b> จากนั้นตรวจฮอร์โมนตัวอื่นให้ครบและทำ MRI · คีย์ในไฟล์ตอบ B และเขียนว่า <b>\"มีลูก + hypopituitarism → Sheehan's syndrome\"</b>",
+  "wrong": {
+   "A": "FSH ช่วยแยกว่าเสียที่รังไข่หรือที่สมอง ใน Sheehan ค่าจะ<b>ต่ำหรือปกติอย่างไม่เหมาะสม</b> จึงไม่จำเพาะและไม่อธิบายเรื่องน้ำนม — จะถูกถ้าเป็นหญิง 34 ปี <b>ประจำเดือนหาย วูบวาบ ช่องคลอดแห้ง</b> สงสัยรังไข่หยุดก่อนวัย",
+   "C": "Estrogen ต่ำได้ทั้งโรครังไข่ ต่อมใต้สมอง และ hypothalamus <b>จึงบอกตำแหน่งโรคไม่ได้</b> — ไม่มีสถานการณ์ใดที่ estradiol ค่าเดียววินิจฉัยเหตุของประจำเดือนขาดได้ เพราะ<b>ต้องอ่านคู่กับ FSH</b> เสมอ",
+   "D": "TFT ควรตรวจร่วมเพราะ Sheehan มี central hypothyroidism ได้ แต่<b>ไม่อธิบายน้ำนมไม่มา</b> — จะถูกถ้าเป็นหญิง 35 ปี ประจำเดือนผิดปกติ <b>ขี้หนาว อ้วนขึ้น คอโต</b> ท้องผูก และให้นมลูกได้ตามปกติ"
+  },
+  "trap": "อ่าน agalactorrhea เป็น galactorrhea แล้วคิดถึง prolactinoma — <b>ตัว a นำหน้าแปลว่าไม่มีน้ำนม</b> โรคคนละขั้ว ตรวจตัวเดียวกันแต่ <b>prolactin ต่ำ = Sheehan · สูง = prolactinoma</b>",
+  "summary": [
+   "ไม่มีน้ำนมหลังคลอด + ประจำเดือนไม่กลับมา → <b>Sheehan syndrome</b> → ตรวจ prolactin แล้วดูทั้งต่อม",
+   "เหตุ: <b>PPH รุนแรงจนช็อก</b> ทำให้ anterior pituitary ที่โตขึ้นในครรภ์ขาดเลือด",
+   "อาการเรื้อรัง: <b>อ่อนเพลีย ขนรักแร้และหัวหน่าวร่วง</b> ขี้หนาว โซเดียมต่ำ มักวินิจฉัยช้าไปหลายปี",
+   "ตรวจแกนอื่นให้ครบ: <b>cortisol เช้าและ free T4</b> สำคัญที่สุด ตามด้วย TSH, FSH/LH, estradiol, IGF-1",
+   "MRI ระยะหลังเห็น <b>empty หรือ partially empty sella</b>",
+   "รักษา: ให้ <b>hydrocortisone ก่อน levothyroxine</b> เสมอ เพื่อกัน adrenal crisis",
+   "Prolactin สูง: แยก <b>ตั้งครรภ์ ยา hypothyroid</b> ก่อน แล้วจึง MRI หา prolactinoma"
+  ],
+  "opinion": "เห็นด้วยกับคีย์ B <b>มั่นใจปานกลางถึงสูง</b> โจทย์ไม่ได้บอกประวัติตกเลือด และฉบับลายมือระบายทับตัว a เหมือนอ่านเป็น galactorrhea แต่<b>อ่านทางไหนก็ต้องส่ง prolactin</b> คำตอบจึงไม่เปลี่ยน",
+  "mnemonic": "<b>\"Sheehan: ตกเลือด → ไม่มีนม ไม่มีเมนส์ ไม่มีแรง\"</b>",
+  "guide": "Karaca Z, et al. Sheehan syndrome. Nat Rev Dis Primers 2016;2:16092; Endocrine Society Clinical Practice Guideline: Hormonal Replacement in Hypopituitarism in Adults (2016)",
+  "variants": [
+   "หญิง 28 ปี ประจำเดือนหาย น้ำนมไหล prolactin 250 ng/mL ไม่ตั้งครรภ์ → <b>MRI pituitary</b>",
+   "Sheehan: cortisol ต่ำและ free T4 ต่ำ เริ่มยาตัวใดก่อน → <b>hydrocortisone</b>",
+   "หญิงขูดมดลูกหลังแท้ง ประจำเดือนไม่มา ให้ E+P แล้วไม่มีเลือด → <b>Asherman syndrome</b>",
+   "หญิงกิน risperidone น้ำนมไหล ประจำเดือนขาด → <b>hyperprolactinemia จากยา</b>"
+  ]
+ },
+ "2023|Apr|OB-GYN 21": {
+  "ans": "D",
+  "tags": [
+   "2.3.14 Genitourinary",
+   "2.3.2 Neoplasm"
+  ],
+  "face": [
+   [
+    "knl23a_0421",
+    612,
+    240,
+    708,
+    262
+   ]
+  ],
+  "notes": "<b>โจทย์ที่พิมพ์ในไฟล์ (หน้า 61):</b> {{GRAY}}<br><b>คีย์ (หน้า 60):</b> <b>D</b> · คนนี้มี risk (obese) ให้ทำ endometrial sampling เลย<br><b>สไลด์ที่แปะ:</b> หัวข้อ \"Transvaginal Ultrasound\" · <b>Premenopause</b>: No standard threshold for abnormal ET · <b>Postmenopause</b>: ET &gt;4 mm with PMB → Evaluate EM tissue; ET ≤4 mm with PMB → No further evaluation · แต่ถ้ามี risk factors &amp; clinical CA endometrium อื่นๆ คือ <b>Obesity, PCOS, Chronic anovulation, Unopposed estrogen, IMB, Persistent AUB not response to medication</b> (ตัวแดง) ให้ตรวจ endometrial tissue ด้วย โดยไม่สนความหนา ET<br><b>ไฟล์โจทย์ฉบับที่มีลายมือ:</b> วงข้อ <b>D</b> เขียน \"Gold standard\" · วงเส้นประที่ข้อ C · วงเลขข้อ เขียน \"- Post-menopause ?\" เหนืออายุ 49 · ไฮไลต์ scanty vaginal bleeding, NILM (เขียน \"Negative\"), most appropriate management · ข้อความที่แปะ (ขีดเส้นใต้คำว่า หรือ): สามารถเลือกใช้ TVUS เพื่อประเมิน ET <b>หรือ</b> office endometrial biopsy ในการประเมินเบื้องต้นก็ได้ แนะนำให้ประเมินจาก TVUS ค่ามากกว่า 4 มิลลิเมตร ควรได้รับการส่งตรวจทางชิ้นเนื้อเพิ่มเติม เว้นแต่ในกรณีที่ผู้ป่วยมีความเสี่ยงของ endometrial carcinoma อาจเลือกเก็บชิ้นเนื้อในการประเมินเลยก็ได้ (Ref: เว็บสูตินรีมช.)<br><b>แผนภาพที่แปะ (Ref: RTCOG):</b> สตรีหลังวัยหมดระดูที่มีเลือดออกทางโพรงมดลูก → ประเมินปัจจัยเสี่ยงของมะเร็งเยื่อบุโพรงมดลูก: มีบุตรยาก, หมดระดูช้า (ตั้งแต่อายุ 52 ปีขึ้นไป), น้ำหนักเกินเกณฑ์ตั้งแต่ 15 กิโลกรัมขึ้นไป, ได้รับยาฮอร์โมนเอสโตรเจนเพียงอย่างเดียว, ได้รับยา tamoxifen · <b>ไม่มีปัจจัยเสี่ยง</b> → สุ่มตัดชิ้นเนื้อจากโพรงมดลูก (ไฮไลต์) หรือ วัดความหนาของเยื่อบุโพรงมดลูกด้วยคลื่นความเสี่ยงสูง (ไฮไลต์) → &lt;5 มิลลิเมตร → ติดตามอาการทุก 3-6 เดือน → มีเลือดออกซ้ำ → สุ่มตัดชิ้นเนื้อ / ≥5 มิลลิเมตร → สุ่มตัดชิ้นเนื้อจากเยื่อบุโพรงมดลูก · <b>มีปัจจัยเสี่ยง</b> → สุ่มตัดชิ้นเนื้อจากเยื่อบุโพรงมดลูก (ไฮไลต์) → ชิ้นเนื้อไม่เพียงพอในการอ่านและแปลผล หรือผลชิ้นเนื้อเป็น endometrial hyperplasia → ขูดมดลูกแบบแยกส่วน",
+  "interp": "หญิง 49 ปี <b>อ้วน เลือดออกกะปริบกะปรอยต่อเนื่อง 3 เดือน</b> ไม่ได้ใช้ฮอร์โมน ตรวจภายในและ Pap smear ปกติ = AUB ที่<b>เสี่ยงต่อ hyperplasia และมะเร็งเยื่อบุโพรงมดลูก</b> — ถามขั้นต่อไป",
+  "why": "ไขมันเปลี่ยน androgen เป็น estrogen ตลอดเวลา ขณะที่วัยนี้ไข่ตกไม่สม่ำเสมอจึงขาด progesterone เยื่อบุถูกกระตุ้นฝ่ายเดียวจน<b>หนาผิดปกติและกลายเป็นมะเร็งได้</b> เกณฑ์ที่ใช้คือ <b>AUB อายุ ≥45 ปี หรืออายุน้อยกว่าแต่มีปัจจัยเสี่ยง ให้ตรวจชิ้นเนื้อเป็นขั้นแรก</b> ซึ่งรายนี้เข้าทั้งสองข้อ ส่วน ultrasound วัดความหนาไม่มีจุดตัดที่ใช้ได้ก่อนหมดระดู และ<b>Pap ปกติไม่ตัดโรคในโพรงมดลูก</b> · คีย์ในไฟล์ตอบ D และเขียนว่า <b>\"มี risk (obese) ให้ทำ endometrial sampling เลย\"</b>",
+  "wrong": {
+   "A": "FSH แกว่งมากช่วงใกล้หมดระดู และ<b>ไม่บอกว่าเยื่อบุเป็นมะเร็งหรือไม่</b> จึงไม่เปลี่ยนแผน — จะถูกถ้าเป็นหญิง 36 ปี <b>ประจำเดือนขาด 6 เดือน วูบวาบ</b> ต้องแยกรังไข่หยุดก่อนวัย (ใช้ FSH คู่ estradiol)",
+   "B": "Cyclic progestin ทำให้เลือดหยุดได้แต่<b>บังอาการของมะเร็งที่ยังไม่ได้ตรวจ</b> ต้องได้ชิ้นเนื้อก่อน — จะถูกถ้าเป็นหญิง 22 ปี ผอม <b>ประจำเดือนห่างจากไข่ไม่ตก</b> ไม่มีปัจจัยเสี่ยงและไม่ต้องคุมกำเนิด",
+   "C": "TVS ดูรอยโรคโครงสร้างได้ แต่<b>ก่อนหมดระดูความหนาไม่มีเกณฑ์ตัดมะเร็ง</b> แม้ผลบางก็ยังต้องเก็บชิ้นเนื้อเพราะอ้วน — จะถูกถ้าเป็นหญิง 35 ปี <b>ประจำเดือนมามากเป็นรอบ มดลูกโต</b> สงสัย myoma",
+   "E": "ตัดมดลูกก่อนรู้ผลชิ้นเนื้อ<b>เสี่ยงผ่าผิดวิธี</b>เมื่อเป็นมะเร็ง เพราะต้องวาง staging ก่อน — จะถูกถ้าเป็นหญิง 50 ปี มีบุตรพอแล้ว <b>ชิ้นเนื้อเป็น atypical hyperplasia</b>"
+  },
+  "trap": "เห็น <b>Pap smear NILM</b> แล้วสบายใจ หรือเลือก TVS เพราะไม่เจ็บตัว — Pap คัดกรอง<b>ปากมดลูก ไม่ใช่เยื่อบุโพรงมดลูก</b> และเกณฑ์ 4 มม.ใช้เฉพาะหลังหมดระดู ไม่ใช่หญิง 49 ปีที่ยังไม่แน่ชัด",
+  "summary": [
+   "AUB <b>อายุ ≥45 ปี</b> → <b>endometrial sampling</b> เป็นการตรวจเนื้อเยื่อขั้นแรก",
+   "อายุ &lt;45 ปีเก็บชิ้นเนื้อเมื่อ <b>อ้วน, PCOS, unopposed estrogen</b> หรือรักษาด้วยยาแล้วไม่หาย",
+   "ก่อนอื่นต้อง<b>ตัดการตั้งครรภ์</b> ดู CBC และส่องดูว่าเลือดมาจากโพรงมดลูกจริง",
+   "PALM-COEIN: โครงสร้าง <b>polyp, adenomyosis, leiomyoma, malignancy</b> · ส่วน COEIN เช่น ไข่ไม่ตก เลือดแข็งตัวผิดปกติ และยา",
+   "หลังหมดระดู: ACOG 2026 ให้ทำ <b>TVS ร่วมกับชิ้นเนื้อ</b>ในส่วนใหญ่ เดิมใช้ ET ≤4 มม.ไม่ต้องตัด",
+   "ชิ้นเนื้อไม่พอหรือปกติแต่ยังเลือดออก → <b>hysteroscopy + เก็บชิ้นเนื้อ</b>",
+   "Hyperplasia ไม่มี atypia → <b>LNG-IUS</b> · มี atypia → <b>ตัดมดลูก</b>"
+  ],
+  "opinion": "เห็นด้วยกับคีย์ D <b>มั่นใจสูง</b> ฉบับลายมือก็วง D แต่ลังเลกับ TVS ไม่ว่าจะนับเป็นก่อนหรือหลังหมดระดู <b>ความอ้วนทำให้ต้องได้ชิ้นเนื้อ</b> แผนภาพ RTCOG ที่แปะก็ให้ตัดชิ้นเนื้อเมื่อมีปัจจัยเสี่ยง",
+  "mnemonic": "<b>\"45 ขึ้นไป หรืออ้วน เลือดออกแปลก → ขอชิ้นเนื้อก่อน\"</b>",
+  "guide": "ACOG Practice Bulletin No. 128: Diagnosis of Abnormal Uterine Bleeding in Reproductive-Aged Women (2012, reaffirmed); ACOG Clinical Practice Update: Evaluation of Postmenopausal Bleeding (2026)",
+  "variants": [
+   "หญิง 34 ปี BMI 41 PCOS เลือดออกยาว 2 เดือน → <b>endometrial sampling</b>",
+   "หญิง 60 ปี กิน tamoxifen มีเลือดออกครั้งเดียว → <b>ตรวจชิ้นเนื้อเยื่อบุโพรงมดลูก</b>",
+   "หญิง 49 ปี ชิ้นเนื้อเป็น hyperplasia ไม่มี atypia → <b>LNG-IUS แล้วตรวจชิ้นเนื้อซ้ำ</b>",
+   "หญิง 30 ปี เลือดออกหลังมีเพศสัมพันธ์ เห็นก้อนที่ปากมดลูก → <b>ตัดชิ้นเนื้อปากมดลูก</b>"
+  ]
+ },
+ "2023|Apr|OB-GYN 22": {
+  "ans": "E",
+  "tags": [
+   "2.3.14 Genitourinary",
+   "2.3.1 Infectious & parasitic"
+  ],
+  "notes": "<b>โจทย์ที่พิมพ์ในไฟล์ (หน้า 61):</b> {{GRAY}}<br><b>คีย์ (หน้า 60):</b> <b>E</b> · Ddx: Labial abscess → I&amp;D · Bartholin abscess → marsupialization<br><b>ไฟล์โจทย์ฉบับที่มีลายมือ:</b> วงข้อ <b>E</b> · กากบาทข้อ D · ไฮไลต์ 20, swollen right vulva for 3 days, painful while walking, 3 cm fluctuated mass and marked tenderness at right vulva<br><b>ข้อความตำราที่แปะ:</b> การรักษา <b>Bartholin abscess นิยมใช้การทำ incision &amp; drainage (I&amp;D) เพื่อลดอาการปวด ร่วมกับการให้ยาปฏิชีวนะ</b> (ไฮไลต์เหลือง) บางแห่งแนะนำให้ใส่ Word catheter ไว้ประมาณ 4 สัปดาห์ เพื่อให้เกิดเป็นทางเชื่อม (epithelized tract) คาดหวังเพื่อลดการอุดตันของท่อซ้ำ ส่วนการรักษา <b>Bartholin duct cyst นิยมใช้วิธี marsupialization</b> (ไฮไลต์เขียว)",
+  "interp": "หญิง 20 ปี <b>vulva ขวาบวมปวดมาก 3 วัน เดินแล้วเจ็บ</b> ตรวจพบก้อน 3 ซม. fluctuation และกดเจ็บชัด = <b>ฝีที่ vulva (Bartholin หรือ labial abscess)</b> — ถามการรักษาที่เหมาะที่สุด",
+  "why": "Fluctuation แปลว่า<b>มีหนองขังเป็นโพรงแล้ว</b> ยาเข้าโพรงหนองได้น้อย จึงต้องเปิดระบายก่อนไม่ว่าต้นเหตุจะเป็นต่อม Bartholin ที่ 4 หรือ 8 นาฬิกา หรือฝีของ labia ในฝี Bartholin ควรกรีด<b>ด้าน mucosa ใกล้รูเปิดเดิม</b> แล้วใส่ Word catheter ราว 4 สัปดาห์หรือทำ marsupialization เพื่อลดการเป็นซ้ำ ยาปฏิชีวนะเสริมเมื่อมี cellulitis ไข้ ตั้งครรภ์ หรือภูมิต่ำ · คีย์ในไฟล์ตอบ E และแยกว่า <b>labial abscess → I&amp;D · Bartholin abscess → marsupialization</b>",
+  "wrong": {
+   "A": "Wide excision ตัดเนื้อกว้างสำหรับ<b>มะเร็งหรือรอยโรคก่อนมะเร็ง</b> ทำขณะอักเสบจะเลือดออกมากและเสียเนื้อโดยไม่จำเป็น — จะถูกถ้าเป็นหญิง 60 ปี <b>แผลแข็งที่ vulva ชิ้นเนื้อเป็น melanoma</b>",
+   "B": "เจาะดูดเอาหนองออกได้ชั่วคราว แต่<b>รูปิดเร็วจึงกลับเป็นซ้ำบ่อย</b> — จะถูกถ้าเป็นหญิง 28 ปี ฝีเต้านมขณะให้นม <b>ขนาด 3 ซม. ผิวหนังยังดี</b> ซึ่งดูดด้วยเข็มผ่าน ultrasound เป็นวิธีแรก",
+   "C": "Incision biopsy ใช้หามะเร็ง แต่หญิง 20 ปีที่ก้อน<b>เจ็บเฉียบพลันและมีหนอง</b>ไม่ใช่ลักษณะมะเร็ง — จะถูกถ้าเป็นหญิง 55 ปี <b>ก้อนแข็งที่ตำแหน่ง Bartholin ไม่เจ็บ</b> โตช้า ๆ 6 เดือน",
+   "D": "ยาทาซึมไม่ถึงโพรงหนองลึกใต้ผิวหนัง <b>จึงไม่ช่วยเมื่อเป็นฝีแล้ว</b> — จะถูกถ้าเป็นหญิง 20 ปีหลังโกนขน มี<b>ตุ่มหนองเล็กที่รูขุมขนกระจายตื้น ๆ</b> ไม่มีก้อน (folliculitis)"
+  },
+  "trap": "จำว่า Bartholin ต้อง marsupialization แล้วหาช้อยไม่เจอจนลังเล — หลักของฝีทุกแบบคือ<b>เปิดระบาย</b> ช้อยที่ตรงคือ I&amp;D ส่วน <b>catheter หรือ marsupialization เป็นวิธีกันเป็นซ้ำ</b>",
+  "summary": [
+   "ก้อน vulva เจ็บ + <b>fluctuation</b> = ฝี → <b>incision and drainage</b> โดยไม่ต้องรอผลเพาะเชื้อ",
+   "Bartholin gland อยู่ที่ <b>4 และ 8 นาฬิกา</b> ท่อเปิดที่ vestibule ตันแล้วเกิดถุงน้ำหรือฝี",
+   "กรีดด้าน <b>mucosa</b> แล้วใส่ <b>Word catheter ราว 4 สัปดาห์</b> หรือ marsupialization",
+   "ถุงน้ำเล็กไม่มีอาการ → <b>ไม่ต้องรักษา</b> · เป็นซ้ำหลายครั้ง → marsupialization หรือตัดต่อม",
+   "เชื้อมักหลายชนิด: <b>E. coli, anaerobe, S. aureus</b> · ส่งตรวจ gonorrhea/chlamydia เมื่อมีความเสี่ยง",
+   "ให้ antibiotic เมื่อมี <b>cellulitis, ไข้, ตั้งครรภ์, ภูมิต่ำ</b> หรือเสี่ยงติดเชื้อ MRSA",
+   "อายุ <b>≥40 ปีหรือก้อนแข็ง</b> → ตัดชิ้นเนื้อหา Bartholin gland carcinoma"
+  ],
+  "opinion": "เห็นด้วยกับคีย์ E <b>มั่นใจสูง</b> สองแหล่งตรงกัน แต่คีย์เขียนว่า Bartholin abscess ใช้ marsupialization ส่วนตำราที่แปะบอกว่า<b>ฝีใช้ I&amp;D และถุงน้ำใช้ marsupialization</b> ซึ่งใกล้ทางปฏิบัติมากกว่า",
+  "mnemonic": "<b>\"นุ่มกดเจ็บ = กรีด · ใส่สาย 4 สัปดาห์ กันซ้ำ\"</b>",
+  "guide": "Lee WA, Wittler M. Bartholin Gland Cyst (StatPearls); Williams Gynecology 4th ed. 2020 (Benign disorders of the lower genital tract)",
+  "variants": [
+   "หญิง 30 ปี ถุงน้ำ Bartholin 1.5 ซม. ไม่เจ็บ พบโดยบังเอิญ → <b>ไม่ต้องรักษา นัดดูอาการ</b>",
+   "หญิง 27 ปี ฝี Bartholin เป็นซ้ำครั้งที่ 3 หลังใส่ Word catheter → <b>marsupialization</b>",
+   "หญิงเบาหวาน vulva บวมม่วง ปวดมาก มี crepitus ช็อก → <b>ผ่าตัด debridement ด่วน</b>",
+   "หญิง 58 ปี ก้อนแข็งที่ 8 นาฬิกา ไม่เจ็บ โตช้า → <b>ตัดชิ้นเนื้อ</b>"
+  ]
+ },
+ "2023|Apr|OB-GYN 23": {
+  "ans": "C",
+  "tags": [
+   "2.3.14 Genitourinary",
+   "2.3.1 Infectious & parasitic"
+  ],
+  "notes": "<b>โจทย์ที่พิมพ์ในไฟล์ (หน้า 61):</b> {{GRAY}}<br><b>คีย์ (หน้า 60):</b> <b>C</b> · Contact bleeding with \"itchiness\" = Trichomonas · ใน BV ไม่เจอ contact bleeding · Wet smear อาจเจอ pear-shaped trophozoite แต่ไม่เจอไม่ rule out<br><b>ไฟล์โจทย์ฉบับที่มีลายมือ:</b> วงข้อ <b>C</b> · ไฮไลต์ white-grayish, foul smell vaginal discharge และ itchiness · ขีดเส้นใต้แดง contact bleeding at cervix เขียน \"strawberry cervix ?\" · ขีดเส้นใต้น้ำเงิน numerous PMNs · ข้อความแดงด้านซ้าย \"Trichomonas vaginalis 1.itchiness 2.+- white grayish foul smell discharge most common : gray-greenish 3.+- contact bleeding → strawberry cervix 4.numerous PMN → ปกติ BV ไม่เห็น PMN\"<br><b>ตารางที่แปะ:</b> หัวข้อ \"Common Vaginal Infections\"<br>• <b>Bacterial vaginosis</b> — Gardnerella vaginalis, Mycoplasma hominis, other anaerobes · Discharge, bad odor – gets worsen after intercourse · Gray-white/yellow, increased amount · Risk: self-douching, intrauterine device (↓ GU flora - lactobacilli) · Amsel's criteria (&gt;3/4): 1. clue cell &gt;20% 2. pH &gt;4.5 3. Positive Whiff test 4. Whittish discharge · Treatment: Metronidazole 400 mg 1x3 for 7 d; 0.75% metronidazole gel 5 g Vg OD hs for 5 d; Clindamycin cream 2% 5 g Vg OD hs for 5 d (ไม่ต้อง treat partner)<br>• <b>Candidiasis</b> — Candida albicans (สัมพันธ์กับ glycogen ในช่องคลอดที่เพิ่มขึ้น) · Itching, irritation, burning sensation, dyspareunia, erythema · White, curd-like discharge · Risk: corticosteroid, OCP, pregnant, DM, obese, CMI defect, broad spectrum ATB, persistent moisture · 1. Pseudohyphae ± hyphae (10% KOH) 2. Culture: SDA agar 3. pH &lt;4.5 · Treatment: Clotrimazole 100 mg Vg suppository for 6-7 d (หรือ 200 mg for 3 d หรือ 500 mg single dose); Fluconazole 200 mg PO single dose; Itraconazole 400 mg PO bid นาน 1 วัน (รักษาคู่นอน ถ้ามีอาการ)<br>• <b>Trichomoniasis</b> — Trichomonas vaginalis · discharge, bad odor; dyspareunia, dysuria; <b>Strawberry cervix</b> · Gray-green, frothy, increased amount · Risk: sexual contacts, fomites · Wet mount prep. or Giemsa – flagellated + jerky movement ** Whiff test +ive ได้; Culture: CPLM or Diamond's, FW media · Treatment: Metronidazole or Tinidazole PO 2 g. single dose (<b>ต้อง treat partner</b>); ถ้าไม่ดีขึ้น Metronidazole 400 mg tid for 7 days หรือ 500 mg bid for 7 d.<br><b>ลายมือบนตาราง:</b> \"* sq &gt; WBC: 1. Normal 2. BV 3. Fungus\" · BV: วง osis \"ไม่เกิด infection ที่ช่องคลอด ∴ very few white cell\", \"ไม่คัน **\", \"fishy\", \"ไม่พบ WBC ∵ ไม่มี infection\", \"clue cell ขอบเซลล์มีจุดๆ\", \"of HPF ดู 10 ตัว clue cell 2 ตัว\", \"ไม่มี RBC ปน\", \"หยด KOH ได้กลิ่น amine\", \"~normal\", \"Gold standard: Nugent criteria\", \"ADR: disulfuram\", \"bid child, tid adult\" · ใต้ Diagnostic criteria \"* from speculum * ระวัง RBC = เบส, NSS: pH 7, พสพ? semen = เบส\" · Candida: \"DMPA\", \"poor immune\", \"vaginal douche\" (ขีดฆ่า), \"ไม่เปลี่ยนผ้าอนามัยระวัง!!\", \"wet smear\", \"4. PCR\", \"เอาตรง curd ไปตรวจ\" · Trichomonas: \"STD + พบในคนเท่านั้น ∴ ต้องรักษาคู่นอน\", \"itching vagina\", \"มีฟอง + คันมาก\", \"ชอบ H ∴ ไม่ค่อยติดใน infant, neonate, post-menopause\", \"public toilet, sauna, swimming pool, cloths, towel\" · ใต้ตาราง \"Ix: 1. Wet mount WBC 0-1 2. Gram relative absence of Lactobacilli\"",
+  "interp": "ตกขาวเทาเหม็นและคัน <b>ปากมดลูกเลือดออกง่ายเมื่อแตะ</b> และ wet smear มี PMN จำนวนมาก = <b>ช่องคลอดและปากมดลูกอักเสบ</b> ไม่ใช่แค่เชื้อเสียสมดุล — ถามเชื้อที่เป็นสาเหตุ",
+  "why": "สีเทาและกลิ่นเหม็นพบได้ทั้ง BV และ trichomoniasis ตัวแยกคือ<b>มีการอักเสบหรือไม่</b> BV เกิดจาก lactobacilli ลดลง ผนังช่องคลอดไม่อักเสบ จึง<b>ไม่คัน PMN น้อย และปากมดลูกปกติ</b> ส่วน Trichomonas vaginalis เกาะและทำลายเซลล์เยื่อบุ ทำให้คัน เม็ดเลือดขาวมาก และมีจุดเลือดออกที่ปากมดลูก (strawberry cervix) การไม่เห็นตัวเชื้อใน smear ไม่ตัดโรค เพราะ <b>wet mount ไวเพียง 44–68%</b> ควรส่ง NAAT · คีย์ในไฟล์ตอบ C และเขียนว่า <b>\"ใน BV ไม่เจอ contact bleeding\"</b>",
+  "wrong": {
+   "A": "Gardnerella พบใน BV ซึ่งตกขาวเทาเหม็นเหมือนกัน แต่<b>ไม่คัน ไม่มี PMN มาก</b> และแตะปากมดลูกแล้วไม่มีเลือด — จะถูกถ้าเป็นหญิง 28 ปี ตกขาวเทาบางกลิ่นคาว <b>clue cell &gt;20% เม็ดเลือดขาว 0–1 ตัว</b>",
+   "B": "Chlamydia ทำให้ปากมดลูกอักเสบ เลือดออกง่ายและ PMN มากได้ แต่เป็น<b>มูกปนหนองจาก endocervix ไม่เหม็นไม่คัน</b> — จะถูกถ้าเป็นหญิง 21 ปี <b>มูกเหลืองออกจากรูปากมดลูก</b> ผนังช่องคลอดปกติ",
+   "D": "Candida คันมากก็จริง แต่ตกขาวเป็น<b>ก้อนขาวคล้ายนมบูด ไม่เหม็น</b> pH ปกติ และปากมดลูกไม่เลือดออกง่าย — จะถูกถ้าเป็นหญิงเบาหวาน คันมาก vulva แดงแตก <b>KOH พบ pseudohyphae</b>"
+  },
+  "trap": "เห็นคำว่า homogeneous white-grayish กับกลิ่นเหม็นแล้วตอบ Gardnerella ทันที — ต้องดูต่อว่า<b>มีการอักเสบไหม</b> เมื่อมี <b>คัน + PMN มาก + contact bleeding</b> ครบ ให้ย้ายไป Trichomonas",
+  "summary": [
+   "ตกขาวเหม็น + <b>คัน + PMN มาก + ปากมดลูกเลือดออกง่าย</b> → Trichomonas vaginalis",
+   "BV: <b>ไม่คัน ไม่อักเสบ</b> เม็ดเลือดขาวน้อย clue cell &gt;20% pH &gt;4.5 whiff test บวก (Amsel ≥3 ใน 4)",
+   "Candida: <b>คันมาก ก้อนขาว ไม่เหม็น</b> pH ≤4.5 พบ hyphae ใน KOH",
+   "Trichomonas: pH &gt;4.5 <b>ตัวรูปลูกแพร์มี flagella เคลื่อนที่กระตุก</b> · wet mount ลบไม่ตัดโรค วิธีที่ไวที่สุดคือ NAAT",
+   "รักษาหญิง: <b>metronidazole 500 mg วันละ 2 ครั้ง 7 วัน</b> · คู่นอนชาย 2 g ครั้งเดียว",
+   "ต้อง<b>รักษาคู่นอนพร้อมกัน</b> งดเพศสัมพันธ์จนหายทั้งคู่ และตรวจซ้ำที่ 3 เดือน",
+   "เป็นโรคติดต่อทางเพศสัมพันธ์ ให้ตรวจ <b>HIV, syphilis, gonorrhea, chlamydia</b> ร่วมด้วยทุกราย"
+  ],
+  "opinion": "เห็นด้วยกับคีย์ C <b>มั่นใจปานกลาง</b> สองแหล่งตรงกัน แต่ลักษณะตกขาวเหมือน BV และโจทย์ไม่ให้ clue cell หรือ pH ในชีวิตจริงควรส่ง <b>NAAT หา Trichomonas, chlamydia, gonorrhea</b> พร้อมกัน เพราะพบร่วมกันได้",
+  "mnemonic": "<b>\"BV: เหม็นไม่คัน · Candida: คันไม่เหม็น · Trich: ทั้งเหม็นทั้งคัน\"</b>",
+  "guide": "CDC Sexually Transmitted Infections Treatment Guidelines 2021 (Trichomoniasis; Bacterial vaginosis)",
+  "variants": [
+   "ตกขาวเทาบาง กลิ่นคาวหลังมีเพศสัมพันธ์ ไม่คัน whiff บวก → <b>bacterial vaginosis</b>",
+   "หญิง wet mount ไม่พบเชื้อ แต่ปากมดลูกเป็น strawberry cervix ส่งอะไร → <b>NAAT หา T. vaginalis</b>",
+   "หญิงเพิ่งกิน amoxicillin 10 วัน คันช่องคลอด ตกขาวเป็นก้อน → <b>candidiasis</b>",
+   "สามีของหญิงที่เป็น trichomoniasis ไม่มีอาการ → <b>metronidazole 2 g ครั้งเดียว</b>"
+  ]
+ },
+ "2023|Apr|OB-GYN 24": {
+  "ans": "C",
+  "tags": [
+   "2.3.14 Genitourinary",
+   "2.3.1 Infectious & parasitic"
+  ],
+  "flag": "ไฟล์เฉลยตอบ C · ฉบับลายมือวงทั้ง A และ C — เว็บตอบ C",
+  "notes": "<b>โจทย์ที่พิมพ์ในไฟล์ (หน้า 62):</b> {{GRAY}}<br><b>คีย์ (หน้า 60):</b> <b>C</b> · Mucopurulent discharge, numerous PMN without organism · Dx C. trachomatis · Rx Doxycycline<br><b>ไฟล์โจทย์ฉบับที่มีลายมือ:</b> วงเลขข้อ และวงทั้งข้อ <b>A</b> กับข้อ <b>C</b> · เขียน \"สงสัย gc , chlamydia คิดว่าควรจะต้องรักษาทั้งคู่\" ลูกศรชี้ไปหน้าตำรา · ไฮไลต์ 25, yellowish vaginal discharge for 5 days, mucopurulent discharge with contact bleeding at cervix · เหนือโจทย์มีลายมือแดงถูกตัดขอบ [อ่านไม่ออก]<br><b>หน้าตำราที่แปะ (หน้า 368):</b> <b>การวินิจฉัยโรคและการสืบค้น</b> — ในรายที่มีการติดเชื้อทั้งสองชนิดนี้ จะพบว่ามีเซลล์เม็ดเลือดขาวมากกว่า 10 เซลล์ต่อกำลังขยายสูงจากการตรวจ wet mount ดังนั้นถ้าตรวจพบลักษณะดังกล่าวโดยตรวจไม่พบสาเหตุอื่น ๆ โดยเฉพาะเชื้อ Trichomonas vaginalis ควรส่งตรวจหาการติดเชื้อทั้งสองชนิดนี้ · การย้อมสีแกรมจาก endocervix เพื่อหา Neisseria gonorrhoeae (gram negative intracellular diplococci) มีความจำเพาะสูง แต่ความไวเพียงร้อยละ 50 และไม่สามารถย้อมเพื่อหา Chlamydia trachomatis · การเพาะเชื้อ N. gonorrhoeae ได้ผลดี แต่ C. trachomatis ต้องใช้น้ำยาพิเศษและได้ผลไม่ดี · วิธีที่ความไวสูงและนิยมแต่มีราคาแพง คือ <b>NAAT</b> ตรวจหาเชื้อทั้ง 2 ชนิด · <b>การดูแลรักษา</b> — N. gonorrhoeae: Ceftriaxone 250 มิลลิกรัม ฉีดเข้ากล้ามครั้งเดียว ร่วมกับ Azithromycin 1 กรัม ครั้งเดียว · C. trachomatis: Azithromycin 1 กรัม ครั้งเดียว หรือ <b>Doxycycline 100 มิลลิกรัม วันละ 2 ครั้ง 7 วัน</b> หรือ Erythromycin base 500 มิลลิกรัม วันละ 4 ครั้ง 7 วัน หรือ Levofloxacin 500 มิลลิกรัม วันละครั้ง 7 วัน หรือ Ofloxacin 300 มิลลิกรัม วันละ 2 ครั้ง 7 วัน",
+  "interp": "หญิง 25 ปี <b>มูกปนหนองจากปากมดลูกและแตะแล้วเลือดออก</b> ไม่มีกดเจ็บมดลูกหรือปีกมดลูก smear มี PMN มากแต่ไม่เห็นเชื้อ = <b>cervicitis ที่นึกถึง chlamydia</b> — ถามยาที่เหมาะที่สุด",
+  "why": "PMN มากโดยไม่เห็นตัว Trichomonas บอกว่าการอักเสบอยู่ที่ปากมดลูก และ <b>Chlamydia trachomatis อยู่ในเซลล์ ย้อมไม่ติด</b> จึงเข้ากับ \"without organisms\" การไม่มีกดเจ็บที่มดลูกและปีกมดลูกทำให้ยังไม่ใช่ PID ยาครอบคลุมตาม CDC คือ <b>doxycycline 100 mg วันละ 2 ครั้ง 7 วัน</b> ซึ่งได้ผลดีกว่า azithromycin ส่วน gonorrhea ให้เพิ่ม ceftriaxone เมื่อเสี่ยงสูงหรือชุมชนพบมาก แล้วส่ง <b>NAAT ทั้งสองเชื้อ</b> · คีย์ในไฟล์ตอบ C และเขียนว่า <b>Dx C. trachomatis → Rx doxycycline</b>",
+  "wrong": {
+   "A": "Ceftriaxone ฆ่า gonococcus แต่<b>ไม่ออกฤทธิ์ต่อ chlamydia</b> ให้เดี่ยว ๆ จึงไม่พอ ใช้เสริมเมื่อเสี่ยงสูง — จะถูกถ้าเป็นหญิง 23 ปี หนองจากปากมดลูกย้อมพบ <b>gram-negative intracellular diplococci</b> และ NAAT chlamydia ลบ",
+   "B": "Metronidazole รักษา BV และ Trichomonas ซึ่ง smear รายนี้<b>ไม่พบ clue cell หรือตัวเชื้อ</b> — จะถูกถ้าเป็นหญิง 25 ปี ตกขาวเป็นฟอง คัน และ <b>wet smear เห็นตัวมี flagella เคลื่อนที่</b>",
+   "D": "Ofloxacin เป็นยาทางเลือกในตำราเดิมของ chlamydia แต่<b>ไม่ใช่ตัวแรก</b>และ gonococcus ดื้อสูง — จะถูกถ้าเป็นหญิงไม่ตั้งครรภ์ ติดเชื้อ chlamydia ที่<b>แพ้ทั้ง doxycycline และ macrolide</b>",
+   "E": "Clindamycin คลุม anaerobe และใช้ใน BV <b>ไม่ใช่ยามาตรฐานของ cervicitis</b> — จะถูกถ้าเป็นหญิงที่เป็น <b>BV และแพ้ metronidazole</b> ตกขาวเทากลิ่นคาว clue cell บวก ปากมดลูกปกติ"
+  },
+  "trap": "เห็นหนองที่ปากมดลูกแล้วเลือก ceftriaxone เพราะกลัว gonorrhea — คำว่า <b>without organisms ใบ้ไปทาง chlamydia</b> และเมื่อเลือกได้ยาเดียวต้องเป็นตัวที่<b>คลุมเชื้อที่พบบ่อยกว่า</b>",
+  "summary": [
+   "Cervicitis: <b>มูกปนหนองที่ endocervix หรือแตะแล้วเลือดออกง่าย</b> มีอย่างใดอย่างหนึ่งก็วินิจฉัยได้",
+   "ยาครอบคลุม: <b>doxycycline 100 mg วันละ 2 ครั้ง 7 วัน</b> · ทางเลือก azithromycin 1 g",
+   "เพิ่ม <b>ceftriaxone 500 mg IM ครั้งเดียว</b> เมื่อเสี่ยง gonorrhea สูงหรือชุมชนพบมาก",
+   "มี <b>กดเจ็บมดลูก ปีกมดลูก หรือโยกปากมดลูกเจ็บ</b> → เป็น PID แล้ว ให้ยาหลายตัวนาน 14 วัน",
+   "ตั้งครรภ์ → <b>azithromycin 1 g</b> แทน doxycycline และทำ test of cure ราว 4 สัปดาห์",
+   "ส่ง <b>NAAT หา chlamydia, gonorrhea, Trichomonas</b> และตรวจ HIV กับ syphilis",
+   "รักษาคู่นอนใน <b>60 วันที่ผ่านมา</b> งดเพศสัมพันธ์ 7 วัน ตรวจซ้ำที่ 3 เดือน"
+  ],
+  "opinion": "เลือก C ตามไฟล์เฉลย <b>มั่นใจสูง</b> — ฉบับลายมือวงทั้ง A และ C เพราะอยากรักษาสองเชื้อ ซึ่งทำจริงได้เมื่อเสี่ยงสูง แต่<b>ถ้าเลือกได้ตัวเดียวคือ doxycycline</b> ตาม CDC 2021 ส่วนขนาด ceftriaxone 250 mg ในตำราที่แปะเก่าแล้ว",
+  "mnemonic": "<b>\"หนองไม่เห็นเชื้อ = chlamydia = doxy 7 วัน\"</b>",
+  "guide": "CDC Sexually Transmitted Infections Treatment Guidelines 2021 (Cervicitis; Chlamydial infections)",
+  "variants": [
+   "หญิงครรภ์ 20 สัปดาห์ NAAT chlamydia บวก → <b>azithromycin 1 g ครั้งเดียว</b>",
+   "หญิง 22 ปี ตกขาวหนอง โยกปากมดลูกเจ็บ ไข้ 38.5 °C → <b>ceftriaxone + doxycycline + metronidazole</b>",
+   "หญิง 24 ปี ปวดใต้ชายโครงขวาร่วมกับ PID → <b>Fitz-Hugh–Curtis syndrome</b>",
+   "ชาย 25 ปี ปัสสาวะแสบ หนองใส Gram stain ไม่พบ diplococci → <b>doxycycline 7 วัน</b>"
+  ]
+ },
+ "2023|Apr|OB-GYN 25": {
+  "ans": "B",
+  "tags": [
+   "2.3.14 Genitourinary",
+   "2.3.1 Infectious & parasitic"
+  ],
+  "notes": "<b>โจทย์ที่พิมพ์ในไฟล์ (หน้า 62):</b> {{GRAY}}<br><b>คีย์ (หน้า 60):</b> <b>B</b> · Frothy discharge + contact bleeding = Trichomonas (พี่จะไม่เป็นโรคอื่นเลย??)<br><b>ไฟล์โจทย์ฉบับที่มีลายมือ:</b> วงข้อ <b>B</b> · ไฮไลต์ 32, sexually active woman, odorous vaginal discharge, vaginal pruritus for a week, excoriated vulva, erythematous vaginal mucosa, frothy watery greyish discharge, inflamed cervix with contact bleeding · ขีดเส้นใต้แดง inflamed cervix with contact bleeding ลากลูกศรไปที่ข้อ B · ข้อความแดงด้านขวา \"<b>Cervicitis</b> • GC • NGC • T.vaginalis\"",
+  "interp": "หญิง 32 ปีมีเพศสัมพันธ์ <b>ตกขาวเหม็น คันจนเกา</b> ตรวจพบ<b>ตกขาวเป็นฟอง</b> ผนังช่องคลอดแดง และปากมดลูกอักเสบเลือดออกง่าย = vaginitis ร่วมกับ cervicitis — ถามเชื้อต้นเหตุ",
+  "why": "<b>ตกขาวเป็นฟอง</b>เกิดจากโปรโตซัวสร้างก๊าซ เป็นลักษณะที่ชี้ Trichomonas vaginalis มากที่สุดในช้อย เชื้อนี้ติดทั้งผนังช่องคลอดและปากมดลูก จึงเห็น<b>ผนังแดง คัน และปากมดลูกเลือดออกง่าย</b>พร้อมกัน ต่างจาก gonorrhea และ chlamydia ที่ติดเฉพาะ columnar cell ของ endocervix ผนังช่องคลอดจึงไม่แดง ยาซื้อเองส่วนใหญ่เป็นยาฆ่าเชื้อราแบบสอดจึงไม่ดีขึ้น ต้อง<b>กิน metronidazole และรักษาคู่นอน</b> · คีย์ในไฟล์ตอบ B และเขียนว่า <b>frothy discharge + contact bleeding = Trichomonas</b>",
+  "wrong": {
+   "A": "Gardnerella ใน BV ให้ตกขาวเทากลิ่นคาวได้ แต่<b>ผนังช่องคลอดไม่แดงและไม่คัน</b> — จะถูกถ้าเป็นหญิง 30 ปี <b>สวนล้างช่องคลอดบ่อย</b> ตกขาวเทาบางเคลือบผนัง กลิ่นแรงหลังร่วมเพศ เยื่อบุปกติ",
+   "C": "Gonococcus ทำให้<b>หนองข้นออกจากรูปากมดลูก</b> ไม่ใช่ตกขาวเป็นฟอง และไม่ทำให้ผนังช่องคลอดของผู้ใหญ่อักเสบ — จะถูกถ้าเป็นหญิง 24 ปี <b>หนองเขียวเหลืองที่ปากมดลูก ปัสสาวะแสบ</b> สามีมีหนองที่ท่อปัสสาวะ",
+   "D": "Chlamydia มัก<b>ไม่มีอาการหรือมีแค่มูกปนหนอง</b> ไม่คัน ไม่เหม็น ไม่เป็นฟอง — จะถูกถ้าเป็นหญิง 22 ปี ตรวจคัดกรองพบ<b>ปากมดลูกบวม แตะแล้วเลือดออก</b> ช่องคลอดปกติ smear ไม่พบเชื้อ",
+   "E": "Ureaplasma พบเป็นเชื้อประจำถิ่นในหญิงปกติได้มาก<b>จึงไม่นับเป็นเหตุของ vaginitis</b> — จะถูกถ้าเป็น<b>ชาย 26 ปี ท่อปัสสาวะอักเสบเรื้อรัง</b> ตรวจไม่พบ gonorrhea, chlamydia และ M. genitalium"
+  },
+  "trap": "เห็น inflamed cervix แล้วคิดถึงแค่ GC กับ chlamydia — <b>T. vaginalis ก็ทำให้ cervicitis ได้</b> ให้ดูผนังช่องคลอดด้วย ถ้า<b>แดง คัน และตกขาวเป็นฟอง</b> แปลว่าโรคไม่ได้อยู่แค่ที่ปากมดลูก",
+  "summary": [
+   "<b>ตกขาวเป็นฟอง + คัน + เหม็น</b> ในหญิงที่มีเพศสัมพันธ์ → Trichomonas vaginalis",
+   "Strawberry cervix เห็นด้วยตาเปล่าเพียงส่วนน้อย แต่<b>เห็นแล้วจำเพาะสูง</b> เห็นชัดขึ้นด้วย colposcope",
+   "Trichomonas ติด <b>squamous epithelium</b> ช่องคลอดและท่อปัสสาวะ · GC/CT ติด <b>columnar</b> ของ endocervix",
+   "ยาสอดฆ่าเชื้อราไม่ได้ผล · <b>metronidazole ต้องใช้ชนิดกิน</b> แบบทาไม่พอ",
+   "ดื้อหรือไม่หายหลังกินครบและคู่นอนรักษาแล้ว → <b>metronidazole หรือ tinidazole 2 g วันละครั้ง 7 วัน</b>",
+   "ตั้งครรภ์มีอาการ → <b>รักษาด้วย metronidazole 7 วัน</b> ได้ทุกไตรมาส ขนาดเดียวกับคนทั่วไป",
+   "ติดเชื้อนี้<b>เพิ่มโอกาสรับและแพร่ HIV</b> จึงต้องตรวจ STI อื่นด้วย"
+  ],
+  "opinion": "เห็นด้วยกับคีย์ B <b>มั่นใจสูง</b> สองแหล่งตรงกัน คำว่า frothy ทำให้ชัดกว่าโจทย์ที่ให้แค่ตกขาวเทาเหม็น หมายเหตุในคีย์ที่ถามว่าจะไม่เป็นโรคอื่นเลยหรือนั้นมีเหตุผล เพราะ<b>ติดเชื้อร่วมได้บ่อย</b>",
+  "mnemonic": "<b>\"Frothy + strawberry = Trich → กินยาทั้งคู่\"</b>",
+  "guide": "CDC Sexually Transmitted Infections Treatment Guidelines 2021 (Trichomoniasis)",
+  "variants": [
+   "หญิงครรภ์ 14 สัปดาห์ ตกขาวเป็นฟอง คัน wet mount บวก → <b>metronidazole 500 mg วันละ 2 ครั้ง 7 วัน</b>",
+   "หญิงรักษา trichomoniasis แล้วเป็นซ้ำใน 1 เดือน เหตุที่พบบ่อย → <b>คู่นอนไม่ได้รักษา</b>",
+   "หญิงหมดระดู ช่องคลอดแห้ง ซีด แตะแล้วเลือดออก → <b>atrophic vaginitis</b>",
+   "Pap smear รายงานพบ Trichomonas ไม่มีอาการ → <b>ยืนยันด้วย NAAT แล้วรักษา</b>"
+  ]
+ },
+ "2023|Apr|OB-GYN 26": {
+  "ans": "A",
+  "tags": [
+   "2.3.15 Pregnancy, childbirth & puerperium",
+   "2.3.14 Genitourinary"
+  ],
+  "notes": "<b>โจทย์ที่พิมพ์ในไฟล์ (หน้า 62):</b> {{GRAY}}<br><b>คีย์ (หน้า 60):</b> <b>A</b> · Tx of choice: metronidazole (500 mg) 1x3 po x7 days · 2nd line treatment: clindamycin · ส่วน doxycycline ไม่ควรให้ในคนท้อง<br><b>ไฟล์โจทย์ฉบับที่มีลายมือ:</b> วงข้อ <b>A</b> · ขีดเส้นใต้ BV · ข้อความ \"Metronidazole (500) 1x2 po 7 days <b>Or</b> Clindamycin (300) 1x2 po 7 day\"<br><b>หน้าตำราที่แปะ (หน้า 359 และหน้าถัดไป บทระดูขาวผิดปกติ):</b> <b>การดูแลรักษา</b> (ไฮไลต์) สามารถใช้ยาอย่างใดอย่างหนึ่ง ดังต่อไปนี้ ในการรักษา BV · <b>Metronidazole รับประทานครั้งละ 500 มิลลิกรัม วันละ 2 ครั้ง เป็นเวลา 7 วัน</b> (ไฮไลต์) · <b>Clindamycin (300 มิลลิกรัม) รับประทานครั้งละ 1 เม็ด วันละ 2 ครั้ง เป็นเวลา 7 วัน</b> (ไฮไลต์) · 2% clindamycin cream ใช้ครั้งละ 5 มิลลิลิตร ใส่ในช่องคลอดก่อนนอน เป็นเวลา 7 วัน · 0.75% metronidazole gel ใช้ครั้งละ 5 กรัม ใส่ในช่องคลอดวันละครั้ง เป็นเวลา 5 วัน · Tinidazole (500 มิลลิกรัม) รับประทานครั้งละ 4 เม็ด วันละครั้ง เป็นเวลา 2 วัน · Tinidazole (500 มิลลิกรัม) รับประทานครั้งละ 2 เม็ด วันละครั้ง เป็นเวลา 5 วัน · <b>การรักษาของโรคนี้ในสตรีมีครรภ์ไม่แนะนำให้ใช้ยาเฉพาะที่ระยะสั้นควรใช้ชนิดสูตรยา 7 วัน</b> (ไฮไลต์) การรักษาของโรคนี้ … (ถูกตัดขอบ)",
+  "interp": "หญิงตั้งครรภ์ที่วินิจฉัย <b>bacterial vaginosis แล้วจากอาการและผลตรวจ</b> — ถามยาที่ได้ผลต่อเชื้อกลุ่ม anaerobe และ<b>ปลอดภัยกับทารก</b> โดยมีให้เลือกเพียงสองตัว",
+  "why": "BV คือภาวะที่ lactobacilli ลดลงแล้ว Gardnerella กับ anaerobe เพิ่มขึ้น จึงต้องใช้ยาที่ฆ่า anaerobe ได้ดี <b>metronidazole 500 mg กินวันละ 2 ครั้ง 7 วัน</b>เป็นสูตรหลักทั้งในคนทั่วไปและคนท้อง การศึกษาจำนวนมาก<b>ไม่พบว่าเพิ่มความพิการแต่กำเนิด</b> จึงใช้ได้ทุกไตรมาส ควรรักษาคนท้องที่มีอาการเพราะ BV สัมพันธ์กับการคลอดก่อนกำหนดและถุงน้ำแตกก่อน ส่วน doxycycline ไม่ใช่ยาของ BV และ<b>เกาะฟันกับกระดูกทารก</b> · คีย์ในไฟล์ตอบ A และเขียนว่า <b>doxycycline ไม่ควรให้ในคนท้อง</b>",
+  "wrong": {
+   "B": "Doxycycline ผ่านรก ทำให้<b>ฟันทารกเหลืองและรบกวนกระดูก</b>เมื่อใช้ไตรมาส 2–3 ทั้งไม่ใช่ยาในสูตรรักษา BV — ไม่มีสถานการณ์ใดที่ doxycycline เป็นคำตอบของ BV ในคนท้อง เพราะ<b>ไม่คลุม anaerobe ของโรคนี้ดีพอ</b>"
+  },
+  "trap": "จำว่าคนท้องห้าม metronidazole ในไตรมาสแรก — ข้อห้ามนั้นเลิกใช้แล้ว <b>metronidazole ใช้ได้ทุกไตรมาส</b> ตัวที่ยัง<b>เลี่ยงคือ tinidazole</b> เพราะข้อมูลความปลอดภัยในคนท้องไม่พอ",
+  "summary": [
+   "BV ใน<b>คนท้องที่มีอาการ</b> → <b>metronidazole 500 mg วันละ 2 ครั้ง 7 วัน</b>",
+   "ทางเลือก: metronidazole gel หรือ <b>clindamycin กิน 300 mg วันละ 2 ครั้ง 7 วัน</b> หรือ clindamycin cream 7 วัน",
+   "<b>ไม่มีอาการและความเสี่ยงต่ำ</b> → ไม่คัดกรอง BV เป็นกิจวัตรในคนท้อง เพราะไม่ลดการคลอดก่อนกำหนด",
+   "ผลต่อครรภ์: <b>คลอดก่อนกำหนด, PROM, ติดเชื้อในโพรงมดลูกหลังคลอด</b>",
+   "Amsel ≥3 ใน 4: <b>ตกขาวเทาบาง, pH &gt;4.5, whiff บวก, clue cell &gt;20%</b>",
+   "ยาที่เลี่ยงในคนท้อง: <b>doxycycline, fluoroquinolone, tinidazole</b> · ให้นมบุตรใช้ metronidazole ได้",
+   "คู่นอนชายไม่ต้องรักษาในครั้งแรก · <b>เป็นซ้ำบ่อยพิจารณารักษาคู่</b> (ACOG 2025)"
+  ],
+  "opinion": "เห็นด้วยกับคีย์ A <b>มั่นใจสูง</b> สองแหล่งตรงกัน แต่คีย์เขียนขนาด 500 mg วันละ 3 ครั้ง ส่วนตำราที่แปะและ CDC 2021 ใช้ <b>วันละ 2 ครั้ง 7 วัน</b> ให้จำตามหลัง โจทย์เป็นแบบจำมา จึงไม่มีรายละเอียดผลตรวจ",
+  "mnemonic": "<b>\"BV ท้องหรือไม่ท้อง = Metro 500 × 2 × 7\"</b>",
+  "guide": "CDC Sexually Transmitted Infections Treatment Guidelines 2021 (Bacterial vaginosis: special considerations, pregnancy); USPSTF: Screening for Bacterial Vaginosis in Pregnant Persons (2020)",
+  "variants": [
+   "หญิงครรภ์ 10 สัปดาห์ เป็น BV เคยผื่นลมพิษจาก metronidazole → <b>clindamycin</b>",
+   "หญิงครรภ์ 30 สัปดาห์ คันช่องคลอด ตกขาวเป็นก้อน → <b>clotrimazole สอดช่องคลอด 7 วัน</b>",
+   "หญิงครรภ์ 12 สัปดาห์ ไม่มีอาการ ไม่เคยคลอดก่อนกำหนด ขอตรวจ BV → <b>ไม่ต้องคัดกรอง</b>",
+   "หญิงครรภ์ 16 สัปดาห์ เป็น cervicitis จาก chlamydia → <b>azithromycin 1 g</b>"
+  ]
+ },
+ "2023|Apr|Ortho 1": {
+  "ans": "B",
+  "tags": [
+   "2.3.13 Musculoskeletal & connective tissue"
+  ],
+  "notes": "<b>โจทย์ที่พิมพ์ในไฟล์ (หน้า 63):</b> {{GRAY}}<br><b>คีย์ (หน้า 60):</b> <b>B</b> · #Chronic elbow pain · Aggravated by wrist flexion → flexor m. pathology · Tender &amp; swollen elbow → inflammation · Dx: <b>Medial epicondylitis (Golfer's elbow)</b> · Key muscles: Flexor carpi radialis, pronator teres → pain on resisting wrist flexion/pronation<br><b>ไฟล์โจทย์ฉบับที่มีลายมือ:</b> ไฮไลต์ข้อ <b>B</b> · วง 58-year · ไฮไลต์ lifting heavy objects และ aggravated by resisting wrist flexion (ขีดเส้นหยักใต้ flexion) · กากบาทข้อ A",
+  "interp": "ชาย 58 ปี <b>ปวดศอกเรื้อรัง 3 เดือน</b> แย่ลงเมื่อยกของหนัก และ<b>เจ็บเมื่อต้านแรงงอข้อมือ</b> มีกดเจ็บและบวมเล็กน้อย = โรคของเอ็นกล้ามเนื้อกลุ่ม wrist flexor — ถามการวินิจฉัย",
+  "why": "กล้ามเนื้องอข้อมือและคว่ำมือ ได้แก่ <b>flexor carpi radialis และ pronator teres</b> มีจุดเกาะร่วมที่ medial epicondyle การใช้งานซ้ำทำให้เอ็นเสื่อมและฉีกเล็ก ๆ ทุกครั้งที่เกร็งต้านแรงงอข้อมือจึง<b>ดึงจุดเกาะแล้วเจ็บ</b> การตรวจนี้ใช้แยกจาก tennis elbow ได้ตรงที่สุด เพราะข้างนั้นเจ็บเมื่อ<b>ต้านแรงกระดกข้อมือขึ้น</b> วินิจฉัยจากการตรวจได้เลย รักษาด้วยการพัก ปรับการใช้งาน กายภาพ และ NSAID · คีย์ในไฟล์ตอบ B และเขียนว่า <b>pain on resisting wrist flexion/pronation</b>",
+  "wrong": {
+   "A": "Pulled elbow คือหัวกระดูก radius หลุดจาก annular ligament ใน<b>เด็กเล็กที่ถูกดึงแขน</b> ไม่เกิดในผู้ใหญ่ — จะถูกถ้าเป็นเด็ก 2 ปี <b>ไม่ยอมขยับแขนหลังถูกฉุดมือ</b> แขนเหยียดคว่ำมือ ไม่บวม",
+   "C": "Olecranon bursitis เป็น<b>ก้อนนุ่มหลังศอก</b> จากการเท้าศอกหรือกระแทก ขยับข้อมือไม่เจ็บ — จะถูกถ้าเป็นชาย 45 ปี ช่างปูพื้น มี<b>ถุงน้ำนุ่มเหนือ olecranon</b> งอเหยียดศอกได้เกือบปกติ",
+   "D": "Myofascial pain ปวดลึกในกล้ามเนื้อและ<b>กด trigger point แล้วร้าวตามแบบแผน</b> ไม่บวมที่จุดเกาะเอ็น — จะถูกถ้าเป็นหญิง 40 ปี นั่งพิมพ์งาน ปวดบ่า <b>คลำพบแถบกล้ามเนื้อตึงกดแล้วร้าวขึ้นขมับ</b>",
+   "E": "OA ของศอกปวดในข้อ <b>เหยียดงอสุดแล้วเจ็บและติด</b> มักมีประวัติกระดูกหักหรือใช้แรงหนักมานาน — จะถูกถ้าเป็นชาย 60 ปี เคยศอกหัก <b>เหยียดไม่สุด มีเสียงกรอบแกรบ</b> X-ray เห็น osteophyte"
+  },
+  "trap": "เห็นปวดศอกตอนยกของแล้วตอบ tennis elbow ตามความคุ้น — ให้จำท่าที่เจ็บ: <b>ต้านแรงงอข้อมือลง = medial (golfer)</b> · <b>ต้านแรงกระดกข้อมือขึ้น = lateral (tennis)</b>",
+  "summary": [
+   "เจ็บเมื่อต้านแรง<b>งอข้อมือหรือคว่ำมือ</b> → <b>medial epicondylitis</b> (golfer's elbow) กดเจ็บที่ปุ่มด้านใน",
+   "เจ็บเมื่อต้านแรง<b>เหยียดข้อมือ</b> → <b>lateral epicondylitis</b> พบบ่อยกว่าหลายเท่า เอ็นหลักคือ ECRB",
+   "พยาธิสภาพเป็น<b>เอ็นเสื่อมจากการใช้งานซ้ำ</b> มากกว่าอักเสบจริง พบในคนยกของ ช่าง และนักกีฬาขว้าง",
+   "ตรวจ <b>ulnar nerve</b> เสมอ เพราะอยู่ชิด medial epicondyle: ชานิ้วก้อย Tinel บวก",
+   "รักษาแรก: <b>พัก ปรับท่าทำงาน ยืดและเสริมแรงแบบ eccentric</b> NSAID ระยะสั้น ± สายรัด",
+   "ฉีด steroid <b>ลดปวดได้ระยะสั้น</b> แต่ไม่ดีกว่าในระยะยาว ระวังโดน ulnar nerve",
+   "ไม่ดีขึ้นหลังรักษา <b>6–12 เดือน</b> → ทำ ultrasound หรือ MRI แล้วพิจารณาผ่าตัด"
+  ],
+  "opinion": "เห็นด้วยกับคีย์ B <b>มั่นใจสูง</b> สองแหล่งตรงกัน โจทย์ไม่ได้ระบุว่ากดเจ็บด้านในหรือด้านนอก แต่<b>การตรวจ resisted wrist flexion</b> ชี้ด้านในชัด และไม่มี lateral epicondylitis ในช้อยให้สับสน",
+  "mnemonic": "<b>\"Golfer = งอ (flexor) ด้านใน · Tennis = กระดก (extensor) ด้านนอก\"</b>",
+  "guide": "Amin NH, et al. Medial Epicondylitis: Evaluation and Management. J Am Acad Orthop Surg 2015;23:348–55",
+  "variants": [
+   "หญิง 45 ปี แม่บ้าน ปวดศอกด้านนอก เจ็บเมื่อต้านแรงกระดกข้อมือ → <b>lateral epicondylitis</b>",
+   "นักกอล์ฟปวดศอกด้านใน ชานิ้วก้อยและนิ้วนาง เคาะหลัง medial epicondyle แล้วแปลบ → <b>ulnar neuropathy</b>",
+   "ชาย 50 ปี ยกของหนักแล้วดังเป๊าะ งอศอกอ่อนแรง กล้ามเนื้อต้นแขนเป็นก้อน → <b>distal biceps rupture</b>",
+   "ชาย 55 ปี ศอกบวมแดงร้อน ขยับไม่ได้ ไข้สูง → <b>เจาะข้อหา septic arthritis</b>"
+  ]
+ }
+}

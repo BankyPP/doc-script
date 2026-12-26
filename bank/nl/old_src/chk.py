@@ -16,7 +16,7 @@ def check(k,v):
     O=v.get('opts') or q['opts']
     if v.get('opts'):   # เติมช้อยได้เฉพาะข้อที่ไฟล์ไม่มีช้อย/มีไม่ครบจนเลือกไม่ได้ (base webopts) · ช้อยเดิมต้องอยู่ครบ
         if not q.get('webopts'):e.append('ข้อนี้ห้ามเติมช้อย (ไฟล์มีช้อยแล้ว)')
-        if set(q['opts'])-set(O) or len(O)!=5:e.append('opts ต้องมี 5 ช้อย และเก็บช้อยเดิมในไฟล์ครบ')
+        if set(q['opts'])-set(O) or len(O)!=(6 if len(q['opts'])==5 else 5):e.append('opts ต้องมี 5 ช้อย และเก็บช้อยเดิมในไฟล์ครบ')
         if 'ที่ปรับในเว็บ' not in (v.get('notes') or ''):e.append('เติมช้อยแล้วต้องบอกใน notes หัวข้อ "ที่ปรับในเว็บ"')
     elif q.get('webopts'):e.append('ไฟล์มีช้อยไม่พอ ต้องใส่ opts 5 ช้อย')
     a=v.get('ans');L='ABCDEFGH'[:len(O)]

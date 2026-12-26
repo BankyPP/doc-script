@@ -1,0 +1,615 @@
+{
+ "2023|Apr|IM 53": {
+  "ans": "A",
+  "tags": [
+   "2.3.1 Infectious & parasitic"
+  ],
+  "notes": "<b>โจทย์ที่พิมพ์ในไฟล์ (หน้า 21):</b> {{GRAY}}<br><b>คีย์ (หน้า 22):</b> <b>A</b> · Multiple infection + ring form + Normochromic normocytic RBC -> P.falciparum · Mx GL เก่า: Artesunate + Mefloquine (avoided in cerebral malaria) + Primaquine (gametocyte killer) · NOW GL 2564 -> Artesunate + Pyronaridine + Primaquine นิยมใช้ในศรีสะเกษ อุบล เพราะตัวเก่าดื้อแล้วจ้า · Note: Chloroquine <u>cannot</u> be used in P.falciparum · Quinine: ใช้เป็น 2nd line ได้ แต่ตอนนี้ high resistance<br><b>ไฟล์โจทย์ฉบับที่มีลายมือ:</b> วงและไฮไลต์ข้อ A เขียน \"Pf\" · ไฮไลต์ with fever and chills for 2 weeks · ข้างโจทย์ \"Plasmodium falciparum\" · บนรูป \"Multiple infection\" และ \"ถ้า severe กว่านี้ให้ Artesunate IV เลย\" · ข้างข้อ C \"Pv, Po\"<br><b>สไลด์ที่แปะ (Malaria):</b> Fever with chills, anemia &amp; jaundice, mild hepatosplenomegaly · <b>P. falciparum:</b> Normal size infected RBC; Ring form-thin, multiple infection/double chromatin, Gametocyte-banana shaped · <b>P. vivax:</b> Large infected RBC; Ring form – thick, Growing trophozoite-amoeboid form · Treatment: PF: non-severe [Dihydroartemisinin/piperaquine or (artesunate + mefloquine) + SD primaquine]; severe [IV Artesunate followed by one course of non-severe regimen] · PV: chloroquine + primaquine<br><b>ลายมือบนสไลด์:</b> บนรูปเชื้อ \"multiple infection\" \"gametocyte\" \"thick ring form\" · เหนือ primaquine \"ฆ่าเชื้อ gametocyte\" · ข้าง P. vivax และเหนือบรรทัดแรกเป็นลายมือเล็ก [อ่านไม่ออก]",
+  "interp": "หญิงไทยไข้หนาวสั่น 2 สัปดาห์ ฟิล์มเลือดพบ <b>ring form บางหลายตัวในเม็ดเลือดแดงเม็ดเดียว</b> และเม็ดเลือดแดงขนาดปกติ = <b>P. falciparum malaria</b> ที่ยังไม่มีอาการรุนแรง — ถามสูตรยาที่เหมาะที่สุด",
+  "why": "P. falciparum เข้าเม็ดเลือดแดงได้ทุกอายุ จึงพบ<b>หลาย ring ในเม็ดเดียวและ double chromatin dot</b> โดยเม็ดเลือดไม่โตขึ้น เชื้อนี้ดื้อ chloroquine ทั่วประเทศ หลักคือ <b>artemisinin-based combination (ACT) 3 วัน</b> โดย artesunate ฆ่าเชื้อเร็ว ส่วน mefloquine อยู่นานคอยเก็บเชื้อที่เหลือและกันดื้อยา แล้วเติม <b>primaquine ครั้งเดียว</b>เพื่อฆ่า gametocyte ช้อย A เป็น ACT คู่เดียวในข้อนี้ · คีย์ในไฟล์ตอบ A และเขียนว่า <b>\"Multiple infection + ring form -> P.falciparum\"</b>",
+  "wrong": {
+   "B": "Quinine + clindamycin เป็น<b>สูตรสำรองที่ต้องกินนาน 7 วัน</b> ผลข้างเคียงมากและเชื้อไวลดลง จึงไม่มาก่อน ACT — จะถูกถ้าเป็นหญิงติด falciparum ไม่รุนแรงที่<b>ใช้ยากลุ่ม artemisinin ไม่ได้เพราะเคยแพ้</b>",
+   "C": "Chloroquine + primaquine เป็นสูตรของ <b>P. vivax และ P. ovale</b> ที่ต้องฆ่า hypnozoite ในตับ แต่ falciparum ดื้อ chloroquine — จะถูกถ้าเป็นหญิง 30 ปี ฟิล์มเห็น<b>เม็ดเลือดแดงโต มี ameboid trophozoite</b> และ G6PD ปกติ",
+   "D": "Falciparum ดื้อ chloroquine และ doxycycline ออกฤทธิ์ช้า คู่นี้จึง<b>ไม่มีตัวที่ลดเชื้อได้เร็ว</b> — ไม่มีสถานการณ์ใดที่เป็นสูตรรักษาหลัก เพราะ doxycycline ต้องจับคู่กับ<b>ยาที่ฆ่าเชื้อเร็วอย่าง quinine หรือ artesunate</b>",
+   "E": "Quinine กับ mefloquine มีโครงสร้างใกล้กัน ให้พร้อมกันเสี่ยง<b>หัวใจเต้นผิดจังหวะและชัก</b> และไม่มี artemisinin ช่วยลดเชื้อเร็ว — ไม่มีสถานการณ์ใดที่ควรให้คู่กัน เพราะ<b>พิษเสริมกันโดยไม่ได้ผลเพิ่ม</b>"
+  },
+  "trap": "เห็นมาลาเรียแล้วตอบ chloroquine + primaquine ทันที — ต้องแยกชนิดจากฟิล์มก่อน <b>หลาย ring ในเม็ดเลือดขนาดปกติคือ falciparum</b> และ primaquine ใน falciparum ให้<b>ครั้งเดียวเพื่อฆ่า gametocyte</b> ไม่ใช่ 14 วัน",
+  "summary": [
+   "Falciparum ไม่รุนแรง: <b>ACT 3 วัน + primaquine ครั้งเดียว</b>",
+   "สูตรไทยปัจจุบัน: <b>dihydroartemisinin-piperaquine</b> เป็นตัวแรก · ศรีสะเกษและอุบลราชธานีใช้ <b>artesunate-pyronaridine</b> เพราะเชื้อดื้อ",
+   "Severe malaria (ซึม ชัก ไตวาย ช็อก เหลืองร่วมกับเชื้อมาก): <b>artesunate IV ทันที</b> แล้วต่อด้วย ACT ครบคอร์ส",
+   "Falciparum: ring บาง หลายตัวต่อเม็ด <b>gametocyte รูปกล้วย</b> เม็ดเลือดขนาดปกติ",
+   "Vivax: <b>เม็ดเลือดแดงโต ameboid trophozoite</b> → chloroquine 3 วัน + primaquine 14 วัน หลังตรวจ G6PD",
+   "เลี่ยง <b>mefloquine</b> ในคนที่เคยชัก มีโรคจิตเวช หรือเพิ่งเป็น cerebral malaria",
+   "ฟิล์มลบครั้งแรกแต่ยังสงสัย ให้<b>ตรวจซ้ำทุก 12–24 ชั่วโมงจนครบ 3 ครั้ง</b>"
+  ],
+  "opinion": "เห็นด้วยกับคีย์ A <b>มั่นใจสูง</b> สองแหล่งตรงกัน แต่ artesunate + mefloquine เป็นสูตรเดิม ปัจจุบันไทยใช้ <b>DHA-piperaquine หรือ artesunate-pyronaridine</b> ข้อนี้จึงถูกเพราะเป็น ACT เดียวในช้อย และควรมี primaquine ร่วม",
+  "mnemonic": "<b>\"หลาย ring เม็ดปกติ = falci → ACT · เม็ดโต = vivax → คลอโรควิน + ไพรมาควิน\"</b>",
+  "guide": "กองโรคติดต่อนำโดยแมลง กรมควบคุมโรค แนวทางเวชปฏิบัติในการรักษาผู้ป่วยโรคไข้มาลาเรีย ประเทศไทย พ.ศ. 2564; WHO guidelines for malaria (2025)",
+  "variants": [
+   "ชาย 25 ปี falciparum ซึมและ Cr 4 mg/dL ให้ยาอะไรก่อน → <b>artesunate IV</b>",
+   "หญิง 40 ปี vivax จะให้ primaquine 14 วัน ต้องตรวจอะไรก่อน → <b>ระดับ G6PD</b>",
+   "ชาย 35 ปี จากอุบลราชธานี falciparum ไม่รุนแรง สูตรที่แนะนำ → <b>artesunate-pyronaridine + primaquine ครั้งเดียว</b>",
+   "ชายเข้าป่าภาคใต้ ฟิล์มเห็น band form ไข้ทุกวัน เชื้อเพิ่มเร็ว คิดถึงเชื้อใด → <b>P. knowlesi</b>"
+  ]
+ },
+ "2023|Apr|IM 54": {
+  "ans": "A",
+  "tags": [
+   "2.3.1 Infectious & parasitic",
+   "2.2 Emergency"
+  ],
+  "face": [
+   [
+    "knl23c_0154"
+   ],
+   [
+    "knl23b_0154",
+    588,
+    212,
+    786,
+    337
+   ]
+  ],
+  "notes": "<b>โจทย์ที่พิมพ์ในไฟล์ (หน้า 21):</b> {{GRAY}}<br><b>คีย์ (หน้า 22):</b> <b>A</b><br><b>สไลด์ที่แปะ (Clostridia):</b> <b>Clostridium botulinum</b> — Large Gram positive anaerobe with endospore; Botulism, Canned-bamboo shoots; Botulinum toxin -> Inhibition of Ach release; Manifestation: Weakness, Dizziness, Diplopia · <b>Clostridium perfringens</b> — Large Gram positive anaerobe with endospore; Gas Gangrene, Bleb; Enteritis necroticans; Myonecrosis · <b>Clostridium tetani</b> — Large Gram positive anaerobe with endospore; Local midwife, Tribal; Tetanus toxin -> Inhibition of GABA release; Risus sardonicus, Opisthotonos, Tetanus neonatorum · <b>Clostridioides difficile</b> — Large Gram positive anaerobe with endospore; Antibiotic-associated colitis, Pseudomembranous colitis; Treatment: Vancomycin, Metronidazole, Stool transplant<br><b>ไฟล์โจทย์ฉบับที่มีลายมือ:</b> วงและไฮไลต์ข้อ A · ไฮไลต์ jaw lock, back arching, healed punctate wound at right sole · ลายมือชี้ที่แผล \"จุดที่เชื้อเข้าไป\"<br><b>สไลด์ที่แปะ (Tetanus):</b> latent period: 4-5d ~ several weeks · typical symptoms: Lockjaw, sardonic smile; Opisthotonos · 2017 เด็กหลังคลอด บ้าน ชัก lock jaw ถาม Dx ตอบ tetanus neonatorum · รูปถ่ายปากเกร็งเห็นฟัน ทารกเกร็ง และผู้ป่วยหลังแอ่น (เว็บปิดภาพผู้ป่วยไว้)",
+  "interp": "ชายก่อสร้างมี<b>ขากรรไกรแข็ง หลังแอ่น</b> และกล้ามเนื้อเกร็งกระตุกเมื่อถูกกระตุ้น ร่วมกับรอยแผลตำที่ฝ่าเท้าซึ่งหายแล้ว = <b>generalized tetanus</b> — ถามการวินิจฉัย",
+  "why": "สปอร์ของ <b>Clostridium tetani</b> ในดินเข้าทางแผลลึกแคบที่ออกซิเจนต่ำ แล้วสร้าง <b>tetanospasmin</b> เดินย้อนตาม axon ไปไขสันหลัง ตัดโปรตีน synaptobrevin ทำให้ <b>GABA และ glycine</b> หลั่งไม่ได้ กล้ามเนื้อจึงเกร็งค้างและกระตุกเมื่อมีเสียงหรือสัมผัส เริ่มจากกล้ามเนื้อเคี้ยวแล้วลงคอ หลัง ท้อง โดย<b>ยังรู้ตัวดี</b> แผลที่หายแล้วไม่ตัดโรค เพราะระยะฟักตัวนานหลายวันถึงหลายสัปดาห์ วินิจฉัยจากอาการอย่างเดียว · คีย์ในไฟล์ตอบ A และสไลด์เขียนว่า <b>Risus sardonicus, Opisthotonos</b>",
+  "wrong": {
+   "B": "Botulinum toxin ยับยั้ง acetylcholine จึงเป็น<b>อัมพาตอ่อนแรงแบบอ่อนปวกเปียก</b>ไล่จากหน้าลงล่าง ไม่เกร็งและมักไม่มีไข้ — จะถูกถ้าเป็นชาย 40 ปี กินหน่อไม้ปี๊บแล้ว<b>หนังตาตก เห็นภาพซ้อน กลืนลำบาก</b>",
+   "C": "Parkinson เกร็งแบบ rigidity ร่วมกับ<b>เคลื่อนไหวช้าและสั่นขณะพัก</b> เป็นมาหลายปี ไม่มีไข้หรือชักเกร็งเมื่อถูกกระตุ้น — จะถูกถ้าเป็นชาย 65 ปี <b>มือสั่นแบบปั้นยาข้างเดียว</b> เดินซอยเท้ามา 2 ปี",
+   "D": "Necrotizing fasciitis มีแผลหรือผิวหนังที่<b>ปวดรุนแรงเกินที่ตาเห็น</b> บวมแดงลามเร็ว ไม่ทำให้ขากรรไกรแข็ง — จะถูกถ้าเป็นชาย 40 ปี เบาหวาน ขาบวมแดง <b>มี bleb และ crepitus</b> ความดันตก"
+  },
+  "trap": "เห็น<b>แผลหายแล้ว</b>จึงตัดบาดทะยักออก หรือสับสนกับ botulism เพราะเป็นเชื้อตระกูลเดียวกัน — จำว่า <b>tetanus เกร็ง ส่วน botulism อ่อนแรง</b> และแผลเล็กที่ลืมไปแล้วก็เป็นทางเข้าของสปอร์ได้",
+  "summary": [
+   "Tetanus: <b>trismus → risus sardonicus → opisthotonos</b> กระตุกเมื่อถูกกระตุ้น รู้ตัวดี",
+   "กลไก: tetanospasmin กัน <b>GABA/glycine</b> หลั่ง → เกร็ง · botulinum กัน <b>acetylcholine</b> หลั่ง → อ่อนแรง",
+   "วินิจฉัยจาก<b>อาการทางคลินิก</b> เพาะเชื้อจากแผลมักไม่ขึ้นและไม่จำเป็น",
+   "รักษาทันที: <b>TIG หรือ antitoxin</b> จับพิษที่ยังไม่เข้าประสาท + ทำแผลตัดเนื้อตาย + <b>metronidazole</b>",
+   "คุมเกร็งด้วย <b>benzodiazepine ± magnesium</b> ห้องเงียบ แสงน้อย เตรียมช่วยหายใจ",
+   "ระวัง <b>autonomic instability</b> ความดันและชีพจรแกว่ง เป็นสาเหตุตายสำคัญในสัปดาห์ที่ 2 จึงควรอยู่ ICU",
+   "หายแล้วต้อง<b>ฉีดวัคซีนให้ครบ</b> เพราะป่วยแล้วไม่สร้างภูมิ"
+  ],
+  "opinion": "เห็นด้วยกับคีย์ A <b>มั่นใจสูงมาก</b> สองแหล่งตรงกัน อาการครบชุดทั้งขากรรไกรแข็ง หลังแอ่น และแผลตำ โรคที่ต้องแยกจริงแต่ไม่มีในช้อยคือ <b>strychnine poisoning และ dystonia จากยา</b>",
+  "mnemonic": "<b>\"Tetani = Tight (เกร็ง) · Botulinum = Baggy (อ่อนปวกเปียก)\"</b>",
+  "guide": "CDC Clinical Care of Tetanus (2025); Harrison's Principles of Internal Medicine 22nd ed. 2025 (Tetanus)",
+  "variants": [
+   "ทารก 7 วัน คลอดที่บ้าน ตัดสายสะดือด้วยไม้ไผ่ ดูดนมไม่ได้ ตัวเกร็ง → <b>neonatal tetanus</b>",
+   "หญิง 30 ปี ได้ metoclopramide แล้วคอบิด ตาเหลือก รักษาอย่างไร → <b>benztropine หรือ diphenhydramine</b>",
+   "ชาย 50 ปี ตะปูตำลึก ไม่เคยฉีดวัคซีน ยังไม่มีอาการ ให้อะไร → <b>วัคซีนบาดทะยัก + TIG</b>",
+   "ทารก 4 เดือน กินน้ำผึ้ง ตัวอ่อน ท้องผูก ร้องเบา → <b>infant botulism</b>"
+  ]
+ },
+ "2023|Apr|IM 55": {
+  "ans": "B",
+  "tags": [
+   "2.3.1 Infectious & parasitic",
+   "2.3.10 Respiratory"
+  ],
+  "notes": "<b>โจทย์ที่พิมพ์ในไฟล์ (หน้า 21):</b> {{GRAY}}<br><b>คีย์ (หน้า 23):</b> <b>B</b> · Fever, myalgia, cough, ลูกมีอาการมาก่อน -> most likely viral pneumonia ddx: influenza, covid, etc · จากโจทย์มีข้อเดียวที่เป็น anti viral drugs · Indications of antiviral in this patient: Obesity (BW 100 kg ไม่ได้ให้ height มา แต่คิดว่าน่าจะ BMI เยอะ), hospitalized (RR 28 ดูเหนื่อยมาก ถ้ามองว่า severe ให้ admit ก็ได้)<br><b>สไลด์ที่แปะ (Influenza: Indication of antiviral treatment):</b> Clinicians should start antiviral treatment as soon as possible for adults and children with documented or suspected influenza, irrespective of influenza vaccination history, who meet the following criteria: Hospitalization / Severe → regardless of illness duration · At high-risk: Children &lt;2 years, Adults ≥65 years, Chronic medical conditions, Immunocompromised host, Obesity (BMI ≥40 kg/m<sup>2</sup>), Pregnant women and those within 2 weeks postpartum · For outpatients who are not at high risk → Considered based upon clinical judgment if presenting within 2 days of illness onset · Clin Infect Dis 2018 doi: 10.1093/cid/ciy866<br><b>ลายมือ/ไฮไลต์บนสไลด์:</b> ไฮไลต์ฟ้า Indication of antiviral treatment, Hospitalization, regardless of illness duration, Children &lt;2 years (โยงลูกศรไป regardless of illness duration), For outpatients who are not at high risk, within 2 days of illness onset · เลข 1 ที่ At high-risk เลข 2 ที่ For outpatients · ใต้ within 2 days เขียน \"ลดไข้ได้ดี, ลดการแพร่กระจายเชื้อด้วย, ไม่ดื้อ\"<br><b>ไฟล์โจทย์ฉบับที่มีลายมือ:</b> วงและไฮไลต์ข้อ B · ไฮไลต์ fever, cough, and myalgia · ลายมือ \"Flu-like symptom\"",
+  "interp": "หญิง 40 ปี หนัก 100 กก. <b>ไข้สูง ไอ ปวดเมื่อยตัว</b>หลังลูกป่วยแบบเดียวกัน และหายใจเร็ว 28 ครั้ง/นาที = <b>สงสัยไข้หวัดใหญ่ในคนเสี่ยงสูง</b>ที่เริ่มรุนแรง — ถามการรักษาที่เหมาะที่สุด",
+  "why": "ไข้หวัดใหญ่มาด้วยไข้สูงเฉียบพลัน ไอ และ<b>ปวดกล้ามเนื้อเด่น</b> มีคนในบ้านป่วยนำ รายนี้มีเหตุให้ต้องได้ยาต้านไวรัสสองข้อ คือ <b>อ้วนมาก</b>ซึ่งเสี่ยงปอดอักเสบ และ <b>RR 28 ที่บอกว่าอาการไม่เบา</b> oseltamivir ยับยั้ง neuraminidase ไวรัสจึงหลุดจากเซลล์ไปติดเซลล์ใหม่ไม่ได้ ให้ <b>75 mg วันละ 2 ครั้ง 5 วัน</b> เริ่มเร็วที่สุดโดยไม่ต้องรอผลตรวจ · คีย์ในไฟล์ตอบ B และเขียนข้อบ่งชี้ว่า <b>\"Obesity, hospitalized\"</b>",
+  "wrong": {
+   "A": "Ibuprofen แค่ลดไข้แก้ปวด <b>ไม่ลดปอดอักเสบหรือการนอนโรงพยาบาล</b> จึงไม่พอสำหรับคนเสี่ยงสูงที่หายใจเร็ว — จะถูกถ้าเป็นหญิง 25 ปี แข็งแรงดี เป็นไข้หวัดใหญ่<b>วันที่ 5 ไข้ลงแล้ว</b> เหลือปวดเมื่อยตัว",
+   "C": "Amoxicillin ใช้กับแบคทีเรีย <b>ไม่มีผลต่อไวรัส</b> และโจทย์ไม่มีเสมหะเป็นหนองหรือ consolidation — จะถูกถ้าเป็นหญิง 40 ปี ไม่มีโรคประจำตัว ไข้ เจ็บอกขณะหายใจ <b>ฟังได้ crackles ที่ปอดขวาล่าง X-ray เป็นฝ้า lobar</b>"
+  },
+  "trap": "เห็นอาการหวัดแล้วให้แค่ยาลดไข้ — ให้ถาม 2 อย่างก่อน คือ<b>เป็นกลุ่มเสี่ยงหรือไม่</b> และ<b>อาการรุนแรงหรือไม่</b> ถ้าใช่ข้อใดข้อหนึ่งให้ยาต้านไวรัสทันที แม้ผล rapid test ลบหรือเกิน 48 ชั่วโมงแล้ว",
+  "summary": [
+   "ให้ยาต้านไวรัสทันทีเมื่อ <b>นอนโรงพยาบาล อาการรุนแรง หรือเป็นกลุ่มเสี่ยงสูง</b> โดยไม่รอผลตรวจ",
+   "กลุ่มเสี่ยง: <b>≥65 ปี, &lt;2 ปี, ตั้งครรภ์–หลังคลอด 2 สัปดาห์</b>, โรคเรื้อรัง, ภูมิต่ำ, <b>BMI ≥40</b>",
+   "Oseltamivir <b>75 mg วันละ 2 ครั้ง 5 วัน</b> ปรับขนาดตามไต",
+   "ได้ผลดีที่สุดใน <b>48 ชั่วโมงแรก</b> แต่รายรุนแรงหรือกลุ่มเสี่ยงที่มาช้ากว่านั้นก็ยังควรให้",
+   "คนแข็งแรงอาการน้อย: ดูแลตามอาการ หรือพิจารณายาถ้ามา<b>ภายใน 2 วัน</b>",
+   "ไข้กลับมาใหม่หลังดีขึ้น เสมหะเป็นหนอง → คิดถึงแบคทีเรีย <b>S. pneumoniae หรือ S. aureus แทรก</b>",
+   "ห้าม <b>aspirin ในเด็ก</b>เพราะเสี่ยง Reye syndrome · ป้องกันกลุ่มเสี่ยงด้วยวัคซีนไข้หวัดใหญ่ทุกปี"
+  ],
+  "opinion": "เห็นด้วยกับคีย์ B <b>มั่นใจสูง</b> สองแหล่งตรงกัน และตรงกับ IDSA 2018 กับ WHO 2024 โจทย์ไม่ให้ส่วนสูงจึงคิด BMI ไม่ได้ แต่ <b>RR 28 ก็พอให้ถือว่าต้องรักษา</b> ในชีวิตจริงควรตรวจ COVID-19 วัด SpO₂ และทำ CXR ด้วย",
+  "mnemonic": "<b>\"หวัดใหญ่ + เสี่ยงหรือหอบ = oseltamivir เลย ไม่รอผล\"</b>",
+  "guide": "IDSA Clinical Practice Guidelines: Seasonal Influenza 2018 (Clin Infect Dis 2019;68:e1–e47); WHO Clinical practice guidelines for influenza (2024)",
+  "variants": [
+   "หญิงตั้งครรภ์ 28 สัปดาห์ สงสัยไข้หวัดใหญ่วันที่ 3 rapid test ลบ → <b>ให้ oseltamivir</b>",
+   "ชาย 22 ปี แข็งแรง ไข้หวัดใหญ่วันที่ 4 อาการดีขึ้น → <b>รักษาตามอาการ</b>",
+   "ชาย 60 ปี ไข้หวัดใหญ่ดีขึ้นแล้วไข้กลับวันที่ 7 เสมหะเขียว ปอดเป็นฝ้า → <b>แบคทีเรียแทรกซ้อน ให้ antibiotic</b>",
+   "ชาย 70 ปี ไข้หวัดใหญ่ CrCl 25 mL/min ให้ยาอย่างไร → <b>ลดขนาด oseltamivir</b>"
+  ]
+ },
+ "2023|Apr|IM 56": {
+  "ans": "D",
+  "tags": [
+   "2.3.1 Infectious & parasitic",
+   "1.5 Check-up, screening & certificates"
+  ],
+  "notes": "<b>โจทย์ที่พิมพ์ในไฟล์ (หน้า 22):</b> {{GRAY}}<br><b>คีย์ (หน้า 23):</b> <b>D</b><br><b>แผนภูมิที่แปะ (แผนภูมิที่ 9.2 แนวทางการวินิจฉัยและรักษาการติดเชื้อวัณโรคระยะแฝง สำหรับผู้ใหญ่ที่สัมผัสผู้ป่วยวัณโรค):</b> ผู้ใหญ่ที่สัมผัสร่วมบ้านหรือสัมผัสใกล้ชิดผู้ป่วยวัณโรคปอด (รวมถึงหลอดลม กล่องเสียง หลังโพรงจมูก) → ซักประวัติอาการที่เข้าได้กับวัณโรค ตรวจร่างกาย ถ่ายภาพรังสีทรวงอก → เป็นวัณโรค → รักษาวัณโรค · ไม่เป็นวัณโรค → [มีประวัติเคยป่วยเป็นวัณโรคในอดีต → เฝ้าระวังการป่วยเป็นวัณโรค] หรือ [ไม่มีประวัติเคยป่วยเป็นวัณโรคในอดีต → ติดเชื้อ HIV → ให้การรักษาการติดเชื้อวัณโรคระยะแฝง · ไม่ติดเชื้อ HIV → ตรวจหาการติดเชื้อวัณโรคด้วย IGRA (หรือ TST)] · IGRA เป็นลบ, TST &lt;15 มม. สำหรับผู้ที่ภูมิคุ้มกันปกติ, TST &lt;10 มม. สำหรับผู้ที่ภูมิคุ้มกันต่ำ → ติดตามและเฝ้าระวังการป่วยวัณโรค · IGRA เป็นบวก, TST ≥15 มม. สำหรับผู้ที่ภูมิคุ้มกันปกติ, TST ≥10 มม. สำหรับผู้ที่ภูมิคุ้มกันต่ำ → ให้การรักษาการติดเชื้อวัณโรคระยะแฝง<br><b>ไฮไลต์แดง:</b> สัมผัสใกล้ชิดผู้ป่วยวัณโรคปอด · ไม่เป็นวัณโรค · ไม่มีประวัติเคยป่วยเป็นวัณโรคในอดีต · ไม่ติดเชื้อ HIV · ด้วย IGRA (หรือ TST) · TST ≥15 มม. สำหรับผู้ที่ภูมิคุ้มกันปกติ · ให้การรักษาการติดเชื้อวัณโรคระยะแฝง<br><b>ตารางที่ 9.2 ขนาดยาที่แนะนำในการรักษาการติดเชื้อวัณโรคระยะแฝง:</b> <b>3HP weekly (12 doses)</b> อายุ 2-14 ปี: Isoniazid 10-15 kg = 300 mg, 16-23 kg = 500 mg, 24-30 kg = 600 mg, &gt;30 kg = 700 mg; Rifapentine 10-15 kg = 300 mg, 16-23 kg = 450 mg, 24-30 kg = 600 mg, &gt;30 kg = 750 mg · อายุ &gt;14 ปีขึ้นไป: Isoniazid ≥30 kg = 900 mg; Rifapentine ≥30 kg = 900 mg · <b>1HP (daily) (28 doses)</b> อายุ ≥13 ปี Isoniazid 300 mg และ Rifapentine 600 mg · <b>4R</b> อายุ &lt;10 ปี: Rifampicin 15 mg (10-20 mg), ≥10 ปี: 10 mg /kg/day · <b>3HR</b> อายุ &lt;10 ปี: Isoniazid 10 mg (7-15 mg) Rifampicin 15 mg (10-20 mg), ≥10 ปี: Isoniazid 5 mg Rifampicin 10 mg /kg/day · <b>6-9H</b> อายุ &lt;10 ปี: Isoniazid 10 mg (7-15 mg), ≥10 ปี: 5 mg /kg/day · ที่มา: WHO consolidated guidelines on tuberculosis Module 1: Preventive Tuberculosis preventive treatment<br><b>ไฟล์โจทย์ฉบับที่มีลายมือ:</b> วงและไฮไลต์ข้อ D · แปะแผนภูมิ 9.2 เดียวกัน วงเส้นทาง ไม่เป็นวัณโรค → ไม่มีประวัติเคยป่วย → ไม่ติดเชื้อ HIV → ตรวจด้วย IGRA (หรือ TST) → IGRA เป็นบวก/TST ≥15 มม. → ให้การรักษาการติดเชื้อวัณโรคระยะแฝง · แปะตารางที่ 1 ขนาดยารักษาวัณโรคระยะแฝง (++/IV) จากแนวทางเวชปฏิบัติวัณโรคระยะแฝง พ.ศ. 2566: ต่างจากตารางแรกตรง 3HP อายุ &gt;14 ปี Isoniazid 15 mg/kg ถ้าคำนวณมีเศษให้ปรับขึ้นให้เต็ม 100 mg (max dose 900 mg), Rifapentine ≤50 kg = 750 mg, &gt;50 kg = 900 mg · 1HP rifapentine &lt;35 kg = 300 mg, 35-45 kg = 450 mg, &gt;45 kg = 600 mg · 3HR Isoniazid 5 mg (max dose 300 mg) · 4R Rifampicin 10 mg (max dose 600 mg)",
+  "interp": "นักศึกษาแพทย์ไม่มีอาการ CXR ปกติ แต่ PPD เปลี่ยนจาก <b>0 เป็น 16 มม. ภายใน 1 ปี</b> = TST conversion คือ <b>ติดเชื้อวัณโรคระยะแฝงที่เพิ่งเกิด</b> หลังเริ่มขึ้นหอผู้ป่วย — ถามการดูแลขั้นต่อไป",
+  "why": "PPD 16 มม. เกินเกณฑ์ไทย <b>≥15 มม. ในผู้ที่ภูมิคุ้มกันปกติ</b> และเพิ่งเปลี่ยนจากลบ แปลว่าเพิ่งได้รับเชื้อ ช่วง 2 ปีแรกหลังติดเชื้อเป็นช่วงที่<b>เสี่ยงกลายเป็นวัณโรคป่วยสูงสุด</b> เมื่อไม่มีอาการและ CXR ปกติก็ตัดวัณโรคป่วยได้แล้ว จึงให้ยารักษาระยะแฝง ในช้อยมี <b>isoniazid เดี่ยว (6–9H)</b> 5 mg/kg/วัน ซึ่งเป็นสูตรมาตรฐานหนึ่ง ควบคู่ vitamin B6 ในคนเสี่ยง · คีย์ในไฟล์ตอบ D และไฮไลต์ว่า <b>TST ≥15 มม. → ให้การรักษาการติดเชื้อวัณโรคระยะแฝง</b>",
+  "wrong": {
+   "A": "การเฝ้าดูอย่างเดียวใช้กับคนที่<b>ผลทดสอบยังไม่ถึงเกณฑ์</b> หรือเคยป่วยวัณโรคมาก่อน รายนี้เพิ่งติดเชื้อและเสี่ยงป่วยสูง — จะถูกถ้าเป็นนักศึกษาแพทย์ PPD <b>6 มม. เท่าปีก่อน</b> ไม่มีอาการ และ CXR ปกติ",
+   "B": "Sputum AFB ใช้หา<b>วัณโรคปอดที่ป่วยแล้ว</b> คนไม่ไอและ CXR ปกติแทบไม่มีเสมหะและผลจะลบ — จะถูกถ้าเป็นนักศึกษาแพทย์<b>ไอเกิน 2 สัปดาห์ น้ำหนักลด</b> และ CXR มี infiltrate ที่ปอดกลีบบน",
+   "C": "IGRA ใช้<b>แทน TST ไม่ใช่ยืนยันซ้ำ</b>เมื่อ TST เกินเกณฑ์และเพิ่งเปลี่ยนจากลบอย่างชัดเจน — จะถูกถ้าเป็นคนที่<b>เพิ่งฉีด BCG</b> หรือกลับมาอ่านผล PPD ไม่ได้ แล้วต้องคัดกรองการติดเชื้อ",
+   "E": "IRZE 4 ตัวเป็นสูตรของ<b>วัณโรคที่ป่วยแล้ว</b> ใช้กับระยะแฝงจะได้พิษต่อตับเกินจำเป็น — จะถูกถ้าเป็นนักศึกษาแพทย์ไอเรื้อรัง CXR มีโพรงที่ปอดบน และ <b>Xpert MTB บวก ไม่ดื้อ rifampicin</b>"
+  },
+  "trap": "เห็น PPD บวกแล้วสั่ง IRZE หรือคิดว่าบวกจาก BCG จึงเฝ้าดู — <b>BCG อธิบายการเปลี่ยนจาก 0 เป็น 16 มม. ในปีเดียวไม่ได้</b> และก่อนให้ยาระยะแฝงต้อง<b>ตัดวัณโรคป่วยด้วยอาการและ CXR</b> ทุกครั้ง",
+  "summary": [
+   "LTBI = <b>TST หรือ IGRA บวก + ไม่มีอาการ + CXR ปกติ</b> → ให้ยารักษาระยะแฝงเพื่อกันไม่ให้ป่วย",
+   "เกณฑ์ TST ไทย: <b>≥15 มม.</b> ภูมิคุ้มกันปกติ · <b>≥10 มม.</b> ภูมิคุ้มกันต่ำ",
+   "TST conversion: ผลเพิ่มขึ้น <b>≥10 มม. ภายใน 2 ปี</b> = เพิ่งติดเชื้อ เสี่ยงป่วยสูงใน 2 ปีแรก",
+   "สูตรที่ใช้ได้: <b>3HP (12 สัปดาห์), 1HP (28 วัน)</b>, 4R, 3HR และ 6–9H",
+   "ผู้ติดเชื้อ HIV ที่ไม่มีวัณโรคป่วย <b>ให้ยาได้โดยไม่ต้องตรวจ TST/IGRA</b>",
+   "INH ระวัง<b>ตับอักเสบและปลายประสาทอักเสบ</b> ให้ B6 ในคนเสี่ยง · สูตรที่มี rifamycin ระวังยาตีกัน",
+   "คนเคยป่วยวัณโรคแล้ว TST บวกไม่ช่วยบอกอะไร ให้<b>เฝ้าอาการแทน</b> และทำ CXR เมื่อมีอาการน่าสงสัยวัณโรค"
+  ],
+  "opinion": "เห็นด้วยกับคีย์ D <b>มั่นใจสูง</b> สองแหล่งตรงกับแผนภูมิไทย ข้อสังเกตคือแนวทางไทย 2566 และ WHO 2024 นิยม<b>สูตรสั้น 3HP หรือ 1HP</b> มากกว่า INH เดี่ยว เพราะกินครบมากกว่าและพิษต่อตับน้อยกว่า",
+  "mnemonic": "<b>\"TST บวก + ปอดใส = แฝง → H เดี่ยวหรือ HP · ปอดมีรอย = ป่วย → HRZE\"</b>",
+  "guide": "แนวทางเวชปฏิบัติวัณโรคระยะแฝง พ.ศ. 2566 กรมควบคุมโรค (2023); WHO Consolidated guidelines on tuberculosis Module 1: tuberculosis preventive treatment, 2nd ed. (2024)",
+  "variants": [
+   "ชาย 30 ปี HIV CD4 150 ไม่มีอาการ CXR ปกติ ไม่ได้ตรวจ TST → <b>ให้ยาวัณโรคแฝงได้เลย</b>",
+   "พยาบาล 30 ปี IGRA บวก กินยาคุมกำเนิดอยู่ จะได้ 3HP ต้องแนะนำอะไร → <b>ใช้วิธีคุมกำเนิดอื่นร่วม</b>",
+   "หญิง 28 ปี กิน INH 2 เดือน คลื่นไส้ ALT 250 → <b>หยุด INH</b>",
+   "ชาย 45 ปี RA จะเริ่ม anti-TNF ต้องคัดกรองอะไรก่อน → <b>TST/IGRA, CXR และ HBV</b>"
+  ]
+ },
+ "2023|Apr|IM 57": {
+  "ans": "D",
+  "tags": [
+   "2.3.1 Infectious & parasitic"
+  ],
+  "notes": "<b>โจทย์ที่พิมพ์ในไฟล์ (หน้า 22):</b> {{GRAY}}<br><b>คีย์ (หน้า 24):</b> <b>D</b> · Infectious mononucleosis: EBV infection · DDx: Share common clinical features — CMV (immunocompromised, serology test) · GAS (มาด้วยเจ็บคอก่อน, ไม่มี splenomegaly) · Acute retroviral syndrome (Flu like symptoms, serology test)<br><b>สไลด์ที่แปะ (Infectious mononucleosis):</b> Pathogen: Epstein-Barr virus · Classic triad: Whitish patches at tonsils, Hepatomegaly, Generalized lymphadenopathy (ขีดถูกทั้งสามข้อ) · รูปทอนซิลมีฝ้าขาว<br><b>โน้ตสรุปที่แปะ:</b> พบใน adolescent, young adult · incubation period 4-6 wk · อาการ: fever, fatigue, lymphadenopathy, periorbital edema, splenomegaly, palatal enanthems · \"งดกิจกรรมที่มีแรงกระแทก ∵ เสี่ยงม้ามแตก\" · รูปทอนซิล: tonsil โต, white exudate (ดูสะอาด) · รูปเพดานปาก: จุดแดง ๆ -petechiae · Hoagland's criteria for acute IM: Fever; Lymphadenopathy; &gt;50% lymphocytosis with more than 10% atypical lymphocytes; Positive serology test · lab invest: CBC: atypical lymphocytosis &gt;10%; heterophile Ab (non-specific Ab) → ปจบ.ไม่ใช้; EBV serology (specific Ab): Anti-VCA (viral capsid Ag) IgM ⊕, Anti-VCA IgG ⊖ (จะ ⊕ ตอน convalescence &amp; อยู่ไปตลอดชีวิต), Anti-EA (early Ag) &lt; EA-D (diffuse), EA-R (restricted), Anti-EBV IgA → อดีตใช้ screen nasopharyngeal carcinoma · complication: splenic rupture; upper airway obstruction ∵ tonsil โตมาก; CNS: meningo-encephalitis → มัก resolve · EBV-related ds.: chronic active EBV infection (CAEBV); EBV-associated malignancies: NPC (nasopharyngeal carcinoma) → ใช้ EBV DNA dx &amp; monitoring, primary CNS lymphoma, T/NK cell lymphoma, PTLD; haemophagocytic lymphohistiocytosis (HLH) \"phagocyte กิน RBC\"; oral hairy leukoplakia (OHL) ใน HIV/AIDs · Tx: acute IM: self-limited, supportive Tx; EBV-associated malignancies: adoptive T cell therapy (conventional EBV specific T cell &amp; CAR T cells); ไม่มี vaccine<br><b>ไฟล์โจทย์ฉบับที่มีลายมือ:</b> วงและไฮไลต์ข้อ D เขียน \"ไข้ เจ็บคอ ตับม้ามโต\" · ไฮไลต์ gray patches at both tonsils, generalized maculopapular rashes, lymphadenopathy, liver span about 12 cm, splenic dullness positive, Lymphocyte 58% · ข้างโจทย์ \"Infectious mononucleosis\" · ข้างข้อ E \"X Neutrophil ควรเด่น\" · ลายมือแดงมุมขวาล่างเป็นของข้อถัดไป (acute retroviral syndrome)",
+  "interp": "ชาย 25 ปี ไข้เจ็บคอ 5 วัน มี<b>ฝ้าที่ทอนซิลสองข้าง ต่อมน้ำเหลืองโต ผื่น ตับม้ามโต</b> และ lymphocyte เด่น 58% = <b>infectious mononucleosis</b> — ถามโรคหรือเชื้อที่เป็นสาเหตุ",
+  "why": "EBV เข้า B cell ในทอนซิลผ่าน <b>CD21</b> แล้วร่างกายส่ง CD8 T cell มาตอบโต้จำนวนมาก จึงเห็น <b>lymphocyte เกิน 50% และ atypical lymphocyte</b> พร้อมกับทอนซิล ต่อมน้ำเหลือง ตับ และ<b>ม้ามโต</b> ฝ้าที่ทอนซิลอาจเป็นสีขาวถึงเทา ส่วนผื่น maculopapular พบได้เองหรือเกิดหลังได้ ampicillin/amoxicillin อาการหลายระบบเช่นนี้ในวัยหนุ่มสาวชี้ EBV มากกว่าเชื้อที่อยู่แค่ในคอ · คีย์ในไฟล์ตอบ D และเขียนว่า <b>\"Infectious mononucleosis: EBV infection\"</b>",
+  "wrong": {
+   "A": "Diphtheria เป็น<b>แผ่นเยื่อสีเทาติดแน่น ลอกแล้วเลือดออก</b> คอบวมแบบ bull neck ไม่มีผื่นทั่วตัวหรือม้ามโต — จะถูกถ้าเป็นคนไม่เคยได้วัคซีน <b>เยื่อเทาลามถึงลิ้นไก่และเพดานอ่อน</b> เสียงแหบ คอบวมมาก",
+   "B": "COVID-19 เจ็บคอมีไข้ได้ แต่<b>ไม่ทำให้เกิดฝ้าหนาที่ทอนซิลร่วมกับม้ามโต</b> และมักมีอาการทางเดินหายใจเด่น — จะถูกถ้าเป็นชาย 25 ปี ไอ น้ำมูก <b>จมูกไม่ได้กลิ่น</b> เพื่อนร่วมห้องตรวจ ATK บวก",
+   "C": "Acute HIV มีไข้ ผื่น ต่อมน้ำเหลืองโตเหมือนกันมาก แต่คอมักแดง<b>ไม่ค่อยมีฝ้าหนา และเด่นที่แผลในปาก</b> — จะถูกถ้าเป็นชาย 25 ปี มีเพศสัมพันธ์ไม่ป้องกัน 3 สัปดาห์ก่อน มี<b>แผลเจ็บในปาก</b>และ HIV RNA สูง",
+   "E": "GAS ทำให้ทอนซิลเป็นหนองได้ แต่เลือดต้องเป็น <b>neutrophil เด่น</b> และไม่มีม้ามโต — จะถูกถ้าเป็นเด็ก 8 ปี ไข้สูง ไม่ไอ ทอนซิลมีหนอง <b>ต่อมน้ำเหลืองคอด้านหน้ากดเจ็บ</b> และ WBC 16,000"
+  },
+  "trap": "เห็น <b>gray patch</b> แล้วตอบ diphtheria หรือเห็นหนองแล้วให้ amoxicillin — ให้ดู<b>ม้ามโตกับ lymphocyte เด่น</b>ซึ่งชี้ EBV และ amoxicillin จะทำให้ผื่นขึ้นทั้งตัวจนเข้าใจผิดว่าแพ้ penicillin",
+  "summary": [
+   "IM: ไข้ <b>ทอนซิลมีฝ้า ต่อมน้ำเหลืองคอหลังโต ม้ามโต</b> และอ่อนเพลียนาน ในวัยรุ่นและหนุ่มสาว",
+   "CBC: <b>lymphocyte &gt;50% และ atypical &gt;10%</b> · เอนไซม์ตับมักสูงเล็กน้อย และอาจมีเกล็ดเลือดต่ำร่วมด้วย",
+   "ยืนยัน: heterophile (Monospot) ลบลวงได้ในสัปดาห์แรก → ส่ง <b>anti-VCA IgM</b>",
+   "รักษาตามอาการ · steroid เฉพาะเมื่อ<b>ทอนซิลโตจนอุดทางเดินหายใจ</b>หรือมี AIHA รุนแรง",
+   "<b>งดกีฬาปะทะ 3–4 สัปดาห์</b> เพราะเสี่ยงม้ามแตก แม้ตรวจแล้วคลำม้ามไม่ได้ชัดเจน",
+   "เลี่ยง <b>ampicillin/amoxicillin</b> เพราะทำให้เกิดผื่นทั้งตัว",
+   "อาการคล้าย IM ทุกรายให้นึกถึง <b>acute HIV</b> และส่ง Ag/Ab ร่วมกับ RNA · heterophile ลบ ให้คิดถึง CMV"
+  ],
+  "opinion": "เห็นด้วยกับคีย์ D <b>มั่นใจค่อนข้างสูง</b> สองแหล่งตรงกัน จุดที่ไม่เข้าแบบฉบับคือ <b>WBC เพียง 4,000</b> และไม่บอก atypical lymphocyte จึงแยกจาก acute HIV ไม่ขาด ในชีวิตจริงควรส่งตรวจ HIV คู่กับ EBV serology",
+  "mnemonic": "<b>\"คอฝ้า + ม้ามโต + lympho เด่น = EBV · neutrophil เด่น = Strep\"</b>",
+  "guide": "Harrison's Principles of Internal Medicine 22nd ed. 2025 (Epstein-Barr Virus Infections, Including Infectious Mononucleosis)",
+  "variants": [
+   "หญิง 19 ปี IM ได้ amoxicillin แล้วผื่นแดงทั้งตัว ไม่คัน → <b>ผื่นจาก EBV ร่วมกับยา ไม่ใช่แพ้ penicillin ถาวร</b>",
+   "ชาย 20 ปี IM ปวดท้องซ้ายบนฉับพลัน ความดันตก → <b>ม้ามแตก</b>",
+   "ชาย 40 ปี คล้าย IM แต่ไม่เจ็บคอ heterophile ลบ → <b>CMV</b>",
+   "หญิง 22 ปี IM ทอนซิลโตชนกัน หายใจเสียงดัง ให้ยาอะไร → <b>corticosteroid และดูแลทางเดินหายใจ</b>"
+  ]
+ },
+ "2023|Apr|IM 58": {
+  "ans": "A",
+  "tags": [
+   "2.3.1 Infectious & parasitic"
+  ],
+  "flag": "ไฟล์เฉลยเขียน \"4th gen ELISA > PCR\" โดยบอกว่าไม่มีช้อยตรงเป๊ะ · ฉบับลายมือตอบ A — เว็บตอบ A",
+  "face": [
+   [
+    "knl23a_0158_1",
+    478,
+    22,
+    528,
+    56
+   ]
+  ],
+  "notes": "<b>โจทย์ที่พิมพ์ในไฟล์ (หน้า 22):</b> {{GRAY}}<br><b>คีย์ (หน้า 24):</b> <b>4th gen ELISA (Combined HIV antigen and antibody test) &gt; PCR</b> · ช่วง window period 2-4 wks อาจ false negative หากส่ง screening test Ag หรือ Ab อย่างใดอย่างหนึ่ง · ตาม GL ส่ง HIV NAAT (PCR) or HIV VL ได้ · ตามในเฉลยของรุ่นพี่ ตอบ 4th gen ELISA ตรวจทั้ง Ag และ Ab เพราะ HIV PCR, HIV VL ขึ้นแน่ ๆ แต่ไม่ค่อยนำมา dx เนื่องจาก false pos จากสาเหตุอื่น ๆ ได้ · ดังนั้น คิดว่าตอบ 4th gen ELISA ดีสุด แต่ ไม่มีช้อยเป๊ะ เห็นหลายที่ตอบ PCR น่าจะได้เช่นกันตาม GL ;-;<br><b>สไลด์ที่แปะ (HIV pathogenesis):</b> กราฟ Plasma viral RNA ตามวันหลังรับเชื้อ · Eclipse phase → Acute infection phase (Fiebig I–V) → Early chronic infection phase (VI) · Viral RNA+ (PCR) เริ่มราววันที่ 10 → p24+ (ELISA) ราววันที่ 15 → HIV-1-specific antibody+ (ELISA) ราววันที่ 20 → antibody+/- (western blot); p31- → antibody+ (western blot); p31- → antibody+ (western blot); p31+ หลังวันที่ 100 · วงเล็บรวม p24 กับ antibody (ELISA) = \"4th gen ELISA\" · \"Treat ASAP\" · Limit of detection of assay for plasma viral RNA · ลายมือแดง \"2 week\"<br><b>แผนภูมิการตรวจ HIV ที่แปะ:</b> ตรวจด้วยชุดตรวจกรองที่ 1 (A1) → A1- → รายงานผลลบ (Anti-HIV Negative) → ตรวจไม่พบการติดเชื้อเอชไอวี · A1+ → ชุดตรวจกรองที่ 2 (A2) → A1+, A2+ → ชุดตรวจกรองที่ 3 (A3) → A1+, A2+, A3+ → รายงานผลบวก (Anti-HIV Positive) → ตรวจพบการติดเชื้อเอชไอวี · A1+, A2+, A3- → รายงาน \"ยังสรุปผลไม่ได้\" (Inconclusive) · A1+, A2- → ตรวจซ้ำในชุดตรวจกรอง A1 และ A2 → A1-, A2- = ผลลบ · A1+, A2- = Inconclusive · A1+, A2+ → A3 · หมายเหตุ: (1) A1 ต้องเป็นชุดตรวจที่ตรวจได้ทั้งแอนติเจนและแอนติบอดี (4<sup>th</sup> generation) และมีความไวสูงสุด (2) A2 อาจตรวจได้ทั้งแอนติเจนและแอนติบอดีหรือเฉพาะแอนติบอดีก็ได้ และมีความจำเพาะสูงกว่า A1 (3) A3 ต้องตรวจได้เฉพาะแอนติบอดี และมีความจำเพาะสูงกว่า A2 (4) กรณีผลบวกรายใหม่ควรเจาะเลือดตัวอย่างที่ 2 เพื่อยืนยันตัวบุคคล โดยใช้ชุดตรวจกรองเดิมอย่างน้อย 1 วิธี (5) inconclusive ให้<u>มาตรวจซ้ำที่ 2 สัปดาห์</u> หากยังสรุปผลไม่ได้เหมือนเดิมให้สรุปผลยังไม่พบการติดเชื้อเอชไอวี (6) หากประเมินว่าผู้รับบริการอาจติดเชื้ออยู่ใน <u>Window period</u> สามารถส่งตรวจเพิ่มเติมได้ ทั้งนี้ขึ้นกับดุลพินิจของแพทย์ โดย<u>อาจส่งตรวจเพิ่มด้วยวิธีการ HIV qualitative NAT สำหรับการวินิจฉัยรายบุคคล</u> หรือส่ง<u>ตรวจหาปริมาณไวรัส (HIV VL)</u> เพื่อใช้เป็นข้อมูลเพิ่มเติมให้ได้รับยาต้านเอชไอวีอย่างรวดเร็ว<br><b>ไฟล์โจทย์ฉบับที่มีลายมือ:</b> วงข้อ A เขียน \"4<sup>th</sup> gen ~ 15-18 days\" · ข้อ B \"14 days\" · ข้อ C \"10 days\" · ขีดเส้นใต้ for 2 weeks · ลายมือแดง \"Acute retroviral syndrome เป็นหลังได้รับเชื้อ ~ 2-4 wk. = แสดงว่า infect มา at least 4 wk.\"<br><b>กราฟที่แปะ:</b> Fiebig stages: vRNA+ (\"Nucleic acid testing ไวที่สุด\") · p24Ag+ (\"16-17 วัน\") · ELISA Ab+ (\"&gt;2 week\") · Western blot +/- · Western blot + · Western blot + (p31+) · Eclipse 10 (5, 10) days; I 7 (510); II 5 (4,8); III 3 (2,5); IV 6 (4,8); V 70 (40,122); VI Open-ended<br><b>ตารางที่แปะ (ตารางที่ 1 การตรวจทางห้องปฏิบัติการเพื่อวินิจฉัยการติดเชื้อเอชไอวี) ระยะเวลาตั้งแต่มีการติดเชื้อจนกระทั่งตรวจพบ:</b> HIV RNA/DNA 10-12 วัน · p24 antigen 14-16 วัน · 1<sup>st</sup> generation ELISA (IgG antibody) &gt;40 วัน · 2<sup>nd</sup> generation ELISA (IgG antibody) 33-35 วัน · 3<sup>rd</sup> generation ELISA (IgM/IgG antibody) 22-24 วัน · 4<sup>th</sup> generation ELISA (IgM/IgG antibody และ p24 antigen) 15-18 วัน",
+  "interp": "หญิงมี<b>ผื่นและต่อมน้ำเหลืองโตมา 2 สัปดาห์</b> สามีเพิ่งวินิจฉัย acute retroviral syndrome = สงสัย <b>acute HIV infection</b> ที่น่าจะรับเชื้อมาแล้วราว 4 สัปดาห์ขึ้นไป — ถามการตรวจที่เหมาะที่สุด",
+  "why": "อาการเฉียบพลันเริ่ม<b>ราว 2–4 สัปดาห์หลังรับเชื้อ</b> เมื่อมีอาการมาอีก 2 สัปดาห์ จึงรับเชื้อมาแล้วอย่างน้อย 4 สัปดาห์ ซึ่งเลย window ของ <b>4th generation ELISA (15–18 วัน)</b> การตรวจนี้หาทั้ง p24 antigen และ antibody ในหลอดเดียว จึงเป็น<b>ชุดตรวจแรก (A1)</b> ตามแผนภูมิไทย ถ้าผลลบหรือก้ำกึ่งแต่ยังสงสัยให้เสริม HIV RNA · คีย์ในไฟล์ตอบ \"4th gen ELISA &gt; PCR\" ซึ่งตรงกับช้อย A มากที่สุด และเขียนว่า <b>\"ตรวจทั้ง Ag และ Ab\"</b>",
+  "wrong": {
+   "B": "p24 antigen เดี่ยวขึ้นราววันที่ 14–16 แต่<b>หายไปเมื่อ antibody มาจับ</b> จึงลบลวงได้หลังสัปดาห์ที่ 4 และรวมอยู่ใน 4th gen แล้ว — ไม่มีสถานการณ์ใดที่ควรส่งเดี่ยวเป็นตัวแรก เพราะ<b>ชุดตรวจรวมไวกว่า</b>",
+   "C": "HIV PCR ตรวจพบเร็วสุดราววันที่ 10–12 ใช้<b>เสริมเมื่ออยู่ใน window period</b> ไม่ใช่ชุดคัดกรองแรก — จะถูกถ้าเป็นหญิงมีไข้และผื่น<b>เพียง 2 วัน หลังเสี่ยงมา 12 วัน</b> และ 4th gen ELISA ยังลบ",
+   "D": "Viral load ใช้<b>ติดตามผลการรักษา</b>เป็นหลัก ค่าต่ำ ๆ อาจบวกลวงและราคาแพงกว่า จึงไม่ใช่การตรวจแรก — จะถูกถ้าเป็นหญิงที่<b>ยืนยัน HIV แล้วและกินยาต้านมา 6 เดือน</b> ต้องการรู้ว่ากดเชื้อได้หรือยัง"
+  },
+  "trap": "เห็นคำว่า <b>acute retroviral syndrome</b> แล้วตอบ PCR ทันที — ให้<b>นับวันตั้งแต่รับเชื้อ</b>ก่อน มีอาการมา 2 สัปดาห์แปลว่าติดเชื้อเกิน 4 สัปดาห์ 4th gen จึงบวกแล้ว แต่ถ้าเพิ่งเริ่มป่วยและผลลบต้องส่ง RNA",
+  "summary": [
+   "ลำดับที่ตรวจพบ: <b>RNA 10–12 วัน → p24 14–16 วัน → 4th gen 15–18 วัน</b> → 3rd gen 22–24 วัน",
+   "ตรวจแรกทุกราย: <b>4th gen Ag/Ab</b> แล้วยืนยันด้วยชุดที่ 2 และ 3 ตามแผนภูมิไทย",
+   "สงสัย acute HIV: ส่ง <b>Ag/Ab คู่กับ HIV RNA</b> เพราะบางรายยังอยู่ใน window period",
+   "อาการ acute HIV: <b>ไข้ ผื่น ต่อมน้ำเหลืองโต เจ็บคอ แผลในปาก</b> คล้าย infectious mononucleosis",
+   "ระยะนี้ไวรัสสูงมากและ<b>แพร่เชื้อง่ายที่สุด</b> จึงควรเริ่ม ART เร็วที่สุด",
+   "ผลสรุปไม่ได้ (inconclusive) → <b>ตรวจซ้ำที่ 2 สัปดาห์</b>ตามลำดับชุดตรวจเดิม",
+   "ตรวจ <b>syphilis, HBV, HCV</b> พร้อมกัน เพราะ secondary syphilis ก็ทำให้มีผื่นกับต่อมน้ำเหลืองโต"
+  ],
+  "opinion": "ตามคีย์เลือก A <b>มั่นใจปานกลาง</b> คีย์เรียง 4th gen ELISA ก่อน PCR และบอกเองว่าไม่มีช้อยตรงเป๊ะ เพราะช้อยไม่ระบุ generation ถ้าเป็น <b>3rd gen หรือเพิ่งมีอาการไม่กี่วัน</b> PCR จะดีกว่า แนวทาง CDC/DHHS ให้ส่งทั้งคู่",
+  "mnemonic": "<b>\"RNA 10 · p24 15 · 4th gen 18 · Ab 22 — นับวันก่อนเลือก\"</b>",
+  "guide": "แนวทางการตรวจรักษาและป้องกันการติดเชื้อเอชไอวี ประเทศไทย พ.ศ. 2564/2565 กรมควบคุมโรค; CDC Clinical Testing Guidance for HIV (2025)",
+  "variants": [
+   "ชาย 24 ปี เสี่ยงมา 11 วัน เริ่มมีไข้ 4th gen ลบ ส่งอะไรต่อ → <b>HIV RNA (NAT)</b>",
+   "ชาย 30 ปี เสี่ยงเมื่อ 20 ชั่วโมงก่อน ควรทำอะไร → <b>ตรวจ HIV พื้นฐานแล้วเริ่ม PEP</b>",
+   "ทารก 1 เดือน แม่ติดเชื้อ HIV ใช้การตรวจใด → <b>HIV DNA/RNA PCR</b> เพราะ antibody มาจากแม่",
+   "หญิง 27 ปี A1 บวก A2 ลบ ตรวจซ้ำได้ผลเดิม → <b>สรุปไม่ได้ นัดตรวจซ้ำ 2 สัปดาห์</b>"
+  ]
+ },
+ "2023|Apr|IM 59": {
+  "ans": "B",
+  "tags": [
+   "2.3.14 Genitourinary",
+   "2.2 Emergency"
+  ],
+  "notes": "<b>โจทย์ที่พิมพ์ในไฟล์ (หน้า 22):</b> {{GRAY}}<br><b>คีย์ (หน้า 26):</b> <b>B</b> · AKI -> R/O post-renal obstruction first by USG · ยา HIV e.g. TDF เกิด renal insuff ได้, protease inhibitors บางตัวเกิด crystal ได้<br><b>ไฟล์โจทย์ฉบับที่มีลายมือ:</b> วงและไฮไลต์ข้อ B เขียน \"ดูหน้าตา Renal\" · ไฮไลต์ Cr 4.5 เขียนใต้ \"AKI\"",
+  "interp": "ผู้ติดเชื้อ HIV กินยาต้าน 2 ปี มาด้วย<b>ไม่มีปัสสาวะ 1 วัน สวนได้เพียง 20 mL</b> และ Cr 4.5 = <b>AKI แบบ anuria</b> ที่กระเพาะปัสสาวะว่าง — ถามการตรวจที่เหมาะเพื่อหาสาเหตุ",
+  "why": "สวนได้ 20 mL บอกว่า<b>ไม่ได้อุดตันที่ใต้กระเพาะปัสสาวะ</b> แต่ยังอุดตันที่ท่อไตสองข้างได้ ซึ่งแก้แล้วไตฟื้น จึงต้องตัดออกก่อน <b>Ultrasound ไตและทางเดินปัสสาวะ</b>ดู hydronephrosis และขนาดไตได้เร็ว ไม่ใช้รังสีหรือสารทึบรังสี ในคนกินยาต้าน HIV มีเหตุจากยาได้สองทาง คือ <b>ผลึกหรือนิ่วจาก atazanavir/indinavir</b> ที่อุดท่อไต และ tubular injury จาก tenofovir ซึ่งไตจะไม่บวมน้ำ · คีย์ในไฟล์ตอบ B และเขียนว่า <b>\"R/O post-renal obstruction first by USG\"</b>",
+  "wrong": {
+   "A": "CT เห็นนิ่วได้ละเอียด แต่ถ้าฉีดสารทึบรังสีจะ<b>ซ้ำเติมไตที่ Cr 4.5</b> และช้ากว่า ultrasound ที่ทำข้างเตียงได้ — จะถูกถ้าเป็นชาย Cr ปกติ <b>ปวดบั้นเอวร้าวลงขาหนีบ</b> สงสัยนิ่วท่อไต ใช้ CT แบบไม่ฉีดสี",
+   "C": "Cystography ใช้หา<b>กระเพาะปัสสาวะแตกหรือ reflux</b> รายนี้ไม่มีการบาดเจ็บและกระเพาะปัสสาวะว่าง จึงไม่ตอบว่าไตอุดตันหรือไม่ — จะถูกถ้าเป็นชาย<b>กระดูกเชิงกรานหักและปัสสาวะเป็นเลือด</b>หลังรถชน"
+  },
+  "trap": "เห็นปัสสาวะไม่ออกแล้วคิดถึงแต่กระเพาะปัสสาวะ — <b>สวนแล้วได้น้อย</b>แปลว่าปัญหาอยู่เหนือกระเพาะปัสสาวะ และ<b>หน้าท้องนุ่มไม่เจ็บก็ไม่ตัดการอุดตัน</b> ส่วนการโทษยา tenofovir ทันทีจะพลาดเหตุที่แก้ได้เร็ว",
+  "summary": [
+   "AKI ทุกรายแยก <b>pre-renal · intrinsic · post-renal</b> และตัดการอุดตันก่อนเพราะแก้แล้วไตฟื้นได้",
+   "สวนปัสสาวะก่อน: ได้มาก = <b>อุดใต้กระเพาะปัสสาวะ</b> · ได้น้อย = เหตุอยู่เหนือขึ้นไป",
+   "<b>Ultrasound KUB</b> เป็นภาพแรก: ดู hydronephrosis และขนาดไต (ไตเล็ก = เรื้อรัง)",
+   "Hydronephrosis สองข้างร่วมกับไตวาย → <b>ใส่ double-J stent หรือ percutaneous nephrostomy</b>",
+   "ยาที่ตกผลึก: <b>atazanavir, indinavir</b>, acyclovir ขนาดสูง, sulfadiazine, methotrexate",
+   "<b>Tenofovir (TDF)</b>: proximal tubulopathy → glucosuria ทั้งที่น้ำตาลปกติ, phosphate ต่ำ, Cr ขึ้น → เปลี่ยนยา",
+   "ฟอกไตด่วนเมื่อ<b>คุม K หรือกรดไม่ได้ น้ำท่วมปอด</b> หรือมี uremic pericarditis หรือชัก"
+  ],
+  "opinion": "เห็นด้วยกับคีย์ B <b>มั่นใจสูง</b> สองแหล่งตรงกัน และตรงหลัก KDIGO ที่ให้ตัดการอุดตันเร็ว โจทย์ไม่บอกชื่อยาต้าน จึงเดาไม่ได้ว่าเป็นนิ่วหรือ tenofovir แต่<b>ทั้งสองทางเริ่มที่ ultrasound</b> เหมือนกัน",
+  "mnemonic": "<b>\"ไม่มีปัสสาวะ → สวน → ว่าง → ultrasound ดูไตบวมน้ำ\"</b>",
+  "guide": "KDIGO Clinical Practice Guideline for Acute Kidney Injury (2012); Harrison's Principles of Internal Medicine 22nd ed. 2025 (Acute Kidney Injury)",
+  "variants": [
+   "ชาย 70 ปี ปัสสาวะไม่ออก สวนได้ 1,100 mL Cr 4 → <b>BPH อุดตัน คาสายสวนไว้</b>",
+   "หญิง HIV กิน TDF ฟอสเฟตต่ำ น้ำตาลในปัสสาวะบวก น้ำตาลเลือดปกติ → <b>Fanconi syndrome หยุด TDF</b>",
+   "หญิงมะเร็งปากมดลูก Cr 7 ไตบวมน้ำสองข้าง ทำอะไร → <b>percutaneous nephrostomy</b>",
+   "ชาย HIV กิน atazanavir ปวดเอว CT แบบไม่ฉีดสีไม่เห็นนิ่ว → <b>นิ่วจาก atazanavir</b> ซึ่งทึบรังสีน้อย"
+  ]
+ },
+ "2023|Apr|IM 60": {
+  "ans": "A",
+  "tags": [
+   "2.3.12 Skin & subcutaneous"
+  ],
+  "notes": "<b>โจทย์ที่พิมพ์ในไฟล์ (หน้า 23):</b> {{GRAY}}<br><b>คีย์ (หน้า 27):</b> <b>A</b><br><b>สไลด์ที่แปะ (dyshidrotic eczema):</b> Recurrent vesicular eruption affecting palms, soles, lateral aspects of fingers and toes · Prodromal symptoms: itching, burning sensation, prickly feeling · Small (1-2mm), deep-seated, clear vesicles · Vesicles typically last 3-4 weeks before drying with subsequent desquamation · May become chronic: fissuring, scaling, potential nail dystrophy · Triggers and risk factors: Contact with metals: nickel, cobalt; Stress and seasonal changes; prolonged water exposure; Atopic predisposition or family history of atopy; Occupational exposures: healthcare, food service, mechanics · <b>Management strategies:</b> Identifying and avoiding triggers; Barrier repair creams; Topical corticosteroids: mild to moderate cases +/- calcineurin inhibitors; Systemic corticosteroids: severe presentations · <b>Patient education:</b> Regarding proper skincare is essential; Emphasizing gentle cleansing with lukewarm water; Fragrance-free products; Thorough drying after exposure to water; Consistent application of emollients · รูปตุ่มน้ำใสที่ฝ่ามือ ด้านข้างนิ้วมือ ง่ามนิ้ว และนิ้วเท้า<br><b>ไฮไลต์ส้ม/ขีดเส้นใต้:</b> Recurrent vesicular eruption, palms, soles, itching, burning, Small (1-2mm), deep-seated, clear vesicles, last 3-4 weeks before drying with subsequent desquamation, chronic, Triggers and risk factors<br><b>ไฟล์โจทย์ฉบับที่มีลายมือ:</b> วงและไฮไลต์ข้อ A เขียน \"คิดอะไรไม่ออก บอก steroid\" · กากบาทข้อ B, C, D",
+  "interp": "ตุ่มน้ำใสเล็กหลายตุ่มที่<b>ง่ามและด้านข้างนิ้วชี้กับนิ้วกลางทั้งสองข้าง</b> ตรวจหา scabies และ Tzanck smear ลบ = <b>dyshidrotic eczema (pompholyx)</b> — ถามยาที่ใช้รักษา",
+  "why": "Dyshidrotic eczema คือผื่นผิวหนังอักเสบที่มี <b>spongiosis ในชั้นหนังกำพร้าหนา</b>ของมือและเท้า น้ำจึงขังเป็นตุ่มลึกใส 1–2 มม. คันมาก ไม่ได้เกิดจากต่อมเหงื่ออุดตันหรือเชื้อ ผล scabies ลบตัดหิด และ <b>Tzanck smear ลบ</b>ทำให้ไม่คิดถึงเริม จึงรักษาการอักเสบด้วย <b>topical corticosteroid ฤทธิ์แรง</b> เพราะผิวมือหนายาซึมยาก ร่วมกับ emollient และเลี่ยงตัวกระตุ้น ถ้ารุนแรงใช้ steroid กินระยะสั้น · คีย์ในไฟล์ตอบ A และสไลด์เขียนว่า <b>Topical corticosteroids: mild to moderate cases</b>",
+  "wrong": {
+   "B": "ยาปฏิชีวนะทาใช้เมื่อ<b>มีเชื้อแบคทีเรียแทรก</b> แต่ตุ่มรายนี้ใส ไม่มีหนองหรือสะเก็ดสีน้ำผึ้ง — จะถูกถ้าเป็นเด็ก 5 ปี มีแผลตื้นที่จมูกและมือ <b>สะเก็ดเหลืองคล้ายน้ำผึ้ง</b> ไม่กี่จุดจาก impetigo",
+   "C": "Permethrin 5% ใช้ฆ่า<b>ตัวหิด</b> ซึ่งก็ขึ้นที่ง่ามนิ้วเหมือนกัน แต่รายนี้ตรวจหาหิดแล้วไม่พบ — จะถูกถ้าเป็นชาย 20 ปี <b>คันมากตอนกลางคืน มี burrow ที่ง่ามนิ้ว</b> ข้อมือและอวัยวะเพศ คนในบ้านคันด้วย",
+   "D": "ยาฆ่าเชื้อราใช้กับ tinea manuum ที่มัก<b>เป็นมือข้างเดียว มีขุยและขอบชัด</b> ไม่ใช่ตุ่มใสสมมาตรสองข้าง — จะถูกถ้าเป็นชาย 45 ปี <b>เท้าสองข้างกับมือหนึ่งข้างเป็นขุย</b> และ KOH พบ hyphae"
+  },
+  "trap": "เห็นตุ่มที่<b>ง่ามนิ้ว</b>แล้วตอบ permethrin เพราะนึกถึงหิด — โจทย์ให้ผล <b>scabies ลบ</b>มาเพื่อตัดแล้ว และตุ่มน้ำใสลึกที่ด้านข้างนิ้วสองข้างเป็นลักษณะของ eczema ไม่ใช่ burrow",
+  "summary": [
+   "Dyshidrotic eczema: <b>ตุ่มน้ำใสลึก 1–2 มม.</b> ที่ด้านข้างนิ้ว ฝ่ามือ ฝ่าเท้า สมมาตร คันมาก เป็น ๆ หาย ๆ",
+   "ตุ่มแห้งใน <b>3–4 สัปดาห์</b> แล้วลอกเป็นขุย ถ้าเรื้อรังผิวจะแตกและเล็บผิดรูป",
+   "ยาแรก: <b>topical steroid ฤทธิ์แรงระยะสั้น</b> + emollient · ทางเลือก calcineurin inhibitor ทา",
+   "รุนแรงหรือเป็นตุ่มพองใหญ่: <b>prednisolone กินระยะสั้น</b> · ดื้อยา: phototherapy หรือ alitretinoin",
+   "แยก scabies ด้วย <b>burrow และคันกลางคืน</b> ขูดผิวหาตัวไรและไข่",
+   "แยก tinea ด้วย <b>KOH</b> · แยก herpetic whitlow ด้วยตุ่มเจ็บเป็นกลุ่มที่ปลายนิ้วเดียว",
+   "ตัวกระตุ้น: <b>nickel, cobalt</b>, เหงื่อ น้ำ ความเครียด และ tinea pedis ที่เท้า (id reaction)"
+  ],
+  "opinion": "เห็นด้วยกับคีย์ A <b>มั่นใจสูง</b> สองแหล่งตรงกัน และโจทย์ในไฟล์วงเล็บบอกโรคไว้แล้ว ช้อยไม่ระบุว่าทาหรือกิน แต่ความรุนแรงเท่านี้หมายถึง <b>topical corticosteroid</b> และควรทำ KOH ก่อนถ้ามีขุยข้างเดียว",
+  "mnemonic": "<b>\"ตุ่มใสข้างนิ้ว คัน สองมือ = pompholyx → steroid ทาแรง\"</b>",
+  "guide": "Thyssen JP, et al. Guidelines for diagnosis, prevention, and treatment of hand eczema (Contact Dermatitis 2022;86:357–378)",
+  "variants": [
+   "ชาย 30 ปี pompholyx ตุ่มพองใหญ่เต็มสองฝ่ามือ เจ็บจนกำมือไม่ได้ → <b>prednisolone กินระยะสั้น</b>",
+   "ทันตแพทย์ ปลายนิ้วเดียวมีตุ่มน้ำเป็นกลุ่ม เจ็บมาก Tzanck บวก → <b>herpetic whitlow</b>",
+   "หญิงคันง่ามนิ้วตอนกลางคืน ลูกและสามีคันด้วย รักษาอย่างไร → <b>permethrin 5% ทั้งบ้าน</b>",
+   "ชายมีตุ่มใสที่มือ และขุยง่ามเท้า KOH ที่เท้าบวก → <b>id reaction รักษาเชื้อราที่เท้า</b>"
+  ]
+ },
+ "2023|Apr|IM 61": {
+  "ans": "A",
+  "tags": [
+   "2.3.12 Skin & subcutaneous"
+  ],
+  "notes": "<b>โจทย์ที่พิมพ์ในไฟล์ (หน้า 23):</b> {{GRAY}}<br><b>คีย์ (หน้า 27):</b> <b>A</b> · เหมือน #60 (dyshidrotic eczema) · Nurse -> frequent hand washing, wearing gloves, etc<br><b>ไฟล์โจทย์ฉบับที่มีลายมือ:</b> วงและไฮไลต์ข้อ A · ลายมือ \"ข้อด้านบน\"",
+  "interp": "พยาบาล 25 ปี มี<b>ตุ่มน้ำสีเดียวกับผิวที่ด้านข้างนิ้วชี้และนิ้วกลาง</b> อาชีพนี้ล้างมือและใส่ถุงมือทั้งวัน = <b>dyshidrotic eczema ของมือ</b>ที่งานเป็นตัวกระตุ้น — ถามการดูแลที่เหมาะที่สุด",
+  "why": "งานพยาบาลทำให้ผิวมือเปียกสลับแห้งและอับในถุงมือ <b>เกราะผิวหนังเสีย</b>จึงอักเสบง่าย ตุ่มมีสีเท่าผิวเพราะน้ำใสอยู่<b>ลึกใต้ชั้นขี้ไคลหนา</b>ของนิ้ว มองคล้ายเม็ดสาคู การรักษาจึงมุ่งลดการอักเสบด้วย <b>topical corticosteroid</b> และซ่อมเกราะผิวด้วย emollient พร้อมปรับวิธีทำงาน เช่น ใช้เจลแอลกอฮอล์แทนสบู่เมื่อมือไม่เปื้อน การจี้ทำลายไม่ช่วยเพราะไม่ใช่ก้อนเนื้อ · คีย์ในไฟล์ตอบ A และเขียนว่า <b>\"Nurse -> frequent hand washing, wearing gloves\"</b>",
+  "wrong": {
+   "B": "Electrocauterization ทำลายเนื้อที่งอกเกิน แต่ตุ่มนี้เป็น<b>น้ำจากการอักเสบ</b> จี้แล้วได้แผลและเสี่ยงติดเชื้อโดยโรคยังอยู่ — จะถูกถ้าเป็นพยาบาลที่มี<b>ตุ่มแข็งผิวขรุขระ มีจุดดำ</b>ที่นิ้วจากหูด ซึ่งทายา salicylic acid แล้วไม่หาย"
+  },
+  "trap": "คำว่า <b>skin-colored</b> ชวนให้คิดถึงหูดหรือ molluscum แล้วเลือกจี้ — คำที่ตัดสินคือ <b>vesicle</b> ซึ่งแปลว่ามีน้ำข้างใน บวกกับตำแหน่งด้านข้างนิ้วและอาชีพที่ล้างมือบ่อย จึงเป็น eczema",
+  "summary": [
+   "ผื่นมือในบุคลากรสุขภาพ: คิดถึง <b>dyshidrotic eczema และ irritant contact dermatitis</b> จากงานเปียก",
+   "Vesicle = ตุ่มมีน้ำ · papule = ตุ่มตัน → <b>หูดและ molluscum เป็น papule</b> ไม่ใช่ vesicle",
+   "รักษา: <b>topical corticosteroid + emollient</b> ทาหลังล้างมือทุกครั้ง",
+   "ปรับงาน: <b>เจลแอลกอฮอล์แทนสบู่</b>เมื่อมือไม่เปื้อนชัด ถุงมือแห้งและใส่เท่าที่จำเป็น",
+   "เป็นเกิน 3 เดือนหรือไม่ตอบสนอง → <b>patch test</b> หายาง nickel น้ำยาฆ่าเชื้อ",
+   "คันทันทีเป็นลมพิษหลังใส่ถุงมือ → <b>latex allergy (type I)</b> ต่างจากผื่น type IV ที่ขึ้นใน 1–3 วัน",
+   "หูดที่มือ: เริ่มด้วย <b>salicylic acid หรือ cryotherapy</b> ส่วนการจี้ไฟฟ้าเก็บไว้เมื่อดื้อ"
+  ],
+  "opinion": "เห็นด้วยกับคีย์ A <b>มั่นใจสูง</b> สองแหล่งตรงกัน โจทย์ให้ข้อมูลน้อย ไม่บอกอาการคันหรือระยะเวลา แต่ในสองช้อยมีเพียง <b>steroid ทา</b>ที่รักษาตุ่มน้ำอักเสบได้ และการปรับวิธีล้างมือสำคัญเท่ากับยา",
+  "mnemonic": "<b>\"พยาบาลมือเปียก ตุ่มใสข้างนิ้ว = steroid ทา + ครีมบำรุง ไม่ต้องจี้\"</b>",
+  "guide": "Thyssen JP, et al. Guidelines for diagnosis, prevention, and treatment of hand eczema (Contact Dermatitis 2022;86:357–378)",
+  "variants": [
+   "พยาบาล 28 ปี หลังมือแห้งแดงแตก ดีขึ้นช่วงวันหยุด → <b>irritant contact dermatitis</b>",
+   "แพทย์ใส่ถุงมือยาง 10 นาที คันเป็นลมพิษ หายใจมีเสียงหวีด → <b>latex allergy type I</b>",
+   "พยาบาล hand eczema 6 เดือน ทายาแล้วไม่ดีขึ้น ตรวจอะไรต่อ → <b>patch test</b>",
+   "เด็ก 7 ปี ตุ่มสีเนื้อผิวมัน มีรอยบุ๋มตรงกลางที่ลำตัว → <b>molluscum contagiosum</b>"
+  ]
+ },
+ "2023|Apr|IM 62": {
+  "ans": "A",
+  "tags": [
+   "2.3.12 Skin & subcutaneous"
+  ],
+  "notes": "<b>โจทย์ที่พิมพ์ในไฟล์ (หน้า 23):</b> {{GRAY}}<br><b>คีย์ (หน้า 27–28):</b> <b>A</b> · Oval-shaped, erythematous, Christmas tree appearance -> Pityriasis rosea -> self-limited<br><b>โน้ตสรุปที่แปะ (pityriasis rosea ผื่นกุหลาบ):</b> \"คล้าย eczema แต่ไม่คัน\" · 10-43 yrs old, common in spring &amp; autumn · อาการ มี prodromal symptoms (ไข้, ปวดเมื่อย, ...), มี primary plaque (herald patch) \"ผื่นนำมาก่อน\": Oval, round patch or plaque with central wrinkled salmon-colored area red peripheral zone with collarette scale \"ผื่นกลม ผื่นวงรีไม่เห็นสะเก็ด\" · มี secondary eruption (เหมือน 1° แต่กว้าง) Trunk and proximal area, Christmas tree pattern \"รักแร้, ต้นขาใน!\" · UV = relieving factor → ∴ ผื่นในร่มผ้า · cause unknown, สิ่งที่เชื่อว่าเป็น cause: infection: HHV6, HHV7; drugs; Anticytoplasmic IgM Ab to keratinocyte · treatment: Self-limited; Avoid water, soap, sweating; Topical corticosteroid \"ใช้ topical only! ... ต่อ systemic (viral infection กำเริบ)\"; Antiviral agent \"กำจัด HHV6 &amp; HHV7 (human herpes virus)\"; Erythromycin, Dapsone \"ลดอักเสบ\"; Phototherapy \"(UV = relieving factor)\" · ลายมือเล็กข้างหัวข้ออื่น [อ่านไม่ออก] · ภาพวาดตำแหน่งผื่นชี้ Herald patch เขียน \"คล้าย eczema แต่ไม่คัน\"<br><b>ไฟล์โจทย์ฉบับที่มีลายมือ:</b> วงและไฮไลต์ข้อ A · ขีดเส้นใต้ 30-year-old woman, itchy 1 week, Christmas tree appearance · \"Pityriasis Rosea ① Herald patch ⇒ (weeks) Christmas tree pattern · tx reassure + antipruritic + lubricate\" · บรรทัดล่างสุดถูกตัด [อ่านไม่ออก]<br><b>สไลด์ที่แปะ (Pityriasis rosea):</b> Common acute papulosquamous eruption · Normally lasting 4-10 weeks · \"Herald patch\": 1<sup>st</sup> plaque- 2-4 cm thin oval plaque with a fine collarette of scale located inside the periphery of the plaque · Reactivation of HHV7 and sometimes HHV6 · Treatment: supportive, mid potency topical steroid · ลายมือแดง \"few weeks\" ลูกศรไปรูปแผ่นหลัง \"christmas tree\" · Fitzpatrick's Dermatology in General Medicine, 9th",
+  "interp": "หญิง 30 ปี <b>ผื่นแดงรูปไข่</b>ที่ลำตัว เรียงตามแนวลายผิวแบบ <b>Christmas tree</b> และเริ่มคันในสัปดาห์ต่อมา = <b>pityriasis rosea</b> ซึ่งหายได้เอง — ถามการดูแลที่เหมาะ",
+  "why": "Pityriasis rosea สัมพันธ์กับการกำเริบของ <b>HHV-6/HHV-7</b> เริ่มด้วย herald patch วงเดียว 2–4 ซม. มีขุยเป็นวงด้านในขอบ แล้ว 1–2 สัปดาห์ต่อมาจึงมีผื่นรูปไข่เล็กจำนวนมากเรียงตาม <b>แนวลายผิว (Langer lines)</b> ที่หลังจนเหมือนกิ่งต้นสน โรคนี้<b>หายเองในราว 6–8 สัปดาห์</b> ไม่ค่อยติดต่อ จึงให้ความมั่นใจและรักษาตามอาการ ถ้าคันให้ antihistamine, emollient หรือ steroid ทาฤทธิ์ปานกลาง · คีย์ในไฟล์ตอบ A และเขียนว่า <b>\"Pityriasis rosea -> self-limited\"</b>",
+  "wrong": {
+   "B": "Mupirocin ฆ่า <b>S. aureus และ streptococcus</b> ในแผลตื้น แต่ผื่นรายนี้ไม่มีหนองหรือสะเก็ดเหลือง — จะถูกถ้าเป็นเด็ก 4 ปี รอบปากมี<b>ตุ่มแตกเป็นสะเก็ดสีน้ำผึ้ง 2–3 จุด</b> จาก impetigo เฉพาะที่",
+   "C": "Urea 20% เป็นตัว<b>ลอกขุยและเพิ่มความชื้น</b> เหมาะกับผิวหนาแห้งแตก ทาผื่นอักเสบอาจแสบมากขึ้น — จะถูกถ้าเป็นหญิง 55 ปี <b>ส้นเท้าหนาแตก</b>หรือ ichthyosis ที่ขามีเกล็ดแห้ง",
+   "D": "Clotrimazole ใช้กับ <b>tinea corporis</b> ที่เป็นวงขอบนูนมีขุย ตรงกลางจาง และ KOH บวก — จะถูกถ้าเป็นหญิง 30 ปี มี<b>ผื่นวงแหวนวงเดียวขยายออกช้า ๆ</b> ที่แขน และขูดพบ hyphae",
+   "E": "Itraconazole กินใช้กับ<b>เชื้อราที่กว้างหรือดื้อยาทา</b> ใช้กับโรคที่หายเองจะเสี่ยงพิษต่อตับเปล่า ๆ — จะถูกถ้าเป็นชาย 40 ปี <b>tinea corporis กระจายทั่วลำตัว</b> KOH บวก ทายา 4 สัปดาห์ไม่หาย"
+  },
+  "trap": "เห็น<b>วงแรกมีขุยที่ขอบ</b>แล้วคิดว่าเป็นกลากจึงให้ยาฆ่าเชื้อรา — ถ้าตามมาด้วยผื่นรูปไข่จำนวนมากแนวต้นสนคือ pityriasis rosea แต่ถ้ามีผื่น<b>ฝ่ามือฝ่าเท้า</b>ต้องตรวจ syphilis ก่อน",
+  "summary": [
+   "ลำดับโรค: <b>herald patch → 1–2 สัปดาห์ → ผื่นรูปไข่แบบต้นสน</b> ที่ลำตัว ต้นแขน และต้นขา เว้นหน้าและมือเท้า",
+   "Herald patch: วงรี 2–4 ซม. มี <b>collarette scale</b> คือขุยเป็นวงอยู่ด้านในขอบ",
+   "หายเองใน <b>6–8 สัปดาห์</b> บางรายนานถึง 3 เดือน อาจเหลือรอยดำหรือรอยด่างชั่วคราว และเป็นซ้ำน้อย",
+   "รักษา: <b>อธิบายให้สบายใจ</b> + antihistamine, emollient, steroid ทาเมื่อคัน",
+   "แยก <b>secondary syphilis</b> (ฝ่ามือฝ่าเท้า ต่อมน้ำเหลืองโต แผลเยื่อบุ) → ส่ง RPR/VDRL",
+   "แยก tinea corporis ด้วย <b>KOH</b> · guttate psoriasis ตามหลังเจ็บคอ มีขุยหนาสีเงิน",
+   "ตั้งครรภ์ช่วง<b>ไตรมาสแรก</b>ควรส่งปรึกษา เพราะมีรายงานสัมพันธ์กับการแท้ง"
+  ],
+  "opinion": "เห็นด้วยกับคีย์ A <b>มั่นใจสูงมาก</b> สองแหล่งตรงกัน จุดแปลกคือโจทย์มีผื่นที่ใบหน้า ซึ่งโรคนี้<b>มักเว้นหน้าและฝ่ามือฝ่าเท้า</b> จึงควรถามประวัติเพศสัมพันธ์และตรวจ syphilis ในรายที่ผื่นไม่ตรงแบบ",
+  "mnemonic": "<b>\"วงแม่มาก่อน ลูกเรียงเป็นต้นคริสต์มาส 6–8 สัปดาห์หายเอง\"</b>",
+  "guide": "Villalon-Gomez JM. Pityriasis rosea: diagnosis and treatment (Am Fam Physician 2018;97:38–44)",
+  "variants": [
+   "ชาย 26 ปี ผื่นรูปไข่ที่ตัวและฝ่ามือฝ่าเท้า ต่อมน้ำเหลืองโต ตรวจอะไร → <b>RPR/VDRL และ HIV</b>",
+   "หญิง 24 ปี ผื่นแดงวงเดียวที่อก 3 ซม. มีขุยเป็นวงด้านใน KOH ลบ → <b>herald patch</b>",
+   "เด็ก 12 ปี เจ็บคอ 2 สัปดาห์ก่อน ผื่นหยดน้ำขุยเงินทั่วตัว → <b>guttate psoriasis</b>",
+   "หญิง 20 ปี pityriasis rosea คันจนนอนไม่หลับ ให้อะไร → <b>antihistamine และ steroid ทา</b>"
+  ]
+ },
+ "2023|Apr|IM 63": {
+  "ans": "A",
+  "tags": [
+   "2.3.3 Blood & immune"
+  ],
+  "notes": "<b>โจทย์ที่พิมพ์ในไฟล์ (หน้า 23):</b> {{GRAY}}<br><b>คีย์ (หน้า 28):</b> <b>A</b> · Approach to Acute hemolytic anemia (onset 2-3 days, fever, dark urine, splenomegaly) · เข้าได้กับ HbH disease มากที่สุด<br><b>แผนภูมิที่แปะ (Acute hemolytic anemia):</b> Does this patient have hemolysis? Clinical: pale with mild jaundice, no bleeding · Lab: polychromasia or reticulocytosis, elevated LDH, indirect hyperbilirubinemia, AST → <b>Extravascular (splenomegaly)</b> → MCV &lt;80 fL → Thalassemia · MCV &gt;80 fL → Hereditary spherocytosis (HS) (Chronic, gallstone) หรือ Autoimmune hemolytic anemia (AIHA) (acute to subacute, no gall stone) → <b>Intravascular (hemoglobinuria, hemosiderinuria)</b> → G6PD deficiency (acute) หรือ Paroxysmal nocturnal hemoglobinuria (PNH) (chronic)<br><b>ตารางใต้แผนภูมิ:</b> <b>Hb H</b> — Baseline asymptomatic/mild; Sex both; Splenomegaly ++; Dark urine +/-; MCV low; PBS poikilocytosis, target cell, basophilic stippling; Family history +; Gall stone +; Stress + · <b>HS</b> — Asymptomatic/mild; both; ++; +/-; normal; spherocytes; +; +; + · <b>AIHA</b> — asymptomatic; both; +/-; +/-; normal or high; spherocytes varying in sizes; -; -; -/+ (2-3 wks before onset of hemolysis) · <b>G6PD def</b> — asymptomatic; M&gt;F; -; ++ (black urine); normal; Hb leaked cells, bite cells; +; -; + · <b>PNH</b> — Various degree (rarely asymptom); both; - (except portal vein thrombosis); ++ (black urine); normal (low or high); no specific morphology, mild pancytopenia; -; +; +/-<br><b>ลายมือบนตาราง:</b> คร่อม HS กับ AIHA \"membrane instability\" · ใต้ HS \"spectrin ankyrin\" [คำใต้สุดอ่านไม่ออก] · ใต้ AIHA \"ถูกกินต่างกัน\"<br><b>ไฟล์โจทย์ฉบับที่มีลายมือ:</b> วงและไฮไลต์ข้อ A เขียน \"Hb H with Acute hemolysis\" · ข้อ B \"น่าจะมี ghost cell, Bite cell, Hb leakage, MCV น่าจะปกติ\" · ข้อ C \"X spherocyte\" · ข้อ D \"X subacute\" · กากบาทข้อ E · เหนือ fever for 3 days \"stress-induced\" · เหนือ dark urine \"IVH\" · ซ้ายมือ \"Acute Hemolytic crisis ddx\" · ไฮไลต์ fatigue and dark urine for 2 days, fever for 3 days, Hb 7, PBS: Hypochromic microcytic RBC 2+ · ขีดเส้นใต้ liver and spleen just palpable, MCV 58 fl<br><b>แผนภูมิที่แปะ (hemolysis):</b> Extravascular hemolysis (\"ตับม้ามโต\") → hereditary (\"fam\"): Thalassemia, Hereditary spherocytosis (HS) · acquired: AIHA (\"common\"), Delayed hemolytic transfusion reaction (DHTR), Infection: malaria · Intravascular hemolysis → hereditary: G6PD deficiency · acquired: PNH, MAHA: TTP, HELLP (\"Pregnant\"), Hemolytic transfusion reaction (ABO incompatibility), Infections: falciparum malaria",
+  "interp": "ชาย 23 ปี มีไข้แล้ว<b>ซีดเหลืองปัสสาวะเข้มใน 2–3 วัน</b> ตับม้ามพอคลำได้ และ <b>MCV 58 ร่วมกับ hypochromic microcytic</b> = เม็ดเลือดแดงแตกเฉียบพลันบน<b>พื้นเดิมที่เป็น thalassemia</b> — ถามการวินิจฉัย",
+  "why": "เม็ดเลือดแดงแตกทุกโรคทำให้ซีดเหลืองได้ แต่ <b>MCV 58 กับ hypochromia</b> บอกว่าสร้าง globin ไม่พอมาแต่เดิม ในคนไทยที่ปกติแข็งแรงแล้วซีดฮวบเมื่อมีไข้ คิดถึง <b>Hb H disease (เสีย α-globin 3 ยีน)</b> มากที่สุด เพราะไข้ทำให้ β4 tetramer ไม่เสถียร ตกตะกอนเกาะผนังเซลล์ ม้ามจึงทำลายเร็วขึ้น polychromasia น้อยเพราะยังเพิ่งเริ่มและการสร้างไม่มีประสิทธิภาพ ยืนยันด้วย Hb typing · คีย์ในไฟล์ตอบ A และเขียนว่า <b>\"เข้าได้กับ HbH disease มากที่สุด\"</b>",
+  "wrong": {
+   "B": "G6PD deficiency ซีดเฉียบพลันหลังไข้เหมือนกัน แต่<b>MCV ปกติ ม้ามไม่โต</b> และเห็น bite cell หรือ ghost cell — จะถูกถ้าเป็นชาย 23 ปี กินถั่วปากอ้าแล้ว<b>ปัสสาวะสีโคล่า MCV 88</b> เดิมแข็งแรงดี",
+   "C": "Hereditary spherocytosis ม้ามโตและเหลืองได้ แต่เม็ดเลือด<b>ไม่มีวงซีดตรงกลาง MCV ใกล้ปกติ MCHC สูง</b> — จะถูกถ้าเป็นชาย 23 ปี <b>พ่อเคยตัดม้าม เป็นนิ่วถุงน้ำดี</b> สเมียร์มี spherocyte จำนวนมากและ DAT ลบ",
+   "D": "AIHA มี microspherocyte และ <b>MCV ปกติหรือสูง</b>จาก reticulocyte ไม่ใช่ 58 — จะถูกถ้าเป็นหญิง 30 ปี ซีดเหลืองใน 2 สัปดาห์ <b>DAT บวก MCV 104</b> และสเมียร์มี spherocyte หลายขนาด",
+   "E": "PNH แตกในหลอดเลือดจากการขาด CD55/CD59 มักมี<b>เม็ดเลือดต่ำหลายสายหรือลิ่มเลือด</b> ม้ามไม่โต — จะถูกถ้าเป็นชาย 35 ปี <b>ปัสสาวะดำตอนเช้าเป็นพัก ๆ</b> เคยมี hepatic vein thrombosis และ DAT ลบ"
+  },
+  "trap": "เห็นไข้แล้วปัสสาวะเข้มในชายหนุ่มจึง<b>ตอบ G6PD ทันที</b> — ให้ดู MCV ก่อนเสมอ <b>MCV ต่ำมากคือ thalassemia</b> ส่วน G6PD เม็ดเลือดขนาดปกติ และปัสสาวะเข้มพบใน Hb H ที่แตกแรงได้เช่นกัน",
+  "summary": [
+   "แยก hemolysis ด้วย <b>ม้ามโต → MCV → สเมียร์ → DAT</b> ตามลำดับ",
+   "MCV ต่ำ + hemolysis เฉียบพลันหลังไข้ = <b>Hb H disease</b> จนกว่าจะพิสูจน์เป็นอย่างอื่น",
+   "MCV ปกติ + bite/blister cell หลังยาหรือติดเชื้อ = <b>G6PD deficiency</b>",
+   "Spherocyte: <b>DAT บวก = AIHA</b> · DAT ลบและมีประวัติครอบครัว = hereditary spherocytosis",
+   "PNH: hemoglobinuria เป็นพัก ๆ + ลิ่มเลือดแปลกที่ + pancytopenia → <b>flow cytometry CD55/CD59</b>",
+   "ยืนยัน Hb H: <b>Hb typing และ inclusion body</b> (ลูกกอล์ฟ) · ในไทยมักเป็น SEA deletion ร่วมกับ α-thal 2 หรือ Hb Constant Spring",
+   "ดูแล: <b>รักษาการติดเชื้อ ให้ PRC เมื่อซีดมาก</b> folic acid และเลี่ยงยา oxidant"
+  ],
+  "opinion": "เห็นด้วยกับคีย์ A <b>มั่นใจสูง</b> สองแหล่งตรงกัน MCV 58 ตัดช้อยอื่นได้เกือบหมด โจทย์พิมพ์ lymphocyte 3% ซึ่งรวมแล้วได้เพียง 68% <b>น่าจะเป็น 35%</b> แต่ไม่กระทบคำตอบ และ schistocyte 1+ พบได้จากเม็ดเลือดผิดรูป",
+  "mnemonic": "<b>\"ไข้แล้วซีดฮวบ: MCV จิ๋ว = Hb H · MCV ปกติ = G6PD\"</b>",
+  "guide": "Thalassaemia International Federation: Guidelines for the Management of α-Thalassaemia (2023); Harrison's Principles of Internal Medicine 22nd ed. 2025 (Hemolytic Anemias)",
+  "variants": [
+   "ชาย 23 ปี Hb H disease ซีดลง retic 0.2% ผื่นที่แก้มในน้อง → <b>aplastic crisis จาก parvovirus B19</b>",
+   "ชาย 20 ปี สงสัย Hb H ส่งตรวจอะไรยืนยัน → <b>Hb typing ± DNA α-globin</b>",
+   "ชาย 25 ปี กิน primaquine แล้วปัสสาวะดำ ตรวจ G6PD วันนี้ปกติ → <b>ตรวจซ้ำหลังพ้นช่วงแตก 2–3 เดือน</b>",
+   "หญิง Hb H อายุ 40 ไม่เคยได้เลือด ต้องเฝ้าอะไร → <b>ภาวะเหล็กเกินและนิ่วถุงน้ำดี</b>"
+  ]
+ },
+ "2023|Apr|IM 64": {
+  "ans": "B",
+  "tags": [
+   "2.3.3 Blood & immune",
+   "2.3.9 Circulatory"
+  ],
+  "notes": "<b>โจทย์ที่พิมพ์ในไฟล์ (หน้า 24):</b> {{GRAY}}<br><b>คีย์ (หน้า 28):</b> <b>B</b> · INR 3, NON life-threatening bleeding (ecchymosis) -> IV vit K<br><b>สไลด์ที่แปะ (Management of warfarin related hemorrhage):</b> <b>Non mechanical prosthetic valves</b> — Non-life threatening: Vitamin K 1-10 mg IV, +/- FFP or PCC · Life-threatening: Vitamin K 5-10 mg IV, FFP or PCC · <b>Mechanical prosthetic valves</b> — Vitamin K 1-2 mg IV; Non-life threatening: +/- FFP or PCC; Life-threatening: FFP or PCC · Consideration: FFP 10-15 ml/kg or PCC 25-50 IU/kg* *Favor in heart disease or volume overload · Follow-up: 6 h and 24 h · *High bleeding risk ≥2: Age &gt;75 years, CrCl &lt;60 ml/min, Liver disease, Major bleeding within 3 months, Platelet &lt;50,000/mm<sup>3</sup>, Antiplatelet · Adapted from Med J Aust. 2013;198:198-9 · ลายมือแดงข้างช่อง Vitamin K \"no oral\"<br><b>ไฟล์โจทย์ฉบับที่มีลายมือ:</b> วงและไฮไลต์ข้อ B · ลายมือ \"urgency: Vit K\" \"emergency: Vit K + FFP\"",
+  "interp": "หญิง 25 ปี กิน warfarin รักษา DVT มี <b>ecchymosis ที่แขนขา INR 3</b> และ<b>จะผ่าตัดใน 24 ชั่วโมง</b> = ต้องแก้ฤทธิ์ warfarin แบบเร่งด่วนแต่ไม่ฉุกเฉิน — ถามวิธีที่เหมาะที่สุด",
+  "why": "Warfarin กัน VKORC1 ทำให้ <b>factor II, VII, IX, X</b> ทำงานไม่ได้ INR 3 สูงเกินจะผ่าตัด (ปกติต้องราว ≤1.5) เมื่อยังมีเวลา 24 ชั่วโมงและเลือดออกแค่ใต้ผิวหนัง <b>vitamin K IV ขนาดต่ำ</b>ก็ให้ตับสร้าง factor ใหม่ทัน เริ่มเห็นผลในไม่กี่ชั่วโมงและชัดใน<b>ราว 12–24 ชั่วโมง</b> โดยไม่ต้องเสี่ยงน้ำเกินหรือแพ้จาก plasma แล้วตรวจ INR ซ้ำก่อนเข้าห้องผ่าตัด · คีย์ในไฟล์ตอบ B และเขียนว่า <b>\"NON life-threatening bleeding (ecchymosis) -> IV vit K\"</b>",
+  "wrong": {
+   "A": "FFP แก้ INR ได้ในหลักชั่วโมงแต่ฤทธิ์สั้น เสี่ยง<b>น้ำเกิน แพ้ และ TRALI</b> จึงเก็บไว้เมื่อรอไม่ได้และไม่มี PCC — จะถูกถ้าเป็นหญิงกิน warfarin INR 3 <b>ม้ามแตกต้องผ่าตัดเดี๋ยวนี้</b> ในโรงพยาบาลที่ไม่มี PCC",
+   "C": "Cryoprecipitate ให้ <b>fibrinogen, factor VIII, XIII, VWF</b> ซึ่งไม่ใช่ตัวที่ warfarin กด จึงไม่ลด INR — จะถูกถ้าเป็นหญิงตกเลือดหลังคลอดที่<b>เลือดไม่หยุดและ fibrinogen 90 mg/dL</b>"
+  },
+  "trap": "เห็นว่าจะผ่าตัดแล้วรีบให้ FFP — ให้ดู<b>เวลาที่เหลือและความรุนแรงของเลือดออก</b> มีเวลาเกิน 6–12 ชั่วโมงใช้ vitamin K ถ้าต้องผ่าทันทีหรือเลือดออกคุกคามชีวิตจึงเติม <b>PCC หรือ FFP</b> ร่วม",
+  "summary": [
+   "แก้ warfarin ก่อนผ่าตัดเลือกตามเวลา: รอได้ 5 วัน = หยุดยา · <b>รอได้ราว 24 ชม. = vitamin K IV</b> · รอไม่ได้ = PCC",
+   "เลือดออกคุกคามชีวิต: <b>vitamin K 5–10 mg IV + 4F-PCC</b> (ไม่มีใช้ FFP 10–15 mL/kg)",
+   "Vitamin K IV ให้<b>ช้า ๆ เจือจาง</b> เพราะเสี่ยง anaphylactoid · ห้ามฉีด IM ในคนกินยาต้านการแข็งตัว",
+   "ไม่มีเลือดออก INR 4.5–10: <b>หยุดยาแล้วตรวจซ้ำ</b> · INR &gt;10: เพิ่ม vitamin K แบบกิน",
+   "ขนาดสูงเกินจำเป็นทำให้ <b>ดื้อ warfarin หลายวัน</b> และเสี่ยงลิ่มเลือดซ้ำ",
+   "DVT ใหม่ภายใน 1 เดือนที่ต้องหยุดยาเพื่อผ่าตัด → พิจารณา <b>heparin bridging หรือ IVC filter</b>",
+   "Ecchymosis ไม่มี petechiae = <b>ปัญหา coagulation factor</b> ไม่ใช่เกล็ดเลือด"
+  ],
+  "opinion": "เห็นด้วยกับคีย์ B <b>มั่นใจค่อนข้างสูง</b> สองแหล่งตรงกัน แต่ CHEST 2022 <b>ไม่แนะนำ vitamin K เป็นประจำ</b>ในผ่าตัดที่นัดล่วงหน้าและหยุดยาทัน กรณีนี้ใช้ได้เพราะเหลือแค่ 24 ชั่วโมงและมีเลือดออก",
+  "mnemonic": "<b>\"Urgent = K · Emergent = K + PCC/FFP\"</b>",
+  "guide": "Douketis JD, et al. Perioperative Management of Antithrombotic Therapy: ACCP Guideline (Chest 2022;162:e207–e243); Holbrook A, et al. ACCP 9th ed. (Chest 2012;141:e152S–e184S)",
+  "variants": [
+   "ชาย 65 ปี AF กิน warfarin นัดผ่าต้อกระจก INR 2.4 → <b>ผ่าได้โดยไม่ต้องหยุดยา</b>",
+   "หญิง 70 ปี กิน warfarin INR 7 ไม่มีเลือดออก → <b>หยุดยาชั่วคราวแล้วตรวจ INR ซ้ำ</b>",
+   "ชาย 60 ปี ลิ้นหัวใจโลหะ เลือดออกไม่รุนแรง INR 6 ให้ vitamin K เท่าไร → <b>ขนาดต่ำ 1–2 mg IV</b>",
+   "ชาย 50 ปี กิน rivaroxaban เช้านี้ เลือดออกในสมอง → <b>4F-PCC</b> และหยุดยา"
+  ]
+ },
+ "2023|Apr|IM 65": {
+  "ans": "E",
+  "tags": [
+   "2.3.3 Blood & immune"
+  ],
+  "opts": [
+   "Bone marrow aspiration",
+   "Wright stain",
+   "Hb typing",
+   "G6PD activity",
+   "Direct antiglobulin test (DAT)"
+  ],
+  "flag": "เว็บเติมช้อย E (DAT) เพราะช้อยในไฟล์ไม่มีคำตอบที่ถูก · ไฟล์เฉลยไม่เลือกช้อยแต่เขียนว่าควรตอบ DAT · ฉบับลายมือตอบ A — เว็บตอบ E",
+  "notes": "<b>โจทย์ที่พิมพ์ในไฟล์ (หน้า 24):</b> {{GRAY}}<br><b>คีย์ (หน้า 29):</b> <b>-</b> (ไม่ได้เลือกช้อย) · Fever, fatigue for 2 weeks (subacute) · Hepatosplenomegaly -> hemolysis · Approach เหมือน #63 -> splenomegaly -> extravascular hemolysis -> MCV 105 ค่อนข้างใหญ่, microspherocyte (varying in size) เลยนึกถึงกลุ่ม AIHA มากสุด ที่ควรตอบน่าจะ most appropriate investigation: DAT (Direct antiglobulin test)<br><b>ไฟล์โจทย์ฉบับที่มีลายมือ:</b> วงและไฮไลต์ข้อ A เขียน \"ในบางราย · อายุ &gt;60\" · ขีดเส้นใต้ 2 weeks, 1 cm BRCM, Spleen can also be palpated 1 cm BLCM, MCV 105, reticulocyte 7%, microspherocyte · \"ดูเป็น AIHA\" (ไฮไลต์เหลือง) · \"น่าจะหาแนวให้หา 2° cause จาก AIHA → SLE, CLL, drug, Mycoplasma, EBV\"<br><b>บทความที่แปะ (Bone Marrow Evaluation and Exclusion of Secondary AIHA Forms):</b> Among \"new\" diagnostic approaches to AIHA there is the increasingly recommended (and performed) bone marrow evaluation (morphology, cytometry, cytogenetics and biopsy). Bone marrow evaluation may in fact give important information on adequate erythroid compensation, underlying lymphoproliferative disorder, and evidence of an early/subclinical or therapy-related myelodysplasia or bone marrow failure. · ใจความต่อ: ช่วยเลือกยากดภูมิหรือยามุ่งเป้า · ระดับ EPO ภายในอาจชี้การใช้ EPO ในรายดื้อ · To properly identify secondary forms imaging and serologic investigation is fundamental · แนะนำตรวจ anti-phospholipid antibodies เพราะเสี่ยงลิ่มเลือด · molecular analysis/NGS ช่วยยืนยันโรคร่วม<br><b>แผนภูมิที่แปะ (Basic evaluation):</b> Absolute reticulocyte counts → usually increased, but reduced in severe forms (40% children, 20% adults) · Unconjugated bilirubinemia → increased, consider confounding due to Gilbert syndrome, hepatic disease · LDH → mild to moderately increased, consider confounding due to several other diseases with cellular necrosis, hematologic neoplasms and B12 deficiency · haptoglobin → typically decreased, consider false positive for congenital deficiency, or underestimation of hemolysis for infection/inflammations and renal nephrosis · ferritin → possibly increased in chronic forms (common iron deficiency to be excluded) · Folate/B12 levels → possibly reduced for several causes (to be excluded) · <b>DAT with monospecific antisera (anti-IgG, anti-C):</b> Positive for IgG or IgG+C → diagnosis of warm AIHA (anti C positivity generally at low titer) · Positive for C → diagnosis of CAD, to be confirmed by cold agglutinin titer &gt;1:40 · Positive for IgG+C and high titer cold agglutinins → diagnosis of mixed AIHA · <b>Medical history:</b> Acute versus chronic/relapsing onset, family medical history, infections, transfusions, pregnancy, drugs, toxic causes (Shiga toxin producing Escherichia coli, Clostridium, snake or spider bites) · <b>DAT negative</b> → Persisting the suspect of AIHA → Perform more sensitive DAT test at reference centers: Monospecific anti-IgA and IgM antisera; Washes with cold saline or low-ionic solutions or PEG; Donath-Landsteiner biphasic hemolysin; ELISA; Flow-cytometry; Dual-DAT; MS-DAT; Test drug dependent and independent · Exclude other causes of hemolytic anemia: Blood smear, osmotic fragility tests, EMA binding, high performance liquid chromatography, erythrocyte enzyme activities (G6PD, PKD, other more rare) → congenital membrane and enzyme defects, hemoglobinopathies, thrombotic and mechanical microangiopathies; Cytometric analysis of CD55/59 on granulocytes, hemoglobinuria and hemosiderinuria → Paroxysmal Nocturnal Hemoglobinuria; Test allo- and autoantibodies in serum, eluate → Delayed hemolytic transfusion reactions, Hemolytic disease of the [ถูกตัด] · <b>Other suggested investigations in particular settings:</b> Endogenous levels of erythropoietin, in case of persistent reticulocytopenia and in heavily treated cases; Bone marrow evaluation (morphology, cytometry, cytogenetics and biopsy) and whole body CT scan in CAD at diagnosis and in relapsed/refractory warm AIHA; Anti-nuclear, anti-DNA, anti-extractable nuclear antigens, anti-cardiolipin, anti-beta-2 antibodies, and lupus-like anticoagulant, IgG, IgA and IgM levels, C3 and C4 levels, and lymphocyte subpopulations; Molecular analysis, to confirm associated conditions [บรรทัดถัดไปถูกตัด]<br><b>ตารางที่แปะ (ตารางที่ 2 การตรวจทางห้องปฏิบัติการและการตรวจทางรังสีวิทยาเพิ่มเติมในผู้ป่วย AIHA):</b> ควรสืบหาโรคหรือภาวะที่ทำให้เกิด secondary AIHA (คุณภาพหลักฐานประเภท ง๑ น้ำหนักคำแนะนำ ++) · <b>สิ่งที่ควรตรวจในผู้ป่วยทุกราย:</b> CBC, reticulocyte count, blood smear, bilirubin, LDH, haptoglobin, DAT, urinalysis; Anti-HIV, HBsAg, Anti-HBs, Anti-HCV; Anti-dsDNA, ANA profile; Serum Immunoglobulin and electrophoresis; CT chest, abdomen and pelvis · <b>สิ่งที่ควรตรวจในผู้ป่วยบางราย:</b> Bone marrow examination: in CAD, age &gt;60 yr, possible marrow infiltration, persistent reticulocytopenia (ลายมือลูกศรชี้); Infectious screening: depend on symptoms, travel history and age; Cold antibody titer: in DAT positive for C3; Red cell eluate: if suspected DAT-negative AIHA; Donath-Landsteiner: if suspected paroxysmal cold hemoglobinuria<br><b>ที่ปรับในเว็บ:</b> ช้อย E. Direct antiglobulin test (DAT) เว็บเติมเพราะไฟล์มีไม่ครบ (ช้อยเดิม 4 ข้อไม่มีคำตอบที่ไฟล์เฉลยเขียนไว้)",
+  "interp": "หญิงไข้อ่อนเพลีย 2 สัปดาห์ ตับม้ามโต ซีดโดย <b>reticulocyte 7% และ microspherocyte</b> = เม็ดเลือดแดงแตกที่สงสัย <b>autoimmune hemolytic anemia (AIHA)</b> — ถามการตรวจที่เหมาะที่สุด",
+  "why": "Reticulocyte 7% บอกว่าไขกระดูกยังเร่งสร้างได้ ปัญหาจึงอยู่ที่เม็ดเลือดแดงถูกทำลาย และ <b>microspherocyte</b> เกิดเมื่อ antibody เกาะผิวเซลล์แล้วม้ามกัดเยื่อหุ้มออกทีละน้อย ส่วน MCV 105 มาจาก reticulocyte ที่ตัวใหญ่ การตรวจที่ตอบตรงคือ <b>direct antiglobulin test (DAT หรือ direct Coombs)</b> ซึ่งหา <b>IgG หรือ C3 บนผิวเม็ดเลือดแดง</b> ผลบวกยืนยันว่าเป็นชนิดภูมิคุ้มกัน และแยก warm กับ cold ได้ · คีย์ในไฟล์ไม่เลือกช้อย แต่เขียนว่าควรตอบ <b>\"DAT (Direct antiglobulin test)\"</b>",
+  "wrong": {
+   "A": "เจาะไขกระดูกใช้<b>หาสาเหตุร่วมหลังรู้ว่าเป็น AIHA</b> ในบางราย ไม่ใช่ตัววินิจฉัย และ reticulocyte 7% บอกว่าไขกระดูกยังทำงานดี — จะถูกถ้าเป็นหญิง 65 ปี <b>เม็ดเลือดต่ำสามสาย reticulocyte ต่ำ</b>",
+   "B": "Wright stain คือสีที่ใช้<b>ย้อม blood smear ธรรมดา</b> ซึ่งโจทย์อ่านผลมาแล้วว่ามี microspherocyte ทำซ้ำไม่ได้อะไรเพิ่ม — จะถูกถ้าเป็นหญิงไข้และซีดที่<b>มีแค่ค่า CBC จากเครื่อง ยังไม่เคยดูสเมียร์</b>",
+   "C": "Hb typing หา <b>thalassemia ซึ่ง MCV ต้องต่ำ</b> แต่รายนี้ MCV 105 — จะถูกถ้าเป็นหญิง 20 ปี ซีดเหลืองเมื่อมีไข้ <b>MCV 60 เม็ดเลือดแดงติดสีจาง มี target cell</b> ม้ามโต",
+   "D": "G6PD activity ใช้เมื่อสงสัยแตกจาก oxidant ซึ่งเห็น <b>bite/blister cell และม้ามไม่โต</b> อีกทั้งพบในชายมากกว่า — จะถูกถ้าเป็นชาย 20 ปี <b>ปัสสาวะดำหลังกิน dapsone</b> โดยตรวจซ้ำหลังพ้นช่วงแตก"
+  },
+  "trap": "<b>เห็น MCV 105 แล้วคิดว่าขาด B12</b> หรือเห็นตับม้ามโตแล้วรีบเจาะไขกระดูก — <b>reticulocyte สูงร่วมกับ microspherocyte</b> ให้ส่ง DAT ก่อน แล้วค่อยหาสาเหตุร่วมอย่าง SLE หรือ lymphoma",
+  "summary": [
+   "Hemolysis + <b>microspherocyte</b> → <b>ส่ง DAT เป็นอย่างแรก</b> เพื่อแยกว่าเกิดจากภูมิคุ้มกันหรือไม่",
+   "DAT บวก IgG ± C3 = <b>warm AIHA</b> · บวกเฉพาะ C3 = <b>cold agglutinin disease</b> ให้ส่ง cold agglutinin titer",
+   "ทุกราย: CBC, reticulocyte, LDH, haptoglobin, bilirubin, <b>ANA, HIV, HBV, HCV</b> และภาพหาต่อมน้ำเหลือง",
+   "เจาะไขกระดูกเมื่อเป็น cold agglutinin disease, อายุ &gt;60, <b>สงสัยเซลล์แทรกไขกระดูก</b> หรือ reticulocyte ต่ำไม่ฟื้น รวมถึงเมื่อโรคดื้อยา",
+   "สาเหตุทุติยภูมิ: <b>SLE, CLL/lymphoma, ยา, Mycoplasma, EBV</b>",
+   "Microspherocyte แต่ DAT ลบ → คิดถึง <b>hereditary spherocytosis</b> หรือ DAT-negative AIHA",
+   "รักษา warm AIHA: <b>prednisolone 1 mg/kg/วัน</b> ± rituximab + folic acid"
+  ],
+  "opinion": "คีย์ในไฟล์ไม่เลือกช้อยแต่เขียนว่าควรเป็น DAT เว็บจึงเติมช้อย E และตอบข้อนี้ <b>มั่นใจสูง</b> ตรงกับแนวทาง AIHA 2020 ฉบับลายมือตอบ A เพราะช้อยเดิมไม่มี DAT แต่ไขกระดูก<b>ใช้หาสาเหตุร่วมในบางรายเท่านั้น</b>",
+  "mnemonic": "<b>\"Microspherocyte + retic สูง = DAT ก่อน · ไขกระดูกไว้หาตัวการ\"</b>",
+  "guide": "Jäger U, et al. First International Consensus Meeting on autoimmune hemolytic anemia (Blood Rev 2020;41:100648); Hill QA, et al. BSH guideline: primary autoimmune haemolytic anaemia (Br J Haematol 2017;176:395–411)",
+  "variants": [
+   "หญิง 28 ปี DAT บวก IgG มีผื่นแก้มและปวดข้อ หาสาเหตุร่วมด้วยอะไร → <b>ANA และ anti-dsDNA</b>",
+   "ชาย 70 ปี WBC 85,000 เป็น lymphocyte ร่วมกับ DAT บวก → <b>AIHA จาก CLL</b>",
+   "หญิง 65 ปี นิ้วเขียวเมื่อเจออากาศเย็น DAT บวก C3 ตรวจอะไรต่อ → <b>cold agglutinin titer</b>",
+   "หญิง AIHA ได้ prednisolone 3 สัปดาห์แล้ว Hb ไม่ขึ้น ให้อะไรต่อ → <b>rituximab</b>"
+  ]
+ },
+ "2023|Apr|IM 66": {
+  "ans": "A",
+  "tags": [
+   "2.3.3 Blood & immune",
+   "2.3.2 Neoplasm"
+  ],
+  "notes": "<b>โจทย์ที่พิมพ์ในไฟล์ (หน้า 24):</b> {{GRAY}}<br><b>คีย์ (หน้า 29):</b> <b>A</b> · Fatigue for 5 months (chronic), elderly · Megaloblastic anemia (MCV 116), wide RDW (20%) -> B12, folate def, Immune, MDS · ดู series อื่น ๆ พบว่า -> Leukopenia, low platelets (pancytopenia) -> BM problems -> more likely MDS · Most inv: BM aspiration<br><b>ไฟล์โจทย์ฉบับที่มีลายมือ:</b> วงและไฮไลต์ข้อ A · ไฮไลต์ moderately pale, mild jaundice เขียน \"Hemolysis\" · ไฮไลต์ Hb.6 g/dL, Hct 18% WBC 3,800 cell/µL Platelet 110,000/µL · \"Pancytopenia นึกถึงโรคกลุ่ม Bone marrow\"",
+  "interp": "หญิง 65 ปี เพลียมา 5 เดือน Hb 6 ร่วมกับ <b>เม็ดเลือดขาวและเกล็ดเลือดต่ำ</b> และ <b>MCV 116</b> = macrocytic anemia with pancytopenia สงสัย <b>myelodysplastic syndrome (MDS)</b> — ถามการตรวจที่มีประโยชน์ที่สุด",
+  "why": "เม็ดเลือดต่ำสามสายแปลว่าปัญหาอยู่ที่<b>โรงงานคือไขกระดูก</b> ร่วมกับ MCV 116 ในผู้สูงอายุเหลือสองโรคหลัก คือ MDS กับ megaloblastic anemia ทั้งคู่<b>สร้างแล้วตายในไขกระดูก (ineffective erythropoiesis)</b> จึงเหลืองเล็กน้อยได้ <b>Bone marrow aspiration</b> พร้อม cytogenetics แยกได้จาก dysplasia ≥10% จำนวน blast และ ring sideroblast ส่วนประวัติไม่เคยผ่าตัดทำให้คิดถึงขาด B12 จากตัดกระเพาะน้อยลง · คีย์ในไฟล์ตอบ A และเขียนว่า <b>\"BM problems -> more likely MDS\"</b>",
+  "wrong": {
+   "B": "Wright stain คือการย้อมสเมียร์พื้นฐาน เห็น <b>oval macrocyte หรือ neutrophil ผิดรูป</b>ได้ แต่ยืนยัน MDS ไม่ได้ — จะถูกถ้าเป็นหญิงซีดที่<b>ยังไม่เคยมีใครดู blood smear</b> และต้องแยกโรคขั้นแรกจากรูปร่างเม็ดเลือด",
+   "C": "Hb typing ใช้หา thalassemia ซึ่ง <b>MCV ต่ำ และเม็ดเลือดขาวกับเกล็ดเลือดปกติ</b> — จะถูกถ้าเป็นหญิง 25 ปี จะแต่งงาน <b>MCV 68 Hb 11 ferritin ปกติ</b> ต้องการรู้ว่าเป็นพาหะชนิดใด",
+   "D": "G6PD activity ใช้กับ<b>เม็ดเลือดแดงแตกเฉียบพลันหลังยาหรือติดเชื้อ</b> ไม่ทำให้เม็ดเลือดต่ำสามสายนาน 5 เดือน — จะถูกถ้าเป็นชาย 25 ปี <b>ปัสสาวะดำหลังกิน primaquine</b> และสเมียร์มี bite cell"
+  },
+  "trap": "เห็น<b>ซีดกับเหลือง</b>แล้วคิดว่าเป็น hemolysis จนเลือก G6PD หรือ Hb typing — ให้ดูเม็ดเลือดอีกสองสายก่อน <b>pancytopenia + MCV สูงมาก</b>ชี้ไปไขกระดูก ไม่ใช่เม็ดเลือดแดงแตกข้างนอก",
+  "summary": [
+   "Pancytopenia + MCV สูงในผู้สูงอายุ = <b>MDS หรือขาด B12/folate</b> ให้ส่งระดับ B12 และ folate ก่อนหรือพร้อมเจาะไขกระดูก",
+   "MDS: <b>dysplasia ≥10%</b> ของสายใดสายหนึ่ง · blast &lt;20% (≥20% คือ AML)",
+   "สเมียร์ MDS: <b>pseudo-Pelger-Huët, neutrophil เม็ดจาง</b>, oval macrocyte",
+   "สเมียร์ขาด B12: <b>hypersegmented neutrophil</b> และ macro-ovalocyte",
+   "เหลืองเล็กน้อย + LDH สูง + <b>reticulocyte ต่ำ</b> = ineffective erythropoiesis ไม่ใช่ hemolysis",
+   "ประเมินความเสี่ยงด้วย <b>IPSS-R หรือ IPSS-M</b> → เสี่ยงต่ำ: ESA, luspatercept · เสี่ยงสูง: azacitidine, ปลูกถ่ายไขกระดูก",
+   "ก่อนสรุป MDS ให้ตัด <b>ยา สุรา HIV และขาดทองแดง</b> ออก"
+  ],
+  "opinion": "เห็นด้วยกับคีย์ A <b>มั่นใจสูง</b> สองแหล่งตรงกัน ในชีวิตจริงควรส่ง <b>vitamin B12, folate และ reticulocyte</b> ก่อน เพราะ MCV 116 กับเหลืองเข้ากับขาด B12 ได้และรักษาง่าย แต่ไม่มีในช้อย",
+  "mnemonic": "<b>\"ต่ำสามสาย + เม็ดใหญ่ + สูงวัย = เปิดดูไขกระดูก\"</b>",
+  "guide": "NCCN Guidelines: Myelodysplastic Syndromes (2025); Harrison's Principles of Internal Medicine 22nd ed. 2025 (Myelodysplastic Syndromes)",
+  "variants": [
+   "หญิง 60 ปี ตัดกระเพาะมา 6 ปี MCV 120 เดินเซ ชาปลายเท้า ส่งตรวจอะไร → <b>vitamin B12</b>",
+   "ชาย 70 ปี ติดตาม MDS มา 1 ปี เริ่มมีไข้ ไขกระดูกพบ blast 25% → <b>AML</b>",
+   "ชาย 22 ปี เม็ดเลือดต่ำสามสาย ม้ามไม่โต ไขกระดูกมีแต่ไขมัน → <b>aplastic anemia</b>",
+   "หญิง 68 ปี MDS ชนิด del(5q) ซีดจนต้องให้เลือดบ่อย ยาที่ตรงโรค → <b>lenalidomide</b>"
+  ]
+ },
+ "2023|Apr|IM 67": {
+  "ans": "C",
+  "tags": [
+   "2.3.3 Blood & immune",
+   "2.3.15 Pregnancy, childbirth & puerperium"
+  ],
+  "notes": "<b>โจทย์ที่พิมพ์ในไฟล์ (หน้า 24):</b> {{GRAY}}<br><b>คีย์ (หน้า 29–30):</b> <b>C</b> · Hemolysis ไม่แน่ใจ onset ว่าได้ PRC ไปนานแค่ไหน (คิดว่าโจทย์ใช้คำว่ามีประวัติรับเลือด น่าจะไม่ใช่ sudden), direct and indirect coomb test positive -> DHTR · ข้ออื่น ๆ: MAHA, DIC น่าจะพูดถึง schistocyte, platelet ด้วย<br><b>ภาพที่แปะ (Direct Coomb's Test VS Indirect Coomb's Test):</b> Direct Antiglobulin Test: Antigen, Erythrocyte, In vivo antibody coating of erythrocytes → Anti-IgG AHG reagent added after erythrocytes are washed → AHG reagent causes IgG-coated erythrocytes to agglutinate · Indirect Antiglobulin Test: Antibodies in serum + Reagent erythrocyte → เติม AHG → จับกลุ่ม<br><b>ตารางที่แปะ (Transfusion Reaction):</b> <b>AHTR</b> — ABO incompatibility (IgM) → Type II hypersensitivity → classical complement fixation, phagocytosis, ADCC; Sudden high grade fever + chills, dark urine, flank pain, pain on infusion site, intravascular hemolysis, DIC, AKI, hypotension, death; Stop transfusion + investigation, IV fluid, O<sub>2</sub>, supportive care, vasopressor, promote diuresis, R/O sepsis · <b>FNHTR</b> — Cytokines from WBCs in blood products; Self-limited low grade fever ± chills; Stop or slower rate transfusion, paracetamol ± meperidine · <b>Allergic/Anaphylaxis</b> — Allergic to specific protein in plasma → Type I hypersensitivity (IgE mediated) (IgA deficiency → severe); Dyspnea, wheezing, urticaria, hypotension; Stop transfusion, antihistamine, epinephrine IM, steroid · <b>TRALI</b> — Donor Ab against recipient WBCs aggregated in lungs; Dyspnea, desaturation, pulmonary infiltrate (non-cardiogenic pulmonary edema), exclude other causes; Stop transfusion, Respiratory support · <b>DHTR</b> — AlloAb against minor blood groups (IgG) → splenic sequestration; Extravascular hemolysis 5-10 d after transfusion; Supportive ± transfusion, investigation for allAb<br><b>ลายมือบนตาราง:</b> เหนือ WBCs ของ FNHTR \"ที่ปนเปื้อนมา\" · ใต้ paracetamol \"leukocyte-depleted blood product\" · เหนือ Dyspnea \"Bronchospasm\" · ที่ TRALI \"ที่ปอด ↓\" [ตัวท้ายอ่านไม่ออก]<br><b>ไฟล์โจทย์ฉบับที่มีลายมือ:</b> วงและไฮไลต์ข้อ C · กากบาทข้อ A, B · \"FYI - ดู onset ในโจทย์อีกทีนะ - sign extravas hemolysis\"<br><b>ตารางที่แปะ (Delayed hemolytic transfusion reaction):</b> Anamnestic response to a foreign antigen on donor RBCs (most commonly Rh or other minor blood group antigens) previously encountered by recipient; Typically causes extravascular hemolysis · Onset over 24 hr; Usually presents within 1-2 wk (due to slow destruction by reticuloendothelial system) (ไฮไลต์ชมพู) · Generally self limited and clinically silent; Mild fever, hyperbilirubinemia · ภาพ Donor RBC with foreign antigens, Host IgG",
+  "interp": "หญิงหลังคลอดได้ <b>PRC 2 unit</b> แล้วกลับมาซีดเหนื่อย โดย <b>direct Coombs 1+ และ indirect Coombs 3+</b> = มี alloantibody ต่อเม็ดเลือดแดงผู้ให้ คือ <b>delayed hemolytic transfusion reaction</b> — ถามการวินิจฉัย",
+  "why": "การตั้งครรภ์ทำให้แม่<b>เคยสัมผัสแอนติเจนหมู่เลือดย่อย</b> เช่น Rh, Kidd จากลูก เมื่อได้เลือดที่มีแอนติเจนเดิม ภูมิความจำจะสร้าง IgG เพิ่มใน<b>ราว 5–14 วัน</b> แล้วม้ามทำลายเม็ดเลือดผู้ให้ <b>Indirect Coombs 3+</b> แปลว่ามี alloantibody ลอยในซีรัมมาก ส่วน direct 1+ อ่อนกว่าเพราะเกาะเฉพาะเม็ดเลือดผู้ให้ที่เหลืออยู่น้อย รูปแบบนี้ชี้ปฏิกิริยาจากการให้เลือดแบบช้า · คีย์ในไฟล์ตอบ C และเขียนว่า <b>\"direct and indirect coomb test positive -> DHTR\"</b>",
+  "wrong": {
+   "A": "MAHA เม็ดเลือดแดงถูกฉีกในหลอดเลือดเล็ก จึงเห็น <b>schistocyte เกล็ดเลือดต่ำ และ Coombs ลบ</b> — จะถูกถ้าเป็นหญิงหลังคลอด 2 วัน <b>ความดัน 170/110 เกล็ดเลือด 45,000</b> AST สูง และมี schistocyte จาก HELLP",
+   "B": "Chronic DIC ทำให้<b>เกล็ดเลือดและ fibrinogen ต่ำ D-dimer สูง</b> ไม่ทำให้ Coombs บวก — จะถูกถ้าเป็นหญิงที่<b>ทารกตายในครรภ์ค้างหลายสัปดาห์</b> มีจ้ำเลือดและ PT ยาว",
+   "D": "AIHA เป็น antibody ต่อเม็ดเลือดตัวเอง <b>direct Coombs มักบวกแรงกว่า indirect</b> และไม่ต้องมีประวัติให้เลือด — จะถูกถ้าเป็นหญิง 30 ปี SLE ไม่เคยได้เลือด <b>direct Coombs 4+</b> ร่วมกับ spherocyte"
+  },
+  "trap": "เห็น <b>Coombs บวก</b>แล้วตอบ autoimmune ทันที — ให้ถามก่อนว่า<b>เพิ่งได้เลือดภายใน 1 เดือนหรือไม่</b> และดูว่า indirect แรงกว่า direct หรือเปล่า ถ้าใช่ให้คิดถึง alloantibody จากการให้เลือด",
+  "summary": [
+   "DHTR: <b>Hb ตก เหลือง ไข้ต่ำ</b> หลังได้เลือด 5–14 วัน (นับได้ตั้งแต่เกิน 24 ชั่วโมงถึง 28 วัน)",
+   "คนเสี่ยง: <b>เคยตั้งครรภ์หรือเคยได้เลือด</b> · แอนติเจนที่พบบ่อยคือ Rh (E, c), Kidd, Duffy, Kell และในไทยมี Mi<sup>a</sup>",
+   "<b>Direct Coombs</b> = antibody เกาะบนเม็ดเลือดแล้ว · <b>Indirect Coombs</b> = antibody ลอยในซีรัม",
+   "AHTR: <b>ABO ผิดหมู่ ภายใน 24 ชั่วโมง</b> ไข้สูง ปวดหลัง ปัสสาวะแดง ช็อก → หยุดเลือดทันที",
+   "ตรวจต่อ: <b>antibody screening และ identification</b> พร้อม LDH, bilirubin, retic และ smear",
+   "รักษา: <b>ประคับประคอง</b> ถ้าต้องให้เลือดเพิ่มใช้เลือดที่<b>ไม่มีแอนติเจนนั้น</b>",
+   "บันทึก antibody ไว้<b>ตลอดชีวิต</b> เพราะ titer ลดจนตรวจไม่พบแล้วเกิดซ้ำได้"
+  ],
+  "opinion": "เห็นด้วยกับคีย์ C <b>มั่นใจสูง</b> สองแหล่งตรงกัน โจทย์ไม่บอกว่าได้เลือดมากี่วัน แต่ <b>indirect แรงกว่า direct</b> หลังได้เลือดเข้ากับ alloantibody มากกว่า AIHA การยืนยันต้องระบุชนิดของ antibody",
+  "mnemonic": "<b>\"ได้เลือดแล้วซีดซ้ำใน 2 สัปดาห์ + Coombs บวก = DHTR\"</b>",
+  "guide": "Harrison's Principles of Internal Medicine 22nd ed. 2025 (Transfusion Therapy and Biology); CDC NHSN Hemovigilance Module Surveillance Protocol (2021)",
+  "variants": [
+   "ชายได้เลือดไป 20 mL ไข้สูง ปวดหลัง ปัสสาวะแดง ทำอะไรก่อน → <b>หยุดให้เลือดทันที</b>",
+   "หญิงได้เลือด 7 วัน เกล็ดเลือดเหลือ 5,000 มีจ้ำเลือด Coombs ลบ → <b>post-transfusion purpura</b>",
+   "หญิงได้ PRC 3 ชั่วโมง หอบ ฝ้าขาวสองปอด ความดันต่ำ ไม่มีน้ำเกิน → <b>TRALI</b>",
+   "หญิงเคยเป็น DHTR จาก anti-E ต้องให้เลือดอีก เลือกถุงแบบใด → <b>E-negative</b>"
+  ]
+ },
+ "2023|Apr|IM 68": {
+  "ans": "E",
+  "tags": [
+   "2.3.3 Blood & immune",
+   "2.3.18 Injury & poisoning"
+  ],
+  "flag": "ไฟล์เฉลยตอบ E · ฉบับลายมือตอบ A — เว็บตอบ E",
+  "face": [
+   [
+    "knl23a_0168",
+    383,
+    243,
+    445,
+    268
+   ]
+  ],
+  "notes": "<b>โจทย์ที่พิมพ์ในไฟล์ (หน้า 25):</b> {{GRAY}}<br><b>คีย์ (หน้า 30):</b> <b>E</b> · Iron chelation therapy complications จำ** · Deferoxamine (IV): renal and auditory toxic · Deferasirox (po): agranolocytosis · <b>Deferiprone (po): increased Cr and liver enz, agranulocytosis, severe neutropenia</b> · Ref: สรุป NL1 ของรุ่นพี่<br><b>ไฟล์โจทย์ฉบับที่มีลายมือ:</b> วงข้อ A เขียน \"อันนี้น่าจะตายได้เลย\" ชี้ที่ Aplastic crisis และ \"จาก Agranulocytosis\" · ข้างข้อ E \"complication ของ Deferiprone\" · ขีดเส้นใต้ most · พิมพ์ลิงก์บทความ PMC5129477<br><b>สไลด์ที่แปะ (Iron chelation therapy):</b> Deferiprone (Ferriprox®, DFP) · ADRs: GI irritation, agranulocytosis (&lt;1%), neutropenia (2-3%), arthralgia, elevated liver enzymes · need for weekly CBC monitoring · limited data in children (age &lt;6 y) · ลายมือแดง เหนือ agranulocytosis \"neutrophil ↓↓↓\" เหนือ neutropenia \"(กด bone marrow)\" · ไฮไลต์ agranulocytosis, neutropenia, weekly CBC monitoring<br><b>บทความที่แปะ (Discussion):</b> Drug-induced idiosyncratic agranulocytosis is a serious and sometimes fatal complication. Hence, attempts to identify factors that might reduce incidence of this event and minimize its complications are warranted. This goal requires large patient cohorts, but deferiprone is approved as an orphan drug, and the low incidence of agranulocytosis in the relative small cohort of patients treated with this medicine limits the potential database.",
+  "interp": "หญิง 20 ปี <b>β-thalassemia/HbE</b> ได้เลือดประจำ และกิน <b>deferiprone มา 3 เดือน</b>เพราะเหล็กเกิน = ต้องเฝ้าผลข้างเคียงของ<b>ยาขับเหล็ก</b> — ถามภาวะแทรกซ้อนที่ควรระวังที่สุดในช้อย",
+  "why": "Deferiprone เป็นยาขับเหล็กชนิดกิน ผลข้างเคียงที่อันตรายที่สุดคือ <b>agranulocytosis</b> แต่ไม่มีในช้อยโดยตรง ที่เหลือซึ่งเป็นพิษของยานี้จริงคือ <b>ค่าเอนไซม์ตับสูง (transaminitis)</b> ในคนที่ตับมีเหล็กสะสมและอาจมีตับอักเสบจากเลือดอยู่แล้ว จึงต้อง<b>ตรวจ ALT เป็นระยะ</b>คู่กับนับ ANC ทุกสัปดาห์ ส่วน aplastic crisis เป็นเรื่องของ parvovirus B19 ที่หยุดสายเม็ดเลือดแดง ไม่ใช่ neutrophil · คีย์ในไฟล์ตอบ E และเขียนว่า <b>\"Deferiprone: increased Cr and liver enz, agranulocytosis\"</b>",
+  "wrong": {
+   "A": "Aplastic crisis คือ<b>เม็ดเลือดแดงหยุดสร้างชั่วคราวจาก parvovirus B19</b> ไม่ใช่ผลของยา ฉบับลายมือเลือกเพราะนึกถึง agranulocytosis — จะถูกถ้าเป็นหญิง HbE/β-thal <b>น้องเพิ่งเป็นผื่นแก้มแดง retic 0.1%</b> Hb ลดเร็ว",
+   "B": "เกล็ดเลือดต่ำเดี่ยว ๆ <b>ไม่ใช่พิษเด่นของ deferiprone</b> ซึ่งกด neutrophil เป็นหลัก — จะถูกถ้าเป็นหญิง thalassemia <b>ม้ามโตถึงสะดือ</b> WBC และเกล็ดเลือดลดช้า ๆ จาก hypersplenism",
+   "C": "ไตเสียหายเฉียบพลันเด่นกับ <b>deferasirox</b> มากกว่า จึงต้องติดตาม Cr ในยาตัวนั้น — จะถูกถ้าเป็นหญิง thalassemia กิน <b>deferasirox แล้วท้องเสียขาดน้ำ</b> Cr ขึ้นเป็น 2 เท่า",
+   "D": "Hemolytic crisis เกิดจาก<b>ไข้ ติดเชื้อ หรือได้เลือดที่เข้ากันไม่ได้</b> ไม่ใช่จาก deferiprone — จะถูกถ้าเป็นหญิง HbE/β-thal ที่ให้เลือดไป 15 นาทีแล้ว<b>ไข้สูง ปวดหลัง ปัสสาวะแดง</b>"
+  },
+  "trap": "จำว่า deferiprone กด<b>เม็ดเลือดขาว</b>แล้วเลือก aplastic crisis ซึ่งเป็นคนละสาย — อ่านให้ตรงคำว่า <b>aplastic crisis = เม็ดเลือดแดง + parvovirus B19</b> ส่วนพิษของยาตัวนี้ในช้อยเหลือแค่ตับ",
+  "summary": [
+   "Deferiprone (กิน): <b>agranulocytosis</b>, เอนไซม์ตับสูง, ปวดข้อ, คลื่นไส้, ปัสสาวะสีแดงน้ำตาลจากเหล็ก (ไม่อันตราย)",
+   "เฝ้า <b>ANC ทุกสัปดาห์</b>และ ALT เป็นระยะ · ไข้หรือเจ็บคอ → <b>หยุดยาและตรวจ CBC ทันที</b>",
+   "Deferasirox (กิน): <b>ไต ตับ</b> และเลือดออกทางเดินอาหาร → ติดตาม Cr, ALT",
+   "Deferoxamine (ฉีดใต้ผิวหนัง/IV): <b>หูและตา</b> กระดูกโตช้า และติดเชื้อ <b>Yersinia</b>",
+   "เริ่มขับเหล็กเมื่อ <b>ferritin &gt;1,000 ng/mL</b> หรือได้เลือดราว 10–20 ยูนิต",
+   "เหล็กเกินทำลาย <b>หัวใจ ตับ และต่อมไร้ท่อ</b> ติดตามด้วย ferritin ทุก 3 เดือนและ MRI T2*",
+   "Deferiprone เด่นเรื่อง<b>ดึงเหล็กออกจากหัวใจ</b> · เลี่ยงในครรภ์และในคนที่เคย agranulocytosis"
+  ],
+  "opinion": "เลือก E ตามไฟล์เฉลย <b>มั่นใจปานกลาง</b> ฉบับลายมือตอบ A โดยตีความว่าเป็น agranulocytosis ถ้าข้อสอบจริงมีช้อย <b>agranulocytosis/neutropenia</b> ต้องเลือกข้อนั้น และไฟล์เฉลยเขียน deferasirox สลับ เพราะ agranulocytosis เป็นของ deferiprone",
+  "mnemonic": "<b>\"-prone = prone to agranulocytosis + ตับ · -sirox = ไต · -oxamine = หู ตา\"</b>",
+  "guide": "Musallam KM, et al. TIF Guidelines for the Management of Transfusion-Dependent β-Thalassemia (HemaSphere 2025;9:e70095); LiverTox: Deferiprone (NCBI Bookshelf NBK548086)",
+  "variants": [
+   "หญิง thalassemia กิน deferiprone ไข้ เจ็บคอ ทำอะไรก่อน → <b>หยุดยาและตรวจ CBC หา ANC</b>",
+   "ชาย thalassemia ฉีด deferoxamine หลายปี ได้ยินลดลง → <b>พิษต่อหูจาก deferoxamine</b>",
+   "หญิงกิน deferasirox Cr ขึ้นจาก 0.6 เป็น 1.3 → <b>ลดขนาดหรือหยุดยาชั่วคราว</b>",
+   "ชาย thalassemia T2* หัวใจ 8 ms EF ลด ขับเหล็กอย่างไร → <b>deferoxamine ร่วมกับ deferiprone</b>"
+  ]
+ },
+ "2023|Apr|IM 69": {
+  "ans": "A",
+  "tags": [
+   "2.3.3 Blood & immune",
+   "2.3.14 Genitourinary",
+   "2.3.11 Digestive"
+  ],
+  "notes": "<b>โจทย์ที่พิมพ์ในไฟล์ (หน้า 25):</b> {{GRAY}}<br><b>คีย์ (หน้า 30):</b> <b>A</b> · PBS: schistocyte, low platelets + Chronic mucous bloody diarrhea -> HUS<br><b>ตารางที่แปะ (Thrombotic microangiopathies):</b> Disorders overlap significantly in symptomatology. May resemble DIC, but do not exhibit lab findings of a consumptive coagulopathy (eg, ↑ PT, ↑ PTT, ↓ fibrinogen), as etiology does not involve widespread clotting factor activation. · <b>Thrombotic thrombocytopenic purpura</b> — Epidemiology: Typically females; Pathophysiology: Inhibition or deficiency of ADAMTS13 (a vWF metalloprotease) → ↓ degradation of vWF multimers → ↑ large vWF multimers → ↑ platelet adhesion and aggregation (microthrombi formation); Differentiating symptoms: Triad + fever + neurologic symptoms; Treatment: Plasma exchange, glucocorticoids, rituximab · <b>Hemolytic-uremic syndrome</b> — Typically children; Predominately caused by Shiga toxin–producing Escherichia coli (STEC) infection (serotype O157:H7), which causes profound endothelial dysfunction; Triad + bloody diarrhea; Supportive care · <b>Presentation (ทั้งสองโรค):</b> Triad of thrombocytopenia (↓ platelets), microangiopathic hemolytic anemia (↓ Hb, schistocytes, ↑ LDH), acute kidney injury (↑ Cr) · <b>Labs:</b> Normal PT and PTT helps distinguish TTP and HUS (coagulation pathway is not activated) from DIC (coagulation pathway is activated)<br><b>ไฟล์โจทย์ฉบับที่มีลายมือ:</b> วงและไฮไลต์ข้อ A · ไฮไลต์ chronic mucous bloody diarrhea · ข้างรูป \"MAHA blood picture\" · ลายมือที่ขอบล่างเป็นของข้อถัดไป",
+  "interp": "ผู้ป่วย<b>ถ่ายเป็นมูกเลือด</b> เกล็ดเลือดต่ำ และสเมียร์มีเม็ดเลือดแดงแตกเป็นชิ้น (<b>schistocyte</b>) = microangiopathic hemolytic anemia ตามหลังลำไส้อักเสบ คือ <b>hemolytic uremic syndrome (HUS)</b> — ถามการวินิจฉัย",
+  "why": "<b>Shiga toxin</b> จาก E. coli O157:H7 หรือ Shigella dysenteriae ผ่านลำไส้ที่อักเสบเข้าเลือด ไปจับ Gb3 ที่ผนังหลอดเลือดไต เกิด <b>microthrombi</b> ใช้เกล็ดเลือดจนต่ำ และเม็ดเลือดแดงที่ไหลผ่านถูกเฉือนเป็น <b>schistocyte</b> ไตจึงวายตามมา โดยระบบแข็งตัวไม่ถูกใช้ <b>PT และ aPTT จึงปกติ</b> ต่างจาก DIC ถ่ายเป็นเลือดนำมาก่อนคือตัวชี้ HUS · คีย์ในไฟล์ตอบ A และเขียนว่า <b>\"schistocyte, low platelets + Chronic mucous bloody diarrhea -> HUS\"</b>",
+  "wrong": {
+   "B": "DIC มี schistocyte และเกล็ดเลือดต่ำเหมือนกัน แต่ต้องมี<b>โรครุนแรงนำ PT/aPTT ยาว และ fibrinogen ต่ำ</b> — จะถูกถ้าเป็นชาย 60 ปี septic shock <b>เลือดซึมจากรอยเจาะเส้น</b> PT 28 วินาที fibrinogen 80",
+   "C": "HHS คือ<b>น้ำตาลสูงมากจนเลือดข้นในเบาหวานชนิดที่ 2</b> ไม่ทำให้เม็ดเลือดแดงแตกเป็นชิ้นหรือเกล็ดเลือดต่ำ — จะถูกถ้าเป็นหญิง 70 ปี ซึม ขาดน้ำมาก <b>น้ำตาล 900 osmolality 350</b> และ ketone น้อย",
+   "D": "Dengue เกล็ดเลือดต่ำได้ แต่สเมียร์เป็น <b>atypical lymphocyte ไม่ใช่ schistocyte</b> และเลือดข้นขึ้น — จะถูกถ้าเป็นเด็ก 10 ปี <b>ไข้สูง 4 วัน ปวดท้อง ตับโต Hct ขึ้น 20%</b> เมื่อไข้ลง"
+  },
+  "trap": "เห็น <b>schistocyte + เกล็ดเลือดต่ำ</b>แล้วตอบ DIC — ให้ดูอาการนำและ coagulation ถ่ายเป็นเลือดแล้ว<b>PT/aPTT ปกติ</b>คือ HUS และอย่าสับสนตัวย่อ HUS กับ HHS ซึ่งเป็นภาวะน้ำตาลสูง",
+  "summary": [
+   "HUS triad: <b>MAHA + เกล็ดเลือดต่ำ + ไตวายเฉียบพลัน</b> มักตามหลังถ่ายเป็นเลือด 5–13 วัน พบมากในเด็กเล็ก",
+   "TTP: คล้ายกันแต่เด่น<b>อาการทางสมองและไข้</b> ADAMTS13 &lt;10% → <b>plasma exchange ด่วน</b> + steroid",
+   "DIC: <b>PT/aPTT ยาว fibrinogen ต่ำ D-dimer สูง</b> → รักษาสาเหตุนำ เช่น sepsis",
+   "MAHA ทุกชนิด <b>Coombs ลบ</b> LDH สูง haptoglobin ต่ำ",
+   "รักษา STEC-HUS: <b>สารน้ำ คุมความดัน ฟอกไตเมื่อจำเป็น</b> และให้ PRC เมื่อซีดมาก ส่วนใหญ่ไตฟื้นได้",
+   "เลี่ยง <b>antibiotic และ loperamide</b> เมื่อสงสัย STEC และเลี่ยงให้เกล็ดเลือดถ้าไม่มีเลือดออกหรือหัตถการ",
+   "ไม่มีถ่ายเหลวหรือเป็นซ้ำ → <b>atypical HUS (complement)</b> → eculizumab"
+  ],
+  "opinion": "เห็นด้วยกับคีย์ A <b>มั่นใจค่อนข้างสูง</b> สองแหล่งตรงกัน แต่โจทย์เขียนว่า <b>chronic diarrhea ซึ่งไม่ตรงแบบฉบับ</b> เพราะ HUS ตามหลังถ่ายเป็นเลือดแบบเฉียบพลัน และไม่ให้ค่า Cr กับ PT มา จึงแยกจาก TTP และ DIC ไม่ขาด",
+  "mnemonic": "<b>\"ถ่ายเลือด + เม็ดแดงแหว่ง + เกล็ดต่ำ + ไตวาย = HUS\"</b>",
+  "guide": "Nelson Textbook of Pediatrics, 22nd ed. (2024) — Hemolytic-Uremic Syndrome; Harrison's Principles of Internal Medicine 22nd ed. 2025 (Disorders of Platelets and Vessel Wall)",
+  "variants": [
+   "หญิง 35 ปี สับสน ไข้ เกล็ดเลือด 12,000 schistocyte PT ปกติ รักษาด่วนด้วย → <b>plasma exchange</b>",
+   "เด็ก 4 ปี ถ่ายเป็นเลือดหลังกินเนื้อดิบ สงสัย O157 ควรเลี่ยงอะไร → <b>antibiotic และ loperamide</b>",
+   "หญิงครรภ์ 34 สัปดาห์ ความดันสูง AST สูง เกล็ดเลือดต่ำ schistocyte → <b>HELLP syndrome</b>",
+   "ชาย 50 ปี ลิ้นหัวใจโลหะ ซีด LDH สูง schistocyte เกล็ดเลือดปกติ → <b>แตกจากลิ้นหัวใจเทียม</b>"
+  ]
+ }
+}
