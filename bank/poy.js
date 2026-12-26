@@ -57,3 +57,14 @@
   window.addEventListener('hashchange', function () { setTimeout(all, 0); });
   all();
 })();
+
+/* NL1 / NL2 filter (user 26 Dec 2026: "เลือกกรอง NL1 NL2 หน้าเวปมันเด้งเลื่อนไปมา"): the list gets shorter or longer when the filter changes, so the browser
+   had to scroll. Redraw with the scroll position held: the page keeps just enough height for where the reader is (dropped when another page opens),
+   and the "ทุกชุด" row + year buttons are put back in the same frame (nl_engine_patch.json calls yrPaint + yrAllPaint inside draw). */
+function nlStay(draw) {
+  var m = document.getElementById('main'), y = window.scrollY, top = m.getBoundingClientRect().top + y, below = document.documentElement.scrollHeight - top - m.offsetHeight;   /* below = footer / trim under the page */
+  m.style.minHeight = Math.max(0, Math.ceil(y + window.innerHeight - top - below)) + 'px';
+  draw();
+  if (Math.abs(window.scrollY - y) > 1) window.scrollTo(0, y);
+}
+window.addEventListener('hashchange', function () { var m = document.getElementById('main'); if (m) m.style.minHeight = ''; });
