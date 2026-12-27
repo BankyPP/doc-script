@@ -98,7 +98,7 @@ details.pre[open]>summary{margin-bottom:8px}
 .yr .yh.yh-all::after{content:"ทั้งปี";font-family:var(--body);font-weight:500;font-size:11.5px;border:1px solid var(--rule);border-radius:999px;padding:1px 8px;color:var(--muted)}
 .yr .yh.yh-all[aria-pressed="true"]::after{content:"✓ ทั้งปี";background:var(--ink);border-color:var(--ink);color:var(--paper)}
 .yr .yh.yh-all:focus-visible{outline:2px solid var(--form);outline-offset:2px}
-.chip .c{font-family:var(--num);font-size:11.5px;opacity:.75;margin-left:4px}
+.chip .c,.chip .cnt{font-family:var(--num);font-size:11.5px;opacity:.75;margin-left:2px}
 .stack{display:flex;flex-direction:column;gap:10px;margin-top:16px}
 .row2{display:flex;gap:10px;flex-wrap:wrap;margin-top:16px}
 .hy-topic{border-top:1px dashed var(--rule);padding:12px 0}
@@ -485,7 +485,6 @@ body.kbup .nav,body.kbup #stbar{display:none!important}
 .mqv .tl-h{font-family:var(--num);font-weight:700;font-size:13px;letter-spacing:.06em;color:var(--form);margin:18px 0 2px}
 .mqv .tl-h:first-child{margin-top:0}
 .mqv .tchips .chip{font-size:14px;padding:4px 12px}
-.mqv .chip .cnt{font-family:var(--num);font-size:11.5px;opacity:.7;margin-left:4px}
 .mqv .tsum{margin:14px 0 4px;font-size:14px;color:var(--muted)}
 .mqv .tsum b{color:var(--ink);font-family:var(--num)}
 .mqv .trows{margin:4px -8px 0}
