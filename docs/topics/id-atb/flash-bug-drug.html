@@ -117,6 +117,25 @@ header{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-be
 .tile.wrong{animation:shake .35s;background:var(--bad-soft)}
 @keyframes shake{25%{transform:translateX(-4px)}75%{transform:translateX(4px)}}
 
+/* no rounds · ดูทั้งหมด (27 Dec 2026) — same rules as site/flash.js in ac-mdcu */
+.stk{font-size:13px;color:var(--muted);margin-top:-6px}.stk b{color:var(--ink);font-weight:600}
+.face .stk-badge{position:absolute;bottom:14px;left:16px;font-size:12px;color:var(--muted);font-weight:600}
+.opt{display:flex;flex-direction:column;gap:6px;font-size:13.5px;color:var(--muted)}
+.find{display:flex;align-items:center;gap:8px;border:1px solid var(--line);background:var(--surface);border-radius:12px;padding:0 12px;color:var(--muted)}
+.find:focus-within{border-color:var(--violet)}
+.find input{flex:1;min-width:0;border:0;outline:0;background:none;color:var(--ink);font:inherit;font-size:16px;padding:10px 0;margin:0}
+.sec{border:1px solid var(--line);border-radius:18px;background:var(--surface);box-shadow:var(--shadow);overflow:hidden}
+.sec>header{display:flex;flex-wrap:nowrap;align-items:center;gap:9px;padding:11px 16px;background:color-mix(in srgb,var(--c) 13%,var(--surface));border-bottom:1px solid var(--line);border-left:5px solid var(--c)}
+.sec>header b{font-weight:700;font-size:16px;line-height:1.3;color:var(--c)}
+.sec>header span{margin-left:auto;flex:none;font-family:var(--f-mono);font-size:12px;color:var(--muted)}
+.tr{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+.tr+.tr{border-top:1px solid var(--line)}
+.tr>div{padding:10px 14px;min-width:0;overflow-wrap:anywhere;line-height:1.4;font-size:15px;align-content:center}
+.tr .l{background:var(--surface-2);border-right:1px solid var(--line);font-weight:700}
+.tr .r{color:var(--violet);font-weight:600}
+.tr i{display:block;font-style:normal;font-size:11.5px;font-weight:600;color:var(--muted)}.tr i.ok{color:var(--good)}.tr i.no{color:var(--bad)}
+@media (max-width:430px){.tabs{width:100%;box-sizing:border-box;justify-content:space-between;flex-wrap:nowrap;gap:0}.tabs button{padding:7px 7px;font-size:13px;white-space:nowrap}}
+
 /* summary */
 .summary{border-radius:18px;background:var(--surface);box-shadow:var(--shadow);border:1px solid var(--line);padding:24px;display:flex;flex-direction:column;gap:14px}
 .summary h2{font-family:var(--f-display);font-weight:800;font-size:28px;margin:0}
@@ -147,6 +166,7 @@ footer{font-size:12px;color:var(--muted);border-top:1px solid var(--line);paddin
     <button role="tab" id="tab-flash" aria-selected="true" data-mode="flash">Flashcards</button>
     <button role="tab" id="tab-quiz" aria-selected="false" data-mode="quiz">Quiz 4 ตัวเลือก</button>
     <button role="tab" id="tab-match" aria-selected="false" data-mode="match">Match</button>
+    <button role="tab" id="tab-all" aria-selected="false" data-mode="all">ดูทั้งหมด</button>
   </div>
 
   <div class="filters" id="filters"></div>
@@ -156,9 +176,11 @@ footer{font-size:12px;color:var(--muted);border-top:1px solid var(--line);paddin
     <span id="resetWrap"><button class="linkbtn" id="resetBtn" type="button">ล้างความคืบหน้า</button></span>
   </div>
 
+  <div class="stk" id="stk"></div>
+
   <main class="stage" id="stage"></main>
 
-  <footer>Flashcards: แตะการ์ดหรือกด Space เพื่อพลิก · ← / 1 = ยังจำไม่ได้ · → / 2 = จำได้แล้ว &nbsp;·&nbsp; Quiz: กด 1–4 เลือก, Enter ไปข้อถัดไป · ความคืบหน้าเก็บไว้ในเบราว์เซอร์เครื่องนี้เท่านั้น</footer>
+  <footer>Flashcards: แตะการ์ดหรือกด Space เพื่อพลิก · ← / 1 = ยังจำไม่ได้ · → / 2 = จำได้แล้ว &nbsp;·&nbsp; Quiz: กด 1–4 เลือก, Enter ไปข้อถัดไป · ต้องถูกติดกัน 3 ครั้งถึงนับว่าจำได้ (นับรวม Flashcards และ Quiz) ผิดเมื่อไหร่นับใหม่ · ทำได้เรื่อย ๆ ไม่มีจบรอบ ถ้าติ๊ก "เฉพาะที่ยังจำไม่ได้" จะจบเมื่อถูกครบทุกใบ · ความคืบหน้าเก็บไว้ในเบราว์เซอร์เครื่องนี้เท่านั้น<br>Last update: <b>27/12/2026 21:28</b></footer>
 </div>
 
 <script>
@@ -180,32 +202,70 @@ const saved = store.load();
 const S = {
   mode: "flash",
   groups: new Set(Array.isArray(saved.groups) ? saved.groups : [0,1,2,3,4,5]),
-  known: new Set(Array.isArray(saved.known) ? saved.known : []),
+  st: (() => { const o = {}; if (saved.st && typeof saved.st === "object") Object.keys(saved.st).forEach(i => { if (+i < CARDS.length && Number.isFinite(saved.st[i])) o[i] = saved.st[i]; });
+    else if (Array.isArray(saved.known)) saved.known.forEach(i => { if (i < CARDS.length) o[i] = 1; }); return o; })(),   /* correct in a row, 0 = latest wrong; old saves come in as 1 */
+  run: new Set(Array.isArray(saved.run) ? saved.run.filter(i => i < CARDS.length) : []), fin: !!saved.fin, cnt: {ok:0, no:0}, q: "",
   shuffle: saved.shuffle !== false,
   onlyUnknown: !!saved.onlyUnknown,
   best: saved.best || null,
   flash: null, quiz: null, match: null
 };
-function persist(){ store.save({groups:[...S.groups], known:[...S.known], shuffle:S.shuffle, onlyUnknown:S.onlyUnknown, best:S.best}); }
+function persist(){ store.save({groups:[...S.groups], st:S.st, run:[...S.run], fin:S.fin, shuffle:S.shuffle, onlyUnknown:S.onlyUnknown, best:S.best}); }
 
 const $ = (s, r=document) => r.querySelector(s);
 const esc = t => String(t).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 const shuffle = a => { const b=a.slice(); for(let i=b.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1)); [b[i],b[j]]=[b[j],b[i]];} return b; };
 const gcol = g => `var(--g${g})`;
+/* 3 correct in a row = จำได้ · cards never end · only "เฉพาะที่ยังจำไม่ได้" ends, when every chosen card is 3 in a row (S.run = cards answered in that run → what Reset puts back to wrong) */
+const NEED = 3, K = i => (S.st[i] || 0) >= NEED;
+const mark = (i, ok) => { S.st[i] = ok ? (S.st[i] || 0) + 1 : 0; S.cnt[ok ? "ok" : "no"]++; if (S.onlyUnknown) { if (S.fin) { S.run.clear(); S.fin = false; } S.run.add(i); } };
+const newRun = () => { S.run.clear(); S.fin = false; S.cnt = {ok:0, no:0}; };
+const take = Q => { if (S.onlyUnknown) Q.q = Q.q.filter(i => !K(i)); if (!Q.q.length) { Q.q = pool(); if (Q.q.length > 1 && Q.q[0] === Q.cur) Q.q.push(Q.q.shift()); } Q.cur = Q.q.length ? Q.q.shift() : null; };
+const back = (Q, i) => { Q.q = Q.q.filter(x => x !== i); if (Q.q.length < 6) Q.q.push(...pool().filter(x => x !== i && !Q.q.includes(x))); Q.q.splice(Math.min(Q.q.length, 4 + Math.floor(Math.random()*3)), 0, i); };
+const prog = u => { const left = CARDS.reduce((n,c,i) => n + (S.groups.has(c.g) && !K(i) ? 1 : 0), 0);
+  return `<div class="progress"><span>${S.onlyUnknown ? `เหลือ ${left} ใบที่ยังไม่ครบ ${NEED} ครั้งติด` : `${u} ${S.cnt.ok + S.cnt.no + 1}`}</span><span>ถูก ${S.cnt.ok} · ผิด ${S.cnt.no}</span></div>`; };
+function renderDone(st){
+  S.fin = true; persist();
+  const R = [...S.run].filter(i => S.groups.has(CARDS[i].g)), more = GROUPS.map((g,i) => [g, i, CARDS.reduce((n,c,j) => n + (c.g === i && !K(j) ? 1 : 0), 0)]).filter(x => !S.groups.has(x[1]) && x[2]);
+  st.innerHTML = `<div class="summary"><h2>จบรอบแล้ว</h2><div>ทุกใบในหมวดที่เลือกถูก ${NEED} ครั้งติดแล้ว${R.length ? ` · รอบนี้ทำไป <b>${R.length}</b> ใบ` : ""}</div>
+    ${R.length ? `<div class="opt"><button class="btn again" id="run0" type="button">Reset ${R.length} ใบที่ทำในรอบนี้</button><span>นับเป็นตอบผิด แล้วเริ่มใหม่ ใบอื่นไม่เปลี่ยน</span></div>` : ""}
+    <div class="opt"><button class="btn primary" id="goOn" type="button">ทำต่อเรื่อย ๆ</button><span>เอาติ๊ก "เฉพาะที่ยังจำไม่ได้" ออก แล้วทำหมวดเดิมต่อ</span></div>
+    ${more.length ? `<div class="opt"><span>หรือเลือกหมวดเพิ่ม แล้วทำต่อ</span><div class="filters">${more.map(([g,i,n]) => `<button type="button" class="chip" data-more="${i}" style="--c:${gcol(i)}"><span class="dot"></span>${esc(g.short)} <span class="n">+${n}</span></button>`).join("")}</div></div>` : ""}</div>`;
+  { const t = st.firstElementChild.getBoundingClientRect().top; if (t < 0) scrollBy(0, t - 14); }
+  if (R.length) $("#run0").onclick = () => { R.forEach(i => { S.st[i] = 0; }); newRun(); persist(); restart(); };
+  $("#goOn").onclick = () => { S.onlyUnknown = false; newRun(); $("#optUnknown").checked = false; persist(); restart(); };
+  st.querySelectorAll("[data-more]").forEach(b => b.onclick = () => { S.groups.add(+b.dataset.more); persist(); renderFilters(); restart(); });
+}
+/* ---------- ดูทั้งหมด: left bug, right drug ---------- */
+function renderAll(){
+  const st = $("#stage");
+  st.innerHTML = `<label class="find"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg><input id="allQ" type="search" placeholder="ค้นหาเชื้อหรือยา" autocomplete="off" aria-label="ค้นหาเชื้อหรือยา" value="${esc(S.q)}"></label><div class="progress"><span>ซ้ายเป็นเชื้อ ขวาเป็นยา first line</span><span id="allN"></span></div><div class="stage" id="allL"></div>`;
+  const list = () => {
+    const w = S.q.trim().toLowerCase().split(/\s+/).filter(Boolean); let n = 0;
+    const h = GROUPS.map((g,gi) => { if (!S.groups.has(gi)) return "";
+      const L = CARDS.map((c,i) => [c,i]).filter(([c,i]) => c.g === gi && !(S.onlyUnknown && K(i)) && w.every(x => (c.b + " " + c.d).toLowerCase().includes(x))); if (!L.length) return ""; n += L.length;
+      return `<section class="sec" style="--c:${gcol(gi)}"><header><b>${esc(g.name)}</b><span>${L.length} รายการ</span></header>${L.map(([c,i]) => { const v = S.st[i];
+        return `<div class="tr"><div class="l">${esc(c.b)}${v === undefined ? "" : K(i) ? `<i class="ok">✓ จำได้</i>` : v ? `<i>ถูก ${v}/${NEED}</i>` : `<i class="no">ล่าสุดผิด</i>`}</div><div class="r">${esc(c.d)}</div></div>`; }).join("")}</section>`; }).join("");
+    $("#allN").textContent = `แสดง ${n}/${CARDS.length}`;
+    $("#allL").innerHTML = h || `<div class="summary empty">ไม่มีรายการที่ตรงกับตัวกรอง — เลือกกลุ่มเชื้อเพิ่ม ลบคำค้น หรือเอาติ๊ก "เฉพาะที่ยังจำไม่ได้" ออก</div>`; };
+  $("#allQ").oninput = e => { S.q = e.target.value; list(); }; list();
+}
 
 function pool(){
   let ids = CARDS.map((c,i)=>i).filter(i => S.groups.has(CARDS[i].g));
-  if (S.onlyUnknown) ids = ids.filter(i => !S.known.has(i));
+  if (S.onlyUnknown) ids = ids.filter(i => !K(i));
   return S.shuffle ? shuffle(ids) : ids;
 }
 
 function renderTally(){
-  $("#knownN").textContent = S.known.size;
+  const kn = CARDS.reduce((n,c,i) => n + (K(i) ? 1 : 0), 0); $("#knownN").textContent = kn;
+  { const n = [0,0,0,0]; CARDS.forEach((c,i) => { if (!S.groups.has(c.g) || K(i)) return; const v = S.st[i]; n[v === undefined ? 3 : v]++; });
+    $("#stk").innerHTML = `ยังจำไม่ได้: ล่าสุดผิด <b>${n[0]}</b> · ถูก 1 ครั้ง <b>${n[1]}</b> · ถูก 2 ครั้ง <b>${n[2]}</b> · ยังไม่เคยทำ <b>${n[3]}</b>`; }
   $("#totalN").textContent = CARDS.length;
-  $("#meterBar").style.width = (S.known.size / CARDS.length * 100) + "%";
-  document.querySelectorAll(".chip").forEach(ch => {
+  $("#meterBar").style.width = (kn / CARDS.length * 100) + "%";
+  document.querySelectorAll("#filters .chip").forEach(ch => {
     const g = +ch.dataset.g, all = CARDS.filter(c=>c.g===g).length;
-    const k = CARDS.reduce((n,c,i)=> n + (c.g===g && S.known.has(i) ? 1:0), 0);
+    const k = CARDS.reduce((n,c,i)=> n + (c.g===g && K(i) ? 1:0), 0);
     ch.querySelector(".n").textContent = `${k}/${all}`;
   });
 }
@@ -222,30 +282,17 @@ function renderFilters(){
 }
 
 /* ---------- Flashcards ---------- */
-function startFlash(ids){
-  const q = ids || pool();
-  S.flash = { queue: q, total: q.length, done: 0, againSet: new Set(), flipped: false, seen: new Set() };
-}
+function startFlash(){ S.flash = { q: [], cur: null, flipped: false }; take(S.flash); }
 function renderFlash(){
   const F = S.flash, st = $("#stage");
-  if (!F.total) { st.innerHTML = `<div class="summary empty">ไม่มีการ์ดในชุดนี้ — เลือกกลุ่มเชื้อเพิ่ม หรือเอาติ๊ก "เฉพาะที่ยังจำไม่ได้" ออก</div>`; return; }
-  if (!F.queue.length) {
-    const miss = [...F.againSet];
-    st.innerHTML = `<div class="summary"><h2>จบรอบแล้ว</h2>
-      <div class="stats"><span><b>${F.total}</b>การ์ดในรอบ</span><span><b>${F.total - miss.length}</b>จำได้ครั้งแรก</span><span><b>${miss.length}</b>ต้องทวน</span></div>
-      ${miss.length ? `<div class="missed">${miss.map(i=>`<div><b>${esc(CARDS[i].b)}</b><span>${esc(CARDS[i].d)}</span></div>`).join("")}</div>` : ""}
-      <div class="row">${miss.length ? `<button class="btn primary" id="redoMiss" type="button">ทวนเฉพาะ ${miss.length} ใบที่พลาด</button>` : ""}<button class="btn" id="newRound" type="button">เริ่มรอบใหม่</button></div></div>`;
-    $("#newRound").onclick = () => { startFlash(); renderFlash(); };
-    if (miss.length) $("#redoMiss").onclick = () => { startFlash(shuffle(miss)); renderFlash(); };
-    return;
-  }
-  const i = F.queue[0], c = CARDS[i];
+  if (F.cur === null) return renderDone(st);
+  const i = F.cur, c = CARDS[i];
   st.innerHTML = `
-    <div class="progress"><span>${F.done + 1 > F.total ? F.total : F.done + 1} / ${F.total}</span><span>เหลือในคิว ${F.queue.length}</span></div>
+    ${prog("ใบที่")}
     <div class="card ${F.flipped ? "flipped" : ""}" id="fc" role="button" tabindex="0" aria-label="พลิกการ์ด">
       <div class="face front" style="--c:${gcol(c.g)}"><span class="tag">${esc(GROUPS[c.g].short)}</span><span class="side">เชื้อ</span>
         <div class="bug">${esc(c.b)}</div><div class="ask">First-line drug คืออะไร?</div>
-        ${S.known.has(i) ? `<span class="known-badge">✓ เคยจำได้</span>` : ""}<span class="hint">แตะเพื่อพลิก</span></div>
+        ${K(i) ? `<span class="known-badge">✓ จำได้แล้ว · ถูกติดกัน ${S.st[i]} ครั้ง</span>` : S.st[i] !== undefined ? `<span class="stk-badge">${S.st[i] ? `ถูกติดกัน ${S.st[i]}/${NEED}` : "ล่าสุดผิด"}</span>` : ""}<span class="hint">แตะเพื่อพลิก</span></div>
       <div class="face back" style="--c:${gcol(c.g)}"><span class="tag">${esc(c.b)}</span><span class="side">1st line</span>
         <div class="drug">${esc(c.d)}</div></div>
     </div>
@@ -262,15 +309,13 @@ function renderFlash(){
   $("#bKnow").onclick = () => flashAnswer(true);
 }
 function flashAnswer(ok){
-  const F = S.flash; if (!F.flipped || !F.queue.length) return;
-  const i = F.queue.shift();
-  if (ok) { S.known.add(i); if (!F.againSet.has(i)) {} F.done++; }
-  else { S.known.delete(i); F.againSet.add(i); F.queue.push(i); }
+  const F = S.flash; if (!F.flipped || F.cur === null) return;
+  const i = F.cur; mark(i, ok); if (!ok) back(F, i); take(F);
   F.flipped = false; persist(); renderTally(); renderFlash();
 }
 
 /* ---------- Quiz ---------- */
-function startQuiz(){ const q = pool(); S.quiz = { order: q, pos: 0, score: 0, answered: null, opts: null, missed: [] }; }
+function startQuiz(){ S.quiz = { q: [], cur: null, answered: null, opts: null }; take(S.quiz); }
 function buildOpts(i){
   const c = CARDS[i], right = c.d;
   const same = shuffle(CARDS.filter((x,j)=>j!==i && x.g===c.g && x.d!==right).map(x=>x.d));
@@ -281,22 +326,12 @@ function buildOpts(i){
 }
 function renderQuiz(){
   const Q = S.quiz, st = $("#stage");
-  if (!Q.order.length) { st.innerHTML = `<div class="summary empty">ไม่มีการ์ดในชุดนี้ — เลือกกลุ่มเชื้อเพิ่ม หรือเอาติ๊ก "เฉพาะที่ยังจำไม่ได้" ออก</div>`; return; }
-  if (Q.pos >= Q.order.length) {
-    const pct = Math.round(Q.score / Q.order.length * 100);
-    st.innerHTML = `<div class="summary"><h2>${pct}%</h2>
-      <div class="stats"><span><b>${Q.score}</b>ถูก</span><span><b>${Q.order.length - Q.score}</b>ผิด</span><span><b>${Q.order.length}</b>ข้อทั้งหมด</span></div>
-      ${Q.missed.length ? `<div class="missed">${Q.missed.map(i=>`<div><b>${esc(CARDS[i].b)}</b><span>${esc(CARDS[i].d)}</span></div>`).join("")}</div>` : ""}
-      <div class="row">${Q.missed.length ? `<button class="btn primary" id="qMiss" type="button">ทำใหม่เฉพาะ ${Q.missed.length} ข้อที่ผิด</button>` : ""}<button class="btn" id="qNew" type="button">เริ่มชุดใหม่</button></div></div>`;
-    $("#qNew").onclick = () => { startQuiz(); renderQuiz(); };
-    if (Q.missed.length) $("#qMiss").onclick = () => { const m = shuffle(Q.missed); S.quiz = { order: m, pos: 0, score: 0, answered: null, opts: null, missed: [] }; renderQuiz(); };
-    return;
-  }
-  const i = Q.order[Q.pos], c = CARDS[i];
+  if (Q.cur === null) return renderDone(st);
+  const i = Q.cur, c = CARDS[i];
   if (!Q.opts) Q.opts = buildOpts(i);
   const a = Q.answered;
   st.innerHTML = `
-    <div class="progress"><span>ข้อ ${Q.pos + 1} / ${Q.order.length}</span><span>ถูก ${Q.score}</span></div>
+    ${a === null ? prog("ข้อที่") : Q.head}
     <div class="qcard" style="--c:${gcol(c.g)}"><span class="tag">${esc(GROUPS[c.g].short)}</span>
       <div class="bug">${esc(c.b)}</div><div class="ask" style="margin-top:-6px">ยา first line คือข้อไหน?</div>
       <div class="choices">${Q.opts.map((d,k)=>{
@@ -309,12 +344,12 @@ function renderQuiz(){
   if ($("#qNext")) { $("#qNext").onclick = quizNext; $("#qNext").focus({preventScroll:true}); }
 }
 function quizPick(k){
-  const Q = S.quiz; if (Q.answered !== null || Q.pos >= Q.order.length) return;
-  const i = Q.order[Q.pos]; Q.answered = k;
-  if (Q.opts[k] === CARDS[i].d) { Q.score++; S.known.add(i); } else { Q.missed.push(i); S.known.delete(i); }
+  const Q = S.quiz; if (Q.answered !== null || Q.cur === null || k >= Q.opts.length) return;
+  const i = Q.cur; Q.head = prog("ข้อที่"); Q.answered = k;
+  if (Q.opts[k] === CARDS[i].d) mark(i, true); else { mark(i, false); back(Q, i); }
   persist(); renderTally(); renderQuiz();
 }
-function quizNext(){ const Q = S.quiz; if (Q.answered === null) return; Q.pos++; Q.answered = null; Q.opts = null; renderQuiz(); }
+function quizNext(){ const Q = S.quiz; if (Q.answered === null) return; take(Q); Q.answered = null; Q.opts = null; renderQuiz(); }
 
 /* ---------- Match ---------- */
 function startMatch(){
@@ -366,7 +401,8 @@ function restart(){
   if (S.match && S.match.timer) clearInterval(S.match.timer);
   if (S.mode === "flash") { startFlash(); renderFlash(); }
   else if (S.mode === "quiz") { startQuiz(); renderQuiz(); }
-  else { startMatch(); renderMatch(); }
+  else if (S.mode === "match") { startMatch(); renderMatch(); }
+  else renderAll();
   renderTally();
 }
 function setMode(m){
@@ -378,13 +414,13 @@ document.querySelectorAll(".tabs button").forEach(b => b.onclick = () => setMode
 $("#optShuffle").checked = S.shuffle;
 $("#optUnknown").checked = S.onlyUnknown;
 $("#optShuffle").onchange = e => { S.shuffle = e.target.checked; persist(); restart(); };
-$("#optUnknown").onchange = e => { S.onlyUnknown = e.target.checked; persist(); restart(); };
+$("#optUnknown").onchange = e => { S.onlyUnknown = e.target.checked; newRun(); persist(); restart(); };
 function resetUI(){
   const w = $("#resetWrap");
   w.innerHTML = `<button class="linkbtn" id="resetBtn" type="button">ล้างความคืบหน้า</button>`;
   $("#resetBtn").onclick = () => {
     w.innerHTML = `<span class="confirm">ล้างการ์ดที่จำได้ทั้งหมด? <button class="danger" id="rYes" type="button">ล้าง</button><button id="rNo" type="button">ยกเลิก</button></span>`;
-    $("#rYes").onclick = () => { S.known.clear(); S.best = null; persist(); resetUI(); restart(); };
+    $("#rYes").onclick = () => { S.st = {}; newRun(); S.best = null; persist(); resetUI(); restart(); };
     $("#rNo").onclick = resetUI;
   };
 }
@@ -392,7 +428,7 @@ resetUI();
 
 document.addEventListener("keydown", e => {
   if (e.target.matches("input")) return;
-  if (S.mode === "flash" && S.flash && S.flash.queue.length) {
+  if (S.mode === "flash" && S.flash && S.flash.cur !== null) {
     if (e.key === " " ) { e.preventDefault(); S.flash.flipped = !S.flash.flipped; renderFlash(); }
     else if (e.key === "ArrowRight" || e.key === "2") flashAnswer(true);
     else if (e.key === "ArrowLeft" || e.key === "1") flashAnswer(false);
