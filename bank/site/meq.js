@@ -591,9 +591,9 @@ function mqSubmit(){const c=mqCur();if(!c)return;const {q,pi}=c;if(mqPDone(q,pi)
   if(mqPs(q,x)>=q.parts.length){x.sub=1;x.at=now();}
   if(typeof dlogMQ==="function")dlogMQ(q,pi);   /* ทำวันนี้กี่ข้อ (user 15 Dec 2026) */
   mqKwFill(q,subs);mqVisDone(q,subs.map(s=>s._i));
-  mqSave(q);mqView();toExp("#mqs"+subs[0]._i+" .mmine-lab");if(HAS_CLAUDE())mqAiRun(q,pi,false);else if(mqClOK()&&mqS().v.ask!==false&&mqTyped(q,x))setTimeout(()=>mqAskAfter(q),450);}
+  mqSave(q);mqView();toExp(".mqv section.part",1);if(HAS_CLAUDE())mqAiRun(q,pi,false);else if(mqClOK()&&mqS().v.ask!==false&&mqTyped(q,x))setTimeout(()=>mqAskAfter(q),450);}
 function mqSubmitReo(q,pi,ids){if(!ids.length)return;mqTStop();const x=mqEns(q);if(typeof dlogMQ==="function")dlogMQ(q,pi);ids.forEach(i=>{if(x.reo)delete x.reo[i];});if(x.pz&&!mqReoIds(q,pi).length)delete x.pz[pi];
-  mqKwFill(q,ids.map(i=>q.subs[i]));mqVisDone(q,ids);mqSave(q);mqView();toExp("#mqs"+ids[0]+" .mmine-lab");if(HAS_CLAUDE())mqAiRun(q,pi,false);}
+  mqKwFill(q,ids.map(i=>q.subs[i]));mqVisDone(q,ids);mqSave(q);mqView();if(document.querySelector(".mqv .subq")===$("mqs"+ids[0]))toExp(".mqv section.part",1);else toExp("#mqs"+ids[0]+" .mmine-lab");if(HAS_CLAUDE())mqAiRun(q,pi,false);}
 async function mqRedoSub(q,pi,i){if(!await uiAsk("ทำข้อนี้ใหม่? คำตอบ ติ๊ก และคะแนนของข้อนี้จะถูกล้าง (ข้ออื่นไม่เปลี่ยน)"))return;mqTStop();const x=mqEns(q);mqVisRedo(q,x,i);mqClearSub(x,i);x.reo=x.reo||{};x.reo[i]=1;x.sub=0;mqSave(q);mqView();
   const ta=$("mqa"+i);if(ta){ta.scrollIntoView({block:"center"});ta.focus({preventScroll:true});}}
 /* OSCE: redoing the station (ทุกข้อย่อย) = the whole station from scratch — score, summary and every key hidden again, like a new attempt (user 15 Dec 2026) */

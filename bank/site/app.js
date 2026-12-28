@@ -1258,13 +1258,14 @@ function bindQuiz(q,locked){
 /* "ทำข้อนี้ใหม่" */
 function redoQ(q){oxWipe(q);const P=P_();if(view==="pq"){delete PQ.key[q.uid];pqAs(()=>redoQ(q));pick=null;rQuiz();window.scrollTo(0,0);return;}visTouch(q);VIS.rd++;const rk=redoKey(q);if(rk){REDO[rk]=null;redoKeep(rk,1);pick=null;rQuiz();window.scrollTo(0,0);return;}if(isSess()){delete P.sess.ans[q.uid];if(P.sess.kind==="morning"&&P.morn[1]&&P.morn[1].day===P.sess.day)delete P.morn[1].ans[q.uid];}else P.open[ph()][q.uid]=now();if(P.sess)P.sess.ts=now();pick=null;save();rQuiz();window.scrollTo(0,0);}
 /* ตอบแล้วเลื่อนให้ขอบบนของกล่องเฉลยอยู่ใต้แถบบนพอดี ทุกข้อสอบ ทุก round (ผู้ใช้สั่ง 26 ธ.ค. 2026 · เว้นด้านบน 25px ตามรูปที่ผู้ใช้ส่ง 27 ธ.ค.) — เผื่อความสูงแถบที่ติดบนจอ แล้วเช็คซ้ำหลังเลื่อนเสร็จเผื่อรูป/กล่องด้านบนขยับ · แตะจอ เลื่อนเอง หรือกดปุ่มใด = หยุดเช็คทันที
-   ใช้ toExp(selector หรือฟังก์ชันที่คืน element) เสมอ ห้ามใช้ scrollIntoView ตรง ๆ หลังส่งคำตอบ */
+   ใช้ toExp(selector หรือฟังก์ชันที่คืน element) เสมอ ห้ามใช้ scrollIntoView ตรง ๆ หลังส่งคำตอบ
+   line=1 (MEQ/OSCE · ผู้ใช้สั่ง 28 ธ.ค. 2026): ขอบล่างของเส้นชมพูบนสุดของกล่อง (section.part) ตรงกับขอบล่างของแถบบนพอดี = เห็นเป็นเส้นเดียวกัน */
 let EXPN=0;
-function toExp(sel){const n=++EXPN,find=()=>typeof sel==="string"?document.querySelector(sel):sel(),ev=["pointerdown","touchstart","wheel","keydown"],off=()=>{if(n===EXPN)EXPN++;ev.forEach(k=>removeEventListener(k,off,true));};
-  const y=()=>{let e=find(),t=0,b=0;if(!e)return null;for(;e;e=e.offsetParent)t+=e.offsetTop;
-    document.querySelectorAll(".bar,.legban,.osbar").forEach(x=>{const c=getComputedStyle(x);if(x.offsetHeight&&c.position==="sticky")b=Math.max(b,(parseFloat(c.top)||0)+x.offsetHeight);});
-    return Math.max(0,Math.min(Math.round(t-b-25),document.documentElement.scrollHeight-innerHeight));};
-  const run=smooth=>{if(n!==EXPN)return;const t=y();if(t!==null&&Math.abs(scrollY-t)>2)scrollTo({top:t,behavior:smooth?"smooth":"auto"});};
+function toExp(sel,line){const n=++EXPN,find=()=>typeof sel==="string"?document.querySelector(sel):sel(),ev=["pointerdown","touchstart","wheel","keydown"],off=()=>{if(n===EXPN)EXPN++;ev.forEach(k=>removeEventListener(k,off,true));};
+  const y=()=>{let e=find(),t=0,b=0;if(!e)return null;if(line)t=e.getBoundingClientRect().top+scrollY+e.clientTop;else for(;e;e=e.offsetParent)t+=e.offsetTop;
+    document.querySelectorAll(".bar,.legban,.osbar").forEach(x=>{const c=getComputedStyle(x);if(x.offsetHeight&&c.position==="sticky")b=Math.max(b,(parseFloat(c.top)||0)+(line?x.getBoundingClientRect().height:x.offsetHeight));});
+    return Math.max(0,Math.min(line?Math.ceil(t-b-.1):Math.round(t-b-25),document.documentElement.scrollHeight-innerHeight));};
+  const run=smooth=>{if(n!==EXPN)return;const t=y();if(t!==null&&Math.abs(scrollY-t)>(line?.6:2))scrollTo({top:t,behavior:smooth?"smooth":"auto"});};
   const calm=(typeof PFX!=="undefined"&&PFX.noscroll)||matchMedia("(prefers-reduced-motion: reduce)").matches;
   ev.forEach(k=>addEventListener(k,off,{capture:true,passive:true}));
   setTimeout(()=>run(!calm),60);[900,1600].forEach(t=>setTimeout(()=>run(false),t));setTimeout(off,1700);}
