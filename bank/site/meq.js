@@ -300,9 +300,6 @@ function mqHomeHTML(type){type=type||"MEQ";const P=P_(),p=ph(),L=mqL(ward,type),
     <button class="tool" data-mqp2="star">★ ข้อที่ติดดาว <span class="n">${L.filter(mqStar).length}</span></button>
     <button class="tool" data-mqp2="note">📝 ข้อที่มีโน้ต <span class="n">${L.filter(q=>noted(q.uid)).length}</span></button>
     <button class="tool" data-mqp2="todo">○ ยังไม่ได้ทำใน Phase 2 <span class="n">${L.filter(q=>!mqCaseDone(q)).length}</span></button></div></div>`;}
-  if(mqClOK()&&L.length){const need=L.filter(q=>mqNeedAI(q)).length;h+=`<div class="card"><h3>🤖 ให้ Claude ตรวจ ${type}</h3><span class="rd">บนเว็บแนะนำคะแนนจากคำสำคัญ (ไม่จำกัด) · อยากได้คำประเมินละเอียด ส่งไปให้ Claude ตรวจได้ แล้วส่งผลกลับเว็บ</span>
-    <div class="chips"><button class="chip" type="button" data-mqask="1" aria-pressed="${v.ask!==false}">ถามทุกครั้งหลังส่งคำตอบ</button><button class="chip" type="button" data-mqask="0" aria-pressed="${v.ask===false}">ไม่ต้องถาม (ใช้คำสำคัญอย่างเดียว)</button></div>
-    <button class="btn" type="button" id="mqAllCl" style="margin-top:8px" ${need?"":"disabled"}>ส่งข้อที่ยังไม่ได้ให้ Claude ตรวจ (${need} ข้อ)</button></div>`;}
   if(HAS_CLAUDE()&&L.length)h+=`<button class="resume" id="mqInGo"><span><b>📋 ตรวจคำตอบ MEQ / OSCE จากเว็บ</b><span class="rd">วางรหัสที่คัดลอกจากเว็บ แล้วให้ Claude ประเมิน</span></span><span class="go">→</span></button>`;
   const cnt=k=>{const t=k==="service"?`มี <b>${L.length}</b> ข้อ · ${L.reduce((a,q)=>a+q.subs.length,0)} ${type==="OSCE"||L.every(q=>q.mst)?"ข้อย่อย":"Part"}`:k==="staff"?`มีข้อให้ทวน <b>${sl}</b> ข้อ`:k==="advisor"?`อ่านเฉลยได้ <b>${L.filter(mqAnyDone).length+(type==="OSCE"?Object.keys(osAIMap()).filter(u=>!L.some(q=>q.uid===u)).length:0)}</b> ข้อ`:k==="unit"?`มี <b>${mqTopics().length}</b> หัวข้อ${mqXT().length?` · ${mqXT().length} แบบข้อ`:""}`:"";return t?`<span class="rcnt">${t}</span>`:"";};
   const RS=mqRounds(type),osRun=type==="OSCE"&&typeof osRunCur==="function"&&osRunCur();
@@ -316,8 +313,6 @@ function mqBindHome(type){type=type||"MEQ";
   document.querySelectorAll("[data-mqp2]").forEach(b=>b.onclick=()=>{mqVset({r:"service",set:"all",style:"all",status:b.dataset.mqp2,tg:Object.assign({},mqS().v.tg,{on:false})});save();go(ward+"/mqr");});
   const rs=$("mqResume");if(rs)rs.onclick=()=>go(ward+"/mq");
   {const b=$("osHomeRes");if(b)b.onclick=()=>go(ward+"/osx");}
-  document.querySelectorAll("[data-mqask]").forEach(b=>b.onclick=()=>{mqVset({ask:b.dataset.mqask==="1"});save();rHome();});
-  {const b=$("mqAllCl");if(b)b.onclick=()=>mqToClaude(mqL().filter(q=>mqNeedAI(q)));}
   {const b=$("mqInGo");if(b)b.onclick=()=>go(ward+"/mqin");}}
 /* ---- round list page ---- */
 function mqBubbles(q,subs,r){return subs.map(s=>{let c="b";if(r&&mqSubDone(q,s,r)){const g=r.g?r.g[s._i]:undefined;c+=" f"+(g===2?" ok":g===1?" half":g===0?" no":"");}return `<span class="${c}">${s._i+1}</span>`;}).join("");}
@@ -515,7 +510,6 @@ function mqView(){const c=mqCur();if(!c){go(ward);return;}const {q}=c;mqVisTouch
     if(!RI.length)h+=`<span class="hint oskeys">⌨ ← → เปลี่ยน${mqIsOS()?"สถานี":"ข้อ"}</span>`;
     h+=`<button class="link predo" id="mqRedoPart" type="button">↺ ทำ${q.sa?"ข้อนี้":" "+esc(gl)} ใหม่</button>`;
     const typed=SUBS.filter(x=>!mqReo(r,x._i)&&((r.t&&r.t[x._i])||"").trim());if(typed.length&&mqAiAvail()){const kk=q.uid+"#"+pi;h+=MQAI.busy[kk]?`<span class="hint">⏳ AI กำลังอ่านคำตอบ…</span>`:`<button class="link ailink" id="mqAi" type="button">🤖 ${typed.every(x=>r.ai&&r.ai[x._i])?"ให้ AI ประเมินใหม่":"ให้ AI ประเมินคำตอบ"}</button>`;}
-    if(mqClOK()&&typed.length)h+=`<button class="link ailink" id="mqToCl" type="button">🤖 ให้ Claude ตรวจ (เปิดใน Claude ↗)</button>`;
     if(HAS_CLAUDE()&&CFG.siteUrl&&typed.some(x=>r.ai&&r.ai[x._i]))h+=`<button class="link ailink" id="mqToWeb" type="button">ส่งผลตรวจกลับเว็บ ↗</button>`;
     if(tm){const ix=TP.indexOf(pi);if(ix<TP.length-1)h+=`<button class="btn primary nextpart" id="mqNextPart" type="button">ไป ${esc(mqGL(q,TP[ix+1]))} →</button>`;}
     else if(pi<NP-1)h+=`<button class="btn primary nextpart" id="mqNextPart" type="button">ไป ${esc(mqGL(q,pi+1))} →</button>`;
@@ -541,7 +535,7 @@ function mqDoneSub(q,pi,s,r,t){const i=s._i,typed=!!t.trim(),ai=(r.ai&&r.ai[i])|
       h+=`<div>🔎 <b>เทียบคำสำคัญ</b>${kg.auto?" — มีคำตอบหลักตรงเกณฑ์ \"ได้\"":kg.tot?` — เจอ <b>${kg.got}/${kg.tot}</b> ประเด็น (ติ๊กให้ในข้อ ④ แล้ว)`:""}</div>${miss.length&&!kg.auto?`<div class="aimiss"><b>ยังไม่เจอในคำตอบ:</b> ${miss.map(x=>plain(x)).map(esc).join(" · ")}</div>`:""}<div class="muted">ระบบจับคำสำคัญแบบคร่าว ๆ (ไม่ใช้ AI ใช้ได้ไม่จำกัด) — ถ้าเขียนด้วยคำอื่นอาจจับไม่ได้ ตรวจและแก้ติ๊กเองได้</div>`;}
     else if(!ai&&!MQAI.busy[kk])h+=`<div class="muted">ข้อนี้ไม่มีคำสำคัญให้เทียบ — เทียบกับเฉลยและเกณฑ์ด้านล่างเอง</div>`;
     if(MQAI.err[kk])h+=`<div class="muted">${esc(MQAI.err[kk])}</div>`;
-    if(!ai&&mqClOK())h+=`<div class="muted">อยากได้คำประเมินละเอียด → กด “🤖 ให้ Claude ตรวจ” ท้ายส่วนนี้</div>`;
+    if(!ai&&mqClOK())h+=`<div class="muted">อยากได้คำประเมินละเอียด → ให้ Claude ตรวจได้ที่ ${AI_AT}</div>`;
     if(!ai&&!MQAI.busy[kk]&&mqAiAvail())h+=`<div><button class="link ailink" type="button" data-mairun="1">🤖 ให้ AI ประเมินคำตอบ</button></div>`;}
   h+=`</div><div class="model"><span class="lab">④ เฉลยและสิ่งที่ควรตอบ</span><div class="a">${s.ans||""}</div>${s.exp?`<div class="mexp">${mqRich(s.exp)}</div>`:""}`;
   if((s.points||[]).length){const c=mqTicks(s,r);h+=`<ul class="pts"><li class="ph">ประเด็นที่ควรมีในคำตอบ (ติ๊กข้อที่ตอบได้)</li>${s.points.map((p,j)=>{const hd=mqSecHead(s,j,c),ct=mqCritTag(s,j);
@@ -591,7 +585,7 @@ function mqSubmit(){const c=mqCur();if(!c)return;const {q,pi}=c;if(mqPDone(q,pi)
   if(mqPs(q,x)>=q.parts.length){x.sub=1;x.at=now();}
   if(typeof dlogMQ==="function")dlogMQ(q,pi);   /* ทำวันนี้กี่ข้อ (user 15 Dec 2026) */
   mqKwFill(q,subs);mqVisDone(q,subs.map(s=>s._i));
-  mqSave(q);mqView();toExp(".mqv section.part",1);if(HAS_CLAUDE())mqAiRun(q,pi,false);else if(mqClOK()&&mqS().v.ask!==false&&mqTyped(q,x))setTimeout(()=>mqAskAfter(q),450);}
+  mqSave(q);mqView();toExp(".mqv section.part",1);if(HAS_CLAUDE())mqAiRun(q,pi,false);}
 function mqSubmitReo(q,pi,ids){if(!ids.length)return;mqTStop();const x=mqEns(q);if(typeof dlogMQ==="function")dlogMQ(q,pi);ids.forEach(i=>{if(x.reo)delete x.reo[i];});if(x.pz&&!mqReoIds(q,pi).length)delete x.pz[pi];
   mqKwFill(q,ids.map(i=>q.subs[i]));mqVisDone(q,ids);mqSave(q);mqView();if(document.querySelector(".mqv .subq")===$("mqs"+ids[0]))toExp(".mqv section.part",1);else toExp("#mqs"+ids[0]+" .mmine-lab");if(HAS_CLAUDE())mqAiRun(q,pi,false);}
 async function mqRedoSub(q,pi,i){if(!await uiAsk("ทำข้อนี้ใหม่? คำตอบ ติ๊ก และคะแนนของข้อนี้จะถูกล้าง (ข้ออื่นไม่เปลี่ยน)"))return;mqTStop();const x=mqEns(q);mqVisRedo(q,x,i);mqClearSub(x,i);x.reo=x.reo||{};x.reo[i]=1;x.sub=0;mqSave(q);mqView();
@@ -618,7 +612,7 @@ function mqBindView(q,pi){const r=()=>mqRec(q)||{};
   {const b=$("mqRedoPart");if(b)b.onclick=()=>mqRedoPart(q,pi);}{const b=$("mqRedoCase");if(b)b.onclick=()=>mqRedoCase(q);}
   {const b=$("mqAi");if(b)b.onclick=()=>mqAiRun(q,pi,true);}document.querySelectorAll("[data-mairun]").forEach(b=>b.onclick=()=>mqAiRun(q,pi,true));
   {const b=$("mqNextPart");if(b)b.onclick=()=>mqStep(1);}
-  {const b=$("mqToCl");if(b)b.onclick=()=>mqToClaude([q]);}{const b=$("mqToWeb");if(b)b.onclick=()=>mqToWeb([q.uid]);}
+  {const b=$("mqToWeb");if(b)b.onclick=()=>mqToWeb([q.uid]);}
 
   document.querySelectorAll(".pts input").forEach(el=>el.onchange=()=>{const x=mqEns(q),i=+el.dataset.ms,j=+el.dataset.mp,s=q.subs[i],sig=mqSig(s);
     x.c=x.c||{};x.cs=x.cs||{};if(x.cs[i]!==sig){x.c[i]=[];x.cs[i]=sig;}x.c[i]=x.c[i]||[];
@@ -635,9 +629,8 @@ document.addEventListener("keydown",e=>{try{if(view!=="mq")return;
   if(e.key==="Enter"&&(e.ctrlKey||e.metaKey)){sub();return;}
   const kq=(mqCur()||{}).q;if(!kq||e.altKey||e.ctrlKey||e.metaKey||e.isComposing)return;
   const tg=e.target||{},tn=tg.tagName,ed=tn==="INPUT"||tn==="TEXTAREA"||tn==="SELECT"||tg.isContentEditable;
-  const dl=document.querySelector(".mqdlg:not([hidden])"),askNo=dl&&dl.querySelector("#mqNo");
-  if(askNo&&(e.key==="Escape"||e.key==="ArrowRight"||e.key==="ArrowLeft")){askNo.click();if(e.key==="Escape")return;}   /* หน้าต่าง "ส่งให้ Claude ตรวจไหม?" หลังส่ง: Esc / ← → = ไม่ส่ง (แล้ว ← → ไปสถานีต่อ) */
-  else if(($("overlay")&&$("overlay").classList.contains("open"))||dl)return;
+  const dl=document.querySelector(".mqdlg:not([hidden])");
+  if(($("overlay")&&$("overlay").classList.contains("open"))||dl)return;
   if(e.key==="Enter"&&!e.shiftKey){if(!mqStn(kq))return;if(tn==="BUTTON"||tn==="A"||tn==="SUMMARY"||(ed&&!(tn==="TEXTAREA"&&tg.classList.contains("ans"))))return;sub();return;}
   if((e.key==="ArrowRight"||e.key==="ArrowLeft")&&!e.shiftKey&&!ed&&!e.repeat){const b=$(e.key==="ArrowRight"?"next":"prev");if(b&&!$("nav").hidden){e.preventDefault();if(b.disabled)toast(e.key==="ArrowRight"?"ข้อสุดท้ายแล้ว":"ข้อแรกของรอบนี้แล้ว");else b.click();}}
 }catch(x){}});
@@ -645,27 +638,55 @@ document.addEventListener("keydown",e=>{try{if(view!=="mq")return;
 function mqHY(){rHySum(mqKN());}   /* site/hysum.js */
 /* ---- ส่งคำตอบ MEQ จากเว็บไปให้ Claude ตรวจ แล้วส่งผลกลับเว็บ ----
    claude.ai ไม่ส่งข้อมูลจากลิงก์เข้า artifact และเก็บความคืบหน้าแยกจากเว็บ จึงใช้ "รหัส" (คัดลอก → วางใน Claude) ขาไป และลิงก์ #meq= ขากลับ
-   v.ask (ต่อวอร์ด): true = หลังกดส่งคำตอบบนเว็บ ถามทุกครั้งว่าจะส่งให้ Claude ตรวจไหม · false = ตรวจด้วยคำสำคัญอย่างเดียว (ยังกดส่งเองได้ทุกข้อ) */
+   29 ธ.ค. 2026 (ผู้ใช้สั่ง ทวทว): ปุ่มส่งให้ Claude ตรวจและปุ่มเปิด Claude ทุกปุ่ม อยู่ที่หน้าบัญชีที่เดียว (clCard) — เอาปุ่มในข้อ / หน้าวอร์ด และหน้าต่างถามหลังส่งคำตอบออกแล้ว */
 var MQIN=null,MQPEND=null;
-const mqClOK=()=>!HAS_CLAUDE()&&!!CFG.artifactUrl;
+const mqClOK=()=>clSite();
 function mqPack(r,full){const o={t:r.t||{},ps:r.ps||0,sd:r.sd||{},sub:r.sub||0,time:r.time||0,pt:r.pt||{},ts:r.ts||now()};if(full)["g","gm","c","cs","kg","ai","reo"].forEach(k=>{if(r[k])o[k]=r[k];});return o;}
 function mqTyped(q,r){return !!r&&q.subs.some(s=>mqSubDone(q,s,r)&&((r.t&&r.t[s._i])||"").trim());}
 function mqNeedAI(q,r){r=r||mqRec(q);return !!r&&q.subs.some(s=>mqSubDone(q,s,r)&&((r.t&&r.t[s._i])||"").trim()&&!(r.ai&&r.ai[s._i]));}
 function mqDlg(html,bind){let d=$("mqDlg");if(!d){d=document.createElement("div");d.id="mqDlg";d.className="mqdlg";document.body.appendChild(d);}
   d.innerHTML=`<div class="mqdlg-box">${html}</div>`;d.hidden=false;const close=()=>{d.hidden=true;d.innerHTML="";};d.onclick=e=>{if(e.target===d)close();};d.querySelectorAll("[data-mqx]").forEach(b=>b.onclick=close);if(bind)bind(d,close);}
-async function mqToClaude(qs){const A=mqA(),recs={};qs.forEach(q=>{const r=A[q.uid];if(mqTyped(q,r))recs[q.uid]=mqPack(r);});const n=Object.keys(recs).length;
+async function mqToClaude(qs,wid,K,p){const A=mqInitP(PWof(st,wid),K)["a"+p],recs={};qs.forEach(q=>{const r=A[q.uid];if(mqTyped(q,r))recs[q.uid]=mqPack(r);});const n=Object.keys(recs).length;
   if(!n){toast("ยังไม่มีคำตอบที่พิมพ์และส่งแล้ว");return;}
-  let code="";try{code="MQ."+await packStr(JSON.stringify({w:ward,p:ph(),k:mqKN(),r:recs}));}catch(e){toast("สร้างรหัสไม่สำเร็จ");return;}
+  let code="";try{code="MQ."+await packStr(JSON.stringify({w:wid,p,k:K,r:recs}));}catch(e){toast("สร้างรหัสไม่สำเร็จ");return;}
   let copied=false;try{await navigator.clipboard.writeText(code);copied=true;}catch(e){}
   mqDlg(`<h3>ให้ Claude ตรวจ ${n} ข้อ</h3><ol class="mqsteps"><li>${copied?"<b>คัดลอกรหัสแล้ว</b> ✓":"กดคัดลอกรหัสด้านล่าง"}</li><li>กดเปิด Claude แล้วเลือก <b>“ตรวจคำตอบ MEQ จากเว็บ”</b></li><li>กด <b>วางรหัส</b> — Claude จะประเมินทุก Part ให้ แล้วกด <b>ส่งผลกลับเว็บ</b> ได้</li></ol>
-    <textarea class="mqcode" readonly>${esc(code)}</textarea><div class="dlg-act"><button class="btn ghost" type="button" data-mqx="1">ปิด</button><button class="btn" type="button" id="mqCopy">คัดลอกรหัส</button><a class="btn primary" href="${esc(artLink(ward+"/mqin"))}" target="_blank" rel="noopener" id="mqGoCl">เปิด Claude ↗</a></div><p class="hint" style="margin:8px 0 0">ใน Claude ใช้โควตาของบัญชี Claude ของคุณ · ถ้าไม่ส่ง เว็บก็ยังแนะนำคะแนนจากคำสำคัญได้ไม่จำกัด</p>`,
+    <textarea class="mqcode" readonly>${esc(code)}</textarea><div class="dlg-act"><button class="btn ghost" type="button" data-mqx="1">ปิด</button><button class="btn" type="button" id="mqCopy">คัดลอกรหัส</button><a class="btn primary" href="${esc(artLink(wid+"/mqin"))}" target="_blank" rel="noopener" id="mqGoCl">เปิด Claude ↗</a></div><p class="hint" style="margin:8px 0 0">ใน Claude ใช้โควตาของบัญชี Claude ของคุณ · ถ้าไม่ส่ง เว็บก็ยังแนะนำคะแนนจากคำสำคัญได้ไม่จำกัด</p>`,
     (d,close)=>{d.querySelector("#mqCopy").onclick=async()=>{try{await navigator.clipboard.writeText(code);toast("คัดลอกรหัสแล้ว");}catch(e){const t=d.querySelector(".mqcode");t.focus();t.select();toast("กด Ctrl/⌘+C เพื่อคัดลอก");}};d.querySelector("#mqGoCl").addEventListener("click",()=>setTimeout(close,300));});}
-function mqAskAfter(q){mqDlg(`<h3>ส่งข้อนี้ให้ Claude ตรวจไหม?</h3><p>เว็บแนะนำคะแนนจากคำสำคัญให้แล้ว (ใช้ได้ไม่จำกัด) — ถ้าอยากได้คำประเมินละเอียดว่าขาดอะไร ให้ Claude ตรวจได้</p>
-  <label class="chk"><input type="checkbox" id="mqAskOff"><span>ไม่ต้องถามอีก (เปิดใหม่ได้ที่หน้า MEQ ของวอร์ด)</span></label><div class="dlg-act"><button class="btn ghost" type="button" id="mqNo">ไม่ส่ง</button><button class="btn primary" type="button" id="mqYes">ส่งให้ Claude ตรวจ</button></div>`,
-  (d,close)=>{const off=()=>{if(d.querySelector("#mqAskOff").checked){mqVset({ask:false});save();}};d.querySelector("#mqNo").onclick=()=>{off();close();};d.querySelector("#mqYes").onclick=()=>{off();close();mqToClaude([q]);};});}
+/* ---- account page card: open a ward in Claude + send MEQ / OSCE answers to Claude (the only place with these buttons; same condition as the API key: aiKeyOK) ---- */
+var CLW="";
+const clWid=()=>{const ok=id=>WL.some(x=>x.id===id);return ok(CLW)?CLW:ok(st.lastWard)?st.lastWard:WL[0].id;};
+/* read a ward's MEQ / OSCE bank for one kind and phase without leaving the account page (synchronous, nothing is saved) */
+function clCtx(id,K,p,fn){const P=PWof(st,id),w0=ward,t0=P.type,p0=st.phase;ward=id;P.type=K;st.phase=p;try{return fn();}finally{ward=w0;P.type=t0;st.phase=p0;}}
+const clHasT=id=>{const P=st.w&&st.w[id];return !!P&&["meq","osce"].some(k=>P[k]&&["a1","a2"].some(a=>Object.values(P[k][a]||{}).some(r=>r&&r.t&&Object.values(r.t).some(x=>String(x||"").trim()))));};
+function clGroups(id){const o=[];["MEQ","OSCE"].forEach(K=>{if(!clCtx(id,K,1,()=>mqL(id,K).length))return;[1,2].forEach(p=>clCtx(id,K,p,()=>{
+  const L=mqL(id,K).map(q=>({q,r:mqRec(q)})).filter(x=>mqTyped(x.q,x.r)).sort((a,b)=>(b.r.ts||0)-(a.r.ts||0)).map(x=>({u:x.q.uid,need:mqNeedAI(x.q,x.r),t:`${x.q.set}${x.q.ro?" "+x.q.ro:""} · ข้อ ${mqNum(x.q)} · ${String(mqTitle(x.q)).slice(0,60)}`}));
+  if(L.length)o.push({K,p,L});}));});return o;}
+function clCard(){return clSite()&&aiKeyOK()?`<div class="card" id="clCard"></div>`:"";}
+function clPaint(){const box=$("clCard");if(!box)return;const id=clWid(),w=WL.find(x=>x.id===id),nm=esc(w.short||w.name||id);
+  let h=`<h3>✦ เปิดใน Claude</h3><span class="rd">ใช้ AI ได้ฟรีด้วยบัญชี Claude ของคุณ ไม่ต้องมี API key — เลือกวอร์ด แล้วกดเปิด</span>
+    <div class="chips">${WL.map(x=>`<button class="chip" type="button" data-clw="${esc(x.id)}" aria-pressed="${x.id===id}">${esc(x.short||x.name||x.id)}</button>`).join("")}</div>
+    <a class="btn primary" id="clOpen" style="display:block;text-align:center;text-decoration:none;margin-top:10px" href="${esc(artLink(id+"/launch"))}" target="_blank" rel="noopener">เปิด ${nm} ใน Claude ↗</a>
+    <span class="rd" style="margin-top:6px">เปิดแล้วเลือกได้ว่าจะไป Admission · Specialty · Long case · Legendary · CTA หรือหน้าวอร์ด · ความคืบหน้าในเว็บกับใน Claude แยกกัน ย้ายได้ด้วยปุ่ม "ส่งลิงก์ความคืบหน้า" (คลังเคส Admission / Long case ย้ายด้วย "ไฟล์สำรอง")</span>`;
+  h+=`<div class="clmq"><h3>🤖 ให้ Claude ตรวจ MEQ / OSCE</h3><span class="rd">ส่งคำตอบที่พิมพ์และส่งแล้วของวอร์ด ${nm} ไปให้ Claude ประเมินละเอียด แล้วส่งผลกลับเว็บได้</span>`;
+  let G=[];
+  if(!clHasT(id))h+=`<p class="hint" style="margin:8px 0 0">ยังไม่มีคำตอบ MEQ / OSCE ที่พิมพ์ไว้ในวอร์ดนี้</p>`;
+  else if(!wLoaded(id)){h+=`<p class="hint" id="clLoad" style="margin:8px 0 0">กำลังโหลดข้อสอบ ${nm}…</p>`;
+    loadWard(id).then(()=>{if(clWid()===id)clPaint();},()=>{const e=$("clLoad");if(e&&clWid()===id){e.innerHTML=`โหลดข้อสอบไม่สำเร็จ · <button class="linkbtn" type="button" id="clRetry" style="padding:0">ลองใหม่</button>`;$("clRetry").onclick=clPaint;}});}
+  else{G=clGroups(id);if(!G.length)h+=`<p class="hint" style="margin:8px 0 0">ยังไม่มีคำตอบ MEQ / OSCE ที่กดส่งแล้วในวอร์ดนี้</p>`;
+    h+=G.map((g,i)=>{const n=g.L.filter(x=>x.need).length;return `<div class="clg" data-clg="${i}"><div class="clgh"><b>${g.K} · Phase ${g.p}</b><span class="hint">ยังไม่ตรวจ ${n} จาก ${g.L.length} ข้อ</span></div>
+      <details><summary>เลือกข้อเอง</summary><div class="cllinks"><button class="linkbtn" type="button" data-cls="need">เฉพาะที่ยังไม่ตรวจ</button><button class="linkbtn" type="button" data-cls="all">ทั้งหมด</button><button class="linkbtn" type="button" data-cls="none">ไม่เลือก</button></div>
+      <div class="cllist">${g.L.map((x,j)=>`<label class="ck"><input type="checkbox" data-clq="${j}"${x.need?" checked":""}><span>${esc(x.t)}${x.need?"":` <span class="hint">✓ ตรวจแล้ว</span>`}</span></label>`).join("")}</div></details>
+      <button class="btn" type="button" data-clgo></button></div>`;}).join("");}
+  h+=`</div>`;box.innerHTML=h;
+  box.querySelectorAll("[data-clw]").forEach(b=>b.onclick=()=>{CLW=b.dataset.clw;clPaint();});
+  box.querySelectorAll("[data-clg]").forEach(d=>{const g=G[+d.dataset.clg],C=[...d.querySelectorAll("[data-clq]")],go_=d.querySelector("[data-clgo]"),lab=()=>{const n=C.filter(c=>c.checked).length;go_.disabled=!n;go_.textContent=`ส่งให้ Claude ตรวจ (${n} ข้อ)`;};lab();
+    C.forEach(c=>c.onchange=lab);d.querySelectorAll("[data-cls]").forEach(b=>b.onclick=()=>{C.forEach((c,j)=>{c.checked=b.dataset.cls==="all"||(b.dataset.cls==="need"&&g.L[j].need);});lab();});
+    go_.onclick=()=>{const U=new Set(C.filter(c=>c.checked).map(c=>g.L[+c.dataset.clq].u));mqToClaude(mqL(id,g.K).filter(q=>U.has(q.uid)),id,g.K,g.p);};});}
+const bindClCard=clPaint;
 /* Claude side: paste page */
 function mqIn(){const v=W_()?mqS().v:null;let h=`<div class="mqv"><div class="whead"><h1 class="h2">ตรวจคำตอบ ${W_()?mqKN():"MEQ"} จากเว็บ</h1><a href="#/${esc(ward)}">กลับหน้าวอร์ด</a></div>`;
-  if(!HAS_CLAUDE())h+=`<div class="card"><h3>หน้านี้ใช้ใน Claude</h3><span class="rd">บนเว็บให้กด “🤖 ให้ Claude ตรวจ” ในข้อ MEQ แล้วเปิด Claude ตามขั้นตอน</span></div>`;
+  if(!HAS_CLAUDE())h+=`<div class="card"><h3>หน้านี้ใช้ใน Claude</h3><span class="rd">บนเว็บให้กด “ส่งให้ Claude ตรวจ” ที่ ${AI_AT} แล้วเปิด Claude ตามขั้นตอน</span></div>`;
   else{h+=`<p class="sub" style="margin:0 0 10px">วางรหัสที่คัดลอกจากเว็บ — Claude จะนำคำตอบเข้ามา ประเมินทุก Part ให้ แล้วส่งผลกลับเว็บได้</p>
     <div class="row2"><button class="btn primary" type="button" id="mqPasteCb">📋 วางรหัสจากคลิปบอร์ด</button></div><textarea class="mqcode" id="mqCodeIn" placeholder="หรือวางรหัส (ขึ้นต้นด้วย MQ.) ที่นี่"></textarea><button class="btn" type="button" id="mqCodeGo">นำเข้าและให้ Claude ตรวจ</button><p class="hint" id="mqInNote"></p>`;
     if(MQIN&&MQIN.w===ward){const L=mqL();h+=`<div class="tl-h">นำเข้าแล้ว ${MQIN.u.length} ข้อ (Phase ${MQIN.p})</div><div class="trows">`+MQIN.u.map(u=>{const q=L.find(x=>x.uid===u);if(!q)return "";const r=mqRec(q),busy=q.parts.some(p=>MQAI.busy[q.uid+"#"+p.i]),sc=mqScore(q);

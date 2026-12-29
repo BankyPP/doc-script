@@ -83,8 +83,8 @@ function osPicWire(q,re){if(!osNeedsImg(q))return;
   document.querySelectorAll("[data-osimgdel]").forEach(b=>b.onclick=async()=>{if(!await uiAsk("ลบรูปที่ใส่เองของข้อนี้?"))return;try{await osImgPut(b.dataset.osimgdel,null);}catch(e){}OSIMG[b.dataset.osimgdel]=false;re();});}
 /* the website has no AI of its own: AI stations need the Claude version of this site (or the viewer's own API key) */
 const osAiOK=()=>HAS_CLAUDE()||!!aiCfg().key;
-function osAiBtns(rt){if(osAiOK())return "";const u=typeof artLink==="function"&&artLink(ward+(rt||"/osl"));
-  return `<div class="osaibtn"><p class="rd">เว็บนี้ยังไม่ได้เชื่อม AI — เลือกอย่างใดอย่างหนึ่ง:</p><div class="row2">${u?`<a class="btn primary" href="${esc(u)}" target="_blank" rel="noopener">เปิด ${rt?"Specialty":"Legendary"} OSCE ใน Claude ↗</a>`:""}</div>${aiGoHTML()}<p class="hint" style="margin:6px 0 0">ใน Claude: ถ้าขึ้นหน้า "จะไปหน้าไหน?" ให้กด <b>Legendary round · OSCE</b> · ผลสอบที่ทำใน Claude เก็บในบัญชี Claude (แยกจากเว็บ)</p></div>`;}
+function osAiBtns(rt){if(osAiOK())return "";
+  return `<div class="osaibtn"><p class="rd">เว็บนี้ยังไม่ได้เชื่อม AI</p>${aiGoHTML()}${clSite()?`<p class="hint" style="margin:6px 0 0">ใน Claude: ถ้าขึ้นหน้า "จะไปหน้าไหน?" ให้กด <b>${rt?"หน้าวอร์ด แล้วเลือกแท็บ OSCE → Specialty round":"Legendary round · OSCE"}</b> · ผลสอบที่ทำใน Claude เก็บในบัญชี Claude (แยกจากเว็บ)</p>`:""}</div>`;}
 /* ---- building the paper ---- */
 /* หัวข้อใหญ่ (ผู้ใช้สั่ง 3 พ.ย. 2026): สุ่มกระจายให้ — ทุกอย่างมาจากการสุ่ม แล้วจัดสัดส่วนให้ไม่เยอะ/น้อยเกินไป · ถ้าจำนวนข้อพอให้ออกครบทุกหัวข้อ · ถ้าไม่พอ 1–2 หัวข้อไม่ออกก็ได้
    น้ำหนัก = ครึ่งหนึ่งจากสัดส่วนที่ออกจริงในข้อสอบเก่า ครึ่งหนึ่งเฉลี่ยเท่ากัน คูณสุ่ม ±25% · เพดานต่อหัวข้อ ≈ 1.8 เท่าของค่าเฉลี่ย */
