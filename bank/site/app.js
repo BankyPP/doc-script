@@ -1350,7 +1350,7 @@ function explain(q,done,R,p){
   if(adv&&done==null)h+=`<div class="verdict"><span class="v new">ยังไม่เคยทำ</span><span class="ans">เฉลย <b>${L[q.ans]}. ${esc(q.opts[q.ans])}</b></span></div>`;
   else if(view==="pq"&&done===-2)h+=`<div class="verdict"><span class="v new">ดูเฉลย</span><span class="ans">เฉลย <b>${L[q.ans]}. ${esc(q.opts[q.ans])}</b></span></div>`;
   else if(view==="lrev"&&done===-2)h+=`<div class="verdict"><span class="v new">ไม่ได้ทำ</span><span class="ans">ข้อนี้ไม่ได้ตอบในการสอบ · เฉลย <b>${L[q.ans]}. ${esc(q.opts[q.ans])}</b></span></div>`;
-  else h+=`<div class="verdict"><span class="v ${ok?"ok":"no"}">${ok?"ถูก":skip?"หมดเวลา":"ผิด"}</span><span class="ans">${adv?"ครั้งล่าสุด · ":""}${skip?"ไม่ได้ตอบ · ":`คุณตอบ <b>${L[done]}. ${esc(q.opts[done]||"")}</b><br>`}เฉลย <b>${L[q.ans]}. ${esc(q.opts[q.ans])}</b></span></div>`;
+  else h+=`<div class="verdict"><span class="v ${ok?"ok":"no"}">${ok?"ถูก":skip?"หมดเวลา":"ผิด"}</span><span class="ans">${ok||skip?`${adv?"ครั้งล่าสุด · ":""}${ok?"":"ไม่ได้ตอบ · "}เฉลย <b>${L[q.ans]}. ${esc(q.opts[q.ans])}</b>`:`<span style="display:block;overflow:hidden"><span style="display:block;margin-left:-16px"><span style="display:inline-block;padding-left:16px">${adv?"ครั้งล่าสุด · ":""}คุณตอบ ${L[done]}. ${esc(q.opts[done]||"")}</span><span style="display:inline-block;position:relative;padding-left:16px"><span style="position:absolute;left:6px">·</span>เฉลย <b>${L[q.ans]}. ${esc(q.opts[q.ans])}</b></span></span></span>`}</span></div>`;
   h+=`<div class="tagline">`;
   if(q.rep)h+=`<span class="tag rep">repeated x${q.rep}</span>`;
   if(view==="lrev"){const X=legPaper(),sr=legSrc(X,q.uid);
