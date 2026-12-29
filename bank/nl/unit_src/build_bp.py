@@ -4,7 +4,7 @@
 ต้นฉบับโจทย์: bank/nl/unit_src/BP<code>/b*.json (list ของข้อ เรียงเลข n ต่อกัน)
 ผลลัพธ์: bank/nl/data_nl1/unit_BP<code>.js (W.UNIT.push) — หัวข้อที่ยังไม่มีโจทย์ = หัวข้อเปล่า (กล่องสีเทา)
 รัน: python3 bank/nl/unit_src/build_bp.py   (ตรวจทุกข้อ ไม่ผ่าน = หยุด ไม่เขียนไฟล์)"""
-import json, os, re, glob, sys
+import json, os, re, glob, sys, hashlib
 HERE = os.path.dirname(os.path.abspath(__file__))
 OUT = os.path.join(os.path.dirname(HERE), 'data_nl1')
 P1, P2, P23 = '1 Normal & general care', '2 Organ-system disorders', '2.3 Diseases by system'
@@ -49,6 +49,21 @@ RAWLT = re.compile(r'<(?![a-zA-Z/])')
 def parents(code):
     return [P1] if code.startswith('1') else ([P2, P23] if code.startswith('2.3') else [P2])
 
+# กฎความยาว (ผู้ใช้สั่ง 29 ธ.ค. 2026 ทุกข้อสอบทุกเว็บ): interp+why+wrong+trap+summary รวม 2,341–3,052 ตัวอักษร แต่ละช่องเท่าไรก็ได้ · เหมือน ac-mdcu tools/len_rule.json
+# ข้อที่มีก่อนกฎนี้จำไว้ใน old_29dec.json ไม่บล็อก แก้เมื่อไรต้องเข้ากฎทั้งข้อ · ห้ามเติมไฟล์นั้นให้ข้อใหม่ผ่าน
+CORE = (2341, 3052); EXTRA = {'mnemonic': (60, 180), 'opinion': (200, 370), 'variants': (340, 625)}
+OLDF = os.path.join(HERE, 'old_29dec.json')
+OLD = set(json.load(open(OLDF))) if os.path.exists(OLDF) else set()
+TX = lambda x: re.sub(r'\s+', ' ', re.sub('<[^>]+>', '', x if isinstance(x, str) else json.dumps(x, ensure_ascii=False))).replace('&lt;', '<').replace('&gt;', '>').replace('&amp;', '&').strip()
+SZ = lambda v: sum(len(TX(x)) for x in (v.values() if isinstance(v, dict) else v if isinstance(v, list) else [v]))
+def oldkey(code, q): return hashlib.md5((code + json.dumps([q.get(k) for k in ('stem', 'interp', 'why', 'wrong', 'trap', 'summary', 'opinion', 'mnemonic', 'variants')], ensure_ascii=False, sort_keys=True)).encode()).hexdigest()[:10]
+def length(code, q, w):
+    if oldkey(code, q) in OLD: return
+    c = sum(SZ(q[k]) for k in ('interp', 'why', 'wrong', 'trap', 'summary'))
+    if not CORE[0] <= c <= CORE[1]: w(f'รวม 5 ช่อง {c} (ต้อง {CORE[0]}–{CORE[1]}) ' + (f'ขาด {CORE[0]-c} เติมความรู้ที่ยังขาด' if c < CORE[0] else f'เกิน {c-CORE[1]} ตัดส่วนที่ซ้ำ'))
+    for k, (a, b) in EXTRA.items():
+        if not a <= SZ(q[k]) <= b: w(f'{k} {SZ(q[k])} (ราว {a}–{b})')
+
 def check(code, q, errs):
     n = q.get('n'); w = lambda m: errs.append(f'BP{code} ข้อ {n}: {m}')
     for k in NEED:
@@ -62,7 +77,8 @@ def check(code, q, errs):
         if 'จะถูกถ้า' not in t and 'ไม่มีสถานการณ์ใด' not in t: w(f'wrong {k} ไม่มี จะถูกถ้า/ไม่มีสถานการณ์ใด')
         if 'ไม่มีสถานการณ์' in t and 'เพราะ' not in t.split('ไม่มีสถานการณ์', 1)[1]: w(f'wrong {k} ไม่มีสถานการณ์ใด แต่ไม่มี "เพราะ"')
         if t.startswith('ผิด —'): w(f'wrong {k} ขึ้นต้น ผิด —')
-    if not 5 <= len(q['summary']) <= 7: w('summary ต้อง 5–7 bullet')
+    length(code, q, w)
+    if len(q['summary']) < 3: w('summary ต้อง ≥3 bullet')
     if not 3 <= len(q['variants']) <= 4: w('variants ต้อง 3–4 ข้อ')
     if len(set(q['summary'])) != len(q['summary']): w('summary ซ้ำกัน')
     tg = q['tags']
