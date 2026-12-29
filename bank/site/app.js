@@ -1799,7 +1799,8 @@ Question rules:
 - It may be straightforward or contain a plausible trap.
 ${spc?spcPrompt(admSrc,A):`- Use a different topic from these recent ones: ${(A.recent||[]).slice(-15).join("; ")||"none"}.
 ${srcPrompt(admSrc)}`}
-Explanation: write it for Thai medical students, in Thai mixed with English medical terms, concise but complete. You may use <b>…</b> for emphasis, no other HTML.
+Explanation: write it for Thai medical students, in Thai mixed with English medical terms. Only <b>…</b> is allowed, no other HTML.
+${LEN_PR}
 
 Reply with only a JSON object with exactly these keys:
 {"topic": "short English topic label",
@@ -1824,6 +1825,32 @@ function admCheck(o,m){
   const W0=o.wrong||{},wrong={};let j=0;for(let i=0;i<5;i++){if(i===ans)continue;const k=L[i];wrong[k]=san(Array.isArray(W0)?W0[j]:(W0[k]||W0[k.toLowerCase()]||""));j++;}
   const ts=now(),arr=x=>(Array.isArray(x)?x:[]).map(san).filter(Boolean);
   return {adm:1,...(m==="spc"?{spc:1}:{}),uid:(m==="spc"?"SPC|":"ADM|")+ts.toString(36),set:"Case",ro:wYear(),topic:String(o.topic||"").slice(0,80),tags:cleanTags(W_(),o.tags,(o.topic||"")+" "+(o.stem||"")),stem:san(o.stem),opts,ans,interp:san(o.interp),why:san(o.why),wrong,trap:san(o.trap),summary:arr(o.summary),guide:String(o.guide||"").slice(0,300),mnemonic:san(o.mnemonic),ts};}
+/* กฎความยาวเฉลย (ผู้ใช้สั่ง 29 ธ.ค. 2026 · รวม Admission / Specialty / Legendary ทั้ง MCQ และ OSCE): interp+why+wrong+trap+summary รวม 2,341–3,052 ตัวอักษร แต่ละช่องเท่าไรก็ได้ — ตัวเลขเดียวกับ tools/len_rule.json
+   บอกกฎใน prompt (LEN_PR) → นับจริงหลัง AI ตอบ (aiLen) → ไม่เข้าช่วงส่งกลับให้ AI แก้เฉพาะเฉลย ไม่เกิน 2 รอบ (aiFit) */
+const LENR=[2341,3052];
+const LEN_PR=`Explanation length (strict rule of this website): "interp" + "why" + every "wrong" entry + "trap" + the whole "summary", added together, must total ${LENR[0]}–${LENR[1]} characters (Thai vowels, tone marks and spaces count, <b> tags do not). Aim near 2,700. Each field may be any length; put the words where this question needs them. One workable split: interp 200, why 600, each wrong entry 200, trap 190, summary 900 over 6–7 bullets. A question on one simple point sits near 2,450; one with many criteria, stages or look-alike diseases near 2,950.
+Fill that length with what a student should know about this disease, not with padding: the mechanism told as cause then effect so the reader can picture it, features that separate it from look-alikes, diagnostic criteria with numbers, the order of investigation, stepwise treatment with contraindications, complications. Never state the same fact in more than two fields. No field may be empty. Each "wrong" entry says what that option really is and why it does not fit, then ends with "จะถูกถ้าเป็น…" describing a different realistic patient (or "ไม่มีสถานการณ์ใดที่… เพราะ…" when impossible). "mnemonic" is one line of about 120 characters.
+Bold: every field, every wrong entry and every summary bullet carries 1–3 <b>…</b> phrases, spread out; bold only the whole phrase that decides the answer and reads on its own, never a stray word, half a phrase or a full sentence.`;
+const aiLen=q=>[q.interp,q.why,...Object.values(q.wrong||{}),q.trap,...(q.summary||[])].reduce((n,x)=>n+plain(x).length,0);
+const lenOff=n=>n<LENR[0]?LENR[0]-n:n>LENR[1]?n-LENR[1]:0;
+async function aiFit(q){let n=aiLen(q);
+  for(let k=0;k<2&&lenOff(n);k++){let o;const cur={interp:q.interp,why:q.why,wrong:q.wrong,trap:q.trap,summary:q.summary};
+    const ask=q.opts?`Question: ${plain(q.stem)}\nOptions: ${q.opts.map((x,i)=>L[i]+". "+x).join(" | ")}\nCorrect: ${L[q.ans]}`:`Station: ${plain(q.stem)}\n${(q.parts||[]).flatMap(p=>p.subs||[]).map((s,i)=>`${i+1}. ${plain(s.q)} — model answer: ${plain(s.ans)}`).join("\n")}`;
+    try{o=await aiJSON(`Revise the Thai explanation of one exam question for medical students. Do not change the question or the answer.
+
+${ask}
+
+Current explanation (JSON): ${JSON.stringify(cur)}
+
+It now totals ${n} characters, which is ${n<LENR[0]?`too short: add about ${2700-n} characters of knowledge that is still missing`:`too long: cut about ${n-2800} characters, repeated facts first`}. Keep what is already good and stay medically accurate.
+${LEN_PR}
+
+Reply with only a JSON object with exactly these keys and the same shape as above (same letters in "wrong"): {"interp","why","wrong","trap","summary"}`,9000);}catch(e){console.warn("aiFit",e);break;}
+    if(!o||typeof o!=="object")break;
+    const arr=Array.isArray(q.wrong),W1=o.wrong||{},w=arr?(Array.isArray(W1)?W1:Object.values(W1)).map(san).filter(Boolean):{};if(!arr)Object.keys(q.wrong||{}).forEach(c=>{w[c]=san(W1[c]||"")||q.wrong[c];});
+    const nw={interp:san(o.interp)||q.interp,why:san(o.why)||q.why,wrong:arr&&!w.length?q.wrong:w,trap:san(o.trap)||q.trap,summary:Array.isArray(o.summary)&&o.summary.length?o.summary.map(san).filter(Boolean):q.summary},m=aiLen(nw);
+    if(lenOff(m)<lenOff(n)){Object.assign(q,nw);n=m;}}
+  return q;}
 /* one AI call that must answer with a JSON object — through Claude (inside Claude) or the viewer's own API key */
 async function aiJSON(pr,maxTok){
   const mode=await aiMode();if(!mode)throw {code:"no_ai"};
@@ -1834,7 +1861,7 @@ async function aiJSON(pr,maxTok){
   const j=await r.json().catch(()=>null);if(!r.ok)throw {code:"api",status:r.status,message:j&&j.error&&j.error.message||""};
   const t=((j&&j.content)||[]).filter(x=>x.type==="text").map(x=>x.text).join(""),a=t.indexOf("{"),b=t.lastIndexOf("}");
   if(a<0||b<a)throw {code:"invalid_json"};try{return JSON.parse(t.slice(a,b+1));}catch(e){throw {code:"invalid_json"};}}
-async function admGen(W,m){const pr=admPrompt(W,m),src=admSrc,o=await aiJSON(pr,4096),q=admCheck(o,m);if(m==="spc")spcStamp(q,o,src,W.cfg.id);else if(src)q.srcRes=resLabel(src);return q;}
+async function admGen(W,m){const pr=admPrompt(W,m),src=admSrc,o=await aiJSON(pr,9000),q=await aiFit(admCheck(o,m));if(m==="spc")spcStamp(q,o,src,W.cfg.id);else if(src)q.srcRes=resLabel(src);return q;}
 function admMsg(e){const c=e&&e.code;
   if(c==="no_ai")return "";
   if(c==="spc_empty")return "ยังไม่ได้เลือกเรื่อง / ไฟล์ หรือไฟล์ที่เลือกไม่มีเนื้อหา";
@@ -2213,7 +2240,8 @@ Question rules (every question):
 - Exactly 5 options with one single best answer. Options are parallel in style and similar in length; the correct option must not be longer or more specific than the others. No parentheses, no " / ", no "e.g.", no "all of the above" or "none of the above".
 - Some straightforward, some with a plausible trap.
 
-Explanation: for Thai medical students, in Thai mixed with English medical terms, concise but complete. You may use <b>…</b> for emphasis, no other HTML.
+Explanation: for Thai medical students, in Thai mixed with English medical terms. Only <b>…</b> is allowed, no other HTML. The length rule applies to each question separately.
+${LEN_PR}
 
 Reply with only a JSON object {"questions": [ … ]} holding ${specs.length} objects in the order above, each with exactly these keys:
 {"topic": "short English topic label",
@@ -2235,11 +2263,11 @@ async function legGenAI(kF,kO){
   const W=W_(),tp=shuffle([...new Set(W.QB.map(q=>topicOf(W,q)))].filter(t=>t&&t!=="Others")),FU=shuffle(spcUnits(ward,"MCQ")),specs=[],k=kF+kO;
   for(let i=0;i<kF;i++){const f=FU.length?FU[i%FU.length]:null;specs.push(f?{file:f,pos:Math.floor(Math.random()*5)}:{out:1,topic:tp.length?tp[i%tp.length]:"",pos:Math.floor(Math.random()*5)});}
   for(let i=0;i<kO;i++)specs.push({out:1,topic:tp.length?tp[(i+kF)%tp.length]:"",pos:Math.floor(Math.random()*5)});
-  const B=[];for(let i=0;i<specs.length;i+=3)B.push(specs.slice(i,i+3));
+  const B=[];for(let i=0;i<specs.length;i+=2)B.push(specs.slice(i,i+2));
   const out=[];let err=null,bi=0,fatal=false;
   const worker=async()=>{while(bi<B.length&&!fatal&&LG&&!LG.halt){const b=B[bi++];
-    try{const o=await aiJSON(legAIPrompt(W,b),12000);const L_=Array.isArray(o&&o.questions)?o.questions:Array.isArray(o)?o:[];
-      L_.slice(0,b.length).forEach((x,j)=>{try{const q=admCheck(x),sp=b[j]||{};if(sp.file){q.srcRes=spcLabel(sp.file);q.lsrc="ai";}else q.lsrc="aio";out.push(q);}catch(e){}});}
+    try{const o=await aiJSON(legAIPrompt(W,b),16000);const L_=Array.isArray(o&&o.questions)?o.questions:Array.isArray(o)?o:[];
+      const nq=[];L_.slice(0,b.length).forEach((x,j)=>{try{const q=admCheck(x),sp=b[j]||{};if(sp.file){q.srcRes=spcLabel(sp.file);q.lsrc="ai";}else q.lsrc="aio";out.push(q);nq.push(q);}catch(e){}});for(const q of nq){if(!LG||LG.halt)break;await aiFit(q);}}
     catch(e){err=e;const c=e&&e.code;if(["no_ai","not_granted","sampling_disabled","session_expired"].includes(c)||(c==="api"&&[401,403,404].includes(e.status)))fatal=true;}
     if(LG){LG.done=out.length;paintLG();}}};
   const stop=new Promise(r=>{LG.stop=r;});
