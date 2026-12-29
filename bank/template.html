@@ -335,7 +335,7 @@ function render(){
 }
 function explain(q,done){
   const ok=done===q.ans;
-  let h=`<section class="exp" aria-live="polite"><div class="verdict"><span class="v ${ok?"ok":"no"}">${ok?"ถูก":"ผิด"}</span><span class="ans">${ok?"":`คุณตอบ ${L[done]} · `}เฉลย <b>${L[q.ans]}. ${esc(q.opts[q.ans])}</b></span></div>`;
+  let h=`<section class="exp" aria-live="polite"><div class="verdict"><span class="v ${ok?"ok":"no"}">${ok?"ถูก":"ผิด"}</span><span class="ans">คุณตอบ <b>${L[done]}. ${esc(q.opts[done]||"")}</b><br>เฉลย <b>${L[q.ans]}. ${esc(q.opts[q.ans])}</b></span></div>`;
   h+=`<div class="tagline">`;
   if(q.rep)h+=`<span class="tag rep">repeated x${q.rep}</span>`;
   h+=`<button class="link redo" id="redo" type="button">ทำข้อนี้ใหม่</button>`;
