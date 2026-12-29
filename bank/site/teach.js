@@ -201,7 +201,7 @@ function tPrac(tool,R){const P=TV.prac;
   let h=`<div class="card"><h3>ฝึก${tool==="pe"?"ตรวจร่างกาย":"ซักประวัติ"}แบบพิมพ์</h3><span class="rd">ไม่สนเวลา ไม่สนคำพูด — ตรวจว่าที่พิมพ์ครบและสอดคล้องกับ ${TK[tool].kc} ใน tab ที่ 2 แค่ไหน แล้วให้ % รวม และ % ของแต่ละหัวข้อ · ใช้หัวข้อที่เปิดในวอร์ดนี้ ${on.length} หัวข้อ (มี ${TK[tool].kc} แล้ว ${nk})</span>
     <div class="tl-h">แบบฝึก</div><div class="chips"><button class="chip" type="button" data-pm="one" aria-pressed="${opt.mode!=="full"}">สุ่มหัวข้อใหญ่ 1 หัวข้อ (OSCE style)</button><button class="chip" type="button" data-pm="full" aria-pressed="${opt.mode==="full"}">ตารางเปล่า ทำทั้งหมด (full course)</button></div>
     <div class="tl-h">เวลา</div><div class="chips"><button class="chip" type="button" data-pt="0" aria-pressed="${!opt.min}">ไม่จับเวลา</button><button class="chip" type="button" data-pt="1" aria-pressed="${!!opt.min}">จับเวลา</button>${opt.min?`<label class="tmin"><input type="number" id="tMin" min="1" max="180" value="${opt.min}"> นาที</label>`:""}</div>
-    ${tAI()?"":`<p class="hint" style="color:var(--wrong)">การตรวจใช้ AI — เปิดหน้านี้ใน Claude หรือใส่ API key ที่ Admission round ก่อน (ฝึกพิมพ์ได้ แต่จะยังไม่ได้คะแนน)</p>`}
+    ${tAI()?"":`<p class="hint" style="color:var(--wrong)">การตรวจใช้ AI — เปิดหน้านี้ใน Claude หรือใส่ API key ที่ ${AI_AT} ก่อน (ฝึกพิมพ์ได้ แต่จะยังไม่ได้คะแนน)</p>`}
     <div class="row2"><span class="spacer"></span><button class="btn primary" id="tGo" type="button" ${on.length?"":"disabled"}>เริ่ม</button></div></div>`;
   h+=tLogHTML(tool);
   $("tBody").innerHTML=h;
@@ -227,7 +227,7 @@ function tKws(k){return String(k||"").replace(/<br\s*\/?>/gi,"\n").replace(/<(di
 const tNorm=s=>String(s||"").toLowerCase().replace(/\s+/g," ").trim();
 async function tGrade(tool){const P=TV.prac;if(P.busy)return;clearInterval(show._t);
   if(tool==="cta"){P.res={rows:P.rows.map(r=>{const K=tKws(r.k),a=tNorm(P.ans[r.id]),hit=[],miss=[];K.forEach(x=>(x.alts.some(t=>a.includes(tNorm(t)))?hit:miss).push(x.label));return {id:r.id,h:r.h,pct:K.length?Math.round(hit.length/K.length*100):null,hit,miss,note:K.length?"":"ยังไม่ได้ใส่ keyword ของช่องนี้"};})};}
-  else{if(!tAI()){toast("ต้องใช้ AI ตรวจ — เปิดใน Claude หรือใส่ API key ก่อน");return;}
+  else{if(!tAI()){toast("ต้องใช้ AI ตรวจ — เปิดใน Claude หรือใส่ API key ที่หน้าบัญชีก่อน");return;}
     P.busy=1;tT().innerHTML=`<div class="card"><b>กำลังตรวจ…</b><span class="rd">AI กำลังเทียบคำตอบกับ ${TK[tool].kc}</span></div>`;
     try{const o=await aiJSON(tGradePrompt(tool,P),6000),L_=Array.isArray(o&&o.rows)?o.rows:[];
       P.res={rows:P.rows.map((r,i)=>{const x=L_.find(y=>y&&y.id===r.id)||L_[i]||{};return {id:r.id,h:r.h,pct:Math.max(0,Math.min(100,Math.round(+x.pct||0))),hit:[].concat(x.hit||[]),miss:[].concat(x.miss||[]),wrong:[].concat(x.wrong||[]),note:x.note||""};}),fb:o&&o.overall_feedback||""};}
@@ -722,7 +722,7 @@ function tCasePage(cid){const C=bank[cid],sec=(tool,n)=>{const d=C[tool]||{},ks=
   let h=`<div class="tchv"><div class="whead"><h1 class="h2">${esc(C.title||"เคส")}</h1><a href="#/${esc(ward)}/case">คลังเคส</a></div><p class="sub">${fmtDT(C.c)}${C.ts&&C.ts!==C.c?" · แก้ล่าสุด "+fmtDT(C.ts):""}</p>`;
   h+=sec("hx","History")+sec("pe","Physical examination");
   h+=`<div class="card"><h3>ประมวลผลด้วย AI</h3>${busy?`<p><b>กำลังเขียน…</b> (อาจใช้เวลา 1–2 นาที)</p>`:""}<div class="stack"><button class="btn" id="cSum" type="button" ${busy?"disabled":""}>${O.sum?"สรุปเคสใหม่":"สรุปเคสไว้พรีเซนต์"}</button><button class="btn" id="cYel" type="button" ${busy?"disabled":""}>${O.yellow?"ร่างใบเหลืองใหม่":"ร่างใบเหลือง (SOAP)"}</button></div>
-    <label class="ck"><input type="checkbox" id="cHol"${(C.opt||{}).hol?" checked":""}> รวม holistic discussion</label><label class="ck"><input type="checkbox" id="cRes"${(C.opt||{}).res?" checked":""}> รวม RES discussion</label>${tAI()?"":`<p class="hint" style="color:var(--wrong)">ต้องเปิดใน Claude หรือใส่ API key ที่ Admission round ก่อน</p>`}</div>`;
+    <label class="ck"><input type="checkbox" id="cHol"${(C.opt||{}).hol?" checked":""}> รวม holistic discussion</label><label class="ck"><input type="checkbox" id="cRes"${(C.opt||{}).res?" checked":""}> รวม RES discussion</label>${tAI()?"":`<p class="hint" style="color:var(--wrong)">ต้องเปิดใน Claude หรือใส่ API key ที่ ${AI_AT} ก่อน</p>`}</div>`;
   if(O.sum)h+=`<div class="card tout"><div class="row2"><h3 style="margin:0">สรุปเคส (พรีเซนต์)</h3><span class="spacer"></span><button class="link" data-cp="sum" type="button">คัดลอก</button></div><div class="tdoc" id="oSum">${tSan(O.sum)}</div></div>`;
   if(O.yellow)h+=`<div class="card tout"><div class="row2"><h3 style="margin:0">ใบเหลือง (ร่าง)</h3><span class="spacer"></span><button class="link" data-cp="yellow" type="button">คัดลอก</button></div><div class="tdoc" id="oYellow">${tSan(O.yellow)}</div></div>`;
   h+=`<div class="stack"><button class="link" id="cDel" type="button" style="color:var(--wrong)">ลบเคสนี้</button></div></div>`;
@@ -732,7 +732,7 @@ function tCasePage(cid){const C=bank[cid],sec=(tool,n)=>{const d=C[tool]||{},ks=
   $("cSum").onclick=()=>tCaseAI(cid,"sum",opt());$("cYel").onclick=()=>tCaseAI(cid,"yellow",opt());
   document.querySelectorAll("[data-cp]").forEach(b=>b.onclick=()=>{const el=$(b.dataset.cp==="sum"?"oSum":"oYellow");try{navigator.clipboard.writeText(el.innerText);toast("คัดลอกแล้ว");}catch(e){toast("คัดลอกไม่ได้");}});
   $("cDel").onclick=async()=>{if(!await uiAsk("ลบเคสนี้?"))return;bankPut(cid,Object.assign({},C,{del:true}));go(ward+"/case");};}
-async function tCaseAI(cid,kind,opt){const C=bank[cid];if(!C)return;if(!tAI()){toast("ต้องเปิดใน Claude หรือใส่ API key ก่อน");return;}
+async function tCaseAI(cid,kind,opt){const C=bank[cid];if(!C)return;if(!tAI()){toast("ต้องเปิดใน Claude หรือใส่ API key ที่หน้าบัญชีก่อน");return;}
   TV.aiBusy=cid;bankPut(cid,Object.assign({},C,{opt}));if(view==="case")tCasePage(cid);
   try{const o=await aiJSON(tCasePrompt(C,kind,opt),9000),html=o&&(o.html||o.text)||"";if(!html)throw {code:"invalid_json"};
     const C2=bank[cid];C2.out=Object.assign({},C2.out||{},{[kind]:tSan(html)});bankPut(cid,C2);toast(kind==="sum"?"สรุปเคสเสร็จแล้ว":"ร่างใบเหลืองเสร็จแล้ว");}
@@ -864,11 +864,11 @@ async function tCtaRead(files,useAI,onP){const pages=[],rows=[];let title="";
 function tCtaImport(O,cur){const ai=tAI(),dlg=document.createElement("div");dlg.className="mqdlg";
   dlg.innerHTML=`<div class="mqdlg-box tcimp"><h3>📄 ใส่ไฟล์ CTA</h3>
     <p>เลือกไฟล์ PDF / รูปถ่าย / Word (.docx) / .txt (หลายไฟล์ได้ — เรียงตามชื่อไฟล์) แล้วเว็บจะเติมช่อง “เนื้อหา” ให้ตามไฟล์ทุกคำ · CTA เป็นของบัญชีนี้เท่านั้น</p>
-    <label class="ck"><input type="radio" name="tcm" value="ai"${ai?" checked":""}> <span>ให้ AI อ่าน — ได้ทั้งตัวพิมพ์และ<span class="hw">ลายมือ (สีน้ำเงิน)</span>${ai?"":`<span class="rd">เว็บนี้ยังไม่ได้เชื่อม AI — เปิดใน Claude (ฟรี) หรือใส่ API key</span>`}</span></label>
+    <label class="ck"><input type="radio" name="tcm" value="ai"${ai?" checked":""}> <span>ให้ AI อ่าน — ได้ทั้งตัวพิมพ์และ<span class="hw">ลายมือ (สีน้ำเงิน)</span>${ai?"":`<span class="rd">เว็บนี้ยังไม่ได้เชื่อม AI — เปิดใน Claude (ฟรี) หรือใส่ API key ที่หน้าบัญชี</span>`}</span></label>
     <label class="ck"><input type="radio" name="tcm" value="txt"${ai?"":" checked"}> <span>ดึงเฉพาะตัวพิมพ์ (ไม่ใช้ AI · ตรงตามไฟล์ 100% · ไม่ได้ลายมือ · รูปถ่ายอ่านไม่ได้)</span></label>
     <div id="tcNoAI" class="tcnoai" hidden><b>เว็บนี้ยังไม่ได้เชื่อม AI</b><span class="rd">เลือกได้ 2 ทาง:</span>
       ${CFG.artifactUrl?`<a class="btn primary" href="${esc(artLink(ward+"/tch/cta"))}" target="_blank" rel="noopener">เปิด CTA ใน Claude ↗ (ฟรี ใช้บัญชี Claude)</a><span class="rd">ในหน้าที่เปิด กด “📄 ใส่ไฟล์” แล้วเลือกไฟล์อีกครั้ง · ใส่เสร็จกด “🌐 ส่ง CTA ไปเว็บ” เพื่อให้ CTA มาอยู่ในบัญชีเว็บนี้ด้วย (ใน Claude กับเว็บเก็บแยกกัน)</span>`:""}
-      <a class="btn" href="#/${esc(ward)}/adm">ใส่ API key (ที่หน้า Admission round)</a></div>
+      ${aiGoHTML()}</div>
     <input type="file" id="tcFile" multiple accept=".pdf,application/pdf,image/*,.docx,.txt,.md" style="margin:10px 0">
     <div id="tcProg" class="rd" aria-live="polite"></div><div id="tcOut"></div>
     <div class="dlg-act" style="margin-top:10px"><button class="btn ghost" id="tcX" type="button">ปิด</button></div></div>`;

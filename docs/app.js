@@ -36,6 +36,14 @@
   function passTok() { var g = window.POY_CONFIG.gate; return g && g.h ? g.h + ':' + gateR() : ''; }
   function gatePassed() { try { return sessionStorage.getItem('poy-pass') === passTok(); } catch (e) { return false; } }
   function markPassed() { try { sessionStorage.setItem('poy-pass', passTok()); } catch (e) { } }
+  /* API key ใส่ได้ที่เดียว = หน้าบัญชี และขึ้นให้ใส่เฉพาะตอนล็อกอินอยู่ + ยืนยันเครื่องนี้แล้ว (ผู้ใช้สั่ง 29 ธ.ค. 2026, ทวทว) · คลัง NL / Compre ใช้ key เดียวกัน (poy-apikey)
+     key ที่เคยใส่ไว้ในคลัง NL / Compre ก่อนหน้านี้ ย้ายมารวมเอง */
+  ['bank-nl-v1-ai', 'bank-compre-v1-ai'].forEach(function (k) { var o = rawGet(k, null); if (o && o.key) { if (!rawGet('apikey', '')) rawSet('apikey', o.key); rawSet(k, { model: o.model || '' }); } });
+  var keyDraft = null;   /* ที่พิมพ์ค้างในช่อง key — หน้าบัญชีวาดใหม่ระหว่างซิงก์ ไม่ให้หาย */
+  function keyOK() { return !!(FB && FB.user) && devTrusted(); }
+  function keyNote(key) {
+    return '<span class="note" style="display:block;margin-top:10px">' + (key ? 'ใช้ key ที่บันทึกไว้ในเครื่องนี้แล้ว · <a href="#/account">แก้ / ลบที่หน้าบัญชี</a>' : 'ยังไม่มี key — <a href="#/account">ใส่ API key ที่หน้าบัญชี</a>' + (keyOK() ? '' : ' (ช่องใส่ key จะขึ้นเมื่อเข้าสู่ระบบและยืนยันเครื่องนี้แล้ว)')) + '</span>';
+  }
   function gateOn() { var g = window.POY_CONFIG.gate; return !!(g && g.on && g.h) && !gateOk && !gatePassed() && !devTrusted(); }
   function gateHash(t) {
     return crypto.subtle.digest('SHA-256', new TextEncoder().encode((window.POY_CONFIG.gate.salt || '') + t)).then(function (b) {
@@ -2881,9 +2889,8 @@
         '<div class="step"><span class="n">4</span><fieldset><legend class="h">ใช้ AI ผ่าน</legend><div style="display:flex;flex-direction:column;gap:10px">' +
         '<label class="eng"><input type="radio" name="eng" value="claude"' + (eng === 'claude' ? ' checked' : '') + '><span><b class="k" style="font-weight:500;font-size:17px">Claude</b><br><span class="muted" style="font-size:15px">เปิดแชทใหม่ใน claude.ai ด้วยบัญชีของคุณ ไม่ต้องใส่ key — ทำข้อสอบในแชท</span></span></label>' +
         '<label class="eng"><input type="radio" name="eng" value="api"' + (eng === 'api' ? ' checked' : '') + '><span style="flex:1;min-width:0"><b class="k" style="font-weight:500;font-size:17px">Anthropic API key</b><br><span class="muted" style="font-size:15px">ทำข้อสอบในหน้านี้เลย · key เก็บไว้ในเบราว์เซอร์นี้เท่านั้น</span>' +
-        '<input id="key" type="password" class="field" style="margin-top:10px" placeholder="sk-ant-…" autocomplete="off" aria-label="Anthropic API key" value="' + esc(key) + '">' +
-        '<select id="model" class="field" style="margin-top:8px" aria-label="รุ่นของ Claude">' + models + '</select>' +
-        (key ? '<button type="button" class="chip" id="forget" style="margin-top:8px;min-height:38px">ลบ key ออกจากเบราว์เซอร์นี้</button>' : '') + '</span></label></div></fieldset></div>' +
+        keyNote(key) +
+        '<select id="model" class="field" style="margin-top:8px" aria-label="รุ่นของ Claude">' + models + '</select></span></label></div></fieldset></div>' +
         '<div style="display:flex;flex-wrap:wrap;gap:12px;align-items:center;border-top:1px solid var(--empty);padding-top:24px"><button class="btn" type="submit" id="go">สร้างข้อสอบ</button><span id="status" class="note" role="status"></span></div>' +
         '</form>' +
         '<div id="quiz" style="flex:1 1 440px;min-width:0;display:flex;flex-direction:column;gap:22px">' +
@@ -2905,8 +2912,6 @@
           if (e.target.id === 'model') LS.set('model', e.target.value);
           if (e.target.id === 'src') { setQuery(route(), { src: e.target.value }); srcPreload(e.target.value); }
         });
-        var fg = document.getElementById('forget');
-        if (fg) fg.addEventListener('click', function () { LS.del('apikey'); document.getElementById('key').value = ''; fg.remove(); toast('ลบ key แล้ว'); });
         form.addEventListener('submit', function (e) {
           e.preventDefault();
           var cv = (form.querySelector('input[name=cnt]:checked') || { value: 5 }).value;
@@ -2924,9 +2929,8 @@
             st.textContent = 'เปิด Claude ในแท็บใหม่แล้ว · คัดลอกคำสั่งไว้ให้ด้วย ถ้าแชทไม่ขึ้นข้อความให้วางเอง';
             return;
           }
-          var k = document.getElementById('key').value.trim();
-          if (!k) { st.textContent = 'ใส่ API key ก่อน'; document.getElementById('key').focus(); return; }
-          LS.set('apikey', k);
+          var k = LS.get('apikey', '');
+          if (!k) { st.innerHTML = 'ใส่ API key ที่ <a href="#/account">หน้าบัญชี</a> ก่อน'; return; }
           var mdl = document.getElementById('model').value;
           o.src = gatherSource(srcVal, o.n, 40000);
           if (!o.src.text) { st.textContent = /^[ypv]:/.test(srcVal) ? 'กำลังโหลดเนื้อหาบทนี้ — รอสักครู่แล้วกดอีกครั้ง' : 'ไม่มีเนื้อหาในแหล่งที่เลือก'; return; }
@@ -4100,7 +4104,7 @@
         '<div class="step"><span class="n">2</span><fieldset><legend class="h">ระดับความยาก</legend><div style="display:flex;flex-wrap:wrap;gap:8px">' + levelHTML + '</div></fieldset></div>' +
         '<div class="step"><span class="n">3</span><fieldset><legend class="h">ใช้ AI ผ่าน</legend><div style="display:flex;flex-direction:column;gap:10px">' +
         '<label class="eng"><input type="radio" name="teng" value="api"' + (eng === 'api' ? ' checked' : '') + '><span style="flex:1;min-width:0"><b class="k" style="font-weight:500;font-size:17px">Anthropic API key</b><br><span class="muted" style="font-size:15px">ทำในหน้านี้ทีละข้อ ข้อถัดไปเตรียมไว้ระหว่างอ่านเฉลย · key เก็บในเบราว์เซอร์นี้เท่านั้น (ใช้ร่วมกับห้องสอบ)</span>' +
-        '<input id="tkey" type="password" class="field" style="margin-top:10px" placeholder="sk-ant-…" autocomplete="off" aria-label="Anthropic API key" value="' + esc(key) + '">' +
+        keyNote(key) +
         '<select id="tmodel" class="field" style="margin-top:8px" aria-label="รุ่นของ Claude">' + models + '</select></span></label>' +
         '<label class="eng"><input type="radio" name="teng" value="claude"' + (eng === 'claude' ? ' checked' : '') + '><span><b class="k" style="font-weight:500;font-size:17px">Claude</b><br><span class="muted" style="font-size:15px">' + (C.ai.room ? 'เปิดห้องฝึกโพยหมอใน Claude ด้วยบัญชีของคุณ ไม่ต้องใช้ key — AI ออกทีละข้อเหมือนหน้านี้ ทำเสร็จกด “ส่งไปเว็บ” (เก็บเข้าคลังของคุณ) หรือ “🌐 Update for all” (แชร์ให้ทุกคน)' : 'เปิดแชทใหม่ใน claude.ai ด้วยบัญชีของคุณ — Claude ออกทีละข้อต่อเนื่องในแชท (ส่งเนื้อหาไปได้บางส่วนเพราะลิงก์ยาวจำกัด)') + '</span></span></label></div></fieldset></div>' +
         '<div style="display:flex;flex-wrap:wrap;gap:12px;align-items:center;border-top:1px solid var(--empty);padding-top:22px"><button class="btn" type="button" id="aiGo">' + (running ? 'เริ่มใหม่ด้วยค่านี้' : 'เริ่มฝึก') + '</button><span id="aiSt" class="note" role="status"></span></div></form>' +
@@ -4139,7 +4143,6 @@
           syncParents(); saveSet();
         });
         document.getElementById('aiFocus').addEventListener('change', saveSet);
-        document.getElementById('tkey').addEventListener('input', function () { var a = form.querySelector('input[name=teng][value=api]'); if (a && !a.checked) { a.checked = true; saveSet(); } });
         /* กดที่ checkbox ใน summary ไม่ให้พับ/กาง */
         form.querySelectorAll('.sgl').forEach(function (l) { l.addEventListener('click', function (e) { e.stopPropagation(); }); });
         var qbox = document.getElementById('aiQ');
@@ -4163,9 +4166,9 @@
             window.open('https://claude.ai/new?q=' + encodeURIComponent(pmt), '_blank', 'noopener');
             st.textContent = 'เปิด Claude ในแท็บใหม่แล้ว · คัดลอกคำสั่งไว้ให้ด้วย ถ้าแชทไม่ขึ้นข้อความให้วางเอง'; return;
           }
-          var k = document.getElementById('tkey').value.trim();
-          if (!k) { st.textContent = 'ใส่ API key ก่อน'; document.getElementById('tkey').focus(); return; }
-          LS.set('apikey', k); LS.set('model', document.getElementById('tmodel').value); st.textContent = '';
+          var k = LS.get('apikey', '');
+          if (!k) { st.innerHTML = 'ใส่ API key ที่ <a href="#/account">หน้าบัญชี</a> ก่อน'; return; }
+          LS.set('model', document.getElementById('tmodel').value); st.textContent = '';
           AIQ.t = t.id; AIQ.run = Date.now(); AIQ.nq = 0; AIQ.ok = 0; AIQ.next = null; AIQ.nextP = null; AIQ.cur = null;
           aiShowNext(t, d);
         });
@@ -4413,15 +4416,26 @@
       return {
         title: 'บัญชี', html: box('<div><span class="label">เข้าสู่ระบบเป็น</span><p class="k" style="font-size:24px;margin-top:4px">' + esc(who(FB.user)) + '</p></div>' + st +
           (devTrusted() ? '' : '<div class="sheet" style="padding:16px 18px;display:flex;flex-direction:column;gap:10px"><p>เครื่องนี้ล็อกอินอยู่ แต่ยังไม่ได้ยืนยันในโพยหมอ จึงต้องใส่รหัสทุกครั้งที่เปิดแท็บใหม่</p><button class="btn ghost" type="button" id="trust" style="align-self:flex-start">ยืนยันเข้าสู่ระบบในโพยหมอ (เครื่องนี้ไม่ต้องใส่รหัสอีก)</button></div>') +
+          (keyOK() ? '<div class="sheet" id="keyCard" style="padding:16px 18px;display:flex;flex-direction:column;gap:10px"><span class="label">Anthropic API key</span><p>' + (LS.get('apikey', '') ? 'บันทึก key ไว้ในเครื่องนี้แล้ว' : 'ยังไม่ได้ใส่ key') + ' — ใส่ที่นี่ที่เดียว ใช้กับทุกส่วนที่ต้องใช้ AI ในโพยหมอ รวมคลัง NL และ Compre</p>' +
+            '<input id="akey" type="password" class="field" placeholder="sk-ant-…" autocomplete="off" spellcheck="false" aria-label="Anthropic API key" value="' + esc(keyDraft != null ? keyDraft : LS.get('apikey', '')) + '">' +
+            '<div style="display:flex;flex-wrap:wrap;gap:10px"><button class="btn" type="button" id="aksave">บันทึก key</button>' + (LS.get('apikey', '') ? '<button class="btn ghost" type="button" id="akdel">ลบ key</button>' : '') + '</div>' +
+            '<p class="note">key เก็บไว้ในเบราว์เซอร์นี้เท่านั้น ไม่ส่งไปที่อื่นนอกจาก api.anthropic.com · คิดเงินตามการใช้งานจากบัญชี API ของคุณ</p></div>' : '') +
           '<div><span class="label">สิ่งที่ซิงก์ข้ามเครื่อง</span>' + syncList + '</div>' +
           '<label class="ck"><input type="checkbox" id="wipe"><span>ลบข้อมูลออกจากเครื่องนี้ด้วยตอนออกจากระบบ <span class="muted">(แนะนำถ้าเป็นเครื่องคนอื่น — ข้อมูลยังอยู่ในบัญชี)</span></span></label>' +
           '<div style="display:flex;flex-wrap:wrap;gap:10px"><a class="btn" href="#/">กลับหน้าแรก</a><button class="btn ghost" type="button" id="out">ออกจากระบบ</button></div>'),
         after: function () {
-          var tb = document.getElementById('trust');
+          var tb = document.getElementById('trust'), ks = document.getElementById('aksave'), kd = document.getElementById('akdel');
+          if (ks) ks.addEventListener('click', function () {
+            var k = document.getElementById('akey').value.trim();
+            if (!/^sk-/.test(k)) { toast('key ควรขึ้นต้นด้วย sk-'); return; }
+            keyDraft = null; LS.set('apikey', k); toast('บันทึก API key แล้ว'); render(true);
+          });
+          if (ks) document.getElementById('akey').addEventListener('input', function () { keyDraft = this.value; });
+          if (kd) kd.addEventListener('click', function () { keyDraft = null; LS.del('apikey'); toast('ลบ API key แล้ว'); render(true); });
           if (tb) tb.addEventListener('click', function () { markTrusted(); toast('จำเครื่องนี้แล้ว ไม่ต้องใส่รหัสอีก'); render(true); });
           document.getElementById('out').addEventListener('click', function () {
             var wipe = document.getElementById('wipe').checked;
-            pushNow().then(function () { return FB.au.signOut(FB.auth); }).then(function () {
+            keyDraft = null; pushNow().then(function () { return FB.au.signOut(FB.auth); }).then(function () {
               if (wipe) { SYNC_KEYS.concat(['ts', 'apikey']).forEach(function (k) { LS.del(k); }); }
               toast('ออกจากระบบแล้ว'); location.hash = '#/';
             });
@@ -4692,7 +4706,7 @@
     var ai = SRCH.ai[q.toLowerCase()], key = LS.get('apikey', '');
     var info = (tagx.length ? '<span>รวมแท็ก: ' + tagx.map(esc).join(', ') + '</span>' : '') + (near.length ? '<span>สะกดใกล้เคียง: ' + near.map(esc).join(', ') + '</span>' : '') +
       (ai && ai.L ? '<span><span class="spin" aria-hidden="true"></span> AI กำลังหาคำที่เกี่ยวข้อง…</span>' : ai && ai.terms && ai.terms.length ? '<span>คำที่เกี่ยวข้อง (AI): ' + ai.terms.map(esc).join(', ') + '</span>' : '') +
-      (!key ? '<span>อยากให้ขึ้นเรื่องที่เกี่ยวข้องแม้ไม่มีคำนี้ — ใส่ API key ใน <a href="#/exam">ห้องสอบ</a></span>' : '') +
+      (!key ? '<span>อยากให้ขึ้นเรื่องที่เกี่ยวข้องแม้ไม่มีคำนี้ — ใส่ API key ที่ <a href="#/account">หน้าบัญชี</a></span>' : '') +
       (wait.length ? '<span><span class="spin" aria-hidden="true"></span> กำลังโหลด: ' + wait.map(esc).join(', ') + '</span>' : '');
     /* ตัวกรอง "แท็ก" = เฉพาะสิ่งที่ติดแท็กซึ่งมีคำที่ค้น (รวมชื่อเรียกอื่นของแท็ก เช่น จุฬา → MDCU, ศัลย → Sx Y4) */
     var tw = [phrase].concat(tagx.map(function (x) { return String(x).toLowerCase(); }));

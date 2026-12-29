@@ -1780,6 +1780,23 @@ function qeSum(){const el=$("qeSum");if(!el||!QED)return;el.innerHTML=qDesc(QED)
 const artLink=path=>{const w=WL.find(x=>x.id===String(path).split("/")[0]),u=(w&&w.art)||CFG.artifactUrl;return u?u+"?go="+encodeURIComponent(path)+"#/"+path:"";};
 const AIKEY=KEY+"-ai";                 /* {key, model}: kept only in this browser, never synced */
 const aiCfg=()=>ld(AIKEY)||{};
+const aiPut=(k,m)=>{try{localStorage.setItem(AIKEY,JSON.stringify({key:k,model:m}));return true;}catch(e){return false;}};
+const aiDrop=()=>{try{localStorage.removeItem(AIKEY);}catch(e){}};
+/* the API key is typed in ONE place only: the account page (👤 top right → #/signin), and only when signed in on a device already confirmed on this website
+   (= no password asked any more) — user 29 Dec 2026, ทวทว. Every other page only links there (aiGoHTML / AI_AT). */
+const aiKeyOK=()=>!!(fb&&fb.user)&&devTrusted();
+const AI_AT='<a href="#/signin">หน้าบัญชี</a>';
+const aiGoHTML=()=>`<a class="btn" style="display:block;text-align:center;text-decoration:none;color:var(--ink)" href="#/signin">${aiCfg().key?"แก้ / ลบ API key":"ใส่ API key"} ที่หน้าบัญชี</a>${aiKeyOK()?"":`<p class="hint" style="margin:6px 0 0">ช่องใส่ key จะขึ้นเมื่อเข้าสู่ระบบและยืนยันเครื่องนี้แล้ว</p>`}`;
+function aiKeyCard(){if(HAS_CLAUDE()||!aiKeyOK())return "";const c=aiCfg();
+  return `<div class="card" id="aiCard"><h3>🔑 Anthropic API key</h3><span class="rd">${c.key?"บันทึก key ไว้ในเครื่องนี้แล้ว":"ยังไม่ได้ใส่ key"} — ใส่ที่นี่ที่เดียว ใช้กับทุกส่วนที่ต้องใช้ AI ในเว็บนี้</span>
+    <input class="field-in" id="aiKey" type="password" autocomplete="off" spellcheck="false" placeholder="sk-ant-…" aria-label="Anthropic API key" value="${esc(c.key||"")}">
+    <input class="field-in" id="aiModel" type="text" autocapitalize="none" spellcheck="false" placeholder="โมเดล (เว้นว่าง = claude-sonnet-5-5)" aria-label="โมเดล" value="${esc(c.model||"")}" style="margin-top:8px">
+    <span class="rd" style="margin-top:6px">key เก็บไว้ในเบราว์เซอร์นี้เท่านั้น (ไม่ซิงก์ ไม่ส่งไปที่อื่นนอกจาก api.anthropic.com) · คิดเงินตามการใช้งานจากบัญชี API ของคุณ ราว ๆ ไม่ถึง 1 บาทต่อข้อ</span>
+    <div class="row2" style="margin-top:6px"><button class="btn primary" id="aiSave" type="button">บันทึก key</button>${c.key?`<button class="btn ghost" id="aiDel" type="button">ลบ key</button>`:""}</div></div>`;}
+function bindAiKeyCard(){const sv=$("aiSave"),dl=$("aiDel");
+  if(sv)sv.onclick=()=>{const k=$("aiKey").value.trim(),m=$("aiModel").value.trim();if(!/^sk-/.test(k)){toast("key ควรขึ้นต้นด้วย sk-");return;}
+    if(!aiPut(k,m)){toast("บันทึกไม่ได้ — เบราว์เซอร์นี้ไม่ให้เก็บข้อมูล");return;}admErr="";admSetup=false;toast("บันทึก API key แล้ว");rSignin();};
+  if(dl)dl.onclick=()=>{aiDrop();toast("ลบ API key แล้ว");rSignin();};}
 let admBusy=false,admErr="",admSetup=false,admWant=false;
 async function aiMode(){if(HAS_CLAUDE()){try{return (await window.claude.use("sample"))?"claude":"";}catch(e){return "";}}return aiCfg().key?"key":"";}
 const yrN=()=>{const m=/(\d+)/.exec(wYear());return m?+m[1]:0;};
@@ -1865,7 +1882,7 @@ async function admGen(W,m){const pr=admPrompt(W,m),src=admSrc,o=await aiJSON(pr,
 function admMsg(e){const c=e&&e.code;
   if(c==="no_ai")return "";
   if(c==="spc_empty")return "ยังไม่ได้เลือกเรื่อง / ไฟล์ หรือไฟล์ที่เลือกไม่มีเนื้อหา";
-  if(c==="api")return e.status===401?"API key ไม่ถูกต้อง — ตรวจ key แล้วบันทึกใหม่":e.status===404?"ไม่พบโมเดลนี้ — ตรวจชื่อโมเดลในการตั้งค่า":e.status===429?"เรียกใช้ถี่เกินไปหรือเครดิตหมด ลองใหม่ภายหลัง":e.status===529||e.status>=500?"เซิร์ฟเวอร์ AI ไม่ว่างชั่วคราว ลองใหม่อีกครั้ง":"สร้างโจทย์ไม่สำเร็จ ("+e.status+(e.message?": "+e.message:"")+")";
+  if(c==="api")return e.status===401?"API key ไม่ถูกต้อง — ตรวจ key แล้วบันทึกใหม่ที่หน้าบัญชี":e.status===404?"ไม่พบโมเดลนี้ — ตรวจชื่อโมเดลในการตั้งค่า":e.status===429?"เรียกใช้ถี่เกินไปหรือเครดิตหมด ลองใหม่ภายหลัง":e.status===529||e.status>=500?"เซิร์ฟเวอร์ AI ไม่ว่างชั่วคราว ลองใหม่อีกครั้ง":"สร้างโจทย์ไม่สำเร็จ ("+e.status+(e.message?": "+e.message:"")+")";
   return ({network:"เชื่อมต่อ AI ไม่ได้ ตรวจอินเทอร์เน็ตแล้วลองใหม่",not_granted:"ยังไม่ได้อนุญาตให้หน้านี้ใช้ Claude — เปิดหน้านี้ใหม่แล้วกดอนุญาต",sampling_disabled:"บัญชีนี้ใช้ Claude จากหน้านี้ไม่ได้",rate_limited:"ใช้ Claude ถี่เกินไปหรือครบโควตาแล้ว ลองใหม่ภายหลัง",session_expired:"ต้องเข้าสู่ระบบ Claude ใหม่",invalid_json:"AI ตอบกลับมาในรูปแบบที่อ่านไม่ได้ ลองใหม่อีกครั้ง",bad:"โจทย์ที่ได้ไม่ครบ ลองใหม่อีกครั้ง",refused:"AI ไม่ยอมสร้างโจทย์ข้อนี้ ลองใหม่อีกครั้ง",cancelled:"ยกเลิกแล้ว"})[c]||"สร้างโจทย์ไม่สำเร็จ ลองใหม่อีกครั้ง";}
 async function admRun(target){
   if(admBusy)return;admBusy=true;admErr="";const wid=ward,m=AM,here=()=>isAIV()&&AM===m&&ward===wid;if(here())(AS().cur?paintNav():rAdm());
@@ -1888,7 +1905,7 @@ function rAdm(){
   const W=W_(),A=AS(),SP=AM==="spc";
   if(!admSetup&&A.cur&&A.ans!=null&&A.next){A.cur=A.next;A.next=null;A.ans=null;A.ts=now();admBank(ward,A.cur,null);save();}   /* came back after answering → the next case */
   if(A.cur&&!bank[AM+"|"+ward+"|"+A.cur.uid])admBank(ward,A.cur,A.ans);   /* cases made before the bank existed */
-  if(!admSetup&&A.cur){$("nav").hidden=false;pick=null;rQuiz();if(!HAS_CLAUDE()){const sb=document.querySelector(".sessbar");if(sb)sb.insertAdjacentHTML("beforeend",` · <button class="linkbtn" id="admSet" style="font-size:13px;padding:0">ตั้งค่า AI</button>`);const b=$("admSet");if(b)b.onclick=()=>{admSetup=true;rAdm();};}return;}
+  if(!admSetup&&A.cur){$("nav").hidden=false;pick=null;rQuiz();if(!HAS_CLAUDE()){const sb=document.querySelector(".sessbar");if(sb)sb.insertAdjacentHTML("beforeend",` · <button class="linkbtn" id="admSet" style="font-size:13px;padding:0">ตั้งค่า AI</button>`);const b=$("admSet");if(b)b.onclick=()=>go("signin");}return;}
   $("nav").hidden=true;aiCount();
   let h=SP?`<h1 class="h2">Specialty round</h1><p class="sub">โจทย์ใหม่ที่ AI สร้างทีละข้อ จากไฟล์ของวอร์ดที่เลือกไว้เท่านั้น (${esc(spcSelTxt())}) · <button class="linkbtn" id="spcBack" style="padding:0">เปลี่ยนเรื่อง</button></p>`:`<h1 class="h2">Admission round</h1><p class="sub">เคสใหม่ที่ AI สร้างขึ้นทีละข้อ เนื้อหา ${esc(W.cfg.name)} เหมาะกับนิสิตแพทย์${yearTxt()} — ข้อเดิมจะอยู่จนกว่าจะตอบ ตอบแล้วสร้างข้อใหม่ให้ทันที · ทุกเคสเก็บไว้ในคลังของคุณ ดูย้อนหลังได้จากกระดาษคำตอบ</p>`;
   if(admBusy){h+=`<div class="card"><h3>กำลังสร้างเคสใหม่…</h3><span class="rd" style="margin:0">ใช้เวลาประมาณ 10–60 วินาที</span><div class="spin" aria-hidden="true"></div></div>`;$("main").innerHTML=h;return;}
@@ -1901,18 +1918,13 @@ function rAdm(){
     let x="";
     if(admErr)x+=`<div class="card"><h3>สร้างโจทย์ไม่สำเร็จ</h3><span class="rd">${esc(admErr)}</span>${mode?`<button class="btn primary" id="admRetry">ลองใหม่</button>`:""}</div>`;
     if(HAS_CLAUDE()){if(!mode)x+=`<div class="card"><h3>ใช้ Claude จากหน้านี้ไม่ได้</h3><span class="rd" style="margin:0">ล็อกอิน Claude แล้วเปิดหน้านี้ใหม่ แล้วกดอนุญาตเมื่อหน้านี้ขอใช้ Claude (ใช้โควตาบัญชีของคุณเอง)</span></div>`;}
-    else{const c=aiCfg();
+    else{
       x+=`<div class="card"><h3>เชื่อม AI สำหรับ ${AMN()}</h3><span class="rd">เว็บนี้ไม่มี AI ในตัว เลือกได้ 2 ทาง</span>
         ${CFG.artifactUrl?`<a class="btn primary" style="display:block;text-align:center;text-decoration:none;margin-bottom:12px" href="${esc(artLink(ward+"/"+(SP?"spc":"adm")))}" target="_blank" rel="noopener">เปิด ${AMN()} ใน Claude ↗ (ฟรี ใช้บัญชี Claude)</a><span class="rd">ความคืบหน้าในเว็บกับใน Claude แยกกัน ย้ายได้ด้วยปุ่ม "ส่งลิงก์ความคืบหน้า" (คลังเคส Admission / Long case ย้ายด้วย "ไฟล์สำรอง")</span>`:""}
-        <div class="or">หรือใส่ Anthropic API key ของตัวเอง</div>
-        <input class="field-in" id="aiKey" type="password" autocomplete="off" spellcheck="false" placeholder="sk-ant-…" value="${esc(c.key||"")}">
-        <input class="field-in" id="aiModel" type="text" autocapitalize="none" spellcheck="false" placeholder="โมเดล (เว้นว่าง = claude-sonnet-5-5)" value="${esc(c.model||"")}" style="margin-top:8px">
-        <span class="rd" style="margin-top:6px">key เก็บไว้ในเบราว์เซอร์นี้เท่านั้น (ไม่ซิงก์ ไม่ส่งไปที่อื่นนอกจาก api.anthropic.com) · คิดเงินตามการใช้งานจากบัญชี API ของคุณ ราว ๆ ไม่ถึง 1 บาทต่อข้อ</span>
-        <div class="row2" style="margin-top:6px"><button class="btn primary" id="aiSave">บันทึกแล้วเริ่ม</button>${c.key?`<button class="btn ghost" id="aiDel">ลบ key</button>`:""}${A.cur?`<button class="btn ghost" id="aiBack">กลับไปข้อเดิม</button>`:""}</div></div>`;}
+        <div class="or">หรือใช้ Anthropic API key ของตัวเอง</div>
+        ${aiGoHTML()}${A.cur?`<div class="row2" style="margin-top:6px"><button class="btn ghost" id="aiBack">กลับไปข้อเดิม</button></div>`:""}</div>`;}
     box.innerHTML=x;
     const rt=$("admRetry");if(rt)rt.onclick=()=>{admErr="";admSetup=false;rAdm();};
-    const sv=$("aiSave");if(sv)sv.onclick=()=>{const k=$("aiKey").value.trim(),m=$("aiModel").value.trim();if(!/^sk-/.test(k)){toast("key ควรขึ้นต้นด้วย sk-");return;}try{localStorage.setItem(AIKEY,JSON.stringify({key:k,model:m}));}catch(e){}admErr="";admSetup=false;rAdm();};
-    const dl=$("aiDel");if(dl)dl.onclick=()=>{try{localStorage.removeItem(AIKEY);}catch(e){}admSetup=true;rAdm();};
     const bk=$("aiBack");if(bk)bk.onclick=()=>{admSetup=false;rAdm();};
   });
 }
@@ -2063,7 +2075,7 @@ async function aiText(pr,onText,maxTok){
   const j=await r.json().catch(()=>null);if(!r.ok)throw {code:"api",status:r.status,message:j&&j.error&&j.error.message||""};
   const t=((j&&j.content)||[]).filter(x=>x.type==="text").map(x=>x.text).join("");if(!t.trim())throw {code:"empty"};return t;}
 function aiErrHTML(e){
-  if(e&&e.code==="no_ai")return HAS_CLAUDE()?`<p class="hint">ใช้ Claude จากหน้านี้ไม่ได้ — ล็อกอิน Claude แล้วเปิดหน้านี้ใหม่ แล้วกดอนุญาตเมื่อหน้านี้ขอใช้ Claude</p>`:`<p class="hint">เว็บนี้ยังไม่ได้เชื่อม AI — ใส่ API key ได้ที่ <a href="#/${esc(ward)}/adm">Admission round</a>${CFG.artifactUrl?` หรือ <a href="${esc(artLink(ward+"/"+(view==="lcase"?"lcase":view==="report"?"report":"adm")))}" target="_blank" rel="noopener">เปิดเว็บนี้ใน Claude ↗</a> (ฟรี ใช้บัญชี Claude)`:""}</p>`;
+  if(e&&e.code==="no_ai")return HAS_CLAUDE()?`<p class="hint">ใช้ Claude จากหน้านี้ไม่ได้ — ล็อกอิน Claude แล้วเปิดหน้านี้ใหม่ แล้วกดอนุญาตเมื่อหน้านี้ขอใช้ Claude</p>`:`<p class="hint">เว็บนี้ยังไม่ได้เชื่อม AI — ใส่ API key ได้ที่ ${AI_AT}${CFG.artifactUrl?` หรือ <a href="${esc(artLink(ward+"/"+(view==="lcase"?"lcase":view==="report"?"report":"adm")))}" target="_blank" rel="noopener">เปิดเว็บนี้ใน Claude ↗</a> (ฟรี ใช้บัญชี Claude)`:""}</p>`;
   return `<p class="hint">${esc((admMsg(e)||"").replace("สร้างโจทย์ไม่สำเร็จ","ขอคำแนะนำไม่สำเร็จ").replace("AI ไม่ยอมสร้างโจทย์ข้อนี้","AI ไม่ตอบคำขอนี้")||"ขอคำแนะนำไม่สำเร็จ ลองใหม่อีกครั้ง")}</p>`;}
 function mdLite(t){const out=[];let ul=false;const f=s=>esc(s).replace(/\*\*(.+?)\*\*/g,"<b>$1</b>");const cl=()=>{if(ul){out.push("</ul>");ul=false;}};
   String(t||"").split(/\n/).forEach(l=>{const m=/^\s*(?:[-*•]|\d+[.)])\s+(.*)$/.exec(l);
@@ -2303,7 +2315,7 @@ function rLegend(){
     <span class="rd">ข้อสอบจริงอาจตรงหรือไม่ตรงกับข้อสอบเก่า จึง<b>สุ่มใหม่ทุกครั้ง</b> ตามสัดส่วนนี้ (สุ่มตัวเลขใหม่ทุกชุด):<br>• <b>ข้อสอบเก่า (AC) 60–70%</b> ทั้งข้อที่เคยทำแล้วและยังไม่เคยทำ<br>• <b>โจทย์จากไฟล์ของวอร์ด (L/R/T/N) 20–30%</b> = Unit round · Specialty round · เคส Admission ที่สร้างจากไฟล์ · โจทย์ใหม่ที่ AI แต่งจากไฟล์ (ตรวจกับ guideline/ตำราก่อนใช้)<br>• <b>โจทย์จากนอกไฟล์ของวอร์ด 5–10%</b> = เคส Admission จากความรู้ทั่วไป · โจทย์ใหม่ที่ AI แต่งจากความรู้นอกไฟล์<br>ส่วนที่สุ่มไม่ได้ (เช่น ไม่มี AI หรือคลังว่าง) ใช้ข้อสอบเก่าแทน · โจทย์ใหม่ของ AI ใช้เฉพาะชุดนั้น (กลับมาอีกเฉพาะใน Ward staff round) · พยายามให้มีครบทุกหัวข้อในชุดเดียว — ระหว่างทำไม่บอกข้อมูลอะไรเลย ตอนเฉลยจึงบอกว่าแต่ละข้อมาจากไหนและเคยเจอมาก่อนหรือไม่</span>
     <p class="hint" style="margin:0">ตอนนี้มีให้สุ่ม: ข้อสอบเก่า ${PL.acd.length+PL.acn.length} ข้อ (เคยทำใน Phase ${ph()} แล้ว ${PL.acd.length}) · Unit round ${PL.unit.length} · Specialty ของคุณ ${PL.spc.length} · Admission ของคุณ ${PL.adm.length} (จากไฟล์ ${PL.admF.length} · นอกไฟล์ ${PL.admO.length}) · หน้าไฟล์ L/R/T/N ให้ AI ใช้ ${spcUnits(ward,"MCQ").length} หน้า</p>
     ${LG&&LG.wid===ward?`<div class="lgai"><b>กำลังเตรียมข้อสอบ</b> — AI กำลังเขียนโจทย์ใหม่ <b id="lgAIn">${LG.done}/${LG.k}</b> ข้อ · เวลาสอบยังไม่เริ่มนับ (ใช้เวลาประมาณ ${LG.k>20?Math.ceil(LG.k/9)+"–"+Math.ceil(LG.k/4.5):"1–3"} นาที)<div class="row2" style="margin-top:8px"><button class="btn ghost" id="lgAIx">ยกเลิก</button><span class="spacer"></span><button class="btn" id="lgAInow">เริ่มเลย ไม่ต้องรอ</button></div></div>`
-    :`<label class="chk"><input type="checkbox" id="lgAI" ${st.legAI!==false&&legAIOK()?"checked":""} ${legAIOK()?"":"disabled"}><span><b>มีโจทย์ใหม่ที่ AI สร้างปนอยู่บางข้อ</b> — สุ่มจำนวนเองทุกครั้ง (อยู่ในส่วน "จากไฟล์" และ "นอกไฟล์")${legAIOK()?"":HAS_CLAUDE()?"":` · ต้องเปิดใน Claude${CFG.artifactUrl?` (<a href="${esc(artLink(ward+"/legend"))}" target="_blank" rel="noopener">เปิด Legendary round ใน Claude</a>)`:""} หรือใส่ API key ที่ Admission round ก่อน`}</span></label>
+    :`<label class="chk"><input type="checkbox" id="lgAI" ${st.legAI!==false&&legAIOK()?"checked":""} ${legAIOK()?"":"disabled"}><span><b>มีโจทย์ใหม่ที่ AI สร้างปนอยู่บางข้อ</b> — สุ่มจำนวนเองทุกครั้ง (อยู่ในส่วน "จากไฟล์" และ "นอกไฟล์")${legAIOK()?"":HAS_CLAUDE()?"":` · ต้องเปิดใน Claude${CFG.artifactUrl?` (<a href="${esc(artLink(ward+"/legend"))}" target="_blank" rel="noopener">เปิด Legendary round ใน Claude</a>)`:""} หรือใส่ API key ที่ ${AI_AT} ก่อน`}</span></label>
     <div class="row2"><span class="spacer"></span><button class="btn primary" id="lgGo">เริ่มสอบ</button></div>`}</div>`;}
   const H=bankItems("leg",ward).reverse();
   h+=`<button class="resume" id="lgHist" style="margin-top:18px"><span>📜 <b>ประวัติการสอบ Legendary round</b><span class="rd">${H.length?`สอบไปแล้ว ${H.length} ครั้ง · ดูผลและเฉลยย้อนหลังได้ทุกครั้ง`:"ยังไม่เคยสอบ"}${HAS_CLAUDE()?" · ส่งผลสอบไปดูในเว็บได้":""}</span></span><span class="go">→</span></button>`;
@@ -2563,8 +2575,7 @@ function rLCase(){
     $("main").innerHTML=h;
     if(!lcBusy)aiMode().then(mode=>{const box=$("lcBox");if(!box||view!=="lcase")return;box.innerHTML=lcConnectHTML(mode);
       const nb=$("lcNew");if(nb)nb.onclick=lcNew;
-      const sv=$("aiSave");if(sv)sv.onclick=()=>{const k=$("aiKey").value.trim(),m=$("aiModel").value.trim();if(!/^sk-/.test(k)){toast("key ควรขึ้นต้นด้วย sk-");return;}try{localStorage.setItem(AIKEY,JSON.stringify({key:k,model:m}));}catch(e){}lcNew();};
-      const dl=$("aiDel");if(dl)dl.onclick=()=>{try{localStorage.removeItem(AIKEY);}catch(e){}rLCase();};});
+      });
     bindSharedLc();bindUfa();
     document.querySelectorAll("[data-lc]").forEach(b=>b.onclick=()=>{const k=b.dataset.lc;if((bank[k].step||0)<8){P.lcCur=k;st.lcView="";save();}else{st.lcView=k;persist();}rLCase();window.scrollTo(0,0);});
     return;}
@@ -2591,17 +2602,12 @@ function rLCase(){
     catch(e){console.warn("lc fb",e);const o=$("lcFbOut");if(o)o.innerHTML=aiErrHTML(e);}
     lcFbBusy=false;const b2=$("lcFb");if(b2)b2.disabled=false;};
 }
-/* the start button: make a case right away when AI is reachable; otherwise the button opens this page in Claude, or the API key form */
+/* the start button: make a case right away when AI is reachable; otherwise the button opens this page in Claude, or links to the account page for the API key */
 function lcConnectHTML(mode){
-  if(mode)return `<div class="stack"><button class="btn primary" id="lcNew" type="button">✦ เริ่มเคสใหม่</button></div>${HAS_CLAUDE()?"":`<p class="hint" style="text-align:center">ใช้ API key ที่บันทึกไว้ในเบราว์เซอร์นี้ · <button class="linkbtn" id="aiDel" style="font-size:13px;padding:0">ลบ key</button></p>`}`;
+  if(mode)return `<div class="stack"><button class="btn primary" id="lcNew" type="button">✦ เริ่มเคสใหม่</button></div>${HAS_CLAUDE()?"":`<p class="hint" style="text-align:center">ใช้ API key ที่บันทึกไว้ในเบราว์เซอร์นี้ · แก้ / ลบได้ที่ ${AI_AT}</p>`}`;
   if(HAS_CLAUDE())return `<div class="card"><h3>ใช้ Claude จากหน้านี้ไม่ได้</h3><span class="rd" style="margin:0">ล็อกอิน Claude แล้วเปิดหน้านี้ใหม่ แล้วกดอนุญาตเมื่อหน้านี้ขอใช้ Claude (ใช้โควตาบัญชีของคุณเอง)</span></div>`;
-  const c=aiCfg();
   return `${CFG.artifactUrl?`<a class="btn primary" style="display:block;text-align:center;text-decoration:none;margin-bottom:8px" href="${esc(artLink(ward+"/lcase"))}" target="_blank" rel="noopener">✦ เริ่มเคสใหม่ใน Claude ↗ (ฟรี ใช้บัญชี Claude)</a>`:""}
-  <div class="card"><h3>หรือใช้ในเว็บนี้ด้วย Anthropic API key</h3><span class="rd">เว็บนี้ไม่มี AI ในตัว ใส่ key ของคุณแล้วเริ่มเคสได้ทันที</span>
-  <input class="field-in" id="aiKey" type="password" autocomplete="off" spellcheck="false" placeholder="sk-ant-…" value="${esc(c.key||"")}">
-  <input class="field-in" id="aiModel" type="text" autocapitalize="none" spellcheck="false" placeholder="โมเดล (เว้นว่าง = claude-sonnet-5-5)" value="${esc(c.model||"")}" style="margin-top:8px">
-  <span class="rd" style="margin-top:6px">key เก็บไว้ในเบราว์เซอร์นี้เท่านั้น (ไม่ซิงก์ ไม่ส่งไปที่อื่นนอกจาก api.anthropic.com) · คิดเงินตามการใช้งานจากบัญชี API ของคุณ</span>
-  <div class="row2" style="margin-top:6px"><button class="btn primary" id="aiSave" type="button">บันทึกแล้วเริ่มเคส</button>${c.key?`<button class="btn ghost" id="aiDel" type="button">ลบ key</button>`:""}</div></div>`;}
+  <div class="card"><h3>หรือใช้ในเว็บนี้ด้วย Anthropic API key</h3><span class="rd">เว็บนี้ไม่มี AI ในตัว ใส่ key ของคุณที่หน้าบัญชีครั้งเดียว แล้วกลับมาเริ่มเคสได้ทันที</span>${aiGoHTML()}</div>`;}
 async function lcNew(){if(lcBusy)return;lcBusy=true;lcErr="";const wid=ward;rLCase();
   try{const c=await lcGen();const k="lc|"+wid+"|"+now().toString(36);bankPut(k,{case:c,step:0,my:{}});PWof(st,wid).lcCur=k;st.lcView="";save();}
   catch(e){console.warn("long case",e);lcErr=e;}
@@ -3068,10 +3074,11 @@ function rSignin0(){
   if(fb.user){
     h+=`<div class="card"><h3>☁️ เข้าสู่ระบบแล้ว</h3><span class="rd">${esc(who(fb.user))}</span><span class="rd">ความคืบหน้า โน้ต และที่เขียนไว้ บันทึกในบัญชีนี้อัตโนมัติ เปิดจากเครื่องไหนก็ได้</span></div>
     ${devTrusted()?"":`<div class="card" id="trustCard"><h3>🔐 ยืนยันเครื่องนี้</h3><span class="rd">เครื่องนี้ล็อกอินอยู่ แต่ยังไม่ได้ยืนยันในเว็บ ${esc(INST.name)} จึงต้องใส่รหัสเข้าเว็บทุกครั้งที่เปิดแท็บใหม่ — กดยืนยันครั้งเดียว แล้วเครื่องนี้ไม่ต้องใส่รหัสเว็บ ${esc(INST.name)} อีก</span><div class="stack"><button class="btn primary" type="button" id="trustBtn">ยืนยันเครื่องนี้ในเว็บ ${esc(INST.name)}</button></div></div>`}
+    ${aiKeyCard()}
     <div class="stack"><button class="btn primary" id="back">กลับไปทำข้อสอบ</button><button class="btn ghost" id="out">ออกจากระบบ</button></div>`;
     $("main").innerHTML=h;$("back").onclick=()=>go(st.lastWard&&WARDS[st.lastWard]?st.lastWard:"");
-    const tb=$("trustBtn");if(tb)tb.onclick=()=>{markTrusted();toast("ยืนยันเครื่องนี้แล้ว ไม่ต้องใส่รหัสเว็บ "+INST.name+" อีก");rSignin();};
-    $("out").onclick=async()=>{const wipe=await uiAsk("ออกจากระบบ\n\nลบออก = ลบความคืบหน้าออกจากเครื่องนี้ด้วย (แนะนำถ้าเป็นเครื่องคนอื่น — ข้อมูลยังอยู่ในบัญชี)\nเก็บไว้ = เก็บไว้ในเครื่องนี้",{ok:"ลบออก",cancel:"เก็บไว้"});await pushNow();await flushInk();await fb.au.signOut(fb.auth);if(wipe){st={w:{},phase:1,t:0,migrated:1};ink={};persist();try{localStorage.setItem(IKEY,"{}");}catch(e){}}go("");};
+    bindAiKeyCard();const tb=$("trustBtn");if(tb)tb.onclick=()=>{markTrusted();toast("ยืนยันเครื่องนี้แล้ว ไม่ต้องใส่รหัสเว็บ "+INST.name+" อีก");rSignin();};
+    $("out").onclick=async()=>{const wipe=await uiAsk("ออกจากระบบ\n\nลบออก = ลบความคืบหน้าออกจากเครื่องนี้ด้วย (แนะนำถ้าเป็นเครื่องคนอื่น — ข้อมูลยังอยู่ในบัญชี)\nเก็บไว้ = เก็บไว้ในเครื่องนี้",{ok:"ลบออก",cancel:"เก็บไว้"});await pushNow();await flushInk();await fb.au.signOut(fb.auth);if(wipe){st={w:{},phase:1,t:0,migrated:1};ink={};persist();try{localStorage.setItem(IKEY,"{}");}catch(e){}aiDrop();}go("");};
     return;}
   h+=`<p class="sub">ไม่บังคับ — เข้าสู่ระบบเพื่อบันทึกความคืบหน้าในบัญชี แล้วใช้ได้หลายเครื่อง ความคืบหน้าที่ทำไว้ในเครื่องนี้จะรวมเข้าบัญชีให้</p>
   <button class="btn primary gbtn" id="gIn">เข้าสู่ระบบด้วย Google</button>

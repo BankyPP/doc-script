@@ -104,7 +104,7 @@ function rSpc(){
     h+=`<div class="row2"><span class="spacer"></span><button class="btn primary" id="spcGo" ${pool.length?"":"disabled"}>${cont?"ทำข้อค้างต่อ":"เริ่มสร้างโจทย์"}</button></div>`;}
   {const B=bankItems("spc",ward);if(B.length){const d=B.filter(x=>x.a!=null),r=d.filter(x=>x.a===x.q.ans);h+=`<div class="card"><h3>คลัง Specialty ของฉัน</h3><span class="rd">โจทย์ที่ AI เคยสร้างให้ ${B.length} ข้อ · ตอบแล้ว ${d.length} · ถูก ${r.length} — เปิดดูโจทย์และเฉลยเก่าได้ตลอด แม้ตอนสร้างข้อใหม่ไม่ได้</span><button class="btn" id="admBankBtn">📋 เปิดกระดาษคำตอบ</button></div>`;}}
   h+=sharedAdmCard("spc")+ufaBtn("ufaSpc");
-  h+=`<p class="hint">เฉพาะ MCQ (Specialty round ของ OSCE แยกอยู่ในแท็บ OSCE · ของ MEQ ปิดไว้) · ต้องมี AI (เปิดใน Claude หรือใส่ API key — ถามตอนกดเริ่ม)</p>`;
+  h+=`<p class="hint">เฉพาะ MCQ (Specialty round ของ OSCE แยกอยู่ในแท็บ OSCE · ของ MEQ ปิดไว้) · ต้องมี AI (เปิดใน Claude หรือใส่ API key ที่ ${AI_AT})</p>`;
   $("main").innerHTML=h;
   const re=()=>{save();rSpc();};
   {const b=$("admBankBtn");if(b)b.onclick=openS;}bindSharedAdm("spc");bindUfa();

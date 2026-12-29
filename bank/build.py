@@ -20,6 +20,13 @@ FONT_NEW = '<link href="https://fonts.googleapis.com/css2?family=Kanit:wght@400;
 JS_PATCH = [('const GKEY=KEY+"-trusted";', 'const GKEY="poy-trusted";'),
             ('sessionStorage.getItem(KEY+"-pass")', 'sessionStorage.getItem("poy-pass")'),
             ('sessionStorage.setItem(KEY+"-pass",', 'sessionStorage.setItem("poy-pass",'),
+            # 29 Dec 2026: one Anthropic API key for the whole of โพยหมอ (poy-apikey, same as docs/app.js) — typed on any โพยหมอ account page, used by NL, Compre and
+            # the main site; a key saved earlier inside one bank (<bank>-ai) moves over by itself. The model name stays per bank.
+            ('const aiCfg=()=>ld(AIKEY)||{};', '["poy-bank-nl-v1-ai","poy-bank-compre-v1-ai"].forEach(k=>{const o=ld(k);if(o&&o.key)try{if(!ld("poy-apikey"))localStorage.setItem("poy-apikey",JSON.stringify(o.key));localStorage.setItem(k,JSON.stringify({model:o.model||""}));}catch(e){}});\n'
+             'const aiCfg=()=>({key:ld("poy-apikey")||"",model:(ld(AIKEY)||{}).model||""});'),
+            ('localStorage.setItem(AIKEY,JSON.stringify({key:k,model:m}));', 'localStorage.setItem("poy-apikey",JSON.stringify(k));localStorage.setItem(AIKEY,JSON.stringify({model:m}));'),
+            ('localStorage.removeItem(AIKEY);', 'localStorage.removeItem("poy-apikey");localStorage.removeItem(AIKEY);'),
+            ('ใช้กับทุกส่วนที่ต้องใช้ AI ในเว็บนี้</span>', 'ใช้กับทุกส่วนที่ต้องใช้ AI ในโพยหมอ รวมคลัง NL และ Compre</span>'),
             # 23 Nov 2026: the banks are one-file builds (no core_site.js?v=…), so the engine's yellow "new version" box never ran here —
             # drop that one condition: the check then uses Last-Modified of index.html (every GitHub Pages deploy re-stamps every file)
             ('if(IN_FRAME||!ST_RUN.core_site||!/^https?:$/.test(location.protocol))', 'if(IN_FRAME||!/^https?:$/.test(location.protocol))')]

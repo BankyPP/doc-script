@@ -84,7 +84,7 @@ function osPicWire(q,re){if(!osNeedsImg(q))return;
 /* the website has no AI of its own: AI stations need the Claude version of this site (or the viewer's own API key) */
 const osAiOK=()=>HAS_CLAUDE()||!!aiCfg().key;
 function osAiBtns(rt){if(osAiOK())return "";const u=typeof artLink==="function"&&artLink(ward+(rt||"/osl"));
-  return `<div class="osaibtn"><p class="rd">เว็บนี้ยังไม่ได้เชื่อม AI — เลือกอย่างใดอย่างหนึ่ง:</p><div class="row2">${u?`<a class="btn primary" href="${esc(u)}" target="_blank" rel="noopener">เปิด ${rt?"Specialty":"Legendary"} OSCE ใน Claude ↗</a>`:""}<a class="btn" href="#/${esc(ward)}/adm">ใส่ API key (หน้า Admission round)</a></div><p class="hint" style="margin:6px 0 0">ใน Claude: ถ้าขึ้นหน้า "จะไปหน้าไหน?" ให้กด <b>Legendary round · OSCE</b> · ผลสอบที่ทำใน Claude เก็บในบัญชี Claude (แยกจากเว็บ)</p></div>`;}
+  return `<div class="osaibtn"><p class="rd">เว็บนี้ยังไม่ได้เชื่อม AI — เลือกอย่างใดอย่างหนึ่ง:</p><div class="row2">${u?`<a class="btn primary" href="${esc(u)}" target="_blank" rel="noopener">เปิด ${rt?"Specialty":"Legendary"} OSCE ใน Claude ↗</a>`:""}</div>${aiGoHTML()}<p class="hint" style="margin:6px 0 0">ใน Claude: ถ้าขึ้นหน้า "จะไปหน้าไหน?" ให้กด <b>Legendary round · OSCE</b> · ผลสอบที่ทำใน Claude เก็บในบัญชี Claude (แยกจากเว็บ)</p></div>`;}
 /* ---- building the paper ---- */
 /* หัวข้อใหญ่ (ผู้ใช้สั่ง 3 พ.ย. 2026): สุ่มกระจายให้ — ทุกอย่างมาจากการสุ่ม แล้วจัดสัดส่วนให้ไม่เยอะ/น้อยเกินไป · ถ้าจำนวนข้อพอให้ออกครบทุกหัวข้อ · ถ้าไม่พอ 1–2 หัวข้อไม่ออกก็ได้
    น้ำหนัก = ครึ่งหนึ่งจากสัดส่วนที่ออกจริงในข้อสอบเก่า ครึ่งหนึ่งเฉลี่ยเท่ากัน คูณสุ่ม ±25% · เพดานต่อหัวข้อ ≈ 1.8 เท่าของค่าเฉลี่ย */
@@ -241,7 +241,7 @@ function osPrepView(){const run=osPrep();if(!run)return osSetup();const N=run.se
   $("osBegin").onclick=()=>osBegin(run);}
 async function osBegin(run){if(OSAI.busy)return;OSAI.err="";const need=run.seq.filter(s=>s.k==="st"&&s.src==="ai"&&!s.u);
   if(need.length){let mode="";try{mode=await aiMode();}catch(e){}
-    if(!mode){OSAI.err=`ต้องให้ AI แต่ง ${need.length} ข้อ แต่ยังใช้ AI ไม่ได้ — เปิดหน้านี้ใน Claude หรือใส่ API key (หน้า Admission round) หรือกลับไปเลือก "ข้อสอบเก่าเท่านั้น"`;osPrepView();return;}
+    if(!mode){OSAI.err=`ต้องให้ AI แต่ง ${need.length} ข้อ แต่ยังใช้ AI ไม่ได้ — เปิดหน้านี้ใน Claude หรือใส่ API key ที่หน้าบัญชี (มุมขวาบน) หรือกลับไปเลือก "ข้อสอบเก่าเท่านั้น"`;osPrepView();return;}
     OSAI.busy=1;let k=0;
     try{const FU=shuffle(spcUnits(ward,"OSCE"));let fi=0;
       for(const sl of need){k++;OSAI.msg=`AI กำลังแต่งโจทย์ ${k}/${need.length}${sl.fsrc==="file"?" (จากไฟล์ของวอร์ด)":` (${osTN(sl.topic)})`} …`;osPrepView();
@@ -662,7 +662,7 @@ function osSpcPick(){const S=osSpcS(),pool=osSpcPool();if(!pool.length)return nu
   let L=(S.bag.sig===sig?S.bag.list:[]).filter(k=>by[k]);if(!L.length){L=shuffle(pool.map(u=>u.key));if(L.length>1&&L[0]===S.bag.last)L.push(L.shift());}
   const k=L.shift();S.bag={sig,list:L,last:k};return by[k];}
 function osSpcList(){return osSpcS().list.map(osSpcQ).filter(Boolean);}
-async function osSpcNext(){if(OSSPC.busy){toast("กำลังสร้างสถานีอยู่…");return;}if(!osAiOK()){toast("ต้องมี AI — เปิดใน Claude หรือใส่ API key ที่หน้า Specialty round");return go(ward+"/osspc");}
+async function osSpcNext(){if(OSSPC.busy){toast("กำลังสร้างสถานีอยู่…");return;}if(!osAiOK()){toast("ต้องมี AI — เปิดใน Claude หรือใส่ API key ที่หน้าบัญชี");return go(ward+"/osspc");}
   const src=osSpcPick();if(!src){toast("เลือกเรื่อง / ไฟล์ก่อน");return go(ward+"/osspc");}
   const S=osSpcS();OSSPC.busy=1;OSSPC.err="";if(view==="osspc")osSpcView();else toast("⏳ กำลังสร้างสถานีใหม่…");
   try{const E=osExamCfg(),sl={topic:"*",src:src.text.slice(0,9000),srcLabel:spcLabel(src),avoidPts:(S.pts[src.key]||[]).slice(-12)};
