@@ -4415,17 +4415,19 @@
       return {
         title: 'บัญชี', html: box('<div><span class="label">เข้าสู่ระบบเป็น</span><p class="k" style="font-size:24px;margin-top:4px">' + esc(who(FB.user)) + '</p></div>' + st +
           (devTrusted() ? '' : '<div class="sheet" style="padding:16px 18px;display:flex;flex-direction:column;gap:10px"><p>เครื่องนี้ล็อกอินอยู่ แต่ยังไม่ได้ยืนยันในโพยหมอ จึงต้องใส่รหัสทุกครั้งที่เปิดแท็บใหม่</p><button class="btn ghost" type="button" id="trust" style="align-self:flex-start">ยืนยันเข้าสู่ระบบในโพยหมอ (เครื่องนี้ไม่ต้องใส่รหัสอีก)</button></div>') +
-          (keyOK() && C.ai.room ? '<div class="sheet" id="roomCard" style="padding:16px 18px;display:flex;flex-direction:column;gap:10px"><span class="label">เปิดใน Claude</span><p>ห้องฝึกโพยหมอ — AI ออกโจทย์ Random Topic Summary ทีละข้อ ใช้ได้ฟรีด้วยบัญชี Claude ของคุณ ไม่ต้องใช้ API key</p>' +
-            '<a class="btn" href="' + esc(C.ai.room) + '" target="_blank" rel="noopener" style="align-self:flex-start">เปิดห้องฝึกโพยหมอใน Claude ↗</a></div>' : '') +
-          (keyOK() ? '<div class="sheet" id="keyCard" style="padding:16px 18px;display:flex;flex-direction:column;gap:10px"><span class="label">Anthropic API key</span><p>' + (LS.get('apikey', '') ? 'บันทึก key ไว้ในเครื่องนี้แล้ว' : 'ยังไม่ได้ใส่ key') + ' — ใส่ที่นี่ที่เดียว ใช้กับทุกส่วนที่ต้องใช้ AI ในโพยหมอ รวมคลัง NL และ Compre</p>' +
+          (keyOK() && C.ai.room ? '<details class="sheet acf" id="roomCard" data-acf="room"' + (LS.get('acf', {}).room ? ' open' : '') + '><summary><b class="k">✦ เปิดใน Claude</b><span class="muted">ฟรี ใช้บัญชี Claude</span></summary><div class="acfb"><p>ห้องฝึกโพยหมอ — AI ออกโจทย์ Random Topic Summary ทีละข้อ ใช้ได้ฟรีด้วยบัญชี Claude ของคุณ ไม่ต้องใช้ API key</p>' +
+            '<a class="btn" href="' + esc(C.ai.room) + '" target="_blank" rel="noopener" style="align-self:flex-start">เปิดห้องฝึกโพยหมอใน Claude ↗</a></div></details>' : '') +
+          (keyOK() ? '<details class="sheet acf" id="keyCard" data-acf="key"' + (LS.get('acf', {}).key ? ' open' : '') + '><summary><b class="k">🔑 Anthropic API key</b><span class="muted">' + (LS.get('apikey', '') ? 'ใส่แล้ว' : 'ยังไม่ได้ใส่') + '</span></summary><div class="acfb"><p>ใส่ที่นี่ที่เดียว ใช้กับทุกส่วนที่ต้องใช้ AI ในโพยหมอ รวมคลัง NL และ Compre</p>' +
             '<input id="akey" type="password" class="field" placeholder="sk-ant-…" autocomplete="off" spellcheck="false" aria-label="Anthropic API key" value="' + esc(keyDraft != null ? keyDraft : LS.get('apikey', '')) + '">' +
             '<div style="display:flex;flex-wrap:wrap;gap:10px"><button class="btn" type="button" id="aksave">บันทึก key</button>' + (LS.get('apikey', '') ? '<button class="btn ghost" type="button" id="akdel">ลบ key</button>' : '') + '</div>' +
-            '<p class="note">key เก็บไว้ในเบราว์เซอร์นี้เท่านั้น ไม่ส่งไปที่อื่นนอกจาก api.anthropic.com · คิดเงินตามการใช้งานจากบัญชี API ของคุณ</p></div>' : '') +
+            '<p class="note">key เก็บไว้ในเบราว์เซอร์นี้เท่านั้น ไม่ส่งไปที่อื่นนอกจาก api.anthropic.com · คิดเงินตามการใช้งานจากบัญชี API ของคุณ</p></div></details>' : '') +
           '<div><span class="label">สิ่งที่ซิงก์ข้ามเครื่อง</span>' + syncList + '</div>' +
           '<label class="ck"><input type="checkbox" id="wipe"><span>ลบข้อมูลออกจากเครื่องนี้ด้วยตอนออกจากระบบ <span class="muted">(แนะนำถ้าเป็นเครื่องคนอื่น — ข้อมูลยังอยู่ในบัญชี)</span></span></label>' +
           '<div style="display:flex;flex-wrap:wrap;gap:10px"><a class="btn" href="#/">กลับหน้าแรก</a><button class="btn ghost" type="button" id="out">ออกจากระบบ</button></div>'),
         after: function () {
           var tb = document.getElementById('trust'), ks = document.getElementById('aksave'), kd = document.getElementById('akdel');
+          /* กล่อง AI พับ / กางได้ — เครื่องนี้จำไว้ว่าเปิดหรือพับอยู่ */
+          app.querySelectorAll('[data-acf]').forEach(function (d) { d.addEventListener('toggle', function () { var o = LS.get('acf', {}); o[d.getAttribute('data-acf')] = d.open ? 1 : 0; LS.set('acf', o); }); });
           if (ks) ks.addEventListener('click', function () {
             var k = document.getElementById('akey').value.trim();
             if (!/^sk-/.test(k)) { toast('key ควรขึ้นต้นด้วย sk-'); return; }

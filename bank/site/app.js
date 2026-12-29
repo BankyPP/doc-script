@@ -352,13 +352,35 @@ let view="wards", pick=null;
 function parseHash(){const h=(location.hash||"").replace(/^#\/?/,"");if(/(^|&)(p|all)=/.test(h))return {w:"",v:""};const a=h.split("/");return {w:a[0]||"",v:a[1]||""};}
 function go(path){const h="#/"+path;if(location.hash===h)route();else location.hash=h;}
 window.addEventListener("hashchange",route);
+/* account page → "กลับไปทำข้อสอบ" (or the browser's back) returns to the page it was opened from, at the same scroll position, with the same boxes open, the same option picked
+   and the same Parallel Quiz question (user 29 Dec 2026, ทวทว). ACR = that page (also in sessionStorage: signing in with Google may reload the page) · ACB = being restored now · AC_ON = page on screen */
+const ACK=KEY+"-acr";let ACR=null,ACB=null,AC_ON="",ACT=0;try{ACR=JSON.parse(sessionStorage.getItem(ACK)||"null");}catch(e){}
+const acH=()=>(location.hash||"").replace(/^#\/?/,"")||"/";
+function acSave(){if(!AC_ON)return;const m=$("main"),bar=document.querySelector(".bar"),top=bar?bar.getBoundingClientRect().bottom:0,p=[];let e=m;
+  for(let i=0;i<8;i++){const k=[...e.children].findIndex(c=>{const r=c.getBoundingClientRect();return r.height>0&&r.bottom>top+2;});if(k<0)break;p.push(k);e=e.children[k];}
+  const r={h:AC_ON,y:Math.round(window.scrollY||0),p,t:e.getBoundingClientRect().top,d:[...m.querySelectorAll("details")].map(x=>x.open?1:0).join("")};
+  try{sessionStorage.setItem(ACK,JSON.stringify(r));}catch(x){}
+  ACR=Object.assign({pick,g:Object.assign({},grayU),pq:view==="pq"?PQ:null,mpq:view==="mq"&&MPQ?MPQ:null},r);}
+function acPut(r){const m=$("main"),D=[...m.querySelectorAll("details")];if(D.length===r.d.length)D.forEach((x,i)=>{const o=r.d[i]==="1";if(x.open!==o)x.open=o;});
+  let e=m;for(const k of r.p){e=e&&e.children[k];}window.scrollTo(0,Math.max(0,e&&r.p.length?window.scrollY+e.getBoundingClientRect().top-r.t:r.y));}
+/* after a page is drawn: remember it, and when it is the one being returned to, put everything back (again while late content loads, until the reader touches the page) */
+function acDone(){AC_ON=acH();const r=ACB;ACB=null;if(!r)return;
+  if(r.pq){PQ=r.pq;view="pq";pick=r.pick;rQuiz();}else if(r.mpq){MPQ=r.mpq;view="mq";mqView();}
+  const n=++ACT,v=view,ev=["touchstart","wheel","keydown","pointerdown"],stop=()=>{if(ACT===n)ACT++;ev.forEach(k=>window.removeEventListener(k,stop,true));};ev.forEach(k=>window.addEventListener(k,stop,{capture:true,passive:true}));
+  const f=()=>{if(ACT===n&&view===v)acPut(r);};f();requestAnimationFrame(f);[120,400,900,1600].forEach(t=>setTimeout(f,t));setTimeout(stop,1700);}
+function acBack(){const r=ACR;if(!r)return go(st.lastWard&&WARDS[st.lastWard]?st.lastWard:"");
+  if(r.pq||r.mpq){history.back();setTimeout(()=>{if(view==="signin")go(r.h);},700);}   /* Parallel Quiz has its own browser-history entries → step back into them */
+  else go(r.h==="/"?"":r.h);}
 function route(){
   if(/[#&]meq=/.test(location.hash||"")){mqCheckImport();return;}
   if(gateOn())return rGate();document.body.classList.remove("gated");
-  const h=parseHash();PQ=null;MPQ=null;closeS(true);pick=null;
+  const h=parseHash();
+  if(h.w==="signin"){if(view!=="signin")acSave();AC_ON="";ACB=null;}
+  else{if(view==="signin"&&ACR&&ACR.h===acH())ACB=ACR;else if(ACB&&ACB.h!==acH())ACB=null;}
+  PQ=null;MPQ=null;closeS(true);pick=ACB&&ACB.pick!=null?ACB.pick:null;if(ACB&&ACB.g)Object.assign(grayU,ACB.g);
   if(h.w==="signin"){ward=null;return show("signin");}
-  if(h.w==="grades"){ward=null;return show("grades");}
-  if(!h.w||!WARDS[h.w]||!WL.some(x=>x.id===h.w)){if(QR)qStop();ward=null;return show("wards");}
+  if(h.w==="grades"){ward=null;show("grades");return acDone();}
+  if(!h.w||!WARDS[h.w]||!WL.some(x=>x.id===h.w)){if(QR)qStop();ward=null;show("wards");return acDone();}
   if(!wLoaded(h.w)||((h.v||"home")!=="home"&&!wxLoaded(h.w)))return rWardLoad(h.w,(h.v||"home")!=="home");
   if(QR&&QR.ward!==h.w)qStop();
   ward=h.w;qRestore();
@@ -371,7 +393,7 @@ function route(){
   if(v==="exam"&&!P_().leg)v="legend";
   if((v==="lres"||v==="lrev")&&!(bank[st.legSel]&&st.legSel.split("|")[1]===ward))v="legend";
   if(v==="admq"&&!(bank[st.admSel]&&st.admSel.split("|")[1]===ward))v=AM==="spc"?"spc":"adm";
-  show(v);
+  show(v);acDone();
 }
 function validSess(){const P=P_(),s=P.sess;if(!s)return false;s.list=(s.list||[]).filter(u=>qAny(u)||(!sharedT&&fbOn()&&/^(ADM|LAI|SPC)\|/.test(u)));if(!s.list.length){P.sess=null;return false;}if(s.cur>=s.list.length)s.cur=s.list.length-1;if(s.cur<0)s.cur=0;return true;}
 function show(v){
@@ -1790,12 +1812,16 @@ const AI_AT='<a href="#/signin">หน้าบัญชี</a>';
    Not included: "ถาม Claude เพิ่มเติม" under an explanation (a chat about that one question) */
 const clSite=()=>!!CFG.artifactUrl&&!HAS_CLAUDE();
 const aiGoHTML=()=>{const k=aiCfg().key;return `<a class="btn primary" style="display:block;text-align:center;text-decoration:none" href="#/signin">${clSite()?`เปิดใน Claude หรือ${k?"แก้":"ใส่"} API key ที่หน้าบัญชี`:`${k?"แก้ / ลบ":"ใส่"} API key ที่หน้าบัญชี`}</a>${aiKeyOK()?"":`<p class="hint" style="margin:6px 0 0">${clSite()?"ปุ่มเปิด Claude และช่องใส่ key":"ช่องใส่ key"} จะขึ้นเมื่อเข้าสู่ระบบและยืนยันเครื่องนี้แล้ว</p>`}`;};
+/* the AI boxes on the account page fold / unfold (user 29 Dec 2026) — folded at first, each remembers how it was left on this device */
+const ACFK=KEY+"-acf";const acfOn=k=>!!(ld(ACFK)||{})[k];
+const acfBox=(k,t,s,b)=>`<details class="card acf" data-acf="${k}"${acfOn(k)?" open":""}><summary><h3>${t}</h3><span class="hint">${s}</span></summary><div class="acfb">${b}</div></details>`;
+function acfBind(){document.querySelectorAll("#main [data-acf]").forEach(d=>d.ontoggle=()=>{const o=ld(ACFK)||{},k=d.dataset.acf;if(!!o[k]===d.open)return;o[k]=d.open?1:0;try{localStorage.setItem(ACFK,JSON.stringify(o));}catch(e){}if(d.open&&k==="mq")clPaint();});}
 function aiKeyCard(){if(HAS_CLAUDE()||!aiKeyOK())return "";const c=aiCfg();
-  return `<div class="card" id="aiCard"><h3>🔑 Anthropic API key</h3><span class="rd">${c.key?"บันทึก key ไว้ในเครื่องนี้แล้ว":"ยังไม่ได้ใส่ key"} — ใส่ที่นี่ที่เดียว ใช้กับทุกส่วนที่ต้องใช้ AI ในเว็บนี้</span>
+  return acfBox("key","🔑 Anthropic API key",c.key?"ใส่แล้ว":"ยังไม่ได้ใส่",`<span class="rd">ใส่ที่นี่ที่เดียว ใช้กับทุกส่วนที่ต้องใช้ AI ในเว็บนี้</span>
     <input class="field-in" id="aiKey" type="password" autocomplete="off" spellcheck="false" placeholder="sk-ant-…" aria-label="Anthropic API key" value="${esc(c.key||"")}">
     <input class="field-in" id="aiModel" type="text" autocapitalize="none" spellcheck="false" placeholder="โมเดล (เว้นว่าง = claude-sonnet-5-5)" aria-label="โมเดล" value="${esc(c.model||"")}" style="margin-top:8px">
     <span class="rd" style="margin-top:6px">key เก็บไว้ในเบราว์เซอร์นี้เท่านั้น (ไม่ซิงก์ ไม่ส่งไปที่อื่นนอกจาก api.anthropic.com) · คิดเงินตามการใช้งานจากบัญชี API ของคุณ ราว ๆ ไม่ถึง 1 บาทต่อข้อ</span>
-    <div class="row2" style="margin-top:6px"><button class="btn primary" id="aiSave" type="button">บันทึก key</button>${c.key?`<button class="btn ghost" id="aiDel" type="button">ลบ key</button>`:""}</div></div>`;}
+    <div class="row2" style="margin-top:6px"><button class="btn primary" id="aiSave" type="button">บันทึก key</button>${c.key?`<button class="btn ghost" id="aiDel" type="button">ลบ key</button>`:""}</div>`);}
 function bindAiKeyCard(){const sv=$("aiSave"),dl=$("aiDel");
   if(sv)sv.onclick=()=>{const k=$("aiKey").value.trim(),m=$("aiModel").value.trim();if(!/^sk-/.test(k)){toast("key ควรขึ้นต้นด้วย sk-");return;}
     if(!aiPut(k,m)){toast("บันทึกไม่ได้ — เบราว์เซอร์นี้ไม่ให้เก็บข้อมูล");return;}admErr="";admSetup=false;toast("บันทึก API key แล้ว");rSignin();};
@@ -1906,9 +1932,9 @@ function admNext(){const A=AS();if(A.ans==null)return;
 function rAdm(){
   if(AM==="spc"&&!AS().on)return rSpc();
   const W=W_(),A=AS(),SP=AM==="spc";
-  if(!admSetup&&A.cur&&A.ans!=null&&A.next){A.cur=A.next;A.next=null;A.ans=null;A.ts=now();admBank(ward,A.cur,null);save();}   /* came back after answering → the next case */
+  if(!ACB&&!admSetup&&A.cur&&A.ans!=null&&A.next){A.cur=A.next;A.next=null;A.ans=null;A.ts=now();admBank(ward,A.cur,null);save();}   /* came back after answering → the next case */
   if(A.cur&&!bank[AM+"|"+ward+"|"+A.cur.uid])admBank(ward,A.cur,A.ans);   /* cases made before the bank existed */
-  if(!admSetup&&A.cur){$("nav").hidden=false;pick=null;rQuiz();if(!HAS_CLAUDE()){const sb=document.querySelector(".sessbar");if(sb)sb.insertAdjacentHTML("beforeend",` · <button class="linkbtn" id="admSet" style="font-size:13px;padding:0">ตั้งค่า AI</button>`);const b=$("admSet");if(b)b.onclick=()=>go("signin");}return;}
+  if(!admSetup&&A.cur){$("nav").hidden=false;if(!ACB)pick=null;rQuiz();if(!HAS_CLAUDE()){const sb=document.querySelector(".sessbar");if(sb)sb.insertAdjacentHTML("beforeend",` · <button class="linkbtn" id="admSet" style="font-size:13px;padding:0">ตั้งค่า AI</button>`);const b=$("admSet");if(b)b.onclick=()=>go("signin");}return;}
   $("nav").hidden=true;aiCount();
   let h=SP?`<h1 class="h2">Specialty round</h1><p class="sub">โจทย์ใหม่ที่ AI สร้างทีละข้อ จากไฟล์ของวอร์ดที่เลือกไว้เท่านั้น (${esc(spcSelTxt())}) · <button class="linkbtn" id="spcBack" style="padding:0">เปลี่ยนเรื่อง</button></p>`:`<h1 class="h2">Admission round</h1><p class="sub">เคสใหม่ที่ AI สร้างขึ้นทีละข้อ เนื้อหา ${esc(W.cfg.name)} เหมาะกับนิสิตแพทย์${yearTxt()} — ข้อเดิมจะอยู่จนกว่าจะตอบ ตอบแล้วสร้างข้อใหม่ให้ทันที · ทุกเคสเก็บไว้ในคลังของคุณ ดูย้อนหลังได้จากกระดาษคำตอบ</p>`;
   if(admBusy){h+=`<div class="card"><h3>กำลังสร้างเคสใหม่…</h3><span class="rd" style="margin:0">ใช้เวลาประมาณ 10–60 วินาที</span><div class="spin" aria-hidden="true"></div></div>`;$("main").innerHTML=h;return;}
@@ -3066,18 +3092,18 @@ function rSignin(){rSignin0();const m=$("main");if(!m||$("instCard"))return;cons
   m.insertAdjacentHTML("beforeend",c);bindInstCard();}
 function rSignin0(){
   let h=`<h1 class="h2">บัญชีของฉัน</h1>`;
-  const back=()=>{const b=$("back");if(b)b.onclick=()=>go(st.lastWard&&WARDS[st.lastWard]?st.lastWard:"");};
+  const back=()=>{const b=$("back");if(b)b.onclick=()=>acBack();};
   if(cl){h+=`<div class="card"><h3>☁️ บันทึกในบัญชี Claude แล้ว</h3><span class="rd" style="margin:0">ความคืบหน้า โน้ต และที่เขียนไว้ บันทึกในบัญชี Claude ของคุณอัตโนมัติ ไม่ต้องสมัครเพิ่ม เปิดจากเครื่องไหนก็ได้ (ต้องล็อกอิน Claude บัญชีเดียวกัน)</span></div><div class="row2"><button class="btn primary" id="back">กลับไปทำข้อสอบ</button></div>`;$("main").innerHTML=h;back();return;}
   if(HAS_CLAUDE()&&!fbOn()){h+=`<div class="card"><h3>💾 บันทึกในเบราว์เซอร์นี้</h3><span class="rd" style="margin:0">ล็อกอิน Claude แล้วเปิดหน้านี้ใหม่ ความคืบหน้าจะบันทึกในบัญชี Claude อัตโนมัติ ระหว่างนี้ย้ายเครื่องได้ด้วยปุ่ม "ส่งลิงก์ความคืบหน้า" หรือไฟล์สำรองในหน้า home</span></div><div class="row2"><button class="btn" id="back">กลับ</button></div>`;$("main").innerHTML=h;back();return;}
-  if(!fbOn()){h+=`<div class="card"><h3>ระบบบัญชีกำลังจะเปิดเร็ว ๆ นี้</h3><span class="rd" style="margin:0">ตอนนี้ความคืบหน้าบันทึกในเบราว์เซอร์นี้ ถ้าจะย้ายเครื่อง ให้กด "ส่งลิงก์ความคืบหน้า" ในกระดาษคำตอบ แล้วเปิดลิงก์นั้นบนเครื่องใหม่</span></div><div class="row2"><button class="btn" id="back">กลับ</button></div>`;$("main").innerHTML=h;$("back").onclick=()=>go(st.lastWard&&WARDS[st.lastWard]?st.lastWard:"");return;}
-  if(!fb){h+=fbFail?`<p class="sub">เชื่อมต่อระบบบัญชีไม่ได้ ตรวจอินเทอร์เน็ตแล้วรีเฟรชหน้า ระหว่างนี้ใช้งานได้ตามปกติ (บันทึกในเครื่อง)</p><button class="btn" id="back">กลับ</button>`:`<p class="sub">กำลังเชื่อมต่อระบบบัญชี…</p>`;$("main").innerHTML=h;const bk=$("back");if(bk)bk.onclick=()=>go(st.lastWard&&WARDS[st.lastWard]?st.lastWard:"");return;}
+  if(!fbOn()){h+=`<div class="card"><h3>ระบบบัญชีกำลังจะเปิดเร็ว ๆ นี้</h3><span class="rd" style="margin:0">ตอนนี้ความคืบหน้าบันทึกในเบราว์เซอร์นี้ ถ้าจะย้ายเครื่อง ให้กด "ส่งลิงก์ความคืบหน้า" ในกระดาษคำตอบ แล้วเปิดลิงก์นั้นบนเครื่องใหม่</span></div><div class="row2"><button class="btn" id="back">กลับ</button></div>`;$("main").innerHTML=h;$("back").onclick=()=>acBack();return;}
+  if(!fb){h+=fbFail?`<p class="sub">เชื่อมต่อระบบบัญชีไม่ได้ ตรวจอินเทอร์เน็ตแล้วรีเฟรชหน้า ระหว่างนี้ใช้งานได้ตามปกติ (บันทึกในเครื่อง)</p><button class="btn" id="back">กลับ</button>`:`<p class="sub">กำลังเชื่อมต่อระบบบัญชี…</p>`;$("main").innerHTML=h;const bk=$("back");if(bk)bk.onclick=()=>acBack();return;}
   if(fb.user){
     h+=`<div class="card"><h3>☁️ เข้าสู่ระบบแล้ว</h3><span class="rd">${esc(who(fb.user))}</span><span class="rd">ความคืบหน้า โน้ต และที่เขียนไว้ บันทึกในบัญชีนี้อัตโนมัติ เปิดจากเครื่องไหนก็ได้</span></div>
     ${devTrusted()?"":`<div class="card" id="trustCard"><h3>🔐 ยืนยันเครื่องนี้</h3><span class="rd">เครื่องนี้ล็อกอินอยู่ แต่ยังไม่ได้ยืนยันในเว็บ ${esc(INST.name)} จึงต้องใส่รหัสเข้าเว็บทุกครั้งที่เปิดแท็บใหม่ — กดยืนยันครั้งเดียว แล้วเครื่องนี้ไม่ต้องใส่รหัสเว็บ ${esc(INST.name)} อีก</span><div class="stack"><button class="btn primary" type="button" id="trustBtn">ยืนยันเครื่องนี้ในเว็บ ${esc(INST.name)}</button></div></div>`}
     ${clCard()}${aiKeyCard()}
     <div class="stack"><button class="btn primary" id="back">กลับไปทำข้อสอบ</button><button class="btn ghost" id="out">ออกจากระบบ</button></div>`;
-    $("main").innerHTML=h;$("back").onclick=()=>go(st.lastWard&&WARDS[st.lastWard]?st.lastWard:"");
-    bindAiKeyCard();bindClCard();const tb=$("trustBtn");if(tb)tb.onclick=()=>{markTrusted();toast("ยืนยันเครื่องนี้แล้ว ไม่ต้องใส่รหัสเว็บ "+INST.name+" อีก");rSignin();};
+    $("main").innerHTML=h;$("back").onclick=()=>acBack();
+    bindAiKeyCard();bindClCard();acfBind();const tb=$("trustBtn");if(tb)tb.onclick=()=>{markTrusted();toast("ยืนยันเครื่องนี้แล้ว ไม่ต้องใส่รหัสเว็บ "+INST.name+" อีก");rSignin();};
     $("out").onclick=async()=>{const wipe=await uiAsk("ออกจากระบบ\n\nลบออก = ลบความคืบหน้าออกจากเครื่องนี้ด้วย (แนะนำถ้าเป็นเครื่องคนอื่น — ข้อมูลยังอยู่ในบัญชี)\nเก็บไว้ = เก็บไว้ในเครื่องนี้",{ok:"ลบออก",cancel:"เก็บไว้"});await pushNow();await flushInk();await fb.au.signOut(fb.auth);if(wipe){st={w:{},phase:1,t:0,migrated:1};ink={};persist();try{localStorage.setItem(IKEY,"{}");}catch(e){}aiDrop();}go("");};
     return;}
   h+=`<p class="sub">ไม่บังคับ — เข้าสู่ระบบเพื่อบันทึกความคืบหน้าในบัญชี แล้วใช้ได้หลายเครื่อง ความคืบหน้าที่ทำไว้ในเครื่องนี้จะรวมเข้าบัญชีให้</p>
@@ -3096,7 +3122,7 @@ function rSignin0(){
   $("eIn").onclick=async()=>{err("");try{await A.signInWithEmailAndPassword(fb.auth,em(),pw());markTrusted();}catch(e){err(errMsg(e));}};
   $("eUp").onclick=async()=>{err("");try{await A.createUserWithEmailAndPassword(fb.auth,em(),pw());markTrusted();}catch(e){err(errMsg(e));}};
   $("eReset").onclick=async()=>{const v=$("em").value.trim();if(!v.includes("@")){err("รีเซ็ตรหัสได้เฉพาะบัญชีที่สมัครด้วยอีเมล — ใส่อีเมลแล้วกดอีกครั้ง");return;}try{await A.sendPasswordResetEmail(fb.auth,em());err("ส่งลิงก์ตั้งรหัสผ่านใหม่ไปที่อีเมลแล้ว");}catch(e){err(errMsg(e));}};
-  $("skip").onclick=()=>go(st.lastWard&&WARDS[st.lastWard]?st.lastWard:"");
+  $("skip").onclick=()=>acBack();
 }
 
 /* ---------------- start ---------------- */

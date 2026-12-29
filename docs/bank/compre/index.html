@@ -1368,16 +1368,22 @@ body{overflow-wrap:break-word}
 .oxbar .dot{width:16px;height:16px;border-radius:50%;display:block}
 body.kbup .oxbar{display:none}
 @media (max-width:380px){.oxbar{gap:1px}.oxbar button{min-width:32px}}
-/* account page: open in Claude + send MEQ / OSCE answers (29 Dec 2026) */
-#clCard .clmq{margin-top:16px;padding-top:14px;border-top:1px dashed var(--rule)}
-#clCard .clg{margin-top:12px;padding:10px 12px;border:1px solid var(--rule);border-radius:6px}
-#clCard .clgh{display:flex;flex-wrap:wrap;gap:4px 10px;align-items:baseline}
-#clCard .clg summary{cursor:pointer;font-size:14px;padding:6px 0}
-#clCard .cllinks{display:flex;flex-wrap:wrap;gap:12px;font-size:13px;margin:0 0 6px}
-#clCard .cllinks .linkbtn{padding:0;font-size:13px}
-#clCard .cllist{max-height:260px;overflow:auto;margin-bottom:8px}
-#clCard .cllist .ck{display:flex;gap:8px;align-items:flex-start;font-size:14px;line-height:1.5;padding:4px 0}
-#clCard .clg>.btn{width:100%}
+/* account page: AI boxes that fold / unfold · open in Claude + send MEQ / OSCE answers (29 Dec 2026) */
+details.acf{padding:0}
+details.acf>summary{list-style:none;cursor:pointer;display:flex;flex-wrap:wrap;align-items:center;gap:2px 10px;padding:14px 38px 14px 16px;position:relative}
+details.acf>summary::-webkit-details-marker{display:none}
+details.acf>summary::after{content:"";position:absolute;right:18px;top:50%;width:8px;height:8px;margin-top:-6px;border-right:2px solid var(--muted);border-bottom:2px solid var(--muted);transform:rotate(45deg)}
+details.acf[open]>summary::after{transform:rotate(225deg);margin-top:-2px}
+details.acf>summary h3{margin:0}
+details.acf>.acfb{padding:0 16px 16px}
+.acfb .clg{margin-top:12px;padding:10px 12px;border:1px solid var(--rule);border-radius:6px}
+.acfb .clgh{display:flex;flex-wrap:wrap;gap:4px 10px;align-items:baseline}
+.acfb .clg summary{cursor:pointer;font-size:14px;padding:6px 0}
+.acfb .cllinks{display:flex;flex-wrap:wrap;gap:12px;font-size:13px;margin:0 0 6px}
+.acfb .cllinks .linkbtn{padding:0;font-size:13px}
+.acfb .cllist{max-height:260px;overflow:auto;margin-bottom:8px}
+.acfb .cllist .ck{display:flex;gap:8px;align-items:flex-start;font-size:14px;line-height:1.5;padding:4px 0}
+.acfb .clg>.btn{width:100%}
 </style>
 <style>
 /* โพยหมอ theme for the old-exam engine (NL & Compre banks) — only colours/fonts change; every feature stays the engine's own.
@@ -1489,7 +1495,7 @@ body{background-image:radial-gradient(rgba(122,92,62,.045) 1px,transparent 1.2px
 <script>
 const IMGS={};const WARDS={};
 const CONFIG={"title": "คลังข้อสอบเก่า Compre · โพยหมอ", "brand": "AC Compre", "sub": "คลังข้อสอบเก่า", "storageKey": "poy-bank-compre-v1", "setLabel": "ปี", "roLabel": "สถาบัน", "chipStrip": "", "files": {}, "siteUrl": "https://bankypp.github.io/doc-script/bank/compre/", "siteName": "คลังข้อสอบเก่า Compre", "firebase": {"apiKey": "AIzaSyDIzd81Qw7shAOj3uiGU1T8tm90HXtF4yg", "authDomain": "ac-mdcu.firebaseapp.com", "projectId": "ac-mdcu", "storageBucket": "ac-mdcu.firebasestorage.app", "messagingSenderId": "537236830552", "appId": "1:537236830552:web:40d77940f7adf0fecd8d2d", "measurementId": "G-BYB1HZMHK6"}, "fbPath": ["poymor", "{uid}", "bank", "compre"], "sharedPrefix": "poy_compre_", "homeBrand": "AC {short} MDCU79 by BankyPP", "quizBrand": "AC {short} {type}", "artifactUrl": "", "subjects": [{"id": "compre", "name": "Comprehensive (Compre)", "wards": ["c1", "c2", "c3"]}], "gate": {"on": true, "salt": "06faf800614125fd", "h": "ed660d4b3559b47d9f0a826217ba1f983dcece43cd22b7e6a5f4413fdfc5d26b", "r": 0}, "inst": {"id": "compre", "name": "Compre", "th": "Compre", "en": "Comprehensive examination", "enShort": "Compre", "stu": "นิสิต/นักศึกษาแพทย์"}, "poy": {"exams": {"c1": "#/nl/x/c1", "c2": "#/nl/x/c2", "c3": "#/nl/x/c3"}, "others": {"inst": "nl", "before": true, "wards": [{"id": "nl1", "ids": ["nl1", "nl2"], "name": "NL", "short": "NL", "sub": "Part 1 · Part 2", "noExam": ["MEQ"]}]}}, "wards": [{"id": "c1", "name": "Compre 1", "short": "Compre 1", "sub": "MDCU", "brand": "AC Compre 1 MCQ", "dir": "data_c1", "scope": "Comprehensive 1 (จุฬาฯ เท่านั้น — ศิริราชไม่มี) ใช้ blueprint NL1 เก่า", "dates": [{"part": "MCQ", "at": "2026-03-16"}], "meqTopics": [], "osceTopics": [], "noExam": ["MEQ"]}, {"id": "c2", "name": "Compre 2", "short": "Compre 2", "sub": "", "brand": "AC Compre 2 MCQ", "dir": "data_c2", "scope": "Comprehensive 2 — ยังไม่มีประกาศ", "dates": [], "meqTopics": [], "osceTopics": [], "noExam": ["MEQ"]}, {"id": "c3", "name": "Compre 3", "short": "Compre 3", "sub": "", "brand": "AC Compre 3 MCQ", "dir": "data_c3", "scope": "Comprehensive 3 — ยังไม่มีประกาศ", "dates": [], "meqTopics": [], "osceTopics": [], "noExam": ["MEQ"]}]};
-const BUILD="29/12/2026 11:38";
+const BUILD="29/12/2026 12:10";
 WARDS["c1"]={QB:[],HY:null};
 WARDS["c1"].MQ=[];
 WARDS["c1"].OS=[];
@@ -2179,23 +2185,23 @@ const clHasT=id=>{const P=st.w&&st.w[id];return !!P&&["meq","osce"].some(k=>P[k]
 function clGroups(id){const o=[];["MEQ","OSCE"].forEach(K=>{if(!clCtx(id,K,1,()=>mqL(id,K).length))return;[1,2].forEach(p=>clCtx(id,K,p,()=>{
   const L=mqL(id,K).map(q=>({q,r:mqRec(q)})).filter(x=>mqTyped(x.q,x.r)).sort((a,b)=>(b.r.ts||0)-(a.r.ts||0)).map(x=>({u:x.q.uid,need:mqNeedAI(x.q,x.r),t:`${x.q.set}${x.q.ro?" "+x.q.ro:""} · ข้อ ${mqNum(x.q)} · ${String(mqTitle(x.q)).slice(0,60)}`}));
   if(L.length)o.push({K,p,L});}));});return o;}
-function clCard(){return clSite()&&aiKeyOK()?`<div class="card" id="clCard"></div>`:"";}
+function clCard(){return clSite()&&aiKeyOK()?`<div id="clCard"></div>`:"";}
 function clPaint(){const box=$("clCard");if(!box)return;const id=clWid(),w=WL.find(x=>x.id===id),nm=esc(w.short||w.name||id);
-  let h=`<h3>✦ เปิดใน Claude</h3><span class="rd">ใช้ AI ได้ฟรีด้วยบัญชี Claude ของคุณ ไม่ต้องมี API key — เลือกวอร์ด แล้วกดเปิด</span>
-    <div class="chips">${WL.map(x=>`<button class="chip" type="button" data-clw="${esc(x.id)}" aria-pressed="${x.id===id}">${esc(x.short||x.name||x.id)}</button>`).join("")}</div>
+  const chips=`<div class="chips">${WL.map(x=>`<button class="chip" type="button" data-clw="${esc(x.id)}" aria-pressed="${x.id===id}">${esc(x.short||x.name||x.id)}</button>`).join("")}</div>`,HT=clHasT(id);
+  const op=acfBox("cl","✦ เปิดใน Claude","ฟรี ใช้บัญชี Claude",`<span class="rd">ใช้ AI ได้โดยไม่ต้องมี API key — เลือกวอร์ด แล้วกดเปิด</span>${chips}
     <a class="btn primary" id="clOpen" style="display:block;text-align:center;text-decoration:none;margin-top:10px" href="${esc(artLink(id+"/launch"))}" target="_blank" rel="noopener">เปิด ${nm} ใน Claude ↗</a>
-    <span class="rd" style="margin-top:6px">เปิดแล้วเลือกได้ว่าจะไป Admission · Specialty · Long case · Legendary · CTA หรือหน้าวอร์ด · ความคืบหน้าในเว็บกับใน Claude แยกกัน ย้ายได้ด้วยปุ่ม "ส่งลิงก์ความคืบหน้า" (คลังเคส Admission / Long case ย้ายด้วย "ไฟล์สำรอง")</span>`;
-  h+=`<div class="clmq"><h3>🤖 ให้ Claude ตรวจ MEQ / OSCE</h3><span class="rd">ส่งคำตอบที่พิมพ์และส่งแล้วของวอร์ด ${nm} ไปให้ Claude ประเมินละเอียด แล้วส่งผลกลับเว็บได้</span>`;
-  let G=[];
-  if(!clHasT(id))h+=`<p class="hint" style="margin:8px 0 0">ยังไม่มีคำตอบ MEQ / OSCE ที่พิมพ์ไว้ในวอร์ดนี้</p>`;
-  else if(!wLoaded(id)){h+=`<p class="hint" id="clLoad" style="margin:8px 0 0">กำลังโหลดข้อสอบ ${nm}…</p>`;
-    loadWard(id).then(()=>{if(clWid()===id)clPaint();},()=>{const e=$("clLoad");if(e&&clWid()===id){e.innerHTML=`โหลดข้อสอบไม่สำเร็จ · <button class="linkbtn" type="button" id="clRetry" style="padding:0">ลองใหม่</button>`;$("clRetry").onclick=clPaint;}});}
+    <span class="rd" style="margin-top:6px">เปิดแล้วเลือกได้ว่าจะไป Admission · Specialty · Long case · Legendary · CTA หรือหน้าวอร์ด · ความคืบหน้าในเว็บกับใน Claude แยกกัน ย้ายได้ด้วยปุ่ม "ส่งลิงก์ความคืบหน้า" (คลังเคส Admission / Long case ย้ายด้วย "ไฟล์สำรอง")</span>`);
+  let h=`<span class="rd">ส่งคำตอบที่พิมพ์และส่งแล้วของวอร์ด ${nm} ไปให้ Claude ประเมินละเอียด แล้วส่งผลกลับเว็บได้</span>${chips}`;
+  let G=[],nq=0;
+  if(!HT)h+=`<p class="hint" style="margin:8px 0 0">ยังไม่มีคำตอบ MEQ / OSCE ที่พิมพ์ไว้ในวอร์ดนี้</p>`;
+  else if(!wLoaded(id)){if(acfOn("mq")){h+=`<p class="hint" id="clLoad" style="margin:8px 0 0">กำลังโหลดข้อสอบ ${nm}…</p>`;
+    loadWard(id).then(()=>{if(clWid()===id)clPaint();},()=>{const e=$("clLoad");if(e&&clWid()===id){e.innerHTML=`โหลดข้อสอบไม่สำเร็จ · <button class="linkbtn" type="button" id="clRetry" style="padding:0">ลองใหม่</button>`;$("clRetry").onclick=clPaint;}});}}
   else{G=clGroups(id);if(!G.length)h+=`<p class="hint" style="margin:8px 0 0">ยังไม่มีคำตอบ MEQ / OSCE ที่กดส่งแล้วในวอร์ดนี้</p>`;
-    h+=G.map((g,i)=>{const n=g.L.filter(x=>x.need).length;return `<div class="clg" data-clg="${i}"><div class="clgh"><b>${g.K} · Phase ${g.p}</b><span class="hint">ยังไม่ตรวจ ${n} จาก ${g.L.length} ข้อ</span></div>
+    h+=G.map((g,i)=>{const n=g.L.filter(x=>x.need).length;nq+=n;return `<div class="clg" data-clg="${i}"><div class="clgh"><b>${g.K} · Phase ${g.p}</b><span class="hint">ยังไม่ตรวจ ${n} จาก ${g.L.length} ข้อ</span></div>
       <details><summary>เลือกข้อเอง</summary><div class="cllinks"><button class="linkbtn" type="button" data-cls="need">เฉพาะที่ยังไม่ตรวจ</button><button class="linkbtn" type="button" data-cls="all">ทั้งหมด</button><button class="linkbtn" type="button" data-cls="none">ไม่เลือก</button></div>
       <div class="cllist">${g.L.map((x,j)=>`<label class="ck"><input type="checkbox" data-clq="${j}"${x.need?" checked":""}><span>${esc(x.t)}${x.need?"":` <span class="hint">✓ ตรวจแล้ว</span>`}</span></label>`).join("")}</div></details>
       <button class="btn" type="button" data-clgo></button></div>`;}).join("");}
-  h+=`</div>`;box.innerHTML=h;
+  box.innerHTML=op+acfBox("mq","🤖 ให้ Claude ตรวจ MEQ / OSCE",`${nm}${HT&&wLoaded(id)?` · ยังไม่ตรวจ ${nq} ข้อ`:""}`,h);acfBind();
   box.querySelectorAll("[data-clw]").forEach(b=>b.onclick=()=>{CLW=b.dataset.clw;clPaint();});
   box.querySelectorAll("[data-clg]").forEach(d=>{const g=G[+d.dataset.clg],C=[...d.querySelectorAll("[data-clq]")],go_=d.querySelector("[data-clgo]"),lab=()=>{const n=C.filter(c=>c.checked).length;go_.disabled=!n;go_.textContent=`ส่งให้ Claude ตรวจ (${n} ข้อ)`;};lab();
     C.forEach(c=>c.onchange=lab);d.querySelectorAll("[data-cls]").forEach(b=>b.onclick=()=>{C.forEach((c,j)=>{c.checked=b.dataset.cls==="all"||(b.dataset.cls==="need"&&g.L[j].need);});lab();});
@@ -5129,13 +5135,35 @@ let view="wards", pick=null;
 function parseHash(){const h=(location.hash||"").replace(/^#\/?/,"");if(/(^|&)(p|all)=/.test(h))return {w:"",v:""};const a=h.split("/");return {w:a[0]||"",v:a[1]||""};}
 function go(path){const h="#/"+path;if(location.hash===h)route();else location.hash=h;}
 window.addEventListener("hashchange",route);
+/* account page → "กลับไปทำข้อสอบ" (or the browser's back) returns to the page it was opened from, at the same scroll position, with the same boxes open, the same option picked
+   and the same Parallel Quiz question (user 29 Dec 2026, ทวทว). ACR = that page (also in sessionStorage: signing in with Google may reload the page) · ACB = being restored now · AC_ON = page on screen */
+const ACK=KEY+"-acr";let ACR=null,ACB=null,AC_ON="",ACT=0;try{ACR=JSON.parse(sessionStorage.getItem(ACK)||"null");}catch(e){}
+const acH=()=>(location.hash||"").replace(/^#\/?/,"")||"/";
+function acSave(){if(!AC_ON)return;const m=$("main"),bar=document.querySelector(".bar"),top=bar?bar.getBoundingClientRect().bottom:0,p=[];let e=m;
+  for(let i=0;i<8;i++){const k=[...e.children].findIndex(c=>{const r=c.getBoundingClientRect();return r.height>0&&r.bottom>top+2;});if(k<0)break;p.push(k);e=e.children[k];}
+  const r={h:AC_ON,y:Math.round(window.scrollY||0),p,t:e.getBoundingClientRect().top,d:[...m.querySelectorAll("details")].map(x=>x.open?1:0).join("")};
+  try{sessionStorage.setItem(ACK,JSON.stringify(r));}catch(x){}
+  ACR=Object.assign({pick,g:Object.assign({},grayU),pq:view==="pq"?PQ:null,mpq:view==="mq"&&MPQ?MPQ:null},r);}
+function acPut(r){const m=$("main"),D=[...m.querySelectorAll("details")];if(D.length===r.d.length)D.forEach((x,i)=>{const o=r.d[i]==="1";if(x.open!==o)x.open=o;});
+  let e=m;for(const k of r.p){e=e&&e.children[k];}window.scrollTo(0,Math.max(0,e&&r.p.length?window.scrollY+e.getBoundingClientRect().top-r.t:r.y));}
+/* after a page is drawn: remember it, and when it is the one being returned to, put everything back (again while late content loads, until the reader touches the page) */
+function acDone(){AC_ON=acH();const r=ACB;ACB=null;if(!r)return;
+  if(r.pq){PQ=r.pq;view="pq";pick=r.pick;rQuiz();}else if(r.mpq){MPQ=r.mpq;view="mq";mqView();}
+  const n=++ACT,v=view,ev=["touchstart","wheel","keydown","pointerdown"],stop=()=>{if(ACT===n)ACT++;ev.forEach(k=>window.removeEventListener(k,stop,true));};ev.forEach(k=>window.addEventListener(k,stop,{capture:true,passive:true}));
+  const f=()=>{if(ACT===n&&view===v)acPut(r);};f();requestAnimationFrame(f);[120,400,900,1600].forEach(t=>setTimeout(f,t));setTimeout(stop,1700);}
+function acBack(){const r=ACR;if(!r)return go(st.lastWard&&WARDS[st.lastWard]?st.lastWard:"");
+  if(r.pq||r.mpq){history.back();setTimeout(()=>{if(view==="signin")go(r.h);},700);}   /* Parallel Quiz has its own browser-history entries → step back into them */
+  else go(r.h==="/"?"":r.h);}
 function route(){
   if(/[#&]meq=/.test(location.hash||"")){mqCheckImport();return;}
   if(gateOn())return rGate();document.body.classList.remove("gated");
-  const h=parseHash();PQ=null;MPQ=null;closeS(true);pick=null;
+  const h=parseHash();
+  if(h.w==="signin"){if(view!=="signin")acSave();AC_ON="";ACB=null;}
+  else{if(view==="signin"&&ACR&&ACR.h===acH())ACB=ACR;else if(ACB&&ACB.h!==acH())ACB=null;}
+  PQ=null;MPQ=null;closeS(true);pick=ACB&&ACB.pick!=null?ACB.pick:null;if(ACB&&ACB.g)Object.assign(grayU,ACB.g);
   if(h.w==="signin"){ward=null;return show("signin");}
-  if(h.w==="grades"){ward=null;return show("grades");}
-  if(!h.w||!WARDS[h.w]||!WL.some(x=>x.id===h.w)){if(QR)qStop();ward=null;return show("wards");}
+  if(h.w==="grades"){ward=null;show("grades");return acDone();}
+  if(!h.w||!WARDS[h.w]||!WL.some(x=>x.id===h.w)){if(QR)qStop();ward=null;show("wards");return acDone();}
   if(!wLoaded(h.w)||((h.v||"home")!=="home"&&!wxLoaded(h.w)))return rWardLoad(h.w,(h.v||"home")!=="home");
   if(QR&&QR.ward!==h.w)qStop();
   ward=h.w;qRestore();
@@ -5148,7 +5176,7 @@ function route(){
   if(v==="exam"&&!P_().leg)v="legend";
   if((v==="lres"||v==="lrev")&&!(bank[st.legSel]&&st.legSel.split("|")[1]===ward))v="legend";
   if(v==="admq"&&!(bank[st.admSel]&&st.admSel.split("|")[1]===ward))v=AM==="spc"?"spc":"adm";
-  show(v);
+  show(v);acDone();
 }
 function validSess(){const P=P_(),s=P.sess;if(!s)return false;s.list=(s.list||[]).filter(u=>qAny(u)||(!sharedT&&fbOn()&&/^(ADM|LAI|SPC)\|/.test(u)));if(!s.list.length){P.sess=null;return false;}if(s.cur>=s.list.length)s.cur=s.list.length-1;if(s.cur<0)s.cur=0;return true;}
 function show(v){
@@ -6568,12 +6596,16 @@ const AI_AT='<a href="#/signin">หน้าบัญชี</a>';
    Not included: "ถาม Claude เพิ่มเติม" under an explanation (a chat about that one question) */
 const clSite=()=>!!CFG.artifactUrl&&!HAS_CLAUDE();
 const aiGoHTML=()=>{const k=aiCfg().key;return `<a class="btn primary" style="display:block;text-align:center;text-decoration:none" href="#/signin">${clSite()?`เปิดใน Claude หรือ${k?"แก้":"ใส่"} API key ที่หน้าบัญชี`:`${k?"แก้ / ลบ":"ใส่"} API key ที่หน้าบัญชี`}</a>${aiKeyOK()?"":`<p class="hint" style="margin:6px 0 0">${clSite()?"ปุ่มเปิด Claude และช่องใส่ key":"ช่องใส่ key"} จะขึ้นเมื่อเข้าสู่ระบบและยืนยันเครื่องนี้แล้ว</p>`}`;};
+/* the AI boxes on the account page fold / unfold (user 29 Dec 2026) — folded at first, each remembers how it was left on this device */
+const ACFK=KEY+"-acf";const acfOn=k=>!!(ld(ACFK)||{})[k];
+const acfBox=(k,t,s,b)=>`<details class="card acf" data-acf="${k}"${acfOn(k)?" open":""}><summary><h3>${t}</h3><span class="hint">${s}</span></summary><div class="acfb">${b}</div></details>`;
+function acfBind(){document.querySelectorAll("#main [data-acf]").forEach(d=>d.ontoggle=()=>{const o=ld(ACFK)||{},k=d.dataset.acf;if(!!o[k]===d.open)return;o[k]=d.open?1:0;try{localStorage.setItem(ACFK,JSON.stringify(o));}catch(e){}if(d.open&&k==="mq")clPaint();});}
 function aiKeyCard(){if(HAS_CLAUDE()||!aiKeyOK())return "";const c=aiCfg();
-  return `<div class="card" id="aiCard"><h3>🔑 Anthropic API key</h3><span class="rd">${c.key?"บันทึก key ไว้ในเครื่องนี้แล้ว":"ยังไม่ได้ใส่ key"} — ใส่ที่นี่ที่เดียว ใช้กับทุกส่วนที่ต้องใช้ AI ในโพยหมอ รวมคลัง NL และ Compre</span>
+  return acfBox("key","🔑 Anthropic API key",c.key?"ใส่แล้ว":"ยังไม่ได้ใส่",`<span class="rd">ใส่ที่นี่ที่เดียว ใช้กับทุกส่วนที่ต้องใช้ AI ในโพยหมอ รวมคลัง NL และ Compre</span>
     <input class="field-in" id="aiKey" type="password" autocomplete="off" spellcheck="false" placeholder="sk-ant-…" aria-label="Anthropic API key" value="${esc(c.key||"")}">
     <input class="field-in" id="aiModel" type="text" autocapitalize="none" spellcheck="false" placeholder="โมเดล (เว้นว่าง = claude-sonnet-5-5)" aria-label="โมเดล" value="${esc(c.model||"")}" style="margin-top:8px">
     <span class="rd" style="margin-top:6px">key เก็บไว้ในเบราว์เซอร์นี้เท่านั้น (ไม่ซิงก์ ไม่ส่งไปที่อื่นนอกจาก api.anthropic.com) · คิดเงินตามการใช้งานจากบัญชี API ของคุณ ราว ๆ ไม่ถึง 1 บาทต่อข้อ</span>
-    <div class="row2" style="margin-top:6px"><button class="btn primary" id="aiSave" type="button">บันทึก key</button>${c.key?`<button class="btn ghost" id="aiDel" type="button">ลบ key</button>`:""}</div></div>`;}
+    <div class="row2" style="margin-top:6px"><button class="btn primary" id="aiSave" type="button">บันทึก key</button>${c.key?`<button class="btn ghost" id="aiDel" type="button">ลบ key</button>`:""}</div>`);}
 function bindAiKeyCard(){const sv=$("aiSave"),dl=$("aiDel");
   if(sv)sv.onclick=()=>{const k=$("aiKey").value.trim(),m=$("aiModel").value.trim();if(!/^sk-/.test(k)){toast("key ควรขึ้นต้นด้วย sk-");return;}
     if(!aiPut(k,m)){toast("บันทึกไม่ได้ — เบราว์เซอร์นี้ไม่ให้เก็บข้อมูล");return;}admErr="";admSetup=false;toast("บันทึก API key แล้ว");rSignin();};
@@ -6684,9 +6716,9 @@ function admNext(){const A=AS();if(A.ans==null)return;
 function rAdm(){
   if(AM==="spc"&&!AS().on)return rSpc();
   const W=W_(),A=AS(),SP=AM==="spc";
-  if(!admSetup&&A.cur&&A.ans!=null&&A.next){A.cur=A.next;A.next=null;A.ans=null;A.ts=now();admBank(ward,A.cur,null);save();}   /* came back after answering → the next case */
+  if(!ACB&&!admSetup&&A.cur&&A.ans!=null&&A.next){A.cur=A.next;A.next=null;A.ans=null;A.ts=now();admBank(ward,A.cur,null);save();}   /* came back after answering → the next case */
   if(A.cur&&!bank[AM+"|"+ward+"|"+A.cur.uid])admBank(ward,A.cur,A.ans);   /* cases made before the bank existed */
-  if(!admSetup&&A.cur){$("nav").hidden=false;pick=null;rQuiz();if(!HAS_CLAUDE()){const sb=document.querySelector(".sessbar");if(sb)sb.insertAdjacentHTML("beforeend",` · <button class="linkbtn" id="admSet" style="font-size:13px;padding:0">ตั้งค่า AI</button>`);const b=$("admSet");if(b)b.onclick=()=>go("signin");}return;}
+  if(!admSetup&&A.cur){$("nav").hidden=false;if(!ACB)pick=null;rQuiz();if(!HAS_CLAUDE()){const sb=document.querySelector(".sessbar");if(sb)sb.insertAdjacentHTML("beforeend",` · <button class="linkbtn" id="admSet" style="font-size:13px;padding:0">ตั้งค่า AI</button>`);const b=$("admSet");if(b)b.onclick=()=>go("signin");}return;}
   $("nav").hidden=true;aiCount();
   let h=SP?`<h1 class="h2">Specialty round</h1><p class="sub">โจทย์ใหม่ที่ AI สร้างทีละข้อ จากไฟล์ของวอร์ดที่เลือกไว้เท่านั้น (${esc(spcSelTxt())}) · <button class="linkbtn" id="spcBack" style="padding:0">เปลี่ยนเรื่อง</button></p>`:`<h1 class="h2">Admission round</h1><p class="sub">เคสใหม่ที่ AI สร้างขึ้นทีละข้อ เนื้อหา ${esc(W.cfg.name)} เหมาะกับนิสิตแพทย์${yearTxt()} — ข้อเดิมจะอยู่จนกว่าจะตอบ ตอบแล้วสร้างข้อใหม่ให้ทันที · ทุกเคสเก็บไว้ในคลังของคุณ ดูย้อนหลังได้จากกระดาษคำตอบ</p>`;
   if(admBusy){h+=`<div class="card"><h3>กำลังสร้างเคสใหม่…</h3><span class="rd" style="margin:0">ใช้เวลาประมาณ 10–60 วินาที</span><div class="spin" aria-hidden="true"></div></div>`;$("main").innerHTML=h;return;}
@@ -7844,18 +7876,18 @@ function rSignin(){rSignin0();const m=$("main");if(!m||$("instCard"))return;cons
   m.insertAdjacentHTML("beforeend",c);bindInstCard();}
 function rSignin0(){
   let h=`<h1 class="h2">บัญชีของฉัน</h1>`;
-  const back=()=>{const b=$("back");if(b)b.onclick=()=>go(st.lastWard&&WARDS[st.lastWard]?st.lastWard:"");};
+  const back=()=>{const b=$("back");if(b)b.onclick=()=>acBack();};
   if(cl){h+=`<div class="card"><h3>☁️ บันทึกในบัญชี Claude แล้ว</h3><span class="rd" style="margin:0">ความคืบหน้า โน้ต และที่เขียนไว้ บันทึกในบัญชี Claude ของคุณอัตโนมัติ ไม่ต้องสมัครเพิ่ม เปิดจากเครื่องไหนก็ได้ (ต้องล็อกอิน Claude บัญชีเดียวกัน)</span></div><div class="row2"><button class="btn primary" id="back">กลับไปทำข้อสอบ</button></div>`;$("main").innerHTML=h;back();return;}
   if(HAS_CLAUDE()&&!fbOn()){h+=`<div class="card"><h3>💾 บันทึกในเบราว์เซอร์นี้</h3><span class="rd" style="margin:0">ล็อกอิน Claude แล้วเปิดหน้านี้ใหม่ ความคืบหน้าจะบันทึกในบัญชี Claude อัตโนมัติ ระหว่างนี้ย้ายเครื่องได้ด้วยปุ่ม "ส่งลิงก์ความคืบหน้า" หรือไฟล์สำรองในหน้า home</span></div><div class="row2"><button class="btn" id="back">กลับ</button></div>`;$("main").innerHTML=h;back();return;}
-  if(!fbOn()){h+=`<div class="card"><h3>ระบบบัญชีกำลังจะเปิดเร็ว ๆ นี้</h3><span class="rd" style="margin:0">ตอนนี้ความคืบหน้าบันทึกในเบราว์เซอร์นี้ ถ้าจะย้ายเครื่อง ให้กด "ส่งลิงก์ความคืบหน้า" ในกระดาษคำตอบ แล้วเปิดลิงก์นั้นบนเครื่องใหม่</span></div><div class="row2"><button class="btn" id="back">กลับ</button></div>`;$("main").innerHTML=h;$("back").onclick=()=>go(st.lastWard&&WARDS[st.lastWard]?st.lastWard:"");return;}
-  if(!fb){h+=fbFail?`<p class="sub">เชื่อมต่อระบบบัญชีไม่ได้ ตรวจอินเทอร์เน็ตแล้วรีเฟรชหน้า ระหว่างนี้ใช้งานได้ตามปกติ (บันทึกในเครื่อง)</p><button class="btn" id="back">กลับ</button>`:`<p class="sub">กำลังเชื่อมต่อระบบบัญชี…</p>`;$("main").innerHTML=h;const bk=$("back");if(bk)bk.onclick=()=>go(st.lastWard&&WARDS[st.lastWard]?st.lastWard:"");return;}
+  if(!fbOn()){h+=`<div class="card"><h3>ระบบบัญชีกำลังจะเปิดเร็ว ๆ นี้</h3><span class="rd" style="margin:0">ตอนนี้ความคืบหน้าบันทึกในเบราว์เซอร์นี้ ถ้าจะย้ายเครื่อง ให้กด "ส่งลิงก์ความคืบหน้า" ในกระดาษคำตอบ แล้วเปิดลิงก์นั้นบนเครื่องใหม่</span></div><div class="row2"><button class="btn" id="back">กลับ</button></div>`;$("main").innerHTML=h;$("back").onclick=()=>acBack();return;}
+  if(!fb){h+=fbFail?`<p class="sub">เชื่อมต่อระบบบัญชีไม่ได้ ตรวจอินเทอร์เน็ตแล้วรีเฟรชหน้า ระหว่างนี้ใช้งานได้ตามปกติ (บันทึกในเครื่อง)</p><button class="btn" id="back">กลับ</button>`:`<p class="sub">กำลังเชื่อมต่อระบบบัญชี…</p>`;$("main").innerHTML=h;const bk=$("back");if(bk)bk.onclick=()=>acBack();return;}
   if(fb.user){
     h+=`<div class="card"><h3>☁️ เข้าสู่ระบบแล้ว</h3><span class="rd">${esc(who(fb.user))}</span><span class="rd">ความคืบหน้า โน้ต และที่เขียนไว้ บันทึกในบัญชีนี้อัตโนมัติ เปิดจากเครื่องไหนก็ได้</span></div>
     ${devTrusted()?"":`<div class="card" id="trustCard"><h3>🔐 ยืนยันเครื่องนี้</h3><span class="rd">เครื่องนี้ล็อกอินอยู่ แต่ยังไม่ได้ยืนยันในเว็บ ${esc(INST.name)} จึงต้องใส่รหัสเข้าเว็บทุกครั้งที่เปิดแท็บใหม่ — กดยืนยันครั้งเดียว แล้วเครื่องนี้ไม่ต้องใส่รหัสเว็บ ${esc(INST.name)} อีก</span><div class="stack"><button class="btn primary" type="button" id="trustBtn">ยืนยันเครื่องนี้ในเว็บ ${esc(INST.name)}</button></div></div>`}
     ${clCard()}${aiKeyCard()}
     <div class="stack"><button class="btn primary" id="back">กลับไปทำข้อสอบ</button><button class="btn ghost" id="out">ออกจากระบบ</button></div>`;
-    $("main").innerHTML=h;$("back").onclick=()=>go(st.lastWard&&WARDS[st.lastWard]?st.lastWard:"");
-    bindAiKeyCard();bindClCard();const tb=$("trustBtn");if(tb)tb.onclick=()=>{markTrusted();toast("ยืนยันเครื่องนี้แล้ว ไม่ต้องใส่รหัสเว็บ "+INST.name+" อีก");rSignin();};
+    $("main").innerHTML=h;$("back").onclick=()=>acBack();
+    bindAiKeyCard();bindClCard();acfBind();const tb=$("trustBtn");if(tb)tb.onclick=()=>{markTrusted();toast("ยืนยันเครื่องนี้แล้ว ไม่ต้องใส่รหัสเว็บ "+INST.name+" อีก");rSignin();};
     $("out").onclick=async()=>{const wipe=await uiAsk("ออกจากระบบ\n\nลบออก = ลบความคืบหน้าออกจากเครื่องนี้ด้วย (แนะนำถ้าเป็นเครื่องคนอื่น — ข้อมูลยังอยู่ในบัญชี)\nเก็บไว้ = เก็บไว้ในเครื่องนี้",{ok:"ลบออก",cancel:"เก็บไว้"});await pushNow();await flushInk();await fb.au.signOut(fb.auth);if(wipe){st={w:{},phase:1,t:0,migrated:1};ink={};persist();try{localStorage.setItem(IKEY,"{}");}catch(e){}aiDrop();}go("");};
     return;}
   h+=`<p class="sub">ไม่บังคับ — เข้าสู่ระบบเพื่อบันทึกความคืบหน้าในบัญชี แล้วใช้ได้หลายเครื่อง ความคืบหน้าที่ทำไว้ในเครื่องนี้จะรวมเข้าบัญชีให้</p>
@@ -7874,7 +7906,7 @@ function rSignin0(){
   $("eIn").onclick=async()=>{err("");try{await A.signInWithEmailAndPassword(fb.auth,em(),pw());markTrusted();}catch(e){err(errMsg(e));}};
   $("eUp").onclick=async()=>{err("");try{await A.createUserWithEmailAndPassword(fb.auth,em(),pw());markTrusted();}catch(e){err(errMsg(e));}};
   $("eReset").onclick=async()=>{const v=$("em").value.trim();if(!v.includes("@")){err("รีเซ็ตรหัสได้เฉพาะบัญชีที่สมัครด้วยอีเมล — ใส่อีเมลแล้วกดอีกครั้ง");return;}try{await A.sendPasswordResetEmail(fb.auth,em());err("ส่งลิงก์ตั้งรหัสผ่านใหม่ไปที่อีเมลแล้ว");}catch(e){err(errMsg(e));}};
-  $("skip").onclick=()=>go(st.lastWard&&WARDS[st.lastWard]?st.lastWard:"");
+  $("skip").onclick=()=>acBack();
 }
 
 /* ---------------- start ---------------- */

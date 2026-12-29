@@ -1213,3 +1213,12 @@ a.spo{text-decoration:none}
 .gpchart .forig img{max-width:100%;height:auto;border:1px solid var(--rule);border-radius:6px;margin-top:8px}
 .gpdoc .fn small{color:inherit;opacity:.85}
 .gpdoc .fn.k-start{border-radius:14px}
+/* หน้าบัญชี: กล่อง AI พับ / กางได้ (29 ธ.ค. 2026) */
+details.acf{padding:0}
+details.acf>summary{list-style:none;cursor:pointer;display:flex;flex-wrap:wrap;align-items:baseline;gap:2px 10px;padding:16px 40px 16px 18px;position:relative}
+details.acf>summary::-webkit-details-marker{display:none}
+details.acf>summary::after{content:"";position:absolute;right:20px;top:50%;width:8px;height:8px;margin-top:-6px;border-right:2px solid currentColor;border-bottom:2px solid currentColor;opacity:.55;transform:rotate(45deg)}
+details.acf[open]>summary::after{transform:rotate(225deg);margin-top:-2px}
+details.acf>summary .k{font-weight:500;font-size:17px}
+details.acf>summary .muted{font-size:15px}
+.acfb{padding:0 18px 18px;display:flex;flex-direction:column;gap:10px}

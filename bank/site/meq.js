@@ -662,23 +662,23 @@ const clHasT=id=>{const P=st.w&&st.w[id];return !!P&&["meq","osce"].some(k=>P[k]
 function clGroups(id){const o=[];["MEQ","OSCE"].forEach(K=>{if(!clCtx(id,K,1,()=>mqL(id,K).length))return;[1,2].forEach(p=>clCtx(id,K,p,()=>{
   const L=mqL(id,K).map(q=>({q,r:mqRec(q)})).filter(x=>mqTyped(x.q,x.r)).sort((a,b)=>(b.r.ts||0)-(a.r.ts||0)).map(x=>({u:x.q.uid,need:mqNeedAI(x.q,x.r),t:`${x.q.set}${x.q.ro?" "+x.q.ro:""} · ข้อ ${mqNum(x.q)} · ${String(mqTitle(x.q)).slice(0,60)}`}));
   if(L.length)o.push({K,p,L});}));});return o;}
-function clCard(){return clSite()&&aiKeyOK()?`<div class="card" id="clCard"></div>`:"";}
+function clCard(){return clSite()&&aiKeyOK()?`<div id="clCard"></div>`:"";}
 function clPaint(){const box=$("clCard");if(!box)return;const id=clWid(),w=WL.find(x=>x.id===id),nm=esc(w.short||w.name||id);
-  let h=`<h3>✦ เปิดใน Claude</h3><span class="rd">ใช้ AI ได้ฟรีด้วยบัญชี Claude ของคุณ ไม่ต้องมี API key — เลือกวอร์ด แล้วกดเปิด</span>
-    <div class="chips">${WL.map(x=>`<button class="chip" type="button" data-clw="${esc(x.id)}" aria-pressed="${x.id===id}">${esc(x.short||x.name||x.id)}</button>`).join("")}</div>
+  const chips=`<div class="chips">${WL.map(x=>`<button class="chip" type="button" data-clw="${esc(x.id)}" aria-pressed="${x.id===id}">${esc(x.short||x.name||x.id)}</button>`).join("")}</div>`,HT=clHasT(id);
+  const op=acfBox("cl","✦ เปิดใน Claude","ฟรี ใช้บัญชี Claude",`<span class="rd">ใช้ AI ได้โดยไม่ต้องมี API key — เลือกวอร์ด แล้วกดเปิด</span>${chips}
     <a class="btn primary" id="clOpen" style="display:block;text-align:center;text-decoration:none;margin-top:10px" href="${esc(artLink(id+"/launch"))}" target="_blank" rel="noopener">เปิด ${nm} ใน Claude ↗</a>
-    <span class="rd" style="margin-top:6px">เปิดแล้วเลือกได้ว่าจะไป Admission · Specialty · Long case · Legendary · CTA หรือหน้าวอร์ด · ความคืบหน้าในเว็บกับใน Claude แยกกัน ย้ายได้ด้วยปุ่ม "ส่งลิงก์ความคืบหน้า" (คลังเคส Admission / Long case ย้ายด้วย "ไฟล์สำรอง")</span>`;
-  h+=`<div class="clmq"><h3>🤖 ให้ Claude ตรวจ MEQ / OSCE</h3><span class="rd">ส่งคำตอบที่พิมพ์และส่งแล้วของวอร์ด ${nm} ไปให้ Claude ประเมินละเอียด แล้วส่งผลกลับเว็บได้</span>`;
-  let G=[];
-  if(!clHasT(id))h+=`<p class="hint" style="margin:8px 0 0">ยังไม่มีคำตอบ MEQ / OSCE ที่พิมพ์ไว้ในวอร์ดนี้</p>`;
-  else if(!wLoaded(id)){h+=`<p class="hint" id="clLoad" style="margin:8px 0 0">กำลังโหลดข้อสอบ ${nm}…</p>`;
-    loadWard(id).then(()=>{if(clWid()===id)clPaint();},()=>{const e=$("clLoad");if(e&&clWid()===id){e.innerHTML=`โหลดข้อสอบไม่สำเร็จ · <button class="linkbtn" type="button" id="clRetry" style="padding:0">ลองใหม่</button>`;$("clRetry").onclick=clPaint;}});}
+    <span class="rd" style="margin-top:6px">เปิดแล้วเลือกได้ว่าจะไป Admission · Specialty · Long case · Legendary · CTA หรือหน้าวอร์ด · ความคืบหน้าในเว็บกับใน Claude แยกกัน ย้ายได้ด้วยปุ่ม "ส่งลิงก์ความคืบหน้า" (คลังเคส Admission / Long case ย้ายด้วย "ไฟล์สำรอง")</span>`);
+  let h=`<span class="rd">ส่งคำตอบที่พิมพ์และส่งแล้วของวอร์ด ${nm} ไปให้ Claude ประเมินละเอียด แล้วส่งผลกลับเว็บได้</span>${chips}`;
+  let G=[],nq=0;
+  if(!HT)h+=`<p class="hint" style="margin:8px 0 0">ยังไม่มีคำตอบ MEQ / OSCE ที่พิมพ์ไว้ในวอร์ดนี้</p>`;
+  else if(!wLoaded(id)){if(acfOn("mq")){h+=`<p class="hint" id="clLoad" style="margin:8px 0 0">กำลังโหลดข้อสอบ ${nm}…</p>`;
+    loadWard(id).then(()=>{if(clWid()===id)clPaint();},()=>{const e=$("clLoad");if(e&&clWid()===id){e.innerHTML=`โหลดข้อสอบไม่สำเร็จ · <button class="linkbtn" type="button" id="clRetry" style="padding:0">ลองใหม่</button>`;$("clRetry").onclick=clPaint;}});}}
   else{G=clGroups(id);if(!G.length)h+=`<p class="hint" style="margin:8px 0 0">ยังไม่มีคำตอบ MEQ / OSCE ที่กดส่งแล้วในวอร์ดนี้</p>`;
-    h+=G.map((g,i)=>{const n=g.L.filter(x=>x.need).length;return `<div class="clg" data-clg="${i}"><div class="clgh"><b>${g.K} · Phase ${g.p}</b><span class="hint">ยังไม่ตรวจ ${n} จาก ${g.L.length} ข้อ</span></div>
+    h+=G.map((g,i)=>{const n=g.L.filter(x=>x.need).length;nq+=n;return `<div class="clg" data-clg="${i}"><div class="clgh"><b>${g.K} · Phase ${g.p}</b><span class="hint">ยังไม่ตรวจ ${n} จาก ${g.L.length} ข้อ</span></div>
       <details><summary>เลือกข้อเอง</summary><div class="cllinks"><button class="linkbtn" type="button" data-cls="need">เฉพาะที่ยังไม่ตรวจ</button><button class="linkbtn" type="button" data-cls="all">ทั้งหมด</button><button class="linkbtn" type="button" data-cls="none">ไม่เลือก</button></div>
       <div class="cllist">${g.L.map((x,j)=>`<label class="ck"><input type="checkbox" data-clq="${j}"${x.need?" checked":""}><span>${esc(x.t)}${x.need?"":` <span class="hint">✓ ตรวจแล้ว</span>`}</span></label>`).join("")}</div></details>
       <button class="btn" type="button" data-clgo></button></div>`;}).join("");}
-  h+=`</div>`;box.innerHTML=h;
+  box.innerHTML=op+acfBox("mq","🤖 ให้ Claude ตรวจ MEQ / OSCE",`${nm}${HT&&wLoaded(id)?` · ยังไม่ตรวจ ${nq} ข้อ`:""}`,h);acfBind();
   box.querySelectorAll("[data-clw]").forEach(b=>b.onclick=()=>{CLW=b.dataset.clw;clPaint();});
   box.querySelectorAll("[data-clg]").forEach(d=>{const g=G[+d.dataset.clg],C=[...d.querySelectorAll("[data-clq]")],go_=d.querySelector("[data-clgo]"),lab=()=>{const n=C.filter(c=>c.checked).length;go_.disabled=!n;go_.textContent=`ส่งให้ Claude ตรวจ (${n} ข้อ)`;};lab();
     C.forEach(c=>c.onchange=lab);d.querySelectorAll("[data-cls]").forEach(b=>b.onclick=()=>{C.forEach((c,j)=>{c.checked=b.dataset.cls==="all"||(b.dataset.cls==="need"&&g.L[j].need);});lab();});

@@ -1188,13 +1188,19 @@ body{overflow-wrap:break-word}
 .oxbar .dot{width:16px;height:16px;border-radius:50%;display:block}
 body.kbup .oxbar{display:none}
 @media (max-width:380px){.oxbar{gap:1px}.oxbar button{min-width:32px}}
-/* account page: open in Claude + send MEQ / OSCE answers (29 Dec 2026) */
-#clCard .clmq{margin-top:16px;padding-top:14px;border-top:1px dashed var(--rule)}
-#clCard .clg{margin-top:12px;padding:10px 12px;border:1px solid var(--rule);border-radius:6px}
-#clCard .clgh{display:flex;flex-wrap:wrap;gap:4px 10px;align-items:baseline}
-#clCard .clg summary{cursor:pointer;font-size:14px;padding:6px 0}
-#clCard .cllinks{display:flex;flex-wrap:wrap;gap:12px;font-size:13px;margin:0 0 6px}
-#clCard .cllinks .linkbtn{padding:0;font-size:13px}
-#clCard .cllist{max-height:260px;overflow:auto;margin-bottom:8px}
-#clCard .cllist .ck{display:flex;gap:8px;align-items:flex-start;font-size:14px;line-height:1.5;padding:4px 0}
-#clCard .clg>.btn{width:100%}
+/* account page: AI boxes that fold / unfold · open in Claude + send MEQ / OSCE answers (29 Dec 2026) */
+details.acf{padding:0}
+details.acf>summary{list-style:none;cursor:pointer;display:flex;flex-wrap:wrap;align-items:center;gap:2px 10px;padding:14px 38px 14px 16px;position:relative}
+details.acf>summary::-webkit-details-marker{display:none}
+details.acf>summary::after{content:"";position:absolute;right:18px;top:50%;width:8px;height:8px;margin-top:-6px;border-right:2px solid var(--muted);border-bottom:2px solid var(--muted);transform:rotate(45deg)}
+details.acf[open]>summary::after{transform:rotate(225deg);margin-top:-2px}
+details.acf>summary h3{margin:0}
+details.acf>.acfb{padding:0 16px 16px}
+.acfb .clg{margin-top:12px;padding:10px 12px;border:1px solid var(--rule);border-radius:6px}
+.acfb .clgh{display:flex;flex-wrap:wrap;gap:4px 10px;align-items:baseline}
+.acfb .clg summary{cursor:pointer;font-size:14px;padding:6px 0}
+.acfb .cllinks{display:flex;flex-wrap:wrap;gap:12px;font-size:13px;margin:0 0 6px}
+.acfb .cllinks .linkbtn{padding:0;font-size:13px}
+.acfb .cllist{max-height:260px;overflow:auto;margin-bottom:8px}
+.acfb .cllist .ck{display:flex;gap:8px;align-items:flex-start;font-size:14px;line-height:1.5;padding:4px 0}
+.acfb .clg>.btn{width:100%}
