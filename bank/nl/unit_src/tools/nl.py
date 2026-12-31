@@ -14,6 +14,8 @@ def need(q):
 def base(code):
   p=f'{BD}/{code}.json'
   if not os.path.exists(p):
+    lp=f'{H}/len/BP{code}.json'
+    if os.path.exists(lp) and json.load(open(lp)):sys.exit(f'บท {code} เติมเสร็จจากแชทก่อนแล้ว: แก้ใน BP{code}/b*.json ตรง ๆ (ห้าม gen/redo เพราะจะเติมซ้ำ)')
     json.dump({f:json.load(open(f)) for f in sorted(glob.glob(f'{H}/BP{code}/b*.json'))},open(p,'w'),ensure_ascii=False)
   return json.load(open(p))
 TH=r'[\u0e00-\u0e7f]'
