@@ -45,7 +45,7 @@ def boldat(x,p,st=0):
   i=x.find(p,max(st,0))
   if i<0:i=x.find(p)
   if i<0:return x
-  m=re.search(r'(ไม่ต้อง|ไม่ได้|ไม่ใช่|ไม่ควร|ไม่|ห้าม|งด|อย่า|เลี่ยง|ยกเว้น) ?$',x[:i])   # ห้ามตัดคำปฏิเสธออกจากส่วนที่หนา
+  m=re.search(r'(ไม่ต้อง|ไม่ได้|ไม่ใช่|ไม่ควร|ไม่|ห้าม|งด|อย่า|เลี่ยง|ยกเว้น)'+(' ?' if re.match(r'[A-Za-z0-9]',p) else '')+'$',x[:i])   # ห้ามตัดคำปฏิเสธออกจากส่วนที่หนา
   if m:p=x[m.start():i]+p;i=m.start()
   return x[:i]+'<b>'+p+'</b>'+x[i+len(p):]
 def bs(x):
@@ -101,6 +101,16 @@ def show(code,a,b,full=False):
 from importlib import util
 sys.path.insert(0,'/home/claude/ac-mdcu/kit78')
 from numword import P as NW
+def fixb(s):
+  # เก็บขอบตัวหนา: ไม่ตัดกลาง entity · ๆ · คำเชื่อมนำหน้า · เครื่องหมายค้างท้าย
+  s=re.sub(r'&(gt|lt|ge|le|amp)</b>;(\s*[\d.,–-]+(?:\s*(?:ปี|เดือน|สัปดาห์|วัน|ชั่วโมง|ชม\.|ซม\.|มม\.|%|mg/dL))?)?',r'&\1;\2</b>',s)
+  s=re.sub(r'</b>( ?ๆ)',r'\1</b>',s)
+  s=re.sub(r'<b>(และ|หรือ|ซึ่ง|แต่(?!ละ)|คือ|เพราะ)( ?)(?=[^<]{4})',r'\1\2<b>',s)
+  s=re.sub(r'([+÷×=])</b>( \([^()<]*\))',r'\1\2</b>',s)
+  s=re.sub(r'(?<!สิ่ง)(ของ|กับ)</b>( ?[^\s<:·/]+)',r'\1\2</b>',s)
+  s=re.sub(r'<b> ',' <b>',s)
+  s=re.sub(r'<b>([^<()]*?) ?(\([^()<]*)</b>:',lambda m:'<b>'+m[1]+'</b> '+m[2]+':' ,s) if re.search(r'<b>[^<()]* ?\([^()<]*</b>:',s) else s
+  return s
 def gen(code,O,quiet=False):
   D=base(code);bad=0;nb=[]
   # รวมกับที่เคยเติม
@@ -119,7 +129,7 @@ def gen(code,O,quiet=False):
         q2=json.loads(s.replace(aa,json.dumps(b,ensure_ascii=False)[1:-1],1));q.clear();q.update(q2)
       if e.get('y'):
         m=re.search(r' · <b>หลัก',q['why']);i=m.start() if m else len(q['why'])
-        q['why']=q['why'][:i]+' · '+e['y']+q['why'][i:]
+        q['why']=q['why'][:i]+' · '+(' · '.join(e['y']) if isinstance(e['y'],list) else e['y'])+q['why'][i:]
       for p in e.get('d',[]):   # d = ลบส่วนของ why (คั่นด้วย ' · ') ที่มีวลีนี้
         g=q['why'].split(' · ');h=[x for x in g if B.TX(p) not in B.TX(x)]
         if len(g)-len(h)!=1:print(f"⚠ #{q['n']} d พบ {len(g)-len(h)}: {p}");bad+=1
@@ -147,6 +157,8 @@ def gen(code,O,quiet=False):
       q['wrong']={k:bw(x) for k,x in q['wrong'].items()};q['summary']=[bs(x) for x in q['summary']]
       for k,x in list(q['wrong'].items())+[('S%d'%i,x) for i,x in enumerate(q['summary'])]+[('trap',q['trap'])]:
         if '<b>' not in x:nb.append((q['n'],k,x[:90]))
+      q['wrong']={k:fixb(x) for k,x in q['wrong'].items()};q['summary']=[fixb(x) for x in q['summary']]
+      for k in('trap','interp','why'):q[k]=fixb(q[k])
       er=[];B.check(code,q,er)
       if q['n'] in O or er:
         for x in er:print(x);bad+=1
