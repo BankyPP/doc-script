@@ -109,6 +109,7 @@ def fixb(s):
   s=re.sub(r'([+÷×=])</b>( \([^()<]*\))',r'\1\2</b>',s)
   s=re.sub(r'(?<!สิ่ง)(ของ|กับ)</b>( ?[^\s<:·/]+)',r'\1\2</b>',s)
   s=re.sub(r'<b> ',' <b>',s)
+  s=re.sub(r'(\d)</b>( (?:g|mg|mL|kg|IU|ปี|เดือน|มม\.|ซม\.|ชม\.))(?![A-Za-zก-๙])',r'\1\2</b>',s)
   s=re.sub(r'<b>([^<()]*?) ?(\([^()<]*)</b>:',lambda m:'<b>'+m[1]+'</b> '+m[2]+':' ,s) if re.search(r'<b>[^<()]* ?\([^()<]*</b>:',s) else s
   return s
 def gen(code,O,quiet=False):
