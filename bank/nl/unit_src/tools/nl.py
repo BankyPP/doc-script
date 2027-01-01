@@ -34,14 +34,26 @@ GEN=re.compile(r'^(อายุ|ปี|มี$|ไม่มี$)')
 def pick(t,lo=8,hi=60):
   c=[x for x in chunks(t) if lo<=len(x)<=hi and not GEN.match(x) and len(x)<.85*len(t)]
   return max(c,key=lambda x:(min(len(x),42),-t.find(x))) if c else ''
+def cutp(z,lo=12,hi=80):
+  # วลีสำรองเมื่อแบ่งด้วยเว้นวรรคไม่ได้: ตัดที่คำเชื่อมตัวแรกที่ได้ความยาวพอดี
+  z=z.strip()
+  if len(z)<=hi and len(z)>=6 and z.count('(')==z.count(')'):return z
+  best=''
+  for c in (' ไม่ใช่',' แต่',' จึง',' เพราะ',' (',' · ',' — ',' และ',' หรือ',' โดย',' ','เพราะ','แต่','จึง','และ','เมื่อ','เพื่อ','โดย','ที่'):
+    i=z.find(c,lo)
+    if lo<=i<=hi and z[:i].count('(')==z[:i].count(')') and (not best or len(z[:i])>len(best)):best=z[:i]
+    if best and c in(' ','โดย'):break
+  return best
 def bw(x):
   if '<b>' in x:return x
   body=x.rsplit(' — ',1)[0]
   i=body.find('จะถูกถ้า');j=body.find('ไม่มีสถานการณ์ใด')
   if j>=0 and (i<0 or j<i):
     k=body.find('เพราะ',j);z=body[k+5:]
-  else:z=body[i+8:]
-  p=pick(z) or pick(z,6,85) or pick(body,8,70) or pick(z,8,130) or pick(body,8,130)
+  else:
+    if i<0:body=x;i=x.find('จะถูกถ้า')
+    z=body[i+8:] if i>=0 else body
+  p=pick(z) or pick(z,6,85) or pick(body,8,70) or pick(z,8,130) or pick(body,8,130) or cutp(z) or cutp(body)
   return boldat(x,p,x.find(z)) if p else x
 def boldat(x,p,st=0):
   i=x.find(p,max(st,0))
@@ -83,6 +95,7 @@ def bs(x):
       c=re.search(r'(?<=.{9})(จาก|เมื่อ|ถ้า|แม้|โดย|เพื่อ|ตาม|เพราะ|แล้ว|และ|ใน|ต่อ|กับ)',t)
       p=t if len(t)<=40 else (t[:c.start()] if c else '')
     elif not p and m and len(t)-m.start()>=5:p=t[m.start():]
+  if not p:p=cutp(t) if len(t)>40 else t
   return boldat(x,p) if p else x
 def show(code,a,b,full=False):
   T=B.TX
@@ -141,7 +154,11 @@ def trimtrap(t):
 def fixs(s):
   # สรุป: ไม่ให้หนาเริ่มกลางวลีอังกฤษ/ตัวเลข หรือหลังเครื่องหมายเปรียบเทียบ (bullet สั้นมากหนาทั้งวลีได้)
   s=s.replace('</b>°C','°C</b>');s=re.sub(r'(ใน|ของ|ต่อ|จาก|กับ|ด้วย)</b>( ?[A-Za-z0-9][\w\-/+%]*)',r'\1\2</b>',s)
-  s=re.sub(r'</b>(th|st|nd|rd)\b',r'\1</b>',s);s=re.sub(r'([,;])</b>',r'</b>\1',s)
+  s=re.sub(r'</b>(th|st|nd|rd)\b',r'\1</b>',s);s=re.sub(r'(?<!&gt)(?<!&lt)(?<!&amp)([,;])</b>',r'</b>\1',s)
+  s=re.sub(r' ?(&[lg]t;|→|=|\+) ?</b> ?',r'</b> \1 ',s)
+  m=re.search('<b>(.*?)</b>',s)   # วงเล็บเปิดค้างในตัวหนา -> ตัดก่อนวงเล็บ
+  if m and m[1].count('(')>m[1].count(')') and m[1].rfind('(')>8:
+    i=m[1].rfind('(');s=s[:m.start()]+'<b>'+m[1][:i].rstrip()+'</b> '+m[1][i:]+s[m.end():].replace('</b>','',0)
   w=re.sub('</?b>','',s)
   W=r'(?:(?<=[ (])|(?<=^))[A-Za-zα-ωβ0-9₀-₉][\w\-/+%.₀-₉–]* (?:&[lg]t; ?|[≥≤~] ?)?'
   for _ in range(6):
@@ -149,6 +166,13 @@ def fixs(s):
     if n==s:n=re.sub(r'((?:'+W+r')|(?:&[lg]t; ?|[≥≤~] ?))<b>(?=[A-Za-z0-9&≥≤~])',r'<b>\1',s)
     if n==s or not(len(re.search('<b>(.*?)</b>',n)[1])<.85*len(w) or len(w)<=45):break
     s=n
+  # bullet สั้น (≤42) ที่หนาครึ่งวลี -> ขยายให้เต็มช่วงระหว่างตัวคั่น
+  w=re.sub('</?b>','',s);t=B.TX(w)
+  if len(t)<=42 and s.count('<b>')==1 and '<i>' not in s:
+    a=s.index('<b>');e=s.index('</b>')-3
+    L=[0]+[m.end() for m in re.finditer(r' (?:→|=|·|\+|/|;) |[:;] |\(|&[lg]t; ',w)]+[10**6];R=[m.start() for m in re.finditer(r' (?:→|=|·|\+|/|;) |[:;] |[()]| &[lg]t;',w)]+[len(w)]
+    a2=max(x for x in L if x<=a);e2=min(x for x in R if x>=e) if any(x>=e for x in R) else len(w)
+    if w[a2:e2].strip() and w[a2:e2].count('(')==w[a2:e2].count(')'):s=w[:a2]+'<b>'+w[a2:e2].rstrip()+'</b>'+w[a2+len(w[a2:e2].rstrip()):]
   return s
 def gen(code,O,quiet=False):
   D=base(code);bad=0;nb=[]
@@ -193,6 +217,7 @@ def gen(code,O,quiet=False):
           for cut in (' ไม่ใช่',' แต่',' จึง',' ต้อง',' เพราะ',' (',' และ',' แยก',' sacral',' เกิด',' ด้วย'):
             i=z.find(cut)
             if 12<=i<=85 and z[:i].count('(')==z[:i].count(')'):p=z[:i];break
+        if not p:p=cutp(q['trap'].split(' — ')[-1])
         q['trap']=boldat(q['trap'],p,q['trap'].rfind(' — ')) if p else q['trap']
       q['wrong']={k:bw(x) for k,x in q['wrong'].items()};q['summary']=[bs(x) for x in q['summary']]
       for k,x in list(q['wrong'].items())+[('S%d'%i,x) for i,x in enumerate(q['summary'])]+[('trap',q['trap'])]:
