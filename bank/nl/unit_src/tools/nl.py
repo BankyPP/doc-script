@@ -139,12 +139,16 @@ def trimtrap(t):
     else:out.append(g)
   return t[:m.start()]+' · '.join(out)+t[m.end():] if ok else t
 def fixs(s):
+  # สรุป: ไม่ให้หนาเริ่มกลางวลีอังกฤษ/ตัวเลข หรือหลังเครื่องหมายเปรียบเทียบ (bullet สั้นมากหนาทั้งวลีได้)
   s=s.replace('</b>°C','°C</b>');s=re.sub(r'(ใน|ของ|ต่อ|จาก|กับ|ด้วย)</b>( ?[A-Za-z0-9][\w\-/+%]*)',r'\1\2</b>',s)
-  # สรุป: ไม่ให้หนาเริ่มกลางวลีอังกฤษหรือหลังเครื่องหมายเปรียบเทียบ
+  s=re.sub(r'</b>(th|st|nd|rd)\b',r'\1</b>',s);s=re.sub(r'([,;])</b>',r'</b>\1',s)
   w=re.sub('</?b>','',s)
-  n=re.sub(r'((?:(?<=[ (])|(?<=^))[A-Za-zα-ω0-9][\w\-/+%.₀-₉]* (?:&[lg]t; ?|[≥≤] ?)?|(?:&[lg]t; ?|[≥≤~] ?))<b>(?=[A-Za-z0-9&≥≤])',r'<b>\1',s)
-  while n!=s and len(re.search('<b>(.*?)</b>',n)[1])<.85*len(w):
-    s=n;n=re.sub(r'((?:(?<=[ (])|(?<=^))[A-Za-zα-ω0-9][\w\-/+%.₀-₉]* (?:&[lg]t; ?|[≥≤] ?)?)<b>(?=[A-Za-z0-9&≥≤])',r'<b>\1',s)
+  W=r'(?:(?<=[ (])|(?<=^))[A-Za-zα-ωβ0-9₀-₉][\w\-/+%.₀-₉–]* (?:&[lg]t; ?|[≥≤~] ?)?'
+  for _ in range(6):
+    n=re.sub(r'((?:[\u0e00-\u0e7f]+ )|'+W+r')<b>(?=[→+↑↓] ?)',r'<b>\1',s)
+    if n==s:n=re.sub(r'((?:'+W+r')|(?:&[lg]t; ?|[≥≤~] ?))<b>(?=[A-Za-z0-9&≥≤~])',r'<b>\1',s)
+    if n==s or not(len(re.search('<b>(.*?)</b>',n)[1])<.85*len(w) or len(w)<=45):break
+    s=n
   return s
 def gen(code,O,quiet=False):
   D=base(code);bad=0;nb=[]
@@ -170,6 +174,7 @@ def gen(code,O,quiet=False):
         if len(g)-len(h)!=1:print(f"⚠ #{q['n']} d พบ {len(g)-len(h)}: {p}");bad+=1
         q['why']=' · '.join(h)
       if e.get('t'):q['trap']+=' · '+e['t']
+      for k,v in (e.get('z') or {}).items():q['summary'][int(k)]=v   # z = เขียน bullet ลำดับที่ระบุใหม่ (ใช้กับ bullet ที่สั้นเกินไป)
       if e.get('s'):q['summary']+=[e['s']] if isinstance(e['s'],str) else e['s']
       if e.get('o'):q['opinion']=q['opinion'].rstrip()+' '+e['o']
       if e.get('m'):q['mnemonic']=q['mnemonic'].rstrip()+' · '+e['m']
