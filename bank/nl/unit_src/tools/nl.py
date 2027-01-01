@@ -116,6 +116,36 @@ def fixb(s):
   s=re.sub(r'(\d)</b>( (?:g|mg|mL|kg|IU|ปี|เดือน|มม\.|ซม\.|ชม\.))(?![A-Za-zก-๙])',r'\1\2</b>',s)
   s=re.sub(r'<b>([^<()]*?) ?(\([^()<]*)</b>:',lambda m:'<b>'+m[1]+'</b> '+m[2]+':' ,s) if re.search(r'<b>[^<()]* ?\([^()<]*</b>:',s) else s
   return s
+def trimtrap(t):
+  # กับดักที่หนายาวทั้งบรรทัด → เหลือเฉพาะวลีตัดสิน 1–2 ช่วง
+  m=re.search(r'<b>([^<]{86,})</b>',t)
+  if not m:return t
+  sg=[]
+  for g in m[1].split(' · '):
+    if sg and sg[-1].count('(')>sg[-1].count(')'):sg[-1]+=' · '+g
+    else:sg.append(g)
+  ok=0;out=[]
+  for g in sg:
+    if ok<2 and 12<=len(g)<=85 and not (ok==1 and len(sg)==2 and len(out[0])>70):out.append('<b>'+g+'</b>');ok+=1
+    elif ok<2 and len(g)>85:
+      p=''
+      for sep in (' ถ้า',' ส่วน',' และ',' แต่',', ',' ไม่ใช่',' → ',' = ',' เพราะ',' (',' ต้อง',' ที่',' '):
+        i=g.find(sep,18)
+        if 0<i<=85 and g[:i].count('(')==g[:i].count(')'):p=g[:i];break
+      if sep in(' → ',' = ') and p:
+        r=pick(g[len(p)+3:],6,70);p2=p+sep+r if r and g.startswith(p+sep+r) else '';p=p2 if p2 and len(p2)<=95 else p
+      if p:out.append('<b>'+p+'</b>'+g[len(p):]);ok+=1
+      else:out.append(g)
+    else:out.append(g)
+  return t[:m.start()]+' · '.join(out)+t[m.end():] if ok else t
+def fixs(s):
+  s=s.replace('</b>°C','°C</b>');s=re.sub(r'(ใน|ของ|ต่อ|จาก|กับ|ด้วย)</b>( ?[A-Za-z0-9][\w\-/+%]*)',r'\1\2</b>',s)
+  # สรุป: ไม่ให้หนาเริ่มกลางวลีอังกฤษหรือหลังเครื่องหมายเปรียบเทียบ
+  w=re.sub('</?b>','',s)
+  n=re.sub(r'((?:(?<=[ (])|(?<=^))[A-Za-zα-ω0-9][\w\-/+%.₀-₉]* (?:&[lg]t; ?|[≥≤] ?)?|(?:&[lg]t; ?|[≥≤~] ?))<b>(?=[A-Za-z0-9&≥≤])',r'<b>\1',s)
+  while n!=s and len(re.search('<b>(.*?)</b>',n)[1])<.85*len(w):
+    s=n;n=re.sub(r'((?:(?<=[ (])|(?<=^))[A-Za-zα-ω0-9][\w\-/+%.₀-₉]* (?:&[lg]t; ?|[≥≤] ?)?)<b>(?=[A-Za-z0-9&≥≤])',r'<b>\1',s)
+  return s
 def gen(code,O,quiet=False):
   D=base(code);bad=0;nb=[]
   # รวมกับที่เคยเติม
@@ -162,7 +192,8 @@ def gen(code,O,quiet=False):
       q['wrong']={k:bw(x) for k,x in q['wrong'].items()};q['summary']=[bs(x) for x in q['summary']]
       for k,x in list(q['wrong'].items())+[('S%d'%i,x) for i,x in enumerate(q['summary'])]+[('trap',q['trap'])]:
         if '<b>' not in x:nb.append((q['n'],k,x[:90]))
-      q['wrong']={k:fixb(x) for k,x in q['wrong'].items()};q['summary']=[fixb(x) for x in q['summary']]
+      q['wrong']={k:fixb(x) for k,x in q['wrong'].items()};q['summary']=[fixs(fixb(x)) for x in q['summary']];q['trap']=trimtrap(q['trap'])
+      q['wrong']={k:re.sub(r'((?:&[lg]t; ?|[≥≤~] ?))<b>(?=\d)',r'<b>\1',x) for k,x in q['wrong'].items()}
       for k in('trap','interp','why'):q[k]=fixb(q[k])
       er=[];B.check(code,q,er)
       if q['n'] in O or er:
